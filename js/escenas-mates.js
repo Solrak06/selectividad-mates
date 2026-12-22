@@ -24,6 +24,7 @@
   const limpia = (z, op, d) => { const B = op.map((o, i) => /^! /.test(o) ? i + d : 0).filter(Boolean), ha = p => B.find(b => b > p), en = z.en; op.forEach((o, i) => { op[i] = o.replace(/^! /, ''); }); if (B.length) z.en = function (e, p, r, m, u, h) { return en.call(z, e, p, r, m, u, h === undefined ? ha(p) : h); }; return ha; };
   // nota al pie que cambia con el paso
   const notas = (z, l) => { const e = z.t(z.W / 2, z.H - NOTA / 2 + 2, '', { f: 21, b: 600, w: z.W - 16, cl: 'nota' }); z.al(k => { let i = k; while (i > 0 && l[i] === undefined) i--; e.innerHTML = l[i] ? H(l[i]) : ''; e.classList.toggle('vacia', !l[i]); }); };
+  Object.assign(ESC, { con, limpia, notas, NOTA }); // las usan también las de ciencias
   const cel = (z, x, y, v, o = {}) => z.t(x, y, /[$]/.test(v) ? v : /^[-−]?[\d.,/]+$/.test(v) ? v.replace('-', '−').replace('.', ',') : `$${v}$`, { f: o.f || 34, b: 600, w: 400, ...o });
   const corch = (x0, y0, x1, y1) => `M${x0 + 11},${y0}H${x0}V${y1}H${x0 + 11}M${x1 - 11},${y0}H${x1}V${y1}H${x1 - 11}`;
 
