@@ -1,11 +1,12 @@
 /* Escenas de ciencias: el dibujo libre (dib) y las simulaciones de Física. Los pasos van separados por « | »; con «:: texto» llevan nota.
    dib       100 56 | orden & orden :: nota | …   (ancho y alto del papel; la y crece hacia abajo; «! » delante de un paso borra lo anterior)
      con nombre y movibles:  bola n x y r color texto · caja n x y ancho alto color texto · ico n x y r color icono texto
+              fig n x y alto color nombre texto   (personas, animales y cosas de escenas-figuras.js; con «<» tras el nombre, del revés)
      movimiento:  mueve n x y [x y …] · crece n r · tinte n color · gira n cx cy vueltas/s · vibra n dx dy · quita n m …
      trazos:  flecha x1 y1 x2 y2 color t · cota (con dos puntas) · linea · punt (a rayas) · arco cx cy r a1 a2 color t (grados, antihorario)
               curva color x,y x,y … : t · forma color … : t (cerrada y suave) · poli color … : t (cerrada y recta) · corre color n vel x,y x,y … (bolitas que circulan)
      texto:  t x y texto · T x y texto (grande).   Delante de un trazo, «n=» le pone nombre para poder quitarlo.
-     colores: azul rojo ambar verde rosa naranja lila cian lima tierra tinta gris claro papel suave k (el de la materia) nada
+     colores: azul rojo ambar verde rosa naranja lila cian lima tierra tinta gris claro papel suave blanco negro cielo k (el de la materia) nada
    onda      viaja | lambda | amplitud | punto | long       esta  1 | 2 | 3 (estacionarias)      fase  0 | 180 | 90 (dos ondas y su suma)
    doppler   0 | 0,5                orbita  kepler | circular | dos          muelle  v | f | e       pendulo  1 4
    snell     n1 n2 | 30 | 60        lente   f s h    espejo  f s h           ojo     normal | miope | miope lente | hiper | hiper lente
@@ -15,7 +16,7 @@
 (function () {
   'use strict';
   const { T, C, E, H, ico, parte, nums, lim, mez, es, OSC, con, limpia, notas, NOTA } = ESC, TAU = Math.PI * 2, f1 = x => x.toFixed(1);
-  const TONO = (z, n) => ({ azul: C.az, rojo: C.ro, ambar: C.am, verde: C.ve, rosa: C.rs, naranja: C.na, lila: C.li, cian: C.ce, lima: C.lm, tierra: C.te, tinta: C.ti, gris: C.t2, claro: C.ln, papel: C.ca, suave: 'color-mix(in srgb,var(--k) 24%,var(--card))', nada: 'none', k: z.k }[n]), LETRA = c => OSC.has(c) ? '#fff' : c === C.ca || c === 'none' ? C.ti : c === C.ti || c === C.t2 ? C.ca : c === C.ln || /mix/.test(c) ? C.ti : '#1b1b1f';
+  const TONO = (z, n) => ({ azul: C.az, rojo: C.ro, ambar: C.am, verde: C.ve, rosa: C.rs, naranja: C.na, lila: C.li, cian: C.ce, lima: C.lm, tierra: C.te, tinta: C.ti, gris: C.t2, claro: C.ln, papel: C.ca, suave: 'color-mix(in srgb,var(--k) 24%,var(--card))', blanco: '#fff', negro: '#1b1b1f', cielo: '#cfeaf8', nada: 'none', k: z.k }[n]), LETRA = c => OSC.has(c) ? '#fff' : c === C.ca || c === 'none' ? C.ti : c === C.ti || c === C.t2 ? C.ca : c === C.ln || /mix/.test(c) ? C.ti : c === '#1b1b1f' ? '#fff' : '#1b1b1f';
   const suave = (P, cer) => { const n = P.length, q = i => cer ? P[(i + n) % n] : P[lim(i, 0, n - 1)]; let d = `M${f1(P[0][0])},${f1(P[0][1])}`; for (let i = 0; i < (cer ? n : n - 1); i++) { const [a, b, c, e] = [q(i - 1), q(i), q(i + 1), q(i + 2)]; d += `C${f1(b[0] + (c[0] - a[0]) / 6)},${f1(b[1] + (c[1] - a[1]) / 6)} ${f1(c[0] - (e[0] - b[0]) / 6)},${f1(c[1] - (e[1] - b[1]) / 6)} ${f1(c[0])},${f1(c[1])}`; } return d + (cer ? 'Z' : ''); };
   // reloj de lo que no para de moverse: segundos desde que se montó; quieto si se pide menos movimiento
   const reloj = z => { const Q = matchMedia('(prefers-reduced-motion: reduce)').matches, t0 = performance.now(); z.vivo = !Q; return () => Q ? 1.35 : (performance.now() - t0) / 1000 + 1.35; };
@@ -41,6 +42,7 @@
         else { const rr = +w[3] * u; c = TONO(z, w[4]); o.t = z.ico(0, 0, w[5], { r: rr, bg: c }); o.ri = rr; tx = resto(6); if (tx) { o.t2 = z.t(0, 0, tx, { f: fs * .86, b: 600, w: 190, cl: 'halo' }); o.dy2 = rr + fs * .95; en(o.t2, 200, 'ver', 300, n); } }
         en(g, 0, 'pop', 420, n); if (o.t) en(o.t, k === 'ico' ? 0 : 160, k === 'ico' ? 'pop' : 'ver', 380, n); o.pon = (x, y) => { G.setAttribute('transform', `translate(${f1(x)},${f1(y)})`); if (o.t) pon(o.t, x, y + (o.dy || 0)); if (o.t2) pon(o.t2, x, y + o.dy2); }; o.pon(o.x, o.y);
       }
+      else if (k === 'fig') { const [x, y, a] = num(3, 1), G = z.g(al), g = z.g(G), c = TONO(z, w[4]), o = { x: X(x), y: Y(y), i, tr: [], e: g, fig: a * u }, tx = resto(6); Ob[w[0]] = o; o.f = ESC.figura(z, g, w[5], c, a * u); if (tx) { o.t = z.t(0, 0, tx, { f: fs * .86, b: 700, w: 190, cl: 'halo' }); en(o.t, 220, 'ver', 300, w[0]); } en(g, 0, 'pop', 420, w[0]); o.pon = (x, y) => { G.setAttribute('transform', `translate(${f1(x)},${f1(y)})`); if (o.t) pon(o.t, x, y + (o.al || o.fig) / 2 + fs * .8); }; o.pon(o.x, o.y); }
       else if (k === 'mueve') { const v = num(w.length - 1, 1), p = []; for (let j = 0; j < v.length; j += 2) p.push([X(v[j]), Y(v[j + 1])]); Ob[w[0]].tr.push({ i, p, dl }); z.ms[i] = Math.max(z.ms[i] || 0, dl + 700 + p.length * 400); }
       else if (k === 'gira') { sg = sg || reloj(z); const [cx, cy, v] = num(3, 1); Ob[w[0]].con = { i, k: 'g', cx: X(cx), cy: Y(cy), v }; }
       else if (k === 'vibra') { sg = sg || reloj(z); const [dx, dy] = num(2, 1); Ob[w[0]].con = { i, k: 'v', dx: dx * u, dy: dy * u, f: Object.keys(Ob).indexOf(w[0]) }; }
@@ -55,7 +57,7 @@
     }));
     z.cada((k, t) => { for (const n in Ob) { const o = Ob[n]; let x = o.x, y = o.y; for (const m of o.tr) { if (m.i > k) break; const D = 500 + m.p.length * 400, q = m.i < k ? 1 : E.va(lim((t - m.dl) / D)), P = [[x, y], ...m.p], j = Math.min(P.length - 2, Math.floor(q * (P.length - 1))), g = q * (P.length - 1) - j; x = mez(P[j][0], P[j + 1][0], g); y = mez(P[j][1], P[j + 1][1], g); }
       const c = o.con; if (c && k >= c.i) { const g = sg(); if (c.k === 'g') { const R = Math.hypot(x - c.cx, y - c.cy), a = Math.atan2(y - c.cy, x - c.cx) - g * c.v * TAU; x = c.cx + R * Math.cos(a); y = c.cy + R * Math.sin(a); } else { const q = Math.sin(g * 5 + c.f * 1.7), q2 = Math.sin(g * 4.1 + c.f * 2.9); x += c.dx * q; y += c.dy * q2; } } o.pon(x, y);
-      if (o.cr) { let R = o.r0 || o.ri; o.cr.forEach(m => { if (m.i <= k) R = mez(R, m.r, m.i < k ? 1 : E.va(lim(t / 900))); }); if (o.f) o.f.setAttribute('r', R); else o.t.style.scale = f1(R / o.ri * 100) + '%'; } if (o.ti) { const m = o.ti.filter(m => m.i <= k).pop(); if (!o.f) { o.t.style.transition = 'background-color .5s'; o.bg = o.bg || o.t.style.background; o.t.style.background = m ? m.c : o.bg; } else { o.f.style.transition = 'fill .5s'; o.f.style.fill = m ? m.c : ''; } if (o.t && o.r0) o.t.style.color = m ? LETRA(m.c) : LETRA(o.f.getAttribute('fill')); } } });
+      if (o.cr) { let R = o.r0 || o.ri || o.fig; o.cr.forEach(m => { if (m.i <= k) R = mez(R, m.r, m.i < k ? 1 : E.va(lim(t / 900))); }); if (o.fig) { o.al = R; o.f.alto(R); } else if (o.f) o.f.setAttribute('r', R); else o.t.style.scale = f1(R / o.ri * 100) + '%'; } if (o.ti) { const m = o.ti.filter(m => m.i <= k).pop(); if (o.fig) { o.f.style.transition = 'fill .5s'; o.f.style.fill = m ? m.c : ''; } else if (!o.f) { o.t.style.transition = 'background-color .5s'; o.bg = o.bg || o.t.style.background; o.t.style.background = m ? m.c : o.bg; } else { o.f.style.transition = 'fill .5s'; o.f.style.fill = m ? m.c : ''; } if (o.t && o.r0) o.t.style.color = m ? LETRA(m.c) : LETRA(o.f.getAttribute('fill')); } } });
     notas(z, no); return op.length;
   };
 
