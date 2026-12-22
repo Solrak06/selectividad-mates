@@ -1,5 +1,5 @@
 /* Sesión guiada de un tema: Míralo (los apuntes contados por partes), Tócalo (animaciones y juegos), Hazlo (ejercicio guiado y preguntas)
-   y Así cayó (examen, errores típicos y cierre). Sale todo del formato de temas de materias.js; en Matemáticas, de js/temario/sesiones.js.
+   y Así cayó (examen, errores típicos y cierre). Las escenas de Míralo y Hazlo las dibuja escenas.js. Sale todo del formato de temas de materias.js; en Matemáticas, de js/temario/sesiones.js.
    Repro es el reproductor común: también lo usa solucion.js. */
 (function () {
   'use strict';
@@ -30,7 +30,7 @@
     toca() {
       if (this.acabado()) return this.ir(0, true); this.on = true; this.di(); let ant = performance.now();
       const b = t => {
-        if (!this.on || !this.el.isConnected) { this.on = false; calla(); return; } this.t += Math.min(100, t - ant); ant = t; const G = this.partes[this.i].g, g = G[this.j];
+        if (!this.on || !this.el.isConnected) { this.on = false; calla(); return; } this.t += Math.min(100, t - ant); ant = t; const G = this.partes[this.i].g, g = G[this.j]; if (g.espera) this.t = Math.min(this.t, g.ms * .9);
         if (this.t >= g.ms && !(this.habla && this.t < g.ms * 4)) {
           if (this.j < G.length - 1) { this.j++; this.t = 0; this.o.alGolpe(this.i, this.j, true); this.di(); }
           else if (this.i < this.partes.length - 1) { this.i++; this.j = 0; this.t = 0; this.o.alGolpe(this.i, 0, true); this.di(); }
@@ -44,38 +44,52 @@
   }
   const tiempo = s => Math.max(1700, Math.min(14000, 800 + s.replace(/\$[^$]+\$/g, ' una fórmula corta ').split(/\s+/).length * 250));
 
-  /* ---------- Míralo: cada apartado es una escena; si es largo, varias ---------- */
-  const PAG = 5;
+  /* ---------- Míralo: cada apartado es una escena; las frases la hacen avanzar ---------- */
+  const PAG = 5, llano = s => s.replace(/ ; /g, ', ').replace(/ \/ /g, '/').replace(/ \| /g, ', ').replace(/ => /g, ' → ');
+  // La escena de un apartado: la que trae escrita («% …») o la que sale de su cadena de causas o de su tabla
+  function escenaDe(s) {
+    if (s.esc) return { e: s.esc }; if (s.flu) return { e: 'cadena ' + s.flu, de: '.flujo', b: 0 }; if (!s.tab || s.tab.length < 2) return { e: '' };
+    const [c, ...f] = s.tab.map(r => r.map(llano)); return { de: '.tw', b: 1, e: c.length === 3 && f.length < 7 ? `compara filas: ${f.map(r => r[0]).join(' ; ')} | ${c[1]}: ${f.map(r => r[1]).join(' ; ')} | ${c[2]}: ${f.map(r => r[2]).join(' ; ')}` : `tabla ${[c, ...f].map(r => r.join(' ; ')).join(' / ')}` };
+  }
   function escenas(X) {
-    const E = [{ n: 'De qué va', t: X.titulo, h: `<p data-b="0">${L(X.idea)}</p>`, g: [X.idea], idea: 1 }];
-    for (const s of X.secciones) {
-      const d = document.createElement('div'); d.innerHTML = s.html; $$('[data-w]', d).forEach(x => x.remove());
+    const E = [{ n: 'De qué va', t: X.titulo, h: `<p data-b="0">${L(X.idea)}</p>`, g: [{ x: X.idea }], idea: 1, s: -1 }];
+    X.secciones.forEach((s, si) => {
+      const d = document.createElement('div'); d.innerHTML = s.html; $$('[data-w]', d).forEach(x => x.remove()); const V = escenaDe(s);
       $$('details.steps', d).forEach(x => { x.querySelector('summary').remove(); x.replaceWith(...x.childNodes); });
-      const B = $$('p,li,tbody tr,.formula', d).filter(x => !x.parentElement.closest('li,tbody tr,.formula')); if (!B.length) continue;
-      const g = B.map((b, i) => { b.dataset.b = i; return b.classList.contains('formula') ? [...b.children].map(x => x.textContent).join(': ') : b.tagName === 'TR' ? [...b.children].map(x => x.textContent).join(': ') : b.textContent; });
-      const n = Math.max(1, Math.ceil(B.length / PAG)), por = Math.ceil(B.length / n);
-      for (let k = 0; k < n; k++) E.push({ n: s.titulo || X.titulo, t: L(s.titulo || X.titulo), h: d.innerHTML, g: g.slice(k * por, (k + 1) * por), de: k * por });
-    }
+      // lo que la escena ya enseña (su tabla o su cadena) no se repite en el texto: queda para lectores de pantalla
+      const Y = V.de && $(V.de, d); if (Y) Y.classList.add('oculto');
+      const B = $$('p,li,tbody tr,.formula,.pre', d).filter(x => !x.parentElement.closest('li,tbody tr,.formula')); if (!B.length) return; let k = V.de ? 0 : undefined, r = 0; const marcas = B.some(b => b.dataset.k);
+      const g = B.map((b, i) => { b.dataset.b = i; if (Y && Y.contains(b)) k = V.b + r++; else if (b.dataset.k) k = +b.dataset.k; else if (marcas && k === undefined) k = 0; const q = b.dataset.pre !== undefined ? s.pre[b.dataset.pre] : null; return { x: q ? q.q : b.classList.contains('formula') || b.tagName === 'TR' ? [...b.children].map(x => x.textContent).join(': ') : b.textContent, k, q, o: !!(Y && Y.contains(b)) }; });
+      const tx = g.filter(x => !x.o), n = Math.max(1, Math.ceil(tx.length / PAG), Math.ceil(tx.reduce((a, x) => a + x.x.length, 0) / 480)), por = Math.ceil(g.length / n);
+      for (let p = 0; p * por < g.length; p++) E.push({ n: s.titulo || X.titulo, t: L(s.titulo || X.titulo), h: d.innerHTML, g: g.slice(p * por, (p + 1) * por), de: p * por, tot: g.length, esc: V.e, s: si });
+    });
     return E;
   }
-  function verMiralo(C, X, z) {
-    const E = escenas(X); C.m.innerHTML = `<div class="esc-m"><div class="esc-t"><h2 data-t></h2><div class="guion" data-g></div></div><div class="pj">${pieza(C.id, 'fija')}</div></div>`; const h = $('[data-t]', C.m), G = $('[data-g]', C.m), pz = $('.pz', C.m); let esc_ = -1;
-    const R = new Repro(E.map(e => ({ n: e.n.replace(/[$*]/g, ''), g: e.g.map(x => ({ ms: tiempo(x), voz: (e.g[0] === x && !e.idea ? '' : '') + x })) })), {
+  function verMiralo(C, X) {
+    const E = escenas(X); C.m.innerHTML = `<div class="esc-m idea"><div class="esc-t"><h2 data-t></h2><div class="guion" data-g></div></div><div class="esc-d" aria-hidden="true"></div><div class="pj">${pieza(C.id, 'fija')}</div></div>`; const h = $('[data-t]', C.m), G = $('[data-g]', C.m), pz = $('.pz', C.m), M_ = $('.esc-m', C.m), D = $('.esc-d', C.m); let esc_ = -1, sec = -1, S = null;
+    const paso = (e, j, K) => { const g = e.g[j]; return Math.min(K - 1, g.k !== undefined ? g.k : Math.ceil((e.de + j + 1) * K / e.tot) - 1); };
+    const pregunta = (g, b) => { // predicción: el reproductor espera la respuesta
+      const q = g.q; if (b.firstChild) return; b.innerHTML = `<b>${L(q.q)}</b><div>${baraja(q.o.map((_, i) => i), q.q.length).map(i => `<button class="fic" data-k="${i}">${L(q.o[i].t)}</button>`).join('')}</div><p class="dice" role="status"></p>`; montar(b);
+      $$('.fic', b).forEach(f => { f.onclick = () => { const o = q.o[f.dataset.k]; $$('.fic', b).forEach(x => { x.disabled = true; if (q.o[x.dataset.k].ok) x.classList.add('bien'); }); if (!o.ok) f.classList.add('mal'); const p = $('.dice', b); p.innerHTML = L(o.f || (o.ok ? 'Eso es.' : 'Mira.')); p.className = 'dice ' + (o.ok ? 'si' : 'no'); montar(p); gesto(pz, o.ok ? 'salta' : 'no', o.ok ? 'abierta' : 'triste'); g.g.espera = false; R.t = g.g.ms - tiempo(p.textContent); if (S) S.ir(paso(E[R.i], R.j, S.K)); }; });
+    };
+    const R = new Repro(E.map(e => ({ n: e.n.replace(/[$*]/g, ''), g: e.g.map(g => (g.g = { ms: tiempo(g.x), voz: g.x, espera: !!g.q })) })), {
       alGolpe(i, j) {
-        const e = E[i], de = e.de || 0;
+        const e = E[i], de = e.de || 0, nueva = sec !== e.s;
         if (esc_ !== i) {
           esc_ = i; h.innerHTML = e.idea ? esc(e.t) : e.t; G.innerHTML = e.h; const fin = de + e.g.length; $$('[data-b]', G).forEach(b => { b.classList.add('bt', 'no'); if (+b.dataset.b < de || +b.dataset.b >= fin) b.hidden = true; });
-          $$('ul,ol,.tw,.worked', G).forEach(x => { if (!$('[data-b]:not([hidden])', x)) x.hidden = true; }); const n = e.g.join(' ').length; G.className = 'guion ' + (n < 170 ? 'poco' : n > 620 ? 'mucho' : ''); if (/\$/.test(h.textContent + G.textContent)) montar($('.esc-t', C.m)); h.animate && !QUIETO() && h.animate([{ opacity: 0, translate: '0 14px' }, { opacity: 1, translate: '0 0' }], { duration: 350, easing: 'cubic-bezier(.2,.7,.2,1)' }); gesto(pz, i ? 'asiente' : 'salta');
+          $$('ul,ol,.tw,.worked', G).forEach(x => { if (!$('[data-b]:not([hidden])', x)) x.hidden = true; }); e.g.forEach((g, k) => { if (g.q) pregunta(g, $(`[data-b="${de + k}"]`, G)); }); const n = e.g.reduce((a, g) => a + (g.o ? 0 : g.x.length), 0); G.className = 'guion ' + (n < 150 ? 'poco' : n > 420 ? 'mucho' : ''); if (/\$/.test(h.textContent + G.textContent)) montar($('.esc-t', C.m)); if (nueva && !QUIETO()) h.animate([{ opacity: 0, translate: '0 14px' }, { opacity: 1, translate: '0 0' }], { duration: 350, easing: 'cubic-bezier(.2,.7,.2,1)' }); gesto(pz, i ? 'asiente' : 'salta');
+          if (nueva) { sec = e.s; if (S) { S.quita(); S = null; } M_.className = 'esc-m' + (e.esc ? '' : ' idea'); D.innerHTML = ''; if (e.esc) S = ESC.monta(D, e.esc, C.m_); }
         }
-        requestAnimationFrame(() => { $$('[data-b]', G).forEach(b => { const k = +b.dataset.b - de; b.classList.toggle('no', k > j); b.classList.toggle('ya', k < j); }); const b = $(`[data-b="${de + j}"]`, G); if (b) { const r = b.getBoundingClientRect(); mira(pz, r.left + r.width / 3, r.top + r.height / 2); if (r.bottom > innerHeight - 110 || r.top < 70) b.scrollIntoView({ block: 'center', behavior: QUIETO() ? 'auto' : 'smooth' }); } }); cara(pz, j % 2 ? 'contenta' : 'abierta'); C.avance(0, (i + (j + 1) / e.g.length) / E.length);
+        if (S) { const n = paso(e, j, S.K), a = nueva ? (de + j ? Math.max(0, n - 1) : -1) : S.k; if (nueva && a < 0) S.empieza(n); else { if (nueva) S.fijo(a); if (n !== S.k || nueva) S.ir(n); } const g = e.g[j].g; g.ms = Math.max(tiempo(e.g[j].x), n > a ? S.ms(a + 1, n) + 500 : 0); R.dur[i] = R.partes[i].g.reduce((x, y) => x + y.ms, 0); }
+        requestAnimationFrame(() => { $$('[data-b]', G).forEach(b => { const k = +b.dataset.b - de; b.classList.toggle('no', k > j); b.classList.toggle('ya', k < j); }); const b = $(`[data-b="${de + j}"]:not(.oculto *)`, G); if (b) { const r = b.getBoundingClientRect(); if (S) { const q = D.getBoundingClientRect(); mira(pz, q.left + q.width / 2, q.top + q.height / 2); } else mira(pz, r.left + r.width / 3, r.top + r.height / 2); if (r.bottom > innerHeight - 110 || r.top < 70) b.scrollIntoView({ block: 'nearest', behavior: QUIETO() ? 'auto' : 'smooth' }); } }); cara(pz, j % 2 ? 'contenta' : 'abierta'); C.avance(0, (i + (j + 1) / e.g.length) / E.length);
       },
       alFin(salta) { G.classList.add('todo'); cara(pz, 'contenta'); C.avance(0, 1); if (salta) C.ir(1); else gesto(pz, 'salta'); },
     });
-    C.p.innerHTML = '<div class="man"></div><button class="btn" data-sig>Ahora yo</button>'; R.controles($('.man', C.p)); $('[data-sig]', C.p).onclick = () => C.ir(1); C.R = R; R.ir(0, !QUIETO());
+    C.p.innerHTML = '<div class="man"></div><button class="btn" data-sig>Ahora yo</button>'; R.controles($('.man', C.p)); $('[data-sig]', C.p).onclick = () => C.ir(1); C.R = R; C.fin = () => S && S.quita(); R.ir(0, !QUIETO());
   }
 
   /* ---------- Tócalo ---------- */
-  const baraja = (a, s = 7) => { const b = a.map((x, i) => [((i + 1) * 9301 + s * 49297) % 233280, x]); return b.sort((x, y) => x[0] - y[0]).map(x => x[1]); };
+  const baraja = (a, s = 7) => { const b = [...a]; let h = Math.imul(s + 1, 2654435761) >>> 0; for (let i = b.length - 1; i > 0; i--) { h = Math.imul(h ^ (h >>> 15), 2246822519) + 2654435769 >>> 0; h = (h ^ (h >>> 13)) >>> 0; const j = Math.floor(h / 4294967296 * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
   const mezcla = a => { let b = a; for (let s = 3; s < 40; s += 7) { b = baraja(a, s); if (b.some((x, i) => x !== a[i])) break; } return b; };
   const HACER = {
     orden(el, J, ok, mal) {
@@ -109,16 +123,25 @@
     }; pon();
   }
 
-  /* ---------- Hazlo: ejercicio por pasos y preguntas, con respuesta a cada error ---------- */
+  /* ---------- Hazlo: ejercicio por pasos y preguntas. Se elige, se escribe un número o se completa una frase ---------- */
+  const solu = p => p.o ? p.o[0].t : p.h ? `**${p.h[0]}**` : `$${p.nt.replace(',', '{,}')}$ ${p.u}`;
+  const numero = s => { const m = s.trim().replace(/\s/g, '').replace('−', '-').replace(',', '.').match(/^(-?[\d.]+)(?:\/(-?[\d.]+))?(?:%|€|º|°)?$/); return m ? (m[2] ? m[1] / m[2] : +m[1]) : NaN; };
+  const cerca = (a, b) => Math.abs(a - b) <= Math.max(1e-9, Math.abs(b) * (Number.isInteger(b) && Math.abs(b) < 100 ? .001 : .02));
   function verHazlo(C, X) {
-    const Q = [...X.guias.flatMap(g => g.pasos.map((p, k) => ({ ...p, g, k }))), ...X.guiadas]; if (!Q.length) return autoeval(C, X); let i = 0, bien = 0;
+    const Q = [...X.guias.flatMap(g => g.pasos.map((p, k) => ({ ...p, g, k }))), ...X.guiadas]; if (!Q.length) return autoeval(C, X); const n0 = Q.length, ng = X.guias.reduce((a, x) => a + x.pasos.length, 0); let i = 0, bien = 0, S = null; C.fin = () => S && S.quita();
     const pon = () => {
-      const P = Q[i], g = P.g, orden = baraja(P.o.map((_, k) => k), i * 5 + P.q.length + 2); C.avance(2, i / Q.length);
-      C.m.innerHTML = `<div class="haz"><div>${g ? `<p class="enun">${L(g.e)}</p>${P.k ? `<ul class="hechos">${g.pasos.slice(0, P.k).map(p => `<li>${N.TIC}<span>${L(p.o[0].t)}</span></li>`).join('')}</ul>` : ''}` : ''}<h2>${L(P.q)}</h2><p class="dice" role="status"></p><div class="opc">${orden.map(k => `<button class="fic" data-k="${k}">${L(P.o[k].t)}</button>`).join('')}</div></div><div class="pj">${pieza(C.id)}</div></div>`;
-      C.p.innerHTML = `<span class="muted">${g ? `Paso ${P.k + 1} de ${g.pasos.length}` : `Pregunta ${i + 1 - X.guias.reduce((a, x) => a + x.pasos.length, 0)} de ${X.guiadas.length}`}</span><button class="btn" data-sig style="margin-left:auto" disabled>Siguiente</button>`; if (/\$/.test(C.m.textContent)) montar(C.m);
-      const di = $('.dice', C.m), pz = $('.pj .pz', C.m), sig = $('[data-sig]', C.p); let limpio = true;
-      $$('.fic', C.m).forEach(b => { b.onclick = () => { const o = P.o[+b.dataset.k]; if (o.ok) { if (limpio) bien++; b.classList.add('bien'); $$('.fic', C.m).forEach(x => { x.disabled = true; }); gesto(pz, 'salta', 'abierta'); const fin = g && P.k === g.pasos.length - 1 ? ` ${g.fin}` : ''; di.innerHTML = L((o.f || 'Eso es.') + fin); di.className = 'dice si'; sig.disabled = false; sig.focus({ preventScroll: true }); C.avance(2, (i + 1) / Q.length); } else { limpio = false; b.classList.add('mal'); b.disabled = true; gesto(pz, 'no', 'triste'); di.innerHTML = L(o.f || 'No es esa. Prueba otra.'); di.className = 'dice no'; } if (/\$/.test(di.textContent)) montar(di); }; });
-      sig.onclick = () => { i++; if (i < Q.length) pon(); else { C.bien = [bien, Q.length]; C.ir(3); } }; scrollTo(0, 0);
+      const P = Q[i], g = P.g, V = P.ver || (g && g.ver), txt = P.q.replace(/\$[^$]+\$/g, 'xxxx').length; C.avance(2, i / Q.length); if (S) { S.quita(); S = null; }
+      const resp = P.o ? `<div class="opc">${baraja(P.o.map((_, k) => k), i * 5 + P.q.length + 2).map(k => `<button class="fic" data-k="${k}">${L(P.o[k].t)}</button>`).join('')}</div>` : `<form class="escr">${P.h ? '' : `<label class="oculto" for="esc-r">Tu respuesta</label><input id="esc-r" inputmode="decimal" autocomplete="off" size="8">${P.u ? `<span>${L(P.u)}</span>` : ''}`}<button class="btn">Comprobar</button></form>`;
+      const q = P.h ? `${L(P.a)}<input class="hue" aria-label="Lo que falta" autocomplete="off" autocapitalize="off" spellcheck="false" size="${Math.max(5, P.h[0].length + 1)}">${L(P.z)}` : L(P.q);
+      C.m.innerHTML = `<div class="haz${V ? ' con' : ''}"><div>${g ? `<p class="enun">${L(g.e)}</p>${P.k && !P.rep ? `<ul class="hechos">${g.pasos.slice(0, P.k).map(p => `<li>${N.TIC}<span><i>${L(p.q)}</i> ${L(solu(p))}</span></li>`).join('')}</ul>` : ''}` : ''}<h2 class="${txt > 90 ? 'larga' : ''}">${q}</h2>${resp}<p class="dice" role="status"></p></div>${V ? '<div class="esc-d" aria-hidden="true"></div>' : `<div class="pj">${pieza(C.id)}</div>`}</div>`;
+      C.p.innerHTML = `<span class="muted">${P.rep ? 'Otra vez, la que fallaste' : g ? `Paso ${P.k + 1} de ${g.pasos.length}` : `Pregunta ${i + 1 - ng} de ${X.guiadas.length}`}</span><button class="btn" data-sig style="margin-left:auto" disabled>Siguiente</button>`; if (/\$/.test(C.m.textContent)) montar(C.m);
+      const di = $('.dice', C.m), pz = $('.pj .pz', C.m), sig = $('[data-sig]', C.p), k0 = V ? V.k + (P.ver ? 0 : P.k) : 0, kf = V ? P.ver ? 99 : g && P.k === g.pasos.length - 1 ? 99 : k0 + 1 : 0; let limpio = true, tiros = 0;
+      if (V) { S = ESC.monta($('.esc-d', C.m), V.e, C.m_); if (P.ver || !P.k) S.empieza(k0); else S.fijo(k0); }
+      const dice = (t, si) => { di.innerHTML = L(t); di.className = 'dice ' + (si ? 'si' : 'no'); if (/\$/.test(di.textContent)) montar(di); if (di.getBoundingClientRect().bottom > innerHeight - 90) di.scrollIntoView({ block: 'nearest', behavior: QUIETO() ? 'auto' : 'smooth' }); };
+      const acierta = f => { if (limpio && !P.rep) bien++; if (!limpio && !P.rep) Q.push({ ...P, rep: 1 }); if (pz) gesto(pz, 'salta', 'abierta'); if (S) S.ir(kf); dice(f + (g && P.k === g.pasos.length - 1 && !P.rep ? ` ${g.fin}` : ''), limpio || !P.nt && !P.h); sig.disabled = false; sig.focus({ preventScroll: true }); C.avance(2, (i + 1) / Q.length); };
+      $$('.fic', C.m).forEach(b => { b.onclick = () => { const o = P.o[+b.dataset.k]; if (o.ok) { b.classList.add('bien'); $$('.fic', C.m).forEach(x => { x.disabled = true; }); acierta(o.f || 'Eso es.'); } else { limpio = false; b.classList.add('mal'); b.disabled = true; if (pz) gesto(pz, 'no', 'triste'); dice(o.f || 'No es esa. Prueba otra.'); } }; });
+      const fo = $('form', C.m), inp = $('input', C.m); if (fo) { const cierra = si => { inp.disabled = true; $('button', fo).hidden = true; inp.classList.add(si ? 'bien' : 'mal'); }; const mira_ = () => { const v = inp.value.trim(); if (!v) { inp.focus(); return; } const ok = P.h ? P.h.some(h => N.norm(h) === N.norm(v)) : cerca(numero(v), P.n); if (ok) { cierra(1); acierta(P.f || 'Eso es.'); } else { limpio = false; tiros++; if (pz) gesto(pz, 'no', 'triste'); if (tiros > 1) { cierra(0); acierta(`Era ${solu(P)}. ${P.f}`); } else { dice(P.h ? 'No es esa palabra. Prueba otra vez.' : isNaN(numero(v)) ? 'Escribe solo el número.' : numero(v) === -P.n ? 'Revisa el signo.' : 'No sale eso. Repasa la cuenta.'); inp.select(); } } }; fo.onsubmit = e => { e.preventDefault(); mira_(); }; inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); mira_(); } }; if (innerWidth > 760) inp.focus({ preventScroll: true }); }
+      sig.onclick = () => { i++; if (i < Q.length) pon(); else { C.bien = [bien, n0]; C.ir(3); } }; scrollTo(0, 0);
     }; pon();
   }
   function autoeval(C, X) {
@@ -134,7 +157,7 @@
   }
   function final(C, X) {
     marca(C.m_, C.t, true); store.set(`ses:${C.m_}:${C.t}`, 0); C.avance(3, 1); const T = temasDe(C.m_), s = T[T.findIndex(t => t.id === C.t) + 1], b = C.bien;
-    C.m.innerHTML = `<div class="final"><div class="pj">${pieza(C.id)}</div><h2>${b && b[0] === b[1] ? 'Todo a la primera' : 'Tema hecho'}</h2><p class="entra" style="margin:0">${b ? `${b[0]} de ${b[1]} a la primera. ` : ''}${X.tarjetas.length ? 'Sus tarjetas ya están en tu repaso.' : ''}</p><div class="fila">${s ? `<a class="btn" href="${ruta(C.m_, s.id)}">Siguiente tema: ${esc(s.titulo)}</a>` : `<a class="btn" href="#/examenes/${C.m_}">Ir a los exámenes</a>`}<a class="enlace" href="#/">Volver a Hoy</a></div></div>`; C.p.innerHTML = ''; const z = $('.pj .pz', C.m); setTimeout(() => gesto(z, 'fiesta', 'abierta'), 150); scrollTo(0, 0); const f = $('.btn', C.m); if (f) f.focus({ preventScroll: true });
+    C.m.innerHTML = `<div class="final"><div class="pj">${pieza(C.id)}</div><h2>${b && b[0] === b[1] ? 'Todo a la primera' : 'Tema hecho'}</h2><p class="entra" style="margin:0">${b ? `${b[0]} de ${b[1]} a la primera. ` : ''}${X.tarjetas.length ? 'Sus tarjetas ya están en tu repaso.' : ''}</p><div class="fila">${s ? `<a class="btn" href="${ruta(C.m_, s.id)}">Siguiente tema: ${esc(s.titulo)}</a>` : `<a class="btn" href="#/examenes/${C.m_}">Ir a los exámenes</a>`}<a class="enlace" href="#/">Volver al inicio</a></div></div>`; C.p.innerHTML = ''; const z = $('.pj .pz', C.m); setTimeout(() => gesto(z, 'fiesta', 'abierta'), 150); scrollTo(0, 0); const f = $('.btn', C.m); if (f) f.focus({ preventScroll: true });
   }
 
   /* ---------- la sesión ---------- */
@@ -147,11 +170,12 @@
   }
   function abre(app, m, id) {
     const X = contenido(m, id), pc = [0, 0, 0, 0], M_ = materia(m); app.innerHTML = `<div class="ses" data-m="${m}" style="--k:${PIEZAS.color(m)}"><div class="ses-c"><a href="${ruta(m)}">Salir</a><h1 class="oculto">${esc(tema(m, id).titulo)}</h1><ol class="etapas">${ETAPAS.map((e, i) => `<li><button data-e="${i}"><i></i>${e}</button></li>`).join('')}</ol><a href="${ruta(m, id)}/apuntes">Apuntes</a></div><div class="ses-m"></div><div class="ses-p"></div></div>`;
-    const li = $$('.etapas li', app), C = { m: $('.ses-m', app), p: $('.ses-p', app), id: m, m_: m, t: id, R: null, bien: null, avance(e, p) { pc[e] = Math.max(pc[e], p); li[e].style.setProperty('--p', pc[e]); }, ir(e) { if (C.R) { C.R.para(); C.R = null; } C.e = e; for (let k = 0; k < e; k++) C.avance(k, 1); li.forEach((l, k) => { l.className = k === e ? 'on' : ''; l.firstChild.toggleAttribute('aria-current', k === e); }); store.set(`ses:${m}:${id}`, e); scrollTo(0, 0); VER[e](C, X); } };
+    const li = $$('.etapas li', app), C = { m: $('.ses-m', app), p: $('.ses-p', app), id: m, m_: m, t: id, R: null, bien: null, avance(e, p) { pc[e] = Math.max(pc[e], p); li[e].style.setProperty('--p', pc[e]); }, ir(e) { if (C.R) { C.R.para(); C.R = null; } if (C.fin) { C.fin(); C.fin = null; } C.e = e; for (let k = 0; k < e; k++) C.avance(k, 1); li.forEach((l, k) => { l.className = k === e ? 'on' : ''; l.firstChild.toggleAttribute('aria-current', k === e); }); store.set(`ses:${m}:${id}`, e); scrollTo(0, 0); VER[e](C, X); } };
     $$('[data-e]', app).forEach(b => { b.onclick = () => C.ir(+b.dataset.e); }); viva = C; const g = store.get(`ses:${m}:${id}`, 0); C.ir(g > 0 && g < 4 ? g : 0); return C;
   }
-  function cierra() { if (viva && viva.R) viva.R.para(); viva = null; calla(); }
+  function cierra() { if (viva && viva.R) viva.R.para(); if (viva && viva.fin) viva.fin(); viva = null; calla(); }
+  const mapas = (m, id) => { const x = (TEMAS[m] || []).find(y => y.id === id); return !!x && /\bmapa (es|eu|mundo)/.test([...x.secciones.map(s => s.esc), ...[...x.guias, ...x.guias.flatMap(g => g.pasos), ...x.guiadas].map(q => q.ver ? q.ver.e : '')].join('\n')); };
   document.addEventListener('keydown', e => { const R = viva && viva.R; if (!R || !R.el || !R.el.isConnected || e.target.closest('input,textarea,select,button,a') || !$('#asis').hidden) return; if (e.key === ' ') { e.preventDefault(); R.alterna(); } else if (e.key === 'ArrowRight') R.paso(1); else if (e.key === 'ArrowLeft') R.paso(-1); });
   document.addEventListener('visibilitychange', () => { if (document.hidden && viva && viva.R) viva.R.para(); });
-  window.SESION = { abre, cierra, contenido, escenas, Repro, ICO, tiempo, baraja, ETAPAS };
+  window.SESION = { abre, cierra, contenido, escenas, escenaDe, mapas, Repro, ICO, tiempo, baraja, ETAPAS };
 })();

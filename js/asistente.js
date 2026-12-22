@@ -1,8 +1,8 @@
 /* Panel «Preguntar». Responde con cerebro.js (sin red). Si hay una IA conectada en Ajustes, las dudas de temario las redacta ella
-   a partir de los mismos fragmentos; los cálculos, los exámenes y el plan se resuelven siempre aquí. */
+   a partir de los mismos fragmentos; los cálculos y los exámenes se resuelven siempre aquí. */
 (function () {
   'use strict';
-  const { $, $$, esc, aj, cargar, temasDe, tema, ruta, tarjetasDe, store, hoy, misMaterias, formulas, fechaExamen, fechaLarga, esMates } = N;
+  const { $, $$, esc, aj, cargar, temasDe, tema, ruta, tarjetasDe, store, hoy, misMaterias, formulas, esMates } = N;
   const caja = $('#asis'), fab = $('#fab'), log = $('.asis-c', caja), form = $('form', caja), q = $('#asis-q'), sel = $('[data-am]', caja), env = $('button', form);
   let m = '', t = '', ult = null, listo = null, ocupado = null, hist = [];
   const movil = () => innerWidth < 760, resto = $$('.barra,#app,.pie');
@@ -30,7 +30,6 @@
       await prepara(); const n = CEREBRO.norm(txt), mq = CEREBRO.materiaEn(n) || m; if (/examen|modelo|enunciado|convocatoria/.test(n) && esMates(mq)) await MATES.datos(); if (/ (que|cual) .*nota|^nota/.test(n)) await cargar('calculo');
       const c = ult || { m, t }; r = CEREBRO.responde(txt, { m: c.m || m, t: c.t || t, ccaa: aj.comunidad, EX: MATES.EX });
     } catch (e) { console.error(e); el.innerHTML = '<p>No he podido cargar el temario. Recarga la página y prueba otra vez.</p>'; hist.push(['user', txt]); return; }
-    if (r.plan) r = elPlan(); else if (r.dias) { const d = PLAN.entre(hoy(), fechaExamen()); r = { h: `<p>Quedan <b>${d} días</b> hasta el ${fechaLarga(fechaExamen())}${aj.fecha ? '' : ', una fecha orientativa que puedes cambiar en el plan'}.</p>`, fuentes: [{ t: 'Tu plan', u: '#/plan' }] }; }
     if (r.quiz) { hist.push(['user', txt], ['assistant', 'Preguntas de repaso']); return examina(el, r.quiz); }
     const d0 = r.doc && r.doc[0] && !r.nose ? r.doc[0].d : null; if (d0) ult = { m: d0.m, t: d0.t };
     if (aj.ia.tipo !== 'no' && (r.doc || r.nose)) { try { await conIA(txt, r, el); hist.push(['user', txt], ['assistant', el.textContent.slice(0, 1200)]); return; } catch (e) { if (e.name === 'AbortError') { hist.push(['user', txt]); return; } r = { ...r, aviso: e.message }; } }
@@ -46,11 +45,6 @@
     Y.sort((a, b) => a - b); const k = p => Y[Math.min(Y.length - 1, Math.floor(p * Y.length))]; let a = k(0), b = k(1); const c = k(.12), d = k(.88); if (g.ys && g.ys.length > 1 && Math.max(...g.ys) - Math.min(...g.ys) > .01) { const s = Math.max(...g.ys) - Math.min(...g.ys); a = Math.max(a, Math.min(...g.ys) - s * .8); b = Math.min(b, Math.max(...g.ys) + s * .8); } else if (b - a > 6 * (d - c + 1)) { a = c; b = d; } a = Math.min(a, 0); b = Math.max(b, 0); const h = (b - a || 2) * .14;
     const p = new M.Plot($('canvas', div), { xmin: g.a, xmax: g.b, ymin: a - h, ymax: b + h, draw: P => { if (g.sa !== undefined) P.fillBetween(f, () => 0, g.sa, g.sb, M.alpha(P.c.ana, .3)); P.fn(f, P.c.ana, 2.5); } }); p.redraw();
   }
-  function elPlan() {
-    if (!aj.materias.length) return { h: '<p>Todavía no tienes plan. Elige tus materias y te lo ordeno hasta la PAU.</p>', fuentes: [{ t: 'Hacer mi plan', u: '#/preparar' }] };
-    const h = APP.deHoy(); if (!h.S.length) return { h: '<p>Hoy no toca estudiar según tu plan.</p>', fuentes: [{ t: 'Tu plan', u: '#/plan' }] }; if (h.hecho) return { h: '<p>Ya has hecho todo lo de hoy.</p>', fuentes: [{ t: 'Tu plan', u: '#/plan' }] };
-    return { h: `<p>Hoy te queda:</p><ul>${h.pend.map(s => `<li><a href="${APP.rutaSesion(s)}">${esc(APP.nombreSesion(s))}</a>${s.m ? `, ${esc(materia(s.m).corto)}` : ''}, ${s.min} min</li>`).join('')}</ul>`, fuentes: [{ t: 'Tu plan', u: '#/plan' }] };
-  }
 
   /* ---------- preguntas de repaso dentro del chat ---------- */
   function examina(el, z) {
@@ -59,7 +53,7 @@
     const una = () => {
       if (i >= L.length) { el.insertAdjacentHTML('beforeend', `<p><b>${bien} de ${L.length}.</b> ${bien === L.length ? 'Lo llevas bien.' : 'Las falladas volverán en tu repaso.'}</p>${pieDe({ fuentes: [{ t: z.t ? tema(z.m, z.t).titulo : 'Repasar más tarjetas', u: z.t ? ruta(z.m, z.t) : `#/repaso${z.m ? '/' + z.m : ''}` }] })}`); log.scrollTop = log.scrollHeight; return; }
       const c = L[i], d = document.createElement('div'); d.innerHTML = `<p class="small muted">${i + 1} de ${L.length}${z.m ? '' : `, ${esc(materia(c.m).corto)}`}</p><div>${c.p}</div><div class="fila"><button class="btn peq">Ver la respuesta</button></div>`; if (!i) el.innerHTML = ''; el.append(d); formulas(d); log.scrollTop = log.scrollHeight; const f = $('.fila', d), b = $('button', f); if (i) b.focus({ preventScroll: true });
-      b.onclick = () => { f.insertAdjacentHTML('beforebegin', `<div class="nota">${c.r}</div>`); formulas(d); f.innerHTML = '<button class="btn peq" data-v="1">La sabía</button><button class="btn peq hueco" data-v="0">No la sabía</button>'; $('button', f).focus({ preventScroll: true }); log.scrollTop = log.scrollHeight; $$('button', f).forEach(x => x.onclick = () => { const ok = x.dataset.v === '1', mapa = store.get('tarjetas', {}); mapa[c.k] = PLAN.responde(mapa[c.k], ok, hoy()); store.set('tarjetas', mapa); if (ok) bien++; f.remove(); i++; una(); if (i >= L.length) q.focus({ preventScroll: true }); }); };
+      b.onclick = () => { f.insertAdjacentHTML('beforebegin', `<div class="nota">${c.r}</div>`); formulas(d); f.innerHTML = '<button class="btn peq" data-v="1">La sabía</button><button class="btn peq hueco" data-v="0">No la sabía</button>'; $('button', f).focus({ preventScroll: true }); log.scrollTop = log.scrollHeight; $$('button', f).forEach(x => x.onclick = () => { const ok = x.dataset.v === '1', mapa = store.get('tarjetas', {}); mapa[c.k] = REPASO.responde(mapa[c.k], ok, hoy()); store.set('tarjetas', mapa); if (ok) bien++; f.remove(); i++; una(); if (i >= L.length) q.focus({ preventScroll: true }); }); };
     }; una();
   }
 

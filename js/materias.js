@@ -21,6 +21,13 @@
      orden: Título | a > b > c     ordenar
      parejas: Título | a = b ; c = d                 emparejar
      clasifica: Título | Grupo: a, b ; Otro: c, d    repartir en grupos
+     % tipo argumentos             escena animada del apartado (tipos y argumentos: cabecera de js/escenas*.js). Sin ella, sale de su tabla o de su flujo
+     - texto ^3                    al final de una frase: la escena avanza hasta el paso 3 (el primero es el 0)
+     pre: preg | bien => … | mal => …                predicción: Míralo se para hasta que respondes
+     num: preg | 4,9 | m/s² => por qué               pregunta con respuesta numérica
+     hueco: Texto con [palabra/otra válida] => por qué      completar escribiendo
+     paso num: …   paso hueco: …                     lo mismo, como paso de una guía
+     ver: tipo argumentos ^1       escena que acompaña a la guía, el paso o la pregunta de arriba; empieza en el paso 1 y se completa al acertar
    En las líneas con « | », « => », « > », « ; » y « = » los separadores llevan espacios y no cuentan dentro de $...$.
    Lo demás son párrafos. **negrita**, *cursiva* y $matemáticas$ valen en todas partes. */
 (function () {
@@ -80,18 +87,25 @@
   // Parte por un separador con espacios, sin mirar dentro de $...$
   const parte = (s, sep) => { const o = ['']; s.split(/(\$\$?[^$]+\$\$?)/).forEach((x, i) => { if (i % 2) { o[o.length - 1] += x; return; } const p = x.split(sep); o[o.length - 1] += p[0]; o.push(...p.slice(1)); }); return o.map(x => x.trim()); };
   const pregunta = s => { const [q, ...o] = parte(s, ' | '); return { q, o: o.map((x, i) => { const [t, f = ''] = parte(x, ' => '); return { t, f, ok: i === 0 }; }) }; };
+  const conEsc = s => { const m = s.match(/^(.*?)(?: \^(\d+))?$/s); return { e: m[1], k: +(m[2] || 0) }; };
+  const TIPO = {
+    '': pregunta,
+    num: s => { const [q, n, x = ''] = parte(s, ' | '), [u, f = ''] = parte(' ' + x, ' => '), [a, b] = n.replace(/,/g, '.').split('/'); return { q, n: b ? a / b : +a, nt: n, u, f }; },
+    hueco: s => { const [x, f = ''] = parte(s, ' => '), m = x.match(/^(.*?)\[([^\]]+)\](.*)$/s); return { q: x.replace(/\[[^\]]+\]/, '____'), a: m[1], h: m[2].split('/'), z: m[3], f }; },
+  };
   const JUEGO = {
     orden: s => ({ items: parte(s, ' > ') }), parejas: s => ({ pares: parte(s, ' ; ').map(x => parte(x, ' = ')) }),
     clasifica: s => ({ grupos: parte(s, ' ; ').map(x => { const i = x.indexOf(': '); return { n: x.slice(0, i), l: parte(x.slice(i + 2), ', ') }; }) }),
   };
 
   function leer(texto) {
-    const temas = []; let t = null, sec = null, lista = null;
+    const temas = []; let t = null, sec = null, lista = null, ult = null;
     const cierra = () => { if (lista) { sec.html += lista.tabla ? '</tbody></table></div>' : `</${lista.t}>`; lista = null; } };
-    const nueva = titulo => { cierra(); sec = { titulo, html: '' }; t.secciones.push(sec); };
+    const nueva = titulo => { cierra(); sec = { titulo, html: '', esc: '', pre: [] }; t.secciones.push(sec); };
+    const pasa = x => { const m = x.match(/^(.*?) \^(\d+)$/s); return m ? [m[1], ` data-k="${m[2]}"`] : [x, '']; };
     for (const cruda of texto.split('\n')) {
       const l = cruda.trim(); if (!l) { if (t && sec) cierra(); continue; }
-      let m;
+      let m, k;
       if ((m = l.match(/^# (.+)$/))) {
         const [id, titulo, bloque] = m[1].split('|').map(x => x.trim());
         if (t && sec) cierra();
@@ -102,27 +116,30 @@
       if ((m = l.match(/^\? (.+?) :: (.+)$/))) { t.tarjetas.push([m[1], m[2]]); continue; }
       if ((m = l.match(/^! (.+)$/))) { t.errores.push(m[1]); continue; }
       if ((m = l.match(/^> (.+)$/))) { t.examen.push(m[1]); continue; }
-      if ((m = l.match(/^\* (.+)$/))) { t.guiadas.push(pregunta(m[1])); continue; }
-      if ((m = l.match(/^guia: (.+)$/))) { t.guias.push({ e: m[1], pasos: [], fin: '' }); continue; }
-      if ((m = l.match(/^paso: (.+)$/))) { t.guias[t.guias.length - 1].pasos.push(pregunta(m[1])); continue; }
+      if ((m = l.match(/^(?:\*|(num|hueco):) (.+)$/))) { t.guiadas.push(ult = TIPO[m[1] || ''](m[2])); continue; }
+      if ((m = l.match(/^guia: (.+)$/))) { t.guias.push(ult = { e: m[1], pasos: [], fin: '' }); continue; }
+      if ((m = l.match(/^paso(?: (num|hueco))?: (.+)$/))) { t.guias[t.guias.length - 1].pasos.push(ult = TIPO[m[1] || ''](m[2])); continue; }
+      if ((m = l.match(/^ver: (.+)$/))) { ult.ver = conEsc(m[1]); continue; }
       if ((m = l.match(/^fin: (.+)$/))) { t.guias[t.guias.length - 1].fin = m[1]; continue; }
       if ((m = l.match(/^(orden|parejas|clasifica): (.+)$/))) { const [n, ...x] = parte(m[2], ' | '); t.juegos.push({ k: m[1], n, ...JUEGO[m[1]](x.join(' | ')) }); continue; }
       if (!sec) nueva('');
-      if ((m = l.match(/^flujo: (.+)$/))) { cierra(); sec.html += `<ol class="flujo">${parte(m[1], ' > ').map(x => `<li>${linea(x)}</li>`).join('')}</ol>`; continue; }
+      if ((m = l.match(/^% (.+)$/))) { sec.esc = m[1]; continue; }
+      if ((m = l.match(/^pre: (.+)$/))) { cierra(); sec.html += `<div class="pre" data-pre="${sec.pre.length}"></div>`; sec.pre.push(pregunta(m[1])); continue; }
+      if ((m = l.match(/^flujo: (.+)$/))) { cierra(); sec.flu = sec.flu || m[1]; sec.html += `<ol class="flujo">${parte(m[1], ' > ').map(x => `<li>${linea(x)}</li>`).join('')}</ol>`; continue; }
       if ((m = l.match(/^= (.+?): (.+)$/))) { cierra(); t.formulas.push([m[1], m[2]]); sec.html += `<div class="formula"><span>${linea(m[1])}</span><span>${linea(m[2])}</span></div>`; continue; }
       if ((m = l.match(/^@ (\w+)(?: (.+))?$/))) { cierra(); t.widgets.push([m[1], m[2] || '']); sec.html += `<div data-w="${m[1]}"${m[2] ? ` data-o='${m[2].replace(/'/g, '&#39;')}'` : ''}></div>`; continue; }
       if ((m = l.match(/^ej: (.+?) \|\| (.+)$/))) { cierra(); sec.html += `<div class="worked"><div class="wt">Ejercicio</div><p>${linea(m[1])}</p><details class="steps"><summary>Ver la solución</summary><p>${linea(m[2])}</p></details></div>`; continue; }
       if (l.startsWith('|')) {
-        const c = l.replace(/^\||\|$/g, '').split('|').map(x => linea(x.trim()));
-        if (!lista || !lista.tabla) { cierra(); lista = { tabla: 1 }; sec.html += `<div class="tw"><table class="t"><thead><tr>${c.map(x => `<th scope="col">${x}</th>`).join('')}</tr></thead><tbody>`; } else sec.html += `<tr>${c.map(x => `<td>${x}</td>`).join('')}</tr>`;
+        const cr = l.replace(/^\||\|$/g, '').split('|').map(x => x.trim()), c = cr.map(linea); if (!lista || !lista.tabla) { cierra(); if (!sec.tab) sec.tab = []; else sec.tabF = 1; } if (!sec.tabF) sec.tab.push(cr);
+        if (!lista || !lista.tabla) { lista = { tabla: 1 }; sec.html += `<div class="tw"><table class="t"><thead><tr>${c.map(x => `<th scope="col">${x}</th>`).join('')}</tr></thead><tbody>`; } else sec.html += `<tr>${c.map(x => `<td>${x}</td>`).join('')}</tr>`;
         continue;
       }
       if ((m = l.match(/^(-|\d+\.) (.+)$/))) {
         const tag = m[1] === '-' ? 'ul' : 'ol';
         if (!lista || lista.t !== tag) { cierra(); lista = { t: tag }; sec.html += `<${tag}>`; }
-        sec.html += `<li>${linea(m[2])}</li>`; continue;
+        [k, m] = pasa(m[2]); sec.html += `<li${m}>${linea(k)}</li>`; continue;
       }
-      cierra(); sec.html += `<p>${linea(l)}</p>`;
+      cierra(); [k, m] = pasa(l); sec.html += `<p${m}>${linea(k)}</p>`;
     }
     if (t && sec) cierra();
     return temas;

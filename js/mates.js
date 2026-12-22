@@ -36,7 +36,7 @@
   const resumen = p => {
     if (p.r_) return p.r_; const t = p.t.replace(/^Responda (únicamente )?a (la|un[ao] de l[ao]s dos) (pregunta|preguntas|apartados) siguientes?:?\s*(a\)? o b\)?)?[\s:.]*(ne )?/i, '').replace(/^a\)\s*(\([\d.,]+ puntos?\)\.?\s*)?/, '') || p.t;
     const [e, ...A] = t.split(/\s[a-e]\)\s*(?:\([\d.,+]+\s*puntos?\)\.?\s*)?/), ini = hasta(e, /[=≡Å∫]|\sZ\s|\(\s?[−\d]*[xyz]\s?[+−]/), rota = ini.length < e.trim().length - 3; if (!rota && ini.length > 60) return (p.r_ = t);
-    const q = [...A, (e.slice(ini.length).match(/\b(?:hall|háll|calc|cálc|encontr|obten|averigu|escrib|determin|resolv|represent)[a-zé]+ [^]*/i) || [''])[0]].map(a => hasta(a, /[=≡Å∫∩∪|]|\s?l[ií]m\s|\b[A-Za-z]\d|\sZ\s|\s[−+]\s?\d/)).find(a => a.split(' ').length > 3) || ''; return (p.r_ = `${ini.replace(/(\s+(se pide|definida por|definida|tal(es)? que|tal(es)?|donde|y|de|es|por|con|que|la|el|si))*[\s:,;.]*$/i, '')}${q || rota ? '…' : '.'}${q ? ` ${q[0].toUpperCase()}${q.slice(1).replace(/[\s,;:.]+$/, '')}` : ''}`);
+    const q = [...A, (e.slice(ini.length).match(/\b(?:hall|háll|calc|cálc|encontr|obten|averigu|escrib|determin|resolv|represent)[a-zé]+ [^]*/i) || [''])[0]].map(a => hasta(a, /[=≡Å∫∩∪|]|\s?l[ií]m\s|\b[A-Za-z]\d|\sZ\s|\s[−+]\s?\d/)).find(a => a.split(' ').length > 3) || ''; if (ini.length < 12 && !q) { const c = tema(p.s, GUIAS.classify(p)[0]); return (p.r_ = c ? `${c.titulo}: el enunciado es casi todo fórmulas` : 'Enunciado con fórmulas'); } return (p.r_ = `${ini.replace(/(\s+(se pide|definida por|definida|tal(es)? que|tal(es)?|donde|y|de|es|por|con|que|la|el|si))*[\s:,;.]*$/i, '')}${q || rota ? '…' : '.'}${q ? ` ${q[0].toUpperCase()}${q.slice(1).replace(/[\s,;:.]+$/, '')}` : ''}`);
   };
   const relacionados = (s, id) => { const t = tema(s, id); return t ? DATA[s].filter(p => p.b === t.b && ((EXPL[gk(p)]?.teoria || []).includes(id) || GUIAS.classify(p).includes(id))).sort((a, b) => b.y - a.y) : []; };
 
@@ -44,7 +44,7 @@
   const escaneada = (p, alt) => EXPL[gk(p)] && p.sd ? `<details class="sol"><summary>La resolución de Isaac Musat</summary>${img(p, 's', alt)}</details>` : '';
   const botones = (attr, g) => `<div class="grade" ${attr} role="group" aria-label="Cómo te ha salido"><span class="muted">¿Cómo te ha salido?</span>${NOTA.map((t, i) => `<button class="g${i}" aria-pressed="${g === i}" data-g="${i}">${t}</button>`).join('')}</div>`;
   const pon = (box, b) => $$('button', box).forEach(x => x.setAttribute('aria-pressed', x === b));
-  const nada = () => { app.innerHTML = '<h1>Eso no está aquí</h1><p><a href="#/">Volver a Hoy</a></p>'; };
+  const nada = () => { app.innerHTML = '<h1>Eso no está aquí</h1><p><a href="#/">Volver al inicio</a></p>'; };
 
   /* ---------- examen con cronómetro ---------- */
   function examen(s, key) {
