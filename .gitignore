@@ -1,0 +1,7 @@
+respaldo-*/
+.superpowers/
+__pycache__/
+.env*
+*.pdf
+Thumbs.db
+desktop.ini

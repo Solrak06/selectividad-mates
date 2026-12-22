@@ -1,0 +1,94 @@
+/* Soluciones animadas. SOL.monta(el, p) pone el reproductor de un problema de mates:
+   - con explicación (EXPL): los pasos se escriben de uno en uno, con su figura si la tiene (FIGURAS), y se puede hacer uno mismo eligiendo el paso que toca;
+   - sin ella: la solución escaneada se descubre renglón a renglón (RENGLONES).
+   FIGURAS se genera con herramientas/generar-figuras.mjs, que comprueba cada número antes de dibujarlo. */
+(function () {
+  'use strict';
+  const { $, $$, esc, montar } = N, { gesto, BOLA } = PIEZAS, { Repro, tiempo, baraja } = SESION;
+  const RUEDA = '<svg class="rueda" viewBox="-40 -40 80 80" aria-hidden="true">' + BOLA('#2f6bff') + '</svg>';
+  const boca = (r, t) => { const b = $('.bb', r); b.setAttribute('d', t === 'bien' ? 'M-12,7q12,17 24,0Z' : t === 'ojo' ? 'M-5,11a5,6 0 1 0 10,0a5,6 0 1 0 -10,0' : 'M-10,12q10,9 20,0'); b.setAttribute('fill', t ? '#1b1b1f' : 'none'); };
+  const gira = (r, y) => { r.style.translate = `0 ${y}px`; const g = $('.gira', r); g.style.transition = 'rotate .7s cubic-bezier(.2,.7,.2,1)'; g.style.rotate = `${y * 1.6}deg`; };
+
+  /* ---------- figuras: funciones, árbol y campana ---------- */
+  const W = 560, H = 440, num = (x, d = 2) => String(+x.toFixed(d)).replace('.', ',').replace('-', '−');
+  function figura(F) {
+    const capa = (en, h) => `<g data-en="${en}" class="no">${h}</g>`; if (F.k === 'arbol') return arbol(F, capa); if (F.k === 'normal') return campana(F, capa); if (F.k === 'region') return region(F, capa);
+    const [x0, x1, y0, y1] = F.v, X = x => (x - x0) / (x1 - x0) * W, Y = y => (y1 - y) / (y1 - y0) * H, f = F.f.map(([s, a, b]) => ({ g: M.compile(s), a: a ?? x0, b: b ?? x1 })), g = F.g ? M.compile(F.g) : null;
+    const traza = (fn, a, b, n = 220) => { let d = '', on = false, ant = 0; for (let i = 0; i <= n; i++) { const x = a + (b - a) * i / n, y = fn(x); const ok = Number.isFinite(y) && y > y0 - (y1 - y0) * .6 && y < y1 + (y1 - y0) * .6 && !(on && Math.abs(y - ant) > (y1 - y0) * .9); if (ok) { d += `${on ? 'L' : 'M'}${X(x).toFixed(1)},${Y(y).toFixed(1)}`; } on = ok; ant = y; } return d; };
+    const id = 'rc' + Math.random().toString(36).slice(2, 7), evalua = x => { const t = f.find(t => x >= t.a - 1e-9 && x <= t.b + 1e-9) || f[0]; return t.g(x); };
+    const paso = r => { const p = 10 ** Math.floor(Math.log10(r / 4)), q = r / 4 / p; return p * (q > 5 ? 10 : q > 2 ? 5 : q > 1 ? 2 : 1); }, px = paso(x1 - x0); let mar = ''; for (let k = Math.ceil(x0 / px); k * px <= x1; k++) if (k) mar += `<text class="gr-num" x="${X(k * px)}" y="${Math.min(H - 4, Math.max(16, Y(0) + 20))}">${num(k * px)}</text>`;
+    const area = (F.area || []).map(([a, b, en]) => { let d = ''; const n = 80; for (let i = 0; i <= n; i++) { const x = a + (b - a) * i / n; d += `${i ? 'L' : 'M'}${X(x).toFixed(1)},${Y(evalua(x)).toFixed(1)}`; } for (let i = n; i >= 0; i--) { const x = a + (b - a) * i / n; d += `L${X(x).toFixed(1)},${Y(g ? g(x) : 0).toFixed(1)}`; } return capa(en, `<path class="gr-area" d="${d}Z"/>`); }).join('');
+    const as = (F.as || []).map(([t, v, en]) => t === 'o' ? capa(en, `<path class="gr-as" d="${traza(M.compile(v), x0, x1, 60)}"/>`) : capa(en, `<path class="gr-as" d="${t === 'x' ? `M${X(v)},0V${H}` : `M0,${Y(v)}H${W}`}"/><text class="gr-tx" x="${t === 'x' ? X(v) + 4 : W - 52}" y="${t === 'x' ? 18 : Y(v) - 10}" ${t === 'x' ? 'style="text-anchor:start"' : ''}>${t} = ${num(v)}</text>`)).join('');
+    const pt = (F.pt || []).map(([x, y, tx, en]) => { const arriba = !/m[íi]n/.test(tx), px_ = Math.min(W - 60, Math.max(60, X(x))); return capa(en, `<circle class="gr-pt" cx="${X(x)}" cy="${Y(y)}" r="9"/><text class="gr-tx" x="${px_}" y="${Math.min(H - 6, Math.max(18, Y(y) + (arriba ? -20 : 34)))}">${tx ? tx + ' ' : ''}(${num(x)}; ${num(y)})</text>`); }).join('');
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(F.alt || 'Gráfica de la función del problema')}"><clipPath id="${id}"><rect x="-4" y="-4" width="${W + 8}" height="${H + 8}"/></clipPath><path class="gr-eje" d="M0,${Y(0)}H${W}M${X(0)},0V${H}"/>${mar}<g clip-path="url(#${id})">${area}${as}${g ? capa(F.gen || 0, `<path class="gr-g" pathLength="1" d="${traza(g, x0, x1)}"/>`) : ''}${f.map(t => `<path class="gr-f traza" pathLength="1" d="${traza(t.g, Math.max(x0, t.a), Math.min(x1, t.b))}"/>`).join('')}</g>${pt}</svg>`;
+  }
+  function arbol(F, capa) { // F.r: [[suceso, p, en, [[suceso, p, en], …]], …]
+    const n = F.r.reduce((a, r) => a + r[3].length, 0), h = Math.max(300, n * 62), y = i => (i + .5) * h / n; let k = 0, s = ''; const nodo = (x, yy, t) => `<text class="gr-tx" x="${x}" y="${yy + 7}">${esc(t)}</text>`, rama = (x, a, z, b, p) => `<path class="gr-eje" style="stroke:var(--ink);stroke-width:4" d="M${x},${a}C${x + 50},${a} ${z - 50},${b} ${z},${b}"/><text class="gr-num" style="font-size:18px;font-weight:600;fill:var(--ink);paint-order:stroke;stroke:var(--mesa);stroke-width:6px" x="${(x + z) / 2}" y="${(a + b) / 2 + (b < a ? -8 : 20)}">${num(p, 4)}</text>`;
+    F.r.forEach(r => { const ys = r[3].map(() => y(k++)), ym = ys.reduce((a, b) => a + b, 0) / ys.length; s += capa(r[2], rama(20, h / 2, 170, ym, r[1]) + nodo(200, ym, r[0])) + r[3].map((q, i) => capa(q[2], rama(230, ym, 380, ys[i], q[1]) + nodo(412, ys[i], q[0]) + `<text class="gr-num" style="font-size:17px;text-anchor:start" x="446" y="${ys[i] + 6}">${num(r[1] * q[1], 4)}</text>`)).join(''); });
+    return `<svg viewBox="0 0 560 ${h}" role="img" aria-label="Árbol de probabilidades del problema"><circle cx="16" cy="${h / 2}" r="8" fill="var(--ink)"/>${s}</svg><p>A la derecha, el producto de cada camino.</p>`;
+  }
+  function campana(F, capa) { // F.z: [desde, hasta] en z; F.t: rótulo
+    const X = z => (z + 3.6) / 7.2 * W, Y = z => 300 - 270 * Math.exp(-z * z / 2), t = (a, b) => { let d = ''; for (let i = 0; i <= 90; i++) { const z = a + (b - a) * i / 90; d += `${i ? 'L' : 'M'}${X(z).toFixed(1)},${Y(z).toFixed(1)}`; } return d; }, a = Math.max(-3.6, F.z[0]), b = Math.min(3.6, F.z[1]);
+    return `<svg viewBox="0 0 ${W} 350" role="img" aria-label="Campana normal con la zona ${esc(F.t)}">${capa(F.en, `<path class="gr-area" d="${t(a, b)}L${X(b)},300L${X(a)},300Z"/>`)}<path class="gr-eje" d="M0,300H${W}"/><path class="gr-f traza" pathLength="1" d="${t(-3.6, 3.6)}"/>${capa(F.en, `${[a, b].filter(z => Math.abs(z) < 3.6).map(z => `<path class="gr-as" d="M${X(z)},${Y(z)}V300"/><text class="gr-tx" x="${X(z)}" y="328">${num(z, 3)}</text>`).join('')}<text class="gr-tx" x="${Math.min(W - 80, Math.max(80, X((a + b) / 2)))}" y="250" style="font-size:24px;stroke:#ffc629;fill:#1b1b1f">${esc(F.t)}</text>`)}</svg>`;
+  }
+
+  function region(F, capa) { // F.v: vértices en orden; F.op: el óptimo
+    const xs = F.v.map(p => p[0]), ys = F.v.map(p => p[1]), mx = Math.max(...xs, 0), my = Math.max(...ys, 0), nx = Math.min(...xs, 0), ny = Math.min(...ys, 0), X = x => 46 + (x - nx) / (mx - nx || 1) * 440, Y = y => 372 - (y - ny) / (my - ny || 1) * 320, cx = xs.reduce((a, b) => a + b, 0) / xs.length, cy = ys.reduce((a, b) => a + b, 0) / ys.length;
+    const rot = ([x, y, n]) => { const a = Math.atan2(Y(y) - Y(cy), X(x) - X(cx)), tx = Math.min(W - 52, Math.max(52, X(x) + Math.cos(a) * 34)); return `<text class="gr-tx" x="${tx}" y="${Math.min(H - 8, Math.max(20, Y(y) + Math.sin(a) * 28 + 6))}">${n} (${num(x)}; ${num(y)})</text>`; };
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Región factible del problema con sus vértices"><path class="gr-eje" d="M0,${Y(0)}H${W}M${X(0)},0V${H}"/>${capa(F.en, `<path class="gr-area" d="M${F.v.map(p => `${X(p[0])},${Y(p[1])}`).join('L')}Z"/><path class="gr-f traza" pathLength="1" style="stroke-width:5" d="M${F.v.map(p => `${X(p[0])},${Y(p[1])}`).join('L')}Z"/>${F.v.map(p => `<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="6" fill="var(--ink)"/>${rot(p)}`).join('')}`)}${F.op ? capa(F.op[2], `<circle cx="${X(F.op[0])}" cy="${Y(F.op[1])}" r="13" fill="#ff5436" stroke="var(--ink)" stroke-width="4"/>`) : ''}</svg>`;
+  }
+
+  /* ---------- pasos de una explicación ---------- */
+  function lineas(e) {
+    const L = []; if (e.idea) L.push({ k: 'idea', h: e.idea, a: 'Idea' });
+    (e.apartados || []).forEach((a, i) => { const n = (a.label || (e.apartados.length > 1 ? `Parte ${i + 1}` : 'Resolución')); (a.pasos || []).forEach((h, j) => L.push({ k: 'paso', h, a: n, cab: j === 0 && a.label ? a.label : '' })); if (a.resultado) L.push({ k: 'res', h: a.resultado, a: n }); });
+    if (e.errores && e.errores.length) L.push({ k: 'ojo', h: `<ul>${e.errores.map(x => `<li>${x}</li>`).join('')}</ul>`, a: 'Cuidado', voz: e.errores.join('. ') }); return L;
+  }
+  const texto = h => { const d = document.createElement('div'); d.innerHTML = h; return d.textContent; };
+
+  function conPasos(el, p, e) {
+    const L = lineas(e), F = window.FIGURAS && FIGURAS[MATES.gk(p)]; let modo = 'ver', R = null;
+    el.innerHTML = `<div class="modo" role="group" aria-label="Cómo quieres verla"><button data-mo="ver" aria-pressed="true">Verla</button><button data-mo="yo" aria-pressed="false">Hacerla yo</button></div><div class="sol-m ${F ? '' : 'sola'}"><div><ol class="pasos-s">${RUEDA}</ol><div data-q></div></div>${F ? '<div class="fig"></div>' : ''}</div><div class="man"></div>`;
+    const ol = $('.pasos-s', el), rueda = $('.rueda', el), man = $('.man', el), Q = $('[data-q]', el);
+    const limpia = () => { $$('li', ol).filter(x => x.parentElement === ol).forEach(x => x.remove()); fi = -1; };
+    let fi = -1; // la figura que toca en cada apartado
+    const enciende = n => { if (!F) return; const k = Math.max(0, F.findLastIndex(f => f.d <= n)), fg = $('.fig', el); if (k !== fi) { fi = k; fg.innerHTML = figura(F[k]); fg.offsetWidth; } $$('[data-en]', fg).forEach(g => g.classList.toggle('no', +g.dataset.en > n)); };
+    // escribe las líneas 0…n; las que ya estaban no se repiten
+    function hasta(n) {
+      const H_ = $$(':scope>li[data-l]', ol); H_.filter(x => +x.dataset.l > n).forEach(x => { const c = x.previousElementSibling; if (c && c.classList.contains('ap')) c.remove(); x.remove(); }); let k = $$(':scope>li[data-l]', ol).length;
+      for (; k <= n; k++) { const l = L[k]; if (l.cab) ol.insertAdjacentHTML('beforeend', `<li class="ap">${l.cab}</li>`); ol.insertAdjacentHTML('beforeend', `<li class="${l.k}" data-l="${k}"><div style="--d:${Math.min(1.6, .5 + texto(l.h).length / 120).toFixed(2)}s">${l.h}</div></li>`); }
+      const T = $$(':scope>li[data-l]', ol), u = T[n]; T.forEach((x, i) => x.classList.toggle('ya', i < n && !x.classList.contains('res'))); montar(ol);
+      requestAnimationFrame(() => { gira(rueda, u.offsetTop + Math.min(u.offsetHeight / 2, 24) - 22); boca(rueda, L[n].k === 'res' ? 'bien' : L[n].k === 'ojo' ? 'ojo' : ''); const r = u.getBoundingClientRect(); if (R && (R.on || R.i) && (r.bottom > innerHeight - 150 || r.top < 60)) u.scrollIntoView({ block: 'center', behavior: PIEZAS.QUIETO() ? 'auto' : 'smooth' }); });
+      if (L[n].k === 'res') gesto(rueda, 'salta'); enciende(n);
+    }
+    function ver() {
+      Q.innerHTML = ''; limpia(); man.hidden = false; const P = []; L.forEach(l => { let u = P[P.length - 1]; if (!u || u.n !== l.a) P.push(u = { n: l.a, g: [] }); u.g.push({ ms: tiempo(texto(l.h)) + 700, voz: l.voz || texto(l.h) }); }); const ini = []; P.reduce((a, x, i) => (ini[i] = a, a + x.g.length), 0);
+      R = new Repro(P, { alGolpe: (i, j) => hasta(ini[i] + j) }); R.controles(man); R.ir(0, false); if (!PIEZAS.QUIETO()) R.toca();
+    }
+    // Hacerla yo: se elige el paso que toca entre pasos de este mismo problema
+    function yo() {
+      if (R) { R.para(); R = null; } man.hidden = true; limpia(); let n = L[0].k === 'idea' ? 0 : -1; if (n === 0) hasta(0); let bien = 0, tot = 0;
+      const pide = () => {
+        n++; while (L[n] && L[n].k === 'ojo') { hasta(n); n++; } if (!L[n]) { Q.innerHTML = `<div class="turno"><h3>Resuelto: ${bien} de ${tot} a la primera</h3><button class="btn hueco peq" data-rep>Repetir</button></div>`; $('[data-rep]', Q).onclick = yo; return; }
+        const quedan = L.map((l, i) => i).filter(i => i > n && L[i].k !== 'ojo' && L[i].h !== L[n].h), atras = L.map((l, i) => i).filter(i => i < n && L[i].k === 'paso'), D = [...baraja(quedan, n + 3), ...baraja(atras, n + 5)].slice(0, 2), O = baraja([n, ...D], n * 3 + L.length); tot++; let limpio = true;
+        Q.innerHTML = `<div class="turno"><h3>${n && L[n].cab ? `${L[n].cab} ` : ''}¿Qué toca ahora?</h3><div class="opc">${O.map(i => `<button class="fic" data-i="${i}">${L[i].h}</button>`).join('')}</div><p class="dice" role="status"></p></div>`; montar(Q);
+        $$('.fic', Q).forEach(b => { b.onclick = () => { const i = +b.dataset.i; if (i === n) { if (limpio) bien++; hasta(n); if (L[n].k !== 'res') gesto(rueda, 'asiente'); pide(); const t = $('.turno', Q); if (t && t.getBoundingClientRect().bottom > innerHeight) t.scrollIntoView({ block: 'end', behavior: PIEZAS.QUIETO() ? 'auto' : 'smooth' }); return; } limpio = false; b.classList.add('mal'); b.disabled = true; $('.dice', Q).textContent = i > n ? 'Eso va más adelante: todavía te falta algo antes.' : 'Eso ya está hecho.'; $('.dice', Q).className = 'dice no'; gesto(rueda, 'no'); }; });
+      }; pide();
+    }
+    $$('[data-mo]', el).forEach(b => { b.onclick = () => { if (b.dataset.mo === modo) return; modo = b.dataset.mo; $$('[data-mo]', el).forEach(x => x.setAttribute('aria-pressed', x === b)); modo === 'ver' ? ver() : yo(); }; }); ver(); return { para: () => R && R.para() };
+  }
+
+  /* ---------- solución escaneada, renglón a renglón ---------- */
+  function conRenglones(el, p) {
+    const d = p.s2 || p.s_ || null, id = p.id, B = (window.RENGLONES && RENGLONES[p.s] && RENGLONES[p.s][id]) || [1000], src = `data/img/${p.s}/${id.replace(/\./g, '_')}s.webp`, dim = MATES.dim(p); if (!dim) { el.innerHTML = '<p class="muted">Este problema no tiene solución escaneada.</p>'; return { para() { } }; }
+    const hoja = MATES.hoja(p, 's', 'Solución de Isaac Musat');
+    const guia = GUIAS.steps[GUIAS.classify(p)[0]] || [];
+    el.innerHTML = `${guia.length ? `<details class="mas" ${innerWidth < 620 ? '' : 'open'}><summary>Cómo se aborda este tipo de problema</summary><ol class="stepper">${guia.map(x => `<li>${x}</li>`).join('')}</ol></details>` : ''}<div class="lienzo" style="margin-top:20px;max-width:${Math.round(dim[0] * .9) + 58}px">${RUEDA}${hoja || `<img src="${src}" width="${dim[0]}" height="${dim[1]}" alt="Solución de Isaac Musat" style="width:100%">`}</div><div class="man"></div>`; montar(el);
+    const li = $('.lienzo', el), im = $('img,.hoja', li), rueda = $('.rueda', li), F = hoja ? $$('.ren', li) : null; let k = 0; const base = n => n < 0 ? 0 : F ? F[n].offsetTop + F[n].offsetHeight : B[n] / 1000 * im.clientWidth * dim[1] / dim[0];
+    const pon = n => { k = n; const y = base(n), y0 = base(n - 1); li.style.height = `${y}px`; gira(rueda, (y + y0) / 2 - 22); boca(rueda, n === B.length - 1 ? 'bien' : ''); const r = li.getBoundingClientRect(); if (R.on && r.top + y > innerHeight - 140) scrollBy({ top: r.top + y - innerHeight + 260, behavior: PIEZAS.QUIETO() ? 'auto' : 'smooth' }); };
+    const R = new Repro(B.map((y, i) => ({ n: `renglón ${i + 1}`, g: [{ ms: 1500 + (y - (B[i - 1] || 0)) * 12, voz: '' }] })), { alGolpe: i => pon(i) }); R.controles($('.man', el)); $('.man ol', el).className = 'muchos'; const v = $('.voz', el); if (v) v.remove(); requestAnimationFrame(() => { R.ir(0, !PIEZAS.QUIETO()); }); const re = new ResizeObserver(() => { if (!li.isConnected) return re.disconnect(); li.style.height = `${base(k)}px`; }); re.observe(im); return { para: () => R.para() };
+  }
+  let viva = [];
+  async function monta(el, p) { el.classList.add('sol-p'); const e = EXPL[MATES.gk(p)]; await N.cargar(...(e ? ['figuras', 'graficos'] : ['renglones'])); if (!el.isConnected) return; const c = e ? conPasos(el, p, e) : conRenglones(el, p); viva.push(c); }
+  window.SOL = { monta, para() { viva.forEach(c => c.para()); viva = []; }, lineas, figura };
+})();

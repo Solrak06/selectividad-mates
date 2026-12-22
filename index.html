@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="claro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Selectividad</title>
+<meta name="description" content="Sesiones guiadas de todas las materias, exámenes resueltos paso a paso y un plan de estudio para preparar la PAU.">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpath d='M8,180C52,180 54,18 100,18S148,180 192,180Z' fill='%232f6bff' stroke='%232f6bff' stroke-width='10' stroke-linejoin='round'/%3E%3Ccircle cx='78' cy='84' r='19' fill='%23fff'/%3E%3Ccircle cx='122' cy='84' r='19' fill='%23fff'/%3E%3Ccircle cx='80' cy='86' r='10' fill='%231b1b1f'/%3E%3Ccircle cx='124' cy='86' r='10' fill='%231b1b1f'/%3E%3C/svg%3E">
+<script src="js/inicio.js"></script>
+<link rel="preload" href="fuentes/gabarito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/letras.css">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="salta" href="#app">Ir al contenido</a>
+<header class="barra">
+  <a href="#/">Selectividad</a>
+  <nav id="nav" aria-label="Principal">
+    <a href="#/" data-s=""><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9H4z"/></svg>Hoy</a>
+    <a href="#/materias" data-s="materias"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h5v16H5zM14 4h5v16h-5z"/></svg>Materias</a>
+    <a href="#/examenes" data-s="examenes"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6zM9 12h6M9 16h6"/></svg>Exámenes</a>
+    <a href="#/plan" data-s="plan"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>Plan</a>
+    <a href="#/universalis" data-s="universalis"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v12H3zM9 21h6"/></svg>Universalis</a>
+  </nav>
+  <button class="fab" id="fab" aria-haspopup="dialog" aria-controls="asis">Preguntar</button>
+</header>
+<main id="app" tabindex="-1"><noscript><h1>Hace falta JavaScript</h1><p>Actívalo para usar esta web.</p></noscript></main>
+<footer class="pie">
+  <p>Exámenes: <a href="http://www.musat.net" target="_blank" rel="noopener">Isaac Musat</a> (matemáticas), <a href="https://www.fiquipedia.es" target="_blank" rel="noopener">FiQuiPedia</a>, de Enrique García, con licencia Creative Commons (ciencias), y <a href="https://www.examenesdepau.com" target="_blank" rel="noopener">examenesdepau.com</a>.</p>
+  <nav aria-label="Más"><a href="#/pau">Cómo es la PAU</a><a href="#/ajustes">Ajustes</a></nav>
+</footer>
+<section class="asis" id="asis" role="dialog" aria-labelledby="asis-t" hidden>
+  <header><h2 id="asis-t">Preguntar</h2><label><span class="oculto">Materia</span><select data-am></select></label><button data-ac>Cerrar</button></header>
+  <div class="asis-c" role="log" aria-live="polite" tabindex="0" aria-label="Conversación"></div>
+  <form><label class="oculto" for="asis-q">Tu duda</label><textarea id="asis-q" rows="1" placeholder="Escribe tu duda" autocomplete="off"></textarea><button>Enviar</button></form>
+</section>
+<script src="js/materias.js"></script>
+<script src="js/temas/letras.js"></script>
+<script src="js/temas/historia.js"></script>
+<script src="js/temas/fisica.js"></script>
+<script src="js/temas/quimica.js"></script>
+<script src="js/temas/ciencias.js"></script>
+<script src="js/temas/sociales.js"></script>
+<script src="js/temas/idiomas-artes.js"></script>
+<script src="js/temas/cooficiales.js"></script>
+<script src="js/temario.js"></script>
+<script src="js/temario/titulos.js"></script>
+<script src="js/plan.js"></script>
+<script src="js/nucleo.js"></script>
+<script src="js/piezas.js"></script>
+<script src="js/sesion.js"></script>
+<script src="js/solucion.js"></script>
+<script src="js/universalis.js"></script>
+<script src="js/mates.js"></script>
+<script src="js/asistente.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

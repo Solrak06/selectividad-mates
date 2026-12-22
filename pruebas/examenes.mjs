@@ -1,0 +1,9 @@
+// node pruebas/examenes.mjs
+import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url'; import vm from 'vm';
+const dir = path.dirname(fileURLToPath(import.meta.url)), m = { exports: {} }; vm.runInThisContext(`(function(module){${fs.readFileSync(path.join(dir, '../js/examenes.js'), 'utf8')}\n})`)(m); const E = m.exports;
+const w = {}; vm.runInNewContext(fs.readFileSync(path.join(dir, '../data/examenes.js'), 'utf8'), { window: w });
+let n = 0, nulos = [], sinConv = [], tipos = {}, vars = {}; for (const s in w.PDFS) for (const c in w.PDFS[s]) for (const f of w.PDFS[s][c].f) { n++; const e = E.lee(f); if (!e) { nulos.push(f); continue; } if (e.nom === 'Examen') sinConv.push(f); tipos[e.tipo] = (tipos[e.tipo] || 0) + 1; vars[e.var] = (vars[e.var] || 0) + 1; }
+console.log(n, 'archivos;', nulos.length, 'descartados', nulos.slice(0, 12)); console.log('sin convocatoria', sinConv.length, sinConv.slice(0, 25)); console.log(tipos); console.log(vars);
+const l = E.lista(w.PDFS.fisica.andalucia); console.log(JSON.stringify(l[0], null, 1).slice(0, 900)); let mal = 0; const t = (a, b) => { if (JSON.stringify(a) !== JSON.stringify(b)) { mal++; console.log('✗', a, b); } };
+t(E.lee('2026-ord-madrid-fisica-exam-soluc.pdf'), { y: 2026, conv: 1, nom: 'Ordinaria', var: '', tipo: 'Enunciado con solución' }); t(E.lee('2015-modelo-madrid-fisica-exam.pdf').conv, 0); t(E.lee('2012-09-x-fisica-criterios.pdf'), { y: 2012, conv: 2, nom: 'Extraordinaria', var: '', tipo: 'Criterios' });
+if (nulos.length > n * .02 || sinConv.length > n * .05) { mal++; console.log('✗ demasiados sin clasificar'); } const pw = w.PAUWEB || {}, cc = new Set(Object.values(pw).flat()); if (Object.keys(pw).length < 20 || cc.size < 17 || !pw['historia']) { mal++; console.log('✗ faltan enlaces de examenesdepau.com:', Object.keys(pw).length, 'materias,', cc.size, 'territorios'); } console.log(mal ? 'MAL' : 'BIEN'); process.exit(mal ? 1 : 0);
