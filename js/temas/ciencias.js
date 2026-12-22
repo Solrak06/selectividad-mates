@@ -876,41 +876,41 @@ idea: La capa rígida de la Tierra está rota en placas que se mueven unos cent�
 - La corteza más la parte rígida del manto forman la **litosfera**, de unos 100 km. ^1
 - La litosfera está rota en piezas: las **placas**. Debajo, el manto es más plástico y les deja moverse. ^1
 ## Qué las mueve
-% placas conveccion | subduce
+% tectonica conveccion | subduce
 - El manto se comporta como una sopa al fuego: lo caliente sube, se enfría y baja. Es la **convección**. ^0
 - Además, la placa vieja, fría y pesada, se hunde y **tira** del resto. ^1
 - Resultado: unos centímetros al año, más o menos lo que crecen las uñas. ^1
 ## Placas que se separan: borde divergente
-% placas dorsal
+% tectonica dorsal
 - Las placas se alejan y el hueco lo llena magma que sube.
 - Nace corteza nueva en la **dorsal**, una cordillera bajo el mar.
 - El volcanismo es tranquilo, de **basalto**, y los terremotos son poco profundos.
 - Ejemplo: la dorsal atlántica. En Islandia asoma fuera del agua.
 ## Placas que chocan: hay subducción
-% placas subduce | isla
+% tectonica subduce | isla
 - La placa oceánica es más densa y se hunde bajo la otra: **subducción**. ^0
 - Donde se dobla queda una **fosa** muy profunda. ^0
 - El agua que lleva la placa hace que el manto funda antes: sube magma y salen **volcanes** explosivos. Es el caso de los Andes. ^0
 - Los terremotos siguen a la placa que baja: cada vez más profundos. Esa rampa es el **plano de Benioff**. ^0
 - Si chocan dos placas oceánicas, los volcanes forman un **arco de islas**, como las Marianas. ^1
 ## Dos continentes que chocan
-% placas himalaya
+% tectonica himalaya
 - Ninguno se hunde: los dos son ligeros.
 - La corteza se arruga y engorda: una gran cordillera, como el **Himalaya**.
 - Hay terremotos fuertes, pero casi no hay volcanes: no se forma magma que suba.
 ## Placas que se rozan: borde transformante
-% placas transforma
+% tectonica transforma
 - Se deslizan de lado, sin crear ni destruir corteza.
 - Se atascan, acumulan tensión y saltan de golpe: **terremotos** superficiales.
 - Ejemplo: la falla de San Andrés, en California.
 clasifica: ¿Qué borde? | Divergente: dorsal atlántica, rift africano ; Convergente: Andes, Himalaya, Japón ; Transformante: San Andrés
 ## Volcanes lejos de los bordes
-% placas caliente
+% tectonica caliente
 - Un **punto caliente** es una columna de material muy caliente que sube y casi no se mueve.
 - La placa pasa por encima y va dejando una fila de islas: la más joven es la activa.
 - Ejemplo: **Hawái**, en medio de la placa del Pacífico.
 ## Las pruebas
-% placas deriva | dorsal :: En el fondo del mar, bandas simétricas a los dos lados
+% tectonica deriva | dorsal :: En el fondo del mar, bandas simétricas a los dos lados
 - Wegener vio que África y Sudamérica **encajan** y comparten fósiles y rocas. Propuso la deriva continental en 1912. ^0
 - En el fondo del mar, las rocas guardan la orientación del campo magnético de su época: salen **bandas simétricas** a los dos lados de la dorsal. ^1
 - Y cuanto más lejos de la dorsal, **más vieja** es la corteza. ^1
@@ -948,7 +948,7 @@ ver: dib 100 56 | caja p 50 30 92 8 gris & bola a 78 22 7 rojo & bola b 60 23 5 
 * Las ondas S no aparecen al otro lado de la Tierra. ¿Qué demuestra? | Que hay una capa líquida => Las S no atraviesan líquidos: es el núcleo externo. | Que el centro está hueco => Las ondas P sí lo cruzan. | Que la corteza es muy fina => No frena a las ondas S.
 ver: tierra s :: Las ondas S se paran a medio camino | externo ^0
 * ¿Dónde es más vieja la corteza oceánica? | Lejos de la dorsal => Nació allí y se fue alejando. | Justo en la dorsal => Ahí acaba de nacer. | Igual en todas partes => La edad crece con la distancia.
-ver: placas dorsal :: Aquí nace la corteza ^0
+ver: tectonica dorsal :: Aquí nace la corteza ^0
 * Un bloque ha subido respecto al otro por compresión. ¿Qué falla es? | Inversa => El terreno se acorta. | Normal => Sale cuando el terreno se estira. | De desgarre => Se mueve de lado.
 ver: dib 100 56 | caja a 30 34 36 20 tierra & caja b 70 26 36 20 naranja & flecha 4 34 12 34 rojo & flecha 98 26 90 26 rojo :: Empujan desde los dos lados ^0
 ! Decir que las placas son solo corteza: son **litosfera**, corteza y la parte rígida del manto.

@@ -1,6 +1,6 @@
 /* Escenas de Geología. Los pasos van separados por « | »; con «:: texto» llevan nota propia (si no, sale la de serie).
    tierra     todo | corteza | manto | externo | interno | litosfera | p | s        (p y s: ondas sísmicas)
-   placas     deriva | conveccion | dorsal | subduce | isla | himalaya | transforma | caliente
+   tectonica  deriva | conveccion | dorsal | subduce | isla | himalaya | transforma | caliente
    corte      A B C | pliega | sinclinal | inclina | dique B | pluton | falla normal | falla inversa | erosiona | D | mapa | marca B
               cada paso se suma al anterior: las capas se depositan, se doblan, se rompen y se desgastan de verdad.
               «dique B» llega hasta el techo de B; «mapa» enseña la superficie; «marca B dique» resalta y apaga el resto
@@ -76,7 +76,7 @@
       return g => { ol(g); hu(g); const o = (g * .06) % 1; I.forEach((e, i) => { const v = i + o - .5, x = 570 - v * 118, h = v < 0 ? (v + .5) * 2 * 92 : 92 * Math.max(.1, 1 - v * .24); e.setAttribute('d', x < 60 ? '' : `M${f(x - 44)},180L${f(x - 8)},${f(180 - h)}L${f(x + 8)},${f(180 - h)}L${f(x + 44)},180Z`); e.setAttribute('fill', i ? C.ve : C.ro); }); a.pon(330, 197, 220, 197); };
     }
   };
-  T.placas = (z, s) => est(z, s, PL, { deriva: 'África y Sudamérica encajan: estuvieron juntas', conveccion: 'El manto caliente sube, se enfría y baja', dorsal: 'Las placas se separan y nace corteza nueva', subduce: 'La placa oceánica se hunde bajo la otra', isla: 'Si chocan dos oceánicas, sale una fila de islas volcánicas', himalaya: 'Dos continentes chocan: ninguno se hunde, se arrugan', transforma: 'Se deslizan de lado: se atascan y saltan de golpe', caliente: 'La placa pasa por encima y deja una fila de islas' }, 2800);
+  T.tectonica = (z, s) => est(z, s, PL, { deriva: 'África y Sudamérica encajan: estuvieron juntas', conveccion: 'El manto caliente sube, se enfría y baja', dorsal: 'Las placas se separan y nace corteza nueva', subduce: 'La placa oceánica se hunde bajo la otra', isla: 'Si chocan dos oceánicas, sale una fila de islas volcánicas', himalaya: 'Dos continentes chocan: ninguno se hunde, se arrugan', transforma: 'Se deslizan de lado: se atascan y saltan de golpe', caliente: 'La placa pasa por encima y deja una fila de islas' }, 2800);
 
   /* ---------- cortes geológicos ---------- */
   const corta = (P, h) => { const R = []; for (let i = 0; i < P.length; i++) { const a = P[i], b = P[(i + 1) % P.length], u = h(a), v = h(b); if (u >= 0) R.push(a); if (u >= 0 !== v >= 0) { const q = u / (u - v); R.push([mez(a[0], b[0], q), mez(a[1], b[1], q)]); } } return R; };
