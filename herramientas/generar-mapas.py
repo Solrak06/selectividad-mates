@@ -1,6 +1,6 @@
 """python -I herramientas/generar-mapas.py <carpeta con los geojson de Natural Earth>
 Escribe data/mapas.js: España y Portugal por provincias y distritos (las comunidades salen de agruparlas), Europa y mundo, simplificados. Natural Earth es de dominio público.
-Hacen falta ne_50m_admin_0_countries.geojson y ne_10m_admin_1_states_provinces.geojson (prov.geojson), de github.com/nvkelso/natural-earth-vector."""
+Hacen falta ne_50m_admin_0_countries.geojson, los ríos (ne_10m_rivers_lake_centerlines.geojson y ne_10m_rivers_europe.geojson) y ne_10m_admin_1_states_provinces.geojson (prov.geojson), de github.com/nvkelso/natural-earth-vector."""
 import json, math, sys, collections
 de = sys.argv[1]
 def simp(p, tol):
@@ -47,6 +47,29 @@ for f in W:
     if f['properties']['ADMIN'] in ('France', 'Morocco', 'Algeria', 'Andorra'):
         P = [[(max(-11, min(6, x)), max(34.6, min(45.2, y))) for x, y in a] for a in aros(f['geometry'])]; fon += via(P, pr, .7, 6)
 x0, y0 = pr(44, -9.7); x1, y1 = pr(35.75, 4.5); M['prov'] = {'v': [round(x) for x in (x0, y0, x1, y1)], 'k': [60, 40], 'p': prov, 'f': fon, 'o': por}
+# ríos: (nombre, nombres en Natural Earth, desembocadura). Los tramos se encadenan desde la boca hacia el nacimiento; los cantábricos cortos no vienen y van a mano, aproximados
+RIO = [('Miño', 'Mio Minho', (41.87, -8.86)), ('Sil', 'Sil', (42.45, -7.75)), ('Duero', 'Duero', (41.15, -8.65)), ('Esla', 'Esla', (41.49, -6.04)), ('Pisuerga', 'Pisuerga', (41.55, -4.8)), ('Tormes', 'Tormes', (41.3, -6.48)), ('Tajo', 'Tajo Tejo', (38.7, -9.2)), ('Alagón', 'Alagón', (39.75, -6.8)), ('Guadiana', 'Guadiana', (37.19, -7.41)), ('Zújar', 'Zújar', (39.0, -5.75)), ('Guadalquivir', 'Guadalquivir', (36.8, -6.35)), ('Genil', 'Genil', (37.71, -5.32)), ('Ebro', 'Ebro', (40.72, .87)), ('Segre', 'Segre', (41.37, .31)), ('Cinca', 'Cinca', (41.42, .35)), ('Júcar', 'Júcar', (39.15, -.24)), ('Turia', 'Turia', (39.43, -.33)), ('Mijares', 'Mijares', (39.92, -.01)), ('Segura', 'Segura', (38.1, -.65)), ('Llobregat', 'Cardoner', (41.32, 2.15))]
+RM = {'Nalón': [(43.17, -5.25), (43.25, -5.5), (43.3, -5.75), (43.4, -5.95), (43.55, -6.07)], 'Nervión': [(42.95, -3), (43.08, -2.92), (43.2, -2.88), (43.26, -2.93), (43.35, -3.03)], 'Bidasoa': [(43.17, -1.48), (43.2, -1.65), (43.29, -1.72), (43.37, -1.79)]}
+TR = {}
+for a in ('ne_10m_rivers_lake_centerlines', 'ne_10m_rivers_europe'):
+    for f in json.load(open(f'{de}/{a}.geojson', encoding='utf-8'))['features']:
+        g = f['geometry']
+        if g and g['coordinates'] and -9.8 < (q := (g['coordinates'] if g['type'] == 'LineString' else g['coordinates'][0])[0])[0] < 3.4 and 36 < q[1] < 43.8: TR.setdefault(''.join(c for c in f['properties'].get('name') or '' if c.isalpha()), []).extend([g['coordinates']] if g['type'] == 'LineString' else g['coordinates'])
+rios = {}
+def abre(p, tol): m = max(range(len(p)), key=lambda i: math.dist(p[0], p[i])); return simp(p[:m + 1], tol)[:-1] + simp(p[m:], tol) if 0 < m < len(p) - 1 else simp(p, tol)
+for n, ns, (la, lo) in RIO:
+    L = [[(x, y) for x, y, *_ in l] for q in ns.split() for l in TR.get(q, [])]; pt, o = (lo, la), []
+    if n == 'Pisuerga':  # el tramo de abajo empieza en el Arlanza: se corta donde se juntan
+        A, B = sorted(L, key=lambda l: -l[0][1]); k = min(range(len(B)), key=lambda i: math.dist(B[i], A[-1])); L = [A + B[k:]]
+    while L:
+        d, i, r = min((min((math.dist(pt, l[k]), i, k) for k in (0, -1)) for i, l in enumerate(L)), key=lambda t: t[0])
+        if d > (.45 if o else 1.2): break
+        l = L.pop(i); l = l if r == 0 else l[::-1]; o += l; pt = l[-1]
+    o = o[::-1]
+    if math.dist(o[-1], (lo, la)) > .02 and n not in ('Sil', 'Esla', 'Pisuerga', 'Tormes', 'Alagón', 'Zújar', 'Genil', 'Segre', 'Cinca'): o.append((lo, la))
+    rios[n] = [pr(y, x) for x, y in o]
+rios.update({n: [pr(*q) for q in P] for n, P in RM.items()})
+M['prov']['r'] = {n: 'M' + 'L'.join(f'{x:.1f},{y:.1f}' for x, y in abre(P, .45)) for n, P in rios.items()}; print('ríos', {n: len(d) for n, d in M['prov']['r'].items()})
 print('provincias', len(prov), sum(len(x[1]) for x in prov) // 1024, 'KB', sorted(set(x[2] for x in prov)))
 pr = plana(18, 50); eu = []; caj = (30, -25, 72, 62)
 for f in W:

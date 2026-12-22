@@ -241,13 +241,7 @@
   };
 
   /* ---------- Geografía ---------- */
-  const CIUDADES = {
-    Santander: [[9.7, 9.8, 11.3, 12.4, 15.1, 17.8, 19.8, 20.2, 18.6, 16.1, 12.5, 10.5], [106, 92, 88, 102, 78, 58, 52, 73, 83, 120, 157, 118]],
-    Madrid: [[6.3, 7.9, 11.2, 12.9, 16.7, 22.2, 25.6, 25.1, 20.9, 15.1, 9.9, 6.9], [33, 35, 25, 45, 50, 21, 12, 10, 22, 60, 58, 51]],
-    Sevilla: [[10.9, 12.5, 15.6, 17.3, 20.7, 25.1, 28.2, 27.9, 25, 20.2, 15.1, 11.9], [66, 50, 36, 54, 30, 10, 2, 5, 27, 68, 91, 99]],
-    'Almería': [[12.6, 13.3, 15.1, 17, 19.7, 23.5, 26.1, 26.7, 24.1, 20.1, 16.2, 13.7], [24, 25, 16, 17, 12, 5, 0, 1, 14, 27, 28, 30]],
-    'Santa Cruz de Tenerife': [[18.2, 18.3, 19, 19.7, 21, 22.9, 25, 25.5, 24.9, 23.4, 21.3, 19.4], [32, 35, 38, 12, 4, 1, 0, 2, 7, 19, 34, 43]],
-  };
+  const CIUDADES = window.CLIMAS || {};
   const MES = 'EFMAMJJASOND', MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
   W.clima = function (T, Pp) {
     const tot = Pp.reduce((a, b) => a + b, 0), med = T.reduce((a, b) => a + b, 0) / 12, max = Math.max(...T), min = Math.min(...T), amp = max - min, ar = Pp.map((x, i) => x <= 2 * T[i] ? i : -1).filter(i => i >= 0);
