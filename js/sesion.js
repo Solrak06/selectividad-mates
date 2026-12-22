@@ -174,7 +174,7 @@
     $$('[data-e]', app).forEach(b => { b.onclick = () => C.ir(+b.dataset.e); }); viva = C; const g = store.get(`ses:${m}:${id}`, 0); C.ir(g > 0 && g < 4 ? g : 0); return C;
   }
   function cierra() { if (viva && viva.R) viva.R.para(); if (viva && viva.fin) viva.fin(); viva = null; calla(); }
-  const mapas = (m, id) => { const x = (TEMAS[m] || []).find(y => y.id === id); return !!x && /\bmapa (es|eu|mundo)/.test([...x.secciones.map(s => s.esc), ...[...x.guias, ...x.guias.flatMap(g => g.pasos), ...x.guiadas].map(q => q.ver ? q.ver.e : '')].join('\n')); };
+  const mapas = (m, id) => { const x = (TEMAS[m] || []).find(y => y.id === id); return !!x && /\b(?:mapa|atlas) (?:es|eu|mundo|prov)/.test([...x.secciones.map(s => s.esc), ...[...x.guias, ...x.guias.flatMap(g => g.pasos), ...x.guiadas].map(q => q.ver ? q.ver.e : '')].join('\n')); };
   document.addEventListener('keydown', e => { const R = viva && viva.R; if (!R || !R.el || !R.el.isConnected || e.target.closest?.('input,textarea,select,button,a') || !$('#asis').hidden) return; if (e.key === ' ') { e.preventDefault(); R.alterna(); } else if (e.key === 'ArrowRight') R.paso(1); else if (e.key === 'ArrowLeft') R.paso(-1); });
   document.addEventListener('visibilitychange', () => { if (document.hidden && viva && viva.R) viva.R.para(); });
   window.SESION = { abre, cierra, contenido, escenas, escenaDe, mapas, Repro, ICO, tiempo, baraja, ETAPAS };

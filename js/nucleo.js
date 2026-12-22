@@ -31,7 +31,7 @@
     pdfs: ['js/examenes.js', 'data/examenes.js'],
     calculo: ['js/calculo.js'],
     cerebro: ['js/cerebro.js'],
-    escenas: ['js/iconos.js', 'js/escenas.js', 'js/escenas-mates.js', 'js/escenas-ciencias.js', 'js/escenas-quimica.js', 'js/escenas-bio.js', 'js/escenas-geo.js', 'js/escenas-mundo.js', 'js/escenas-tecno.js', 'js/escenas-dibujo.js'], mapas: ['data/mapas.js'],
+    escenas: ['js/iconos.js', 'js/escenas.js', 'js/escenas-mates.js', 'js/escenas-ciencias.js', 'js/escenas-quimica.js', 'js/escenas-bio.js', 'js/escenas-geo.js', 'js/escenas-mundo.js', 'js/escenas-tecno.js', 'js/escenas-dibujo.js', 'js/escenas-mapas.js'], mapas: ['data/mapas.js'],
   };
   const hechos = {};
   const script = src => hechos[src] || (hechos[src] = new Promise((ok, mal) => { const s = document.createElement('script'); s.src = src; s.async = false; s.onload = ok; s.onerror = () => { delete hechos[src]; s.remove(); mal(new Error('No se pudo cargar ' + src)); }; document.head.appendChild(s); }));

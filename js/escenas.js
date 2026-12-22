@@ -122,7 +122,7 @@
   /* ---------- compara: (filas: a ; b |) [icono] Título: x ; y | [icono] Título: x ; y ---------- */
   T.compara = (z, s) => {
     let P = parte(s, ' | '), fl = null; if (/^filas: /.test(P[0])) fl = parte(P.shift().slice(7), ' ; '); const Q = P.map(x => { const i = x.indexOf(': '), c = cosa(x.slice(0, i)); return { ...c, l: parte(x.slice(i + 2), ' ; ') }; }), m = Q.length, n = Math.max(...Q.map(q => q.l.length)), d = document.createElement('div'), col = [z.k, C.na === z.k ? C.az : C.na, C.li === z.k ? C.ve : C.li, C.ve]; d.className = 'cmp'; d.style.gridTemplateColumns = `repeat(${m},minmax(0,1fr))`; d.style.fontSize = (n > 5 || m > 3 ? 18 : z.est ? 18 : 20) + 'px'; z.d.append(d);
-    Q.forEach((q, i) => { const e = document.createElement('div'); e.className = 'cmp-t'; e.style.background = col[i % 4]; e.style.color = OSC.has(col[i % 4]) ? '#fff' : '#1b1b1f'; e.innerHTML = `${q.i ? ico(q.i, 34) : ''}<b>${H(q.t)}</b>`; d.append(e); z.en(e, 0, i * 260, 'baja'); });
+    Q.forEach((q, i) => { const e = document.createElement('div'); e.className = 'cmp-t'; e.style.background = col[i % 4]; e.style.color = OSC.has(col[i % 4]) ? '#fff' : '#1b1b1f'; e.innerHTML = `${q.i && !(z.est && m > 2) ? ico(q.i, 34) : ''}<b>${H(q.t)}</b>`; d.append(e); z.en(e, 0, i * 260, 'baja'); });
     for (let j = 0; j < n; j++) { if (fl) { const e = document.createElement('div'); e.className = 'cmp-f'; e.innerHTML = H(fl[j] || ''); d.append(e); z.en(e, j + 1, 0, 'ver'); } Q.forEach((q, i) => { const e = document.createElement('div'); e.className = 'cmp-c'; e.innerHTML = H(q.l[j] || ''); d.append(e); z.en(e, j + 1, 140 + i * 420, i ? 'der' : 'izq'); }); }
     for (let f = parseFloat(d.style.fontSize); (d.scrollHeight > z.H + 2 || d.scrollWidth > z.W + 2) && f > 12; f--) d.style.fontSize = f - 1 + 'px'; return n + 1;
   };
@@ -252,5 +252,5 @@
     L.forEach((l, i) => { if (!l[1]) return; const y = y0 + al * (i || z.est ? i : .5), X = z.est ? z.W * .5 : x + Math.min(mx, z.W * .74) / 2 + 26; if (!z.est && i) z.enf(z.flecha(X - 8, y - 14, X - 8, y + 16, { cu: -.7, c: C.na }), i, 0, 300); z.en(z.t(z.est ? X : X + 14, y, l[1], { al: z.est ? '' : 'i', f: z.est ? 16 : 19, w: z.est ? z.W : z.W - X - 16, c: C.t2, b: 600 }), i, 120); }); z.al(k => O.forEach((o, i) => o.classList.toggle('ult', i === k && i === n - 1))); return n;
   };
 
-  window.ESC = { T, monta, C, PAL, E, H, ico, parte, cosa, nums, lim, mez, es, texo, OSC };
+  window.ESC = { T, monta, C, PAL, E, H, ico, parte, cosa, nums, lim, mez, es, texo, OSC, LUG };
 })();
