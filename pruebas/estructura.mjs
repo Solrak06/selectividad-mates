@@ -2,12 +2,12 @@
 // En las materias de PULIDAS, además: una escena por apartado, preguntas de una sola cosa con opciones del mismo tipo y tarjetas que se entienden solas.
 import fs from 'fs'; import vm from 'vm'; import path from 'path'; import { fileURLToPath } from 'url';
 const raiz = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), lee = f => fs.readFileSync(path.join(raiz, f), 'utf8'), w = { console }; w.window = w; w.self = w; const ctx = vm.createContext(w), run = f => vm.runInContext(lee(f), ctx, { filename: f });
-const PULIDAS = ['mates', 'fisica', 'quimica', 'biologia'];
+const PULIDAS = ['mates', 'fisica', 'quimica', 'biologia', 'geologia'];
 const hay = f => lee('index.html').includes(f), T = fs.readdirSync(path.join(raiz, 'js/temas')).map(f => 'js/temas/' + f), S = fs.readdirSync(path.join(raiz, 'js/temario')).filter(f => /^sesiones-/.test(f)).map(f => 'js/temario/' + f);
 ['js/materias.js', ...T, 'js/temario.js', 'js/temario/titulos.js', ...['algebra', 'geometria', 'analisis1', 'analisis2', 'probabilidad', 'estadistica'].map(f => `js/temario/${f}.js`), ...S, 'vendor/katex/katex.min.js'].forEach(run);
 const V = process.argv.includes('-v'), solo = process.argv.slice(2).find(a => a[0] !== '-'), mal = [], F = { temas: 0, apartados: 0, escenas: 0, preguntas: 0, juegos: 0, guias: 0, tarjetas: 0, formulas: 0 }, no = (k, x) => mal.push(`${k}: ${x}`);
 T.filter(f => !hay(f)).forEach(f => no(f, 'no está en index.html')); S.filter(f => !lee('js/nucleo.js').includes(path.basename(f, '.js'))).forEach(f => no(f, 'no se carga en js/nucleo.js'));
-const TIPOS = new Set(['js/escenas.js', 'js/escenas-mates.js', 'js/escenas-ciencias.js', 'js/escenas-quimica.js', 'js/escenas-bio.js'].flatMap(f => [...lee(f).matchAll(/\bT\.(\w+) = /g)].map(m => m[1]))), ICONOS = lee('js/iconos.js');
+const TIPOS = new Set(['js/escenas.js', 'js/escenas-mates.js', 'js/escenas-ciencias.js', 'js/escenas-quimica.js', 'js/escenas-bio.js', 'js/escenas-geo.js'].flatMap(f => [...lee(f).matchAll(/\bT\.(\w+) = /g)].map(m => m[1]))), ICONOS = lee('js/iconos.js');
 const desescapa = s => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'), plano = s => s.replace(/\$[^$]+\$/g, m => 'x'.repeat(Math.min(12, Math.round(m.length / 2)))).replace(/\*/g, '');
 const SUELTA = /anterior|el ejemplo|del ejemplo|de arriba|apartado a|este caso|\besa |\bese |\besta (matriz|función|recta|tabla)|estos datos/i;
 function pregunta(k, q, pul) {

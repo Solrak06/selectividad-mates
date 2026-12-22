@@ -25,6 +25,7 @@
     const Hh = z.H - NOTA, u = Math.min(z.W / 800, Hh / vh), ox = (z.W - 800 * u) / 2, oy = (Hh - vh * u) / 2, g = z.g(), X = x => ox + x * u, Y = y => oy + y * u; g.setAttribute('transform', `translate(${f(ox)},${f(oy)}) scale(${u})`);
     const D = { g, u, X, Y, Hh, G: p => z.g(p || g), ci: (x, y, r, fi, c, w = 4, p) => z.s('circle', { cx: x, cy: y, r, fill: fi || 'none', stroke: c || 'none', 'stroke-width': w }, p || g), el: (x, y, rx, ry, fi, c, w = 4, p) => z.s('ellipse', { cx: x, cy: y, rx, ry, fill: fi || 'none', stroke: c || 'none', 'stroke-width': w }, p || g), re: (x, y, w, h, rx, fi, c, gr = 4, p) => z.s('rect', { x, y, width: w, height: h, rx, fill: fi || 'none', stroke: c || 'none', 'stroke-width': gr }, p || g), tr: (d, c, w = 4, fi, p) => z.s('path', { d, fill: fi || 'none', stroke: c || 'none', 'stroke-width': w, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, p || g), t: (x, y, h, o = {}) => z.t(X(x), Y(y), h, o), mu: (e, x, y, r = 0, s = 1) => e.setAttribute('transform', `translate(${f(x)},${f(y)}) rotate(${f(r)}) scale(${s.toFixed(3)})`), pt: (e, x, y) => { e.style.left = X(x) + 'px'; e.style.top = Y(y) + 'px'; } }; return D;
   };
+  ESC.lz = lz;
   const op = (e, v) => { e.style.opacity = v; }, si = (P, re) => P.map(([o]) => re.test(o) ? 1 : 0), hx = (r, a0 = 0) => Array.from({ length: 6 }, (_, i) => `${i ? 'L' : 'M'}${f(r * Math.cos(a0 + i * TAU / 6))},${f(r * Math.sin(a0 + i * TAU / 6))}`).join('') + 'Z';
   const AA = [C.am, C.ro, C.ce, C.li, C.ve, C.rs, C.na, C.az];
 
