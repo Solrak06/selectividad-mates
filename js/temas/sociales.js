@@ -2744,407 +2744,1280 @@ num: Inviertes 12 000 € y recuperas 4000 € cada año. ¿Cuál es el *pay-bac
 TEMARIO_DE('latin', String.raw`
 # declinaciones | Las cinco declinaciones | Morfología
 idea: En latín no importa dónde está la palabra, sino cómo termina.
-## Casos
-| Caso | Función |
-| Nominativo | Sujeto y atributo |
-| Vocativo | Llamar a alguien |
-| Acusativo | Complemento directo, lugar adonde |
-| Genitivo | Complemento del nombre |
-| Dativo | Complemento indirecto |
-| Ablativo | Complementos circunstanciales |
-## Singular
-| Caso | 1.ª rosa | 2.ª dominus | 2.ª templum | 3.ª consul | 4.ª manus | 5.ª res |
-| Nom. | rosa | dominus | templum | consul | manus | res |
-| Acus. | rosam | dominum | templum | consulem | manum | rem |
-| Gen. | rosae | domini | templi | consulis | manus | rei |
-| Dat. | rosae | domino | templo | consuli | manui | rei |
-| Abl. | rosa | domino | templo | consule | manu | re |
-## Plural
-| Caso | 1.ª | 2.ª masc. | 2.ª neutro | 3.ª | 4.ª | 5.ª |
-| Nom. | rosae | domini | templa | consules | manus | res |
-| Acus. | rosas | dominos | templa | consules | manus | res |
-| Gen. | rosarum | dominorum | templorum | consulum | manuum | rerum |
-| Dat. y abl. | rosis | dominis | templis | consulibus | manibus | rebus |
-Los **neutros** tienen iguales nominativo, vocativo y acusativo, y en plural acaban en -a.
+## El orden no manda
+% version Agricol·a filiae ros·as dat | o 3 1 2 4 :: *Rosas agricola filiae dat*: dice lo mismo | o 2 3 1 4 :: *Filiae rosas agricola dat*: también | 1 azul termina en -a: el campesino | 3 verde termina en -as: rosas | 2 naranja termina en -ae: a su hija | 4 rojo termina en -t: da | = 1 4 3 2
+- *Agricola filiae rosas dat.* Cuatro palabras, sin artículos ni preposiciones.
+- Cámbialas de sitio: la frase dice lo mismo. ^2
+- *Agricol-**a***: quien da. ^3
+- *Ros-**as***: lo que da. ^4
+- *Fili-**ae***: quien lo recibe. ^5
+- En español, ese trabajo lo hacen el orden y las preposiciones. ^7
+## Seis casos, seis trabajos
+% tabla Caso ; Trabajo ; Pregunta / Nominativo ; sujeto y atributo ; ¿quién? / Vocativo ; llamar a alguien ; ¡eh, tú! / Acusativo ; directo, adónde ; ¿qué? / Genitivo ; complemento del nombre ; ¿de quién? / Dativo ; indirecto ; ¿a quién, para quién? / Ablativo ; circunstancias ; ¿con qué, dónde, cuándo? | fila 1 | fila 2 | fila 3 | fila 4 | fila 5 | fila 6
+- Un **caso** es la forma que toma la palabra según su trabajo.
+- **Nominativo**, el sujeto. **Vocativo**, a quien llamas. ^2
+- **Acusativo**, el complemento directo. ^3
+- **Genitivo**: *de* alguien. ^4
+- **Dativo**: *a* o *para* alguien. ^5
+- **Ablativo**: con, por, en, desde. ^6
+## Primera: rosa
+% declina ros | a azul Nominativo: sujeto => *Rosa rubra est*: la rosa es roja | am verde Acusativo: directo => *Rosam video*: veo la rosa | ae naranja Genitivo: del nombre => *Folium rosae*: la hoja de la rosa | ae lila Dativo: indirecto => *Rosae aquam do*: doy agua a la rosa | ā rojo Ablativo: circunstancial => *Rosā ornata*: adornada con una rosa
+- La raíz *ros-* no se mueve. Cambia el final.
+- **-am**: veo *la rosa*. ^1
+- **-ae** sirve para dos casos: decide la frase. ^3
+- La **-ā** del ablativo es larga. En los textos no se marca. ^4
+## Y en plural
+% declina ros | ae azul Nominativo: sujeto => *Rosae rubrae sunt*: las rosas son rojas | as verde Acusativo: directo => *Rosas video*: veo las rosas | arum naranja Genitivo: del nombre => *Folia rosarum*: las hojas de las rosas | is lila Dativo: indirecto => *Rosis aquam do*: doy agua a las rosas | is rojo Ablativo: circunstancial => *Rosis ornata*: adornada con rosas
+- **-ae** otra vez: ahora es el sujeto plural.
+- **-as**: nuestro plural viene de aquí. ^1
+- **-arum**, de las. ^2
+- Dativo y ablativo, iguales: **-is**. ^4
+## Segunda: dominus
+% declina domin | us azul Nominativo: sujeto => *Dominus venit*: viene el señor | e cian Vocativo: llamada => *Quo vadis, domine?*: ¿adónde vas, señor? | um verde Acusativo: directo => *Dominum video*: veo al señor | i naranja Genitivo: del nombre => *Domus domini*: la casa del señor | o lila Dativo: indirecto => *Domino librum do*: doy un libro al señor | o rojo Ablativo: circunstancial => *Cum domino venio*: vengo con el señor
+- Casi todos los masculinos en **-us** van así.
+- Es la única con vocativo propio: **-e**. ^1
+- **-um**: de *dominum* viene *dueño*. ^2
+- El plural: *domini, dominos, dominorum, dominis*. ^5
+## Los neutros
+% declina templ | um azul Nominativo singular => *Templum magnum est*: el templo es grande | um verde Acusativo singular => *Templum video*: veo el templo | a naranja Nominativo plural => *Templa magna sunt*: los templos son grandes | a lila Acusativo plural => *Templa video*: veo los templos
+- *Templum* no es ni masculino ni femenino: es **neutro**.
+- Nominativo y acusativo, siempre iguales. ^1
+- En plural, los dos acaban en **-a**. ^3
 ! Tomar *templa* por un singular de la primera: es neutro plural.
-> Análisis morfológico de cuatro o cinco palabras del texto.
-? ¿En qué caso va el complemento directo? :: En acusativo.
-? ¿Cómo sabes a qué declinación pertenece un sustantivo? :: Por el genitivo singular: -ae, -i, -is, -us, -ei.
-guia: *Agricola filiae rosas dat.* ¿Quién hace qué?
-paso: ¿Cuál es el sujeto? | agricola => Nominativo singular, y concuerda con *dat*. *Agricola* es masculino aunque acabe en -a. | filiae => Es dativo. | rosas => Es acusativo plural.
-paso: ¿Qué función tiene *filiae*? | Complemento indirecto => Con un verbo de dar, dativo. | Sujeto plural => El verbo está en singular. | Complemento del nombre => No depende de *rosas* aquí: hay alguien que recibe.
-paso: ¿Traducción? | El campesino da rosas a su hija => Verbo, sujeto, directo e indirecto. | La campesina da a las hijas una rosa => Cambia género y números. | Las rosas dan a la hija => *Rosas* es acusativo.
-fin: Primero el verbo, luego las terminaciones.
+## Tercera: consul
+% declina consul | - azul Nominativo: sujeto => *Consul venit*: viene el cónsul | em verde Acusativo: directo => *Consulem video*: veo al cónsul | is naranja Genitivo: del nombre => *Domus consulis*: la casa del cónsul | i lila Dativo: indirecto => *Consuli librum do*: doy un libro al cónsul | e rojo Ablativo: circunstancial => *Cum consule venio*: vengo con el cónsul
+- La más numerosa. Aquí el nominativo no lleva una terminación fija.
+- **-em**, acusativo. ^1
+- **-is**, genitivo: su marca. ^2
+- El plural: *consules, consules, consulum, consulibus*. ^4
+## La raíz se esconde en el genitivo
+% tabla Diccionario ; Raíz ; Acusativo / rex, regis ; reg- ; regem / miles, militis ; milit- ; militem / nox, noctis ; noct- ; noctem / corpus, corporis ; corpor- ; corpus, por ser neutro | col 1 | col 2 | col 3
+- El diccionario da dos formas: nominativo y genitivo.
+- Quita *-is* al genitivo: ahí está la raíz. ^2
+- Con esa raíz haces los demás casos. ^3
+- Por eso decimos *militar* y *nocturno*, no *milar*.
+## Cuarta y quinta
+% tabla Caso ; 4.ª manus, mano ; 5.ª res, cosa / Nominativo ; manus ; res / Acusativo ; manum ; rem / Genitivo ; manus ; rei / Dativo ; manui ; rei / Ablativo ; manu ; re | col 2 | col 3
+- Son pocas palabras, pero muy usadas.
+- **Cuarta**: vocal *u*. *Manus*, *exercitus*, *senatus*. ^1
+- **Quinta**: vocal *e*. *Res*, *dies*, *fides*. ^2
+- En plural: *manus, manuum, manibus*; *res, rerum, rebus*.
+## ¿De qué declinación es?
+% tabla Genitivo ; Declinación ; Ejemplo / -ae ; primera ; rosa, rosae / -i ; segunda ; dominus, domini / -is ; tercera ; consul, consulis / -us ; cuarta ; manus, manus / -ei ; quinta ; res, rei | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+- El nominativo engaña: *dominus*, *corpus* y *manus* acaban igual.
+- El **genitivo singular** no falla. ^1
+- **-i**, segunda; **-is**, tercera. ^3
+- **-us**, cuarta; **-ei**, quinta. ^5
 parejas: Genitivo y declinación | rosae = primera ; domini = segunda ; consulis = tercera ; manus = cuarta ; rei = quinta
-## Adjetivos y pronombres
-Los adjetivos **concuerdan** en género, número y caso, no en terminación: *agricola bonus*, *consul magnus*. Unos van por la primera y la segunda (*bonus, bona, bonum*) y otros por la tercera (*omnis, omne*).
-| Pronombre | Significa |
-| hic, haec, hoc | este |
-| ille, illa, illud | aquel, él |
-| is, ea, id | él, ese |
-| qui, quae, quod | que, el cual |
-| ipse, ipsa, ipsum | él mismo |
-| Grado | Forma |
-| Comparativo | altior, altius: más alto |
-| Superlativo | altissimus: altísimo, el más alto |
-* *Templa* puede ser… | nominativo o acusativo plural neutro => También vocativo. | nominativo singular de la primera => *Templum* es de la segunda. | ablativo => Sería *templo* o *templis*.
+## El adjetivo copia el caso, no el final
+% palabra agricol-a / bon-us | parte | 1.2 azul nominativo, masculino & 2.2 azul nominativo, masculino | 1.1 verde campesino & 2.1 verde bueno
+- *Agricola bonus*: el buen campesino.
+- *Agricola* es masculino aunque acabe en -a. ^2
+- El adjetivo **concuerda** en género, número y caso. La terminación puede ser otra.
+- Unos van por la 1.ª y la 2.ª (*bonus, bona, bonum*); otros, por la 3.ª (*omnis, omne*). ^3
+## Este, ese, aquel
+% dib 100 56 | fig yo 14 32 24 azul persona & fig tu 48 32 24 naranja persona & t 14 50 yo & t 48 50 tú | bola a 26 30 3.4 verde & t 26 20 hic, este | bola b 60 30 3.4 ambar & t 61 20 iste, ese | bola c 90 30 3.4 rojo & t 88 20 ille, aquel
+- Los demostrativos señalan distancias.
+- **Hic, haec, hoc**: cerca de mí. ^1
+- **Iste, ista, istud**: cerca de ti. ^2
+- **Ille, illa, illud**: lejos. De aquí salen *él* y *la*. ^3
+- Otros que salen siempre: *is, ea, id* (él, ese), *qui, quae, quod* (que) e *ipse* (él mismo).
+## Alto, más alto, altísimo
+% dib 100 56 | linea 6 48 94 48 tierra & caja a 20 41 12 14 azul & t 20 52 altus: alto | caja b 50 35 12 26 naranja & t 50 52 altior: más alto | caja c 80 28 12 40 rojo & t 80 52 altissimus: altísimo
+- Tres grados con la misma raíz.
+- **-ior, -ius**: comparativo. *Altior turre*: más alto que una torre. ^1
+- **-issimus**: superlativo. ^2
+> Análisis morfológico de cuatro o cinco palabras del texto.
+? ¿En qué caso va en latín el complemento directo? :: En acusativo.
+? ¿En qué caso va en latín el complemento del nombre? :: En genitivo: *domus consulis*, la casa del cónsul.
+? ¿Cómo sabes a qué declinación pertenece un sustantivo latino? :: Por el genitivo singular: -ae, -i, -is, -us, -ei.
+? En latín, ¿qué dos casos son siempre iguales en los nombres neutros? :: Nominativo y acusativo. En plural, los dos acaban en -a.
+? ¿Cómo se obtiene la raíz de un nombre latino como *miles, militis*? :: Quitando -is al genitivo: *milit-*.
+? ¿En qué concuerda un adjetivo latino con su nombre? :: En género, número y caso. La terminación puede ser distinta: *agricola bonus*.
+? ¿Qué diferencia hay entre los demostrativos latinos *hic* e *ille*? :: *Hic* señala lo cercano a quien habla; *ille*, lo lejano.
+? ¿Qué caso latino termina en -arum en la primera declinación? :: El genitivo plural: *rosarum*, de las rosas.
+guia: *Agricola filiae rosas dat.*
+ver: version Agricol·a fili·ae ros·as dat | 4 rojo verbo: da | 1 azul sujeto: el campesino | 2 naranja indirecto: a su hija | 3 verde directo: rosas & = 1 4 3 2 ^1
+paso: *Dat* significa «da». ¿Qué palabra es el sujeto? | agricola => Nominativo singular. Es masculino aunque acabe en -a. | filiae => Termina en -ae: aquí es dativo. | rosas => Termina en -as: es acusativo plural.
+paso: ¿Qué función tiene *filiae*? | Complemento indirecto => Con un verbo de dar, dativo. | Sujeto en plural => El verbo está en singular. | Complemento del nombre => Podría ser genitivo, pero hay alguien que recibe.
+paso: ¿Cuál es la traducción? | El campesino da rosas a su hija => Cada palabra, con su trabajo. | La campesina da una rosa a sus hijas => Cambia el género y los números. | La hija da rosas al campesino => Cambia quien da y quien recibe.
+fin: Primero el verbo; luego, las terminaciones.
+* *Templa* es una forma de *templum*. ¿Qué forma es? | Nominativo o acusativo plural => En los neutros son iguales y acaban en -a. | Nominativo singular femenino => *Templum* es neutro y de la segunda. | Ablativo singular femenino => El ablativo es *templo*.
+ver: declina templ | um azul Nominativo singular => *Templum magnum est* | a naranja ¿? => *Templa magna sunt* ^1
+* El diccionario dice *dux, ducis*. ¿Cuál es el acusativo? | ducem => Raíz *duc-* más -em. | ducum => Es el genitivo plural. | duxem => La raíz sale del genitivo, no del nominativo.
+ver: palabra duc-is | 2 naranja genitivo | 1 verde la raíz ^2
+* *Exercitus, exercitus* (ejército). ¿De qué declinación es? | De la cuarta => El genitivo acaba en -us. | De la segunda => El genitivo acabaría en -i. | De la tercera => El genitivo acabaría en -is.
+ver: tabla Genitivo ; Declinación / -ae ; primera / -i ; segunda / -is ; tercera / -us ; ¿? / -ei ; quinta | fila 4 ^1
+* *Domus consulis.* ¿Qué significa? | La casa del cónsul => *Consulis* es genitivo. | La casa para el cónsul => Sería el dativo, *consuli*. | El cónsul en la casa => *Consulis* no es el sujeto.
+ver: declina consul | - azul Nominativo | em verde Acusativo | is naranja ¿? ^2
+* ¿Qué forma de *magnus* acompaña a *consulem*? | magnum => Acusativo masculino singular, como *consulem*. | magnem => El adjetivo sigue su propia declinación. | magnus => Es nominativo y *consulem* es acusativo.
+ver: palabra consul-em / magn-?? | 1.2 verde acusativo masculino & 2.2 ambar ¿? ^1
 
 # verbos-latin | El verbo latino | Morfología
 idea: Tres temas (presente, perfecto y supino) y unas desinencias: con eso reconoces cualquier forma.
-## Tiempos del indicativo, voz activa (amo)
-| Tiempo | Forma | Traducción |
-| Presente | amo, amas, amat | amo |
-| Imperfecto | amabam | amaba |
-| Futuro | amabo | amaré |
-| Perfecto | amavi | amé, he amado |
-| Pluscuamperfecto | amaveram | había amado |
-| Futuro perfecto | amavero | habré amado |
-## Pasiva
-Tema de presente: desinencias *-r, -ris, -tur, -mur, -mini, -ntur* (*amatur*, es amado). Tema de perfecto: participio con *sum* (*amatus est*, fue amado). El **complemento agente** va con *a/ab* y ablativo.
-## Subjuntivo
-Presente *amem*, imperfecto *amarem*, perfecto *amaverim*, pluscuamperfecto *amavissem*.
-! Traducir *amatus est* como «es amado»: es perfecto, «fue amado» o «ha sido amado».
-> Reconocer formas verbales y cambiarlas de voz o tiempo.
-? ¿Qué forma es «amaverat»? :: Tercera persona del singular del pluscuamperfecto de indicativo activo: «había amado».
+## El final dice quién
+% declina am | o azul Yo => *Amo patriam*: amo a mi patria | as cian Tú => *Amas patriam*: amas a tu patria | at verde Él o ella => *Amat patriam*: ama a su patria | amus naranja Nosotros => *Amamus patriam*: amamos a nuestra patria | atis lila Vosotros => *Amatis patriam*: amáis a vuestra patria | ant rojo Ellos o ellas => *Amant patriam*: aman a su patria
+- *Amo*: una palabra y ya sabes quién ama.
+- **-s**, tú. **-t**, él o ella. ^2
+- **-mus**, nosotros: igual que en español. ^3
+- **-tis**, vosotros. **-nt**, ellos. ^5
+## Un trozo en medio dice cuándo
+% palabra ama-t / ama-ba-t / ama-bi-t | parte | 1.2 azul él & 2.3 azul él & 3.3 azul él | 2.2 naranja pasado | 3.2 verde futuro
+- Las tres formas llevan *ama-* y acaban en *-t*. ^2
+- **Amat**: ama. Sin nada en medio, presente.
+- **-ba-**: *amabat*, amaba. ^3
+- **-bi-**: *amabit*, amará. ^4
+- En la 3.ª y la 4.ª conjugación, el futuro va con *-e-*: *reget*, regirá.
+## Tres temas, todo el verbo
+% arbol amo, amavi, amatum > Presente ama-: amat, amabat, amabit ; Perfecto amav-: amavit, amaverat, amaverit ; Supino amat-: amatus, amaturus
+- El diccionario te da las tres raíces de una vez.
+- *Ama-*: presente, imperfecto y futuro. ^1
+- *Amav-*: lo que ya está terminado. ^2
+- *Amat-*: los participios, y con ellos la pasiva de perfecto. ^3
 clasifica: ¿De qué tema sale? | Presente: amabam, amabo, amem ; Perfecto: amavi, amaveram, amavisset ; Supino: amatus, amaturus
-| Forma nominal | Ejemplo | Traducción |
-| Infinitivo presente | amare | amar |
-| Infinitivo perfecto | amavisse | haber amado |
-| Participio presente | amans, amantis | que ama, amando |
-| Participio perfecto | amatus | amado |
-| Participio futuro | amaturus | que va a amar |
-| Gerundio | amandi, amando | de amar, amando |
-| Gerundivo | amandus | que debe ser amado |
-guia: Analiza *laudaverunt*.
-paso: ¿Qué persona es? | Tercera del plural => La desinencia *-erunt* del perfecto. | Primera del plural => Sería *-imus*. | Segunda del plural => Sería *-istis*.
-paso: ¿Qué tiempo? | Perfecto de indicativo => Tema *laudav-* más desinencias propias. | Futuro => Sería *laudabunt*. | Pluscuamperfecto => Sería *laudaverant*.
-paso: ¿Traducción? | elogiaron o han elogiado => Los dos valen: decide el contexto. | elogiarán => Es futuro. | son elogiados => Es activa.
-fin: Una letra separa *laudaverunt* de *laudaverant*.
+## Lo que ya está acabado
+% palabra amav-i-t / amav-era-t / amav-eri-t | parte | 1.1 ambar tema de perfecto & 2.1 ambar tema de perfecto & 3.1 ambar tema de perfecto | f 1 amó, ha amado | f 2 había amado | f 3 habrá amado
+- Si ves *amav-*, la acción está terminada. ^2
+- **Amavit**: amó o ha amado. ^3
+- **-era-**: *amaverat*, había amado. ^4
+- **-eri-**: *amaverit*, habrá amado. ^5
+- Una sola vocal separa *amaverunt* (amaron) de *amaverant* (habían amado).
+## Un punto y una línea
+% dib 100 56 | linea 4 32 96 32 gris & linea 66 27 66 37 tinta & t 66 42 ahora | caja a 40 32 34 5 azul & t 40 24 amabat: amaba | bola b 40 32 3.4 rojo & t 40 42 amavit: amó | bola c 14 32 3.4 lila & t 15 42 amaverat: & t 15 47 había amado | bola d 86 32 3.4 verde & t 86 24 amabit: amará
+- **Imperfecto**: la acción dura. ^1
+- **Perfecto**: ocurre y se acaba. ^2
+- **Pluscuamperfecto**: antes de otro pasado. ^3
+- **Futuro**: por llegar. ^4
+## La pasiva cambia el final
+% palabra lauda-t / lauda-tur / laudat-us est | parte | 1.2 azul elogia | 2.2 rojo es elogiado | 3.2 lila ha sido elogiado
+- *Laudat*: elogia. Voz activa. ^2
+- **-tur**: *laudatur*, es elogiado. ^3
+- En perfecto, dos palabras: participio y *sum*. ^4
+- Las desinencias de la pasiva: *-r, -ris, -tur, -mur, -mini, -ntur*.
+! Traducir *amatus est* como «es amado»: es perfecto, «fue amado» o «ha sido amado».
+## Quién lo hace, con a o ab
+% version Miles a duce laudatur | 4 rojo pasiva: es elogiado | 1 azul sujeto: el soldado | 2-3 lila agente: por el general | = 1 4 2
+- El soldado no elogia: lo elogian. ^2
+- **A** o **ab** con ablativo: el **complemento agente**. ^3
+- Si no es una persona, basta el ablativo solo: *gladio necatur*, muere por la espada.
+## El subjuntivo cambia la vocal
+% tabla Tiempo ; Indicativo ; Subjuntivo / Presente ; amat ; amet / Imperfecto ; amabat ; amaret / Perfecto ; amavit ; amaverit / Pluscuamperfecto ; amaverat ; amavisset | fila 1 | fila 2 | fila 3 | fila 4
+- Presente: la *a* pasa a *e*. *Amet*, ame. ^1
+- Imperfecto: infinitivo más desinencia. *Amare-t*, amara. ^2
+- Perfecto: *amaverit*, haya amado. ^3
+- Pluscuamperfecto: *amavisset*, hubiera amado. ^4
+## Cinco grupos de verbos
+% tabla Conjugación ; Infinitivo ; Ellos / 1.ª ; am**a**re, amar ; amant / 2.ª ; mon**e**re, avisar ; monent / 3.ª ; reg**e**re, regir ; regunt / 4.ª ; aud**i**re, oír ; audiunt / Mixta ; cap**e**re, coger ; capiunt | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+- El infinitivo dice el grupo.
+- *Amare*, *monere*, *audire*: la vocal se mantiene. ^2
+- En la 3.ª la *e* es breve y se pierde: *regunt*. ^3
+- La **mixta** parece de la 3.ª, pero guarda una *i*: *capiunt*. ^5
+## Sum, el imprescindible
+% declina s | su·m azul Yo => *Civis sum*: soy ciudadano | e·s cian Tú => *Civis es*: eres ciudadano | es·t verde Él o ella => *Civis est*: es ciudadano | su·mus naranja Nosotros => *Cives sumus*: somos ciudadanos | es·tis lila Vosotros => *Cives estis*: sois ciudadanos | su·nt rojo Ellos o ellas => *Cives sunt*: son ciudadanos
+- *Sum, esse, fui*: ser, estar, haber.
+- La raíz salta entre **su-** y **es-**. Las desinencias, las de siempre. ^2
+- Imperfecto, *eram*. Futuro, *ero*. Perfecto, *fui*. ^5
+## Verbos que hacen de nombre
+% tabla Forma ; Ejemplo ; En español / Infinitivo ; amare ; amar / Infinitivo de perfecto ; amavisse ; haber amado / Participio de presente ; amans, amantis ; que ama, amando / Participio de perfecto ; amatus ; amado / Participio de futuro ; amaturus ; que va a amar / Gerundio ; amandi, amando ; de amar, amando | fila 1 | fila 3 | fila 4 | fila 5 | fila 6
+- Sin persona ni tiempo propio.
+- **-ns, -ntis**: el que ama. De ahí, *amante*. ^2
+- **-tus**: amado. ^3
+- **-turus**: el que va a hacerlo. De ahí, *futuro*. ^4
+## Lo que hay que hacer
+% version Carthago del·enda est | 2-3 rojo gerundivo y sum: debe ser destruida | 1 azul sujeto: Cartago | = 1 2
+- **-ndus, -nda, -ndum** con *sum*: obligación. ^1
+- Se atribuye a Catón, que acababa así sus discursos. ^3
+- Quedan muchos: *agenda*, lo que hay que hacer; *leyenda*, lo que hay que leer.
+## Disfrazados de pasiva
+% compara filas: La forma ; El sentido ; Se traduce | [user] Pasivo de verdad: laudatur ; lo elogian a él ; es elogiado | [venetian-mask] Deponente: sequitur ; él mismo sigue ; sigue
+- *Laudatur* y *sequitur* acaban igual. ^1
+- *Sequitur* tiene forma pasiva y sentido **activo**: es un **deponente**. ^2
+- El diccionario avisa: *sequor, sequi, secutus sum*. ^3
 parejas: Irregulares que salen siempre | sum, esse, fui = ser ; possum, posse, potui = poder ; fero, ferre, tuli, latum = llevar ; eo, ire, ii = ir ; volo, velle, volui = querer
-* *Delenda est Carthago* significa… | Cartago debe ser destruida => Gerundivo con *sum*: obligación. | Cartago está destruida => Sería *deleta est*. | Cartago destruye => No es activa.
+> Reconocer formas verbales y cambiarlas de voz o de tiempo.
+? ¿Qué forma es el verbo latino *amaverat*? :: Tercera persona del singular del pluscuamperfecto de indicativo activo: había amado.
+? ¿Qué persona indica la desinencia latina -mus? :: La primera del plural: *amamus*, amamos.
+? ¿Qué tiempo latino marca -ba-? :: El imperfecto de indicativo: *amabat*, amaba.
+? ¿Cómo se traduce *amatus est*? :: «Fue amado» o «ha sido amado». Es perfecto pasivo, no presente.
+? En latín, ¿cómo se dice quién hace la acción de un verbo en pasiva? :: Con *a* o *ab* y ablativo: *a duce*, por el general.
 ? ¿Qué es un verbo deponente? :: Uno de forma pasiva y significado activo: *sequor*, sigo.
+? ¿Qué indica en latín el gerundivo con el verbo *sum*? :: Obligación: *Carthago delenda est*, Cartago debe ser destruida.
+? ¿Qué tres raíces da el enunciado de un verbo latino? :: La de presente, la de perfecto y la de supino: *amo, amavi, amatum*.
+guia: Analiza *laudaverunt* (de *laudo, laudare, laudavi, laudatum*, elogiar).
+ver: palabra laudav-erunt | parte | 2 azul ellos | 1 ambar tema de perfecto | f 1 elogiaron, han elogiado ^1
+paso: ¿Qué persona es? | Tercera del plural => *-erunt* es su desinencia en el perfecto. | Primera del plural => Sería *laudavimus*. | Segunda del plural => Sería *laudavistis*.
+paso: ¿Qué tiempo es? | Perfecto de indicativo => Tema *laudav-* y desinencia de perfecto. | Futuro de indicativo => Sería *laudabunt*. | Pluscuamperfecto de indicativo => Sería *laudaverant*.
+paso: ¿Cómo se traduce? | elogiaron, han elogiado => Valen las dos: decide el contexto. | elogiarán, van a elogiar => Eso es un futuro. | son elogiados, se elogian => La forma es activa.
+fin: Una letra separa *laudaverunt* de *laudaverant*.
+* ¿Qué significa *monebat*? | avisaba => *Mone-ba-t*: imperfecto, él. | avisará => Sería *monebit*. | avisó => Sería *monuit*, con el tema de perfecto.
+ver: palabra mone-ba-t | parte | 1 ambar avisar | 3 azul él | 2 naranja pasado que dura ^3
+* *Urbs capta est.* ¿Cómo se traduce? | La ciudad fue tomada => Participio con *est*: perfecto pasivo. | La ciudad es tomada => Sería *capitur*. | La ciudad tomó => La forma es pasiva.
+ver: version Urbs cap·ta est | 1 azul sujeto: la ciudad | 2-3 rojo perfecto pasivo: fue tomada ^1
+* *Hostes a militibus vincuntur.* ¿Quién vence? | Los soldados => *A militibus* es el complemento agente. | Los enemigos => Son el sujeto, pero de una pasiva. | Los generales => No aparecen en la frase.
+ver: version Hostes a militibus vincuntur | 4 rojo pasiva: son vencidos | 1 azul sujeto: los enemigos | 2-3 lila agente: por los soldados ^2
+* ¿Qué forma es *amet*? | Presente de subjuntivo => La *a* de *amat* pasa a *e*. | Presente de indicativo => Sería *amat*. | Futuro de indicativo => Sería *amabit*.
+ver: tabla Tiempo ; Indicativo ; Subjuntivo / Presente ; amat ; amet ^0
+* *Memorandum* sale de *memorare*, recordar. ¿Qué quiere decir? | Lo que debe recordarse => Gerundivo: obligación. | Lo que se ha olvidado => La raíz es la de recordar. | Lo que alguien recordó => Sería el participio *memoratum*.
+ver: palabra memora-ndum | parte | 2 rojo hay que hacerlo | 1 ambar recordar ^2
 
 # sintaxis-latin | Sintaxis y traducción | Sintaxis
 idea: Primero el verbo, luego el sujeto, después el acusativo. Nunca palabra por palabra.
-## Pasos para traducir
-1. Localiza verbos y nexos, y separa las oraciones.
-2. Busca el nominativo que concuerda con el verbo.
-3. Busca el acusativo y los demás complementos.
-4. Usa el diccionario al final, con la forma del enunciado.
-5. Redacta en buen español.
-## Construcciones que siempre caen
-| Construcción | Cómo reconocerla | Traducción |
-| Infinitivo con acusativo | Verbo de decir o pensar + acusativo + infinitivo | «que…»: *dicit Caesarem venire*, dice que César viene |
-| Ablativo absoluto | Sustantivo + participio en ablativo, entre comas | «tras…», «una vez…»: *urbe capta*, tomada la ciudad |
-| Cum histórico | *Cum* + subjuntivo | «como…», «al…» |
-| Ut + subjuntivo | Final o consecutiva | «para que», «de modo que» |
-| Ut + indicativo | Comparativa o temporal | «como», «cuando» |
-! Traducir el infinitivo con acusativo palabra por palabra.
-> Traducir un texto de César, Salustio, Cicerón o Eutropio. Vale casi la mitad de la nota en muchas comunidades.
-? ¿Cómo se traduce «his rebus cognitis»? :: «Conocidas estas cosas» o «tras saber esto»: es un ablativo absoluto.
-guia: *Dicunt Romam a Romulo conditam esse.*
-paso: ¿Cuál es el verbo principal? | dicunt => Dicen, tercera del plural. | esse => Es un infinitivo. | conditam => Es un participio.
-paso: ¿Por qué *Romam* está en acusativo? | Es el sujeto del infinitivo => Infinitivo con acusativo, detrás de un verbo de decir. | Es el complemento directo de *condere* => El infinitivo es pasivo. | Indica dirección => No hay verbo de movimiento.
-paso: ¿Qué es *a Romulo*? | Complemento agente => *A* o *ab* más ablativo de persona. | Lugar de donde => Rómulo es una persona. | Indirecto => Sería dativo sin preposición.
-paso: ¿Traducción? | Dicen que Roma fue fundada por Rómulo => En español se añade «que». | Dicen a Roma que Rómulo la funda => Cambia las funciones. | Roma dice haber fundado a Rómulo => Sujeto equivocado.
-fin: Verbo de lengua o pensamiento + acusativo + infinitivo = «que…».
-guia: *Caesar, urbe capta, milites laudavit.*
-paso: ¿Qué es *urbe capta*? | Ablativo absoluto => Nombre y participio en ablativo, sin relación con el resto. | El sujeto => El sujeto es *Caesar*. | Complemento directo => Es *milites*.
-paso: ¿Cómo lo traduces? | tomada la ciudad => O «después de tomar la ciudad». | con la ciudad capturando => El participio es pasivo. | la ciudad fue capturada y => Se puede, pero pierde la relación temporal.
-fin: César, tomada la ciudad, elogió a los soldados.
+## El orden de trabajo
+% cadena [search] Verbos y nexos => separa las oraciones > [user] Nominativo => concuerda con el verbo > [package] Acusativo => lo que recibe la acción > [map-pin] Lo demás => dativo, ablativo, preposiciones > [book-open] Diccionario => solo lo que no sepas > [pencil] En buen español => vuelve a leerlo
+- Los **verbos** y los **nexos** parten el texto en oraciones.
+- Busca el **nominativo** que concuerda con el verbo. ^1
+- Luego, el **acusativo** y los demás. ^3
+- El **diccionario**, al final. ^4
+- Una traducción literal que no se entiende no vale. ^5
+> Traducir un texto de César, Salustio, Cicerón o Eutropio. En muchas comunidades es la pregunta que más puntúa.
+## Una frase de César
+% version Gallia est omnis divisa in partes tres | 2,4 rojo verbo: está dividida | 1,3 azul sujeto: toda la Galia | 5-7 verde lugar: en tres partes | = 1 2 5
+- Así empieza *La guerra de las Galias*.
+- *Est* y *divisa* van juntas aunque estén separadas. ^1
+- *Gallia* y *omnis* concuerdan: femenino, singular, nominativo. ^2
+- *In partes tres*: en tres partes. ^3
+- Toda la Galia está dividida en tres partes. ^4
+## Leer el diccionario
+% hoja {a:miles}, {b:militis} {c:m.}: soldado / {d:video}, {e:videre}, {f:vidi}, {g:visum}: ver | m a azul nominativo | m b rojo genitivo: raíz milit- | m c verde masculino | ! m d azul veo & m e naranja ver | m f lila vi & m g rojo supino: visto
+- Un nombre trae dos formas y el género. ^1
+- La segunda te da la declinación y la raíz. ^2
+- Un verbo trae cuatro formas. ^4
+- Si en el texto lees *viderunt*, búscalo por *video*. ^5
+## Dicen que…
+% version Dicit Caesarem venire | 1 rojo verbo de decir: dice | 2 azul acusativo, pero sujeto: César | 3 naranja infinitivo: viene | = 1 +que 2 3
+- **Infinitivo con acusativo**: tras verbos de decir, pensar o saber. ^1
+- El acusativo es el **sujeto** del infinitivo. ^2
+- En latín no hay *que*. En español, sí. ^4
+! Traducir el infinitivo con acusativo palabra por palabra: «dice a César venir».
+## Una vez hecho esto…
+% version His rebus cognitis, Caesar castra movit | 6 rojo verbo: trasladó | 4 azul sujeto: César | 5 verde directo: el campamento | 1-3 lila ablativo absoluto: conocidas estas cosas | = 1 4 6 5
+- Tres palabras en **ablativo**, separadas por una coma. ^4
+- No son sujeto ni complemento de *movit*: van sueltas. **Ablativo absoluto**.
+- Nombre y participio en ablativo. Se traduce «tras saber esto», «una vez sabido esto». ^5
+## El participio que acompaña
+% version Milites hostes fugientes viderunt | 4 rojo verbo: vieron | 1 azul sujeto: los soldados | 2-3 verde directo: a los enemigos que huían | = 1 4 2
+- *Fugientes* es un participio: huyendo, que huyen.
+- Concuerda con *hostes*: los dos, en acusativo plural. ^3
+- Eso es un **participio concertado**: tiene de quién depender. ^4
+## Que, el cual
+% oracion Puer qui currit amicus meus est | v 6 rojo & v 3 rojo | n 2 ambar | b 2-3 ambar subordinada de relativo | l 2 > 1 azul antecedente | b 4-6 lila es mi amigo
+- Dos verbos: dos oraciones. ^1
+- *Qui* es el nexo: **relativo**. ^2
+- Mira hacia atrás, a *puer*. Copia su género y su número. ^4
+- El caso lo pone su trabajo dentro de la subordinada.
+- El niño que corre es mi amigo. ^5
+## Cum tiene tres caras
+% tabla Detrás de cum ; Se traduce ; Ejemplo / Un ablativo ; con ; *cum amico*, con un amigo / Un verbo en indicativo ; cuando ; *cum venit*, cuando viene / Un verbo en subjuntivo ; como, al ; *cum venisset*, al haber venido | fila 1 | fila 2 | fila 3
+- Mira qué lleva detrás.
+- Con **ablativo**, es la preposición *con*. ^1
+- Con **indicativo**, *cuando*. ^2
+- Con **subjuntivo**, el *cum* histórico: «como hubiera venido», «al venir». ^3
+## Ut: el modo lo cambia todo
+% compara filas: Qué dice ; Ejemplo ; En español | [equal] Ut con indicativo: como, cuando ; *ut dixi* ; como dije | [target] Ut con subjuntivo: para que, que ; *pugnat ut vincat* ; lucha para vencer
+- Con indicativo compara o sitúa en el tiempo. ^1
+- Con subjuntivo dice la finalidad o la consecuencia. ^2
+- En negativo, **ne**: *ne pereat*, para que no muera. ^3
 clasifica: Subordinadas | Final: ut patriam defendant, ne pereat ; Causal: quod pluebat, quia timet ; Temporal: postquam venit, ubi vidit ; Condicional: si vis pacem
-* *Milites pugnant ut patriam defendant.* | Los soldados luchan para defender la patria => *Ut* con subjuntivo de finalidad. | Los soldados luchan como defienden la patria => Con indicativo sería «como». | Los soldados luchan porque defienden => Sería *quod* o *quia*.
-? ¿Qué diferencia *ne* de *ut*? :: *Ne* introduce una finalidad negativa: «para que no».
+## Dónde, adónde, de dónde
+% dib 100 56 | poli papel 33,15 67,15 67,41 33,41 & linea 33 15 33 41 tinta & linea 67 15 67 41 tinta & linea 33 15 67 15 tinta & linea 33 41 67 41 tinta & t 50 9 urbs, la ciudad | bola a 50 28 3.4 azul & t 50 35 in urbe: en | ! poli papel 33,15 67,15 67,41 33,41 & t 50 9 urbs, la ciudad & bola b 12 28 3.4 verde & flecha 17 28 44 28 verde & t 18 36 in urbem: a | ! poli papel 33,15 67,15 67,41 33,41 & t 50 9 urbs, la ciudad & bola c 50 28 3.4 rojo & flecha 55 28 86 28 rojo & t 82 36 ex urbe: desde | ! poli papel 33,15 67,15 67,41 33,41 & t 50 9 urbs, la ciudad & bola d 8 28 3.4 lila & flecha 13 28 90 28 lila & t 50 36 per urbem: por
+- *In urbe*, **ablativo**: está dentro. ^1
+- *In urbem*, **acusativo**: va hacia dentro. ^2
+- *Ex urbe*, *ab urbe*: sale. Ablativo. ^3
+- *Per urbem*: la atraviesa. Acusativo. ^4
+- Movimiento hacia un sitio, acusativo. Estar o salir, ablativo.
+? ¿Cómo se traduce *his rebus cognitis*? :: «Conocidas estas cosas» o «tras saber esto». Es un ablativo absoluto.
+? ¿Qué es en latín un infinitivo con acusativo? :: Una subordinada tras un verbo de decir o pensar: el acusativo es el sujeto y se traduce con «que».
+? ¿Cómo se reconoce un ablativo absoluto? :: Un nombre y un participio en ablativo, casi siempre entre comas, que no dependen de la oración principal.
+? ¿Qué significa *cum* con subjuntivo? :: «Como» o «al»: es el *cum* histórico.
+? ¿Qué significa *ut* con subjuntivo? :: «Para que» o «que»: finalidad o consecuencia.
+? ¿Qué diferencia hay entre *ut* y *ne* en una oración final latina? :: *Ut* es «para que»; *ne*, «para que no».
+? ¿Qué diferencia hay entre *in urbe* e *in urbem*? :: *In urbe*, con ablativo, es «en la ciudad». *In urbem*, con acusativo, «a la ciudad».
+? ¿Con qué concuerda un pronombre relativo latino? :: Con su antecedente, en género y número. El caso depende de su función en la subordinada.
+guia: *Dicunt Romam a Romulo conditam esse* (*condo*, fundar).
+ver: version Dicunt Romam a Romulo conditam esse | 1 rojo verbo principal: dicen | 2 azul acusativo, pero sujeto: Roma | 3-4 lila agente: por Rómulo | 5-6 naranja infinitivo pasivo: fue fundada & = 1 +que 2 5 3 ^0
+paso: ¿Cuál es el verbo principal? | dicunt => Es el único en forma personal: dicen. | esse => Es un infinitivo. | conditam => Es un participio.
+paso: ¿Qué es *Romam*, si está en acusativo? | El sujeto del infinitivo => Detrás de un verbo de decir: infinitivo con acusativo. | El destino de un viaje => No hay verbo de movimiento. | El objeto de *dicunt* => Nadie «dice a Roma» algo aquí.
+paso: ¿Qué función tiene *a Romulo*? | Complemento agente => *A* con ablativo de persona y verbo pasivo. | Lugar de procedencia => Rómulo es una persona. | Complemento indirecto => Sería un dativo sin preposición.
+paso: ¿Cuál es la traducción? | Dicen que Roma fue fundada por Rómulo => En español se añade «que». | Dicen a Roma que la funda Rómulo => *Romam* no es quien escucha. | Roma dice que Rómulo fue el fundador => El sujeto de *dicunt* es «ellos».
+fin: Verbo de decir, acusativo e infinitivo: «que…».
+guia: *Caesar, urbe capta, milites laudavit.*
+ver: version Caesar, urbe capta, milites laudavit | 5 rojo verbo: elogió | 1 azul sujeto: César | 2-3 lila ablativo absoluto: tomada la ciudad | 4 verde directo: a los soldados & = 2 1 5 4 ^2
+paso: *Urbe capta* va entre comas y en ablativo. ¿Qué construcción es? | Un ablativo absoluto => Nombre y participio sueltos, sin función en la principal. | Un infinitivo con acusativo => No hay ni infinitivo ni acusativo ahí. | Una oración de relativo => Falta el pronombre relativo.
+paso: ¿Cuál es la traducción de la frase? | Tomada la ciudad, César elogió a los soldados => También «después de tomar la ciudad». | César tomó la ciudad y a los soldados elogiados => *Capta* no es forma personal. | La ciudad elogió a los soldados de César => El sujeto es *Caesar*.
+fin: César y la ciudad tomada: dos hechos, el primero ya terminado.
+* *Milites pugnant ut patriam defendant.* ¿Qué expresa *ut*? | Finalidad => Con subjuntivo: para defender la patria. | Comparación => Llevaría indicativo. | Causa => Sería *quod* o *quia*.
+ver: version Milites pugnant ut patriam defendant | 2 rojo verbo: luchan | 1 azul sujeto: los soldados | 3 ambar nexo | 4 verde directo: la patria & 5 naranja subjuntivo: defiendan ^3
+* *Cum amicis cenabat.* ¿Qué significa *cum*? | con => Detrás hay un ablativo: con los amigos. | cuando => Haría falta un verbo detrás de *cum*. | aunque => Haría falta un verbo en subjuntivo.
+ver: version Cum amicis cenabat | 3 rojo verbo: cenaba | 1-2 lila ablativo: ¿?  ^2
+* *Milites in castra venerunt.* ¿Qué indica *in castra*? | Adónde van => Acusativo con *in*: movimiento hacia dentro. | Dónde están => Sería ablativo: *in castris*. | De dónde salen => Sería *ex castris*.
+ver: version Milites in castra venerunt | 4 rojo verbo: llegaron | 1 azul sujeto: los soldados | 2-3 verde acusativo: ¿? ^3
+* *Sciebat amicum venturum esse.* ¿Quién va a venir? | El amigo => Acusativo sujeto del infinitivo. | Quien lo sabía => Es el sujeto de *sciebat*, no de *venturum esse*. | Los amigos => *Amicum* es singular.
+ver: version Sciebat amicum venturum esse | 1 rojo verbo: sabía | 2 azul acusativo: ¿? | 3-4 naranja infinitivo de futuro: iba a venir ^3
 
 # evolucion-latin | Evolución del latín al castellano | Léxico y cultura
 idea: Las palabras cambian siguiendo reglas: si las sabes, conviertes *noctem* en *noche*.
-## Reglas fonéticas
-| Regla | Ejemplo |
-| Cae la -m final | rosam > rosa |
-| -u final pasa a -o | lupum > lobo |
-| e y o breves tónicas diptongan en ie, ue | terram > tierra; portam > puerta |
-| au pasa a o | aurum > oro |
-| p, t, c intervocálicas pasan a b, d, g | vitam > vida; amicum > amigo |
-| b, d, g intervocálicas a menudo caen | videre > ver |
-| f- inicial pasa a h- | filium > hijo |
-| pl-, cl-, fl- pasan a ll- | plorare > llorar |
-| -ct- pasa a -ch- | noctem > noche |
-| -li- + vocal, -c'l- pasan a j | mulierem > mujer; oculum > ojo |
-## Literatura
-Épica (Virgilio, *Eneida*), lírica (Catulo, Horacio, Ovidio), historiografía (César, Salustio, Tito Livio, Tácito), oratoria (Cicerón), comedia (Plauto, Terencio), fábula (Fedro) y epigrama (Marcial).
+## Una lengua que se abre en ramas
+% arbol Latín hablado > [map] Hispania: castellano, catalán, gallego, portugués ; [map] Galia: francés, occitano ; [map] Italia: italiano, sardo ; [map] Dacia: rumano
+- Nadie dejó de hablar latín de un día para otro.
+- Cada zona lo fue cambiando a su manera. ^1
+- El resultado son las **lenguas romances**. ^4
+- El castellano parte casi siempre del **acusativo** sin la *-m*.
+## Los finales caen primero
+% muda aurum > auru :: cae la -m final > auro :: la -u final pasa a -o > oro :: au se convierte en o
+- *Aurum*, el metal.
+- La **-m** final se pierde. ^1
+- La **-u** final pasa a **-o**. ^2
+- **Au** se cierra en **o**: *taurum*, toro. ^3
+## Una vocal se parte en dos
+% muda portam > porta :: cae la -m final > puerta :: la o breve tónica se abre en ue
+- La vocal **tónica breve** se rompe en dos.
+- **O** da **ue**: puerta, fuego, bueno. ^2
+- **E** da **ie**: *terram*, tierra; *petram*, piedra.
+- Si no lleva el acento, no pasa: *portero*, *terreno*.
+## Entre vocales se ablandan
+% muda amicum > amicu :: cae la -m final > amico :: la -u final pasa a -o > amigo :: la -c- entre vocales suena g
+- Una consonante sorda entre vocales se hace **sonora**.
+- **-c-** da **-g-**. ^3
+- **-t-** da **-d-**: *vitam*, vida.
+- **-p-** da **-b-**: *lupum*, lobo.
+## Las sonoras desaparecen
+% muda videre > vedere :: la i breve pasa a e > veder :: cae la -e final tras r > veer :: la -d- entre vocales se pierde > ver :: las dos vocales iguales se juntan
+- Las que ya eran sonoras (**b, d, g**) a menudo se borran. ^3
+- *Credere*, creer. *Regalem*, real.
+- Las dos vocales que quedan se juntan. ^4
+## De f a h
+% muda filium > filiu :: cae la -m final > filio :: la -u final pasa a -o > fijo :: -li- ante vocal da j > hijo :: la f- inicial pasa a h-
+- **-li-** ante vocal da **j**: *mulierem*, mujer. ^3
+- La **f-** inicial se aspira y acaba muda: **h-**. ^4
+- *Farinam*, harina. *Facere*, hacer.
+- Delante de *ue* se queda: *focum*, fuego.
+## Tres maneras de llegar a ll
+% muda clavem > clave :: cae la -m final > llave :: cl- inicial da ll-
+- **Cl-**: *clavem*, llave. ^2
+- **Pl-**: *plorare*, llorar.
+- **Fl-**: *flammam*, llama.
+## La che nace de -ct-
+% muda noctem > nocte :: cae la -m final > noche :: -ct- da -ch-
+- **-ct-** da **-ch-**. ^2
+- *Lactem*, leche. *Octo*, ocho. *Factum*, hecho.
+- En catalán es *nit*; en francés, *nuit*; en italiano, *notte*. Misma palabra, otras reglas.
+## La jota de oreja
+% muda auriculam > auricula :: cae la -m final > oricula :: au pasa a o > oricla :: cae la u que va tras la tónica > orecla :: la i breve tónica pasa a e > oreja :: -c'l- da j
+- En medio hay una vocal débil, tras la tónica: cae. ^3
+- Quedan juntas *c* y *l*: dan **j**. ^5
+- Igual en *speculum*, espejo, y *vetulum*, viejo.
+## La misma palabra, dos veces
+% tabla Latín ; Por el camino largo ; Copiada del libro / clavem ; llave ; clave / delicatum ; delgado ; delicado / digitum ; dedo ; dígito / fabricam ; fragua ; fábrica / auriculam ; oreja ; aurícula | col 2 | col 3
+- Unas pasaron de boca en boca durante siglos: **patrimoniales**. ^1
+- Otras se tomaron de los libros, casi sin cambios: **cultismos**. ^2
+- Cuando quedan las dos, es un **doblete**.
 ! Presentar un cultismo como evolución popular: *óculo* no sigue las reglas, *ojo* sí.
-> Evolución de una palabra paso a paso y un género literario.
-? Evoluciona «factum». :: factum > facto > hecho: cae -m, -u > -o, f- > h- y -ct- > -ch-, con cierre de la a en e.
-? ¿Quién escribió la Eneida? :: Virgilio.
-orden: *Lupum* hasta *lobo* | lupum > lupu: cae la -m > lupo: -u final pasa a -o > lopo: la u breve tónica pasa a o > lobo: la -p- entre vocales suena b
-guia: Evoluciona *oculum*.
-paso: ¿Qué cae primero? | La -m final => Siempre: *oculu*. | La o inicial => Es la tónica: nunca cae. | La l => Se queda para el grupo.
-paso: ¿Qué vocal desaparece? | La u de en medio => Postónica interna: *oclu*. | La o => Es tónica. | La u final => Pasa a -o.
-paso: ¿En qué acaba el grupo *c'l*? | j => *Ojo*, igual que *speculum* > *espejo*. | ll => Eso es al principio de palabra: *clavem* > *llave*. | ch => Es del grupo -ct-.
-fin: oculum > oculu > oclu > ojo.
 clasifica: ¿Popular o culta? | Patrimonial: ojo, llave, delgado, hecho ; Cultismo: óculo, clave, delicado, factor
+## Piezas latinas que usas
+% palabra sub-terrá-neo / insect-i-cida / mam-í-fero | parte | 1.1 azul debajo & 1.2 verde tierra | 2.1 verde insecto & 2.3 rojo que mata | 3.1 verde mama & 3.3 naranja que lleva
+- **Sub-**, debajo. **Inter-**, entre. **Ex-**, fuera. ^2
+- **-cida**, que mata: *homicida*. ^3
+- **-fero**, que lleva: *acuífero*, que lleva agua. ^4
+## Latín sin traducir
+% red [quote] Se dicen en latín | [user-round-plus] alter ego => otro yo ; [alarm-clock] in extremis => en el último momento ; [key] sine qua non => condición imprescindible ; [equal] ex aequo => en empate ; [hand] motu proprio => por iniciativa propia
+- Van en cursiva y sin preposición delante.
+- Se dice *motu proprio*, no «de motu propio». ^5
 parejas: Expresiones latinas | alter ego = otro yo ; in extremis = en el último momento ; sine qua non = condición imprescindible ; ex aequo = en empate ; motu proprio = por propia iniciativa ; curriculum vitae = carrera de la vida
-| Prefijo o sufijo | Valor | Ejemplo |
-| sub- | debajo | subterráneo |
-| inter- | entre | internacional |
-| ex- | fuera | exportar |
-| -cida | que mata | insecticida |
-| -fero | que lleva | mamífero |
-* *Auriculam* dio *oreja*. ¿Qué reglas ves? | au > o, y c'l > j => La -m cae y se pierde la vocal de en medio. | f > h => No hay f. | ct > ch => No hay ese grupo.
+> Evolución de una palabra paso a paso, y derivados o expresiones latinas.
+orden: *Lupum* hasta *lobo* | lupum > lupu: cae la -m > lupo: -u final pasa a -o > lopo: la u breve tónica pasa a o > lobo: la -p- entre vocales suena b
+? Evoluciona la palabra latina *factum* hasta el castellano. :: factum > factu > facto > fecho > hecho: cae la -m, -u pasa a -o, -ct- da -ch- y la a se cierra en e, y f- pasa a h-.
+? ¿Qué da en castellano el grupo latino -ct-? :: -ch-: *noctem*, noche; *lactem*, leche.
+? ¿Qué le pasa a una -t- latina entre vocales al pasar al castellano? :: Se hace sonora, -d-: *vitam*, vida.
+? ¿Qué dan en castellano los grupos latinos pl-, cl- y fl- iniciales? :: ll-: *plorare*, llorar; *clavem*, llave; *flammam*, llama.
+? ¿Qué diptongos dan la e y la o breves tónicas del latín? :: ie y ue: *terram*, tierra; *portam*, puerta.
+? ¿Qué diferencia hay entre una palabra patrimonial y un cultismo? :: La patrimonial cambió de boca en boca durante siglos (*llave*); el cultismo se tomó de los libros casi igual (*clave*).
+? ¿Qué es un doblete léxico? :: Dos palabras españolas que vienen de la misma latina: *delgado* y *delicado*, de *delicatum*.
+? ¿Qué significa el elemento latino -cida? :: Que mata: *insecticida*, *homicida*.
+guia: Evoluciona *oculum* hasta el castellano.
+ver: muda oculum > oculu :: cae la -m final > oclu :: cae la vocal de en medio > ojo :: -c'l- da j, y -u pasa a -o ^0
+paso: ¿Qué se pierde primero? | La *-m* final => Se pierde siempre: *oculu*. | La *o* inicial => Es la tónica: nunca cae. | La *l* interior => Se queda para formar el grupo.
+paso: ¿Qué vocal cae después? | La *u* de en medio => Va justo tras la tónica: *oclu*. | La *o* del principio => Es la tónica. | La *u* del final => No cae: pasa a -o.
+paso: ¿En qué se convierte el grupo *c'l*? | En *j* => *Ojo*, igual que *speculum* da *espejo*. | En *ll* => Eso pasa al principio: *clavem*, llave. | En *ch* => Eso le pasa a *-ct-*.
+fin: oculum, oculu, oclu, ojo.
+* *Plenum* pasó al castellano. ¿Qué palabra dio? | lleno => *Pl-* inicial da *ll-*, y *-u* pasa a *-o*. | pleno => Es el cultismo, tomado de los libros. | chleno => No es un resultado del castellano.
+ver: muda plenum > plenu :: cae la -m final > pleno :: la -u final pasa a -o > lleno :: pl- inicial da ll- ^0
+* *Octo* dio *ocho*. ¿Qué regla se ve? | -ct- da -ch- => Como *noctem*, noche. | cl- da ll- => No hay grupo cl-. | f- pasa a h- => No empieza por f.
+ver: muda octo > ocho ^0
+* *Rotam* dio una palabra con diptongo. ¿Cuál? | rueda => La o tónica da *ue*, y la *-t-* suena *d*. | rota => Viene de otra palabra, *ruptam*. | rotar => Es un cultismo de la misma familia.
+ver: muda rotam > rota :: cae la -m final > roda :: la -t- entre vocales suena d > rueda :: la o breve tónica se abre en ue ^0
+* *Digitum* dio *dedo* y *dígito*. ¿Cuál es el cultismo? | dígito => Está casi igual que en latín. | dedo => Perdió la *g* y cambió las vocales. | los dos => Uno de ellos cambió mucho.
+ver: tabla Latín ; Castellano ; Castellano / digitum ; dedo ; dígito ^0
 
 # literatura-latina | Literatura latina: géneros y autores | Literatura
 idea: Copiaron a los griegos sin disimulo y acabaron siendo el modelo de toda Europa.
-## Los géneros
-| Género | Autores y obras | Qué recordar |
-| Épica | **Virgilio**, *Eneida*; **Lucano**, *Farsalia* | Eneas huye de Troya: origen mítico de Roma y elogio de Augusto |
-| Lírica | **Catulo**, **Horacio** (*Odas*) | Amor y odio a Lesbia; *carpe diem* |
-| Elegía | **Tibulo**, **Propercio**, **Ovidio** | Amor y exilio |
-| Mito | **Ovidio**, *Metamorfosis* | Transformaciones: Dafne, Narciso |
-| Historia | **César**, **Salustio**, **Tito Livio**, **Tácito** | La historia como lección moral y como propaganda |
-| Oratoria | **Cicerón**, *Catilinarias*; **Quintiliano** | Convencer; educar al orador |
-| Teatro | **Plauto**, **Terencio**, **Séneca** | Comedia de enredos; tragedia |
-| Fábula | **Fedro** | Animales con moraleja |
-| Epigrama y sátira | **Marcial**, **Juvenal** | Burla de la vida romana |
+## Griegos en latín
+% tabla Género ; En Grecia ; En Roma / Épica ; Homero ; Virgilio / Lírica ; Safo, Alceo ; Catulo, Horacio / Comedia ; Menandro ; Plauto, Terencio / Oratoria ; Demóstenes ; Cicerón / Fábula ; Esopo ; Fedro / Sátira ; no la tenían ; Horacio, Juvenal | col 2 | col 3 | fila 6
+- Los romanos no lo escondían: imitar bien era un mérito.
+- Cada género tenía su maestro **griego**. ^1
+- Y su versión **latina**. ^2
+- Uno lo reclaman como propio: la **sátira**. ^3
+## Tres siglos de libros
+% tiempo 200 a. C. [drama] Plauto llena los teatros ; 63 a. C. [megaphone] Cicerón acusa a Catilina ; 19 a. C. [ship] Muere Virgilio: queda la *Eneida* ; 8 [mail] Ovidio parte al destierro ; 65 [flame] Séneca muere por orden de Nerón ; 100 [scroll-text] Tácito y Juvenal escriben
+- La época **arcaica**: teatro y primeras crónicas.
+- La **edad de oro**: Cicerón, César, Virgilio, Horacio, Ovidio. ^2
+- La **edad de plata**: Séneca, Marcial, Tácito, Juvenal. ^4
+## Eneas, de Troya al Lacio
+% atlas mundo@46,8,32,30 | p troya Troya :: Los griegos la queman. Eneas huye con su padre a cuestas | f troya > 37.4,25.27 azul & f 37.4,25.27 > creta azul & p creta Creta :: Busca la tierra que le prometen los dioses | f creta > 39.75,20.02 azul & f 39.75,20.02 > 38.02,12.5 azul & p 38.02,12.5 Sicilia :: Muere su padre, Anquises | f 38.02,12.5 > cartago rojo & p cartago Cartago :: La reina Dido se enamora de él | f cartago > 40.85,14.05 azul & p 40.85,14.05 Cumas :: Baja al mundo de los muertos | f 40.85,14.05 > 41.67,12.5 verde & p 41.67,12.5 Lacio :: Guerra, y una ciudad que acabará siendo Roma
+- La ***Eneida***, de **Virgilio**: doce libros en hexámetros.
+- Los seis primeros son un viaje, como la *Odisea*. ^2
+- Deja a Dido: los dioses le mandan seguir. Es el héroe del **deber**. ^4
+- Los seis últimos son una guerra, como la *Ilíada*. ^6
+- Al fondo, un elogio de **Augusto**, que decía descender de Eneas.
+## Un caballo y dos serpientes
+% obra laocoonte | p 32 9 ambar Laocoonte, sacerdote de Troya | m 52 38 42 28 verde las serpientes salen del mar | m 2 34 30 60 azul sus dos hijos & m 70 30 28 62 azul
+- *Eneida*, libro II. Los griegos dejan un caballo de madera.
+- **Laocoonte** avisa: no os fieis. ^1
+- «Temo a los griegos incluso cuando traen regalos.»
+- Dos serpientes lo matan a él y a sus hijos. Los troyanos meten el caballo. ^3
+## Odio y amo
+% poema {a:Odi et amo}. Quare id faciam, fortasse {b:requiris}. / {c:Nescio}, sed {d:fieri sentio et excrucior}. / ~ Catulo, poema 85 | m a rojo odio y amo | m b azul quizá preguntes por qué | m c ambar no lo sé | m d lila siento que pasa, y me torturo
+- **Catulo** cabe en dos versos. ^1
+- Habla de sí mismo, sin héroes ni batallas. ^3
+- A ella la llama **Lesbia**, por Safo de Lesbos. ^4
+- Después, la **elegía**: Tibulo, Propercio y Ovidio.
+## Atrapa el día
+% poema Dum loquimur, {a:fugerit} invida / {b:aetas}: {c:carpe diem}, / quam minimum {d:credula postero}. / ~ Horacio, *Odas*, I, 11 | m a rojo habrá huido & m b rojo el tiempo | m c ambar atrapa el día | m d azul no te fíes del de mañana
+- **Horacio**: mientras hablamos, el tiempo se va. ^1
+- ***Carpe diem***: aprovecha hoy. ^2
+- No es «haz locuras»: es no aplazar la vida. ^3
+## Cinco ideas que no han muerto
+% red [quote] Tópicos | [sun] carpe diem => aprovecha el día ; [trees] beatus ille => feliz quien vive en el campo ; [hourglass] tempus fugit => el tiempo huye ; [flower] locus amoenus => el lugar ideal ; [scale] aurea mediocritas => ni mucho ni poco
+- Se llaman **tópicos**: temas que se repiten durante siglos.
+- Garcilaso, fray Luis, Góngora y muchas canciones los usan. ^5
+parejas: Tópicos latinos | carpe diem = aprovecha el día ; tempus fugit = el tiempo huye ; beatus ille = feliz quien vive en el campo ; locus amoenus = el lugar ideal ; aurea mediocritas = el justo medio
+## Cuerpos que cambian
+% obra dafne | m 8 6 44 78 azul Apolo la persigue | z 52 2 36 24 :: Los dedos de Dafne ya son hojas | m 56 55 22 34 verde la corteza le cubre las piernas
+- **Ovidio**, *Metamorfosis*: unos doscientos cincuenta mitos en los que alguien se transforma.
+- Apolo corre detrás de **Dafne**. ^1
+- Ella pide ayuda y se convierte en **laurel**. ^3
+- Es la gran mina de la pintura y la escultura europeas.
+## Contar la historia y convencer
+% libros [swords] La guerra de las Galias / César / 52 a. C. => se elogia sin decir «yo» ; [flame] La conjuración de Catilina / Salustio / 42 a. C. => una ciudad corrompida ; [landmark] Ab urbe condita / Tito Livio / 27 a. C. => Roma desde su fundación ; [eye] Anales / Tácito / 115 => emperadores vistos sin piedad
+- **César** habla de sí en tercera persona: «César ordenó». Suena imparcial y es propaganda. ^0
+- **Salustio** busca las causas en la moral. ^1
+- **Tito Livio** cuenta ejemplos para imitar. ^2
+- **Tácito** desconfía del poder. ^3
+- Las fechas son aproximadas.
+## ¿Hasta cuándo, Catilina?
+% hoja # Senado de Roma, 63 a. C. / {a:Quo usque tandem} abutere, {b:Catilina}, {c:patientia nostra}? / ~ Cicerón, primera *Catilinaria* | m a rojo ¿hasta cuándo, en fin…? | m b ambar lo nombra: está sentado allí | m c azul nuestra paciencia: tú contra todos
+- **Cicerón**, cónsul, acusa a Catilina de conspirar.
+- Empieza con una pregunta que no espera respuesta. ^1
+- Lo señala por su nombre. ^2
+- *Nostra*: pone a todo el Senado de su parte. ^3
+- **Quintiliano** enseñará después cómo se forma un orador.
+## Comedia: el esclavo es más listo
+% teatro El soldado fanfarrón (versión libre) | fondo calle & e Soldado 30 rojo & e Esclavo 68 azul | d Soldado Vencí a cien de un solo golpe | d Esclavo Y a mil, señor, si llegan a venir | d Soldado Todas suspiran por mí | luz Esclavo :: Le da la razón y le prepara la trampa
+- **Plauto** toma argumentos griegos y los llena de chistes. ^1
+- Tipos fijos: el fanfarrón, el viejo tacaño, el joven enamorado.
+- El **esclavo** listo mueve los hilos. ^5
+- **Terencio** es más fino. En tragedia, **Séneca**.
+## Corto y con veneno
+% poema {a:Non amo te}, Sabidi, {b:nec possum dicere quare}: / {c:hoc tantum} possum dicere, {d:non amo te}. / ~ Marcial, *Epigramas*, I, 32 | m a rojo no te aguanto | m b azul y no sé decir por qué | m c ambar solo esto | m d rojo no te aguanto
+- El **epigrama** de **Marcial**: breve, y con el golpe al final. ^4
+- **Juvenal**, en la sátira, es más duro: *panem et circenses*, pan y circo.
+- **Fedro** escribe fábulas en verso: la zorra y las uvas, el lobo y el cordero.
+## Romanos nacidos en Hispania
+% atlas prov | p cordoba Séneca y Lucano, Córdoba | p 41.38,-1.6 Marcial, Bílbilis | p 42.3,-1.96 Quintiliano, Calahorra
+- **Séneca**: filosofía, cartas y tragedias. Su sobrino **Lucano** escribió la *Farsalia*. ^1
+- **Marcial** volvió a su tierra, cerca de Calatayud. ^2
+- **Quintiliano** fue el primer profesor pagado por el Estado en Roma. ^3
 parejas: ¿Quién lo escribió? | Eneida = Virgilio ; Metamorfosis = Ovidio ; La guerra de las Galias = César ; Catilinarias = Cicerón ; Ab urbe condita = Tito Livio ; Anales = Tácito
-## Tópicos que siguen vivos
-**Carpe diem** (aprovecha el día), **beatus ille** (feliz quien vive retirado en el campo), **tempus fugit** (el tiempo huye), **locus amoenus** (el lugar ideal), **aurea mediocritas** (el justo medio).
-guia: Te preguntan por la épica latina.
-paso: ¿Con qué empiezas? | Definir el género: poema largo sobre héroes, en hexámetros => Definición, origen y rasgos. | Contar el argumento entero => Se come el espacio. | Decir que te gusta => No puntúa.
-paso: ¿Qué obra desarrollas? | La *Eneida*, en doce libros: viaje como la *Odisea* y guerra como la *Ilíada* => Relacionarla con Homero sube nota. | La *Odisea* => Es griega. | El *Anfitrión* => Es comedia de Plauto.
-paso: ¿Cómo cierras? | Con su huella: Dante, Garcilaso, Purcell => La pervivencia es parte del currículo. | Con la fecha de nacimiento => Aporta poco. | Repitiendo la definición => No añade.
-fin: Definición, autores, obra y huella: vale para cualquier género.
 clasifica: ¿Verso o prosa? | Verso: épica, lírica, sátira, fábula de Fedro ; Prosa: historia, oratoria, epistolario
-* ¿Por qué habla César de sí mismo en tercera persona? | Para parecer objetivo => Es propaganda muy bien hecha. | Porque lo escribió otra persona => Lo escribió él, salvo el último libro de la guerra de las Galias. | Porque es un poema => Es prosa.
 ! Atribuir a los romanos obras griegas: la *Eneida* es latina, la *Ilíada* no.
-> Tema de desarrollo sobre un género o autor. La lista depende de tu comunidad.
-? ¿Qué dos autores hispanos destacan? :: Séneca (Córdoba) y Marcial (Bílbilis, cerca de Calatayud). También Lucano y Quintiliano.
-? ¿Qué es la palliata? :: La comedia latina de tema griego, como las de Plauto y Terencio.
+> Tema de desarrollo sobre un género o un autor. La lista depende de tu comunidad.
+? ¿Quién escribió la *Eneida*? :: Virgilio, en tiempos de Augusto.
+? ¿De qué trata la *Eneida*? :: De Eneas, un troyano que huye de su ciudad y llega a Italia, donde sus descendientes fundarán Roma.
+? ¿Qué cuenta Ovidio en las *Metamorfosis*? :: Mitos en los que alguien se transforma, como Dafne en laurel.
+? ¿Qué significa el tópico latino *beatus ille*? :: «Feliz aquel» que vive retirado en el campo. Es de Horacio.
+? ¿Quién escribió las *Catilinarias*? :: Cicerón: cuatro discursos contra Catilina, del año 63 a. C.
+? ¿Qué cuatro escritores latinos nacieron en Hispania? :: Séneca y Lucano, de Córdoba; Marcial, de Bílbilis; y Quintiliano, de Calahorra.
+? ¿Qué es la *palliata*? :: La comedia latina de ambiente griego, como las de Plauto y Terencio.
+? ¿Qué es un epigrama en la literatura latina? :: Un poema muy breve con un final agudo. El gran autor es Marcial.
+guia: En el examen cae un tema: la épica latina.
+ver: tabla Parte ; Qué pones / Definición ; poema largo sobre héroes, en hexámetros / Obra ; la *Eneida*, de Virgilio / Modelos ; *Odisea* y *Ilíada* / Huella ; Dante, Garcilaso, Purcell | fila 1 | fila 2 | fila 3 | fila 4 ^0
+paso: ¿Con qué conviene empezar? | Con la definición del género => Qué es, de dónde viene y qué rasgos tiene. | Con el argumento completo => Se come el espacio y el tiempo. | Con tu opinión sobre la obra => No es lo que se pide.
+paso: ¿Qué obra desarrollas? | La *Eneida* => Es la gran épica latina, de Virgilio. | La *Odisea* => Es épica, pero griega. | El *Anfitrión* => Es latina, pero una comedia de Plauto.
+paso: ¿Con quién comparas a Virgilio? | Con Homero => Viaje como la *Odisea* y guerra como la *Ilíada*. | Con Cicerón => Es de otro género: la oratoria. | Con Esopo => Es de otro género: la fábula.
+paso: ¿Cómo lo cierras? | Con su huella posterior => Quién la leyó y qué obras nacieron de ella. | Con la definición otra vez => No añade nada nuevo. | Con la vida del autor entera => Aporta poco al género.
+fin: Definición, obra, modelo y huella: vale para cualquier género.
+* ¿Por qué escribe César «César ordenó» y no «ordené»? | Para parecer objetivo => Suena a informe, pero se elogia a sí mismo. | Porque lo escribió otra persona => Lo escribió él, salvo el último libro. | Porque el latín no tiene «yo» => *Ego* existe, y las desinencias también.
+ver: hoja # La guerra de las Galias / {a:César} manda romper el puente. {b:César} llega a marchas forzadas. | m a ambar ¿quién escribe? & m b ambar ^0
+* Un poema invita a disfrutar de la juventud antes de que pase. ¿Qué tópico es? | carpe diem => Aprovecha el día. | beatus ille => Es el elogio de la vida retirada. | locus amoenus => Es la descripción de un lugar ideal.
+* ¿A qué obra griega recuerda la primera mitad de la *Eneida*? | A la *Odisea* => Las dos cuentan un viaje por mar. | A la *Ilíada* => Recuerda a la segunda mitad, la de la guerra. | A la *Medea* => Es una tragedia, no épica.
+ver: atlas mundo@46,8,32,30 | p troya Troya | f troya > creta azul & f creta > 38.02,12.5 azul & f 38.02,12.5 > cartago azul | f cartago > 41.67,12.5 verde & p 41.67,12.5 Lacio ^2
+* La ninfa de esta escultura se convierte en árbol. ¿De qué obra sale la historia? | De las *Metamorfosis* => De Ovidio: Apolo y Dafne. | De las *Catilinarias* => Son discursos políticos. | De los *Anales* => Son historia, de Tácito.
+ver: obra dafne ^0
 
 # roma | Roma: historia, sociedad y legado | Cultura
 idea: De unas cabañas junto al Tíber a la lengua que hablas, las leyes que cumples y el camino por el que pasas.
-## Tres regímenes
+## Tres maneras de mandar
+% tiempo 753 a. C. [crown] Monarquía: siete reyes, según la leyenda ; 509 a. C. [landmark] República: dos cónsules cada año ; 27 a. C. [user] Imperio: manda Augusto ; 476 [arrow-down] Cae el último emperador de Occidente
+- **Monarquía**: Rómulo y seis reyes más. Es leyenda más que historia.
+- **República**: nadie manda solo ni para siempre. ^1
+- **Imperio**: uno manda de por vida. ^2
+- En Oriente, el Imperio siguió hasta 1453. ^3
 orden: Historia de Roma | Monarquía: desde 753 a. C. > República: desde 509 a. C. > Imperio: desde 27 a. C. > Caída de Occidente: 476
-En la República mandan los **magistrados** (cónsules, pretores, cuestores), el **Senado** y las asambleas. Con **Augusto** empieza el Imperio.
-## Sociedad
-**Patricios** y **plebeyos**, **libertos** y **esclavos**. El *pater familias* decide sobre toda la casa. Las mujeres no votaban ni ocupaban cargos, aunque algunas tuvieron influencia y patrimonio.
-## Hispania
-Los romanos llegan en 218 a. C. a Ampurias, en la guerra contra Cartago. La **romanización** trae lengua, calzadas, derecho y ciudades.
-parejas: Huellas en España | Segovia = acueducto ; Mérida = teatro ; Itálica = anfiteatro ; Tarragona = capital de provincia y circo ; Alcántara = puente
-clasifica: ¿Qué nos dejaron? | Lengua: castellano, catalán, gallego ; Derecho: presunción de inocencia, contratos ; Ingeniería: calzadas, acueductos, cloacas
-guia: Una inscripción empieza por *D. M. S.*
-paso: ¿Qué significa? | *Dis Manibus Sacrum* => Consagrado a los dioses Manes: es una lápida. | *Dominus Magnus Senator* => No es esa fórmula. | Son los números 500 y 1000 => Son iniciales.
-paso: ¿Qué más esperas encontrar? | Nombre, edad y *S. T. T. L.* => *Sit tibi terra levis*: que la tierra te sea leve. | El precio del entierro => No es lo habitual. | Un mapa => No.
-fin: Las piedras también se traducen.
-* ¿Qué es el *cursus honorum*? | La carrera política por cargos => De cuestor a cónsul. | Una carrera de caballos => Eso es en el circo. | Un curso de latín => No.
+## El poder, repartido
+% red [landmark] República | [users] Dos cónsules => mandan un año y se frenan ; [scroll-text] Senado => aconseja, y casi decide ; [vote] Asambleas => votan leyes y cargos ; [hand] Tribunos de la plebe => pueden vetar
+- No querían otro rey.
+- **Dos** cónsules, para que uno frene al otro. ^1
+- El **Senado** agrupa a quienes ya han mandado. ^2
+- Los ciudadanos varones votan en **asambleas**. ^3
+- La plebe consigue sus **tribunos**, con derecho a decir *veto*: «prohíbo». ^4
+## La escalera de los cargos
+% cumbre Cuestor => lleva el dinero > Edil => calles, mercados y juegos > Pretor => los juicios > Cónsul => el ejército y el gobierno
+- El ***cursus honorum***: la carrera política, peldaño a peldaño.
+- Cada cargo dura un año y pide una edad mínima.
+- Arriba, el **consulado**. ^3
+- *Candidato* viene de *candida*, la toga blanqueada con la que pedían el voto.
+## De una ciudad a un imperio
+% atlas mundo@60,-11,24,46 | z ambar Italia & p roma Roma :: Siglo III a. C.: Italia | z naranja España, Portugal, Túnez & p cartago Cartago :: Guerras contra Cartago: Hispania y el norte de África | z rojo Grecia, Macedonia del Norte, Albania :: Siglo II a. C.: Grecia y Macedonia | z rosa Francia, Bélgica, Luxemburgo, Siria, Líbano, Turquía :: Siglo I a. C.: Siria con Pompeyo, la Galia con César | z lila Egipto, Israel, Palestina, Jordania, Bulgaria, Marruecos, Argelia, Libia, Chipre, Suiza, Austria, Eslovenia, Croacia, Bosnia y Herzegovina, Serbia, Montenegro, Kosovo, Hungría :: Egipto cae en 30 a. C.; después, el Danubio y África | z azul Rumania, Reino Unido :: Britania en el 43 y la Dacia en el 106
+- Primero, Italia. ^1
+- **Cartago** era la rival. De ahí salen Hispania y África. ^2
+- **Grecia**, vencida, les enseña a escribir. ^3
+- La **Galia** hace famoso a César. ^4
+- Con **Trajano**, nacido en Itálica, el máximo. ^6
+- El mapa usa países de hoy para orientarte: las fronteras no coincidían.
+## Augusto, el primer emperador
+% obra augusto | m 57 4 17 15 ambar joven para siempre | l 60 14 14 6 rojo habla a sus tropas | m 47 18 40 22 azul la coraza cuenta su victoria diplomática | m 38 70 17 22 verde Cupido: su familia desciende de Venus
+- **César** fue dictador. Lo mataron en 44 a. C.
+- Su heredero vence a todos y en 27 a. C. recibe el título de **Augusto**. ^1
+- Dice que ha devuelto la República. En realidad, manda él. ^2
+- Une a Virgilio, las estatuas y los templos en un solo mensaje. ^4
 ! Llamar «emperador» a Julio César: fue dictador; el primero es Augusto.
+## Quién era quién
+% cumbre Esclavos => no son personas ante la ley > Libertos => esclavos liberados > Plebeyos => la mayoría de los ciudadanos > Patricios => la nobleza
+- Abajo, los **esclavos**: prisioneros de guerra o hijos de esclavas.
+- Un esclavo podía ser liberado: **liberto**. ^1
+- **Plebeyos** y **patricios** eran ciudadanos. Los primeros pelearon dos siglos por los mismos derechos. ^3
+- Las mujeres libres eran ciudadanas, pero sin voto ni cargos.
+## Tres nombres
+% palabra Gaius-Iulius-Caesar | parte | 1 ambar el suyo: praenomen | 2 azul el de la gens: nomen | 3 verde la rama, a menudo un mote: cognomen
+- El ***praenomen***: había muy pocos y se abreviaban. ^2
+- El ***nomen***, el de la familia grande: los Julios. ^3
+- El ***cognomen***: *Cicero* viene de garbanzo. ^4
+- A las hijas les bastaba el de la familia: Julia, Cornelia.
+- En casa mandaba el *pater familias*, también sobre los hijos adultos.
+## Dentro de una domus
+% dib 100 56 | caja m 50 28 88 46 papel & t 50 53 la calle, a la izquierda | caja e 12 28 10 9 claro & t 12 35 entrada | caja a 32 28 22 22 cian atrio & caja i 32 34 8 5 azul | caja c1 32 11 22 9 rosa dormitorios & caja c2 32 45 22 9 rosa | caja t 50.5 28 13 16 ambar tablino | caja p 74 28 32 22 lima peristilo & ico f 74 34 2.6 verde flower | caja tr 74 11 32 9 naranja triclinio & caja k 74 45 32 9 gris cocina
+- La **domus** es la casa de una familia rica. Hacia la calle, casi sin ventanas.
+- Se entra al **atrio**, con un hueco en el techo y un estanque para la lluvia. ^2
+- Alrededor, los dormitorios. ^3
+- En el **tablino** el dueño recibe a sus clientes. ^4
+- Al fondo, un jardín con columnas: el **peristilo**. ^5
+- Se cena recostado en el **triclinio**. ^6
+- La mayoría vivía en **insulae**: bloques de pisos de alquiler.
+## Tres edificios para divertirse
+% dib 100 56 | poli azul 4.0,33.0 4.3,30.1 5.1,27.3 6.4,24.7 8.1,22.4 10.2,20.5 12.6,19.1 15.3,18.3 18.0,18.0 20.7,18.3 23.4,19.1 25.8,20.5 27.9,22.4 29.6,24.7 30.9,27.3 31.7,30.1 32.0,33.0 & poli papel 12.0,33.0 12.2,31.3 12.8,29.8 13.8,28.4 15.0,27.4 16.4,26.7 18.0,26.5 19.6,26.7 21.0,27.4 22.2,28.4 23.2,29.7 23.8,31.3 24.0,33.0 & caja s 18 36 26 4 rojo & t 18 46 teatro | poli azul 64.5,27.0 64.1,29.7 63.1,32.2 61.3,34.5 59.0,36.4 56.3,37.8 53.2,38.7 50.0,39.0 46.8,38.7 43.7,37.8 41.0,36.4 38.7,34.5 36.9,32.2 35.9,29.7 35.5,27.0 35.9,24.3 36.9,21.8 38.7,19.5 41.0,17.6 43.7,16.2 46.8,15.3 50.0,15.0 53.2,15.3 56.3,16.2 59.0,17.6 61.3,19.5 63.1,21.8 64.1,24.3 64.5,27.0 & poli ambar 57.0,27.0 56.8,28.1 56.3,29.2 55.5,30.1 54.4,30.9 53.0,31.5 51.6,31.9 50.0,32.0 48.4,31.9 47.0,31.5 45.6,30.9 44.5,30.1 43.7,29.2 43.2,28.1 43.0,27.0 43.2,25.9 43.7,24.8 44.5,23.9 45.6,23.1 47.0,22.5 48.4,22.1 50.0,22.0 51.6,22.1 53.0,22.5 54.4,23.1 55.5,23.9 56.3,24.8 56.8,25.9 57.0,27.0 & t 50 46 anfiteatro | poli azul 75.0,13.0 75.4,10.2 76.7,7.7 78.7,5.7 81.2,4.4 84.0,4.0 86.8,4.4 89.3,5.7 91.3,7.7 92.6,10.2 93.0,13.0 93.0,39.0 92.6,41.8 91.3,44.3 89.3,46.3 86.8,47.6 84.0,48.0 81.2,47.6 78.7,46.3 76.7,44.3 75.4,41.8 75.0,39.0 & poli ambar 79.0,13.5 79.2,12.0 80.0,10.6 81.1,9.5 82.5,8.7 84.0,8.5 85.5,8.7 86.9,9.5 88.0,10.6 88.8,12.0 89.0,13.5 89.0,38.5 88.8,40.0 88.0,41.4 86.9,42.5 85.5,43.3 84.0,43.5 82.5,43.3 81.1,42.5 80.0,41.4 79.2,40.0 79.0,38.5 & caja es 84 28 2 16 rojo & t 84 50 circo
+- **Teatro**: medio círculo y un escenario. Comedias. *Mérida*. ^1
+- **Anfiteatro**: dos teatros enfrentados. Gladiadores. *Itálica*, *el Coliseo*. ^2
+- **Circo**: alargado, con un muro en medio. Carreras de carros. *Tarragona*. ^3
+## Hispania se hace romana
+% atlas prov~ | p emporion 218 a. C.: desembarco :: Van contra Cartago y se quedan | z ambar Andalucía :: Bética | z verde Cáceres, Badajoz, Salamanca, Portugal centro, Portugal sur :: Lusitania | z azul Cataluña, Aragón, Comunidad Valenciana, Murcia, Navarra, La Rioja, País Vasco, Cantabria, Asturias, Galicia, León, Zamora, Valladolid, Palencia, Burgos, Soria, Segovia, Ávila, Madrid, Guadalajara, Toledo, Cuenca, Ciudad Real, Albacete, Baleares, Portugal norte :: Tarraconense | p merida Mérida & p tarraco Tarragona & p cordoba Córdoba :: Las tres capitales
+- Desembarcan en Ampurias en 218 a. C. y tardan dos siglos en dominarlo todo. ^1
+- Con Augusto hay tres provincias: **Bética**, **Lusitania** y **Tarraconense**. ^4
+- Eso es la **romanización**: lengua, ciudades, calzadas y derecho. ^5
+- Las fronteras del mapa son aproximadas.
+## Agua cuesta abajo
+% obra segovia | m 0 2 98 14 azul por arriba corre el agua | m 0 28 98 62 ambar los arcos solo la sostienen | p 25 30 rojo sillares sin cemento
+- Un acueducto es un **canal** con un poco de pendiente. ^1
+- Los arcos aparecen solo donde hay que salvar un valle. ^2
+- Las piedras se aguantan por su propio peso. ^3
+parejas: Huellas en España | Segovia = acueducto ; Mérida = teatro ; Itálica = anfiteatro ; Tarragona = circo ; Alcántara = puente
+## Lo que seguimos usando
+% red [landmark] Herencia | [languages] La lengua => castellano, catalán, gallego ; [scale] El derecho => inocente hasta que se pruebe lo contrario ; [calendar-days] El calendario => julio y agosto, por César y Augusto ; [route] Los caminos => muchas carreteras van sobre calzadas ; [droplets] La ingeniería => puentes, cloacas, hormigón
+- Hablas un latín muy cambiado. ^1
+- La **Ley de las XII Tablas**, del siglo V a. C., fue su primer código escrito. ^2
+- *Julio* y *agosto* son dos nombres propios. ^3
+clasifica: ¿Qué nos dejaron? | Lengua: castellano, catalán, gallego ; Derecho: presunción de inocencia, contratos ; Ingeniería: calzadas, acueductos, cloacas
 > Pregunta breve de cultura, a menudo relacionada con el patrimonio de tu zona.
+? ¿Quién fue el primer emperador romano? :: Augusto, desde 27 a. C. Julio César fue dictador, no emperador.
+? ¿Qué tres regímenes tuvo la antigua Roma, y en qué orden? :: Monarquía, República e Imperio.
+? ¿Qué era el *cursus honorum*? :: La carrera política romana: cuestor, edil, pretor y cónsul.
 ? ¿Qué fue la Ley de las XII Tablas? :: El primer código escrito del derecho romano, de mediados del siglo V a. C.
-? ¿Qué es una *domus*? :: La casa de familia acomodada, con atrio y peristilo. La gente pobre vivía en *insulae*, bloques de pisos.
+? ¿Qué diferencia había en Roma entre una *domus* y una *insula*? :: La *domus* era la casa de una familia rica; la *insula*, un bloque de pisos de alquiler.
+? ¿Qué era un liberto en la antigua Roma? :: Un esclavo al que su dueño había dado la libertad.
+? ¿Qué diferencia hay entre un teatro y un anfiteatro romanos? :: El teatro es medio círculo y tiene escenario: comedias. El anfiteatro es cerrado y ovalado: gladiadores.
+? ¿Cuándo y por dónde llegaron los romanos a Hispania? :: En 218 a. C., por Ampurias, en la guerra contra Cartago.
+guia: Lees esta lápida de ejemplo en un museo.
+ver: poema {a:D · M · S} / {b:IVLIA · PRIMA} / {c:ANN · XXV} / {d:S · T · T · L} | m a lila a los dioses Manes | m b azul quién es & m c ambar vivió 25 años | m d verde que la tierra te sea leve ^0
+paso: Empieza por *D. M. S.*, «Dis Manibus Sacrum». ¿Qué te dice? | Que es una tumba => Está consagrada a los dioses Manes, los de los muertos. | Que es un templo => Un templo nombraría a su dios. | Que es una frontera => Los límites se marcaban con otras fórmulas.
+paso: Debajo pone *ANN. XXV*. ¿Qué indica? | La edad de Julia Prima => *Annorum*: de 25 años. | El año en que murió => Los años se decían por los cónsules. | El precio de la piedra => No solía escribirse.
+paso: Acaba en *S. T. T. L.*, «Sit tibi terra levis». ¿Qué es? | Una despedida => «Que la tierra te sea leve.» | Una firma del cantero => Es una fórmula fija. | Una amenaza al ladrón => Las había, pero no era esta.
+fin: Con media docena de abreviaturas lees casi cualquier lápida romana.
+* Un edificio romano tiene forma de óvalo cerrado, con gradas alrededor. ¿Qué es? | Un anfiteatro => Para gladiadores y fieras. | Un teatro => Es solo medio círculo. | Un circo => Es muy alargado, con un muro en medio.
+ver: dib 100 56 | poli azul 64.5,27.0 64.1,29.7 63.1,32.2 61.3,34.5 59.0,36.4 56.3,37.8 53.2,38.7 50.0,39.0 46.8,38.7 43.7,37.8 41.0,36.4 38.7,34.5 36.9,32.2 35.9,29.7 35.5,27.0 35.9,24.3 36.9,21.8 38.7,19.5 41.0,17.6 43.7,16.2 46.8,15.3 50.0,15.0 53.2,15.3 56.3,16.2 59.0,17.6 61.3,19.5 63.1,21.8 64.1,24.3 64.5,27.0 & poli ambar 57.0,27.0 56.8,28.1 56.3,29.2 55.5,30.1 54.4,30.9 53.0,31.5 51.6,31.9 50.0,32.0 48.4,31.9 47.0,31.5 45.6,30.9 44.5,30.1 43.7,29.2 43.2,28.1 43.0,27.0 43.2,25.9 43.7,24.8 44.5,23.9 45.6,23.1 47.0,22.5 48.4,22.1 50.0,22.0 51.6,22.1 53.0,22.5 54.4,23.1 55.5,23.9 56.3,24.8 56.8,25.9 57.0,27.0 | t 50 46 anfiteatro ^0
+* ¿Por qué eligen los romanos dos cónsules, y no uno? | Para que se frenen entre ellos => Cada uno puede parar al otro. | Para repartirse el Imperio => El Imperio es muy posterior. | Para que uno sea el rey => Justo eso querían evitar.
+* En una domus llueve dentro de una sala, y está hecho a propósito. ¿Cuál es? | El atrio => Tiene un hueco en el techo y un estanque debajo. | El triclinio => Es el comedor. | El tablino => Es el despacho del dueño.
+ver: dib 100 56 | caja m 50 28 88 46 papel & caja e 12 28 10 9 claro & caja a 32 28 22 22 cian & caja i 32 28 8 5 azul & caja t 50 28 10 16 ambar & caja p 74 28 32 22 lima | t 32 20 atrio ^0
+* *Gaius Iulius Caesar.* ¿Cuál es el nombre de la familia? | Iulius => El *nomen*: la gens Julia. | Gaius => Es el suyo, el *praenomen*. | Caesar => Es el *cognomen*, el de la rama.
+ver: palabra Gaius-Iulius-Caesar | parte | 2 azul la gens ^1
+* ¿Qué hizo Augusto con la República? | La vació por dentro => Dejó los cargos, pero decidía él. | La abolió por ley => Presumía de haberla restaurado. | La extendió a Hispania => Hispania se gobernaba como provincia.
 `);
 
 TEMARIO_DE('griego', String.raw`
 # alfabeto-declinaciones | Declinaciones griegas | Morfología
 idea: Si lees el alfabeto con soltura y reconoces el artículo, ya sabes el caso de media frase.
-## El artículo
-| Caso | Masc. | Fem. | Neutro | Masc. pl. | Fem. pl. | Neutro pl. |
-| Nom. | ὁ | ἡ | τό | οἱ | αἱ | τά |
-| Acus. | τόν | τήν | τό | τούς | τάς | τά |
-| Gen. | τοῦ | τῆς | τοῦ | τῶν | τῶν | τῶν |
-| Dat. | τῷ | τῇ | τῷ | τοῖς | ταῖς | τοῖς |
-## Funciones
-Griego no tiene ablativo: lo reparten el genitivo (origen, separación) y el dativo (instrumento, lugar). Primera declinación: temas en alfa (ἡμέρα). Segunda: temas en ómicron (λόγος, δῶρον). Tercera: temas en consonante, iota, ípsilon y diptongo; mira el genitivo en -ος (φύλαξ, φύλακος).
+## Medio alfabeto ya lo sabes
+% alfabeto | azul αβεικμοτ :: Se escriben y suenan como las nuestras | rojo ηνρυχω :: Se parecen a otras: no te fíes | verde γδζθλξπσφψ :: Nuevas, aunque muchas te suenan de Matemáticas
+- Veinticuatro letras. Ocho las lees sin estudiar. ^1
+- Seis engañan. La **ρ** no es una p: es una r. La **ν** no es una v: es una n. ^2
+- La **η** es una e larga; la **ω**, una o larga. ^2
+- Las demás se aprenden en una tarde: **φ** es f, **θ** es z, **ψ** es ps. ^3
+- La sigma se escribe **ς** solo al final de palabra.
+## Cambia las letras y aparece la palabra
+% muda φιλοσοφία > filosofía :: letra a letra
+- Leer griego es, muchas veces, reconocer una palabra que ya usas.
+- **φ** f, **λ** l, **σ** s. ^1
+- Prueba con δημοκρατία, θέατρον, κόσμος.
+## Las marcas de encima
+% tabla Marca ; Nombre ; Se lee / ὁ, ὕδωρ ; espíritu áspero ; con h aspirada: ho, hýdor / ἀ, ἄνθρωπος ; espíritu suave ; no suena: a, ánzropos / λόγῳ, ἡμέρᾳ ; iota suscrita ; no suena, pero avisa del dativo | fila 1 | fila 2 | fila 3
+- Toda palabra que empieza por vocal lleva un **espíritu**.
+- El **áspero** es una h: por eso escribimos *hidráulico*. ^1
+- El **suave** no suena. ^2
+- La **iota suscrita**, debajo de la vocal, casi siempre es un dativo singular. ^3
+## El artículo te chiva el caso
+% tabla Caso ; Masculino ; Femenino ; Neutro / Nominativo ; ὁ ; ἡ ; τό / Acusativo ; τόν ; τήν ; τό / Genitivo ; τοῦ ; τῆς ; τοῦ / Dativo ; τῷ ; τῇ ; τῷ | fila 1 | fila 2 | fila 3 | fila 4
+- El latín no tiene artículo. El griego sí, y es una suerte.
+- **ὁ, ἡ**: sujeto. Sin tau y con espíritu áspero. ^1
+- Acaba en **-ν**: acusativo. ^2
+- **τοῦ, τῆς**: genitivo. ^3
+- Con iota debajo: dativo. ^4
+## Y en plural
+% tabla Caso ; Masculino ; Femenino ; Neutro / Nominativo ; οἱ ; αἱ ; τά / Acusativo ; τούς ; τάς ; τά / Genitivo ; τῶν ; τῶν ; τῶν / Dativo ; τοῖς ; ταῖς ; τοῖς | fila 1 | fila 2 | fila 3 | fila 4
+- **οἱ, αἱ**: los, las que hacen la acción. ^1
+- **τούς, τάς**: quienes la reciben. Acaban en -s, como en español. ^2
+- **τῶν**: el genitivo plural, igual para los tres. ^3
+## Cuatro trabajos y medio
+% tabla Caso ; Trabajo ; Además / Nominativo ; sujeto y atributo ; nada más / Acusativo ; directo ; adónde, cuánto tiempo / Genitivo ; del nombre ; de dónde, desde cuándo / Dativo ; indirecto ; con qué, dónde, cuándo | fila 1 | fila 2 | fila 3 | fila 4
+- El griego **no tiene ablativo**.
+- El **genitivo** se queda con el origen: *de*, *desde*. ^3
+- El **dativo**, con el instrumento y el lugar: *con*, *en*. ^4
+- Queda además un vocativo, para llamar: ὦ φίλε, ¡amigo!
+## Segunda: λόγος
+% declina λόγ | ος azul Nominativo: sujeto => ὁ λόγος καλός ἐστιν: el discurso es hermoso | ον verde Acusativo: directo => τὸν λόγον ἀκούω: escucho el discurso | ου naranja Genitivo: del nombre => ἡ τοῦ λόγου ἀρχή: el principio del discurso | ῳ lila Dativo: con qué => τῷ λόγῳ πείθει: convence con el discurso
+- La raíz *λόγ-* se queda quieta.
+- **-ον**, acusativo: en latín era *-um*. ^1
+- **-ου**, genitivo. ^2
+- **-ῳ**, dativo, con su iota debajo. ^3
+- El plural: λόγοι, λόγους, λόγων, λόγοις.
+## Primera: ἡμέρα
+% declina ἡμέρ | α azul Nominativo: sujeto => ἡ ἡμέρα καλή ἐστιν: el día es hermoso | αν verde Acusativo: directo => τὴν ἡμέραν ὁρῶ: veo el día | ας naranja Genitivo: del nombre => τὸ τῆς ἡμέρας φῶς: la luz del día | ᾳ lila Dativo: cuándo => ταύτῃ τῇ ἡμέρᾳ: en este día
+- Casi todas son femeninas. ἡμέρα es *día*: de ahí, *efímero*.
+- **-αν**, acusativo. **-ας**, genitivo. ^2
+- Muchas llevan **-η** en vez de -α: κεφαλή, κεφαλῆς, cabeza.
+- El plural: ἡμέραι, ἡμέρας, ἡμερῶν, ἡμέραις.
+## Neutros: los animales corre
+% version τὰ ζῷα τρέχει | 1-2 azul neutro plural: los animales | 3 rojo verbo en singular: corren | = 1 3
+- Los neutros: nominativo y acusativo iguales, y plural en **-α**. δῶρον, δῶρα. ^1
+- Si el sujeto es **neutro plural**, el verbo va en **singular**. ^2
+- En español hay que pasarlo a plural. ^3
 ! Olvidar que un sujeto neutro plural lleva el verbo en singular.
-> Análisis de sustantivos y verbos del texto.
-? ¿Qué caso indica τοῖς? :: Dativo plural, masculino o neutro.
-guia: οἱ στρατιῶται τὴν πόλιν λαμβάνουσιν.
-paso: ¿Cuál es el sujeto? | οἱ στρατιῶται => El artículo οἱ dice nominativo plural masculino. | τὴν πόλιν => El artículo τήν es acusativo. | λαμβάνουσιν => Es el verbo.
-paso: ¿Qué función tiene τὴν πόλιν? | Complemento directo => Acusativo singular femenino. | Complemento indirecto => Sería τῇ πόλει. | Complemento del nombre => Sería τῆς πόλεως.
-paso: ¿Traducción? | Los soldados toman la ciudad => El verbo está en tercera del plural. | El soldado toma la ciudad => Es plural. | La ciudad toma a los soldados => Cambia el sujeto.
-fin: Mira el artículo antes que el nombre.
+## Tercera: dos letras en una
+% muda φύλακς > φύλαξ :: κ y ς juntas se escriben ξ
+- La raíz es φύλακ-, *guardián*. En nominativo se le añade una **-ς**.
+- *Ks* se escribe con una sola letra: **ξ**. ^1
+- Por eso el nominativo despista. La raíz de verdad sale en el genitivo: φύλακ-ος.
+## La tercera, entera
+% declina φύλακ | φύλαξ· azul Nominativo: sujeto => ὁ φύλαξ φεύγει: el guardián huye | α verde Acusativo: directo => τὸν φύλακα ὁρῶ: veo al guardián | ος naranja Genitivo: del nombre => ἡ τοῦ φύλακος οἰκία: la casa del guardián | ι lila Dativo: a quién => τῷ φύλακι λέγω: hablo al guardián
+- Acusativo en **-α**. ^1
+- Genitivo en **-ος**: su marca. ^2
+- Dativo en **-ι**. ^3
+- El plural: φύλακες, φύλακας, φυλάκων, φύλαξι(ν).
 parejas: Enunciado y declinación | ἡμέρα, ἡμέρας = primera ; λόγος, λόγου = segunda ; δῶρον, δώρου = segunda, neutro ; φύλαξ, φύλακος = tercera
-| Caso | λόγος (2.ª) | ἡμέρα (1.ª) | φύλαξ (3.ª) |
-| Nom. sg. | λόγος | ἡμέρα | φύλαξ |
-| Acus. sg. | λόγον | ἡμέραν | φύλακα |
-| Gen. sg. | λόγου | ἡμέρας | φύλακος |
-| Dat. sg. | λόγῳ | ἡμέρᾳ | φύλακι |
-| Nom. pl. | λόγοι | ἡμέραι | φύλακες |
-| Acus. pl. | λόγους | ἡμέρας | φύλακας |
-| Gen. pl. | λόγων | ἡμερῶν | φυλάκων |
-| Dat. pl. | λόγοις | ἡμέραις | φύλαξι(ν) |
-* τὰ ζῷα τρέχει. ¿Por qué el verbo va en singular? | Porque el sujeto es neutro plural => Los animales corren. | Porque hay un solo animal => τά es plural. | Es un error => Es una regla del griego.
-? ¿Qué indica la iota suscrita? :: A menudo, un dativo singular: λόγῳ, ἡμέρᾳ.
+> Análisis de sustantivos y verbos del texto.
+? ¿Qué caso indica el artículo griego τοῖς? :: Dativo plural, masculino o neutro.
+? ¿Qué caso indica el artículo griego τήν? :: Acusativo singular femenino.
+? ¿Qué suele indicar una iota suscrita en griego? :: Un dativo singular: λόγῳ, ἡμέρᾳ.
+? ¿Qué caso latino no existe en griego? :: El ablativo. Sus trabajos se los reparten el genitivo y el dativo.
+? En griego, ¿en qué número va el verbo si el sujeto es un neutro plural? :: En singular: τὰ ζῷα τρέχει, los animales corren.
+? ¿Cómo suena la letra griega ρ? :: Como una r. Se parece a una p, pero es rho.
+? ¿Qué diferencia hay en griego entre el espíritu áspero y el suave? :: El áspero suena como una h aspirada (ὕδωρ); el suave no suena (ἄνθρωπος).
+? ¿Cómo se reconoce un nombre griego de la tercera declinación? :: Por el genitivo singular en -ος: φύλαξ, φύλακος.
+guia: οἱ στρατιῶται τὴν πόλιν λαμβάνουσιν (λαμβάνω, tomar).
+ver: version οἱ στρατιῶται τὴν πόλιν λαμβάνουσιν | 1-2 azul nominativo plural: los soldados | 3-4 verde acusativo: la ciudad | 5 rojo ellos: toman & = 1 5 3 ^0
+paso: Mira los artículos. ¿Cuál es el sujeto? | οἱ στρατιῶται => El artículo οἱ es nominativo plural masculino. | τὴν πόλιν => El artículo τήν es acusativo. | λαμβάνουσιν => Es el verbo.
+paso: ¿Qué función tiene τὴν πόλιν? | Complemento directo => Acusativo singular femenino. | Complemento indirecto => Sería el dativo, τῇ πόλει. | Complemento del nombre => Sería el genitivo, τῆς πόλεως.
+paso: ¿Cuál es la traducción? | Los soldados toman la ciudad => Sujeto, verbo y complemento directo. | El soldado toma las ciudades => El sujeto es plural y la ciudad, singular. | La ciudad detiene a los soldados => La ciudad está en acusativo.
+fin: Mira el artículo antes que el nombre.
+* ¿Qué palabra española se esconde en θέατρον? | teatro => θ dio *t* en español, y ρ es una r. | tratado => Fíjate en la secuencia: θ, ε, α, τ, ρ. | dentro => La primera letra es una zeta griega, θ.
+ver: muda θέατρον > teatro ^0
+* ¿Qué caso es τοῦ λόγου? | Genitivo singular => El artículo τοῦ no deja dudas. | Acusativo singular => Sería τὸν λόγον. | Dativo singular => Sería τῷ λόγῳ, con iota suscrita.
+ver: declina λόγ | ος azul Nominativo | ον verde Acusativo | ου naranja ¿? ^2
+* τὰ δῶρα καλά ἐστιν. ¿Cómo se traduce? | Los regalos son bonitos => Neutro plural con el verbo en singular. | El regalo es bonito => Sería τὸ δῶρον καλόν ἐστιν. | La puerta es bonita => δῶρον es *regalo*; de ahí, *Teodoro*.
+ver: version τὰ δῶρα καλά ἐστιν | 4 rojo verbo en singular | 1-2 azul neutro plural | 3 verde atributo ^1
+* El diccionario dice ἐλπίς, ἐλπίδος (esperanza). ¿De qué declinación es? | De la tercera => El genitivo acaba en -ος. | De la segunda => El genitivo acabaría en -ου. | De la primera => El genitivo acabaría en -ας o -ης.
+ver: palabra ἐλπίδ-ος | 2 naranja genitivo | 1 verde la raíz ^1
 
 # verbo-griego | El verbo griego | Morfología
 idea: El aumento avisa de pasado; la sigma, de futuro o aoristo; la reduplicación, de perfecto.
-## λύω, desatar
-| Tiempo | Activa | Pista |
-| Presente | λύω | Tema de presente |
-| Imperfecto | ἔλυον | Aumento |
-| Futuro | λύσω | Sigma |
-| Aoristo | ἔλυσα | Aumento + sigma + alfa |
-| Perfecto | λέλυκα | Reduplicación + kappa |
-Voz **media**: la acción interesa al sujeto. El **participio** es muy frecuente: concertado, o en **genitivo absoluto**, equivalente al ablativo absoluto latino.
-! Confundir imperfecto y aoristo: el aoristo es puntual; el imperfecto, duradero.
-> Formas verbales y traducción de Jenofonte, Esopo o Apolodoro.
-? ¿Qué construcción griega equivale al ablativo absoluto latino? :: El genitivo absoluto.
-clasifica: ¿Qué pista ves? | Aumento: ἔλυον, ἔλυσα ; Sigma: λύσω, ἔλυσα ; Reduplicación: λέλυκα
-| Persona | Presente | Imperfecto | Aoristo |
-| yo | λύω | ἔλυον | ἔλυσα |
-| tú | λύεις | ἔλυες | ἔλυσας |
-| él, ella | λύει | ἔλυε(ν) | ἔλυσε(ν) |
-| nosotros | λύομεν | ἐλύομεν | ἐλύσαμεν |
-| vosotros | λύετε | ἐλύετε | ἐλύσατε |
-| ellos | λύουσι(ν) | ἔλυον | ἔλυσαν |
-guia: Analiza ἔγραψαν (de γράφω, escribir).
-paso: ¿Qué indica la ἐ- inicial? | Pasado => Es el aumento. | Negación => Sería ἀ-. | Futuro => El futuro no lleva aumento.
-paso: ¿De dónde sale la ψ? | φ + σ => La sigma del aoristo se funde con la φ. | Es de la raíz => La raíz es γραφ-. | De la desinencia => La desinencia es -αν.
-paso: ¿Traducción? | escribieron => Tercera del plural del aoristo. | escribían => Sería ἔγραφον. | escribirán => Sería γράψουσιν.
-fin: Aumento, sigma escondida y -αν: aoristo.
+## Seis finales para seis personas
+% declina λύ | ω azul Yo => λύω τὸν ἵππον: desato el caballo | εις cian Tú => λύεις τὸν ἵππον: desatas el caballo | ει verde Él o ella => λύει τὸν ἵππον: desata el caballo | ομεν naranja Nosotros => λύομεν τὸν ἵππον: desatamos el caballo | ετε lila Vosotros => λύετε τὸν ἵππον: desatáis el caballo | ουσι rojo Ellos o ellas => λύουσι τὸν ἵππον: desatan el caballo
+- **λύω**, desatar, es el modelo de todos.
+- **-ω**, yo. **-εις**, tú. **-ει**, él o ella. ^2
+- **-ομεν**, nosotros. **-ετε**, vosotros. **-ουσι(ν)**, ellos. ^5
+- El diccionario da siempre la primera persona.
+## Una letra delante: pasado
+% palabra λύ-ω / ἔ-λυ-ον | parte | 1.1 ambar desatar & 2.2 ambar desatar | 2.1 rojo aumento: pasado | 2.3 azul yo
+- λύω: desato.
+- Una **ἐ-** delante, el **aumento**: ya pasó. ^3
+- ἔλυον, el **imperfecto**: yo desataba. ^4
+- Si el verbo empieza por vocal, la alarga: ἀκούω, ἤκουον.
+## Una sigma en medio
+% palabra λύ-ω / λύ-σ-ω / ἔ-λυ-σ-α | parte | 1.1 ambar & 2.1 ambar & 3.2 ambar desatar | 2.2 verde sigma: futuro | 3.3 verde sigma & 3.1 rojo aumento
+- Sigma sin aumento: **futuro**. λύσω, desataré. ^3
+- Aumento y sigma: **aoristo**. ἔλυσα, desaté. ^4
+- El aoristo es el pasado con el que se cuentan las historias.
+## La primera letra, dos veces
+% palabra λύ-ω / λέ-λυ-κ-α | parte | 1.1 ambar & 2.2 ambar desatar | 2.1 lila reduplicación | 2.3 naranja kappa
+- Repite la primera consonante con una épsilon: **λέ-**. ^3
+- Añade una **κ**. ^4
+- Es el **perfecto**: λέλυκα, he desatado. La cosa sigue desatada.
+## Las pistas, juntas
+% tabla Tiempo ; Forma ; Pista / Presente ; λύω ; ninguna / Imperfecto ; ἔλυον ; aumento / Futuro ; λύσω ; sigma / Aoristo ; ἔλυσα ; aumento y sigma / Perfecto ; λέλυκα ; reduplicación y kappa | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+- Mira primero el principio de la palabra. Luego, el medio. Luego, el final.
+- Aumento, y nada en medio: imperfecto. ^2
+- Aumento y sigma: aoristo. ^4
+clasifica: ¿Qué pista ves? | Solo aumento: ἔλυον, ἔλυες ; Solo sigma: λύσω, λύσεις ; Aumento y sigma: ἔλυσα, ἔλυσαν ; Reduplicación: λέλυκα, λέλυκας
+## Una línea, un punto y una huella
+% dib 100 56 | linea 4 30 96 30 gris & linea 74 25 74 35 tinta & t 74 41 ahora | caja a 24 30 34 5 azul & t 24 17 ἔλυον: & t 24 22 desataba | bola b 52 30 3.4 rojo & t 52 40 ἔλυσα: & t 52 45 desaté | bola c 63 14 3 lila & flecha 65 15 73 27 lila & t 63 8 λέλυκα: he desatado
+- **Imperfecto**: mientras pasaba. ^1
+- **Aoristo**: pasó, y punto. ^2
+- **Perfecto**: pasó, y se nota ahora. ^3
+! Confundir imperfecto y aoristo: el imperfecto dura; el aoristo es un hecho entero.
+## Me lavo, me lavan
+% dib 100 56 | fig a 22 26 26 azul persona & fig b 60 30 18 naranja nino & flecha 31 26 51 28 rojo & t 41 46 λούω τὸν παῖδα: lavo al niño | ! fig a 40 26 26 azul persona & arco 50 26 9 -120 130 rojo & t 44 46 λούομαι: me lavo | ! fig a 72 30 18 naranja nino & fig b 30 26 26 verde mujer & flecha 40 26 62 29 rojo & t 50 46 λούομαι ὑπὸ τῆς μητρός: me lava mi madre
+- **Activa**: la acción sale hacia otro.
+- **Media**: la acción vuelve a quien la hace. ^1
+- **Pasiva**: la hace otro. Lleva ὑπό con genitivo. ^2
+- En presente, la media y la pasiva se escriben igual: decide la frase.
+## La sigma se esconde
+% muda διώκσω > διώξω :: κ y σ juntas se escriben ξ
+- διώκω, perseguir. Para el futuro hace falta una sigma.
+- **κ, γ, χ** con σ dan **ξ**. ^1
+- **π, β, φ** con σ dan **ψ**: βλέπω, βλέψω.
+- **τ, δ, θ** desaparecen: πείθω, πείσω.
+## Ser: el verbo que no sigue a nadie
+% declina εἰ | εἰ·μί azul Yo: soy | εἶ· cian Tú: eres | ἐσ·τί verde Él o ella: es | ἐσ·μέν naranja Nosotros: somos | ἐσ·τέ lila Vosotros: sois | εἰ·σί rojo Ellos o ellas: son
+- Sale en todos los textos: apréndelo de memoria.
+- ἐστί(ν) se parece al latín *est*. ^2
+- El infinitivo es εἶναι; el imperfecto, ἦν: era.
 parejas: εἰμί, ser | εἰμί = soy ; εἶ = eres ; ἐστί(ν) = es ; ἐσμέν = somos ; ἐστέ = sois ; εἰσί(ν) = son
-* λύεται puede ser… | voz media o pasiva => En presente tienen la misma forma. | solo activa => La activa es λύει. | futuro => Sería λύσεται.
-? ¿Qué forma es λύειν? :: Infinitivo de presente activo: desatar.
+## Los que cambian de cara
+% tabla Presente ; Aoristo ; Significa / λαμβάνω ; ἔλαβον ; coger / λείπω ; ἔλιπον ; dejar / λέγω ; εἶπον ; decir / ὁράω ; εἶδον ; ver / ἔρχομαι ; ἦλθον ; ir, venir | col 2 | col 3
+- Unos verbos hacen el aoristo **sin sigma**: cambian la raíz. ^1
+- Con las terminaciones del imperfecto. ἔλαβον, cogí.
+- No hay truco: son muy frecuentes y se aprenden.
+## Participios por todas partes
+% tabla Participio ; Formas ; En español / Presente activo ; λύων, λύουσα, λῦον ; que desata, desatando / Aoristo activo ; λύσας, λύσασα, λῦσαν ; tras desatar / Presente medio ; λυόμενος, -η, -ον ; que se desata | fila 1 | fila 2 | fila 3
+- El griego encadena participios donde nosotros ponemos frases enteras.
+- **-ων, -οντος**: presente activo. ^1
+- **-σας, -σαντος**: aoristo, algo anterior. ^2
+- **-μενος**: medio o pasivo. *Fenómeno* es uno: lo que se muestra. ^3
+> Formas verbales y traducción de Jenofonte, Esopo o Apolodoro.
+? ¿Qué indica el aumento en un verbo griego? :: Tiempo pasado: la ἐ- inicial de ἔλυον o ἔλυσα.
+? ¿Qué dos marcas tiene el aoristo griego de λύω? :: Aumento y sigma: ἔλυσα, desaté.
+? ¿Qué marca el futuro en el verbo griego λύσω? :: La sigma entre la raíz y la terminación.
+? ¿Qué es la reduplicación en el verbo griego? :: Repetir la primera consonante con épsilon para formar el perfecto: λέλυκα.
+? ¿Qué forma griega es λύειν? :: Infinitivo de presente activo: desatar.
+? ¿Para qué sirve la voz media de los verbos griegos? :: Para decir que la acción interesa o vuelve a quien la hace: λούομαι, me lavo.
+? ¿Qué diferencia hay entre el imperfecto y el aoristo griegos? :: El imperfecto presenta la acción mientras dura; el aoristo, como un hecho completo.
+? ¿Qué construcción griega equivale al ablativo absoluto latino? :: El genitivo absoluto.
+guia: Analiza ἔγραψαν (de γράφω, escribir).
+ver: palabra ἔ-γραψ-αν | parte | 1 rojo aumento: pasado | 2 verde γραφ- con sigma: ψ | 3 azul ellos & f 1 escribieron ^1
+paso: ¿Qué indica la ἐ- inicial? | Que es pasado => Es el aumento. | Que es negativo => La negación sería οὐ. | Que es futuro => El futuro no lleva aumento.
+paso: La raíz es γραφ-. ¿De dónde sale la ψ? | De juntar φ y σ => La sigma del aoristo se funde con la φ. | De la raíz del verbo => La raíz acaba en φ. | De la terminación => La terminación es -αν.
+paso: ¿Cómo se traduce? | escribieron => Tercera del plural del aoristo. | escribían => Sería ἔγραφον, sin sigma. | escribirán => Sería γράψουσιν, sin aumento.
+fin: Aumento, sigma escondida y -αν: aoristo.
+* ¿Qué significa λύσομεν? | desataremos => Sigma sin aumento, y -ομεν. | desatamos => Sería λύομεν, sin sigma. | desatábamos => Sería ἐλύομεν, con aumento.
+ver: palabra λύ-σ-ομεν | parte | 1 ambar desatar | 3 azul nosotros | 2 verde sigma ^3
+* ¿Qué tiempo es ἤκουον, de ἀκούω? | Imperfecto => La α se ha alargado en η: es un aumento. | Presente => Sería ἀκούω o ἀκούουσιν. | Futuro => El futuro no alarga la vocal inicial.
+ver: palabra ἤκου-ον | parte | 1 ambar oír, con la vocal alargada | 2 azul yo, o ellos ^1
+* τέθνηκε viene de θνῄσκω, morir. ¿Qué tiempo es? | Perfecto => Repite la primera letra y lleva κ: ha muerto. | Aoristo => Tendría aumento. | Imperfecto => Tendría aumento.
+ver: palabra τέ-θνη-κ-ε | parte | 2 ambar morir | 1 lila ¿? & 3 naranja kappa ^2
+* ὁ ἵππος λύεται ὑπὸ τοῦ παιδός. ¿Quién desata al caballo? | El niño => ὑπό con genitivo es el agente. | El propio caballo => El agente va detrás de ὑπό. | Su dueño => En la frase no aparece.
+ver: version ὁ ἵππος λύεται ὑπὸ τοῦ παιδός | 3 rojo pasiva: es desatado | 1-2 azul sujeto: el caballo | 4-6 lila ὑπό con genitivo ^2
 
 # sintaxis-griega | Sintaxis y traducción del griego | Sintaxis
 idea: Las partículas te dicen cómo sigue la frase y los participios, qué pasaba mientras tanto.
-## Orden de trabajo
-1. Marca los verbos en forma personal y los nexos.
-2. Busca los artículos: agrupan palabras y dan el caso.
-3. Localiza participios e infinitivos y pregúntate de quién dependen.
-4. Traduce por grupos y ordena en español.
-## Lo que más sale
-| Construcción | Ejemplo | Traducción |
-| Participio concertado | ὁ ἄνθρωπος τρέχων | el hombre que corre, corriendo |
-| Genitivo absoluto | τοῦ στρατηγοῦ κελεύοντος | como el general lo ordenaba |
-| Infinitivo con acusativo | λέγουσι τὸν Σωκράτη σοφὸν εἶναι | dicen que Sócrates es sabio |
-| Final con ἵνα | μανθάνομεν ἵνα σοφοὶ ὦμεν | aprendemos para ser sabios |
-| Completiva con ὅτι | λέγει ὅτι νικᾷ | dice que vence |
-parejas: Partículas y nexos | καί = y, también ; γάρ = pues, porque ; ἀλλά = pero ; οὖν = así pues ; μέν… δέ = por un lado… por otro ; εἰ = si
-| Preposición | Con acusativo | Con genitivo | Con dativo |
-| εἰς | hacia | | |
-| ἐκ, ἐξ | | desde | |
-| ἐν | | | en |
-| διά | a causa de | a través de | |
-| μετά | después de | con | |
-guia: τοῦ στρατηγοῦ κελεύοντος, οἱ στρατιῶται μάχονται.
-paso: ¿Cuál es el verbo principal? | μάχονται => Luchan: forma media con sentido activo. | κελεύοντος => Es un participio. | στρατιῶται => Es el sujeto.
-paso: ¿Por qué van en genitivo las tres primeras palabras? | Es un genitivo absoluto => El general no aparece en la oración principal. | Es un complemento del nombre => No depende de στρατιῶται. | Es el agente => No hay pasiva.
-paso: ¿Traducción? | Como el general lo ordena, los soldados luchan => También «al ordenarlo el general». | El general de los soldados lucha => Cambia todo. | Los soldados ordenan luchar al general => Sujeto equivocado.
-fin: Igual que el ablativo absoluto latino, pero en genitivo.
-clasifica: ¿Qué función cumple ὡς? | Comparativa: como un león ; Temporal: cuando llegó ; Exclamativa: qué hermoso
-* μετά + genitivo y μετά + acusativo… | «con» y «después de» => El caso cambia el significado. | significan lo mismo => Es un error muy caro. | no existen => Las dos son frecuentes.
-! Traducir μέν y δέ siempre: muchas veces basta con «y» o «pero».
+## El orden de trabajo
+% cadena [search] Verbos y nexos => separa las oraciones > [link] Artículos => agrupan palabras y dan el caso > [git-branch] Participios e infinitivos => ¿de quién dependen? > [book-open] Diccionario => por la primera persona > [pencil] En buen español => vuelve a leerlo
+- Marca los verbos en forma personal y los nexos.
+- Los **artículos** atan las palabras de dos en dos. ^1
+- Pregunta de quién depende cada **participio**. ^2
+- Traduce por grupos, y ordena al final. ^4
 > Traducción de unas líneas de prosa ática o de mitografía, con diccionario.
-? ¿Cómo se reconoce un infinitivo activo de presente? :: Acaba en -ειν: λέγειν, γράφειν.
-? ¿Qué negación usa el griego con hechos y cuál con deseos o condiciones? :: οὐ con hechos; μή con deseos, órdenes y condiciones.
+## Tres palabras en Delfos
+% version γνῶθι σεαυτόν | 1 rojo imperativo: conoce | 2 verde directo: a ti mismo | = 1 2
+- Estaba escrito a la entrada del templo de Apolo.
+- γνῶθι, *conoce*: un imperativo. ^1
+- σεαυτόν, *a ti mismo*: acusativo. ^2
+- **Conócete a ti mismo.** ^3
+## Una frase que ya has oído
+% version Ἐν ἀρχῇ ἦν ὁ λόγος | 3 rojo verbo: era | 4-5 azul sujeto: la palabra | 1-2 lila dativo de lugar: en el principio | = 1 3 4
+- Así empieza el Evangelio de Juan.
+- ἦν: era, existía. ^1
+- ὁ λόγος lleva artículo en nominativo: es el **sujeto**, aunque vaya al final. ^2
+- ἐν con dativo: *en*. ^3
+## El artículo abraza
+% version ὁ τοῦ βασιλέως υἱός | 1,4 azul nominativo: el hijo | 2-3 naranja genitivo, en medio: del rey | = 1 2
+- ὁ espera a su nombre. No es βασιλέως, que está en genitivo.
+- Su nombre es υἱός, al final. ^1
+- Lo de en medio lo explica: *del rey*. ^2
+- El hijo del rey. ^3
+## El participio que acompaña
+% version ὁ στρατηγὸς φεύγων ἀπέθανεν | 4 rojo verbo: murió | 1-2 azul sujeto: el general | 3 ambar participio en nominativo: huyendo | = 1 4 3
+- φεύγων va en nominativo, como στρατηγός. ^3
+- Habla de él: **participio concertado**. Huyendo, mientras huía.
+- Con artículo es un nombre: ὁ φεύγων, el que huye.
+## El participio que va por libre
+% version τῶν πολεμίων φευγόντων, οἱ Ἕλληνες χαίρουσιν | 6 rojo verbo: se alegran | 4-5 azul sujeto: los griegos | 1-3 lila genitivo absoluto: mientras los enemigos huyen | = 1 4 6
+- Tres palabras en **genitivo** y una coma.
+- No dependen de los griegos ni del verbo: **genitivo absoluto**. ^3
+- Con participio de presente, *mientras*; con aoristo, *después de*. ^4
+- Es el ablativo absoluto latino, en otro caso.
+## Dicen que Sócrates es sabio
+% version λέγουσι τὸν Σωκράτη σοφὸν εἶναι | 1 rojo verbo de decir: dicen | 2-3 azul acusativo, pero sujeto: Sócrates | 5 naranja infinitivo: es | 4 verde atributo: sabio | = 1 +que 2 5 4
+- Verbo de decir, acusativo e infinitivo: como en latín. ^2
+- El acusativo es el **sujeto** del infinitivo. ^3
+- En español añadimos *que*. ^5
+- El griego también puede decirlo con ὅτι: λέγει ὅτι νικᾷ, dice que vence.
+## Para que…
+% version μανθάνομεν ἵνα σοφοὶ ὦμεν | 1 rojo verbo: aprendemos | 2 ambar nexo: para | 4 naranja subjuntivo de εἰμί: ser | 3 verde atributo: sabios | = 1 2 4 3
+- **ἵνα** con subjuntivo: finalidad. ^2
+- ὦμεν es el subjuntivo de *ser*: que seamos. ^3
+- Aprendemos para ser sabios. ^5
+## Uno ríe, el otro llora
+% version ὁ μὲν γελᾷ, ὁ δὲ κλαίει | 1-2 azul el primero: uno | 3 rojo verbo: ríe | 4-5 naranja el segundo: otro | 6 rojo verbo: llora | = 1 3 4 6
+- **μέν… δέ** reparten la frase en dos platillos. ^3
+- Nunca van en primer lugar: esperan una palabra.
+- A menudo basta con *y*, *pero* o una coma. ^5
+! Traducir siempre μέν y δέ con «por un lado… por otro»: casi nunca hace falta.
+parejas: Partículas y nexos | καί = y, también ; γάρ = pues, porque ; ἀλλά = pero ; οὖν = así pues ; εἰ = si ; ὅτι = que
+## Dentro, hacia, desde, a través
+% dib 100 56 | poli papel 33,15 67,15 67,41 33,41 & linea 33 15 33 41 tinta & linea 67 15 67 41 tinta & linea 33 15 67 15 tinta & linea 33 41 67 41 tinta & t 50 9 ἡ πόλις, la ciudad | bola a 50 27 3.4 azul & t 50 36 ἐν: en | ! poli papel 33,15 67,15 67,41 33,41 & t 50 9 ἡ πόλις, la ciudad & bola b 12 28 3.4 verde & flecha 17 28 44 28 verde & t 18 36 εἰς: a, hacia | ! poli papel 33,15 67,15 67,41 33,41 & t 50 9 ἡ πόλις, la ciudad & bola c 50 28 3.4 rojo & flecha 55 28 86 28 rojo & t 83 36 ἐκ: desde | ! poli papel 33,15 67,15 67,41 33,41 & t 50 9 ἡ πόλις, la ciudad & bola d 8 28 3.4 lila & flecha 13 28 90 28 lila & t 50 36 διά: a través
+- **ἐν** con dativo: quieto, dentro. ^1
+- **εἰς** con acusativo: entra. ^2
+- **ἐκ** o **ἐξ** con genitivo: sale. ^3
+- **διά** con genitivo: atraviesa. Con acusativo significa *a causa de*. ^4
+## La misma preposición, dos sentidos
+% compara filas: Ejemplo ; Quiere decir | [users] μετά con genitivo: μετὰ τῶν φίλων ; con los amigos | [clock] μετά con acusativo: μετὰ τὴν μάχην ; después de la batalla
+- El **caso** cambia el significado.
+- Con genitivo, *con*. ^1
+- Con acusativo, *después de*. ^2
+clasifica: ¿Qué caso lleva? | Dativo: ἐν ; Acusativo: εἰς ; Genitivo: ἐκ, ἀπό
+## Dos maneras de decir no
+% compara filas: Niega ; Ejemplo ; En español | [ban] οὐ, οὐκ, οὐχ: hechos ; οὐ λέγει ; no habla | [hand] μή: deseos y órdenes ; μὴ λέγε ; no hables
+- **οὐ** niega lo que pasa. ^1
+- **μή** niega lo que se quiere, se teme o se supone. ^2
+- Con ἵνα, siempre μή: ἵνα μή, para que no. ^3
+? ¿Qué significa γνῶθι σεαυτόν? :: «Conócete a ti mismo». Estaba escrito en el templo de Apolo en Delfos.
+? ¿Qué es un genitivo absoluto en griego? :: Un nombre y un participio en genitivo que no dependen de la oración principal: «mientras los enemigos huían».
+? ¿Qué diferencia hay entre οὐ y μή? :: οὐ niega hechos; μή, deseos, órdenes y condiciones.
+? En griego, ¿cómo se traduce la conjunción ἵνα con subjuntivo? :: «Para que»: indica finalidad.
+? ¿Qué significa μετά con genitivo? :: «Con»: μετὰ τῶν φίλων, con los amigos.
+? ¿Qué significa μετά con acusativo? :: «Después de»: μετὰ τὴν μάχην, después de la batalla.
+? ¿Cómo se reconoce un infinitivo de presente activo griego? :: Acaba en -ειν: λέγειν, γράφειν.
+? ¿Con qué caso va la preposición griega ἐν? :: Con dativo: ἐν τῇ πόλει, en la ciudad.
+guia: τοῦ στρατηγοῦ κελεύοντος, οἱ στρατιῶται μάχονται (κελεύω, ordenar; μάχομαι, luchar).
+ver: version τοῦ στρατηγοῦ κελεύοντος, οἱ στρατιῶται μάχονται | 6 rojo verbo: luchan | 4-5 azul sujeto: los soldados & 1-3 lila genitivo absoluto: como el general lo ordena | = 1 4 6 ^0
+paso: ¿Cuál es el verbo principal? | μάχονται => Luchan: el único en forma personal. | κελεύοντος => Es un participio. | στρατιῶται => Es un nombre: el sujeto.
+paso: ¿Por qué van en genitivo las tres primeras palabras? | Son un genitivo absoluto => El general no tiene función en la oración principal. | Son el complemento de «soldados» => Hay una coma y un participio. | Son el agente del verbo => μάχονται no es una pasiva.
+paso: ¿Cuál es la traducción? | Como el general lo ordena, los soldados luchan => También «por orden del general». | El general de los soldados lucha por orden suya => «General» no es el sujeto. | Los soldados ordenan al general que luche => Quien ordena es el general.
+fin: Igual que el ablativo absoluto latino, pero en genitivo.
+* ὁ τῆς πόλεως νόμος. ¿Qué significa? | La ley de la ciudad => ὁ va con νόμος; en medio, el genitivo. | La ciudad de la ley => πόλεως está en genitivo. | La ley es una ciudad => No hay verbo ni atributo.
+ver: version ὁ τῆς πόλεως νόμος | 1,4 azul nominativo | 2-3 naranja genitivo ^1
+* εἰς τὴν οἰκίαν τρέχει. ¿Qué hace? | Corre hacia la casa => εἰς con acusativo: movimiento. | Corre dentro de la casa => Sería ἐν τῇ οἰκίᾳ. | Sale corriendo de casa => Sería ἐκ τῆς οἰκίας.
+ver: version εἰς τὴν οἰκίαν τρέχει | 4 rojo verbo: corre | 1-3 verde acusativo: ¿? ^1
+* λέγει τὸν φίλον νικᾶν. ¿Cómo se traduce? | Dice que su amigo vence => El acusativo es el sujeto del infinitivo. | Dice a su amigo que venza => «A su amigo» sería un dativo. | Su amigo dice que vence => «Amigo» está en acusativo.
+ver: version λέγει τὸν φίλον νικᾶν | 1 rojo verbo de decir | 2-3 azul acusativo | 4 naranja infinitivo ^1
+* ὁ γράφων lleva artículo y participio. ¿Qué significa? | el que escribe => El artículo lo convierte en nombre. | escribiendo al que => El participio no lleva complementos aquí. | el que fue escrito => γράφων es activo.
+ver: palabra ὁ -γράφ-ων | parte | 2 ambar escribir | 3 verde participio & 1 azul artículo ^2
 
 # etimologias | Etimologías y vocabulario científico | Léxico y cultura
 idea: Con treinta raíces griegas entiendes medio diccionario de medicina.
-## Raíces
-| Raíz | Significa | Aparece en |
-| ἄνθρωπος | ser humano | antropología |
-| αἷμα, αἵματος | sangre | hematoma, anemia |
-| βίος | vida | biología, anfibio |
-| γῆ | tierra | geografía |
-| θερμός | caliente | termómetro |
-| καρδία | corazón | taquicardia |
-| παῖς, παιδός | niño | pediatría, pedagogía |
-| πόλις | ciudad | política, metrópoli |
-| ὕδωρ | agua | hidratar |
-| φῶς, φωτός | luz | fotografía |
-| κράτος | poder | democracia |
-## Prefijos y sufijos
-| Pieza | Valor | Ejemplo |
-| ἀ-, ἀν- | sin | ateo, anónimo |
-| εὐ- | bien | eufonía |
-| δυσ- | mal, dificultad | dislexia |
-| ὑπέρ- | por encima, exceso | hipertensión |
-| ὑπό- | por debajo | hipotermia |
-| -ῖτις | inflamación | otitis |
-| -ημα | resultado | poema |
+## Las palabras se montan
+% palabra cardio-patía / taqui-cardia / cardió-logo | parte | 1.1 rojo corazón & 2.2 rojo corazón & 3.1 rojo corazón | 1.2 lila enfermedad | 2.1 naranja rápido | 3.2 azul quien lo estudia
+- καρδία es *corazón*. Reconócela y ya tienes media palabra. ^2
+- Con **-patía**, una enfermedad. ^3
+- Con **taqui-**, que late deprisa. ^4
+- Con **-logo**, quien lo estudia. ^5
+## Una raíz, muchas hijas
+% red [sun] φῶς, φωτός: luz | [camera] fotografía => escribir con luz ; [leaf] fotosíntesis => construir con luz ; [flame] fósforo => que lleva luz ; [pencil] fotocopia => copia hecha con luz
+- El nominativo es φῶς, pero la raíz sale del genitivo: **φωτ-**.
+- *Fotografía*: φωτ- y γράφω, escribir. ^1
+- *Fotosíntesis*: juntar piezas con luz. ^2
+- Si sabes una raíz, abres toda la familia. ^4
+## El cuerpo, en griego
+% obra doriforo | P 47 4 rojo κεφαλή, cabeza: cefalea | P 51 9 azul ὀφθαλμός, ojo: oftalmólogo | P 58 28 verde καρδία, corazón: cardíaco | P 52 40 naranja γαστήρ, vientre: gastritis | P 24 52 lila χείρ, mano: quirófano | P 44 92 rojo πούς, ποδός, pie: podólogo
+- Señala una parte y tendrás una especialidad médica.
+- **κεφαλή**, cabeza. **ὀφθαλμός**, ojo. ^2
+- **καρδία**, corazón. **γαστήρ**, vientre. ^4
+- **χείρ** es *mano*: en el *quirófano* se trabaja con las manos. ^5
+- **πούς, ποδός**, pie: *podólogo*, *trípode*. ^6
+## Agua, tierra, fuego y vida
+% tabla Raíz ; Significa ; Aparece en / ὕδωρ ; agua ; hidratar, hidráulico / γῆ ; tierra ; geografía, geología / πῦρ, πυρός ; fuego ; pirotecnia, pirómano / θερμός ; caliente ; termómetro, termo / βίος ; vida ; biología, anfibio / ἀστήρ ; estrella ; astronomía, asterisco | fila 1 | fila 2 | fila 3 | fila 4 | fila 5 | fila 6
+- **ὕδωρ**: hidr-. ^1
+- **γῆ**: geo-. **πῦρ**: piro-. ^3
+- **βίος**: bio-. *Anfibio*, vida a los dos lados. ^5
+- Un *asterisco* es una estrellita. ^6
+## Personas y ciudades
+% tabla Raíz ; Significa ; Aparece en / ἄνθρωπος ; ser humano ; antropología / παῖς, παιδός ; niño ; pediatra, pedagogía / δῆμος ; pueblo ; democracia, epidemia / πόλις ; ciudad ; política, metrópoli / κράτος ; poder ; aristocracia / φίλος ; amigo ; filosofía, bibliófilo | fila 1 | fila 2 | fila 3 | fila 4 | fila 5 | fila 6
+- **δῆμος** y **κράτος**: *democracia*, el poder del pueblo. ^5
+- **παῖς**: *pediatra*, quien cura niños. ^2
+- **φίλος**: *filosofía*, amor por el saber. ^6
+## Palabra, tiempo, alma
+% tabla Raíz ; Significa ; Aparece en / λόγος ; palabra, estudio ; diálogo, biología / γράφω ; escribir ; ortografía, gráfico / χρόνος ; tiempo ; cronómetro, crónico / μέτρον ; medida ; termómetro, perímetro / ψυχή ; alma ; psicología / μῦθος ; relato ; mitología | fila 1 | fila 2 | fila 3 | fila 4 | fila 5 | fila 6
+- **λόγος**: palabra y, de ahí, estudio de algo. ^1
+- **χρόνος** y **μέτρον**: *cronómetro*, lo que mide el tiempo. ^4
+- **ψυχή**: por eso *psicología* lleva una p muda. ^5
+! Mezclar raíces latinas y griegas al explicar una palabra.
+## Encima, debajo, alrededor
+% dib 100 56 | bola a 50 28 7 azul | flecha 50 19 50 8 rojo & t 76 9 ὑπέρ, encima: hipertensión | flecha 50 37 50 47 verde & t 75 47 ὑπό, debajo: hipotermia | arco 50 28 12 100 260 naranja & t 18 28 περί: perímetro | flecha 63 28 80 28 lila & t 82 34 ἐξ, fuera: éxodo
+- Muchos prefijos son **sitios**.
+- **Hiper-**, por encima, demasiado. ^1
+- **Hipo-**, por debajo, poco. ^2
+- **Peri-**, alrededor. ^3
+- **Ex-**, hacia fuera. ^4
+! Confundir hiper- (exceso) con hipo- (defecto): cambia el diagnóstico.
+## Sin, bien, mal
+% palabra a-teo / eu-fonía / dis-lexia | parte | 1.1 rojo sin & 1.2 azul dios | 2.1 verde bien & 2.2 azul sonido | 3.1 naranja dificultad & 3.2 azul lectura
+- **ἀ-**, y **ἀν-** ante vocal: sin. *Anónimo*, sin nombre. ^2
+- **εὐ-**: bien. *Eufonía*, que suena bien. ^3
+- **δυσ-**: mal, con dificultad. *Dislexia*. ^4
+## Los finales de la medicina
+% tabla Final ; Dice ; Ejemplo / -itis ; inflamación ; otitis, gastritis / -algia ; dolor ; lumbalgia, neuralgia / -oma ; bulto, tumor ; hematoma / -patía ; enfermedad ; cardiopatía / -scopio ; para mirar ; microscopio | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+- El final te dice qué pasa; el principio, dónde.
+- **-itis**: *otitis*, inflamación del oído. ^1
+- **-algia**: *neuralgia*, dolor de un nervio. ^2
+- αἷμα es *sangre*: *hematoma*, *hemorragia*, *anemia* (sin sangre). ^3
+## Cómo llegan las letras
+% muda οἰκονομία > economía :: οι da e, κ da c
+- Las palabras griegas pasaron por el latín, y allí cambiaron de ropa.
+- **οι** y **αι** dan **e**: οἶκος, casa, da *ecología*. ^1
+- **φ** da f; **χ**, c o qu; **θ**, t; **υ**, i.
+- El espíritu áspero da **h**: ἥλιος, *heliocéntrico*.
+## Lo mismo, en griego y en latín
+% tabla Idea ; Desde el griego ; Desde el latín / agua ; hidráulico ; acuático / medio ; hemisferio ; semicírculo / cabeza ; cefalea ; capital / muchos ; polígono ; multicolor / alrededor ; perímetro ; circunferencia | col 2 | col 3
+- Muchas ideas tienen dos raíces, una por idioma.
+- La griega suele quedarse en la ciencia. ^1
+- La latina, en la calle. ^2
+- Si una palabra mezcla las dos, es un **híbrido**: *hipermercado*, *televisión*.
 parejas: Descífralas | Hipodermis = debajo de la piel ; Cardiopatía = enfermedad del corazón ; Bibliófilo = amante de los libros ; Oligarquía = gobierno de unos pocos ; Filántropo = que ama a las personas
 clasifica: ¿Griego o latín? | De origen griego: hidráulico, cefalea, hemisferio ; De origen latino: acuático, capital, semicírculo
-guia: Explica *fotofobia*.
-paso: ¿Qué piezas tiene? | φῶς, φωτός y φόβος => Luz y miedo. | φίλος y βίος => Amigo y vida. | πούς y βάθος => No están en la palabra.
-paso: ¿Qué significa en medicina? | Molestia con la luz => El uso real matiza el significado literal. | Miedo a las fotos => *Foto* es abreviatura de fotografía, muy posterior. | Amor a la luz => Sería *fotofilia*.
-fin: Da las raíces, el sentido literal y el uso actual.
-* *Hipermercado* mezcla… | griego y latín => ὑπέρ y *mercatus*. Es un híbrido. | dos palabras latinas => En latín sería *super-*. | dos palabras griegas => *Mercado* viene del latín.
-! Confundir hiper- (exceso) con hipo- (defecto): cambia el diagnóstico.
 > Dar derivados de un étimo o definir un término por sus componentes.
-? ¿Qué significa «acéfalo»? :: Sin cabeza: ἀ- privativa y κεφαλή.
-? ¿Qué diferencia hay entre «hipótesis» y «tesis»? :: ὑπό, debajo: lo que se supone como base de una tesis, θέσις.
+? ¿Qué significa «acéfalo» según sus raíces griegas? :: Sin cabeza: ἀ-, sin, y κεφαλή, cabeza.
+? ¿Qué significa «cronómetro» según sus raíces griegas? :: Medidor de tiempo: χρόνος, tiempo, y μέτρον, medida.
+? ¿Qué significa «democracia» según sus raíces griegas? :: Poder del pueblo: δῆμος, pueblo, y κράτος, poder.
+? ¿Qué diferencia hay entre los prefijos griegos hiper- e hipo-? :: Hiper- es por encima o exceso; hipo-, por debajo o defecto.
+? ¿Qué significa el sufijo griego -itis en medicina? :: Inflamación: *otitis*, del oído; *gastritis*, del estómago.
+? ¿Qué significa la raíz griega παῖς, παιδός, y qué palabras da? :: Niño: *pediatra*, *pedagogía*.
+? ¿Qué diferencia hay entre «hipótesis» y «tesis» según el griego? :: ὑπό es «debajo»: la hipótesis es lo que se pone como base de una tesis.
+? ¿Qué es un híbrido en etimología? :: Una palabra que mezcla raíces de dos lenguas, como *televisión*: griego τῆλε y latín *visio*.
+guia: Explica la palabra *fotofobia*.
+ver: palabra foto-fobia | parte | 1 ambar φωτ-: luz & 2 rojo φόβος: miedo | f 1 molestia con la luz ^1
+paso: ¿Qué dos raíces griegas tiene? | φῶς y φόβος => Luz y miedo. | φίλος y βίος => Amigo y vida. | πούς y βάθος => Pie y profundidad.
+paso: ¿Qué significa en medicina? | Que molesta la luz => El uso real matiza el sentido literal. | Que dan miedo las fotos => *Foto* como imagen es muy posterior. | Que encanta la luz => Sería *fotofilia*.
+fin: Da las raíces, el sentido literal y el uso actual.
+* *Hipermercado* mezcla dos lenguas. ¿Cuáles? | Griego y latín => ὑπέρ y *mercatus*: es un híbrido. | Griego y árabe => *Mercado* no viene del árabe. | Latín e inglés => En latín «encima» es *super*.
+ver: palabra hiper-mercado | parte | 1 azul por encima | 2 ambar mercado ^1
+* Una *neuralgia* afecta a los nervios. ¿En qué consiste? | En un dolor => -algia es dolor. | En un tumor => Sería -oma. | En una inflamación => Sería -itis: *neuritis*.
+ver: palabra neur-algia | parte | 1 azul nervio | 2 rojo dolor ^2
+* ¿Qué estudia la *ornitología*, si ὄρνις es «pájaro»? | Las aves => ὀρνιθ- y λόγος, estudio. | Los huesos => Es la *osteología*. | Los sueños => Son cosa de la *onirología*.
+ver: palabra ornito-logía | parte | 2 verde estudio | 1 ambar pájaro ^2
+* Un *polígono* tiene muchos… ¿qué? | ángulos => γωνία es ángulo: *trigonometría*. | colores => Sería *policromo*. | dioses => Sería *politeísta*.
+ver: palabra polí-gono | parte | 1 azul muchos | 2 ambar ángulo ^2
 
 # literatura-griega | Épica, lírica e historia | Literatura
 idea: Casi todos los géneros que lees hoy los inventaron ellos.
-## Géneros
-- **Épica**: Homero (*Ilíada*, *Odisea*), Hesíodo.
-- **Lírica**: Safo, Píndaro, Arquíloco.
-- **Tragedia**: Esquilo, Sófocles (*Edipo rey*), Eurípides (*Medea*). **Comedia**: Aristófanes.
-- **Historia**: Heródoto, Tucídides, Jenofonte. **Oratoria**: Demóstenes, Lisias. **Fábula**: Esopo.
-## Étimos
-| Raíz | Significado | Ejemplos |
-| δῆμος | pueblo | democracia, epidemia |
-| φίλος | amigo | filosofía, bibliófilo |
-| λόγος | palabra, estudio | biología, diálogo |
-| χρόνος | tiempo | cronómetro, crónico |
-| γράφω | escribir | grafología, ortografía |
-| ψυχή | alma | psicología |
-! Mezclar étimos latinos y griegos.
-> Términos castellanos derivados de étimos dados y un tema de literatura.
-? ¿Qué tres trágicos griegos conservamos? :: Esquilo, Sófocles y Eurípides.
-? ¿Qué significa «cronómetro»? :: Medidor de tiempo: χρόνος, tiempo, y μέτρον, medida.
+## El mapa de los géneros
+% tabla Género ; Qué hace ; Quién / Épica ; canta a los héroes ; Homero, Hesíodo / Lírica ; dice «yo» ; Safo, Píndaro / Tragedia ; hace temblar ; Esquilo, Sófocles, Eurípides / Comedia ; se burla ; Aristófanes / Historia ; investiga ; Heródoto, Tucídides / Oratoria ; convence ; Demóstenes, Lisias / Fábula ; da un consejo ; Esopo | fila 1 | fila 2 | fila 3 | fila 5 | fila 6 | fila 7
+- Los nombres también son suyos: *épica*, *lírica*, *drama*, *historia*.
+- La **épica** se cantaba en banquetes y fiestas. ^1
+- La **lírica**, con una lira. ^2
+- *Historia* significa *investigación*. ^4
+## Cantar quince mil versos de memoria
+% red [music] El aedo canta de memoria | [ruler] Hexámetro => un ritmo fijo de seis pies ; [tag] Epíteto => «Aquiles, el de los pies ligeros» ; [repeat] Fórmula => «cuando apareció la Aurora de dedos rosados» ; [clock] Símil => «como un león entre ovejas»
+- La *Ilíada* tiene más de quince mil versos, y nació sin escribirse.
+- El **hexámetro** marca el compás. ^1
+- El **epíteto** describe y completa el verso. ^2
+- Las **fórmulas** dan un respiro para pensar lo que sigue. ^3
+## Ilíada: empieza una pelea
+% teatro La Ilíada, canto I (resumido) | fondo griego & e Agamenón 30 rojo & e Aquiles 68 azul | d Agamenón Devuelvo a mi cautiva, pero me quedo con la tuya | d Aquiles Entonces luchad sin mí | v Aquiles 90 | luz Aquiles :: «Canta, diosa, la cólera de Aquiles»: es el primer verso
+- Llevan nueve años delante de **Troya**.
+- **Agamenón** humilla al mejor guerrero. ^2
+- **Aquiles** se retira. Sin él, los griegos pierden. ^3
+- El tema no es la guerra entera: es su **cólera**. ^5
+## Ilíada: termina con un abrazo
+% cadena [flame] Aquiles se retira => los griegos pierden > [shield] Patroclo pelea con sus armas => y Héctor lo mata > [swords] Aquiles vuelve => mata a Héctor > [hand-heart] Príamo pide a su hijo => y los dos lloran
+- Muere **Patroclo**, su mejor amigo. ^1
+- Aquiles vuelve y mata a **Héctor**. ^2
+- El viejo **Príamo** entra de noche a pedirle el cadáver de su hijo. ^3
+- Así acaba. Ni caballo ni caída de Troya: eso se cuenta en otros sitios.
+## Odisea: volver a casa
+% dib 100 56 | caja m 50 46 100 20 cielo & ico t 6 28 5 rojo flame Troya & ico ci 22 28 5 naranja eye el cíclope & ico c 38 28 5 rosa piggy-bank Circe & ico s 54 28 5 lila music sirenas & ico k 70 28 5 verde palmtree Calipso & ico i 92 28 6 ambar house Ítaca & fig b 6 46 11 tierra barco | mueve b 22 46 | mueve b 38 46 | mueve b 54 46 | mueve b 70 46 | mueve b 92 46
+- **Ulises** (Odiseo en griego) tarda diez años en volver.
+- Ciega al **cíclope** Polifemo y le dice que se llama «Nadie». ^1
+- **Circe** convierte a sus hombres en cerdos. ^2
+- Se ata al mástil para oír a las **sirenas**. ^3
+- **Calipso** le ofrece ser inmortal, y él prefiere su casa. ^4
+- En **Ítaca** lo esperan Penélope y Telémaco. Y cien pretendientes. ^5
+parejas: Ilíada y Odisea | Aquiles = la cólera ; Héctor = la defensa de su ciudad ; Ulises = la astucia ; Penélope = la espera ; Príamo = el padre que suplica
+## Safo dice «yo»
+% poema Me parece {a:igual a los dioses} / ese hombre sentado frente a ti. / Si te miro, {b:no me sale la voz}, / {c:un fuego fino corre bajo mi piel}. / ~ Safo, fragmento 31 (versión libre) | m a ambar feliz como un dios | m b azul se queda muda | m c rojo los celos, contados por el cuerpo
+- **Safo** de Lesbos, siglos VII y VI a. C.
+- Ni héroes ni batallas: lo que siente al mirar a alguien. ^1
+- Cuenta el amor por sus síntomas. ^3
+- Casi todo se ha perdido: nos quedan fragmentos.
+## Tres liras distintas
+% compara filas: Canta ; Tono | [heart] Safo: el amor ; íntimo | [shield] Arquíloco: su propia vida de soldado ; burlón | [trophy] Píndaro: a los ganadores de los Juegos ; solemne
+- **Safo**, para unas pocas amigas. ^1
+- **Arquíloco** cuenta que tiró el escudo y huyó. Ya comprará otro. ^2
+- **Píndaro** cobra por celebrar a los atletas. ^2
+- También se cantaba en coro: de ahí nace el teatro.
+## Hesíodo ordena a los dioses
+% arbol Caos > Gea, la Tierra: Urano, Titanes ; Crono y Rea: Zeus, Hera, Poseidón, Hades ; Zeus: Atenea, Apolo, Ártemis, Hermes
+- La ***Teogonía***: de dónde sale cada dios. ^1
+- Crono se traga a sus hijos, hasta que **Zeus** lo derrota. ^2
+- En ***Trabajos y días*** habla del campo, y de Pandora.
+## Dos maneras de hacer historia
+% compara filas: Tema ; Fuentes ; Por qué pasan las cosas | [map] Heródoto: las guerras contra los persas ; viajes y lo que le cuentan ; dioses, costumbres, orgullo | [search] Tucídides: la guerra del Peloponeso ; testigos y documentos ; intereses y miedo
+- **Heródoto** viaja, pregunta y anota también lo dudoso. ^1
+- **Tucídides** vivió la guerra que cuenta. Busca causas y desconfía. ^2
+- Entre los dos inventan el oficio. ^3
+## Diez mil soldados perdidos
+% atlas mundo@44,20,30,50 | p 38.49,28.04 Sardes :: 401 a. C.: diez mil griegos, a sueldo de un príncipe persa | f 38.49,28.04 > 36.9,34.9 azul & f 36.9,34.9 > 33.3,43.9 azul & p 33.3,43.9 Cunaxa :: Junto al Éufrates muere su jefe: se quedan solos | f 33.3,43.9 > 41,39.72 rojo & p 41,39.72 Trapezunte :: Cruzan montañas nevadas hasta el mar Negro
+- **Jenofonte** iba con ellos y lo contó en la ***Anábasis***.
+- Los contrata Ciro el Joven para quitarle el trono a su hermano. ^1
+- Pierden a su jefe a miles de kilómetros de casa. ^2
+- Al ver el agua gritan: *¡Thálatta!* El mar. ^3
+- Prosa clara y corta: por eso cae en los textos de traducción.
+## La liebre y la tortuga
+% dib 100 56 | linea 4 26 96 26 tierra & linea 4 42 96 42 tierra & linea 90 14 90 42 rojo & t 90 9 meta & ico l 10 20.5 5 naranja rabbit & ico t 10 36.5 5 verde turtle | mueve l 60 20.5 & mueve t 26 36.5 | ico z 60 9 4 lila moon & mueve t 50 36.5 | mueve t 90 36.5 | t 50 50 Llega quien no se para
+- La **fábula** de **Esopo**: animales que actúan como personas.
+- La liebre sale disparada. ^1
+- Se echa a dormir. ^2
+- La tortuga no para, y gana. ^3
+- Al final, la **moraleja**. ^4
+- Le copiaron Fedro, La Fontaine y Samaniego.
+## Convencer es un oficio
+% compara filas: Dónde habla ; Su truco ; Ejemplo | [landmark] Demóstenes: en la asamblea ; frases como golpes ; *Filípicas*, contra Filipo de Macedonia | [scale] Lisias: escribe para juicios ; habla como habla su cliente ; *Defensa de un inválido*
+- Sin abogados, cada uno se defendía solo. Pero podía comprar el discurso.
+- **Demóstenes** avisa del peligro de Macedonia. ^1
+- **Lisias** se mete en la piel de quien va a hablar. ^2
+! Decir que la *Ilíada* cuenta el final de Troya: acaba con el funeral de Héctor, y la ciudad sigue en pie.
 parejas: ¿De qué trata? | Ilíada = la cólera de Aquiles en Troya ; Odisea = el regreso de Ulises ; Teogonía = el origen de los dioses ; Anábasis = la retirada de diez mil mercenarios griegos
 clasifica: ¿Qué género? | Épica: Homero, Hesíodo ; Lírica: Safo, Píndaro, Arquíloco ; Historia: Heródoto, Tucídides, Jenofonte ; Oratoria: Lisias, Demóstenes
-guia: Compara la *Ilíada* y la *Odisea*.
-paso: ¿Cuál es el tema de cada una? | Guerra y honor; viaje y regreso => Unos cincuenta días de guerra y diez años de vuelta. | Las dos cuentan la caída de Troya => La *Ilíada* acaba antes, con el funeral de Héctor. | Amor y comedia => No son esos géneros.
-paso: ¿Qué rasgos comparten? | Hexámetros, epítetos y fórmulas => Vienen de la recitación oral. | Rima => La poesía griega no rima. | Capítulos en prosa => Son versos.
-paso: ¿Qué héroe representa la astucia? | Ulises => Gana con la cabeza, no con la fuerza. | Aquiles => Es la fuerza y el honor. | Héctor => Es el deber con su ciudad.
+> Un tema de literatura: rasgos del género, autores, obras y huella posterior.
+? ¿De qué trata la *Ilíada*? :: De la cólera de Aquiles en el último año de la guerra de Troya. Acaba con el funeral de Héctor.
+? ¿De qué trata la *Odisea*? :: Del regreso de Ulises a Ítaca, diez años después de la guerra de Troya.
+? ¿Qué es un epíteto en la épica griega? :: Una expresión fija que acompaña a un nombre: «Aquiles, el de los pies ligeros».
+? ¿Quién escribió la *Teogonía*? :: Hesíodo. Cuenta el origen de los dioses.
+? ¿Quién fue Safo? :: Una poeta griega de Lesbos, de los siglos VII y VI a. C., que cantó al amor en primera persona.
+? ¿Qué diferencia a Heródoto de Tucídides? :: Heródoto recoge viajes y relatos; Tucídides busca causas y contrasta testigos.
+? ¿Qué cuenta la *Anábasis* de Jenofonte? :: La retirada de diez mil mercenarios griegos desde Mesopotamia hasta el mar Negro.
+? ¿Qué es una fábula, y qué griego las hizo famosas? :: Un relato breve con animales y moraleja. Esopo.
+guia: Te piden comparar la *Ilíada* y la *Odisea*.
+ver: tabla Obra ; Tema ; Héroe ; Forma / Ilíada ; guerra y honor ; Aquiles: la fuerza ; hexámetros y epítetos / Odisea ; viaje y regreso ; Ulises: la astucia ; hexámetros y epítetos | col 2 | col 3 | col 4 ^0
+paso: ¿Cuál es el tema de cada una? | Guerra y honor; viaje y regreso => Unas semanas de guerra, y diez años de vuelta. | Caída de Troya; fundación de Roma => La primera acaba antes; la segunda es la *Eneida*. | Amor y celos; burla y política => Son temas de otros géneros.
+paso: ¿Qué representa Ulises frente a Aquiles? | La astucia => Gana con la cabeza. | La fuerza => Es lo propio de Aquiles. | La vejez => Es más propio de Príamo o Néstor.
+paso: ¿Qué forma comparten? | Hexámetros, epítetos y fórmulas => Vienen de la recitación oral. | Estrofas cortas y con rima => La poesía griega no rima. | Prosa dividida en capítulos => Las dos están en verso.
 fin: Dos héroes y dos maneras de ser humano.
-* ¿Qué separa a Heródoto de Tucídides? | Heródoto recoge relatos y viajes; Tucídides busca causas y pruebas => Los dos fundan la historia. | Heródoto escribe en verso => Es prosa. | Tucídides cuenta mitos => Los evita a propósito.
+* Un historiador escribe: «Contaré lo que me han dicho, aunque no me obligo a creerlo todo». ¿A quién recuerda? | A Heródoto => Recoge relatos, también los dudosos. | A Tucídides => Prefiere lo que puede comprobar. | A Demóstenes => Es un orador, no un historiador.
+ver: compara filas: Tema ; Fuentes | [map] Heródoto: guerras contra los persas ; viajes y relatos | [search] Tucídides: guerra del Peloponeso ; testigos y documentos ^1
+* «La Aurora de dedos rosados» se repite una y otra vez en Homero. ¿Para qué le servía al aedo? | Para recordar y llenar el verso => Es una fórmula de la poesía oral. | Para marcar el final del poema => Aparece en cualquier punto. | Para nombrar al autor => El autor no se nombra.
+* Un poema celebra a un atleta que ha ganado en Olimpia. ¿De quién es? | De Píndaro => Escribía odas para los vencedores. | De Safo => Escribe sobre el amor. | De Esopo => Escribe fábulas.
+* ¿Con qué escena termina la *Ilíada*? | Con el funeral de Héctor => Aquiles devuelve el cuerpo a Príamo. | Con el caballo de madera => Lo cuentan la *Odisea* y la *Eneida*. | Con la muerte de Aquiles => Ocurre después.
+ver: cadena [flame] Aquiles se retira > [shield] Muere Patroclo > [swords] Aquiles mata a Héctor > [hand-heart] Príamo recupera a su hijo ^2
 
 # teatro-griego | Tragedia y comedia | Literatura
 idea: Toda la ciudad sentada en una ladera, viendo cómo alguien parecido a ella se equivoca.
-## El espectáculo
-Nace en las fiestas de **Dioniso**, en Atenas. Era un concurso, con actores hombres, máscaras y **coro**.
-parejas: Partes del teatro | Orquestra = donde canta el coro ; Escena = edificio detrás de los actores ; Graderío = koilon, apoyado en la ladera ; Párodos = pasillo de entrada, y también el primer canto del coro
+## Una ladera llena de gente
+% graderio koilon koilon: las gradas | orquestra orquestra | altar altar de Dioniso | coro el coro baila aquí | escena escena | actores actores | parodos párodos: la entrada
+- El **koilon** se apoya en una colina. Cabían miles de personas. ^1
+- En el círculo, la **orquestra**, canta y baila el coro. ^4
+- Detrás, un edificio: la **escena**. De ahí salen los actores. ^6
+- El coro entra por los pasillos, los **párodos**. ^7
+parejas: Partes del teatro griego | Orquestra = donde canta el coro ; Escena = edificio detrás de los actores ; Koilon = las gradas, apoyadas en la ladera ; Párodos = pasillo de entrada, y también el primer canto del coro
+## Una fiesta con jurado
+% cadena [wine] Fiestas de Dioniso => en primavera, en Atenas > [scroll-text] Tres autores => cada uno trae tres tragedias > [users] Un rico paga el coro => es un honor y un impuesto > [vote] El jurado vota => gana uno
+- El teatro nace en las fiestas de **Dioniso**, dios del vino.
+- No era una función suelta: era un **concurso**. ^1
+- La ciudad entera participaba, y opinaba. ^3
+## Tres actores, muchas caras
+% compara filas: Cuántos ; Qué hacen ; Dónde | [venetian-mask] Actores: tres, siempre hombres ; todos los papeles, con máscaras ; delante de la escena | [music] Coro: doce o quince ciudadanos ; cantan, bailan y comentan ; en la orquestra
+- Con la **máscara**, un actor puede ser rey, reina y mensajero. ^1
+- La máscara se ve desde la última fila.
+- El **coro** es la voz de la gente: pregunta, teme, aconseja. ^2
+## Un dios colgado de una grúa
+% dib 100 56 | linea 6 50 94 50 tierra & linea 78 50 78 10 tinta & linea 78 10 46 10 tinta & t 86 30 grúa & fig p 26 40 18 azul persona & t 26 53 problema sin salida | linea 46 10 46 18 gris & ico d 46 21 4 ambar zap un dios | quita d & linea 46 10 46 32 gris & ico e 46 35 4 ambar zap | t 50 4 deus ex machina: baja y lo arregla
+- Había una **grúa** de madera para hacer volar a los dioses. ^1
+- Cuando la trama se atasca, baja uno y lo resuelve. ^2
+- Hoy llamamos ***deus ex machina*** a un final que sale de la nada. ^3
+## El orden de una tragedia
+% cadena [user] Prólogo => un personaje sitúa la historia > [log-in] Párodos => entra el coro cantando > [messages-square] Episodio => los actores hablan > [music] Estásimo => el coro canta > [log-out] Éxodo => salen todos
+- Se alternan **hablar** y **cantar**.
+- **Prólogo**, antes de que llegue el coro. **Párodos**, su entrada. ^1
+- **Episodios** y **estásimos** se turnan varias veces. ^3
+- **Éxodo**: la salida. ^4
 orden: Una tragedia | Prólogo > Párodos: entra el coro > Episodios y estásimos, alternando > Éxodo: salida
-## Los tres trágicos
-| Autor | Obras | Su mirada |
-| **Esquilo** | *Los persas*, *Orestíada* | Los dioses hacen justicia |
-| **Sófocles** | *Edipo rey*, *Antígona* | La persona frente a su destino |
-| **Eurípides** | *Medea*, *Las troyanas* | Pasiones y dudas, muy humanas |
-**Aristóteles** dice que la tragedia provoca compasión y temor, y con ellos la **catarsis**. La **hybris** es la desmesura que pierde al héroe.
-## Reírse del poder
-**Aristófanes** (comedia antigua) se burla de políticos y filósofos: *Lisístrata*, *Las nubes*. **Menandro** (comedia nueva) prefiere enredos familiares; de él beben Plauto y Terencio.
-guia: En *Antígona*, Creonte prohíbe enterrar a Polinices y Antígona lo entierra.
-paso: ¿Qué dos leyes chocan? | La de la ciudad y la de los dioses y la familia => Los dos creen tener razón: por eso es tragedia. | La griega y la persa => No hay persas. | La del amor y la del dinero => No.
-paso: ¿Dónde está la hybris? | En Creonte, que no escucha a nadie => Pierde a su hijo y a su mujer. | En el coro => Aconseja. | En Polinices => Ya ha muerto.
-fin: Una pregunta que sigue abierta: ¿hay que obedecer una ley injusta?
-clasifica: ¿Tragedia o comedia? | Tragedia: Edipo rey, Medea, Los persas ; Comedia: Lisístrata, Las nubes, Las ranas
-* ¿Qué papel tiene el coro? | Comenta la acción y representa a la comunidad => Canta y baila en la orquestra. | Hace de público pagado => No. | Cambia los decorados => No es técnico.
+## Tres trágicos, tres miradas
+% compara filas: Obras ; Quién decide ; Cómo son sus personajes | [zap] Esquilo: *Los persas*, *Orestíada* ; los dioses ; enormes, solemnes | [user] Sófocles: *Edipo rey*, *Antígona* ; el héroe y su destino ; como deberían ser | [heart-crack] Eurípides: *Medea*, *Las troyanas* ; las pasiones ; como son
+- **Esquilo** luchó en Maratón. Añadió el segundo actor. ^1
+- **Sófocles** añadió el tercero. ^1
+- **Eurípides** dudaba de los dioses y daba voz a las mujeres y a los vencidos. ^3
 ! Atribuir *Medea* a Sófocles: es de Eurípides.
+## Edipo busca al culpable
+% cadena [eye] Un oráculo => «matará a su padre y se casará con su madre» > [baby] Lo abandonan => y otros lo crían > [swords] En un cruce mata a un viejo => no sabe quién es > [crown] Se casa con la reina => y es rey de Tebas > [search] Investiga un crimen => y el culpable es él
+- **Edipo rey**, de **Sófocles**: casi una novela policíaca.
+- Todos intentan huir del oráculo, y así lo cumplen. ^3
+- Quien investiga es el asesino. ^4
+- El público ya lo sabía: eso es la **ironía trágica**.
+## Antígona y Creonte
+% teatro Antígona (versión libre) | fondo griego & e Creonte 30 rojo & e Antígona 68 azul | d Creonte Quien ataca a la ciudad no se entierra | d Antígona Es mi hermano: hay leyes más antiguas que la tuya | luz Antígona :: La ley de la familia y de los dioses | luz Creonte :: La ley de la ciudad
+- Dos hermanos se matan. **Creonte** prohíbe enterrar a Polinices, el que atacó Tebas. ^2
+- **Antígona** lo entierra, y sabe que morirá. ^3
+- Los dos tienen parte de razón: por eso es una **tragedia**. ^5
+## Subir para caer
+% dib 100 56 | curva azul 6,44 24,30 42,14 56,10 & bola b 6 44 3 ambar & t 14 50 éxito | mueve b 56 10 & t 62 5 hybris: se cree intocable | curva rojo 56,10 70,16 80,32 88,46 & mueve b 88 46 & t 84 52 caída | t 34 40 catarsis: & t 34 45 temor y compasión
+- El héroe está arriba.
+- **Hybris**: la desmesura, no aceptar límites. ^1
+- Comete un error y cae. ^2
+- Quien mira siente miedo y compasión, y sale aliviado: **catarsis**. Lo explicó **Aristóteles**. ^3
+## Reírse del poder
+% teatro Lisístrata (versión libre) | fondo griego & e Lisístrata 32 lila & e Marido 68 naranja | d Marido Ya estoy en casa, cariño | d Lisístrata Mientras haya guerra, dormirás solo | luz Lisístrata :: Una huelga de mujeres para acabar con la guerra
+- **Aristófanes** se ríe de generales, filósofos y vecinos, con nombre y apellidos.
+- En ***Lisístrata***, las mujeres hacen huelga de sexo hasta que haya paz. ^3
+- En ***Las nubes*** se burla de Sócrates. ^4
+## De la plaza al salón
+% compara filas: De quién se ríe ; Temas ; Quién lo hereda | [megaphone] Comedia antigua, Aristófanes: del poder ; guerra, política, ideas ; la sátira política | [house] Comedia nueva, Menandro: de la vida diaria ; hijos, amores, enredos ; Plauto, Terencio, Molière
+- Atenas pierde la guerra y su libertad: ya no se bromea con el poder. ^1
+- **Menandro** cuenta líos de familia. ^2
+- De él salen las comedias de enredo que conoces. ^3
+clasifica: ¿Tragedia o comedia? | Tragedia: Edipo rey, Medea, Los persas ; Comedia: Lisístrata, Las nubes, Las ranas
 > Tema de desarrollo, casi siempre con comparación entre autores.
-? ¿Qué es la catarsis? :: La purificación de las emociones que produce ver la tragedia.
-? ¿Qué trilogía completa se conserva? :: La *Orestíada*, de Esquilo.
+? ¿Quiénes son los tres grandes trágicos griegos? :: Esquilo, Sófocles y Eurípides.
+? ¿Qué es la catarsis en la tragedia griega? :: El alivio que deja sentir temor y compasión al ver la obra. Lo explicó Aristóteles.
+? ¿Qué es la hybris en la tragedia griega? :: La desmesura: creerse por encima de los límites humanos.
+? ¿Qué papel tiene el coro en la tragedia griega? :: Canta y baila en la orquestra, comenta la acción y representa a la comunidad.
+? ¿Qué única trilogía trágica griega se conserva completa? :: La *Orestíada*, de Esquilo.
+? ¿Quién escribió *Medea*? :: Eurípides.
+? ¿Qué diferencia hay entre la comedia de Aristófanes y la de Menandro? :: Aristófanes se burla de políticos y filósofos; Menandro, de enredos familiares.
+? ¿Qué es la orquestra de un teatro griego? :: El círculo donde canta y baila el coro.
+guia: En *Antígona*, Creonte prohíbe enterrar a Polinices y su hermana lo entierra.
+ver: balanza [landmark] Creonte: la ley de la ciudad ; un traidor no se entierra | [heart] Antígona: la ley de los dioses ; un hermano se entierra ^0
+paso: ¿Qué dos leyes chocan? | La de la ciudad y la de la familia => Antígona añade: y la de los dioses. | La de los griegos y la de los persas => En la obra no hay persas. | La de los ricos y la de los pobres => Los dos son de la familia real.
+paso: ¿En quién se ve la hybris? | En Creonte, que no escucha => Pierde a su hijo y a su mujer. | En el coro, que aconseja => Al contrario: pide prudencia. | En Polinices, que ya ha muerto => No actúa en la obra.
+fin: Una pregunta que sigue abierta: ¿hay que obedecer una ley injusta?
+* En un teatro griego, ¿dónde se coloca el coro? | En la orquestra => El círculo entre las gradas y la escena. | En la escena => Es de donde salen los actores. | En el koilon => Son las gradas del público.
+ver: graderio koilon las gradas | orquestra ? | escena la escena ^1
+* En una película, un meteorito mata al malo justo a tiempo. ¿Cómo se llama ese final? | Deus ex machina => Una solución caída del cielo. | Catarsis => Es lo que siente el público. | Hybris => Es la desmesura del héroe.
+* Un personaje jura encontrar a un asesino sin saber que es él mismo, y el público lo sabe. ¿Qué es eso? | Ironía trágica => Como en *Edipo rey*. | Comedia nueva => Es un tipo de comedia, el de Menandro. | Un estásimo => Es un canto del coro.
+* Una obra se burla de un político de la ciudad con su nombre real. ¿De quién es? | De Aristófanes => Es la comedia antigua. | De Menandro => Prefiere los líos de familia. | De Esquilo => Escribe tragedias.
+ver: compara filas: De quién se ríe ; Temas | [megaphone] Comedia antigua: del poder ; guerra, política | [house] Comedia nueva: de la vida diaria ; hijos, amores ^0
 
 # grecia | Grecia: historia, mito y legado | Cultura
 idea: Discutían en la plaza, competían desnudos y lo preguntaban todo. Seguimos con lo mismo.
-## Siglos clave
+## Mil quinientos años en una línea
+% tiempo 1600 a. C. [castle] Micenas: palacios y guerreros ; 1100 a. C. [moon] Época oscura: se pierde la escritura ; 776 a. C. [trophy] Época arcaica: polis, colonias, Juegos ; 480 a. C. [landmark] Época clásica: Pericles, teatro, filosofía ; 323 a. C. [globe] Época helenística: tras Alejandro ; 146 a. C. [shield] Manda Roma
+- **Micenas** es el mundo que recuerda la *Ilíada*.
+- Todo se hunde, y durante siglos nadie escribe. ^1
+- En la época **arcaica** nacen las **polis**. ^2
+- La **clásica**, siglo V a. C.: la gran Atenas. ^3
+- Con **Alejandro**, lo griego llega a la India. ^4
 orden: Etapas | Mundo micénico > Época oscura > Época arcaica: nacen las polis > Época clásica: Pericles y el Partenón > Época helenística: de Alejandro a Roma
-## La polis
-**Atenas** inventa la **democracia** (Clístenes, 508 a. C.), pero no votan mujeres, esclavos ni extranjeros (**metecos**). **Esparta** es militar, con dos reyes y un consejo de ancianos. Se unen contra los persas y se destrozan en la **guerra del Peloponeso** (431-404 a. C.).
+## Como ranas alrededor de una charca
+% atlas mundo@48,-8,29,42 | p atenas Atenas & p corinto Corinto & p focea Focea :: Montañas y poca tierra: cada valle, una ciudad | f corinto > siracusa azul & p siracusa Siracusa & f focea > marsella rojo & p marsella Marsella :: Siglos VIII a VI a. C.: salen a fundar otras | f marsella > emporion rojo & p emporion Ampurias & p alejandria Alejandría & p estambul Bizancio :: Hasta Ampurias, en Gerona
+- Grecia no era un país: eran cientos de **polis**, ciudades independientes.
+- Les unían la lengua, los dioses y los Juegos.
+- Si faltaba tierra, un grupo se embarcaba y fundaba una **colonia**. ^1
+- Platón lo decía así: vivimos alrededor del mar como ranas en torno a una charca. ^2
+## Atenas y Esparta
+% compara filas: Quién manda ; Qué aprenden ; Dónde son fuertes | [landmark] Atenas: la asamblea ; hablar, leer, competir ; en el mar | [shield] Esparta: dos reyes y un consejo de ancianos ; resistir y obedecer ; en tierra
+- Las dos hablan griego. No se parecen en nada más.
+- **Atenas**: comercio, teatro y discusión. ^1
+- **Esparta**: a los siete años, los niños se van a vivir al cuartel. ^2
 clasifica: ¿Atenas o Esparta? | Atenas: democracia, teatro, flota ; Esparta: dos reyes, educación militar, infantería
-## Dioses y héroes
+## ¿Quién votaba?
+% puntos 100 | 15 pueden votar: ciudadanos varones y adultos ; 85 quedan fuera: mujeres, menores, esclavos y extranjeros
+- **Clístenes** pone las bases en 508 a. C.; **Pericles** la lleva a su mejor momento.
+- Es **directa**: vas a la asamblea, hablas y votas.
+- Los cargos salen casi todos por **sorteo**.
+- Pero solo contaba una minoría. ^1
+- Los **metecos**, extranjeros libres, pagaban impuestos y no votaban.
+- La proporción es una estimación: no hay censos.
+## Contra el gran rey
+% atlas mundo@42,18,34,34 | z rojo Turquía & f 38.5,31 > 38.15,24 rojo & p 38.15,23.96 Maratón :: 490 a. C.: los persas desembarcan, y pierden | f 40.6,29 > 40.8,23 rojo & f 40.8,23 > 38.9,22.5 rojo & p 38.8,22.54 Termópilas :: 480 a. C.: Leónidas y sus trescientos los frenan unos días | p 37.95,23.5 Salamina :: 480 a. C.: la flota de Atenas los vence en el mar
+- **Persia** era el imperio más grande del mundo.
+- **Maratón**: ganan los atenienses solos. ^1
+- **Termópilas**: los espartanos mueren para ganar tiempo. ^2
+- **Salamina**: Temístocles los atrae a un paso estrecho. ^3
+- Lo contó **Heródoto**.
+## Y luego, entre ellos
+% cadena [ship] Atenas manda en el mar => y cobra a sus aliados > [shield] Esparta se asusta => y empieza la guerra, 431 a. C. > [skull] Una peste mata a Pericles => y a miles de atenienses > [flag] Atenas se rinde => 404 a. C.
+- La **guerra del Peloponeso**: veintisiete años.
+- Atenas trata a sus aliados como súbditos. ^0
+- Dentro de las murallas estalla la peste. ^2
+- Gana Esparta. Pierden todos. ^3
+- Lo contó **Tucídides**.
+## Alejandro llega a la India
+% atlas mundo@46,16,20,80 | p pella Pella :: 336 a. C.: rey de Macedonia con veinte años | f pella > 40.2,27.3 azul & f 40.2,27.3 > alejandria azul & p alejandria Alejandría :: Vence a los persas y funda ciudades con su nombre | f alejandria > 32.54,44.42 azul & p 32.54,44.42 Babilonia | f 32.54,44.42 > 34.5,69.2 rojo & f 34.5,69.2 > 31.5,74 rojo & p 31.5,74 el Punyab :: Sus soldados se niegan a seguir | f 31.5,74 > 32.54,44.42 lila :: Muere en Babilonia en 323 a. C., con treinta y dos años
+- En trece años conquista el imperio persa. ^2
+- Sus generales se reparten las tierras.
+- El griego se convierte en la lengua común, de Egipto a Asia: época **helenística**. ^4
+## Los del Olimpo
+% tabla En Grecia ; En Roma ; Se ocupa de / Zeus ; Júpiter ; el rayo y el cielo / Hera ; Juno ; el matrimonio / Poseidón ; Neptuno ; el mar / Atenea ; Minerva ; la sabiduría / Afrodita ; Venus ; el amor / Ares ; Marte ; la guerra / Hermes ; Mercurio ; los mensajes | fila 1 | fila 3 | fila 4 | fila 5 | fila 6 | fila 7
+- No son ejemplo de nada: se enfadan, engañan y se enamoran.
+- **Zeus** manda, más o menos. ^1
+- **Atenea** nació de su cabeza, ya armada. ^3
+- Los romanos les cambiaron el nombre. Los planetas llevan los de Roma. ^5
 parejas: Griego y romano | Zeus = Júpiter ; Hera = Juno ; Atenea = Minerva ; Afrodita = Venus ; Ares = Marte ; Hermes = Mercurio ; Poseidón = Neptuno
-Mitos que aparecen por todas partes: Prometeo, Pandora, Edipo, Orfeo y Eurídice, Teseo y el Minotauro, los trabajos de Heracles.
-## Lo que nos queda
-Democracia, filosofía, teatro, Juegos Olímpicos (776 a. C.), columnas en los parlamentos y el alfabeto, abuelo del nuestro.
-guia: Un anuncio de zapatillas lleva una pequeña ala.
-paso: ¿A qué dios recuerda? | Hermes => El mensajero, con sandalias aladas. | Ares => Es la guerra. | Hades => Es el inframundo.
-paso: ¿Qué quiere decir la marca? | Velocidad => El mito hace el trabajo sin explicarlo. | Que son caras => No es el símbolo. | Que son griegas => No hace falta.
-fin: A eso se le llama pervivencia: el mito sigue trabajando.
-* ¿Era Atenas una democracia como la nuestra? | No: era directa y dejaba fuera a la mayoría => Solo ciudadanos varones. | Sí, igual => No había partidos ni voto femenino. | Era una monarquía => Fue un régimen de asamblea.
+## Mitos que has visto en un museo
+% galeria venus Afrodita nace del mar ; saturno Crono devora a sus hijos ; hilanderas Aracne reta a Atenea ; dafne Dafne huye de Apolo
+- Un mito explica algo: por qué existe la araña, el laurel o el invierno.
+- **Crono** teme que un hijo lo destrone. ^1
+- **Aracne** teje mejor que la diosa, y acaba convertida en araña. ^2
+- Los pintores europeos los contaron durante siglos. ^3
 ! Contar el mito sin decir qué explica o dónde sigue vivo.
+## Héroes con un problema
+% tabla Héroe ; Qué hace ; Lo decimos así / Heracles ; doce trabajos imposibles ; un esfuerzo *hercúleo* / Teseo ; mata al Minotauro con un hilo ; el *hilo de Ariadna* / Prometeo ; roba el fuego para nosotros ; un avance *prometeico* / Pandora ; abre lo que no debía ; la *caja de Pandora* / Orfeo ; baja a buscar a Eurídice y se gira ; no mires atrás | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+- **Heracles** paga una culpa con doce trabajos. ^1
+- **Teseo** sale del laberinto gracias al hilo de Ariadna. ^2
+- **Prometeo** nos da el fuego, y Zeus lo encadena. ^3
+- **Pandora** suelta todos los males. Dentro queda la esperanza. ^4
+## Un templo para Atenea
+% obra partenon | m 18 28 65 32 azul ocho columnas en la fachada | l 17 30 78 6 rojo arriba, un friso con la procesión de la ciudad | f 12 55 86 13 :: Está en la Acrópolis, la parte alta de Atenas
+- El **Partenón**, siglo V a. C.: lo impulsa **Pericles**.
+- Sus columnas se curvan un poco para que el ojo las vea rectas. ^1
+- Dentro había una Atenea de oro y marfil, de **Fidias**. ^3
+## Lo que nos queda
+% red [landmark] Nos dejaron | [vote] La democracia => y la palabra ; [drama] El teatro => tragedia y comedia ; [brain] La filosofía => preguntar por qué ; [trophy] Los Juegos Olímpicos => desde 776 a. C. ; [type] El alfabeto => el abuelo del nuestro
+- Votar, ir al teatro, competir y discutir. ^3
+- Los **Juegos** detenían las guerras por unos días. ^4
+- Su alfabeto fue el primero con **vocales**. ^5
 > Pregunta breve de cultura o pervivencia, a veces con una imagen.
-? ¿Qué era el ágora? :: La plaza: mercado, política y conversación.
-? ¿Quiénes eran los metecos? :: Extranjeros libres que vivían en Atenas, sin derechos políticos.
+? ¿Qué era una polis en la antigua Grecia? :: Una ciudad independiente, con su territorio, sus leyes y sus dioses.
+? ¿Qué era el ágora de una ciudad griega? :: La plaza: mercado, política y conversación.
+? ¿Quiénes eran los metecos en Atenas? :: Extranjeros libres que vivían en la ciudad, sin derechos políticos.
+? ¿Quiénes podían votar en la democracia ateniense? :: Solo los ciudadanos varones y adultos. Quedaban fuera mujeres, esclavos y metecos.
+? ¿Quiénes se enfrentaron en la guerra del Peloponeso, y quién ganó? :: Atenas y Esparta, con sus aliados (431-404 a. C.). Ganó Esparta.
+? ¿Cuándo empieza y con quién la época helenística? :: Con la muerte de Alejandro Magno, en 323 a. C.
+? ¿Con qué dioses romanos se identifican Zeus, Afrodita y Atenea? :: Con Júpiter, Venus y Minerva.
+? ¿Qué hizo Prometeo en la mitología griega? :: Robó el fuego a los dioses para darlo a los humanos, y Zeus lo castigó.
+guia: El logotipo de unas zapatillas lleva una pequeña ala.
+ver: dib 100 56 | poli azul 20,40 24,26 34,26 44,34 66,36 74,40 74,44 20,44 | poli ambar 26,26 8,14 14,24 4,22 14,31 6,32 20,36 & t 20 8 Hermes, con alas en los pies | t 60 24 rápidas ^0
+paso: ¿A qué dios recuerda? | A Hermes => El mensajero, con sandalias aladas. | A Ares => Es el dios de la guerra. | A Hades => Es el dios de los muertos.
+paso: ¿Qué quiere decir la marca con eso? | Que son rápidas => El mito lo dice sin una sola palabra. | Que son caras => El ala no habla del precio. | Que son griegas => El origen no es lo importante.
+fin: A eso se le llama pervivencia: el mito sigue trabajando.
+* En Atenas ibas tú mismo a la asamblea a votar las leyes. ¿Cómo se llama esa democracia? | Directa => Sin representantes. | Representativa => Es la nuestra: elegimos diputados. | Hereditaria => Eso es propio de una monarquía.
+ver: puntos 100 | 15 ciudadanos varones y adultos ; 85 el resto ^1
+* Alguien abre un correo y desata mil problemas. ¿Qué mito lo resume? | La caja de Pandora => Abre lo que no debía y salen los males. | El hilo de Ariadna => Sirve para salir de un lío. | Los trabajos de Heracles => Son esfuerzos enormes.
+* Una ciudad griega educa a los niños en el cuartel desde los siete años. ¿Cuál es? | Esparta => Toda su vida gira en torno al ejército. | Atenas => Allí aprendían letras, música y gimnasia en casa o con maestros. | Corinto => Destacó por el comercio.
+ver: compara filas: Quién manda ; Dónde son fuertes | [landmark] Atenas: la asamblea ; en el mar | [shield] ¿?: dos reyes ; en tierra ^2
+* ¿Qué guerra cuenta Heródoto? | La de griegos contra persas => Maratón, Termópilas y Salamina. | La de Atenas contra Esparta => La cuenta Tucídides. | La de Alejandro en Asia => Es un siglo posterior a Heródoto.
 `);

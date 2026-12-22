@@ -11,7 +11,7 @@ Cada materia es un personaje de color plano, dibujado en código (`js/piezas.js`
 | Botón | `#1b1b1f` con texto blanco | `#f4f2ec` con texto `#171a36` |
 | Materia | `--k`: su color plano. `--t`: su tinte de fondo | `--k` igual, `--t` `#20244a` |
 
-- **Letras** (OFL, en `fuentes/`): Gabarito 800 en titulares y botones; Instrument Sans en texto. Se cargan en `css/letras.css`.
+- **Letras** (OFL, en `fuentes/`): Gabarito 800 en titulares y botones; Instrument Sans en texto; Inter para el griego. Se cargan en `css/letras.css`.
 - **Tamaños**: titular 40 a 76 px, sección 30, lectura 17 a 21, dato 15.
 - **Espacios** en múltiplos de 4. **Radios**: 14 en controles, 20 y 32 en superficies.
 - **Movimiento**: una curva, `cubic-bezier(.2,.7,.2,1)`, de 0,15 a 0,7 s. Al pulsar, las fichas se hunden 4 px. Con «reducir movimiento» no se anima nada.

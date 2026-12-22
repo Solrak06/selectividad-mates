@@ -1,0 +1,100 @@
+/* Escenas para latín, griego y otras lenguas con terminaciones. Los pasos van separados por « | »; con «:: texto» llevan nota.
+   muda      noctem > nocte :: cae la -m > noche :: -ct- da -ch-      (la palabra cambia letra a letra: lo que cae, en rojo; lo que cambia, en ámbar; lo que entra, en verde)
+   declina   ros | a azul Nominativo: sujeto => *Rosa rubra est*: la rosa es roja | am verde Acusativo: directo => …      (la raíz se queda y la terminación rueda; «consul·em» cambia también la raíz; «-» es sin terminación)
+   version   Agricol·a filiae ros·as dat | 4 rojo verbo: da | 1 azul sujeto: el campesino | 3-4 … | o 3 1 2 4 | = 1 4 3 +a_ella 2
+             (número o grupo de palabras, color, función encima y traducción debajo; «o», las cambia de sitio; «=», pone la traducción en orden y «+» añade una palabra)
+   alfabeto  azul αβεικο texto :: nota | rojo ηνρ      (las 24 letras griegas; un grupo por paso enseña cómo suena)
+   graderio  koilon graderío | orquestra … | altar … | escena … | parodos … | coro … | actores …      (teatro griego visto desde arriba; «escena ?» señala sin nombrar) */
+(function () {
+  'use strict';
+  const { T, C, E, H, parte, lim, mez, OSC, notas, pasos, pasa, pon, TONO, NOTA } = ESC, f1 = x => x.toFixed(1), TAU = Math.PI * 2;
+  const letra = c => OSC.has(c) ? '#fff' : c === C.ca ? C.ti : c === C.ti || c === C.t2 ? C.ca : '#1b1b1f', mix = (c, p) => `color-mix(in srgb,${c} ${p}%,var(--card))`;
+
+  /* ---------- muda: una palabra que cambia letra a letra ---------- */
+  T.muda = (z, s) => {
+    const F = parte(s, ' > ').map(x => parte(x, ' :: ')), W = F.map(x => x[0].trim()), K = W.length, hay = F.some(x => x[1]), Hh = z.H - (hay ? NOTA : 0), VO = 'aeiouáéíóúɛɔyαεηιοωυ', cam = (a, b) => a === b ? 0 : VO.includes(a) === VO.includes(b) ? .9 : 1.3, FI = [];
+    const nueva = (i, c) => { const f = { c: Array(K).fill(null), j: Array(K).fill(0), n: Array(K).fill(1), m: Array(K).fill('') }; f.c[i] = c; FI.push(f); return f; }; let cur = [...W[0]].map(c => nueva(0, c)); const situa = i => cur.forEach((f, j) => { f.j[i] = j; f.n[i] = cur.length; }); situa(0);
+    for (let i = 1; i < K; i++) { // se emparejan las letras de antes con las de ahora gastando lo menos posible
+      const A = cur.map(f => f.c[i - 1]), B = [...W[i]], D = Array.from({ length: A.length + 1 }, (_, a) => Array.from({ length: B.length + 1 }, (_, b) => a && b ? 0 : a + b)); for (let a = 1; a <= A.length; a++) for (let b = 1; b <= B.length; b++) D[a][b] = Math.min(D[a - 1][b - 1] + cam(A[a - 1], B[b - 1]), D[a - 1][b] + 1, D[a][b - 1] + 1);
+      let a = A.length, b = B.length; const ne = []; while (a || b) { if (a && b && Math.abs(D[a][b] - D[a - 1][b - 1] - cam(A[a - 1], B[b - 1])) < 1e-9) { const f = cur[a - 1]; f.c[i] = B[b - 1]; if (A[a - 1] !== B[b - 1]) f.m[i] = 'cambia'; ne.unshift(f); a--; b--; } else if (a && Math.abs(D[a][b] - D[a - 1][b] - 1) < 1e-9) { const f = cur[a - 1]; f.m[i] = 'sale'; f.j[i] = f.j[i - 1]; f.n[i] = f.n[i - 1]; a--; } else { const f = nueva(i, B[b - 1]); f.m[i] = 'entra'; ne.unshift(f); b--; } }
+      cur = ne; situa(i); FI.forEach(f => { if (f.m[i] === 'entra') { f.j[i - 1] = f.j[i]; f.n[i - 1] = f.n[i]; } });
+      z.ms[i] = 1700;
+    }
+    const an = Math.min(118, (z.W - 16) / Math.max(...W.map(w => [...w].length)) - 8), cy = Hh * .56, X = (f, i) => z.W / 2 + (f.j[i] - (f.n[i] - 1) / 2) * (an + 8), hi = z.t(z.W / 2, Math.max(34, Hh * .18), '', { f: 24, b: 600, w: z.W - 20 });
+    z.al(k => { hi.innerHTML = W.slice(0, k + 1).map((w, i) => i === k ? `<strong>${H(w)}</strong>` : `<span class="de">${H(w)} › </span>`).join(''); hi.style.visibility = k ? '' : 'hidden'; });
+    FI.forEach(f => { const e = z.t(0, cy, '', { f: an * .66, b: 700, cl: 'pzl' }); Object.assign(e.style, { width: an + 'px', height: an * 1.16 + 'px', maxWidth: 'none', padding: 0, borderRadius: an * .17 + 'px', display: 'grid', placeItems: 'center' }); f.e = e; });
+    z.cada((k, t) => FI.forEach(f => {
+      const e = f.e, m = k ? f.m[k] : '', c0 = k ? f.c[k - 1] : null, c1 = f.c[k]; if (c1 === null && m !== 'sale') { e.style.visibility = 'hidden'; return; } e.style.visibility = '';
+      const u = k ? E.va(lim((t - 700) / 560)) : 1, x = k && f.n[k - 1] ? mez(X(f, k - 1), X(f, k), m === 'sale' ? 0 : u) : X(f, k); let tr = '', op = 1, tx = c1;
+      if (m === 'sale') { const v = E.va(lim((t - 480) / 620)); tr = `translateY(${f1(v * an * 1.5)}px) rotate(${f1(v * 26)}deg)`; op = 1 - v; tx = c0; } else if (m === 'entra') { const v = lim((t - 900) / 420); tr = `scale(${Math.max(.001, E.pop(v)).toFixed(3)})`; op = v ? 1 : 0; } else if (m === 'cambia') { const v = lim((t - 560) / 520); tr = `scaleY(${Math.max(.03, Math.abs(Math.cos(Math.PI * v))).toFixed(3)})`; if (v < .5) tx = c0; } else if (!k) { const v = lim((t - f.j[0] * 60) / 300); op = v; }
+      if (e.textContent !== tx) e.textContent = tx; e.style.left = f1(x) + 'px'; e.style.transform = tr; e.style.opacity = op;
+    }));
+    z.al(k => FI.forEach(f => { const m = k ? f.m[k] : '', c = m === 'sale' ? C.ro : m === 'entra' ? C.ve : m === 'cambia' ? C.am : ''; f.e.style.background = c; f.e.style.color = c ? letra(c) : ''; }));
+    if (hay) notas(z, F.map(x => x[1])); return K;
+  };
+
+  /* ---------- declina: la raíz se queda y la terminación rueda ---------- */
+  T.declina = (z, s) => {
+    const P = parte(s, ' | '), ra = P.shift().trim(), D = P.map(p => { const [a, f = ''] = parte(p, ' => '), m = a.trim().match(/^(\S+) (\S+) (.*)$/); if (!m) throw new Error('declina: no entiendo «' + p + '»'); const q = m[1].split('·'); return { r: q.length > 1 ? q[0] : ra, d: (q.length > 1 ? q[1] : m[1] === '-' ? '' : m[1]).replace(/_/g, ' '), c: TONO(z, m[2]) || C.am, t: m[3], f }; }), n = D.length, co = z.est || n === 4 ? 2 : Math.min(3, n), fi = Math.ceil(n / co), hc = z.est ? 40 : 46, yl = z.H - fi * hc, f = Math.min(z.est ? 72 : 96, yl * .24), y0 = yl * .25;
+    D.forEach((q, i) => {
+      q.er = z.t(0, y0, q.r, { f, b: 700, cl: 'pzl', w: 1200 }); q.ed = z.t(0, y0, q.d || '∅', { f, b: 700, cl: 'pzl', bg: q.c, c: letra(q.c) }); if (!q.d) q.ed.style.display = 'none'; q.er.style.borderRadius = q.d ? '16px 0 0 16px' : '16px'; q.ed.style.borderRadius = '0 16px 16px 0'; q.ed.style.transition = 'none'; const wr = q.er.offsetWidth, wd = q.ed.offsetWidth; q.xr = (z.W - wr - wd) / 2 + wr / 2; q.xd = (z.W + wr + wd) / 2 - wd / 2; q.igual = i && q.r === D[i - 1].r; z.ms[i] = 900;
+      const [no, fu] = parte(q.t, ': '), a = z.t(z.W / 2, yl * .53, `**${no}**${fu ? ': ' + fu : ''}`, { f: z.est ? 24 : 29, w: z.W - 20 }), b = z.t(z.W / 2, yl * .74, q.f, { f: z.est ? 21 : 25, w: z.W - 24, cl: 'aju' }); z.en(a, i, 320, 'sube', 380, i + 1 < n ? i + 1 : undefined); z.en(b, i, 460, 'sube', 380, i + 1 < n ? i + 1 : undefined);
+      const w = z.W / co, x = w * (i % co) + 6, y = yl + hc * (Math.floor(i / co) + .5), g = z.t(x, y, `<b>${H(q.r)}${q.d ? `<span class="chi" style="background:${q.c};color:${letra(q.c)};padding:.02em .2em;border-radius:5px">${H(q.d)}</span>` : ''}</b> <span class="de">${H(no)}</span>`, { f: z.est ? 17 : 20, al: 'i', crudo: 1, w: w - 8 }); g.style.whiteSpace = 'nowrap'; z.en(g, i, 620, 'sube', 360);
+    });
+    z.cada((k, t) => D.forEach((q, i) => { const u = E.va(lim(t / 460)), v = i === k ? 1 : i === k - 1 ? 0 : -1; if (v < 0) { q.er.style.visibility = q.ed.style.visibility = 'hidden'; return; } q.er.style.visibility = q.ed.style.visibility = '';
+      const o = i === k ? D[k - 1] : D[k], xr = i === k ? k ? mez(o.xr, q.xr, u) : q.xr : mez(q.xr, o.xr, u), xd = i === k ? k ? mez(o.xd, q.xd, u) : q.xd : mez(q.xd, o.xd, u); pon(q.er, xr, y0); pon(q.ed, xd, y0); const s = i === k ? k ? 1 - u : 0 : -u; q.ed.style.transform = `translateY(${f1(s * f * 1.1)}px)`; q.ed.style.opacity = i === k ? k ? u : 1 : 1 - u; const ig = i === k ? q.igual : D[k].igual; q.er.style.opacity = i === k ? k && !ig ? u : 1 : ig ? 0 : 1 - u; }));
+    return n;
+  };
+
+  /* ---------- version: cada palabra con su función, su traducción y, al final, el orden nuevo ---------- */
+  T.version = (z, s) => {
+    const P = pasos(s), [tx, n0] = P.shift(), K = P.length + 1, hay = !!n0 || P.some(p => p[1]), Hh = z.H - (hay ? NOTA : 0), Tk = tx.trim().split(/\s+/), N = Tk.length, G = [], OR = [Tk.map((_, i) => i)]; let FN = null;
+    P.forEach(([o], i0) => { const i = i0 + 1; OR[i] = OR[i0]; z.ms[i] = 900; parte(o, ' & ').forEach((q, j) => { let m; q = q.trim(); if ((m = q.match(/^o ([\d\s]+)$/))) { OR[i] = m[1].trim().split(/\s+/).map(x => x - 1); z.ms[i] = 1200; } else if ((m = q.match(/^= (.*)$/))) { FN = { i, l: m[1].trim().split(/\s+/) }; z.ms[i] = 1600; } else if ((m = q.match(/^([\d,-]+) (\S+) ([^:]*)(?:: (.*))?$/))) { const ix = m[1].split(',').flatMap(x => { const [a, b = a] = x.split('-').map(Number); return Array.from({ length: b - a + 1 }, (_, n) => a + n - 1); }); G.push({ ix, c: TONO(z, m[2]) || C.am, fu: m[3].trim(), gl: (m[4] || '').trim(), i, j }); } else throw new Error('traduce: no entiendo «' + q + '»'); }); });
+    const ma = z.W - 10; let e = 1, L, f, w, X, R, hp, yL, FI, hg, hf, hl; const htm = t => H(t.replace(/_/g, ' ')).replace(/·([^\s,.;:]+)/, '<u class="des">$1</u>'), mide = (t, fs, cl) => { const q = z.t(0, 0, t, { f: fs, b: 700, cl, w: 900, crudo: 1 }), a = [q.offsetWidth, q.offsetHeight]; q.remove(); return a; };
+    for (let v = 0; v < 5; v++) {
+      f = (z.est ? 40 : 56) * e; w = Tk.map(t => mide(htm(t), f, 'tok')[0]); const su = w.reduce((a, b) => a + b, 0); if (su > ma && su < ma * 1.24) { f *= ma / su * .99; w = Tk.map(t => mide(htm(t), f, 'tok')[0]); } hp = f * 1.5; hg = (z.est ? 33 : 41) * Math.max(e, .85); hl = 25;
+      const co = or => { const l = [[]], blo = []; or.forEach((i, n) => { const a = or[n - 1]; if (n && i === a + 1 && G.some(g => g.ix.includes(i) && g.ix.includes(a))) blo[blo.length - 1].push(i); else blo.push([i]); }); let x = 0; blo.forEach(b => { const q = b.reduce((s, i) => s + w[i], 0); if (x && x + q > ma) { l.push([]); x = 0; } b.forEach(i => { if (x + w[i] > ma) { l.push([]); x = 0; } l[l.length - 1].push(i); x += w[i]; }); }); return l; }; L = OR.map(co); X = []; R = []; L.forEach((l, k) => { X[k] = []; R[k] = []; l.forEach((r, n) => { let x = (z.W - r.reduce((a, i) => a + w[i], 0)) / 2; r.forEach(i => { X[k][i] = x + w[i] / 2; R[k][i] = n; x += w[i]; }); }); });
+      const u = K - 1, nl = Math.max(...L.map(l => l.length)); G.forEach(g => { const r = R[u][g.ix[0]], d = g.ix.filter(i => R[u][i] === r).sort((a, b) => X[u][a] - X[u][b]), run = [d[0]]; for (let n = 1; n < d.length; n++) if (Math.abs(X[u][d[n]] - w[d[n]] / 2 - X[u][d[n - 1]] - w[d[n - 1]] / 2) < 2) run.push(d[n]); else break; g.run = run; g.r = r; g.fs = (z.est ? 22 : 27) * Math.max(e, .85); [g.w, g.h] = g.gl ? mide(H(g.gl), g.fs, 'chi') : [0, 0]; [g.wl] = g.fu ? mide(H(g.fu), 18.5, '') : [0]; g.cx = k => (X[k][run[0]] - w[run[0]] / 2 + X[k][run[run.length - 1]] + w[run[run.length - 1]] / 2) / 2; });
+      const niv = (an, k) => { G.forEach((g, n) => { if (!g[an]) { g['l' + an] = -1; return; } const x = lim(g.cx(u), g[an] / 2 + 2, z.W - g[an] / 2 - 2); g['x' + an] = x; let l = 0; while (G.slice(0, n).some(o => o.r === g.r && o['l' + an] === l && Math.abs(o['x' + an] - x) < (o[an] + g[an]) / 2 + 7)) l++; g['l' + an] = l; }); return Array.from({ length: nl }, (_, r) => Math.max(0, ...G.filter(g => g.r === r).map(g => g['l' + an] + 1))); };
+      const aL = niv('wl'), aG = niv('w'); FI = []; if (FN) { const it = FN.l.map(q => { if (q[0] === '+') { const t = q.slice(1).replace(/_/g, ' '); return { t, w: mide(H(t), (z.est ? 22 : 27) * Math.max(e, .85), 'chi')[0] }; } const g = G.find(x => x.ix.includes(q - 1) && x.gl); if (!g) throw new Error('traduce: sin traducción para ' + q); return { g, w: g.w + 3 }; }); let li = [[]], x = 0; it.forEach(q => { if (x + q.w + 7 > ma) { li.push([]); x = 0; } li[li.length - 1].push(q); x += q.w + 7; }); FI = li; } hf = hg + 9;
+      let y = 0; yL = []; for (let r = 0; r < nl; r++) { y += aL[r] * hl + 2; yL[r] = y + hp / 2; y += hp + aG[r] * hg + 8; } const yf = FI.length ? FI.length * hf + 22 : 0; const tot = y + yf; if (tot > Hh && v < 4) { e *= Math.max(.8, Hh / tot * .98); continue; } const d = Math.max(0, (Hh - tot) / (FI.length ? 3 : 2)); yL = yL.map(v => v + d); FI.y = y + d + (FI.length ? Math.max(12, d) : 0) + 8 + hf / 2; break;
+    }
+    const tk = Tk.map((t, i) => { const q = z.t(X[0][i], yL[R[0][i]], htm(t), { f, b: 700, cl: 'tok', w: 900, crudo: 1 }); z.en(q, 0, i * 60, 'ver', 320); return q; });
+    z.cada((k, t) => { if (k && OR[k] !== OR[k - 1]) { const u = E.va(lim(t / 900)); tk.forEach((q, i) => pon(q, mez(X[k - 1][i], X[k][i], u), mez(yL[R[k - 1][i]], yL[R[k][i]], u) - Math.sin(u * Math.PI) * (i % 2 ? 26 : -26))); } else tk.forEach((q, i) => pon(q, X[k][i], yL[R[k][i]])); });
+    z.al(k => tk.forEach((q, i) => { const g = G.filter(x => x.i <= k && x.ix.includes(i)).pop(); q.style.background = g ? g.c : ''; q.style.color = g ? letra(g.c) : ''; }));
+    const pf = new Map(), ins = []; FI.forEach((l, r) => { let x = (z.W - l.reduce((a, q) => a + q.w + 7, -7)) / 2; l.forEach(q => { const p = [x + q.w / 2, FI.y + r * hf]; x += q.w + 7; if (q.g) pf.set(q.g, p); else ins.push([q, p]); }); });
+    const pri = FI.length ? FI[0][0] : null, may = t => t.charAt(0).toUpperCase() + t.slice(1);
+    G.forEach(g => { if (g.fu) { const q = z.t(g.xwl, yL[g.r] - hp / 2 - 12 - g.lwl * hl, g.fu, { f: 18.5, b: 700, w: 400 }); q.style.whiteSpace = 'nowrap'; z.en(q, g.i, 260 + g.j * 240, 'sube', 340); }
+      if (g.run.length > 1) { const a = X[K - 1][g.run[0]] - w[g.run[0]] / 2 + 4, b = X[K - 1][g.run[g.run.length - 1]] + w[g.run[g.run.length - 1]] / 2 - 4; z.en(z.linea(a, yL[g.r] + hp / 2 + 1, b, yL[g.r] + hp / 2 + 1, { c: g.c, g: 5 }), g.i, 160 + g.j * 240, 'traza', 380); }
+      if (g.gl) { const gy = yL[g.r] + hp / 2 + 6 + hg * (g.lw + .5), q = z.t(g.xw, gy, g.gl, { f: g.fs, b: 700, bg: g.c, c: letra(g.c), cl: 'chi', w: 700 }), p = pf.get(g); z.en(q, g.i, 480 + g.j * 240, 'pop', 420); if (p) { const n = [...pf.keys()].indexOf(g); z.cada((k, t) => { const u = k > FN.i ? 1 : k < FN.i ? 0 : E.va(lim((t - n * 110) / 680)); pon(q, mez(g.xw, p[0], u), mez(gy, p[1], u)); }); if (pri.g === g) z.al(k => { q.innerHTML = H(k >= FN.i ? may(g.gl) : g.gl); }); } } });
+    ins.forEach(([q, p], n) => z.en(z.t(p[0], p[1], pri === q ? may(q.t) : q.t, { f: (z.est ? 22 : 27) * Math.max(e, .85), b: 700, bg: C.ca, cl: 'chi', w: 400 }), FN.i, 900 + n * 120, 'pop', 380));
+    if (FI.length) z.en(z.linea(z.W * .06, FI.y - hf / 2 - 9, z.W * .94, FI.y - hf / 2 - 9, { c: C.ln, g: 3 }), FN.i, 0, 'traza', 500);
+    if (hay) notas(z, [n0, ...P.map(p => p[1])]); return K;
+  };
+
+  /* ---------- alfabeto griego ---------- */
+  const ALF = 'Αα alfa a;Ββ beta b;Γγ gamma g;Δδ delta d;Εε épsilon e_breve;Ζζ dseda ds;Ηη eta e_larga;Θθ zeta z;Ιι iota i;Κκ kappa k;Λλ lambda l;Μμ my m;Νν ny n;Ξξ xi x;Οο ómicron o_breve;Ππ pi p;Ρρ rho r;Σσς sigma s;Ττ tau t;Υυ ípsilon ü;Φφ fi f;Χχ ji j;Ψψ psi ps;Ωω omega o_larga'.split(';').map(x => x.split(' ').map(y => y.replace('_', ' ')));
+  T.alfabeto = (z, s) => {
+    const P = pasos(' ' + s).filter(p => p[0].trim()).map(([o, n]) => { const m = o.trim().match(/^(\S+) (\S+)\s*(.*)$/); return m ? { c: TONO(z, m[1]) || C.am, l: m[2], n: n || m[3] } : { l: '', c: C.am, n }; }), K = P.length + 1, co = z.est ? 6 : 8, fi = 24 / co, Hh = z.H - NOTA, w = z.W / co, h = Hh / fi, a = Math.min(w, h * 1.1) - 8;
+    ALF.forEach(([l, no, so], i) => { const x = w * (i % co + .5), y = h * (Math.floor(i / co) + .5), g = P.findIndex(p => p.l.includes(l[1])), c = g < 0 ? '' : P[g].c, e = z.t(x, y, `<b style="font-size:1em">${l[0]}${l.slice(1)}</b><span style="font-size:${z.est ? .47 : .5}em;font-weight:600">${no}</span><span data-s style="font-size:.58em;font-weight:800;min-height:1.2em"></span>`, { f: Math.min(34, a * .36), crudo: 1, bg: C.ca }); Object.assign(e.style, { width: w - 8 + 'px', height: h - 8 + 'px', maxWidth: 'none', borderRadius: '14px', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: '1px', transition: 'background-color .3s,color .3s' }); z.en(e, 0, i * 28, 'pop', 300); const q = e.querySelector('[data-s]'); z.al(k => { const v = g >= 0 && k > g; e.style.background = v ? c : C.ca; e.style.color = v ? letra(c) : ''; q.textContent = v ? so : ''; }); });
+    notas(z, ['', ...P.map(p => p.n)]); return K;
+  };
+
+  /* ---------- graderio: el teatro griego desde arriba ---------- */
+  T.graderio = (z, s) => {
+    const P = pasos(s).map(([o, n]) => { const m = o.trim().match(/^(\S+)\s*(.*)$/); return { q: m[1], t: m[2], n }; }), K = P.length + 1, hay = P.some(p => p.n), Hh = z.H - (hay ? NOTA : 0), R = Math.min(Hh * .535, z.W * .46), cx = z.W / 2, cy = R + 8, i = q => { const n = P.findIndex(p => p.q === q); return n < 0 ? 99 : n + 1; };
+    const G = 200, arco = (r, a, b) => { const p = q => [cx + r * Math.cos(q * Math.PI / 180), cy + r * Math.sin(q * Math.PI / 180)], [x1, y1] = p(a), [x2, y2] = p(b); return `M${f1(x1)},${f1(y1)}A${f1(r)},${f1(r)} 0 1 1 ${f1(x2)},${f1(y2)}`; }, nf = 7, r0 = R * .44, da = (R - r0) / nf, ro = R * .37, gr = [], ys = cy + ro + R * .1, hs = R * .24, ge = z.g();
+    for (let n = 0; n < nf; n++) { const r = r0 + da * (n + .5); gr.push(z.en(z.via(arco(r, 180 - 8, 360 + 8), { c: C.ln, g: da * .8 }, ge), 0, n * 50, 'ver', 300)); }
+    [-150, -120, -90, -60, -30].forEach(a => { const p = r => [cx + r * Math.cos(a * Math.PI / 180), cy + r * Math.sin(a * Math.PI / 180)]; z.linea(...p(r0 - 2), ...p(R + 2), { c: C.me || 'var(--mesa)', g: 6 }); });
+    const or = z.s('circle', { cx, cy, r: ro, fill: C.ca }), es = z.s('rect', { x: cx - R * .62, y: ys, width: R * 1.24, height: hs, rx: 8, fill: C.ln }), al = z.s('circle', { cx, cy, r: R * .055, fill: C.ln });
+    const pinta = (e, at, q, c, b) => z.al(k => { e.style.transition = 'fill .3s,stroke .3s'; e.style[at] = k === i(q) ? c : k > i(q) ? `color-mix(in srgb,${c} 45%,var(--card))` : b; }); gr.forEach(e => { pinta(e, 'stroke', 'koilon', C.az, C.ln); }); pinta(or, 'fill', 'orquestra', C.am, C.ca); pinta(es, 'fill', 'escena', C.ro, C.ln); pinta(al, 'fill', 'altar', C.na, C.ln);
+    // el público va llegando
+    if (i('koilon') < 99) for (let n = 0; n < 96; n++) { const f = n % nf, r = r0 + da * (f + .5), a = (176 + ((n * .61803 + f * .13) % 1) * 188) * Math.PI / 180; z.en(z.s('circle', { cx: cx + r * Math.cos(a), cy: cy + r * Math.sin(a), r: da * .24, fill: [C.am, C.rs, C.lm, C.ca, C.na][n % 5] }), i('koilon'), 200 + n * 12, 'pop', 260); }
+    if (i('parodos') < 99) [-1, 1].forEach(q => z.enf(z.flecha(cx + q * R * 1.04, cy + ro * .78, cx + q * R * .43, cy + ro * .5, { c: C.ve, g: 8 }), i('parodos'), 100, 600));
+    if (i('coro') < 99) { const g = Array.from({ length: 12 }, () => { const e = z.s('circle', { r: R * .035, fill: C.li }); z.en(e, i('coro'), 100, 'pop', 300); return e; }); z.vivo = true; z.cada((k, t) => { if (k < i('coro')) return; const q = performance.now() / 5200; g.forEach((e, n) => { const a = (n / 12 + q) * TAU; e.setAttribute('cx', cx + R * .25 * Math.cos(a)); e.setAttribute('cy', cy + R * .25 * Math.sin(a)); }); }); }
+    if (i('actores') < 99) [-.3, 0, .3].forEach((q, n) => z.en(z.s('circle', { cx: cx + q * R, cy: ys + hs * .5, r: R * .05, fill: [C.am, C.ce, C.rs][n], stroke: C.ti, 'stroke-width': 2.5 }), i('actores'), n * 160, 'pop', 340));
+    const LU = { koilon: [cx, cy - R * .78], orquestra: [cx, cy + ro * .5], altar: [cx, cy - R * .13], escena: [cx, ys + hs + 17], parodos: [cx - R * .82, cy + ro * .78 + 30], coro: [cx, cy - R * .32], actores: [cx + R * .9, ys + hs * .5] };
+    P.forEach((p, n) => { if (!p.t) return; const [x, y] = LU[p.q], e = z.t(x, y, p.t === '?' ? '¿?' : p.t, { f: z.est ? 17 : 21, b: 800, bg: C.ti, c: C.ca, cl: 'chi', w: 420 }), w = e.offsetWidth; pon(e, lim(x, w / 2 + 2, z.W - w / 2 - 2), y); z.en(e, n + 1, 320, 'pop', 380, p.q === 'altar' || p.q === 'coro' ? (n + 2 < K ? n + 2 : undefined) : undefined); });
+    if (hay) notas(z, ['', ...P.map(p => p.n)]); return K;
+  };
+})();
