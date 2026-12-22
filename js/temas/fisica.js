@@ -305,7 +305,7 @@ ej: Un protón entra a $2\cdot10^5$ m/s perpendicular a un campo de 0,1 T. ¿Qu�
 > Clásico: selector de velocidades. Si la carga no se desvía, $qE=qvB$ y por tanto $v=E/B$.
 clasifica: Una carga en un campo… | Eléctrico: nota fuerza aunque esté quieta, puede ganar velocidad ; Magnético: quieta no nota nada, solo cambia de dirección
 guia: Un protón entra a $2\cdot10^6$ m/s perpendicular a un campo de 0,1 T. $m=1{,}67\cdot10^{-27}$ kg y $q=1{,}6\cdot10^{-19}$ C.
-ver: carga + :: $v=2\cdot10^6$ m/s, $B=0{,}1$ T | + :: $qvB=\dfrac{mv^2}{R}$ | + :: $R\approx0{,}21$ m | rapida :: El doble de rápido, el mismo periodo ^0
+ver: carga quieta :: El protón, dentro del campo de 0,1 T | + :: La fuerza apunta siempre al centro | + :: $qvB=\dfrac{mv^2}{R}$ | + :: $R\approx0{,}21$ m | rapida :: El doble de rápido, el mismo periodo ^0
 paso: ¿Qué trayectoria sigue? | Una circunferencia => La fuerza siempre es perpendicular a la velocidad. | Una parábola => Eso pasa en un campo eléctrico uniforme. | Una recta => Haría falta que entrara paralelo al campo.
 paso: ¿Qué ecuación da el radio? | $qvB=\dfrac{mv^2}{R}$ => Fuerza magnética igual a centrípeta. | $qE=\dfrac{mv^2}{R}$ => Aquí no hay campo eléctrico. | $qvB=mg$ => El peso es despreciable.
 paso num: ¿Qué radio sale, en metros? Con dos decimales. | 0,21 | m => $R=\dfrac{mv}{qB}=\dfrac{1{,}67\cdot10^{-27}\cdot2\cdot10^6}{1{,}6\cdot10^{-19}\cdot0{,}1}$.
@@ -494,7 +494,7 @@ ej: Una onda es $y=0{,}05\,\text{sen}(20\pi t-4\pi x)$ en unidades del SI. Halla
 > Te darán la gráfica o la ecuación y habrá que sacar todo lo demás, incluida la diferencia de fase entre dos puntos: $\Delta\varphi=k\,\Delta x$.
 clasifica: Tipos de onda | Mecánicas: sonido, cuerda, sismo ; Electromagnéticas: luz, radio, rayos X
 guia: Una onda viaja por una cuerda: $y=0{,}02\,\operatorname{sen}(4\pi t-2\pi x)$, en unidades del SI.
-ver: formula y=\p1{0{,}02}\,\operatorname{sen}(\p4{4\pi}t\p2{-}\p3{2\pi}x) | la amplitud: 2 cm ; signos opuestos: hacia la derecha ; $k=2\pi$, luego $\lambda=1$ m ; $v=\omega/k=2$ m/s ^1
+ver: formula y=\p1{0{,}02}\,\operatorname{sen}(\p4{4\pi}t\p2{-}\p3{2\pi}x) | la amplitud: 2 cm ; signos opuestos: hacia la derecha ; $k=2\pi$, luego $\lambda=1$ m ; $v=\omega/k=2$ m/s ^0
 paso: ¿Hacia dónde va? | Hacia la derecha => Signos opuestos delante de $t$ y de $x$. | Hacia la izquierda => Sería con el mismo signo. | Se queda en el sitio => Una estacionaria sería un producto.
 paso num: ¿Cuánto mide la longitud de onda? | 1 | m => $k=2\pi/\lambda=2\pi$.
 paso num: ¿A qué velocidad se propaga? | 2 | m/s => $v=\dfrac{\omega}{k}=\dfrac{4\pi}{2\pi}$.
@@ -570,7 +570,7 @@ ej: A 2 m de un altavoz se miden 80 dB. ¿Cuántos se miden a 20 m? || La distan
 > Aparece mucho: dos focos iguales sonando a la vez, o a qué distancia deja de oírse un sonido.
 parejas: Une cada situación con su fenómeno | Oyes a alguien tras la puerta = Difracción ; La sirena cambia de tono al pasar = Doppler ; Auriculares que quitan ruido = Interferencia ; Eco en una montaña = Reflexión
 guia: Una ambulancia emite a 680 Hz y se acerca a 25 m/s. El sonido va a 340 m/s.
-ver: doppler 0,5 :: Delante, las ondas llegan más juntas | 0,5 :: $f'=680\cdot\dfrac{340}{340-25}$ | 0,5 :: Al acercarse, 734 Hz; al alejarse, 633 Hz ^0
+ver: doppler 0,5 :: Mira cómo son las ondas por delante | 0,5 :: Más juntas: más aguda | 0,5 :: $f'=680\cdot\dfrac{340}{340-25}$ | 0,5 :: Al acercarse, 734 Hz; al alejarse, 633 Hz ^0
 paso: ¿Cómo la oirás mientras se acerca? | Más aguda => Las ondas te llegan más juntas. | Más grave => Eso pasa cuando se aleja. | Igual de aguda => Solo si estuviera parada.
 paso: ¿Qué cuenta da la frecuencia que oyes? | $680\cdot\dfrac{340}{340-25}$ => Al restar abajo, el resultado crece. | $680\cdot\dfrac{340}{340+25}$ => Ese signo es para cuando se aleja. | $680\cdot\dfrac{340-25}{340}$ => Está del revés: saldría más grave.
 paso num: ¿Cuántos hercios salen? Redondea al entero. | 734 | Hz => $680\cdot\dfrac{340}{315}$.
@@ -774,7 +774,7 @@ ej: Un metal tiene un trabajo de extracción de 2 eV y se ilumina con luz de 400
 > Una gráfica de energía cinética frente a frecuencia: la pendiente es $h$ y el corte con el eje de frecuencias es $f_0$.
 clasifica: En el efecto fotoeléctrico, ¿qué cambia? | Más intensidad: salen más electrones ; Más frecuencia: salen más rápidos, sube el potencial de frenado
 guia: Luz de 400 nm ilumina sodio, que tiene un trabajo de extracción de 2,3 eV. Usa $hc=1240$ eV·nm.
-ver: barras eV | Trae el fotón 3,1 ; Cuesta salir 2,3 ; *Le sobra 0,8 ^0
+ver: barras eV | Cuesta salir 2,3 ; Trae el fotón 3,1 ; *Le sobra 0,8 ^0
 paso num: ¿Cuánta energía trae cada fotón? | 3,1 | eV => $E=\dfrac{hc}{\lambda}=\dfrac{1240}{400}$.
 paso num: ¿Con qué energía cinética máxima sale el electrón? | 0,8 | eV => $3{,}1-2{,}3$.
 paso: Pones el doble de luz del mismo color. ¿Qué cambia? | Salen más electrones => Hay más fotones, pero cada uno trae lo mismo. | Salen más rápidos => La energía de cada fotón no ha cambiado. | Todo sigue igual => Hay el doble de fotones.

@@ -75,9 +75,10 @@ idea: Las medias bailan menos que los datos: cuanto mayor es la muestra, más qu
 - ¿Es raro que la **media de 25** baje de 492? Mucho: un 2,3 %. ^1
 - La diferencia está en qué desviación usas: 4, no 20. ^2
 guia: Unas bombillas duran de media 1000 horas, con desviación 60 y distribución normal. Coges 36. ¿Qué probabilidad hay de que su media pase de 1015?
-ver: campana 1000 10 | mas 1015 :: La media de 36 bombillas por encima de 1015 | tip 1015 ^0
+ver: formula \sigma_{\bar x}=\dfrac{\p1{\sigma}}{\sqrt{\p2{n}}} | la de una bombilla: 60 ; bombillas que coges: 36 ^1
 paso num: ¿Qué desviación tiene la media de 36 bombillas? | 10 | => $\frac{60}{\sqrt{36}}$.
 paso num: ¿Cuánto vale $z$ para 1015? | 1,5 | => $\frac{1015-1000}{10}$.
+ver: campana 1000 10 | mas 1015 :: La media de 36 bombillas por encima de 1015 | tip 1015 ^0
 paso num: $P(Z\leq1{,}5)=0{,}9332$. ¿Qué probabilidad te piden? | 0,0668 | => $1-0{,}9332$.
 fin: Primero cambia la desviación; después, tipifica como siempre.
 * La muestra pasa de 25 a 100 datos. ¿Qué le ocurre a la desviación de la media? | Se divide entre 2 => $\sqrt4=2$. | Se divide entre 4 => Va con la raíz. | Se queda igual => Depende de $n$.
@@ -126,9 +127,10 @@ idea: No sabes la media exacta, pero sí una red en la que casi seguro está.
 - El error es la **mitad** de la anchura. ^2
 clasifica: ¿Qué le pasa al intervalo? | Se ensancha: más confianza, más desviación ; Se estrecha: una muestra mayor, menos confianza
 guia: Mides a 100 personas y la media es 50. Se sabe que $\sigma=10$. Halla el intervalo del 95 %.
-ver: rango 50 1,96 ^0
+ver: formula E=\p1{z}\cdot\dfrac{\p2{\sigma}}{\sqrt{\p3{n}}} | 1,96 para el 95 % ; desviación: 10 ; personas: 100 ^2
 paso num: ¿Cuánto vale $\frac{\sigma}{\sqrt n}$? | 1 | => $\frac{10}{\sqrt{100}}$.
 paso num: ¿Cuánto vale el error? | 1,96 | => $1{,}96\cdot1$.
+ver: rango 50 1,96 ^0
 paso: ¿Cuál es el intervalo? | $(48{,}04;\;51{,}96)$ => $50\pm1{,}96$. | $(49;\;51)$ => Falta multiplicar por 1,96. | $(50;\;51{,}96)$ => El error va a los dos lados.
 fin: Centro, error y dos cuentas: una suma y una resta.
 * ¿Qué valor se busca en la tabla para una confianza del 95 %? | 0,975 => El 95 % del centro y la cola izquierda. | 0,95 => Ese es para el 90 %. | 0,025 => Es lo que queda en cada cola.
@@ -208,10 +210,11 @@ idea: Lo mismo que con la media, pero contando síes.
 = Tamaño: $n\geq\left(\dfrac{z_{\alpha/2}}{E}\right)^2\hat p(1-\hat p)$
 clasifica: ¿Media o proporción? | Media: gasto en euros, horas de sueño ; Proporción: votará a un partido, tiene mascota
 guia: De 100 personas, 20 tienen perro. Halla el intervalo del 95 %.
-ver: rango 0,2 0,0784 proporción ^0
+ver: puntos 100 | 20 con perro ; 80 sin perro ^1
 paso num: ¿Cuánto vale $\hat p$? | 0,2 | => $\frac{20}{100}$.
 paso num: ¿Cuánto vale $\sqrt{\frac{0{,}2\cdot0{,}8}{100}}$? | 0,04 | => $\sqrt{0{,}0016}$.
 paso num: ¿Cuánto vale el error, con cuatro decimales? | 0,0784 | => $1{,}96\cdot0{,}04$.
+ver: rango 0,2 0,0784 proporción ^0
 fin: $0{,}2\pm0{,}0784$: entre el 12,16 % y el 27,84 %.
 * ¿Por qué se usa $\hat p=0{,}5$ cuando no hay datos? | Porque da el tamaño más grande que podría hacer falta => $\hat p(1-\hat p)$ es máximo ahí. | Porque la mitad de la gente suele decir que sí => No se supone nada de la gente. | Porque así la muestra sale más pequeña => Sale la mayor.
 * En una encuesta, el 30 % dice que sí. ¿Qué número pones dentro de la raíz? | $0{,}3\cdot0{,}7$ => Síes por noes, en tanto por uno. | $30\cdot70$ => Hay que usar decimales. | $0{,}3\cdot0{,}3$ => El segundo es $1-0{,}3$.

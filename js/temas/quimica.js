@@ -1,431 +1,908 @@
 TEMARIO_DE('quimica', String.raw`
 # estructura-atomica | Estructura del átomo | Estructura de la materia
-idea: Los electrones ocupan orbitales con energías fijas, y cuatro números bastan para identificar a cada uno.
-## De Bohr al modelo actual
-Bohr propuso órbitas con energía fija: explica el espectro del hidrógeno, pero no el de los demás átomos. El modelo mecanocuántico habla de **orbitales**, regiones donde es muy probable encontrar al electrón.
-= Energía del fotón emitido: $\Delta E=hf=\dfrac{hc}{\lambda}$
+idea: Los electrones ocupan zonas con energías fijas, y cuatro números bastan para identificar a cada uno.
+## Por qué hubo que cambiar el modelo
+% dib 100 56 | bola n 50 28 5 rojo + & arco 50 28 18 0 360 gris & bola e 68 28 2.6 azul − & gira e 50 28 0.3 :: Rutherford: el electrón gira alrededor del núcleo | ! bola n 50 28 5 rojo + & curva azul 68,28 64,39 52,44 38,38 36,25 45,15 57,18 61,27 55,35 47,33 & curva ambar 71,25 75,21 79,25 83,21 87,25 91,21 & t 82 15 luz :: Pero al girar perdería energía y caería | ! bola n 50 28 5 rojo + & arco 50 28 11 0 360 verde & arco 50 28 18 0 360 verde & arco 50 28 25 0 360 verde & bola e 68 28 2.6 azul − & gira e 50 28 0.3 :: Bohr: solo hay unas órbitas permitidas
+- Rutherford imaginó electrones girando alrededor de un núcleo positivo. ^0
+- Problema: una carga que gira emite luz y pierde energía. Caería al núcleo enseguida. ^1
+- Bohr propuso que solo hay ciertas órbitas permitidas, y que en ellas el electrón no pierde energía. ^2
+## Saltos de nivel
+% bohr en 3 | baja 3 2 | sube 2 4
+- Cada nivel tiene su energía fija. ^0
+- Al **bajar**, el átomo suelta un fotón con la energía justa de la diferencia. ^1
+- Para **subir** necesita absorber un fotón de esa energía exacta. ^2
+= Energía de los niveles del hidrógeno: $E_n=-\dfrac{13{,}6}{n^2}\ \text{eV}$
+= Energía del fotón: $\Delta E=h\nu=\dfrac{hc}{\lambda}$
+## El espectro es la huella del átomo
+% bohr baja 3 2 | baja 4 2 | baja 5 2
+- Cada salto da una raya de un color. ^0
+- Un salto mayor lleva más energía: el color se acerca al violeta. ^1
+- El conjunto de rayas es distinto en cada elemento y sirve para reconocerlo. ^2
+- Si la energía pudiera valer cualquier cosa, veríamos un arcoíris continuo. ^2
 = Fórmula de Rydberg: $\dfrac1\lambda=R_H\left(\dfrac1{n_1^2}-\dfrac1{n_2^2}\right)$
-## Números cuánticos
-| Número | Valores | Qué indica |
-| Principal n | 1, 2, 3… | Tamaño y energía |
-| Secundario l | de 0 a n − 1 | Forma: s, p, d, f |
-| Magnético m | de −l a +l | Orientación |
-| Espín s | +1/2 o −1/2 | Giro del electrón |
-## Configuración electrónica
-1. **Aufbau**: se llenan antes los de menor $n+l$ (a igualdad, el de menor $n$).
-2. **Pauli**: no hay dos electrones con los cuatro números iguales; caben 2 por orbital.
-3. **Hund**: en orbitales de igual energía, primero uno en cada uno con espines paralelos.
-Orden: 1s 2s 2p 3s 3p 4s 3d 4p 5s 4d 5p 6s 4f 5d 6p. Excepciones que caen: Cr ([Ar] 3d⁵ 4s¹) y Cu ([Ar] 3d¹⁰ 4s¹).
+## De la órbita a la nube
+% nube s | p | d
+- El electrón se comporta también como una **onda** (De Broglie), y no se pueden conocer a la vez su posición y su velocidad exactas (Heisenberg). ^0
+- Por eso se habla de **orbital**: la zona donde es muy probable encontrarlo. Donde hay más puntos, más probable. ^0
+- Los orbitales **s** son esferas; los **p** tienen dos lóbulos. ^1
+- Los **d** tienen, casi todos, cuatro lóbulos. ^2
+## Cuatro números para cada electrón
+% tabla Número ; Valores ; Qué dice / Principal $n$ ; 1, 2, 3… ; Tamaño y energía / Secundario $l$ ; De 0 a $n-1$ ; Forma: s, p, d, f / Magnético $m$ ; De $-l$ a $+l$ ; Orientación / Espín $s$ ; +½ o −½ ; Giro del electrón | fila 1 El piso | fila 2 La puerta | fila 3 La habitación | fila 4 La cama
+- Son como una dirección cada vez más precisa. ^0
+- $n$ es el nivel: cuanto mayor, más lejos y más energía. ^0
+- $l$ da la forma: 0 es s, 1 es p, 2 es d y 3 es f. ^1
+- $m$ dice hacia dónde apunta. Con $l=1$ hay tres orbitales p: −1, 0 y 1. ^2
+- $s$ distingue a los dos electrones que comparten orbital. ^3
+## Cuántos caben en cada nivel
+% tabla Nivel ; Orbitales ; Electrones / 1 ; 1s ; 2 / 2 ; 2s y 2p ; 8 / 3 ; 3s, 3p y 3d ; 18 | fila 1 Un orbital, dos electrones | fila 2 Uno s y tres p: cuatro orbitales | fila 3 Se suman cinco d: nueve orbitales
+- En cada orbital caben 2 electrones. ^0
+- En el nivel 2 hay 4 orbitales: 8 electrones. ^1
+- En el nivel 3 hay 9 orbitales: 18 electrones. ^2
+= Electrones que caben en un nivel: $2n^2$
+## Llenar los orbitales
+% config 2 :: Se empieza por el de menor energía | 6 :: Los dos electrones de 2p van a cajas distintas | 7 :: Nitrógeno: tres 2p con un electrón cada uno | 8 :: Oxígeno: el siguiente ya tiene que emparejarse
+- **Aufbau**: se llena antes el de menor energía. Es el de menor $n+l$ y, si empatan, el de menor $n$. ^0
+- **Pauli**: en un orbital caben 2 electrones, con espines opuestos. ^0
+- **Hund**: en orbitales de igual energía, primero uno en cada uno. ^1
+- Cuando ya hay uno en cada caja, se empieza a emparejar. ^3
+- Orden de llenado: 1s 2s 2p 3s 3p 4s 3d 4p 5s 4d 5p 6s 4f 5d 6p. ^3
+- Dos excepciones que caen: Cr, [Ar] 3d⁵ 4s¹, y Cu, [Ar] 3d¹⁰ 4s¹. ^3
+## Al quitar electrones, salen primero los 4s
+% capas_e Fe 2 8 14 2 | carga :: 26 protones y 26 electrones | pierde 2 :: Se van los dos de la capa exterior
+- El hierro neutro es [Ar] 3d⁶ 4s². ^1
+- Los 4s se llenan antes que los 3d, pero están más lejos del núcleo. ^1
+- Por eso, al formar $Fe^{2+}$, se pierden los 4s: queda [Ar] 3d⁶. ^2
 ej: ¿Es posible la combinación (2, 2, 0, +1/2)? || No: si $n=2$, $l$ solo puede valer 0 o 1.
 ! Al formar cationes de metales de transición, quitar antes los electrones 3d que los 4s. Es al revés: salen primero los 4s.
 > Te dan combinaciones de números cuánticos y hay que decir cuáles son posibles, por qué y a qué orbital corresponden.
+clasifica: ¿Son posibles estos números cuánticos (n, l, m, s)? | Sí: (2; 1; 0; +½), (3; 2; −2; −½) ; No: (1; 1; 0; +½), (2; 0; 1; −½), (3; 2; 3; +½)
+parejas: Une cada idea con quien la propuso | Órbitas con energía fija = Bohr ; El electrón también es onda = De Broglie ; Posición y velocidad no se conocen a la vez = Heisenberg ; Núcleo pequeño y positivo = Rutherford
+guia: Un electrón del hidrógeno baja de $n=3$ a $n=2$. ¿Qué luz emite?
+ver: bohr en 3 | en 3 :: Baja de nivel: le sobra energía | en 3 :: Le sobran 1,89 eV | baja 3 2 ^0
+paso: ¿Qué hace el átomo al bajar el electrón? | Emite un fotón => Suelta la energía que le sobra. | Absorbe un fotón => Eso ocurre al subir. | Pierde un electrón => El electrón sigue en el átomo, en otro nivel.
+paso num: ¿Qué energía tiene el fotón, en eV? | 1,89 | eV => $13{,}6\left(\dfrac14-\dfrac19\right)$: la resta de los dos niveles.
+paso num: ¿Qué longitud de onda tiene, si $hc=1240$ eV·nm? | 656 | nm => $\lambda=\dfrac{1240}{1{,}89}$.
+fin: 656 nm: luz roja, la raya más conocida del hidrógeno.
+* ¿Cuál es la configuración de $Fe^{2+}$ ($Z=26$)? | $[Ar]\,3d^6$ => Salen primero los electrones de $4s$. | $[Ar]\,3d^4\,4s^2$ => Los $4s$ se van antes que los $3d$. | $[Ar]\,3d^6\,4s^2$ => Ese es el átomo neutro.
+ver: capas_e Fe 2 8 14 2 | carga | pierde 2 ^1
+* ¿Qué dice el principio de exclusión de Pauli? | Dos electrones no comparten los cuatro números cuánticos => Por eso caben dos por orbital, con espín opuesto. | Los electrones se reparten antes de emparejarse => Esa es la regla de Hund. | Posición y velocidad no se conocen a la vez => Ese es el principio de Heisenberg.
+num: ¿Cuántos electrones sin emparejar tiene el nitrógeno ($Z=7$)? | 3 | => Sus tres electrones 2p van a orbitales distintos.
+ver: config 4 :: Hasta 2s² | 7 :: Los tres 2p, cada uno en su caja ^0
+* ¿Por qué el espectro de un átomo son rayas sueltas? | Porque solo hay ciertos niveles de energía => Cada raya es un salto entre dos niveles. | Porque sus electrones giran muy rápido => La rapidez no explica que falten colores. | Porque emite muy poca luz => Con más luz seguirían siendo rayas.
+ver: bohr baja 3 2 | baja 4 2 | baja 5 2 ^0
 ? ¿Cuántos electrones caben en el nivel n = 3? :: 18, porque caben $2n^2$.
 ? ¿Cuántos orbitales d hay en un nivel? :: Cinco: m va de −2 a +2.
 ? ¿Qué dice el principio de exclusión de Pauli? :: Que en un átomo no puede haber dos electrones con los cuatro números cuánticos iguales.
-## Por qué cambió el modelo
-flujo: Rutherford: electrones girando > deberían perder energía y caer > pero los espectros son **rayas**, no un arcoíris > Bohr: solo hay ciertas energías > De Broglie y Heisenberg: el electrón no es una bolita con trayectoria > orbital: zona de probabilidad
-= Energía en el hidrógeno: $E_n=-\dfrac{13{,}6}{n^2}\ \text{eV}$
-= Energía de un fotón: $\Delta E=h\nu=\dfrac{hc}{\lambda}$
-guia: ¿Qué color emite el hidrógeno cuando el electrón baja de $n=3$ a $n=2$? ($hc=1240$ eV·nm)
-paso: ¿Emite o absorbe? | Emite => Baja de nivel: suelta la energía que le sobra. | Absorbe => Eso es al subir. | Ninguna => Cambia de energía, así que hay fotón.
-paso: ¿Cuánta energía? | $13{,}6\left(\dfrac14-\dfrac19\right)=1{,}89$ eV => Resta de los dos niveles. | $13{,}6\cdot(3-2)=13{,}6$ eV => Los niveles no están igual de separados. | $\dfrac{13{,}6}{9}=1{,}51$ eV => Es la energía del nivel 3.
-paso: ¿Longitud de onda? | $\dfrac{1240}{1{,}89}\approx656$ nm => Rojo: la raya más conocida del hidrógeno. | 2344 nm => Has multiplicado. | 65 nm => Revisa los decimales.
-fin: 656 nm, la raya roja de la serie de Balmer.
-clasifica: ¿Son posibles estos números cuánticos (n, l, m, s)? | Sí: (2; 1; 0; +½), (3; 2; −2; −½) ; No: (1; 1; 0; +½), (2; 0; 1; −½), (3; 2; 3; +½)
-* ¿Cuál es la configuración de $Fe^{2+}$ ($Z=26$)? | $[Ar]\,3d^6$ => Salen primero los electrones de $4s$. | $[Ar]\,3d^4\,4s^2$ => Los $3d$ se quedan. | $[Ar]\,3d^6\,4s^2$ => Ese es el átomo neutro.
-* ¿Qué dice el principio de exclusión de Pauli? | Que no hay dos electrones con los cuatro números cuánticos iguales => Por eso caben dos por orbital, con espín opuesto. | Que los electrones se reparten sin aparear => Esa es la regla de Hund. | Que no se conocen posición y velocidad a la vez => Ese es Heisenberg.
+? ¿Qué dice la regla de Hund? :: Que en orbitales de igual energía los electrones ocupan primero uno cada uno, con espines paralelos.
+? ¿Qué es un orbital atómico? :: La zona alrededor del núcleo donde es muy probable encontrar al electrón.
+? ¿Qué electrones pierde primero el hierro al ionizarse? :: Los dos del orbital 4s; los 3d se quedan.
 
 # tabla-periodica | Propiedades periódicas | Estructura de la materia
 idea: Casi todo se explica con dos cosas: cuántas capas hay y con cuánta fuerza tira el núcleo.
-## Tendencias
-| Propiedad | En un periodo (hacia la derecha) | En un grupo (hacia abajo) |
-| Radio atómico | Disminuye | Aumenta |
-| Energía de ionización | Aumenta | Disminuye |
-| Afinidad electrónica (en valor absoluto) | Aumenta | Disminuye |
-| Electronegatividad | Aumenta | Disminuye |
-## Cómo justificarlo
-En un periodo, los electrones entran en la misma capa pero la **carga nuclear efectiva** crece: el núcleo atrae más y el átomo encoge. En un grupo hay una capa más, los electrones externos están más lejos y apantallados.
-## Radios de iones
-Un catión es **menor** que su átomo; un anión es **mayor**. En iones isoelectrónicos (mismos electrones), a más protones, menor radio: $\text{Mg}^{2+}<\text{Na}^+<\text{F}^-<\text{O}^{2-}$.
+## Cómo está ordenada
+% tp bloques :: Cada bloque dice qué orbital se está llenando | periodo 3 :: Periodo: una fila. Mismo número de capas | grupo 17 :: Grupo: una columna. Mismos electrones en la última capa
+- Los elementos van en orden de protones. ^0
+- El color dice qué orbital se está llenando: s, d o p. ^0
+- Un **periodo** es una fila: todos tienen las mismas capas. ^1
+- Un **grupo** es una columna: todos tienen los mismos electrones de valencia y por eso reaccionan parecido. ^2
+## La idea que lo explica todo
+% dib 100 56 | bola a 26 26 15 suave & bola b 26 26 3.4 rojo +11 & t 26 47 sodio: 186 pm & t 26 53 3 capas :: Sodio: 11 protones | bola c 74 26 8 suave & bola d 74 26 3.4 rojo +17 & t 74 47 cloro: 99 pm & t 74 53 3 capas :: Cloro: las mismas capas y 6 protones más | flecha 59 26 65 26 verde & flecha 89 26 83 26 verde & flecha 74 10 74 17 verde :: Más protones tiran con más fuerza: el átomo encoge
+- El sodio y el cloro están en la misma fila: los dos tienen 3 capas. ^0
+- Pero el cloro tiene más protones en el núcleo. ^1
+- Los electrones externos notan más atracción. A lo que notan se le llama **carga nuclear efectiva**. ^2
+- Resultado: el átomo es más pequeño y le cuesta más soltar electrones. ^2
+## Radio atómico
+% tp radio
+- Hacia **abajo** aumenta: hay una capa más. ^0
+- Hacia la **derecha** disminuye: las mismas capas, con un núcleo que tira más. ^0
+## Energía de ionización
+% dib 100 56 | bola a 32 28 15 suave & bola b 32 28 4 rojo + & bola e 47 28 2.6 azul − :: Átomo en estado gaseoso | flecha 52 28 66 28 ambar energía & mueve e 82 28 :: Hay que aportar energía para arrancarle un electrón | T 32 50 catión :: Queda un ion positivo
+- Es la energía mínima para arrancar un electrón a un átomo gaseoso en su estado fundamental. ^1
+- Si el electrón está cerca y bien sujeto, cuesta más. ^1
+- Por eso **aumenta hacia la derecha** y **disminuye hacia abajo**, justo al revés que el radio. ^2
+## El salto que delata las capas
+% barras kJ/mol | Primer electrón 496 ; *Segundo electrón 4562 ; Tercer electrón 6910
+- Al sodio se le arranca el primero con facilidad: está solo en la tercera capa. ^0
+- El segundo cuesta nueve veces más: habría que romper una capa completa. ^1
+- Un salto así te dice cuántos electrones de valencia tiene un elemento. ^2
+## Los iones cambian de tamaño
+% capas_e Na 2 8 1 | carga :: Los dos con 3 capas | pierde 1 :: El sodio pierde su capa exterior ; el cloro gana un electrón y Cl 2 8 7 | carga | gana 1
+- El sodio pierde el electrón de su última capa y se queda con una menos: el **catión es menor** que su átomo. ^2
+- El cloro gana uno: los electrones se repelen más y el **anión es mayor** que su átomo. ^2
+## Mismos electrones, distinto núcleo
+% dib 100 56 | bola a 14 26 12 rojo $O^{2-}$ & t 14 46 8 protones | bola b 40 26 11.4 naranja $F^-$ & t 40 46 9 protones | bola c 64 26 8.7 ambar $Na^+$ & t 64 46 11 protones | bola d 85 26 6.2 verde $Mg^{2+}$ & t 85 46 12 protones :: Los cuatro tienen 10 electrones
+- Estos cuatro iones tienen 10 electrones: son **isoelectrónicos**. ^0
+- Con más protones, el mismo grupo de electrones queda más apretado. ^2
+- A más protones, menor radio: $\text{Mg}^{2+}<\text{Na}^+<\text{F}^-<\text{O}^{2-}$. ^3
+## Electronegatividad y afinidad electrónica
+% tp en | ea
+- La **electronegatividad** es la fuerza con que un átomo atrae los electrones de un enlace. El máximo es el flúor. ^0
+- La **afinidad electrónica** es la energía que se intercambia cuando un átomo gaseoso capta un electrón. ^1
+- Las dos aumentan hacia la derecha y hacia arriba. Los gases nobles quedan fuera. ^1
+## Una excepción que cae
+% config 7 :: Nitrógeno: los tres 2p con un electrón cada uno | 8 :: Oxígeno: hay una pareja en el mismo orbital
+- El nitrógeno tiene la subcapa 2p a medio llenar, que es muy estable. ^0
+- En el oxígeno, dos electrones comparten orbital y se repelen: uno sale mejor. ^1
+- Por eso la ionización del N es mayor que la del O, aunque esté a su izquierda. ^1
 ej: Ordena por energía de ionización creciente: Na, Mg, K. || K < Na < Mg. K está debajo de Na (una capa más); Mg está a la derecha de Na (mayor carga nuclear efectiva).
 ! Responder solo con la tendencia. Sin la justificación con capas y carga nuclear efectiva no dan los puntos.
 > Identifica elementos por su configuración electrónica y compara dos o tres propiedades.
+orden: De mayor a menor radio | $S^{2-}$ > $Cl^-$ > $Ar$ > $K^+$ > $Ca^{2+}$
+clasifica: ¿Qué pasa hacia la derecha en un periodo? | Aumenta: energía de ionización, electronegatividad, carga nuclear efectiva ; Disminuye: radio atómico, carácter metálico
+guia: Un elemento tiene la configuración $1s^2\,2s^2\,2p^6\,3s^2\,3p^5$.
+ver: tp bloques :: Busca el que acaba en $3p^5$ | marca Cl :: Grupo 17: siete electrones de valencia | marca F Cl :: El flúor, justo encima ^0
+paso: ¿Dónde está en la tabla? | Periodo 3, grupo 17 => El nivel más alto es 3 y tiene 7 electrones de valencia: es el cloro. | Periodo 5, grupo 3 => El periodo lo da el nivel, no el superíndice. | Periodo 3, grupo 5 => Suma también los dos electrones de $3s$.
+paso: ¿Qué ion forma? | $Cl^-$ => Le falta un electrón para la configuración del argón. | $Cl^+$ => Es muy electronegativo: prefiere ganar. | $Cl^{7-}$ => Tiene 7 de valencia, pero solo le falta uno.
+paso: ¿Cómo es su energía de ionización frente a la del flúor? | Menor => Está debajo: su electrón exterior queda más lejos. | Mayor => Tiene más protones, pero también una capa más. | Igual => Comparten grupo, no energía.
+fin: Cloro: periodo 3, grupo 17, y forma $Cl^-$.
+* ¿Por qué la segunda energía de ionización del sodio es enorme? | Porque rompería una capa completa => El $Na^+$ ya tiene la configuración del neón. | Porque el sodio es un átomo grande => Eso explica que la primera sea baja. | Porque el sodio es un no metal => Es un metal alcalino.
+ver: barras kJ/mol | Primer electrón 496 ; *Segundo electrón 4562 ^0
+* ¿Cuál de estos átomos es el más pequeño? | Cloro => Está a la derecha del periodo: 17 protones para las mismas 3 capas. | Sodio => Tiene solo 11 protones: es el mayor de los tres. | Fósforo => Está entre los otros dos.
+ver: tp marca Na P Cl ^0
+* ¿Por qué la ionización del nitrógeno es mayor que la del oxígeno? | Por su subcapa 2p a medio llenar => Es una configuración especialmente estable. | Por su menor tamaño atómico => El oxígeno es algo más pequeño. | Por su mayor número de protones => Tiene 7; el oxígeno, 8.
+ver: config 7 | 8 ^0
 ? ¿Qué es la energía de ionización? :: La energía mínima para arrancar un electrón a un átomo gaseoso en su estado fundamental.
 ? ¿Por qué la segunda energía de ionización del sodio es enorme? :: Porque habría que romper una capa completa, la configuración de gas noble del Na⁺.
-## Una sola idea explica casi todo
-flujo: más protones en el núcleo con las mismas capas (hacia la derecha) > la **carga nuclear efectiva** crece > los electrones están más atraídos > el átomo es más pequeño > cuesta más arrancar un electrón
-Hacia abajo hay más capas: el átomo crece y suelta mejor sus electrones.
-| Propiedad | Hacia la derecha | Hacia abajo |
-| Radio atómico | Disminuye | Aumenta |
-| Energía de ionización | Aumenta | Disminuye |
-| Afinidad electrónica (en valor absoluto) | Aumenta | Disminuye |
-| Electronegatividad | Aumenta | Disminuye |
-Un **catión** es menor que su átomo; un **anión**, mayor. Entre especies con los mismos electrones (**isoelectrónicas**), manda el núcleo: más protones, menos radio.
-orden: De mayor a menor radio | $S^{2-}$ > $Cl^-$ > $Ar$ > $K^+$ > $Ca^{2+}$
-guia: Un elemento tiene configuración $1s^2\,2s^2\,2p^6\,3s^2\,3p^5$.
-paso: ¿Dónde está? | Periodo 3, grupo 17 => $n$ máximo 3 y 7 electrones de valencia: es el cloro. | Periodo 5, grupo 3 => El periodo lo da la capa, no el superíndice. | Periodo 3, grupo 5 => Suma también los de $3s$.
-paso: ¿Qué ion forma? | $Cl^-$ => Le falta uno para la configuración del argón. | $Cl^+$ => Es muy electronegativo. | $Cl^{5+}$ => No pierde cinco electrones.
-paso: Frente al flúor, su primera energía de ionización es… | menor => Está debajo: su electrón está más lejos. | mayor => Tiene más protones, pero también una capa más. | igual => Comparten grupo, no valor.
-fin: Cloro: periodo 3, grupo 17, y forma $Cl^-$.
-* La segunda energía de ionización del sodio es enorme comparada con la primera. ¿Por qué? | Porque ya tiene configuración de gas noble => Arrancar el segundo rompe una capa completa. | Porque el sodio es muy grande => Eso explica que la primera sea baja. | Porque es un no metal => Es un metal alcalino.
-* ¿Por qué la ionización del nitrógeno es mayor que la del oxígeno? | Porque el N tiene $2p^3$ semilleno, especialmente estable => En el O, dos electrones se repelen en el mismo orbital. | Porque el N es más pequeño => El O es algo menor. | Es al revés => Es una excepción conocida a la tendencia.
+? ¿Por qué el radio atómico disminuye hacia la derecha en un periodo? :: Porque hay más protones con las mismas capas: la carga nuclear efectiva crece y el átomo encoge.
+? ¿Qué es mayor, un átomo o su catión? :: El átomo: el catión ha perdido electrones, y a menudo una capa entera.
+? ¿Qué son especies isoelectrónicas? :: Las que tienen el mismo número de electrones. La de más protones es la más pequeña.
+? ¿Qué es la electronegatividad? :: La tendencia de un átomo a atraer los electrones de un enlace.
 
 # enlace | Enlace químico y geometría | Estructura de la materia
 idea: Los pares de electrones se repelen y se colocan lo más lejos posible: de ahí sale la forma de cada molécula.
-## Tipos de enlace
-| Sustancia | Punto de fusión | Conductividad | Ejemplo |
-| Iónica | Alto | Fundida o disuelta | NaCl |
-| Molecular | Bajo | No conduce | CO₂, H₂O |
-| Red covalente | Muy alto | No (salvo el grafito) | Diamante, SiO₂ |
-| Metálica | Variable | Sí, en sólido | Fe, Cu |
-La **energía reticular** de una sal crece con las cargas de los iones y disminuye con su tamaño. Más energía reticular significa mayor punto de fusión y menor solubilidad.
-## Geometría (TRPECV)
-| Pares enlazantes | Pares libres | Geometría | Ejemplo | Hibridación |
-| 2 | 0 | Lineal | BeCl₂, CO₂ | sp |
-| 3 | 0 | Triangular plana | BF₃ | sp² |
-| 4 | 0 | Tetraédrica | CH₄ | sp³ |
-| 3 | 1 | Pirámide trigonal | NH₃ | sp³ |
-| 2 | 2 | Angular | H₂O | sp³ |
-## Polaridad y fuerzas intermoleculares
-Una molécula es polar si sus enlaces lo son **y** los dipolos no se anulan por simetría. Entre moléculas actúan las fuerzas de London (todas), dipolo-dipolo (polares) y puentes de hidrógeno (H unido a F, O o N).
+## Enlace iónico: uno cede y otro gana
+% capas_e Na 2 8 1 | carga :: Al sodio le sobra uno y al cloro le falta uno | pierde 1 :: Pasa un electrón: quedan $Na^+$ y $Cl^-$, que se atraen y Cl 2 8 7 | carga | gana 1
+- Los átomos se unen para quedarse con la última capa completa. ^1
+- Un **metal** cede electrones y un **no metal** los gana. ^2
+- Los iones de signo contrario se atraen: eso es el enlace iónico. ^2
+## Enlace covalente: compartir
+% dib 100 56 | bola a 34 28 13 suave & bola c 66 28 13 suave & bola b 34 28 4 rojo H & bola d 66 28 4 rojo H & bola e 47 28 2.4 azul & bola f 53 28 2.4 azul :: Dos hidrógenos: cada uno con un electrón | mueve a 40 28 & mueve b 40 28 & mueve c 60 28 & mueve d 60 28 & mueve e 50 24 & mueve f 50 32 :: Se acercan y comparten la pareja
+- Dos **no metales** comparten electrones. ^0
+- La pareja compartida atrae a los dos núcleos y los mantiene unidos. ^1
+- Pueden compartir una, dos o tres parejas: enlace sencillo, doble o triple. ^1
+## Estructura de Lewis, paso a paso
+% dib 100 56 | T 50 24 N & T 22 24 H & T 78 24 H & T 50 50 H :: El N pone 5 electrones y cada H, 1: son 8, cuatro pares | linea 27 24 44 24 azul & linea 56 24 73 24 azul & linea 50 31 50 43 azul :: Un par para cada enlace: se gastan 3 | bola p 47 13 1.5 rosa & bola q 53 13 1.5 rosa & t 72 11 par libre :: Sobra un par: se queda en el nitrógeno
+- Cuenta los electrones de valencia de todos los átomos. ^0
+- Une cada átomo al central con un par. ^1
+- Reparte los que quedan hasta que cada átomo tenga 8 (el H, 2). Los que no enlazan son **pares libres**. ^2
+- Si faltan electrones, haz dobles o triples enlaces. ^2
+## Los pares se repelen
+% mol CH4 | ang :: Cuatro pares: lo más separados posible, un tetraedro
+- Todos los pares que rodean al átomo central se repelen. ^0
+- Se colocan lo más lejos posible unos de otros: es el modelo **TRPECV**. ^0
+- Con 4 pares sale un tetraedro, con ángulos de 109,5°. ^1
+## El par libre también empuja
+% mol NH3 | libres | ang
+- El nitrógeno del amoniaco tiene 3 enlaces. ^0
+- Y un par libre, que también ocupa sitio. Son 4 pares en total. ^1
+- El par libre aprieta a los demás: el ángulo baja a 107° y la molécula es una **pirámide trigonal**. ^2
+## Dos pares libres: el agua
+% mol H2O | libres | ang | dip
+- El oxígeno tiene 2 enlaces y 2 pares libres. ^1
+- Los átomos forman un ángulo de 104,5°: molécula **angular**. ^2
+- El oxígeno tira más de los electrones, y los dos tirones suman hacia el mismo lado: el agua es **polar**. ^3
+## Enlaces polares, molécula apolar
+% mol CO2 | ang | dip
+- El oxígeno es más electronegativo que el carbono: cada enlace es polar. ^0
+- Pero la molécula es recta. ^1
+- Los dos tirones son iguales y opuestos: se anulan. El $CO_2$ es **apolar**. ^2
+- Por eso, para decidir la polaridad, hace falta la forma. ^2
+## La tabla que hay que saber
+% tabla Pares ; Libres ; Forma ; Ejemplo ; Hibridación / 2 ; 0 ; Lineal ; $BeCl_2$, $CO_2$ ; $sp$ / 3 ; 0 ; Triangular plana ; $BF_3$ ; $sp^2$ / 3 ; 1 ; Angular ; $SO_2$ ; $sp^2$ / 4 ; 0 ; Tetraédrica ; $CH_4$ ; $sp^3$ / 4 ; 1 ; Pirámide trigonal ; $NH_3$ ; $sp^3$ / 4 ; 2 ; Angular ; $H_2O$ ; $sp^3$ | col 1 Cuenta los pares alrededor del átomo central. Un doble enlace cuenta como uno | col 5 La hibridación sale del número de pares: 2, sp; 3, sp²; 4, sp³
+- Primero cuenta los pares alrededor del átomo central. ^0
+- El total da la **hibridación**: orbitales mezclados que apuntan en esas direcciones. ^1
+- Los pares libres deciden qué forma se ve. ^1
 ej: ¿Por qué el agua hierve a 100 °C y el H₂S a −60 °C, si el azufre es más pesado? || Entre moléculas de agua hay puentes de hidrógeno, mucho más intensos que las fuerzas dipolo-dipolo y de London del H₂S.
 ! Decir que el CO₂ es polar: sus enlaces lo son, pero se anulan por ser lineal.
 ! Explicar un punto de ebullición con los enlaces de dentro de la molécula. Lo que se rompe son las fuerzas **entre** moléculas.
 > Estructura de Lewis, geometría, hibridación y polaridad de dos moléculas. Es la pregunta más repetida.
-? ¿Qué geometría tiene el NH₃? :: Pirámide trigonal, con unos 107°, por el par libre del nitrógeno.
-? ¿Qué condición hace falta para un puente de hidrógeno? :: Un H unido a un átomo pequeño y muy electronegativo: F, O o N.
-guia: Decide la geometría y la polaridad del amoniaco, $NH_3$.
-paso: ¿Cuántos pares de electrones rodean al nitrógeno? | 4: tres enlaces y un par libre => N tiene 5 electrones de valencia y usa 3. | 3 => Falta contar el par sin compartir. | 5 => Son 5 electrones, no 5 pares.
-paso: ¿Qué hibridación y geometría salen? | $sp^3$, pirámide trigonal => Los pares forman un tetraedro; los átomos, una pirámide. | $sp^2$, triangular plana => Eso es el $BF_3$, sin par libre. | $sp^3$, tetraédrica => Es la de los pares, no la de la molécula.
-paso: ¿El ángulo es 109,5°? | Es algo menor, unos 107° => El par libre empuja más. | Sí, exacto => Eso es el metano. | Es de 120° => Corresponde a $sp^2$.
-paso: ¿Es polar? | Sí => Los enlaces N-H no se anulan y el par libre suma. | No, porque es simétrica => El $BF_3$ sí es simétrico. | No tiene enlaces polares => N es más electronegativo que H.
-fin: Pirámide trigonal, 107°, polar y con enlaces de hidrógeno.
-| Pares | Hibridación | Sin pares libres | Con pares libres |
-| 2 | $sp$ | Lineal: $BeCl_2$ | |
-| 3 | $sp^2$ | Triangular plana: $BF_3$ | Angular: $SO_2$ |
-| 4 | $sp^3$ | Tetraédrica: $CH_4$ | Pirámide: $NH_3$; angular: $H_2O$ |
 parejas: Molécula y geometría | $CO_2$ = lineal ; $H_2O$ = angular ; $BF_3$ = triangular plana ; $CCl_4$ = tetraédrica
-* El $CO_2$ tiene enlaces polares. ¿La molécula es polar? | No: es lineal y los dipolos se anulan => La geometría decide. | Sí, porque el O es muy electronegativo => El enlace sí es polar; la molécula, no. | Depende de la temperatura => Es cuestión de forma.
+clasifica: ¿Es polar la molécula? | Polar: $H_2O$, $NH_3$, $HCl$ ; Apolar: $CO_2$, $CH_4$, $BF_3$
+guia: Decide la forma y la polaridad del amoniaco, $NH_3$.
+ver: mol NH3 | libres | libres :: Cuatro pares: tetraedro de pares, pirámide de átomos | ang | dip ^0
+paso: ¿Cuántos pares de electrones rodean al nitrógeno? | 4 => Tres enlaces y un par libre: el N tiene 5 electrones de valencia y usa 3. | 3 => Falta contar el par sin compartir. | 5 => Son 5 electrones, no 5 pares.
+paso: ¿Qué geometría tiene la molécula? | Pirámide trigonal => Los pares forman un tetraedro, pero uno no lleva átomo. | Triangular plana => Eso es el $BF_3$, sin par libre. | Tetraédrica => Es la de los pares, no la de los átomos.
+paso: ¿Cuánto mide el ángulo H−N−H? | 107° => El par libre empuja más y cierra el ángulo. | 109,5° => Eso es el metano, sin pares libres. | 120° => Corresponde a tres pares.
+paso: ¿Cómo es la molécula? | Polar => Los tres tirones suman hacia el nitrógeno. | Apolar => El $BF_3$ sí se anula, porque es plano y simétrico. | Iónica => N y H son no metales: comparten.
+fin: Pirámide trigonal, 107°, $sp^3$ y polar.
+* ¿Por qué es apolar la molécula de $CO_2$? | Porque es lineal y sus dipolos se anulan => La geometría decide. | Porque sus enlaces son apolares => El O es más electronegativo que el C. | Porque tiene enlaces dobles => El número de enlaces no decide la polaridad.
+ver: mol CO2 | dip ^0
+* ¿Qué hibridación tiene el boro en el $BF_3$? | $sp^2$ => Tres pares alrededor del boro. | $sp^3$ => Harían falta cuatro pares. | $sp$ => Sería con dos pares.
+ver: mol BF3 | ang ^0
+* ¿Qué enlace se forma entre un metal y un no metal? | Iónico => El metal cede electrones y el no metal los gana. | Covalente => Se da entre no metales. | Metálico => Se da entre átomos de metal.
+ver: capas_e Na 2 8 1 | carga | pierde 1 y Cl 2 8 7 | carga | gana 1 ^1
+num: ¿Cuántos pares libres tiene el oxígeno en el agua? | 2 | => Tiene 6 electrones de valencia y usa 2 en los enlaces: quedan 4, que son 2 pares.
+ver: mol H2O | libres ^0
+? ¿Qué geometría tiene el NH₃? :: Pirámide trigonal, con unos 107°, por el par libre del nitrógeno.
+? ¿Qué geometría tiene el agua? :: Angular, con 104,5°: el oxígeno tiene dos enlaces y dos pares libres.
+? ¿Qué dos cosas hacen falta para que una molécula sea polar? :: Que tenga enlaces polares y que sus dipolos no se anulen por simetría.
+? ¿Qué hibridación corresponde a cuatro pares de electrones alrededor de un átomo? :: $sp^3$.
+? ¿Qué dice el modelo TRPECV? :: Que los pares de electrones que rodean a un átomo se repelen y se colocan lo más separados posible.
+? ¿Qué es un enlace covalente? :: El que se forma cuando dos no metales comparten uno o varios pares de electrones.
 
 # fuerzas-solidos | Fuerzas intermoleculares y sólidos | Estructura de la materia
-idea: El enlace mantiene unido al átomo con sus vecinos; las fuerzas entre moléculas deciden si algo es gas, líquido o sólido.
-## Cuatro tipos de sustancia
-| Tipo | Qué lo une | Funde | Conduce | Ejemplo |
-| Iónica | Atracción entre iones | Alto | Fundida o disuelta | $NaCl$ |
-| Metálica | Nube de electrones | Variable, suele ser alto | Siempre | $Cu$ |
-| Red covalente | Enlaces covalentes en toda la red | Muy alto | No (salvo grafito) | Diamante, $SiO_2$ |
-| Molecular | Fuerzas intermoleculares | Bajo | No | $H_2O$, $I_2$ |
-La **teoría de bandas** explica los metales: la banda llena y la vacía se tocan. En un **semiconductor** hay un salto pequeño; en un **aislante**, grande.
-## Fuerzas entre moléculas
-orden: De más débil a más fuerte (en moléculas parecidas) | Dispersión (London) > Dipolo-dipolo > Enlace de hidrógeno
-**London** existe siempre y crece con el tamaño. **Dipolo-dipolo**, solo en polares. El **enlace de hidrógeno** exige H unido a **F, O o N**.
-## Energía reticular
-flujo: metal sólido > se sublima > se ioniza > el no metal se disocia > capta electrones > los iones se juntan y sueltan la energía reticular
+idea: El enlace mantiene unidos a los átomos; las fuerzas entre moléculas deciden si algo es gas, líquido o sólido.
+## Sólidos iónicos: duros, pero frágiles
+% solido ionico | golpe | funde
+- Iones positivos y negativos se alternan en una red: cada uno sujeta a sus vecinos. ^0
+- Por eso son duros y funden a temperaturas altas. ^0
+- Con un golpe, una capa se desplaza y quedan enfrentados iones iguales: se repelen y el cristal **se rompe**. ^1
+- En sólido no conducen: los iones están fijos. **Fundidos o disueltos**, sí. ^2
+## Metales: un mar de electrones
+% solido metal | corriente
+- Los átomos sueltan sus electrones externos, que se mueven por todo el sólido. ^0
+- Esos electrones sujetan a los iones positivos, aunque se deslicen: por eso el metal se dobla sin romperse. ^0
+- Y por eso conduce la electricidad y el calor también en sólido. ^1
+## Redes covalentes
+% solido diamante | grafito
+- En el diamante, cada carbono está unido a otros cuatro. Todo el cristal es una red de enlaces fuertes. ^0
+- Funde a temperaturas altísimas y es durísimo. El cuarzo, $SiO_2$, es parecido. ^0
+- El **grafito** es el mismo carbono en capas, unidas entre sí por fuerzas débiles: por eso el lápiz pinta. ^1
+- Entre capa y capa hay electrones libres: el grafito **conduce**. ^1
+## Sustancias moleculares
+% solido molecular | calor
+- Aquí las piezas son moléculas enteras, sujetas por fuerzas débiles. ^0
+- Con poco calor se separan: funden y hierven a temperaturas bajas. ^1
+- Al hervir, cada molécula sigue entera: no se rompe ningún enlace. ^1
+- No conducen: no hay iones ni electrones libres. ^1
+## Tres fuerzas entre moléculas
+% dib 100 56 | bola a 34 10 6 suave δ+ & bola b 46 10 6 suave δ− & bola c 60 10 6 suave δ+ & bola d 72 10 6 suave δ− & t 14 10 London :: Todas las moléculas: dipolos que duran un instante | bola e 34 28 5 naranja H & bola f 43 28 7 verde Cl & bola g 58 28 5 naranja H & bola h 67 28 7 verde Cl & punt 50 28 53 28 tinta & t 14 28 Dipolo-dipolo :: Moléculas polares: el lado + de una atrae al − de otra | bola i 34 46 7 rojo O & bola j 43 46 4 papel H & punt 47.5 46 58 46 azul & bola k 66 46 7 rojo O & bola l 75 46 4 papel H & t 14 46 De hidrógeno :: H unido a F, O o N: la más fuerte de las tres
+- **London** existe siempre. Crece con el tamaño de la molécula, porque tiene más electrones. ^0
+- **Dipolo-dipolo**: solo entre moléculas polares. ^1
+- **Enlace de hidrógeno**: hace falta un H unido a **F, O o N**, átomos pequeños y muy electronegativos. ^2
+## La sorpresa del agua
+% escala -80 120 °C | -60 $H_2S$ ; -41 $H_2Se$ ; -2 $H_2Te$ ; 100 $H_2O$
+- En las tres primeras, a mayor tamaño, más fuerzas de London y mayor punto de ebullición. ^2
+- El agua es la más pequeña y debería hervir la primera. ^2
+- Pero tiene enlaces de hidrógeno: hierve a 100 °C. ^3
+## Energía reticular y ciclo de Born-Haber
+% dib 100 56 | linea 6 33 28 33 tinta & t 17 37.5 Na(s) + ½ Cl₂ :: Se parte de los elementos | flecha 32 33 32 6 rojo & t 45 19 +725 & linea 34 6 58 6 tinta & t 46 2.5 iones Na⁺ y Cl :: Sublimar, ionizar y romper el Cl₂ cuesta energía | flecha 62 6 62 14 verde & t 69 10 −349 & linea 64 14 84 14 tinta & t 74 18 Na⁺ y Cl⁻ :: El cloro capta el electrón | flecha 88 14 88 48 verde & t 80 31 U = −787 & linea 34 48 92 48 tinta & t 52 44.5 NaCl(s) :: Los iones se juntan: se suelta la energía reticular | flecha 17 41 17 48 azul & linea 6 48 34 48 tinta & t 17 52.5 −411 :: La suma de todo es la entalpía de formación (kJ/mol)
+- La **energía reticular** $U$ se libera cuando los iones gaseosos se juntan para formar el cristal. ^3
+- No se mide directamente: se calcula con un ciclo que lleva al mismo sitio por dos caminos. ^4
+- Es mayor con iones **pequeños y muy cargados**: el $MgO$ funde a mucha más temperatura que el $NaCl$. ^4
 = Ciclo de Born-Haber: $\Delta H_f=\Delta H_{sub}+EI+\frac12\Delta H_{dis}+AE+U$
-La red es más fuerte con iones **pequeños y muy cargados**: $MgO$ funde a mucha más temperatura que $NaCl$.
-guia: Ordena los puntos de ebullición de $H_2O$, $H_2S$ y $H_2Se$.
-paso: ¿Cuál tiene enlace de hidrógeno? | Solo $H_2O$ => El O es pequeño y muy electronegativo. | Los tres, porque llevan H => Hace falta F, O o N. | Ninguno => El agua es el caso clásico.
-paso: Entre $H_2S$ y $H_2Se$, ¿cuál hierve antes? | $H_2S$ => Es menor: fuerzas de London más débiles. | $H_2Se$ => Tiene más electrones, así que más London. | Los dos igual => Cambia el tamaño.
-fin: $H_2S<H_2Se<H_2O$: el agua rompe la tendencia gracias al enlace de hidrógeno.
-* Al hervir agua, ¿qué se rompe? | Las fuerzas entre moléculas => El vapor sigue siendo $H_2O$. | Los enlaces O-H => Eso sería descomponerla. | Los átomos => Haría falta energía nuclear.
-* ¿Por qué el diamante es duro y el grafito no? | En el diamante la red es en tres dimensiones; el grafito tiene capas unidas por fuerzas débiles => El mismo carbono, distinta estructura. | Porque el diamante tiene otro elemento => Los dos son carbono puro. | Porque el grafito es metálico => Conduce, pero sus enlaces son covalentes.
+## Conductores, semiconductores y aislantes
+% dib 100 56 | caja a 18 38 20 14 k llena & caja b 18 24.5 20 13 papel vacía & t 18 51 metal :: Las bandas se tocan: los electrones pasan sin esfuerzo | caja c 50 40 20 12 k llena & caja d 50 20 20 12 papel vacía & t 50 51 semiconductor & flecha 50 33 50 27 naranja :: Un salto pequeño: con un poco de energía, pasan | caja e 82 40 20 12 k llena & caja f 82 9 20 12 papel vacía & t 82 51 aislante & cota 82 33 82 16 gris :: Un salto demasiado grande
+- En un sólido, los niveles de energía se juntan en **bandas**. ^0
+- Para conducir, los electrones tienen que llegar a la banda vacía. ^0
+- En un semiconductor, como el silicio, basta calor o luz para que salten. ^1
+- En un aislante el salto es demasiado grande. ^2
+ej: Ordena por punto de fusión: $NaCl$, $MgO$, $I_2$. || $I_2<NaCl<MgO$. El yodo es molecular: solo hay que vencer fuerzas de London. Los otros dos son iónicos, y el $MgO$ tiene iones con carga 2 y más pequeños, así que su energía reticular es mayor.
 ! Decir que el $NaCl$ sólido conduce: sus iones están fijos.
 ! Llamar «enlace» roto a lo que solo es una fuerza intermolecular.
 > Pregunta casi fija: comparar puntos de fusión o ebullición y justificar por el tipo de fuerza.
+clasifica: ¿Qué tipo de sólido es? | Iónico: $NaCl$, $CaF_2$ ; Metálico: Fe, Cu ; Red covalente: diamante, $SiO_2$ ; Molecular: $I_2$, hielo
+orden: De más débil a más fuerte (en moléculas parecidas) | Dispersión (London) > Dipolo-dipolo > Enlace de hidrógeno
+guia: Ordena los puntos de ebullición de $H_2O$, $H_2S$ y $H_2Se$.
+ver: dib 100 56 | bola a 18 24 7 rojo H₂O & bola b 48 24 9.5 ambar H₂S & bola c 80 24 12 naranja H₂Se :: Cuanto mayor, más electrones | t 18 42 enlace de hidrógeno | t 48 42 hierve a −60 °C & t 80 42 hierve a −41 °C & t 18 48 hierve a 100 °C ^0
+paso: ¿Cuál de las tres tiene enlace de hidrógeno? | $H_2O$ => El O es pequeño y muy electronegativo. | $H_2S$ => El azufre no es bastante electronegativo. | $H_2Se$ => Hace falta F, O o N.
+paso: Entre $H_2S$ y $H_2Se$, ¿cuál hierve antes? | $H_2S$ => Es menor: tiene menos electrones y fuerzas de London más débiles. | $H_2Se$ => Tiene más electrones, así que más fuerza de London. | Las dos a la vez => Cambia el tamaño, y con él la fuerza.
+fin: $H_2S<H_2Se<H_2O$: el agua rompe la tendencia gracias al enlace de hidrógeno.
+* Al hervir agua, ¿qué se rompe? | Las fuerzas entre moléculas => El vapor sigue siendo $H_2O$. | Los enlaces entre O y H => Eso sería descomponerla. | Los núcleos de los átomos => Eso solo ocurre en reacciones nucleares.
+ver: solido molecular | calor ^0
+* ¿Por qué se rompe un cristal de sal al golpearlo? | Porque quedan enfrentados iones iguales => Se repelen y las capas se separan. | Porque sus enlaces son muy débiles => Son fuertes: por eso es duro. | Porque sus electrones se escapan => En la sal los electrones están en cada ion.
+ver: solido ionico | golpe ^0
+* ¿Qué sustancia conduce la electricidad en sólido? | Cobre => Sus electrones se mueven por todo el metal. | Sal común => En sólido los iones están fijos. | Diamante => Todos sus electrones están en enlaces.
+ver: solido metal | corriente ^0
+* ¿Qué sal tiene mayor energía reticular? | $MgO$ => Iones pequeños y con carga 2. | $NaCl$ => Carga 1 en los dos iones. | $KBr$ => Carga 1 y además iones grandes.
 ? ¿Qué sustancias forman enlace de hidrógeno? :: Las que tienen H unido a F, O o N.
-? ¿Qué hace mayor la energía reticular? :: Más carga y menos radio en los iones.
+? ¿Qué hace mayor la energía reticular de una sal? :: Más carga y menos radio en los iones.
+? ¿Por qué los metales conducen la electricidad? :: Porque sus electrones externos se mueven con libertad por todo el sólido.
+? ¿Por qué el diamante es duro y el grafito blando, si los dos son carbono? :: En el diamante hay una red de enlaces en las tres direcciones; el grafito son capas unidas por fuerzas débiles.
+? ¿Cuándo conduce la electricidad una sal iónica? :: Fundida o disuelta en agua, porque entonces los iones pueden moverse.
+? ¿Entre qué moléculas actúan las fuerzas de London? :: Entre todas, y crecen con el número de electrones.
 
 # termoquimica | Termoquímica y espontaneidad | Reacciones químicas
 idea: Una reacción ocurre sola si le conviene en energía, en desorden o en el balance de los dos.
 ## Calor y trabajo
+% dib 100 56 | linea 32 4 32 46 tinta & linea 68 4 68 46 tinta & linea 32 46 68 46 tinta & caja p 50 30 35 4 gris & bola a 39 40 1.8 azul & bola b 47 37 1.8 azul & bola c 55 41 1.8 azul & bola d 62 37 1.8 azul :: Un gas encerrado por un émbolo | flecha 50 55 50 48 rojo & t 63 52.5 calor que entra :: Le das calor: el gas gana energía | mueve p 50 14 & mueve a 39 30 & mueve b 47 38 & mueve c 55 25 & mueve d 62 33 & flecha 76 30 76 14 verde trabajo :: El gas empuja el émbolo: hace trabajo y gasta parte
+- La **energía interna** ($U$) es toda la energía que guardan las partículas. ^0
+- Si entra calor, sube. ^1
+- Si el gas se expande, hace trabajo y gasta parte de esa energía. ^2
+- Lo que entra en el sistema es positivo; lo que sale, negativo. ^2
 = Primer principio: $\Delta U=q+w$
-= Entalpía de reacción: $\Delta H=\sum n\,\Delta H_f(\text{productos})-\sum n\,\Delta H_f(\text{reactivos})$
+## Reacción exotérmica
+% perfil -90 60 | dh
+- Los productos tienen menos energía que los reactivos. ^0
+- La diferencia sale en forma de calor: $\Delta H<0$. Es lo que pasa en una combustión. ^1
+## Reacción endotérmica
+% perfil 40 90 | dh
+- Los productos tienen más energía que los reactivos. ^0
+- Hay que aportar calor: $\Delta H>0$. Así ocurre al descomponer la caliza en un horno. ^1
+## De dónde sale ese calor
+% barras kJ | Romper los enlaces de $CH_4+2O_2$ 2648 ; *Formar los de $CO_2+2H_2O$ 3450
+- **Romper** enlaces cuesta energía. ^0
+- **Formar** enlaces la suelta. ^1
+- En la combustión del metano se suelta más de lo que se gasta: $2648-3450=-802$ kJ. ^1
 = Con energías de enlace: $\Delta H=\sum E(\text{rotos})-\sum E(\text{formados})$
-**Exotérmica**: $\Delta H<0$, suelta calor. **Endotérmica**: $\Delta H>0$. La entalpía de formación de un **elemento** en su estado estándar es cero.
-**Ley de Hess**: la entalpía solo depende del principio y del final. Puedes sumar, invertir (cambia el signo) o multiplicar reacciones.
-guia: Entalpía de combustión del metano: $CH_4+2\,O_2\rightarrow CO_2+2\,H_2O(l)$. $\Delta H_f$ en kJ/mol: $CH_4$ −74,8; $CO_2$ −393,5; $H_2O$ −285,8.
-paso: ¿Qué vale la del $O_2$? | 0 => Es un elemento en su forma más estable. | −285,8 => Esa es la del agua. | No se puede saber => Por definición es cero.
-paso: ¿Suma de los productos? | $-393{,}5+2(-285{,}8)=-965{,}1$ kJ => No olvides el coeficiente 2. | $-679{,}3$ kJ => Falta un mol de agua. | $+965{,}1$ kJ => Cuidado con los signos.
-paso: ¿Y $\Delta H$? | $-965{,}1-(-74{,}8)=-890{,}3$ kJ => Restar un negativo es sumar. | $-1039{,}9$ kJ => Has sumado el metano en vez de restarlo. | $+890{,}3$ kJ => Una combustión siempre desprende calor.
-fin: Se liberan 890,3 kJ por cada mol de metano.
+## Ley de Hess: da igual el camino
+% dib 100 56 | linea 14 7 86 7 tinta & t 50 3 C + O₂ & linea 14 49 86 49 tinta & t 50 53 CO₂ & flecha 22 8 22 48 rojo & t 33 28 −393,5 kJ :: Camino directo | linea 52 19 86 19 tinta & t 60 15.5 CO + ½ O₂ & flecha 76 8 76 18 azul & t 87 13 −110,5 :: Otro camino: primero a CO | flecha 76 20 76 48 azul & t 87 34 −283,0 :: Y después a CO₂ | T 58 34 suman lo mismo :: $-110{,}5-283{,}0=-393{,}5$
+- La entalpía solo depende del principio y del final. ^0
+- Puedes ir por un camino con etapas. ^1
+- La suma de las etapas da lo mismo que el camino directo. ^3
+- Por eso puedes sumar reacciones, darles la vuelta (cambia el signo) o multiplicarlas. ^3
+## Con entalpías de formación
+% dib 100 56 | linea 8 8 92 8 tinta & t 28 4.5 elementos: 0 kJ :: Los elementos en su forma más estable valen cero | linea 8 15 44 15 tinta & t 24 19 CH₄ + 2 O₂: −74,8 :: Los reactivos están a −74,8 | linea 50 49 92 49 tinta & t 72 53 CO₂ + 2 H₂O: −965,1 :: Los productos están a −965,1 | punt 44 15 72 15 gris & flecha 68 16 68 48 rojo & t 82 32 −890,3 kJ :: Productos menos reactivos
+- La **entalpía de formación** es el calor al formar 1 mol de compuesto a partir de sus elementos en su estado más estable. ^1
+- La de un elemento en ese estado es **cero** por definición. ^0
+- $\Delta H$ es la distancia entre productos y reactivos. ^3
+= Entalpía de reacción: $\Delta H=\sum n\,\Delta H_f(\text{productos})-\sum n\,\Delta H_f(\text{reactivos})$
+## Entropía: la medida del desorden
+% dib 100 56 | caja s 18 28 26 36 papel & bola a 11 30 2.6 azul & bola b 18 30 2.6 azul & bola c 25 30 2.6 azul & bola d 11 38 2.6 azul & bola e 18 38 2.6 azul & bola f 25 38 2.6 azul & t 18 51 sólido :: Ordenado: poca entropía | caja l 50 28 26 36 papel & bola g 41 34 2.6 cian & bola h 49 31 2.6 cian & bola i 58 35 2.6 cian & bola j 43 41 2.6 cian & bola k2 51 39 2.6 cian & bola m 59 42 2.6 cian & t 50 51 líquido & vibra g 1.5 1 & vibra i 1 1.5 & vibra j 1.2 1 & vibra m 1 1.4 :: Más desorden | caja v 82 28 26 36 papel & bola n 74 18 2.6 naranja & bola o 88 17 2.6 naranja & bola p 80 26 2.6 naranja & bola q 90 32 2.6 naranja & bola r 73 37 2.6 naranja & bola u 84 42 2.6 naranja & t 82 51 gas & vibra n 2 4 & vibra o 4 2 & vibra p 5 3 & vibra q 2 5 & vibra r 2 4 & vibra u 5 2 :: Máximo desorden
+- La **entropía** ($S$) mide el desorden. ^0
+- Aumenta al pasar de sólido a líquido. ^1
+- Y mucho más al pasar a gas, o si la reacción produce más moles de gas. ^2
 ## ¿Ocurrirá sola?
-La **entropía** ($S$) mide el desorden: aumenta de sólido a líquido y a gas, y si aparecen más moles de gas.
+% formula \p1{\Delta G}=\p2{\Delta H}-\p3{T}\,\p4{\Delta S} | si sale negativo, ocurre sola ; el calor: ayuda si se suelta ; temperatura, en kelvin ; el desorden: ayuda si aumenta
+- La **energía de Gibbs** junta las dos cosas. ^0
+- Soltar calor ayuda. ^1
+- Aumentar el desorden también, y pesa más cuanto más caliente está. ^3
+- **Espontánea** quiere decir que puede ocurrir sin aportar energía de forma continua, no que sea rápida. ^3
 = Energía de Gibbs: $\Delta G=\Delta H-T\Delta S$
-| $\Delta H$ | $\Delta S$ | ¿Espontánea ($\Delta G<0$)? |
-| − | + | Siempre |
-| + | − | Nunca |
-| − | − | A temperatura baja |
-| + | + | A temperatura alta |
-* Para $N_2+3H_2\rightarrow2NH_3$, $\Delta H=-92{,}2$ kJ y $\Delta S=-198{,}7$ J/K. ¿Hasta qué temperatura es espontánea? | Hasta unos 464 K => $T=\Delta H/\Delta S=92\,200/198{,}7$. | Hasta 0,46 K => Los dos en la misma unidad: kJ y J no se mezclan. | A cualquiera => $\Delta S$ es negativa: al calentar deja de serlo.
-* Que una reacción sea espontánea quiere decir que… | puede ocurrir sin aportar energía de forma continua => No dice nada de la velocidad. | es muy rápida => El diamante pasa a grafito espontáneamente… en millones de años. | desprende calor => Las hay endotérmicas, como disolver algunas sales.
+## Los cuatro casos
+% tabla $\Delta H$ ; $\Delta S$ ; ¿Espontánea? / − ; + ; Siempre / + ; − ; Nunca / − ; − ; A temperatura baja / + ; + ; A temperatura alta | fila 1 Todo a favor | fila 2 Todo en contra | fila 3 El calor ayuda; el desorden estorba, y más al calentar | fila 4 Hay que calentar para que gane el desorden
+- Si los dos ayudan, ocurre a cualquier temperatura. ^0
+- Si ninguno ayuda, a ninguna. ^1
+- Si se contradicen, decide la temperatura. El límite está donde $\Delta G=0$, en $T=\dfrac{\Delta H}{\Delta S}$. ^2
+ej: Calcula $\Delta H$ de $H_2+Cl_2\rightarrow2\,HCl$ con las energías de enlace (kJ/mol): H−H 436, Cl−Cl 243, H−Cl 432. || Se rompen $436+243=679$ kJ y se forman $2\cdot432=864$ kJ. $\Delta H=679-864=-185$ kJ: exotérmica.
 ! Mezclar kJ (entalpía) con J/K (entropía).
-! Restar los enlaces al revés: rotos menos formados.
+! Restar los enlaces al revés: son rotos menos formados.
 > Problema típico: Hess o entalpías de formación, y cuestión de espontaneidad según la temperatura.
+clasifica: ¿Qué pasa con la entropía? | Aumenta: evaporar agua, disolver sal, sublimar yodo ; Disminuye: congelar agua, condensar vapor, $N_2+3H_2\rightarrow2NH_3$
+guia: Calcula el calor de combustión del metano: $CH_4+2\,O_2\rightarrow CO_2+2\,H_2O(l)$. Entalpías de formación en kJ/mol: $CH_4$ −74,8; $CO_2$ −393,5; $H_2O$ −285,8.
+ver: dib 100 56 | linea 8 8 92 8 tinta & t 28 4.5 elementos: 0 kJ | t 74 12 O₂: 0 kJ | linea 50 49 92 49 tinta & t 72 53 productos: −965,1 | linea 8 15 44 15 tinta & t 24 19 reactivos: −74,8 & flecha 68 16 68 48 rojo & t 82 32 −890,3 kJ ^0
+paso num: ¿Qué entalpía de formación tiene el $O_2$? | 0 | kJ/mol => Es un elemento en su forma más estable.
+paso num: ¿Cuánto suman los productos? | -965,1 | kJ => $-393{,}5+2\cdot(-285{,}8)$: hay 2 moles de agua.
+paso num: ¿Cuánto vale $\Delta H$? | -890,3 | kJ => $-965{,}1-(-74{,}8)$: restar un negativo es sumar.
+fin: Se liberan 890,3 kJ por cada mol de metano.
+num: Para $N_2+3H_2\rightarrow2NH_3$, $\Delta H=-92{,}2$ kJ y $\Delta S=-198{,}7$ J/K. ¿Hasta qué temperatura es espontánea? | 464 | K => $T=\dfrac{92\,200}{198{,}7}$, con las dos en julios.
+ver: graf 0 800 -100 80 | f -92.2+0.1987*x :: $\Delta G$ sube con la temperatura | p 464 aquí $\Delta G=0$ ^0
+* ¿Qué significa que una reacción sea espontánea? | Que puede ocurrir sin aporte continuo de energía => No dice nada de la velocidad. | Que ocurre en muy poco tiempo una vez empieza => El diamante pasa a grafito de forma espontánea, pero en millones de años. | Que siempre desprende calor => Las hay endotérmicas, como disolver algunas sales.
+* ¿Cuándo es espontánea una reacción con $\Delta H>0$ y $\Delta S>0$? | A temperatura alta => El término $T\Delta S$ crece hasta superar a $\Delta H$. | A temperatura baja => Entonces gana $\Delta H$, que está en contra. | A cualquier temperatura => Haría falta que los dos ayudaran.
+* ¿Qué signo tiene $\Delta H$ en una combustión? | Negativo => Se desprende calor: es exotérmica. | Positivo => Sería endotérmica: habría que aportar calor. | Cero => Solo si no hubiera intercambio de calor.
+ver: perfil -90 60 | dh ^0
 ? ¿Qué es la entalpía de formación? :: El calor al formar 1 mol de compuesto a partir de sus elementos en su estado más estable.
 ? ¿Cuándo aumenta la entropía? :: Al pasar a gas, al disolver un sólido o al aumentar los moles de gas.
+? ¿Qué dice la ley de Hess? :: Que la entalpía de una reacción es la misma se haga en una etapa o en varias.
+? ¿Qué signo de $\Delta G$ indica que una reacción es espontánea? :: Negativo.
+? ¿Cómo se calcula $\Delta H$ con energías de enlace? :: Enlaces rotos menos enlaces formados.
+? ¿Qué entalpía de formación tiene un elemento en su estado estándar? :: Cero, por definición.
 
 # cinetica | Cinética química | Reacciones químicas
 idea: Para reaccionar, las moléculas tienen que chocar con energía suficiente y bien orientadas.
-## Velocidad y orden
+## Reaccionar es chocar
+% gas 10 1 :: Pocas partículas y lentas: pocos choques fuertes | 10 2,2 :: Más temperatura: van más rápido y chocan con más fuerza | 24 1 :: Más concentración: hay más con quien chocar
+- Para que dos moléculas reaccionen tienen que chocar. ^0
+- No vale cualquier choque: hace falta **energía suficiente** y buena **orientación**. Los que se marcan en rojo son los fuertes. ^0
+- Con más temperatura, más choques fuertes. ^1
+- Con más concentración, más choques. ^2
+## La barrera
+% perfil -60 80 | ea
+- Entre reactivos y productos hay una cuesta. ^0
+- Arriba está el **complejo activado**: los enlaces viejos a medio romper y los nuevos a medio formar. ^0
+- La altura desde los reactivos es la **energía de activación** ($E_a$). ^1
+- Cuanto más alta, menos moléculas la superan y más lenta es la reacción. ^1
+## Medir la velocidad
+% graf -0.4 10 -0.12 1.25 | f exp(-x/2.5) :: La concentración de un reactivo baja con el tiempo | tan 0.6 al principio, deprisa :: Mucha pendiente: mucha velocidad | tan 6 al final, despacio :: Queda poco reactivo: hay menos choques
+- La velocidad es cuánto cambia la concentración en cada segundo. ^0
+- Es la pendiente de la curva. ^1
+- Al gastarse el reactivo, la reacción se frena. ^2
+## Los órdenes salen del laboratorio
+% tabla Ensayo ; [A] ; [B] ; Velocidad / 1 ; 0,1 ; 0,1 ; 0,002 / 2 ; 0,2 ; 0,1 ; 0,008 / 3 ; 0,1 ; 0,2 ; 0,002 | fila 2 Del 1 al 2 solo se dobla A, y la velocidad se multiplica por 4: orden 2 | fila 3 Del 1 al 3 solo se dobla B, y la velocidad no cambia: orden 0
+- Compara dos ensayos en los que **solo cambie un reactivo**. ^0
+- Si al doblar A la velocidad se multiplica por $4=2^2$, el orden en A es 2. ^0
+- Si al doblar B no cambia nada, el orden en B es 0. ^1
+- Los órdenes **no** son los coeficientes de la reacción. ^1
+## La ecuación de velocidad
+% formula v=\p1{k}\,[A]^{\p2{\alpha}}\,[B]^{\p3{\beta}} | constante: depende de la temperatura ; orden en A ; orden en B
+- $k$ solo cambia con la temperatura o con un catalizador. ^0
+- El orden total es la suma: $\alpha+\beta$. ^2
 = Ecuación de velocidad: $v=k[A]^\alpha[B]^\beta$
-Los órdenes $\alpha$ y $\beta$ se determinan **experimentalmente**: no son los coeficientes de la reacción. El orden total es su suma.
 = Unidades de k: $\text{mol}^{1-n}\,\text{L}^{n-1}\,\text{s}^{-1}$, siendo $n$ el orden total
-## Qué la modifica
+## Por qué calentar acelera tanto
+% graf 0 12 0 0.45 | f x*exp(-x) & vert 4 $E_a$ :: En frío: cuántas moléculas hay con cada energía | area 4 12 las que pueden :: Solo reaccionan las que superan $E_a$ | f x*exp(-x/2)/4 & area 4 12 :: En caliente hay muchas más por encima de la barrera
+- No todas las moléculas tienen la misma energía. ^0
+- Solo reaccionan las que llegan a $E_a$. ^1
+- Al calentar, la curva se desplaza y muchas más superan la barrera. ^2
 = Ecuación de Arrhenius: $k=A\,e^{-E_a/RT}$
-- **Temperatura**: más choques eficaces, $k$ aumenta.
-- **Concentración o presión**: más choques, pero $k$ no cambia.
-- **Catalizador**: baja la energía de activación. No cambia $\Delta H$ ni el equilibrio.
-- **Superficie de contacto**: más superficie, más rápido.
+## Qué hace un catalizador
+% perfil -90 60 | ea | dh | cat
+- Un catalizador ofrece otro camino con una barrera más baja. ^3
+- La salida y la llegada son las mismas: **no cambia** $\Delta H$ ni el equilibrio. ^3
+- Baja igual la barrera de ida que la de vuelta. ^3
+- Al final se recupera: no se gasta. ^3
+## La etapa lenta manda
+% dib 100 56 | linea 8 4 8 52 gris & linea 8 52 96 52 gris & curva k 10,36 20,36 30,12 40,30 46,32 56,24 66,42 78,44 92,44 & t 15 31 A + B & t 85 39 productos :: Dos etapas: dos barreras | flecha 30 36 30 13 naranja lenta & punt 18 36 34 36 gris :: La primera es la más alta: por ahí se atasca | flecha 56 32 56 25 verde rápida :: La segunda pasa enseguida
+- Muchas reacciones van por etapas: es el **mecanismo**. ^0
+- La etapa con más barrera es la más lenta. ^1
+- Como en un atasco, es la que marca la velocidad de todo. ^2
 ej: Al duplicar [A], la velocidad se multiplica por 4; al duplicar [B], no cambia. ¿Cuál es la ecuación de velocidad? || Orden 2 en A y 0 en B: $v=k[A]^2$. Unidades de $k$: L·mol⁻¹·s⁻¹.
 ! Sacar los órdenes de los coeficientes estequiométricos.
 ! Decir que un catalizador desplaza el equilibrio: solo hace que se llegue antes.
 > Tabla de experimentos con concentraciones y velocidades: divide dos filas en las que solo cambie un reactivo.
+clasifica: Un catalizador… | Cambia: la velocidad, la energía de activación, el mecanismo ; No cambia: la entalpía, la constante de equilibrio, la espontaneidad
+guia: En $A\rightarrow$ productos, con $[A]=0{,}1$ M la velocidad es $2\cdot10^{-3}$ mol/(L·s), y con $[A]=0{,}2$ M es $8\cdot10^{-3}$.
+ver: tabla [A] ; Velocidad / 0,1 ; 0,002 / 0,2 ; 0,008 | fila 2 La concentración se dobla y la velocidad se multiplica por 4 | fila 1 Con esta fila se despeja $k$ | col 2 $v=0{,}2\,[A]^2$ ^0
+paso num: ¿Cuál es el orden de la reacción? | 2 | => Al doblar la concentración, la velocidad se multiplica por $4=2^2$.
+paso num: ¿Cuánto vale la constante $k$? | 0,2 | => $k=\dfrac{2\cdot10^{-3}}{0{,}1^2}$, despejada de $v=k[A]^2$.
+paso: ¿Qué unidades tiene $k$? | L·mol⁻¹·s⁻¹ => Las que hacen que $v$ salga en mol/(L·s). | s⁻¹ => Son las de una reacción de orden 1. | mol·L⁻¹·s⁻¹ => Son las de la velocidad, y las de $k$ si el orden es 0.
+fin: $v=0{,}2\,[A]^2$.
+* ¿Qué etapa marca la velocidad en un mecanismo con varias? | La más lenta => Como en un atasco: manda el carril cortado. | La primera => Solo si además es la más lenta. | La última => Solo si además es la más lenta.
+* ¿Qué le pasa a la reacción si añades un catalizador? | Baja su energía de activación => Va por otro camino, con menos barrera. | Baja su entalpía de reacción => Los reactivos y los productos son los mismos. | Sube su constante de equilibrio => Se llega al mismo equilibrio, pero antes.
+ver: perfil -90 60 | ea | cat ^1
+* ¿Por qué un sólido en polvo reacciona más deprisa que en un trozo? | Porque tiene más superficie de contacto => Más partículas quedan expuestas a los choques. | Porque tiene más masa disponible => La masa es la misma. | Porque tiene menor energía de activación => La barrera no cambia por triturarlo.
+num: En $v=k[A][B]^2$, ¿por cuánto se multiplica la velocidad si se dobla $[B]$? | 4 | => El exponente de B es 2: $2^2$.
 ? ¿Qué es la energía de activación? :: La energía mínima que necesitan los reactivos para formar el complejo activado.
 ? ¿Qué le pasa a la energía de activación de la reacción inversa si añades un catalizador? :: Baja lo mismo que la directa.
-guia: Para $A\rightarrow$ productos: con $[A]=0{,}1$ M la velocidad es $2\cdot10^{-3}$ mol/(L·s); con $[A]=0{,}2$ M, $8\cdot10^{-3}$.
-paso: ¿Cuál es el orden? | 2 => Al doblar la concentración, la velocidad se multiplica por $4=2^2$. | 4 => 4 es el factor, no el exponente. | 1 => Entonces se habría duplicado.
-paso: ¿Constante de velocidad? | $k=\dfrac{2\cdot10^{-3}}{0{,}1^2}=0{,}2$ => Despejada de $v=k[A]^2$. | 0,02 => Es para orden 1. | 2 => Revisa la potencia: $0{,}1^2=0{,}01$.
-paso: ¿Sus unidades? | L·mol⁻¹·s⁻¹ => Las que hacen que $v$ salga en mol/(L·s). | s⁻¹ => Son las de orden 1. | mol/(L·s) => Son las de la velocidad (orden 0).
-fin: $v=0{,}2\,[A]^2$.
-| Si… | Colisiones | Velocidad |
-| Sube la temperatura | Más y más energéticas | Sube mucho |
-| Sube la concentración o la presión | Más | Sube |
-| Se tritura un sólido | Más superficie | Sube |
-| Pones un catalizador | Otro camino, menor energía de activación | Sube |
-= Ecuación de Arrhenius: $k=A\,e^{-E_a/RT}$
-clasifica: Un catalizador… | Cambia: la velocidad, la energía de activación, el mecanismo ; No cambia: la entalpía, la constante de equilibrio, la espontaneidad
-* ¿Qué paso marca la velocidad en un mecanismo de varias etapas? | La etapa más lenta => Como en un atasco: manda el carril cortado. | La primera => Solo si es la más lenta. | La más rápida => Espera a la lenta.
+? ¿Cómo se determina el orden de una reacción? :: Con experimentos: se cambia la concentración de un solo reactivo y se mira cuánto cambia la velocidad.
+? ¿Qué dos condiciones debe cumplir un choque para que haya reacción? :: Energía suficiente y buena orientación.
+? ¿De qué depende la constante de velocidad $k$? :: De la temperatura y de la energía de activación, no de las concentraciones.
+? ¿Qué es el complejo activado? :: El estado de máxima energía, con los enlaces viejos a medio romper y los nuevos a medio formar.
 
 # equilibrio | Equilibrio químico | Reacciones químicas
 idea: Una reacción en equilibrio no está parada: va y vuelve a la misma velocidad.
+## Va y vuelve
+% equil A ; B | 20 0 :: Al principio solo hay A | 8 12 :: Ya no cambian las cantidades, pero siguen reaccionando
 @ equilibrio
-## Constantes
+- Al principio solo hay reactivo, y se va transformando. ^0
+- En cuanto hay producto, algunas moléculas hacen el camino de vuelta. ^1
+- Llega un momento en que van y vuelven **a la misma velocidad**: las cantidades se quedan fijas. ^1
+- Es un equilibrio **dinámico**: mira cómo algunas bolas siguen cambiando de color. ^1
+## La constante de equilibrio
+% formula K_c=\frac{\p1{[C]^{c}\,[D]^{d}}}{\p2{[A]^{a}\,[B]^{b}}} | productos arriba, cada uno elevado a su coeficiente ; reactivos abajo, igual
+- Para $aA+bB\rightleftharpoons cC+dD$, este cociente vale siempre lo mismo a cada temperatura. ^0
+- Si $K_c$ es grande, en el equilibrio hay sobre todo productos; si es pequeña, reactivos. ^1
+- Los sólidos y los líquidos puros **no aparecen**. ^1
 = Constante de concentraciones: $K_c=\dfrac{[C]^c[D]^d}{[A]^a[B]^b}$
-= Constante de presiones: $K_p=K_c(RT)^{\Delta n}$ con $\Delta n$ = moles de gas de productos − reactivos
+## ¿Hacia dónde irá?
+% dib 100 56 | linea 10 30 90 30 tinta & linea 50 22 50 38 rojo & t 50 43 $K$ & t 16 37 solo reactivos & t 84 37 solo productos & bola q 26 30 4.5 azul $Q$ :: $Q<K$: faltan productos | mueve q 45 30 & flecha 27 18 43 18 azul :: Avanza hacia los productos | ! linea 10 30 90 30 tinta & linea 50 22 50 38 rojo & t 50 43 $K$ & t 16 37 solo reactivos & t 84 37 solo productos & bola q 74 30 4.5 naranja $Q$ :: $Q>K$: sobran productos | mueve q 55 30 & flecha 73 18 57 18 naranja :: Vuelve hacia los reactivos
+- $Q$ se calcula igual que $K$, pero con las cantidades que haya **en ese momento**. ^0
+- Si $Q<K$, la reacción avanza hacia los productos. ^1
+- Si $Q>K$, retrocede hacia los reactivos. ^3
+- Si $Q=K$, ya está en equilibrio. ^3
+## La tabla que resuelve el problema
+% tabla mol/L ; $N_2O_4$ ; $2\,NO_2$ / Inicio ; 0,10 ; 0 / Cambio ; −0,02 ; +0,04 / Equilibrio ; 0,08 ; 0,04 | fila 1 Lo que metes | fila 2 Se disocia el 20 %. Por cada $N_2O_4$ salen dos $NO_2$ | fila 3 Suma las dos filas y sustituye en $K_c$
+- Escribe la reacción ajustada y lo que hay al principio. ^0
+- El cambio respeta los coeficientes: si uno pierde $x$, el otro gana $2x$. ^1
+- Suma y sustituye: $K_c=\dfrac{0{,}04^2}{0{,}08}=0{,}02$. ^2
+- Si el volumen no es 1 L, divide los moles entre el volumen antes de sustituir. ^2
 = Grado de disociación: $\alpha=\dfrac{\text{moles disociados}}{\text{moles iniciales}}$
-Los sólidos y los líquidos puros **no aparecen** en la constante. Compara $Q$ con $K$: si $Q<K$, la reacción avanza hacia los productos.
-## Cómo resolver un problema
-1. Escribe la reacción ajustada.
-2. Haz la tabla: inicio, cambio ($-x$, $+x$…) y equilibrio.
-3. Pasa a concentraciones dividiendo entre el volumen.
-4. Sustituye en $K_c$ y despeja $x$.
-5. Descarta la solución que dé cantidades negativas.
-## Principio de Le Châtelier
-| Cambio | El equilibrio se desplaza |
-| Añadir un reactivo | Hacia los productos |
-| Retirar un producto | Hacia los productos |
-| Aumentar la presión (menos volumen) | Hacia donde hay menos moles de gas |
-| Aumentar la temperatura | En el sentido endotérmico |
-| Catalizador | No se desplaza |
-Solo la **temperatura** cambia el valor de $K$.
+## Con presiones
+% formula K_p=\p1{K_c}\,(\p2{R\,T})^{\p3{\Delta n}} | la de concentraciones ; $R=0{,}082$ y $T$ en kelvin ; moles de gas de productos menos los de reactivos
+- En gases se puede usar la presión de cada uno en lugar de su concentración. ^0
+- Si no cambia el número de moles de gas, $\Delta n=0$ y las dos constantes coinciden. ^2
+= Relación entre constantes: $K_p=K_c(RT)^{\Delta n}$
+## Le Châtelier: añadir una sustancia
+% equil A ; B | 8 12 :: En equilibrio | 16 12 > 11 17 :: Añades A: parte se transforma en B hasta un equilibrio nuevo
+- Si cambias algo, el equilibrio se mueve para **contrarrestarlo**. ^0
+- Añades reactivo: se gasta parte de lo añadido y aparece más producto. ^1
+- La constante **no cambia**: $\dfrac{12}{8}$ y $\dfrac{17}{11}$ valen casi lo mismo. ^1
+## Le Châtelier: apretar
+% dib 100 56 | caja v 50 30 60 40 papel & caja p 50 9 60 3 gris & bola a 30 22 3 naranja & bola b 38 40 3 naranja & bola c 54 24 3 naranja & bola d 62 42 3 naranja & bola e 46 32 4.4 azul & bola f 72 26 4.4 azul :: $N_2O_4$ en azul y $NO_2$ en naranja: 6 moléculas | mueve p 50 26 & mueve a 30 34 & mueve b 35 43 & mueve c 56 34 & mueve d 60 43 & mueve e 45 38 & mueve f 72 38 :: Reduces el volumen: aumenta la presión | mueve a 32 38.5 & mueve b 32 38.5 & crece a 4.4 & crece b 4.4 & tinte a azul & tinte b azul :: Dos naranjas se unen en una azul: quedan 5 moléculas
+- Si aumentas la presión, el sistema busca **ocupar menos**. ^1
+- Va hacia el lado con **menos moles de gas**: aquí, hacia el $N_2O_4$. ^2
+- Si hay los mismos moles de gas a los dos lados, la presión no lo mueve. ^2
+## Le Châtelier: calentar
+% equil A ; B | 6 14 :: A ⇌ B + calor: exotérmica hacia la derecha | 6 14 > 12 8 :: Subes la temperatura: vuelve hacia A, que es el sentido que absorbe calor
+- Trata el calor como si fuera una sustancia más. ^0
+- Al calentar, el equilibrio va en el sentido **endotérmico**, el que gasta ese calor. ^1
+- La temperatura es lo único que **cambia el valor de $K$**. ^1
+## Resumen de cambios
+% tabla Cambio ; Se mueve hacia ; ¿Cambia $K$? / Añadir reactivo ; Productos ; No / Aumentar presión ; Menos moles de gas ; No / Subir temperatura ; El lado endotérmico ; Sí / Catalizador ; Ninguno ; No / Gas inerte, mismo volumen ; Ninguno ; No | fila 3 El único que cambia la constante | fila 4 Solo hace que se llegue antes
+- Antes de contestar, pregúntate qué intentará compensar el sistema. ^0
+- Un catalizador no desplaza nada: acelera igual la ida y la vuelta. ^1
 ej: En un recipiente de 1 L se introduce 1 mol de N₂O₄ y se disocia el 20 % en NO₂. Calcula $K_c$. || N₂O₄ ⇌ 2 NO₂. En equilibrio: 0,8 M y 0,4 M. $K_c=\dfrac{0{,}4^2}{0{,}8}=0{,}2$
 ! Poner moles en lugar de concentraciones en $K_c$.
 ! Decir que al añadir reactivo cambia la constante.
 > Cálculo de $K_c$ y $K_p$ más un apartado de Le Châtelier razonado con temperatura y presión.
-? ¿Cuándo coinciden Kc y Kp? :: Cuando no cambia el número de moles de gas ($\Delta n=0$).
-? En una reacción exotérmica, ¿qué pasa con K al subir la temperatura? :: Disminuye, porque el equilibrio se desplaza hacia los reactivos.
-? ¿Qué efecto tiene añadir un gas inerte a volumen constante? :: Ninguno: no cambian las concentraciones ni las presiones parciales.
-guia: En 1 L se ponen 0,10 mol de $N_2O_4$. En $N_2O_4\rightleftharpoons2\,NO_2$ se disocia el 20 %.
-paso: ¿Cuántos moles han reaccionado? | 0,02 => El 20 % de 0,10. | 0,2 => 20 % es 0,2 en tanto por uno, no moles. | 0,08 => Son los que quedan.
-paso: ¿Cuánto $NO_2$ hay en el equilibrio? | 0,04 M => Se forman 2 por cada uno que reacciona. | 0,02 M => Falta el coeficiente. | 0,08 M => Es el $N_2O_4$ que queda.
-paso: ¿$K_c$? | $\dfrac{0{,}04^2}{0{,}08}=0{,}02$ => El coeficiente va como exponente. | $\dfrac{0{,}04}{0{,}08}=0{,}5$ => Falta el cuadrado. | $\dfrac{0{,}08}{0{,}04^2}=50$ => Es la reacción inversa.
+clasifica: $N_2+3H_2\rightleftharpoons2NH_3$ + calor. ¿Hacia dónde va? | Hacia el amoniaco: añadir $N_2$, aumentar la presión, retirar $NH_3$ ; Hacia los reactivos: calentar, añadir $NH_3$, aumentar el volumen
+guia: En 1 L se ponen 0,10 mol de $N_2O_4$, y se disocia el 20 % según $N_2O_4\rightleftharpoons2\,NO_2$.
+ver: tabla mol/L ; $N_2O_4$ ; $2\,NO_2$ / Inicio ; 0,10 ; 0 / Cambio ; $-x$ ; $+2x$ / Equilibrio ; $0{,}10-x$ ; $2x$ | fila 1 Lo que metes | fila 2 $x=0{,}02$ | fila 3 0,08 y 0,04 mol/L ^0
+paso num: ¿Cuántos moles de $N_2O_4$ se disocian? | 0,02 | mol => El 20 % de 0,10.
+paso num: ¿Qué concentración de $NO_2$ hay en el equilibrio? | 0,04 | mol/L => Se forman 2 por cada uno que se disocia.
+paso num: ¿Cuánto vale $K_c$? | 0,02 | => $\dfrac{0{,}04^2}{0{,}08}$: el coeficiente va como exponente.
 fin: $K_c=0{,}02$ a esa temperatura.
-flujo: cambias algo > el equilibrio se desplaza para contrarrestarlo > se llega a un equilibrio nuevo
-| Cambio | Se desplaza hacia | ¿Cambia $K$? |
-| Añadir reactivo | Productos | No |
-| Aumentar presión (menos volumen) | Donde haya menos moles de gas | No |
-| Subir temperatura | Lado que absorbe calor | **Sí** |
-| Catalizador | Ninguno | No |
-| Gas inerte a volumen constante | Ninguno | No |
-= Relación entre constantes: $K_p=K_c(RT)^{\Delta n}$
-* En $N_2+3H_2\rightleftharpoons2NH_3$ (exotérmica), ¿qué favorece el amoniaco? | Presión alta y temperatura baja => En la industria se usa temperatura media para que no sea lentísimo (Haber-Bosch). | Temperatura alta => La reacción es exotérmica: el calor la frena. | Quitar $N_2$ => Desplaza hacia los reactivos.
-* Si $Q>K$… | la reacción va hacia los reactivos => Sobran productos. | va hacia los productos => Eso es con $Q<K$. | está en equilibrio => Entonces $Q=K$.
+* En $N_2+3H_2\rightleftharpoons2NH_3$, exotérmica, ¿qué condiciones dan más amoniaco? | Presión alta y temperatura baja => Hay menos moles de gas a la derecha, y el frío favorece el sentido que suelta calor. | Presión alta y temperatura alta => El calor empuja hacia los reactivos. | Presión baja y temperatura baja => Con poca presión va hacia donde hay más moles de gas.
+* ¿Qué ocurre cuando $Q>K$? | La reacción va hacia los reactivos => Sobran productos. | La reacción va hacia los productos => Eso ocurre con $Q<K$. | La reacción está en equilibrio => Entonces $Q=K$.
+* ¿Qué cambio modifica el valor de $K$? | Subir la temperatura => Es lo único que cambia la constante. | Añadir un reactivo => Mueve el equilibrio hasta que $Q$ vuelve a valer $K$. | Poner un catalizador => Acelera, pero el equilibrio es el mismo.
+* ¿Qué ocurre en una reacción en equilibrio? | Los dos sentidos van a la misma velocidad => Por eso las cantidades no cambian. | Los dos sentidos se han detenido => Es un equilibrio dinámico: siguen reaccionando. | Hay la misma cantidad de todo => Las cantidades dependen de $K$.
+ver: equil A ; B | 20 0 | 8 12 :: Las cantidades ya no cambian ^0
+? ¿Cuándo coinciden $K_c$ y $K_p$? :: Cuando no cambia el número de moles de gas ($\Delta n=0$).
+? En una reacción exotérmica, ¿qué pasa con $K$ al subir la temperatura? :: Disminuye, porque el equilibrio se desplaza hacia los reactivos.
+? ¿Qué efecto tiene sobre un equilibrio añadir un gas inerte a volumen constante? :: Ninguno: no cambian las concentraciones ni las presiones parciales.
+? ¿Qué dice el principio de Le Châtelier? :: Que si se altera un equilibrio, se desplaza en el sentido que contrarresta el cambio.
+? ¿Hacia dónde va un equilibrio de gases si aumenta la presión? :: Hacia el lado con menos moles de gas.
+? ¿Qué sustancias no aparecen en la constante de equilibrio? :: Los sólidos y los líquidos puros.
 
 # solubilidad | Equilibrios de solubilidad | Reacciones químicas
-idea: Una sal poco soluble se disuelve hasta que el producto de sus iones llega a un tope: Kps.
-## Producto de solubilidad
+idea: Una sal poco soluble se disuelve hasta que el producto de sus iones llega a un tope: $K_{ps}$.
+## Una sal que casi no se disuelve
+% sal Ag+ Cl- | 0 :: Cloruro de plata recién echado al agua | 5 :: Algunos iones se sueltan, y el resto se queda en el fondo
+- Echas cloruro de plata en agua. ^0
+- Algunos iones pasan a la disolución. ^1
+- Pronto se sueltan tantos como vuelven al sólido: es un equilibrio, y la disolución está **saturada**. ^1
+- La **solubilidad** ($s$) son los moles que se disuelven por litro. ^1
+## El tope: el producto de solubilidad
+% formula K_{ps}=\p1{[Ag^+]}\,\p2{[Cl^-]} | plata disuelta ; cloruro disuelto
+- Al multiplicar las concentraciones de los iones sale siempre lo mismo a cada temperatura. ^1
+- El sólido no aparece en la constante. ^1
 = Producto de solubilidad: $A_mB_n\rightleftharpoons mA^{n+}+nB^{m-},\quad K_{ps}=[A^{n+}]^m[B^{m-}]^n$
+## De la solubilidad a la constante
+% tabla Sal ; Iones que da ; $K_{ps}$ / $AgCl$ ; $s$ y $s$ ; $s\cdot s=s^2$ / $PbI_2$ ; $s$ y $2s$ ; $s\,(2s)^2=4s^3$ / $Al(OH)_3$ ; $s$ y $3s$ ; $s\,(3s)^3=27s^4$ | fila 1 Un ion de cada | fila 2 Dos yoduros por cada plomo: $2s$, y al cuadrado | fila 3 Tres hidróxidos por cada aluminio
+- Mira cuántos iones suelta cada unidad de sal. ^0
+- Si suelta dos, su concentración es $2s$ y además va elevada al cuadrado. ^1
 = Sal 1:1 (AgCl): $K_{ps}=s^2$
 = Sal 1:2 (PbI₂): $K_{ps}=4s^3$
-Hay precipitado cuando el producto iónico $Q$ supera a $K_{ps}$.
-## Efecto del ion común
-Si la disolución ya contiene uno de los iones, la sal se disuelve **menos**. Cambia la solubilidad, no $K_{ps}$.
+## ¿Precipita o no?
+% sal Ag+ Cl- | 2 :: $Q<K_{ps}$: todavía caben más iones | 5 :: $Q=K_{ps}$: saturada | 9 :: $Q>K_{ps}$: hay más iones de los que caben | 5 :: Los que sobran caen al fondo: precipitado
+- $Q$ es el mismo producto, con lo que haya en ese momento. ^0
+- Si no llega al tope, se puede disolver más sal. ^0
+- Si lo supera, aparece **precipitado** hasta volver al tope. ^3
+## El ion común
+% sal Ag+ Cl- | 5 :: En agua pura | 2 +7 :: Con cloruro añadido, se disuelve menos
+- En agua pura se disuelve una cantidad. ^0
+- Si añades $NaCl$, ya hay mucho cloruro en el agua. ^1
+- Para que el producto no pase del tope, tiene que haber menos plata: la sal se disuelve **menos**. ^1
+- Cambia la solubilidad, no $K_{ps}$. ^1
+## Al mezclar, el volumen es la suma
+% dib 100 56 | caja a 20 34 22 24 cian & t 20 34 100 mL & t 20 50 Ag⁺ 0,02 M & caja b 48 34 22 24 cian & t 48 34 100 mL & t 48 50 Cl⁻ 0,02 M :: Dos disoluciones por separado | flecha 61 34 67 34 naranja & caja c 83 28 26 36 cian & t 83 24 200 mL & t 83 50 0,01 M de cada :: Al juntarlas, cada ion se reparte en el doble de volumen
+- Antes de calcular $Q$, halla las concentraciones **después** de mezclar. ^0
+- Mismo número de moles en el doble de volumen: la mitad de concentración. ^1
+- Aquí $Q=0{,}01\cdot0{,}01=10^{-4}$, mucho mayor que $K_{ps}$: precipita. ^1
+## Cómo redisolver un precipitado
+% cadena [flask-conical] $Mg(OH)_2$ en el fondo > [plus] Añades un ácido > [minus] Los $H^+$ gastan los $OH^-$ > [arrow-down] $Q$ baja del tope > [droplets] Se disuelve más sólido
+- Quita uno de los iones y el equilibrio repone lo que falta. ^2
+- Con los hidróxidos basta añadir un ácido. ^4
 ej: El $K_{ps}$ del AgCl es $1{,}8\cdot10^{-10}$. ¿Cuál es su solubilidad en agua? ¿Y en NaCl 0,1 M? || En agua: $s=\sqrt{1{,}8\cdot10^{-10}}=1{,}3\cdot10^{-5}$ M. En NaCl 0,1 M: $s\cdot0{,}1\approx1{,}8\cdot10^{-10}\Rightarrow s=1{,}8\cdot10^{-9}$ M.
 ! Olvidar elevar a los coeficientes: en PbI₂, [I⁻] es $2s$ y va al cuadrado.
-! No recalcular las concentraciones al mezclar dos disoluciones: el volumen es la suma.
+! Usar las concentraciones de antes de mezclar: el volumen final es la suma.
 > Mezclan dos disoluciones y preguntan si precipita: calcula las concentraciones nuevas, halla $Q$ y compara.
-? ¿Cómo afecta el ion común a la solubilidad? :: La disminuye, por Le Châtelier.
-? ¿Se puede comparar la solubilidad de dos sales mirando solo Kps? :: Solo si tienen la misma estequiometría.
-guia: El producto de solubilidad del $AgCl$ es $1{,}8\cdot10^{-10}$.
-paso: ¿Relación con la solubilidad $s$? | $K_{ps}=s\cdot s=s^2$ => $AgCl$ da un ion de cada. | $K_{ps}=2s$ => Se multiplican, no se suman. | $K_{ps}=4s^3$ => Eso es para sales como $PbCl_2$.
-paso: ¿Cuánto vale $s$ en agua pura? | $1{,}34\cdot10^{-5}$ M => Raíz cuadrada. | $1{,}8\cdot10^{-10}$ M => Es el producto, no la solubilidad. | $9\cdot10^{-11}$ M => No es la mitad.
-paso: ¿Y en $NaCl$ 0,1 M? | $1{,}8\cdot10^{-9}$ M => Efecto del ion común: hay ya mucho $Cl^-$. | Igual => El cloruro añadido empuja hacia el sólido. | Más que en agua => Es unas 7500 veces menor.
-fin: De $1{,}34\cdot10^{-5}$ a $1{,}8\cdot10^{-9}$ M solo por añadir sal común.
 parejas: ¿Cómo se escribe $K_{ps}$? | $AgCl$ = $s^2$ ; $CaF_2$ = $4s^3$ ; $Al(OH)_3$ = $27s^4$
-clasifica: ¿Qué aumenta la solubilidad de $Mg(OH)_2$? | La aumenta: añadir ácido, retirar magnesio ; La disminuye: añadir NaOH, añadir una sal de magnesio
-* Mezclas dos disoluciones y sale $Q>K_{ps}$. ¿Qué pasa? | Aparece precipitado => Hay más iones de los que caben disueltos. | Nada => Eso es con $Q<K_{ps}$. | Se disuelve más sal => Está sobresaturada.
+clasifica: ¿Qué hace con la solubilidad de $Mg(OH)_2$? | La aumenta: añadir ácido, retirar magnesio ; La disminuye: añadir NaOH, añadir una sal de magnesio
+guia: El producto de solubilidad del $AgCl$ es $1{,}8\cdot10^{-10}$. ¿Cuánto se disuelve en agua y cuánto en agua salada?
+ver: sal Ag+ Cl- | 5 :: Un ion de plata por cada cloruro | 5 :: Se disuelve hasta que el producto llega al tope | 5 :: $s=1{,}34\cdot10^{-5}$ M en agua pura | 2 +7 :: Con 0,1 M de cloruro ^0
+paso: ¿Qué relación hay entre $K_{ps}$ y la solubilidad $s$? | $K_{ps}=s^2$ => $AgCl$ da un ion de cada. | $K_{ps}=2s$ => Las concentraciones se multiplican, no se suman. | $K_{ps}=4s^3$ => Eso es para sales como $PbCl_2$.
+paso: ¿Cuánto vale $s$ en agua pura? | $1{,}34\cdot10^{-5}$ M => La raíz cuadrada de $K_{ps}$. | $1{,}8\cdot10^{-10}$ M => Ese es el producto, no la solubilidad. | $9\cdot10^{-11}$ M => Hay que hacer la raíz, no la mitad.
+paso: ¿Cuánto vale $s$ en $NaCl$ 0,1 M? | $1{,}8\cdot10^{-9}$ M => $s\cdot0{,}1=1{,}8\cdot10^{-10}$: ya hay mucho cloruro. | $1{,}34\cdot10^{-5}$ M => El cloruro añadido sí influye. | $1{,}8\cdot10^{-11}$ M => Hay que dividir entre 0,1, no multiplicar.
+fin: De $1{,}34\cdot10^{-5}$ a $1{,}8\cdot10^{-9}$ M solo por añadir sal común.
+* Mezclas dos disoluciones y sale $Q>K_{ps}$. ¿Qué pasa? | Aparece un precipitado => Hay más iones de los que caben disueltos. | Se disuelve más sal => Eso pasaría con $Q<K_{ps}$. | Se queda todo disuelto => El producto ha pasado el tope.
+ver: sal Ag+ Cl- | 9 :: $Q>K_{ps}$ | 5 ^0
+num: Mezclas 100 mL de $Ag^+$ 0,02 M con 100 mL de otra disolución. ¿Qué concentración de $Ag^+$ queda? | 0,01 | mol/L => Los mismos moles en el doble de volumen.
+* ¿Qué le pasa al $K_{ps}$ del $AgCl$ si añades $NaCl$? | Sigue igual => Solo cambia con la temperatura. | Aumenta mucho => Lo que cambia es cuánta sal se disuelve. | Disminuye mucho => Baja la solubilidad, no la constante.
+ver: sal Ag+ Cl- | 5 | 2 +7 ^0
+? ¿Cómo afecta el ion común a la solubilidad de una sal? :: La disminuye, por Le Châtelier.
+? ¿Se puede comparar la solubilidad de dos sales mirando solo $K_{ps}$? :: Solo si dan el mismo número de iones de cada clase.
+? ¿Cuándo se forma precipitado al mezclar dos disoluciones? :: Cuando el producto iónico $Q$ supera a $K_{ps}$.
+? ¿Qué es la solubilidad de una sal? :: Los moles de sal que se disuelven como máximo en un litro.
+? ¿Qué relación hay entre $K_{ps}$ y $s$ en el PbI₂? :: $K_{ps}=4s^3$, porque hay $s$ de plomo y $2s$ de yoduro.
+? ¿Cómo se puede redisolver un precipitado de hidróxido? :: Añadiendo un ácido, que gasta los OH⁻.
 
 # acido-base | Ácidos y bases | Reacciones químicas
 idea: Un ácido da protones y una base los acepta; el pH mide cuántos hay sueltos.
-@ valoracion
-## Definiciones
-Según Brönsted y Lowry, un ácido cede un protón y se convierte en su base conjugada. Cuanto más fuerte es el ácido, más débil es su base conjugada.
+## Un protón que cambia de dueño
+% dib 100 56 | bola a 26 28 9 verde Cl & bola h 38 28 4.6 papel H & t 30 45 ácido & bola o 70 28 9 rojo O & bola h1 63 38 4.4 papel H & bola h2 77 38 4.4 papel H & t 70 50 agua :: El HCl y el agua, antes de tocarse | mueve h 59 22 & flecha 42 14 56 14 naranja H⁺ :: El HCl le pasa un protón al agua | tinte h ambar & T 26 12 Cl⁻ & T 82 12 H₃O⁺ :: Quedan $Cl^-$ y $H_3O^+$
+- Un protón es un hidrógeno sin su electrón: $H^+$. ^0
+- Según **Brønsted y Lowry**, el **ácido** cede un protón y la **base** lo acepta. ^1
+- Aquí el agua ha hecho de base. Con el amoniaco, en cambio, hace de ácido. ^2
+- Lo que puede hacer las dos cosas, como el agua o el $HCO_3^-$, se llama **anfótero**. ^2
+- Para **Arrhenius**, más antiguo, un ácido da $H^+$ en agua y una base da $OH^-$. No explicaba por qué el $NH_3$ es una base. ^2
+## Parejas conjugadas
+% tabla Ácido ; Su base conjugada / $HCl$, muy fuerte ; $Cl^-$, débilísima / $CH_3COOH$, débil ; $CH_3COO^-$, débil / $NH_4^+$, débil ; $NH_3$, débil / $H_2O$, muy débil ; $OH^-$, fuerte | fila 1 Suelta el protón y no lo quiere recuperar | fila 2 La diferencia entre los dos es un solo protón | fila 4 Cuanto más débil el ácido, más fuerte su base
+- Al ceder su protón, el ácido se convierte en su **base conjugada**. ^0
+- Entre los dos solo hay un $H^+$ de diferencia. ^1
+- Cuanto más fuerte es uno, más débil es el otro. ^2
+= Constantes conjugadas: $K_a\cdot K_b=10^{-14}$
+## El pH
+% escala 0 14 pH | 2 zumo de limón ; 3 vinagre ; 7 agua pura ; 8 agua de mar ; 13 lejía
+- El **pH** dice cuántos $H_3O^+$ hay sueltos. ^0
+- Va al revés: cuantos más hay, **menor** es el pH. ^1
+- 7 es neutro a 25 °C. Por debajo, ácido; por encima, básico. ^2
+- Cada unidad es un factor 10: a pH 2 hay diez veces más que a pH 3. ^4
 = pH: $\text{pH}=-\log[\text{H}_3\text{O}^+]$
 = Producto iónico del agua: $[\text{H}_3\text{O}^+][\text{OH}^-]=10^{-14}$ a 25 °C
 = pH y pOH: $\text{pH}+\text{pOH}=14$
-= Constantes conjugadas: $K_a\cdot K_b=10^{-14}$
-## Fuertes y débiles
-Los fuertes se disocian por completo: HCl, HBr, HI, HNO₃, HClO₄, H₂SO₄ (primera disociación), NaOH, KOH. Los débiles, solo en parte.
+## Fuerte no es lo mismo que concentrado
+% acido fuerte | debil
+- Un ácido **fuerte** suelta todos sus protones: HCl, HBr, HI, HNO₃, HClO₄ y la primera disociación del H₂SO₄. ^0
+- Un ácido **débil** solo suelta unos pocos: el acético, el HF. ^1
+- Las bases fuertes son los hidróxidos como NaOH y KOH. El amoniaco es débil. ^1
+- Con la misma concentración, el fuerte tiene un pH más bajo. ^1
+## El pH de un ácido débil
+% tabla mol/L ; $HA$ ; $H_3O^+$ ; $A^-$ / Inicio ; 0,1 ; 0 ; 0 / Cambio ; $-x$ ; $+x$ ; $+x$ / Equilibrio ; $0{,}1-x$ ; $x$ ; $x$ | fila 2 Lo que se rompe es $x$ | fila 3 Sustituye: $K_a=\dfrac{x^2}{0{,}1-x}$ | col 3 El pH sale de $x$
+- Es un equilibrio, así que se resuelve con la misma tabla. ^0
+- Lo que se disocia es $x$. ^0
+- Sustituye en $K_a$ y despeja $x$. Si $K_a$ es muy pequeña, puedes tomar $0{,}1-x\approx0{,}1$. ^1
+- El pH es $-\log x$. ^2
 = Ácido débil: $K_a=\dfrac{c\,\alpha^2}{1-\alpha}$
-## Hidrólisis de sales
-| Sal de | Ejemplo | pH |
-| Ácido fuerte y base fuerte | NaCl | Neutro |
-| Ácido débil y base fuerte | CH₃COONa | Básico |
-| Ácido fuerte y base débil | NH₄Cl | Ácido |
-## Valoración
-En el punto de equivalencia los moles de protones igualan a los de hidróxido. El indicador debe cambiar de color cerca de ese pH.
+## Sales que cambian el pH
+% dib 100 56 | bola a 22 24 11 azul $A^-$ & t 22 41 acetato & bola o 66 24 9 rojo O & bola h1 58 33 4.4 ambar H & bola h2 74 33 4.4 papel H & t 66 47 agua :: El acetato es la base conjugada de un ácido débil | mueve h1 36 24 & flecha 54 12 40 12 naranja H⁺ :: Le quita un protón al agua | T 22 7 HA & T 78 12 OH⁻ :: Queda $OH^-$ suelto: la disolución es básica
+- Al disolver una sal, sus iones pueden reaccionar con el agua: es la **hidrólisis**. ^0
+- Solo lo hacen los que vienen de un ácido o una base **débil**. ^1
+- El acetato deja $OH^-$ sueltos: disolución básica. ^2
+- El amonio, $NH_4^+$, hace lo contrario y deja una disolución ácida. ^2
+## Qué pH da cada sal
+% tabla Sal de ; Ejemplo ; Disolución / Ácido fuerte y base fuerte ; $NaCl$ ; Neutra / Ácido débil y base fuerte ; $CH_3COONa$ ; Básica / Ácido fuerte y base débil ; $NH_4Cl$ ; Ácida | fila 1 Ninguno reacciona con el agua | fila 2 Manda la base, que es la fuerte | fila 3 Manda el ácido
+- Pregúntate de qué ácido y de qué base viene la sal. ^0
+- Manda el que sea fuerte. ^1
+## Valorar: contar moles gota a gota
+% valora fuerte
+@ valoracion
+- Tienes un ácido de concentración desconocida y vas echando base de concentración conocida. ^0
+- Al principio el pH apenas cambia. ^1
+- En el **punto de equivalencia** has echado tantos moles de $OH^-$ como $H^+$ había. El pH da un salto enorme. ^2
+- El indicador cambia de color ahí: así sabes cuándo parar. ^3
 = Neutralización: $n_a\,M_aV_a=n_b\,M_bV_b$, con $n$ = protones o hidróxidos por molécula
+## Si el ácido es débil, la equivalencia pasa de 7
+% valora debil
+- Empieza en un pH más alto. ^0
+- En el punto de equivalencia solo queda su base conjugada, que es básica: el pH es **mayor que 7**. ^2
+- Por eso se usa **fenolftaleína**, que cambia entre 8 y 10. ^3
+## Disoluciones reguladoras
+% cadena [flask-conical] Ácido débil y su sal, en cantidades parecidas > [plus] Añades un poco de ácido > [shield] La base conjugada lo captura > [equal] El pH casi no cambia
+- Una disolución **reguladora** resiste los cambios de pH. ^0
+- Si añades ácido, lo captura la base conjugada; si añades base, la neutraliza el ácido débil. ^2
+- Tu sangre lo hace con el par $H_2CO_3/HCO_3^-$. ^3
+## Lluvia ácida
+% cadena [factory] Se queman carbón y derivados del petróleo > [cloud] Salen óxidos de azufre y de nitrógeno > [cloud-rain] Con el agua forman ácido sulfúrico y nítrico > [trees] Daña bosques, lagos y edificios
+- Los óxidos de azufre y de nitrógeno reaccionan con el agua de las nubes. ^2
+- La lluvia cae con un pH más bajo de lo normal. ^3
 ej: ¿Qué pH tiene el ácido acético 0,1 M? ($K_a=1{,}8\cdot10^{-5}$) || $x\approx\sqrt{1{,}8\cdot10^{-5}\cdot0{,}1}=1{,}34\cdot10^{-3}$ M, así que $\text{pH}=2{,}87$.
 ! Tratar un ácido débil como si fuera fuerte.
 ! Decir que en toda valoración el pH de equivalencia es 7: solo si ambos son fuertes.
 > pH de un ácido débil, su grado de disociación y el volumen de base para neutralizarlo.
+clasifica: ¿Fuerte o débil? | Fuertes: $HCl$, $HNO_3$, $NaOH$ ; Débiles: $CH_3COOH$, $NH_3$, $HF$
+parejas: Une cada ácido con su base conjugada | $H_2O$ = $OH^-$ ; $NH_4^+$ = $NH_3$ ; $HSO_4^-$ = $SO_4^{2-}$ ; $H_2CO_3$ = $HCO_3^-$
+guia: Calcula el pH de un ácido acético 0,1 M ($K_a=1{,}8\cdot10^{-5}$).
+ver: tabla mol/L ; $HA$ ; $H_3O^+$ ; $A^-$ / Inicio ; 0,1 ; 0 ; 0 / Equilibrio ; $0{,}1-x$ ; $x$ ; $x$ | fila 1 Es débil: solo se rompe una parte | fila 2 $K_a=\dfrac{x^2}{0{,}1-x}$ | col 3 $x=1{,}33\cdot10^{-3}$ ^0
+paso: ¿Cómo es el ácido acético? | Débil => $K_a$ es muy pequeña: solo se ioniza un poco. | Fuerte => Entonces no tendría un $K_a$ tan pequeño. | Neutro => Cede el protón del grupo $-COOH$.
+paso: Si $x$ es la concentración de $H_3O^+$, ¿qué ecuación planteas? | $\dfrac{x^2}{0{,}1-x}=1{,}8\cdot10^{-5}$ => Productos arriba, reactivo abajo. | $\dfrac{x}{0{,}1-x}=1{,}8\cdot10^{-5}$ => Falta la otra $x$, la del acetato. | $\dfrac{0{,}1-x}{x^2}=1{,}8\cdot10^{-5}$ => Está al revés.
+paso num: Sale $x=1{,}33\cdot10^{-3}$. ¿Cuál es el pH? | 2,88 | => $-\log(1{,}33\cdot10^{-3})\approx2{,}88$. El HCl de la misma concentración tendría pH 1.
+fin: pH 2,88: solo se ioniza el 1,3 % del ácido.
+num: ¿Qué pH tiene un HCl 0,01 M? | 2 | => Es fuerte: $[H_3O^+]=0{,}01=10^{-2}$.
+ver: acido fuerte ^0
+* Al valorar ácido acético con $NaOH$, ¿cómo es el pH en el punto de equivalencia? | Mayor que 7 => Queda acetato, que es básico. | Igual a 7 => Solo con ácido y base fuertes. | Menor que 7 => Eso ocurre con base débil y ácido fuerte.
+ver: valora debil ^1
+* ¿Qué es un anfótero? | Una especie que puede ceder o aceptar protones => Como el agua o el $HCO_3^-$. | Una especie que cede todos sus protones => Eso es un ácido fuerte. | Una mezcla de un ácido débil con su sal => Eso es una disolución reguladora.
+* ¿Cómo es una disolución de $NH_4Cl$? | Ácida => El $NH_4^+$ cede protones al agua; el $Cl^-$ no hace nada. | Básica => Lo sería si viniera de un ácido débil y una base fuerte. | Neutra => Lo sería si el ácido y la base fueran fuertes.
 ? ¿Cuál es la base conjugada del HSO₄⁻? :: SO₄²⁻.
 ? ¿Es ácida, básica o neutra una disolución de NH₄Cl? :: Ácida: el NH₄⁺ se hidroliza y libera protones.
 ? ¿Qué es una sustancia anfótera? :: La que puede actuar como ácido y como base, como el agua o el HCO₃⁻.
-guia: Calcula el pH de un ácido acético 0,1 M ($K_a=1{,}8\cdot10^{-5}$).
-paso: ¿Es fuerte o débil? | Débil: solo se ioniza un poco => $K_a$ es muy pequeña. | Fuerte => Entonces el pH sería 1. | No es ácido => Cede un protón del grupo $-COOH$.
-paso: ¿Qué ecuación planteas? | $\dfrac{x^2}{0{,}1-x}=1{,}8\cdot10^{-5}$ => $x=[H_3O^+]$. | $x=0{,}1$ => Solo si fuera fuerte. | $x=1{,}8\cdot10^{-5}\cdot0{,}1$ => Falta el cuadrado.
-paso: Resuelve y halla el pH. | $x=1{,}33\cdot10^{-3}$; pH = 2,87 => Menos ácido que el HCl de la misma concentración. | pH = 1 => Sería HCl. | pH = 4,74 => Ese es el $pK_a$.
-fin: pH 2,87, con un grado de ionización del 1,3 %.
-| Sal de | Ejemplo | Disolución |
-| Ácido fuerte y base fuerte | $NaCl$ | Neutra |
-| Ácido débil y base fuerte | $CH_3COONa$ | Básica |
-| Ácido fuerte y base débil | $NH_4Cl$ | Ácida |
-clasifica: ¿Fuerte o débil? | Fuertes: $HCl$, $HNO_3$, $NaOH$ ; Débiles: $CH_3COOH$, $NH_3$, $HF$
-= Neutralización: $V_a\,M_a\,n_a=V_b\,M_b\,n_b$
-= Constantes conjugadas: $K_a\cdot K_b=K_w=10^{-14}$
-* Al valorar ácido acético con $NaOH$, el pH en el punto de equivalencia es… | mayor que 7 => Queda acetato, que es básico: se usa fenolftaleína. | 7 => Solo con ácido y base fuertes. | menor que 7 => Eso ocurre con base débil y ácido fuerte.
-* ¿Qué es un anfótero? | Una especie que puede ceder o aceptar protones => Como el agua o el $HCO_3^-$. | Un ácido muy fuerte => No va de fuerza. | Una mezcla reguladora => Eso es un ácido débil con su sal.
 ? ¿Qué es una disolución reguladora? :: La que resiste cambios de pH: un ácido débil y su base conjugada en cantidades parecidas.
-Dos teorías: para **Arrhenius**, un ácido da $H^+$ en agua y una base da $OH^-$. Para **Brønsted y Lowry**, un ácido **cede** un protón y una base lo **acepta**; por eso el $NH_3$ es base aunque no lleve $OH$.
-La **lluvia ácida** viene de los óxidos de azufre y de nitrógeno, que con el agua forman ácido sulfúrico y ácido nítrico.
+? ¿Qué diferencia hay entre ácido fuerte y ácido concentrado? :: Fuerte es que se disocia por completo; concentrado, que hay muchos moles por litro.
+? ¿Qué se cumple en el punto de equivalencia de una valoración? :: Que los moles de H⁺ del ácido igualan a los de OH⁻ de la base.
+? ¿Por qué el amoniaco es una base? :: Porque acepta un protón y pasa a NH₄⁺.
 
 # redox | Oxidación-reducción y electroquímica | Reacciones químicas
 idea: Unos pierden electrones y otros los ganan; si los haces pasar por un cable, tienes una pila.
+## Electrones que cambian de sitio
+% dib 100 56 | bola z 28 28 13 gris Zn & bola c 74 28 12 naranja Cu²⁺ & bola e 32 13 2.6 azul − & bola f 24 13 2.6 azul − :: Un átomo de zinc y un ion de cobre | mueve e 50 10 78 14 & mueve f 48 6 70 14 :: Dos electrones pasan del zinc al cobre | ! bola z 28 28 13 cian Zn²⁺ & bola c 74 28 12 tierra Cu & t 28 48 se ha oxidado & t 74 48 se ha reducido :: El zinc pierde, el cobre gana
+- **Oxidarse** es perder electrones. ^1
+- **Reducirse** es ganarlos. ^1
+- Las dos cosas ocurren siempre a la vez: lo que uno pierde lo gana el otro. ^2
+- El que se reduce es el **oxidante**, porque oxida al otro. Aquí, el $Cu^{2+}$. ^2
+## Número de oxidación
+% resuelve MnO_4^- => x+4\cdot(-2)=-1 :: cada O vale −2 y el ion tiene carga −1 => x-8=-1 => x=+7 :: el manganeso, +7
+- Es la carga que tendría cada átomo si los enlaces fueran iónicos. ^0
+- El oxígeno suele valer −2, el hidrógeno +1 y los elementos solos, 0. ^1
+- La suma tiene que dar la carga total. ^1
+- Si **sube** en una reacción, se ha oxidado; si **baja**, se ha reducido. ^3
+## Ajustar una semirreacción en medio ácido
+% resuelve MnO_4^-\rightarrow Mn^{2+} :: el manganeso ya está ajustado => MnO_4^-\rightarrow Mn^{2+}+4H_2O :: 4 oxígenos: 4 aguas => MnO_4^-+8H^+\rightarrow Mn^{2+}+4H_2O :: 8 hidrógenos: 8 protones => MnO_4^-+8H^++5e^-\rightarrow Mn^{2+}+4H_2O :: +7 a la izquierda, +2 a la derecha: 5 electrones
+- Primero ajusta los átomos que no son O ni H. ^0
+- El **oxígeno**, con agua. ^1
+- El **hidrógeno**, con $H^+$. ^2
+- La **carga**, con electrones. ^3
+- Después multiplica las dos semirreacciones para igualar los electrones y súmalas. En medio básico, añade a cada lado tantos $OH^-$ como $H^+$ haya. ^3
+## La pila: electrones por un cable
+% pila Zn Cu 1,10
 @ pila
-## Conceptos
-**Oxidarse** es perder electrones (sube el número de oxidación). **Reducirse** es ganarlos. El oxidante es el que se reduce.
-## Ajuste por el método del ion-electrón (medio ácido)
-1. Halla los números de oxidación y escribe las dos semirreacciones.
-2. Ajusta los átomos que no son H ni O.
-3. Ajusta el O con H₂O y el H con H⁺.
-4. Ajusta la carga con electrones.
-5. Multiplica para igualar los electrones y suma.
-En medio básico, añade al final tantos OH⁻ como H⁺ haya en cada lado.
-## Pilas
-En el **ánodo** ocurre la oxidación y en el **cátodo** la reducción. En una pila el ánodo es el polo negativo; en una cuba electrolítica, el positivo. Los electrones van siempre del ánodo al cátodo.
+- Separa las dos semirreacciones y une los metales con un cable. ^0
+- En el **ánodo** está la oxidación: el zinc suelta electrones. ^1
+- Los electrones recorren el cable. ^2
+- En el **cátodo** está la reducción: el cobre los recoge. ^3
+- El puente salino compensa las cargas: sus aniones van hacia el ánodo. ^4
+- El voltímetro marca 1,10 V. ^5
+## Quién gana los electrones
+% escala -1 1 V | -0,76 $Zn^{2+}/Zn$ ; 0 $H^+/H_2$, la referencia ; 0,34 $Cu^{2+}/Cu$ ; 0,80 $Ag^+/Ag$
+- El **potencial de reducción** dice cuánto le gusta a cada uno ganar electrones. ^0
+- Se compara con el hidrógeno, que vale 0. ^1
+- Al juntar dos, se reduce el de **mayor** potencial: ese es el cátodo. ^2
+- La pila da la distancia entre los dos: $0{,}34-(-0{,}76)=1{,}10$ V. ^2
 = Potencial de la pila: $E^0=E^0_{\text{cátodo}}-E^0_{\text{ánodo}}$
 = Espontaneidad: $\Delta G^0=-nFE^0$: espontánea si $E^0>0$
-## Electrólisis
+## Electrólisis: forzar la reacción
+% cuba
+- Si la reacción no ocurre sola, puedes obligarla con una pila. ^1
+- Los iones positivos van al cátodo y los negativos, al ánodo. ^1
+- Así se recubren objetos de metal o se obtiene el aluminio. ^2
+## Pila y electrólisis, frente a frente
+% tabla Comparación ; Pila ; Electrólisis / Energía ; Química a eléctrica ; Eléctrica a química / ¿Espontánea? ; Sí, $E^0>0$ ; No, hay que forzarla / Ánodo ; Oxidación, polo − ; Oxidación, polo + / Cátodo ; Reducción, polo + ; Reducción, polo − | fila 1 Una hace lo contrario que la otra | fila 3 En el ánodo siempre hay oxidación: solo cambia el signo | fila 4 En el cátodo siempre hay reducción
+- En las dos, **ánodo es oxidación y cátodo es reducción**. ^1
+- Lo que cambia es el signo de los polos. ^2
+## De la corriente a los gramos
+% cadena [zap] Corriente por tiempo: culombios, $Q=It$ > [divide] Entre 96 500: moles de electrones > [atom] Entre 2: moles de $Cu^{2+}$ > [weight] Por su masa molar: gramos
+- Cada mol de electrones lleva unos 96 500 culombios: es la constante de **Faraday**. ^1
+- Cada $Cu^{2+}$ necesita 2 electrones. ^2
+- Multiplica por la masa molar y tienes los gramos. ^3
 = Ley de Faraday: $m=\dfrac{M\,I\,t}{n\,F}$ con $F=96\,485$ C/mol
+## El óxido es una pila sin querer
+% cadena [droplets] Hierro con agua y aire > [zap] El hierro se oxida: hace de ánodo > [wind] El oxígeno se reduce > [layers] Aparece la herrumbre > [shield] Un trozo de zinc se oxida en su lugar
+- El hierro cede electrones al oxígeno húmedo. ^2
+- Se evita con pintura, que lo aísla, o con un metal que se oxide antes: **protección catódica**. ^4
+- En una **pila de combustible**, el hidrógeno y el oxígeno dan electricidad y agua. ^4
 ej: ¿Qué masa de cobre se deposita al pasar 2 A durante 1 hora por una disolución de Cu²⁺? ($M=63{,}5$) || $m=\dfrac{63{,}5\cdot2\cdot3600}{2\cdot96485}\approx2{,}37$ g
 ! Multiplicar $E^0$ por el número de electrones: el potencial no depende de la cantidad.
 ! Olvidar que $n$ son los electrones por ion: 2 para el Cu²⁺.
 > Ajustar una reacción con permanganato o dicromato y hacer un cálculo estequiométrico, o montar una pila con dos potenciales dados.
-? ¿Hacia dónde van los aniones del puente salino? :: Hacia el ánodo, para compensar la carga positiva que se genera.
-? ¿Un metal con potencial de reducción negativo reacciona con ácido clorhídrico? :: Sí: se oxida y desprende H₂, porque el potencial total es positivo.
-guia: Ajusta en medio ácido: $MnO_4^-+Fe^{2+}\rightarrow Mn^{2+}+Fe^{3+}$.
-paso: ¿Quién se reduce? | El manganeso: de +7 a +2 => Gana 5 electrones: es el oxidante. | El hierro => Pasa de +2 a +3: se oxida. | El oxígeno => Sigue en −2.
-paso: Semirreacción de reducción. | $MnO_4^-+8H^++5e^-\rightarrow Mn^{2+}+4H_2O$ => El oxígeno se ajusta con agua y el hidrógeno con $H^+$. | $MnO_4^-+5e^-\rightarrow Mn^{2+}+2O_2$ => En medio ácido se forma agua. | $MnO_4^-+4H^++3e^-\rightarrow Mn^{2+}+2H_2O$ => No cuadran ni cargas ni oxígenos.
-paso: ¿Cuántos $Fe^{2+}$ hacen falta? | 5 => Cada uno cede un electrón. | 1 => El manganeso necesita 5 electrones. | 8 => 8 son los protones.
+clasifica: ¿Qué ocurre en cada electrodo de una pila? | Ánodo: oxidación, salen electrones, polo negativo ; Cátodo: reducción, llegan electrones, polo positivo
+orden: Pasos para ajustar en medio ácido | Átomos que no son O ni H > Oxígeno, con agua > Hidrógeno, con $H^+$ > Carga, con electrones > Igualar electrones y sumar
+guia: Ajusta en medio ácido $MnO_4^-+Fe^{2+}\rightarrow Mn^{2+}+Fe^{3+}$.
+ver: tabla Elemento ; Antes ; Después / Mn ; +7 ; +2 / Fe ; +2 ; +3 | fila 1 El manganeso baja: se reduce | fila 1 De +7 a +2: gana 5 electrones | fila 2 Cede 1 electrón: hacen falta 5 hierros ^0
+paso: ¿Qué elemento se reduce? | Manganeso => De +7 a +2: gana electrones. | Hierro => De +2 a +3: se oxida. | Oxígeno => Sigue en −2.
+paso num: ¿Cuántos electrones gana cada manganeso? | 5 | => De +7 a +2 hay 5 unidades.
+paso num: ¿Cuántos $Fe^{2+}$ hacen falta por cada $MnO_4^-$? | 5 | => Cada hierro cede un solo electrón.
 fin: $MnO_4^-+5Fe^{2+}+8H^+\rightarrow Mn^{2+}+5Fe^{3+}+4H_2O$.
-| | Pila | Electrólisis |
-| Energía | Química a eléctrica | Eléctrica a química |
-| ¿Espontánea? | Sí ($E^0>0$) | No: hay que forzarla |
-| Ánodo | Oxidación, polo − | Oxidación, polo + |
-| Cátodo | Reducción, polo + | Reducción, polo − |
-= Potencial de una pila: $E^0=E^0_{cátodo}-E^0_{ánodo}$
-= Leyes de Faraday: $m=\dfrac{M\,I\,t}{n\,F}$
-guia: Pasan 2 A durante 1930 s por una disolución de $Cu^{2+}$ ($M=63{,}5$; $F=96\,500$ C/mol).
-paso: ¿Moles de electrones? | $\dfrac{2\cdot1930}{96\,500}=0{,}04$ => $Q=It$. | 3860 => Eso son culombios. | 0,08 => Divide una sola vez.
-paso: ¿Masa de cobre? | $0{,}02\cdot63{,}5=1{,}27$ g => Hacen falta 2 electrones por átomo. | 2,54 g => Has olvidado el 2. | 0,64 g => Has dividido dos veces.
+guia: Pasan 2 A durante 1930 s por una disolución de $Cu^{2+}$. ¿Cuánto cobre se deposita? ($M=63{,}5$ g/mol; $F=96\,500$ C/mol)
+ver: cadena [zap] 2 A durante 1930 s: 3860 C > [divide] Entre 96 500 > [atom] Entre 2 > [weight] Por 63,5 ^0
+paso num: ¿Cuántos moles de electrones pasan? | 0,04 | mol => $\dfrac{2\cdot1930}{96\,500}$.
+paso num: ¿Cuántos moles de cobre se forman? | 0,02 | mol => Cada $Cu^{2+}$ necesita 2 electrones.
+paso num: ¿Cuántos gramos son? | 1,27 | g => $0{,}02\cdot63{,}5$.
 fin: 1,27 g de cobre en el cátodo.
-* En la pila Daniell ($E^0$: Cu 0,34 V; Zn −0,76 V), ¿qué pasa? | El Zn se oxida y la pila da 1,10 V => $0{,}34-(-0{,}76)$. | El Cu se oxida y da 0,42 V => Reduce el de mayor potencial. | Da −1,10 V => Una pila que funciona tiene potencial positivo.
-La **corrosión** es una pila sin querer: el hierro es el ánodo y el oxígeno húmedo se reduce. Se evita con pintura o con un metal que se oxide antes, como el zinc (**protección catódica**). En una **pila de combustible**, el hidrógeno y el oxígeno dan electricidad y agua.
+* En la pila de zinc y cobre ($E^0$: Cu 0,34 V; Zn −0,76 V), ¿qué metal se oxida? | El zinc => Tiene el potencial de reducción más bajo. | El cobre => Tiene el potencial mayor: se reduce. | Los dos => Si uno se oxida, el otro se reduce.
+ver: pila Zn Cu 1,10 ^0
+num: Una pila une $Ag^+/Ag$ (0,80 V) y $Zn^{2+}/Zn$ (−0,76 V). ¿Qué potencial da? | 1,56 | V => $0{,}80-(-0{,}76)$: cátodo menos ánodo.
+* ¿Qué ocurre siempre en el ánodo? | Una oxidación => En una pila y en una electrólisis. | Una reducción => Esa es la del cátodo. | Un depósito de metal => Suele ocurrir en el cátodo, donde los iones ganan electrones.
+num: ¿Qué número de oxidación tiene el cromo en $Cr_2O_7^{2-}$? | 6 | => $2x+7\cdot(-2)=-2$, así que $x=6$.
+? ¿Hacia dónde van los aniones del puente salino de una pila? :: Hacia el ánodo, para compensar la carga positiva que se genera.
+? ¿Un metal con potencial de reducción negativo reacciona con ácido clorhídrico? :: Sí: se oxida y desprende H₂, porque el potencial total es positivo.
+? ¿Qué es oxidarse? :: Perder electrones: el número de oxidación sube.
+? ¿Qué es el agente oxidante en una reacción redox? :: El que se reduce: gana los electrones que le quita al otro.
+? ¿Qué signo tiene el ánodo en una pila y en una electrólisis? :: Negativo en la pila y positivo en la electrólisis; en los dos hay oxidación.
+? ¿Con qué se ajusta el oxígeno de una semirreacción en medio ácido? :: Con moléculas de agua; después el hidrógeno, con H⁺.
+? ¿Qué es la protección catódica? :: Unir el hierro a un metal que se oxida antes, como el zinc, para que se gaste ese y no el hierro.
 
 # organica | Química orgánica | Química orgánica
 idea: El grupo funcional manda: dice cómo se nombra la molécula y cómo reacciona.
-## Grupos funcionales
-| Función | Grupo | Terminación | Ejemplo |
-| Ácido carboxílico | −COOH | ácido -oico | Ácido etanoico |
-| Éster | −COO− | -oato de -ilo | Etanoato de metilo |
-| Amida | −CONH₂ | -amida | Etanamida |
-| Aldehído | −CHO | -al | Propanal |
-| Cetona | −CO− | -ona | Propanona |
-| Alcohol | −OH | -ol | Etanol |
-| Amina | −NH₂ | -amina | Metilamina |
-| Alqueno / alquino | C=C / C≡C | -eno / -ino | Eteno, etino |
-La tabla va en orden de prioridad para nombrar.
-## Isomería
-- **De cadena, de posición y de función**: cambia cómo se conectan los átomos.
-- **Geométrica (cis-trans)**: doble enlace con dos grupos distintos en **cada** carbono.
-- **Óptica**: hay un carbono unido a cuatro grupos distintos (quiral).
-## Reacciones
-| Tipo | Qué ocurre | Ejemplo |
-| Adición | Se abre un enlace múltiple | CH₂=CH₂ + HBr → CH₃CH₂Br |
-| Eliminación | Se forma un doble enlace | Alcohol + H₂SO₄ y calor → alqueno + H₂O |
-| Sustitución | Un grupo cambia por otro | CH₃Br + OH⁻ → CH₃OH + Br⁻ |
-| Condensación | Dos moléculas se unen y sueltan agua | Ácido + alcohol → éster + H₂O |
-| Oxidación | Alcohol primario → aldehído → ácido; secundario → cetona | Etanol → ácido etanoico |
-**Markovnikov**: en la adición, el H va al carbono que ya tiene más hidrógenos. **Saytzeff**: en la eliminación se forma el alqueno más sustituido.
-## Polímeros
-Los de **adición** se forman abriendo dobles enlaces (polietileno, PVC). Los de **condensación**, soltando moléculas pequeñas (nailon, poliéster).
+## El carbono forma siempre cuatro enlaces
+% org CH3-CH2-CH3 :: Enlaces sencillos: propano | y CH2=CH-CH3 :: Un enlace doble: propeno | y CH≡C-CH3 :: Un enlace triple: propino
+- Cada carbono tiene **cuatro enlaces**. ^0
+- Un enlace doble cuenta por dos, así que lleva menos hidrógenos. ^1
+- Uno triple, por tres. ^2
+- Las terminaciones lo dicen: **-ano**, **-eno**, **-ino**. ^2
+## El grupo funcional
+% org CH3-CH2-OH | marca 3 alcohol :: Etanol | y CH3-CHO | marca 2 aldehído :: Etanal | y CH3-COOH | marca 2 ácido :: Ácido etanoico
+- La cadena de carbonos es casi siempre poco reactiva. ^0
+- Lo interesante pasa en el **grupo funcional**. ^1
+- El mismo esqueleto con otro grupo es otra sustancia, con otro nombre y otras reacciones. ^5
+## Los que tienes que reconocer
+% tabla Función ; Grupo ; Terminación / Ácido carboxílico ; $-COOH$ ; ácido -oico / Éster ; $-COO-$ ; -oato de -ilo / Amida ; $-CONH_2$ ; -amida / Aldehído ; $-CHO$ ; -al / Cetona ; $-CO-$ ; -ona / Alcohol ; $-OH$ ; -ol / Amina ; $-NH_2$ ; -amina | fila 1 El primero de la lista manda | fila 5 Igual que el aldehído, pero en medio de la cadena | fila 7 El último: si hay otro, la amina pasa a ser un prefijo
+- Van en orden de **prioridad**: si hay dos, el de más arriba da el nombre. ^0
+- Aldehído y cetona llevan el mismo $C=O$: el aldehído, en un extremo; la cetona, en medio. ^1
+## Poner nombre, paso a paso
+% org CH3-CH(CH3)-CH2-CH2-OH | marca 5 el grupo manda :: Es un alcohol: terminará en -ol | marca 4 1 :: Numera desde su lado | marca 3 2 | marca 2 3 y rama :: En el 3 hay un metilo: **3-metilbutan-1-ol**
+- Busca el grupo principal: da la terminación. ^1
+- Elige la cadena más larga que lo contenga y numera desde el extremo más cercano a él. ^2
+- Las ramas se nombran delante, con su número. ^4
+## Isómeros de cadena
+% org CH3-CH2-CH2-CH3 :: Butano: los cuatro seguidos | y CH3-CH(CH3)-CH3 :: Metilpropano: tres seguidos y una rama
+- Los **isómeros** tienen la misma fórmula molecular y son moléculas distintas. ^1
+- Aquí las dos son $C_4H_{10}$: cambia el esqueleto. ^1
+## Isómeros de posición y de función
+% org CH3-CH2-CH2-OH :: Propan-1-ol | y CH3-CH(OH)-CH3 :: Propan-2-ol: el grupo en otro sitio | y CH3-O-CH2-CH3 :: Metoxietano: otro grupo, un éter
+- Las tres son $C_3H_8O$. ^0
+- **De posición**: mismo grupo en otro carbono. ^1
+- **De función**: otro grupo distinto. ^2
+## Isomería geométrica: cis y trans
+% dib 100 56 | linea 18 30 36 30 rojo & linea 18 33 36 33 rojo & T 18 31.5 C & T 36 31.5 C & linea 15 26 9 15 azul & linea 39 26 45 15 azul & T 8 10 CH₃ & T 44 10 CH₃ & linea 15 37 10 45 gris & linea 39 37 44 45 gris & T 9 49 H & T 45 49 H :: **Cis**: los dos grupos al mismo lado | linea 66 30 84 30 rojo & linea 66 33 84 33 rojo & T 66 31.5 C & T 84 31.5 C & linea 63 26 57 15 azul & linea 87 37 92 45 azul & T 58 10 CH₃ & T 92 49 CH₃ & linea 63 37 58 45 gris & linea 87 26 93 15 gris & T 57 49 H & T 94 10 H :: **Trans**: en lados opuestos
+- Un enlace doble no puede girar. ^0
+- Por eso el mismo but-2-eno existe en dos formas. ^1
+- Solo ocurre si **cada** carbono del doble enlace lleva dos grupos distintos. ^1
+## Isomería óptica: imagen en el espejo
+% dib 100 56 | linea 26 28 26 14 tinta & linea 26 28 13 36 tinta & linea 26 28 39 36 tinta & linea 26 28 27 44 tinta & bola c 26 28 5.5 gris C & bola a 26 11 4.5 azul & bola b 11 37 4.5 rojo & bola d 41 37 4.5 ambar & bola e 27 47 4.5 verde :: Un carbono con cuatro grupos distintos | punt 50 4 50 54 gris & t 50 54 espejo & linea 74 28 74 14 tinta & linea 74 28 87 36 tinta & linea 74 28 61 36 tinta & linea 74 28 73 44 tinta & bola c2 74 28 5.5 gris C & bola a2 74 11 4.5 azul & bola b2 89 37 4.5 rojo & bola d2 59 37 4.5 ambar & bola e2 73 47 4.5 verde :: Su reflejo: por mucho que lo gires, no coincide
+- Un carbono con **cuatro grupos distintos** es **quiral**. ^0
+- La molécula y su reflejo son como tus dos manos: iguales, pero no superponibles. ^1
+- Se diferencian en hacia dónde giran la luz polarizada. ^1
+## Adición: se abre el enlace doble
+% org CH2=CH-CH3 + HBr | marca 1 más hidrógenos :: El H irá a este carbono | -> CH3-CH(Br)-CH3 :: 2-bromopropano
+- El doble enlace se abre y cada carbono engancha una pieza. ^0
+- Regla de **Markovnikov**: el H va al carbono que ya tiene más hidrógenos. ^1
+- El bromo queda en el centro. ^2
+## Eliminación: aparece un enlace doble
+% org CH3-CH2-OH :: Etanol | -> CH2=CH2 + H2O :: Con ácido sulfúrico y calor: eteno y agua
+- Es lo contrario de la adición: sale una molécula pequeña. ^1
+- Entre los dos carbonos queda un doble enlace. ^1
+- Regla de **Saytzeff**: si hay varias opciones, se forma sobre todo el alqueno más sustituido. ^1
+## Sustitución: uno por otro
+% org CH3-Cl + NaOH :: Clorometano con sosa | -> CH3-OH + NaCl :: El OH ocupa el sitio del cloro: metanol
+- Un grupo sale y otro ocupa su lugar. ^1
+- El esqueleto no cambia. ^1
+## Oxidar un alcohol
+% org CH3-CH2-OH :: Alcohol primario | -> CH3-CHO :: Primero, aldehído | -> CH3-COOH :: Si sigue, ácido carboxílico
+- Un alcohol **primario** da un aldehído y después un ácido. Es lo que le pasa al vino que se avinagra. ^2
+- Uno **secundario** da una cetona y ahí se queda. ^2
+- Uno **terciario** no se oxida con facilidad. ^2
+## Esterificación
+% org CH3-COOH + HO-CH3 :: Ácido etanoico y metanol | -> CH3-COO-CH3 + H2O :: Un éster, el etanoato de metilo, y agua
+- Un ácido y un alcohol se unen y sueltan agua: es una **condensación**. ^1
+- El producto es un **éster**. Muchos huelen a fruta. ^1
+- En una **combustión**, cualquier compuesto orgánico da $CO_2$ y agua. ^1
 ej: ¿Qué producto mayoritario se obtiene de propeno más HBr? || 2-bromopropano: por Markovnikov, el H va al CH₂ y el Br al carbono central.
 ! Dibujar carbonos con cinco enlaces. Cuenta siempre cuatro.
 ! Decir que hay isomería cis-trans cuando un carbono del doble enlace tiene dos grupos iguales.
 > Formular y nombrar, completar reacciones diciendo el tipo, y buscar isómeros de una fórmula molecular.
+clasifica: ¿Qué grupo funcional? | Alcohol: etanol, propan-2-ol ; Aldehído: etanal, metanal ; Cetona: propanona ; Ácido: ácido etanoico ; Éster: etanoato de metilo
+parejas: ¿Qué se obtiene? | Alcohol primario, oxidado del todo = Ácido ; Alcohol secundario, oxidado = Cetona ; Ácido y alcohol = Éster y agua ; Alcohol con $H_2SO_4$ y calor = Alqueno y agua
+guia: El propeno reacciona con $HBr$. ¿Qué se obtiene?
+ver: org CH2=CH-CH3 + HBr | marca 2 se abre :: El doble enlace se abre | -> CH3-CH(Br)-CH3 :: El H, al extremo; el Br, al centro ^0
+paso: ¿Qué tipo de reacción es? | Adición => Desaparece el doble enlace y no sale nada. | Sustitución => Ningún grupo se va de la molécula. | Eliminación => Es lo contrario: formaría un doble enlace.
+paso: ¿A qué carbono va el hidrógeno? | Al del extremo, $CH_2=$ => Ya tiene más hidrógenos: Markovnikov. | Al del centro, $=CH-$ => Ahí irá el bromo. | Al del metilo, $-CH_3$ => No forma parte del doble enlace.
+fin: Se obtiene sobre todo 2-bromopropano.
+* ¿Qué da la oxidación de un alcohol secundario? | Una cetona => No puede seguir oxidándose sin romper la cadena. | Un ácido => Sale de un alcohol primario, pasando por aldehído. | Un éster => Sale de un ácido y un alcohol.
+* ¿Cuál de estos compuestos tiene isómeros cis y trans? | But-2-eno => Cada carbono del doble enlace lleva un H y un $CH_3$. | But-1-eno => Uno de los carbonos lleva dos hidrógenos. | Butano => Sin doble enlace, puede girar.
+* ¿Qué compuesto es $CH_3-CO-CH_3$? | Propanona => El $C=O$ está en medio: cetona. | Propanal => El grupo estaría en un extremo: $-CHO$. | Ácido propanoico => Llevaría $-COOH$.
+ver: org CH3-CO-CH3 | marca 2 $C=O$ en medio ^0
+* ¿Qué relación hay entre el etanol y el metoximetano, los dos $C_2H_6O$? | Son isómeros de función => Uno es un alcohol y el otro, un éter. | Son isómeros de posición => Tendrían el mismo grupo en otro carbono. | Son isómeros de cadena => Tendrían el mismo grupo y otro esqueleto.
+ver: org CH3-CH2-OH | y CH3-O-CH3 ^1
 ? ¿Qué se obtiene al oxidar un alcohol secundario? :: Una cetona.
 ? ¿Qué isómero de función tiene el etanol? :: El dimetil éter (metoximetano).
 ? ¿Qué se obtiene de un ácido carboxílico y un alcohol? :: Un éster y agua (esterificación).
-## Isomería: misma fórmula, otra molécula
-| Tipo | Qué cambia | Ejemplo |
-| De cadena | El esqueleto | butano y metilpropano |
-| De posición | Dónde está el grupo | propan-1-ol y propan-2-ol |
-| De función | El grupo | etanol y metoximetano |
-| Geométrica (cis-trans) | Lado del doble enlace | but-2-eno |
-| Óptica | Imagen en el espejo | Hay un carbono con 4 sustituyentes distintos |
-clasifica: ¿Qué grupo funcional? | Alcohol: etanol, propan-2-ol ; Aldehído: etanal, metanal ; Cetona: propanona ; Ácido: ácido etanoico ; Éster: etanoato de metilo
-## Las reacciones que entran
-| Reacción | Qué pasa | Ejemplo |
-| Sustitución | Un grupo por otro | $CH_3Cl+NaOH\rightarrow CH_3OH$ |
-| Eliminación | Sale una molécula pequeña y aparece un doble enlace | etanol → eteno + agua |
-| Adición | Se abre el doble enlace | eteno + $HBr$ → bromoetano |
-| Oxidación | Alcohol primario → aldehído → ácido; secundario → cetona | |
-| Esterificación | Ácido + alcohol → éster + agua | |
-| Combustión | $CO_2$ y agua | |
-En la adición a un doble enlace asimétrico manda **Markovnikov**: el H va al carbono que ya tiene más H.
-guia: Propeno + $HBr$: ¿qué sale?
-paso: ¿Tipo de reacción? | Adición => Desaparece el doble enlace. | Sustitución => No sale nada de la molécula. | Eliminación => Es lo contrario.
-paso: ¿Dónde va el H? | Al carbono del extremo, $CH_2=$ => Ya tiene más hidrógenos. | Al del centro => Ahí va el Br. | A los dos por igual => Hay un producto mayoritario.
-fin: Se obtiene sobre todo 2-bromopropano.
-* ¿Qué da la oxidación de un alcohol secundario? | Una cetona => No puede seguir oxidándose sin romper la cadena. | Un ácido => Eso es de un primario, pasando por aldehído. | Un éster => Sale de ácido más alcohol.
+? ¿Qué dice la regla de Markovnikov? :: Que, al añadir HX a un doble enlace, el H va al carbono que ya tiene más hidrógenos.
+? ¿Qué es un carbono quiral? :: El que está unido a cuatro grupos distintos.
+? ¿Qué hace falta para que un alqueno tenga isómeros cis y trans? :: Que cada carbono del doble enlace lleve dos grupos distintos.
+? ¿En qué se diferencian un aldehído y una cetona? :: En el aldehído el C=O está en un extremo de la cadena; en la cetona, en medio.
+? ¿Qué se obtiene al calentar etanol con ácido sulfúrico? :: Eteno y agua: es una eliminación.
 
 # polimeros | Polímeros | Química orgánica
 idea: Una molécula pequeña repetida miles de veces: así están hechos el plástico, la seda y tu ADN.
-## Dos maneras de encadenar
-| | Adición | Condensación |
-| Necesita | Doble enlace | Dos grupos que reaccionen |
-| ¿Sobra algo? | No | Una molécula pequeña, casi siempre agua |
-| Ejemplos | Polietileno, PVC, teflón, poliestireno | Nailon, PET, baquelita, proteínas |
-flujo: se abre el doble enlace del monómero > cada extremo engancha otro > la cadena crece > polímero
-Según su comportamiento: **termoplásticos** (se funden y se reciclan), **termoestables** (se queman antes de fundir) y **elastómeros** (se estiran y vuelven). Los hay **naturales**: celulosa, caucho, proteínas, ADN.
-parejas: Monómero y polímero | Eteno = polietileno ; Cloroeteno = PVC ; Tetrafluoroeteno = teflón ; Estireno = poliestireno ; Aminoácido = proteína
-clasifica: ¿Adición o condensación? | Adición: polietileno, PVC, teflón ; Condensación: nailon, PET, proteínas
-* ¿De qué monómero viene $-[CH_2-CHCl]_n-$? | $CH_2=CHCl$, cloroeteno => Une los dos carbonos con un doble enlace. | $CH_3-CH_2Cl$, cloroetano => Sin doble enlace no puede abrirse. | $CH_2Cl-CH_2Cl$ => Tiene un cloro de más.
-* ¿Por qué el PET es un poliéster? | Porque ácido y alcohol se unen con enlaces éster y sueltan agua => Es una condensación. | Porque lleva éter => El enlace es $-COO-$. | Porque se obtiene del poliestireno => No tienen relación.
+## Adición: abrir y enganchar
+% polimero adicion
+- Un **monómero** es la pieza pequeña. ^0
+- Aquí tiene un doble enlace, que se abre y engancha a los vecinos. ^1
+- La cadena crece y no sobra nada. ^1
+- La unidad que se repite se escribe entre corchetes, con una $n$. ^2
+- Así se hacen el polietileno, el PVC, el teflón y el poliestireno. ^2
+## Condensación: unir y soltar agua
+% polimero condensacion
+- Los monómeros tienen un grupo que reacciona en cada extremo. ^0
+- Cada unión suelta una molécula pequeña, casi siempre **agua**. ^1
+- Así se hacen el nailon, el PET y la baquelita, y también tus proteínas. ^2
+## Del monómero al plástico
+% org CH2=CHCl :: Cloroeteno, el monómero | -> CH2-CHCl :: Se abre el doble enlace: esta unidad se repite en el PVC
+- Para encontrar el monómero, mira la unidad entre corchetes. ^1
+- Si es de adición, devuélvele el doble enlace. ^1
+- En el polímero **ya no hay** doble enlace. ^1
+## Tres maneras de comportarse
+% dib 100 56 | curva azul 6,14 14,10 22,16 30,12 & curva azul 6,24 14,20 22,26 30,22 & curva azul 6,34 14,30 22,36 30,32 & t 18 44 termoplástico & t 18 50 bolsa, botella :: Cadenas sueltas: al calentar resbalan y se funde | linea 40 12 60 12 rojo & linea 40 22 60 22 rojo & linea 40 32 60 32 rojo & linea 44 12 44 32 rojo & linea 50 12 50 32 rojo & linea 56 12 56 32 rojo & t 50 44 termoestable & t 50 50 enchufe, mango :: Cadenas atadas entre sí: se quema antes de fundir | curva verde 70,12 74,20 78,10 82,20 86,10 90,18 94,12 & curva verde 70,30 74,22 78,32 82,22 86,32 90,24 94,30 & linea 78 10 78 32 naranja & linea 86 10 86 32 naranja & t 82 44 elastómero & t 82 50 goma :: Cadenas enrolladas con pocas uniones: se estira y vuelve
+- **Termoplásticos**: se funden y se pueden volver a moldear. Son los que se reciclan mejor. ^0
+- **Termoestables**: las cadenas están unidas y no se funden. ^1
+- **Elastómeros**: se estiran y recuperan su forma. ^2
+## Mismo monómero, dos plásticos
+% dib 100 56 | linea 8 18 40 18 azul & linea 14 18 18 10 azul & linea 24 18 28 26 azul & linea 34 18 37 10 azul & linea 8 34 40 34 azul & linea 13 34 17 42 azul & linea 25 34 29 27 azul & t 24 50 baja densidad: bolsa :: Con ramas, las cadenas no se juntan bien | linea 60 14 92 14 rojo & linea 60 20 92 20 rojo & linea 60 26 92 26 rojo & linea 60 32 92 32 rojo & linea 60 38 92 38 rojo & t 76 50 alta densidad: bidón :: Rectas, se empaquetan muy juntas
+- Los dos son polietileno. ^0
+- Con cadenas **ramificadas** queda blando y ligero. ^0
+- Con cadenas **rectas** queda rígido y denso. ^1
+## También los fabrica la naturaleza
+% red [link] Polímeros naturales | [leaf] Celulosa y almidón: glucosas en cadena ; [dna] ADN: nucleótidos ; [dumbbell] Proteínas: aminoácidos ; [trees] Caucho: isopreno
+- La celulosa de la madera y el almidón del pan son cadenas de glucosa. ^0
+- El ADN y las proteínas también son polímeros. ^2
+ej: ¿Por qué el PET es un poliéster? || Se forma al unir un ácido con dos grupos $-COOH$ y un alcohol con dos grupos $-OH$. Cada unión es un enlace éster y suelta agua: es una condensación.
 ! Escribir el polímero de adición conservando el doble enlace.
 > Se pide identificar monómeros, escribir la reacción y decir si es adición o condensación.
+clasifica: ¿Adición o condensación? | Adición: polietileno, PVC, teflón ; Condensación: nailon, PET, proteínas
+parejas: Monómero y polímero | Eteno = polietileno ; Cloroeteno = PVC ; Tetrafluoroeteno = teflón ; Estireno = poliestireno ; Aminoácido = proteína
+guia: Un plástico tiene la unidad $-[CH_2-CHCl]_n-$. ¿De dónde viene?
+ver: org CH2-CHCl | y CH2=CHCl :: Con el doble enlace de vuelta | marca 2 lleva el cloro ^0
+paso: ¿De qué monómero procede? | $CH_2=CHCl$ => Los mismos átomos, con el doble enlace de vuelta. | $CH_3-CH_2Cl$ => Sin doble enlace no puede abrirse. | $CH_2Cl-CH_2Cl$ => Tiene un cloro de más.
+paso: ¿Cómo se ha formado el polímero? | Por adición => El doble enlace se abre y no sobra nada. | Por condensación => Se habría soltado una molécula pequeña. | Por eliminación => Eso forma dobles enlaces, no cadenas.
+fin: Es PVC, policloruro de vinilo, y viene del cloroeteno.
+* ¿Qué se suelta al formar un polímero de condensación? | Una molécula pequeña, como el agua => Una por cada unión. | Uno de los monómeros que se unían => Los monómeros se quedan en la cadena. | Un átomo de carbono del esqueleto => El esqueleto se conserva.
+ver: polimero condensacion ^1
+* ¿Qué plástico se puede fundir y moldear otra vez? | Un termoplástico => Sus cadenas no están unidas entre sí. | Un termoestable => Se quema antes de fundir. | Un caucho vulcanizado => Sus cadenas están unidas por puentes.
+* ¿Por qué el polietileno de alta densidad es más rígido? | Porque sus cadenas son rectas y se empaquetan => Cuanto más juntas, más fuerza entre ellas. | Porque su monómero es distinto => Los dos vienen del eteno. | Porque conserva los dobles enlaces => Se abren todos al formarse la cadena.
 ? ¿Qué diferencia un termoplástico de un termoestable? :: El termoplástico se ablanda con calor y se puede remoldear; el termoestable no.
 ? ¿Por qué cuesta reciclar algunos plásticos? :: Porque mezclan materiales o son termoestables, con enlaces entre cadenas.
-Un mismo monómero puede dar materiales muy distintos: el polietileno de **baja densidad**, con cadenas ramificadas, es una bolsa blanda; el de **alta densidad**, con cadenas rectas y juntas, un bidón rígido.
+? ¿Qué es un monómero? :: La molécula pequeña que se repite para formar un polímero.
+? ¿Qué necesita un monómero para polimerizar por adición? :: Un doble enlace que pueda abrirse.
+? ¿De qué monómeros están hechas las proteínas? :: De aminoácidos, unidos por condensación.
+? ¿De qué monómero se obtiene el PVC? :: Del cloroeteno, también llamado cloruro de vinilo.
 `);

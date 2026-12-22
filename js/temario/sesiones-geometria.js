@@ -128,7 +128,7 @@ idea: Un punto y una dirección. Con eso tienes cualquier recta del espacio.
 - Despeja las otras dos en función de $t$. ^3
 - Los números sueltos son el punto $(1,0,2)$. Los que acompañan a $t$, el vector $(1,1,-2)$. ^3
 guia: Escribe la recta que pasa por $A(1,0,2)$ y $B(3,1,2)$.
-ver: esp 4 | punto 1 0 2 $A$ & punto 3 1 2 $B$ | vec 2 1 0 1 0 2 $\overrightarrow{AB}$ | recta 1 0 2 2 1 0 | punto -1 -1 2 $t=-1$ ^1
+ver: esp 4 | punto 1 0 2 $A$ & punto 3 1 2 $B$ | vec 2 1 0 1 0 2 $\overrightarrow{AB}$ | recta 1 0 2 2 1 0 | punto -1 -1 2 $t=-1$ ^0
 paso: ¿Qué vector director usas? | $(2,1,0)$ => $B-A$. | $(4,1,4)$ => Has sumado los puntos. | $(3,1,2)$ => Ese es el punto $B$.
 paso: ¿Cuáles son sus paramétricas? | $x=1+2t,\;y=t,\;z=2$ => El punto suelto y el vector con $t$. | $x=2+t,\;y=1,\;z=2t$ => Están intercambiados punto y vector. | $x=1+2t,\;y=t,\;z=2t$ => La tercera coordenada del vector es 0.
 paso num: ¿Qué valor de $t$ te lleva al punto $(-1,-1,2)$? | -1 | => $1+2t=-1$ da $t=-1$, y encaja en las otras dos.

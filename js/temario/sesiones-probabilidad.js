@@ -35,7 +35,7 @@ idea: Probabilidad es la parte del total que te sirve. Lo difícil es contar bie
 - Con las cuatro zonas contestas cualquier pregunta. ^4
 parejas: Une cada frase con su símbolo | A o B = $A\cup B$ ; A y B = $A\cap B$ ; No A = $\overline A$ ; Ni A ni B = $\overline{A\cup B}$
 guia: El 60 % estudia inglés, el 30 % francés y el 20 % los dos idiomas.
-ver: venn Inglés | Francés | i 0,2 | u Al menos uno | num 0,4 0,2 0,1 0,3 ^1
+ver: venn Inglés | Francés | i 0,2 | u Al menos uno | num 0,4 0,2 0,1 0,3 ^0
 paso num: ¿Qué probabilidad hay de que estudie al menos uno? | 0,7 | => $0{,}6+0{,}3-0{,}2$.
 paso num: ¿Y de que no estudie ninguno? | 0,3 | => El contrario: $1-0{,}7$.
 paso num: ¿Y de que estudie solo inglés? | 0,4 | => $0{,}6-0{,}2$.
@@ -94,7 +94,7 @@ idea: Cuando ya sabes algo, el total se encoge.
 - No la devuelves. Quedan 4 bolas y solo 2 son rojas: la segunda es $\frac24$. ^2
 - Las dos seguidas: $\frac35\cdot\frac24=\frac{3}{10}$. ^2
 guia: En una clase de 30 personas, 18 hacen deporte. De ellas, 6 tocan un instrumento. En total, 10 tocan un instrumento.
-ver: encoge 30 personas | 18 hacen deporte | 10 tocan un instrumento | 6 ^1
+ver: encoge 30 personas | 18 hacen deporte | 10 tocan un instrumento | 6 ^0
 paso num: Sabes que hace deporte. ¿Cuál es ahora el total? | 18 | => Las demás personas ya no cuentan.
 paso num: ¿Qué probabilidad hay de que toque un instrumento, sabiendo que hace deporte? | 6/18 | => $\frac{6}{18}=\frac13$.
 paso num: ¿Y de que haga deporte, sabiendo que toca un instrumento? | 6/10 | => Ahora el total son 10.
@@ -298,10 +298,11 @@ idea: Con muchas repeticiones, las barras de la binomial dibujan una campana.
 - Si **no entra**, empieza donde acaba. ^4
 orden: De binomial a normal | Comprobar $np$ y $n(1-p)$ > Hallar media y desviación > Corregir medio punto > Tipificar > Mirar la tabla
 guia: Lanzas 100 monedas. ¿Qué probabilidad hay de sacar 60 caras o más?
-ver: campana 50 5 | mas 59,5 :: Desde 59,5: así entra toda la barra del 60 | tip 59,5 ^0
+ver: formula X\sim B(\p1{100},\ \p2{0{,}5}) | $n$: monedas ; $p$: probabilidad de cara ^1
 paso num: ¿Cuál es la media? | 50 | => $100\cdot0{,}5$.
 paso num: ¿Y la desviación típica? | 5 | => $\sqrt{100\cdot0{,}5\cdot0{,}5}=\sqrt{25}$.
 paso: ¿Desde dónde mides el área? | Desde 59,5 => La barra del 60 empieza ahí. | Desde 60 => Partes la barra por la mitad. | Desde 60,5 => Dejas fuera el 60.
+ver: campana 50 5 | mas 59,5 :: Desde 59,5: así entra toda la barra del 60 | tip 59,5 ^0
 paso num: $z=1{,}9$ y $P(Z\leq1{,}9)=0{,}9713$. ¿Cuánto vale la probabilidad? | 0,0287 | => $1-0{,}9713$.
 fin: Comprobar, media y desviación, medio punto, tipificar.
 * ¿En qué se convierte $P(X>20)$ al pasar a la normal? | $P(X'\geq20{,}5)$ => El 20 no entra: empiezas donde acaba su barra. | $P(X'\geq19{,}5)$ => Así entraría el 20. | $P(X'\geq21{,}5)$ => Perderías el 21.

@@ -366,7 +366,7 @@ idea: Discutir es decir cuántas soluciones hay según lo que valga el parámetr
 - Con $m=1$ sustituyes y ves los rangos: **indeterminado**. ^2
 - Con $m=-2$ los rangos no coinciden: **incompatible**. ^3
 guia: Discute $\;x+y+z=1$, $\;x+my+z=1$, $\;x+y+mz=m$. Su determinante es $(m-1)^2$.
-ver: arbol $\det A=(m-1)^2$ > $m\neq1$: rangos 3 y 3, una solución ; $m=1$: rangos 1 y 1, infinitas con 2 parámetros
+ver: arbol $\det A=(m-1)^2$ > $m\neq1$: rangos 3 y 3, una solución ; $m=1$: hay que mirarlo aparte
 paso num: ¿Qué valor de $m$ anula el determinante? | 1 | => Solo ahí $(m-1)^2=0$.
 paso: ¿Cómo es el sistema si $m\neq1$? | Compatible determinado => El determinante no es cero: rango 3. | Compatible indeterminado => Tendría rango menor que 3. | Incompatible => Con determinante distinto de cero siempre hay solución.
 paso num: Con $m=1$ las tres ecuaciones quedan $x+y+z=1$. ¿Cuál es el rango? | 1 | => Las tres dicen lo mismo.
@@ -405,7 +405,7 @@ idea: Lo difícil no es resolver: es decidir qué son $x$, $y$, $z$ y traducir c
 - «$x$ es el triple que $y$»: el grande es $x$. Comprueba con números fáciles. ^4
 orden: De las palabras al sistema | Lee la pregunta final > Define las incógnitas con unidades > Una ecuación por frase > Resuelve > Comprueba y responde
 guia: En una caja hay 30 billetes de 5, 10 y 20 €. Suman 355 €. Hay el doble de 10 que de 5.
-ver: resuelve x+y+z=30 => 5x+10y+20z=355 => y=2x => x=7,\;y=14,\;z=9 ^0
+ver: resuelve \text{billetes de 5, 10 y 20} => x+y+z=30 :: los cuentas => 5x+10y+20z=355 :: suman su valor => y=2x :: el doble de 10 que de 5 => x=7,\;y=14,\;z=9 ^0
 paso: ¿Qué representa $x$? | El número de billetes de 5 € => Y así $y$, $z$ con los otros. | El valor de un billete => Ya lo sabes. | El dinero total => Te lo dan: 355 €.
 paso: ¿Cómo se escribe «suman 355 €»? | $5x+10y+20z=355$ => Cantidad por valor. | $x+y+z=355$ => Eso cuenta billetes, y son 30. | $35(x+y+z)=355$ => No valen todos lo mismo.
 paso: ¿Cómo se escribe «el doble de 10 que de 5»? | $y=2x$ => Si hay 1 de 5, hay 2 de 10. | $x=2y$ => Está al revés: prueba con $x=1$. | $y=x+2$ => Es el doble, no dos más.

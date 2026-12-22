@@ -498,7 +498,7 @@ idea: Integrar es derivar al revés: buscas la función que tiene esa derivada.
 - Si vuelve a salir lo que te dieron, está bien. ^3
 parejas: Une cada función con una primitiva | $\frac1x$ = $\ln|x|$ ; $e^{3x}$ = $\frac{e^{3x}}{3}$ ; $\operatorname{sen}x$ = $-\cos x$ ; $x^2$ = $\frac{x^3}{3}$
 guia: Calcula $\displaystyle\int\frac{x}{x^2+4}\,dx$.
-ver: resuelve \int\dfrac{x}{x^2+4}\,dx => \dfrac12\int\dfrac{2x}{x^2+4}\,dx => \dfrac12\ln(x^2+4)+C ^0
+ver: resuelve \int\dfrac{x}{x^2+4}\,dx => u=x^2+4 :: lo de abajo => \dfrac12\int\dfrac{2x}{x^2+4}\,dx => \dfrac12\ln(x^2+4)+C ^0
 paso: ¿A qué forma se parece? | A $\frac{u'}{u}$ => Abajo $x^2+4$; arriba, casi su derivada. | A $u'e^u$ => No hay ninguna exponencial. | A $x^n$ => La $x$ también está abajo.
 paso num: La derivada de $x^2+4$ es $2x$. ¿Qué número falta arriba? | 2 | => Lo pones dentro y divides fuera.
 paso: ¿Cuál es el resultado? | $\frac12\ln(x^2+4)+C$ => Derívalo y vuelves al principio. | $\ln(x^2+4)+C$ => Falta el $\frac12$. | $\frac{1}{x^2+4}+C$ => Su derivada no es esa.
@@ -600,7 +600,7 @@ idea: Sumas infinitos rectángulos muy finos y te da un número: lo acumulado en
 - Multiplica por la derivada de ese límite: es la cadena. ^2
 clasifica: ¿Qué signo tiene la integral? | Positivo: $\int_0^1x^2dx$, $\int_0^{\pi}\operatorname{sen}x\,dx$ ; Negativo: $\int_0^1(-x)dx$ ; Cero: $\int_{-1}^1x^3dx$
 guia: Calcula $\displaystyle\int_1^3(2x+1)\,dx$.
-ver: graf 0 4 0 9 | f 2*x+1 | area 1 3 | rect 1 3 8 | area 1 3 vale $10$ ^0
+ver: graf 0 4 0 9 | f 2*x+1 | area 1 3 | rect 1 3 8 | rect 1 3 24 | area 1 3 vale $10$ ^0
 paso: ¿Cuál es una primitiva? | $x^2+x$ => Su derivada es $2x+1$. | $2$ => Esa es la derivada. | $2x^2+x$ => Al derivar sale $4x+1$.
 paso num: ¿Cuánto vale la primitiva en 3? | 12 | => $9+3$.
 paso num: ¿Y en 1? | 2 | => $1+1$.
@@ -684,7 +684,7 @@ idea: Beneficio es ingreso menos coste. El resto es buscar máximos.
 - El mínimo es la cantidad que sale más barata por unidad. ^1
 parejas: ¿Cómo se traduce? | Coste fijo = $C(0)$ ; Coste marginal = $C'(q)$ ; Umbral de rentabilidad = $B(q)=0$ ; Coste medio = $\frac{C(q)}{q}$
 guia: $C(q)=q^2+10q+75$ y cada unidad se vende a 50 €.
-ver: graf 0 40 -100 380 | f B = -x^2+40*x-75 en 0 38 | tan 20 llana | ! f B = -x^2+40*x-75 en 0 38 & tan 20 máximo: 325 € ^0
+ver: graf 0 40 -100 380 | f B = -x^2+40*x-75 en 0 38 | p 8 aquí sube & p 32 aquí baja | tan 20 llana | ! f B = -x^2+40*x-75 en 0 38 & tan 20 máximo: 325 € ^0
 paso: ¿Cuál es el beneficio? | $B(q)=-q^2+40q-75$ => $50q$ menos todo el coste. | $B(q)=-q^2+40q+75$ => El 75 también se resta. | $B(q)=q^2-40q+75$ => Es coste menos ingreso.
 paso num: ¿Cuántas unidades dan el beneficio máximo? | 20 | => $-2q+40=0$.
 paso num: ¿Cuánto se gana entonces, en euros? | 325 | € => $-400+800-75$.

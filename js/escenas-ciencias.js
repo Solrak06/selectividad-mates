@@ -30,7 +30,7 @@
   /* ---------- dibujo libre ---------- */
   T.dib = (z, s) => {
     const [r, ...op] = parte(s, ' | '), [vw = 100, vh = 56] = nums(r), Hh = z.H - NOTA, u = Math.min(z.W / vw, Hh / vh), ox = (z.W - vw * u) / 2, oy = (Hh - vh * u) / 2, X = x => ox + x * u, Y = y => oy + y * u; limpia(z, op, 0);
-    const fo = z.g(), me = z.g(), al = z.g(), Ob = {}, fin = {}, no = [], fs = lim(u * 2.9, 15, 25), P2 = l => l.trim().split(/\s+/).map(p => p.split(',').map(Number)).map(([x, y]) => [X(x), Y(y)]); let sg = null;
+    const fo = z.g(), me = z.g(), al = z.g(), Ob = {}, fin = {}, no = [], fs = lim(u * 2.9, z.est ? 17.5 : 15, 25), P2 = l => l.trim().split(/\s+/).map(p => p.split(',').map(Number)).map(([x, y]) => [X(x), Y(y)]); let sg = null;
     const L = op.map((o, i) => { const [a, n] = con(o); no[i] = n; return parte(a, ' & ').map(q => { const m = q.match(/^(?:(\w+)=)?(\w+)\s*(.*)$/s); if (m[2] === 'quita') m[3].split(/\s+/).forEach(x => { fin[x] = i; }); return m; }); });
     L.forEach((qs, i) => qs.forEach(([, nom, k, a], qi) => {
       const w = a.split(/\s+/), dl = Math.min(qi * 170, 1100), en = (o, d = 0, modo, dur, n = nom) => z.en(o, i, dl + d, modo, dur, n && fin[n] !== undefined ? fin[n] : undefined), num = (n, j = 0) => w.slice(j, j + n).map(x => +x.replace(',', '.')), resto = j => w.slice(j).join(' ');
@@ -205,4 +205,5 @@
     const Hh = z.H - NOTA, cx = z.W / 2, cy = Hh / 2, P = []; let se = 5; const al = () => (se = se * 16807 % 2147483647) / 2147483647; for (let i = 0; i < 26; i++) { const a = al() * TAU, r = .16 + .84 * Math.sqrt(al()); P.push([Math.cos(a) * r, Math.sin(a) * r]); } const O = P.map((p, i) => ({ p, e: z.s('circle', { r: 6 + (i % 3) * 2, fill: [C.az, C.li, C.ce][i % 3] }), f: punta(z, C.ro, 4) })); z.s('circle', { cx, cy, r: 16, fill: C.am, stroke: C.ti, 'stroke-width': 3 }); z.t(cx, cy + 32, 'nosotros', { f: 18, b: 700, cl: 'halo' }); z.cada((k, t) => { const q = pasa([.5, .82, .82], k, t, 1600), R = Math.min(z.W * .5, Hh * .56), Rx = R * 1.25, v = k >= 2 ? E.sale(lim(t / 700)) : 0; O.forEach(o => { const x = cx + o.p[0] * Rx * q, y = cy + o.p[1] * R * q * .84; o.e.setAttribute('cx', x); o.e.setAttribute('cy', y); v ? o.f.pon(x, y, x + o.p[0] * Rx * .3 * v, y + o.p[1] * R * .26 * v) : o.f.pon(0, 0, 0, 0); }); });
     notas(z, ['Las galaxias, hoy', 'El espacio crece: todas se alejan de todas', 'Cuanto más lejos está una, más deprisa se aleja']); z.ms[1] = 1900; return 3;
   };
+  Object.assign(ESC, { TONO, LETRA, suave, reloj, relojSi, punta, pasos, pon, pasa, f1 }); // las usan las de Química y Biología
 })();
