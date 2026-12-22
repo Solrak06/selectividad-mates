@@ -82,6 +82,8 @@
     const poner = n => { k = n; z.P.forEach(f => f(k)); t0 = performance.now(); cancelAnimationFrame(raf); raf = requestAnimationFrame(lazo); };
     const fijo = n => { cola = []; k = n; z.P.forEach(f => f(k)); z.A.forEach(a => { a.tv = a.te; }); z.pinta(k, 1e6); if (z.vivo && !QUIETO()) { t0 = performance.now() - 1e5; cancelAnimationFrame(raf); raf = requestAnimationFrame(lazo); } };
     hacer(); ro = new ResizeObserver(() => { if (Math.abs(el.clientWidth - W0) > 6 || Math.abs(el.clientHeight - H0) > 6) { hacer(); fijo(k); } }); ro.observe(el);
+    // si la letra aún no había llegado, lo medido no vale: se vuelve a colocar sin cortar la animación
+    if (document.fonts && document.fonts.status === 'loading') document.fonts.ready.then(() => { if (!viva) return; hacer(); z.P.forEach(f => f(k)); if (!raf) fijo(k); });
     return {
       get K() { return K; }, get z() { return z; }, get k() { return k; },
       // lleva la escena de donde está al paso n, pasando por los de en medio
