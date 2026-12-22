@@ -82,7 +82,8 @@
 
   const esc = s => s.replace(/&(?!\w+;)/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   // Negrita y cursiva, sin tocar lo que va entre $...$
-  const linea = s => s.split(/(\$\$?[^$]+\$\$?)/).map((t, i) => i % 2 ? esc(t) : esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>')).join('');
+  // los millares y la unidad no se separan al final de un renglón
+  const linea = s => s.split(/(\$\$?[^$]+\$\$?)/).map((t, i) => i % 2 ? esc(t) : esc(t).replace(/(\d) (?=\d{3}(?!\d)|[€%])/g, '$1\u00a0').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>')).join('');
 
   // Parte por un separador con espacios, sin mirar dentro de $...$
   const parte = (s, sep) => { const o = ['']; s.split(/(\$\$?[^$]+\$\$?)/).forEach((x, i) => { if (i % 2) { o[o.length - 1] += x; return; } const p = x.split(sep); o[o.length - 1] += p[0]; o.push(...p.slice(1)); }); return o.map(x => x.trim()); };
