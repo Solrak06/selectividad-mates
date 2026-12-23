@@ -1,0 +1,554 @@
+TEMARIO_DE('dibujoartistico', String.raw`
+# boceto-final | Del boceto al dibujo final | El examen
+idea: El boceto decide y el dibujo final demuestra: tres puntos para una idea y siete para sostenerla.
+## Qué pide el examen de Madrid
+% compara col filas: Vale ; Qué se mira | [lightbulb] Boceto: 3 puntos ; una interpretación propia del modelo | [pencil] Dibujo final: 7 puntos ; encaje, proporción y luz
+- El **boceto** interpreta: un estilo, un juego con el espacio o con las texturas. ^0
+- El **dibujo final** pesa más del doble. ^1
+> En Madrid: boceto de 3 puntos y dibujo final de 7, cada uno con dos opciones.
+## Leer el modelo antes de tocar el lápiz
+% dib 100 56 | caja 50 50 92 5 tierra | caja 26 34 13 27 verde & caja 26 18 5 8 verde & t 26 9 botella | caja 48 41 15 12 blanco & t 48 31 taza | caja 74 44 24 7 rojo & t 74 37 libro | flecha 4 8 15 16 ambar & t 7 5 luz
+- ¿Qué hay? **Tres objetos**, tres alturas y tres materiales. ^3
+- ¿De dónde viene la **luz**? ^4
+- ¿Cuál es el que manda? El más alto o el de más contraste. ^4
+## Tres miniaturas, tres ideas
+% dib 100 56 | caja 18 28 26 34 papel & caja 14 30 5 18 verde & caja 20 36 6 6 azul & caja 25 38 6 3 rojo & t 18 51 centrado | caja 50 28 26 34 papel & caja 43 24 8 26 verde & caja 55 38 9 7 azul & t 50 51 cortado | poli papel 69,11 95,11 95,45 69,45 & poli verde 74,14 78,12 80,42 74,43 & poli azul 81,30 90,27 92,40 83,42 & poli rojo 78,40 94,36 94,42 79,44 & t 82 51 planos rotos
+- **Una**: lo que ves, bien colocado. ^0
+- **Dos**: más cerca y **cortado** por el borde. ^1
+- **Tres**: descompuesto en **planos**. ^2
+## El reloj, en seis tramos
+% cadena [eye] Mirar => 5 min > [lightbulb] Miniaturas => 10 min > [pencil] Boceto => 20 min > [ruler] Encaje => 15 min > [contrast] Sombras => 30 min > [check] Acentos => 10 min
+- Mirar y tres **miniaturas**. ^1
+- El **boceto**, sin acabarlo de más. ^2
+- **Encaje** del dibujo final. ^3
+- Las **sombras** se llevan el tramo más largo. ^4
+- **Acentos** y limpieza. ^5
+orden: El dibujo final, de principio a fin | encaje suave > proporciones > sombras grandes > medios tonos > acentos
+## Analítico o interpretado
+% compara filas: Encaje ; Proporción ; Luz ; Invención | [ruler] Analítico: imprescindible ; imprescindible ; realista ; poca | [sparkles] Interpretado: ayuda ; se puede alterar ; expresiva ; imprescindible
+- **Analítico**: se parece al modelo y se mide. ^2
+- **Interpretado**: se nota una **decisión**. ^4
+! Gastar media prueba en el boceto: vale tres puntos y el dibujo final, siete.
+? En Dibujo Artístico, ¿cuánto vale el boceto y cuánto el dibujo final en el modelo de Madrid? :: 3 puntos el boceto y 7 el dibujo final.
+? ¿Para qué sirven las miniaturas en Dibujo Artístico? :: Para probar encuadres y manchas en pequeño antes de decidir el dibujo.
+? ¿Qué diferencia un dibujo analítico de uno interpretado? :: El analítico mide y se parece al modelo; el interpretado lo transforma con una regla propia.
+? ¿Qué se observa en un modelo antes de dibujarlo? :: La luz, el objeto principal, los materiales y los huecos.
+? ¿Por qué se trabaja un dibujo por capas y no por zonas? :: Porque así está entero en cualquier momento, aunque falte tiempo.
+guia: El modelo es una jarra de cristal, un trapo y dos limones. La propuesta: interpretarlo jugando con las texturas.
+ver: dib 100 56 | caja 50 50 92 5 tierra & caja 30 33 18 29 cielo & poli papel 48,47 56,34 72,36 80,47 & bola 60 43 4 ambar & bola 70 42 4 ambar ^0
+paso: ¿Qué decides primero? | el trazo de cada material => Es lo que pide la propuesta. | el color del fondo => Puede esperar. | el lugar de la firma => No aporta.
+paso: ¿Qué trazo va mejor al trapo? | líneas curvas => Siguen los pliegues de la tela. | puntos sueltos => Van mejor a la piel del limón. | un gris liso => Borra la textura.
+paso: ¿Y al cristal? | un contraste nítido => El vidrio se ve por sus bordes. | un sombreado suave => Parecería loza. | un rayado grueso => Taparía la transparencia.
+fin: Tres materiales, tres maneras de rayar: puntos en el limón, curvas en la tela y contrastes secos en el cristal.
+* Te quedan veinte minutos y solo tienes el encaje del dibujo final. ¿Qué haces? | Las sombras grandes de todo => Deja el dibujo entero. | Un objeto muy acabado => El resto quedaría vacío. | Un encaje nuevo => No hay tiempo.
+* ¿Cuál de estas es una regla de interpretación? | Todo hecho con círculos => Se aplica a todo el dibujo. | Un objeto sin terminar => Parece un descuido. | La taza más grande => Es un cambio suelto.
+* ¿Qué parte del examen premia más la idea propia? | el boceto => Pide interpretar. | el encaje => Es medida. | la limpieza => Es presentación.
+
+# texturas-dibujo | Texturas y materiales con un lápiz | Técnica
+idea: Un material se reconoce por cómo trata la luz, no por sus detalles.
+## La luz delata el material
+% compara col filas: Brillo ; Paso de luz a sombra | [glass-water] Cristal: pequeño y muy blanco ; brusco | [shirt] Tela: ninguno ; suave, por pliegues | [cookie] Barro: apagado ; muy gradual
+- El **cristal** salta del blanco al negro. ^0
+- La **tela** cambia despacio, siguiendo los pliegues. ^1
+- El **barro** apenas brilla. ^2
+## Cuatro maneras de rayar
+% dib 100 56 | poli papel 4,9 24,9 24,35 4,35 & linea 6 14 22 14 tinta & linea 6 19 22 19 tinta & linea 6 24 22 24 tinta & linea 6 29 22 29 tinta & t 14 42 rayado | poli papel 28,9 48,9 48,35 28,35 & linea 30 14 46 14 tinta & linea 30 20 46 20 tinta & linea 30 26 46 26 tinta & linea 32 11 32 33 tinta & linea 38 11 38 33 tinta & linea 44 11 44 33 tinta & t 38 42 trama cruzada | caja 62 22 20 26 papel & bola 56 14 .8 tinta & bola 62 13 .8 tinta & bola 67 16 .8 tinta & bola 58 20 .8 tinta & bola 64 21 .8 tinta & bola 68 23 .8 tinta & bola 56 26 .8 tinta & bola 61 27 .8 tinta & bola 66 29 .8 tinta & bola 58 32 .8 tinta & bola 63 33 .8 tinta & t 62 42 punteado | poli papel 76,9 96,9 96,35 76,35 & curva tinta 78,16 86,11 94,16 & curva tinta 78,22 86,17 94,22 & curva tinta 78,28 86,23 94,28 & curva tinta 78,33 86,29 94,33 & t 86 42 sigue la forma
+- **Rayado**: líneas paralelas. Más juntas, más oscuro. ^0
+- **Trama cruzada**: una capa encima de otra. ^1
+- **Punteado**: lento, muy controlado. ^2
+- **Modelado**: la línea **sigue la curva** del objeto. ^3
+## La goma también dibuja
+% dib 100 56 | poli papel 8,6 92,6 92,46 8,46 | poli #77757f 12,9 88,9 88,43 12,43 & t 28 52 primero, la mancha | poli blanco 28,16 31,16 31,38 28,38 & poli blanco 37,18 39,18 39,26 37,26 & t 70 52 luego, la goma | curva blanco 54,34 60,18 66,14 & curva blanco 60,38 67,22 75,16 & curva blanco 68,39 75,26 83,20
+- Primero, una **mancha** de gris. ^1
+- Después, la **goma** saca la luz. ^2
+- Sirve para brillos, pelo y reflejos. ^3
+## Duro o blando
+% dib 100 56 | caja 12 24 16 26 #d6d4da & t 12 42 4H & t 12 47 duro | caja 37 24 16 26 #a9a7b0 & t 37 42 HB & t 37 47 encajar | caja 62 24 16 26 #64626c & t 62 42 2B & t 62 47 sombras | caja 87 24 16 26 #1d1c22 & t 87 42 6B & t 87 47 negros
+- **H**, de *hard*: duro y claro. ^1
+- **HB**: en el medio. Bueno para **encajar**. ^2
+- **B**, de *black*: blando y oscuro. ^4
+## Papel liso, papel con grano
+% trazo grafito en papel liso, detalle fino | carboncillo en papel con grano, mancha rica | tinta en papel liso, línea limpia
+- **Grafito**: agradece el papel liso. ^0
+- **Carboncillo**: necesita **grano** donde agarrarse. ^1
+- **Tinta**: en papel poroso se corre. ^2
+clasifica: ¿Para qué sirve cada recurso? | Oscurecer: trama cruzada, lápiz 4B ; Dar luz: goma maleable, blanco del papel ; Dar volumen: rayado que sigue la forma, degradado
+! Difuminar todo con el dedo: apaga los contrastes y engrasa el papel.
+> La propuesta puede pedir expresamente jugar con las texturas del modelo.
+? ¿Qué dos cosas de la luz distinguen un material en un dibujo? :: La dureza del brillo y lo brusco que es el paso de la luz a la sombra.
+? ¿Qué es la trama cruzada en dibujo? :: Dos o más capas de líneas paralelas en direcciones distintas, para oscurecer.
+? ¿Qué indican la H y la B de un lápiz? :: H, duro y claro; B, blando y oscuro.
+? ¿Qué es dibujar por sustracción? :: Manchar primero de gris y sacar las luces con la goma.
+? ¿Qué papel conviene al carboncillo? :: Uno con grano, para que el polvo se agarre.
+? ¿Qué hace el rayado que sigue la forma de un objeto? :: Oscurece y además da sensación de volumen.
+guia: Tienes que dibujar una cuchara de metal. Decide cómo hacer que parezca metal.
+ver: dib 100 56 | caja 50 28 90 44 papel & bola 28 28 11 gris & caja 60 28 50 4 gris ^0
+paso: ¿Cómo es el paso de luz a sombra en el metal pulido? | brusco => Refleja lo que tiene alrededor. | gradual => Así es el barro. | invisible => Quedaría plano.
+paso: ¿Con qué se hace el brillo más fuerte? | con el papel en blanco => Es el tono más claro que hay. | con un lápiz muy duro => Sigue siendo gris. | con el dedo => Ensucia el blanco.
+paso: ¿Qué forma siguen los reflejos? | la curva de la cuchara => Así dan volumen. | líneas rectas => La aplanarían. | puntos al azar => Parecería piedra.
+fin: Manchas nítidas de blanco y negro, curvadas con la forma y con el papel como luz máxima.
+* ¿Con qué lápiz encajas un dibujo sin marcar el papel? | HB => Suave y se borra bien. | 6B => Mancha y se corre. | 9H => Puede rayar el papel.
+* ¿Qué trazo describe mejor la piel de una naranja? | punteado => Imita los poros. | rayado recto => La haría plana. | negro liso => Borra la textura.
+* Has tapado un brillo sin querer. ¿Con qué lo recuperas? | con goma maleable => Levanta el grafito. | con un lápiz H => Añade más gris. | con el difumino => Lo extiende.
+
+# interpretar-modelo | Interpretar un modelo a la manera de… | El examen
+idea: Un estilo es una regla: qué se quita, qué se exagera y cómo se mueve la línea.
+## La misma botella, cuatro reglas
+% dib 100 56 | poli verde 8,48 8,24 12,20 12,10 16,10 16,20 20,24 20,48 & t 14 53 tal cual | poli verde 32,48 31,26 36,20 35,9 39,11 40,21 45,22 43,47 & poli lima 36,48 40,24 47,30 46,48 & t 39 53 cubista | poli rojo 58,48 55,30 63,22 58,10 64,8 70,22 74,28 68,49 & t 64 53 expresionista | caja 88 30 10 34 azul & caja 88 12 10 4 ambar & t 88 53 geométrica
+- **Cubista**: varias vistas a la vez. ^1
+- **Expresionista**: la forma se tuerce por la emoción. ^2
+- **Geométrica**: solo formas simples. ^3
+## Cubismo: rodear el objeto
+% dib 100 56 | caja 24 30 16 22 azul & t 24 50 de frente | bola 50 30 9 cian & t 50 50 desde arriba | caja 80 32 14 18 azul & bola 80 21 7.5 cian & poli ambar 87,26 94,30 87,36 & t 80 50 las dos a la vez
+- De frente ves el **cuerpo** de la taza. ^0
+- Desde arriba, su **boca**. ^1
+- El cubismo junta las dos en un solo dibujo. ^2
+## Expresionismo: la línea que grita
+% obra schiele | m 20 20 60 60 rojo línea quebrada y sin fondo
+- Contornos **quebrados** y proporciones alteradas. ^1
+- El fondo se vacía o se llena de tensión. ^1
+## Fauvismo y pop: el color manda
+% mandos 28 90 55 :: El color real de una naranja | 200 90 50 :: La misma naranja, en azul | 320 95 55 :: Y en rosa: ya no describe, impacta
+- **Fauvismo**: color puro y **arbitrario**. ^1
+- **Pop**: tintas planas, contorno y **repetición**. ^2
+## Cambiar el espacio
+% fuga frontal | alto | bajo
+- Desde **arriba**: los objetos se aplastan y se ven las tapas. ^1
+- Desde **abajo**: crecen como edificios. ^2
+- También puedes **aplanar**: sin fuga, todo pegado al papel. ^2
+parejas: Cada lenguaje, con su regla | Cubismo = varias vistas a la vez ; Expresionismo = deforma para emocionar ; Fauvismo = color arbitrario ; Pop = tintas planas repetidas
+! Mezclar tres estilos en un boceto: no se entiende ninguna regla.
+> El boceto pide interpretar el modelo en un estilo, o jugando con el espacio y las texturas.
+? ¿Cuál es la regla del cubismo al dibujar un objeto? :: Mostrar varias vistas a la vez en el mismo dibujo.
+? ¿Para qué deforma el expresionismo? :: Para expresar un estado de ánimo.
+? ¿Qué es el color arbitrario del fauvismo? :: El que se elige por lo que hace sentir y no por el color real del objeto.
+? ¿Qué rasgos gráficos tiene el pop art? :: Tintas planas, contornos marcados, objetos de consumo y repetición.
+? ¿Qué tres maneras hay de jugar con el espacio en un boceto? :: Cambiar el punto de vista, cambiar la escala o quitar la profundidad.
+? ¿Cómo se imita un estilo sin copiar una obra? :: Diciendo su regla en una frase y aplicándola a todo el modelo.
+guia: La propuesta dice: *interpreta el modelo con un lenguaje cubista*. Hay una jarra y un plato.
+ver: dib 100 56 | caja 34 32 18 26 azul & caja 70 44 34 4 blanco & t 34 51 jarra & t 70 51 plato ^0
+paso: Desde un lado, el plato es una línea. ¿Cómo lo dibujas? | como un círculo => Es lo que se sabe de él, visto desde arriba. | como una línea => Es una sola vista. | como una mancha => No enseña su forma.
+paso: ¿Qué haces con la jarra? | sumarle la boca redonda => Dos vistas juntas. | sombrearla con cuidado => Eso es analítico. | ponerle ojos y nariz => No es cubismo.
+paso: ¿Y con la mesa? | levantarla y partirla en planos => La regla vale para todo. | dejarla en perspectiva => Rompería el lenguaje. | borrarla => Se pierde el espacio.
+fin: Plato redondo, jarra con la boca a la vista y mesa levantada en planos: una sola regla en todo el papel.
+* Quieres que un bodegón dé miedo sin añadir nada. ¿Qué haces? | alargar y torcer las sombras => Recurso expresionista. | dibujarlo más pequeño => Solo cambia el tamaño. | usar un papel más liso => No cambia el ánimo.
+* Un boceto repite la misma lata cinco veces con colores planos. ¿Qué lenguaje es? | pop => Consumo y repetición. | impresionismo => Busca la luz del momento. | cubismo => Junta varias vistas.
+* ¿Qué recurso convierte una taza en algo monumental? | una figura diminuta al lado => Cambia la escala. | una sombra más oscura => Le da volumen. | un cristal transparente => Cambia el material.
+`);
+
+TEMARIO_DE('dibujoaplicado', String.raw`
+# trazado-examen | El trazado geométrico, paso a paso | El examen
+idea: Una figura complicada son pocas órdenes sencillas en el orden correcto.
+## Leer la figura antes de tocar el compás
+% cadena [search] Ejes => ¿es simétrica? > [circle] Lo que ya se sabe => centros y radios dados > [help-circle] Lo que falta => los enlaces > [check] El orden => de lo seguro a lo dudoso
+- Primero, los **ejes** de simetría. ^0
+- Luego lo que el enunciado **da**. ^1
+- Los **enlaces** quedan para el final. ^2
+## Un arco entre una recta y una circunferencia
+% traza s=hz 44 azul & p A 66 26 e & c A 12 azul :: Datos: una recta y una circunferencia de radio 12 | t 22 10 radio del enlace: 10 & l=hz 34 trazos :: Paralela a la recta, a 10 | c1=c A 22 trazos :: Circunferencia de radio 12 + 10 | x O l c1 1 no :: Donde se cortan, el centro | pie T O s s & r O T verde & r O A verde & x U cA O-A cerca:O ne :: Los puntos de tangencia | a O T U rojo :: Y el arco
+- El centro tiene que estar a **10** de la recta: paralela. ^1
+- Y a **12 + 10** del otro centro: circunferencia auxiliar. ^2
+- El corte es el **centro**. ^3
+- Marca los **puntos de tangencia** antes del arco. ^4
+## El ovoide: un huevo con cuatro arcos
+% traza p O 38 27 s & c O 15 azul & p _z 80 27 & R O _z trazos :: Una circunferencia y su eje | p A 38 12 n & p B 38 42 s & r A B :: El diámetro perpendicular | p C 53 27 se & R A C trazos & R B C trazos :: Desde A y B, por C | c2=c A B fina trazos & c3=c B A fina trazos :: Dos circunferencias grandes, de radio AB | x D c2 A-C cerca:C se & x E c3 B-C cerca:C ne :: Donde las rectas las cortan, los puntos de unión | p _w 23 27 & a O A _w rojo & a O _w B rojo & a A B D rojo & a B A E rojo & a C D E rojo :: Y la punta, con centro en C
+- Medio círculo da la parte ancha. ^0
+- Desde **A** y **B**, dos arcos grandes. ^3
+- Con centro en **C**, la punta. ^5
+! Trazar un arco sin haber marcado el punto de tangencia: el lápiz se pasa y el enlace queda roto.
+## Polígonos con compás
+% traza p O 50 29 s & c O 18 azul & p A 50 11 n :: Una circunferencia y un punto | c1=c A O fina trazos & x B cO c1 2 ne & x F cO c1 1 no :: Pincha en A con el mismo radio | pol C O 18 330 se & pol D O 18 270 s & pol E O 18 210 so & r A B rojo & r B C rojo & r C D rojo & r D E rojo & r E F rojo & r F A rojo :: Seis veces: el hexágono | r A C verde & r C E verde & r E A verde :: Uno sí y uno no: el triángulo
+- Pincha con el **mismo radio**. ^1
+- Cabe **seis** veces: hexágono. ^2
+- Uno sí y uno no: **triángulo** equilátero. ^3
+## Cambiar de escala sin calcular
+% traza p V 10 48 so & p A 90 48 & r V A & p _b 82 12 & r V _b :: Un ángulo cualquiera | p C 40 48 s & p D 55 48 s & et C 0 -4 2 & et D 0 -4 3 :: En un lado, 2 partes y 3 partes | llev E V _b 26 n & r C E verde :: La medida del dibujo, en el otro lado | l=par D C-E verde & x F l V-_b n :: Paralela: VF mide 3/2 de VE
+- Es el teorema de **Tales** hecho herramienta. ^1
+- En un lado, la **razón**; en el otro, tus medidas. ^2
+- Cada **paralela** da la medida nueva. ^3
+orden: Un trazado con enlaces | ejes > circunferencias conocidas > centros de enlace > puntos de tangencia > arcos > repaso con línea gruesa
+## Lo que se entrega
+% red [check] Un trazado limpio | [pencil] Construcción => línea fina y visible ; [pen-line] Resultado => línea gruesa ; [circle-dot] Tangencias => marcadas ; [ruler] Escala => indicada
+- La construcción **no se borra**. ^1
+- El resultado, más **grueso**. ^2
+- Puntos de tangencia, con una marca. ^3
+> En Madrid, el trazado geométrico vale tres puntos.
+? En un trazado, ¿dónde está el centro de un arco de radio 10 tangente a una recta? :: En una paralela a la recta, a distancia 10.
+? Si un arco enlaza por fuera con una circunferencia, ¿los radios se suman o se restan? :: Se suman: el centro está a la suma de los dos radios.
+? ¿Qué diferencia hay entre un óvalo y un ovoide? :: El óvalo tiene dos ejes de simetría; el ovoide, uno solo.
+? ¿Por qué el hexágono se dibuja solo con el compás? :: Porque su lado mide lo mismo que el radio.
+? ¿Qué teorema permite cambiar de escala con paralelas? :: El de Tales.
+? ¿Se borran las líneas de construcción en un trazado de examen? :: No: van finas y a la vista, porque puntúan.
+guia: Enlaza con un arco de radio 8 una circunferencia de radio 14 y otra de radio 10, por fuera.
+ver: traza p A 26 32 s & c A 14 azul & p B 72 32 s & c B 10 azul & t 50 8 radio del enlace: 8 ^0
+paso: ¿A qué distancia de A está el centro del arco? | 22 => 14 + 8, por fuera. | 6 => Sería por dentro. | 14 => Es solo el primer radio.
+paso: ¿Y a qué distancia de B? | 18 => 10 + 8. | 2 => Sería por dentro. | 10 => Es solo el segundo radio.
+paso: ¿Dónde pinchas el compás para el arco? | donde se cortan las auxiliares => Cumple las dos distancias. | en el punto medio de AB => No está a 22 y a 18. | en el centro de la primera => Ese arco ya está hecho.
+fin: Auxiliares de 22 y 18, su corte es el centro, y los puntos de tangencia están en las rectas que lo unen con A y con B.
+* Una figura se pide a escala 2:1. ¿Qué pasa con sus ángulos? | siguen igual => La escala solo cambia longitudes. | se duplican => Cambiaría la forma. | se reducen a la mitad => También la cambiaría.
+* ¿Qué trazas primero en una figura simétrica? | el eje => Todo se mide desde él. | el arco más grande => Puede depender de otros. | las cotas => Van al final.
+* Dos arcos se enlazan. ¿Qué tres puntos están en línea recta? | los dos centros y el punto de unión => Es la condición de tangencia. | los extremos de los arcos => No tienen por qué. | el centro y las dos puntas => Tampoco.
+
+# conica-sombra | Perspectiva cónica con su sombra | El examen
+idea: Primero el suelo, luego las alturas y al final la sombra: en ese orden no hay sorpresas.
+## Las cuatro líneas de partida
+% dib 100 56 | linea 6 18 94 18 azul & t 84 14 línea de horizonte | linea 6 46 94 46 rojo & t 84 50 línea de tierra | bola 50 18 1.6 tinta & t 50 13 P, punto principal | cota 6 18 6 46 & t 18 32 altura de los ojos
+- **Línea de tierra**: donde el cuadro toca el suelo. Ahí se mide de verdad. ^1
+- **Horizonte**: a la altura de los ojos. ^0
+- **Punto principal**: justo enfrente del ojo. ^2
+- La distancia entre las dos líneas es la **altura de los ojos**. ^3
+## Frontal: un punto de fuga
+% dib 100 56 | linea 6 16 94 16 azul & linea 6 48 94 48 rojo & bola 50 16 1.6 tinta & t 50 11 P | bola 20 48 1.2 tinta & bola 44 48 1.2 tinta & punt 20 48 50 16 & punt 44 48 50 16 & t 32 53 ancho real | linea 84 16 20 48 ambar & bola 84 16 1.6 ambar & t 84 11 D | poli ambar 20,48 44,48 46.5,34.8 32.4,34.8
+- Lo que se aleja va a **P**. ^1
+- La profundidad se mide con el punto de **distancia**, D. ^2
+- Donde la línea a D corta la fuga, ahí acaba el **cuadrado**. ^3
+## Oblicua: dos puntos de fuga
+% fuga oblicua | ojos | bajo
+- La esquina, delante; las caras se van hacia **dos** fugas. ^0
+- Las dos están en el **horizonte**. ^1
+- Las verticales siguen verticales. ^2
+## Las alturas se miden en un solo sitio
+% dib 100 56 | linea 6 16 94 16 azul & linea 6 48 94 48 rojo & bola 50 16 1.6 tinta | linea 20 48 20 26 verde & cota 14 48 14 26 & t 22 21 altura real | punt 20 48 50 16 & punt 20 26 50 16 & t 50 11 P | linea 33.5 33.6 33.5 21.5 verde & t 40 40 más lejos, más corta
+- En el cuadro, la **altura real**. ^1
+- Dos fugas, desde la base y desde la punta. ^2
+- Entre las dos, cualquier copia **más lejana**. ^3
+## La sombra, con dos rectas
+% dib 100 56 | linea 6 14 94 14 azul & linea 30 44 30 24 verde & t 24 34 poste | bola 78 14 1.8 ambar & t 78 9 S' & bola 78 50 1.8 naranja & t 87 52 S | punt 30 44 78 14 & punt 30 24 78 50 | linea 30 44 47.1 33.3 tinta & bola 47.1 33.3 1.4 tinta & t 63 34 punta de la sombra
+- El pie y la **dirección** de la luz, en el suelo: una recta. ^2
+- La punta y el **rayo**: otra recta. ^2
+- Donde se cortan, la **punta de la sombra**. ^3
+! Medir una altura en un punto que no toca el cuadro: solo la línea de tierra da medidas reales.
+orden: Un cubo en cónica con su sombra | horizonte y línea de tierra > puntos de fuga > planta en el suelo > alturas > sombra > línea final
+> En Madrid, la figura en cónica con su sombra es el ejercicio que más vale: cuatro puntos.
+? En la perspectiva cónica, ¿dónde se miden las longitudes reales? :: En la línea de tierra, donde el cuadro toca el suelo.
+? ¿Qué distancia separa la línea de tierra del horizonte? :: La altura de los ojos de quien mira, a la escala del dibujo.
+? ¿Para qué sirve el punto de distancia en la cónica frontal? :: Para medir la profundidad: las rectas a 45° fugan a él.
+? En la cónica oblicua, ¿dónde están los dos puntos de fuga de las horizontales? :: En la línea de horizonte.
+? ¿Cómo se halla la sombra de la punta de un poste? :: Cortando el rayo que pasa por la punta con su dirección en el suelo, que pasa por el pie.
+? ¿Qué líneas no fugan en una perspectiva cónica frontal? :: Las paralelas al cuadro: horizontales de frente y verticales.
+guia: Dibuja en cónica un cubo con una arista vertical en el cuadro. ¿Por dónde empiezas y cómo sigues?
+ver: dib 100 56 | linea 6 16 94 16 azul & t 80 12 horizonte & linea 6 48 94 48 rojo & t 80 52 línea de tierra & linea 40 48 40 26 verde ^0
+paso: ¿Cuánto mide en el papel la arista que toca el cuadro? | su medida real, a escala => El cuadro no deforma. | algo menos => Eso pasa detrás del cuadro. | depende de la fuga => No en el cuadro.
+paso: ¿Hacia dónde van las aristas que salen de su base? | a los puntos de fuga => Dos, en el horizonte. | al centro del papel => Solo si P está ahí. | en paralelo => Eso es axonometría.
+paso: ¿Y las que salen de la punta? | a las mismas fugas => Son paralelas a las de la base. | a otras más altas => Las paralelas comparten fuga. | a la línea de tierra => Nunca fugan ahí.
+fin: Arista real en el cuadro, base y punta a las mismas fugas, verticales para cerrar las caras y, al final, la sombra.
+* Una persona se sienta en el suelo a mirar la escena. ¿Qué cambia en el dibujo? | el horizonte baja => Va con sus ojos. | la línea de tierra sube => Es del cuadro, no del ojo. | las verticales se inclinan => Siguen verticales.
+* El Sol está detrás de los objetos, de frente a ti. ¿Hacia dónde caen las sombras? | hacia ti => Huyen de la luz. | hacia el fondo => Irían hacia el Sol. | hacia un lado => El Sol no está de lado.
+* Dos farolas iguales, una más lejos. ¿Cómo sabes la altura de la segunda? | con las dos fugas de la primera => Las de su base y su punta encierran la misma altura. | con la línea de tierra => La segunda no toca el cuadro. | con un tercio menos => La reducción no es fija.
+
+# iso-vistas | De la pieza isométrica a sus vistas | El examen
+idea: Mirar la pieza desde tres sitios y dibujar solo lo que cada uno ve.
+## Tres personas miran la misma pieza
+% pieza 3 1 1 / 3 1 1 / 1 1 1 | iso | alzado | planta | perfil
+- De frente: el **alzado**. ^1
+- Desde arriba: la **planta**. ^2
+- De lado: el **perfil**. ^3
+## Colocarlas en su sitio
+% dib 100 56 | caja 34 16 26 18 azul alzado | caja 34 42 26 14 verde planta | caja 74 16 14 18 ambar perfil | punt 21 26 21 34 & punt 47 26 47 34 & punt 48 7 66 7 & punt 48 25 66 25 & t 74 29 izquierdo & t 74 42 alineadas
+- La planta, **debajo** del alzado. ^1
+- El perfil izquierdo, a la **derecha**. ^2
+- Comparten medidas: por eso van **alineadas**. ^3
+## Lo que no se ve, a trazos
+% dib 100 56 | poli papel 11,13 45,13 45,43 11,43 & t 28 50 de frente | punt 22 13 22 43 & punt 34 13 34 43 & t 28 8 un agujero la atraviesa | poli papel 57,13 91,13 91,43 57,43 & bola 74 28 6 azul & t 74 50 desde arriba, un círculo
+- Una arista escondida va con **trazos**. ^1
+- Desde otra vista, el mismo agujero se ve **redondo**. ^2
+## Contar cubos para no perderse
+% pieza 2 1 2 / 2 1 2 / 2 2 2 | caja | iso | vistas
+- Mete la pieza en su **caja**. ^0
+- Cuenta cuántos cubos ocupa cada **columna**. ^1
+- Cada vista sale de mirar las **alturas**. ^2
+! Medir una línea inclinada sobre la isométrica: solo valen las paralelas a los ejes.
+## Acotar sin repetir
+% dib 100 56 | poli papel 22,42 22,16 46,16 46,30 74,30 74,42 & linea 22 42 22 16 tinta & linea 22 16 46 16 tinta & linea 46 16 46 30 tinta & linea 46 30 74 30 tinta & linea 74 30 74 42 tinta & linea 74 42 22 42 tinta | cota 22 48 74 48 & t 48 53 60 | cota 14 42 14 16 & t 8 29 30 | cota 22 10 46 10 & t 34 6 28 & cota 82 42 82 30 & t 88 36 14
+- Primero, las medidas **totales**. ^2
+- Después, las que faltan para poder **fabricarla**. ^3
+- Lo que se puede restar, **no** se pone. ^3
+parejas: Vistas que comparten medida | alzado y planta = anchura ; alzado y perfil = altura ; planta y perfil = profundidad
+> En Madrid, este ejercicio vale tres puntos: sacar las vistas de una pieza o acotarla.
+? En el sistema europeo de vistas, ¿dónde va la planta? :: Debajo del alzado.
+? En el sistema europeo, ¿dónde se coloca el perfil izquierdo? :: A la derecha del alzado.
+? ¿Qué medida comparten el alzado y la planta? :: La anchura.
+? ¿Cómo se dibuja una arista oculta en una vista? :: Con línea a trazos.
+? ¿Qué líneas se pueden medir directamente en una isométrica? :: Las paralelas a los tres ejes.
+? ¿Qué cota sobra en una acotación? :: La que se puede calcular a partir de otras.
+guia: De esta pieza, di cuántos cuadrados de alto tiene su alzado en cada columna.
+ver: pieza 1 1 3 / 1 2 3 / 2 2 3 | iso ^0
+paso: ¿Desde dónde se mira el alzado? | de frente => Se ve la altura máxima de cada columna. | desde arriba => Eso es la planta. | de lado => Es el perfil.
+paso: En la primera columna hay alturas 1, 1 y 2, de delante a atrás. ¿Qué altura se ve? | 2 => La más alta asoma por detrás. | 1 => Es solo la de delante. | 4 => No se suman.
+paso: ¿Y en la tercera, con 3, 3 y 3? | 3 => Todas iguales. | 9 => No se suman. | 1 => Contaría una sola pieza.
+fin: Alzado de alturas 2, 2 y 3: en cada columna manda la más alta.
+* Un agujero redondo atraviesa la pieza de arriba abajo. ¿En qué vista es un círculo? | en la planta => Se mira en su dirección. | en el alzado => Serían dos trazos. | en el perfil => También dos trazos.
+* La planta te ha salido más ancha que el alzado. ¿Qué significa? | que hay un error => Comparten la anchura. | que la pieza es larga => La anchura es la misma en las dos. | que falta un corte => No tiene que ver.
+* ¿Qué ves si miras una rampa justo de lado? | un triángulo => Se ve la pendiente. | un rectángulo => Así es de frente. | una línea => Así es una cara de canto.
+`);
+
+TEMARIO_DE('coro', String.raw`
+# partitura-coral | Seguir una partitura coral mientras suena | Audición
+idea: No hace falta leer cada nota: basta con saber qué voz miras, en qué compás estás y qué cambia.
+## Cuatro pentagramas, cuatro voces
+% voces 84 4 | voz rosa Soprano: sol4 la4 si4 la4 sol4:4 :: Arriba: casi siempre lleva la melodía | voz rojo Contralto: re4 re4 re4 re4 re4:4 | voz azul Tenor: si3 do4 re4 do4 si3:4 | voz verde Bajo: sol3 fa#3 sol3 re3 sol3:4 :: Abajo: el suelo del acorde
+- **Soprano** arriba, **bajo** abajo. ^0
+- En medio, **contralto** y **tenor**. ^2
+- Lo que está en **vertical** suena a la vez. ^3
+## La clave dice dónde empieza todo
+% pauta 90 voz sol 4/4 sol4 do5 sol4:2 ; fa do3 sol3 do3:2 | m 1 azul clave de sol: el sol, en la segunda línea | m 1 rojo clave de fa: el fa, en la cuarta
+- **Clave de sol**: soprano, contralto y tenor. ^1
+- **Clave de fa**: bajo, y a veces tenor. ^2
+- El tenor en clave de sol suena una **octava más grave** de lo escrito. ^2
+## No perderse: tres faros
+% red [compass] Para no perderte | [hash] Compás => cuenta los fuertes ; [type] Texto => sigue las sílabas ; [pause] Silencios => avisan de una entrada
+- El **compás**: marca el uno con el pie. ^1
+- El **texto**: las sílabas van debajo de su nota. ^2
+- Los **silencios**: después de uno, alguien entra. ^3
+## Signos que oyes
+% tabla Signo ; Nombre ; Qué se oye / p ; piano ; suave / f ; forte ; fuerte / < ; crescendo ; crece / > ; diminuendo ; se apaga / arco con punto ; calderón ; la nota se alarga | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+- ***Piano*** y ***forte***: volumen. ^2
+- Las **horquillas**: crece o se apaga. ^4
+- El **calderón**: la nota espera a la mano de quien dirige. ^5
+## Qué está pasando en este compás
+% voces 88 4 | voz azul Soprano: do5:2 re5 mi5 fa5:4 & voz rojo Bajo: do3:2 si2 do3 fa3:4 | = m 0-4 ambar homofonía: cambian juntas | ! voz verde Tenor: _:4 sol3 la3 si3 do4 | = m 4-8 lila una se mueve sola: contrapunto
+- Las notas caen **alineadas**: homofonía. ^1
+- Una voz se **mueve sola**: contrapunto. ^3
+! Seguir la melodía siempre arriba: puede estar en el tenor o ir pasando de voz.
+orden: Antes y durante la audición | mirar clave y compás > contar las voces > localizar el texto > seguir el uno > marcar lo que cambia
+> En Madrid, una de las audiciones se sigue con partitura.
+? En una partitura coral, ¿qué voz va en el pentagrama de abajo? :: El bajo.
+? ¿Qué es un sistema en una partitura? :: Los pentagramas que suenan a la vez, unidos por una llave.
+? ¿Cómo suena el tenor escrito en clave de sol? :: Una octava más grave de lo escrito.
+? ¿Qué indica un calderón sobre una nota? :: Que se alarga lo que decida quien dirige.
+? ¿Cómo se ve la homofonía en una partitura? :: Las notas y las sílabas de todas las voces están alineadas en vertical.
+? ¿Qué significa una raya larga después de una sílaba en una partitura vocal? :: Que esa sílaba se mantiene durante varias notas: un melisma.
+guia: En la partitura, soprano y contralto cantan «Glo-ria» a la vez, y un compás después entran tenor y bajo con el mismo dibujo.
+ver: voces 92 4 | voz rosa Soprano: do5 re5 mi5:2 _:4 & voz rojo Contralto: la4 si4 do5:2 _:4 & voz azul Tenor: _:4 do4 re4 mi4:2 & voz verde Bajo: _:4 la3 si3 do4:2 ^0
+paso: ¿Cómo se mueven soprano y contralto entre ellas? | a la vez => Homofonía de dos en dos. | por separado => Sus sílabas coinciden. | en unísono => Cantan notas distintas.
+paso: ¿Qué hacen después tenor y bajo? | imitan => Repiten el mismo dibujo más tarde. | acompañan => Tendrían notas largas. | improvisan => Está escrito.
+paso: ¿Cómo describes la textura? | imitación por parejas => Muy típica del Renacimiento. | monodia => Hay varias voces. | melodía acompañada => Nadie acompaña.
+fin: Dos parejas que se responden con el mismo motivo: textura imitativa, habitual en la polifonía del siglo XVI.
+* Ves cuatro voces con las sílabas perfectamente alineadas. ¿Qué textura es? | homofonía => Se mueven en bloque. | contrapunto => Irían desplazadas. | monodia => Hay más de una voz.
+* Una horquilla se abre hacia la derecha. ¿Qué oirás? | que el volumen crece => Es un *crescendo*. | que el volumen baja => Se cerraría. | que el tempo sube => Sería *accelerando*.
+* Te has perdido siguiendo la partitura. ¿Qué haces? | esperar a la siguiente entrada => Vuelves a engancharte ahí. | volver al principio de la hoja => La música ya no está ahí. | leer deprisa nota a nota => Vas aún más tarde.
+
+# generos-corales | Motete, madrigal, cantata: qué suena | Audición
+idea: El idioma, los instrumentos y el tema del texto casi siempre delatan el género.
+## Tres preguntas para acertar
+% compara col filas: Texto ; Géneros | [church] Religioso: a Dios, a los santos ; misa, motete, oratorio | [heart] Profano: amor, burla, fiesta ; madrigal, villancico, *chanson*
+- ¿El texto es **religioso** o profano? ^1
+- ¿Hay **instrumentos**? ^1
+- ¿En qué **idioma** se canta? ^1
+## La misa: cinco partes fijas
+% cadena [hand-heart] Kyrie => ten piedad > [sparkles] Gloria => alabanza > [book-open] Credo => la fe > [bell] Sanctus => santo > [feather] Agnus Dei => cordero de Dios
+- **Kyrie**, **Gloria**, **Credo**, **Sanctus**, **Agnus Dei**. ^4
+- Es el **ordinario**: el texto no cambia nunca. ^4
+## Motete y madrigal
+% compara col filas: Texto ; Idioma ; Rasgo | [church] Motete: religioso ; latín ; sereno, imitativo | [heart] Madrigal: amoroso o poético ; italiano ; pinta cada palabra
+- **Motete**: sacro, en latín, voces que se imitan. ^0
+- **Madrigal**: profano, en italiano, muy expresivo. ^1
+## Cantata, oratorio y pasión
+% compara col filas: Qué cuenta ; Duración | [church] Cantata: reflexiona sobre un texto ; media hora, más o menos | [book-open] Oratorio: una historia sagrada ; más de una hora | [cross] Pasión: la muerte de Cristo ; hasta tres horas
+- **Cantata**: breve, con arias, recitativos y coros. ^0
+- **Oratorio**: narra, pero **sin actuar**. ^1
+- **Pasión**: un oratorio sobre la muerte de Cristo. ^2
+## Del siglo XIX a la calle
+% galeria beethoven Novena sinfonía: un coro dentro de una sinfonía ; mozart *Ave verum corpus*: motete del Clasicismo
+- En **1824**, Beethoven mete un coro en una sinfonía. ^0
+- El XIX trae grandes masas corales y el ***lied*** a varias voces. ^1
+- El XX suma habaneras, espirituales, bandas sonoras y pop a cappella. ^1
+clasifica: ¿Sacro o profano? | Sacro: motete, misa, pasión ; Profano: madrigal, *lied*, habanera
+! Llamar ópera a un oratorio: el oratorio no se representa, solo se canta.
+> Audiciones breves con preguntas de género, época y textura.
+? ¿Qué cinco partes tiene el ordinario de la misa cantada? :: Kyrie, Gloria, Credo, Sanctus y Agnus Dei.
+? ¿Qué diferencia un motete de un madrigal? :: El motete es religioso y en latín; el madrigal, profano y en italiano.
+? ¿Qué diferencia un oratorio de una ópera? :: El oratorio se canta sin escena, vestuario ni acción.
+? ¿Qué sinfonía incluye un coro con la *Oda a la alegría*? :: La Novena de Beethoven, de 1824.
+? ¿Qué es un réquiem? :: Una misa de difuntos con música.
+? ¿Qué hace el recitativo en una cantata o un oratorio? :: Hace avanzar la historia con una voz que casi habla.
+guia: Suenan cuatro voces sin instrumentos, en italiano. En «morire», la música se detiene y suena una disonancia.
+ver: cadena [languages] italiano > [volume-x] sin instrumentos > [heart] amor y muerte > [music] pinta la palabra ^0
+paso: ¿Qué clase de texto es? | profano => Italiano y tema amoroso. | religioso => Sería casi siempre latín. | patriótico => Habla de amor, no de un país.
+paso: ¿Cómo se llama lo que hace la música en «morire»? | pintar la palabra => También madrigalismo. | melisma => Serían muchas notas en una sílaba. | cadencia plagal => Es un tipo de final.
+paso: ¿Qué género es? | madrigal => Todo encaja, siglo XVI. | motete => Es sacro y en latín. | cantata => Llevaría instrumentos.
+fin: Madrigal italiano del Renacimiento: profano, a cappella y con madrigalismos.
+* Suena «Sanctus, sanctus» con gran orquesta y solistas. ¿Qué es? | una parte de una misa => Es el cuarto número del ordinario. | un madrigal => Es profano. | un espiritual => Se canta en inglés.
+* Un coro y una orquesta cuentan la historia de Sansón, sin decorado. ¿Qué género es? | oratorio => Narra sin representar. | ópera => Tendría escena. | motete => No narra con orquesta.
+* ¿Qué pista separa mejor un motete de un madrigal? | el idioma => Latín frente a italiano. | el número de voces => Puede ser igual. | la velocidad => Varía en los dos.
+
+# definir-comentar | Definir en dos líneas y comentar un coro | Escribir
+idea: Una buena definición dice qué es, en qué se distingue y pone un ejemplo.
+## La fórmula de tres piezas
+% cadena [box] Qué es => «Textura» > [split] En qué se distingue => «en la que todas las voces cambian de nota a la vez» > [quote] Ejemplo => «como en un coral de Bach»
+- La **clase**: textura, voz, género, técnica… ^0
+- El **rasgo** que la separa de las demás. ^1
+- Un **ejemplo**. ^2
+## Mal, regular y bien
+% compara filas: Definición de *empaste* | [x] Mal: es cuando cantan bien | [minus] Regular: las voces suenan juntas | [check] Bien: fusión de las voces en un solo sonido, igualando vocales, volumen y vibrato
+- «Es cuando cantan bien» **no distingue** nada. ^1
+- «Suenan juntas» vale para cualquier coro. ^1
+- La buena dice **qué** y **cómo**. ^1
+## Comentar lo que suena
+% cadena [users] Quién canta => voces, solista, coro > [layers] Cómo se juntan => textura > [type] Texto => idioma, silábico o melismático > [activity] Cómo se mueve => ritmo, matices > [calendar] De cuándo => época, género
+- De lo que **se oye** a lo que **se deduce**. ^4
+- La época va al **final**, apoyada en lo anterior. ^4
+## Palabras que hacen falta
+% tabla Para hablar de ; Usa / textura ; homofonía, contrapunto, unísono / texto ; silábico, melismático / volumen ; *crescendo*, *subito piano* / movimiento ; por grados, por saltos | fila 1 | fila 2 | fila 3 | fila 4
+- **Textura**: tres palabras. ^1
+- **Texto**: dos. ^2
+- **Volumen** y **movimiento**, dos más. ^4
+! Empezar una definición con «es cuando»: usa un nombre, como textura, voz o género.
+parejas: Cada término, con su clase | Contralto = voz ; Homofonía = textura ; Motete = género ; Falsete = registro
+> En Madrid se definen seis términos, además de las audiciones y el test.
+? ¿Qué tres piezas tiene una buena definición de un término musical? :: La clase a la que pertenece, el rasgo que lo distingue y un ejemplo.
+? Define *homofonía*. :: Textura en la que todas las voces cambian de nota a la vez, con el mismo ritmo.
+? Define *contralto*. :: La voz femenina más grave.
+? Define *a cappella*. :: Canto sin acompañamiento de instrumentos.
+? En el comentario de una audición coral, ¿por qué la época va al final? :: Porque es una conclusión que se apoya en lo que se ha oído.
+guia: Define *orfeón* en dos líneas.
+ver: cadena [box] Qué es > [split] En qué se distingue > [quote] Ejemplo ^0
+paso: ¿A qué clase pertenece? | agrupación => Es gente que canta junta. | textura => Dice quién canta, no cómo. | registro => No es una zona de la voz.
+paso: ¿Qué rasgo lo distingue de una capilla? | son aficionados, sin vínculo con la Iglesia => Nace en el siglo XIX, entre obreros. | cantan en latín y en la catedral => Eso es la capilla. | son siempre cuatro => Es un coro grande.
+paso: ¿Qué ejemplo pones? | el Orfeón Donostiarra => Fundado en 1897. | un cuarteto barbershop => Es otra agrupación. | la Capilla Sixtina => Es una capilla.
+fin: Agrupación coral numerosa de aficionados, sin instrumentos, nacida en el siglo XIX con fines culturales y sociales, como el Orfeón Donostiarra.
+* ¿Cuál de estas definiciones distingue mejor *soprano*? | la voz femenina más aguda => No vale para ninguna otra. | una voz aguda => También el tenor lo es entre los hombres. | alguien que canta muy bien => No dice nada de la voz.
+* ¿Qué frase de comentario tiene prueba? | Las voces entran una tras otra. => Dice qué se oye. | Es una obra preciosa y relajante. => Es una impresión. | Es famosa en todo el mundo. => Eso no se oye.
+* ¿Con qué palabra NO deberías empezar una definición? | cuando => «Es cuando» no da la clase. | textura => Es una clase. | voz => También es una clase.
+`);
+
+TEMARIO_DE('musical', String.raw`
+# escalas-acordes | Escalas, acordes y cómo se cifran | Lenguaje
+idea: Una escala es un reparto de pasos; un acorde, tres notas que se llevan una tercera.
+## Dos repartos de tonos y semitonos
+% teclado n do4 re4 mi4 fa4 sol4 la4 si4 do5 azul Do mayor :: Medio tono entre mi-fa y entre si-do | ! n la3 si3 do4 re4 mi4 fa4 sol4 la4 rojo La menor :: Las mismas teclas, desde el la
+- **Mayor**: los semitonos, entre 3-4 y 7-8. ^0
+- **Menor**: el tercer grado baja, y ahí nace el color. ^1
+## Otras escalas que se oyen
+% teclado n do4 re4 mi4 sol4 la4 verde Pentatónica :: Cinco notas y ningún semitono | ! n mi4 fa4 sol4 la4 si4 do5 re5 mi5 naranja Frigio :: Empieza con medio tono: suena a flamenco | ! n do4 re4 mi4 fa#4 sol#4 la#4 lila Tonos enteros :: Todos los pasos iguales: flota
+- **Pentatónica**: pop, blues, música china y celta. ^0
+- **Frigio**: el sabor del **flamenco**. ^1
+- **Tonos enteros**: el flotar de **Debussy**. ^2
+## Tres notas: un acorde
+% pauta 72 piano sol 4/4 do4+mi4+sol4:2 la3+do4+mi4:2 / si3+re4+fa4:2 do4+mi4+sol#4:2 | c 1 azul mayor | c 2 rojo menor | c 3 lila disminuido | c 4 naranja aumentado
+- **Mayor**: tercera mayor y quinta justa. ^1
+- **Menor**: tercera menor y quinta justa. ^2
+- **Disminuido**: tensión, inestabilidad. ^3
+- **Aumentado**: extraño, sin resolver. ^4
+## La séptima que empuja
+% pauta 72 piano sol 4/4 sol3+si3+re4:2 sol3+si3+re4+fa4:2 / do4+mi4+sol4:4 | c 2 rojo se añade fa | m 2-3 ambar y pide do
+- A la dominante se le suma una **séptima**. ^1
+- Entre si y fa hay un **tritono**: quiere resolver. ^1
+- Descansa en la **tónica**. ^2
+## Cifrado americano y grados
+% tabla Letra ; Nota ; En do mayor es / C ; do ; I / F ; fa ; IV / G ; sol ; V / Am ; la menor ; VI | fila 1 | fila 2 | fila 3 | fila 4
+- **C D E F G A B** son do, re, mi, fa, sol, la, si. ^1
+- Una **m** minúscula: menor. Un **7**: séptima. ^4
+- Los **grados** dicen la función, sea cual sea el tono. ^3
+clasifica: ¿Qué función tiene en do mayor? | Reposo: C, Am ; Se aleja: F, Dm ; Tensión: G7, B disminuido
+! Decidir el modo por si suena triste o alegre: se decide por la tercera y por la nota de reposo.
+> Preguntas de teoría: tipos de escala, de acorde y funciones.
+? ¿Entre qué grados están los semitonos de la escala mayor? :: Entre el 3.º y el 4.º, y entre el 7.º y el 8.º.
+? ¿Qué distingue un acorde mayor de uno menor? :: La tercera: mayor, dos tonos; menor, tono y medio.
+? ¿Qué escala no tiene semitonos y usa cinco notas? :: La pentatónica.
+? ¿Qué modo da el color típico del flamenco? :: El frigio.
+? ¿Qué intervalo crea la tensión del acorde de séptima de dominante? :: El tritono.
+? En cifrado americano, ¿qué acorde es Am? :: La menor.
+guia: Suena la progresión *Am – G – F – E* y se queda en el último. Analízala.
+ver: pauta 84 guitarra sol 4/4 la3+do4+mi4:2 sol3+si3+re4:2 / fa3+la3+do4:2 mi3+sol#3+si3:2 | t 1 Am & t 2 G & t 3 F & t 4 E ^0
+paso: ¿Cómo se mueve el bajo? | baja por pasos => La, sol, fa, mi. | sube por pasos => Va hacia el grave. | salta de quinta => Los cambios son de un grado.
+paso: ¿Dónde descansa? | en mi => Se queda ahí. | en la => Es el principio. | en fa => Es de paso.
+paso: ¿Cómo se llama? | cadencia andaluza => Descansa en el frigio de mi. | cadencia plagal => Es IV–I. | cadencia rota => Es V–VI.
+fin: Cadencia andaluza: cuatro acordes que bajan por grados y reposan en mi, con sabor frigio.
+* Do – mi bemol – sol. ¿Qué acorde es? | menor => Tercera de tono y medio. | mayor => Tendría mi natural. | aumentado => La quinta sería sol sostenido.
+* En sol mayor, ¿qué acorde es la dominante? | re => El quinto grado. | do => Es el cuarto. | mi => Es el sexto.
+* Una melodía usa solo cinco notas y ningún semitono. ¿En qué escala está? | pentatónica => Cinco notas, sin semitonos. | cromática => Son doce, todas por semitonos. | mayor => Son siete.
+
+# epocas-oido | Reconocer la época de oído | Audición
+idea: Cada época deja tres huellas: qué instrumentos suenan, cómo se juntan y cómo crece el volumen.
+## Edad Media y Renacimiento
+% voces 76 4 | voz azul Una voz: re4 mi4 fa4 mi4 re4:4 :: Edad Media: una sola línea, sin instrumentos | voz rojo Otra: _:2 la4 si4 do5 si4 la4:2 & voz verde Otra más: _:4 re3 mi3 fa3 mi3 :: Renacimiento: otras voces la imitan
+- **Edad Media**: una voz en latín, sin compás marcado. ^0
+- **Renacimiento**: varias voces de igual peso que se **imitan**. ^1
+## Barroco: el motor no se para
+% voces 100 4 | violin azul Violín: sol5:.5 fa5:.5 mi5:.5 re5:.5 do5:.5 si4:.5 la4:.5 sol4:.5 do5:4 & clave rojo Bajo continuo: do3 mi3 sol3 si2 do3:4 | = m 0-4 ambar notas iguales que no se detienen
+- **Clave** y bajo sonando siempre: **bajo continuo**. ^0
+- Ritmo **mecánico**, sin parar. ^1
+- El volumen cambia de golpe, por **terrazas**. ^1
+## Clasicismo: frases que respiran
+% pauta 112 piano sol 4/4 do5:2 mi5 sol5 / si4:1.5 do5:.25 re5:.25 do5:2 / la5:2 sol5 do6 / sol5 fa5:.5 mi5:.5 mi5:2 | m 1-7 azul pregunta | m 8-14 rojo respuesta
+- Frases **simétricas**: pregunta y respuesta. ^1
+- Melodía clara y acompañamiento **ligero**. ^2
+- Ya hay ***crescendo***, y desaparece el clave. ^2
+## Romanticismo: todo más grande
+% orquesta barroca | clasica | romantica
+- La orquesta **crece** en cada época. ^2
+- Volumen extremo, melodías largas y ***rubato***. ^2
+- Mucho **piano** solo, íntimo o virtuoso. ^2
+## Siglo XX: ¿dónde está la casa?
+% compara col filas: Qué se oye ; Quién | [droplets] Impresionismo: timbres flotantes, sin tensión ; Debussy | [zap] Primitivismo: ritmo violento, acentos irregulares ; Stravinsky | [dices] Atonalidad: ninguna nota manda ; Schönberg | [repeat] Minimalismo: una célula que se repite ; Reich, Glass
+- Si **flota**: impresionismo. ^0
+- Si **golpea**: Stravinsky. ^1
+- Si no hay **centro**: atonal. ^2
+- Si **repite** y cambia muy poco: minimalismo. ^3
+orden: De más antigua a más moderna | gregoriano > polifonía de Victoria > concierto de Vivaldi > cuarteto de Haydn > nocturno de Chopin > *La consagración de la primavera*
+! Fechar solo por si suena antiguo: nombra una prueba, como el bajo continuo o las frases simétricas.
+> Audiciones con preguntas de época, género y autor posible.
+? ¿Qué elemento delata casi siempre al Barroco de oído? :: El bajo continuo, a menudo con clave.
+? ¿Cómo cambia el volumen en el Barroco? :: Por terrazas: de golpe, sin crecer poco a poco.
+? ¿Qué rasgo de las frases delata al Clasicismo musical? :: La simetría: pregunta y respuesta de igual longitud.
+? ¿Qué es el *rubato*? :: Libertad para adelantar o retrasar el pulso con fines expresivos, típica del Romanticismo.
+? ¿Qué textura es típica de la polifonía del Renacimiento? :: La imitativa, con voces de igual importancia.
+? ¿Cómo reconoces el minimalismo musical de oído? :: Por una célula breve que se repite y cambia muy poco a poco.
+guia: Suenan violines y un clave. El ritmo no se detiene, y el volumen pasa de fuerte a suave de golpe.
+ver: cadena [music] clave > [activity] ritmo continuo > [bar-chart-3] volumen por terrazas ^0
+paso: ¿Qué dice el clave? | que es anterior al piano => Barroco o principios del Clasicismo. | que es del siglo XX => Casi nunca. | que es medieval => Aún no existía en la orquesta.
+paso: ¿Y el ritmo que no para? | apunta al Barroco => El Clasicismo respira entre frases. | apunta al Clasicismo => Tendría frases separadas. | apunta al impresionismo => Allí flota.
+paso: ¿Qué autor propones? | Vivaldi => Concierto barroco para cuerda. | Chopin => Escribe para piano solo. | Debussy => No usa terrazas.
+fin: Barroco, por el bajo continuo con clave, el motor rítmico y la dinámica por terrazas.
+* Una orquesta enorme, trompas y una melodía muy larga que crece y crece. ¿Qué época es? | Romanticismo => Volumen y tensión prolongada. | Clasicismo => Orquesta menor y frases cortas. | Renacimiento => No había orquesta así.
+* Un piano repite la misma célula durante minutos, con cambios mínimos. ¿Qué es? | minimalismo => Repetición y proceso lento. | Barroco => No hay piano. | impresionismo => Busca el color, no la repetición.
+* ¿Qué prueba separa mejor el Barroco del Clasicismo? | las pausas entre frases => El Clasicismo respira; el Barroco no para. | los violines de la orquesta => Los hay en los dos. | la velocidad del pulso => Puede ser igual en ambos.
+
+# urbana-jazz | Blues, jazz, rock, flamenco: la música popular | Géneros
+idea: Se analiza con los mismos parámetros que una sinfonía; cambian el pulso, la voz y el estudio.
+## Doce compases de blues
+% tabla Compases ; Acorde ; Qué hace la letra / 1 a 4 ; I ; un verso / 5 a 8 ; IV, IV, I, I ; el mismo verso / 9 a 12 ; V, IV, I, I ; el remate | fila 1 | fila 2 | fila 3
+- Tres grupos de **cuatro compases**. ^3
+- Tres acordes: **I, IV y V**. ^3
+- La letra: verso, verso repetido y **remate**. ^3
+## Jazz: el tema y las vueltas
+% forma A tema ; B improvisa el saxo ; C improvisa el piano ; A tema
+- Se presenta el **tema**. ^0
+- Cada músico **improvisa** sobre los mismos acordes. ^2
+- Y vuelve el **tema**. ^3
+## Rock y pop: el peso en el dos y el cuatro
+% pulso 4 1 | 0-1 2-1 azul bombo: uno y tres | 1-1 3-1 rojo caja: dos y cuatro | 0-.5 .5-.5 1-.5 1.5-.5 2-.5 2.5-.5 3-.5 3.5-.5 verde platillo: corcheas
+- **Bombo**: uno y tres. ^0
+- **Caja**: dos y cuatro. Ahí se dan las palmas. ^1
+- **Platillo**: corcheas. ^2
+## Flamenco: el reloj de doce
+% pulso 12 1 | 2-1 5-1 7-1 9-1 11-1 rojo acentos en 3, 6, 8, 10 y 12
+- Un ciclo de **doce** tiempos con acentos **irregulares**. ^0
+- **Cante**, **toque** y **baile**. ^0
+- Cada **palo** tiene su compás y su carácter. ^0
+## El estudio es un instrumento
+% red [sliders-horizontal] Producción | [layers] Pistas => grabar por capas ; [disc-3] *Sampling* => reutilizar un sonido ; [repeat] *Loop* => un fragmento en bucle ; [waves] Efectos => eco, distorsión, *autotune*
+- Se graba por **pistas**, una encima de otra. ^1
+- El ***sampling*** toma un trozo de otra grabación. ^2
+- El ***loop*** lo repite. ^3
+- Los **efectos** cambian el timbre. ^4
+parejas: Cada música, con su seña | Blues = doce compases ; Jazz = improvisación ; Rock = *backbeat* ; Flamenco = compás de doce
+! Decir que el jazz se improvisa sin reglas: se improvisa sobre una rueda de acordes que se repite.
+> Puede caer una audición de música popular urbana o flamenco.
+? ¿Cuántos compases tiene la rueda básica de blues? :: Doce.
+? ¿Sobre qué se improvisa en el jazz tradicional? :: Sobre la rueda de acordes del tema, que se repite.
+? ¿Qué es el *backbeat*? :: El acento en los tiempos dos y cuatro, normalmente con la caja.
+? ¿Qué tres elementos forman el flamenco? :: Cante, toque y baile.
+? ¿Qué es el *sampling*? :: Reutilizar un fragmento de una grabación en otra canción.
+? ¿Qué son las *blue notes*? :: La tercera y la séptima rebajadas que dan color al blues.
+guia: Una guitarra repite doce compases con tres acordes. La voz canta un verso, lo repite y remata.
+ver: tabla Compases ; Letra / 1 a 4 ; verso / 5 a 8 ; verso repetido / 9 a 12 ; remate | fila 1 | fila 2 | fila 3 ^0
+paso: ¿Qué forma es? | blues => Doce compases y tres versos. | rondó => Habría estribillo y episodios. | sonata => Necesita dos tonalidades.
+paso: ¿Qué acordes esperas? | I, IV y V => Tónica, subdominante y dominante. | solo I => No habría movimiento. | los doce => Sería dodecafonismo.
+paso: ¿Qué hace la guitarra entre versos? | contesta => Llamada y respuesta. | se calla siempre => Suele rellenar. | modula => Se queda en la rueda.
+fin: Blues de doce compases: I, IV y V, letra AAB y respuestas de la guitarra.
+* Un grupo de cuatro músicos toca un tema, luego cada uno inventa por turnos y al final vuelve el tema. ¿Qué es? | jazz => Tema, solos, tema. | flamenco => Se organiza por palos y coplas. | música de cámara => Está escrita.
+* ¿En qué tiempos da palmas el público en una canción de rock? | dos y cuatro => Es el *backbeat*. | uno y tres => Es propio de la marcha. | solo el uno => Sería un acento por compás.
+* Una canción repite un trozo de batería sacado de un disco antiguo. ¿Qué técnica usa? | *sampling* => Reutiliza una grabación. | *rubato* => Es libertad de pulso. | bajo continuo => Es del Barroco.
+`);
