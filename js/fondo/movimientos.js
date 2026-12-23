@@ -15,7 +15,7 @@ ej: «El Romanticismo busca lo sublime; aquí, la lluvia casi se traga el tren»
 ## Por qué importó
 La importancia no es la fama. Se explica con una consecuencia: una técnica nueva, un tema que antes no se pintaba, otra relación con el público.
 Una comparación breve con algo posterior cierra bien y demuestra que ves la línea completa.
-ej: «Treinta años antes que Monet, ya pinta el aire y no las cosas».
+ej: «Casi treinta años antes que Monet, ya pinta el aire y no las cosas».
 ## El texto montado
 Este esqueleto tiene cuatro frases y funciona. Practica escribiéndolo con obras distintas en cuatro minutos y luego dedica otros cuatro a ampliarlo.
 Usa conectores que ordenen: *en primer plano*, *por eso*, *de este modo*, *más tarde*.

@@ -1014,3 +1014,101 @@ fin: En 1831 la naturaleza nos supera; en 2014 se derrite por nosotros. El mismo
 * ¿Cuál es una idea común y no solo un tema? | la ciudad vuelve anónimo => Afirma algo. | la ciudad y sus calles => Es un tema. | el siglo veinte europeo => Es una época.
 * ¿Qué frase une de verdad dos obras? | Ambas deforman el cuerpo, una por rabia y otra por velocidad. => Idea común y diferencia. | La primera es un óleo y la segunda es una escultura de bronce. => Solo las describe. | Las dos son obras muy importantes del arte del siglo veinte. => Vale para miles.
 `);
+
+TEMARIO_DE('fundamentos', String.raw`
+# comentar-lamina | El informe de una lámina, con una delante | El examen
+idea: Primero lo que se ve, después cómo está hecho, luego qué significa y al final por qué importa.
+## Cinco párrafos cortos
+% cadena [tag] Ficha => qué es, técnica, estilo > [scan-eye] Descripción => qué se ve > [shapes] Análisis => composición, luz, color > [lightbulb] Significado => tema y contexto > [star] Valoración => qué aporta
+- **Ficha**: lo que sepas con seguridad. ^0
+- **Descripción** y **análisis**: lo que está en la lámina. ^2
+- **Significado** y **valoración**: lo que sabes tú. ^4
+> En Madrid: análisis de una lámina con un pequeño informe, 3 puntos.
+## Descripción: de lo grande a lo pequeño
+% obra medusa | m 5 52 60 44 rojo cuerpos sin vida, abajo | m 58 8 26 36 ambar quien agita un trapo, arriba | p 91 39 azul un barco diminuto
+- **Dónde** estamos: una balsa en mitad del mar. ^0
+- **Abajo**, la muerte; **arriba**, la esperanza. ^2
+- Al fondo, casi invisible, **el barco**. ^3
+## Análisis: las líneas mandan
+% obra medusa | l 4 90 72 10 ambar la que sube: esperanza | l 34 4 96 92 azul la que baja: el mástil y el viento | f 56 6 32 50 el vértice de la pirámide
+- Dos **diagonales** se cruzan. ^2
+- Los cuerpos forman una **pirámide** que sube. ^3
+- Color **terroso** y luz lateral, sin adornos. ^3
+## Significado: lo que pasó y lo que dice
+% cadena [ship] Un naufragio real => la fragata Medusa > [user-x] Un capitán inexperto => abandona la balsa > [newspaper] Un escándalo => la prensa lo cuenta > [paintbrush] Un cuadro enorme => víctimas en lugar de héroes
+- El tema: un **suceso reciente**, no un mito. ^0
+- La denuncia: fue culpa de un **mal mando**. ^2
+- La novedad: gente **anónima** en formato de pintura de historia. ^3
+## Valoración con argumento
+% cambia a Es una obra / b maestra. => a Es una obra / b que cambia / c quién puede ser protagonista.
+- «Maestra» **no explica** nada. ^0
+- Di **qué cambia** y a quién abre camino. ^1
+! Empezar por la opinión: sin descripción ni análisis no se sostiene.
+orden: El informe de una lámina | ficha > descripción > análisis formal > significado y contexto > valoración
+? ¿Qué cinco partes puede tener el informe de una lámina en Fundamentos Artísticos? :: Ficha, descripción, análisis formal, significado y valoración.
+? ¿Qué forma compositiva domina en *La balsa de la Medusa*? :: Una pirámide de cuerpos y dos diagonales que se cruzan.
+? ¿Quién pintó *La balsa de la Medusa*? :: Théodore Géricault, del Romanticismo francés.
+? ¿Qué novedad tiene el tema de *La balsa de la Medusa*? :: Es un suceso real y reciente, con víctimas anónimas en lugar de héroes.
+? Si no reconoces una obra en el examen, ¿por dónde empiezas? :: Por la descripción y el análisis; de sus rasgos se deduce el estilo.
+guia: Te ponen esta lámina, sin título. Haz el informe.
+ver: obra libertad~ ^0
+paso: ¿Qué describes primero? | una mujer con bandera sobre los caídos => Es lo que se ve. | la revolución de 1830 en París => Eso es contexto. | la genialidad de su autor => Es una valoración.
+paso: ¿Qué forma tiene la composición? | una pirámide => Sube desde los cuerpos hasta la bandera. | un círculo cerrado => Se abre hacia ti. | una cuadrícula => No hay orden regular.
+paso: ¿A qué estilo te lleva? | al Romanticismo => Emoción, movimiento, color. | al Neoclasicismo => Sería quieto y ordenado. | al Cubismo => No hay facetas.
+fin: Pirámide de cuerpos, colores que repiten la bandera, una alegoría entre gente real: Delacroix, Romanticismo.
+* ¿Cuál es una frase de análisis formal? | Las diagonales dan inestabilidad. => Recurso y efecto. | Hay varios hombres en una balsa. => Es descripción. | Ocurrió tras un naufragio real. => Es contexto.
+* No recuerdas el año de la obra. ¿Qué escribes? | el siglo o el periodo => Es suficiente y es seguro. | un año al azar => Puede ser un error. | una disculpa => No aporta nada.
+* ¿Qué valoración está argumentada? | Da a la gente corriente el tamaño de los reyes. => Dice qué cambia. | Es uno de los cuadros más bonitos del mundo. => Es gusto. | Todo el mundo debería ir a verlo al museo. => Es una recomendación.
+
+# reconocer-imagen | Unir cada imagen con su autor | El examen
+idea: Cada autor deja una seña que se ve en tres segundos: luz, línea, color o materia.
+## Pintura: la seña de cada mano
+% galeria caminante Friedrich: figura de espaldas ante lo inmenso ; tresmayo Goya: luz sobre la víctima ; impresion Monet: manchas, sin contorno ; noche Van Gogh: pincelada que gira ; klimt Klimt: oro y dibujo plano
+- **Friedrich**: alguien de espaldas. ^0
+- **Goya**: luz violenta, sin héroe. ^1
+- **Monet**: instante sin contorno. ^2
+- **Van Gogh**: el trazo se ve y se mueve. ^3
+- **Klimt**: oro, y el cuerpo entre dibujos. ^4
+> En Madrid: relacionar cinco autores o movimientos con cinco imágenes, 2 puntos.
+## Vanguardias: qué han roto
+% galeria kandinsky Kandinsky: color sin objeto ; malevich Malévich: lo mínimo ; mondrian Mondrian: rectas y primarios ; gris Juan Gris: objetos en planos ; kirchner Kirchner: calle angulosa y ácida
+- **Kandinsky**: manchas que flotan. ^0
+- **Malévich**: una sola forma. ^1
+- **Mondrian**: retícula. ^2
+- **Gris**: aún hay objetos, partidos. ^3
+- **Kirchner**: figuras alargadas y tensas. ^4
+## Escultura: peso, hueco o movimiento
+% galeria david-ma Miguel Ángel: tensión antes de actuar ; david-b Bernini: el gesto en marcha ; pensador Rodin: superficie viva ; boccioni Boccioni: el cuerpo deja estela
+- **Miguel Ángel**: quieto, a punto de. ^0
+- **Bernini**: en pleno giro. ^1
+- **Rodin**: el barro se nota aunque sea bronce. ^2
+- **Boccioni**: velocidad hecha forma. ^3
+## Edificios: qué sostiene y qué se ve
+% galeria batllo Gaudí: fachada que ondula ; bauhaus Gropius: vidrio y función ; cascada Wright: terrazas sobre el agua ; gugg Gehry: titanio como escultura ; chrysler Van Alen: Art Déco
+- **Curva** y color: Gaudí. ^0
+- **Vidrio** y ángulo recto: Bauhaus. ^1
+- **Voladizos** en la naturaleza: Wright. ^2
+- **Escamas** de metal: Gehry. ^3
+- **Remate** de rayos y triángulos: Art Déco. ^4
+## Cuando dudas: eliminar
+% cadena [clock] ¿De qué siglo parece? > [ban] Tacha los imposibles > [scan-eye] Busca una seña > [check] Decide
+- El **siglo** elimina la mitad. ^1
+- Una **seña** segura vale más que tres dudas. ^2
+- No dejes huecos si no **resta**. ^3
+! Fiarse del tema: muchos pintan caballos o mujeres; lo que delata es cómo.
+parejas: Cada seña, con su nombre | Oro y dibujo plano = Klimt ; Retícula y primarios = Mondrian ; Voladizos sobre el agua = Wright ; Cuerpo que deja estela = Boccioni
+? ¿Qué seña distingue a Klimt de Mucha? :: Klimt usa oro y dibujo de mosaico; Mucha, contorno marcado y letras de cartel.
+? ¿Qué diferencia a Malévich de Mondrian? :: Malévich deja formas simples flotando en el vacío; Mondrian ordena la superficie con una retícula.
+? ¿Qué diferencia el David de Miguel Ángel del de Bernini? :: El de Miguel Ángel está quieto, antes de actuar; el de Bernini, en pleno lanzamiento.
+? ¿Cómo reconoces un edificio de Frank Lloyd Wright en plena naturaleza? :: Por las terrazas voladas que siguen el terreno.
+? ¿Qué tres preguntas ayudan a reconocer a un pintor? :: Si manda la línea o la mancha, si el color copia o inventa y si la pincelada se esconde o se ve.
+guia: ¿De quién es esta obra?
+ver: obra degas~ ^0
+paso: ¿Qué manda en la imagen? | el cuerpo en movimiento => Es una bailarina vista desde arriba. | la arquitectura => El fondo apenas se define. | el paisaje => Son decorados.
+paso: ¿Qué tiene de fotografía? | el encuadre descentrado => La figura no está en el medio. | la nitidez => Es borrosa. | el blanco y negro => Hay color.
+paso: ¿Quién encaja? | Degas => Bailarinas, pastel y encuadres atrevidos. | Mondrian => No pinta figuras así. | Friedrich => Pinta paisajes.
+fin: *La estrella*, pastel de Degas: escenario visto desde un palco, figura descentrada y luz que sube desde abajo.
+* Una imagen tiene un único cuadrado oscuro sobre fondo claro. ¿Quién? | Malévich => Lo mínimo, sin red. | Mondrian => Pondría una retícula. | Monet => Pintaría la luz.
+* Una escultura camina y su cuerpo parece llama. ¿Quién? | Boccioni => Futurismo en bronce. | Rodin => Sus cuerpos no se deshacen por la velocidad. | Bernini => Es barroco y en mármol.
+* Una fachada de vidrio con talleres detrás y letras verticales. ¿Qué es? | la Bauhaus de Gropius => El edificio de Dessau. | la Casa Batlló de Gaudí => Es curva y de color. | el Chrysler de Van Alen => Es un rascacielos.
+`);
