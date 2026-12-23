@@ -1,0 +1,2 @@
+FONDO('gallego', String.raw`
+`);

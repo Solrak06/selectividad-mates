@@ -1,0 +1,2 @@
+FONDO('arte', String.raw`
+`);

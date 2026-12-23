@@ -1,0 +1,2 @@
+FONDO('dibujoartistico', String.raw`
+`);

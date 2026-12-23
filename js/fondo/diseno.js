@@ -1,0 +1,2 @@
+FONDO('diseno', String.raw`
+`);

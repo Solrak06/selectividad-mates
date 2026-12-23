@@ -66,8 +66,8 @@
     return E;
   }
   function verMiralo(C, X) {
-    const E = escenas(X); C.m.innerHTML = `<div class="esc-m idea"><div class="esc-t"><h2 data-t></h2><div class="guion" data-g></div></div><div class="esc-d" aria-hidden="true"></div><div class="pj">${pieza(C.id, 'fija')}</div></div>`; const h = $('[data-t]', C.m), G = $('[data-g]', C.m), pz = $('.pz', C.m), M_ = $('.esc-m', C.m), D = $('.esc-d', C.m); let esc_ = -1, sec = -1, S = null;
-    // la última frase de un apartado siempre deja la escena entera
+    const E = escenas(X); C.m.innerHTML = `<div class="esc-m idea"><div class="esc-t"><h2 data-t></h2><div class="guion" data-g></div><div class="fondo" data-f hidden></div><button class="enlace fo-b" data-fo hidden></button></div><div class="esc-d" aria-hidden="true"></div><div class="pj">${pieza(C.id, 'fija')}</div></div>`; const h = $('[data-t]', C.m), G = $('[data-g]', C.m), pz = $('.pz', C.m), M_ = $('.esc-m', C.m), D = $('.esc-d', C.m); let esc_ = -1, sec = -1, S = null; const Fd = $('[data-f]', C.m), Fb = $('[data-fo]', C.m);
+ const aFondo = si => { Fd.hidden = !si; G.hidden = si; Fb.textContent = si ? 'Volver al resumen' : 'Más a fondo'; if (si) R.para(); }; Fb.onclick = () => aFondo(Fd.hidden);    // la última frase de un apartado siempre deja la escena entera
     const paso = (e, j, K) => { const g = e.g[j]; return e.de + j + 1 >= e.tot ? K - 1 : Math.min(K - 1, g.k !== undefined ? g.k : Math.ceil((e.de + j + 1) * K / e.tot) - 1); };
     const pregunta = (g, b) => { // predicción: el reproductor espera la respuesta
       const q = g.q; if (b.firstChild) return; b.innerHTML = `<b>${L(q.q)}</b><div>${baraja(q.o.map((_, i) => i), q.q.length).map(i => `<button class="fic" data-k="${i}">${L(q.o[i].t)}</button>`).join('')}</div><p class="dice" role="status"></p>`; montar(b);
@@ -77,7 +77,7 @@
       alGolpe(i, j) {
         const e = E[i], de = e.de || 0, nueva = sec !== e.s;
         if (esc_ !== i) {
-          esc_ = i; h.innerHTML = e.idea ? esc(e.t) : e.t; G.innerHTML = e.h; const fin = de + e.g.length; $$('[data-b]', G).forEach(b => { b.classList.add('bt', 'no'); if (+b.dataset.b < de || +b.dataset.b >= fin) b.hidden = true; });
+          esc_ = i; const fo = e.idea ? '' : APUNTES.fondo(C.m_, C.t, e.n); Fd.innerHTML = fo; Fd.hidden = true; G.hidden = false; Fb.hidden = !fo; Fb.textContent = 'Más a fondo'; if (/\$/.test(fo)) montar(Fd); h.innerHTML = e.idea ? esc(e.t) : e.t; G.innerHTML = e.h; const fin = de + e.g.length; $$('[data-b]', G).forEach(b => { b.classList.add('bt', 'no'); if (+b.dataset.b < de || +b.dataset.b >= fin) b.hidden = true; });
           $$('ul,ol,.tw,.worked', G).forEach(x => { if (!$('[data-b]:not([hidden])', x)) x.hidden = true; }); e.g.forEach((g, k) => { if (g.q) pregunta(g, $(`[data-b="${de + k}"]`, G)); }); const n = e.g.reduce((a, g) => a + (g.o ? 0 : g.x.length), 0); G.className = 'guion ' + (n < 150 ? 'poco' : n > 420 ? 'mucho' : ''); if (/\$/.test(h.textContent + G.textContent)) montar($('.esc-t', C.m)); if (nueva && !QUIETO()) h.animate([{ opacity: 0, translate: '0 14px' }, { opacity: 1, translate: '0 0' }], { duration: 350, easing: 'cubic-bezier(.2,.7,.2,1)' }); gesto(pz, i ? 'asiente' : 'salta');
           if (nueva) { sec = e.s; if (S) { S.quita(); S = null; } M_.className = 'esc-m' + (e.esc ? '' : ' idea'); D.innerHTML = ''; if (e.esc) S = ESC.monta(D, e.esc, C.m_); }
         }

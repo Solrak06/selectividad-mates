@@ -1,0 +1,2 @@
+FONDO('coro', String.raw`
+`);

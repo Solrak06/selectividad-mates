@@ -35,7 +35,7 @@
   };
   const hechos = {};
   const script = src => hechos[src] || (hechos[src] = new Promise((ok, mal) => { const s = document.createElement('script'); s.src = src; s.async = false; s.onload = ok; s.onerror = () => { delete hechos[src]; s.remove(); mal(new Error('No se pudo cargar ' + src)); }; document.head.appendChild(s); }));
-  const cargar = (...g) => Promise.all(g.flatMap(x => x.startsWith('ex-') ? [`data/examenes/${x.slice(3)}.js`] : GRUPOS[x]).map(script));
+  const cargar = (...g) => Promise.all(g.flatMap(x => x.startsWith('ex-') ? [`data/examenes/${x.slice(3)}.js`] : x.startsWith('fondo-') ? [`js/fondo/${x.slice(6)}.js`] : GRUPOS[x]).map(script));
 
   /* ---------- temas ---------- */
   const esMates = id => id === 'mat' || id === 'cs';

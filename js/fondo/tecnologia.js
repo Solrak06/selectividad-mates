@@ -1,0 +1,2 @@
+FONDO('tecnologia', String.raw`
+`);

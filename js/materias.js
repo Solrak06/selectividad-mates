@@ -29,6 +29,8 @@
      paso num: …   paso hueco: …                     lo mismo, como paso de una guía
      ver: tipo argumentos ^1       escena que acompaña a la guía, el paso o la pregunta de arriba; empieza en el paso 1 y se completa al acertar
    En las líneas con « | », « => », « > », « ; » y « = » los separadores llevan espacios y no cuentan dentro de $...$.
+   Explicaciones a fondo, en js/fondo/<materia>.js (se cargan al abrir la materia; van en los apuntes y en «Más a fondo» de la sesión):
+     FONDO('historia', String.raw`   # id del tema   ## título exacto del apartado   un párrafo por línea   ej: un ejemplo, que se ve aparte   `);
    Lo demás son párrafos. **negrita**, *cursiva* y $matemáticas$ valen en todas partes. */
 (function () {
   'use strict';
@@ -153,4 +155,11 @@
   window.TEMARIO_DE = (id, texto) => { (window.TEMAS[id] = window.TEMAS[id] || []).push(...leer(texto)); };
   window.lineaTema = linea;
   window.leerTemas = leer;
+  // explicaciones a fondo: FONDOS[materia][tema][título] = { t, p: [líneas] }
+  const FO = window.FONDOS = {}, clave = s => String(s || '').replace(/[$*\\]/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+  window.FONDO = (m, txt) => {
+    const M = FO[m] = FO[m] || {}; let T = null, a = null;
+    txt.split('\n').forEach(cr => { const l = cr.trim(); let x; if (!l) return; if ((x = l.match(/^# (\S+)/))) { T = M[x[1]] = M[x[1]] || {}; a = null; } else if ((x = l.match(/^## (.+)$/))) a = T[clave(x[1])] = { t: x[1], p: [] }; else if (a) a.p.push(l); });
+  };
+  FONDO.clave = clave;
 })();

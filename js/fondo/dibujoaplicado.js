@@ -1,0 +1,2 @@
+FONDO('dibujoaplicado', String.raw`
+`);

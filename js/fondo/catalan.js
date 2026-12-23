@@ -1,0 +1,2 @@
+FONDO('catalan', String.raw`
+`);

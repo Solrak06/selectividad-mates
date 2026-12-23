@@ -1,0 +1,65 @@
+/* Apuntes de un tema: cada apartado con su escena al lado, su resumen, la explicación a fondo (js/fondo/<materia>.js, formato en materias.js) y un ejemplo.
+   La explicación también se abre en la sesión con el botón «Más a fondo». Aquí está además el escaparate de la portada de cada materia. */
+(function () {
+  'use strict';
+  const { $, $$, esc, esMates, temasDe, tema, ruta, visto, marca, montar, TIC } = N, L = lineaTema, { QUIETO } = PIEZAS, ICO = SESION.ICO;
+  // HTML de la explicación de un apartado, o '' si no la tiene
+  function fondo(m, id, titulo) {
+    const a = ((FONDOS[m] || {})[id] || {})[FONDO.clave(titulo)]; if (!a) return '';
+    return a.p.map(l => { const x = l.match(/^ej: (.+)$/); return x ? `<div class="ejem"><b>Ejemplo</b><p>${L(x[1])}</p></div>` : `<p>${L(l)}</p>`; }).join('');
+  }
+
+  /* ---------- escenario: una escena con sus pasos. Se monta al acercarse, se cuenta sola la primera vez y después la lleva quien lee ---------- */
+  const pisa = (frases, K) => frases.map((f, i) => i === frases.length - 1 ? K - 1 : Math.min(K - 1, f.dataset.k !== undefined ? +f.dataset.k : Math.ceil((i + 1) * K / frases.length) - 1));
+  let ios = [];
+  const limpia = () => { ios.forEach(f => f()); ios = []; };
+  function escenario(caja, e, m, frases = []) {
+    caja.innerHTML = `<div class="marco"><div class="esc-d" aria-hidden="true"></div></div><div class="pasitos"><button data-a aria-label="Paso anterior del dibujo">${ICO.ant}</button><ol aria-hidden="true"></ol><button data-s aria-label="Paso siguiente del dibujo">${ICO.sig}</button></div>`;
+    const D = $('.esc-d', caja), ol = $('ol', caja), A = $('[data-a]', caja), B = $('[data-s]', caja); let S = null, k = 0, visto_ = false, tm = 0, ks = [];
+    const pinta = marcar => {
+      $$('li', ol).forEach((l, i) => l.className = i <= k ? 'on' : ''); A.disabled = k === 0; const fin = S && k === S.K - 1; B.innerHTML = fin ? ICO.otra : ICO.sig; B.setAttribute('aria-label', fin ? 'Ver el dibujo otra vez' : 'Paso siguiente del dibujo');
+      let u = -1; ks.forEach((x, i) => { if (x <= k) u = i; }); frases.forEach((f, i) => f.classList.toggle('toca', !!marcar && i === u));
+    };
+    const va = (n, marcar = true) => { clearTimeout(tm); k = Math.max(0, Math.min(S.K - 1, n)); S.ir(k); pinta(marcar); };
+    // la primera vez cuenta el dibujo entero, paso a paso
+    const cuenta = () => { visto_ = true; if (QUIETO()) { S.fijo(k = S.K - 1); return pinta(); } k = 0; S.empieza(0); pinta(); const sig = () => { if (!S || k >= S.K - 1) return; tm = setTimeout(() => { if (!S) return; k++; S.ir(k); pinta(); sig(); }, Math.max(900, S.ms(k, k) + 350)); }; sig(); };
+    const pon = () => { if (S) return; S = ESC.monta(D, e, m); ks = pisa(frases, S.K); if (ol.children.length !== S.K) ol.innerHTML = '<li></li>'.repeat(S.K); caja.classList.toggle('uno', S.K < 2); if (visto_) S.fijo(k = S.K - 1); else S.fijo(k = 0); pinta(); };
+    const quita = () => { if (!S) return; clearTimeout(tm); S.quita(); S = null; D.innerHTML = ''; frases.forEach(f => f.classList.remove('toca')); };
+    A.onclick = () => va(k - 1); B.onclick = () => k === S.K - 1 ? cuenta() : va(k + 1);
+    frases.forEach((f, i) => { f.classList.add('fr'); f.onclick = ev => { if (S && !ev.target.closest('a,button,summary')) va(ks[i]); }; });
+    const cerca = new IntersectionObserver(x => x[x.length - 1].isIntersecting ? pon() : quita(), { rootMargin: '700px 0px' }), dentro = new IntersectionObserver(x => { if (x[x.length - 1].isIntersecting && !visto_) { pon(); cuenta(); } }, { threshold: .55 });
+    cerca.observe(caja); dentro.observe(D); const imprime = () => { pon(); clearTimeout(tm); visto_ = true; S.fijo(k = S.K - 1); }; addEventListener('beforeprint', imprime);
+    ios.push(() => { cerca.disconnect(); dentro.disconnect(); quita(); removeEventListener('beforeprint', imprime); });
+  }
+
+  /* ---------- la vista ---------- */
+  function bloque(X, m, id, s, errores) {
+    const V = SESION.escenaDe(s), f = fondo(m, id, s.titulo);
+    return `<section class="bloq${V.e ? '' : ' solo'}"${V.e ? ` data-esc="${esc(V.e)}"` : ''}><div class="cuerpo">${s.titulo ? `<h2>${L(s.titulo)}</h2>` : ''}<div class="resumen">${s.html}</div>${f ? `<div class="fondo">${f}</div>` : ''}${errores.map(x => `<p class="fallo"><b>Error típico</b> ${L(x)}</p>`).join('')}</div>${V.e ? '<div class="lamina"></div>' : ''}</section>`;
+  }
+  function vista(app, m, id) {
+    limpia(); const M_ = materia(m), t = tema(m, id), T = temasDe(m), i = T.findIndex(x => x.id === id), sig = T[i + 1], mt = esMates(m), X = SESION.contenido(m, id), E = X.errores.slice(), S = X.secciones, n = S.length;
+    const cuerpo = S.map((s, k) => bloque(X, m, id, s, k >= n - E.length || n <= E.length ? E.splice(0, k === n - 1 ? E.length : 1) : [])).join('');
+    const nav = S.filter(s => s.titulo).length > 3 ? `<nav class="partes" aria-label="Apartados"><ol>${S.map((s, k) => s.titulo ? `<li><button data-ir="${k}">${L(s.titulo)}</button></li>` : '').join('')}</ol></nav>` : '';
+    app.innerHTML = `<p class="migas"><a href="${ruta(m)}">${esc(M_.nombre)}</a></p><article class="tema"><h1 class="${t.titulo.length > 34 ? 'largo' : ''}">${esc(t.titulo)}</h1><p class="idea">${L(X.idea)}</p><div class="fila"><a class="btn" href="${ruta(m, id)}">Hacer la sesión</a><button class="enlace" data-imp>Imprimir</button></div>${nav}${cuerpo}
+      ${mt ? `<section class="bloq solo todo"><div class="cuerpo mates"><h2>El tema completo</h2>${TOPICS[id].html}</div></section>` : ''}
+      ${X.examen.length ? `<section class="cae"><h2>Cómo cae</h2><div>${X.examen.map(x => `<p>${L(x)}</p>`).join('')}<p><a href="#/examenes/${m}">Exámenes de ${esc(M_.corto)}</a></p></div></section>` : ''}
+      ${!mt && X.tarjetas.length ? `<section class="compr"><h2>Compruébalo</h2><div>${X.tarjetas.map(q => `<details class="preg"><summary>${L(q[0])}</summary><p class="nota">${L(q[1])}</p></details>`).join('')}</div></section>` : ''}
+      <div class="fila fin"><button class="btn hueco" data-visto></button>${sig ? `<a class="enlace" href="${ruta(m, sig.id)}/apuntes">Siguiente: ${esc(sig.titulo)}</a>` : `<a class="enlace" href="#/examenes/${m}">Ir a los exámenes</a>`}</div></article>`;
+    const B = $$('.bloq', app); $$('.pre', app).forEach(x => x.remove()); // las predicciones son de la sesión
+    B.forEach(b => { if (b.dataset.esc) escenario($('.lamina', b), b.dataset.esc, m, $$('.resumen :is(li,p):not(.flujo li)', b).filter(x => !x.closest('.worked,.tw,.flujo,[data-w]'))); });
+    $$('[data-ir]', app).forEach(b => { b.onclick = () => { const d = B[+b.dataset.ir], h = $('h2', d); d.scrollIntoView({ behavior: QUIETO() ? 'auto' : 'smooth', block: 'start' }); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } }; });
+    const b = $('[data-visto]', app), pinta = () => { const v = visto(m, id); b.innerHTML = v ? `Estudiado${TIC}` : 'Marcar como estudiado'; b.setAttribute('aria-pressed', v); }; pinta(); b.onclick = () => { marca(m, id, !visto(m, id)); pinta(); }; $('[data-imp]', app).onclick = () => print(); montar(app);
+  }
+
+  /* ---------- el escaparate de una materia: la escena del tema al que apuntas ---------- */
+  const RICO = /^(dib|obra|galeria|atlas|traza|poema|hoja|oracion|torre|caverna|cosmos|teatro|pauta|voces|orquesta|teclado|rostro|encaje|esfera|estampa|mosaico|focos|declina|version|verbal|climograma|circuito|celula|cartel|croma|mezcla|mundo|mapa)/;
+  function muestra(m, id) { const X = esMates(m) ? (window.SESIONES || {})[id] : (TEMAS[m] || []).find(x => x.id === id), E = X ? X.secciones.map(s => s.esc).filter(Boolean) : []; return E.find(e => RICO.test(e)) || E.find(e => !/^(cadena|compara|tabla|red|capas)/.test(e)) || E[0] || ''; }
+  function escaparate(app, m, primero) {
+    limpia(); const el = $('.vitrina .esc-d', app); if (!el || !el.offsetWidth) return; let S = null, ya = '', tm = 0;
+    const pon = id => { const e = muestra(m, id); if (!e || id === ya) return; ya = id; if (S) S.quita(); el.innerHTML = ''; S = ESC.monta(el, e, m); S.empieza(S.K - 1); $$('.camino a', app).forEach(a => a.classList.toggle('sale', a.dataset.t === id)); };
+    $$('.camino a', app).forEach(a => { a.onpointerenter = ev => { if (ev.pointerType === 'touch') return; clearTimeout(tm); tm = setTimeout(() => pon(a.dataset.t), 140); }; a.onpointerleave = () => clearTimeout(tm); a.onfocus = () => pon(a.dataset.t); });
+    pon(primero); ios.push(() => { clearTimeout(tm); if (S) S.quita(); S = null; });
+  }
+  window.APUNTES = { vista, fondo, escaparate, muestra, limpia };
+})();

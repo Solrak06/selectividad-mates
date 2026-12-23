@@ -1,0 +1,2 @@
+FONDO('generales', String.raw`
+`);
