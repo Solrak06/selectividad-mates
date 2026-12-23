@@ -15,8 +15,10 @@
   const aj = Object.assign({}, DEF, store.get('ajustes', {}));
   aj.materias = aj.materias.filter(id => materia(id)); if (!COMUNIDADES.some(c => c.id === aj.comunidad)) aj.comunidad = 'madrid';
   const guardaAj = () => store.set('ajustes', aj);
-  const prog = Object.assign({ grades: {}, exams: {}, seen: {} }, store.get('progress', {}));
+  const prog = Object.assign({ grades: {}, exams: {}, seen: {}, test: {} }, store.get('progress', {}));
   const guardaProg = () => store.set('progress', prog);
+  // los temas largos se partieron en lecciones: quien ya había visto uno conserva vistas todas sus partes
+  { const P = Object.assign({}, prog.partido); let n = 0; for (const m in window.PARTIDO || {}) if (!P[m]) { P[m] = n = 1; for (const t in PARTIDO[m]) if (prog.seen[`${m}:${t}`]) PARTIDO[m][t].forEach(h => { prog.seen[`${m}:${h}`] = prog.seen[`${m}:${t}`]; }); } if (n) { prog.partido = P; guardaProg(); } }
   const hoy = () => REPASO.iso(new Date());
 
   /* ---------- carga bajo demanda: funciona igual abriendo el archivo que en un servidor ---------- */

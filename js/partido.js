@@ -1,0 +1,2 @@
+/* Qué lecciones salieron de cada tema largo (lo usa nucleo.js para no perder lo ya estudiado). */
+window.PARTIDO = {"dibujo":{"tangencias":["potencia"],"conicas":["hiperbola-parabola","tangentes-conicas"],"homologia":["afinidad","casos-limite"],"diedrico":["plano-diedrico","medir-diedrico"],"solidos":["secciones","desarrollos"],"axonometrico":["pieza-isometrica"],"conica-perspectiva":["dibujar-conica"],"acotados":["cubiertas","terrenos"],"normalizacion":["acotar","cortes","del-boceto"],"cad":["cad-precision"]}};

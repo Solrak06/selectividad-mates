@@ -1,9 +1,9 @@
-/* Sesión guiada de un tema: Míralo (los apuntes contados por partes), Tócalo (animaciones y juegos), Hazlo (ejercicio guiado y preguntas)
-   y Así cayó (examen, errores típicos y cierre). Las escenas de Míralo y Hazlo las dibuja escenas.js. Sale todo del formato de temas de materias.js; en Matemáticas, de js/temario/sesiones.js.
+/* Una lección: Míralo (los apuntes contados por partes), Practica (animaciones, juegos y ejercicio guiado) y Prueba (preguntas de un solo intento, con su nota;
+   al acabar, las falladas explicadas, cómo cae en el examen y dónde más se falla). La prueba de un bloque mezcla preguntas de todas sus lecciones. Las escenas las dibuja escenas.js. Sale todo del formato de temas de materias.js; en Matemáticas, de js/temario/sesiones.js.
    Repro es el reproductor común: también lo usa solucion.js. */
 (function () {
   'use strict';
-  const { $, $$, esc, store, esMates, materia: _, temasDe, tema, ruta, visto, marca, montar, tarjetasDe } = N, { pieza, gesto, cara, mira, QUIETO } = PIEZAS, L = lineaTema;
+  const { $, $$, esc, store, esMates, materia: _, temasDe, tema, ruta, visto, marca, montar, tarjetasDe, prog, guardaProg } = N, { pieza, gesto, cara, mira, QUIETO } = PIEZAS, L = lineaTema;
   const I = (d, f) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}" ${f ? 'fill="currentColor"' : 'fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"'}/></svg>`;
   const ICO = { play: I('M7 4.5v15L20 12z', 1), pausa: I('M7 5h3.6v14H7zM13.4 5H17v14h-3.6z', 1), otra: I('M5 12a7 7 0 1 0 2.2-5.1M5 4v4h4'), ant: I('M15 5l-7 7 7 7'), sig: I('M9 5l7 7-7 7') };
 
@@ -89,7 +89,7 @@
     C.p.innerHTML = '<div class="man"></div><button class="btn" data-sig>Ahora yo</button>'; R.controles($('.man', C.p)); $('[data-sig]', C.p).onclick = () => C.ir(1); C.R = R; C.fin = () => S && S.quita(); R.ir(0, !QUIETO());
   }
 
-  /* ---------- Tócalo ---------- */
+  /* ---------- Practica: gráficos, juegos y, al final, el ejercicio guiado ---------- */
   const baraja = (a, s = 7) => { const b = [...a]; let h = Math.imul(s + 1, 2654435761) >>> 0; for (let i = b.length - 1; i > 0; i--) { h = Math.imul(h ^ (h >>> 15), 2246822519) + 2654435769 >>> 0; h = (h ^ (h >>> 13)) >>> 0; const j = Math.floor(h / 4294967296 * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
   const mezcla = a => { let b = a; for (let s = 3; s < 40; s += 7) { b = baraja(a, s); if (b.some((x, i) => x !== a[i])) break; } return b; };
   const HACER = {
@@ -113,71 +113,101 @@
     for (const s of X.secciones) { const d = document.createElement('div'); d.innerHTML = s.html; const f = $$('tbody tr', d).map(r => [...r.children].map(c => c.textContent)); if (f.length >= 3 && f[0].length === 2 && f.every(r => r[1].length < 70 && !/\$/.test(r.join('')))) return { k: 'parejas', n: s.titulo || 'Empareja', pares: f.slice(0, 6) }; }
     const c = X.tarjetas.filter(q => q[1].length < 64 && q[0].length < 80); return c.length >= 3 ? { k: 'parejas', n: 'Une cada pregunta con su respuesta', pares: c.slice(0, 5) } : null;
   }
-  function verTocalo(C, X) {
+  function verPractica(C, X) {
     // una cronología se ordena en vez de mirarse; si el tema ya trae un juego de ordenar, sobra
-    const W = X.widgets.filter(w => w[0] !== 'linea').map(w => ({ w })), C_ = X.widgets.filter(w => w[0] === 'linea' && !X.juegos.some(j => j.k === 'orden')).map(w => ({ k: 'orden', n: 'Del más antiguo al más reciente', items: (JSON.parse(w[1] || '{}').h || []).slice(0, 7).map(h => h[1]), pre: (JSON.parse(w[1] || '{}').h || []).map(h => h[0]) })).filter(j => j.items.length > 2), J = [...C_, ...X.juegos], T = [...W, ...(J.length || W.length ? J : [juegoDe(X)].filter(Boolean))]; if (!T.length) return C.ir(2); let i = 0;
+    const W = X.widgets.filter(w => w[0] !== 'linea').map(w => ({ w })), C_ = X.widgets.filter(w => w[0] === 'linea' && !X.juegos.some(j => j.k === 'orden')).map(w => ({ k: 'orden', n: 'Del más antiguo al más reciente', items: (JSON.parse(w[1] || '{}').h || []).slice(0, 7).map(h => h[1]), pre: (JSON.parse(w[1] || '{}').h || []).map(h => h[0]) })).filter(j => j.items.length > 2), J = [...C_, ...X.juegos], T = [...W, ...(J.length || W.length ? J : [juegoDe(X)].filter(Boolean))]; const sigue = () => X.guias.length ? verGuia(C, X, T.length ? .5 : 0) : C.ir(2), otro = X.guias.length ? 'Ahora, un ejercicio' : 'Ir a la prueba', salta = X.guias.length ? 'Saltar al ejercicio' : 'Saltar a la prueba', parte_ = X.guias.length ? .5 : 1; if (!T.length) return sigue(); let i = 0;
     const pon = () => {
-      const t = T[i]; C.avance(1, i / T.length); C.m.innerHTML = '<div class="mesa"></div>'; const el = $('.mesa', C.m); C.p.innerHTML = `<span class="muted">${T.length > 1 ? `${i + 1} de ${T.length}` : ''}</span><button class="btn" data-sig style="margin-left:auto">${i < T.length - 1 ? 'Siguiente' : 'Ahora, un ejercicio'}</button>`; const b = $('[data-sig]', C.p); b.onclick = () => { i++; if (i < T.length) pon(); else { C.avance(1, 1); C.ir(2); } };
+      const t = T[i]; C.avance(1, i / T.length * parte_); C.m.innerHTML = '<div class="mesa"></div>'; const el = $('.mesa', C.m); C.p.innerHTML = `<span class="muted">${T.length > 1 ? `${i + 1} de ${T.length}` : ''}</span><button class="btn" data-sig style="margin-left:auto">${i < T.length - 1 ? 'Siguiente' : otro}</button>`; const b = $('[data-sig]', C.p); b.onclick = () => { i++; if (i < T.length) pon(); else sigue(); };
       if (t.w) { el.innerHTML = `<div data-w="${t.w[0]}"${t.w[1] ? ` data-o='${t.w[1].replace(/'/g, '&#39;')}'` : ''}></div>`; montar(el); return; }
-      b.classList.add('hueco'); b.textContent = i < T.length - 1 ? 'Saltar' : 'Saltar al ejercicio'; const ay = () => $('.ay', el);
-      HACER[t.k](el, t, fin => { if (!fin) return; ay().textContent = fin; b.classList.remove('hueco'); b.textContent = i < T.length - 1 ? 'Siguiente' : 'Ahora, un ejercicio'; b.focus({ preventScroll: true }); C.avance(1, (i + 1) / T.length); }, (x, por) => { ay().textContent = por; x.classList.add('mal'); setTimeout(() => x.classList.remove('mal'), 700); }); if (/\$/.test(el.textContent)) montar(el);
+      b.classList.add('hueco'); b.textContent = i < T.length - 1 ? 'Saltar' : salta; const ay = () => $('.ay', el);
+      HACER[t.k](el, t, fin => { if (!fin) return; ay().textContent = fin; b.classList.remove('hueco'); b.textContent = i < T.length - 1 ? 'Siguiente' : otro; b.focus({ preventScroll: true }); C.avance(1, (i + 1) / T.length * parte_); }, (x, por) => { ay().textContent = por; x.classList.add('mal'); setTimeout(() => x.classList.remove('mal'), 700); }); if (/\$/.test(el.textContent)) montar(el);
     }; pon();
   }
 
-  /* ---------- Hazlo: ejercicio por pasos y preguntas. Se elige, se escribe un número o se completa una frase ---------- */
+  /* ---------- una pregunta en pantalla: se elige, se escribe un número o se completa una frase ---------- */
   const solu = p => p.o ? p.o[0].t : p.h ? `**${p.h[0]}**` : `$${p.nt.replace(',', '{,}')}$ ${p.u}`;
   const numero = s => { const m = s.trim().replace(/\s/g, '').replace('−', '-').replace(',', '.').match(/^(-?[\d.]+)(?:\/(-?[\d.]+))?(?:%|€|º|°)?$/); return m ? (m[2] ? m[1] / m[2] : +m[1]) : NaN; };
   const cerca = (a, b) => Math.abs(a - b) <= Math.max(1e-9, Math.abs(b) * (Number.isInteger(b) && Math.abs(b) < 100 ? .001 : .02));
-  function verHazlo(C, X) {
-    const Q = [...X.guias.flatMap(g => g.pasos.map((p, k) => ({ ...p, g, k }))), ...X.guiadas]; if (!Q.length) return autoeval(C, X); const n0 = Q.length, ng = X.guias.reduce((a, x) => a + x.pasos.length, 0); let i = 0, bien = 0, S = null; C.fin = () => S && S.quita();
+  // o: { uno: un solo intento, pie: qué va abajo a la izquierda, semilla, base/final: pasos de la escena, S: la escena que sigue de la pregunta anterior, boton, alFin(ok, dicho), sigue() }
+  function pregunta(C, P, o) {
+    const g = P.g, V = P.ver || (g && g.ver), txt = P.q.replace(/\$[^$]+\$/g, 'xxxx').length;
+    const resp = P.o ? `<div class="opc">${baraja(P.o.map((_, k) => k), o.semilla).map(k => `<button class="fic" data-k="${k}">${L(P.o[k].t)}</button>`).join('')}</div>` : `<form class="escr">${P.h ? '' : `<label class="oculto" for="esc-r">Tu respuesta</label><input id="esc-r" inputmode="decimal" autocomplete="off" size="8">${P.u ? `<span>${L(P.u)}</span>` : ''}`}<button class="btn">Comprobar</button></form>`;
+    const q = P.h ? `${L(P.a)}<input class="hue" aria-label="Lo que falta" autocomplete="off" autocapitalize="off" spellcheck="false" size="${Math.max(5, P.h[0].length + 1)}">${L(P.z)}` : L(P.q);
+    C.m.innerHTML = `<div class="haz${V ? ' con' : ''}"><div>${g ? `<p class="enun">${L(g.e)}</p>${P.k && !P.rep ? `<ul class="hechos">${g.pasos.slice(0, P.k).map(p => `<li>${N.TIC}<span><i>${L(p.q)}</i> ${L(solu(p))}</span></li>`).join('')}</ul>` : ''}` : ''}<h2 class="${txt > 90 ? 'larga' : ''}">${q}</h2>${resp}<p class="dice" role="status"></p></div>${V ? '<div class="esc-d" aria-hidden="true"></div>' : `<div class="pj">${pieza(C.id)}</div>`}</div>`;
+    C.p.innerHTML = `${o.pie}<button class="btn" data-sig style="margin-left:auto" disabled>${o.boton || 'Siguiente'}</button>`; if (/\$/.test(C.m.textContent)) montar(C.m);
+    const di = $('.dice', C.m), pz = $('.pj .pz', C.m), sig = $('[data-sig]', C.p); let S = null, limpio = true, tiros = 0, hecho = false;
+    if (V) { S = ESC.monta($('.esc-d', C.m), V.e, C.m_); if (P.ver || !P.k) S.empieza(o.base); else S.fijo(o.base); } C.fin = () => S && S.quita();
+    const dice = (t, si) => { di.innerHTML = L(t); di.className = 'dice ' + (si ? 'si' : 'no'); if (/\$/.test(di.textContent)) montar(di); if (di.getBoundingClientRect().bottom > innerHeight - 90) di.scrollIntoView({ block: 'nearest', behavior: QUIETO() ? 'auto' : 'smooth' }); };
+    // se acabó la pregunta: se enseña la escena entera y se puede seguir
+    const acaba = (f, ok, dicho) => { if (hecho) return; hecho = true; if (pz) gesto(pz, ok ? 'salta' : 'no', ok ? 'abierta' : 'triste'); if (S) S.ir(o.final); dice(f, ok); sig.disabled = false; sig.focus({ preventScroll: true }); o.alFin(limpio, dicho); };
+    $$('.fic', C.m).forEach(b => { b.onclick = () => { const x = P.o[+b.dataset.k], B = $$('.fic', C.m); if (x.ok) { b.classList.add('bien'); B.forEach(y => { y.disabled = true; }); acaba((x.f || 'Eso es.') + (o.cola || ''), true, x.t); return; } limpio = false; b.classList.add('mal'); b.disabled = true;
+      if (o.uno) { B.forEach(y => { y.disabled = true; if (P.o[y.dataset.k].ok) y.classList.add('bien'); }); acaba(x.f || 'No es esa.', false, x.t); } else { if (pz) gesto(pz, 'no', 'triste'); dice(x.f || 'No es esa. Prueba otra.'); } }; });
+    const fo = $('form', C.m), inp = $('input', C.m); if (fo) { const cierra = si => { inp.disabled = true; $('button', fo).hidden = true; inp.classList.add(si ? 'bien' : 'mal'); }; const mira_ = () => { const v = inp.value.trim(); if (!v) { inp.focus(); return; } const ok = P.h ? P.h.some(h => N.norm(h) === N.norm(v)) : cerca(numero(v), P.n); if (ok) { cierra(1); acaba((P.f || 'Eso es.') + (o.cola || ''), true, v); return; } if (!P.h && isNaN(numero(v))) { dice('Escribe solo el número.'); inp.select(); return; } limpio = false; tiros++; if (o.uno || tiros > 1) { cierra(0); acaba(`Era ${solu(P)}. ${P.f || ''}${o.cola || ''}`, false, v); return; } if (pz) gesto(pz, 'no', 'triste'); dice(P.h ? 'No es esa palabra. Prueba otra vez.' : numero(v) === -P.n ? 'Revisa el signo.' : 'No sale eso. Repasa la cuenta.'); inp.select(); }; fo.onsubmit = e => { e.preventDefault(); mira_(); }; inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); mira_(); } }; if (innerWidth > 760) inp.focus({ preventScroll: true }); }
+    sig.onclick = () => { if (S) S.quita(); C.fin = null; o.sigue(); }; scrollTo(0, 0);
+  }
+
+  /* ---------- el ejercicio guiado: paso a paso, y se insiste hasta acertar ---------- */
+  function verGuia(C, X, base) {
+    const Q = X.guias.flatMap(g => g.pasos.map((p, k) => ({ ...p, g, k }))); let i = 0;
     const pon = () => {
-      const P = Q[i], g = P.g, V = P.ver || (g && g.ver), txt = P.q.replace(/\$[^$]+\$/g, 'xxxx').length; C.avance(2, i / Q.length); if (S) { S.quita(); S = null; }
-      const resp = P.o ? `<div class="opc">${baraja(P.o.map((_, k) => k), i * 5 + P.q.length + 2).map(k => `<button class="fic" data-k="${k}">${L(P.o[k].t)}</button>`).join('')}</div>` : `<form class="escr">${P.h ? '' : `<label class="oculto" for="esc-r">Tu respuesta</label><input id="esc-r" inputmode="decimal" autocomplete="off" size="8">${P.u ? `<span>${L(P.u)}</span>` : ''}`}<button class="btn">Comprobar</button></form>`;
-      const q = P.h ? `${L(P.a)}<input class="hue" aria-label="Lo que falta" autocomplete="off" autocapitalize="off" spellcheck="false" size="${Math.max(5, P.h[0].length + 1)}">${L(P.z)}` : L(P.q);
-      C.m.innerHTML = `<div class="haz${V ? ' con' : ''}"><div>${g ? `<p class="enun">${L(g.e)}</p>${P.k && !P.rep ? `<ul class="hechos">${g.pasos.slice(0, P.k).map(p => `<li>${N.TIC}<span><i>${L(p.q)}</i> ${L(solu(p))}</span></li>`).join('')}</ul>` : ''}` : ''}<h2 class="${txt > 90 ? 'larga' : ''}">${q}</h2>${resp}<p class="dice" role="status"></p></div>${V ? '<div class="esc-d" aria-hidden="true"></div>' : `<div class="pj">${pieza(C.id)}</div>`}</div>`;
-      C.p.innerHTML = `<span class="muted">${P.rep ? 'Otra vez, la que fallaste' : g ? `Paso ${P.k + 1} de ${g.pasos.length}` : `Pregunta ${i + 1 - ng} de ${X.guiadas.length}`}</span><button class="btn" data-sig style="margin-left:auto" disabled>Siguiente</button>`; if (/\$/.test(C.m.textContent)) montar(C.m);
-      const di = $('.dice', C.m), pz = $('.pj .pz', C.m), sig = $('[data-sig]', C.p), k0 = V ? V.k + (P.ver ? 0 : P.k) : 0, kf = V ? P.ver ? 99 : g && P.k === g.pasos.length - 1 ? 99 : k0 + 1 : 0; let limpio = true, tiros = 0;
-      if (V) { S = ESC.monta($('.esc-d', C.m), V.e, C.m_); if (P.ver || !P.k) S.empieza(k0); else S.fijo(k0); }
-      const dice = (t, si) => { di.innerHTML = L(t); di.className = 'dice ' + (si ? 'si' : 'no'); if (/\$/.test(di.textContent)) montar(di); if (di.getBoundingClientRect().bottom > innerHeight - 90) di.scrollIntoView({ block: 'nearest', behavior: QUIETO() ? 'auto' : 'smooth' }); };
-      const acierta = f => { if (limpio && !P.rep) bien++; if (!limpio && !P.rep) Q.push({ ...P, rep: 1 }); if (pz) gesto(pz, 'salta', 'abierta'); if (S) S.ir(kf); dice(f + (g && P.k === g.pasos.length - 1 && !P.rep ? ` ${g.fin}` : ''), limpio || !P.nt && !P.h); sig.disabled = false; sig.focus({ preventScroll: true }); C.avance(2, (i + 1) / Q.length); };
-      $$('.fic', C.m).forEach(b => { b.onclick = () => { const o = P.o[+b.dataset.k]; if (o.ok) { b.classList.add('bien'); $$('.fic', C.m).forEach(x => { x.disabled = true; }); acierta(o.f || 'Eso es.'); } else { limpio = false; b.classList.add('mal'); b.disabled = true; if (pz) gesto(pz, 'no', 'triste'); dice(o.f || 'No es esa. Prueba otra.'); } }; });
-      const fo = $('form', C.m), inp = $('input', C.m); if (fo) { const cierra = si => { inp.disabled = true; $('button', fo).hidden = true; inp.classList.add(si ? 'bien' : 'mal'); }; const mira_ = () => { const v = inp.value.trim(); if (!v) { inp.focus(); return; } const ok = P.h ? P.h.some(h => N.norm(h) === N.norm(v)) : cerca(numero(v), P.n); if (ok) { cierra(1); acierta(P.f || 'Eso es.'); } else { limpio = false; tiros++; if (pz) gesto(pz, 'no', 'triste'); if (tiros > 1) { cierra(0); acierta(`Era ${solu(P)}. ${P.f}`); } else { dice(P.h ? 'No es esa palabra. Prueba otra vez.' : isNaN(numero(v)) ? 'Escribe solo el número.' : numero(v) === -P.n ? 'Revisa el signo.' : 'No sale eso. Repasa la cuenta.'); inp.select(); } } }; fo.onsubmit = e => { e.preventDefault(); mira_(); }; inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); mira_(); } }; if (innerWidth > 760) inp.focus({ preventScroll: true }); }
-      sig.onclick = () => { i++; if (i < Q.length) pon(); else { C.bien = [bien, n0]; C.ir(3); } }; scrollTo(0, 0);
+      const P = Q[i], g = P.g, V = P.ver || g.ver, ult = P.k === g.pasos.length - 1, k0 = V ? V.k + (P.ver ? 0 : P.k) : 0; C.avance(1, base + (1 - base) * i / Q.length);
+      pregunta(C, P, { semilla: i * 5 + P.q.length + 2, base: k0, final: P.ver || ult ? 99 : k0 + 1, pie: `<span class="muted">Ejercicio, paso ${P.k + 1} de ${g.pasos.length}</span>`, boton: i < Q.length - 1 ? 'Siguiente' : 'Ir a la prueba', cola: ult ? ` ${g.fin}` : '', alFin() { C.avance(1, base + (1 - base) * (i + 1) / Q.length); }, sigue() { i++; if (i < Q.length) pon(); else C.ir(2); } });
+    }; pon();
+  }
+
+  /* ---------- la prueba: un intento por pregunta y, al final, la nota ---------- */
+  function verPrueba(C, X, Q = X.guiadas, vez = 0) {
+    if (!Q.length) return autoeval(C, X); const R = [], O = vez ? baraja(Q.map((_, i) => i), vez * 13 + Q.length) : Q.map((_, i) => i); let i = 0;
+    const pon = () => {
+      const P = Q[O[i]]; C.avance(2, i / Q.length);
+      pregunta(C, P, { uno: true, semilla: i * 5 + P.q.length + 2 + vez * 31, base: P.ver ? P.ver.k : 0, final: 99, boton: i < Q.length - 1 ? 'Siguiente' : 'Ver la nota', pie: `<ol class="notas-p" aria-hidden="true">${O.map((_, k) => `<li class="${k < i ? R[k].ok ? 'si' : 'no' : k === i ? 'on' : ''}"></li>`).join('')}</ol><span class="muted">${i + 1} de ${Q.length}</span>`,
+        alFin(ok, dicho) { R.push({ P, ok, dicho }); $$('.notas-p li', C.p)[i].className = ok ? 'si' : 'no'; C.avance(2, (i + 1) / Q.length); }, sigue() { i++; if (i < Q.length) pon(); else resultado(C, X, R, vez); } });
     }; pon();
   }
   function autoeval(C, X) {
-    const Q = X.tarjetas; if (!Q.length) return C.ir(3); let i = 0;
-    const pon = () => { C.avance(2, i / Q.length); C.m.innerHTML = `<div class="haz"><div><h2>${L(Q[i][0])}</h2><p class="dice" role="status">Piénsalo antes de mirar.</p></div><div class="pj">${pieza(C.id)}</div></div>`; C.p.innerHTML = `<span class="muted">${i + 1} de ${Q.length}</span><button class="btn" data-v style="margin-left:auto">Ver la respuesta</button>`; if (/\$/.test(C.m.textContent)) montar(C.m); const v = $('[data-v]', C.p); let vista = false; v.onclick = () => { if (!vista) { vista = true; const d = $('.dice', C.m); d.innerHTML = L(Q[i][1]); d.className = 'dice si'; montar(d); gesto($('.pj .pz', C.m), 'asiente', 'abierta'); v.textContent = 'Siguiente'; return; } i++; if (i < Q.length) pon(); else C.ir(3); }; }; pon();
+    const Q = X.tarjetas; if (!Q.length) return resultado(C, X, [], 0); let i = 0;
+    const pon = () => { C.avance(2, i / Q.length); C.m.innerHTML = `<div class="haz"><div><h2>${L(Q[i][0])}</h2><p class="dice" role="status">Piénsalo antes de mirar.</p></div><div class="pj">${pieza(C.id)}</div></div>`; C.p.innerHTML = `<span class="muted">${i + 1} de ${Q.length}</span><button class="btn" data-v style="margin-left:auto">Ver la respuesta</button>`; if (/\$/.test(C.m.textContent)) montar(C.m); const v = $('[data-v]', C.p); let vista = false; v.onclick = () => { if (!vista) { vista = true; const d = $('.dice', C.m); d.innerHTML = L(Q[i][1]); d.className = 'dice si'; montar(d); gesto($('.pj .pz', C.m), 'asiente', 'abierta'); v.textContent = 'Siguiente'; return; } i++; if (i < Q.length) pon(); else resultado(C, X, [], 0); }; }; pon();
   }
 
-  /* ---------- Así cayó ---------- */
-  function verCayo(C, X) {
-    const M_ = materia(C.m_), mt = esMates(C.m_); C.m.innerHTML = `<div class="cayo"><h2>Así cae en el examen</h2>${X.examen.map(x => `<p>${L(x)}</p>`).join('')}<div data-rel></div>${X.errores.length ? `<h3>Donde más se falla</h3><ul class="ojos-l">${X.errores.map(x => `<li>${L(x)}</li>`).join('')}</ul>` : ''}</div>`;
-    C.p.innerHTML = `<a class="enlace" style="white-space:nowrap" href="#/examenes/${C.m_}">Todos los exámenes</a><button class="btn" data-fin style="margin-left:auto">Terminar</button>`; $('[data-fin]', C.p).onclick = () => final(C, X); montar(C.m); C.avance(3, .5);
-    if (mt) MATES.datos().then(() => { const el = $('[data-rel]', C.m); if (!el) return; const R = MATES.relacionados(C.m_, C.t); const con = R.filter(p => EXPL[MATES.gk(p)]), l = [...con, ...R.filter(p => !con.includes(p))].slice(0, 5); if (l.length) el.innerHTML = `<h3>Problemas reales de Madrid, con la solución animada</h3><ul class="indice">${l.map(p => `<li><a href="#/${C.m_}/problema/${p.id}"><span class="corta">${esc(MATES.resumen(p))}</span><i></i><em>${esc(p.c)} ${p.y}</em></a></li>`).join('')}</ul>${R.length > l.length ? `<p class="mas-p"><a href="#/${C.m_}/practica/${tema(C.m_, C.t).b}">Hay ${R.length} de este tema</a></p>` : ''}`; }).catch(() => { });
-  }
-  function final(C, X) {
-    marca(C.m_, C.t, true); store.set(`ses:${C.m_}:${C.t}`, 0); C.avance(3, 1); const T = temasDe(C.m_), s = T[T.findIndex(t => t.id === C.t) + 1], b = C.bien;
-    C.m.innerHTML = `<div class="final"><div class="pj">${pieza(C.id)}</div><h2>${b && b[0] === b[1] ? 'Todo a la primera' : 'Tema hecho'}</h2><p class="entra" style="margin:0">${b ? `${b[0]} de ${b[1]} a la primera. ` : ''}${X.tarjetas.length ? 'Sus tarjetas ya están en tu repaso.' : ''}</p><div class="fila">${s ? `<a class="btn" href="${ruta(C.m_, s.id)}">Siguiente tema: ${esc(s.titulo)}</a>` : `<a class="btn" href="#/examenes/${C.m_}">Ir a los exámenes</a>`}<a class="enlace" href="#/">Volver al inicio</a></div></div>`; C.p.innerHTML = ''; const z = $('.pj .pz', C.m); setTimeout(() => gesto(z, 'fiesta', 'abierta'), 150); scrollTo(0, 0); const f = $('.btn', C.m); if (f) f.focus({ preventScroll: true });
+  /* ---------- la nota: las falladas con su porqué, cómo cae en el examen y dónde más se falla ---------- */
+  function resultado(C, X, R, vez) {
+    const m = C.m_, n = R.length, b = R.filter(r => r.ok).length, F = R.filter(r => !r.ok), blo = C.bloque, mt = esMates(m), T = temasDe(m), s = blo ? null : T[T.findIndex(t => t.id === C.t) + 1], cl = blo ? `${m}:b:${blo}` : `${m}:${C.t}`;
+    if (!blo) { marca(m, C.t, true); store.set(`ses:${m}:${C.t}`, 0); } C.avance(blo ? 0 : 2, 1);
+    if (n && (!vez || n >= (C.total || n))) { C.total = n; const v = prog.test[cl]; if (!v || b / n >= v[0] / v[1]) { prog.test[cl] = [b, n]; guardaProg(); } }
+    const di = !n ? 'Ya la has visto entera.' : b === n ? vez && n < C.total ? 'Ahora sí: las que se te resistían, resueltas.' : 'Todo bien. Puedes seguir.' : b >= n * .6 ? `Vas bien. ${F.length === 1 ? 'Mira la que se te ha escapado.' : `Mira las ${F.length} que se te han escapado.`}` : 'Aún no está. Lee por qué fallan y vuelve a intentarlo.';
+    C.m.innerHTML = `<div class="nota-l"><div class="nl-c"><div class="pj">${pieza(C.id)}</div><div><h2>${n ? `${b} de ${n}` : 'Lección hecha'}</h2><p class="entra">${di}${!blo && X.tarjetas.length ? ' Sus tarjetas ya están en tu repaso.' : ''}</p><div class="fila">${F.length ? `<button class="btn${b >= n * .6 ? ' hueco' : ''}" data-f>${F.length === 1 ? 'Repetir la fallada' : 'Repetir las falladas'}</button>` : ''}${blo ? `<a class="btn" href="${ruta(m)}">Volver a la materia</a>` : s ? `<a class="btn${n && b < n * .6 ? ' hueco' : ''}" href="${ruta(m, s.id)}">Siguiente: ${esc(s.titulo)}</a>` : `<a class="btn" href="#/examenes/${m}">Ir a los exámenes</a>`}${n && !F.length ? '<button class="enlace" data-o>Repetir la prueba</button>' : ''}</div></div></div>
+      ${F.length ? `<section><h3>Repasa esto</h3><ul class="falladas">${F.map(({ P, dicho }) => `<li><p><b>${L(P.q)}</b></p><p class="bien-r">${L(solu(P))}</p><p>${L(P.o ? (P.o[0].f || (P.o.find(x => x.t === dicho) || {}).f || '') : P.f || '')}</p></li>`).join('')}</ul></section>` : ''}
+      ${X.examen.length ? `<section><h3>Cómo cae en el examen</h3>${X.examen.map(x => `<p>${L(x)}</p>`).join('')}<p><a href="#/examenes/${m}">Exámenes de ${esc(materia(m).corto)}</a></p></section>` : ''}<div data-rel></div>
+      ${X.errores.length ? `<section><h3>Donde más se falla</h3><ul class="ojos-l">${X.errores.map(x => `<li>${L(x)}</li>`).join('')}</ul></section>` : ''}</div>`;
+    C.p.innerHTML = ''; montar(C.m); const z = $('.pj .pz', C.m); setTimeout(() => gesto(z, b >= n * .6 ? 'fiesta' : 'asiente', b >= n * .6 ? 'abierta' : 'contenta'), 150); scrollTo(0, 0); const h = $('h2', C.m); h.tabIndex = -1; h.focus({ preventScroll: true });
+    const f = $('[data-f]', C.m), o = $('[data-o]', C.m); if (f) f.onclick = () => verPrueba(C, X, F.map(r => r.P), vez + 1); if (o) o.onclick = () => verPrueba(C, X, X.guiadas, vez + 1);
+    if (mt && !blo) MATES.datos().then(() => { const el = $('[data-rel]', C.m); if (!el) return; const P = MATES.relacionados(m, C.t), con = P.filter(p => EXPL[MATES.gk(p)]), l = [...con, ...P.filter(p => !con.includes(p))].slice(0, 5); if (l.length) el.innerHTML = `<section><h3>Problemas reales de Madrid, con la solución animada</h3><ul class="indice">${l.map(p => `<li><a href="#/${m}/problema/${p.id}"><span class="corta">${esc(MATES.resumen(p))}</span><i></i><em>${esc(p.c)} ${p.y}</em></a></li>`).join('')}</ul>${P.length > l.length ? `<p class="mas-p"><a href="#/${m}/practica/${tema(m, C.t).b}">Hay ${P.length} de este tema</a></p>` : ''}</section>`; }).catch(() => { });
   }
 
   /* ---------- la sesión ---------- */
-  const ETAPAS = ['Míralo', 'Tócalo', 'Hazlo', 'Así cayó'], VER = [verMiralo, verTocalo, verHazlo, verCayo]; let viva = null;
+  const ETAPAS = ['Míralo', 'Practica', 'Prueba'], VER = [verMiralo, verPractica, verPrueba]; let viva = null;
   // El contenido de la sesión: del formato de temas, o de sesiones.js y los apuntes en HTML si es de mates
   function contenido(m, id) {
     if (!esMates(m)) return TEMAS[m].find(x => x.id === id); const t = tema(m, id), S = (window.SESIONES || {})[id]; const d = document.createElement('div'); d.innerHTML = TOPICS[id].html; const W = $$('[data-w]', d).map(x => [x.dataset.w, x.dataset.o || '']);
     if (S) return { ...S, titulo: t.titulo, widgets: W, tarjetas: S.tarjetas.length ? S.tarjetas : tarjetasDe(m, id).map(c => [c.p, c.r]) };
     return { titulo: t.titulo, idea: t.sub || '', secciones: [], widgets: W, juegos: [], guias: [], guiadas: [], tarjetas: [], examen: [], errores: [] };
   }
-  function abre(app, m, id) {
-    const X = contenido(m, id), pc = [0, 0, 0, 0], M_ = materia(m); app.innerHTML = `<div class="ses" data-m="${m}" style="--k:${PIEZAS.color(m)}"><div class="ses-c"><a href="${ruta(m)}">Salir</a><h1 class="oculto">${esc(tema(m, id).titulo)}</h1><ol class="etapas">${ETAPAS.map((e, i) => `<li><button data-e="${i}"><i></i>${e}</button></li>`).join('')}</ol><a href="${ruta(m, id)}/apuntes">Apuntes</a></div><div class="ses-m"></div><div class="ses-p"></div></div>`;
+  function abre(app, m, id, e0) {
+    const X = contenido(m, id), pc = [0, 0, 0], M_ = materia(m); app.innerHTML = `<div class="ses" data-m="${m}" style="--k:${PIEZAS.color(m)}"><div class="ses-c"><a href="${ruta(m)}">Salir</a><h1 class="oculto">${esc(tema(m, id).titulo)}</h1><ol class="etapas">${ETAPAS.map((e, i) => `<li><button data-e="${i}"><i></i>${e}</button></li>`).join('')}</ol><a href="${ruta(m, id)}/apuntes">Apuntes</a></div><div class="ses-m"></div><div class="ses-p"></div></div>`;
     const li = $$('.etapas li', app), C = { m: $('.ses-m', app), p: $('.ses-p', app), id: m, m_: m, t: id, R: null, bien: null, avance(e, p) { pc[e] = Math.max(pc[e], p); li[e].style.setProperty('--p', pc[e]); }, ir(e) { if (C.R) { C.R.para(); C.R = null; } if (C.fin) { C.fin(); C.fin = null; } C.e = e; for (let k = 0; k < e; k++) C.avance(k, 1); li.forEach((l, k) => { l.className = k === e ? 'on' : ''; l.firstChild.toggleAttribute('aria-current', k === e); }); store.set(`ses:${m}:${id}`, e); scrollTo(0, 0); VER[e](C, X); } };
-    $$('[data-e]', app).forEach(b => { b.onclick = () => C.ir(+b.dataset.e); }); viva = C; const g = store.get(`ses:${m}:${id}`, 0); C.ir(g > 0 && g < 4 ? g : 0); return C;
+    $$('[data-e]', app).forEach(b => { b.onclick = () => C.ir(+b.dataset.e); }); viva = C; const g = store.get(`ses:${m}:${id}`, 0); C.ir(e0 !== undefined ? e0 : g > 0 && g < 3 ? g : 0); return C;
+  }
+  // la prueba de un bloque: hasta diez preguntas, repartidas entre sus lecciones y distintas cada vez
+  const bloques = m => [...new Set(temasDe(m).map(t => t.bloque))];
+  function abreBloque(app, m, n) {
+    const B = bloques(m)[n - 1], al = a => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; }, G = al(temasDe(m).filter(t => t.bloque === B).map(t => al(contenido(m, t.id).guiadas))), Q = []; for (let k = 0; Q.length < 10 && G.some(g => g[k]); k++) G.forEach(g => { if (g[k] && Q.length < 10) Q.push(g[k]); });
+    app.innerHTML = `<div class="ses" data-m="${m}" style="--k:${PIEZAS.color(m)}"><div class="ses-c"><a href="${ruta(m)}">Salir</a><h1 class="una">Prueba de ${esc(B)}</h1></div><div class="ses-m"></div><div class="ses-p"></div></div>`;
+    const C = { m: $('.ses-m', app), p: $('.ses-p', app), id: m, m_: m, t: '', bloque: B, R: null, avance() { } }; viva = C; verPrueba(C, { titulo: B, guiadas: Q, tarjetas: [], examen: [], errores: [] }); return C;
   }
   function cierra() { if (viva && viva.R) viva.R.para(); if (viva && viva.fin) viva.fin(); viva = null; calla(); }
   const mapas = (m, id) => { const x = (TEMAS[m] || []).find(y => y.id === id); return !!x && /\b(?:mapa|atlas) (?:es|fis|eu|mundo|prov)/.test([...x.secciones.map(s => s.esc), ...[...x.guias, ...x.guias.flatMap(g => g.pasos), ...x.guiadas].map(q => q.ver ? q.ver.e : '')].join('\n')); };
   document.addEventListener('keydown', e => { const R = viva && viva.R; if (!R || !R.el || !R.el.isConnected || e.target.closest && e.target.closest('input,textarea,select,button,a') || !$('#asis').hidden) return; if (e.key === ' ') { e.preventDefault(); R.alterna(); } else if (e.key === 'ArrowRight') R.paso(1); else if (e.key === 'ArrowLeft') R.paso(-1); });
   document.addEventListener('visibilitychange', () => { if (document.hidden && viva && viva.R) viva.R.para(); });
   document.addEventListener('suena', () => { if (viva && viva.R && viva.R.on) viva.R.para(); }); // una escena de música ha empezado a sonar: la explicación espera
-  window.SESION = { abre, cierra, contenido, escenas, escenaDe, mapas, Repro, ICO, tiempo, baraja, ETAPAS };
+  window.SESION = { abre, abreBloque, bloques, cierra, contenido, escenas, escenaDe, mapas, Repro, ICO, tiempo, baraja, ETAPAS };
 })();
