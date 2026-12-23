@@ -1895,214 +1895,655 @@ fin: Recurso → efecto → sentido: vale para cualquier arte.
 TEMARIO_DE('musica', String.raw`
 # historia-musica | Reconocer una época: mapa general | Escucha
 idea: Reconoce la época por tres cosas: cuántas voces suenan, qué instrumentos hay y cómo se mueve el ritmo.
-@ linea {"h":[["1000","Canto gregoriano y polifonía"],["1607","L'Orfeo, de Monteverdi"],["1750","Muere Bach"],["1824","Novena de Beethoven"],["1913","La consagración de la primavera"],["1952","4′33″, de Cage"]]}
-## Épocas
-| Época | Música | Danza |
-| Edad Media | Monodia, Ars Nova | Danzas de corte y populares |
-| Renacimiento | Polifonía: Victoria, Palestrina | Pavana y gallarda |
-| Barroco | Bajo continuo, ópera, concierto: Bach, Vivaldi | Ballet de cour, Luis XIV |
-| Clasicismo | Forma sonata, sinfonía: Haydn, Mozart | Ballet de acción, Noverre |
-| Romanticismo | Lied, piano, ópera: Chopin, Verdi, Wagner | Ballet romántico: *Giselle* |
-| Siglo XX | Atonalidad, electrónica, jazz | Danza moderna: Duncan, Graham |
-! Confundir Clasicismo (época) con «música clásica» en general.
-> Audición o vídeo: época, género, textura y rasgos.
-? ¿Qué es el bajo continuo? :: Una línea de bajo ininterrumpida sobre la que se improvisan los acordes, típica del Barroco.
-? ¿Quién dio impulso al ballet como espectáculo de corte? :: Luis XIV, que fundó la Académie Royale de Danse en 1661.
+## Mil años en una línea
+% tiempo 1000 [church] canto gregoriano ; 1500 [users] voces que se imitan ; 1607 [drama] primera gran ópera: L'Orfeo ; 1750 [feather] muere Bach ; 1824 [mic] Novena de Beethoven ; 1913 [zap] La consagración de la primavera ; 1952 [timer] 4′33″, de Cage
+- Edad Media, Renacimiento, Barroco, Clasicismo, Romanticismo y siglo XX. ^6
+- Las fechas son orientativas: nadie cambió de estilo un 1 de enero.
+## Una sola voz: Edad Media
+% voces 132 4 | voz k Una melodía: fa4 mi4 fa4 re4 mi4 do4 re4 re4:3 :: Nadie más suena
+- Una línea sola, sin acompañamiento. Se llama **monodia**. ^0
+- En latín, serena, sin compás marcado. ^0
+- Es el canto gregoriano. Esto es el comienzo del *Dies irae*. Pulsa «Escuchar». ^0
+## Voces que se persiguen: Renacimiento
+% voces 150 4 | voz azul Soprano: re5:2 sol4:2 re5:3 do5 sib4:2 re5:2 sib4:2 do5:2 sib4:4 re5:2 la4:2 sol4:4 | voz rojo Contralto: _:4 sol4:2 re4:2 sol4:3 fa4 re4:2 mib4:2 fa4:2 sol4:2 re4:2 fa#4:2 re4:4 | voz verde Tenor: _:12 re4:2 sol3:2 re4:3 do4 sib3:2 la3:2 si3:4 & voz naranja Bajo: _:20 sol3:2 re3:2 sol2:4
+- Empieza una voz. ^0
+- Entra otra con **el mismo dibujo**, más abajo. ^1
+- Y otra, y otra. Todas importan igual: **polifonía**. ^2
+## Un bajo que no para: Barroco
+% voces 76 4 | chelo rojo Bajo: re3:2 la2:2 si2:2 fa#2:2 sol2:2 re3:2 sol2:2 la2:2 re3:2 | clave ambar Clave: fa#3+la3+re4:2 mi3+la3+do#4:2 re3+fa#3+si3:2 do#3+fa#3+la3:2 re3+sol3+si3:2 fa#3+la3+re4:2 re3+sol3+si3:2 mi3+la3+do#4:2 fa#3+la3+re4:2 | violin azul Violín: fa#5:2 mi5:2 re5:2 do#5:2 si4:2 la4:2 si4:2 do#5:2 re5:2 :: Canon de Pachelbel
+- Abajo, una línea grave que camina sin parar. ^0
+- El **clave** rellena los acordes encima. Los dos juntos son el **bajo continuo**. ^1
+- Y arriba, la melodía. Si oyes un clave, piensa en Barroco. ^2
+## Melodía clara: Clasicismo
+% voces 118 4 | piano azul Melodía: do5:2 mi5 sol5 si4:1.5 do5:.25 re5:.25 do5:2 la5:2 sol5 do6 sol5 fa5:.5 mi5:.25 fa5:.25 mi5:2 | piano ambar Acompañamiento: do4:.5 sol4:.5 mi4:.5 sol4:.5 do4:.5 sol4:.5 mi4:.5 sol4:.5 re4:.5 sol4:.5 fa4:.5 sol4:.5 do4:.5 sol4:.5 mi4:.5 sol4:.5 do4:.5 la4:.5 fa4:.5 la4:.5 do4:.5 sol4:.5 mi4:.5 sol4:.5 si3:.5 sol4:.5 re4:.5 sol4:.5 do4:.5 sol4:.5 mi4:.5 sol4:.5 | = m 0-8 verde pregunta & m 8-16 naranja respuesta :: Sonata K. 545, de Mozart
+- La melodía manda y se puede silbar. ^0
+- Debajo, un piano que mece los acordes. El clave ha desaparecido. ^1
+- Frases iguales, como pregunta y respuesta. ^2
+## Más gente en el escenario
+% orquesta barroca | clasica | romantica
+- Barroco: un grupo pequeño alrededor del clave. ^0
+- Clasicismo: maderas por parejas, trompas y timbales. ^1
+- Romanticismo: el escenario se llena. Más volumen, más contrastes. ^2
+## Las reglas se rompen: siglo XX
+% serie tonal | doce | 0 11 3 4 8 7 9 5 6 1 2 10
+- Durante siglos, una nota era la casa y las demás volvían a ella. ^0
+- En el XX hay quien trata igual a las doce. ^1
+- Y quien las ordena para que ninguna mande. ^2
+- También entran el jazz, los sonidos grabados y los electrónicos.
+## Danza de cada época
+% cadena [crown] Renacimiento => pavana y gallarda > [sun] Barroco => ballet de corte, Luis XIV > [drama] Clasicismo => ballet de acción, Noverre > [feather] Romanticismo => Giselle, puntas y tutú > [footprints] Siglo XX => danza moderna: Duncan, Graham
+- La danza va de la mano de la música de su tiempo.
+- En el XIX vuela. En el XX se descalza. ^4
 clasifica: ¿Qué oyes? | Edad Media: una sola melodía sin acompañar ; Barroco: clave y bajo que no para ; Romanticismo: orquesta enorme, grandes contrastes ; Siglo XX: disonancia sin resolver, sonidos electrónicos
-guia: Suena una pieza: un violín solista muy rápido, un grupo de cuerda y un clave que no deja de sonar.
-paso: ¿Qué instrumento te da la pista? | El clave con el bajo => Bajo continuo: Barroco. | El violín => Está en muchas épocas. | Ninguno => El clave casi desaparece después.
-paso: ¿Qué género es? | Concierto solista => Uno frente al grupo. | Sinfonía => No hay solista. | Lied => Es voz y piano.
-paso: ¿A quién propondrías? | Vivaldi => Escribió cientos de conciertos. | Wagner => Es romántico y de ópera. | Machaut => Es del siglo XIV.
-fin: Timbre → época → género → autor.
+! Confundir Clasicismo, que es una época, con «música clásica» en general.
+> Audición o vídeo: época, género, textura y rasgos.
+? ¿Qué es el bajo continuo? :: Una línea de bajo que no se detiene, con acordes improvisados encima. Es la marca del Barroco.
+? ¿Quién fundó la Académie Royale de Danse, en 1661? :: Luis XIV.
+? ¿Qué es la monodia? :: Una sola melodía, sin acompañamiento, como el canto gregoriano.
+? ¿Qué instrumento de tecla delata al Barroco? :: El clave.
+? ¿Qué es la polifonía? :: Varias melodías que suenan a la vez.
+? ¿Entre qué fechas se sitúa, más o menos, el Clasicismo musical? :: Entre 1750 y 1820. En el centro están Haydn y Mozart.
+? ¿Cómo cambia la orquesta del Barroco al Romanticismo? :: Crece mucho: más cuerda, más viento y más percusión.
+guia: Suena un violín muy rápido, un grupo de cuerda y un clave que no deja de sonar.
+ver: voces 92 4 | clave ambar Clave: sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 & chelo rojo Bajo: mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 | violin azul Violín solista: sol#5:.5 sol#5:.5 sol#5:.5 fa#5:.25 mi5:.25 si5:1.5 si5:.25 la5:.25 sol#5:.5 sol#5:.5 sol#5:.5 fa#5:.25 mi5:.25 si5:2 ^0
+paso: ¿Qué instrumento te da la época? | el clave => Con el bajo forma el continuo: Barroco. | el violín => Está en casi todas las épocas. | el violonchelo => También está en muchas.
+paso: Un violín se separa del grupo. ¿Qué género es? | concierto => Un solista frente a los demás. | sinfonía => No hay solista. | lied => Es para voz y piano.
+paso: ¿A quién propondrías? | Vivaldi => Es *La primavera*. Escribió cientos de conciertos. | Wagner => Es del XIX y escribe ópera. | Machaut => Es del siglo XIV.
+fin: Timbre, época, género y autor: en ese orden.
+* Oyes una sola voz en latín, sin instrumentos ni compás marcado. ¿De qué época es? | Edad Media => Es canto gregoriano. | Barroco => Tendría bajo continuo. | Romanticismo => Tendría orquesta o piano.
+ver: voces 132 4 | voz k ¿?: fa4 mi4 fa4 re4 mi4 do4 re4 re4:3 ^0
+* Oyes una melodía al piano con frases muy simétricas y sin clave. ¿Qué época propones? | Clasicismo => Claridad y equilibrio. | Barroco => El clave estaría sonando. | Edad Media => El piano no existía.
+* ¿Qué nombre recibe un grupo de voces que entran una tras otra con el mismo dibujo? | imitación => Es lo propio del Renacimiento. | monodia => Es una sola voz. | cadencia => Es un final.
+ver: voces 150 4 | voz azul Voz 1: re5:2 sol4:2 re5:3 do5 sib4:2 re5:2 sib4:2 do5:2 sib4:4 | voz rojo Voz 2: _:4 sol4:2 re4:2 sol4:3 fa4 re4:2 mib4:2 fa4:4 ^1
 
 # edad-media-renacimiento | Edad Media y Renacimiento | Historia
 idea: La música empieza siendo una sola voz que reza y acaba siendo una catedral de voces.
-## Edad Media
-**Canto gregoriano**: una melodía (**monodia**), en latín, sin instrumentos, ritmo libre. **Hildegarda de Bingen** compone cantos propios. Fuera de la iglesia, **trovadores** y las *Cantigas* de **Alfonso X**.
-flujo: monodia > organum: se añade una voz > escuela de Notre Dame: Léonin y Pérotin > Ars Nova: Machaut, ritmos más complejos > polifonía del Renacimiento
-**Guido de Arezzo** (siglo XI) da nombre a las notas y ayuda a leerlas en líneas.
-## Renacimiento
-Voces iguales que se imitan (**contrapunto imitativo**). Misa y motete en la iglesia; **madrigal** y **villancico** fuera. **Josquin**, **Palestrina**, **Tomás Luis de Victoria**. En España, la **vihuela** y Juan del Encina. Lutero impulsa el **coral**, para que cante todo el mundo.
-Danza: por parejas, **pavana** (lenta) y **gallarda** (rápida y con saltos).
-parejas: ¿Qué es? | Monodia = una sola melodía ; Motete = polifonía religiosa en latín ; Madrigal = polifonía profana sobre un poema ; Pavana = danza lenta de corte
+## Canto gregoriano: el texto manda
+% voces 120 4 | voz k Una sola melodía: fa4 mi4 fa4 re4 mi4 do4 re4 re4:2 _ fa4 fa4 sol4 mi4 fa4 mi4 re4:3 :: Latín, a una voz, sin instrumentos
+- Una melodía, en latín, sin instrumentos. ^0
+- No hay compás: sigue el ritmo de la **frase**, como quien lee en voz alta. ^0
+- Es una oración cantada, no un concierto.
+## Hildegarda de Bingen
+% obra hildegarda | m 28 45 44 40 azul Hildegarda, en su celda | p 47 40 rojo el fuego que la inspira
+- Abadesa del siglo XII. Escribe de medicina, de visiones y de música. ^1
+- Compone cantos propios, con melodías que vuelan más alto que el gregoriano. ^2
+## Fuera de la iglesia también se canta
+% obra cantigas | m 3 4 94 92 ambar músicos de la corte de Alfonso X
+- Los **trovadores** cantan al amor y a la guerra, en la lengua de la gente.
+- La corte de **Alfonso X** reúne más de cuatrocientas *Cantigas de Santa María*. ^1
+- Mira las miniaturas: enseñan qué instrumentos se tocaban. ^1
+## Se añade una voz
+% voces 120 4 | voz k Melodía: fa4 mi4 fa4 re4 mi4 do4 re4:3 | voz rojo Organum: sib3 la3 sib3 sol3 la3 fa3 sol3:3 :: La misma melodía, una quinta más abajo
+- Primero, una sola línea. ^0
+- Después alguien canta lo mismo **en paralelo**, más grave. Es el *organum*: nace la polifonía. ^1
+## De una voz a cuatro
+% cadena [user] Monodia => gregoriano > [users] Organum => una voz añadida > [church] Notre Dame => Léonin y Pérotin > [music-4] Ars Nova => Machaut: ritmos complejos > [layers] Renacimiento => polifonía de voces iguales
+- En París, **Léonin** y **Pérotin** escriben a dos, tres y cuatro voces. ^2
+- En el siglo XIV, **Machaut** complica el ritmo. ^3
+## Notas en líneas
+% pauta 110 voz sol 4/4 do4 re4 mi4 fa4 / sol4 la4 sol4:2 | m 1-6 ambar cada línea o hueco, una nota & nombres
+- **Guido de Arezzo**, siglo XI, pone las notas en líneas y les da nombre: *ut, re, mi, fa, sol, la*. ^1
+- Desde entonces una melodía se puede aprender sin haberla oído.
+## Renacimiento: voces iguales
+% voces 150 4 | voz azul Soprano: re5:2 sol4:2 re5:3 do5 sib4:2 re5:2 sib4:2 do5:2 sib4:4 re5:2 la4:2 sol4:4 | voz rojo Contralto: _:4 sol4:2 re4:2 sol4:3 fa4 re4:2 mib4:2 fa4:2 sol4:2 re4:2 fa#4:2 re4:4 | voz verde Tenor: _:12 re4:2 sol3:2 re4:3 do4 sib3:2 la3:2 si3:4 & voz naranja Bajo: _:20 sol3:2 re3:2 sol2:4
+- Una voz propone. Otra la **imita**. ^1
+- Ninguna acompaña a las demás: cada una es una melodía. ^2
+- Es el **contrapunto imitativo** de Josquin, Palestrina y **Tomás Luis de Victoria**.
+## ¿Iglesia o salón?
+% compara filas: Dónde ; Idioma ; Géneros | [church] Religioso: en la iglesia ; latín ; misa y motete | [wine] Profano: en casa y en la corte ; la lengua de cada país ; madrigal y villancico
+- **Motete**: polifonía religiosa en latín. ^1
+- **Madrigal**: polifonía sobre un poema de amor. ^2
+- En España, **Juan del Encina** y la **vihuela**.
+- Lutero quiere que cante todo el mundo: nace el **coral**.
+## Bailar por parejas
+% pulso 2 3 | 0-2 2-1 3-1 4-2 azul pavana: lenta, a dos tiempos, casi un paseo | 0-.67 .67-.67 1.33-.67 2-.67 2.67-.67 3.33-.67 4-.67 4.67-.67 5.33-.67 rojo gallarda: rápida, a tres, con saltos
+- La **pavana** es un paseo solemne. ^1
+- La **gallarda** la sigue, viva y con saltos. ^2
 clasifica: ¿Religioso o profano? | Religioso: gregoriano, misa, motete ; Profano: madrigal, canción de trovador
-guia: Escuchas cuatro voces sin instrumentos que entran una tras otra con la misma melodía, en latín.
-paso: ¿Textura? | Contrapunto imitativo => Las voces se persiguen. | Monodia => Hay cuatro melodías. | Melodía acompañada => Ninguna manda.
-paso: ¿Época y género? | Renacimiento, motete => Latín, sin instrumentos e imitación. | Edad Media, gregoriano => Sería una sola voz. | Clasicismo, sinfonía => Sería orquesta.
-fin: Un motete como los de Victoria.
-* ¿Por qué el gregoriano no tiene compás? | Sigue el ritmo del texto => Es una oración cantada. | Porque no sabían contar => El texto manda. | Porque es muy rápido => Es sereno.
+parejas: ¿Qué es? | Monodia = una sola melodía ; Motete = polifonía religiosa en latín ; Madrigal = polifonía profana sobre un poema ; Pavana = danza lenta de corte
 ! Decir que en la Edad Media solo había música religiosa: es la que más se escribió.
 > Audición o partitura: textura, texto, función y época.
-? ¿Quién fue Hildegarda de Bingen? :: Abadesa del siglo XII, compositora, científica y escritora.
-? ¿Qué son las Cantigas de Santa María? :: Más de cuatrocientas canciones en gallego-portugués, de la corte de Alfonso X.
+? ¿Quién fue Hildegarda de Bingen? :: Una abadesa del siglo XII, compositora y escritora.
+? ¿Qué son las *Cantigas de Santa María*? :: Más de cuatrocientas canciones en gallego-portugués, de la corte de Alfonso X.
+? ¿Qué aportó Guido de Arezzo a la música? :: El nombre de las notas y un sistema para leerlas sobre líneas.
+? ¿Qué es un *organum*? :: Una melodía gregoriana a la que se añade otra voz.
+? ¿Qué diferencia un motete de un madrigal? :: El motete es religioso y en latín; el madrigal, profano y sobre un poema.
+? ¿Quién fue Tomás Luis de Victoria? :: El gran polifonista español del Renacimiento.
+? ¿Qué instrumento de cuerda pulsada fue típico del Renacimiento español? :: La vihuela.
+guia: Suenan cuatro voces sin instrumentos. Entran una tras otra con la misma melodía, en latín.
+ver: voces 150 4 | voz azul Voz 1: re5:2 sol4:2 re5:3 do5 sib4:2 re5:2 sib4:2 do5:2 sib4:4 re5:2 la4:2 sol4:4 | voz rojo Voz 2: _:4 sol4:2 re4:2 sol4:3 fa4 re4:2 mib4:2 fa4:2 sol4:2 re4:2 fa#4:2 re4:4 | voz verde Voz 3: _:12 re4:2 sol3:2 re4:3 do4 sib3:2 la3:2 si3:4 & voz naranja Voz 4: _:20 sol3:2 re3:2 sol2:4 ^0
+paso: ¿Cómo entran las voces? | se imitan => Cada una repite el dibujo de la anterior. | cantan al unísono => Sonaría una sola línea. | una acompaña a otra => Todas tienen la misma importancia.
+paso: ¿Qué época propones? | Renacimiento => Voces iguales y sin instrumentos. | Edad Media, siglo X => Sería una sola voz. | Clasicismo => Mandaría una melodía.
+paso: El texto es religioso y en latín. ¿Qué género es? | motete => Como los de Victoria. | madrigal => Es profano. | lied => Es del siglo XIX.
+fin: Un motete renacentista: textura, idioma y función lo dicen.
+* ¿Por qué el gregoriano no tiene compás? | sigue el ritmo del texto => Es una oración cantada. | se tocaba muy deprisa => Es sereno. | lo llevaba un tambor => No hay instrumentos.
+* Escuchas dos voces que hacen el mismo dibujo en paralelo. ¿Qué es? | un organum => El primer paso de la polifonía. | un madrigal => Las voces serían independientes. | una sinfonía => Sería para orquesta.
+ver: voces 120 4 | voz k Voz 1: fa4 mi4 fa4 re4 mi4 do4 re4:3 | voz rojo Voz 2: sib3 la3 sib3 sol3 la3 fa3 sol3:3 ^1
+* ¿Quién reunió las *Cantigas de Santa María*? | Alfonso X => En su corte, en el siglo XIII. | Palestrina => Es italiano y del XVI. | Lutero => Impulsa el coral.
 
 # barroco-clasicismo | Barroco y Clasicismo | Historia
 idea: El Barroco amontona y emociona; el Clasicismo ordena y sonríe.
-## Barroco (hacia 1600-1750)
-Nace la **ópera**: *L'Orfeo*, de Monteverdi (1607). **Bajo continuo**, contrastes, adornos. **Suite** (danzas), **concierto**, **cantata**, **oratorio**, **fuga**. Bach, Händel (*El Mesías*), Vivaldi, Purcell; compositoras como **Barbara Strozzi**. En España, la **zarzuela**.
-Danza: **Luis XIV** baila y crea la Académie Royale de Danse (1661); **Lully** compone; Beauchamp fija las cinco posiciones.
-## Clasicismo (hacia 1750-1820)
-Melodías claras, frases simétricas, desaparece el bajo continuo y manda el **piano**. **Sinfonía**, **cuarteto**, **sonata**. Haydn, Mozart y el primer Beethoven, en Viena. Danza: **Noverre** pide que el ballet cuente una historia (**ballet de acción**).
-| | Barroco | Clasicismo |
-| Textura | Contrapunto y bajo continuo | Melodía acompañada |
-| Dinámica | En escalones | Crece y disminuye |
-| Público | Corte e iglesia | También conciertos de pago |
-parejas: ¿Quién lo compuso? | Las cuatro estaciones = Vivaldi ; Pasión según san Mateo = Bach ; La flauta mágica = Mozart ; El Mesías = Händel
+## El suelo del Barroco: el bajo continuo
+% voces 76 4 | chelo rojo Bajo: re3:2 la2:2 si2:2 fa#2:2 sol2:2 re3:2 sol2:2 la2:2 re3:2 | clave ambar Clave: fa#3+la3+re4:2 mi3+la3+do#4:2 re3+fa#3+si3:2 do#3+fa#3+la3:2 re3+sol3+si3:2 fa#3+la3+re4:2 re3+sol3+si3:2 mi3+la3+do#4:2 fa#3+la3+re4:2 | violin azul Violín: fa#5:2 mi5:2 re5:2 do#5:2 si4:2 la4:2 si4:2 do#5:2 re5:2 :: Canon de Pachelbel
+- Quien toca el clave solo lee el bajo y unos números, e **improvisa** los acordes. ^1
+- Encima, la melodía adorna. ^2
+- Barroco: hacia 1600-1750.
+## Uno contra todos: el concierto
+% voces 92 4 | violin azul Solista: sol#5:.5 sol#5:.5 sol#5:.5 fa#5:.25 mi5:.25 si5:1.5 si5:.25 la5:.25 sol#5:.5 sol#5:.5 sol#5:.5 fa#5:.25 mi5:.25 si5:2 | chelo rojo Grupo: mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 & clave ambar Clave: sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 :: La primavera, de Vivaldi
+- Un solista brilla. ^0
+- El grupo contesta y sostiene. ^1
+- **Vivaldi** escribió cientos.
+## Un tema que se persigue: la fuga
+% voces 104 4 | organo azul Sujeto: sol4 re5 sib4:1.5 la4:.5 sol4:.5 sib4:.5 la4:.5 sol4:.5 fa#4:.5 la4:.5 re4 sol4:.5 re4:.5 la4:.5 re4:.5 fa5 mi5 re5:2 fa5 mi5 mi5 do#5 sib4:2 re5:2 sib4:2 la4:2 sol4:2 | organo rojo Respuesta: _:10 re4 la4 fa4:1.5 mi4:.5 re4:.5 fa4:.5 mi4:.5 re4:.5 do#4:.5 mi4:.5 la3 re4:2 sol4:2 re4:2 re4 fa#4 re4:2 | organo verde Sujeto otra vez: _:18 sol3 re4 sib3:1.5 la3:.5 sol3:.5 sib3:.5 la3:.5 sol3:.5 fa#3:.5 la3:.5 re3 sol3:2
+- Una voz sola presenta el **sujeto**. ^0
+- Otra lo repite más abajo: la **respuesta**. La primera sigue con otra cosa. ^1
+- Y vuelve a entrar en el bajo. El maestro es **Bach**. ^2
+## Suite: un baile detrás de otro
+% cadena [footprints] Alemanda => moderada, a cuatro > [wind] Courante => corre, a tres > [moon] Zarabanda => lenta y grave > [zap] Giga => rápida, para acabar
+- Cuatro danzas de países distintos, en la misma tonalidad.
+- Se alternan: moderada, rápida, lenta, rapidísima. ^3
 orden: La suite barroca | Alemanda > Courante > Zarabanda > Giga
-guia: Primer movimiento de una sonata de Mozart: dos melodías distintas, una zona inquieta y luego vuelven las dos.
-paso: ¿Qué forma es? | Sonata => Exposición, desarrollo y reexposición. | Rondó => Vuelve un estribillo varias veces. | Fuga => Un solo tema que se persigue.
-paso: ¿Qué cambia al volver el segundo tema? | Aparece en la tonalidad principal => Así se resuelve la tensión. | Nada => El cambio de tono es lo importante. | Desaparece => Vuelve.
+## Cantar una historia
+% compara filas: ¿Se actúa? ; Tema ; Ejemplo | [drama] Ópera: sí, con decorados y vestuario ; mitos, amor, política ; L'Orfeo, de Monteverdi | [church] Oratorio: no, de pie ; casi siempre religioso ; El Mesías, de Händel
+- La **ópera** nace hacia 1600. *L'Orfeo* es de 1607. ^3
+- El **oratorio** tiene solistas, coro y orquesta, pero no se representa. ^3
+- En España aparece la **zarzuela**: se canta y se habla.
+- Barbara Strozzi publicó más música vocal que casi todos sus colegas de Venecia.
+## El rey baila
+% obra luisxiv | m 22 2 56 30 ambar un tocado de rayos: es el Sol | m 24 40 50 30 rojo Luis XIV, con catorce años
+- **Luis XIV** sale a escena como Apolo. De ahí viene lo de Rey Sol. ^2
+- En 1661 funda la Académie Royale de Danse. **Lully** compone.
+- **Beauchamp** fija las cinco posiciones.
+## Las cinco posiciones
+% pies 1 | 2 | 3 | 4 | 5
+- Primera: talones juntos, puntas hacia fuera. ^0
+- Segunda: igual, pero separados. ^1
+- Tercera, cuarta y quinta: un pie delante del otro, cada vez más cruzados. ^4
+- Todo el ballet empieza y acaba en una de estas cinco.
+## Clasicismo: se puede silbar
+% voces 118 4 | piano azul Melodía: do5:2 mi5 sol5 si4:1.5 do5:.25 re5:.25 do5:2 la5:2 sol5 do6 sol5 fa5:.5 mi5:.25 fa5:.25 mi5:2 | piano ambar Acompañamiento: do4:.5 sol4:.5 mi4:.5 sol4:.5 do4:.5 sol4:.5 mi4:.5 sol4:.5 re4:.5 sol4:.5 fa4:.5 sol4:.5 do4:.5 sol4:.5 mi4:.5 sol4:.5 do4:.5 la4:.5 fa4:.5 la4:.5 do4:.5 sol4:.5 mi4:.5 sol4:.5 si3:.5 sol4:.5 re4:.5 sol4:.5 do4:.5 sol4:.5 mi4:.5 sol4:.5 | = m 0-8 verde pregunta & m 8-16 naranja respuesta :: Sonata K. 545, de Mozart
+- Una melodía manda. ^0
+- El resto la sostiene: **melodía acompañada**. ^1
+- Frases de la misma medida. ^2
+- **Haydn**, **Mozart** y el primer Beethoven, en Viena. Hacia 1750-1820.
+## Clave y piano no son lo mismo
+% timbre clave la cuerda se pellizca: siempre suena igual de fuerte ; piano un martillo la golpea: suave o fuerte, según la tecla
+- **Clave**: una púa pellizca la cuerda. No hay flojo ni fuerte. ^0
+- **Piano**: un martillo la golpea. *Pianoforte* quiere decir suave y fuerte. ^1
+- Por eso el Barroco cambia de volumen **en escalones** y el Clasicismo puede **crecer** poco a poco.
+## La forma sonata
+% forma Exposición: A tema 1, B^ tema 2 ; Desarrollo: D se mezclan ; Reexposición: A tema 1, B tema 2
+- Dos temas. El segundo suena en **otra tonalidad**: por eso está más alto. ^0
+- El desarrollo los revuelve. ^1
+- Vuelven los dos, y ahora **en casa los dos**. ^2
+## Todo junto
+% compara filas: Textura ; Volumen ; Dónde se oye | [layers] Barroco: contrapunto y bajo continuo ; en escalones ; corte e iglesia | [music] Clasicismo: melodía acompañada ; crece y disminuye ; también conciertos de pago
+- La diferencia se oye en diez segundos. ^3
+- En danza, **Noverre** pide que el ballet cuente una historia: el **ballet de acción**.
+parejas: ¿Quién lo compuso? | Las cuatro estaciones = Vivaldi ; Pasión según san Mateo = Bach ; La flauta mágica = Mozart ; El Mesías = Händel
+! Confundir clave, de cuerdas pellizcadas, con piano, de cuerdas golpeadas.
+> Audición comparada de Barroco y Clasicismo.
+? ¿Qué son los *castrati*? :: Cantantes castrados en la infancia para conservar la voz aguda. Farinelli es el más conocido.
+? ¿Qué es la ópera bufa? :: La cómica, con personajes corrientes, como *Las bodas de Fígaro*.
+? ¿Qué es una fuga? :: Una pieza en la que un tema, el sujeto, va entrando en una voz tras otra.
+? ¿Qué diferencia una ópera de un oratorio? :: El oratorio no se representa y suele ser religioso.
+? ¿Quién compuso *L'Orfeo*, en 1607? :: Claudio Monteverdi.
+? ¿Qué es el ballet de acción? :: El que cuenta una historia con el movimiento. Lo defendió Noverre en el siglo XVIII.
+? ¿Cómo suenan los dos temas de una sonata clásica en la reexposición? :: Los dos en la tonalidad principal.
+? ¿Quién fijó las cinco posiciones del ballet? :: Pierre Beauchamp, en la corte de Luis XIV.
+guia: Primer movimiento de una sonata de Mozart: dos melodías, una zona inquieta y vuelven las dos.
+ver: forma Primero: A , B^ ; Después: D ; Al final: A , B ^0
+paso: Hay dos temas, y el segundo suena en otra tonalidad. ¿Qué sección es? | exposición => Se presentan los materiales. | desarrollo => Ahí se mezclan. | coda => Es el añadido del final.
+paso: La zona inquieta cambia de tono sin parar. ¿Cómo se llama? | desarrollo => Trabaja los temas y los lleva lejos. | reexposición => Es la vuelta. | estribillo => Es del rondó.
+paso: Al volver, ¿en qué tonalidad suena el segundo tema? | en la principal => Así se resuelve la tensión. | en la de antes => Entonces no habría vuelta a casa. | en ninguna => Es música tonal.
 fin: Dos temas, un conflicto y una reconciliación.
-* ¿Qué diferencia una ópera de un oratorio? | El oratorio no se representa y suele ser religioso => Los dos tienen solistas, coro y orquesta. | El oratorio no tiene música => Sí la tiene. | La ópera es siempre triste => Las hay cómicas.
-! Confundir clave (cuerdas pinzadas) con piano (cuerdas golpeadas).
-> Audición comparada Barroco-Clasicismo.
-? ¿Qué son los *castrati*? :: Cantantes castrados en la infancia para conservar la voz aguda; Farinelli es el más conocido.
-? ¿Qué es la ópera bufa? :: La cómica, con personajes corrientes, como *Las bodas de Fígaro* o *El barbero de Sevilla*.
+* Oyes un clave que no deja de sonar bajo un violín. ¿Qué época es? | Barroco => Es el bajo continuo. | Clasicismo => El continuo ha desaparecido. | Romanticismo => El clave ya casi no se usa.
+ver: voces 76 4 | clave ambar ¿?: fa#3+la3+re4:2 mi3+la3+do#4:2 re3+fa#3+si3:2 do#3+fa#3+la3:2 & violin azul Violín: fa#5:2 mi5:2 re5:2 do#5:2 ^0
+* *El Mesías* tiene solistas, coro y orquesta, pero nadie actúa. ¿Qué es? | un oratorio => Y religioso. | una ópera => Se representaría. | un concierto => Tendría un solista instrumental.
+* Un tema entra en una voz, luego en otra y luego en otra. ¿Qué forma es? | fuga => El sujeto se persigue a sí mismo. | rondó => Vuelve un estribillo. | suite => Es una serie de danzas.
+ver: forma A sujeto ; A sujeto ; A sujeto ^2
+* ¿Qué puede hacer un piano y no un clave? | tocar más fuerte o más flojo => El martillo obedece al dedo. | tocar varias notas a la vez => El clave también puede. | tocar notas agudas => El clave también las tiene.
 
 # romanticismo-musical | Romanticismo y nacionalismos | Historia
 idea: La música deja de entretener a un duque y empieza a contar lo que siente una persona.
-## Rasgos
-Orquesta grande, cambios de tempo, melodías largas, virtuosismo. **Lied** (voz y piano: Schubert), piezas breves (Chopin), **poema sinfónico** y **música programática**: *Sinfonía fantástica*, de Berlioz (1830).
-**Clara Schumann** y **Fanny Mendelssohn** componen y tocan, con muchas más trabas.
-## Ópera
-| Italia | Alemania |
-| **Verdi**: la voz manda (*La traviata*) | **Wagner**: obra de arte total, *leitmotiv*, orquesta sin pausa |
-Luego, **Puccini** y Bizet (*Carmen*).
-## Nacionalismos
-Smetana, Grieg, los rusos. En España: **Albéniz** (*Iberia*), **Granados**, **Falla** y la **zarzuela** de Barbieri y Chapí.
-## Ballet romántico
-Tutú blanco, puntas, espíritus: *La Sylphide* (María Taglioni, 1832) y *Giselle* (1841). Con **Petipa** y **Chaikovski**, el ballet clásico: *El lago de los cisnes*, *El cascanueces*.
+## Cuatro notas que llaman a la puerta
+% pauta 104 violin sol 2/4 _:.5 sol4:.5 sol4:.5 sol4:.5 / mib4:2 / _:.5 fa4:.5 fa4:.5 fa4:.5 / re4:3 | m 2-5 rojo tres cortas y una larga | m 7-10 naranja lo mismo, más abajo :: Quinta sinfonía, de Beethoven
+- **Beethoven** es la bisagra entre el Clasicismo y el Romanticismo. ^0
+- Con cuatro notas construye un movimiento entero. ^2
+- Ya no escribe para agradar: escribe para decir.
+## Cómo suena el Romanticismo
+% orquesta clasica | romantica
+- La orquesta crece. ^1
+- Cambia el tempo, se alargan las melodías, hay susurros y estallidos.
+- El **rubato** estira y encoge el tiempo, como quien habla emocionado.
+- Aparece el **virtuoso**: Liszt, Paganini.
+## Lo pequeño: el lied
+% compara filas: Para qué ; Quién lo escribe | [mic] Lied: un poema, una voz y un piano ; Schubert, Clara y Robert Schumann | [piano] Pieza breve: un momento, solo piano ; Chopin, Fanny Mendelssohn
+- En el **lied**, el piano no acompaña: también cuenta. ^1
+- **Clara Schumann** y **Fanny Mendelssohn** componen y tocan, con muchas más trabas que ellos. ^2
+## Lo grande: música que cuenta
+% cadena [book-open] Una historia => un amor imposible > [music] Un tema => la amada tiene su melodía > [route] Cinco escenas => baile, campo, cadalso, aquelarre
+- Es la **música programática**: instrumental, pero con argumento.
+- El ejemplo es la *Sinfonía fantástica*, de **Berlioz**, 1830. ^2
+- Si es de un solo movimiento, se llama **poema sinfónico**.
+## Leitmotiv: un tema con nombre
+% voces 88 3 | trompeta rojo El motivo: si4:.5 fa#4:.17 si4:.33 re5 si4 re5:.5 si4:.17 re5:.33 fa#5 re5 fa#5:.5 re5:.17 fa#5:.33 la5 la4 re5:.5 la4:.17 re5:.33 fa#5:2 :: Aquí vienen las valquirias
+- **Wagner** da a cada personaje, objeto o idea su propio motivo. ^0
+- Suena, y ya sabes quién llega, aunque no se le vea. ^0
+- El cine lo copió entero: piensa en los malos con música propia.
+## Ópera: dos maneras
+% compara filas: Quién manda ; Cómo avanza ; Obra | [mic] Verdi, Italia: la voz ; arias que se aplauden ; La traviata, Aida | [flame] Wagner, Alemania: el conjunto, la obra de arte total ; orquesta sin pausa y leitmotiv ; Tristán e Isolda
+- **Verdi**: sales tarareando. ^3
+- **Wagner**: poesía, escena y música en una sola cosa. ^3
+- Después, **Puccini** y la *Carmen* de Bizet.
+## Cada país, su acento
+% voces 138 4 | chelo k Peer Gynt, de Grieg: si2:.5 do#3:.5 re3:.5 mi3:.5 fa#3:.5 re3:.5 fa#3 fa3:.5 do#3:.5 fa3 mi3:.5 do3:.5 mi3 si2:.5 do#3:.5 re3:.5 mi3:.5 fa#3:.5 re3:.5 fa#3:.5 si3:.5 la3:.5 fa#3:.5 re3:.5 fa#3:.5 la3:2 :: En la gruta del rey de la montaña
+- Los **nacionalismos** buscan ritmos, danzas y leyendas propias. ^0
+- **Grieg** en Noruega, **Smetana** en Bohemia, los Cinco en Rusia.
+- En España: **Albéniz** con *Iberia*, **Granados** y **Falla**. Y la **zarzuela** de Barbieri y Chapí.
+## La bailarina que no pesa
+% cadena [feather] La Sylphide, 1832 => María Taglioni, de puntillas > [ghost] Giselle, 1841 => un amor que vuelve de la tumba > [bird] El lago de los cisnes => Chaikovski y Petipa > [gift] El cascanueces, 1892 => Chaikovski
+- Tutú blanco, luz de luna y espíritus. ^1
+- Las **puntas** hacen que parezca flotar. ^0
+- Con **Petipa** y **Chaikovski**, el ballet clásico llega a su cima. ^3
 clasifica: ¿De quién es? | Verdi: La traviata, Aida ; Wagner: Tristán e Isolda ; Chaikovski: El cascanueces ; Falla: El amor brujo
-guia: En una ópera, cada vez que se habla del anillo suena el mismo motivo.
-paso: ¿Cómo se llama? | Leitmotiv => Un motivo asociado a un personaje, objeto o idea. | Estribillo => Sería una parte de la canción. | Cadencia => Es un final armónico.
-paso: ¿Dónde lo oyes hoy? | En el cine => Como los temas de los personajes de *La guerra de las galaxias*. | En el gregoriano => No. | En ningún sitio => Está por todas partes.
-fin: Wagner inventó un truco que sigue en todas las bandas sonoras.
-* ¿Qué es la música programática? | La instrumental que cuenta o describe algo externo => Frente a la música pura. | La del programa de mano => No. | La hecha con ordenador => No.
 ! Llamar «canción» a un lied sin explicar la unión de poema, voz y piano.
 > Relacionar música, danza y literatura románticas.
-? ¿Qué cambió con las puntas? :: La bailarina parece flotar, como un ser sobrenatural.
-? ¿Qué es el rubato? :: Alargar y acortar ligeramente el tiempo con fines expresivos.
+? ¿Qué cambió en el ballet con las puntas? :: La bailarina parece flotar, como un ser sobrenatural.
+? ¿Qué es el *rubato*? :: Alargar y acortar un poco el tiempo para dar expresión.
+? ¿Qué es un *leitmotiv*? :: Un motivo musical unido a un personaje, un objeto o una idea. Lo usa Wagner.
+? ¿Qué es la música programática? :: La instrumental que cuenta o describe algo, como la *Sinfonía fantástica*.
+? ¿Qué es un lied? :: Un poema para voz y piano, propio del Romanticismo alemán.
+? ¿Qué buscan los nacionalismos musicales del XIX? :: Usar danzas, melodías y leyendas de su país.
+? ¿Quién compuso *Iberia*, para piano? :: Isaac Albéniz.
+? ¿Quién compuso *La traviata*? :: Giuseppe Verdi.
+guia: En una ópera, cada vez que se nombra el anillo suena el mismo motivo.
+ver: cadena [circle] El anillo aparece => suena el motivo > [message-circle] Alguien lo nombra => suena el motivo > [help-circle] El anillo no se ve, pero… => ¿? ^0
+paso: ¿Cómo se llama ese motivo? | leitmotiv => Un tema unido a un objeto, una persona o una idea. | estribillo => Es una parte de la canción. | cadencia => Es un final.
+paso: Suena el motivo y el anillo no se ve. ¿Qué te dice? | que alguien piensa en él => La música cuenta lo que el texto calla. | que la obra ha acabado => El motivo no marca el final. | que la orquesta se equivoca => Está escrito así.
+paso: ¿Quién lo convirtió en su sistema? | Wagner => Y de ahí pasó al cine. | Verdi => En él manda la voz. | Mozart => Es del Clasicismo.
+fin: Un motivo, una idea: la orquesta sabe más que los personajes.
+* Una sinfonía cuenta cómo un joven sueña con su propia ejecución. ¿Qué música es? | programática => Tiene argumento. | pura => No cuenta nada de fuera. | litúrgica => Es para la misa.
+* Voz, piano y un poema alemán. ¿Qué género es? | lied => Schubert escribió más de seiscientos. | aria => Es de ópera, con orquesta. | motete => Es polifonía religiosa.
+* ¿Qué compositor pone la voz en el centro de la ópera? | Verdi => Con arias que se aplauden. | Wagner => Manda el conjunto. | Berlioz => Destaca por su música para orquesta.
+ver: compara filas: Quién manda | [mic] ¿?: la voz | [flame] Wagner: el conjunto ^1
 
 # siglo-xx-musica | Siglo XX y actualidad | Historia
 idea: En cien años, la música cambió más que en los mil anteriores.
-## Rupturas
-orden: El siglo XX en música | Debussy difumina la armonía: Preludio a la siesta de un fauno, 1894 > Stravinsky: La consagración de la primavera, 1913 > Schönberg: dodecafonismo, años 20 > Schaeffer: música concreta, 1948 > Cage: 4′33″, 1952 > Minimalismo: Reich y Glass, años 60
-| Corriente | Idea |
-| Impresionismo | Color y ambiente |
-| Atonalidad y dodecafonismo | Sin nota central; las doce, iguales |
-| Neoclasicismo | Volver a formas antiguas con sonido nuevo |
-| Música electrónica y concreta | Sonidos grabados o sintetizados |
-| Aleatoria | El azar decide |
-| Minimalismo | Repetir y cambiar poco a poco |
-En España: **Falla**, la generación del 27 (**Rosa García Ascot**, Ernesto Halffter), y después Luis de Pablo y Cristóbal Halffter.
-## Músicas populares
-flujo: espirituales y blues > jazz > rock and roll > pop y soul > hip hop > electrónica y mezcla de todo
-El **flamenco**: cante, toque y baile; Patrimonio de la Humanidad desde 2010.
-## Danza
-**Ballets rusos** de Diáguilev: arte total con Picasso y Stravinsky. **Isadora Duncan** se descalza; **Martha Graham** parte de contraer y soltar; **Merce Cunningham** separa danza y música; **Pina Bausch** crea la danza-teatro.
+## Una línea de saltos
+% tiempo 1894 [waves] Debussy: Preludio a la siesta de un fauno ; 1913 [zap] Stravinsky: La consagración ; 1923 [grid-3x3] Schönberg: doce notas ; 1948 [disc] música concreta ; 1952 [timer] Cage: 4′33″ ; 1967 [repeat] minimalismo
+- Cada salto rompe una regla distinta. ^5
+- Las fechas de estilo son orientativas.
+## Debussy: niebla en vez de casa
+% voces 60 4 | flauta k Flauta sola: do#5:1.5 si4:.33 la#4:.33 la4:.34 sol#4:.5 sol4:1.5 la4:.33 si4:.33 do#5:2 :: Preludio a la siesta de un fauno
+- Una flauta sola que resbala. ^0
+- No sabes en qué tono está: es color, no camino. ^0
+- Es el **impresionismo**: ambiente antes que forma.
+## La consagración, 1913
+% obra consagracion | m 4 20 92 72 rojo pies hacia dentro, cuerpos pesados
+- **Stravinsky** escribe acordes golpeados y acentos que saltan. **Nijinsky** hace pisar el suelo en vez de volar. ^1
+- El público de París acabó a gritos.
+- Lo encargó **Diáguilev** para sus **Ballets rusos**, donde también pintó decorados Picasso.
+## Doce notas iguales
+% serie tonal | doce | 0 11 3 4 8 7 9 5 6 1 2 10
+- En la música **tonal**, una nota manda. ^0
+- En la **atonal**, ninguna. ^1
+- **Schönberg** las pone en fila: no se repite una hasta que han sonado las doce. Es el **dodecafonismo**. ^2
+- Suena raro porque no hay casa a la que volver. Pruébalo.
+! Decir que la música atonal «está mal»: sigue otras reglas.
+## Cualquier sonido vale
+% cadena [disc] Música concreta => Schaeffer graba trenes y los corta > [cpu] Electrónica => el sonido se fabrica con máquinas > [dices] Aleatoria => el azar decide el orden > [timer] 4′33″ => Cage no toca: escuchas la sala
+- Primero se graba la realidad. ^0
+- Luego se fabrica el sonido. ^1
+- Y al final se pregunta qué es la música. ^3
+## Repetir y desplazar
+% voces 176 8 | piano azul Piano 1: mi4:.5 fa#4:.5 si4:.5 do#5:.5 re5:.5 fa#4:.5 mi4:.5 do#5:.5 mi4:.5 fa#4:.5 si4:.5 do#5:.5 re5:.5 fa#4:.5 mi4:.5 do#5:.5 mi4:.5 fa#4:.5 si4:.5 do#5:.5 re5:.5 fa#4:.5 mi4:.5 do#5:.5 | piano rojo Piano 2: mi3:.5 fa#3:.5 si3:.5 do#4:.5 re4:.5 fa#3:.5 mi3:.5 do#4:.5 fa#3:.5 si3:.5 do#4:.5 re4:.5 fa#3:.5 mi3:.5 do#4:.5 mi3:.5 si3:.5 do#4:.5 re4:.5 fa#3:.5 mi3:.5 do#4:.5 mi3:.5 fa#3:.5 | = m 0-4 verde juntos & m 4-8 ambar uno se adelanta & m 8-12 naranja un poco más
+- Un dibujo corto, siempre igual. ^0
+- Otro piano toca lo mismo, pero se va **desplazando**. ^1
+- Del choque salen dibujos que nadie ha escrito. Es el **minimalismo** de Reich y Glass. ^2
+## Del campo de algodón a tu móvil
+% cadena [mic] Espirituales y blues > [music] Jazz > [guitar] Rock and roll > [radio] Pop y soul > [disc-3] Hip hop > [headphones] Electrónica y mezcla de todo
+- Nace de la población negra esclavizada en Estados Unidos. ^0
+- El **jazz** improvisa. El **rock** lo enchufa. El **hip hop** corta y pega. ^4
+## Ritmo a contrapelo
+% voces 92 2 | piano ambar Mano izquierda: do3:.5 do4+mi4+sol4:.5 sol2:.5 do4+mi4+sol4:.5 do3:.5 do4+mi4+sol4:.5 sol2:.5 do4+mi4+sol4:.5 fa2:.5 do4+fa4+la4:.5 sol2:.5 si3+re4+sol4:.5 do3:.5 do4+mi4+sol4:.5 do3 | piano azul Melodía: mi4:.25 do5:.5 mi4:.25 do5:.5 mi4:.25 do5:1.25 _:.25 do5:.25 re5:.25 re#5:.25 mi5:.25 do5:.25 re5:.25 mi5:.5 si4:.25 re5:.5 do5:1.5 :: The Entertainer, de Scott Joplin, 1902
+- La izquierda va como un reloj. ^0
+- La derecha entra **antes o después** del golpe: es la **síncopa**. ^1
+- Este *ragtime* es el abuelo del jazz.
+## España
+% cadena [guitar] Falla => El amor brujo > [users] Generación del 27 => Rosa García Ascot, Ernesto Halffter > [audio-lines] Desde los 50 => Luis de Pablo, Cristóbal Halffter > [flame] Flamenco => cante, toque y baile
+- El **flamenco** es Patrimonio de la Humanidad desde 2010. ^3
+## La danza se descalza
+% obra isadora | m 20 4 62 90 ambar túnica, pies desnudos y torso libre
+- **Isadora Duncan** se quita las zapatillas y el corsé. ^1
+- **Martha Graham** parte de contraer y soltar el torso.
+- **Merce Cunningham** separa la danza de la música.
+- **Pina Bausch** mezcla danza y teatro.
 parejas: Danza | Isadora Duncan = pies descalzos y túnica ; Martha Graham = contracción y relajación ; Pina Bausch = danza-teatro ; Antonia Mercé, la Argentina = danza española en los grandes teatros
 clasifica: ¿Qué es? | Minimalismo: Steve Reich, Philip Glass ; Dodecafonismo: Schönberg, Webern ; Jazz: Ella Fitzgerald, Miles Davis
-guia: En *4′33″*, quien toca no toca nada.
-paso: ¿Qué se oye? | La sala: toses, asientos, respiración => Esa es la obra. | Silencio absoluto => No existe del todo. | Un piano muy flojo => No suena.
-paso: ¿Qué pregunta plantea? | Qué es música y quién la hace => Escuchar también es una acción. | Cuánto cuesta la entrada => No. | Si el piano está roto => No.
-fin: Una idea convertida en concierto.
-* ¿Por qué hubo escándalo en el estreno de *La consagración*? | Por sus ritmos violentos y la coreografía de Nijinsky => París, 1913. | Porque duraba cinco horas => Dura poco más de media. | Porque no había orquesta => Era enorme.
-! Decir que la música atonal «está mal»: sigue otras reglas.
 > Audición y comentario de contexto, a menudo con danza.
-? ¿Qué es la música concreta? :: La hecha con sonidos grabados de la realidad y manipulados.
-? ¿Qué es una serie dodecafónica? :: Un orden de las doce notas que no se repiten hasta que han sonado todas.
+? ¿Qué es la música concreta? :: La hecha con sonidos grabados de la realidad y manipulados. La inicia Pierre Schaeffer en 1948.
+? ¿Qué es una serie dodecafónica? :: Un orden de las doce notas en el que no se repite ninguna hasta que han sonado todas.
+? ¿Quién compuso *La consagración de la primavera*? :: Ígor Stravinsky. Se estrenó en París en 1913.
+? ¿Qué es el minimalismo en música? :: Repetir un patrón corto y cambiarlo muy poco a poco.
+? ¿Qué es una síncopa? :: Una nota que empieza en parte débil y se alarga sobre la fuerte.
+? ¿Qué se oye durante *4′33″*, de John Cage? :: Los ruidos de la sala: quien toca no hace sonar ninguna nota.
+? ¿Quién fue la pionera de la danza con los pies descalzos? :: Isadora Duncan.
+? ¿Qué hizo Merce Cunningham con la danza y la música? :: Las separó: comparten el tiempo, pero no dependen una de otra.
+guia: En un concierto, el pianista se sienta, abre la tapa y no toca nada durante cuatro minutos y medio.
+ver: cadena [piano] Se sienta y no toca > [ear] En la sala se oye… => ¿? > [help-circle] La pregunta de la obra => ¿? ^0
+paso: ¿Qué se oye? | la sala => Toses, asientos, la calle. | un piano muy flojo => No suena ninguna tecla. | una grabación => No hay altavoces.
+paso: ¿Qué pregunta plantea? | qué cuenta como música => Escuchar también es una acción. | cuánto vale la entrada => No va de eso. | si el piano está roto => Está perfectamente.
+paso: ¿De quién es? | John Cage => *4′33″*, de 1952. | Steve Reich => Trabaja con la repetición. | Claude Debussy => Es de fin del XIX.
+fin: Una idea convertida en concierto.
+* Oyes un dibujo corto que se repite y cambia muy poco a poco. ¿Qué corriente es? | minimalismo => Reich y Glass. | dodecafonismo => No repite notas. | impresionismo => Busca color y ambiente.
+ver: voces 176 8 | piano azul Piano: mi4:.5 fa#4:.5 si4:.5 do#5:.5 re5:.5 fa#4:.5 mi4:.5 do#5:.5 mi4:.5 fa#4:.5 si4:.5 do#5:.5 re5:.5 fa#4:.5 mi4:.5 do#5:.5 ^0
+* Alguien graba una estación de tren, corta la cinta y la monta. ¿Qué hace? | música concreta => Parte de sonidos reales. | música atonal => Se escribe con notas. | poema sinfónico => Es para orquesta.
+* ¿Qué escandalizó en el estreno de *La consagración*? | sus ritmos y su coreografía => Golpes, acentos y pies hacia dentro. París, 1913. | sus cinco horas de duración => Dura poco más de media. | su escenario sin decorados => Los tenía, de Roerich.
 `);
 
 TEMARIO_DE('musical', String.raw`
 # analisis | Formas musicales | Análisis
 idea: Escucha tres veces: primero la forma, luego las voces y al final los detalles.
-## Parámetros
-Melodía, ritmo, armonía, textura (monódica, homofónica, contrapuntística, melodía acompañada), timbre, dinámica y forma.
-## Formas
-| Forma | Esquema |
-| Binaria y ternaria | AB; ABA |
-| Rondó | ABACA |
-| Sonata | Exposición, desarrollo y reexposición |
-| Tema con variaciones | A A′ A′′… |
-| Fuga | Sujeto, respuesta, contrasujeto y estrecho |
-## Armonía
-Funciones: tónica, subdominante y dominante. Cadencias: auténtica (V–I), plagal (IV–I), semicadencia (…–V) y rota (V–VI).
+## Tres escuchas, tres preguntas
+% cadena [repeat] Primera => ¿qué vuelve? > [layers] Segunda => ¿cuántas voces, qué instrumentos? > [search] Tercera => ¿cadencias, ritmo, dinámica?
+- La primera vez, no anotes notas: anota **letras**. ^0
+- La segunda, quién suena. ^1
+- La tercera, los detalles que confirman lo anterior. ^2
+## Siete cosas que mirar
+% red [music] La obra | [trending-up] Melodía ; [drum] Ritmo ; [layers] Armonía ; [users] Textura ; [guitar] Timbre ; [volume-2] Dinámica ; [blocks] Forma
+- Son los **parámetros**. Cualquier cosa que digas de una obra cae en uno de estos siete. ^7
+- Si una frase tuya no cabe en ninguno, seguramente es solo una impresión.
+## Tres maneras de seguir
+% forma A idea ; A la repito ; B la contrasto ; A1 la cambio un poco
+- **Repetir**: vuelve lo mismo. ^1
+- **Contrastar**: llega otra cosa. ^2
+- **Variar**: es ella, con otro traje. ^3
+- Toda forma musical se hace con estas tres. Pulsa «Escuchar».
+## Binaria y ternaria
+% forma A primera parte ; B algo distinto ; A vuelve entera
+- Dos partes, **AB**: forma binaria. ^1
+- Si al final regresa la primera, **ABA**: ternaria. ^2
+- La vuelta da sensación de haber llegado a casa.
+## Rondó: el estribillo manda
+% forma A Estribillo ; B Copla 1 ; A Estribillo ; C Copla 2 ; A Estribillo
+- Una parte vuelve siempre: el **estribillo**. ^2
+- Entre vuelta y vuelta, episodios nuevos. ^3
+- **ABACA**. Es la forma de muchas canciones. ^4
+## Un tema que cambia de traje
+% forma A Tema ; A1 con adornos ; A2 en otro ritmo ; A3 más lento
+- Primero, el tema limpio. ^0
+- Después cambia el ritmo, los adornos o el modo. ^2
+- Debajo sigue reconociéndose la misma melodía. ^3
+## Fuga: un tema que se persigue
+% voces 104 4 | organo azul Voz 1: sol4 re5 sib4:1.5 la4:.5 sol4:.5 sib4:.5 la4:.5 sol4:.5 fa#4:.5 la4:.5 re4 sol4:.5 re4:.5 la4:.5 re4:.5 fa5 mi5 re5:2 fa5 mi5 mi5 do#5 sib4:2 | organo rojo Voz 2: _:10 re4 la4 fa4:1.5 mi4:.5 re4:.5 fa4:.5 mi4:.5 re4:.5 do#4:.5 mi4:.5 la3 re4:2 | = m 0-10 azul sujeto & m 10-20 rojo respuesta
+- Una voz sola canta el **sujeto**. ^0
+- Entra otra con lo mismo, a otra altura: la **respuesta**. ^1
+- Lo que hace mientras la primera voz es el **contrasujeto**. ^2
+- Si las entradas se pisan unas a otras, se llama **estrecho**.
+## Forma sonata: el mapa de tonos
+% tabla Sección ; Primer tema ; Segundo tema / Exposición ; tónica ; dominante, o relativo mayor si el tono es menor / Desarrollo ; cambia de tono ; cambia de tono / Reexposición ; tónica ; tónica | fila 1 presenta un conflicto | fila 2 lo revuelve | fila 3 lo resuelve | col 3 aquí está la clave
+- El primer tema suena en casa. El segundo, fuera. ^1
+- En medio, todo viaja. ^2
+- Al volver, **los dos en casa**. ^3
+- Para reconocerla, sigue al segundo tema. ^4
+## Los acordes tiran unos de otros
+% cadencia I IV V I
+- **Tónica** (I): reposo. ^0
+- **Subdominante** (IV): se aleja. ^1
+- **Dominante** (V): tensión, pide volver. ^2
+- Y vuelve. Es la **cadencia auténtica**, V–I: el punto final. ^3
+clasifica: ¿Qué forma? | Vuelve un estribillo: rondó ; Vuelve entera al final: ternaria ABA ; Un tema que cambia de traje: variaciones ; Un tema que se persigue: fuga
 ! Describir sensaciones sin apoyarlas en un parámetro musical.
 > Análisis de partitura y comentario de audición.
 ? ¿Qué cadencia va de V a I? :: La auténtica o perfecta.
-clasifica: ¿Qué forma? | Vuelve un estribillo: rondó ; Vuelve entera al final: ternaria ABA ; Un tema que cambia de traje: variaciones ; Un tema que se persigue: fuga
-| Sección de la sonata | Primer tema | Segundo tema |
-| Exposición | Tónica | Dominante (o relativo mayor, si es menor) |
-| Desarrollo | Modulaciones | Modulaciones |
-| Reexposición | Tónica | Tónica |
-guia: Oyes A B A C A.
-paso: ¿Qué es A? | El estribillo => Vuelve siempre igual o casi. | Una copla => Las coplas son B y C. | La coda => Es un añadido final.
-paso: ¿Qué forma es? | Rondó => Muy usado en últimos movimientos. | Sonata => Tendría desarrollo. | Binaria => Tiene dos partes.
-fin: Busca primero lo que se repite.
-* ¿Qué se compara para hallar la forma? | Repetición, contraste y variación => Son los tres principios de toda forma. | Solo el volumen => No basta. | El número de músicos => No es la forma.
 ? ¿Qué es una coda? :: Una sección final que cierra la obra.
+? ¿Qué esquema de letras tiene un rondó? :: ABACA: un estribillo que vuelve entre episodios distintos.
+? ¿Cuáles son las tres secciones de la forma sonata? :: Exposición, desarrollo y reexposición.
+? ¿Qué es el sujeto de una fuga? :: El tema que presenta una voz sola y que las demás van repitiendo.
+? ¿Qué función armónica tiene el quinto grado? :: Dominante: crea tensión y pide volver a la tónica.
+? En música, ¿qué es un tema con variaciones? :: Una melodía que se repite varias veces, cada vez con un cambio de ritmo, adornos o modo.
+guia: Oyes una melodía, algo nuevo, otra vez la primera, otra cosa nueva y de nuevo la primera.
+ver: forma A 1 ; B 2 ; A 3 ; C 4 ; A 5 ^1
+paso: ¿Cómo se llama la parte que vuelve? | estribillo => Regresa igual o casi igual. | copla => Es lo que cambia cada vez. | coda => Es un añadido final.
+paso: ¿Qué letras escribirías? | A B A C A => Misma letra para lo que suena igual. | A B C D E => Tres de esas partes son la misma. | A A A A A => Hay partes distintas.
+paso: ¿Qué forma es? | rondó => Muy usada en últimos movimientos. | sonata => Tendría una zona de desarrollo. | binaria => Solo tiene dos partes.
+fin: Busca primero lo que se repite.
+* ¿Qué buscas en la primera escucha para hallar la forma? | lo que se repite => De ahí salen las letras. | el volumen máximo => Es dinámica. | el número de músicos => Es plantilla.
+* Suena una melodía sencilla. Luego la misma con más notas. Luego la misma, triste. ¿Qué forma es? | variaciones => Cambia el traje, no la persona. | rondó => Habría episodios distintos. | fuga => Las voces entrarían una tras otra.
+ver: forma A ; A1 ; A2 ^1
+* ¿En qué sección suenan los dos temas en la tónica? | reexposición => Los dos, ya en casa. | exposición => El segundo suena fuera. | desarrollo => Todo cambia de tono.
 
 # parametros | Melodía, ritmo, textura y armonía | Análisis
 idea: Cuatro preguntas: qué canta, cómo late, cuántas voces hay y qué tensión llevan debajo.
-## Melodía y ritmo
-Por **grados conjuntos** (notas vecinas) o por **saltos**. Ámbito, dirección, frases de pregunta y respuesta. Compás binario, ternario o cuaternario; **anacrusa** (empieza antes del primer tiempo), **síncopa**, **hemiolia**.
-## Textura
+## Melodía: pasos o saltos
+% pauta 112 violin sol 4/4 mi4 mi4 fa4 sol4 / sol4 fa4 mi4 re4 / do4 do4 re4 mi4 / mi4:1.5 re4:.5 re4:2 | m 1-15 azul de una nota a su vecina | i 9 4 verde ámbito: una quinta :: Himno a la alegría, de Beethoven
+- Mira la línea: sube y baja **escalón a escalón**. Va por **grados conjuntos**. ^1
+- Por eso la canta cualquiera.
+- Su **ámbito**, de la nota más grave a la más aguda, es de solo cinco notas. ^2
+## Cuando salta
+% pauta 100 trompeta sol 4/4 do4 mi4 sol4 do5 / sol4 mi4 do4:2 | m 1-4 rojo notas separadas | m 5-7 naranja y de vuelta
+- Aquí no hay vecinas: va por **saltos**. ^1
+- Suena a llamada, a fanfarria. ^2
+- Al comentar, di las tres cosas: cómo se mueve, hacia dónde va y qué ámbito tiene.
+## Pregunta y respuesta
+% voces 112 4 | violin azul La melodía: mi4 mi4 fa4 sol4 sol4 fa4 mi4 re4 do4 do4 re4 mi4 mi4:1.5 re4:.5 re4:2 mi4 mi4 fa4 sol4 sol4 fa4 mi4 re4 do4 do4 re4 mi4 re4:1.5 do4:.5 do4:2 | = m 0-16 ambar acaba en re: abierta | = m 16-32 verde acaba en do: cerrada
+- La primera frase se queda en el aire. ^1
+- La segunda empieza igual y **cierra**. ^2
+- Las llaman **antecedente** y **consecuente**.
+## Compás: cada cuánto cae el golpe
+% pulso 2 4 | 0-1 1-1 2-1 3-1 4-1 5-1 6-1 7-1 azul binario: fuerte, débil
+- Un golpe fuerte y uno débil: **binario**, como una marcha. ^1
+- Fuerte, débil, débil: **ternario**, como un vals.
+- Cuatro pulsos: **cuaternario**, como casi todo el pop.
+## Un vals, a tres
+% pulso 3 3 | 0-1 1-1 2-1 3-1 4-1 5-1 6-1 7-1 8-1 rojo ternario: uno, dos, tres
+- Cuenta en voz alta: **uno**, dos, tres. ^1
+- El número grande es el que pesa.
+## Empezar antes: la anacrusa
+% pulso 4 2 ante 1 | -1-1 0-1 1-1 2-1 3-2 5-1 6-2 ambar la primera nota cae antes del uno
+- La melodía arranca **antes** del primer tiempo fuerte. ^1
+- Es como coger impulso. Piensa en cómo empieza *Cumpleaños feliz*.
+## A contrapelo: la síncopa
+% pulso 4 2 | 0-1 1-1 2-1 3-1 4-1 5-1 6-1 7-1 azul el pulso | .5-1 1.5-1 2.5-1 3.5-1 4.5-1 5.5-1 6.5-1 rojo la síncopa
+- El pulso va aquí. ^1
+- La nota entra **entre dos pulsos** y se alarga por encima del fuerte. ^2
+- Es el motor del jazz, la salsa y el funk.
+## Dos contra tres: la hemiolia
+% pulso 3 2 | 0-1 1-1 2-1 3-1 4-1 5-1 azul tres y tres | 0-2 2-2 4-2 rojo dos, dos y dos
+- Seis pulsos se pueden agrupar en tres y tres… ^1
+- …o en dos, dos y dos. Si cambia de golpe, es una **hemiolia**. ^2
+- Suena mucho en el Barroco y en la música española.
+## Textura monofónica
+% voces 132 4 | voz k Una línea: fa4 mi4 fa4 re4 mi4 do4 re4 re4:3
+- Textura es **cuántas líneas hay y cómo se relacionan**.
+- Aquí, una sola. ^0
+## Textura homofónica
+% voces 104 4 | voz azul Soprano: si4 si4 do5 re5 re5 do5 si4 la4 sol4 sol4 la4 si4 si4:1.5 la4:.5 la4:2 | voz ambar Contralto: re4 re4 fa#4 sol4 sol4 fa#4 re4 re4 re4 re4 fa#4 sol4 sol4:1.5 fa#4:.5 fa#4:2 | voz verde Tenor: si3 si3 la3 si3 si3 la3 si3 la3 si3 si3 la3 re4 re4:1.5 re4:.5 re4:2 & voz rojo Bajo: sol3 sol3 re3 sol3 sol3 re3 sol3 fa#3 sol3 sol2 re3 sol3 sol3:1.5 re3:.5 re3:2
+- Varias voces… ^1
+- …que cambian de nota **a la vez**, en bloque. ^2
+- Mira las barras: están alineadas. Es la del coral y el himno.
+## Textura contrapuntística
+% voces 120 4 | flauta azul Voz 1: do5 re5 mi5 do5 do5 re5 mi5 do5 mi5 fa5 sol5:2 mi5 fa5 sol5:2 | oboe rojo Voz 2: _:8 do4 re4 mi4 do4 do4 re4 mi4 do4 | = m 8-16 lila melodías distintas a la vez
+- Una voz empieza. ^0
+- Otra entra a mitad de camino y va **por su cuenta**. ^1
+- Las barras ya no están alineadas: es **contrapunto**. ^2
+## Melodía acompañada
+% voces 118 4 | piano azul Melodía: do5:2 mi5 sol5 si4:1.5 do5:.25 re5:.25 do5:2 | piano ambar Acompañamiento: do4:.5 sol4:.5 mi4:.5 sol4:.5 do4:.5 sol4:.5 mi4:.5 sol4:.5 re4:.5 sol4:.5 fa4:.5 sol4:.5 do4:.5 sol4:.5 mi4:.5 sol4:.5
+- Una línea manda. ^0
+- La otra solo la sostiene. ^1
+- Es la más habitual desde el Clasicismo hasta las canciones de hoy.
 parejas: Texturas | Monofónica = una sola línea ; Homofónica = varias voces con el mismo ritmo ; Contrapuntística = melodías independientes a la vez ; Melodía acompañada = una manda y el resto sostiene
-## Armonía
-| Grado | Función | Sensación |
-| I | Tónica | Reposo |
-| IV, II | Subdominante | Se aleja |
-| V, VII | Dominante | Tensión que pide volver |
+## Punto final
+% cadencia V I :: Auténtica
+- De dominante a tónica: **cadencia auténtica**. ^1
+- Suena a punto y aparte.
+- De IV a I es la **plagal**, la del «amén».
+## Coma
+% cadencia I IV V :: Semicadencia
+- La frase se para en la dominante. ^2
+- Es una **semicadencia**: notas que falta algo.
+## Puntos suspensivos
+% cadencia V VI :: Rota
+- La dominante promete la casa… ^0
+- …y te lleva a la del vecino. Es la **cadencia rota**. ^1
 clasifica: Cadencias | Conclusivas: V–I, IV–I ; Suspensivas: reposo en V, V–VI
-**Modular** es cambiar de tonalidad. Pista: alteraciones nuevas que se mantienen.
-guia: Una frase acaba en acorde de sol mayor, en una pieza en do mayor.
-paso: ¿Qué grado es sol? | V, dominante => Do, re, mi, fa, **sol**. | I, tónica => Es do. | IV, subdominante => Es fa.
-paso: ¿Qué cadencia es? | Semicadencia => Queda abierta, como una coma. | Auténtica => Acabaría en do. | Rota => Iría de V a VI.
-fin: La armonía puntúa la música: comas, puntos y puntos suspensivos.
-* ¿Qué es una síncopa? | Una nota que empieza en parte débil y se alarga sobre la fuerte => Da la sensación de ir a contrapelo. | Un silencio => Eso puede ser un contratiempo. | Un adorno => Es rítmica.
+## Modular: cambiar de casa
+% pauta 108 piano sol 4/4 do4 mi4 sol4 mi4 / fa4 re4 do4:2 / re4 fa#4 la4 fa#4 / sol4 fa#4 sol4:2 | m 1-7 verde do mayor | c 9 rojo un fa sostenido | m 8-14 azul sol mayor
+- Empieza y se siente en do. ^1
+- Aparece una alteración nueva… ^2
+- …y se queda. La casa ahora es sol: ha **modulado**. ^3
+## Tonos hermanos
+% teclado n do4 mi4 azul do mayor: la casa es do | ! n la3 do4 lila la menor: la casa es la
+- **Do mayor** y **la menor** usan las mismas teclas y la misma armadura. ^1
+- El menor está una tercera menor por debajo del mayor. Son **relativos**.
+- Para distinguirlos, mira la **última nota**.
 ! Mirar solo la armadura para decidir el tono: mira también la nota final y las alteraciones.
 > Análisis de una partitura breve: tonalidad, cadencias, textura y forma.
-? ¿Qué tonalidades comparten armadura? :: Un tono mayor y su relativo menor, una tercera menor por debajo: do mayor y la menor.
+? ¿Qué relación hay entre do mayor y la menor? :: Comparten armadura: la menor es el relativo menor de do mayor.
 ? ¿Qué es el ámbito de una melodía? :: La distancia entre su nota más grave y la más aguda.
+? ¿Qué es una anacrusa? :: Las notas que suenan antes del primer tiempo fuerte.
+? ¿Qué es la textura homofónica? :: Varias voces que se mueven a la vez, con el mismo ritmo.
+? ¿Qué es una semicadencia? :: Un final de frase que se detiene en la dominante y queda abierto.
+? ¿Qué es modular, en música? :: Cambiar de tonalidad dentro de una obra.
+? ¿Qué cadencia va del cuarto grado al primero? :: La plagal, la del «amén».
+? ¿Qué es una hemiolia? :: Agrupar seis pulsos en tres grupos de dos, en vez de en dos grupos de tres.
+guia: Una pieza está en do mayor y la primera frase se detiene en el acorde de sol mayor.
+ver: cadencia I IV V ^0
+paso num: Cuenta desde do: do, re, mi, fa, sol. ¿Qué número de grado es sol? | 5 | => Es el quinto: V.
+paso: ¿Qué función tiene ese grado? | dominante => Es la tensión que pide volver. | tónica => Es el primero, do. | subdominante => Es el cuarto, fa.
+paso: La frase se queda ahí. ¿Cómo se llama ese final? | semicadencia => Queda abierta, como una coma. | cadencia auténtica => Acabaría en do. | cadencia rota => Iría de V a VI.
+fin: La armonía puntúa la música: comas, puntos y puntos suspensivos.
+* ¿Qué es una síncopa? | una nota que entra entre dos pulsos y tapa el fuerte => Da sensación de ir a contrapelo. | una nota que se repite muchas veces seguidas => Eso es una repetición. | una nota que suena más aguda que las demás => Eso es altura, no ritmo.
+ver: pulso 4 2 | 0-1 1-1 2-1 3-1 4-1 5-1 6-1 7-1 azul el pulso | .5-1 1.5-1 2.5-1 3.5-1 rojo ¿? ^2
+* Cuatro voces cambian de nota exactamente a la vez. ¿Qué textura es? | homofónica => Se mueven en bloque. | monofónica => Habría una sola línea. | contrapuntística => Cada una iría por su lado.
+ver: voces 104 4 | voz azul Voz 1: si4 si4 do5 re5 re5 do5 si4 la4 | voz ambar Voz 2: re4 re4 fa#4 sol4 sol4 fa#4 re4 re4 | voz verde Voz 3: si3 si3 la3 si3 si3 la3 si3 la3 & voz rojo Voz 4: sol3 sol3 re3 sol3 sol3 re3 sol3 fa#3 ^2
+* Una partitura no tiene alteraciones y termina en la, con un sol sostenido antes. ¿Qué tono propones? | la menor => La nota final y el sol sostenido lo dicen. | do mayor => Acabaría en do. | sol mayor => Llevaría fa sostenido.
+* ¿Cada cuántos pulsos cae el golpe fuerte en un vals? | cada tres => Uno, dos, tres. | cada dos => Es una marcha. | cada cuatro => Es el compás del pop.
+ver: pulso 3 2 ^0
 
 # generos-musicales | Géneros, instrumentos y épocas | Géneros
 idea: El género dice para qué se escribió; el instrumento, cuándo pudo sonar.
-## Géneros
-| Vocal | Instrumental | Escénico |
-| Motete, lied, cantata, canción | Sinfonía, concierto, cuarteto, sonata | Ópera, zarzuela, ballet, musical |
-## Los instrumentos cambian
-orden: ¿Cuándo aparecen? | Vihuela y laúd > Clave y viola da gamba > Piano: hacia 1700 > Saxofón: hacia 1840 > Sintetizador: siglo XX
-clasifica: Familias de instrumentos | Cuerda: violín, arpa, piano ; Viento: oboe, trompa, órgano ; Percusión: timbales, xilófono ; Electrónicos: theremín, sintetizador
+## Tres grandes cajones
+% arbol Géneros musicales > Vocal: motete, lied, cantata ; Instrumental: sinfonía, concierto, sonata ; Escénico: ópera, zarzuela, ballet
+- ¿Se canta? **Vocal**. ^1
+- ¿Solo instrumentos? **Instrumental**. ^2
+- ¿Se actúa o se baila? **Escénico**. ^3
+## ¿Cuánta gente toca?
+% compara filas: Quiénes ; Movimientos | [user] Sonata: una o dos personas ; tres o cuatro | [users] Cuarteto: cuatro, uno por parte ; cuatro | [star] Concierto: solista y orquesta ; casi siempre tres | [music] Sinfonía: toda la orquesta ; casi siempre cuatro
+- Cuenta a la gente y ya tienes el género. ^1
+- Un solista delante de la orquesta: **concierto**. ^1
+- La **sinfonía** no tiene solista. ^2
+## Un cuarteto: cuatro que conversan
+% voces 84 4 | violin azul Violín 1: sol4:1.5 la4:.5 si4 la4 do5 si4 la4:.5 fa#4:.5 sol4 mi5 re5 do5 si4 la4 si4:.5 sol4:.5 re5:2 | violin ambar Violín 2: re4:2 re4 fa#4 fa#4 re4 re4 re4 sol4 sol4 mi4 re4 fa#4 sol4 fa#4:2 | chelo verde Viola: si3:2 si3 re4 la3 si3 la3 si3 do4 si3 sol3 si3 re4 si3 la3:2 | chelo rojo Violonchelo: sol2:2 sol3 re3 re3 sol3 fa#3 sol3 do3 sol3 do3 sol3 re3 mi3 re3:2 :: Tema del cuarteto Emperador, de Haydn
+- Un violín canta. ^0
+- Se suman otro violín, la viola y el violonchelo. ^3
+- Goethe lo comparó con cuatro personas razonables que conversan.
+- Es música de **cámara**: cabe en una habitación.
+## Ópera, zarzuela, musical
+% compara filas: ¿Se habla? ; De dónde ; Ejemplo | [drama] Ópera: casi todo se canta ; Italia, hacia 1600 ; La traviata | [guitar] Zarzuela: alterna canto y diálogo ; España, siglo XVII ; La verbena de la Paloma | [star] Musical: canto, diálogo y baile ; Estados Unidos y Londres, siglo XX ; West Side Story
+- La **ópera** se canta de principio a fin. ^1
+- La **zarzuela** alterna canto y diálogo hablado. ^2
+- El **musical** añade el baile como tercera pata. ^3
+## Cuatro familias en el escenario
+% orquesta cuerda | madera | metal | percusion
+- **Cuerda**, delante: son la mayoría. ^0
+- **Viento madera**: flauta, oboe, clarinete, fagot. ^1
+- **Viento metal**: trompa, trompeta, trombón, tuba. ^2
+- **Percusión**, al fondo. ^3
+## El timbre: la huella de cada uno
+% timbre flauta casi un solo sonido: suave y redondo ; clarinete le faltan unos sí y otros no: hueco ; oboe muchos armónicos: nasal ; violin muchos y ordenados: brillante
+- Todos tocan la **misma nota**. ^0
+- Cambia la mezcla de **armónicos**, los sonidos que van dentro. ^1
+- Tu oído lee esa mezcla y dice «oboe». Pulsa «Escuchar» en cada paso. ^3
+## Cuándo pudo sonar
+% tiempo 1500 [guitar] vihuela y laúd ; 1600 [music] clave y viola da gamba ; 1700 [piano] primeros pianos, de Cristofori ; 1840 [music-2] saxofón, de Adolphe Sax ; 1920 [radio] theremín ; 1964 [sliders-horizontal] sintetizador Moog
+- Si oyes un **saxofón**, la obra no puede ser de 1800. ^3
+- El instrumento pone un límite: antes de esa fecha, imposible.
+- Las primeras fechas son aproximadas.
+orden: ¿Cuándo aparecen? | Vihuela y laúd > Piano: hacia 1700 > Saxofón: hacia 1840 > Sintetizador: siglo XX
+clasifica: Familias de instrumentos | Cuerda: violín, arpa, guitarra ; Viento: oboe, trompa, órgano ; Percusión: timbales, xilófono ; Electrónicos: theremín, sintetizador
 ## Música que cuida
-La **musicoterapia** usa la música con objetivos de salud: memoria, movimiento, ansiedad. La dirige una persona formada para ello.
-guia: Suena un cuarteto: ¿qué instrumentos esperas?
-paso: Si es de cuerda… | Dos violines, viola y violonchelo => La formación más cultivada desde Haydn. | Violín, viola, chelo y contrabajo => No es lo habitual. | Cuatro violines => Tampoco.
-paso: ¿Cómo se reparte la música? | Una conversación entre iguales => Goethe lo comparó con cuatro personas razonables charlando. | Un solista y tres acompañantes => En los buenos, todas las voces hablan. | Todos a la vez lo mismo => Sería unísono.
-fin: Reconocer la plantilla ya te da el género.
-* El piano es de cuerda o de percusión según… | el criterio: suena una cuerda, pero la golpea un martillo => Se le llama cordófono percutido. | su color => No. | quien lo toca => No.
+% red [heart-pulse] Musicoterapia | [brain] Memoria => canciones de su juventud ; [footprints] Movimiento => el ritmo ayuda a caminar ; [smile] Ansiedad => respirar con la música ; [user-check] Quién => una persona formada para ello
+- La **musicoterapia** usa la música con un objetivo de salud. ^4
+- No es poner música relajante: hay un plan y alguien que lo dirige.
 ! Llamar «sinfonía» a cualquier obra para orquesta.
 > Audición: plantilla, género y época con argumentos.
 ? ¿Qué es una sinfonía? :: Una obra para orquesta, normalmente en cuatro movimientos.
 ? ¿Qué es la musicoterapia? :: El uso profesional de la música para mejorar la salud y el bienestar.
+? ¿Qué instrumentos forman un cuarteto de cuerda? :: Dos violines, una viola y un violonchelo.
+? ¿Qué diferencia un concierto de una sinfonía? :: El concierto enfrenta a un solista con la orquesta; la sinfonía no tiene solista.
+? ¿Qué distingue la zarzuela de la ópera? :: La zarzuela alterna canto y diálogo hablado.
+? ¿Qué es la música de cámara? :: La que toca un grupo pequeño, con un instrumento por parte.
+? ¿Qué es el timbre de un instrumento? :: Lo que permite distinguirlo de otro que toca la misma nota. Depende de sus armónicos.
+? ¿Hacia qué año aparece el saxofón? :: Hacia 1840. Lo inventó Adolphe Sax.
+guia: Suenan cuatro instrumentos de cuerda. Se pasan la melodía de unos a otros.
+ver: voces 84 4 | violin azul 1: sol4:1.5 la4:.5 si4 la4 do5 si4 la4:.5 fa#4:.5 sol4 mi5 re5 do5 si4 la4 si4:.5 sol4:.5 re5:2 | violin ambar 2: re4:2 re4 fa#4 fa#4 re4 re4 re4 sol4 sol4 mi4 re4 fa#4 sol4 fa#4:2 | chelo verde 3: si3:2 si3 re4 la3 si3 la3 si3 do4 si3 sol3 si3 re4 si3 la3:2 & chelo rojo 4: sol2:2 sol3 re3 re3 sol3 fa#3 sol3 do3 sol3 do3 sol3 re3 mi3 re3:2 ^0
+paso: ¿Qué plantilla esperas? | dos violines, viola y violonchelo => Es la formación clásica desde Haydn. | cuatro violines iguales => Faltaría la zona grave. | violín, arpa, piano y guitarra => No es un cuarteto de cuerda.
+paso: ¿Cómo se reparte la música? | como una conversación => Todas las voces hablan. | como un discurso => Mandaría un solo instrumento. | como un eco => Repetirían sin más.
+paso: ¿En qué cajón entra? | música de cámara => Un instrumento por parte. | música sinfónica => Sería para orquesta. | música escénica => Se representaría.
+fin: Reconocer la plantilla ya te da el género.
+* Un piano toca frente a una orquesta que le responde. ¿Qué género es? | concierto => Hay un solista. | sinfonía => No lo tendría. | cuarteto => Serían cuatro.
+* Oyes un saxofón en una obra para orquesta. ¿Qué época descartas? | el Barroco => El saxofón se inventó hacia 1840. | el siglo XX => Es donde más se usa. | la actualidad => Se sigue tocando.
+ver: tiempo 1600 [sun] Barroco ; 1750 [music] Clasicismo ; 1840 [music-2] saxofón ; 1950 [disc] jazz y pop ^0
+* Un violín y una flauta tocan la misma nota y suenan distinto. ¿Qué cambia? | el timbre => Cambia la mezcla de armónicos. | la altura => Es la misma nota. | la duración => Pueden durar igual.
+ver: timbre flauta ; violin ^0
+* Un escenario: cantan un número y después hablan en castellano. ¿Qué género propones? | zarzuela => Alterna canto y diálogo. | oratorio => No se actúa. | sinfonía => No tiene texto ni escena.
 
 # comentario-musical | Comentar y criticar una obra | Comentario
 idea: Una audición se comenta en tres pasadas: qué suena, cómo está hecho y por qué suena así.
 ## El guion
-flujo: datos: título, autor, género > sonido: timbre, textura, dinámica > construcción: melodía, ritmo, armonía, forma > contexto: época, función, encargo > valoración argumentada
-| En lugar de… | Escribe… |
-| «Es bonita» | «La melodía por grados conjuntos y el tempo lento dan calma» |
-| «Es rara» | «Evita la tónica y no resuelve las disonancias» |
-| «Es triste» | «El modo menor y el registro grave oscurecen el tema» |
+% cadena [file-text] Datos => título, autoría, género > [ear] Sonido => timbre, textura, dinámica > [blocks] Construcción => melodía, ritmo, forma > [landmark] Contexto => época, función, encargo > [message-square] Valoración => con argumentos
+- Primero, qué es. ^0
+- Después, qué suena y cómo está hecho. ^2
+- Luego, de dónde sale. ^3
+- La opinión, al final y con pruebas. ^4
+## Un caso: oír y anotar
+% voces 112 4 | chelo rojo Violonchelos: mi3 mi3 fa3 sol3 sol3 fa3 mi3 re3 do3 do3 re3 mi3 mi3:1.5 re3:.5 re3:2 _:16 | oboe verde Fagot: _:16 do3:2 si2:2 do3 sol3 do3 sol2 do3:2 sol3:2 sol2:2 sol2:2 & violin azul Violas: _:16 mi4 mi4 fa4 sol4 sol4 fa4 mi4 re4 do4 do4 re4 mi4 re4:1.5 do4:.5 do4:2 | = m 0-16 rojo una línea sola, grave & m 16-32 azul se suma gente :: Al modo de la Novena de Beethoven
+- Suena una línea sola, en el grave y flojito. ^0
+- La repiten otros y se añade una voz por debajo. ^1
+- Ya tienes la frase: **la textura pasa de monofónica a varias voces y la dinámica crece**. ^2
+- Has dicho dos parámetros y cómo cambian. Eso es comentar.
+## De la impresión al argumento
+% tabla En lugar de… ; Escribe… / Es bonita ; La melodía por grados conjuntos y el tempo lento dan calma / Es rara ; Evita la tónica y no resuelve las disonancias / Es triste ; El modo menor y el registro grave oscurecen el tema | fila 1 | fila 2 | fila 3
+- La impresión vale, pero **necesita una causa**. ^1
+- La causa siempre es un parámetro: melodía, armonía, registro. ^3
+## Se oye o se interpreta
+% compara filas: Ejemplo ; ¿Se puede discutir? | [ear] Dato: entra el oboe, hay un crescendo ; no, está ahí | [message-circle] Interpretación: transmite angustia ; sí, por eso se justifica
+- Un **dato** lo oye cualquiera. ^1
+- Una **interpretación** depende de quién escucha. ^2
 clasifica: ¿Hecho u opinión? | Dato que se oye: compás ternario, entra el oboe, crescendo ; Interpretación: transmite angustia, recuerda a un baile
-guia: Tienes 90 segundos de audición y suena dos veces.
-paso: En la primera, ¿a qué atiendes? | A lo general: plantilla, carácter, secciones => Haz un esquema con letras. | A cada nota => Te pierdes. | A la fecha exacta => No se oye.
-paso: ¿Y en la segunda? | A los detalles que confirman la época => Textura, cadencias, instrumentos. | A lo mismo => Desperdicias la escucha. | A escribir la opinión => Escribe después.
-fin: De lo grande a lo pequeño, y siempre con pruebas.
-* Quieres usar una canción en tu vídeo. ¿Qué necesitas? | Permiso o una licencia que lo permita => El autor y el productor tienen derechos. | Citar al autor y ya está => Citar no da permiso. | Que dure menos de 30 segundos => Es un mito.
-! Dedicar medio comentario a la vida del autor.
+## ¿Puedo usar esta canción?
+% cadena [music] La obra => derechos de quien compone y escribe la letra > [disc] La grabación => derechos de quien toca y de quien produce > [key] Permiso => o una licencia que lo dé por adelantado
+- Hay dos cosas con dueño: la **obra** y la **grabación**. ^1
+- Una sinfonía de Beethoven es libre. El disco de una orquesta de hoy, no.
+- Para usarla: permiso, o licencia **Creative Commons**. ^2
+## Cuándo queda libre
+% cadena [feather] Muere el autor > [hourglass] Setenta años después => plazo general en España > [unlock] Dominio público => se puede usar sin pedir permiso
+- El plazo general es de **setenta años** desde la muerte. ^1
+- Para quien murió antes del 7 de diciembre de 1987, son **ochenta**.
+- Todas las músicas que suenan en estos temas están ya libres. ^2
+## Repartir el tiempo
+% barras % | Escuchar y anotar 25 ; Ordenar el esquema 15 ; *Escribir 50 ; Repasar 10
+- El reparto es orientativo.
+- Lo que más se olvida: **ordenar antes de escribir**. ^1
+! Dedicar medio comentario a la vida de quien compuso la obra.
 > Comentario escrito de una audición o crítica de un concierto.
-? ¿Cuánto duran los derechos de autor en España? :: Setenta años desde la muerte del autor, con una excepción: ochenta para quienes murieron antes del 7 de diciembre de 1987.
+? En España, ¿cuántos años duran los derechos de autor tras la muerte del autor? :: Setenta, y ochenta si murió antes del 7 de diciembre de 1987.
 ? ¿Qué es una licencia Creative Commons? :: Un permiso que da el autor por adelantado, con condiciones.
+? ¿En qué orden se comenta una audición? :: Datos, sonido, construcción, contexto y valoración.
+? En una audición, ¿qué diferencia un dato de una interpretación? :: El dato lo oye cualquiera; la interpretación hay que justificarla.
+? ¿Por qué no se puede usar libremente un disco reciente de una sinfonía de Beethoven? :: La obra es libre, pero la grabación tiene derechos de quienes la tocan y la producen.
+? ¿Qué es la dinámica en música? :: La intensidad: de *pianissimo* a *fortissimo*, y sus cambios.
+guia: Te ponen una audición de noventa segundos dos veces y después tienes que escribir.
+ver: cadena [ear] Primera escucha => ¿? > [search] Segunda escucha => ¿? > [pencil] Escribir => ¿? ^0
+paso: ¿A qué atiendes en la primera? | a la plantilla y las secciones => Un esquema con letras. | a cada nota de la melodía => Te pierdes el conjunto. | a la fecha exacta de estreno => No se oye.
+paso: ¿Y en la segunda? | a los detalles que confirman la época => Textura, cadencias, instrumentos. | a las mismas cosas que en la primera => Desperdicias la escucha. | a redactar ya la opinión final => Escribe después.
+paso: ¿Con qué empiezas a escribir? | con lo que suena => Género, plantilla y carácter. | con la biografía => Va en el contexto y es breve. | con tu nota => La valoración cierra.
+fin: De lo grande a lo pequeño, y siempre con pruebas.
+* ¿Qué frase es un argumento musical? | el registro grave y el modo menor la oscurecen => Da la causa. | es una canción muy triste y muy bonita => Es una impresión. | me recuerda a un verano en la playa => Es un recuerdo tuyo.
+* Quieres poner una canción actual en tu vídeo. ¿Qué necesitas? | permiso o una licencia => La obra y la grabación tienen dueño. | citar a quien la canta => Citar no da permiso. | usar menos de treinta segundos => Es un mito.
+* «Entra un oboe y el volumen crece». ¿Qué es esa frase? | un dato => Cualquiera lo oye. | una interpretación => No hay opinión. | una valoración => No juzga la obra.
 `);
 
 TEMARIO_DE('diseno', String.raw`
@@ -2490,74 +2931,198 @@ fin: Vistas justas, escala clara y cotas útiles.
 TEMARIO_DE('coro', String.raw`
 # voz | Cómo funciona la voz y cómo se cuida | Técnica vocal
 idea: Se canta con todo el cuerpo: el aire sostiene, las cuerdas suenan y las cavidades amplifican.
-## Técnica
-Respiración **costodiafragmática**, apoyo, emisión, resonancia, afinación y articulación. Higiene vocal: calentar, hidratarse y no forzar.
-## Voces
-| | Aguda | Media | Grave |
-| Femeninas | Soprano | Mezzosoprano | Contralto |
-| Masculinas | Tenor | Barítono | Bajo |
-## Interpretar
-Lectura de la partitura, fraseo según el texto, dinámica, empaste y atención a la dirección.
+## El recorrido del aire
+% fonador aire | sube | cuerdas | resuena | articula
+- El **diafragma** baja y el aire entra. ^0
+- Al soltarlo, sube por la tráquea. ^1
+- Las **cuerdas vocales** se juntan y vibran: ahí nace el sonido. ^2
+- Garganta, boca y nariz lo **amplifican**, como la caja de una guitarra. ^3
+- Lengua y labios le dan forma: palabras. ^4
+orden: Del aire a la palabra | El diafragma baja y entra aire > El aire sube por la tráquea > Las cuerdas vocales vibran > El sonido resuena > Lengua y labios articulan
+## Respirar abajo, no arriba
+% fonador aire | hombros
+- Bien: se ensancha el **abdomen** y las costillas. Es la respiración **costodiafragmática**. ^0
+- Mal: suben los **hombros**. Entra poco aire y se tensa el cuello. ^1
+- Pruébalo: una mano en el pecho y otra en la tripa. Debe moverse la de abajo.
+## Apoyo e impostación
+% compara filas: Qué es ; Para qué | [wind] Apoyo: soltar el aire poco a poco ; que la frase no se caiga | [volume-2] Impostación: colocar la voz en los resonadores ; que suene con cuerpo y sin esfuerzo
+- **Apoyo**: el aire sale controlado, no de golpe. ^2
+- **Impostación**: no es fingir otra voz, es aprovechar tus cavidades. ^2
+## Las seis voces
+% teclado r do4 do6 rosa Soprano | r la3 la5 naranja Mezzosoprano | r fa3 fa5 rojo Contralto | r do3 do5 azul Tenor | r sol2 sol4 verde Barítono | r mi2 mi4 lila Bajo
+- De agudo a grave: **soprano**, **mezzosoprano**, **contralto**. ^2
+- **Tenor**, **barítono**, **bajo**. ^5
+- Los límites son aproximados: cada garganta es distinta. ^5
+- La **tesitura** es la zona donde cantas cómodo. La **extensión**, todo lo que alcanzas.
+## Calentar en seis minutos
+% cadena [person-standing] Cuello y hombros => soltar > [wind] Respirar => abajo y lento > [audio-lines] Labios que vibran => brrr > [music] Notas cómodas => vocales > [trending-up] Subir y bajar => medio tono cada vez > [users] Un canon sencillo
+- De lo suave a lo exigente, como en el gimnasio. ^3
+- Nunca se empieza por los agudos. ^4
+orden: Un calentamiento | Estirar cuello y hombros > Respirar con la espalda baja > Labios que vibran > Vocalizar en notas cómodas > Subir y bajar poco a poco > Un canon sencillo
+## Vocalizar: cinco notas
+% pauta 120 voz sol 4/4 do4:.5 re4:.5 mi4:.5 fa4:.5 sol4 _ / fa4:.5 mi4:.5 re4:.5 do4:.5 do4 _ / do#4:.5 re#4:.5 fa4:.5 fa#4:.5 sol#4 _ | m 1-5 azul sube cinco notas | m 7-11 verde y baja | m 13-17 ambar igual, medio tono más arriba
+- Cinco notas arriba. ^1
+- Cinco abajo. ^2
+- Y se repite un poco más agudo, sin forzar. ^3
+## Lo que la cuida y lo que la rompe
+% balanza [heart] Cuida: agua ; dormir ; calentar | [x] Daña: gritar ; tabaco ; carraspear
+- Las cuerdas son dos pliegues que chocan cientos de veces por segundo. Necesitan estar húmedas. ^3
+- Si hay ronquera más de dos semanas, consulta médica. ^6
+clasifica: ¿Le va bien a la voz? | La cuida: agua, dormir, calentar ; La daña: gritar, tabaco, carraspear
 ! Respirar subiendo los hombros.
 > Análisis de una partitura coral y criterios de interpretación.
-? ¿Qué es el empaste? :: Que las voces suenen como una sola, sin que destaque ninguna.
-flujo: el diafragma baja y entra aire > el aire sube por la tráquea > las cuerdas vocales vibran > el sonido resuena en faringe, boca y nariz > lengua y labios articulan
-orden: Un calentamiento | Estirar cuello y hombros > Respirar con la espalda baja > Labios que vibran > Vocalizar en notas cómodas > Subir y bajar poco a poco > Un canon sencillo
-clasifica: ¿Le va bien a la voz? | La cuida: agua, dormir, calentar ; La daña: gritar, tabaco, carraspear
-guia: En el ensayo, una compañera sube los hombros al respirar y se queda sin aire a mitad de frase.
-paso: ¿Qué está pasando? | Respira solo con la parte alta del pecho => Entra poco aire y se tensa el cuello. | Canta demasiado grave => No es la causa. | La canción es fea => No.
-paso: ¿Qué le propones? | Tumbarse con una mano en el abdomen y notar cómo sube => Así se aprende la respiración baja. | Coger más aire de golpe => Más tensión. | Cantar más fuerte => Gasta antes el aire.
-paso: ¿Y si la frase es larguísima? | Respiración escalonada: cada voz respira en un momento distinto => El público no lo nota. | Cortar la frase todos a la vez => Rompe el fraseo. | No respirar => No.
-fin: Aire abajo, hombros quietos y equipo.
-* ¿Qué es la impostación? | Colocar la voz para que suene con cuerpo y sin esfuerzo => Aprovecha los resonadores. | Fingir otra voz => No es imitar. | Gritar afinado => Daña.
-? ¿Qué es la tesitura? :: Las notas en las que una voz canta cómoda; el ámbito o extensión son todas las que alcanza.
+? ¿Qué es el empaste de un coro? :: Que las voces suenen como una sola, sin que destaque ninguna.
+? ¿Qué es la tesitura de una voz? :: La zona de notas en la que canta cómoda.
+? ¿Dónde nace el sonido de la voz? :: En las cuerdas vocales, dentro de la laringe, al vibrar con el aire.
+? ¿Qué es la respiración costodiafragmática? :: La que baja el diafragma y ensancha costillas y abdomen, sin subir los hombros.
+? ¿Cuáles son las tres voces femeninas, de aguda a grave? :: Soprano, mezzosoprano y contralto.
+? ¿Cuáles son las tres voces masculinas, de aguda a grave? :: Tenor, barítono y bajo.
+? ¿Qué es la impostación de la voz? :: Colocarla para que use los resonadores y suene con cuerpo y sin esfuerzo.
+guia: En el ensayo, una compañera se queda sin aire a mitad de frase. Mira cómo respira.
+ver: fonador hombros | aire | sube | cuerdas ^0
+paso: ¿Qué está pasando? | sube los hombros => Entra poco aire y se tensa el cuello. | baja el diafragma => Eso es lo correcto. | articula demasiado => No gasta tanto aire.
+paso: ¿Qué ejercicio le propones? | respirar tumbada, con una mano en la tripa => Así nota cómo se mueve el abdomen. | coger todo el aire posible de golpe => Aumenta la tensión. | cantar la frase más fuerte => Gasta antes el aire.
+paso: Y una vez dentro, ¿cómo sale el aire? | poco a poco => Eso es el apoyo. | todo de golpe => La frase se cae al final. | a trompicones => La línea se rompe.
+fin: Aire abajo, hombros quietos y salida lenta.
+* ¿Qué parte del cuerpo produce el sonido de la voz? | las cuerdas vocales => Vibran al pasar el aire. | el diafragma => Mueve el aire. | la lengua => Da forma a las palabras.
+ver: fonador aire | sube | cuerdas ^1
+* ¿Qué voz canta la parte más grave de un coro mixto? | el bajo => Está por debajo del barítono. | el tenor => Es la masculina aguda. | la contralto => Es la femenina grave.
+* ¿Por qué se empieza a calentar en notas cómodas? | para no forzar en frío => Igual que un músculo. | para cantar más fuerte => El volumen llega después. | para gastar el aire => No se trata de vaciarse.
 
 # cantar-juntos | Afinación, empaste y ensayo | Práctica de conjunto
 idea: Cantar en coro es escuchar más de lo que cantas.
-## Sonar como uno
-**Ataque** y **corte** a la vez, vocales con la misma forma, volumen que deje oír a la voz de al lado.
+## Empezar y acabar a la vez
+% voces 72 4 | voz azul Voz 1: do5:2.5 _:1.5 do5:4 | voz ambar Voz 2: _:.5 sol4:2.75 _:.75 sol4:4 | voz verde Voz 3: _:.25 mi4:1.5 _:2.25 mi4:4 | = m 0-4 rojo cada cual a su aire & m 4-8 verde ataque y corte juntos
+- Tres personas cantan el mismo acorde. ^2
+- Primero cada una entra y corta cuando quiere: suena sucio. ^3
+- Después, **ataque** y **corte** a la vez. Pulsa y compara. ^3
+## La misma vocal
+% compara filas: Boca ; Resultado | [frown] Cada cual su «a»: unas abiertas, otras cerradas ; suena desafinado | [smile] La misma «a»: todas con la misma forma ; suena una sola voz
+- El sonido dura en la **vocal**. La consonante es un instante.
+- Si cada boca hace una forma distinta, el acorde no encaja, aunque las notas estén bien. ^2
+- Eso es el **empaste**.
+## Las manos de quien dirige
+% cadena [hand] Mano arriba y respira => preparar la entrada > [circle] Cerrar el círculo => cortar > [arrow-down] Palma hacia abajo => más suave > [arrow-up] Palma que sube => crecer
+- El gesto va **antes** que el sonido: avisa. ^0
+- Quien dirige respira con el coro. Si respiras a la vez, entras a la vez.
 parejas: Gestos de quien dirige | Levantar la mano y respirar = preparar la entrada ; Cerrar el círculo con los dedos = cortar ; Palma hacia abajo = más suave ; Palma que sube = crecer
-## Afinar
-Se piensa el **intervalo** antes de cantarlo. La tercera mayor, alta; la nota repetida tiende a bajar. Si el coro se cae, casi siempre falta aire o energía en las vocales.
-| Intervalo | Truco |
-| Tercera mayor | Principio de un arpegio mayor |
-| Cuarta justa | Comienzo de un himno |
-| Quinta justa | Primera y quinta nota de la escala |
-| Octava | La misma nota, arriba |
+## Dibujar el compás
+% dib 100 56 | T 12 7 a dos & T 42 7 a tres & T 80 7 a cuatro | flecha 9 15 9 44 rojo 1 & flecha 15 44 15 15 azul 2 | flecha 38 15 38 44 rojo 1 & flecha 40 44 52 35 ambar 2 & flecha 51 31 41 15 azul 3 | flecha 82 15 82 44 rojo 1 & flecha 80 44 68 37 ambar 2 & flecha 69 32 96 32 verde 3 & flecha 95 28 85 15 azul 4
+- El **uno** siempre cae: hacia abajo. ^1
+- A tres: abajo, fuera, arriba. ^2
+- A cuatro: abajo, dentro, fuera, arriba. ^3
+- El último siempre sube, para poder volver a caer.
+## Oír la distancia antes de cantarla
+% teclado n do4 mi4 verde Tercera mayor | ! n do4 fa4 ambar Cuarta justa | ! n do4 sol4 azul Quinta justa | ! n do4 do5 rojo Octava
+- Un **intervalo** es la distancia entre dos notas. ^0
+- Tercera mayor: cuatro teclas más allá, contando las negras. ^0
+- Cuarta, quinta, octava: cada una tiene su color. ^3
+- Escúchala por dentro **antes** de abrir la boca.
+## Por qué el coro se cae
+% cadena [wind] Falta aire > [trending-down] La vocal pierde energía > [arrow-down] La nota baja un poco > [users] Todo el coro la sigue
+- Nadie desafina de golpe: se baja **un poquito cada frase**. ^2
+- Peligro especial en las notas repetidas.
+- Remedio: aire abajo y vocales vivas.
+## Un canon para afinar el oído
+% voces 120 4 | voz azul Grupo 1: do4 re4 mi4 do4 do4 re4 mi4 do4 mi4 fa4 sol4:2 mi4 fa4 sol4:2 | voz rojo Grupo 2: _:4 do4 re4 mi4 do4 do4 re4 mi4 do4 mi4 fa4 sol4:2 | voz verde Grupo 3: _:8 do4 re4 mi4 do4 do4 re4 mi4 do4 :: Frère Jacques
+- Un grupo empieza. ^0
+- Otro entra dos compases después, o uno, con **lo mismo**. ^1
+- Y otro. Cantas tu parte mientras oyes las demás. ^2
+- Es el mejor ejercicio para aprender a escuchar.
+## Respirar sin que se note
+% voces 72 4 | voz azul Voz 1: sol4:3 _:.5 sol4:8.5 | voz ambar Voz 2: mi4:6 _:.5 mi4:5.5 | voz verde Voz 3: do4:9 _:.5 do4:2.5 | = m 0-12 lila el acorde nunca se corta
+- Cada persona respira en un momento **distinto**. ^2
+- El público oye un acorde que no acaba nunca. ^3
+- Es la **respiración escalonada**.
+## Montar una pieza
+% cadena [flame] Calentar > [user] Por voces => cada cuerda, su línea > [users] De dos en dos > [message-circle] Texto => pronunciación > [volume-2] Fraseo y dinámica > [star] De memoria => al concierto
+- No se empieza todos juntos: se **suman** líneas. ^2
+- El matiz llega cuando las notas ya están. ^4
 clasifica: ¿Dinámica o articulación? | Dinámica: piano, forte, crescendo ; Articulación: ligado, picado
-## Ensayo y concierto
-flujo: calentar > aprender por voces > unir de dos en dos > texto y pronunciación > fraseo y dinámica > cantar de memoria > concierto
-guia: Contraltos y tenores se pierden cuando entran las sopranos.
-paso: ¿Qué haces? | Juntar primero contraltos y tenores, y luego añadir sopranos => Se apoyan en la voz vecina. | Que las sopranos canten más flojo siempre => Es un parche. | Quitar la parte => Es rendirse.
-paso: ¿Qué nota se buscan? | Una nota de referencia que ya suene en otra voz => Afinar es relacionar. | La más aguda => No siempre ayuda. | La del móvil => En concierto no estará.
-fin: Aprender a oír al otro es la mitad del trabajo.
-* ¿Por qué se unifican las vocales? | Porque el sonido dura en la vocal => Si cada cual abre distinto, desafina y no empasta. | Porque lo pide el idioma => Va más allá. | Para cantar más rápido => No.
 ! Cantar siempre fuerte para «ayudar».
 > Preparar una pieza y explicar qué decisiones interpretativas se toman.
 ? ¿Qué es la percusión corporal? :: Usar palmas, pecho, muslos y pies como instrumentos.
 ? ¿Qué hace un pianista repertorista? :: Acompaña los ensayos y enseña las notas.
+? ¿Qué es la respiración escalonada de un coro? :: Cada voz respira en un momento distinto para que el sonido no se corte.
+? ¿Por qué se unifican las vocales en un coro? :: El sonido dura en la vocal: si cada persona la abre distinto, no empasta.
+? ¿En qué dirección se marca siempre el primer tiempo del compás? :: Hacia abajo.
+? ¿Qué es un intervalo en música? :: La distancia entre dos notas.
+? ¿Qué es un canon musical? :: Una melodía que varios grupos cantan igual, entrando por turnos.
+guia: Contraltos y tenores se pierden en cuanto entran las sopranos.
+ver: cadena [user] Contraltos solas > [users] Con los tenores > [star] Con las sopranos ^0
+paso: ¿Qué juntas primero? | contraltos y tenores => Se apoyan en la voz vecina. | todo el coro => Es justo donde se pierden. | solo las sopranos => Ellas no tienen el problema.
+paso: ¿Qué nota buscan para entrar? | una que ya suene en otra voz => Afinar es relacionar. | la más aguda que alcancen => No les orienta. | la que dé el móvil => En el concierto no estará.
+paso: ¿Cuándo añades las sopranos? | cuando las dos líneas aguanten solas => Se suma, no se amontona. | desde el primer minuto del ensayo => Vuelven a perderse. | el mismo día del concierto => Llega tarde.
+fin: Aprender a oír al otro es la mitad del trabajo.
+* Un acorde larguísimo no puede cortarse. ¿Qué hace el coro? | respira por turnos => Respiración escalonada. | respira a la vez => Se oiría un hueco. | aguanta sin respirar => Acabaría sin aire.
+ver: voces 72 4 | voz azul Voz 1: sol4:3 _:.5 sol4:8.5 | voz ambar Voz 2: mi4:6 _:.5 mi4:5.5 | voz verde Voz 3: do4:9 _:.5 do4:2.5 ^0
+* La mano de quien dirige baja con la palma hacia el suelo. ¿Qué pide? | cantar más suave => Es un gesto de dinámica. | cantar más rápido => Lo marcaría el pulso. | empezar la pieza => Subiría la mano y respiraría.
+* Suena mal, pero todas las notas son correctas. ¿Qué revisas primero? | las vocales => Si cada boca abre distinto, no empasta. | la letra => Las palabras no desafinan. | el título => No cambia el sonido.
 
 # repertorio | Repertorio, texto y estilo | Repertorio
 idea: Primero se lee el poema; después se descubre qué ha hecho la música con él.
-## Del gregoriano al pop
-| Época | Qué cantar | Cómo suena |
-| Edad Media | Gregoriano, *Llibre Vermell* | Una voz, fluido |
-| Renacimiento | Motete, madrigal, villancico | Voces iguales, ligero |
-| Barroco | Coral de Bach | Texto claro, armonía firme |
-| Romanticismo | Mendelssohn, Brahms | Grandes arcos de dinámica |
-| Hoy | Espiritual, folclore del mundo, arreglos de pop | Ritmo y movimiento |
-*A cappella*: sin instrumentos. **SATB**: soprano, contralto, tenor y bajo.
-## Palabra y música
-**Silábico**: una nota por sílaba. **Melismático**: muchas notas en una sílaba. **Pintar la palabra**: la música sube al decir *cielo*. La **curva de tensión** sube hasta el punto más importante y luego suelta.
-clasifica: ¿Silábico o melismático? | Silábico: un coral, un himno ; Melismático: un aleluya gregoriano, un canto flamenco
+## Mil años de coros
+% cadena [church] Edad Media => gregoriano, Llibre Vermell > [users] Renacimiento => motete, madrigal > [layers] Barroco => coral de Bach > [flame] Romanticismo => Mendelssohn, Brahms > [globe] Hoy => espiritual, folclore, pop
+- Cada época pide cantar de una manera.
+- Gregoriano: una voz, fluida. ^0
+- Renacimiento: voces iguales y ligeras. ^1
+- Coral: texto claro y armonía firme. ^2
+- Romanticismo: grandes arcos de volumen. ^3
+## Cuatro voces: SATB
+% voces 100 4 | voz azul Soprano: si4 si4 do5 re5 re5 do5 si4 la4 sol4 sol4 la4 si4 si4:1.5 la4:.5 la4:2 | voz ambar Alto: re4 re4 fa#4 sol4 sol4 fa#4 re4 re4 re4 re4 fa#4 sol4 sol4:1.5 fa#4:.5 fa#4:2 | voz verde Tenor: si3 si3 la3 si3 si3 la3 si3 la3 si3 si3 la3 re4 re4:1.5 re4:.5 re4:2 | voz rojo Bajo: sol3 sol3 re3 sol3 sol3 re3 sol3 fa#3 sol3 sol2 re3 sol3 sol3:1.5 re3:.5 re3:2 :: Himno a la alegría
+- **S**oprano: suele llevar la melodía. ^0
+- **A**lto o contralto. ^1
+- **T**enor. ^2
+- **B**ajo: el suelo de la armonía. ^3
+- Si no hay instrumentos, es ***a cappella***.
+## Una nota por sílaba
+% pauta 112 voz sol 4/4 do4 re4 mi4 do4 / do4 re4 mi4 do4 | t 1 Frè- & t 2 re & t 3 Jac- & t 4 ques, & t 5 Frè- & t 6 re & t 7 Jac- & t 8 ques
+- Cada sílaba, una nota: canto **silábico**. ^1
+- El texto se entiende a la primera. Por eso lo usan himnos y corales.
+## Muchas notas en una sílaba
+% pauta 132 voz sol 4/4 re4 fa4 sol4 la4:.5 sol4:.5 / la4:.5 sib4:.5 la4:.5 sol4:.5 fa4 re4 | t 1 A- & t 2 le- & t 3-9 lu- & t 10 ya | m 3-9 lila todo esto es «lu»
+- La voz se queda en una sola sílaba y la adorna. ^1
+- Es el canto **melismático**: un aleluya gregoriano o un quejío flamenco. ^2
+- El texto se entiende menos; la emoción, más.
+## Pintar la palabra
+% pauta 96 voz sol 4/4 do4 mi4 sol4 do5 / do5:2 si4 sol4 / mi4 re4 do4:2 | t 1 su- & t 2 be & t 3 al & t 4-5 cie- & t 6 lo & t 7 y & t 8 ca- & t 9-10 e | m 1-5 azul «cielo»: la nota más alta | m 8-10 rojo «cae»: baja
+- El texto dice *cielo*… y la melodía sube. ^2
+- Dice *cae*… y baja. ^3
+- Es **pintar la palabra**. Los madrigales están llenos.
+## La curva de tensión
+% dib 100 56 | linea 8 46 92 46 gris & t 14 51 empieza & t 88 51 acaba | curva naranja 8,44 25,38 45,26 60,11 75,27 92,43 | bola 60 11 2.4 rojo | t 60 5 la palabra importante | flecha 24 30 40 20 verde crecer & flecha 72 17 86 30 azul soltar
+- Una frase no es plana: **va hacia un punto**. ^1
+- Ese punto casi siempre es la palabra que más importa. ^3
+- Creces hasta ahí y luego sueltas. ^4
+## El latín de los coros
+% tabla Se escribe ; Se canta / caelum ; chélum / agnus ; áñus / gratia ; grátsia / excelsis ; ekshélsis | fila 1 | fila 2 | fila 3 | fila 4
+- Se canta con pronunciación **italiana**, no con la de clase de latín. ^4
+- Antes de cantar en un idioma, entérate de qué dice.
 parejas: Latín de coro (pronunciación italiana) | caelum = chélum ; agnus = áñus ; gratia = grátsia ; excelsis = ekshélsis
-guia: Preparas un madrigal en el que la música se detiene en la palabra *muerte*.
-paso: ¿Qué está haciendo quien compone? | Pintar la palabra => La música imita el sentido. | Un error de copia => Está escrito así. | Dar tiempo a respirar => Puede servir, pero no es la idea.
-paso: ¿Cómo lo cantas? | Muy suave y sin prisa por seguir => La interpretación apoya el texto. | Lo más fuerte posible => Lo contradice. | Igual que lo demás => Pierdes el momento.
-fin: El texto te da la dinámica antes que la partitura.
-* ¿Qué es un canon? | Una melodía que se canta entrando por turnos => Como *Frère Jacques*. | Un acorde => Son notas a la vez. | Una tasa => Es otro significado de la palabra.
+## Uno pregunta, todos responden
+% voces 84 4 | voz ambar Solista: mi4:.5 do5 do5:.5 si4:.5 si4:.5 do5 do5:.5 la4:1.5 _:4.5 | voz azul Coro: _:6 mi4:.5 mi4:.5 mi4+sol#4+si4 mi4+sol#4+si4:.5 do4+mi4+la4:2 :: Go Down, Moses
+- El **espiritual** nace entre la población negra esclavizada de Estados Unidos. ^0
+- Alguien canta un verso y el grupo contesta: **llamada y respuesta**. ^1
+- De ahí salen el góspel y el blues.
+clasifica: ¿Silábico o melismático? | Silábico: un coral, un himno ; Melismático: un aleluya gregoriano, un canto flamenco
 ! Cantar en un idioma sin saber qué dice.
 > Comentario de una pieza coral y propuesta de interpretación.
-? ¿Qué es un espiritual? :: Canto religioso de la población negra esclavizada en Estados Unidos, con pregunta y respuesta.
+? ¿Qué es un espiritual? :: Canto religioso de la población negra esclavizada en Estados Unidos, con llamada y respuesta.
 ? ¿Qué se necesita para cantar en público una obra con derechos? :: Autorización, que normalmente se paga a la SGAE u otra entidad.
+? ¿Qué significa cantar *a cappella*? :: Cantar sin instrumentos.
+? ¿Qué es un canto silábico? :: El que pone una nota en cada sílaba.
+? ¿Qué es un melisma? :: Varias notas cantadas sobre una sola sílaba.
+? ¿Qué significan las siglas SATB? :: Soprano, contralto (alto), tenor y bajo: un coro mixto a cuatro voces.
+? En un madrigal, ¿qué es pintar la palabra? :: Hacer que la música imite el sentido del texto: subir en «cielo», bajar en «muerte».
+guia: En un madrigal, la melodía baja, se frena y casi desaparece al llegar a la palabra *muerte*.
+ver: pauta 76 voz sol 4/4 la4 sol4 fa4 mi4 / re4:2 do4:2 / _:1 do4:3 | m 1-6 lila la melodía baja | c 8 rojo muerte ^0
+paso: ¿Qué está haciendo quien compone? | pintar la palabra => La música imita el sentido. | cambiar de compás => El compás sigue igual. | escribir una fuga => No hay otra voz que persiga.
+paso: ¿Cómo la cantas? | muy suave, sin prisa por seguir => La interpretación apoya el texto. | con todo el volumen posible => Lo contradice. | igual que el resto de la pieza => Pierdes el momento.
+paso: ¿Qué te da la pista antes que la partitura? | el poema => Léelo en voz alta primero. | el título => A veces ni siquiera tiene. | la portada => No dice nada del fraseo.
+fin: El texto te da la dinámica antes que la partitura.
+* Una sola sílaba se estira durante doce notas. ¿Qué tipo de canto es? | melismático => Adorna la sílaba. | silábico => Sería una nota por sílaba. | hablado => No tendría notas fijas.
+ver: pauta 132 voz sol 4/4 re4 fa4 sol4 la4:.5 sol4:.5 / la4:.5 sib4:.5 la4:.5 sol4:.5 fa4 re4 | t 1 A- & t 2 le- & t 3-9 lu- & t 10 ya ^1
+* En un coro mixto, ¿qué voz suele llevar la melodía? | la soprano => Al ser la más aguda, se oye mejor. | el bajo => Sostiene la armonía. | el tenor => Suele ir por dentro.
+* Una persona canta un verso y el grupo contesta siempre igual. ¿Qué es? | llamada y respuesta => Propio del espiritual. | un canon => Repetirían la misma melodía por turnos. | un unísono => Cantarían todos a la vez.
+ver: voces 84 4 | voz ambar Solista: mi4:.5 do5 do5:.5 si4:.5 si4:.5 do5 do5:.5 la4:1.5 _:4.5 | voz azul Coro: _:6 mi4:.5 mi4:.5 mi4+sol#4+si4 mi4+sol#4+si4:.5 do4+mi4+la4:2 ^1
 `);

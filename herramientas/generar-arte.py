@@ -110,6 +110,61 @@ lange: Lange-MigrantMother02.jpg | Madre migrante | Dorothea Lange | 1936 | Bibl
 melies: Le voyage dans la lune drawing.jpg | *Dibujo para «Viaje a la Luna» | Georges Méliès | 1902 |
 cristal: Crystal Palace General view from Water Temple.jpg | *Crystal Palace | Joseph Paxton | 1851 (trasladado en 1854) | Londres
 reliance: Reliance Building in September 2015.jpg | *Reliance Building | Burnham y compañía | 1890-1895 | Chicago
+hokusai: Tsunami by hokusai 19th century.jpg | La gran ola de Kanagawa | Katsushika Hokusai | hacia 1831 | estampa japonesa
+hiroshige: Hiroshige, Sudden shower over Shin-Ōhashi bridge and Atake, 1857.jpg | Lluvia repentina sobre el puente Shin-Ohashi | Utagawa Hiroshige | 1857 | estampa japonesa
+puente: Vincent van Gogh - Brug in de regen- naar Hiroshige - Google Art Project.jpg | Puente bajo la lluvia (según Hiroshige) | Vincent van Gogh | 1887 | Museo Van Gogh, Ámsterdam
+goulue: Lautrec moulin rouge, la goulue (poster) 1891.jpg | Moulin Rouge: La Goulue | Henri de Toulouse-Lautrec | 1891 | cartel en litografía
+marc: Marc, Franz - Blue Horse I - Google Art Project.jpg | Caballo azul I | Franz Marc | 1911 | Lenbachhaus, Múnich
+kirchner: Kirchner Berlin Street Scene 1913.jpg | Escena de calle en Berlín | Ernst Ludwig Kirchner | 1913 | Neue Galerie, Nueva York
+klint: Hilma af Klint - The Ten Largest No. 7 - Adulthood - 1907.jpg | Los diez mayores, n.º 7. Edad adulta | Hilma af Klint | 1907 |
+malevich: Kazimir Malevich, 1915, Black Suprematic Square, oil on linen canvas, 79.5 x 79.5 cm, Tretyakov Gallery, Moscow.jpg | Cuadrado negro | Kazimir Malévich | 1915 | Galería Tretiakov, Moscú | 800
+cesta: Paul Cézanne - The Basket of Apples - 1926.252 - Art Institute of Chicago.jpg | La cesta de manzanas | Paul Cézanne | hacia 1893 | Art Institute, Chicago
+klimt: The Kiss - Gustav Klimt - Google Cultural Institute.jpg | El beso | Gustav Klimt | 1907-1908 | Belvedere, Viena
+mucha: Alphonse Mucha - Advertisment for Job cigarettes, 1896.jpg | Cartel de papel de fumar Job | Alphonse Mucha | 1896 | litografía
+turner: Turner - Rain, Steam and Speed - National Gallery file.jpg | Lluvia, vapor y velocidad | J. M. W. Turner | 1844 | National Gallery, Londres
+lissitzky: Klinom Krasnym Bej Belych.JPG | Golpead a los blancos con la cuña roja | El Lissitzky | 1919-1920 | cartel en litografía
+batllo: Casa Batlló, Barcelona 28.jpg | *Casa Batlló | Antoni Gaudí | 1904-1906 | Barcelona
+metro: Paris (75018) Métro Abbesses Édicule Guimard.jpg | *Boca de metro de Abbesses | Hector Guimard | hacia 1900 | París
+chrysler: View of Chrysler Building from Empire State Building, New York City, 20231001 1510 1364.jpg | *Edificio Chrysler | William Van Alen | 1928-1930 | Nueva York
+benin: Benin Bronzes - British Museum - Joy of Museums (cropped).jpg | *Bronces de Benín | reino de Benín, actual Nigeria | siglos XVI-XVII | Museo Británico, Londres
+prado: Museo del Prado 00 Fachada 1d.jpg | *Museo del Prado | Juan de Villanueva | desde 1785 | Madrid
+tempietto: Tempietto del Bramante Vorderseite.jpg | *Templete de San Pietro in Montorio | Donato Bramante | hacia 1502 | Roma
+boccioni: 'Unique Forms of Continuity in Space', 1913 bronze by Umberto Boccioni.jpg | Formas únicas de continuidad en el espacio | Umberto Boccioni | 1913 | MoMA, Nueva York
+vitruvio: Da Vinci Vitruve Luc Viatour.jpg | El hombre de Vitruvio | Leonardo da Vinci | hacia 1490 | Galería de la Academia, Venecia
+manos: Albrecht Dürer - Praying Hands, 1508 - Google Art Project.jpg | Manos que oran | Alberto Durero | 1508 | Albertina, Viena
+liebre: Albrecht Dürer - Hare, 1502 - Google Art Project.jpg | Liebre joven | Alberto Durero | 1502 | Albertina, Viena
+rinoceronte: Albrecht Dürer, The Rhinoceros, 1515, NGA 47903.jpg | El rinoceronte | Alberto Durero | 1515 | xilografía
+melencolia: Melencolia I (Durero).jpg | Melencolia I | Alberto Durero | 1514 | grabado a buril
+degas: Edgar Degas - The Star - Google Art Project.jpg | La estrella | Edgar Degas | hacia 1878 | pastel
+schiele: Egon Schiele 079.jpg | Autorretrato con alquequenjes | Egon Schiele | 1912 | Museo Leopold, Viena
+kollwitz: Käthe Kollwitz, Frau mit totem Kind, 1903, KKS2020-25, Statens Museum for Kunst.jpg | Mujer con niño muerto | Käthe Kollwitz | 1903 | aguafuerte
+estrellas-d: Van Gogh Starry Night Drawing.jpg | La noche estrellada (dibujo a pluma) | Vincent van Gogh | 1889 |
+amanjean: Seurat Aman-Jean.jpg | Aman-Jean | Georges Seurat | 1882-1883 | lápiz conté
+fayum: Fayum egyptian funerary portrait 1627 NAMAthens.jpg | *Retrato funerario de El Fayum | Egipto romano | siglos I-III | Museo Arqueológico Nacional, Atenas
+rigi: J. M. W. Turner - The Red Rigi - Google Art Project.jpg | El Rigi rojo | J. M. W. Turner | 1842 | acuarela
+arbol-r: Piet Mondrian, 1908-10, Evening; Red Tree (Avond; De rode boom), oil on canvas, 70 x 99 cm, Gemeentemuseum Den Haag.jpg | El árbol rojo | Piet Mondrian | 1908-1910 | Kunstmuseum, La Haya
+arbol-g: Piet Mondrian, 1911, Gray Tree (De grijze boom), oil on canvas, 79.7 x 109.1 cm, Gemeentemuseum Den Haag, Netherlands.jpg | El árbol gris | Piet Mondrian | 1911 | Kunstmuseum, La Haya
+arbol-f: Blossoming apple tree, by Piet Mondriaan.jpg | Manzano en flor | Piet Mondrian | 1912 | Kunstmuseum, La Haya
+klee: Die Zwitscher-Maschine (Twittering Machine), 1922 - Paul Klee.jpg | La máquina de gorjear | Paul Klee | 1922 | MoMA, Nueva York
+morris: Morris Strawberry Thief 1883 detail.jpg | *«El ladrón de fresas», tela estampada | William Morris | 1883 |
+epidauro: The great theater of Epidaurus, designed by Polykleitos the Younger in the 4th century BC, Sanctuary of Asklepeios at Epidaurus, Greece (14015010416).jpg | *Teatro de Epidauro | Policleto el Joven | siglo IV a. C. | Epidauro, Grecia
+almagro: Corral de Comedias de Almagro.jpg | *Corral de comedias de Almagro | arquitectura teatral del Siglo de Oro | siglo XVII | Almagro, Ciudad Real
+arlequin: SAND Maurice Masques et bouffons 01.jpg | *Arlequín, en «Masques et bouffons» | Maurice Sand | 1860 |
+capitan: SAND Maurice Masques et bouffons 04.jpg | *Personaje de la comedia del arte, en «Masques et bouffons» | Maurice Sand | 1860 |
+cantigas: Cantigas musicians.jpg | *Músicos de las Cantigas de Santa María | taller de Alfonso X | siglo XIII | Biblioteca de El Escorial
+alfonso: Alfonso X el Sabio y su corte.jpg | *Alfonso X y su corte | taller de Alfonso X | siglo XIII |
+hildegarda: Hildegard von Bingen.jpg | *Hildegarda de Bingen recibe una visión | miniatura del Scivias | siglo XII |
+manesse: Meister der Manessischen Liederhandschrift 004.jpg | *Miniatura del Códice Manesse | taller de Zúrich | hacia 1310 | Biblioteca de la Universidad, Heidelberg
+virginal: Johannes Vermeer - Lady at the Virginal with a Gentleman, 'The Music Lesson' - Google Art Project.jpg | La lección de música | Johannes Vermeer | hacia 1662 | Royal Collection, Reino Unido
+luisxiv: Ballet de la nuit 1653.jpg | *Luis XIV como Apolo en el «Ballet de la noche» | Henri de Gissey | 1653 |
+consagracion: RiteofSpringDancers.jpg | *Bailarinas de «La consagración de la primavera» | autoría desconocida | 1913 | París
+isadora: Isadora Duncan (grayscale).jpg | *Isadora Duncan | Arnold Genthe | hacia 1915-1918 |
+beethoven: Beethoven.jpg | *Retrato de Beethoven | Joseph Karl Stieler | 1820 | Beethoven-Haus, Bonn
+bach: Johann Sebastian Bach.jpg | *Retrato de Bach | Elias Gottlob Haussmann | 1746-1748 | Leipzig
+mozart: Mozart family crop.jpg | *Leopold, Wolfgang y Nannerl Mozart | Louis Carrogis Carmontelle | hacia 1763 |
+kitchener: 30a Sammlung Eybl Großbritannien. Alfred Leete (1882–1933) Britons (Kitchener) wants you (Briten Kitchener braucht Euch). 1914 (Nachdruck), 74 x 50 cm. (Slg.Nr. 552).jpg | *Cartel de reclutamiento británico | Alfred Leete | 1914 |
+gutenberg: Gutenberg Bible, Lenox Copy, New York Public Library, 2009. Pic 01.jpg | *Biblia de Gutenberg | Johannes Gutenberg | hacia 1455 | Biblioteca Pública de Nueva York
+florines: Rembrandt The Hundred Guilder Print.jpg | La estampa de los cien florines | Rembrandt | hacia 1648 | aguafuerte y punta seca
 '''
 # autoría de la foto cuando la ficha de Commons pone la de la obra
 FOTO = {'teresa': 'Alvesgaspar', 'judit-c': 'Architas', 'discobolo': 'Valerio Perticone', 'doriforo': 'Marie-Lan Nguyen y Tetraktys', 'willendorf': 'Matthias Kabel', 'madura': 'Pierre André Leclercq'}
