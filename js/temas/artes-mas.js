@@ -748,3 +748,183 @@ fin: Lied romántico: voz y piano al mismo nivel, texto alemán y acompañamient
 * ¿Qué frase pertenece al cuerpo de un tema sobre el Clasicismo? | La melodía se apoya en un bajo Alberti. => Dice cómo suena. | Fue una época de reyes ilustrados. => Es contexto. | Me parece la mejor época. => Es una opinión.
 * Una obra sin escena cuenta la historia de Moisés con solistas, coro y orquesta. ¿Qué es? | un oratorio => Narra sin representar. | una ópera => Tendría escena. | una cantata profana => El tema es bíblico y es extensa.
 `);
+
+TEMARIO_DE('expresion', String.raw`
+# serie-examen | La serie de tres dibujos: planificarla en una hora | El examen
+idea: Un motivo, tres técnicas y algo que las una para que se vea una serie y no tres dibujos.
+## Qué te piden
+% puntos 10 | 6 Serie pictórica ; 2 Justificarla ; 1 Explicar una técnica ; 1 Definir cinco términos
+- Un **boceto** y **tres** dibujos: **húmeda**, **seca** y **mixta**. ^0
+- Luego, hasta ocho líneas para **justificar**. ^0
+- La serie vale más de la mitad. ^0
+> En Madrid: un boceto y tres dibujos con técnica húmeda, seca y mixta.
+## Qué hace que sea una serie
+% dib 100 56 | poli papel 5,10 31,10 31,44 5,44 & poli papel 37,10 63,10 63,44 37,44 & poli papel 69,10 95,10 95,44 69,44 | bola 18 30 7 azul & t 18 50 entera | bola 50 24 12 azul & t 50 50 más cerca | poli azul 69,10 95,10 95,34 69,26 & t 82 50 un trozo | t 50 5 mismo motivo, mismo color, otra distancia
+- El **motivo** se repite. ^1
+- Algo **cambia**: la distancia, la luz o el tiempo. ^3
+- Y algo **permanece**: el color, el formato o el encuadre. ^4
+## Repartir las técnicas
+% compara col filas: Material ; Sirve para | [droplets] Húmeda: acuarela, tinta, gouache ; ambiente y color | [pencil] Seca: grafito, carboncillo, pastel ; volumen y detalle | [layers] Mixta: cera y acuarela, *collage* y tinta ; textura y sorpresa
+- **Húmeda** para lo que se **funde**. ^0
+- **Seca** para lo que se **toca**. ^1
+- **Mixta**: dos técnicas que se **necesitan**. ^2
+## El boceto que decide
+% encaje caja | ejes | formas | contorno
+- Tres **rectángulos** pequeños, uno al lado de otro. ^0
+- Dentro, solo **masas**: dónde pesa y dónde hay aire. ^2
+- Notas al margen: **técnica** y **color**. ^3
+## El orden que ahorra tiempo
+% cadena [droplets] Mancha húmeda => 10 min > [layers] Primera capa de la mixta => 10 min > [pencil] Seca => 20 min, mientras seca > [paintbrush] Rematar las dos de agua => 20 min
+- Empieza por **lo que tiene que secar**. ^0
+- Mientras, haz la **seca**. ^2
+- Remata al final, con las tres **a la vista**. ^3
+! Hacer tres dibujos buenos que no tienen nada que ver entre sí: falta el hilo de la serie.
+orden: Una serie en el examen | elegir motivo e hilo > boceto de las tres > húmeda y base de la mixta > seca mientras seca > rematar con las tres juntas
+? ¿Qué tres técnicas pide la serie del examen de Madrid de Técnicas de Expresión? :: Una húmeda, una seca y una mixta.
+? ¿Qué convierte tres dibujos en una serie? :: Que algo se repita, como el motivo o el color, y algo cambie de forma ordenada.
+? ¿Qué es una técnica mixta bien usada? :: Una combinación en la que cada técnica hace algo que la otra no puede.
+? ¿Por qué se empieza por la técnica húmeda? :: Porque necesita secar, y mientras tanto se avanza con la seca.
+? ¿Qué debe enseñar el boceto de una serie? :: Las tres piezas juntas, con sus masas, su luz, su color y su técnica anotados.
+guia: Tema: «una ventana». Planifica una serie de tres.
+ver: dib 100 56 | poli papel 8,8 32,8 32,42 8,42 & poli papel 38,8 62,8 62,42 38,42 & poli papel 68,8 92,8 92,42 68,42 & t 20 48 ¿? & t 50 48 ¿? & t 80 48 ¿? ^0
+paso: ¿Qué hilo eliges? | la luz a lo largo del día => Algo cambia con orden. | tres ventanas distintas => Falta algo que se repita. | tres estilos al azar => No hay relación.
+paso: ¿Con qué haces la mañana con niebla? | acuarela => Los bordes se pierden solos. | rotulador => Da líneas duras. | lápiz 2H => No da ambiente.
+paso: ¿Y la noche con luces encendidas? | cera y tinta => La cera guarda la luz, la tinta cubre lo demás. | grafito solo => Eso es seca, no mixta. | acuarela sola => Es húmeda, no mixta.
+fin: Mañana en acuarela, tarde en carboncillo con sombras largas, noche con cera y tinta. Mismo encuadre y un amarillo que se repite.
+* ¿Cuál de estas series tiene un hilo claro? | un árbol en tres estaciones => Se repite el motivo y cambia el tiempo. | un árbol, un coche y un pez => No se repite nada. | el mismo árbol copiado tres veces => No cambia nada.
+* ¿Qué combinación es técnica mixta? | cera y acuarela => Una seca y una húmeda que se ayudan. | acuarela azul y roja => Es una sola técnica. | lápiz 2H y 6B => Los dos son grafito.
+* Quedan quince minutos y falta la acuarela, sin empezar. ¿Qué falló? | el orden de trabajo => Lo húmedo va primero. | la calidad del papel => No es el problema. | la elección del tema => El tema no quita tiempo.
+
+# justificar-explicar | Justificar la serie, explicar una técnica y definir | Escribir
+idea: Cada frase une un material con una intención.
+## Ocho líneas con cuatro ideas
+% cadena [lightbulb] Idea => qué quiero contar > [layers] Hilo => qué une las tres > [paintbrush] Técnicas => por qué cada una > [target] Efecto => qué debe sentir quien mira
+- La **idea**, en una línea. ^0
+- El **hilo** de la serie, en otra. ^1
+- Cada **técnica** con su porqué: tres o cuatro líneas. ^2
+- El **efecto** buscado, al final. ^3
+## Describir no es justificar
+% cambia a He usado / b carboncillo. => a He usado / b carboncillo / c porque mancha como el humo.
+- «He usado carboncillo» lo ve **cualquiera**. ^0
+- «Porque mancha como el humo» es **tu decisión**. ^1
+## Explicar una técnica en cuatro líneas
+% cadena [box] Qué es => pigmento con goma arábiga, transparente > [layers] Cómo se hace => de claro a oscuro, por capas > [sparkles] Qué consigue => luz del papel, fluidez > [quote] Ejemplo => los paisajes de Turner
+- **Qué es** y con qué se aglutina. ^0
+- **Cómo** se trabaja. ^1
+- **Qué efecto** da y un **ejemplo**. ^3
+## Cinco términos, cinco frases
+% tabla Término ; Clase ; Rasgo / Gubia ; herramienta ; filo curvo, talla madera / Veladura ; procedimiento ; capa transparente sobre seca / Linaza ; aglutinante ; aceite, el del óleo / Tórculo ; prensa ; aprieta papel y plancha / Gramaje ; medida ; peso del papel por metro cuadrado | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+- Empieza por la **clase**: herramienta, material, procedimiento… ^2
+- Sigue con lo que lo hace **único**. ^4
+- Una frase por término basta. ^5
+! Escribir en la justificación lo que se ve en el dibujo en lugar de la razón.
+parejas: Cada efecto, con la propiedad que lo explica | Humo = grano del carboncillo ; Niebla = acuarela sobre mojado ; Luz interior = veladuras ; Relieve = empaste
+> Hasta ocho líneas de justificación, cuatro para una técnica y cinco definiciones.
+? ¿Qué cuatro ideas lleva la justificación de una serie pictórica? :: La idea, el hilo que une las piezas, el porqué de cada técnica y el efecto buscado.
+? ¿Qué diferencia una descripción de una justificación? :: La justificación da el motivo de cada decisión, con «porque» o «para que».
+? ¿Qué cuatro datos bastan para explicar una técnica? :: Qué es, cómo se trabaja, qué efecto da y un ejemplo.
+? ¿Con qué palabra conviene empezar la definición de un término de taller? :: Con su clase: herramienta, material, soporte o procedimiento.
+? Define *tórculo*. :: Prensa de rodillos que aprieta el papel húmedo contra la plancha entintada.
+guia: Justifica en una frase por qué dibujaste el retrato de tu abuela con sanguina.
+ver: trazo sanguina rojiza y cálida ^0
+paso: ¿Qué propiedad de la sanguina te sirve? | su tono cálido => Se acerca a la piel. | su precio bajo => No explica nada. | su nombre italiano => No se ve en el dibujo.
+paso: ¿Con qué intención la unes? | cercanía => Es lo que quieres transmitir. | velocidad => No tiene que ver con ella. | distancia => Sería lo contrario.
+paso: ¿Qué conector usas? | porque => Introduce el motivo. | además => Solo añade. | sin embargo => Opone.
+fin: «Elegí sanguina porque su rojo cálido se parece a la piel y acerca el retrato a quien lo mira».
+* ¿Qué frase justifica? | Uso tinta para que el contraste sea duro. => Dice para qué. | Uso tinta en el segundo dibujo. => Solo informa. | Uso tinta china de color negro. => Solo describe.
+* Definen *veladura* como «una capa de pintura». ¿Qué falta? | que es transparente => Es su rasgo propio. | que es de un color => Todas lo son. | que se da con pincel => Casi todas también.
+* ¿Qué dato demuestra que conoces el temple? | se aglutina con yema de huevo => Es lo que lo define. | es una técnica muy antigua => Vale para muchas. | la usaron grandes pintores => También vale para muchas.
+`);
+
+TEMARIO_DE('diseno', String.raw`
+# analizar-mejorar | Analizar un diseño y mejorarlo | El examen
+idea: Mira para quién es, qué problema resuelve y dónde falla; luego cambia solo eso.
+## La pregunta y su peso
+% barras Puntos | Historia y campos 1,5 ; Forma y método 1,5 ; Análisis y mejora 2,5 ; Proyecto 4,5
+- **Análisis** y **proyecto** suman siete puntos. ^0
+- Van **unidos**: el segundo responde al primero. ^0
+> En Madrid: análisis crítico de un diseño y propuesta de mejora, 2,5 puntos.
+## Cinco miradas sobre un objeto
+% red [search] Un objeto | [user] Usuario => ¿para quién? ; [settings] Función => ¿qué resuelve? ; [shapes] Forma => ¿qué se ve primero? ; [box] Material => ¿de qué está hecho? ; [recycle] Impacto => ¿y al tirarlo?
+- **Usuario** y **función**. ^2
+- **Forma**: estructura, color, letra. ^3
+- **Material** y **proceso**. ^4
+- **Impacto**: vida y final. ^5
+## Un cartel, por capas
+% obra goulue | m 15 2 70 22 rojo nombre repetido: ritmo | m 30 36 40 48 azul la figura, en el centro | m 58 45 40 52 ambar una sombra enorme: profundidad
+- El **nombre** se repite: ritmo y memoria. ^1
+- La **figura** clara recorta sobre negro. ^2
+- La silueta en primer plano **empuja** hacia dentro. ^3
+## De «no me gusta» a un fallo
+% tabla Dices ; Mejor / es feo ; el título y el fondo tienen poco contraste / es incómodo ; el asa deja fuera los dedos grandes / es caro ; usa tres materiales donde bastaría uno | fila 1 | fila 2 | fila 3
+- Un fallo se puede **comprobar**. ^1
+- Dice **a quién** afecta. ^2
+- Y permite una **solución**. ^3
+## La mejora justa
+% cambia a Jarra / b asa fina / c tapa suelta => a Jarra / b asa para cuatro dedos / c tapa con bisagra
+- Cambia **lo que falla**, no todo. ^1
+- Di qué **ganas** y qué **cuesta**. ^1
+- Acompáñalo de un **dibujo** con flechas. ^1
+! Criticar por gusto personal: cada pega necesita una persona afectada y una prueba.
+orden: Un análisis crítico | describir lo que se ve > para quién y para qué > aciertos > fallos por importancia > mejora con dibujo
+? En el examen de Diseño, ¿qué cinco miradas sirven para analizar un objeto? :: Usuario, función, forma, material e impacto.
+? ¿Qué debe tener un fallo bien explicado en un análisis de diseño? :: Que se pueda comprobar, que diga a quién afecta y que permita una solución.
+? ¿Por qué una mejora de diseño no debe cambiarlo todo? :: Porque hay que conservar lo que funciona y actuar solo sobre el fallo.
+? ¿Qué aprendió el cartel de Toulouse-Lautrec de la estampa japonesa? :: Las tintas planas, los contornos marcados y los encuadres cortados.
+? ¿Cuántos puntos suman análisis y proyecto en el modelo de Diseño de Madrid para 2027? :: Siete: dos y medio más cuatro y medio.
+guia: Un mando a distancia tiene cincuenta botones iguales y negros. Analízalo.
+ver: dib 100 56 | poli gris 36,4 64,4 64,52 36,52 & bola 42 11 2 negro & bola 50 11 2 negro & bola 58 11 2 negro & bola 42 19 2 negro & bola 50 19 2 negro & bola 58 19 2 negro & bola 42 27 2 negro & bola 50 27 2 negro & bola 58 27 2 negro & bola 42 35 2 negro & bola 50 35 2 negro & bola 58 35 2 negro & bola 42 43 2 negro & bola 50 43 2 negro & bola 58 43 2 negro ^0
+paso: ¿Cuál es el fallo principal? | la falta de jerarquía => Todos los botones pesan igual. | el color negro => No es un problema por sí mismo. | el tamaño del mando => Cabe en la mano.
+paso: ¿A quién afecta más? | a quien ve mal o está a oscuras => No puede distinguirlos. | a quien fabrica el mando => No es el usuario. | a quien no tiene tele => No lo usa.
+paso: ¿Qué mejora propones? | agrandar los cinco más usados => Ataca justo ese fallo. | pintar el mando entero de rojo => Siguen siendo iguales. | añadir diez botones más => Empeora el problema.
+fin: Falta jerarquía: cinco botones grandes con relieve, el resto agrupados abajo, y se distinguen al tacto.
+* ¿Qué frase es un fallo de diseño bien dicho? | La letra gris sobre blanco no se lee al sol. => Se comprueba y afecta a alguien. | La letra me parece bastante aburrida. => Es gusto. | La letra es del tipo palo seco. => Solo describe.
+* Has criticado que un envase mezcla cartón y plástico pegados. ¿Qué mejora encaja? | hacerlo de un solo material => Responde a ese fallo. | cambiarle el color => No resuelve nada. | hacerlo más grande => Aumenta el residuo.
+* ¿Qué va primero en un análisis? | lo que se ve => Es la base de todo. | tu opinión => Va después de los datos. | la mejora => Va al final.
+
+# proyecto-examen | El proyecto: de la hoja en blanco a la lámina | El examen
+idea: Tres ideas rápidas, una elegida con motivos y un dibujo que otra persona podría fabricar.
+## Leer el encargo como un detective
+% hoja # Encargo inventado / Diseña una {a:bolsa} para {b:repartir comida en bici}. / Debe {c:aguantar la lluvia} y {d:doblarse} al acabar. | m a azul qué objeto | m b rojo quién y dónde | m c verde requisito | m d ambar otro requisito
+- **Qué** objeto y **para quién**. ^2
+- **Requisitos**: lo que no se puede incumplir. ^4
+- Lo demás lo **decides tú**. ^4
+## Tres ideas, no una
+% compara filas: Se dobla ; Aguanta lluvia ; Se abre con guantes | [backpack] Mochila: poco ; sí ; mal | [box] Caja rígida: no ; sí ; bien | [scroll] Rollo con cierre: sí ; sí ; bien
+- Tres bocetos de **cinco minutos**. ^1
+- Los **requisitos** hacen de jurado. ^2
+- Gana la que cumple, no la más bonita. ^2
+## El dibujo que explica
+% dib 100 56 | poli ambar 34,16 60,16 60,42 34,42 & poli naranja 60,16 70,11 70,37 60,42 & poli papel 34,16 44,11 70,11 60,16 | linea 24 16 24 42 tinta & t 16 30 45 cm | linea 34 48 60 48 tinta & t 47 52 35 cm | flecha 88 14 72 14 rojo & t 86 9 cierre enrollado | flecha 84 34 66 30 azul & t 86 40 lona
+- Un volumen en **perspectiva**. ^0
+- **Medidas** principales. ^2
+- **Flechas** con material y mecanismo. ^4
+- Y un **detalle** ampliado de lo que es nuevo. ^4
+## Escribir las decisiones
+% tabla Decisión ; Porque / lona reciclada ; no cala y pesa poco / cierre enrollado ; se abre con guantes / banda reflectante ; se ve de noche / una sola tela ; se recicla entera | fila 1 | fila 2 | fila 3 | fila 4
+- Una **decisión** por línea, con su **porqué**. ^2
+- Conecta con el **análisis** anterior. ^4
+- Usa los **factores**: usuario, seguridad, material, impacto. ^4
+## Repartir el tiempo
+% cadena [search] Leer y analizar => 20 min > [pencil] Tres ideas => 15 min > [ruler] Lámina => 35 min > [file-text] Memoria => 12 min > [check] Repasar => 8 min
+- La **lámina** se lleva la mayor parte. ^2
+- La **memoria** no se deja para el último minuto. ^3
+- Repasa los **requisitos** uno a uno. ^4
+! Presentar una sola idea sin decir qué otras se probaron: falta el método.
+> En Madrid, el proyecto vale 4,5 puntos y parte del diseño que se analiza.
+orden: Un proyecto de diseño en el examen | subrayar requisitos > tres bocetos > elegir con criterios > lámina con medidas > memoria > comprobar requisitos
+? En un proyecto de diseño, ¿qué es un requisito? :: Una condición del encargo que la solución tiene que cumplir.
+? ¿Para qué se enseñan los bocetos descartados? :: Para demostrar el método y razonar por qué se eligió la solución final.
+? ¿Qué debe llevar la lámina de un proyecto de producto? :: Vista general, medidas, materiales, un detalle de lo nuevo y una referencia de escala.
+? ¿Qué debe explicar la memoria de un proyecto? :: Las decisiones y sus motivos, no lo que ya se ve en el dibujo.
+? Si falta tiempo en un proyecto, ¿qué se sacrifica antes? :: El acabado, no la información.
+guia: Encargo: «Señal para que nadie se deje el paraguas en la biblioteca». Decide.
+ver: dib 100 56 | caja 84 28 7 40 tierra & t 84 4 salida & fig 60 36 24 azul persona & poli rojo 12,28 15,21 21,17 24,16 27,17 33,21 36,28 & linea 24 28 24 42 tinta & t 24 49 olvidado ^0
+paso: ¿Dónde la pones? | en la puerta de salida => Es el momento en que se olvida. | en la puerta de entrada => Aún no te lo has dejado. | en la página web => No estás mirándola.
+paso: ¿Qué forma le das? | un dibujo de paraguas => Se entiende sin leer. | un párrafo con normas => Nadie lo lee al salir. | un logotipo abstracto => No dice qué hacer.
+paso: ¿Cómo la pruebas? | contando los olvidos => Mide si funciona. | preguntando si es bonita => Mide el gusto. | imprimiendo cien copias => Eso es producir, no probar.
+fin: Un pictograma de paraguas en la puerta de salida, y una semana contando olvidos para ver si sirve.
+* El encargo pide que el objeto sea plegable. Tu mejor idea no se pliega. ¿Qué haces? | buscar otra o modificarla => Es un requisito. | presentarla igual => Incumple el encargo. | quitar la palabra del enunciado => No se puede cambiar.
+* ¿Qué dibujo aclara mejor el tamaño de una mochila? | una persona llevándola => Da la escala de un vistazo. | la mochila sola => No se sabe cuánto mide. | el logotipo de la marca => No informa del tamaño.
+* ¿Qué línea pertenece a la memoria? | Cierre de imán, para abrir con una mano. => Decisión y motivo. | La mochila es la que se ve arriba. => Repite el dibujo. | Me ha gustado mucho este proyecto. => No explica nada.
+`);
