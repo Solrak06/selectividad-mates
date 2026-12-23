@@ -38,7 +38,7 @@ def recorta(a):
     ruta, sal, M, I = a; d = fitz.open(ruta); c = {}; R = {}
     def sube(m):  # hasta el primer renglón en blanco por encima
         p = pagina(d, m[0], c); y = int(m[1] * Z) + 2; n = 0
-        while y > ARRIBA * Z and (p[y].min(axis=1) < 200).any() and n < 40: y -= 1; n += 1
+        while y > ARRIBA * Z and (p[y].min(axis=1) < 200).any() and n < 90: y -= 1; n += 1
         return m[0], y
     for i in I:
         k = M[i][4]; h, j, sol = i, i + 1, None; r = {}
