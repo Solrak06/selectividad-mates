@@ -1368,7 +1368,7 @@ idea: No hace falta otro mundo: la esencia de las cosas está en las cosas.
 - Cambiar es pasar de la **potencia** al **acto**. Una piedra no llegará a árbol: no lo tiene en potencia. ^3
 - Así contesta a Parménides: lo nuevo no sale de la nada, sale de lo que **podía** ser. ^3
 ## Cuatro preguntas para explicarlo todo
-% dib 100 56 | fig e 50 28 30 gris estatua | ico a 14 14 6 naranja box ¿de qué? material | ico b 86 14 6 azul shapes ¿qué es? formal | ico c 14 38 6 verde hammer ¿quién la hizo? eficiente | ico d 86 38 6 ambar target ¿para qué? final
+% dib 100 56 | fig e 50 28 30 gris estatua | ico a 14 14 6 naranja box ¿de qué? material | ico b 86 14 6 azul shapes ¿qué es? formal | ico c 16 38 6 verde hammer ¿quién la hace? eficiente | ico d 86 38 6 ambar target ¿para qué? final
 - Mira la estatua y pregunta cuatro cosas. ^0
 - ¿De qué está hecha? De mármol: causa **material**. ^1
 - ¿Qué es? La figura de una diosa: causa **formal**. ^2
@@ -2335,7 +2335,7 @@ idea: Primero existes y luego, eligiendo, te vas haciendo: no vienes con instruc
 - Haces lo que «se» hace. Es cómodo: nadie es responsable. ^1
 - **Auténtica** es la vida de quien decide sabiendo que su tiempo es limitado. ^3
 ## Condenados a ser libres
-% dib 100 56 | fig p 16 32 22 azul persona & fig a 50 30 26 rojo puerta & fig b 68 30 26 verde puerta & fig c 86 30 26 ambar puerta | flecha 26 32 40 32 tinta & t 68 50 elijas lo que elijas, lo eliges tú | t 16 50 quedarte quieto también es elegir | t 50 7 angustia: no hay nadie a quien echar la culpa
+% dib 100 56 | fig p 16 32 22 azul persona & fig a 50 30 26 rojo puerta & fig b 68 30 26 verde puerta & fig c 86 30 26 ambar puerta | flecha 26 32 40 32 tinta & t 68 47 elijas lo que elijas, lo eliges tú | t 50 53 quedarte quieto también es elegir | t 50 7 angustia: no hay nadie a quien echar la culpa
 - Tienes delante varias puertas. ^0
 - No hay un guion que diga cuál. ^1
 - Si no eliges, ya has elegido. ^2

@@ -14,12 +14,26 @@ Cada materia es un personaje de color plano, dibujado en código (`js/piezas.js`
 - **Letras** (OFL, en `fuentes/`): Gabarito 800 en titulares y botones; Instrument Sans en texto; Inter para el griego. Se cargan en `css/letras.css`.
 - **Tamaños**: titular 40 a 76 px, sección 30, lectura 17 a 21, dato 15.
 - **Espacios** en múltiplos de 4. **Radios**: 14 en controles, 20 y 32 en superficies.
-- **Movimiento**: una curva, `cubic-bezier(.2,.7,.2,1)`, de 0,15 a 0,7 s. Al pulsar, las fichas se hunden 4 px. Con «reducir movimiento» no se anima nada.
+- **Movimiento** de la interfaz: una curva, `cubic-bezier(.2,.7,.2,1)`, de 0,15 a 0,7 s. Al pulsar, las fichas se hunden 4 px. Con «reducir movimiento» no se anima nada.
 - **Gesto de firma**: el personaje de la materia. Aparece uno grande por pantalla y nunca de relleno.
 
 ## La sesión
 
 Míralo (láminas animadas que avanzan solas, con voz si se pide), Tócalo (gráfico para mover o juego de ordenar, emparejar o clasificar), Hazlo (ejercicio guiado paso a paso; cada opción explica su fallo) y Así cayó (cómo se pregunta, problemas reales y errores típicos). Fondo del tinte de la materia, sin menú y con una sola acción a la derecha.
+
+## Las escenas
+
+El dibujo que acompaña a cada apartado (y a muchas preguntas). Se explica con el objeto delante y se señalan sus partes.
+
+- **Una frase, un paso.** El texto y el dibujo avanzan a la vez. Lo que se nombra es lo que se mueve o se ilumina; lo demás espera.
+- **De la base hacia arriba.** Primero el objeto limpio, después sus partes y al final la regla.
+- **Nada adelanta la respuesta.** En una pregunta el dibujo enseña lo que hace falta para pensarla y se completa al acertar.
+- **Cada cosa con su color.** Dentro de una escena, un color significa lo mismo de principio a fin. Rojo no quiere decir «mal».
+- **Rótulos cortos** junto a la pieza, sin leyendas aparte. Tienen que leerse a 366 × 330 px: si no caben, sobra texto.
+- **Obras de arte reales**, solo de dominio público o con licencia libre, siempre con su autoría a la vista. Si una obra tiene derechos, se hace un esquema propio y se dice.
+- **Mapas y datos aproximados** lo avisan en la propia escena.
+- **Sonido** solo en las materias de música y solo al pulsar «Escuchar». Se fabrica en el navegador, sin archivos. Ninguna escena depende de oírlo: lo que suena también se ve.
+- Con «reducir movimiento», cada paso aparece ya terminado.
 
 ## Reglas
 

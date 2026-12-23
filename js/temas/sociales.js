@@ -1795,7 +1795,7 @@ idea: Si la fotografía ya copia el mundo, el arte puede dedicarse a otra cosa.
 - Se llama ***ready-made***. Ya no importa la mano del artista: importa la **idea**. ^3
 - El **Dadaísmo** nace en plena Primera Guerra Mundial, contra una razón que ha llevado a la matanza. ^3
 ## Surrealismo: el sueño manda
-% dib 100 56 | ico a 20 30 11 lila moon Freud: el inconsciente | flecha 33 30 42 30 tinta & ico b 54 16 8 azul clock & ico c 54 42 8 verde trees & t 54 29 cosas reales… | flecha 64 30 72 30 tinta & ico d 85 30 11 rosa cloud …juntas como en un sueño
+% dib 100 56 | ico a 20 30 11 lila moon Freud: el inconsciente | flecha 33 30 42 30 tinta & ico b 54 16 8 azul clock & ico c 54 42 8 verde trees & t 54 29 cosas reales… | flecha 64 30 72 30 tinta & ico d 85 30 11 rosa cloud y juntas, un sueño
 - **Freud** dice que en los sueños habla lo que escondemos. ^0
 - Los surrealistas pintan objetos normales… ^1
 - …en lugares imposibles. **Dalí** ablanda los relojes en *La persistencia de la memoria*. ^2

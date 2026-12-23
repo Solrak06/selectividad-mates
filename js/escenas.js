@@ -45,6 +45,11 @@
     en(o, paso, d = 0, modo = 'sube', dur = 480, hasta) { const a = { o, paso, d, modo, dur, hasta, te: 1, tv: 1 }; if (o.ownerSVGElement) { o.style.transformBox = 'fill-box'; o.style.transformOrigin = 'center'; } (o._a = o._a || []).push(a); this.A.push(a); return o; }
     enf(g, paso, d = 0, dur = 480, hasta) { if (g.t.getAttribute('pathLength')) this.en(g.t, paso, d, 'traza', dur, hasta); else this.en(g.t, paso, d, 'ver', dur, hasta); this.en(g.p, paso, d + dur * .8, 'ver', 180, hasta); return g; }
     tenue(o, v) { (o._a || []).forEach(a => { a.te = v; }); }
+    // ningún rótulo fijo se sale del cuadro: el que asoma un poco se mete (los que se mueven ya llevan su propio límite)
+    dentro() {
+      const M = [...this.d.querySelectorAll(':scope>.lt:not(.mu)')].map(e => { const s = e.style, x = parseFloat(s.left), y = parseFloat(s.top); if (!(x || y) || (s.rotate && s.rotate !== 'none')) return null; const [a, b = '0'] = (s.translate || '0 0').split(' ').map(parseFloat), w = e.offsetWidth, h = e.offsetHeight, x0 = x + w * a / 100, y0 = y + h * b / 100, dx = w > this.W - 4 ? 0 : Math.max(2 - x0, 0) || Math.min(this.W - 2 - x0 - w, 0), dy = h > this.H - 4 ? 0 : Math.max(2 - y0, 0) || Math.min(this.H - 2 - y0 - h, 0); return dx || dy ? [s, x + dx, y + dy, Math.max(Math.abs(dx), Math.abs(dy))] : null; });
+      M.forEach(m => { if (m && m[3] < 70) { m[0].left = m[1] + 'px'; m[0].top = m[2] + 'px'; } });
+    }
     cada(f) { this.F.push(f); }
     al(f) { this.P.push(f); }
     // el personaje de la materia, para que recorra la escena
@@ -74,7 +79,7 @@
   /* ---------- montar y dirigir ---------- */
   function monta(el, s, m) {
     const [, tipo, args = ''] = s.match(/^(\w+)\s*(.*)$/s) || []; let z, K, k = 0, raf = 0, t0 = 0, cola = [], ro, W0 = 0, H0 = 0, viva = true;
-    const hacer = () => { z = new Z(el, PIEZAS.color(m)); z.m = m; try { K = T[tipo](z, args) || 1; } catch (x) { console.error('escena', s, x); el.classList.add('esc-mal'); K = 1; } W0 = el.clientWidth; H0 = el.clientHeight; };
+    const hacer = () => { z = new Z(el, PIEZAS.color(m)); z.m = m; try { K = T[tipo](z, args) || 1; z.dentro(); } catch (x) { console.error('escena', s, x); el.classList.add('esc-mal'); K = 1; } W0 = el.clientWidth; H0 = el.clientHeight; };
     const lazo = t => {
       if (!viva || !el.isConnected) { raf = 0; return; } const dt = t - t0, q = z.pinta(k, dt); if (cola.length && dt >= z.dura(k) + 220) { const n = cola.shift(); poner(n); return; }
       raf = dt < z.dura(k) + 400 || !q || z.vivo ? requestAnimationFrame(lazo) : 0;
@@ -98,7 +103,7 @@
   /* ---------- cadena: [icono] causa > [icono] consecuencia. El personaje salta de una a otra ---------- */
   T.cadena = (z, s) => {
     const N_ = parte(s, ' > ').map(cosa), n = N_.length, co = z.est ? (n < 3 ? n : 2) : n <= 4 ? n : Math.ceil(n / 2), fi = Math.ceil(n / co), aw = z.W / co, ah = z.H / fi, con = N_.some(x => x.i), r = Math.min(46, ah * .2), O = [], pos = [];
-    N_.forEach((x, i) => { const f = Math.floor(i / co), c = f % 2 ? co - 1 - i % co : i % co, X = aw * (c + .5), Y = ah * f + (con ? Math.max(r + Math.min(64, ah * .3), ah / 2 - r * .9) : ah / 2); pos.push([X, Y]); });
+    N_.forEach((x, i) => { const f = Math.floor(i / co), c = f % 2 ? co - 1 - i % co : i % co, X = aw * (c + .5), Y = ah * f + (con ? Math.max(r + Math.min(64, ah * (fi > 2 ? .2 : .3)), ah / 2 - r * .9) : ah / 2); pos.push([X, Y]); });
     N_.forEach((x, i) => {
       const [X, Y] = pos[i]; if (i) { const [a, b] = pos[i - 1], v = Math.abs(X - a) < 4, rr = con ? r + 10 : 0; let e; if (con) e = v ? z.flecha(a, b + r + 74 > Y - r - 10 ? b + r + 10 : b + r + 66, X, Y - rr, { g: 5, c: z.k }) : z.flecha(a + Math.sign(X - a) * rr, b, X - Math.sign(X - a) * rr, Y, { g: 5, c: z.k }); else e = v ? z.flecha(a, b + 44, X, Y - 44, { g: 5, c: z.k }) : z.flecha(a + Math.sign(X - a) * (aw / 2 - 22), b, X - Math.sign(X - a) * (aw / 2 - 26), Y, { g: 5, c: z.k }); z.enf(e, i, 60, 380); }
       if (con) { const c = z.ico(X, Y, x.i || 'circle', { r }); z.en(c, i, i ? 320 : 0, 'pop'); O.push(c); z.en(z.t(X, Y + r + 10, `**${x.t}**${x.de ? ` <br>${x.de}` : ''}`.replace(' <br>', '\u0001'), { w: aw - 18, f: n > 6 ? 18 : 20, ar: 1 }), i, i ? 420 : 160); } else { const c = z.caja(X, Y, x.t, { w: aw - 44, f: 21 }); z.en(c, i, i ? 320 : 0, 'pop'); O.push(c); }
@@ -124,10 +129,10 @@
 
   /* ---------- compara: (filas: a ; b |) [icono] Título: x ; y | [icono] Título: x ; y ---------- */
   T.compara = (z, s) => {
-    let P = parte(s, ' | '), fl = null; if (/^filas: /.test(P[0])) fl = parte(P.shift().slice(7), ' ; '); const Q = P.map(x => { const i = x.indexOf(': '), c = cosa(x.slice(0, i)); return { ...c, l: parte(x.slice(i + 2), ' ; ') }; }), m = Q.length, n = Math.max(...Q.map(q => q.l.length)), d = document.createElement('div'), col = [z.k, C.na === z.k ? C.az : C.na, C.li === z.k ? C.ve : C.li, C.ve]; d.className = 'cmp'; d.style.gridTemplateColumns = `repeat(${m},minmax(0,1fr))`; d.style.fontSize = (n > 5 || m > 3 ? 18 : z.est ? 18 : 20) + 'px'; z.d.append(d);
-    Q.forEach((q, i) => { const e = document.createElement('div'); e.className = 'cmp-t'; e.style.background = col[i % 4]; e.style.color = OSC.has(col[i % 4]) ? '#fff' : '#1b1b1f'; e.innerHTML = `${q.i && !(z.est && m > 2) ? ico(q.i, 34) : ''}<b>${H(q.t)}</b>`; d.append(e); z.en(e, 0, i * 260, 'baja'); });
-    for (let j = 0; j < n; j++) { if (fl) { const e = document.createElement('div'); e.className = 'cmp-f'; e.innerHTML = H(fl[j] || ''); d.append(e); z.en(e, j + 1, 0, 'ver'); } Q.forEach((q, i) => { const e = document.createElement('div'); e.className = 'cmp-c'; e.innerHTML = H(q.l[j] || ''); d.append(e); z.en(e, j + 1, 140 + i * 420, i ? 'der' : 'izq'); }); }
-    for (let f = parseFloat(d.style.fontSize); (d.scrollHeight > z.H + 2 || d.scrollWidth > z.W + 2) && f > 12; f--) d.style.fontSize = f - 1 + 'px';
+    let P = parte(s, ' | '), fl = null; if (/^filas: /.test(P[0])) fl = parte(P.shift().slice(7), ' ; '); const Q = P.map(x => { const i = x.indexOf(': '), c = cosa(x.slice(0, i)); return { ...c, l: parte(x.slice(i + 2), ' ; ') }; }), m = Q.length, n = Math.max(...Q.map(q => q.l.length)), d = document.createElement('div'), col = [z.k, C.na === z.k ? C.az : C.na, C.li === z.k ? C.ve : C.li, C.ve]; d.className = 'cmp'; const co = z.est && m > 3 ? 2 : m; d.style.gridTemplateColumns = `repeat(${co},minmax(0,1fr))`; if (co < m) d.style.rowGap = '7px'; d.style.fontSize = (n > 5 || m > 3 ? 18 : z.est ? 18 : 20) + 'px'; z.d.append(d);
+    for (let b = 0; b < m; b += co) { const Qb = Q.slice(b, b + co); Qb.forEach((q, i_) => { const i = b + i_, e = document.createElement('div'); e.className = 'cmp-t'; e.style.background = col[i % 4]; e.style.color = OSC.has(col[i % 4]) ? '#fff' : '#1b1b1f'; e.innerHTML = `${q.i && !(z.est && m > 2) ? ico(q.i, 34) : ''}<b>${H(q.t)}</b>`; d.append(e); z.en(e, 0, i * 260, 'baja'); });
+      for (let j = 0; j < n; j++) { if (fl) { const e = document.createElement('div'); e.className = 'cmp-f'; e.innerHTML = H(fl[j] || ''); d.append(e); z.en(e, j + 1, 0, 'ver'); } Qb.forEach((q, i_) => { const i = b + i_; const e = document.createElement('div'); e.className = 'cmp-c'; e.innerHTML = H(q.l[j] || ''); d.append(e); z.en(e, j + 1, 140 + i * 420, i_ ? 'der' : 'izq'); }); } }
+    for (let f = parseFloat(d.style.fontSize); (d.scrollHeight > z.H + 2 || [...d.querySelectorAll('.cmp-c')].some(c => c.scrollWidth > c.clientWidth + 1)) && f > 12; f--) d.style.fontSize = f - 1 + 'px';
     d.querySelectorAll('.cmp-t').forEach(e => { const b = e.lastElementChild, pd = parseFloat(getComputedStyle(e).paddingRight); for (let f = parseFloat(getComputedStyle(e).fontSize); b.offsetLeft - e.offsetLeft * (b.offsetParent !== e) + b.scrollWidth + pd > e.clientWidth + 1 && f > 11; f--) e.style.fontSize = f - 1 + 'px'; }); return n + 1;
   };
 
@@ -185,8 +190,8 @@
   /* ---------- escala: 0 14 pH | 2 Limón ; 7 Agua ; 12 Lejía ---------- */
   T.escala = (z, s) => {
     const [a, l] = parte(s, ' | '), [lo, hi] = nums(a), u = a.replace(/-?\d+(?:[.,]\d+)?/g, '').trim(), D = parte(l, ' ; ').map(x => { const c = cosa(x), m = c.t.match(/^(-?\d+(?:[.,]\d+)?)\s+(.*)$/); return { ...c, v: +m[1].replace(',', '.'), n: m[1], t: m[2] }; }), x0 = 60, x1 = z.W - 60, cy = z.H * .56, X = v => mez(x0, x1, (v - lo) / (hi - lo)), id = 'gr' + Math.random().toString(36).slice(2, 7), df = z.s('defs'), gr = z.s('linearGradient', { id }, df); (u === 'pH' ? [[0, C.ro], [.5, C.am], [1, C.az]] : [[0, C.ce], [.55, C.am], [1, C.ro]]).forEach(([o, c]) => z.s('stop', { offset: o, 'stop-color': c }, gr)); z.s('rect', { x: x0, y: cy - 13, width: x1 - x0, height: 26, rx: 13, fill: `url(#${id})` });
-    z.t(x0, cy + 40, es(lo), { f: 20, b: 700 }); z.t(x1, cy + 40, es(hi), { f: 20, b: 700 }); if (u) z.t(z.W / 2, cy + 44, u, { f: 21, b: 600 }); const ali = D.map((_, i) => i % 2);
-    D.forEach((d, i) => { const x = X(d.v), y = ali[i] ? cy - 170 : cy - 84; z.en(z.linea(x, y + 34, x, cy - 20, { g: 4 }), i, 420, 'traza', 220); const e = z.caja(lim(x, 80, z.W - 80), y, `**${d.n}** ${d.t}`, { w: 190, f: 19 }); if (d.i) e.insertAdjacentHTML('afterbegin', ico(d.i, 28)); z.en(e, i, 500, 'pop'); });
+    z.t(x0, cy + 40, es(lo), { f: 20, b: 700 }); z.t(x1, cy + 40, es(hi), { f: 20, b: 700 }); if (u) z.t(z.W / 2, cy + 44, u, { f: 21, b: 600 }); const OC = [];
+    D.forEach((d, i) => { const x = X(d.v), e = z.caja(0, 0, `**${d.n}** ${d.t}`, { w: 190, f: 19 }); if (d.i) e.insertAdjacentHTML('afterbegin', ico(d.i, 28)); const w = e.offsetWidth, h = e.offsetHeight, cx = lim(x, w / 2 + 4, z.W - w / 2 - 4), F = i % 2 ? [-170, -84, 112, -252] : [-84, -170, 112, -252], dy = F.find(q => cy + q - h / 2 > 2 && !OC.some(o => o[2] === q && Math.abs(o[0] - cx) < (o[1] + w) / 2 + 8)) ?? F[0], y = cy + dy; OC.push([cx, w, dy]); e.style.left = cx + 'px'; e.style.top = y + 'px'; z.en(dy < 0 ? z.linea(x, y + h / 2 + 2, x, cy - 20, { g: 4 }) : z.linea(x, y - h / 2 - 2, x, cy + 20, { g: 4 }), i, 420, 'traza', 220); z.en(e, i, 500, 'pop'); });
     const b = z.s('circle', { r: 19, cy, fill: C.ca, stroke: C.ti, 'stroke-width': 5 }); z.cada((k, t) => b.setAttribute('cx', mez(X(k ? D[k - 1].v : lo), X(D[k].v), E.va(lim(t / 520))))); return D.length;
   };
 

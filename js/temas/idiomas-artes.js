@@ -4214,7 +4214,7 @@ orden: De más duro a más blando | 4H > H > HB > 2B > 6B
 - El **fijador** lo pega. Al final, no antes: luego ya no se borra. ^1
 - Muy cerca hace gotas. ^2
 ## La cera no deja pasar
-% dib 100 56 | poli papel 8,6 92,6 92,48 8,48 & t 50 53 papel | curva ambar 14,30 26,14 38,34 50,14 62,34 74,14 86,30 & t 50 41 dibujo con cera | poli #6fa8dc 8,6 92,6 92,48 8,48 & curva ambar 14,30 26,14 38,34 50,14 62,34 74,14 86,30 & t 50 41 y encima, acuarela
+% dib 100 56 | poli papel 8,6 92,6 92,48 8,48 & t 50 53 papel | curva ambar 14,30 26,14 38,34 50,14 62,34 74,14 86,30 & t 50 41 dibujo con cera | ! poli #6fa8dc 8,6 92,6 92,48 8,48 & curva ambar 14,30 26,14 38,34 50,14 62,34 74,14 86,30 & t 50 41 y encima, acuarela
 - La cera es grasa y la grasa repele el agua. ^2
 - La acuarela resbala y el dibujo aparece: es una **reserva**. ^2
 ## Tinta: sin marcha atrás

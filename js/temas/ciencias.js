@@ -3296,7 +3296,7 @@ idea: Un plano visto desde arriba con números que dicen la altura: así trabaja
 - Solución: escribirla. $A(5)$ está a 5 unidades sobre el suelo. ^1
 - Ese número es la **cota**. ^1
 ## Pendiente
-% traza p _a 14 44 & p _b 86 44 & p A 14 32 n & p B 86 14 n & p _c 86 32 & r _a _b gris & r _a A trazos & r _b B trazos & r A B azul :: Una cuesta, vista de lado | r A _c verde & r _c B rojo & recto _c A B & t 50 37 avanza 6 m & t 93 24 sube 3 m :: Lo que avanza y lo que sube | t 40 12 $\frac{3}{6}=0{,}5=50\,\%$ :: La pendiente
+% traza p _a 14 44 & p _b 86 44 & p A 14 32 n & p B 86 14 n & p _c 86 32 & r _a _b gris & r _a A trazos & r _b B trazos & r A B azul :: Una cuesta, vista de lado | r A _c verde & r _c B rojo & recto _c A B & t 50 37 avanza 6 m & t 91 24 sube 3 m :: Lo que avanza y lo que sube | t 40 12 $\frac{3}{6}=0{,}5=50\,\%$ :: La pendiente
 - **Pendiente**: lo que sube entre lo que avanza **en horizontal**. ^1
 - Se da en tanto por ciento. Un 100 % son 45°. ^2
 = Pendiente: $p=\dfrac{\text{desnivel}}{\text{distancia horizontal}}$
