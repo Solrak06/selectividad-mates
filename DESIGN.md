@@ -19,7 +19,11 @@ Cada materia es un personaje de color plano, dibujado en código (`js/piezas.js`
 
 ## La sesión
 
-Míralo (láminas animadas que avanzan solas, con voz si se pide), Tócalo (gráfico para mover o juego de ordenar, emparejar o clasificar), Hazlo (ejercicio guiado paso a paso; cada opción explica su fallo) y Así cayó (cómo se pregunta, problemas reales y errores típicos). Fondo del tinte de la materia, sin menú y con una sola acción a la derecha.
+Tres etapas. **Míralo**: láminas animadas que avanzan solas, con voz si se pide; «Más a fondo» cambia el resumen por la explicación larga con su ejemplo (en móvil, junto al título, para que se vea siempre). **Practica**: un juego de ordenar, emparejar o clasificar, un gráfico para mover o un ejercicio guiado; cada opción explica su fallo. **Prueba**: las preguntas de la lección seguidas, con nota «N de M», «Repetir las falladas» y lo que hay que repasar. Fondo del tinte de la materia, sin menú y con una sola acción a la derecha.
+
+## El temario
+
+La portada de una materia es un índice numerado por bloques, no tarjetas: título y una línea que da ganas de entrar. Ningún bloque se come a los demás (de 2 a 8 lecciones) y ninguna lección pasa de 6 apartados. Cada bloque tiene su prueba, con la mejor nota a la vista. Los apuntes llevan resumen, explicación, ejemplo y error típico a la izquierda y la escena a la derecha; impresos, las respuestas salen abiertas.
 
 ## Las escenas
 

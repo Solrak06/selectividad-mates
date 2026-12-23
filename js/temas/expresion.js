@@ -171,7 +171,7 @@ clasifica: ¿Seca o húmeda? | Seca: sanguina, pastel, grafito ; Húmeda: aguada
 ? ¿Por qué se usa cera debajo de la acuarela? :: Porque la grasa repele el agua y reserva el dibujo.
 ? ¿Qué ventaja tiene dibujar sobre papel gris? :: El papel hace de medio tono: solo hay que añadir sombras y luces.
 
-# palabras-dibujo | Rayado, trama, *frottage* y otras palabras | Dibujar
+# palabras-dibujo | Rayado, trama, «frottage» y otras palabras | Dibujar
 idea: Cada recurso, con su nombre: rayar, cruzar, frotar, rascar y tapar.
 ## En seco
 % trazo grafito gris, preciso y se borra | sanguina rojiza, para la piel | pastel polvo de color, casi puro

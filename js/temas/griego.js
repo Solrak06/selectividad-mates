@@ -391,7 +391,7 @@ ver: version εἰς τὴν οἰκίαν τρέχει | 4 rojo verbo: corre | 
 ? ¿Con qué caso va la preposición griega ἐν? :: Con dativo: ἐν τῇ πόλει, en la ciudad.
 ? ¿Para qué sirven μέν y δέ en griego? :: Para repartir la frase en dos partes que se contraponen: ὁ μέν… ὁ δέ, uno… el otro.
 
-# traduccion-griega | Una traducción completa: el comienzo de la *Anábasis* | Sintaxis y traducción
+# traduccion-griega | Una traducción completa: el comienzo de la «Anábasis» | Sintaxis y traducción
 idea: Dos frases de Jenofonte, del griego al castellano: verbo, sujeto, lo demás y buen español.
 ## El texto entero, antes de tocarlo
 % hoja # Jenofonte, Anábasis, I, 1 / Δαρείου καὶ Παρυσάτιδος {a:γίγνονται} παῖδες δύο, πρεσβύτερος {b:μὲν} Ἀρταξέρξης, νεώτερος {b:δὲ} Κῦρος. / {c:ἐπεὶ} δὲ {a:ἠσθένει} Δαρεῖος καὶ {a:ὑπώπτευε} τελευτὴν τοῦ βίου, {a:ἐβούλετο} τὼ παῖδε ἀμφοτέρω παρεῖναι. | m a rojo los verbos | m b ambar reparten en dos | m c lila nexo: cuando
@@ -541,7 +541,7 @@ ver: palabra neur-algia | parte | 1 azul nervio | 2 rojo dolor ^2
 ? ¿Qué diferencia hay entre «hipótesis» y «tesis» según el griego? :: ὑπό es «debajo»: la hipótesis es lo que se pone como base de una tesis.
 ? ¿Qué es un híbrido en etimología? :: Una palabra que mezcla raíces de dos lenguas, como *televisión*: griego τῆλε y latín *visio*.
 
-# literatura-griega | Homero y la *Ilíada* | Literatura
+# literatura-griega | Homero y la «Ilíada» | Literatura
 idea: Quince mil versos que nacieron cantados, y una guerra contada a través de un enfado.
 ## El mapa de los géneros
 % tabla Género ; Qué hace ; Quién / Épica ; canta a los héroes ; Homero, Hesíodo / Lírica ; dice «yo» ; Safo, Píndaro / Tragedia ; hace temblar ; Esquilo, Sófocles, Eurípides / Comedia ; se burla ; Aristófanes / Historia ; investiga ; Heródoto, Tucídides / Oratoria ; convence ; Demóstenes, Lisias / Fábula ; da un consejo ; Esopo | fila 1 | fila 2 | fila 3 | fila 5 | fila 6 | fila 7
@@ -588,7 +588,7 @@ paso: ¿Qué representa Ulises frente a Aquiles? | La astucia => Gana con la cab
 paso: ¿Qué forma comparten? | Hexámetros, epítetos y fórmulas => Vienen de la recitación oral. | Estrofas cortas y con rima => La poesía griega no rima. | Prosa dividida en capítulos => Las dos están en verso.
 fin: Dos héroes y dos maneras de ser humano.
 
-# odisea-lirica | La *Odisea*, Hesíodo y la lírica | Literatura
+# odisea-lirica | La «Odisea», Hesíodo y la lírica | Literatura
 idea: Un viaje de vuelta, un campesino que ordena a los dioses y poetas que dicen «yo».
 ## Odisea: volver a casa
 % dib 100 56 | caja m 50 46 100 20 cielo & ico t 6 28 5 rojo flame Troya & ico ci 22 28 5 naranja eye el cíclope & ico c 38 28 5 rosa piggy-bank Circe & ico s 54 28 5 lila music sirenas & ico k 70 28 5 verde palmtree Calipso & ico i 92 28 6 ambar house Ítaca & fig b 6 46 11 tierra barco | mueve b 22 46 | mueve b 38 46 | mueve b 54 46 | mueve b 70 46 | mueve b 92 46

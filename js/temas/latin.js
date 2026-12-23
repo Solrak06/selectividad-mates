@@ -176,7 +176,7 @@ clasifica: ¿Qué tiempo es? | Presente: amat, monent, audis ; Imperfecto: amaba
 ? ¿Qué partícula marca el imperfecto de indicativo latino? :: *-ba-*: *amabam*, yo amaba.
 ? ¿Qué partícula marca el futuro en las dos primeras conjugaciones latinas? :: *-bi-*: *amabit*, amará.
 
-# temas-latinos | Los tres temas y el verbo *sum* | El verbo
+# temas-latinos | Los tres temas y el verbo «sum» | El verbo
 idea: El diccionario da tres raíces. Si reconoces la de perfecto, la acción ya está acabada.
 ## Tres temas, todo el verbo
 % arbol amo, amavi, amatum > Presente ama-: amat, amabat, amabit ; Perfecto amav-: amavit, amaverat, amaverit ; Supino amat-: amatus, amaturus
@@ -496,7 +496,7 @@ paso: ¿Qué tiempo? | imperfecto => Por *-ba-*. | futuro => Sería *ducentur*. 
 paso: ¿Qué voz? | pasiva => *-ntur*, y *duco* sí tiene activa. | activa => Sería *-nt*. | deponente => *Duco* existe en activa.
 fin: Tercera persona del plural del pretérito imperfecto de indicativo pasivo de *duco, ducere, duxi, ductum*, conducir.
 
-# evolucion-latin | De *rotam* a *rueda* | Del latín al castellano
+# evolucion-latin | De «rotam» a «rueda» | Del latín al castellano
 idea: Los finales caen, las vocales se parten y las consonantes se ablandan. Siempre igual.
 ## Una lengua que se abre en ramas
 % arbol Latín hablado > [map] Hispania: castellano, catalán, gallego, portugués ; [map] Galia: francés, occitano ; [map] Italia: italiano, sardo ; [map] Dacia: rumano
@@ -538,7 +538,7 @@ ver: muda rotam > rota :: cae la -m final > roda :: la -t- entre vocales suena d
 ? ¿Qué diptongos dan la e y la o breves tónicas del latín? :: ie y ue: *terram*, tierra; *portam*, puerta.
 ? ¿Qué le pasa a la *-m* final latina al pasar al castellano? :: Se pierde: *rosam*, rosa.
 
-# grupos-latinos | De *noctem* a *noche* | Del latín al castellano
+# grupos-latinos | De «noctem» a «noche» | Del latín al castellano
 idea: Las parejas de consonantes dejan una marca: *ch*, *ll*, *j* o una hache muda.
 ## De f a h
 % muda filium > filiu :: cae la -m final > filio :: la -u final pasa a -o > fijo :: -li- ante vocal da j > hijo :: la f- inicial pasa a h-
@@ -610,7 +610,7 @@ ver: tabla Latín ; Castellano ; Castellano / digitum ; dedo ; dígito ^0
 ? ¿Qué significa el elemento latino -cida? :: Que mata: *insecticida*, *homicida*.
 ? ¿Qué significa la expresión latina *alter ego*? :: «Otro yo»: alguien de total confianza o una segunda personalidad.
 
-# literatura-latina | Los géneros y la *Eneida* | Literatura
+# literatura-latina | Los géneros y la «Eneida» | Literatura
 idea: Roma aprende de Grecia y le pone su sello. Virgilio cuenta de dónde viene la ciudad.
 ## Griegos en latín
 % tabla Género ; En Grecia ; En Roma / Épica ; Homero ; Virgilio / Lírica ; Safo, Alceo ; Catulo, Horacio / Comedia ; Menandro ; Plauto, Terencio / Oratoria ; Demóstenes ; Cicerón / Fábula ; Esopo ; Fedro / Sátira ; no la tenían ; Horacio, Juvenal | col 2 | col 3 | fila 6
