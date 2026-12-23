@@ -1,6 +1,6 @@
 /* Escenas de ciencias: el dibujo libre (dib) y las simulaciones de Física. Los pasos van separados por « | »; con «:: texto» llevan nota.
    dib       100 56 | orden & orden :: nota | …   (ancho y alto del papel; la y crece hacia abajo; «! » delante de un paso borra lo anterior)
-     con nombre y movibles:  bola n x y r color texto · caja n x y ancho alto color texto · ico n x y r color icono texto
+     con nombre (solo hace falta si luego se mueven o se quitan):  bola n x y r color texto · caja n x y ancho alto color texto · ico n x y r color icono texto
               fig n x y alto color nombre texto   (personas, animales y cosas de escenas-figuras.js; con «<» tras el nombre, del revés)
      movimiento:  mueve n x y [x y …] · crece n r · tinte n color · gira n cx cy vueltas/s · vibra n dx dy · quita n m …
      trazos:  flecha x1 y1 x2 y2 color t · cota (con dos puntas) · linea · punt (a rayas) · arco cx cy r a1 a2 color t (grados, antihorario)
@@ -34,7 +34,7 @@
     const fo = z.g(), me = z.g(), al = z.g(), Ob = {}, fin = {}, no = [], fs = lim(u * 2.9, z.est ? 17.5 : 15, 25), P2 = l => l.trim().split(/\s+/).map(p => p.split(',').map(Number)).map(([x, y]) => [X(x), Y(y)]); let sg = null;
     const L = op.map((o, i) => { const [a, n] = con(o); no[i] = n; return parte(a, ' & ').map(q => { const m = q.match(/^(?:(\w+)=)?(\w+)\s*(.*)$/s); if (m[2] === 'quita') m[3].split(/\s+/).forEach(x => { fin[x] = i; }); return m; }); });
     L.forEach((qs, i) => qs.forEach(([, nom, k, a], qi) => {
-      const w = a.split(/\s+/), dl = Math.min(qi * 170, 1100), en = (o, d = 0, modo, dur, n = nom) => z.en(o, i, dl + d, modo, dur, n && fin[n] !== undefined ? fin[n] : undefined), num = (n, j = 0) => w.slice(j, j + n).map(x => +x.replace(',', '.')), resto = j => w.slice(j).join(' ');
+      const w = a.split(/\s+/), jn = { bola: 3, ico: 3, fig: 3, caja: 4 }[k], dl = Math.min(qi * 170, 1100), en = (o, d = 0, modo, dur, n = nom) => z.en(o, i, dl + d, modo, dur, n && fin[n] !== undefined ? fin[n] : undefined), num = (n, j = 0) => w.slice(j, j + n).map(x => +x.replace(',', '.')), resto = j => w.slice(j).join(' '); if (jn && !isNaN(w[0].replace(',', '.')) && isNaN((w[jn] || 'x').replace(',', '.'))) w.unshift('_' + i + '_' + qi); // sin nombre
       if (k === 'bola' || k === 'caja' || k === 'ico') {
         const n = w[0], [x, y] = num(2, 1), G = z.g(al), g = z.g(G), o = { x: X(x), y: Y(y), i, tr: [], e: g }; Ob[n] = o; let tx = '', c;
         if (k === 'bola') { const rr = +w[3] * u; c = TONO(z, w[4]); o.r0 = rr; o.f = z.s('circle', { r: rr, fill: c, stroke: c === C.ca || c === 'none' ? C.ti : 'none', 'stroke-width': 3 }, g); tx = resto(5); if (tx) { const fuera = rr < fs * .75 && (tx.length > 2 || rr < fs * .56); o.t = z.t(0, 0, tx, { f: fuera ? fs * .86 : Math.min(fs, rr * (tx.length > 3 ? .62 : 1)), b: 700, w: fuera ? 220 : 400, c: fuera ? '' : LETRA(c), cl: fuera ? 'halo' : '' }); o.dy = fuera ? rr + fs * .8 : 0; } }

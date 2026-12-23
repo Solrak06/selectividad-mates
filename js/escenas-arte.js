@@ -29,7 +29,7 @@
   /* ---------- una obra, señalada ---------- */
   ESC.RUTA_ARTE = document.currentScript ? new URL('../data/arte/', document.currentScript.src).href : 'data/arte/';
   T.obra = (z, s) => {
-    const P = pasos(s), [ids0, n0] = P.shift(), tapa = /~/.test(ids0), ids = parte(ids0.replace('~', ''), ' + ').map(x => x.trim()), O = lee(P), K = P.length + 1, hay = !!n0 || P.some(p => p[1]), an = z.W / ids.length, pies = ids.map(i => { const t = pie(AR(i), tapa); return t && z.t(0, 0, t, { f: z.est ? 14.5 : 15.5, b: 500, w: an - 8, c: C.t2 }); }), hc = Math.max(0, ...pies.map(e => e ? e.offsetHeight + 10 : 0)), Hh = z.H - (hay ? NOTA : 0), al = Hh - hc, F = ids.map((id, i) => marco(z, id, an * i + (i ? 8 : 0), 2, an - (ids.length > 1 ? 8 : 0), al - 6));
+    const P = pasos(s), [ids0, n0] = P.shift(), tapa = /~/.test(ids0), ids = parte(ids0.replace(/~/g, ''), ' + ').map(x => x.trim()), O = lee(P), K = P.length + 1, hay = !!n0 || P.some(p => p[1]), an = z.W / ids.length, pies = ids.map(i => { const t = pie(AR(i), tapa); return t && z.t(0, 0, t, { f: z.est ? 14.5 : 15.5, b: 500, w: an - 8, c: C.t2 }); }), hc = Math.max(0, ...pies.map(e => e ? e.offsetHeight + 10 : 0)), Hh = z.H - (hay ? NOTA : 0), al = Hh - hc, F = ids.map((id, i) => marco(z, id, an * i + (i ? 8 : 0), 2, an - (ids.length > 1 ? 8 : 0), al - 6));
     F.forEach((m, i) => { const e = pies[i]; if (e) { z.d.append(e); pon(e, lim(m.X + m.W / 2, e.offsetWidth / 2 + 2, z.W - e.offsetWidth / 2 - 2), m.Y + m.H + 4 + e.offsetHeight / 2); } });
     const cam = F.map(() => Array.from({ length: K }, () => [50, 50, 1])), foc = F.map(() => []), R = [];
     O.forEach((o, i) => { const k = i + 1, fin = hasta(O, i), h = fin === undefined ? undefined : fin + 1; o.q.forEach((q, j) => {
