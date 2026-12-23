@@ -85,7 +85,7 @@
       raf = dt < z.dura(k) + 400 || !q || z.vivo ? requestAnimationFrame(lazo) : 0;
     };
     const poner = n => { k = n; z.P.forEach(f => f(k)); t0 = performance.now(); cancelAnimationFrame(raf); raf = requestAnimationFrame(lazo); };
-    const fijo = n => { cola = []; k = n; z.P.forEach(f => f(k)); z.A.forEach(a => { a.tv = a.te; }); z.pinta(k, 1e6); if (z.vivo && !QUIETO()) { t0 = performance.now() - 1e5; cancelAnimationFrame(raf); raf = requestAnimationFrame(lazo); } };
+    const fijo = n => { cola = []; k = n = lim(n, 0, K - 1); /* una guía puede tener más pasos que su dibujo */ z.P.forEach(f => f(k)); z.A.forEach(a => { a.tv = a.te; }); z.pinta(k, 1e6); if (z.vivo && !QUIETO()) { t0 = performance.now() - 1e5; cancelAnimationFrame(raf); raf = requestAnimationFrame(lazo); } };
     hacer(); ro = new ResizeObserver(() => { if (Math.abs(el.clientWidth - W0) > 6 || Math.abs(el.clientHeight - H0) > 6) { hacer(); fijo(k); } }); ro.observe(el);
     // si la letra aún no había llegado, lo medido no vale: se vuelve a colocar sin cortar la animación
     const otra = () => { if (!viva) return; hacer(); z.P.forEach(f => f(k)); if (!raf) fijo(k); }; if (document.fonts && document.fonts.status === 'loading') document.fonts.ready.then(otra);
@@ -94,7 +94,7 @@
       get K() { return K; }, get z() { return z; }, get k() { return k; },
       // lleva la escena de donde está al paso n, pasando por los de en medio
       ir(n, anima = true) { n = lim(n, 0, K - 1); if (!anima || QUIETO()) return fijo(n); cola = []; if (n <= k && raf !== 0 && n !== k) { fijo(Math.max(0, n)); poner(n); return; } const de = n > k ? k + 1 : n; for (let i = de + 1; i <= n; i++) cola.push(i); poner(de); },
-      empieza(n = 0) { cola = []; if (QUIETO()) return fijo(n); for (let i = 1; i <= n; i++) cola.push(i); poner(0); },
+      empieza(n = 0) { cola = []; n = lim(n, 0, K - 1); if (QUIETO()) return fijo(n); for (let i = 1; i <= n; i++) cola.push(i); poner(0); },
       ms: (a, b) => { let s = 0; for (let i = a; i <= b; i++) s += z.dura(i) + 220; return s; }, fijo, foto(n, t) { cola = []; cancelAnimationFrame(raf); viva = false; k = n; z.P.forEach(f => f(k)); z.A.forEach(a => { a.tv = a.te; }); z.pinta(n, t === undefined ? 1e6 : t); },
       quita() { viva = false; cancelAnimationFrame(raf); ro.disconnect(); },
     };

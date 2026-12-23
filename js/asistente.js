@@ -8,7 +8,7 @@
   const movil = () => innerWidth < 760, resto = $$('.barra,#app,.pie');
 
   sel.innerHTML = `<option value="">Todas</option>${MATERIAS.map(x => `<option value="${x.id}">${esc(x.corto)}</option>`).join('')}`; sel.onchange = () => { m = sel.value; t = ''; ult = null; if (!hist.length) saluda(); };
-  const prepara = () => listo || (listo = cargar('calculo', 'pdfs', 'mates', 'cerebro', 'formulas').catch(e => { listo = null; throw e; }));
+  const prepara = () => listo || (listo = cargar('temas', 'calculo', 'pdfs', 'mates', 'cerebro', 'formulas').catch(e => { listo = null; throw e; }));
 
   function abre() { caja.hidden = false; fab.hidden = true; if (movil()) resto.forEach(x => { x.inert = true; }); if (!log.children.length) saluda(); if (matchMedia('(pointer:fine)').matches) q.focus(); else $('[data-ac]', caja).focus(); prepara().then(() => { if (!hist.length && !log.dataset.dicho) saluda(); }).catch(() => { }); }
   function cierra(foco = true) { if (caja.hidden) return; caja.hidden = true; fab.hidden = false; resto.forEach(x => { x.inert = false; }); if (foco) fab.focus(); }

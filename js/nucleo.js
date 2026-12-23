@@ -24,6 +24,7 @@
   /* ---------- carga bajo demanda: funciona igual abriendo el archivo que en un servidor ---------- */
   const T = f => `js/temario/${f}.js`;
   const GRUPOS = {
+    temas: Object.keys(INDICE).map(m => `js/temas/${m}.js`), // y 'temas-<materia>': las lecciones de esa materia
     formulas: ['vendor/katex/katex.min.js', 'vendor/katex/contrib/auto-render.min.js'],
     graficos: ['data/climas.js', 'js/plot.js', 'js/widgets.js', 'js/widgets2.js'],
     mates: ['algebra', 'geometria', 'analisis1', 'analisis2', 'probabilidad', 'estadistica', 'sesiones-algebra', 'sesiones-geometria', 'sesiones-analisis', 'sesiones-probabilidad', 'sesiones-estadistica'].map(T),
@@ -37,7 +38,7 @@
   };
   const hechos = {};
   const script = src => hechos[src] || (hechos[src] = new Promise((ok, mal) => { const s = document.createElement('script'); s.src = src; s.async = false; s.onload = ok; s.onerror = () => { delete hechos[src]; s.remove(); mal(new Error('No se pudo cargar ' + src)); }; document.head.appendChild(s); }));
-  const cargar = (...g) => Promise.all(g.flatMap(x => x.startsWith('ex-') ? [`data/examenes/${x.slice(3)}.js`] : x.startsWith('fondo-') ? [`js/fondo/${x.slice(6)}.js`] : GRUPOS[x]).map(script));
+  const cargar = (...g) => Promise.all(g.flatMap(x => x.startsWith('ex-') ? [`data/examenes/${x.slice(3)}.js`] : x.startsWith('fondo-') ? [`js/fondo/${x.slice(6)}.js`] : x.startsWith('temas-') ? (INDICE[x.slice(6)] ? [`js/temas/${x.slice(6)}.js`] : []) : GRUPOS[x]).map(script));
 
   /* ---------- temas ---------- */
   const esMates = id => id === 'mat' || id === 'cs';
@@ -45,7 +46,7 @@
   function temasDe(id) {
     if (cache[id]) return cache[id];
     if (esMates(id)) return cache[id] = TEMARIO[id].blocks.flatMap(b => b.groups.flatMap(g => g.topics.filter(t => TITULOS[t]).map(t => ({ id: t, titulo: TITULOS[t][0], sub: TITULOS[t][1], bloque: b.name, b: b.key }))));
-    return cache[id] = (TEMAS[id] || []).map(t => ({ id: t.id, titulo: t.titulo, sub: t.idea, bloque: t.bloque }));
+    return cache[id] = (INDICE[id] || []).map(([id, titulo, bloque, sub]) => ({ id, titulo, sub, bloque }));
   }
   const tema = (m, t) => temasDe(m).find(x => x.id === t);
   const ruta = (m, t) => `#/m/${m}${t ? '/' + t : ''}`;

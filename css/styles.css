@@ -33,7 +33,7 @@ img,svg,canvas{max-width:100%}
 .barra>a{font:800 24px/1 var(--s);letter-spacing:-.02em;text-decoration:none;margin-right:auto}.barra nav{display:flex;gap:4px;font-weight:500}
 .barra nav a{text-decoration:none;padding:8px 14px;border-radius:12px;color:var(--ink-2)}.barra nav a:hover{color:var(--ink);background:var(--suave)}.barra nav a[aria-current]{background:var(--ink);color:var(--mesa)}.barra nav svg{display:none}
 .fab{font-weight:600;padding:8px 16px;border-radius:12px;background:var(--suave);margin-left:8px}.fab:hover{background:var(--line)}
-#app{flex:1;width:100%;padding:28px var(--mar) 104px}#app[aria-busy]{opacity:.5}#app:focus{outline:none}
+#app{flex:1;width:100%;padding:28px var(--mar) 104px}#app[aria-busy]{opacity:.5}#app:has(>noscript){min-height:100vh}#app:focus{outline:none}
 .pie{padding:28px var(--mar) 36px;color:var(--ink-2);font-size:15px;display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;border-top:1px solid var(--line)}.pie p{max-width:76ch}.pie nav{display:flex;gap:20px}
 [data-vista=hoy] .pie,[data-vista=sesion] .pie,[data-vista=sesion] .barra{display:none}[data-vista=hoy] #app,[data-vista=sesion] #app,[data-vista=universalis] #app{padding:0}[data-vista=hoy] .barra{display:flex}
 
