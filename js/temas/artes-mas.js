@@ -928,3 +928,89 @@ fin: Un pictograma de paraguas en la puerta de salida, y una semana contando olv
 * ¿Qué dibujo aclara mejor el tamaño de una mochila? | una persona llevándola => Da la escala de un vistazo. | la mochila sola => No se sabe cuánto mide. | el logotipo de la marca => No informa del tamaño.
 * ¿Qué línea pertenece a la memoria? | Cierre de imán, para abrir con una mano. => Decisión y motivo. | La mochila es la que se ve arriba. => Repite el dibujo. | Me ha gustado mucho este proyecto. => No explica nada.
 `);
+
+TEMARIO_DE('movimientos', String.raw`
+# comentar-imagen | Comentar una imagen en doce líneas | El examen
+idea: Identificar, describir, situar y decir por qué importó: tres líneas para cada cosa.
+## El plan de las doce líneas
+% cadena [scan-eye] Identificar => qué es y de quién > [pencil] Describir => qué se ve y cómo > [calendar] Situar => qué movimiento y qué defiende > [star] Importancia => qué cambió después
+- **Identificar**: título, autor, época. ^0
+- **Describir**: lo que se ve, con palabras de imagen. ^1
+- **Situar**: rasgos del movimiento, **señalados en la obra**. ^2
+- **Importancia**: qué abrió. ^3
+> En Madrid: una imagen, de doce a quince líneas, dos puntos.
+## Identificar y describir
+% obra turner | m 52 44 34 40 rojo lo único definido: la máquina | m 4 6 60 34 azul cielo, lluvia y vapor, sin contorno | l 88 98 46 46 ambar una diagonal que se acerca
+- La **locomotora** es lo más oscuro. ^1
+- El resto se **funde**. ^2
+- La **diagonal** trae el tren hacia ti. ^3
+## Situar sin soltar la imagen
+% compara filas: Idea del Romanticismo ; Dónde se ve | [wind] Lo sublime: la naturaleza nos supera ; el tren, pequeño entre la lluvia | [zap] La emoción: antes que el detalle ; todo borroso | [train-front] Su tiempo: llega la máquina ; un tren de 1844
+- Cada **rasgo**, con su **prueba** en la obra. ^2
+- Nada de contar el movimiento **entero**. ^2
+## Por qué importó
+% cadena [paintbrush] Turner => disuelve la forma > [sun] Impresionismo => pinta la luz del instante > [shapes] Abstracción => el color ya no necesita objeto
+- Qué **abrió**: el camino a la mancha. ^1
+- A quién **influyó** o quién lo **retomó**. ^2
+## El texto montado
+% hoja # Doce líneas / {a:Lluvia, vapor y velocidad (1844), óleo de Turner.} / {b:Un tren avanza en diagonal entre lluvia y vapor; solo la chimenea se distingue.} / {c:Es Romanticismo: la naturaleza supera a la persona y manda la emoción.} / {d:Al disolver la forma, prepara el Impresionismo.} | m a azul identificar | m b rojo describir | m c verde situar | m d ambar importancia
+- Cada **color**, un bloque. ^4
+- Amplía cada uno con **una frase más** y tienes las doce líneas. ^4
+! Contar la vida del autor: la pregunta es sobre la imagen y su movimiento.
+orden: Un comentario de imagen | identificar > describir > situar en su movimiento > explicar su importancia
+? ¿Qué cuatro bloques lleva el comentario de una imagen de doce líneas? :: Identificar, describir, situar en su movimiento y explicar su importancia.
+? ¿Qué cuadro de Turner muestra un tren entre la lluvia? :: *Lluvia, vapor y velocidad*, de 1844.
+? ¿Cómo se demuestra que una obra pertenece a un movimiento? :: Señalando en la propia obra dónde se ve cada rasgo.
+? ¿Qué movimiento posterior anticipa la pintura de Turner? :: El Impresionismo.
+? En un comentario, ¿cómo se explica la importancia de una obra? :: Con una consecuencia: qué técnica, tema o relación con el público cambió.
+guia: Te ponen esta imagen. Prepara el comentario.
+ver: obra goulue~ ^0
+paso: ¿Qué es? | un cartel en litografía => Letras, tintas planas y tirada. | un óleo sobre lienzo => No lleva textos publicitarios. | una fotografía coloreada => Está dibujado.
+paso: ¿Qué rasgo describes primero? | las tintas planas => Es lo más visible y lo que lo define. | la perspectiva exacta => Apenas la hay. | el claroscuro => No hay modelado.
+paso: ¿Por qué importó? | llevó el arte a la calle => El cartel se convierte en obra. | inventó la fotografía => Es anterior. | cerró los cabarés => Los anunciaba.
+fin: Cartel de Toulouse-Lautrec, 1891: litografía de tintas planas, herencia japonesa, y el arte sale del museo a la pared.
+* ¿Qué frase sitúa la obra sin soltarla? | Aquí la niebla lo borra todo, como quiere lo sublime. => Rasgo y prueba. | El Romanticismo surgió a finales del siglo dieciocho. => Vale para cualquier cuadro. | Turner nació en Londres y fue hijo de un barbero. => Es biografía.
+* No sabes el título de la obra. ¿Qué haces? | nombrar su movimiento => Se deduce de los rasgos. | inventar un título => Es un error seguro. | dejar todo en blanco => Pierdes también lo demás.
+* ¿Cuál es una razón de importancia? | Influyó en los impresionistas. => Es una consecuencia. | Es un cuadro muy famoso. => No explica nada. | Está en un museo de Londres. => Es un dato de lugar.
+
+# relacionar-conceptos | Relacionar autores, obras y conceptos | El examen
+idea: Dos cosas se relacionan con un puente: qué comparten, cómo lo hace cada una y en qué se separan.
+## El puente de tres tablas
+% puente [mountain] *Caminante* de Friedrich | [waves] *La gran ola* de Hokusai | personas pequeñas ante algo inmenso | niebla quieta <> agua que golpea | contempla <> rema para salvarse
+- Una **idea común**: la tabla entera. ^1
+- Cómo la **resuelve** cada obra. ^2
+- Una **diferencia** que diga algo: la tabla rota. ^3
+> En Madrid: tres relaciones entre autores, obras y conceptos, un punto cada una.
+## Cuatro clases de relación
+% red [link] Se relacionan por | [arrow-right] Influencia => Hiroshige y Van Gogh ; [swords] Oposición => Bauhaus y Memphis ; [copy] Cita => Velázquez y Picasso ; [lightbulb] Misma idea => Monet y Debussy
+- **Influencia**: uno aprende del otro. ^1
+- **Oposición**: uno contesta al otro. ^2
+- **Cita**: uno rehace al otro. ^3
+- **Misma idea**, en artes distintas. ^4
+## Influencia que se ve
+% obra hiroshige + puente
+- A la izquierda, **Hiroshige**, 1857. ^0
+- A la derecha, **Van Gogh**, treinta años después. ^0
+- Se queda con el encuadre y **cambia** la materia: óleo, color, marco. ^0
+## Un concepto y su obra
+% tabla Concepto ; Obra que lo explica / lo sublime ; *Caminante sobre el mar de niebla* / obra de arte total ; Casa Batlló, de Gaudí / *ready-made* ; *Fuente*, de Duchamp / arte efímero ; Reichstag envuelto / intertextualidad ; *Las meninas* de Picasso | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+- Define el **concepto** en una línea. ^1
+- Enseña **dónde** aparece en la obra. ^3
+- Y qué **aporta** esa obra al concepto. ^5
+! Escribir dos descripciones seguidas sin unirlas: falta el puente.
+parejas: Cada concepto, con su obra | Lo sublime = *Caminante sobre el mar de niebla* ; *Land art* = *Spiral Jetty* ; *Ready-made* = *Fuente* ; Japonismo = copia de Van Gogh
+? ¿Qué tres partes tiene una buena relación entre dos obras? :: La idea común, cómo la resuelve cada una y una diferencia que aporte algo.
+? ¿Qué cuatro clases de relación puede haber entre dos obras? :: Influencia, oposición, cita y misma idea en artes distintas.
+? ¿Qué conviene decir si no consta que un artista conociera a otro? :: Que coinciden en algo, no que uno influyó en el otro.
+? ¿Qué obra sirve para explicar el concepto de *ready-made*? :: *Fuente*, de Marcel Duchamp, de 1917.
+? ¿Qué comparten Monet y Debussy? :: Disuelven los contornos: uno, los de la forma; otro, los del ritmo y la tonalidad.
+guia: Relaciona *La gran ola* de Hokusai con *Ice Watch* de Eliasson.
+ver: obra hokusai ^0
+paso: ¿Qué idea comparten? | el poder de la naturaleza => Vale para las dos. | el azul como color => Es un detalle. | el origen japonés => Eliasson es danés-islandés.
+paso: ¿En qué se diferencian? | en quién está en peligro => En la ola, la gente; en el hielo, la naturaleza. | en el tamaño del papel => No es comparable. | en la fama del autor => No dice nada de la idea.
+paso: ¿Qué clase de relación es? | misma idea => Vuelve en otra época, sin copia. | cita => No la rehace. | plagio => No copia nada.
+fin: En 1831 la naturaleza nos supera; en 2014 se derrite por nosotros. El mismo asombro, con la culpa cambiada de lado.
+* Bauhaus y Memphis. ¿Qué clase de relación es? | oposición => Memphis se burla del «buen gusto» funcional. | copia => No la rehace. | coincidencia => Defienden lo contrario.
+* ¿Cuál es una idea común y no solo un tema? | la ciudad vuelve anónimo => Afirma algo. | la ciudad y sus calles => Es un tema. | el siglo veinte europeo => Es una época.
+* ¿Qué frase une de verdad dos obras? | Ambas deforman el cuerpo, una por rabia y otra por velocidad. => Idea común y diferencia. | La primera es un óleo y la segunda es una escultura de bronce. => Solo las describe. | Las dos son obras muy importantes del arte del siglo veinte. => Vale para miles.
+`);

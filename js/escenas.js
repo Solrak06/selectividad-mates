@@ -2,7 +2,7 @@
    En los temas se escriben con una línea «% tipo argumentos». Cada escena tiene K pasos; ESC.monta la dibuja y .ir(k) la lleva al paso k.
    Una escena es una función (z, s): z es el lienzo (medidas virtuales z.W × z.H) y s el texto de los argumentos. Devuelve el número de pasos.
    Todo lo que aparece se apunta con z.en(objeto, paso, retraso, modo); lo que se mueve de otra forma, con z.cada((k, t, p) => …).
-   Generales: cadena, ciclo, compara, balanza, barras, tiempo, arbol, capas, red, anida, escala, puntos, tabla, frase, cambia, marca,
+   Generales: cadena, ciclo, compara, balanza, puente, barras, tiempo, arbol, capas, red, anida, escala, puntos, tabla, frase, cambia, marca,
    dialogo, mapa, formula y resuelve. Las de Matemáticas están en escenas-mates.js y las de ciencias en escenas-ciencias.js. */
 (function () {
   'use strict';
@@ -143,6 +143,20 @@
     ord.forEach(([l, i], k) => { const e = z.caja(0, 0, Q[l].l[i].t, { w: br * 1.36, f: 18, bg: '' }); e.style.minWidth = br * .9 + 'px'; z.en(e, k + 1, 0, 'baja', 420); O[l].push(e); });
     const peso = (k, t) => { let a = 0, b = 0; ord.forEach(([l, i], j) => { const q = k > j + 1 ? 1 : k < j + 1 ? 0 : E.va(lim((t - 260) / 800)); if (l) b += Q[l].l[i].p * q; else a += Q[l].l[i].p * q; }); return lim((b - a) / 5, -1, 1) * .24; };
     z.cada((k, t) => { const a = peso(k, t) + (t < 1600 && k ? Math.sin(t / 130) * .012 * (1 - t / 1600) : 0); viga.setAttribute('d', `M${cx - br * Math.cos(a)},${y0 - br * Math.sin(a)}L${cx + br * Math.cos(a)},${y0 + br * Math.sin(a)}`); [0, 1].forEach(l => { const g = l ? 1 : -1, x = cx + g * br * Math.cos(a), y = y0 + g * br * Math.sin(a), py = y + z.H * .5, w = br * .78; pl[l].setAttribute('d', `M${x},${y}L${x - w},${py}M${x},${y}L${x + w},${py}M${x - w - 8},${py}H${x + w + 8}`); tit[l].style.left = x + 'px'; tit[l].style.top = py + 26 + 'px'; if (ic[l]) { ic[l].style.left = x + 'px'; ic[l].style.top = y - 2 + 'px'; } let yy = py - 5; O[l].forEach(e => { const h = e.offsetHeight; e.style.left = x + 'px'; e.style.top = yy - h / 2 + 'px'; yy -= h + 5; }); }); }); ord.forEach((_, k) => { z.ms[k + 1] = 1300; }); return ord.length + 1;
+  };
+
+  /* ---------- puente: [icono] una cosa | [icono] otra | lo que comparten | esto <> aquello (tabla rota: en qué se separan) ---------- */
+  T.puente = (z, s) => {
+    const [A, B, ...R] = parte(s, ' | '), D = [A, B].map(cosa), n = R.length, w = lim(z.W * .235, 104, 220), mu = z.muneco(z.est ? 50 : 60), y0 = z.est ? 66 : 78, h = Math.min((z.H - y0 - 6) / n, 118), Hh = h * n, a0 = w - 12, an = z.W - 2 * a0, CO = [z.k, z.k === C.am ? C.na : C.am];
+    D.forEach((d, i) => { const x = i ? z.W - w : 0, c = CO[i], g = z.s('rect', { x, y: y0, width: w, height: Hh, rx: 20, fill: c }), l = OSC.has(c) ? '#fff' : '#1b1b1f'; z.en(g, 0, i * 120, 'sube'); let f = z.est ? 19 : 24; const e = z.t(i ? z.W - a0 / 2 : a0 / 2, y0 + Hh / 2, d.t, { f, b: 800, w: a0 - 8, c: l }); if (d.i) { e.insertAdjacentHTML('afterbegin', ico(d.i, z.est ? 32 : 42)); Object.assign(e.firstChild.style, { display: 'block', margin: '0 auto 6px' }); } while (f > 13 && (e.scrollWidth > e.clientWidth + 1 || e.offsetHeight > Hh - 14)) e.style.fontSize = --f + 'px'; z.en(e, 0, 200 + i * 120, 'ver'); });
+    const tabla = (t, x, y, a, al, bg, c, dientes) => { let f = z.est ? 18 : 22; const e = z.t(x, y, `<span>${H(t)}</span>`, { crudo: 1, an: a, w: a, f, b: 600, bg, c, cl: 'losa' }); e.style.height = al + 'px'; e.style.boxSizing = 'border-box'; e.style.lineHeight = 1.15; if (dientes) e.style.clipPath = dientes; const q = e.firstChild; while (f > 13 && (q.offsetHeight > al - 8 || q.scrollWidth > a - 22)) e.style.fontSize = --f + 'px'; return e; };
+    R.forEach((r, i) => {
+      const y = y0 + h * i + (h - 8) / 2, [iz, de] = parte(r, ' <> '), al = h - 8;
+      if (de === undefined) { z.en(tabla(iz, z.W / 2, y, an, al, C.ca), i + 1, 0, 'baja', 460); [a0 + 9, z.W - a0 - 9].forEach(x => z.en(z.t(x, y, '', { an: 7, bg: 'var(--ink-2)', cl: 'clavo' }), i + 1, 440, 'pop', 200)); }
+      else { const a = an / 2 - 5, z1 = 'polygon(0 0,100% 0,calc(100% - 11px) 25%,100% 50%,calc(100% - 11px) 75%,100% 100%,0 100%)', z2 = 'polygon(11px 0,100% 0,100% 100%,11px 100%,0 75%,11px 50%,0 25%)', T2 = [tabla(iz, a0 + a / 2, y, a, al, `color-mix(in srgb,${CO[0]} 30%,var(--card))`, C.ti, z1), tabla(de, z.W - a0 - a / 2, y, a, al, `color-mix(in srgb,${CO[1]} 34%,var(--card))`, C.ti, z2)]; T2.forEach(e => z.en(e, i + 1, 0, 'ver', 300)); z.cada((k, t) => { const q = k > i + 1 ? 1 : k < i + 1 ? 0 : E.pop(lim((t - 260) / 460)); T2.forEach((e, j) => { e.style.rotate = (j ? -1 : 1) * 2.2 * (1 - q) * (q < 1 ? 1 : 0) + 'deg'; e.style.marginLeft = (j ? -1 : 1) * 5 * (1 - q) + 'px'; }); }); z.ms[i + 1] = 800; }
+    });
+    // el personaje espera en su orilla y cruza cuando está la última tabla
+    const mw = mu.w, x1 = Math.max(mw / 2 + 4, w / 2), x2 = z.W - x1; z.cada((k, t) => { const q = k < n ? 0 : E.va(lim((t - 700) / 1700)); mu.style.left = mez(x1, x2, q) + 'px'; mu.style.top = y0 - mw / 2 + 1 - Math.abs(Math.sin(q * Math.PI * 5)) * 9 + 'px'; mu.style.translate = '-50% -50%'; }); z.ms[n] = 2500; return n + 1;
   };
 
   /* ---------- barras: unidad | Nombre 34 ; *Nombre 60 ---------- */
