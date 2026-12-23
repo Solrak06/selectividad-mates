@@ -4,7 +4,7 @@
               fig n x y alto color nombre texto   (personas, animales y cosas de escenas-figuras.js; con «<» tras el nombre, del revés)
      movimiento:  mueve n x y [x y …] · crece n r · tinte n color · gira n cx cy vueltas/s · vibra n dx dy · quita n m …
      trazos:  flecha x1 y1 x2 y2 color t · cota (con dos puntas) · linea · punt (a rayas) · arco cx cy r a1 a2 color t (grados, antihorario)
-              curva color x,y x,y … : t · forma color … : t (cerrada y suave) · poli color … : t (cerrada y recta) · corre color n vel x,y x,y … (bolitas que circulan)
+              curva color x,y x,y … : t · forma color … : t (cerrada y suave) · poli color … : t (cerrada y recta; el color puede ser #a1b2c3 si hace falta un tono exacto) · corre color n vel x,y x,y … (bolitas que circulan)
      texto:  t x y texto · T x y texto (grande).   Delante de un trazo, «n=» le pone nombre para poder quitarlo.
      colores: azul rojo ambar verde rosa naranja lila cian lima tierra tinta gris claro papel suave blanco negro cielo k (el de la materia) nada
    onda      viaja | lambda | amplitud | punto | long       esta  1 | 2 | 3 (estacionarias)      fase  0 | 180 | 90 (dos ondas y su suma)
@@ -16,7 +16,7 @@
 (function () {
   'use strict';
   const { T, C, E, H, ico, parte, nums, lim, mez, es, OSC, con, limpia, notas, NOTA } = ESC, TAU = Math.PI * 2, f1 = x => x.toFixed(1);
-  const TONO = (z, n) => ({ azul: C.az, rojo: C.ro, ambar: C.am, verde: C.ve, rosa: C.rs, naranja: C.na, lila: C.li, cian: C.ce, lima: C.lm, tierra: C.te, tinta: C.ti, gris: C.t2, claro: C.ln, papel: C.ca, suave: 'color-mix(in srgb,var(--k) 24%,var(--card))', blanco: '#fff', negro: '#1b1b1f', cielo: '#cfeaf8', nada: 'none', k: z.k }[n]), LETRA = c => OSC.has(c) ? '#fff' : c === C.ca || c === 'none' ? C.ti : c === C.ti || c === C.t2 ? C.ca : c === C.ln || /mix/.test(c) ? C.ti : c === '#1b1b1f' ? '#fff' : '#1b1b1f';
+  const TONO = (z, n) => ({ azul: C.az, rojo: C.ro, ambar: C.am, verde: C.ve, rosa: C.rs, naranja: C.na, lila: C.li, cian: C.ce, lima: C.lm, tierra: C.te, tinta: C.ti, gris: C.t2, claro: C.ln, papel: C.ca, suave: 'color-mix(in srgb,var(--k) 24%,var(--card))', blanco: '#fff', negro: '#1b1b1f', cielo: '#cfeaf8', nada: 'none', k: z.k }[n] || (/^#[\da-f]{6}$/i.test(n) ? n : undefined)), LETRA = c => OSC.has(c) ? '#fff' : c === C.ca || c === 'none' ? C.ti : c === C.ti || c === C.t2 ? C.ca : c === C.ln || /mix/.test(c) ? C.ti : c === '#1b1b1f' ? '#fff' : '#1b1b1f';
   const suave = (P, cer) => { const n = P.length, q = i => cer ? P[(i + n) % n] : P[lim(i, 0, n - 1)]; let d = `M${f1(P[0][0])},${f1(P[0][1])}`; for (let i = 0; i < (cer ? n : n - 1); i++) { const [a, b, c, e] = [q(i - 1), q(i), q(i + 1), q(i + 2)]; d += `C${f1(b[0] + (c[0] - a[0]) / 6)},${f1(b[1] + (c[1] - a[1]) / 6)} ${f1(c[0] - (e[0] - b[0]) / 6)},${f1(c[1] - (e[1] - b[1]) / 6)} ${f1(c[0])},${f1(c[1])}`; } return d + (cer ? 'Z' : ''); };
   // reloj de lo que no para de moverse: segundos desde que se montó; quieto si se pide menos movimiento
   const reloj = z => { const Q = matchMedia('(prefers-reduced-motion: reduce)').matches, t0 = performance.now(); z.vivo = !Q; return () => Q ? 1.35 : (performance.now() - t0) / 1000 + 1.35; };
