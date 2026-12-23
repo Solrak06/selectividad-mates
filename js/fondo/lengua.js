@@ -318,7 +318,7 @@ ej: Rima asonante, versos cortos, un tú a quien se habla. Compáralo con la rim
 # la-regenta
 ## Tres maneras de contar un pensamiento
 Cómo reconocerlo: verbo en tercera persona y pasado, pero con exclamaciones, preguntas o palabras propias del personaje. No hay guion ni «pensó que».
-ej: Directo: —No aguanto más —pensó. Indirecto: Pensó que no aguantaba más. Indirecto libre: Miró el reloj. No aguantaba más. ¡Otra tarde igual!
+ej: Directo: —No aguanto más —pensó. Indirecto: Pensó que no aguantaba más. Indirecto libre: Miró el reloj. No aguantaba más. Otra tarde igual, qué hartazgo.
 ## La primera frase de La Regenta
 Se publicó en dos tomos, en 1884 y 1885. Vetusta es Oviedo, disfrazada. El tema de fondo es la hipocresía: una ciudad que vigila a quien quiere vivir de otra manera. Se la compara con *Madame Bovary*, de Flaubert.
 ej: La torre de la catedral abre la novela: desde arriba, el Magistral mira la ciudad con un catalejo, como quien cuenta sus posesiones.
