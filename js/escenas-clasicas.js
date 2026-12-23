@@ -29,7 +29,7 @@
       if (m === 'sale') { const v = E.va(lim((t - 480) / 620)); tr = `translateY(${f1(v * an * 1.5)}px) rotate(${f1(v * 26)}deg)`; op = 1 - v; tx = c0; } else if (m === 'entra') { const v = lim((t - 900) / 420); tr = `scale(${Math.max(.001, E.pop(v)).toFixed(3)})`; op = v ? 1 : 0; } else if (m === 'cambia') { const v = lim((t - 560) / 520); tr = `scaleY(${Math.max(.03, Math.abs(Math.cos(Math.PI * v))).toFixed(3)})`; if (v < .5) tx = c0; } else if (!k) { const v = lim((t - f.j[0] * 60) / 300); op = v; }
       if (e.textContent !== tx) e.textContent = tx; e.style.left = f1(x) + 'px'; e.style.transform = tr; e.style.opacity = op;
     }));
-    z.al(k => FI.forEach(f => { const m = k ? f.m[k] : '', c = m === 'sale' ? C.ro : m === 'entra' ? C.ve : m === 'cambia' ? C.am : ''; f.e.style.background = c; f.e.style.color = c ? letra(c) : ''; }));
+    z.al(k => FI.forEach(f => { const m = k ? f.m[k] : '', c = m === 'sale' ? C.ro : m === 'entra' ? C.ve : m === 'cambia' ? C.am : ''; f.e.style.background = f.c[k] === ' ' && m !== 'sale' ? 'transparent' : c; f.e.style.color = c ? letra(c) : ''; }));
     if (hay) notas(z, F.map(x => x[1])); return K;
   };
 
@@ -37,7 +37,7 @@
   T.declina = (z, s) => {
     const P = parte(s, ' | '), ra = P.shift().trim(), D = P.map(p => { const [a, f = ''] = parte(p, ' => '), m = a.trim().match(/^(\S+) (\S+) (.*)$/); if (!m) throw new Error('declina: no entiendo «' + p + '»'); const q = m[1].split('·'); return { r: q.length > 1 ? q[0] : ra, d: (q.length > 1 ? q[1] : m[1] === '-' ? '' : m[1]).replace(/_/g, ' '), c: TONO(z, m[2]) || C.am, t: m[3], f }; }), n = D.length, co = z.est || n === 4 ? 2 : Math.min(3, n), fi = Math.ceil(n / co), hc = z.est ? 40 : 46, yl = z.H - fi * hc, f = Math.min(z.est ? 72 : 96, yl * .24), y0 = yl * .25;
     D.forEach((q, i) => {
-      q.er = z.t(0, y0, q.r, { f, b: 700, cl: 'pzl', w: 1200 }); q.ed = z.t(0, y0, q.d || '∅', { f, b: 700, cl: 'pzl', bg: q.c, c: letra(q.c) }); if (!q.d) q.ed.style.display = 'none'; q.er.style.borderRadius = q.d ? '16px 0 0 16px' : '16px'; q.ed.style.borderRadius = '0 16px 16px 0'; q.ed.style.transition = 'none'; const wr = q.er.offsetWidth, wd = q.ed.offsetWidth; q.xr = (z.W - wr - wd) / 2 + wr / 2; q.xd = (z.W + wr + wd) / 2 - wd / 2; q.igual = i && q.r === D[i - 1].r; z.ms[i] = 900;
+      q.er = z.t(0, y0, q.r, { f, b: 700, cl: 'pzl', w: 1200 }); q.ed = z.t(0, y0, q.d || '∅', { f, b: 700, cl: 'pzl', bg: q.c, c: letra(q.c), w: 1200 }); if (!q.d) q.ed.style.display = 'none'; q.er.style.borderRadius = q.d ? '16px 0 0 16px' : '16px'; q.ed.style.borderRadius = '0 16px 16px 0'; q.ed.style.transition = 'none'; const wr = q.er.offsetWidth, wd = q.ed.offsetWidth; q.xr = (z.W - wr - wd) / 2 + wr / 2; q.xd = (z.W + wr + wd) / 2 - wd / 2; q.igual = i && q.r === D[i - 1].r; z.ms[i] = 900;
       const [no, fu] = parte(q.t, ': '), a = z.t(z.W / 2, yl * .53, `**${no}**${fu ? ': ' + fu : ''}`, { f: z.est ? 24 : 29, w: z.W - 20 }), b = z.t(z.W / 2, yl * .74, q.f, { f: z.est ? 21 : 25, w: z.W - 24, cl: 'aju' }); z.en(a, i, 320, 'sube', 380, i + 1 < n ? i + 1 : undefined); z.en(b, i, 460, 'sube', 380, i + 1 < n ? i + 1 : undefined);
       const w = z.W / co, x = w * (i % co) + 6, y = yl + hc * (Math.floor(i / co) + .5), g = z.t(x, y, `<b>${H(q.r)}${q.d ? `<span class="chi" style="background:${q.c};color:${letra(q.c)};padding:.02em .2em;border-radius:5px">${H(q.d)}</span>` : ''}</b> <span class="de">${H(no)}</span>`, { f: z.est ? 17 : 20, al: 'i', crudo: 1, w: w - 8 }); g.style.whiteSpace = 'nowrap'; z.en(g, i, 620, 'sube', 360);
     });
