@@ -40,6 +40,8 @@ fin: 24, 12 y 4: suman 40.
 * Preguntas por deporte a quien sale de un gimnasio. ¿Qué le pasa a la muestra? | Está sesgada => Quien sale de ahí hace más deporte. | Es demasiado pequeña => El tamaño no es el problema. | Es estratificada => No hay ningún reparto por grupos.
 * ¿Qué tipo de muestreo sortea dentro de cada grupo de edad? | Estratificado => Cada grupo es un estrato. | Sistemático => Eso es ir de $k$ en $k$. | Por conglomerados => Ahí se sortean grupos enteros.
 * Eliges 3 clases al azar y preguntas a todo el alumnado de esas clases. ¿Qué muestreo es? | Por conglomerados => Se sortean grupos y entran enteros. | Estratificado => Habría que sortear dentro de cada clase. | Aleatorio simple => El sorteo sería entre personas.
+num: Hay 300 estudiantes de 1.º y 200 de 2.º. En una muestra estratificada de 50, ¿cuántos son de 2.º? | 20 | => $50\cdot\frac{200}{500}$.
+* Con la lista de la clase, eliges a una de cada diez personas empezando por una al azar. ¿Qué muestreo es? | Sistemático => Avanzas siempre con el mismo salto. | Estratificado => No has repartido a nadie por grupos. | Aleatorio simple => Solo la primera persona sale por sorteo.
 clasifica: ¿Parámetro o estadístico? | Parámetro: media de toda la población, proporción real de votantes ; Estadístico: media de 100 encuestados, porcentaje en la muestra
 ? ¿Qué diferencia hay entre población y muestra? :: La población es todo el grupo que interesa; la muestra, la parte que se estudia.
 ? ¿Qué diferencia hay entre parámetro y estadístico? :: El parámetro es un dato de la población; el estadístico se calcula con la muestra.
@@ -84,6 +86,8 @@ fin: Primero cambia la desviación; después, tipifica como siempre.
 * La muestra pasa de 25 a 100 datos. ¿Qué le ocurre a la desviación de la media? | Se divide entre 2 => $\sqrt4=2$. | Se divide entre 4 => Va con la raíz. | Se queda igual => Depende de $n$.
 * ¿Qué desviación usas si preguntan por **una** bombilla elegida al azar? | $\sigma$ => Es un solo dato. | $\frac{\sigma}{\sqrt n}$ => Esa es para la media de una muestra. | $\frac{\sigma}{n}$ => Esa no se usa.
 num: $\sigma=12$ y tomas muestras de 9. ¿Cuál es la desviación de la media muestral? | 4 | => $\frac{12}{3}$.
+num: $\sigma=15$ y la media muestral tiene desviación 3. ¿De qué tamaño es la muestra? | 25 | => $\frac{15}{\sqrt n}=3$, así que $\sqrt n=5$.
+* La población no es normal y tomas muestras de 100. ¿Cómo se reparte la media muestral? | Casi como una normal => Con muestras de 30 o más lo asegura el teorema central del límite. | Igual que la población => Las medias se parecen entre sí más que los datos sueltos. | De una forma que no se puede saber => Con muestras grandes sale siempre una campana.
 clasifica: ¿Qué desviación usas? | $\sigma$: una persona al azar, un solo paquete ; $\frac{\sigma}{\sqrt n}$: la media de 40 personas, el peso medio de una caja de 25
 ? ¿Qué distribución sigue la media de una muestra de tamaño $n$? :: $N\left(\mu,\dfrac{\sigma}{\sqrt n}\right)$.
 ? ¿Entre qué se divide $\sigma$ para hallar la desviación de la media muestral? :: Entre la raíz cuadrada del tamaño de la muestra.
@@ -138,6 +142,7 @@ fin: Centro, error y dos cuentas: una suma y una resta.
 * Pasas del 95 % al 99 % con la misma muestra. ¿Qué le pasa al intervalo? | Se ensancha => Para fallar menos, abres más la red. | Se estrecha => Eso pasa con una muestra mayor. | Se desplaza => El centro es el mismo.
 num: Un intervalo es $(18;\,24)$. ¿Cuál era la media de la muestra? | 21 | => El centro: $\frac{18+24}{2}$.
 ver: rango reves 18 24 ^0
+num: Un intervalo de confianza es $(40;\,50)$. ¿Cuánto vale el error máximo? | 5 | => Es la mitad de lo que mide el intervalo.
 ? ¿Cuál es la fórmula del intervalo de confianza para la media? :: $\overline x\pm z_{\alpha/2}\dfrac{\sigma}{\sqrt n}$.
 ? ¿Cuánto vale $z_{\alpha/2}$ para una confianza del 95 %? :: 1,96.
 ? ¿Cuánto vale $z_{\alpha/2}$ para una confianza del 99 %? :: 2,575.
@@ -177,6 +182,8 @@ fin: Dividir, elevar al cuadrado y redondear hacia arriba.
 * Quieres un error tres veces menor. ¿Cuánto tiene que crecer la muestra? | 9 veces => El error va con la raíz: $3^2$. | 3 veces => Con eso el error baja solo a $\frac{1}{\sqrt3}$. | 6 veces => Se eleva al cuadrado, no se dobla.
 * La cuenta da $n\geq150{,}2$. ¿Cuál es el tamaño mínimo? | 151 => Siempre hacia arriba. | 150 => Con 150 el error aún se pasa. | 150,2 => No hay fracciones de persona.
 * Subes la confianza del 95 % al 99 % sin cambiar el error. ¿Qué le pasa a $n$? | Aumenta => El valor de $z$ es mayor. | Disminuye => Eso pasa si aceptas más error. | Se mantiene => $n$ depende de $z$.
+num: $\sigma=10$, confianza del 95 % y error máximo 2. ¿Cuál es el tamaño mínimo de la muestra? | 97 | => $\left(\frac{1{,}96\cdot10}{2}\right)^2=96{,}04$, y se redondea hacia arriba.
+* ¿Por qué el tamaño de la muestra se redondea hacia arriba? | Porque con menos datos el error pasaría del máximo => Con una persona de menos ya no se cumple lo pedido. | Porque así la fórmula sale con números enteros => También sería entero redondeando hacia abajo. | Porque hacia abajo cambiaría la confianza pedida => La confianza la has fijado tú, y no cambia.
 clasifica: ¿Qué le pasa al tamaño necesario? | Sube: más confianza, menos error, más desviación ; Baja: aceptar más error, menos confianza
 ? ¿Qué fórmula da el tamaño mínimo de la muestra para estimar una media? :: $n\geq\left(\dfrac{z_{\alpha/2}\,\sigma}{E}\right)^2$.
 ? ¿Cómo se redondea el tamaño de una muestra? :: Siempre hacia el entero siguiente.
@@ -219,6 +226,8 @@ fin: $0{,}2\pm0{,}0784$: entre el 12,16 % y el 27,84 %.
 * ¿Por qué se usa $\hat p=0{,}5$ cuando no hay datos? | Porque da el tamaño más grande que podría hacer falta => $\hat p(1-\hat p)$ es máximo ahí. | Porque la mitad de la gente suele decir que sí => No se supone nada de la gente. | Porque así la muestra sale más pequeña => Sale la mayor.
 * En una encuesta, el 30 % dice que sí. ¿Qué número pones dentro de la raíz? | $0{,}3\cdot0{,}7$ => Síes por noes, en tanto por uno. | $30\cdot70$ => Hay que usar decimales. | $0{,}3\cdot0{,}3$ => El segundo es $1-0{,}3$.
 num: Error máximo 0,05, confianza del 95 % y sin datos previos. ¿A cuántas personas preguntas? | 385 | => $\left(\frac{1{,}96}{0{,}05}\right)^2\cdot0{,}25=384{,}16$, y hacia arriba.
+num: En una muestra de 400 personas, 240 dicen que sí. ¿Cuánto vale $\hat p$? | 0,6 | => $\frac{240}{400}$.
+num: $\hat p=0{,}5$ y $n=100$. ¿Cuánto vale $\sqrt{\frac{\hat p(1-\hat p)}{n}}$? | 0,05 | => $\sqrt{\frac{0{,}25}{100}}=\frac{0{,}5}{10}$.
 ? ¿Cuál es la fórmula del intervalo de confianza para una proporción? :: $\hat p\pm z_{\alpha/2}\sqrt{\dfrac{\hat p(1-\hat p)}{n}}$.
 ? ¿Qué es $\hat p$? :: La proporción de síes en la muestra: los que dicen que sí entre el total de la muestra.
 ? ¿Qué valor de $\hat p$ se usa para hallar el tamaño si no hay ningún dato previo? :: 0,5, porque es el caso que exige una muestra mayor.
@@ -256,6 +265,8 @@ fin: Centro, mitad de la anchura y despejar.
 * ¿Qué frase cierra bien un intervalo? | «Con un 95 % de confianza, la media está entre 24 y 26 minutos» => Confianza, parámetro y unidades. | «El 95 % de las personas tarda entre 24 y 26 minutos en llegar» => El intervalo no habla de las personas, sino de la media. | «La media de la muestra está entre 24 y 26 minutos con seguridad» => La de la muestra ya la sabes, y no hay seguridad.
 * El enunciado dice «con varianza 36». ¿Qué valor pones en la fórmula? | $\sigma=6$ => La raíz de la varianza. | $\sigma=36$ => Esa es la varianza. | $\sigma=18$ => Se hace la raíz, no la mitad.
 * «Halla a cuántas personas hay que encuestar para que el error sea menor que 2». ¿Qué te piden? | El tamaño de la muestra => Te dan el error y buscas $n$. | Un intervalo de confianza => No te dan ninguna media. | Una probabilidad => No preguntan qué opción hay de nada.
+num: La varianza es 36 y la muestra, de 9 datos. ¿Cuánto vale $\frac{\sigma}{\sqrt n}$? | 2 | => $\sigma$ es 6, no 36: $\frac63$.
+* Conoces la media de una muestra y piden entre qué valores está la media de la población. ¿Qué ejercicio es? | Un intervalo de confianza => Vas de la muestra a la población. | Una probabilidad de la media muestral => Para eso te darían la media de la población. | El cálculo del tamaño de la muestra => No preguntan a cuántas personas hay que encuestar.
 clasifica: ¿Qué te piden? | Intervalo: estimar con un 95 % de confianza ; Tamaño: cuántas personas encuestar ; Probabilidad: que la media supere 30
 ? Un enunciado da la varianza. ¿Qué hay que hacer antes de usar las fórmulas? :: La raíz cuadrada, para tener la desviación típica.
 ? ¿Qué tres cosas debe decir la frase final de un intervalo de confianza? :: La confianza, de qué parámetro habla y las unidades.

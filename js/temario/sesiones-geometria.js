@@ -93,6 +93,7 @@ num: ¿Cuánto vale $(1,2,-1)\cdot(3,0,4)$? | -1 | => $3+0-4=-1$.
 * $\vec u\cdot\vec v=0$ y ninguno es nulo. ¿Cómo son? | Perpendiculares => El coseno del ángulo es 0. | Paralelos => Entonces sería 0 el vectorial. | Iguales => El escalar sería el módulo al cuadrado.
 * ¿Qué da el producto vectorial de dos vectores? | Otro vector => Perpendicular a los dos. | Un número => Eso lo da el escalar. | Un punto => Los productos no dan puntos.
 num: ¿Para qué valor de $m$ son perpendiculares $(1,m,2)$ y $(4,1,-3)$? | 2 | => $4+m-6=0$.
+num: $\vec u=(1,2,3)$ y $\vec v=(4,5,6)$. ¿Cuánto vale la primera coordenada de $\vec u\times\vec v$? | -3 | => $2\cdot6-3\cdot5$.
 ? ¿Para qué sirve el producto escalar? :: Para hallar ángulos y ver si dos vectores son perpendiculares (da 0).
 ? ¿Qué da el producto vectorial $\vec u\times\vec v$? :: Un vector perpendicular a los dos, cuyo módulo es el área del paralelogramo que forman.
 ? ¿Qué mide el producto mixto de tres vectores? :: El volumen de la caja que forman, en valor absoluto.
@@ -137,6 +138,7 @@ fin: Un mismo $t$ tiene que valer para las tres ecuaciones.
 * En $\frac{x-1}{2}=\frac{y+3}{-1}=\frac{z}{4}$, ¿qué vector se lee? | $(2,-1,4)$ => Los números de abajo. | $(1,-3,0)$ => Ese es el punto. | $(2,1,4)$ => El signo de abajo cuenta.
 * ¿Qué recta pasa por el origen? | $x=2t,\;y=t,\;z=-t$ => Con $t=0$ sale $(0,0,0)$. | $x=1+t,\;y=t,\;z=t$ => Para que $x$ sea 0 hace falta $t=-1$, y entonces $y$ no es 0. | $x=t,\;y=2,\;z=t$ => La $y$ siempre vale 2.
 num: Recta $x=2-t$, $y=1+3t$, $z=4$. ¿Cuánto vale $y$ cuando $x=0$? | 7 | => $2-t=0$ da $t=2$, y entonces $y=1+6$.
+num: Recta $x=1+2t$, $y=3-t$, $z=t$. ¿Qué $t$ da el punto $(7,0,3)$? | 3 | => $1+2t=7$, y con $t=3$ también salen $y=0$ y $z=3$.
 orden: De implícitas a paramétricas | Llama t a una incógnita > Despeja las otras dos > Lee el punto en los números sueltos > Lee el vector en los que llevan t
 ? ¿Qué dos cosas hacen falta para escribir una recta en el espacio? :: Un punto y un vector director.
 ? ¿Cómo son las ecuaciones paramétricas de una recta de punto $P$ y vector $\vec v$? :: $x=p_1+tv_1$, $\;y=p_2+tv_2$, $\;z=p_3+tv_3$.
@@ -182,6 +184,7 @@ fin: $2x+y+2z-2=0$. Los otros dos puntos también lo cumplen.
 * ¿Qué plano es paralelo a $x+2y-z=1$? | $2x+4y-2z=7$ => Los coeficientes son el doble. | $x-2y+z=1$ => Cambian dos signos: otra normal. | $x+2y+z=1$ => La $z$ cambia de signo.
 * Una recta tiene vector $(1,2,-1)$. ¿Qué plano le es perpendicular? | $x+2y-z=4$ => Su normal es el vector de la recta. | $x-y-z=4$ => $1-2+1=0$: ese es paralelo a la recta. | $2x-y=4$ => $2-2=0$: ese también es paralelo.
 num: El plano $2x+y-z+d=0$ pasa por $(1,1,1)$. ¿Cuánto vale $d$? | -2 | => $2+1-1+d=0$.
+num: ¿En qué $x$ corta al eje X el plano $2x+3y-z=8$? | 4 | => En el eje X, $y=0$ y $z=0$: queda $2x=8$.
 clasifica: Respecto al plano $x+2y-z=1$ | Paralelo: $2x+4y-2z=7$, $x+2y-z=0$ ; El mismo: $3x+6y-3z=3$ ; Perpendicular: $x-y-z=0$
 ? ¿Qué vector se lee en $ax+by+cz+d=0$? :: El normal, $(a,b,c)$, perpendicular al plano.
 ? ¿Cómo se halla el plano que pasa por tres puntos? :: Con $\overrightarrow{AB}\times\overrightarrow{AC}$ como normal y uno de los puntos para hallar $d$.
@@ -226,6 +229,7 @@ fin: Una va por el suelo y la otra, dos metros más arriba.
 * Dos rectas no son paralelas y no se tocan. ¿Cómo se llaman? | Se cruzan => Van a distinta altura. | Secantes => Esas se cortan en un punto. | Coincidentes => Esas son la misma.
 * Tres planos tienen rango 2 en las dos matrices. ¿Qué tienen en común? | Una recta => Queda un parámetro libre. | Un punto => Haría falta rango 3. | Nada => Los rangos coinciden.
 * El vector de una recta es $(2,-4,6)$ y la normal de un plano es $(1,-2,3)$. ¿Cómo están? | Perpendiculares => El vector de la recta sigue a la normal. | Paralelos => El producto escalar no es 0. | La recta está dentro => Tendría que ser perpendicular a la normal.
+num: La recta $x=t$, $y=1$, $z=2t$ corta al plano $x+y+z=7$. ¿Qué $t$ da el punto de corte? | 2 | => $t+1+2t=7$.
 ? ¿Cuáles son las cuatro posiciones de dos rectas en el espacio? :: Paralelas, coincidentes, secantes (se cortan) y que se cruzan.
 ? Dos rectas no tienen vectores proporcionales. ¿Cómo se sabe si se cortan o se cruzan? :: Con el determinante de los dos vectores y $\overrightarrow{PQ}$: si es 0 se cortan; si no, se cruzan.
 ? ¿Qué significa que $\vec v\cdot\vec n=0$ para una recta y un plano? :: Que la recta es paralela al plano o está dentro de él.
@@ -265,6 +269,7 @@ fin: Con un plano y una recta, seno.
 * $\vec n_1\cdot\vec n_2=0$. ¿Qué ángulo forman los dos planos? | $90^\circ$ => Normales perpendiculares, planos perpendiculares. | $0^\circ$ => Eso es con normales proporcionales. | $45^\circ$ => El coseno sería $0{,}71$.
 num: Dos rectas tienen vectores $(1,1,0)$ y $(1,0,0)$. ¿Cuántos grados forman? | 45 | grados => $\cos\alpha=\frac{1}{\sqrt2\cdot1}$.
 * ¿Por qué se pone valor absoluto en el numerador? | Para que salga el ángulo agudo => Dos rectas forman dos ángulos y se da el menor. | Para que no salga 0 => Puede salir 0: son perpendiculares. | Porque los módulos son positivos => Eso es el denominador.
+num: El vector de una recta y la normal de un plano forman $30^\circ$. ¿Cuántos grados forman la recta y el plano? | 60 | grados => El ángulo con el plano es lo que falta hasta $90^\circ$.
 ? ¿Con qué vectores se calcula el ángulo entre dos planos? :: Con sus normales.
 ? ¿Qué función trigonométrica se usa para el ángulo entre una recta y un plano? :: El seno, con el vector de la recta y la normal del plano.
 ? ¿Qué función trigonométrica se usa para el ángulo entre dos rectas? :: El coseno, con sus vectores directores.
@@ -310,6 +315,7 @@ ver: resuelve P(1,2,3),\;\;x+2y+2z+1=0 => |1+4+6+1|=12 => \sqrt{1+4+4}=3 => d=\d
 * ¿Qué mides para hallar la distancia entre dos planos paralelos? | De un punto de uno al otro plano => Sirve cualquier punto. | De una normal a la otra => Son vectores: no tienen sitio. | De un término independiente al otro => Solo si las normales son iguales y de módulo 1.
 * Buscas los puntos de una recta a distancia 2 de un plano. ¿Cuántos esperas normalmente? | Dos => Uno a cada lado del plano. | Uno => El valor absoluto da dos ecuaciones. | Infinitos => Solo si la recta fuera paralela y estuviera a esa distancia.
 num: ¿A qué distancia está el origen del plano $2x+y-2z=9$? | 3 | => $\frac{|{-9}|}{\sqrt{4+1+4}}=\frac93$.
+num: ¿Qué distancia hay entre los planos $2x+2y+z=3$ y $2x+2y+z=9$? | 2 | => $\frac{|9-3|}{\sqrt{4+4+1}}=\frac63$.
 clasifica: ¿Qué distancia tienen? | Cero: se cortan, el punto está en el plano, recta contenida en el plano ; Mayor que cero: rectas que se cruzan, planos paralelos distintos
 ? ¿Cuál es la fórmula de la distancia de un punto a un plano? :: $d=\dfrac{|ap_1+bp_2+cp_3+d_0|}{\sqrt{a^2+b^2+c^2}}$.
 ? ¿Cuál es la fórmula de la distancia de un punto $P$ a una recta de punto $A$ y vector $\vec v$? :: $d=\dfrac{|\overrightarrow{AP}\times\vec v|}{|\vec v|}$: área entre base.
@@ -352,6 +358,8 @@ fin: $M$ está justo en medio de $P$ y $P'$.
 * ¿Qué usas para proyectar un punto sobre una **recta**? | Un plano perpendicular a la recta => Pasa por el punto y corta a la recta en la proyección. | Una recta paralela => No la toca. | Una recta perpendicular cualquiera => Hay infinitas y casi ninguna la corta.
 * $M(1,2,0)$ es la proyección de $P(3,2,4)$. ¿Cuál es el simétrico? | $(-1,2,-4)$ => $2M-P$. | $(2,2,2)$ => Ese es el punto medio de $P$ y $M$. | $(4,4,4)$ => Has sumado $P+M$.
 * La proyección de $P$ sobre un plano es el propio $P$. ¿Dónde está $P$? | En el plano => Ya está en el suelo: no cae. | En el origen => No hace falta. | Lejos del plano => Entonces la proyección sería otro punto.
+num: Bajas de $P(4,0,0)$ al plano $x+y+z=1$ por la recta $(4+t,\,t,\,t)$. ¿Qué $t$ da la proyección? | -1 | => $4+3t=1$.
+* ¿Qué recta usas para proyectar un punto sobre un **plano**? | La que pasa por él con el vector normal del plano => Baja derecha hasta el plano. | La que pasa por él y es paralela al plano => Esa nunca llega a tocarlo. | Cualquiera que pase por él y corte al plano => Solo la perpendicular da el punto más cercano.
 ? ¿Cómo se proyecta un punto sobre un plano? :: Con la recta que pasa por el punto y sigue la normal. Donde corta al plano está la proyección.
 ? ¿Cómo se proyecta un punto sobre una recta? :: Con el plano que pasa por el punto y es perpendicular a la recta. Donde la corta está la proyección.
 ? Si $M$ es la proyección de $P$, ¿cuál es su simétrico? :: $P'=2M-P$.
@@ -393,6 +401,7 @@ num: $\det(\overrightarrow{AB},\overrightarrow{AC},\overrightarrow{AD})=-30$. ¿
 * El volumen de un tetraedro sale 0. ¿Qué pasa con los cuatro puntos? | Están en un mismo plano => No hay altura. | Son el mismo punto => No hace falta tanto. | Están alineados siempre => Basta con que estén en un plano.
 * ¿Qué calculas para el área de un paralelogramo de lados $\vec u$ y $\vec v$? | $|\vec u\times\vec v|$ => El módulo del vectorial. | $|\vec u\cdot\vec v|$ => El escalar mide el ángulo. | $|\vec u|\cdot|\vec v|$ => Solo si son perpendiculares.
 * El área pedida es 3 y te queda $|m-1|=3$. ¿Cuánto vale $m$? | $4$ o $-2$ => $m-1=3$ y $m-1=-3$. | Solo $4$ => Falta el caso negativo. | $4$ o $-4$ => Hay que despejar en cada caso.
+num: $|\overrightarrow{AB}\times\overrightarrow{AC}|=10$. ¿Cuánto vale el área del triángulo $ABC$? | 5 | => El triángulo es la mitad del paralelogramo.
 parejas: ¿Qué parte es? | Triángulo = un medio del paralelogramo ; Tetraedro = un sexto de la caja ; Pirámide con base de paralelogramo = un tercio de la caja
 ? ¿Cómo se calcula el área de un triángulo $ABC$ en el espacio? :: $S=\frac12\,|\overrightarrow{AB}\times\overrightarrow{AC}|$.
 ? ¿Cómo se calcula el volumen de un tetraedro $ABCD$? :: $V=\frac16\,|\det(\overrightarrow{AB},\overrightarrow{AC},\overrightarrow{AD})|$.
@@ -427,6 +436,8 @@ fin: Punto con $t$, distancia y dos soluciones.
 * Buscas el plano perpendicular a una recta. ¿Qué normal le pones? | El vector de la recta => La recta ya va en perpendicular. | Un vector perpendicular al de la recta => Ese estaría dentro del plano. | El punto de la recta => Un punto no es una dirección.
 * Vas a cortar una recta con un plano. ¿En qué forma la escribes? | Paramétricas => La sustituyes en el plano y despejas $t$. | Continua => Tendrías que despejar igualmente. | Implícitas => Te quedaría un sistema de tres ecuaciones.
 * ¿Qué se escribe junto a cada vector en el examen? | De dónde sale => «La normal es el vector de $r$ porque son perpendiculares». | Cuánto mide => Solo si lo piden. | En qué unidades está => Los vectores no llevan unidades aquí.
+* Buscas el plano que contiene a una recta y pasa por un punto de fuera. ¿Qué dos vectores del plano tienes ya? | El de la recta y el que va de ella al punto => Con dos vectores y un punto sale el plano. | El de la recta y el normal del plano => El normal es justo lo que falta. | El de la recta y otro perpendicular a ella => Hay infinitos perpendiculares, y casi ninguno está en el plano.
+num: Un punto de la recta es $(t,\,2t,\,1)$ y está en el plano $x+y=6$. ¿Cuánto vale $t$? | 2 | => $t+2t=6$.
 ? ¿Qué dos cosas se buscan en casi cualquier ejercicio de rectas y planos? :: Un punto y un vector.
 ? ¿Qué forma de la recta conviene para cortarla con un plano? :: Las paramétricas: se sustituyen en el plano y se despeja $t$.
 ? ¿Cómo se escribe un punto cualquiera de una recta con una sola incógnita? :: Con las paramétricas, en función de $t$.

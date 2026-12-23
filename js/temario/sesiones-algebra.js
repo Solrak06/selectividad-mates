@@ -102,6 +102,7 @@ num: $A=\begin{pmatrix}1&3\\0&1\end{pmatrix}$. ¿Qué número hay arriba a la de
 ver: resuelve A=\begin{pmatrix}1&3\\0&1\end{pmatrix} => A^2=\begin{pmatrix}1&6\\0&1\end{pmatrix} => A^3=\begin{pmatrix}1&9\\0&1\end{pmatrix} => A^{10}=\begin{pmatrix}1&30\\0&1\end{pmatrix} ^1
 * Si $A^3=I$, ¿cuánto vale $A^{31}$? | $A$ => $31=3\cdot10+1$: el resto es 1. | $I$ => Eso sería $A^{30}$. | $A^2$ => Eso sería con resto 2. | $31A$ => No es multiplicar por 31.
 num: $D=\begin{pmatrix}2&0\\0&5\end{pmatrix}$ es diagonal. ¿Qué número hay arriba a la izquierda en $D^3$? | 8 | => En una diagonal sí se eleva cada número: $2^3=8$.
+num: $A^4=I$. ¿A qué exponente, de 0 a 3, se reduce $A^{50}$? | 2 | => $50=4\cdot12+2$, así que $A^{50}=A^2$.
 clasifica: ¿Qué patrón es? | Da vueltas: $A^2=I$, $A^4=I$ ; Múltiplo de ella misma: $A^2=5A$, $A^2=-2A$ ; Una casilla crece: $\begin{pmatrix}1&7\\0&1\end{pmatrix}$
 ? ¿Cómo se calcula una potencia de exponente muy grande? :: Se calculan $A^2$ y $A^3$, se busca el patrón y se escribe $A^n$.
 ? Si $A^3=I$, ¿qué miras para calcular $A^{2027}$? :: El resto de dividir 2027 entre 3.
@@ -205,6 +206,7 @@ ver: det m 2 ; 2 m ^0
 * ¿A qué es igual $(AB)^{-1}$? | $B^{-1}A^{-1}$ => Para deshacer, empiezas por lo último que hiciste. | $A^{-1}B^{-1}$ => El orden se invierte. | $\frac{1}{AB}$ => Las matrices no se dividen.
 * ¿Qué comprueba que has calculado bien $A^{-1}$? | Que $A\cdot A^{-1}=I$ => Es la definición de inversa. | Que $A+A^{-1}=0$ => Eso sería la opuesta. | Que $\det A=\det A^{-1}$ => Son inversos, no iguales.
 num: ¿Qué signo multiplica al menor de la fila 2 y columna 3? Escribe 1 o -1. | -1 | => Fila más columna: $2+3=5$, impar. Con impar, signo menos.
+num: $A=\begin{pmatrix}3&5\\1&2\end{pmatrix}$. ¿Qué número hay arriba a la izquierda en $A^{-1}$? | 2 | => El determinante es 1 y los de la diagonal se cambian de sitio: $A^{-1}=\begin{pmatrix}2&-5\\-1&3\end{pmatrix}$.
 orden: Calcular la inversa de orden 3 | Determinante > Adjuntos con su signo > Trasponer > Dividir entre el determinante > Comprobar
 ? ¿Cuándo tiene inversa una matriz cuadrada? :: Cuando su determinante no es cero.
 ? ¿Cuál es la inversa de $\begin{pmatrix}a&b\\c&d\end{pmatrix}$? :: $\dfrac{1}{ad-bc}\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$.
@@ -248,6 +250,7 @@ fin: Comprueba: $AX+X=\begin{pmatrix}3\\4\end{pmatrix}+\begin{pmatrix}1\\2\end{p
 * ¿Cómo se despeja $X$ en $AXB=C$? | $X=A^{-1}CB^{-1}$ => Cada inversa por su lado. | $X=B^{-1}CA^{-1}$ => Están cambiadas de lado. | $X=A^{-1}B^{-1}C$ => La $B$ estaba a la derecha.
 * En $AX=3X+B$, ¿qué factor multiplica a $X$ al juntarlas? | $A-3I$ => El 3 lleva la identidad. | $A-3$ => A una matriz no se le resta un número. | $A+3I$ => Al pasar el $3X$ cambia de signo.
 * $\det A=0$ y te piden $X$ en $AX=B$. ¿Qué haces? | Poner incógnitas en $X$ => Sale un sistema normal. | Usar $A^t$ en vez de $A^{-1}$ => No deshace a $A$. | Decir que no hay solución => Puede haber infinitas.
+num: $A=\begin{pmatrix}1&1\\0&1\end{pmatrix}$, $B=\begin{pmatrix}5\\2\end{pmatrix}$ y $AX=B$. ¿Qué número hay arriba en $X$? | 3 | => La segunda fila dice $x_2=2$; la primera, $x_1+2=5$.
 parejas: Une cada ecuación con su solución | $AX=B$ = $X=A^{-1}B$ ; $XA=B$ = $X=BA^{-1}$ ; $AXB=C$ = $X=A^{-1}CB^{-1}$ ; $A+X=B$ = $X=B-A$
 ? ¿Cómo se despeja $X$ en $AX=B$? :: $X=A^{-1}B$. La inversa va por la izquierda, donde estaba $A$.
 ? ¿Cómo se despeja $X$ en $XA=B$? :: $X=BA^{-1}$. La inversa va por la derecha, donde estaba $A$.
@@ -290,6 +293,7 @@ fin: Filas que quedan en pie: ese es el rango.
 num: ¿Cuál es el rango de $\begin{pmatrix}2&6\\1&3\end{pmatrix}$? | 1 | => La primera fila es el doble de la segunda.
 * El determinante de una matriz $3\times3$ vale 7. ¿Cuál es su rango? | 3 => Con determinante distinto de cero, ninguna fila sobra. | 7 => El rango cuenta filas. | 2 => Eso sería con determinante 0.
 * ¿Qué operación puede cambiar el rango? | Borrar una fila => Puede llevarse información. | Cambiar dos filas de sitio => La información es la misma. | Trasponer => El rango por filas y por columnas coincide. | Multiplicar una fila por 5 => Sigue diciendo lo mismo.
+num: ¿Para qué valor de $m$ tiene rango 1 la matriz $\begin{pmatrix}1&3\\2&m\end{pmatrix}$? | 6 | => Con $m=6$ la segunda fila es el doble de la primera.
 clasifica: ¿Cambia el rango? | No cambia: cambiar filas de sitio, trasponer, multiplicar una fila por 5 ; Puede cambiar: borrar una fila, multiplicar una fila por 0
 ? ¿Qué es el rango de una matriz? :: El número de filas (o de columnas) que no dependen de las demás.
 ? ¿Cómo se ve el rango con Gauss? :: Es el número de filas que no se quedan enteras a cero.
@@ -337,6 +341,7 @@ fin: La segunda da $y=1$ y la primera, $x=4-1-\frac23=\frac73$.
 * Tres incógnitas, rango de $A$ 2 y rango de $A^*$ 2. ¿Cuántas soluciones hay? | Infinitas => Coinciden, pero son menos que las incógnitas. | Una => Haría falta rango 3. | Ninguna => Los rangos coinciden.
 * Rango de $A$ 2 y rango de $A^*$ 3. ¿Cuántas soluciones hay? | Ninguna => Los rangos no coinciden. | Una => El rango de $A$ tendría que ser 3. | Infinitas => Tendrían que coincidir.
 num: Un sistema con 3 incógnitas tiene rangos 1 y 1. ¿Cuántos parámetros lleva la solución? | 2 | => Incógnitas menos rango: $3-1$.
+num: Tras Gauss queda $x+y+z=6$, $y+z=5$ y $2z=4$. ¿Cuánto vale $y$? | 3 | => De abajo arriba: $z=2$, y entonces $y=5-2$.
 parejas: Une cada sistema con su dibujo | Una solución = tres planos en un punto ; Infinitas = tres planos en una recta ; Ninguna = un prisma de tres caras
 ? ¿Qué dice el teorema de Rouché-Frobenius? :: Un sistema tiene solución solo si el rango de $A$ y el de la ampliada $A^*$ son iguales.
 ? ¿Cuándo tiene un sistema una única solución? :: Cuando los dos rangos coinciden y son iguales al número de incógnitas.
@@ -376,6 +381,7 @@ fin: Dos casos, dos líneas y una conclusión en cada una.
 * Has comprobado que $\det A=0$ para $m=2$. ¿Qué miras ahora? | Los rangos de $A$ y de $A^*$ => Puede ser indeterminado o incompatible. | Nada, es incompatible => Puede tener infinitas soluciones. | Nada, es indeterminado => Puede no tener ninguna.
 * ¿Qué línea está bien escrita en un examen? | «Si $m=1$, rg A = 2 y rg A* = 3: incompatible» => Caso, rangos y conclusión. | «Si $m=1$, no tiene solución porque $\det A=0$» => Con determinante 0 podría tener infinitas. | «Si $m=1$, el sistema es incompatible» => Falta justificarlo con los rangos.
 num: Para $m=4$ los rangos son 2 y 2, con 3 incógnitas. ¿Cuántos parámetros lleva la solución? | 1 | => $3-2=1$.
+num: ¿Para qué valor de $m$ es incompatible el sistema $x+y=1$, $2x+my=5$? | 2 | => Con $m=2$ la izquierda de la segunda es el doble de la primera, pero $2\cdot1\neq5$.
 clasifica: Con tres incógnitas, ¿qué tipo es? | Determinado: rangos 3 y 3 ; Indeterminado: rangos 2 y 2, rangos 1 y 1 ; Incompatible: rangos 2 y 3, rangos 1 y 2
 ? ¿Qué es discutir un sistema? :: Decir cuántas soluciones tiene según el valor del parámetro.
 ? ¿Cómo se encuentran los valores críticos de un sistema con parámetro? :: Igualando a cero el determinante de los coeficientes.
@@ -415,6 +421,7 @@ num: Un abrigo de 80 € sube un 25 %. ¿Cuánto cuesta ahora? | 100 | € => $8
 * Un precio sube un 10 % y luego baja un 10 %. ¿Cómo queda? | Un 1 % más barato => $1{,}1\cdot0{,}9=0{,}99$. | Igual que al principio => El segundo 10 % es de una cantidad mayor. | Un 1 % más caro => 0,99 es menos que 1.
 * «Ana tiene 5 años más que Luis». Ana es $a$ y Luis es $l$. ¿Qué ecuación es? | $a=l+5$ => La mayor es Ana. | $l=a+5$ => Así Luis sería mayor. | $a+l=5$ => Eso es la suma de edades.
 * La edad de un padre era hace 10 años el triple que la de su hijo. ¿Qué ecuación es? | $p-10=3(h-10)$ => Hace 10 años, los dos tenían 10 menos. | $p-10=3h$ => Al hijo también se le restan 10. | $p=3h-10$ => El 10 se le resta a cada edad.
+num: Entre gallinas y conejos hay 10 cabezas y 28 patas. ¿Cuántos conejos hay? | 4 | => $g+c=10$ y $2g+4c=28$. Con diez gallinas habría 20 patas: sobran 8, dos por cada conejo.
 ? ¿Qué es lo primero que se escribe al plantear un problema? :: Qué representa cada incógnita y en qué unidad.
 ? ¿Por qué número se multiplica para subir un 20 %? :: Por 1,2.
 ? ¿Por qué número se multiplica para bajar un 20 %? :: Por 0,8.
@@ -461,6 +468,7 @@ fin: Vértices, tabla y frase final.
 * ¿Dónde está el máximo de una función lineal en una región cerrada? | En un vértice => O en todo un lado, si dos empatan. | En el centro => Siempre se puede mejorar yendo hacia un borde. | En el (0, 0) => Solo por casualidad.
 * La función vale lo mismo, y es máxima, en dos vértices vecinos. ¿Dónde está el máximo? | En todo el lado que los une => Hay infinitas soluciones. | Solo en el primero => El otro da lo mismo. | En ninguno => Los dos valen.
 * ¿Cómo sabes qué lado de una recta cumple la condición? | Probando un punto, como el (0, 0) => Si cumple, es su lado. | Cogiendo el que queda debajo => Depende del signo. | Cogiendo el que tiene más puntos => Los dos son infinitos.
+num: Los vértices de la región son $(0,0)$, $(4,0)$, $(3,2)$ y $(0,3)$. ¿Cuánto vale el máximo de $z=2x+3y$? | 12 | => En los vértices sale 0, 8, 12 y 9.
 ? ¿Qué es la región factible? :: El conjunto de puntos que cumplen todas las restricciones a la vez.
 ? ¿Dónde se alcanza el óptimo en programación lineal? :: En un vértice de la región factible, o en todo un lado si dos vértices vecinos empatan.
 ? ¿Cómo se escribe «como máximo 20» con una inecuación? :: $x\leq20$.
@@ -496,6 +504,8 @@ fin: Separar apartados salva puntos.
 * ¿Cuál es la forma más rápida de comprobar una inversa? | Multiplicarla por la original => Tiene que dar $I$. | Repetir los adjuntos => Repetirías el mismo fallo. | Mirar si los números son bonitos => No prueba nada.
 * El enunciado dice «calcula $A^{100}$». ¿Por dónde empiezas? | Por $A^2$ y $A^3$ => Para ver el patrón. | Por el determinante => No dice cómo es la potencia. | Por la inversa => No hace falta.
 * El enunciado dice «según los valores de $k$». ¿Qué tipo de ejercicio es? | Una discusión => Determinante, valores críticos y rangos. | Una ecuación matricial => Ahí aparece una $X$. | Un problema de planteamiento => Ahí hay una historia.
+* Has hallado $x$, $y$ y $z$ en un sistema. ¿Cómo compruebas el resultado? | Sustituyendo los tres en todas las ecuaciones => Si falla una sola, hay un error. | Sustituyendo los tres en una ecuación cualquiera => Las otras podrían fallar. | Calculando otra vez el determinante de $A$ => Eso dice si hay solución única, no cuál es.
+num: $A$ es $3\times3$ y $\det A=2$. ¿Cuánto vale $\det(2A)$? | 16 | => Se multiplican por 2 las tres filas: $2^3\cdot2$.
 ? ¿Cómo se comprueba la solución de un sistema? :: Sustituyéndola en todas las ecuaciones, no solo en una.
 ? En álgebra, ¿qué pide un enunciado que dice «según los valores de»? :: Una discusión: determinante, valores críticos y rangos.
 ? Si en el examen no te sale el primer apartado de un ejercicio, ¿qué haces? :: Intentar los siguientes: casi siempre se pueden hacer por separado.

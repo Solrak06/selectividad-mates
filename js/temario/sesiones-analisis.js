@@ -44,6 +44,7 @@ num: $f(x)=x^2$ y $g(x)=x+1$. ¿Cuánto vale $(f\circ g)(3)$? | 16 | => Primero 
 * ¿Hacia dónde se mueve $f(x+3)$ respecto a $f(x)$? | 3 a la izquierda => Sumar dentro va al revés de lo que parece. | 3 a la derecha => Eso es $f(x-3)$. | 3 hacia arriba => Eso es $f(x)+3$. | 3 hacia abajo => Eso es $f(x)-3$.
 * ¿Cuál es el dominio de $\sqrt{x-4}$? | $[4,+\infty)$ => Lo de dentro puede ser 0. | $(4,+\infty)$ => La raíz de 0 sí existe. | $(-\infty,4]$ => Ahí lo de dentro es negativo. | Todo $\mathbb R$ => Con negativos no hay raíz.
 * ¿Cuál es la inversa de $f(x)=2x-6$? | $\frac{x+6}{2}$ => Se deshace al revés: suma 6 y divide entre 2. | $\frac{x}{2}+6$ => Primero se suma, después se divide. | $\frac{1}{2x-6}$ => Eso es uno partido por $f$, no la inversa.
+num: La gráfica de $f$ pasa por $(2,5)$ y $f$ tiene inversa. ¿Cuánto vale $f^{-1}(5)$? | 2 | => La inversa cambia los papeles: si $f(2)=5$, entonces $f^{-1}(5)=2$.
 ? ¿Qué es el dominio de una función? :: Los valores de $x$ para los que existe.
 ? ¿Qué condición pone un logaritmo en el dominio? :: Que lo de dentro sea mayor que 0.
 ? ¿Qué condición pone una raíz cuadrada en el dominio? :: Que lo de dentro sea mayor o igual que 0.
@@ -103,6 +104,7 @@ num: ¿Cuánto vale $\displaystyle\lim_{x\to3}\frac{x^2-9}{x-3}$? | 6 | => $\fra
 ver: graf -1 6 -1 9 | f x+3 & hueco 3 6 :: En $x=3$ hay un agujero | p 2.4 & p 3.6 & p 2.75 & p 3.25 :: Por los dos lados va a 6
 * ¿Qué se hace al ver $\frac{5}{0}$ después de sustituir? | Mirar los límites laterales => Será $+\infty$ o $-\infty$ según el signo. | Aplicar la regla de L'Hôpital => Solo vale con $\frac00$ o $\frac\infty\infty$. | Escribir que el límite es 0 => Eso es $\frac05$.
 * ¿Cuánto vale $\displaystyle\lim_{x\to+\infty}\frac{x^5}{e^x}$? | $0$ => La exponencial gana a cualquier potencia. | $+\infty$ => Gana la de abajo. | $1$ => No crecen igual. | $5$ => El exponente no decide.
+num: ¿Cuánto vale $\displaystyle\lim_{x\to0}\frac{\operatorname{sen}(4x)}{x}$? | 4 | => Sale $\frac00$. Con L'Hôpital queda $\frac{4\cos(4x)}{1}$, que tiende a 4.
 clasifica: ¿Es una indeterminación? | Sí: $\frac00$, $\infty-\infty$, $1^\infty$, $0\cdot\infty$ ; No: $\infty+\infty$, $\frac{k}{\infty}$, $\frac0k$
 ? ¿Qué pregunta un límite? :: Hacia qué valor va la función cuando $x$ se acerca a un punto, aunque en él no exista.
 ? ¿Cuándo existe el límite en un punto? :: Cuando los dos límites laterales existen y son iguales.
@@ -144,6 +146,7 @@ fin: Igualar los laterales: una ecuación por cada punto de unión.
 num: $f(x)=\frac{x^2-4}{x-2}$ si $x\neq2$ y $f(2)=k$. ¿Qué valor de $k$ la hace continua? | 4 | => El límite es $x+2$ en $x=2$.
 ver: graf -1 5 -1 8 | f x+2 & hueco 2 4 :: Falta el punto | p 2 4 aquí va :: Rellena el agujero
 * $f(x)=\frac{1}{x-5}$ si $x<3$; $f(x)=\frac{1}{x+1}$ si $x\geq3$. ¿Dónde hay que estudiarla? | Solo en $x=3$ => El 5 y el $-1$ caen fuera de sus trozos. | En $x=5$ y $x=-1$ => Ninguno está en su trozo. | En $x=3$, $x=5$ y $x=-1$ => Los denominadores no se anulan en su trozo.
+num: $f(x)=x+a$ si $x<1$ y $f(x)=3x^2$ si $x\geq1$. ¿Qué valor de $a$ la hace continua? | 2 | => Por la izquierda sale $1+a$, y por la derecha, 3.
 ? ¿Qué tres condiciones cumple una función continua en $x=a$? :: Existe $f(a)$, existe el límite en $a$ y los dos coinciden.
 ? ¿Qué es una discontinuidad evitable? :: La que tiene límite en el punto, pero la función no está definida ahí o vale otra cosa.
 ? ¿Qué es una discontinuidad de salto finito? :: La que tiene límites laterales finitos y distintos.
@@ -198,6 +201,7 @@ num: $f(x)=x^3-2x$. ¿Cuánto vale $f'(2)$? | 10 | => $3x^2-2$ en $x=2$: $12-2$.
 * ¿Cuál es la derivada de $x\,e^x$? | $(x+1)e^x$ => Producto: $e^x+x\,e^x$. | $e^x$ => Eso es multiplicar las derivadas. | $x\,e^x$ => Falta un sumando.
 * ¿Cuál es la derivada de $\ln(x^2+1)$? | $\frac{2x}{x^2+1}$ => Derivada de dentro, entre lo de dentro. | $\frac{1}{x^2+1}$ => Falta la derivada de dentro. | $\frac{1}{2x}$ => Lo de dentro no se cambia por su derivada.
 * La tangente en un punto es horizontal. ¿Cuánto vale ahí la derivada? | $0$ => Pendiente cero. | $1$ => Esa recta sube a 45°. | $\infty$ => Eso sería una recta vertical.
+num: ¿Qué pendiente tiene la recta tangente a $y=x^2-3x$ en $x=4$? | 5 | => $y'=2x-3$, y $2\cdot4-3=5$.
 ? ¿Qué es la derivada de una función en un punto? :: La pendiente de la recta tangente a su gráfica en ese punto.
 ? ¿Cuál es la derivada de un producto $u\cdot v$? :: $u'v+uv'$.
 ? ¿Cuál es la derivada de un cociente $\frac uv$? :: $\dfrac{u'v-uv'}{v^2}$.
@@ -241,6 +245,7 @@ fin: Continuidad primero, derivadas después.
 * ¿Dónde no es derivable $|x^2-9|$? | En $x=3$ y $x=-3$ => Ahí se dobla la parábola. | En $x=0$ => Ahí es suave. | En $x=9$ => Ahí vale 72 y es suave. | En ningún punto => Hay dos picos.
 * $f$ no es continua en $x=1$. ¿Qué puedes decir de $f'(1)$? | Que no existe => Derivable obliga a ser continua. | Que vale 0 => No hay tangente. | Que es infinita siempre => Simplemente no existe.
 num: $f(x)=x^2$ si $x\leq2$; $f(x)=mx+n$ si $x>2$. Es derivable. ¿Cuánto vale $m$? | 4 | => La pendiente de $x^2$ en 2 es $2\cdot2$.
+num: $f(x)=x^2+a$ si $x\leq1$ y $f(x)=2x+3$ si $x>1$. ¿Qué valor de $a$ la hace continua? | 4 | => $1+a=5$. Y así también es derivable, porque las dos pendientes valen 2.
 clasifica: ¿Cómo es en ese punto? | Derivable: $x^3$ en 0, $e^x$ en 0 ; Continua pero no derivable: $|x|$ en 0, $|x-2|$ en 2 ; Ni continua: $\frac1x$ en 0
 ? ¿Qué relación hay entre derivable y continua? :: Si es derivable, es continua. Al revés no siempre: $|x|$ es continua en 0 y no es derivable.
 ? ¿Qué se comprueba primero al estudiar la derivabilidad? :: Que la función sea continua en el punto.
@@ -289,6 +294,7 @@ fin: Condiciones, teorema y conclusión. La monotonía da la unicidad.
 * $f$ cumple Rolle en $[1,5]$. ¿Qué existe seguro dentro? | Un punto con $f'(c)=0$ => Una tangente horizontal. | Un punto con $f(c)=0$ => Eso es de Bolzano. | Un punto con $f''(c)=0$ => Rolle no habla de $f''$.
 num: $f(x)=x^2$ en $[1,3]$. ¿Qué $c$ da el teorema del valor medio? | 2 | => Pendiente media: $\frac{9-1}{2}=4$, y $2c=4$.
 ver: graf -0.5 3.6 -2 11 | f x^2 en 0 3.3 & p 1 & p 3 | sec 1 3 | tan 2 pendiente 4 ^1
+* $f(x)=x^3+x-5$. ¿En qué intervalo asegura Bolzano una solución de $f(x)=0$? | $[1,2]$ => $f(1)=-3$ y $f(2)=5$: cambia de signo. | $[0,1]$ => $f(0)=-5$ y $f(1)=-3$: no cambia. | $[2,3]$ => $f(2)=5$ y $f(3)=25$: no cambia.
 clasifica: ¿Qué teorema usas? | Bolzano: probar que una ecuación tiene solución ; Rolle: probar que hay una tangente horizontal ; Weierstrass: asegurar que hay máximo y mínimo absolutos
 ? ¿Qué condiciones pide el teorema de Bolzano? :: Que $f$ sea continua en $[a,b]$ y que $f(a)$ y $f(b)$ tengan signos distintos.
 ? ¿Qué asegura el teorema de Bolzano? :: Que hay al menos un $c$ dentro del intervalo con $f(c)=0$.
@@ -337,6 +343,7 @@ fin: Máximo en $(-2,16)$ y mínimo en $(2,-16)$. Da siempre el punto entero.
 * $f'(1)=0$ y $f''(1)=-6$. ¿Qué hay en $x=1$? | Un máximo => Forma de montaña. | Un mínimo => Haría falta $f''>0$. | Una inflexión => $f''$ tendría que anularse.
 num: $f(x)=x^2-6x+1$. ¿En qué $x$ tiene el mínimo? | 3 | => $2x-6=0$.
 ver: graf -1 7 -10 6 | f x^2-6*x+1 | tan 3 llana :: $f'(3)=0$
+num: $f(x)=x^3-12x$. ¿En qué $x$ tiene un mínimo relativo? | 2 | => $f'(x)=3x^2-12$ se anula en $-2$ y en 2, y solo en 2 pasa de negativa a positiva.
 orden: Estudiar la monotonía | Dominio > Resolver $f'(x)=0$ > Colocar los puntos en la recta > Signo en cada trozo > Conclusión
 ? ¿Qué indica $f'(x)>0$ en un intervalo? :: Que la función crece en él.
 ? ¿Cuándo hay un máximo relativo en $x=a$? :: Cuando $f'$ pasa de positiva a negativa en $a$.
@@ -379,6 +386,7 @@ fin: Inflexión en $(2,-11)$.
 * ¿Por qué $x^4$ no tiene inflexión en 0? | Porque $f''$ no cambia de signo => $12x^2$ es positiva a los dos lados. | Porque $f''(0)\neq0$ => Sí se anula. | Porque no es derivable => Es un polinomio.
 * La gráfica de $f'$ tiene un máximo en $x=3$. ¿Qué tiene $f$ ahí? | Una inflexión => $f''$ cambia de signo. | Un máximo => Para eso $f'$ tiene que cruzar el eje. | Un corte con el eje => Eso no se ve en $f'$.
 num: $f(x)=x^3+3x^2$. ¿En qué $x$ tiene la inflexión? | -1 | => $6x+6=0$.
+num: $f(x)=x^3-6x^2+1$. ¿A partir de qué $x$ tiene forma de cuenco ∪? | 2 | => $f''(x)=6x-12$ es positiva cuando $x>2$.
 ? ¿Qué forma tiene la gráfica donde $f''>0$? :: De cuenco: se abre hacia arriba.
 ? ¿Qué es un punto de inflexión? :: Donde la curva cambia de forma, de cuenco a montaña o al revés.
 ? ¿Basta con que $f''(a)=0$ para que haya inflexión? :: No: $f''$ tiene que cambiar de signo.
@@ -419,6 +427,7 @@ fin: Los dos números son 10 y 10, con producto 100.
 * Quieres hacer mínima una distancia $\sqrt{g(x)}$. ¿Qué puedes derivar en su lugar? | $g(x)$ => La raíz crece: el mínimo está en el mismo sitio. | $\frac{1}{g(x)}$ => Ese tiene ahí un máximo. | $x$ => No tiene que ver.
 num: El beneficio es $B(x)=-x^2+12x-20$. ¿Para qué $x$ es máximo? | 6 | => $-2x+12=0$.
 * Preguntan «las dimensiones del corral». ¿Qué respondes? | 25 m de ancho y 25 m de largo => Las dos medidas, con unidades. | $x=25$, porque ahí $A'(x)=0$ => Falta la otra medida y las unidades. | 625 m², que es el área => No han preguntado el área.
+num: Dos números positivos suman 20 y su producto es el mayor posible. ¿Cuánto vale ese producto? | 100 | => $P=x(20-x)$, y $P'=20-2x$ se anula en $x=10$.
 ? ¿Cuáles son los dos ingredientes de un problema de optimización? :: La función que se hace máxima o mínima y la condición que une las variables.
 ? ¿Para qué se usa la condición en un problema de optimización? :: Para despejar una letra y dejar la función con una sola variable.
 ? ¿Cómo se justifica que un punto es máximo? :: Con $f''<0$ en ese punto, o viendo que $f'$ pasa de positiva a negativa.
@@ -460,6 +469,7 @@ fin: Vertical $x=3$ y horizontal $y=2$.
 * ¿Qué rectas puede cortar una gráfica? | Su asíntota horizontal => Solo importa lo que hace a lo lejos. | Su asíntota vertical => Ahí la función no existe.
 num: ¿A qué altura corta al eje Y la función $f(x)=\frac{x-6}{x+2}$? | -3 | => Con $x=0$: $\frac{-6}{2}$.
 * $f$ tiene una asíntota vertical en $x=1$. ¿Qué pasa cerca de 1? | Se va al infinito => Hacia arriba o hacia abajo. | Vale 1 => Eso es una altura, no una posición. | Tiene un máximo => No está ni definida.
+num: ¿A qué altura está la asíntota horizontal de $f(x)=\frac{6x-1}{2x+5}$? | 3 | => Tienen el mismo grado: se dividen los coeficientes, $\frac62$.
 ? ¿Cómo se busca una asíntota vertical? :: En los puntos donde un lateral da infinito; suele ser donde se anula el denominador.
 ? ¿Cómo se busca una asíntota horizontal? :: Con el límite de la función cuando $x$ tiende a más o a menos infinito: si es un número $L$, es $y=L$.
 ? ¿Cómo se calculan $m$ y $n$ de una asíntota oblicua? :: $m=\lim\frac{f(x)}{x}$ y $n=\lim(f(x)-mx)$.
@@ -508,6 +518,7 @@ fin: Derivar el resultado es la mejor comprobación.
 num: $F'(x)=2x$ y $F$ pasa por $(1,4)$. ¿Cuánto vale $C$ en $F(x)=x^2+C$? | 3 | => $1+C=4$.
 ver: graf -3 3 -1 8 | f x^2 | p 1 4 | f x^2+3 ^1
 * ¿Por qué $\int\frac1x\,dx$ no sigue la regla de la potencia? | Porque saldría dividir entre 0 => El exponente $-1$ más 1 da 0. | Porque $\frac1x$ no es continua => En cada lado sí lo es. | Porque no tiene primitiva => Sí tiene: $\ln|x|$.
+num: Una primitiva de $6x^2$ es $ax^3$. ¿Cuánto vale $a$? | 2 | => Al derivar $ax^3$ sale $3ax^2$, y $3a=6$.
 ? ¿Qué es una primitiva de $f$? :: Una función cuya derivada es $f$.
 ? ¿Por qué se escribe $+C$ al integrar? :: Porque hay infinitas primitivas y todas se diferencian en una constante.
 ? ¿Cuánto vale $\int x^n\,dx$ si $n\neq-1$? :: $\dfrac{x^{n+1}}{n+1}+C$.
@@ -562,6 +573,7 @@ fin: Si la nueva integral es más fácil, elegiste bien.
 * ¿Qué es lo primero en $\int\frac{x^3}{x^2-1}\,dx$? | Dividir los polinomios => Arriba el grado es mayor. | Buscar $A$ y $B$ => Antes el grado de arriba tiene que ser menor. | Hacerla por partes => Es un cociente de polinomios.
 num: $\frac{5}{(x-2)(x+3)}=\frac{A}{x-2}+\frac{B}{x+3}$. ¿Cuánto vale $A$? | 1 | => Con $x=2$: $5=A\cdot5$.
 * ¿Qué método pide $\int\ln x\,dx$? | Por partes, con $dv=dx$ => $x\ln x-x+C$. | Inmediata => No está en la tabla. | Fracciones simples => No es un cociente de polinomios.
+* ¿Qué cambio de variable deja sencilla $\int\frac{\ln x}{x}\,dx$? | $t=\ln x$ => Su derivada, $\frac1x$, ya está ahí: queda $\int t\,dt$. | $t=\frac1x$ => Haría falta un $\frac{1}{x^2}$ que no está. | $t=x\ln x$ => Su derivada es $\ln x+1$, y no aparece.
 ? ¿Cuál es la fórmula de la integración por partes? :: $\displaystyle\int u\,dv=uv-\int v\,du$.
 ? Al integrar por partes, ¿en qué orden se elige $u$? :: Arcos, logaritmos, polinomios, exponenciales, senos y cosenos: la que aparezca antes.
 ? ¿Cuándo hay que dividir antes de usar fracciones simples? :: Cuando el grado del numerador es igual o mayor que el del denominador.
@@ -610,6 +622,7 @@ num: ¿Cuánto vale $\displaystyle\int_0^2 3x^2\,dx$? | 8 | => $x^3$ entre 0 y 2
 * $F(x)=\int_0^x\ln(t+1)\,dt$. ¿Cuánto vale $F'(x)$? | $\ln(x+1)$ => Se cambia $t$ por $x$. | $\frac{1}{x+1}$ => Eso es derivar el logaritmo. | $\ln(t+1)$ => El resultado depende de $x$.
 * $F(x)=\int_0^{x^3}e^{t}\,dt$. ¿Cuánto vale $F'(x)$? | $3x^2e^{x^3}$ => Sustituyes y multiplicas por la derivada del límite. | $e^{x^3}$ => Falta la derivada de $x^3$. | $e^{x}$ => El límite es $x^3$.
 * ¿Qué pasa si intercambias los límites de una integral? | Cambia de signo => $\int_a^b=-\int_b^a$. | Vale lo mismo => El orden cuenta en la resta. | Vale 0 => Eso pasa si los límites son iguales.
+num: $\displaystyle\int_0^5 f(x)\,dx=8$ y $\displaystyle\int_0^2 f(x)\,dx=3$. ¿Cuánto vale $\displaystyle\int_2^5 f(x)\,dx$? | 5 | => Es el trozo que falta: $8-3$.
 ? ¿Qué dice la regla de Barrow? :: $\displaystyle\int_a^bf(x)\,dx=F(b)-F(a)$, donde $F$ es una primitiva de $f$.
 ? ¿Qué signo tiene la integral de una función que está por debajo del eje X? :: Negativo.
 ? ¿Qué dice el teorema fundamental del cálculo? :: Si $f$ es continua y $F(x)=\int_a^xf(t)\,dt$, entonces $F'(x)=f(x)$.
@@ -653,6 +666,7 @@ fin: $\frac{32}{3}$ unidades cuadradas.
 num: ¿Cuál es el área entre $y=x$ e $y=x^2$? | 1/6 | => $\int_0^1(x-x^2)dx=\frac12-\frac13$.
 ver: graf -0.5 1.7 -0.4 1.7 | f x & f x^2 | p 0 0 & p 1 1 | f x en 0 1 & f x^2 en 0 1 & area 0 1 entre ^0
 * Dos curvas se cortan en $x=0$, $x=1$ y $x=3$. ¿Cuántas integrales haces? | Dos => En $x=1$ puede cambiar quién va arriba. | Una de 0 a 3 => Los trozos podrían restarse. | Tres => Tres cortes dejan dos trozos.
+num: ¿Qué área hay entre $y=2x$ y el eje X, de $x=0$ a $x=3$? | 9 | => $\int_0^3 2x\,dx=9$. También es un triángulo de base 3 y altura 6.
 ? ¿Cómo se calcula el área entre dos curvas? :: Integrando la de arriba menos la de abajo entre los puntos de corte.
 ? ¿Cómo se hallan los límites de integración para el área entre dos curvas? :: Igualando las dos funciones.
 ? Una curva cruza el eje X dentro del intervalo. ¿Cómo se calcula el área con el eje? :: Se parte en el corte y se suman los trozos en valor absoluto.
@@ -692,6 +706,8 @@ fin: Cantidad, beneficio y unidades.
 * ¿Qué significa $C'(50)=12$? | Producir una unidad más cuesta unos 12 € => Es el coste marginal. | Producir 50 unidades cuesta 12 € => Eso sería $C(50)$. | Cada unidad ha costado 12 € de media => Eso sería $\frac{C(50)}{50}$.
 * ¿Cuál es el coste fijo si $C(q)=2q^2+5q+300$? | 300 € => Lo que pagas con $q=0$. | 5 € => Ese acompaña a $q$. | 307 € => Es la suma de los coeficientes.
 num: Conoces el coste marginal $C'(q)=2q+3$ y el coste fijo, 10 €. ¿Cuánto cuesta producir 5 unidades? | 50 | € => $C(q)=q^2+3q+10$, y $25+15+10$.
+num: Vendes a 20 € la unidad y el coste es $C(q)=q^2+10$. ¿Con cuántas unidades ganas más? | 10 | unidades => $B(q)=20q-q^2-10$, y $B'(q)=20-2q$ se anula en 10.
+num: Producir 10 unidades cuesta 250 €. ¿Cuál es el coste medio de cada una? | 25 | € => Se reparte el total: $\frac{250}{10}$.
 clasifica: ¿Derivas o integras? | Derivar: ritmo de cambio, coste marginal, máximo ; Integrar: total a partir del marginal, cantidad acumulada
 ? ¿Cómo se calcula el beneficio? :: Ingreso menos coste.
 ? ¿Qué es el coste marginal? :: La derivada del coste: lo que cuesta aproximadamente producir una unidad más.
@@ -729,6 +745,8 @@ fin: Cada dato del enunciado es una ecuación.
 * ¿Qué frase justifica un máximo en $x=2$? | «$f'$ pasa de positiva a negativa en $x=2$» => Es la razón. | «En el dibujo se ve que es el más alto» => Un dibujo no es una prueba. | «$f'(2)=0$» => También pasa en un mínimo.
 * «La tangente en $x=2$ es paralela a $y=5x$». ¿Qué ecuación da? | $f'(2)=5$ => Paralela: misma pendiente. | $f(2)=5$ => Eso es la altura. | $f(5)=2$ => Están cambiados.
 * «Tiene un punto de inflexión en $x=-1$». ¿Qué ecuación da? | $f''(-1)=0$ => La segunda derivada se anula. | $f'(-1)=0$ => Eso es un extremo. | $f(-1)=0$ => Eso es un corte con el eje.
+num: $f(x)=x^2+ax$ tiene un extremo en $x=3$. ¿Cuánto vale $a$? | -6 | => $f'(3)=6+a=0$.
+* Piden el área encerrada entre una curva y una recta. ¿Cuál es el primer paso? | Igualarlas para ver dónde se cortan => Esos puntos son los límites de la integral. | Derivar la curva para hallar su pendiente => Eso da la tangente, no el recinto. | Integrar la curva y dejar la constante => Sin límites no hay recinto que medir.
 clasifica: ¿Qué derivada lo dice? | La primera: crece, tiene un máximo, pendiente de la tangente ; La segunda: forma de cuenco, inflexión
 ? «$f$ tiene un extremo en el punto $(a,b)$». ¿Qué dos ecuaciones salen? :: $f(a)=b$ y $f'(a)=0$.
 ? «$f$ tiene un punto de inflexión en $x=a$». ¿Qué ecuación sale? :: $f''(a)=0$.

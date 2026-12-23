@@ -2,7 +2,7 @@
    La explicación también se abre en la sesión con el botón «Más a fondo». Aquí está además el escaparate de la portada de cada materia. */
 (function () {
   'use strict';
-  const { $, $$, esc, esMates, temasDe, tema, ruta, visto, marca, montar, TIC } = N, L = lineaTema, { QUIETO } = PIEZAS, ICO = SESION.ICO;
+  const { $, $$, esc, esMates, temasDe, tema, ruta, visto, marca, montar, cargar, TIC } = N, L = lineaTema, { QUIETO } = PIEZAS, ICO = SESION.ICO;
   // HTML de la explicación de un apartado, o '' si no la tiene
   function fondo(m, id, titulo) {
     const a = ((FONDOS[m] || {})[id] || {})[FONDO.clave(titulo)]; if (!a) return '';
@@ -28,8 +28,9 @@
     A.onclick = () => va(k - 1); B.onclick = () => k === S.K - 1 ? cuenta() : va(k + 1);
     frases.forEach((f, i) => { f.classList.add('fr'); f.onclick = ev => { if (S && !ev.target.closest('a,button,summary')) va(ks[i]); }; });
     const cerca = new IntersectionObserver(x => x[x.length - 1].isIntersecting ? pon() : quita(), { rootMargin: '700px 0px' }), dentro = new IntersectionObserver(x => { if (x[x.length - 1].isIntersecting && !visto_) { pon(); cuenta(); } }, { threshold: .55 });
-    cerca.observe(caja); dentro.observe(D); const imprime = () => { pon(); clearTimeout(tm); visto_ = true; S.fijo(k = S.K - 1); }; addEventListener('beforeprint', imprime);
+    const imprime = () => { if (!window.ESC) return; pon(); clearTimeout(tm); visto_ = true; S.fijo(k = S.K - 1); }; addEventListener('beforeprint', imprime);
     ios.push(() => { cerca.disconnect(); dentro.disconnect(); quita(); removeEventListener('beforeprint', imprime); });
+    return () => { cerca.observe(caja); dentro.observe(D); };
   }
 
   /* ---------- la vista ---------- */
@@ -47,7 +48,8 @@
       ${!mt && X.tarjetas.length ? `<section class="compr"><h2>Compruébalo</h2><div>${X.tarjetas.map(q => `<details class="preg"><summary>${L(q[0])}</summary><p class="resp-t">${L(q[1])}</p></details>`).join('')}</div></section>` : ''}
       <div class="fila fin">${X.guiadas.length ? `<a class="btn" href="${ruta(m, id)}/prueba">Hacer la prueba</a>` : ''}<button class="btn hueco" data-visto></button>${sig ? `<a class="enlace" href="${ruta(m, sig.id)}/apuntes">Siguiente: ${esc(sig.titulo)}</a>` : `<a class="enlace" href="#/examenes/${m}">Ir a los exámenes</a>`}</div></article>`;
     const B = $$('.bloq', app); $$('.pre', app).forEach(x => x.remove()); // las predicciones son de la sesión
-    B.forEach(b => { if (b.dataset.esc) escenario($('.lamina', b), b.dataset.esc, m, $$('.resumen :is(li,p):not(.flujo li)', b).filter(x => !x.closest('.worked,.tw,.flujo,[data-w]'))); });
+    const E_ = B.filter(b => b.dataset.esc).map(b => escenario($('.lamina', b), b.dataset.esc, m, $$('.resumen :is(li,p):not(.flujo li)', b).filter(x => !x.closest('.worked,.tw,.flujo,[data-w]')))), yo = $('.tema', app);
+    if (E_.length) cargar(`lec:${m}:${id}`).then(() => { if (yo.isConnected) E_.forEach(f => f()); }).catch(() => { }); // los dibujos, detrás del texto
     $$('[data-ir]', app).forEach(b => { b.onclick = () => { const d = B[+b.dataset.ir], h = $('h2', d); d.scrollIntoView({ behavior: QUIETO() ? 'auto' : 'smooth', block: 'start' }); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } }; });
     const b = $('[data-visto]', app), pinta = () => { const v = visto(m, id); b.innerHTML = v ? `Estudiado${TIC}` : 'Marcar como estudiado'; b.setAttribute('aria-pressed', v); }; pinta(); b.onclick = () => { marca(m, id, !visto(m, id)); pinta(); }; $('[data-imp]', app).onclick = () => print(); montar(app);
   }
@@ -57,7 +59,7 @@
   function muestra(m, id) { const X = esMates(m) ? (window.SESIONES || {})[id] : (TEMAS[m] || []).find(x => x.id === id), E = X ? X.secciones.map(s => s.esc).filter(Boolean) : []; return E.find(e => RICO.test(e)) || E.find(e => !/^(cadena|compara|tabla|red|capas)/.test(e)) || E[0] || ''; }
   function escaparate(app, m, primero) {
     limpia(); const el = $('.vitrina .esc-d', app); if (!el || !el.offsetWidth) return; let S = null, ya = '', tm = 0;
-    const pon = id => { const e = muestra(m, id); if (!e || id === ya) return; ya = id; if (S) S.quita(); el.innerHTML = ''; S = ESC.monta(el, e, m); S.empieza(S.K - 1); $$('.camino a', app).forEach(a => a.classList.toggle('sale', a.dataset.t === id)); };
+    const pon = async id => { if (id === ya) return; ya = id; try { await cargar(`lec:${m}:${id}`); } catch (x) { return; } const e = muestra(m, id); if (!e || id !== ya || !el.isConnected) return; if (S) S.quita(); el.innerHTML = ''; S = ESC.monta(el, e, m); S.empieza(S.K - 1); $$('.camino a', app).forEach(a => a.classList.toggle('sale', a.dataset.t === id)); };
     $$('.camino a', app).forEach(a => { a.onpointerenter = ev => { if (ev.pointerType === 'touch') return; clearTimeout(tm); tm = setTimeout(() => pon(a.dataset.t), 140); }; a.onpointerleave = () => clearTimeout(tm); a.onfocus = () => pon(a.dataset.t); });
     pon(primero); ios.push(() => { clearTimeout(tm); if (S) S.quita(); S = null; });
   }

@@ -1,9 +1,42 @@
-// Saca de js/temas/*.js el índice de lecciones (js/indice.js), para pintar portadas y buscar sin cargar los 3 MB del temario. Cada materia se carga al entrar en ella.
-// Uso: node herramientas/generar-indice.mjs   (después de tocar un id, título, bloque o idea; pruebas/estructura.mjs avisa si está viejo)
+// Saca de js/temas/*.js el índice de lecciones (js/indice.js): sirve para pintar portadas y buscar sin cargar los 3 MB del temario, y para
+// saber qué archivos de dibujos, mapas, fórmulas y gráficos usa cada lección y traer solo esos (N.cargar('lec:<materia>:<id>')).
+// Uso: node herramientas/generar-indice.mjs   (después de tocar un id, título, bloque, idea o escena; pruebas/estructura.mjs avisa si está viejo)
 import fs from 'fs'; import vm from 'vm'; import path from 'path'; import { fileURLToPath } from 'url';
-const raiz = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), lee = f => fs.readFileSync(path.join(raiz, f), 'utf8');
+const raiz = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), lee = f => fs.readFileSync(path.join(raiz, f), 'utf8'), carpeta = d => fs.readdirSync(path.join(raiz, d)).map(f => `${d}/${f}`);
+// Lo que lleva cualquier lección con dibujos, y lo que se trae solo si hace falta, en el orden en que tiene que cargarse
+const BASE = ['js/iconos.js', 'data/climas.js', 'js/escenas.js', 'js/escenas-mates.js', 'js/escenas-ciencias.js'];
+const EXTRA = ['data/mapas.js', 'js/escenas-quimica.js', 'js/escenas-bio.js', 'js/escenas-geo.js', 'js/escenas-mundo.js', 'js/escenas-tecno.js', 'js/escenas-dibujo.js', 'js/escenas-mapas.js', 'js/escenas-geografia.js', 'js/escenas-lengua.js', 'js/escenas-figuras.js', 'js/escenas-filosofia.js', 'data/arte.js', 'js/escenas-arte.js', 'js/escenas-empresa.js', 'js/escenas-clasicas.js', 'js/escenas-idiomas.js', 'js/escenas-musica.js', 'js/escenas-taller.js', 'vendor/katex/katex.min.js', 'vendor/katex/contrib/auto-render.min.js', 'js/plot.js', 'js/widgets.js', 'js/widgets2.js'];
+const SUELTO = { 'js/escenas-arte.js': ['data/arte.js'], 'vendor/katex/katex.min.js': ['vendor/katex/contrib/auto-render.min.js'], 'js/plot.js': ['js/widgets.js', 'js/widgets2.js'] };
+const letra = i => i.toString(36);
+
+function contexto() {
+  const w = { console, setTimeout, addEventListener() { }, matchMedia: () => ({ matches: false, addEventListener() { } }) }; w.window = w; w.document = { addEventListener() { }, currentScript: null }; const ctx = vm.createContext(w);
+  return { w, run: f => vm.runInContext(lee(f), ctx, { filename: f }) };
+}
+/* De qué archivo sale cada tipo de escena y qué otros necesita: los que definen las funciones de ESC que usa. */
+function mapaEscenas() {
+  const { w, run } = contexto(), tipo = {}, sale = {}, usa = {}; run('js/materias.js');
+  for (const f of [...BASE, ...EXTRA].filter(f => /escenas/.test(f))) {
+    const T0 = new Set(Object.keys((w.ESC || {}).T || {})), E0 = new Set(Object.keys(w.ESC || {})); run(f); const s = lee(f);
+    for (const t of Object.keys(w.ESC.T)) if (!T0.has(t)) tipo[t] = f; for (const e of Object.keys(w.ESC)) if (!E0.has(e)) sale[e] = f;
+    usa[f] = new Set([...(s.match(/const \{([^}]+)\} = ESC\b/) || ['', ''])[1].split(',').map(x => x.trim()), ...[...s.matchAll(/ESC\.(\w+)/g)].map(m => m[1])].filter(Boolean));
+  }
+  const nec = f => { const o = new Set(), va = g => { if (o.has(g)) return; o.add(g); (SUELTO[g] || []).forEach(va); (usa[g] || []).forEach(e => sale[e] && va(sale[e])); }; va(f); return o; };
+  return { tipo, nec, figuras: nec('js/escenas-figuras.js') };
+}
+const textos = o => { const t = []; const va = x => { if (typeof x === 'string') t.push(x); else if (x && typeof x === 'object') Object.values(x).forEach(va); }; va(o); return t; };
+
 export function indice() {
-  const w = {}; w.window = w; const ctx = vm.createContext(w); for (const f of ['js/materias.js', ...fs.readdirSync(path.join(raiz, 'js/temas')).map(f => 'js/temas/' + f)]) vm.runInContext(lee(f), ctx, { filename: f });
-  return '/* Índice de lecciones: id, título, bloque e idea. Se genera con herramientas/generar-indice.mjs. */\nwindow.INDICE = {\n' + w.MATERIAS.filter(m => w.TEMAS[m.id]).map(m => `${m.id}: ${JSON.stringify(w.TEMAS[m.id].map(t => [t.id, t.titulo, t.bloque, t.idea]))}`).join(',\n') + '\n};\n';
+  const { w, run } = contexto(), E = mapaEscenas(); run('js/materias.js'); for (const f of [...carpeta('js/temas'), ...carpeta('js/fondo')]) run(f);
+  run('js/temario.js'); const DE = {}; for (const f of carpeta('js/temario').filter(f => !/titulos/.test(f))) { const a = new Set([...Object.keys(w.TOPICS || {}).map(x => 'T' + x), ...Object.keys(w.SESIONES || {}).map(x => 'S' + x)]); run(f); for (const x of [...Object.keys(w.TOPICS || {}).map(x => 'T' + x), ...Object.keys(w.SESIONES || {}).map(x => 'S' + x)]) if (!a.has(x)) DE[x] = f; }
+  const usa = (X, fondo) => {
+    const S = new Set(), pon = f => E.nec(f).forEach(g => S.add(g)), ver = [...X.secciones.map(s => s.esc), ...[...X.guias, ...X.guias.flatMap(g => g.pasos), ...X.guiadas].map(q => q.ver && q.ver.e)].filter(Boolean), todo = textos([X, fondo]).join('\n');
+    for (const e of ver) { const t = e.match(/^\w+/)[0]; if (!E.tipo[t]) throw new Error(`escena desconocida: ${e}`); pon(E.tipo[t]); if (/\bfig\b|\bfigura\b/.test(e)) pon('js/escenas-figuras.js'); if (/^(mapa|atlas)\b/.test(e)) S.add('data/mapas.js'); }
+    if (/\$/.test(todo) || ver.some(e => /^(formula|resuelve|cambia|grafica|graf)\b/.test(e))) pon('vendor/katex/katex.min.js'); if (/data-w=/.test(todo) || (X.widgets || []).length) pon('js/plot.js');
+    return EXTRA.map((f, i) => S.has(f) ? letra(i) : '').join('');
+  };
+  const M = w.MATERIAS.filter(m => w.TEMAS[m.id]).map(m => `${m.id}: ${JSON.stringify(w.TEMAS[m.id].map(t => [t.id, t.titulo, t.bloque, t.idea, usa(t, (w.FONDOS[m.id] || {})[t.id])]))}`).join(',\n');
+  const V = { secciones: [], guias: [], guiadas: [] }, MT = {}; for (const id in w.TOPICS) MT[id] = [usa({ ...V, ...((w.SESIONES || {})[id] || {}), html: w.TOPICS[id].html }), ...[DE['T' + id], DE['S' + id]].filter(Boolean).map(f => f.replace(/^js\/temario\/|\.js$/g, ''))];
+  return `/* Índice de lecciones: id, título, bloque, idea y archivos de dibujos que usa. Se genera con herramientas/generar-indice.mjs. */\nwindow.INDICE = {\n${M}\n};\nwindow.LEC_MATES = ${JSON.stringify(MT)};\nwindow.LEC_BASE = ${JSON.stringify(BASE)};\nwindow.LEC_EXTRA = ${JSON.stringify(EXTRA)};\n`;
 }
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) { fs.writeFileSync(path.join(raiz, 'js/indice.js'), indice()); console.log('js/indice.js al día'); }

@@ -45,6 +45,7 @@ ver: tabla Primera ; Segunda ; ¿Alguna cara? / cara ; cara ; sí / cara ; cruz 
 * $P(A)=0{,}5$, $P(B)=0{,}4$ y $P(A\cap B)=0{,}1$. ¿Cuánto vale $P(A\cup B)$? | $0{,}8$ => $0{,}5+0{,}4-0{,}1$. | $0{,}9$ => Has contado dos veces el centro. | $0{,}2$ => Es el producto, no la unión.
 * ¿Qué significa que dos sucesos sean incompatibles? | Que no pueden ocurrir a la vez => Su intersección es vacía. | Que uno no influye en el otro => Eso es ser independientes. | Que tienen la misma probabilidad => No tiene que ver.
 * ¿Qué zona es $\overline{A\cup B}$? | Lo que queda fuera de los dos => Ni A ni B. | Lo que está solo en uno de los dos => Eso es A o B, pero no ambos. | Todo lo que no es el centro => Eso es $\overline{A\cap B}$.
+num: $P(A)=0{,}35$. ¿Cuánto vale $P(\overline A)$? | 0,65 | => Entre los dos suman 1.
 clasifica: Al tirar un dado, ¿pueden pasar a la vez? | Incompatibles: par y 5, menor que 3 y 6 ; Compatibles: par y mayor que 3, impar y 5
 ? ¿Qué dice la regla de Laplace? :: Probabilidad es casos favorables entre casos posibles, si todos son igual de probables.
 ? ¿Cómo se calcula $P(A\cup B)$? :: $P(A)+P(B)-P(A\cap B)$.
@@ -104,6 +105,7 @@ num: Baraja de 40 cartas con 4 ases. Ha salido un as y no lo devuelves. ¿Qué p
 * ¿Qué significa $P(A\mid B)$? | La probabilidad de A sabiendo que ha pasado B => B es el nuevo total. | La probabilidad de B sabiendo que ha pasado A => Está al revés. | La probabilidad de que pasen A y B => Eso es $P(A\cap B)$.
 * $P(A\cap B)=0{,}12$ y $P(B)=0{,}3$. ¿Cuánto vale $P(A\mid B)$? | $0{,}4$ => $\frac{0{,}12}{0{,}3}$. | $0{,}036$ => Hay que dividir, no multiplicar. | $0{,}18$ => No se resta.
 * $P(A)=0{,}5$, $P(B)=0{,}4$ y $P(A\cap B)=0{,}2$. ¿Cómo son A y B? | Independientes => $0{,}5\cdot0{,}4=0{,}2$. | Incompatibles => Su intersección no es 0. | Dependientes => El producto coincide.
+num: De 40 estudiantes, 25 hacen deporte, y de esos 25, 10 tocan un instrumento. Eliges a alguien que hace deporte. ¿Qué probabilidad hay de que toque un instrumento? | 0,4 | => El total ya no es 40, es 25: $\frac{10}{25}$.
 clasifica: ¿Hay una condición? | Sí: si ha aprobado, de entre quienes fuman, sabiendo que llueve ; No: aprueba y es de letras, fuma o bebe
 ? ¿Cómo se lee $P(A\mid B)$? :: Probabilidad de A sabiendo que ha ocurrido B.
 ? ¿Cómo se calcula $P(A\mid B)$? :: $\dfrac{P(A\cap B)}{P(B)}$.
@@ -151,6 +153,7 @@ fin: Multiplicar, sumar y, si preguntan hacia atrás, dividir.
 * ¿Entre qué se divide en la fórmula de Bayes? | Entre la probabilidad total de lo que ya sabes => Suma todos los caminos que llegan. | Entre la probabilidad de la rama de la que preguntas => Esa va arriba, multiplicando. | Entre el número de ramas => No es una media.
 num: Una urna A tiene 1 bola roja de 4 y otra B tiene 3 de 4. Eliges urna a cara o cruz. ¿Qué probabilidad hay de sacar roja? | 1/2 | => $\frac12\cdot\frac14+\frac12\cdot\frac34$.
 ver: ramas A 1/2: roja 1/4, otra 3/4 ; B 1/2: roja 3/4, otra 1/4 | total 1 ^1
+num: A y B hacen cada una la mitad de las piezas. A falla en el 2 % y B en el 6 %. Una pieza sale defectuosa. ¿Qué probabilidad hay de que sea de A? | 0,25 | => $\frac{0{,}01}{0{,}01+0{,}03}$.
 clasifica: ¿Total o Bayes? | Total: probabilidad de que la pieza falle, probabilidad de que llueva ; Bayes: ha fallado y es de M1, dio positivo y está enfermo
 ? En un árbol de probabilidad, ¿qué se hace a lo largo de un camino? :: Multiplicar las probabilidades de sus ramas.
 ? ¿Para qué sirve el teorema de la probabilidad total? :: Para hallar la probabilidad de un suceso sumando todos los caminos que llegan a él.
@@ -207,6 +210,7 @@ num: ¿Cuánto vale $\dbinom{6}{2}$? | 15 | => $\frac{6\cdot5}{2}$.
 num: Lanzas 50 tiros con un 40 % de acierto. ¿Cuántos aciertos esperas? | 20 | => $\mu=50\cdot0{,}4$.
 * ¿Cuál de estas situaciones es una binomial? | Tirar 10 veces un dado y contar los seises => Intentos fijos, independientes y con la misma $p$. | Tirar un dado hasta que salga un 6 => El número de intentos no está fijado. | Sacar 5 cartas sin devolverlas y contar ases => La probabilidad cambia en cada carta.
 * En $B(8;\,0{,}2)$, ¿cómo se calcula $P(X\geq1)$? | $1-0{,}8^8$ => El contrario es ningún acierto. | $1-0{,}2^8$ => Eso resta acertarlos todos. | $8\cdot0{,}2$ => Eso es la media.
+num: Tiras una moneda 3 veces. ¿Qué probabilidad hay de sacar justo 2 caras? | 0,375 | => $\binom32\cdot0{,}5^2\cdot0{,}5=3\cdot0{,}125$.
 ? ¿Qué condiciones cumple una distribución binomial? :: Un número fijo de intentos independientes, con dos resultados y siempre la misma probabilidad de acierto.
 ? ¿Cuál es la fórmula de $P(X=k)$ en una binomial $B(n,p)$? :: $\dbinom nk p^k(1-p)^{n-k}$.
 ? ¿Qué cuenta el número combinatorio $\dbinom nk$ en la binomial? :: De cuántas maneras se pueden colocar los $k$ aciertos entre los $n$ intentos.
@@ -264,6 +268,7 @@ num: $X$ es $N(50,4)$. ¿Cuánto vale $z$ para $X=44$? | -1,5 | => $\frac{44-50}
 * $P(Z\leq0{,}8)=0{,}7881$. ¿Cuánto vale $P(Z\leq-0{,}8)$? | $0{,}2119$ => Por simetría: $1-0{,}7881$. | $0{,}7881$ => Esa es la del lado positivo. | $-0{,}7881$ => Una probabilidad no puede ser negativa.
 * ¿Qué valor $z$ deja por debajo el 97,5 %? | $1{,}96$ => Se busca 0,975 dentro de la tabla. | $0{,}975$ => Eso es el área. | $1{,}645$ => Ese deja el 95 %.
 * En $N(100,15)$, ¿qué es el 15? | La desviación típica => Entre ella se divide al tipificar. | La varianza => Sería $15^2=225$. | El valor máximo => Una normal no tiene máximo.
+num: $P(Z\leq1)=0{,}8413$. ¿Cuánto vale $P(Z>1)$? | 0,1587 | => Es lo que queda a la derecha: $1-0{,}8413$.
 ? ¿Qué es tipificar un valor en una distribución normal? :: Calcular a cuántas desviaciones típicas está de la media: $Z=\dfrac{X-\mu}{\sigma}$.
 ? ¿Qué área da la tabla de la normal? :: La que queda a la izquierda de $z$: $P(Z\leq z)$.
 ? ¿Cómo se calcula $P(Z>z)$ con la tabla? :: $1-P(Z\leq z)$.
@@ -308,6 +313,8 @@ fin: Comprobar, media y desviación, medio punto, tipificar.
 * ¿En qué se convierte $P(X>20)$ al pasar a la normal? | $P(X'\geq20{,}5)$ => El 20 no entra: empiezas donde acaba su barra. | $P(X'\geq19{,}5)$ => Así entraría el 20. | $P(X'\geq21{,}5)$ => Perderías el 21.
 * ¿Por qué no se puede aproximar $B(50;\,0{,}04)$ por una normal? | Porque $np=2$ => Tiene que llegar a 5. | Porque $n$ es menor que 100 => No hay un mínimo de 100. | Porque $n(1-p)=48$ => Esa sí pasa de 5.
 num: Una binomial $B(400;\,0{,}5)$ se cambia por una normal. ¿Qué desviación típica tiene? | 10 | => $\sqrt{400\cdot0{,}25}$.
+num: Una binomial $B(100;\,0{,}2)$ se cambia por una normal. ¿Qué media tiene la normal? | 20 | => $np=100\cdot0{,}2$.
+* ¿En qué se convierte $P(X\leq30)$ al pasar a la normal? | $P(X'\leq30{,}5)$ => Así entra entera la barra del 30. | $P(X'\leq29{,}5)$ => Así dejas fuera la barra del 30. | $P(X'\leq30)$ => Así solo coges media barra del 30.
 clasifica: ¿Se puede aproximar? | Sí: $B(100;\,0{,}5)$, $B(200;\,0{,}1)$ ; No: $B(20;\,0{,}1)$, $B(50;\,0{,}02)$
 ? ¿Cuándo se puede aproximar una binomial por una normal? :: Cuando $np\geq5$ y $n(1-p)\geq5$.
 ? ¿Qué normal sustituye a una binomial $B(n,p)$? :: $N\left(np,\sqrt{np(1-p)}\right)$.
@@ -348,6 +355,8 @@ fin: «De quienes» marca la condición; «y» pide multiplicar.
 * Una probabilidad te sale 1,2. ¿Qué ha pasado? | Hay un error en la cuenta => Va siempre de 0 a 1. | Es un suceso muy probable => No puede pasar de 1. | Hay que redondear a 1 => Hay que buscar el fallo.
 * ¿Qué dibujo ayuda con «sacas una bola y, sin devolverla, otra»? | Un árbol => Una cosa y después otra. | Una tabla => Sirve para dos características a la vez. | Una campana => Eso es para la normal.
 * «El 40 % son mujeres y el 25 % del total son mujeres deportistas». ¿Qué es el 25 %? | $P(M\cap D)$ => Las dos cosas, sobre el total. | $P(D\mid M)$ => Sería el 25 % de las mujeres. | $P(D)$ => Faltarían los hombres deportistas.
+* Piden la probabilidad de acertar al menos una de diez preguntas. ¿Qué camino es más corto? | Uno menos la de no acertar ninguna => Es un solo cálculo. | Sumar las de acertar una, dos, tres… hasta diez => Sale, pero son diez cálculos. | Aplicar el teorema de Bayes a las diez => No hay ninguna causa que averiguar.
+num: El 60 % estudia inglés, el 30 % francés y el 10 % los dos. ¿Qué porcentaje no estudia ninguno? | 20 | % => Con alguno hay $60+30-10=80$.
 clasifica: ¿Tabla o árbol? | Tabla: edad y deporte de un grupo, sexo e idioma de una clase ; Árbol: elegir urna y sacar bola, dos extracciones seguidas
 ? ¿Qué dibujo conviene cuando ocurre una cosa y después otra? :: Un árbol.
 ? ¿Qué dibujo conviene con dos características de un mismo grupo? :: Una tabla de doble entrada.
