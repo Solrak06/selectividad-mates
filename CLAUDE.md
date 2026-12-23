@@ -17,7 +17,7 @@ Web estática, sin compilar y sin dependencias por red: se abre con doble clic e
 
 ## Antes de dar algo por bueno
 
-`node pruebas/calculo.mjs`, `node pruebas/repaso.mjs`, `node pruebas/examenes.mjs`, `node pruebas/cerebro.mjs`, `node pruebas/temario.mjs` (pregunta al asistente por cada apartado) y `node pruebas/estructura.mjs` (cada tema trae su sesión completa, sus escenas existen, no hay preguntas dobles ni tarjetas que dependan de otra, y todas las fórmulas se pintan). Después, mirar en claro y en oscuro a 1440 y a 390 px.
+`node pruebas/calculo.mjs`, `node pruebas/repaso.mjs`, `node pruebas/examenes.mjs`, `node pruebas/cerebro.mjs`, `node pruebas/temario.mjs` (pregunta al asistente por cada apartado) y `node pruebas/estructura.mjs` (cada tema trae su sesión completa, sus escenas existen, no hay preguntas dobles ni tarjetas que dependan de otra, y todas las fórmulas se pintan). Si se toca un dibujo, abrir `pruebas/escenas.html` con el servidor y llamar en la consola a `AUDITA(366, 330)` y `AUDITA(820, 600)`: montan las 3.500 escenas y dicen qué texto se sale o se pisa (un par de minutos). Después, mirar en claro y en oscuro a 1440 y a 390 px.
 
 ## Reglas
 

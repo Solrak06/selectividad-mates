@@ -426,7 +426,7 @@ idea: Mediating is not translating: it is passing on what matters to the person 
 % barras % | Bus 46 ; Bike 28 ; Car 18 ; Walk 8
 - Empieza por lo que más destaca: ***Almost half** of the students take the bus*. ^0
 - Luego, una comparación: ***More** students cycle **than** drive*. ^2
-- Y para. No hace falta leer los cuatro números.
+- Y para. No hace falta leer los cuatro números, que aquí son de ejemplo.
 ## By no es to
 % dib 100 56 | linea 14 6 14 46 tinta & linea 14 46 92 46 tinta & linea 14 12 40 12 azul & t 27 7 100 | linea 40 12 60 40 rojo & linea 60 40 90 40 azul & t 75 35 30 | flecha 66 12 66 39 rojo & punt 40 12 70 12 & t 82 24 fell by 70 | t 75 51 fell to 30
 - Las ventas bajan de 100 a 30. ^1
