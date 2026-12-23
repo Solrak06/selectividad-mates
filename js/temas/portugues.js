@@ -1,0 +1,484 @@
+TEMARIO_DE('portugues', String.raw`
+# leitura | Encontrar a resposta no texto | Ler
+idea: Lees *polvo* y es un pulpo. Antes de contestar, busca la línea.
+## Una palabra cambia la frase
+% hoja {a:Embora chovesse}, a rua {b:larga} estava {c:cheia de gente}. / ~ Verdadeiro ou falso: não havia ninguém na rua. | m a ambar aunque llovía | m b verde ancha | m c azul llena de gente :: Falso. «Estava cheia de gente»
+- ***Embora*** no es *ahora*: es **aunque**. ^1
+- ***Larga*** es **ancha**. ^2
+- ***Cheia***, llena. La calle estaba a rebosar. ^3
+## Falsos amigos
+% tabla Palavra ; Parece ; É / esquisito ; exquisito ; raro / polvo ; polvo ; pulpo / borracha ; borracha ; goma de borrar / apelido ; apellido ; apellido, sí / oficina ; oficina ; taller / largo ; largo ; ancho | col 2 | col 3
+- *Um sabor esquisito* no es un piropo: es un sabor **raro**. ^2
+- *Polvo grelhado*: **pulpo** a la plancha. ^2
+- *Oficina*: donde arreglan el coche. «Oficina» es *escritório*. ^2
+## Cómo contestar
+% cadena [help-circle] As perguntas => primero las preguntas > [search] A linha => la línea que responde > [quote] A prova => cópiala si es verdadeiro ou falso > [pencil] Por palavras tuas => frase completa
+- Busca la línea antes de escribir. ^1
+- En las abiertas: *Segundo o texto…* ^3
+! Responder con palabras españolas adaptadas.
+> Preguntas abiertas, verdadero o falso y vocabulario.
+parejas: Falsos amigos | esquisito = raro ; polvo = pulpo ; borracha = goma de borrar ; apelido = apellido ; largo = ancho ; oficina = taller
+* *O carro está na oficina.* ¿Dónde está el coche? | en el taller => *Oficina* es taller. | en la oficina => Sería *no escritório*. | en el garaje de casa => Sería *na garagem*.
+* *Preciso de uma borracha.* ¿Qué necesita? | una goma de borrar => Es material de clase. | una botella => Sería *uma garrafa*. | una mujer bebida => Es el falso amigo.
+* *A rua é larga.* ¿Cómo es la calle? | ancha => «Largo» es *comprido*. | larga => Es la trampa. | bonita => Eso es *bonita* también en portugués.
+* *Embora chova, vamos sair.* ¿Qué hacen? | salir, aunque llueve => *Embora* es aunque. | quedarse, porque llueve => *Embora* no da la causa. | salir ahora, sin lluvia => *Embora* no es *ahora*.
+* ¿Cómo empieza una respuesta sobre el texto? | Segundo o texto… => *Según el texto*. | Na minha opinião… => Es tu opinión. | Era uma vez… => Es de los cuentos.
+? ¿Qué significa «esquisito» en portugués? :: Raro. «Exquisito» es *delicioso*.
+? ¿Qué significa «embora» al empezar una frase en portugués? :: Aunque, y lleva conjuntivo: *embora chova*.
+? ¿Qué significa «polvo» en portugués? :: Pulpo. «Polvo» es *pó*.
+? ¿Qué significa «largo» en portugués? :: Ancho. «Largo» es *comprido* o *longo*.
+guia: «O prato era esquisito, mas o João comeu tudo.» Verdadeiro ou falso: o João não gostou do aspeto, mas acabou o prato.
+ver: hoja {a:O prato era esquisito}, {b:mas} {c:o João comeu tudo}. / ~ Verdadeiro ou falso: o João acabou o prato. | m a ambar raro | m b verde pero & m c azul lo comió todo ^0
+paso: ¿Qué significa *esquisito*? | raro => Tenía mala pinta. | exquisito => Es el falso amigo. | pequeño => Sería *pequeno*.
+paso: ¿Qué anuncia *mas*? | un contraste => Es «pero». | una suma => «Más» es *mais*. | una causa => Sería *porque*.
+paso: ¿Acabó João el plato? | sim, comeu tudo => *Tudo* es «todo». | não comeu nada => El texto dice lo contrario. | não se sabe => Está escrito.
+fin: Mas es «pero»; mais, «más». Una letra cambia el sentido.
+
+# palavras-que-viram | Conectores e outras palavras | Ler
+idea: Palabras que giran la frase y cambios de letra que se repiten.
+## Las palabras que giran
+% red [signpost] O texto vira | [undo-2] Contraste => mas, porém, no entanto, contudo ; [arrow-left] Causa => porque, visto que, já que ; [arrow-right] Consequência => portanto, por isso, logo
+- ***No entanto***: sin embargo. ^1
+- ***Já que***: ya que. ^2
+- ***Portanto***: por tanto. ***Logo*** no es *luego*: es *así que*. ^3
+## Del español al portugués, letra a letra
+% muda noche > noite :: -ch- da -it-
+- Hay cambios que se repiten.
+- *Noche*, *noite*. *Leche*, *leite*. *Ocho*, *oito*. ^1
+- La **ue** española es una **o**: *puerta*, *porta*; *nueve*, *nove*.
+- La **h** de muchas palabras es **f**: *hacer*, *fazer*; *hijo*, *filho*.
+## Dilo con otras palabras
+% cambia a Os alunos / b recusaram / c o convite => a Os estudantes / b não aceitaram / c a proposta
+- Sinónimo para el nombre. Lo contrario en negativo para el verbo. ^1
+! Traducir *logo* por «luego»: suele ser «así que».
+> Buscar un sinónimo en el texto o reescribir una frase.
+clasifica: ¿Qué indica? | Contraste: mas, porém, no entanto, contudo ; Causa: porque, visto que, já que ; Consequência: portanto, por isso, logo
+* *Choveu muito; por isso, ficámos em casa.* ¿Qué anuncia *por isso*? | un resultado => Por eso nos quedamos. | un contraste => Sería *porém*. | una causa => La causa es la lluvia.
+ver: cadena [cloud-rain] Choveu muito > [arrow-right] por isso ¿? > [house] ficámos em casa ^1
+* *É caro; no entanto, vale a pena.* ¿Qué anuncia *no entanto*? | un contraste => Sin embargo. | un resultado => Eso es *portanto*. | una causa => Eso es *já que*.
+* ¿Qué palabra española es *noite*? | noche => *-ch-* corresponde a *-it-*. | nieto => Es *neto*. | nada => Es *nada* también en portugués.
+* *Recusou o convite.* ¿Qué frase dice lo mismo? | Não aceitou o convite => Lo contrario, en negativo. | Perdeu o convite => Perder no es rechazar. | Fez o convite => Cambia el hecho.
+? O que significa «no entanto»? :: Sin embargo.
+? ¿Cómo empiezas en portugués una respuesta sobre un texto? :: *Segundo o texto…* o *De acordo com a autora…*
+? ¿En qué se convierte casi siempre la «ue» del español en portugués? :: En una *o*: *puerta*, *porta*; *nueve*, *nove*.
+
+# tempos | Tempos e discurso indireto | Verbos
+idea: Un pasado que engaña, un verbo para quedarse y ponerse, y contar lo que otro dijo.
+## Tenho estudado no es he estudiado
+% verbal Passado ; Agora ; Futuro | h -50 rojo estudei :: Pasó, y ya está | ! r -80 -4 7 azul tenho estudado :: Una y otra vez, hasta ahora
+- *Hoy he estudiado* se dice ***estudei***. ^1
+- *Tenho estudado muito*: llevo una temporada estudiando. ^2
+## Ser, estar, ficar
+% compara filas: Dice ; Ejemplo | [tag] ser: cómo es ; o João é alto | [clock] estar: cómo está hoy ; o João está cansado | [map-pin] ficar: quedarse, y dónde está un edificio ; a escola fica no centro
+- *Ser* y *estar* funcionan casi como en español. ^1
+- ***Ficar*** es quedarse y también ponerse: *fiquei triste*. ^2
+## Verbos con su preposición
+% tabla Verbo ; Ejemplo ; En español / gostar de ; gosto de ler ; me gusta leer / precisar de ; preciso de ajuda ; necesito ayuda / assistir a ; assisti ao jogo ; vi el partido / pensar em ; penso em ti ; pienso en ti | fila 1 | fila 2 | fila 3 | fila 4
+- ***Gostar de***: y el sujeto soy yo. ^1
+- ***Precisar de***: necesitar. ^2
+- ***Assistir a***: ver un espectáculo. ^3
+## Contar lo que otro dijo
+% tabla Directo ; Indirecto / « Estou cansado » ; Disse que estava cansado / « Vou amanhã » ; Disse que ia no dia seguinte / « Comprei pão » ; Disse que tinha comprado pão / « Fecha a porta » ; Pediu que fechasse a porta | fila 1 | fila 2 | fila 3 | fila 4
+- Presente a **imperfeito**. ^1
+- *Amanhã* pasa a ***no dia seguinte***. ^2
+- Pasado a **mais-que-perfeito**: *tinha comprado*. ^3
+- Una orden, con *conjuntivo*. ^4
+! Escribir *me gusta de ler* o *gosto ler*: es *gosto de ler*.
+! Decir *hoje tenho comido*: es *hoje comi*.
+> Transformar: pasar a estilo indirecto o corregir la preposición del verbo.
+* *Preciso ___ falar contigo.* ¿Qué falta? | de => *Precisar de*. | a => No es su preposición. | que => Pediría otro sujeto.
+* *Tenho lido muito.* ¿Qué quiere decir? | que llevo un tiempo leyendo => Algo que se repite hasta hoy. | que he leído hoy => Eso es *hoje li*. | que tengo que leer => Eso es *tenho de ler*.
+* *Ela ___ triste com a notícia.* | ficou => Se puso triste. | foi => *Ser* no dice un cambio. | esteve de => Le sobra *de*.
+* *« Vou amanhã », disse a Ana.* ¿Cómo lo cuentas? | Disse que ia no dia seguinte => El verbo y el día dan un paso atrás. | Disse que vai amanhã => Falta el paso atrás. | Disse que foi ontem => Cambia el momento.
+? ¿Qué significa *tenho estudado muito*? :: Que llevo un tiempo estudiando mucho, de forma repetida.
+? ¿Qué preposición lleva *gostar* en portugués? :: *De*: *gosto de ler*.
+? ¿Qué significa *assistir a um jogo* en portugués? :: Ver un partido.
+? ¿En qué se convierte *amanhã* en estilo indirecto portugués? :: En *no dia seguinte*.
+guia: Cuéntalo: *« Gosto desta cidade », disse o Pedro.*
+ver: cambia a Gosto / b desta / c cidade => a O Pedro disse que gostava / b daquela / c cidade ^0
+paso: ¿Qué une las dos partes? | que => Es una afirmación. | se => Es para preguntas. | de => Va con *gostar*, no aquí.
+paso: ¿En qué tiempo queda *gosto*? | gostava => Presente a imperfecto. | gosta => Falta el paso atrás. | gostou => Sería un hecho cerrado.
+paso: ¿En qué se convierte *desta*? | daquela => *De* y *aquela*, soldadas. | desta => Ya no está cerca. | nesta => Lleva *em*, no *de*.
+fin: O Pedro disse que gostava daquela cidade.
+
+# futuro-conjuntivo | O futuro do conjuntivo | Verbos
+idea: Un tiempo que el español perdió. Sale del pasado de *eles*.
+## Cuando llegue: un tiempo que perdimos
+% verbal Passado ; Agora ; Futuro | p 40 azul Quando ele chegar | h 75 verde jantamos
+- Hablas de algo que **aún no ha pasado**. ^1
+- El español dice «cuando llegue». El portugués tiene un tiempo propio: el **futuro do conjuntivo**. ^1
+- Sale detrás de *quando*, *se* y *enquanto*. ^2
+## De dónde sale
+% cambia a eles tiveram => a tiver / b am => a quando eu tiver
+- Coge el pasado de *eles*: *tiver**am***. ^0
+- Quítale el **-am**. ^1
+- Ya está: *quando eu **tiver***. ^2
+- En los regulares coincide con el infinitivo: *chegar*, *falar*.
+## Tres conjuntivos, tres momentos
+% verbal Passado ; Agora ; Futuro | h 0 azul que eu fale | h -60 naranja se eu falasse | f 60 verde quando eu falar
+- **Presente**: *quero que tu **fales***. ^1
+- **Imperfeito**: *se eu **falasse***. ^2
+- **Futuro**: *quando eu **falar***. ^3
+! Escribir *quando eu vou* para hablar del futuro.
+> Completar *quando* o *se* con el futuro do conjuntivo.
+parejas: Futuro do conjuntivo | ser o ir = for ; ter = tiver ; fazer = fizer ; vir = vier ; ver = vir ; poder = puder
+clasifica: ¿Qué tiempo del conjuntivo piden? | Futuro: quando chegares, assim que puderes ; Presente: talvez venha, para que saibas ; Imperfeito: se eu fosse, como se soubesse
+* *Quando eu ___ a Lisboa, compro pastéis.* (ir) | for => Futuro do conjuntivo de *ir*. | vou => Es presente. | vá => Es presente do conjuntivo.
+ver: verbal Passado ; Agora ; Futuro | p 40 azul Quando eu ¿? a Lisboa | h 75 verde compro pastéis ^2
+* *Assim que ___, telefona-me.* ¿Qué forma de *chegar* falta? | chegares => Futuro do conjuntivo, tú. | chegas => Es indicativo. | chegasses => Es imperfecto.
+* *Quando tu ___ pronto, avisa-me.* (estar) | estiveres => De *estiveram*, sin *-am*. | estás => Es presente. | estarás => Es futuro de indicativo.
+* *Se eles ___ cedo, jantamos juntos.* (chegar) | chegarem => Algo que aún no ha pasado. | chegam => Es presente. | chegarão => Es futuro de indicativo.
+* *Se eu ___ dinheiro, comprava um barco.* Lo imaginas. | tivesse => Imperfeito do conjuntivo. | tiver => Es una condición posible. | tenho => Es un hecho.
+? Completa: «Quando tu ___ (vir), jantamos». :: *vieres*: futuro do conjuntivo de *vir*.
+? ¿Detrás de qué palabras aparece el futuro do conjuntivo? :: *Quando*, *se* y *enquanto*, cuando hablan del futuro.
+? ¿Cuál es el futuro do conjuntivo de *ter* (eu)? :: *Tiver*: *quando eu tiver tempo*.
+? ¿Cuál es el presente de conjuntivo de *fazer* en portugués? :: *Faça*.
+guia: *Se ___ (ter, tu) tempo, telefona-me.*
+ver: verbal Passado ; Agora ; Futuro | p 40 azul Se ¿? tempo | h 75 verde telefona-me ^0
+paso: ¿Habla de pasado o de futuro? | de futuro => Aún no sabe si tendrá tiempo. | de pasado => Sería *se tiveste*. | de una costumbre => Sería *sempre que tens*.
+paso: ¿Qué tiempo pide *se* cuando habla del futuro? | futuro do conjuntivo => En español usamos el presente: «si tienes». | presente do indicativo => Es la trampa del español. | condicional => Va en la otra mitad.
+paso: *Eles tiveram*. ¿Qué forma le toca a *tu*? | tiveres => Quita *-am* y añade *-es*. | tenhas => Es presente do conjuntivo. | tens => Es indicativo.
+fin: Se tiveres tempo, telefona-me.
+guia: Completa: *« Se eu ___ (ser) rico, ___ (comprar) uma casa na praia. »*
+ver: verbal Passado ; Agora ; Futuro | p 0 naranja se eu fosse rico | f 55 verde compraria ^0
+paso: ¿Es rico quien habla? | se lo imagina => Es una condición irreal. | seguro que lo es => Iría en indicativo. | lo será mañana => Pediría el futuro.
+paso: ¿Cuál es la forma de *ser*? | fosse => De *foram*, *fosse*. | for => Es futuro. | seja => Es presente.
+paso: ¿Cómo sigue la frase? | compraria => Condicional, o *comprava*. | comprasse => El conjuntivo va solo detrás de *se*. | comprar => Falta conjugar.
+fin: Se eu fosse rico, compraria uma casa na praia.
+
+# conjuntivo | Conjuntivo e condições | Verbos
+idea: Quizá, aunque, ojalá y no hables: lo que no es un hecho.
+## Talvez, embora, para que
+% tabla Palabra ; Significa ; Ejemplo / talvez ; quizá ; talvez chova / embora ; aunque ; embora chova / para que ; para que ; para que saibas / oxalá ; ojalá ; oxalá venhas | fila 1 | fila 2 | fila 3 | fila 4
+- Las cuatro piden ***conjuntivo*** siempre. ^4
+- *Embora* no deja elegir, al contrario que «aunque». ^2
+## Si pudiera: se + imperfeito
+% cambia a Se eu / b tenho / c tempo, viajo => a Se eu / b tiver / c tempo, viajo => a Se eu / b tivesse / c tempo, viajava
+- Condición posible: *se eu **tiver***, futuro do conjuntivo. ^1
+- Condición imaginada: *se eu **tivesse***. ^2
+- La otra mitad, en condicional o en *imperfeito*: *viajaria, viajava*. ^2
+## De dónde sale el imperfeito
+% palabra tive-ram / tive-sse / fize-ram / fize-sse | parte | 1.2 rojo se quita & 2.2 verde se añade -sse | 3.1 azul la misma raíz & 4.1 azul la misma raíz
+- Parte del pasado de *eles*: *tiveram*. ^1
+- Quita *-ram* y añade ***-sse***. ^2
+- *Fizeram, fizesse. Foram, fosse.* ^3
+## Pedir y mandar
+% compara col filas: Forma ; Ejemplo | [smile] tu, afirmativo: igual que «ele fala» ; Fala mais alto | [ban] tu, negativo: conjuntivo ; Não fales tão alto | [briefcase] formal: conjuntivo ; Fale mais alto
+- A un amigo, afirmativo: ***fala***. ^0
+- En negativo, *conjuntivo*: ***não fales***. ^1
+- De respeto, siempre *conjuntivo*: ***fale***. ^2
+! Decir *se eu tenho tempo amanhã*: para el futuro es *se eu tiver tempo amanhã*.
+> Completar con el tiempo adecuado y transformar condiciones.
+clasifica: ¿Conjuntivo o indicativo? | Conjuntivo: talvez, embora, oxalá, para que ; Indicativo: porque, já que, acho que
+* *Embora ___ cansada, foi trabalhar.* ¿Qué falta? | estivesse => Conjuntivo, en pasado. | estava => *Embora* no admite indicativo. | estar => Falta conjugar.
+* *Oxalá não ___ amanhã.* ¿Qué falta? | chova => *Oxalá* pide conjuntivo. | chove => Es indicativo. | choveu => Es pasado.
+* *Não ___ tão alto!* A un amigo. | fales => En negativo, conjuntivo. | fala => Es la orden afirmativa. | falar => Es infinitivo.
+* *Se eu ___, ajudava-te.* (poder) | pudesse => De *puderam*, con *-sse*. | puder => Es para algo posible. | posso => Es presente.
+? ¿Qué modo lleva siempre *embora* en portugués? :: *Conjuntivo*: *embora seja caro*.
+? ¿Cómo se dice «si tengo tiempo mañana» en portugués? :: *Se eu tiver tempo amanhã*: futuro do conjuntivo.
+? ¿Cómo se forma el imperfecto de conjuntivo portugués? :: Del pasado de *eles*: se quita *-ram* y se añade *-sse*: *tiveram, tivesse*.
+? ¿Cómo se dice «no hables» a un amigo en portugués? :: *Não fales*.
+? ¿Qué significa *talvez* y qué modo pide? :: Significa quizá y pide conjuntivo: *talvez chova*.
+
+# infinitivo-pronomes | Infinitivo pessoal e passiva | Verbos
+idea: Un infinitivo que dice quién. En español no existe.
+## Un infinitivo con persona
+% declina falar | - azul Eu, ele: sin nada => É melhor eu falar: es mejor que hable yo | es cian Tu => É melhor tu falares: es mejor que hables tú | mos verde Nós => É melhor nós falarmos: es mejor que hablemos | em naranja Eles => É melhor eles falarem: es mejor que hablen
+- En español el infinitivo no dice quién. En portugués, sí.
+- *Falar**es***, tú. *Falar**mos***, nosotros. ^2
+- *Falar**em***, ellos. ^3
+- Ahorra un «que» y un subjuntivo.
+## Cuándo se usa
+% cambia a É melhor / b que vayamos / c já => a É melhor / b irmos / c já
+- Detrás de *é melhor, é importante, é preciso*. ^1
+- Detrás de preposición: *para eles **perceberem***, para que entiendan.
+- Si el sujeto es el mismo, infinitivo normal: *quero ir*.
+## Pasiva
+% cambia a A Ana / b escreveu / c a carta => c A carta / b foi escrita / a pela Ana
+- ***Ser*** y participio, que concuerda: *escrit**a***. ^1
+- *Por + a* da ***pela***. ^1
+! Decir *é importante nós chegar*: es *chegarmos*.
+> Transformar una frase con *que* en una con infinitivo personal, o pasar a pasiva.
+parejas: ¿Quién lo hace? | falar = eu ; falares = tu ; falarmos = nós ; falarem = eles
+* *É importante nós ___ cedo.* (chegar) | chegarmos => Infinitivo personal de *nós*. | chegamos => Es indicativo. | chegarem => Es de *eles*.
+ver: declina chegar | - azul Eu | es cian Tu | ¿? verde Nós ^2
+* *A casa ___ construída em 1920.* | foi => *Ser* en pasado: pasiva. | tem => No forma pasiva. | foram => *Casa* es singular.
+* *Trouxe um livro para tu ___.* (ler) | leres => El *-es* es de *tu*. | ler => Vale para *eu* o *ele*. | lerem => Es de *eles*.
+* *As cartas foram ___ pelo João.* | escritas => Concuerda con *cartas*. | escrito => Es masculino singular. | escrevidas => El participio es irregular.
+? Na passiva: «A Rita leu o livro». :: *O livro foi lido pela Rita.*
+? ¿Qué forma tiene el infinitivo personal de *falar* con *nós*? :: *Falarmos*.
+? ¿Qué da en portugués *por + a*? :: *Pela*: *pela Ana*.
+? ¿Cuándo se usa el infinitivo personal portugués? :: Detrás de preposición o de *é importante, é melhor*, cuando la persona hace falta.
+
+# contracoes | Contrações, demonstrativos e possessivos | Pronomes e artigos
+idea: Todo se suelda, los de cerca son *este* y *esse*, y mi hermano lleva artículo.
+## Todo se suelda
+% tabla Prep. ; o ; a ; um ; este ; ele / em ; no ; na ; num ; neste ; nele / de ; do ; da ; dum ; deste ; dele / por ; pelo ; pela ; por um ; por este ; por ele / a ; ao ; à ; a um ; a este ; a ele | fila 1 | fila 2 | fila 3 | fila 4
+- *Em + o* da ***no***: *no carro* es *en el coche*, no una negación. ^1
+- *De + ele*, ***dele***: suyo, de él. ^2
+- *Por + o*, ***pelo***: *pelo parque*. ^3
+- *A + a*, ***à***, con tilde hacia atrás. ^4
+## Este, esse, aquele
+% dib 240 130 | fig 40 82 64 azul persona Eu | fig 118 82 64 naranja persona Tu | caja 40 22 50 24 azul este & caja 118 22 50 24 naranja esse | fig 208 82 50 verde arbol & caja 204 22 62 24 verde aquele
+- ***Este***: cerca de quien habla. ^3
+- ***Esse***: cerca de quien escucha. ^3
+- ***Aquele***: lejos de los dos. ^4
+## O meu irmão: con artículo
+% cambia a mi / b hermano => c o / a meu / b irmão => c a / a minha / b irmã
+- En Portugal el posesivo lleva **artículo**: *o meu irmão*. ^1
+- También con la familia. ^2
+- *Dele* y *dela* aclaran de quién: *o carro **dela***.
+! Leer *no* como una negación: *no carro* es *en el coche*.
+> Comprensión de texto, gramática y composición.
+> Completar huecos con la contracción.
+clasifica: Contracciones | Con *em*: no, numa, nesse ; Con *de*: da, disto, dele ; Con *por*: pelo, pelas ; Con *a*: à, ao, àquele
+* *Vou ___ praia.* (a + a) | à => Preposición y artículo juntos. | ao => Es con masculino: *ao cinema*. | a => Faltaría el artículo.
+* *O carro é da Rita.* ¿Cómo lo dices sin nombrarla? | é o carro dela => Sin dudas de quién es. | é o carro dele => Sería de un hombre. | é o meu carro => Sería mío.
+* *Trabalho ___ escola.* (em + a) | na => Se sueldan: *en la*. | em a => No se deja suelto. | à => Es *a + a*.
+* *Dá-me ___ caneta que tens na mão.* | essa => Está cerca de quien escucha. | esta => Estaría cerca de mí. | aquela => Estaría lejos de los dos.
+* *Passo ___ rua da escola.* (por + a) | pela => Se sueldan. | por a => No se deja suelto. | na => Es *em + a*.
+? Contrae en portugués: «em + aquele» y «por + a». :: *Naquele* y *pela*.
+? ¿Qué significa *no* en «O livro está no carro»? :: *En el*: es la unión de *em* y *o*.
+? ¿Qué señala *esse* en portugués? :: Algo que está cerca de quien escucha.
+? ¿Lleva artículo «mi hermano» en Portugal? :: Sí: *o meu irmão*.
+
+# lugar-do-pronome | O lugar do pronome | Pronomes e artigos
+idea: En Portugal, detrás y con guion. Salvo que haya un imán delante.
+## El pronombre va detrás
+% cambia a Chamo / b -me / c Rita => d Não / b me / a chamo / c Rita
+- En Portugal, detrás y con guion: *chamo-me*. ^0
+- Con ***não***, *que*, *quem*, *já*… salta **delante**. ^1
+- En Brasil es normal ponerlo siempre delante: *me chamo*.
+## Comprar + o
+% muda comprar o > comprá-lo :: cae la -r, entra una l- y aparece la tilde
+- *Comprar o* suena mal, y el portugués lo arregla. ^1
+- Tras **-r**, **-s** o **-z**, el pronombre es ***lo, la, los, las***. ^1
+- *Fazer + o*, *fazê-lo*. *Pôr + os*, *pô-los*.
+## Compram + o
+% muda compram o > compram-no :: tras sonido nasal, n-
+- Detrás de **-m** o **-ão**, el pronombre es ***no, na, nos, nas***. ^1
+- *Dão-no*, lo dan.
+- Tras una vocal, sin cambios: *vi-o*.
+## Los que atraen al pronombre
+% red [magnet] Lo llevan delante | [ban] não, nunca => não o vi ; [help-circle] quem, onde => quem o viu? ; [link] que, quando => disse que o viu ; [clock] já, também, sempre => já o sei
+- Sin imán, va detrás: *vi-o ontem*.
+- Con cualquiera de estos, **delante**. ^4
+! Escribir *o* suelto detrás de un infinitivo.
+> Completar, transformar y sustituir por pronombres.
+clasifica: ¿Dónde va el pronombre? (Portugal) | Detrás: chamo-me Rita, vi-te ontem ; Delante: não te vi, quem me chamou, já o sei
+* *Quem ___?* ¿Cómo preguntas quién te ha llamado? | me chamou => Con *quem*, el pronombre salta delante. | chamou-me => Es el orden de una afirmación. | chamou me => Falta el guion, y el sitio no es ese.
+* *Eles viram o filme.* ¿Cómo queda con un pronombre? | Eles viram-no => Tras *-m*, *no*. | Eles viram-lo => *Lo* va tras *-r, -s, -z*. | Eles viram-o => El sonido nasal pide una *n*.
+* *Onde ___?* ¿Cómo preguntas a un amigo dónde lo vio? | o viste => *Onde* atrae al pronombre. | viste-o => Es el orden de la afirmación. | viste-lo => Aquí no hay motivo para *lo*.
+* *Não ___.* (chamar-se João) | me chamo João => El *não* lo atrae. | chamo-me João => Con *não* salta delante. | chamo me João => Falta el guion, y además va delante.
+* *Vou ver o filme.* ¿Cómo queda? | Vou vê-lo => Cae la *-r* y aparece *lo*. | Vou ver-o => Hay que cambiar el final. | Vou o ver => No es la forma normal en Portugal.
+* *Já ___ ontem.* (ver + o, eu) | o vi => *Já* atrae al pronombre. | vi-o => Sin imán estaría bien. | vi-no => *No* va tras *-m* o *-ão*.
+? ¿Dónde va el pronombre portugués con *não*? :: Delante del verbo: *não me chamo Rita*.
+? ¿Qué significa «dar-te-ei» en portugués? :: *Te daré*, con el pronombre en medio. Es muy formal.
+? Sustituye en portugués: «Vou comprar o livro». :: *Vou comprá-lo.*
+? ¿Cómo queda «eles compram o pão» con un pronombre? :: *Eles compram-no*, por el sonido nasal de *compram*.
+? ¿Qué palabras portuguesas ponen el pronombre delante del verbo? :: La negación, los interrogativos, *que* y adverbios como *já*, *também* y *sempre*.
+guia: Sustituye por un pronombre: *Vou fazer os exercícios.*
+ver: muda fazer os > fazê-los ^0
+paso: ¿Qué pronombre corresponde a *os exercícios*? | os => Complemento directo, masculino plural. | lhes => Es para personas, indirecto. | as => Es femenino.
+paso: ¿Qué pasa al juntar *fazer* y *os*? | cae la -r y aparece una l- => *Fazê-los*, con acento. | se escriben seguidos => *Fazer-os* no existe. | aparece una n- => Eso es tras sonido nasal.
+fin: Vou fazê-los.
+
+# lexico | Do espanhol ao português | Léxico e escrita
+idea: Reglas para traducir sin diccionario, y tres expresiones que no se traducen.
+## Traduce con reglas
+% tabla Español ; Português ; Regla / nación ; nação ; -ción, -ção / ciudad ; cidade ; -dad, -dade / viaje ; viagem ; -aje, -agem / llave ; chave ; ll-, ch- / mujer ; mulher ; j, lh | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+- *-ción* es ***-ção***. ^1
+- *-aje* es ***-agem***, y **femenino**: *a viagem*. ^3
+- *Ll-* al principio es ***ch-***. ^4
+- La *j* de muchas palabras es ***lh***. ^5
+## Una familia, un prefijo
+% palabra feliz / in-feliz / feliz-mente / felici-dade | parte | 1 ambar la raíz | 2.1 rojo lo contrario | 3.2 azul de qué manera | 4.2 verde el nombre
+- ***In-*** y ***des-*** dan el contrario: *infeliz, desligar*. ^3
+- ***-mente*** dice cómo. ^4
+- ***-dade*** hace nombres femeninos. ^5
+## Expressões do dia a dia
+% tabla Expressão ; Palabra por palabra ; Sentido / ter saudades ; tener «saudades» ; echar de menos / meter água ; meter agua ; equivocarse / estar-se nas tintas ; estar en las tintas ; pasar de todo / fazer um bicho de sete cabeças ; hacer un bicho de siete cabezas ; exagerar un problema | fila 1 | fila 2 | fila 3 | fila 4
+- ***Ter saudades de***: echar de menos. ^1
+- ***Meter água***: meter la pata. ^2
+- ***Estar-se nas tintas***: no importarte nada. ^3
+- ***Um bicho de sete cabeças***: un problema enorme. ^4
+! Escribir *o viagem* o *a leite*: es *a viagem* y *o leite*.
+> Léxico del texto: sinónimos, contrarios y palabras de la misma familia.
+parejas: Expresiones portuguesas | ter saudades = echar de menos ; meter água = equivocarse ; ficar de boca aberta = quedarse asombrado ; um bicho de sete cabeças = un problema enorme
+* ¿Qué palabra es de la familia de *crescer*? | crescimento => El nombre de la acción. | crença => Viene de *crer*. | criança => Es un niño.
+* ¿Cómo sería en portugués la palabra «lluvia»? | chuva => *Ll-* da *ch-*. | lhuva => *Lh* no abre la palabra. | luvia => La *ll-* sí cambia.
+* ¿Cómo sería *canción* en portugués? | canção => *-ción* es *-ção*. | cancião => Le sobra la *i*. | cançon => No acaba así.
+* ¿Qué significa *desligar o telemóvel*? | apagarlo => *Des-* deshace *ligar*. | encenderlo => Eso es *ligar*. | llamar con él => Eso es *telefonar*.
+? ¿Qué género tienen los nombres portugueses en *-agem*? :: Femenino: *a viagem, a mensagem*.
+? ¿Qué significa *ter saudades* en portugués? :: Echar de menos.
+? ¿Qué significa *poupar* en portugués? :: Ahorrar.
+? ¿En qué se convierte la terminación española *-ción* en portugués? :: En *-ção*: *nação, solução*.
+? ¿Qué significa *desligar* en portugués? :: Apagar un aparato o colgar el teléfono.
+guia: No conoces *« desligar »*. En el texto pone: *« Convém **desligar** o telemóvel antes de dormir. »*
+ver: palabra des-lig-ar | parte | 2 ambar encender, conectar | 1 rojo deshace ^0
+paso: ¿Qué hace el prefijo *des-*? | deshace la acción => Como en «deshacer». | la repite => Eso es *re-*. | la aumenta => No es su valor.
+paso: ¿Qué se hace con un móvil antes de dormir? | apagarlo => Encaja con el prefijo. | comprarlo => No tiene sentido aquí. | regalarlo => No tiene sentido aquí.
+paso: ¿Cuál es entonces el contrario? | ligar => Encender. | apagar => Es un sinónimo. | dormir => No es un contrario.
+fin: *Desligar* es apagar; *ligar*, encender.
+
+# temas-de-hoje | Ambiente, ecrãs, escola e trabalho | Léxico e escrita
+idea: El planeta, el móvil y los exámenes, con el vocabulario de Portugal.
+## O ambiente
+% red [leaf] O ambiente | [thermometer-sun] o aquecimento => el calentamiento ; [trash-2] o lixo => la basura ; [recycle] reciclar => reciclar ; [droplets] desperdiçar => malgastar ; [sprout] preservar => conservar
+- ***O aquecimento global***: el calentamiento. ^1
+- ***O lixo*** es la basura, no el lujo, que es *o luxo*. ^2
+- ***Desperdiçar***: malgastar. ^4
+## Os ecrãs
+% red [smartphone] O telemóvel | [users] as redes sociais => las redes ; [download] descarregar => descargar ; [lock] a palavra-passe => la contraseña ; [bell-off] viciado em => enganchado a ; [shield] a privacidade => la privacidad
+- El móvil es ***o telemóvel***; en Brasil, *o celular*. ^0
+- La pantalla es ***o ecrã***; en Brasil, *a tela*. ^0
+- ***Viciado em***: enganchado a. ^4
+## A escola e o trabalho
+% cadena [school] a escola secundária => el instituto > [graduation-cap] o exame nacional => la Selectividad > [book-open] a universidade => la universidad > [briefcase] o estágio => las prácticas > [handshake] o emprego => el trabajo
+- ***O estágio***: las prácticas. ^3
+- ***Passar*** es aprobar; ***chumbar***, suspender. ^1
+- ***O ordenado*** es el sueldo; *o computador*, el ordenador. ^4
+! Traducir *lixo* por lujo: es basura. El lujo es *luxo*.
+> Un sinónimo o un contrario de una palabra del texto.
+parejas: Vocabulario por temas | o telemóvel = el móvil ; o lixo = la basura ; o ordenado = el sueldo ; o computador = el ordenador ; o aquecimento = el calentamiento
+* *A Marta passou no exame.* ¿Qué le ha pasado? | que ha aprobado => *Passar* es aprobar. | que ha suspendido => Sería *chumbou*. | que no se presentó => Sería *faltou*.
+* *O estágio começa em maio.* ¿De qué hablan? | de unas prácticas => Trabajo para aprender. | de un estadio => Eso es *o estádio*. | de una temporada => Eso es *a época*.
+* *Não desperdices comida.* ¿Qué te piden? | no malgastarla => *Desperdiçar* es tirar lo que sirve. | no despreciarla => Eso es *desprezar*. | no compartirla => Eso es *partilhar*.
+* *O ecrã está partido.* ¿Qué se ha roto? | la pantalla => En Brasil, *a tela*. | la ventana => Eso es *a janela*. | el botón => Eso es *o botão*.
+? ¿Qué significa *lixo* en portugués? :: Basura. El lujo es *luxo*.
+? ¿Cómo se dice «teléfono móvil» en Portugal? :: *Telemóvel*. En Brasil, *celular*.
+? ¿Qué significa *chumbar num exame* en Portugal? :: Suspenderlo.
+
+# escrita | Letras, plurais e comparações | Léxico e escrita
+idea: *Mas* no es *mais*, la nariz también habla y tres plurales para *-ão*.
+## Mas no es mais
+% muda mas > mais :: una i
+- ***Mas***: pero. ^0
+- ***Mais***: más. ^1
+- *É caro, **mas** quero **mais***.
+## Tres signos que no tenemos
+% compara filas: Qué hace ; Ejemplos | [wind] ã, õ: sale por la nariz ; irmã, lições | [cable] ç: suena como una s ; começar, praça | [undo] à: junta a y a ; vou à praia
+- **ã**, **õ**: suelta el aire por la nariz. ^1
+- **ç**: solo ante *a, o, u*. ^2
+- **à**: solo si hay preposición y artículo. *Vou **a** pé*, sin tilde. ^2
+- **nh** es la ñ, y **lh**, la ll: *vinho*, *filho*.
+## Los plurales de -ão
+% tabla Singular ; Plural ; Como en español / a lição ; as lições ; las lecciones / o irmão ; os irmãos ; los hermanos / o pão ; os pães ; los panes / o animal ; os animais ; los animales | fila 1 | fila 2 | fila 3 | fila 4
+- Piensa en el plural **español**. ^1
+- *Leccio**nes***, *liçõ**es***. *Herma**nos***, *irmã**os***. *Pa**nes***, *pã**es***. ^3
+- Los que acaban en *-al*, en ***-ais***. ^4
+## Mais… do que
+% compara col filas: Fórmula ; Ejemplo | [trending-up] Mais: mais … do que ; mais alto do que eu | [trending-down] Menos: menos … do que ; menos caro do que esse | [equal] Igual: tão … como ; tão rápido como tu
+- Diferencia: ***do que***. ^1
+- Igualdad: ***tão… como***. ^2
+- Irregulares: ***melhor, pior, maior, menor***.
+! Escribir *mais* cuando quieres decir pero: es *mas*.
+> Transformaciones: comparar, sustituir y pasar a estilo indirecto.
+parejas: Plurales | o pão = os pães ; a lição = as lições ; o irmão = os irmãos ; o animal = os animais
+* ¿Qué frase lleva bien la tilde? | Vou à escola => *A* más *a*. | Vou à pé => *A pé* no lleva artículo. | Vou à Lisboa => *Lisboa* va sin artículo.
+* *É caro, ___ quero comprá-lo.* | mas => Pero. | mais => Es «más». | muito => Es «mucho».
+* ¿Cuál es el plural de *o cão* (el perro; en español, *can*, *canes*)? | os cães => Como *canes*. | os cões => Es el patrón de *lección*. | os cãos => Es el patrón de *hermano*.
+ver: tabla Singular ; Plural ; Como en español / a lição ; as lições ; lecciones / o irmão ; os irmãos ; hermanos / o cão ; ¿? ; canes | fila 3 ^1
+* *Este café é ___ do que o outro.* ¿Qué falta? | melhor => Comparativo de *bom*. | mais bom => No se usa. | tão bom => Iría con *como*.
+* *Os ___ estão frescos.* (pão) | pães => Como *panes*. | pãos => Piensa en el plural español. | pões => Es de *lição, lições*.
+* *Ela é mais alta ___ eu.* | do que => La diferencia lleva *do que*. | como => Es para la igualdad. | de => Falta el *que*.
+? ¿Qué diferencia hay entre *mas* y *mais*? :: *Mas* es «pero»; *mais*, «más».
+? ¿Cuál es el plural de *a lição*? :: *As lições*.
+? ¿Por qué *a pé* no lleva tilde en portugués? :: Porque no hay artículo: solo está la preposición *a*.
+? ¿Cómo se dice «más alto que yo» en portugués? :: *Mais alto do que eu*.
+? ¿Cuál es el comparativo de *grande* en portugués? :: *Maior*.
+
+# planear-um-texto | Planear um texto | Léxico e escrita
+idea: Unas 200 palabras repartidas antes de escribir la primera.
+## Una opinión en cinco piezas
+% hoja # Os telemóveis devem ser proibidos na escola? / {a:Os telemóveis fazem parte da nossa vida.} / {b:Na minha opinião, não devem ser proibidos.} / {c:Em primeiro lugar,} ajudam a estudar. {d:Por exemplo,} procuramos uma palavra num instante. / {e:Além disso,} temos de aprender a usá-los. / {f:Em conclusão,} precisamos de regras, não de proibições. | p 2 azul el tema | p 3 ambar tu opinión | p 4 verde primera razón, con ejemplo | p 5 naranja segunda razón | p 6 lila cierre
+- El tema. Tu opinión. ^2
+- *Em primeiro lugar*, una razón con ejemplo. ^3
+- *Além disso*, otra. ^4
+- *Em conclusão*, el final. ^5
+## Los conectores son bisagras
+% red [link] Os conectores | [plus] Añadir => além disso, também, ainda ; [undo-2] Contrastar => no entanto, contudo ; [arrow-right] Resultado => por isso, portanto ; [flag] Acabar => em suma, em conclusão
+- ***Além disso*** suma. ***No entanto*** gira. ^2
+- *Embora* también contrasta, y pide conjuntivo: *embora seja caro*.
+## Reparte antes de escribir
+% barras palavras | Introdução 35 ; Argumento 1 65 ; Argumento 2 65 ; Conclusão 30
+- La introducción, dos frases. ^1
+- Dos argumentos con su ejemplo. ^3
+- El cierre, dos frases más: total, 195. ^4
+## La primera frase abre la puerta
+% cambia a Eu vou falar / b dos telemóveis => c Hoje em dia, / a quase ninguém sai de casa / b sem o telemóvel
+- *Vou falar de…* no dice nada. ^0
+- Una situación que todos conocen engancha. ^1
+- ***Hoje em dia***: hoy en día.
+! Escribir *y* o *pero* en una redacción portuguesa: son *e* y *mas*.
+> Redacción breve: opinión, carta o correo.
+orden: Um texto de opinião | Introdução: apresentar o tema > Na minha opinião > Em primeiro lugar: argumento e exemplo > Além disso: outro argumento > Em conclusão
+* ¿Qué primera frase engancha más? | Quem consegue passar um dia sem telemóvel? => Una pregunta que toca a todos. | Vou falar dos telemóveis neste texto. => Anuncia, pero no dice nada. | O tema do texto é os telemóveis. => Repite el enunciado.
+* Has escrito 170 palabras. ¿Qué haces? | alargar un ejemplo => Desarrolla lo que ya tienes. | repetir la introducción => No aporta nada. | añadir una idea suelta => Queda sin explicar.
+* ¿Qué conector suma una segunda razón? | Além disso => Además. | Porém => Sin embargo. | Em suma => En resumen.
+* *Embora ___ caro, comprei-o.* | seja => *Embora* pide conjuntivo. | é => Es indicativo. | será => Es futuro.
+* ¿Qué va en el primer párrafo de una redacción de opinión? | el tema y tu opinión => Dos o tres frases. | un ejemplo largo => Va con cada razón. | la conclusión => Va al final.
+? ¿Qué modo lleva «embora» en portugués? :: Conjuntivo: *embora seja tarde*.
+? ¿Qué significa *hoje em dia*? :: Hoy en día.
+? ¿Con qué conector se cierra una redacción en portugués? :: *Em conclusão* o *em suma*.
+? ¿Qué conector portugués suma otra razón? :: *Além disso*, además.
+
+# redacao | Cartas, modelo e correção | Léxico e escrita
+idea: Una carta formal, un texto entero desmontado y lo que delata al español.
+## Correo formal
+% hoja {a:Exma. Senhora Diretora,} / {b:Venho por este meio pedir} informações sobre o curso de verão. / {c:Gostaria de saber} se ainda há vagas. / {d:Agradeço desde já a sua atenção.} / {e:Com os melhores cumprimentos,} Laura Gil | m a azul saludo formal | m b verde para qué escribes | m c naranja petición con condicional | m d lila das las gracias | m e rojo despedida
+- ***Exma. Senhora***, y el cargo. ^1
+- Di para qué escribes en la primera frase. ^2
+- Pide con condicional: ***gostaria de***. ^3
+- Agradece y despídete. ^5
+## Un texto entero, desmontado
+% hoja # É bom viajar sozinho? / {a:Hoje em dia, cada vez mais jovens viajam sozinhos.} {b:Na minha opinião, é uma boa experiência.} / {c:Em primeiro lugar,} aprendemos a resolver problemas. {d:Por exemplo, no ano passado perdi um comboio e tive de pedir ajuda.} / {e:É verdade que} pode ser perigoso; {f:no entanto,} basta planear bem. / {g:Em suma, se tiveres oportunidade, não hesites.} | m a azul el tema | m b verde tu opinión | m c naranja argumento & m d naranja un ejemplo tuyo | m e lila lo que dirían en contra & m f lila tu respuesta | m g rojo futuro do conjuntivo
+- Situación y opinión. ^2
+- Argumento y ejemplo propio. ^3
+- ***É verdade que… no entanto***. ^4
+- Cierre con ***se tiveres***: gramática que luce. ^5
+## Lo que se corrige al final
+% red [check] Antes de entregar | [spell-check] ã, õ, ç => las tildes propias ; [link] Contrações => do, na, pelo ; [arrow-right] Pronomes => detrás, o delante con não ; [languages] Español => ¿se ha colado algo?
+- *Til* y cedilla. ^1
+- Contracciones: nada de *em o*. ^2
+- Pronombres en su sitio. ^3
+- Y palabras españolas disfrazadas. ^4
+## Lo que delata al español
+% hoja Eu gosto {a:a} praia. / É {b:muy} bonita. / Há {c:muitos} pessoas. / Vou {d:à} pé. | c a da | c b muito | c c muitas | c d a
+- *Gostar* lleva ***de***: *gosto **da** praia*. ^1
+- «Muy» y «mucho» son ***muito***. ^2
+- *Pessoa* es femenino. ^3
+- *A pé*: sin artículo, sin tilde. ^4
+## Carta y mensaje
+% compara filas: Empieza ; Acaba | [smile] Informal: Olá, Rita! ; Beijinhos, | [briefcase] Formal: Exmo. Senhor Diretor, ; Com os melhores cumprimentos,
+- *Exmo.* es *excelentíssimo*: muy formal, y muy corriente. ^1
+- *Beijinhos*, besitos: solo con confianza. ^2
+! Usar *muy*: es *muito*.
+> Una redacción de 190 a 200 palabras, a elegir un tema.
+clasifica: Carta formal o informal | Formal: Exmo. Senhor, Com os melhores cumprimentos ; Informal: Olá, Beijinhos, Um abraço
+orden: Un texto de opinión en portugués | Hoje em dia… > Na minha opinião… > Em primeiro lugar… > É verdade que… no entanto… > Em suma…
+* Escribes a la directora de tu escuela. ¿Cómo acabas? | Com os melhores cumprimentos => Es la despedida formal. | Muitos beijinhos e um abraço => Es para familia y amigos. | Até logo, senhora diretora => Es para despedirse hablando.
+* *Gostaria ___ saber o preço.* ¿Qué falta? | de => *Gostar de*, también en condicional. | a => No es su preposición. | que => Pediría otro verbo conjugado.
+* *Eu ___ muito desta cidade.* | gosto => *Gostar de*, y el sujeto soy yo. | me gusta => Es español. | gosta => Es de *ele* o *ela*.
+* *É um livro ___ bom.* | muito => «Muy» y «mucho» son *muito*. | muy => Es español. | mais => Es «más».
+* ¿Qué palabra no es portuguesa? | pero => Se dice *mas* o *porém*. | porém => Significa sin embargo. | porque => Se escribe igual y da la causa.
+? ¿Cómo se despide una carta formal en portugués? :: *Com os melhores cumprimentos*.
+? ¿Cómo se dice en portugués «me gusta la playa»? :: *Gosto da praia*: el verbo *gostar* lleva *de*.
+? ¿Cómo se dice «muy» en portugués? :: *Muito*: *muito bonito*.
+? ¿Cuántas palabras pide la redacción de portugués en Madrid? :: Entre 190 y 200.
+? ¿Cómo empieza una carta formal en portugués? :: *Exmo. Senhor* o *Exma. Senhora*, y el cargo.
+? ¿Cómo se despide una carta formal en portugués? :: *Com os melhores cumprimentos*.
+? ¿Con qué pareja reconoces y contestas un argumento contrario en portugués? :: *É verdade que… no entanto…*
+? ¿Con qué letra acaban muchas palabras portuguesas que en español acaban en *n*? :: Con *m*: *bom, também, falam*.
+guia: Corrige: *Eu gosto o cinema mas que a televisão.*
+ver: hoja Eu gosto {a:o} cinema {b:mas} que {c:a} televisão. | m a rojo falta algo & m b rojo ¿pero? | c a do | c b mais & c c da ^0
+paso: ¿Cómo debe quedar *gosto o cinema*? | gosto do cinema => *Gostar **de***, y *de + o* es *do*. | gosto ao cinema => La preposición es *de*. | gosto no cinema => Sería «en el cine».
+paso: ¿Cómo se dice «más»? | mais => Con *i*. | mas => Es «pero». | muito => Es «mucho» o «muy».
+fin: Eu gosto mais do cinema do que da televisão.
+guia: Corrige: *« Yo gusto viajar en tren, pero es caro. »* Escríbela en portugués.
+ver: cambia a Yo gusto / b viajar / c en tren, / d pero es caro => a Eu gosto de / b viajar / c de comboio, / d mas é caro ^0
+paso: ¿Cómo se dice «me gusta viajar»? | gosto de viajar => *Gostar* lleva *de*. | gosto viajar => Falta la preposición. | me gusta viajar => Es español.
+paso: ¿Cómo se dice «en tren» en Portugal? | de comboio => Con *de*. | em tren => *Tren* no es portugués. | em comboio => El medio de transporte va con *de*.
+paso: ¿Cómo se dice «pero»? | mas => Sin *i*. | mais => Es «más». | pero => Es español.
+fin: Gosto de viajar de comboio, mas é caro.
+`);

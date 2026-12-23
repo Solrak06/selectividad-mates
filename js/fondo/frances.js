@@ -12,6 +12,8 @@ ej: Pregunta: *Pourquoi l'auteur a-t-il quitté Paris ?* Respuesta: *D'après le
 Un conector anuncia qué viene después, y por eso conviene marcarlo antes de traducir. *Pourtant* y *cependant* avisan de un giro: lo importante suele estar detrás, no delante.
 *Car* explica lo que se acaba de decir y no abre nunca la frase. *Donc* cierra un razonamiento. *D'ailleurs* añade un argumento de refuerzo, y no significa «de otro lugar».
 ej: *Il gagne peu ; pourtant, il est heureux.* La idea que defiende el texto es la segunda: es feliz.
+
+# mots-pieges
 ## Faux amis
 Un falso amigo es una palabra que se parece a una española y significa otra cosa. En un texto de examen suelen caer uno o dos, y casi siempre dentro de la frase que contesta una pregunta.
 Otros que conviene llevar aprendidos: *rester* es quedarse, *salir* es ensuciar, *quitter* es marcharse de un sitio, *gâteau* es pastel, *constipé* es estreñido y *la carte* es también el mapa o el menú.
@@ -42,6 +44,8 @@ ej: *Mes sœurs sont nées à Nantes.* Femenino plural: *née* más *s*.
 Con *avoir*, el participio solo cambia si, al llegar a él, ya sabes qué es el complemento directo. Eso pasa en tres casos: con *que*, con un pronombre delante y con *quel* o *combien de*.
 El truco es hacer la pregunta «¿qué?» justo antes del participio. Si la respuesta ya ha salido, concuerda. Si viene después, no.
 ej: *J'ai acheté des fleurs. Je les ai mis**es** dans un vase.* En la segunda, *les* ya ha salido.
+
+# futur-condition
 ## Un infinitivo con cola
 Futuro y condicional comparten raíz, y por eso basta con aprender una lista de irregulares para los dos: *ser-* (être), *aur-* (avoir), *ir-* (aller), *fer-* (faire), *viendr-* (venir), *verr-* (voir), *pourr-* (pouvoir), *devr-* (devoir).
 Los verbos en *-re* pierden la *e* final: *prendre*, *je prendrai*. El condicional sirve además para ser amable: *je voudrais un café*.
@@ -72,14 +76,6 @@ ej: *Tu penses à ton avenir ? Oui, j'**y** pense.* *Tu parles de politique ? No
 El orden es fijo y se aprende mejor como una fila: *me, te, se, nous, vous* delante; después *le, la, les*; después *lui, leur*; después *y*; y al final *en*. Nunca se juntan más de dos.
 Van pegados delante del verbo, salvo en el imperativo afirmativo, donde pasan detrás con guion: *Donne-le-moi*.
 ej: *Je **vous en** parlerai demain.* *Il **me les** a prêtés.*
-## Un texto de opinión
-El examen pide entre 120 y 150 palabras, así que no caben más de dos argumentos. Es mejor desarrollar dos con un ejemplo cada uno que enumerar cinco sin explicar.
-La postura se dice al principio y no se cambia. La conclusión no repite: saca una consecuencia, propone algo o abre una pregunta.
-ej: Introducción posible: *De nos jours, presque tout le monde a un portable. Faut-il pour autant l'interdire au lycée ? Je ne le crois pas.*
-## Antes de entregar
-Los errores que más se repiten no son difíciles, son automáticos: vienen de traducir palabra por palabra. Reservar tres minutos para buscarlos sale a cuenta.
-Un orden útil de repaso: primero los verbos y su sujeto, luego los plurales y femeninos, luego *à*, *où*, *là* y *ça*, y por último las palabras que el español hace con otro género: *la mer*, *le lait*, *la couleur*.
-ej: *J'ai 17 ans*, *j'ai faim*, *j'ai raison*, *j'ai peur*: donde el español dice «tener», casi siempre *avoir*. Pero «tener razón» y «estar de acuerdo» no van igual: *avoir raison*, *être d'accord*.
 
 # passif-discours
 ## La plaza se pone delante
@@ -94,6 +90,12 @@ ej: Con un verbo modal, *être* va en infinitivo: *On doit respecter la règle* 
 *On* lleva siempre el verbo en tercera persona del singular, aunque signifique «nosotros»: *On est allés au cinéma*.
 En una transformación de examen, *on* desaparece al pasar a pasiva y no se escribe *par on*. Al revés, una pasiva sin agente se convierte en activa con *on*.
 ej: *Le français est parlé au Québec* equivale a *On parle français au Québec*.
+## No, nadie, nada, nunca, ya no
+Estas palabras pueden cambiar de sitio. *Personne* y *rien* pueden ser sujeto, y entonces abren la frase y el *ne* se queda: *Personne **ne** répond*, *Rien **n'**est impossible*.
+Al contestar sin verbo se usa solo la segunda parte: *Jamais*, *Personne*, *Rien*. Y para decir «tampoco», *non plus*: *Moi non plus*.
+ej: *Je ne vois **plus** mes amis d'enfance*: antes los veía. *Je ne les vois **jamais***: ni ahora ni antes.
+
+# discours-indirect
 ## Contar lo que otro dijo
 Al contar lo que dijo otra persona cambian tres cosas: los pronombres, los tiempos y las palabras de lugar y de tiempo. Las comillas se quitan y entra *que*.
 Si el verbo que introduce está en presente, los tiempos no se mueven: *Il dit qu'il **est** fatigué*. El paso atrás solo ocurre con un verbo en pasado.
@@ -106,10 +108,34 @@ ej: *« Je suis arrivé hier »* pasa a *Il a dit qu'il **était arrivé la veil
 Una pregunta contada deja de ser pregunta: pierde el signo de interrogación, la inversión y el *est-ce que*. Las palabras como *où, quand, comment, pourquoi* se conservan tal cual.
 La duda habitual es entre *ce que* y *ce qui*. *Ce qui* es sujeto y va pegado al verbo; *ce que* es complemento y lleva detrás un sujeto.
 ej: *« Qu'est-ce qui se passe ? »* pasa a *Il demande **ce qui** se passe*.
-## No, nadie, nada, nunca, ya no
-Estas palabras pueden cambiar de sitio. *Personne* y *rien* pueden ser sujeto, y entonces abren la frase y el *ne* se queda: *Personne **ne** répond*, *Rien **n'**est impossible*.
-Al contestar sin verbo se usa solo la segunda parte: *Jamais*, *Personne*, *Rien*. Y para decir «tampoco», *non plus*: *Moi non plus*.
-ej: *Je ne vois **plus** mes amis d'enfance*: antes los veía. *Je ne les vois **jamais***: ni ahora ni antes.
+
+# relier
+## Decir por qué
+Las tres se traducen por «porque» o «como», pero no se intercambian. *Parce que* informa; *puisque* argumenta («ya que»); *comme* coloca la causa antes que el resultado.
+*Car* vale como *parce que*, es más de lengua escrita y nunca abre la frase. Queda muy bien en una redacción para no repetir.
+ej: *Comme les transports sont chers, beaucoup de jeunes restent chez leurs parents.*
+## Gracias a o por culpa de
+Con estas expresiones no hay verbo detrás, solo un nombre o un pronombre: *grâce à toi, à cause du bruit*. *À* y *de* se unen al artículo: *grâce **au** professeur*, *à cause **des** travaux*.
+Si no quieres juzgar, existe una opción neutra y formal: *en raison de*. Es la que se ve en carteles y noticias.
+ej: *Le vol est annulé **en raison de** la neige.* *J'ai réussi **grâce à** ton aide.*
+## El resultado
+*Donc* y *alors* unen frases sencillas. En una redacción quedan mejor *c'est pourquoi*, *par conséquent* o *ainsi*, que además pueden abrir la frase.
+La intensidad también crea consecuencia: *si* o *tellement* con adjetivo, *tant* o *tellement* con verbo, y *que* detrás.
+ej: *Il fait **si** froid **que** les lacs sont gelés.* *Elle travaille **tant qu'**elle ne sort plus.*
+
+# but-opposition
+## Para qué: pour o pour que
+La clave es contar sujetos. Si quien hace la primera acción es quien hace la segunda, no hace falta *que*: *Je cours **pour arriver** à l'heure*. Si son dos, sí: *Je cours **pour que** tu ne m'attendes pas*.
+*Afin de* y *afin que* funcionan exactamente igual y suenan más formales. Son un cambio fácil para subir el nivel de una redacción.
+ej: *Il faut agir **afin que** les générations futures puissent respirer.*
+## Aunque llueva: bien que, malgré, même si
+Las tres dicen lo mismo con distinta gramática, y por eso son la transformación favorita de los exámenes: te dan una y te piden otra.
+Entre dos frases independientes se usan *pourtant*, *cependant* o *mais*. *Alors que* y *tandis que* comparan dos situaciones: *Il dort **alors que** je travaille*.
+ej: *Bien qu'il soit riche, il vit simplement* equivale a *Malgré sa richesse, il vit simplement*.
+## Dos cosas a la vez: en parlant
+El *gérondif* dice que dos acciones de la misma persona ocurren a la vez, o que una es la manera de hacer la otra. Solo hay tres irregulares: *en étant* (être), *en ayant* (avoir) y *en sachant* (savoir).
+Sin *en*, el participio en *-ant* se refiere al nombre que tiene delante y equivale a «que»: *Les élèves **arrivant** en retard attendront* son los que lleguen tarde.
+ej: *Il s'est blessé **en jouant** au foot.* Se hizo daño jugando.
 
 # accords
 ## Un trozo de algo: du, de la, des
@@ -132,6 +158,8 @@ ej: *Regarde cette fille : **c'est** ma cousine. **Elle est** étudiante.*
 *Ma, ta, sa* se convierten en *mon, ton, son* delante de vocal o *h* muda. El nombre sigue siendo femenino, y el adjetivo lo demuestra: *mon ancienne école*.
 Los demostrativos son *ce, cet, cette, ces*. Suenan igual que otras palabras muy comunes: *ces* (estos) y *ses* (sus); *cet* y *cette*. En una redacción hay que elegir por el sentido.
 ej: *Il a oublié **ses** clés sur **ces** tables* : *ses*, las suyas; *ces*, esas de ahí.
+
+# comparer-situer
 ## Más, menos, igual
 *Meilleur* acompaña a un nombre y concuerda: *une **meilleure** note*. *Mieux* acompaña a un verbo y no cambia: *Elle chante **mieux***.
 Con cantidades de cosas se usa *plus de, moins de, autant de*: *Il a **autant de** livres **que** moi*. El superlativo añade el artículo: *le plus grand, la moins chère*.
@@ -145,32 +173,6 @@ ej: *Je suis né **à** Lisbonne, **au** Portugal, et je travaille **en** Belgiq
 No confundas *dans* y *en*: *dans deux heures* es cuando pasen dos horas; *en deux heures* es lo que tardas en hacerlo.
 ej: *J'ai commencé **il y a** deux ans. J'étudie le français **depuis** deux ans.* La misma fecha, contada de dos maneras.
 
-# relier
-## Decir por qué
-Las tres se traducen por «porque» o «como», pero no se intercambian. *Parce que* informa; *puisque* argumenta («ya que»); *comme* coloca la causa antes que el resultado.
-*Car* vale como *parce que*, es más de lengua escrita y nunca abre la frase. Queda muy bien en una redacción para no repetir.
-ej: *Comme les transports sont chers, beaucoup de jeunes restent chez leurs parents.*
-## Gracias a o por culpa de
-Con estas expresiones no hay verbo detrás, solo un nombre o un pronombre: *grâce à toi, à cause du bruit*. *À* y *de* se unen al artículo: *grâce **au** professeur*, *à cause **des** travaux*.
-Si no quieres juzgar, existe una opción neutra y formal: *en raison de*. Es la que se ve en carteles y noticias.
-ej: *Le vol est annulé **en raison de** la neige.* *J'ai réussi **grâce à** ton aide.*
-## El resultado
-*Donc* y *alors* unen frases sencillas. En una redacción quedan mejor *c'est pourquoi*, *par conséquent* o *ainsi*, que además pueden abrir la frase.
-La intensidad también crea consecuencia: *si* o *tellement* con adjetivo, *tant* o *tellement* con verbo, y *que* detrás.
-ej: *Il fait **si** froid **que** les lacs sont gelés.* *Elle travaille **tant qu'**elle ne sort plus.*
-## Para qué: pour o pour que
-La clave es contar sujetos. Si quien hace la primera acción es quien hace la segunda, no hace falta *que*: *Je cours **pour arriver** à l'heure*. Si son dos, sí: *Je cours **pour que** tu ne m'attendes pas*.
-*Afin de* y *afin que* funcionan exactamente igual y suenan más formales. Son un cambio fácil para subir el nivel de una redacción.
-ej: *Il faut agir **afin que** les générations futures puissent respirer.*
-## Aunque llueva: bien que, malgré, même si
-Las tres dicen lo mismo con distinta gramática, y por eso son la transformación favorita de los exámenes: te dan una y te piden otra.
-Entre dos frases independientes se usan *pourtant*, *cependant* o *mais*. *Alors que* y *tandis que* comparan dos situaciones: *Il dort **alors que** je travaille*.
-ej: *Bien qu'il soit riche, il vit simplement* equivale a *Malgré sa richesse, il vit simplement*.
-## Dos cosas a la vez: en parlant
-El *gérondif* dice que dos acciones de la misma persona ocurren a la vez, o que una es la manera de hacer la otra. Solo hay tres irregulares: *en étant* (être), *en ayant* (avoir) y *en sachant* (savoir).
-Sin *en*, el participio en *-ant* se refiere al nombre que tiene delante y equivale a «que»: *Les élèves **arrivant** en retard attendront* son los que lleguen tarde.
-ej: *Il s'est blessé **en jouant** au foot.* Se hizo daño jugando.
-
 # lexique
 ## Una familia entera
 El examen suele pedir el nombre de un verbo, el adjetivo de un nombre o el contrario de una palabra del texto. Las terminaciones ayudan a adivinarlos: *-tion*, *-ment* y *-age* forman nombres de acción; *-eur* y *-iste*, personas; *-able*, lo que se puede hacer.
@@ -180,6 +182,12 @@ ej: *polluer* da *la pollution*, *pollué* y *un pollueur*. *Changer* da *le cha
 Delante de *p* y *b* se escribe *im-* (*impossible*), delante de *l*, *il-* (*illégal*), y delante de *r*, *ir-* (*irréel*). Es la misma regla que en español.
 Otros contrarios no se forman, hay que saberlos: *cher* y *bon marché*, *plein* y *vide*, *facile* y *difficile*, *réussir* y *échouer*, *augmenter* y *baisser*.
 ej: *Il a réussi son examen* tiene como contrario *Il a **raté** son examen* o *Il a **échoué** à son examen*.
+## Frases que no se traducen
+Una expresión idiomática se reconoce porque la frase, traducida, resulta absurda en el contexto. Cuando pase, busca en las líneas de alrededor cómo reacciona la gente: ahí está el sentido.
+Otras muy usadas: *avoir un coup de foudre* (un flechazo), *donner sa langue au chat* (rendirse en una adivinanza), *être dans la lune* (estar en las nubes), *en avoir marre* (estar harto).
+ej: *Il fait un froid de canard* no habla de patos: hace un frío tremendo.
+
+# grands-themes
 ## La planète
 Es el tema más repetido en textos y redacciones. Con seis verbos se puede escribir cualquier párrafo: *polluer, gaspiller, réduire, recycler, trier, protéger*.
 Expresiones que lucen: *l'effet de serre* (efecto invernadero), *les énergies renouvelables*, *un geste écologique*, *le développement durable*, *avoir un impact sur*.
@@ -196,10 +204,6 @@ ej: *Après le bac, je voudrais faire des études de médecine et partir un an �
 En francés no duele la cabeza: tú *tienes mal a* la cabeza. La preposición se une al artículo: *au dos, à la gorge, aux dents*.
 Vocabulario que se repite: *être en bonne santé, tomber malade, guérir* (curarse), *soigner* (cuidar), *un rhume* (un catarro), *le sommeil* (el sueño), *une alimentation équilibrée*.
 ej: *Bien dormir et faire du sport aide à rester en bonne santé.*
-## Frases que no se traducen
-Una expresión idiomática se reconoce porque la frase, traducida, resulta absurda en el contexto. Cuando pase, busca en las líneas de alrededor cómo reacciona la gente: ahí está el sentido.
-Otras muy usadas: *avoir un coup de foudre* (un flechazo), *donner sa langue au chat* (rendirse en una adivinanza), *être dans la lune* (estar en las nubes), *en avoir marre* (estar harto).
-ej: *Il fait un froid de canard* no habla de patos: hace un frío tremendo.
 
 # rediger
 ## Cuántas palabras van en cada parte
@@ -210,6 +214,12 @@ ej: Si escribes unas diez palabras por línea, trece líneas son el texto comple
 Un argumento sin razón es una opinión suelta, y sin ejemplo no convence. Los tres trozos caben en dos frases y dan solos las cuarenta palabras.
 El ejemplo puede ser tuyo y sencillo. Se valora que sea concreto: *dans mon lycée*, *ma grand-mère*, *l'été dernier*.
 ej: *D'une part, le portable distrait les élèves, car il sonne sans arrêt. Dans mon lycée, par exemple, un seul message suffit pour interrompre le cours.*
+## Un texto de opinión
+El examen pide entre 120 y 150 palabras, así que no caben más de dos argumentos. Es mejor desarrollar dos con un ejemplo cada uno que enumerar cinco sin explicar.
+La postura se dice al principio y no se cambia. La conclusión no repite: saca una consecuencia, propone algo o abre una pregunta.
+ej: Introducción posible: *De nos jours, presque tout le monde a un portable. Faut-il pour autant l'interdire au lycée ? Je ne le crois pas.*
+
+# relecture
 ## Una carta tiene ropa de calle o de traje
 Lo que más resta en una carta es mezclar: empezar con *Madame* y seguir con *tu*. Decide el tratamiento antes de escribir y repasa que todos los verbos y posesivos sean de *vous* (*votre, vos*) o de *tu* (*ton, tes*).
 La fórmula larga y tradicional es *Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées*. En un correo basta con *Cordialement*.
@@ -226,4 +236,8 @@ ej: Otros cierres: *Il est donc temps de…*, *C'est pourquoi il faudrait…*, *
 Repasar buscando una sola cosa cada vez funciona mucho mejor que releer. En la primera vuelta miras solo verbos; en la segunda, solo finales de nombres y adjetivos.
 Dos comprobaciones rápidas: *a* se puede cambiar por *avait* (entonces va sin tilde), y *ou* por *ou bien* (entonces también va sin tilde).
 ej: *Il **a** peur* : *il avait peur*, correcto, sin tilde. *Il va **à** Paris* : *il va avait Paris* no tiene sentido, así que lleva tilde.
+## Antes de entregar
+Los errores que más se repiten no son difíciles, son automáticos: vienen de traducir palabra por palabra. Reservar tres minutos para buscarlos sale a cuenta.
+Un orden útil de repaso: primero los verbos y su sujeto, luego los plurales y femeninos, luego *à*, *où*, *là* y *ça*, y por último las palabras que el español hace con otro género: *la mer*, *le lait*, *la couleur*.
+ej: *J'ai 17 ans*, *j'ai faim*, *j'ai raison*, *j'ai peur*: donde el español dice «tener», casi siempre *avoir*. Pero «tener razón» y «estar de acuerdo» no van igual: *avoir raison*, *être d'accord*.
 `);

@@ -1,4 +1,170 @@
 FONDO('latin', String.raw`
+# declinaciones
+## El orden no manda
+En español, «el perro muerde al niño» y «el niño muerde al perro» se distinguen por el orden. El latín lo marca en el final de cada palabra, y así puede mover las piezas para destacar una idea.
+Lo más normal es que el verbo vaya al final. Por eso, al traducir, búscalo primero y vuelve atrás.
+ej: *Canis puerum mordet* y *Puerum canis mordet* dicen lo mismo: el perro muerde al niño.
+## Seis casos, seis trabajos
+Los nombres de los casos son etiquetas para preguntas: ¿quién?, ¿qué?, ¿de quién?, ¿a quién?, ¿con qué, dónde, por qué? Si haces la pregunta al verbo, la función sale sola.
+Cuidado con dos excepciones frecuentes: el nominativo sirve también de atributo con *sum*, y el acusativo, de sujeto de un infinitivo.
+ej: *Marcus consul est*: los dos en nominativo, porque *consul* es atributo.
+## Primera: rosa
+Las palabras de la primera son casi todas femeninas, pero hay masculinas por su significado: *agricola, poeta, nauta*.
+Como *-ae* vale para varios casos, decide el verbo: si está en plural y falta sujeto, nominativo plural; si va junto a otro nombre, probablemente genitivo.
+ej: *Puellae rosam poeta dat*: el poeta da una rosa a la niña. *Dat* es singular, así que *puellae* no puede ser el sujeto.
+## Y en plural
+El español salió del acusativo plural: *rosas* es igual en las dos lenguas. Reconocerlo te da el complemento directo de un vistazo.
+*-is* es dativo o ablativo. Con preposición (*cum, in, de*) es ablativo; con un verbo de dar o decir, dativo.
+ej: *Cum puellis*: con las niñas. *Puellis rosas dat*: da rosas a las niñas.
+
+# segunda-cuarta
+## Segunda: dominus
+Hay nombres en *-er* que siguen la segunda: *puer, pueri; ager, agri*. Algunos pierden la *e* y otros no, y el genitivo del diccionario lo aclara.
+*Domini* puede ser genitivo singular, «del señor», o nominativo plural, «los señores». Vuelve a decidir el verbo.
+ej: *Domini servos vocant*: verbo en plural, así que los señores llaman a los esclavos.
+## Los neutros
+La regla de los neutros vale para todas las declinaciones: nominativo, vocativo y acusativo iguales, y plural en *-a*. Es la trampa más común, porque ese *-a* parece un femenino singular.
+Por eso nuestras palabras *arma, hoja, leña* vienen de plurales neutros que se tomaron por femeninos.
+ej: *Bella gerunt*: hacen guerras. *Bella* es plural de *bellum*, no «bella».
+## Cuarta y quinta
+La cuarta y la quinta conservan muchas palabras de la vida pública. *Manus* es femenino, contra lo que su final hace pensar, y también *domus*, que mezcla la cuarta y la segunda.
+*Res* es la gran comodín: cosa, asunto, situación. *Res publica* es el Estado; *res gestae*, las hazañas.
+ej: *Senatus consulto*: por decisión del Senado. *Senatus* ahí es genitivo.
+
+# tercera-latina
+## Tercera: consul
+Es la declinación con más palabras y con raíces más variadas. Conviene memorizar las terminaciones y no un modelo entero: *-em, -is, -i, -e; -es, -um, -ibus*.
+Algunos nombres hacen el genitivo plural en *-ium*, como *civis, civium* o *urbs, urbium*.
+ej: *Consulem populus laudat*: *-em* delata al complemento directo.
+## La raíz se esconde en el genitivo
+Del nominativo se ha caído o fundido una consonante, y por eso engaña: *miles* esconde *milit-*; *nox*, *noct-*; *rex*, *reg-*. El español suele conservar la raíz larga, así que tus palabras te ayudan.
+Si en el texto lees *militibus* y buscas «milit», no lo encontrarás: hay que saber que el diccionario lo pone en *miles*.
+ej: *Pes, pedis*: pedal, bípedo. *Corpus, corporis*: corporal.
+## ¿De qué declinación es?
+Es la primera pregunta de cualquier análisis morfológico, y la respuesta está siempre en el diccionario, no en el texto. Apunta el genitivo antes de escribir nada más.
+Los adjetivos se enuncian de otra manera, por géneros: *bonus, bona, bonum*. No los confundas con un nombre.
+ej: *Tempus, temporis* es de la tercera y neutro; *fructus, fructus*, de la cuarta y masculino.
+
+# adjetivos-latinos
+## El adjetivo copia el caso, no el final
+Para unir un adjetivo con su nombre no mires si riman: comprueba caso, número y género. Pueden ir separados por varias palabras, sobre todo en poesía.
+Cuando un adjetivo va solo, sin nombre, suele hacer de sustantivo: *boni*, los buenos; *omnia*, todas las cosas.
+ej: *Omnia vincit amor*: el amor lo vence todo. *Omnia* es neutro plural, acusativo.
+## Este, ese, aquel
+Los demostrativos y pronombres tienen dos terminaciones propias que conviene grabar: genitivo en *-ius* y dativo en *-i* para los tres géneros: *illius, illi; huius, huic; eius, ei*.
+*Eius* se traduce por «su», cuando el poseedor no es el sujeto. Si lo es, se usa *suus*.
+ej: *Caesar milites suos laudat*, los suyos propios. *Caesar milites eius laudat*, los de otro.
+## Alto, más alto, altísimo
+El segundo término de la comparación puede ir de dos maneras: en ablativo sin nada delante, o con *quam* y el mismo caso que el primero.
+Hay comparativos irregulares que han pasado al español: *melior* mejor, *peior* peor, *maior* mayor, *minor* menor.
+ej: *Altior turre* = *altior quam turris*: más alto que una torre.
+
+# verbos-latin
+## El final dice quién
+Las desinencias personales son tu primera herramienta, porque separan sujeto singular de plural. Con ese dato descartas la mitad de los nominativos posibles.
+En perfecto cambian un poco: *-i, -isti, -it, -imus, -istis, -erunt*. Es la única serie distinta.
+ej: *Veni, vidi, vici*: tres perfectos en primera persona. *-i* quiere decir «yo».
+## Un trozo en medio dice cuándo
+Entre raíz y desinencia va la marca de tiempo. Leer un verbo es cortarlo en tres: *ama-ba-t*. Si no hay nada en medio, es presente.
+La trampa está en la *-e-*: en la 3.ª y la 4.ª es futuro (*reget*), pero en la 2.ª es presente (*monet*) y en la 1.ª, subjuntivo (*amet*).
+ej: *Dicet*: de *dico, dicere*, tercera. Dirá.
+## Un punto y una línea
+El imperfecto abre el plano, describe y repite; el perfecto hace avanzar la historia. El latín los usa igual que el español, así que tu oído te ayuda.
+Un presente en mitad de un relato en pasado es el presente histórico: se puede traducir por pasado si mantienes el criterio.
+ej: *Caesar in Gallia erat, cum nuntius venit*: César estaba en la Galia cuando llegó un mensajero.
+## Cinco grupos de verbos
+Saber la conjugación evita un error de sentido, porque la *-e-* del futuro y la del presente se parecen. Mira la segunda forma del diccionario o el infinitivo.
+Las cantidades largas y breves no se marcan en el texto, pero sí en muchos diccionarios.
+ej: *Monet*, 2.ª: aconseja. *Reget*, 3.ª: regirá.
+
+# temas-latinos
+## Tres temas, todo el verbo
+El enunciado del verbo es su carné: *amo, amas, amare, amavi, amatum*. De la primera forma sale el presente; de *amavi*, el perfecto; de *amatum*, el supino y los participios.
+Muchos verbos cambian mucho de un tema a otro, así que se busca la forma del texto entre las tres.
+ej: *Fero, ferre, tuli, latum*: llevar. *Tulit* y *latus* son del mismo verbo que *fert*.
+## Lo que ya está acabado
+El tema de perfecto lleva a menudo *-v-* o *-u-*, pero no siempre: *dixit* (dico), *fecit* (facio), *misit* (mitto), *cepit* (capio).
+En César, el perfecto es el tiempo del relato y suele traducirse por nuestro indefinido: hizo, dijo, llegó.
+ej: *Venerat*: había venido. *Venerunt*: vinieron. Comprueba la vocal antes de traducir.
+## Sum, el imprescindible
+Con un nombre en nominativo es «ser»; con un lugar, «estar»; solo, «haber» o «existir». Con dativo indica posesión.
+De *sum* salen compuestos que caen mucho: *possum* poder, *adsum* estar presente, *absum* estar lejos, *prosum* ser útil.
+ej: *Mihi liber est*: un libro es para mí, es decir, tengo un libro.
+
+# pasiva-latina
+## La pasiva cambia el final
+La pasiva se forma cambiando la desinencia, y eso no existe en español: por eso necesitas dos palabras o un «se». *Dicitur* puede ser «es dicho», «se dice» o «dicen».
+En el perfecto, *amatus est* no significa «es amado», sino «fue amado» o «ha sido amado». El participio ya es pasado.
+ej: *Urbs capta est*: la ciudad fue tomada.
+## Quién lo hace, con a o ab
+El sujeto de la activa pasa a complemento agente. Si es una persona, con *a* o *ab*; si es una cosa, en ablativo solo, y se llama ablativo instrumental.
+Al traducir, prueba a darle la vuelta y ponerlo en activa: a menudo suena mejor en español.
+ej: *Oppidum a militibus defenditur*: los soldados defienden la fortaleza.
+## Disfrazados de pasiva
+Los deponentes perdieron la forma activa y se quedaron con el significado. Los más frecuentes: *sequor* seguir, *loquor* hablar, *utor* usar, *morior* morir, *proficiscor* partir.
+Su participio de perfecto también es activo: *secutus*, habiendo seguido. Si el diccionario acaba la primera forma en *-r*, ya lo sabes.
+ej: *Profectus est* no es «fue partido», sino «partió».
+
+# subjuntivo-latino
+## El subjuntivo cambia la vocal
+El subjuntivo aparece sobre todo en subordinadas: finales, consecutivas, *cum* histórico, interrogativas indirectas. Verlo es una pista: busca el nexo.
+En oración principal expresa deseo, exhortación o duda. *Vivat*, que viva; *gaudeamus*, alegrémonos.
+ej: *Gaudeamus igitur* empieza con un subjuntivo: alegrémonos, pues.
+## Verbos que hacen de nombre
+El participio concuerda como un adjetivo y rige como un verbo: puede llevar su propio complemento directo. El de presente es siempre activo; el de perfecto, casi siempre pasivo.
+El infinitivo hace de sujeto o de complemento. El gerundio completa sus casos: *ars amandi*, el arte de amar.
+ej: *Morituri te salutant*: los que van a morir te saludan. *-turus*, futuro.
+## Lo que hay que hacer
+El gerundivo con *sum* se llama perifrástica pasiva: indica que algo debe hacerse. Quien debe hacerlo va en dativo.
+En español suena forzado en pasiva, así que tradúcelo en activa.
+ej: *Liber mihi legendus est*: el libro ha de ser leído por mí, o mejor, tengo que leer el libro.
+
+# sintaxis-latin
+## El orden de trabajo
+Diccionario al final no significa no usarlo, sino usarlo con una pregunta. Si ya sabes que buscas un verbo de tercera persona, eliges la acepción mucho mejor.
+Escribe primero una traducción literal, aunque suene rara, y después otra en buen castellano. Lo que se entrega es la segunda.
+ej: Si tu frase no la diría nadie, vuelve al verbo: suele estar ahí el error.
+## Una frase de César
+César escribe sobre sí mismo en tercera persona para parecer un testigo imparcial. Su prosa es clara, con vocabulario repetido, y por eso se usa para aprender.
+La separación de *est* y *divisa* pone el foco en *omnis*. El orden no es descuido: es énfasis.
+ej: *Quarum unam incolunt Belgae*, sigue el texto: de las cuales los belgas habitan una.
+## Leer el diccionario
+El diccionario ordena las acepciones de la más general a la más particular, y las construcciones van con su ejemplo. Lee hasta encontrar tu construcción, no te quedes en la primera línea.
+El apéndice gramatical también es tuyo: tablas de declinaciones, verbos irregulares, números.
+ej: *Peto* con acusativo: dirigirse a, atacar, pedir. *Consulatum petere*: presentarse a cónsul.
+
+# infinitivo-participio
+## Dicen que…
+Es la construcción que más distancia al latín del español. Se reconoce por tres señales: verbo de lengua o pensamiento, nombre en acusativo e infinitivo.
+El tiempo del infinitivo es relativo: presente, a la vez; perfecto, antes; futuro, después.
+ej: *Dicunt Homerum caecum fuisse*: dicen que Homero fue ciego. *Fuisse* mira hacia atrás.
+## Una vez hecho esto…
+El ablativo absoluto funciona como una oración entera de tiempo, causa o condición. Con participio de perfecto, la acción es anterior; con el de presente, simultánea.
+Existe también sin participio, con dos nombres, porque *sum* no tenía participio de presente.
+ej: *Cicerone consule*: siendo Cicerón cónsul, durante el consulado de Cicerón.
+## El participio que acompaña
+La diferencia con el absoluto está en la dependencia: si el participio concuerda con el sujeto o con un complemento del verbo, es concertado. Tradúcelo por gerundio, relativo o subordinada, según convenga.
+Un participio puede llevar delante todo su grupo de palabras.
+ej: *Caesar, his rebus cognitis, ...* es absoluto. *Caesar, haec veritus, ...* es concertado: temiendo esto.
+
+# nexos-latinos
+## Que, el cual
+El relativo tiene doble vida: toma género y número del antecedente, pero caso propio. No busques que coincida en caso, porque es la confusión habitual.
+Si empieza frase tras un punto, es un relativo de unión y se traduce por demostrativo: *Quae cum ita sint*, siendo esto así.
+ej: *Puella quam vides*: la niña que ves. *Quam* en acusativo, porque es lo que ves.
+## Cum tiene tres caras
+*Cum* con subjuntivo es la fórmula favorita del relato. Imperfecto, acción simultánea: «al ver», «como viera»; pluscuamperfecto, anterior: «después de ver», «habiendo visto».
+Puede tener matiz de causa (como, ya que) o de concesión (aunque). Lo decide el sentido.
+ej: *Cum Caesar venisset, hostes fugerunt*: al llegar César, los enemigos huyeron.
+## Ut: el modo lo cambia todo
+La final responde a «para qué» y la consecutiva a «hasta qué punto»; esta última suele llevar una palabra de aviso antes: *tam, ita, tantus, sic*.
+Detrás de verbos de pedir, mandar o rogar, *ut* introduce una completiva: «que».
+ej: *Tam fortis est ut nemo eum vincat*: es tan fuerte que nadie lo vence.
+## Dónde, adónde, de dónde
+Con nombres de ciudades no se usa preposición: *Romam*, a Roma; *Roma*, desde Roma; *Romae*, en Roma. Ese último es un resto de un caso antiguo, el locativo.
+También *domi* en casa, *domum* a casa, *ruri* en el campo.
+ej: *Caesar Romam venit*: César llegó a Roma. Un acusativo sin preposición que no es complemento directo.
+
 # traduccion-guiada-latin
 ## El texto entero, antes de tocarlo
 Marcar en colores no es adorno: convierte un párrafo en cinco trozos manejables. En el examen usa subrayado simple, doble y paréntesis.
@@ -47,178 +213,6 @@ La pregunta suele pedir derivados españoles y su significado relacionado con la
 Si no sabes una evolución, prueba con las reglas en orden: final, vocal tónica, consonantes de dentro, consonante inicial.
 ej: *Aquam*: agua, por el uso; acuático y acueducto, por los libros.
 
-# literatura-latina-examen
-## Cuatro piezas para dos puntos
-La pregunta vale dos puntos y casi siempre pide un género o un autor. Con el mismo esqueleto sirves para los dos: si preguntan por el autor, el género es la presentación.
-Un dato concreto vale más que tres adjetivos. «Doce libros en hexámetros» informa; «una obra muy importante», no.
-ej: Épica: poema narrativo largo, en hexámetros, sobre héroes y dioses, con modelo en Homero.
-## Épica en doce líneas
-Esta comparación es el centro de casi cualquier respuesta sobre épica latina. Con ella demuestras que entiendes la relación entre Roma y Grecia.
-Añade una línea sobre Lucano: su *Farsalia* cuenta una guerra civil reciente y prescinde de los dioses como personajes.
-ej: Eneas abandona a Dido por obedecer; Ulises deja a Calipso porque quiere volver.
-## Historia: cuatro voces
-Ordena la respuesta por intención, no por fechas: informar en su favor, juzgar, enseñar y denunciar. Así comparas mientras describes.
-Recuerda que la historiografía latina es literatura: discursos inventados, retratos y escenas dramáticas.
-ej: Livio pone en boca de Aníbal un discurso que nadie pudo anotar: importa que sea verosímil.
-## Teatro, sátira y lírica
-*Aulularia* cuenta la historia de Euclión, que encuentra una olla de oro y no vive de miedo a que se la roben. Molière la reescribió en *El avaro*.
-Las tragedias de Séneca quizá se leían en voz alta más que se representaban. Influyen mucho en Shakespeare.
-ej: *Medea* mata a sus hijos en escena: Séneca enseña lo que los griegos dejaban fuera.
-## La huella
-Aprende un heredero por género: épica, la *Divina comedia* de Dante, con Virgilio de guía; comedia, Molière; fábula, Samaniego; tópicos, Garcilaso; mitos, Ovidio en Velázquez.
-También sirve lo actual: una canción que dice «vive el momento» es un *carpe diem*.
-ej: Dante elige a Virgilio para que lo acompañe por el Infierno y el Purgatorio.
-
-# declinaciones
-## El orden no manda
-En español, «el perro muerde al niño» y «el niño muerde al perro» se distinguen por el orden. El latín lo marca en el final de cada palabra, y así puede mover las piezas para destacar una idea.
-Lo más normal es que el verbo vaya al final. Por eso, al traducir, búscalo primero y vuelve atrás.
-ej: *Canis puerum mordet* y *Puerum canis mordet* dicen lo mismo: el perro muerde al niño.
-## Seis casos, seis trabajos
-Los nombres de los casos son etiquetas para preguntas: ¿quién?, ¿qué?, ¿de quién?, ¿a quién?, ¿con qué, dónde, por qué? Si haces la pregunta al verbo, la función sale sola.
-Cuidado con dos excepciones frecuentes: el nominativo sirve también de atributo con *sum*, y el acusativo, de sujeto de un infinitivo.
-ej: *Marcus consul est*: los dos en nominativo, porque *consul* es atributo.
-## Primera: rosa
-Las palabras de la primera son casi todas femeninas, pero hay masculinas por su significado: *agricola, poeta, nauta*.
-Como *-ae* vale para varios casos, decide el verbo: si está en plural y falta sujeto, nominativo plural; si va junto a otro nombre, probablemente genitivo.
-ej: *Puellae rosam poeta dat*: el poeta da una rosa a la niña. *Dat* es singular, así que *puellae* no puede ser el sujeto.
-## Y en plural
-El español salió del acusativo plural: *rosas* es igual en las dos lenguas. Reconocerlo te da el complemento directo de un vistazo.
-*-is* es dativo o ablativo. Con preposición (*cum, in, de*) es ablativo; con un verbo de dar o decir, dativo.
-ej: *Cum puellis*: con las niñas. *Puellis rosas dat*: da rosas a las niñas.
-## Segunda: dominus
-Hay nombres en *-er* que siguen la segunda: *puer, pueri; ager, agri*. Algunos pierden la *e* y otros no, y el genitivo del diccionario lo aclara.
-*Domini* puede ser genitivo singular, «del señor», o nominativo plural, «los señores». Vuelve a decidir el verbo.
-ej: *Domini servos vocant*: verbo en plural, así que los señores llaman a los esclavos.
-## Los neutros
-La regla de los neutros vale para todas las declinaciones: nominativo, vocativo y acusativo iguales, y plural en *-a*. Es la trampa más común, porque ese *-a* parece un femenino singular.
-Por eso nuestras palabras *arma, hoja, leña* vienen de plurales neutros que se tomaron por femeninos.
-ej: *Bella gerunt*: hacen guerras. *Bella* es plural de *bellum*, no «bella».
-## Tercera: consul
-Es la declinación con más palabras y con raíces más variadas. Conviene memorizar las terminaciones y no un modelo entero: *-em, -is, -i, -e; -es, -um, -ibus*.
-Algunos nombres hacen el genitivo plural en *-ium*, como *civis, civium* o *urbs, urbium*.
-ej: *Consulem populus laudat*: *-em* delata al complemento directo.
-## La raíz se esconde en el genitivo
-Del nominativo se ha caído o fundido una consonante, y por eso engaña: *miles* esconde *milit-*; *nox*, *noct-*; *rex*, *reg-*. El español suele conservar la raíz larga, así que tus palabras te ayudan.
-Si en el texto lees *militibus* y buscas «milit», no lo encontrarás: hay que saber que el diccionario lo pone en *miles*.
-ej: *Pes, pedis*: pedal, bípedo. *Corpus, corporis*: corporal.
-## Cuarta y quinta
-La cuarta y la quinta conservan muchas palabras de la vida pública. *Manus* es femenino, contra lo que su final hace pensar, y también *domus*, que mezcla la cuarta y la segunda.
-*Res* es la gran comodín: cosa, asunto, situación. *Res publica* es el Estado; *res gestae*, las hazañas.
-ej: *Senatus consulto*: por decisión del Senado. *Senatus* ahí es genitivo.
-## ¿De qué declinación es?
-Es la primera pregunta de cualquier análisis morfológico, y la respuesta está siempre en el diccionario, no en el texto. Apunta el genitivo antes de escribir nada más.
-Los adjetivos se enuncian de otra manera, por géneros: *bonus, bona, bonum*. No los confundas con un nombre.
-ej: *Tempus, temporis* es de la tercera y neutro; *fructus, fructus*, de la cuarta y masculino.
-## El adjetivo copia el caso, no el final
-Para unir un adjetivo con su nombre no mires si riman: comprueba caso, número y género. Pueden ir separados por varias palabras, sobre todo en poesía.
-Cuando un adjetivo va solo, sin nombre, suele hacer de sustantivo: *boni*, los buenos; *omnia*, todas las cosas.
-ej: *Omnia vincit amor*: el amor lo vence todo. *Omnia* es neutro plural, acusativo.
-## Este, ese, aquel
-Los demostrativos y pronombres tienen dos terminaciones propias que conviene grabar: genitivo en *-ius* y dativo en *-i* para los tres géneros: *illius, illi; huius, huic; eius, ei*.
-*Eius* se traduce por «su», cuando el poseedor no es el sujeto. Si lo es, se usa *suus*.
-ej: *Caesar milites suos laudat*, los suyos propios. *Caesar milites eius laudat*, los de otro.
-## Alto, más alto, altísimo
-El segundo término de la comparación puede ir de dos maneras: en ablativo sin nada delante, o con *quam* y el mismo caso que el primero.
-Hay comparativos irregulares que han pasado al español: *melior* mejor, *peior* peor, *maior* mayor, *minor* menor.
-ej: *Altior turre* = *altior quam turris*: más alto que una torre.
-
-# verbos-latin
-## El final dice quién
-Las desinencias personales son tu primera herramienta, porque separan sujeto singular de plural. Con ese dato descartas la mitad de los nominativos posibles.
-En perfecto cambian un poco: *-i, -isti, -it, -imus, -istis, -erunt*. Es la única serie distinta.
-ej: *Veni, vidi, vici*: tres perfectos en primera persona. *-i* quiere decir «yo».
-## Un trozo en medio dice cuándo
-Entre raíz y desinencia va la marca de tiempo. Leer un verbo es cortarlo en tres: *ama-ba-t*. Si no hay nada en medio, es presente.
-La trampa está en la *-e-*: en la 3.ª y la 4.ª es futuro (*reget*), pero en la 2.ª es presente (*monet*) y en la 1.ª, subjuntivo (*amet*).
-ej: *Dicet*: de *dico, dicere*, tercera. Dirá.
-## Tres temas, todo el verbo
-El enunciado del verbo es su carné: *amo, amas, amare, amavi, amatum*. De la primera forma sale el presente; de *amavi*, el perfecto; de *amatum*, el supino y los participios.
-Muchos verbos cambian mucho de un tema a otro, así que se busca la forma del texto entre las tres.
-ej: *Fero, ferre, tuli, latum*: llevar. *Tulit* y *latus* son del mismo verbo que *fert*.
-## Lo que ya está acabado
-El tema de perfecto lleva a menudo *-v-* o *-u-*, pero no siempre: *dixit* (dico), *fecit* (facio), *misit* (mitto), *cepit* (capio).
-En César, el perfecto es el tiempo del relato y suele traducirse por nuestro indefinido: hizo, dijo, llegó.
-ej: *Venerat*: había venido. *Venerunt*: vinieron. Comprueba la vocal antes de traducir.
-## Un punto y una línea
-El imperfecto abre el plano, describe y repite; el perfecto hace avanzar la historia. El latín los usa igual que el español, así que tu oído te ayuda.
-Un presente en mitad de un relato en pasado es el presente histórico: se puede traducir por pasado si mantienes el criterio.
-ej: *Caesar in Gallia erat, cum nuntius venit*: César estaba en la Galia cuando llegó un mensajero.
-## La pasiva cambia el final
-La pasiva se forma cambiando la desinencia, y eso no existe en español: por eso necesitas dos palabras o un «se». *Dicitur* puede ser «es dicho», «se dice» o «dicen».
-En el perfecto, *amatus est* no significa «es amado», sino «fue amado» o «ha sido amado». El participio ya es pasado.
-ej: *Urbs capta est*: la ciudad fue tomada.
-## Quién lo hace, con a o ab
-El sujeto de la activa pasa a complemento agente. Si es una persona, con *a* o *ab*; si es una cosa, en ablativo solo, y se llama ablativo instrumental.
-Al traducir, prueba a darle la vuelta y ponerlo en activa: a menudo suena mejor en español.
-ej: *Oppidum a militibus defenditur*: los soldados defienden la fortaleza.
-## El subjuntivo cambia la vocal
-El subjuntivo aparece sobre todo en subordinadas: finales, consecutivas, *cum* histórico, interrogativas indirectas. Verlo es una pista: busca el nexo.
-En oración principal expresa deseo, exhortación o duda. *Vivat*, que viva; *gaudeamus*, alegrémonos.
-ej: *Gaudeamus igitur* empieza con un subjuntivo: alegrémonos, pues.
-## Cinco grupos de verbos
-Saber la conjugación evita un error de sentido, porque la *-e-* del futuro y la del presente se parecen. Mira la segunda forma del diccionario o el infinitivo.
-Las cantidades largas y breves no se marcan en el texto, pero sí en muchos diccionarios.
-ej: *Monet*, 2.ª: aconseja. *Reget*, 3.ª: regirá.
-## Sum, el imprescindible
-Con un nombre en nominativo es «ser»; con un lugar, «estar»; solo, «haber» o «existir». Con dativo indica posesión.
-De *sum* salen compuestos que caen mucho: *possum* poder, *adsum* estar presente, *absum* estar lejos, *prosum* ser útil.
-ej: *Mihi liber est*: un libro es para mí, es decir, tengo un libro.
-## Verbos que hacen de nombre
-El participio concuerda como un adjetivo y rige como un verbo: puede llevar su propio complemento directo. El de presente es siempre activo; el de perfecto, casi siempre pasivo.
-El infinitivo hace de sujeto o de complemento. El gerundio completa sus casos: *ars amandi*, el arte de amar.
-ej: *Morituri te salutant*: los que van a morir te saludan. *-turus*, futuro.
-## Lo que hay que hacer
-El gerundivo con *sum* se llama perifrástica pasiva: indica que algo debe hacerse. Quien debe hacerlo va en dativo.
-En español suena forzado en pasiva, así que tradúcelo en activa.
-ej: *Liber mihi legendus est*: el libro ha de ser leído por mí, o mejor, tengo que leer el libro.
-## Disfrazados de pasiva
-Los deponentes perdieron la forma activa y se quedaron con el significado. Los más frecuentes: *sequor* seguir, *loquor* hablar, *utor* usar, *morior* morir, *proficiscor* partir.
-Su participio de perfecto también es activo: *secutus*, habiendo seguido. Si el diccionario acaba la primera forma en *-r*, ya lo sabes.
-ej: *Profectus est* no es «fue partido», sino «partió».
-
-# sintaxis-latin
-## El orden de trabajo
-Diccionario al final no significa no usarlo, sino usarlo con una pregunta. Si ya sabes que buscas un verbo de tercera persona, eliges la acepción mucho mejor.
-Escribe primero una traducción literal, aunque suene rara, y después otra en buen castellano. Lo que se entrega es la segunda.
-ej: Si tu frase no la diría nadie, vuelve al verbo: suele estar ahí el error.
-## Una frase de César
-César escribe sobre sí mismo en tercera persona para parecer un testigo imparcial. Su prosa es clara, con vocabulario repetido, y por eso se usa para aprender.
-La separación de *est* y *divisa* pone el foco en *omnis*. El orden no es descuido: es énfasis.
-ej: *Quarum unam incolunt Belgae*, sigue el texto: de las cuales los belgas habitan una.
-## Leer el diccionario
-El diccionario ordena las acepciones de la más general a la más particular, y las construcciones van con su ejemplo. Lee hasta encontrar tu construcción, no te quedes en la primera línea.
-El apéndice gramatical también es tuyo: tablas de declinaciones, verbos irregulares, números.
-ej: *Peto* con acusativo: dirigirse a, atacar, pedir. *Consulatum petere*: presentarse a cónsul.
-## Dicen que…
-Es la construcción que más distancia al latín del español. Se reconoce por tres señales: verbo de lengua o pensamiento, nombre en acusativo e infinitivo.
-El tiempo del infinitivo es relativo: presente, a la vez; perfecto, antes; futuro, después.
-ej: *Dicunt Homerum caecum fuisse*: dicen que Homero fue ciego. *Fuisse* mira hacia atrás.
-## Una vez hecho esto…
-El ablativo absoluto funciona como una oración entera de tiempo, causa o condición. Con participio de perfecto, la acción es anterior; con el de presente, simultánea.
-Existe también sin participio, con dos nombres, porque *sum* no tenía participio de presente.
-ej: *Cicerone consule*: siendo Cicerón cónsul, durante el consulado de Cicerón.
-## El participio que acompaña
-La diferencia con el absoluto está en la dependencia: si el participio concuerda con el sujeto o con un complemento del verbo, es concertado. Tradúcelo por gerundio, relativo o subordinada, según convenga.
-Un participio puede llevar delante todo su grupo de palabras.
-ej: *Caesar, his rebus cognitis, ...* es absoluto. *Caesar, haec veritus, ...* es concertado: temiendo esto.
-## Que, el cual
-El relativo tiene doble vida: toma género y número del antecedente, pero caso propio. No busques que coincida en caso, porque es la confusión habitual.
-Si empieza frase tras un punto, es un relativo de unión y se traduce por demostrativo: *Quae cum ita sint*, siendo esto así.
-ej: *Puella quam vides*: la niña que ves. *Quam* en acusativo, porque es lo que ves.
-## Cum tiene tres caras
-*Cum* con subjuntivo es la fórmula favorita del relato. Imperfecto, acción simultánea: «al ver», «como viera»; pluscuamperfecto, anterior: «después de ver», «habiendo visto».
-Puede tener matiz de causa (como, ya que) o de concesión (aunque). Lo decide el sentido.
-ej: *Cum Caesar venisset, hostes fugerunt*: al llegar César, los enemigos huyeron.
-## Ut: el modo lo cambia todo
-La final responde a «para qué» y la consecutiva a «hasta qué punto»; esta última suele llevar una palabra de aviso antes: *tam, ita, tantus, sic*.
-Detrás de verbos de pedir, mandar o rogar, *ut* introduce una completiva: «que».
-ej: *Tam fortis est ut nemo eum vincat*: es tan fuerte que nadie lo vence.
-## Dónde, adónde, de dónde
-Con nombres de ciudades no se usa preposición: *Romam*, a Roma; *Roma*, desde Roma; *Romae*, en Roma. Ese último es un resto de un caso antiguo, el locativo.
-También *domi* en casa, *domum* a casa, *ruri* en el campo.
-ej: *Caesar Romam venit*: César llegó a Roma. Un acusativo sin preposición que no es complemento directo.
-
 # evolucion-latin
 ## Una lengua que se abre en ramas
 El español no viene del latín de Cicerón, sino del que hablaban soldados, comerciantes y colonos: el latín vulgar. Por eso decimos *caballo*, de *caballum*, y no algo parecido a *equus*.
@@ -240,6 +234,8 @@ ej: *Vita > vida*, pero *vital*. *Lupum > lobo*, pero *lupa* y *lupanar*.
 Es el paso siguiente: las que ya eran sonoras se debilitan hasta desaparecer. La *b* suele aguantar más, escrita *b* o *v*.
 Cuando se juntan dos vocales iguales, se funden en una.
 ej: *Videre > veer > ver*. *Regina > reína > reina*.
+
+# grupos-latinos
 ## De f a h
 La *f* inicial es una de las señas del castellano frente a sus vecinos: *hierro* aquí, *ferro* en gallego y en catalán. Durante siglos esa *h* se pronunció aspirada.
 Se conserva ante *ue* y en palabras cultas o tardías.
@@ -256,6 +252,8 @@ ej: *Noctem*: noche, noite, nit, nuit, notte.
 La caída de una vocal junto al acento se llama síncopa, y crea grupos de consonantes nuevos que después evolucionan. *C'l* y *li* + vocal acaban en *j*.
 Escribe siempre el paso intermedio con apóstrofo: así se ve que lo entiendes.
 ej: *Oculum > oc'lo > ojo*. *Apiculam > apic'la > abeja*.
+
+# dobletes
 ## La misma palabra, dos veces
 En un doblete, la patrimonial suele ser concreta y la culta, abstracta o técnica: *obrar* y *operar*, *delgado* y *delicado*, *llano* y *plano*.
 Hay también semicultismos, que empezaron a cambiar y se quedaron a medias: *siglo*, de *saeculum*.
@@ -286,6 +284,8 @@ ej: Lleva a su padre a hombros y a su hijo de la mano: pasado y futuro en una so
 El libro II lo cuenta el propio Eneas en un banquete, delante de Dido. Es un relato dentro del relato, igual que Ulises narra sus viajes a los feacios.
 La frase de Laocoonte se cita en latín: *timeo Danaos et dona ferentes*. Hoy se usa para desconfiar de un regalo interesado.
 ej: El grupo escultórico de Laocoonte, en los Museos Vaticanos, representa este mismo episodio.
+
+# lirica-latina
 ## Odio y amo
 Catulo pertenece a los *poetae novi*: poemas breves, cultos y personales. Su Lesbia es una mujer real, probablemente Clodia. Pasa del amor al insulto en dos versos.
 Con él la lírica latina dice «yo» por primera vez con esa fuerza.
@@ -302,6 +302,8 @@ ej: «Coged de vuestra alegre primavera / el dulce fruto», de Garcilaso, es *co
 Ovidio lee los mitos con humor y psicología. Las *Metamorfosis* reúnen unas doscientas cincuenta historias unidas por el cambio, y son la fuente principal de pintores como Velázquez o Tiziano.
 También escribió *Ars amandi*, y Augusto lo desterró al mar Negro, donde murió.
 ej: *Las hilanderas* de Velázquez cuentan la fábula de Aracne tal como la escribió Ovidio.
+
+# prosa-latina
 ## Contar la historia y convencer
 Los romanos entienden la historia como un género literario y moral, no como una ciencia: importa el estilo y la lección. César escribe *comentarios*, que presenta como simples notas; Livio, una historia de Roma desde su fundación en ciento cuarenta y dos libros.
 Tácito escribe *sine ira et studio*, sin odio ni favor, aunque su pesimismo se nota.
@@ -310,6 +312,12 @@ ej: En la *Germania*, Tácito describe a los pueblos del norte y, de paso, criti
 La oratoria era poder: con un discurso se ganaba un juicio o una elección. Un discurso clásico tiene cuatro partes: exordio, narración, argumentación y peroración.
 Cicerón escribió también tratados, *De oratore* entre ellos, donde defiende un orador con cultura completa.
 ej: *Quousque tandem abutere, Catilina, patientia nostra?*: ¿hasta cuándo, Catilina, abusarás de nuestra paciencia?
+## Romanos nacidos en Hispania
+Que tantos autores de la edad de plata sean hispanos muestra lo romanizada que estaba la península. Escriben en Roma y para Roma, pero algunos no olvidan su tierra.
+Quintiliano, de Calahorra, dedica su *Institutio oratoria* a la educación desde la infancia y se opone a pegar a los alumnos.
+ej: Séneca: «No nos atrevemos a muchas cosas porque sean difíciles; son difíciles porque no nos atrevemos».
+
+# comedia-latina
 ## Comedia: el esclavo es más listo
 La comedia de Plauto es la *palliata*: personajes con ropa griega y bromas romanas. Tiene mucha parte cantada, juegos de palabras y equívocos entre gemelos.
 Terencio, africano y antiguo esclavo, busca la risa con psicología. De él es la frase «soy humano y nada de lo humano me es ajeno».
@@ -318,10 +326,28 @@ ej: *Los gemelos* de Plauto está detrás de *La comedia de los errores* de Shak
 La sátira critica vicios de la sociedad en verso; el epigrama hace lo mismo en miniatura; la fábula, con animales. Los tres enseñan divirtiendo.
 Fedro, un liberto, dice en sus prólogos que la fábula se inventó para que los esclavos pudieran decir lo que no se atrevían a decir.
 ej: *Panem et circenses*: Juvenal se queja de que el pueblo solo pide comida y espectáculo.
-## Romanos nacidos en Hispania
-Que tantos autores de la edad de plata sean hispanos muestra lo romanizada que estaba la península. Escriben en Roma y para Roma, pero algunos no olvidan su tierra.
-Quintiliano, de Calahorra, dedica su *Institutio oratoria* a la educación desde la infancia y se opone a pegar a los alumnos.
-ej: Séneca: «No nos atrevemos a muchas cosas porque sean difíciles; son difíciles porque no nos atrevemos».
+
+# literatura-latina-examen
+## Cuatro piezas para dos puntos
+La pregunta vale dos puntos y casi siempre pide un género o un autor. Con el mismo esqueleto sirves para los dos: si preguntan por el autor, el género es la presentación.
+Un dato concreto vale más que tres adjetivos. «Doce libros en hexámetros» informa; «una obra muy importante», no.
+ej: Épica: poema narrativo largo, en hexámetros, sobre héroes y dioses, con modelo en Homero.
+## Épica en doce líneas
+Esta comparación es el centro de casi cualquier respuesta sobre épica latina. Con ella demuestras que entiendes la relación entre Roma y Grecia.
+Añade una línea sobre Lucano: su *Farsalia* cuenta una guerra civil reciente y prescinde de los dioses como personajes.
+ej: Eneas abandona a Dido por obedecer; Ulises deja a Calipso porque quiere volver.
+## Historia: cuatro voces
+Ordena la respuesta por intención, no por fechas: informar en su favor, juzgar, enseñar y denunciar. Así comparas mientras describes.
+Recuerda que la historiografía latina es literatura: discursos inventados, retratos y escenas dramáticas.
+ej: Livio pone en boca de Aníbal un discurso que nadie pudo anotar: importa que sea verosímil.
+## Teatro, sátira y lírica
+*Aulularia* cuenta la historia de Euclión, que encuentra una olla de oro y no vive de miedo a que se la roben. Molière la reescribió en *El avaro*.
+Las tragedias de Séneca quizá se leían en voz alta más que se representaban. Influyen mucho en Shakespeare.
+ej: *Medea* mata a sus hijos en escena: Séneca enseña lo que los griegos dejaban fuera.
+## La huella
+Aprende un heredero por género: épica, la *Divina comedia* de Dante, con Virgilio de guía; comedia, Molière; fábula, Samaniego; tópicos, Garcilaso; mitos, Ovidio en Velázquez.
+También sirve lo actual: una canción que dice «vive el momento» es un *carpe diem*.
+ej: Dante elige a Virgilio para que lo acompañe por el Infierno y el Purgatorio.
 
 # roma
 ## Tres maneras de mandar
@@ -336,14 +362,22 @@ ej: Cincinato aceptó la dictadura, venció en dieciséis días y volvió a su c
 El orden era: cuestor (finanzas), edil (juegos, mercados y calles), pretor (justicia) y cónsul (ejército y gobierno). Después se podía ser censor o gobernar una provincia.
 Hacía falta dinero, porque los cargos no se pagaban y las campañas eran caras.
 ej: Cicerón fue un *homo novus*: llegó a cónsul sin antepasados que lo hubieran sido.
-## De una ciudad a un imperio
-Roma crece por alianzas y por guerras, y concede la ciudadanía poco a poco. En el año 212, Caracalla la extendió a casi todos los habitantes libres del Imperio.
-Las tres guerras púnicas contra Cartago son el momento decisivo: tras ellas domina el Mediterráneo.
-ej: Aníbal cruzó los Alpes con elefantes y venció en Cannas, pero no llegó a tomar Roma.
 ## Augusto, el primer emperador
 Su título oficial es *princeps*, primer ciudadano, y evita llamarse rey. Conserva el Senado y las elecciones, y concentra en su persona el mando del ejército y la potestad de los tribunos.
 Tras décadas de guerras civiles, la *pax Augusta* fue su mejor argumento.
 ej: Dejó escritas sus hazañas, las *Res gestae*, para que se grabaran en piedra por todo el Imperio.
+
+# hispania
+## De una ciudad a un imperio
+Roma crece por alianzas y por guerras, y concede la ciudadanía poco a poco. En el año 212, Caracalla la extendió a casi todos los habitantes libres del Imperio.
+Las tres guerras púnicas contra Cartago son el momento decisivo: tras ellas domina el Mediterráneo.
+ej: Aníbal cruzó los Alpes con elefantes y venció en Cannas, pero no llegó a tomar Roma.
+## Hispania se hace romana
+Romanizar no fue solo imponer: las élites locales adoptaron la lengua y las costumbres porque les daban ventajas. Hispania dio dos emperadores, Trajano y Adriano, y autores como Séneca.
+Muchas ciudades nacen de colonias de veteranos o de campamentos.
+ej: *Legio* dio León; *Caesaraugusta*, Zaragoza; *Emerita Augusta*, Mérida, por los soldados eméritos.
+
+# sociedad-romana
 ## Quién era quién
 El esclavo es una propiedad y a la vez una persona con oficio: maestro, médico, minero o cocinero, con vidas muy distintas. El liberto conservaba obligaciones con su antiguo dueño, el patrono.
 La clientela unía a personas de distinto rango: apoyo y votos a cambio de protección.
@@ -356,14 +390,12 @@ ej: *Publius Cornelius Scipio Africanus*: el último nombre es un mote de honor 
 La *domus* mira hacia dentro: luz y vida alrededor de los patios. Su recorrido marca el rango del visitante, porque los clientes se quedan en el atrio y los amigos pasan al jardín.
 Las *insulae* llegaban a cinco o seis pisos, sin agua en los altos y con riesgo de incendio. El piso caro era el bajo.
 ej: Pompeya conserva las dos cosas gracias a la ceniza del Vesubio, en el año 79.
+
+# edificios-romanos
 ## Tres edificios para divertirse
 Los espectáculos eran gratuitos o casi, y los pagaban magistrados y emperadores para ganarse al público. El teatro representa; el anfiteatro enfrenta; el circo corre.
 Mérida conserva los tres, algo muy poco habitual.
 ej: En el Circo Máximo de Roma cabían, según las estimaciones, más de ciento cincuenta mil personas.
-## Hispania se hace romana
-Romanizar no fue solo imponer: las élites locales adoptaron la lengua y las costumbres porque les daban ventajas. Hispania dio dos emperadores, Trajano y Adriano, y autores como Séneca.
-Muchas ciudades nacen de colonias de veteranos o de campamentos.
-ej: *Legio* dio León; *Caesaraugusta*, Zaragoza; *Emerita Augusta*, Mérida, por los soldados eméritos.
 ## Agua cuesta abajo
 La pendiente es de unos centímetros cada cien metros, y calcularla es la verdadera hazaña. La mayor parte del canal va enterrada; los arcos son la excepción visible.
 El agua llegaba a un depósito y de ahí a fuentes, termas y a algunas casas que pagaban.

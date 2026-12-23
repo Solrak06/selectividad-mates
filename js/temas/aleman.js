@@ -1,0 +1,538 @@
+TEMARIO_DE('aleman', String.raw`
+# lesen | Den Satz verstehen | Lesen
+idea: Mira el verbo, mira el final y solo entonces traduce.
+## Busca el verbo, y mira el final
+% oracion Er ruft seine Mutter jeden Abend an | v 2 | l 2 > 7 rojo el prefijo se ha ido al final | b 1 azul él | b 3-4 verde a su madre | b 5-6 naranja cada noche
+- El **verbo conjugado** está en segundo lugar. ^1
+- Pero *rufen* solo es *gritar*. Mira la última palabra: *an*. ^2
+- ***Anrufen***: llamar por teléfono. ^2
+- Llama a su madre cada noche. ^5
+## Un prefijo cambia el verbo
+% declina kommen | an·kommen azul llegar => Der Zug kommt an: el tren llega | mit·kommen verde venirse => Kommst du mit?: ¿te vienes? | be·kommen naranja recibir => Ich bekomme Post: recibo correo
+- *An-*, *mit-*, *auf-*, *aus-* se separan y se van al final. ^1
+- *Be-*, *ver-*, *ent-*, *er-* no se separan nunca. ^2
+- *Bekommen* no es *convertirse*: es **recibir**. ^2
+## Dale la vuelta al traducir
+% cambia a Morgen / b fahre / c ich / d mit dem Zug / e nach Berlin => a Mañana / b voy / e a Berlín / d en tren
+- En alemán, el tiempo puede ir primero: el verbo sigue **segundo**.
+- En español ordénalo como lo dirías tú. ^1
+! Traducir en el orden del alemán.
+parejas: Une las dos piezas | an + rufen = llamar por teléfono ; auf + stehen = levantarse ; ein + kaufen = hacer la compra ; aus + gehen = salir ; mit + kommen = venir con alguien
+* *Ich bekomme ein Geschenk.* ¿Qué pasa? | me hacen un regalo => *Bekommen* es recibir. | me convierto en regalo => *Convertirse* es *werden*. | compro un regalo => Sería *ich kaufe*.
+* *Ich stehe um sieben Uhr auf.* ¿Qué hace? | levantarse => *Auf-stehen*, separado. | estar de pie => Falta mirar el *auf* del final. | subir => Es otro verbo: *hinaufgehen*.
+* *Morgen kommt mein Bruder.* ¿Quién viene? | mi hermano => Va detrás del verbo, pero es el sujeto. | la mañana => *Morgen* aquí es mañana, cuándo. | yo => Sería *ich komme*.
+* *Der Film fängt um acht an.* ¿Qué verbo buscas en el diccionario? | anfangen => El prefijo vuelve a su sitio. | fangen => Significa atrapar. | anfang => Eso es el nombre, comienzo.
+? Was bedeutet «obwohl»? :: Aunque. Manda el verbo al final.
+? ¿Qué significa *anrufen* en alemán? :: Llamar por teléfono. El prefijo *an* se separa: *ich rufe an*.
+? ¿Qué significa *bekommen* en alemán? :: Recibir. «Convertirse» es *werden*.
+? ¿Dónde acaba el prefijo de un verbo separable alemán en una frase principal? :: Al final de la frase: *Der Zug kommt um acht an*.
+guia: *Der Laden macht um neun Uhr auf.* ¿Qué ocurre a las nueve?
+ver: oracion Der Laden macht um neun Uhr auf | v 3 & l 3 > 7 rojo prefijo | b 1-2 azul la tienda ^0
+paso: ¿Cuál es el verbo entero? | aufmachen => El prefijo *auf* se va al final. | machen => Sin prefijo es *hacer*. | der Laden => Es el sujeto: la tienda.
+paso: ¿Qué significa? | La tienda abre => *Aufmachen* es abrir. | La tienda hace nueve => Falta contar con el prefijo. | La tienda cierra => Sería *zumachen*.
+fin: Hasta leer la última palabra no sabes qué ha pasado.
+
+# lange-woerter | Lange Wörter und Konnektoren | Lesen
+idea: Las palabras largas se leen desde atrás. Los conectores avisan de la trampa.
+## Las palabras largas se leen desde atrás
+% palabra Schul-buch / Kranken-haus / Hand-schuh | parte | 1.2 azul libro | 1.1 ambar de la escuela | 2.2 azul casa & 2.1 ambar de enfermos: hospital | 3.2 azul zapato & 3.1 ambar de la mano: guante
+- La última pieza dice **qué es**. ^2
+- Las de delante, **de qué clase**. ^3
+- El género también lo da la última: *das Buch*, *das Schulbuch*.
+## Las palabras que giran
+% red [signpost] Der Text dreht sich | [undo-2] Gegensatz => aber, trotzdem, jedoch ; [arrow-left] Grund => denn, weil ; [arrow-right] Folge => deshalb, also ; [clock] Zeit => zuerst, dann, danach
+- ***Trotzdem***: a pesar de eso. Contraste. ^1
+- ***Weil***, ***denn***: porque. ^2
+- ***Deshalb***: por eso. ^3
+## La prueba, en una línea
+% hoja Der Film war lang. {a:Trotzdem} {b:ist niemand früher gegangen}. / ~ Richtig oder falsch: Der Film war langweilig. | m a ambar a pesar de eso | m b azul nadie se fue antes :: Falsch. «Niemand ist früher gegangen»
+- *Lang* es largo. *Langweilig*, aburrido. No son lo mismo.
+- *Trotzdem* avisa. ^1
+- *Niemand*: nadie se fue. La respuesta es *falsch*. ^2
+! Buscar en el diccionario la palabra entera: parte *Schulbuch* en dos.
+> *Richtig oder falsch* con la frase que lo demuestra, y preguntas abiertas.
+parejas: Palabras compuestas | die Schule + das Buch = das Schulbuch: libro de texto ; krank + das Haus = das Krankenhaus: hospital ; die Hand + der Schuh = der Handschuh: guante
+clasifica: ¿Qué indica? | Gegensatz: aber, trotzdem, jedoch ; Grund: denn, weil ; Folge: deshalb, also ; Zeit: dann, danach, zuerst
+* *Es regnet. Trotzdem gehen wir spazieren.* ¿Qué hacen? | salen a pasear, aunque llueve => *Trotzdem*: a pesar de eso. | se quedan en casa porque llueve => El verbo dice que salen. | esperan a que pare de llover => El texto no habla de esperar.
+* ¿Qué es *der Kühlschrank*, si *kühl* es «frío» y *Schrank*, «armario»? | el frigorífico => Un armario frío. | el congelado => La última pieza es un mueble. | el armario del abrigo => *Kühl* no es abrigo.
+ver: palabra Kühl-schrank | parte | 2 azul armario | 1 ambar frío ^2
+* *Der Film war lang, aber nicht langweilig.* ¿Cómo fue? | largo, pero entretenido => *Langweilig* es aburrido. | largo y aburrido => *Aber nicht* lo niega. | corto y aburrido => *Lang* es largo.
+* ¿De qué género es *Tischlampe*, si es *der Tisch* y *die Lampe*? | femenino => Manda la última pieza. | masculino => Ese es el de la primera pieza. | neutro => Ninguna de las dos lo es.
+? ¿Qué género tiene una palabra compuesta alemana? :: El de su última parte: *das Buch*, *das Schulbuch*.
+? Was bedeutet «trotzdem»? :: A pesar de eso, aun así.
+? Was bedeutet «deshalb»? :: Por eso.
+
+# kasus | Nominativ, Akkusativ, Dativ | Wörter, die sich verändern
+idea: El artículo cambia de cola según el trabajo que hace el nombre.
+## El artículo cambia de cola
+% declina d | er azul Nominativ: quién => Der Hund schläft: el perro duerme | en verde Akkusativ: a quién, qué => Ich sehe den Hund: veo al perro | em lila Dativ: a quién se le da => Ich gebe dem Hund Wasser: doy agua al perro | es naranja Genitiv: de quién => der Name des Hundes: el nombre del perro
+- El perro es siempre el mismo. Cambia su **trabajo**, y cambia el artículo.
+- **Akkusativ**: recibe la acción. *De**n***. ^1
+- **Dativ**: sale ganando o perdiendo. *De**m***. ^2
+- **Genitiv**: de quién es. *De**s***. ^3
+## Los demás cambian menos
+% tabla Caso ; Masc. ; Fem. ; Neutr. ; Plural / Nominativ ; der ; die ; das ; die / Akkusativ ; den ; die ; das ; die / Dativ ; dem ; der ; dem ; den / Genitiv ; des ; der ; des ; der | fila 1 | fila 2 solo cambia el masculino | fila 3 m, r, m, n | fila 4
+- En acusativo **solo se mueve el masculino**. ^2
+- El dativo suena a *m, r, m, n*. ^3
+- En dativo plural, el nombre también lleva **-n**: *den Kinder**n***. ^3
+## Doy el balón al niño
+% oracion Ich gebe dem Kind den Ball | v 2 | b 1 azul Nominativ | b 3-4 lila Dativ: a quién | b 5-6 verde Akkusativ: qué
+- El verbo, segundo. ^1
+- ¿**Quién** da? *Ich*. ^2
+- ¿**A quién**? *Dem Kind*. ^3
+- ¿**Qué**? *Den Ball*. ^4
+! Decir *ich habe der Hund*: en acusativo es *den Hund*.
+> Leseverstehen, gramática y redacción.
+* *Ich sehe ___ Hund.* (der Hund) | den => Recibe la acción: acusativo. | der => Es el del sujeto. | dem => Es el del dativo.
+* *Die Frau hilft dem Kind.* ¿Quién ayuda? | la mujer => Va en nominativo. | el niño => *Dem* es dativo: recibe la ayuda. | los dos => El verbo está en singular.
+* *Ich gebe ___ Kindern ein Eis.* | den => Dativo plural, y el nombre lleva -n. | die => Es nominativo o acusativo. | dem => Es singular.
+* ¿Qué artículo determinado cambia en acusativo? | el masculino => *Der* pasa a *den*. | el femenino => *Die* sigue igual. | el neutro => *Das* sigue igual.
+? ¿Cuál es el único artículo determinado alemán que cambia en acusativo? :: El masculino: *der* pasa a *den*.
+? Ergänze: «Ich helfe ___ Mann» (der Mann). :: *dem*: el verbo *helfen* pide dativo.
+? ¿Qué letra se añade al nombre alemán en dativo plural? :: Una *-n*: *mit den Kindern*.
+guia: *Ich schenke ___ Frau ___ Ring.* (die Frau, der Ring; schenken, regalar)
+ver: oracion Ich schenke ¿? Frau ¿? Ring | v 2 & b 1 azul quien regala | b 3-4 lila a quién | b 5-6 verde qué ^0
+paso: ¿Qué función tiene *Frau*? | A quién se regala: dativo => Es quien recibe. | Lo que se regala: acusativo => Lo regalado es el anillo. | Quien regala: nominativo => Es *ich*.
+paso: ¿Qué función tiene *Ring*? | Lo que se regala: acusativo => Es el objeto directo. | A quién se regala: dativo => Es la mujer. | De quién es: genitivo => No hay posesión.
+paso: ¿Qué artículos van? | der … den => *Die* en dativo es *der*; *der* en acusativo es *den*. | die … der => Son los nominativos. | den … der => Están cruzados.
+fin: Ich schenke der Frau den Ring.
+
+# praepositionen | Präpositionen und Adjektive | Wörter, die sich verändern
+idea: Cada preposición manda un caso. Y si el artículo no enseña el género, lo enseña el adjetivo.
+## Cada preposición manda un caso
+% compara filas: Preposiciones ; Ejemplo | [target] Akkusativ: durch, für, gegen, ohne, um ; für den Hund | [hand-heart] Dativ: aus, bei, mit, nach, seit, von, zu ; mit dem Bus
+- No hay que pensar: la preposición decide.
+- ***Für***, siempre acusativo. ***Mit***, siempre dativo. ^2
+## ¿Se mueve o está quieto?
+% dib 100 56 | poli suave 56,14 92,14 92,44 56,44 & linea 56 14 92 14 tinta & linea 92 14 92 44 tinta & linea 56 44 92 44 tinta & t 74 10 die Schule | fig a 14 32 20 azul persona & flecha 22 30 62 30 verde & t 36 51 Ich gehe in die Schule: Akkusativ | ! poli suave 56,14 92,14 92,44 56,44 & linea 56 14 92 14 tinta & linea 92 14 92 44 tinta & linea 56 44 92 44 tinta & t 74 10 die Schule & fig b 74 32 20 azul persona & t 52 51 Ich bin in der Schule: Dativ
+- *In, an, auf, unter…* valen para los dos.
+- Hay un viaje: **acusativo**. *In **die** Schule*. ^1
+- Ya estás allí: **dativo**. *In **der** Schule*. ^2
+## El adjetivo también se viste
+% tabla Género ; Nominativ ; Dativ / Masc. ; ein guter Freund ; mit einem guten Freund / Fem. ; eine gute Idee ; mit einer guten Idee / Neutr. ; ein gutes Buch ; mit einem guten Buch | fila 1 | fila 2 | fila 3 | col 3
+- *Ein* no dice si es masculino o neutro. Lo dice el adjetivo: *gut**er***, *gut**es***. ^3
+- En dativo, siempre **-en**. ^4
+! Poner siempre dativo con *in*: si hay movimiento hacia un sitio, acusativo.
+> Completar terminaciones de artículos y adjetivos.
+clasifica: ¿Qué caso piden? | Akkusativ: für, ohne, durch, gegen ; Dativ: mit, bei, nach, zu ; Depende: in, auf, an, unter
+* *Das Buch liegt auf ___ Tisch.* (der Tisch) | dem => Está quieto: dativo. | den => Haría falta movimiento. | der => Es nominativo.
+ver: dib 100 56 | poli tierra 30,34 74,34 74,37 30,37 & linea 34 37 34 50 tierra & linea 70 37 70 50 tierra & caja a 52 31 16 5 azul das Buch | t 52 14 liegt: está ^0
+* *ein klein___ Hund* (der Hund). ¿Qué terminación falta? | -er => *Ein* no marca el masculino; lo marca el adjetivo. | -es => Sería neutro: *ein kleines Haus*. | -en => Sería acusativo o dativo.
+* *Wir gehen in ___ Park.* (der Park) | den => Hay movimiento: acusativo. | dem => Sería estar ya dentro. | der => Ninguna de las dos opciones con *in*.
+* *Das Geschenk ist für ___ Vater.* (mein) | meinen => *Für* pide acusativo. | meinem => Es dativo. | mein => Es nominativo.
+? Ergänze: «Ich fahre mit ___ Bus» (der Bus). :: *dem*: la preposición *mit* pide dativo.
+? ¿Qué caso alemán pide siempre la preposición *für*? :: Acusativo: *für den Hund*.
+? ¿Qué caso lleva *in* cuando hay movimiento hacia un lugar? :: Acusativo: *Ich gehe in die Schule*.
+
+# vergleichen | Genus und Vergleich | Wörter, die sich verändern
+idea: La terminación dice el género. Y para comparar basta con una *-er*.
+## El final dice el género
+% red [tag] Der, die, das | [square] -ung, -heit, -keit => die: die Zeitung ; [circle] -chen, -lein => das: das Mädchen ; [user] -er, -ling => der: der Lehrer ; [book] -schaft, -ion => die: die Nation
+- *-ung, -heit, -keit*: siempre ***die***. ^1
+- *-chen* y *-lein*, diminutivos: ***das***. ^2
+- Personas en *-er*: ***der***. ^3
+- *-schaft* y *-ion*: otra vez ***die***. ^4
+## Más rápido, más grande, mejor
+% tabla Normal ; Más ; El más / schnell ; schneller ; am schnellsten / groß ; größer ; am größten / gut ; besser ; am besten / viel ; mehr ; am meisten | fila 1 | fila 2 | fila 3 | fila 4
+- Se añade ***-er***, nunca *mehr schnell*. ^1
+- Los cortos ponen **diéresis**: *größer, älter, jünger*. ^2
+- *Gut* y *viel* van por libre. ^4
+## Als o wie
+% compara col filas: Cuándo ; Ejemplo | [trending-up] als: hay diferencia ; älter als ich | [equal] wie: son iguales ; so alt wie ich
+- Si uno gana, ***als***. ^0
+- Si empatan, ***so… wie***. ^1
+! Decir *mehr schnell* o *mehr gut*: son *schneller* y *besser*.
+> Ejercicios de completar: terminaciones, comparativos, preposiciones de tiempo y negación.
+clasifica: ¿Qué artículo llevan? | die: Zeitung, Freiheit, Nation ; das: Mädchen, Brötchen, Essen ; der: Lehrer, Montag, Sommer
+* *Mein Bruder ist so groß ___ ich.* ¿Qué falta? | wie => Con *so*, son iguales. | als => Necesita un comparativo. | wenn => Es «si» o «cuando».
+* ¿Qué artículo lleva *Freundschaft*? | die => *-schaft* es siempre femenino. | der => No con ese final. | das => No con ese final.
+* *Berlin ist ___ als Köln.* (groß) | größer => Con diéresis y *-er*. | mehr groß => No se usa *mehr*. | am größten => Es el superlativo.
+* *Sie singt ___ als ich.* (gut) | besser => Va por libre: *gut, besser*. | guter => No existe como comparativo. | mehr gut => No se usa *mehr*.
+? ¿Qué género tienen las palabras alemanas en *-ung*, *-heit* y *-keit*? :: Femenino: *die*.
+? ¿Por qué *Mädchen* es neutro en alemán? :: Porque acaba en *-chen*, y todos los diminutivos son *das*.
+? ¿Cuál es el comparativo de *gut* en alemán? :: *Besser*. El superlativo es *am besten*.
+? ¿Cuándo se usa *als* y cuándo *wie* al comparar en alemán? :: *Als* si hay diferencia; *so… wie* si son iguales.
+guia: Completa: *« ___ Montag beginnt der Kurs. Er ist ___ als der alte. »* (gut)
+ver: tabla Hueco ; Pista / 1 ; Montag, un día / 2 ; gut y als | fila 1 | fila 2 ^0
+paso: ¿Qué preposición lleva un día? | am => Días y partes del día. | um => Es para la hora. | im => Es para meses y estaciones.
+paso: ¿Qué indica *als*? | que hay diferencia => Pide comparativo. | que son iguales => Sería *wie*. | que es pasado => Ese *als* une dos frases.
+paso: ¿Cuál es el comparativo de *gut*? | besser => Es irregular. | guter => *Gut* no sigue la regla. | mehr gut => *Mehr* no se usa así.
+fin: Am Montag beginnt der Kurs. Er ist besser als der alte.
+
+# zeit-verneinung | Zeit und Verneinung | Wörter, die sich verändern
+idea: Cuándo, desde cuándo y las dos maneras de decir que no.
+## Cuándo: um, am, im
+% anida im Sommer, im Mai > am Montag, am Abend > um acht Uhr
+- La hora exacta: ***um***. ^2
+- El día y sus partes: ***am***. ^1
+- Mes, estación y año: ***im***. ^0
+## Desde, hace, dentro de
+% verbal Vergangenheit ; Jetzt ; Zukunft | d -80 azul seit drei Jahren | ! h -70 rojo vor drei Jahren | f 60 verde in drei Jahren
+- ***Seit***: empezó y sigue. Verbo en **presente**. ^1
+- ***Vor***: hace tres años, un momento. ^2
+- ***In***: dentro de tres años. ^3
+## Nicht o kein
+% compara col filas: Niega ; Ejemplo | [package-x] kein: un nombre con ein o sin artículo ; Ich habe kein Geld | [ban] nicht: todo lo demás ; Ich komme nicht
+- Si niegas un nombre sin *der*, ***kein***. ^0
+- Un verbo, un adjetivo o un nombre con *der*: ***nicht***. ^1
+- *Kein* se declina igual que *ein*.
+! Usar pasado con *seit*: *ich wohne seit drei Jahren hier*, en presente.
+parejas: Tiempo en alemán | seit einem Jahr = desde hace un año, y sigue ; vor einem Jahr = hace un año ; in einem Jahr = dentro de un año ; während des Jahres = durante el año
+* *Ich wohne ___ fünf Jahren hier.* ¿Qué falta? | seit => El verbo está en presente: sigue. | vor => Pediría un pasado. | um => Es para la hora.
+* *Wir haben heute ___ Hausaufgaben.* ¿Cómo lo niegas? | keine => Nombre en plural sin artículo. | nicht => No niega un nombre sin artículo. | nein => Solo contesta a una pregunta.
+* *Der Kurs beginnt ___ Montag.* | am => Días, con *am*. | um => Es para la hora. | im => Es para meses y estaciones.
+* *Ich habe ihn ___ zwei Jahren kennengelernt.* | vor => Hace dos años, un momento. | seit => Pediría algo que sigue. | in => Es dentro de dos años.
+? ¿Qué preposición lleva la hora en alemán? :: *Um*: *um acht Uhr*.
+? ¿Qué diferencia hay entre *vor drei Jahren* y *seit drei Jahren*? :: *Vor* es hace tres años; *seit*, desde hace tres años y sigue.
+? ¿Cómo niegas *Ich habe Zeit*? :: *Ich habe **keine** Zeit*: es un nombre sin artículo.
+
+# verben | Perfekt und Präteritum | Verben
+idea: El auxiliar en segundo lugar, el participio al final y todo lo demás en medio.
+## El sándwich
+% dib 100 56 | caja a 10 30 14 12 papel Ich & caja b 28 30 18 12 azul habe & caja c 53 30 28 12 papel gestern Pizza & caja d 83 30 26 12 azul gegessen | arco 55 45 28 32 148 azul & t 55 9 las dos mitades del verbo | t 55 46 el relleno
+- *Ich habe gestern Pizza gegessen*: ayer comí pizza.
+- El auxiliar, **segundo**. El participio, **al final**. ^1
+- Todo lo demás va en medio. ^2
+- Hasta el final no sabes si comió la pizza o la tiró.
+## Haben o sein
+% compara filas: Verbos ; Ejemplo | [package] haben: casi todos ; Ich habe ein Buch gekauft | [plane] sein: ir de un sitio a otro, cambiar de estado ; Ich bin nach Berlin gefahren
+- *Kaufen, sehen, essen*: ***haben***. ^2
+- *Gehen, fahren, kommen*: hay viaje. ***Sein***. ^2
+- Y dos que no se mueven: *bleiben* y *sein*. ^2
+## El participio lleva abrigo
+% palabra ge-kauf-t / ge-fahr-en / ver-kauf-t | parte | 1.1 azul ge- & 1.3 azul -t | 2.1 azul ge- & 2.3 naranja -en | 3.1 rojo sin ge-
+- Los regulares: **ge-** y **-t**. *Gekauft*. ^2
+- Muchos fuertes: **ge-** y **-en**. *Gefahren*. ^3
+- Con *be-, ver-, er-, ent-*, sin **ge-**: *verkauft*. ^4
+## Hablar y escribir
+% compara filas: Dónde ; Ejemplo | [message-circle] Perfekt: al hablar ; Ich bin gegangen | [book-open] Präteritum: en libros y noticias ; Ich ging
+- Los dos hablan del pasado. ^1
+- *Sein*, *haben* y los modales prefieren el Präteritum también al hablar: *ich **war***, *ich **hatte***. ^2
+! Decir *ich habe gegangen*: si hay viaje, *ich bin gegangen*.
+> Transformar frases y completar con la forma del verbo.
+clasifica: ¿Haben o sein? | haben: kaufen, sehen, essen, schreiben ; sein: gehen, fahren, kommen, bleiben
+* *Wir ___ gestern ins Kino gegangen.* | sind => *Gehen* es movimiento. | haben => Va con los que no son de movimiento. | werden => Haría futuro o pasiva.
+ver: dib 100 56 | caja a 12 30 14 12 papel Wir & caja b 30 30 18 12 azul ¿? & caja c 55 30 28 12 papel gestern ins Kino & caja d 85 30 26 12 azul gegangen | t 55 10 ¿qué auxiliar? ^0
+* *Ich habe das Auto ___ (verkaufen).* | verkauft => Con *ver-* no se pone *ge-*. | geverkauft => El prefijo ocupa el sitio de *ge-*. | verkaufen => Falta el participio.
+* *Ich ___ zu Hause geblieben.* | bin => *Bleiben* va con *sein*, aunque no se mueva. | habe => Es la trampa: no hay viaje, pero es *sein*. | werde => Forma el futuro o la pasiva.
+* *Hast du das Buch ___?* (lesen) | gelesen => *Ge-* y *-en*: es fuerte. | gelest => Sería regular, y no lo es. | gelas => Mezcla el pasado con *ge-*.
+? Perfekt von «bleiben» (ich)? :: *Ich bin geblieben.*
+? Präteritum von «kommen» (ich)? :: *Ich kam.*
+? ¿Qué auxiliar lleva *fahren* en Perfekt? :: *Sein*: *Ich bin nach Berlin gefahren*.
+? ¿Qué participio tiene *verkaufen*? :: *Verkauft*, sin *ge-*, porque lleva el prefijo *ver-*.
+
+# passiv-konjunktiv | Passiv, Futur und Konjunktiv | Verben
+idea: *Werden* tiene tres trabajos. Mira qué hay al final de la frase.
+## Pasiva con werden
+% cambia a Der Lehrer / b korrigiert / c die Prüfung => c Die Prüfung / b wird / a vom Lehrer / d korrigiert
+- El acusativo pasa a **nominativo**. ^1
+- ***Werden***, segundo; participio, al final. Otro sándwich. ^1
+- Quien lo hace: ***von*** con dativo. *Von dem* es *vom*. ^1
+- En pasado: *wurde korrigiert*.
+## Tres trabajos para werden
+% tabla Frase ; Es ; En español / Es wird kalt ; convertirse ; se está poniendo frío / Ich werde gehen ; futuro, con infinitivo ; iré / Es wird gebaut ; pasiva, con participio ; se construye | fila 1 | fila 2 | fila 3
+- Mira qué hay **al final**. ^1
+- Un infinitivo: futuro. ^2
+- Un participio: pasiva. ^3
+## Lo que haría si pudiera
+% verbal Vergangenheit ; Jetzt ; Zukunft | p 0 lila Wenn ich Zeit hätte | p 55 azul würde ich kommen
+- **Konjunktiv II**: lo que no es verdad ahora. ^1
+- *Hätte*, tuviera. *Wäre*, fuera. *Würde* con infinitivo, el resto. ^2
+- Las **dos** mitades lo llevan.
+- Sirve también para pedir con educación: *Könnten Sie mir helfen?*
+! Confundir *werden* futuro (*ich werde gehen*) con pasiva (*wird gebaut*).
+> Transformar: activa en pasiva o una frase real en una imaginada.
+* *Wenn ich reich ___, würde ich reisen.* | wäre => Konjunktiv II de *sein*. | bin => Hablaría de algo real. | war => Es pasado.
+ver: verbal Vergangenheit ; Jetzt ; Zukunft | p 0 lila Wenn ich reich ¿? | p 55 azul würde ich reisen ^2
+* *Morgen wird es regnen.* ¿Qué hace *wird* aquí? | futuro => Al final hay un infinitivo. | pasiva => Habría un participio. | convertirse => Habría un adjetivo o un nombre.
+* *Das Haus ___ 1950 gebaut.* | wurde => Pasiva en pasado. | wird => Es presente. | hat => Necesitaría un sujeto que construya.
+* *Ich ___ gern einen Kaffee.* Pides con educación. | hätte => Konjunktiv II: querría. | habe => Dice que ya lo tienes. | hatte => Dice que lo tenías.
+? ¿Qué verbo alemán forma la pasiva? :: *Werden*, con el participio al final: *Das Haus wird gebaut*.
+? ¿Cómo se traduce *Wenn ich Zeit hätte*, y es algo real? :: «Si tuviera tiempo». Es irreal: ahora no lo tengo.
+? ¿Cómo distingues el futuro de la pasiva con *werden*? :: Futuro, si al final hay un infinitivo; pasiva, si hay un participio.
+? ¿Con qué preposición va el agente de la pasiva alemana? :: Con *von* y dativo: *vom Lehrer*.
+guia: Pasa a pasiva: *Der Koch schneidet das Brot.*
+ver: cambia a Der Koch / b schneidet / c das Brot => c Das Brot / b wird / a vom Koch / d geschnitten ^0
+paso: ¿Quién es el nuevo sujeto? | das Brot => El acusativo pasa a nominativo. | der Koch => Pasa a ser el agente. | man => No hace falta.
+paso: ¿Cómo queda el verbo? | wird … geschnitten => Presente de *werden* y participio al final. | hat … geschnitten => Eso es Perfekt. | wird … schneiden => Eso es futuro.
+paso: ¿Cómo se dice «por el cocinero»? | vom Koch => *Von dem* se contrae. | mit dem Koch => Es «con el cocinero». | von der Koch => *Koch* es masculino.
+fin: Das Brot wird vom Koch geschnitten.
+
+# infinitiv | Modalverben, zu und Verbzweitstellung | Verben
+idea: Seis verbos que mandan otro al final y uno que nunca deja su silla.
+## Seis modales, seis actitudes
+% red [settings-2] Modalverben | [dumbbell] können => poder, saber hacer ; [shield] dürfen => tener permiso ; [hand] müssen => tener que ; [message-circle] sollen => deber, según otro ; [target] wollen => querer ; [heart] mögen => gustar
+- ***Können***: soy capaz. ***Dürfen***: me dejan. ^2
+- ***Müssen***: no hay otra. ***Sollen***: me lo ha dicho alguien. ^4
+- ***Wollen***: quiero. *Ich **möchte***: querría, más amable. ^6
+## Zu o sin zu
+% compara filas: Detrás ; Ejemplo | [square] Modales, gehen, lassen: infinitivo solo ; Ich will schlafen | [plus] Los demás: zu e infinitivo ; Ich versuche zu schlafen
+- Con modal, **sin** *zu*. ^1
+- Con *versuchen, hoffen, vergessen, anfangen*, **con** *zu*. ^2
+- También con *es ist wichtig, …zu*.
+## El verbo se sienta en la segunda silla
+% cambia a Ich / b fahre / c morgen / d nach Wien => c Morgen / b fahre / a ich / d nach Wien
+- Puedes empezar por lo que quieras.
+- El verbo **no se mueve de la segunda**. ^1
+- Si empieza el tiempo, el sujeto pasa detrás. ^1
+! Traducir *du musst nicht* por «no debes»: significa que no hace falta.
+clasifica: ¿Con zu o sin zu? | Sin zu: müssen, können, wollen, dürfen ; Con zu: versuchen, hoffen, vergessen, anfangen
+* *Morgen ___ nach Hamburg.* ¿Qué va en el hueco? | fahre ich => El verbo, en segundo lugar. | ich fahre => Quedaría tercero. | ich fahren => Además, falta conjugarlo.
+ver: cambia a Ich / b fahre / c morgen / d nach Hamburg => c Morgen / b ¿? / d nach Hamburg ^0
+* *Hier darfst du nicht parken.* ¿Qué te dicen? | que está prohibido => *Dürfen* es permiso. | que no hace falta => Sería *musst nicht*. | que no sabes => Sería *kannst nicht*.
+* *Hast du Lust, ins Kino ___ ?* ¿Qué falta? | zu gehen => *Lust haben* pide *zu*. | gehen => Eso es con modales. | gehst => Es una forma conjugada.
+* *Ich muss heute ___.* | arbeiten => Con modal, infinitivo sin *zu*. | zu arbeiten => Los modales no llevan *zu*. | arbeite => El segundo verbo no se conjuga.
+* *Ich versuche, dich ___.* | anzurufen => El *zu* se mete entre las piezas. | zu anrufen => Con separables va dentro. | anrufen => *Versuchen* pide *zu*.
+? ¿Qué lugar ocupa el verbo en una oración principal alemana? :: El segundo, empiece como empiece la frase.
+? ¿Con qué preposición va *warten* en alemán? :: Con *auf* y acusativo: *Ich warte auf den Bus*.
+? ¿Lleva *zu* el infinitivo detrás de un modal alemán? :: No: *Ich will schlafen*.
+? ¿Dónde va *zu* en un verbo alemán separable? :: Entre el prefijo y el verbo: *anzurufen*.
+
+# feste-praepositionen | Verben mit Präposition und sich | Verben
+idea: Hay verbos que van con su preposición de la mano. Se aprenden juntos.
+## Verbos con su preposición
+% tabla Verbo ; Caso ; Significa / warten auf ; acusativo ; esperar / denken an ; acusativo ; pensar en / träumen von ; dativo ; soñar con / sich freuen auf ; acusativo ; tener ganas de / Angst haben vor ; dativo ; tener miedo de | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+- *Ich **warte auf** den Bus*: espero el autobús. ^1
+- *Ich **denke an** dich*: pienso en ti. ^2
+- *Ich **träume von** Berlin*: sueño con Berlín. ^3
+- *Ich **freue mich auf** die Ferien*: tengo ganas de vacaciones. ^4
+## Sich: el que se hace algo a sí mismo
+% tabla Person ; Akkusativ ; Dativ / ich ; mich ; mir / du ; dich ; dir / er, sie ; sich ; sich / wir ; uns ; uns | fila 1 | fila 2 | fila 3 | fila 4
+- *Ich wasche **mich***: me lavo. ^1
+- *Ich wasche **mir** die Hände*: me lavo las manos. ^1
+- En tercera persona, siempre ***sich***. ^3
+! Traducir *esperar a* con *an*: es *warten auf*.
+> Un hueco con la preposición del verbo o con *mich*, *mir*, *sich*.
+parejas: Verbo y preposición | warten = auf ; träumen = von ; sich interessieren = für ; teilnehmen = an
+* *Ich interessiere mich ___ Geschichte.* ¿Qué falta? | für => *Sich interessieren für*. | an => Va con *denken* o *teilnehmen*. | in => Es un calco del inglés.
+* *Ich denke oft ___ dich.* | an => *Denken an* y acusativo. | auf => Es de *warten*. | von => Es de *träumen*.
+* *Er wäscht ___.* | sich => Tercera persona, siempre *sich*. | ihn => Sería lavar a otro. | mich => Es de *ich*.
+* *Wir freuen uns ___ die Ferien.* Todavía no han llegado. | auf => Ilusión por lo que viene. | über => Alegría por lo que ya ha pasado. | an => No va con *freuen*.
+? ¿Qué significa *du musst nicht* en alemán? :: Que no hace falta. «No debes» es *du darfst nicht*.
+? ¿Con qué preposición va *träumen* en alemán? :: Con *von* y dativo: *Ich träume von dir*.
+? ¿Cómo se dice «me lavo las manos» en alemán? :: *Ich wasche mir die Hände*: el pronombre va en dativo.
+? ¿Con qué preposición va *denken* en alemán? :: Con *an* y acusativo: *Ich denke an dich*.
+
+# schreiben | Wo steht das Verb? | Sätze verbinden
+idea: Cada conector coloca el verbo en un sitio: igual, pegado detrás o al final.
+## Tres familias de conectores
+% tabla Conector ; El verbo ; Ejemplo / und, aber, denn, oder ; no se mueve ; …, denn ich bin müde / deshalb, trotzdem, dann ; justo detrás ; Deshalb bleibe ich hier / weil, dass, obwohl, wenn ; al final ; …, weil ich müde bin | fila 1 | fila 2 | fila 3
+- *Denn*: la frase sigue normal. ^1
+- *Deshalb*: ocupa el primer sitio, y el verbo va **pegado detrás**. ^2
+- *Weil*: el verbo, **al final**. ^3
+## Mira cómo viaja el verbo
+% cambia a Ich / b bin / c müde => d weil / a ich / c müde / b bin => d deshalb / b bin / a ich / c müde
+- Sola: *ich bin müde*.
+- Con ***weil***, el verbo salta al final. ^1
+- Con ***deshalb***, salta delante del sujeto. ^2
+## Weil lo manda al final
+% cambia a Ich bleibe hier. / b Ich / c bin / d müde. => a Ich bleibe hier, / e weil / b ich / d müde / c bin
+- Dos frases, cada una con su verbo en segundo lugar.
+- Con ***weil***, el verbo se va **al final**. ^1
+- Lo mismo con *dass, wenn, obwohl*. ^1
+## Contar una pregunta: ob
+% cambia a Kommst / b du / c morgen ? => d Er fragt, ob / b ich / c morgen / a komme => a Wo wohnst / b du ? => d Er fragt, wo / b ich / a wohne
+- Pregunta de sí o no: ***ob***. ^1
+- Con *wo, wann, warum*: se conserva la palabra. ^3
+- Y el verbo, siempre **al final**. ^3
+! Dejar el verbo en segunda posición después de *weil*.
+> Transformaciones y huecos: preposición del verbo, *zu*, reflexivo y pregunta indirecta.
+clasifica: ¿Dónde va el verbo? | Segundo, sin cambios: denn, aber, und ; Justo detrás: deshalb, trotzdem, außerdem ; Al final: weil, dass, obwohl
+* *Er kommt nicht, weil er krank ___.* | ist => Con *weil*, el verbo va al final. | sein => Hay que conjugarlo. | es => Eso es un pronombre.
+* *Es regnet, deshalb ___ zu Hause.* | bleibe ich => El verbo, justo detrás de *deshalb*. | ich bleibe => Es el orden con *denn*. | ich zu bleiben => Falta conjugar.
+* *Ich bleibe zu Hause, denn ich ___ krank.* | bin => Con *denn*, orden normal. | krank bin => Eso es con *weil*. | sein => Falta conjugar.
+* *Ich weiß nicht, wann er ___.* | kommt => El verbo cierra la frase. | kommt er => Ya no es una pregunta directa. | kommen => Hay que conjugarlo.
+? ¿Dónde va el verbo tras «dass» en alemán? :: Al final: *Ich weiß, dass er morgen kommt*.
+? Wie schließt man einen formellen Brief? :: *Mit freundlichen Grüßen*.
+? ¿Dónde va el verbo detrás de *deshalb*? :: Justo después: *Deshalb bleibe ich zu Hause*.
+? ¿Con qué palabra empieza en alemán una pregunta indirecta de sí o no? :: Con *ob*, y el verbo al final.
+guia: Cuéntalo tú: *« Wann beginnt der Film? »* → *Sie fragt, …*
+ver: cambia a Wann / b beginnt / c der Film ? => a wann / c der Film / b beginnt ^0
+paso: ¿Qué palabra une las dos frases? | wann => Se conserva la palabra de la pregunta. | ob => Es para preguntas de sí o no. | wenn => Es condición.
+paso: ¿Dónde va *beginnt*? | al final => Es una subordinada. | en segundo lugar => Eso es en la pregunta directa. | al principio => Ahí va *wann*.
+paso: ¿Qué signo cierra la frase? | un punto => Ya no es una pregunta directa. | una interrogación => Solo si la principal pregunta. | dos puntos => No introducen nada.
+fin: Sie fragt, wann der Film beginnt.
+
+# zweck-relativ | Zweck, Zeit und Relativsätze | Sätze verbinden
+idea: Para qué, cuándo y de quién hablas: tres frases que van dentro de otra.
+## Para: um… zu o damit
+% compara filas: Quién hace cada cosa ; Ejemplo | [user] um … zu: la misma persona ; Ich lerne, um zu reisen | [users] damit: personas distintas ; Ich helfe dir, damit du bestehst
+- Aprendo yo, viajo yo: ***um… zu***. ^2
+- Ayudo yo, apruebas tú: ***damit***, y verbo al final. ^2
+## Als o wenn
+% verbal Vergangenheit ; Jetzt ; Zukunft | h -65 rojo als ich sechs war :: Una sola vez, en el pasado | ! r -85 85 7 azul wenn es regnet :: Cada vez, o en el futuro
+- ***Als***: una vez, y ya pasó. ^1
+- ***Wenn***: siempre que, o cuando pase. ^2
+## Relativos: género de fuera, caso de dentro
+% oracion der Mann dem ich helfe | b 1-2 azul masculino | b 3 lila dativo | l 3 > 2 rojo mismo género | v 5
+- *Der Mann* es masculino: el relativo también. ^1
+- Pero dentro de su frase es *a quien ayudo*: *helfen* pide **dativo**. ^2
+- *Der Mann, **dem** ich helfe*. Y el verbo, al final. ^4
+! Usar *wenn* para algo que pasó una sola vez: es *als*.
+> Redacción de opinión o carta. Revisa caso, verbo y mayúsculas.
+> Unir dos frases con *um… zu*, *als* o un relativo.
+clasifica: ¿Als o wenn? | als: el día que nací, cuando tenía seis años ; wenn: cada vez que llueve, cuando tenga tiempo
+* *Das ist die Frau, ___ ich gestern gesehen habe.* | die => Femenino y acusativo. | der => Es dativo femenino. | den => Es masculino.
+ver: oracion die Frau ¿? ich gesehen habe | b 1-2 azul femenino | b 3 verde a quien vi: acusativo ^2
+* *___ ich klein war, hatte ich einen Hund.* | Als => Una época pasada, una sola vez. | Wenn => Es para lo que se repite. | Weil => Es «porque».
+ver: verbal Vergangenheit ; Jetzt ; Zukunft | h -65 rojo ¿? ich klein war ^1
+* *Ich spare Geld, ___ ein Fahrrad zu kaufen.* | um => Misma persona: *um … zu*. | damit => Pediría otro sujeto y verbo conjugado. | für => Es para nombres: *für ein Fahrrad*.
+* *Der Mann, ___ ich helfe, ist alt.* | dem => *Helfen* pide dativo. | der => Sería el sujeto. | den => Sería acusativo.
+* *Immer ___ es regnet, bleibe ich hier.* | wenn => Se repite: siempre que. | als => Es para una sola vez. | wann => Es para preguntar.
+? ¿Qué diferencia hay entre *als* y *wenn* en alemán? :: *Als*, una sola vez en el pasado; *wenn*, cada vez que o en el futuro.
+? ¿Cuándo se usa *um … zu* en vez de *damit*? :: Cuando las dos acciones las hace la misma persona.
+? ¿Cómo sabes el género de un relativo alemán? :: Es el del nombre al que se refiere; el caso lo da su propia frase.
+
+# wortschatz | Wörter bauen und Redewendungen | Wortschatz und Schreiben
+idea: Un verbo, tres palabras. Un prefijo, lo contrario. Y frases que no se traducen.
+## De un verbo salen tres palabras
+% palabra les-en / Les-er / les-bar | parte | 1.1 ambar la raíz: leer | 2.2 azul quien lo hace: lector | 3.2 verde que se puede: legible
+- ***-er***: la persona que lo hace. ^3
+- ***-bar***: que se puede hacer. ^4
+- ***-ung***: el resultado. *wohnen, die Wohnung*.
+## Un- le da la vuelta
+% tabla Wort ; Gegenteil / möglich ; unmöglich / glücklich ; unglücklich / billig ; teuer / früh ; spät / mit ; ohne | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+- ***Un-*** sirve para muchos adjetivos. ^2
+- Los más corrientes tienen pareja propia: *billig* y *teuer*. ^3
+## Palabras que engañan
+% tabla Wort ; Parece ; Es / das Gymnasium ; gimnasio ; instituto / die Note ; nota de papel ; calificación / das Rezept ; receta ; receta, también médica / wer ; dónde (inglés) ; quién / also ; también (inglés) ; así que | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+- ***Wer*** es quién; dónde es *wo*. ^4
+- ***Also*** es «así que»; también es *auch*. ^5
+- Muchas trampas vienen del **inglés**, no del español. ^5
+## Frases hechas
+% tabla Redewendung ; Palabra por palabra ; Sentido / Daumen drücken ; apretar los pulgares ; desear suerte / Schwein haben ; tener cerdo ; tener suerte / die Nase voll haben ; tener la nariz llena ; estar harto / nur Bahnhof verstehen ; entender solo «estación» ; no enterarse de nada | fila 1 | fila 2 | fila 3 | fila 4
+- ***Ich drücke dir die Daumen***: cruzo los dedos por ti. ^1
+- ***Schwein haben***: tener suerte. ^2
+- ***Ich habe die Nase voll***: estoy harto. ^3
+- ***Ich verstehe nur Bahnhof***: no me entero de nada. ^4
+! Traducir *also* por «también»: es «así que». «También» es *auch*.
+> Léxico: sinónimos, contrarios y palabras de la misma familia sacadas del texto.
+parejas: Expresiones alemanas | Daumen drücken = desear suerte ; Schwein haben = tener suerte ; die Nase voll haben = estar harto ; nur Bahnhof verstehen = no entender nada
+* ¿Qué nombre sale de *wohnen*? | die Wohnung => Con *-ung*, y siempre femenino. | der Wohner => No es la palabra habitual. | das Wohnbar => *-bar* forma adjetivos.
+* *Das Wasser ist trinkbar.* ¿Qué quiere decir? | que se puede beber => *-bar*, que se puede hacer. | que alguien lo bebe => Eso es *trinkt*. | que no hay agua => Eso sería *wasserlos*.
+* *Also, wir gehen.* ¿Qué significa *also*? | así que => «También» es *auch*. | también => Es la trampa del inglés. | además => Eso es *außerdem*.
+* *Ich habe die Nase voll.* ¿Cómo está? | harto => Tiene la nariz llena, y no es un resfriado. | resfriado => Eso es *erkältet*. | contento => Es justo lo contrario.
+? ¿Qué diferencia hay entre *lernen* y *studieren*? :: *Lernen* es aprender o preparar un examen; *studieren*, hacer una carrera.
+? ¿Qué añade el sufijo alemán *-los*? :: «Sin»: *arbeitslos*, sin trabajo.
+? ¿Qué añade el sufijo alemán *-bar*? :: Que se puede hacer: *lesbar*, legible.
+? ¿Qué significa *bekommen* en alemán? :: Recibir. «Convertirse» es *werden*.
+? ¿Qué significa *fast* en alemán? :: Casi. «Rápido» es *schnell*.
+? ¿Qué quiere decir *Ich drücke dir die Daumen*? :: Te deseo suerte: es el «cruzo los dedos» alemán.
+guia: En el texto pone *« ein **arbeitsloser** Mann »*. Descífralo por piezas.
+ver: palabra arbeit-s-los-er | parte | 1 azul trabajo | 3 rojo sin | 4 verde masculino ^0
+paso: ¿Qué significa *Arbeit*? | trabajo => Es la raíz. | árbol => Es *Baum*. | arte => Es *Kunst*.
+paso: ¿Qué añade *-los*? | sin => Quita lo que dice la raíz. | lleno de => Es *-voll*. | que se puede => Es *-bar*.
+paso: ¿Para qué está la *-er* final? | concuerda con Mann => Adjetivo masculino detrás de *ein*. | indica la persona => Eso pasa en los nombres. | es un comparativo => No hay *als*.
+fin: Un hombre sin trabajo, en paro.
+
+# themen | Umwelt, Medien, Schule | Wortschatz und Schreiben
+idea: Las palabras de los tres temas que más salen en los textos.
+## Umwelt: el planeta
+% red [leaf] Die Umwelt | [thermometer-sun] der Klimawandel => el cambio climático ; [trash-2] der Müll => la basura ; [recycle] trennen => separar ; [factory] verschmutzen => contaminar ; [sprout] schützen => proteger
+- ***Der Klimawandel***: el cambio climático. ^1
+- ***Müll trennen***: separar la basura. ^3
+- ***Die Umwelt schützen***: proteger el medio ambiente. ^5
+## Medien: las pantallas
+% red [smartphone] Das Handy | [users] soziale Netzwerke => redes sociales ; [download] herunterladen => descargar ; [lock] das Passwort => la contraseña ; [bell-off] süchtig => enganchado ; [shield] die Privatsphäre => la vida privada
+- *Das Handy* no es inglés: es **el móvil**. ^0
+- ***Soziale Netzwerke***: las redes. ^1
+- ***Herunterladen***: descargar, y es separable. ^2
+- ***Süchtig nach***: enganchado a. ^4
+## Schule und Beruf
+% cadena [school] das Gymnasium => el instituto > [graduation-cap] das Abitur => el examen final > [book-open] die Uni => la universidad > [briefcase] das Praktikum => las prácticas > [handshake] der Beruf => la profesión
+- *Das **Gymnasium*** no es un gimnasio: es el **instituto**. ^0
+- ***Das Abitur***: su Selectividad. ^1
+- ***Bestehen***: aprobar. ***Durchfallen***: suspender. ^1
+- ***Das Praktikum***: las prácticas. ^3
+! Usar *studieren* para preparar un examen: es *lernen*. *Studieren* es ir a la universidad.
+> Sinónimos y contrarios de palabras del texto.
+parejas: Vocabulario por temas | die Umwelt = el medio ambiente ; der Müll = la basura ; das Handy = el móvil ; die Prüfung = el examen ; der Beruf = la profesión
+* *Der Chef ist nett.* ¿De quién hablan? | del jefe => *Der Chef*. | del cocinero => Es *der Koch*. | del chico => Es *der Junge*.
+* ¿Cuál es el contrario de *steigen*? | sinken => Subir y bajar. | stehen => Es estar de pie. | steuern => Es dirigir.
+* *Er hat die Prüfung bestanden.* ¿Qué le ha pasado? | que ha aprobado => *Bestehen*, aprobar. | que ha suspendido => Eso es *durchfallen*. | que se ha presentado => Eso es *eine Prüfung machen*.
+* *Wir müssen den Müll trennen.* ¿Qué hay que hacer? | separar la basura => *Trennen* es separar. | tirar la basura => Eso es *wegwerfen*. | quemar la basura => Eso es *verbrennen*.
+* *Wo ist mein Handy?* ¿Qué busca? | su móvil => Parece inglés, y no lo es. | su mano => Eso es *die Hand*. | su ayuda => Eso es *Hilfe*.
+? ¿Qué es *das Gymnasium* en Alemania? :: El instituto. El gimnasio es *das Fitnessstudio*.
+? ¿Qué significa *der Klimawandel* en alemán? :: El cambio climático.
+? ¿Qué significa *herunterladen* en alemán? :: Descargar. Es separable: *ich lade es herunter*.
+
+# aufsatz | Einen Text planen | Wortschatz und Schreiben
+idea: A quién escribes, cuatro bloques y una opinión clara.
+## Mira qué te piden
+% compara filas: Empieza ; Trata de ; Termina | [smile] An einen Freund: Lieber Paul, ; du ; Liebe Grüße | [briefcase] Formell: Sehr geehrte Damen und Herren, ; Sie ; Mit freundlichen Grüßen
+- A un amigo: *Lieber* o *Liebe*, y ***du***. ^2
+- A un desconocido: ***Sie***, siempre con mayúscula. ^2
+- Cada saludo tiene su despedida. ^3
+## Cuatro bloques
+% capas [message-circle] Einleitung => de qué hablas ; [thumbs-up] Vorteile => a favor, con ejemplo ; [thumbs-down] Nachteile => en contra, con ejemplo ; [flag] Schluss => tu conclusión
+- ***Einleitung***: el tema en una frase. ^0
+- ***Vorteile***: lo bueno. ^1
+- ***Nachteile***: lo malo. ^2
+- ***Schluss***: con qué te quedas. ^3
+## Una opinión en cuatro pasos
+% hoja # Sollten Handys in der Schule verboten sein? / {a:Handys gehören zu unserem Alltag.} {b:Meiner Meinung nach ist ein Verbot falsch.} / {c:Einerseits} helfen sie beim Lernen. / {d:Andererseits} stören sie manchmal. / {e:Zum Schluss} möchte ich sagen, dass Regeln besser sind. | p 2 azul tema y opinión & m b ambar tu postura | p 3 verde un argumento | p 4 naranja el otro | p 5 lila cierre
+- *Meiner Meinung nach* ocupa el primer sitio: detrás va el **verbo**. ^1
+- ***Einerseits… andererseits***: por un lado, por otro. ^3
+- ***Zum Schluss***, para acabar. ^4
+! Escribir *sie* en minúscula cuando es «usted»: *Sie, Ihnen, Ihr* llevan mayúscula.
+orden: Una redacción de opinión | Thema vorstellen > Meiner Meinung nach: tu opinión > Einerseits: un argumento > Andererseits: otro argumento > Zum Schluss: cierre
+* Escribes a la directora de una escuela. ¿Cómo la tratas? | mit Sie => Es formal. | mit du => Es para amigos. | mit ihr => Es para varios amigos.
+* ¿Qué va en el bloque *Schluss*? | con qué te quedas => El cierre, sin ideas nuevas. | las ventajas => Van en *Vorteile*. | el tema => Va en *Einleitung*.
+* *Einerseits ist es praktisch, ___ ist es teuer.* | andererseits => La otra cara. | außerdem => Suma, no opone. | deshalb => Da un resultado.
+* Escribes a tu amigo Jonas. ¿Cómo empiezas? | Lieber Jonas, => Masculino y de confianza. | Liebe Jonas, => Es para una mujer. | Sehr geehrter Jonas, => Es formal y va con apellido.
+? ¿Cómo se da una opinión al empezar una frase en alemán? :: *Meiner Meinung nach* y el verbo detrás: *Meiner Meinung nach ist das wichtig*.
+? ¿Cómo empieza una carta formal en alemán si no sabes a quién escribes? :: *Sehr geehrte Damen und Herren,*
+? ¿Cómo se despide una carta formal en alemán? :: *Mit freundlichen Grüßen.*
+? ¿Cómo se escribe «usted» en alemán? :: *Sie*, siempre con mayúscula.
+
+# korrigieren | Schreiben und korrigieren | Wortschatz und Schreiben
+idea: Fórmulas que ya vienen hechas y cuatro lupas para el final.
+## Fórmulas que ya vienen hechas
+% tabla Para ; Fórmula / empezar ; Heutzutage… / opinar ; Ich bin der Meinung, dass… / sumar ; Außerdem… / oponer ; Andererseits… / acabar ; Zusammenfassend kann man sagen, dass… | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+- ***Heutzutage***: hoy en día. ^1
+- ***Ich bin der Meinung, dass…***: y el verbo, al final. ^2
+- ***Außerdem***: además. Detrás, el verbo. ^3
+- ***Zusammenfassend***: en resumen. ^5
+## Un texto entero, desmontado
+% hoja # Sollte man Handys in der Schule verbieten? / {a:Heutzutage haben fast alle Schüler ein Handy.} {b:Ich bin der Meinung, dass man es nicht verbieten sollte.} / {c:Einerseits} ist es nützlich, {d:weil man schnell Informationen findet.} / {e:Andererseits} lenkt es ab. {f:Deshalb sollte man es im Unterricht ausschalten.} / {g:Zusammenfassend} finde ich klare Regeln besser als ein Verbot. | m a azul el tema | m b verde tu opinión, verbo al final | m c naranja a favor & m d naranja la razón | m e lila en contra & m f lila la solución | m g rojo el cierre
+- Tema, en una frase. ^1
+- Opinión con *dass*: el verbo se va al final. ^2
+- ***Einerseits***, y la razón con *weil*. ^3
+- ***Andererseits***, y una solución con *deshalb*. ^4
+- El cierre propone. ^5
+## Corrige con cuatro lupas
+% red [check] Vor der Abgabe | [case-upper] Nomen => todos con mayúscula ; [arrow-right] Verb => segundo, o al final ; [minus] Komma => delante de dass, weil, wenn ; [list-checks] Aufgabe => están todos los puntos
+- Nombres con mayúscula. ^1
+- El verbo, en su sitio. ^2
+- Las comas. ^3
+- Y que no falte ningún punto del enunciado. ^4
+## Lo que se mira al corregir
+% hoja Ich lerne {a:deutsch} in der {b:schule}. / Ich glaube{c: dass} es wichtig ist. / Morgen {d:ich gehe} ins Kino. | c a Deutsch & c b Schule | c c , dass | c d gehe ich
+- Todos los **nombres**, con mayúscula. ^1
+- **Coma** delante de *dass*, *weil*, *wenn*. ^2
+- Verbo **segundo**. ^3
+! Escribir los nombres con minúscula: en alemán van todos con mayúscula.
+> Una redacción a elegir: opinión, correo o experiencia personal.
+orden: Un texto de opinión en alemán | Heutzutage… > Ich bin der Meinung, dass… > Einerseits… > Andererseits… > Zusammenfassend…
+* *Außerdem ___ zu teuer.* ¿Qué falta? | ist es => El verbo va pegado a *außerdem*. | es ist => Dejaría el verbo tercero. | es => Falta el verbo.
+* ¿Qué frase está bien escrita? | Ich glaube, dass er kommt. => Coma, *dass* y verbo al final. | Ich glaube, das er kommt. => *Das* es artículo. | Ich glaube dass er kommt. => Falta la coma.
+* *Heutzutage ___ viele Leute ein Handy.* | haben => El verbo, segundo. | viele haben => Quedaría tercero. | gehabt => No está conjugado.
+* ¿Qué frase está bien escrita? | Das Haus ist groß. => El nombre, con mayúscula. | Das haus ist groß. => *Haus* es un nombre. | Das Haus ist Groß. => El adjetivo va en minúscula.
+? ¿Qué palabras alemanas se escriben siempre con mayúscula inicial? :: Todos los nombres: *die Schule*, *das Haus*.
+? ¿Qué signo va delante de *weil* y *dass* en alemán? :: Una coma, obligatoria.
+? ¿Qué hace el verbo detrás de *Ich bin der Meinung, dass…*? :: Se va al final de la frase.
+? ¿Qué va justo detrás de *außerdem* en alemán? :: El verbo conjugado: *Außerdem **ist** es teuer*.
+? ¿Qué palabra alemana significa «hoy en día»? :: *Heutzutage*.
+? ¿Qué palabras se escriben con mayúscula en medio de una frase alemana? :: Los nombres, y *Sie*, *Ihnen* e *Ihr* cuando son de cortesía.
+guia: Une con *weil*: *Ich lerne Deutsch. Ich will in Wien arbeiten.*
+ver: cambia a Ich lerne Deutsch. / b Ich / c will / d in Wien arbeiten. => a Ich lerne Deutsch, / e weil / b ich / d in Wien arbeiten / c will ^0
+paso: ¿Dónde va la coma? | antes de *weil* => En alemán es obligatoria. | después de *weil* => Va delante. | al final de la frase => Allí va el punto.
+paso: ¿Dónde va *will*? | al final del todo => Detrás incluso de *arbeiten*. | detrás de *ich* => Es el orden de una frase principal. | delante de *ich* => Eso es con *deshalb*.
+fin: Ich lerne Deutsch, weil ich in Wien arbeiten will.
+guia: Une en una sola frase: *« Ich finde das gut. Man spart Zeit. »* con *weil*.
+ver: cambia a Man / b spart / c Zeit => d weil / a man / c Zeit / b spart ^0
+paso: ¿Qué signo va delante de *weil*? | una coma => Siempre separa la subordinada. | un punto => Partiría la frase. | nada => La coma es obligatoria.
+paso: ¿Dónde va *spart*? | al final => *Weil* lo manda allí. | en segundo lugar => Es su sitio sin conector. | delante de *man* => Eso pasa con *deshalb*.
+paso: ¿Se escribe *Zeit* con mayúscula? | con mayúscula => Es un nombre. | con minúscula => Solo los verbos y adjetivos. | da igual => En alemán es obligatorio.
+fin: Ich finde das gut, weil man Zeit spart.
+`);
