@@ -450,7 +450,7 @@ clasifica: ¿Qué función tiene en do mayor? | Reposo: C, Am ; Se aleja: F, Dm 
 ? ¿Qué intervalo crea la tensión del acorde de séptima de dominante? :: El tritono.
 ? En cifrado americano, ¿qué acorde es Am? :: La menor.
 guia: Suena la progresión *Am – G – F – E* y se queda en el último. Analízala.
-ver: pauta 84 guitarra sol 4/4 la3+do4+mi4:2 sol3+si3+re4:2 / fa3+la3+do4:2 mi3+sol#3+si3:2 | t 1 Am & t 2 G & t 3 F & t 4 E ^0
+ver: pauta 84 guitarra sol 4/4 la3+do4+mi4:2 sol3+si3+re4:2 / fa3+la3+do4:2 mi3+sol#3+si3:2 | c 1 rojo Am & c 2 azul G & c 3 verde F & c 4 naranja E ^0
 paso: ¿Cómo se mueve el bajo? | baja por pasos => La, sol, fa, mi. | sube por pasos => Va hacia el grave. | salta de quinta => Los cambios son de un grado.
 paso: ¿Dónde descansa? | en mi => Se queda ahí. | en la => Es el principio. | en fa => Es de paso.
 paso: ¿Cómo se llama? | cadencia andaluza => Descansa en el frigio de mi. | cadencia plagal => Es IV–I. | cadencia rota => Es V–VI.
@@ -551,4 +551,200 @@ fin: Blues de doce compases: I, IV y V, letra AAB y respuestas de la guitarra.
 * Un grupo de cuatro músicos toca un tema, luego cada uno inventa por turnos y al final vuelve el tema. ¿Qué es? | jazz => Tema, solos, tema. | flamenco => Se organiza por palos y coplas. | música de cámara => Está escrita.
 * ¿En qué tiempos da palmas el público en una canción de rock? | dos y cuatro => Es el *backbeat*. | uno y tres => Es propio de la marcha. | solo el uno => Sería un acento por compás.
 * Una canción repite un trozo de batería sacado de un disco antiguo. ¿Qué técnica usa? | *sampling* => Reutiliza una grabación. | *rubato* => Es libertad de pulso. | bajo continuo => Es del Barroco.
+`);
+
+TEMARIO_DE('dramatica', String.raw`
+# comentar-escena | Comentar un texto teatral, con uno delante | Comentario
+idea: Quién habla, qué quiere, cómo lo dice y cómo lo pondrías en pie.
+## El fragmento
+% hoja # Calderón de la Barca, *La vida es sueño*, 1635 / ¿Qué es la vida? {a:Un frenesí.} / ¿Qué es la vida? {b:Una ilusión,} / {b:una sombra, una ficción,} / y el mayor bien {c:es pequeño}; / que {d:toda la vida es sueño,} / {d:y los sueños, sueños son.} | m a rojo una locura | m b azul nada es firme | m c naranja ni lo mejor vale tanto | m d verde la conclusión
+- **Segismundo**, solo, al final de la segunda jornada. ^0
+- Pregunta, se responde y **baja** un escalón cada vez. ^3
+- Acaba con la **idea** de toda la obra. ^4
+## Seis párrafos con su pregunta
+% cadena [map-pin] Situar => ¿qué obra, qué momento? > [text] Tema => ¿de qué va, en una frase? > [split] Estructura => ¿dónde cambia? > [user] Personajes => ¿qué quieren? > [quote] Lenguaje => ¿cómo hablan? > [lightbulb] Propuesta => ¿cómo lo montarías?
+- **Situar** y **tema**: cuatro líneas. ^1
+- **Estructura**, **personajes** y **lenguaje**: el cuerpo del comentario. ^4
+- **Propuesta**: lo que lo hace teatro. ^5
+## Quién quiere qué
+% balanza [user] Lo que quiere: saber la verdad (2) ; ser libre | [lock] Lo que se lo impide: la torre ; no distinguir sueño y realidad
+- **Objetivo**: saber qué es real. ^0
+- **Obstáculo**: no puede comprobarlo. ^1
+- El conflicto es **interior**. ^1
+## El lenguaje, con su efecto
+% tabla Recurso ; Dónde ; Para qué / Pregunta retórica ; ¿Qué es la vida? ; piensa en voz alta / Anáfora ; se repite la pregunta ; insiste, no se conforma / Enumeración ; ilusión, sombra, ficción ; la realidad se deshace / Paradoja ; los sueños, sueños son ; cierra sin salida | fila 1 | fila 2 | fila 3 | fila 4
+- **Pregunta retórica** y **anáfora**: insistencia. ^2
+- **Enumeración**: cada palabra es menos sólida. ^3
+- El cierre **suena** a sentencia. ^4
+## La propuesta de puesta en escena
+% focos cenital Un solo foco: encerrado en su cabeza | lateral Media cara en sombra: no sabe quién es | frontal Luz plena en el último verso: por fin lo entiende
+- Una **decisión** por elemento: luz, espacio, cuerpo, sonido. ^0
+- Y su **porqué**, sacado del texto. ^1
+- Si cambia el sentido, cambia la **luz**. ^2
+! Contar el argumento de la obra entera: se comenta el fragmento.
+orden: Un comentario teatral | situar > tema > estructura > personajes > lenguaje > propuesta escénica
+> Comentario de un fragmento con preguntas sobre personajes, conflicto y puesta en escena.
+? ¿Qué seis partes puede tener un comentario de texto teatral? :: Situación, tema, estructura, personajes, lenguaje y propuesta de puesta en escena.
+? En *La vida es sueño*, ¿qué concluye Segismundo en su monólogo? :: Que la vida es tan incierta como un sueño.
+? ¿Cómo se halla el conflicto en un monólogo? :: Buscando la lucha interior: qué quiere el personaje y qué se lo impide dentro de él.
+? ¿Con qué se justifica una propuesta de puesta en escena? :: Con el efecto que provoca y con algo que está en el texto.
+? ¿Qué estrofa usa Calderón en el monólogo «¿Qué es la vida?»? :: La décima.
+? En un texto teatral, ¿qué indican las réplicas muy cortas? :: Tensión, prisa o choque entre los personajes.
+guia: Comenta esta réplica: *« (Sin mirarla.) Puedes quedarte. Hay sopa. »* La dice un padre a la hija que se fue hace diez años.
+ver: hoja # Una cocina, de noche / {a:(Sin mirarla.)} Puedes quedarte. / {b:Hay sopa.} | m a rojo lo que hace | m b azul lo que dice ^0
+paso: ¿Qué es *(Sin mirarla.)*? | una acotación => Se hace, no se dice. | un aparte => Serían palabras. | una réplica => No se oye.
+paso: ¿Qué hay debajo de «Hay sopa»? | un perdón callado => Es el subtexto. | un hambre atroz => Se queda en las palabras. | una orden seca => No la obliga a nada.
+paso: ¿Qué conflicto muestra? | cariño contra orgullo => La acción contradice la frase. | hambre contra sueño => La sopa es solo el pretexto. | dinero contra honor => Nada en el texto lo dice.
+fin: La acotación y la frase se contradicen: el cuerpo se niega y la sopa perdona. Una luz cálida solo sobre la mesa lo haría visible.
+* ¿Qué frase analiza y no solo cuenta? | La pregunta repetida muestra su duda. => Recurso y efecto. | Segismundo habla aquí de la vida. => Solo resume. | Calderón nació en Madrid en 1600. => Es contexto suelto.
+* En una escena, ella dice «estoy tranquila» y rompe un vaso. ¿Qué comentas? | el subtexto => La acción desmiente la palabra. | la métrica => No es verso. | el aparte => Nadie habla al público.
+* Propones que un rey hable sentado en el suelo. ¿Qué falta? | el porqué => Qué sentido tiene ahí. | el color del suelo => Es un detalle. | la fecha del estreno => No justifica nada.
+
+# escribir-escena | Escribir tu propia escena | Creación
+idea: Dos personas, un sitio, algo que quieren y algo que no se dicen.
+## Los ingredientes mínimos
+% red [clapperboard] Una escena | [users] Dos personajes => con objetivos opuestos ; [map-pin] Un lugar => que apriete ; [clock] Un límite => algo va a pasar ; [box] Un objeto => que cambie de sentido
+- **Dos** personajes que quieren cosas distintas. ^1
+- Un **lugar** del que cueste irse. ^2
+- Un **límite** de tiempo. ^3
+- Un **objeto** que signifique algo. ^4
+## Empezar tarde
+% cambia a —Hola. / b —Hola, ¿qué tal? / c —Bien, ¿y tú? => a —No la abras. / b —Es de los dos. / c —Por eso.
+- Los saludos **no** cuentan nada. ^0
+- Entra cuando el conflicto **ya ha empezado**. ^1
+## Cada voz, distinta
+% dialogo gris Marta: Tenemos veinte minutos. Las cajas, al fondo. / tierra Iván: ¿Te acuerdas de cuando se rompió la tetera? / gris Marta: Diecinueve.
+- Marta: frases cortas, órdenes, números. ^0
+- Iván: recuerdos y rodeos. ^1
+- Tapa los nombres: ¿sabes **quién habla**? ^2
+## Decirlo sin decirlo
+% cambia a Te echo / b de menos => a He guardado / b tu taza => a (Pone / b dos platos.)
+- «Te echo de menos» lo **explica**. ^0
+- «He guardado tu taza» lo **enseña**. ^1
+- Y a veces basta una **acción**. ^2
+## El giro y el final
+% cadena [play] Situación => una caja cerrada > [swords] Choque => ¿quién se la queda? > [shuffle] Giro => está vacía > [flag] Final => ninguno quiere irse
+- Algo **cambia**: se sabe, se rompe o se decide. ^2
+- El final deja una **imagen**, no una moraleja. ^3
+## Presentarlo como teatro
+% hoja # *Diecinueve minutos* / {a:Personajes:} MARTA, 40 años. IVÁN, 35. / {b:Un salón casi vacío. Una caja en el centro. Luz de tarde.} / MARTA {c:(Mira el reloj.)} Las cajas, al fondo. / IVÁN No la abras. | m a azul quiénes son | m b verde dónde estamos | m c rojo lo que se hace
+- **Título** y personajes con un dato. ^1
+- Acotación **inicial**: lugar, luz y objeto. ^2
+- Nombre, réplica y acotaciones **entre paréntesis**. ^3
+! Que los personajes expliquen lo que sienten: el público tiene que verlo.
+> Puede pedirse escribir una escena breve con unas condiciones dadas.
+? ¿Qué dos personajes necesita como mínimo una escena con conflicto? :: Dos que quieran cosas opuestas.
+? ¿Qué significa empezar una escena tarde? :: Entrar cuando el conflicto ya ha empezado, sin saludos ni explicaciones.
+? ¿Cómo se comprueba que dos personajes tienen voz propia? :: Tapando los nombres y viendo si se sabe quién habla.
+? ¿Qué acotación es buena en un texto teatral? :: La que se puede hacer en escena, como «dobla la carta».
+? ¿Cómo suele cerrar mejor una escena breve? :: Con una imagen o una acción, no con una moraleja.
+guia: Te piden una escena entre dos personas en una parada de autobús. Constrúyela.
+ver: red [bus] La parada | [users] ¿quiénes? ; [flag] ¿qué quieren? ; [clock] ¿qué límite hay? ; [box] ¿qué objeto? ^0
+paso: ¿Qué objetivos chocan? | una quiere subir y otra que se quede => Hay conflicto. | las dos esperan el mismo autobús => No chocan. | las dos tienen frío => Es una situación, no un objetivo.
+paso: ¿Qué límite pone tensión? | el autobús ya se ve => Obliga a decidir ya. | hace buen tiempo => No aprieta. | es martes por la tarde => No cambia nada.
+paso: ¿Cómo acaba? | llega el autobús y nadie sube => Una acción lo dice todo. | se explican lo que sienten => Lo cuenta en vez de mostrarlo. | aparece un narrador y da un consejo => Es una moraleja.
+fin: (*Se abren las puertas del autobús. Se cierran. Las dos siguen sentadas.*)
+* ¿Qué réplica muestra enfado sin nombrarlo? | Muy puntual, para ser tú. => Lo dice con ironía. | Estoy muy enfadada contigo. => Lo nombra. | Me siento mal por dentro. => También lo explica.
+* Un personaje dice: «Como sabes, soy tu hermano y vivo en Soria». ¿Qué falla? | cuenta lo que ya saben => El otro es su hermano. | es demasiado corta => La longitud no es el problema. | le falta una acotación => No lo arreglaría.
+* ¿Cuál es una acotación que se puede actuar? | Apaga la luz antes de contestar. => Es una acción. | Piensa en su pueblo con nostalgia. => No se ve. | Es una persona muy compleja. => Es una opinión.
+`);
+
+TEMARIO_DE('escenicas', String.raw`
+# dirigir-escena | Dirigir una escena: la propuesta de cuatro puntos | El examen
+idea: Una idea central y cuatro decisiones que la obedezcan.
+## Lo que pide la pregunta más larga
+% puntos 10 | 4 Propuesta de dirección ; 3 Preguntas de teoría ; 3 Una pregunta larga
+- La **propuesta** vale cuatro puntos. ^0
+- Eliges **cuatro aspectos** entre ocho. ^0
+- Conflicto, espacio, personajes, luz, vestuario, sonido… ^0
+> En Madrid: dirigir una escena dada, desarrollando cuatro aspectos de ocho.
+## Primero, una idea que mande
+% cambia a Quiero que / b quede bonito => a Quiero que / b no se pueda salir de ahí
+- «Bonito» no decide **nada**. ^0
+- «No se puede salir» decide luz, puerta, ritmo y distancia. ^1
+## Conflicto y personajes
+% dib 100 56 | fig 22 34 24 azul persona & t 22 50 quiere irse | fig 78 34 24 rojo persona & t 78 50 quiere que se quede | flecha 34 34 46 34 azul & flecha 66 34 54 34 rojo & t 50 22 el choque | t 50 12 ¿quién gana? cambia tres veces
+- **Qué quiere** cada personaje. ^1
+- **Dónde** chocan. ^2
+- Quién tiene el **poder** y cuándo cambia de manos. ^3
+## Espacio y movimiento
+% dib 100 56 | poli papel 14,8 86,8 86,42 14,42 & t 50 49 visto desde arriba | caja 50 16 14 6 tierra mesa & caja 80 24 3 10 naranja & t 80 34 puerta | bola 30 30 2.6 azul & bola 66 18 2.6 rojo | punt 30 30 48 27 & punt 48 27 72 26 & flecha 72 26 76 25 azul
+- Un **plano** sencillo vale más que un párrafo. ^0
+- Coloca lo que **obliga** a moverse: una mesa, una puerta. ^1
+- Y dibuja por dónde **van**. ^2
+## Luz, sonido y vestuario
+% focos cenital Interrogatorio: la mesa es una isla | lateral Media cara oculta: miente | fria Se ha ido: la casa se enfría
+- De dónde viene, qué color tiene y **qué provoca**. ^0
+- Un cambio de luz para el **giro** de la escena. ^1
+- El sonido también puede **callarse**. ^2
+## Escribirlo: recurso, efecto, sentido
+% cadena [lamp] Recurso => una lámpara muy baja > [eye] Efecto => solo se ven las manos > [target] Sentido => nadie enseña la cara: todos ocultan algo
+- **Qué** pones. ^0
+- **Qué** ve o siente el público. ^1
+- **Por qué** en esta escena. ^2
+! Describir un decorado entero sin decir para qué: cada elemento necesita su sentido.
+orden: Una propuesta de dirección | leer y buscar el conflicto > idea central > elegir cuatro aspectos > recurso, efecto y sentido de cada uno > revisar que encajan
+? En Artes Escénicas, ¿qué es la idea o concepto de dirección? :: Una frase sacada del texto que guía todas las decisiones del montaje.
+? ¿Por qué se usan verbos para dirigir a un personaje? :: Porque una acción se puede actuar y un adjetivo no.
+? ¿Qué tres pasos justifican un recurso escénico? :: Recurso, efecto y sentido.
+? ¿Qué es una unidad dentro de una escena? :: Un tramo con una misma situación, que acaba cuando algo cambia.
+? ¿Qué diferencia hay entre un sonido que oyen los personajes y otro que solo oye el público? :: El primero es parte de la ficción, como una radio; el segundo comenta la escena, como una música de fondo.
+guia: Escena: una hija vuelve a casa y la madre sigue pelando patatas sin mirarla. Propón la dirección.
+ver: dib 100 56 | caja 30 36 24 5 tierra & fig 30 23 20 gris mujer & t 30 46 la madre & caja 86 26 4 24 naranja & fig 74 26 22 azul mujer & t 74 46 la hija ^0
+paso: ¿Qué idea central elegirías? | el silencio como muro => Está en el texto: no la mira. | una casa bonita => No decide nada. | un barrio antiguo => Es un lugar, no una idea.
+paso: ¿Qué sonido la refuerza? | solo el cuchillo sobre la tabla => Marca el tiempo y el enfado. | una canción alegre => Contradice sin motivo. | una explicación grabada => Rompería el silencio.
+paso: ¿Cómo muestras el giro? | el cuchillo se detiene => Algo cambia, sin palabras. | se apaga todo => Cierra en lugar de girar. | la madre explica lo que siente => Rompe la idea.
+fin: Silencio como muro, mesa entre las dos, cuchillo que marca el ritmo y que se para cuando la hija dice su primera palabra.
+* ¿Qué indicación puede actuar una actriz? | «Convéncele.» => Es una acción. | «Ponte triste.» => Es un estado. | «Sé más profunda.» => No dice qué hacer.
+* Tu idea es «nadie puede salir». ¿Qué espacio la contradice? | un muro con tres puertas => Ofrece salidas. | un círculo de sillas => Encierra. | un cuarto sin ventanas => También encierra.
+* Escribes: «pongo luz roja». ¿Qué falta? | el efecto y el sentido => Solo está el recurso. | la marca del foco => No importa. | otra luz más => No lo arregla.
+`);
+
+TEMARIO_DE('musica', String.raw`
+# contestar-musica | Audición, test y tema: cómo se contesta | El examen
+idea: Tres maneras de preguntar lo mismo: reconocer, definir y explicar.
+## La audición, en noventa segundos
+% cadena [ear] ¿Voces o instrumentos? > [layers] ¿Una línea o varias? > [activity] ¿Cómo es el pulso? > [music] ¿Qué timbre delata? > [calendar] Época y género
+- Primero, lo que **no** admite duda: voces o instrumentos. ^0
+- Después, **textura** y **pulso**. ^2
+- Un **timbre** delator y ya puedes fechar. ^4
+## Relacionar rasgo y época
+% tabla Si oyes ; Piensa en / latín, una sola línea ; Edad Media / voces que se imitan ; Renacimiento / clave que no calla ; Barroco / frases iguales y claras ; Clasicismo / orquesta enorme, rubato ; Romanticismo / sin tonalidad clara ; siglo XX | fila 1 | fila 2 | fila 3 | fila 4 | fila 5 | fila 6
+- Una **línea** en latín: Edad Media. ^1
+- **Imitación** a voces: Renacimiento. ^2
+- **Clave** continuo: Barroco. ^3
+- **Simetría**: Clasicismo. ^4
+- **Exceso**: Romanticismo. ^5
+- Sin **centro**: siglo XX. ^6
+## Definir en dos líneas
+% cadena [box] Clase => género vocal > [calendar] Época => Romanticismo alemán > [split] Rasgo => poema para voz y piano > [quote] Ejemplo => Schubert
+- **Clase**, **época**, **rasgo** y **ejemplo**. ^3
+- Así se define el *lied* en una frase. ^3
+## El tema largo
+% capas Por qué importa => cierre ; Ejemplos: obras y nombres => dos o tres ; Rasgos: melodía, textura, timbre => el cuerpo ; Contexto: cuándo y dónde => dos frases
+- **Contexto** en dos frases. ^0
+- **Rasgos** musicales: el cuerpo de la respuesta. ^1
+- **Ejemplos** con título y autor. ^2
+- Un **cierre** que relacione con lo que vino después. ^3
+## Repasar por parejas
+% tabla No confundas ; Uno ; Otro / Clave y piano ; pellizca ; golpea / Motete y madrigal ; religioso ; profano / Ópera y oratorio ; con escena ; sin escena / Atonal y dodecafónico ; sin centro ; con serie | fila 1 | fila 2 | fila 3 | fila 4
+- Los fallos del test salen de **parejas** que se parecen. ^4
+- Estudia la **diferencia**, no las dos definiciones. ^4
+! Escribir solo el contexto histórico: la pregunta es de música, así que hay que decir cómo suena.
+orden: De la escucha a la respuesta | voces o instrumentos > textura > pulso > timbre delator > época > género y autor posible
+> En Madrid: audiciones, test y definiciones, y un tema o comentario.
+? ¿Qué cuatro datos lleva una buena definición de un término de historia de la música? :: Clase, época, rasgo que lo distingue y ejemplo.
+? ¿Qué rasgos juntos indican Renacimiento en una audición? :: Varias voces iguales que se imitan, sin instrumentos.
+? ¿Qué diferencia un concierto de una sinfonía? :: El concierto tiene solista; la sinfonía, no.
+? ¿Qué diferencia hay entre música atonal y dodecafónica? :: La atonal no tiene centro; la dodecafónica ordena las doce notas en una serie.
+? En un tema de historia de la música, ¿qué parte debe ocupar más? :: Los rasgos musicales, no el contexto.
+guia: Suena una voz de mujer con piano. Cantan en alemán y el piano imita un galope.
+ver: cadena [user] voz sola > [piano] piano con papel propio > [languages] alemán > [heart] un poema ^0
+paso: ¿Qué género es? | lied => Poema para voz y piano. | aria => Llevaría orquesta. | coral => Es para muchas voces.
+paso: ¿De qué época? | Romanticismo => Siglo XIX, música y poesía unidas. | Renacimiento => No hay piano. | Barroco => Sonaría un clave.
+paso: ¿Qué hace el piano? | cuenta parte de la historia => Pinta el galope. | solo marca acordes => Aquí describe. | dobla la voz => Va por su lado.
+fin: Lied romántico: voz y piano al mismo nivel, texto alemán y acompañamiento descriptivo, como *El rey de los elfos* de Schubert.
+* Suena una orquesta con arpa, tuba y una melodía larguísima. ¿Qué época descartas primero? | Barroco => Ni tuba ni esa orquesta. | Romanticismo => Encaja muy bien. | siglo XX => También podría ser.
+* ¿Qué frase pertenece al cuerpo de un tema sobre el Clasicismo? | La melodía se apoya en un bajo Alberti. => Dice cómo suena. | Fue una época de reyes ilustrados. => Es contexto. | Me parece la mejor época. => Es una opinión.
+* Una obra sin escena cuenta la historia de Moisés con solistas, coro y orquesta. ¿Qué es? | un oratorio => Narra sin representar. | una ópera => Tendría escena. | una cantata profana => El tema es bíblico y es extensa.
 `);
