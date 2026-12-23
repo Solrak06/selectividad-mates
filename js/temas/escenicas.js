@@ -1,0 +1,500 @@
+TEMARIO_DE('escenicas', String.raw`
+# lenguaje-escenico | Cuerpo, distancia y voz | Lenguaje escénico
+idea: Una silla vacía ya es una historia. El cuerpo habla antes que la boca.
+## Una silla nunca es solo una silla
+% dib 100 56 | poli suave 6,46 94,46 94,50 6,50 & fig 24 34 24 azul persona & t 24 54 alguien | caja 62 40 10 3 tierra & caja 58 44 2 6 tierra & caja 66 44 2 6 tierra & caja 66 33 2 12 tierra & t 62 54 una silla vacía | T 50 8 ¿a quién espera?
+- Una persona sola en escena: miras. ^0
+- Pon una silla vacía: ya hay una historia. ^2
+- Todo lo que está en escena es un **signo**: quiere decir algo.
+## El cuerpo habla antes
+% dib 100 56 | bola 20 12 5 azul & linea 20 17 20 33 & linea 20 21 9 12 & linea 20 21 31 12 & linea 20 33 13 46 & linea 20 33 27 46 & t 20 52 abierto: alegría | bola 48 22 5 lila & curva tinta 50,27 54,33 52,39 & linea 52 31 45 36 & linea 45 36 50 40 & linea 52 39 47 46 & linea 52 39 55 46 & t 50 52 cerrado: tristeza | bola 80 11 5 rojo & linea 80 16 80 33 & linea 80 19 70 24 & linea 70 24 78 30 & linea 80 19 90 24 & linea 90 24 82 30 & linea 80 33 70 46 & linea 80 33 90 46 & t 80 52 ancho: desafío
+- No hace falta ver la cara. ^2
+- **Gesto**, postura, energía y mirada son el primer idioma del intérprete.
+## La distancia también
+% dib 100 56 | poli suave 4,46 96,46 96,50 4,50 & fig 20 34 22 azul mujer & fig b 80 34 22 naranja persona< & c0=cota 20 14 80 14 & s0=t 50 9 lejos: desconocidos | mueve b 54 34 & quita s0 & quita c0 & c1=cota 20 14 54 14 & s1=t 50 9 a un brazo: amigos o rivales | mueve b 32 34 & quita s1 & quita c1 & cota 20 14 32 14 & t 50 9 pegados: amor o amenaza
+- La **proxémica** estudia la distancia entre cuerpos. ^0
+- Acercarse un paso cuenta una relación sin decir nada. ^2
+## Tres maneras de decir «estoy bien»
+% dib 100 56 | t 16 14 estoy bien & curva azul 34,14 54,14 74,13 92,14 & t 63 21 plano: da igual | t 16 30 estoy bien & curva rojo 34,26 54,27 74,32 92,38 & t 58 38 baja: es mentira | t 16 47 estoy bien & curva verde 34,48 50,46 66,52 80,40 92,40 & t 63 55 salta: es broma
+- Las palabras son las mismas. La **entonación** las cambia. ^2
+- Volumen, ritmo, pausa y tono: con eso trabaja la voz.
+! Analizar solo el texto: gesto, distancia y voz también dicen cosas.
+> Análisis de una fotografía o vídeo de un espectáculo.
+* Dos personajes hablan del tiempo, pero cada vez están más cerca. ¿Qué cuenta la escena? | la proxémica => La distancia dice lo que callan. | la prosodia => Eso es la melodía de la voz. | la escenografía => El decorado no ha cambiado.
+* Una silla vacía junto a una mesa puesta para dos. ¿Qué cuenta? | que falta alguien => En escena todo es signo. | que el decorado está incompleto => Está puesta a propósito. | que hay muchos invitados => Es lo contrario.
+* ¿Qué cambia al decir «estoy bien» de tres maneras? | la entonación => Las palabras son las mismas. | el texto => No se toca. | la gramática => Es la misma frase.
+* Alguien entra encogido y mirando al suelo. ¿Qué comunica antes de hablar? | inseguridad => Postura y mirada. | autoridad => Iría erguido y miraría de frente. | prisa => Se vería en el ritmo.
+? ¿Qué es la proxémica? :: El estudio de la distancia entre los cuerpos y de lo que significa.
+? ¿Qué rasgos de la voz trabaja un actor? :: Volumen, ritmo, pausa, tono y entonación.
+? ¿Qué puede contar un cuerpo antes de hablar? :: Edad, ánimo y relación con los demás, por la postura, el gesto, la energía y la mirada.
+guia: Tienes que decir «estoy bien» y que nadie te crea.
+ver: dib 100 56 | T 50 10 «Estoy bien» & fig 50 34 26 azul persona & flecha 62 26 74 30 gris & t 86 30 mira al suelo | t 14 24 respira corto | t 14 32 quiero irme | T 50 53 y nadie se lo cree ^0
+paso: ¿Qué trabajas? | el subtexto => El cuerpo contradice las palabras. | el volumen => Gritar no basta. | el vestuario => Ayuda, pero no lo hace por ti.
+paso: ¿Qué necesitas saber antes? | qué quiere el personaje => Sin objetivo solo recitas. | qué edad tiene el autor => No sirve para actuar. | qué precio tiene la entrada => Eso lo mira producción.
+paso: ¿Dónde se nota la mentira? | en la mirada y la respiración => Huyen antes que las palabras. | en la letra del texto => La frase dice que está bien. | en el color del telón => No lo cuenta.
+fin: Actuar es querer algo, no fingir una emoción.
+
+# luz-ropa-espacio | Luz, ropa y espacio | Lenguaje escénico
+idea: La luz elige qué miras, la ropa cuenta quién es y las butacas deciden cuánto te implicas.
+## La luz elige qué miras
+% focos frontal | cenital | lateral | contraluz | contrapicado
+- La luz dice dónde mirar y **cómo** sentirlo. ^2
+- Sin luz no hay escena: hay radio.
+## Ropa y objetos
+% dib 100 56 | fig 20 30 30 azul persona & t 20 52 alguien | fig 50 30 30 azul persona & poli ambar 42,14 44,8 47,12 50,6 53,12 56,8 58,14 & t 50 52 con corona, manda | fig 80 30 30 azul persona & caja 80 37 12 13 papel & t 80 52 con delantal, sirve
+- **Vestuario y caracterización**: edad, época y poder en un segundo. ^2
+- **Objeto**: puede hacer de otra cosa. Una escoba es un caballo.
+## Dónde se sienta la gente
+% sala italiana | circular | corral | calle :: *Site specific*: una fábrica, una plaza, una casa
+- **A la italiana**: el público, enfrente, como en el cine. ^0
+- **Circular**: nadie puede esconderse. ^1
+- **Corral**: público en tres lados. ^2
+- El espacio decide cómo se actúa.
+! Decir que la luz solo sirve para ver: también dirige la mirada y da sentido.
+parejas: Tipos de escenario | A la italiana = público enfrente ; Circular = público alrededor ; Corral = patio con público en tres lados ; *Site specific* = un lugar real, como una fábrica
+* El público rodea la escena por completo. ¿Qué espacio es? | circular => No hay lado malo ni telón. | a la italiana => El público está enfrente. | pasarela => Hay dos grupos que se miran.
+ver: sala italiana | circular ^0
+* La cara se ve por la mitad: una parte brilla y la otra desaparece. ¿Qué luz es? | lateral => Media cara en sombra. | frontal => Lo aplana todo. | cenital => Viene de arriba.
+ver: focos frontal | lateral ^0
+* Una escoba galopa por el escenario. ¿Qué está haciendo el objeto? | de otra cosa => Un caballo, por ejemplo. | de decorado => El actor la usa. | de vestuario => No la lleva puesta.
+* Todo el público está enfrente, como en el cine. ¿Qué escenario es? | a la italiana => El más habitual. | circular => El público rodea la escena. | un corral => Había público en tres lados.
+? ¿Qué es un signo escénico? :: Cualquier elemento de la escena que comunica: luz, vestuario, sonido, objeto o gesto.
+? ¿Qué es un escenario a la italiana? :: El que tiene todo el público enfrente, con telón y embocadura.
+? ¿Qué es una obra *site specific*? :: La creada para un lugar real concreto, como una fábrica o una plaza.
+? ¿Qué es el espacio circular en teatro? :: El que tiene al público alrededor de la escena, por todos los lados.
+
+# preparar-personaje | Preparar un personaje | Lenguaje escénico
+idea: Cinco preguntas antes de hablar y tres escuelas para contestarlas.
+## Tres escuelas
+% compara col filas: Empieza por ; Ejercicio | [heart] Stanislavski: la mente ; ¿qué haría yo si…? | [dumbbell] Meyerhold: el músculo ; biomecánica | [feather] Grotowski: quitar todo ; hasta el límite del cuerpo
+- **Desde dentro**: siento y entonces me muevo. ^0
+- **Desde fuera**: me muevo y entonces siento. ^1
+- **Con lo mínimo**: solo cuerpo y voz. ^2
+## Cinco preguntas antes de hablar
+% red [drama] Mi personaje | [user] ¿Quién soy? ; [map-pin] ¿Dónde estoy? ; [clock] ¿Cuándo? ; [target] ¿Qué quiero? ; [ban] ¿Qué me lo impide?
+- Son las **circunstancias dadas** y el objetivo. ^5
+- Sin ellas recitas. Con ellas, actúas.
+## El método de Stanislavski, en cuatro llaves
+% cadena [help-circle] Circunstancias dadas => quién, dónde, cuándo > [sparkles] El «sí mágico» => ¿y si me pasara a mí? > [target] Objetivo => qué quiero en esta escena > [flag] Superobjetivo => qué quiero en toda la obra
+- El actor empieza por los datos del texto. ^0
+- Luego se pregunta qué haría **él** ahí. ^1
+- En cada escena persigue un **objetivo**. ^2
+- Todos apuntan a uno mayor: el **superobjetivo**. Hamlet quiere hacer justicia. ^3
+! Hablar de la interpretación solo como «buena» o «mala».
+clasifica: ¿Qué método? | Desde dentro: Stanislavski, memoria emotiva ; Desde el cuerpo: Meyerhold, Lecoq ; Con lo mínimo: Grotowski
+* ¿Quién decía que el movimiento preciso trae la emoción? | Meyerhold => Su método es la biomecánica. | Stanislavski => Empezaba por dentro. | Brecht => Quería distancia crítica.
+* ¿Qué se pregunta primero un actor? | quién soy y dónde estoy => Son las circunstancias dadas. | cómo sonará mi voz => Viene después. | cuánto dura la escena => No construye el personaje.
+* Mi personaje quiere que su hermana se quede. ¿Qué es eso? | su objetivo => Lo que persigue en la escena. | su circunstancia => Sería dónde y cuándo está. | su subtexto => Es lo que calla.
+* ¿Qué une todos los objetivos de un personaje? | el superobjetivo => Lo que quiere en toda la obra. | el vestuario => Es un signo externo. | el pie de entrada => Es un aviso.
+? ¿Qué son las circunstancias dadas? :: Los datos que el texto da sobre personaje y situación: quién, dónde, cuándo y por qué.
+? ¿Qué es la biomecánica de Meyerhold? :: Un entrenamiento físico preciso: el movimiento del cuerpo produce la emoción.
+? ¿Qué diferencia objetivo y superobjetivo en Stanislavski? :: El objetivo es lo que quiere el personaje en una escena; el superobjetivo, lo que persigue en toda la obra.
+
+# montaje | El equipo y el calendario | Montar un espectáculo
+idea: De la idea al estreno, con unas cuentas que cuadran y alguien que da la señal.
+## El camino entero
+% cadena [lightbulb] Idea y dramaturgia > [coins] Equipo y presupuesto > [pencil-ruler] Diseños > [repeat] Ensayos > [clipboard-check] Ensayo general > [theater] Estreno > [truck] Gira
+- **Preproducción**: hasta que empiezan los ensayos. ^2
+- **Producción**: ensayar, construir, probar. ^4
+- **Exhibición**: funciones, gira y desmontaje. ^6
+## Quién hace qué
+% tabla Oficio ; Se ocupa de / Dirección ; la visión del montaje / Dramaturgia ; el texto y su estructura / Producción ; dinero, permisos y calendario / Regiduría ; que todo ocurra a tiempo / Distribución ; que la obra viaje | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+- La **dirección** decide el sentido; no hace la luz ni el vestuario. ^1
+- La **producción** hace que sea posible. ^3
+## La mano que nadie ve
+% dib 100 56 | linea 6 30 94 30 & bola r 8 30 3 rojo & t 14 38 empieza | mueve r 32 30 & ico 32 14 5 ambar lightbulb & t 32 22 «luz 12, dentro» | mueve r 58 30 & ico 58 14 5 lila volume-2 & t 58 22 «sonido 8, dentro» | mueve r 84 30 & ico 84 14 5 azul user & t 84 22 «Ana, a escena» & T 50 48 regiduría
+- Durante la función manda la **regiduría**. ^0
+- Da cada aviso, o **pie**, en su segundo exacto. ^2
+- La dirección, esa noche, solo mira.
+## Las cuentas
+% balanza [arrow-up] Gastos: sueldos (2) ; materiales ; sala ; transporte | [arrow-down] Ingresos: entradas (2) ; ayudas públicas ; venta a festivales
+- Si no cuadra, no hay función, por buena que sea la idea.
+- Los **derechos de autor** también se pagan.
+## Montar un proyecto
+% cadena [lightbulb] Idea => qué queremos contar > [pen-tool] Dramaturgia => ordenar el material > [users] Reparto => quién hace qué > [repeat] Ensayos => probar y cortar > [theater] Estreno => delante de gente > [message-circle] Evaluación => qué ha funcionado
+- Se empieza por la pregunta, no por el decorado. ^0
+- Evaluar también es parte del trabajo. ^5
+## El equipo de un montaje
+% compara col filas: Qué deciden ; Quiénes son | [palette] Equipo artístico: cómo es la obra ; dirección, escenografía, vestuario, luz, sonido | [wrench] Equipo técnico: que funcione cada noche ; regiduría, maquinaria, sastrería, utilería
+- **Escenógrafo**: diseña el espacio. Lee el texto, habla con la dirección, dibuja bocetos, hace una maqueta y sigue la construcción. ^0
+- **Regidor**: da las entradas a actores y técnicos durante la función. ^1
+! Pensar que producción es solo poner dinero.
+orden: Una producción | Idea y dramaturgia > Equipo y presupuesto > Diseños: escenografía, luz, sonido y vestuario > Ensayos > Ensayo general > Estreno > Gira y evaluación
+clasifica: ¿Cuándo ocurre? | Preproducción: buscar sala, cerrar presupuesto ; Ensayos: marcar movimientos, probar vestuario ; Exhibición: vender entradas, hacer funciones
+* Empieza la función. ¿Quién dice «luz 12, dentro»? | la regiduría => Coordina entradas, luces y sonido. | la dirección => Su trabajo acaba casi siempre en el estreno. | la dramaturgia => Trabaja con el texto.
+* Falta un mes para ensayar y buscáis sala. ¿En qué fase estáis? | preproducción => Todo lo que va antes de ensayar. | exhibición => Es cuando ya hay funciones. | posproducción => Es desmontar y evaluar.
+* ¿Quién decide el sentido del espectáculo? | la dirección => No hace la luz ni el vestuario. | la producción => Lo hace posible. | la regiduría => Coordina la función.
+* ¿Qué se decide antes de pensar en el decorado? | la pregunta de la obra => De ella sale todo lo demás. | el color del telón => Depende de la idea. | el precio de la entrada => Es de producción.
+? ¿Qué es la dramaturgia? :: El trabajo de dar estructura y sentido al material que se va a representar.
+? ¿Qué hace la regiduría? :: Coordina la función desde dentro: da los avisos de luz, sonido y entradas.
+? ¿De qué se ocupa la producción de un espectáculo? :: De dinero, permisos, contratos y calendario.
+? ¿Qué hace un escenógrafo? :: Diseña el espacio de la obra: del boceto a la maqueta y al decorado terminado.
+? ¿Qué personas forman el equipo artístico de un espectáculo? :: Quienes se ocupan de dirección, dramaturgia, escenografía, vestuario, iluminación, espacio sonoro y caracterización, además del reparto.
+
+# escenografia-luces | Escenografía, luces y cuaderno | Montar un espectáculo
+idea: Cuatro palos sugieren un sitio, un foco aísla y cada decisión tiene su porqué.
+## Cuatro palos y un lugar
+% dib 100 56 | poli tierra 8,46 92,46 96,52 4,52 & fig 50 34 22 azul persona & t 50 8 nada | poli claro 24,12 76,12 76,46 24,46 & fig 66 35 22 tierra puerta & fig 40 35 20 azul persona & t 50 4 una casa | ! poli tierra 8,46 92,46 96,52 4,52 & linea 26 8 26 46 & linea 34 8 34 46 & linea 42 8 42 46 & linea 58 8 58 46 & linea 66 8 66 46 & linea 74 8 74 46 & fig 50 34 22 azul persona & t 50 4 una cárcel | ! poli tierra 8,46 92,46 96,52 4,52 & fig 20 30 32 verde arbol & fig 80 28 36 verde arbol & fig 66 34 24 lima arbol & fig 46 35 20 azul persona & t 50 4 un bosque
+- La **escenografía** no copia un sitio: lo sugiere. ^2
+- El mismo cuerpo, en otro espacio, es otra persona. ^3
+## La luz habla
+% focos cenital Aislamiento | contraluz Silueta y misterio | lateral Volumen y duda | calida Tarde, casa, recuerdo | fria Noche, distancia
+- Di siempre las tres cosas: **de dónde** viene, **de qué color** es y **qué provoca**. ^4
+## Dónde cuelgan los focos
+% dib 100 56 | poli tierra 26,14 74,14 74,36 26,36 & fig 50 27 14 azul persona & t 15 8 desde arriba | ico 50 48 4 ambar lightbulb & flecha 50 43 50 36 ambar & t 64 50 frontal | ico 10 26 4 ambar lightbulb & flecha 15 26 26 26 ambar & t 10 34 lateral | ico 50 9 4 ambar lightbulb & t 66 9 contra
+- Un **plano de luces** es un mapa del escenario visto desde arriba. ^0
+- Frontal para que se vea; lateral para dar volumen; contra para despegar del fondo. ^3
+## El cuaderno de dirección
+% hoja MARÍA. {a:(Se levanta.)} No es {b:eso}. / JUAN. {c:Entonces, ¿qué es?} / MARÍA. {d:(Silencio.)} | m a azul va hasta la ventana | m b ambar mirarle aquí | m c verde sin enfado: con miedo | m d rojo cinco segundos y luz 12
+- Texto a un lado, decisiones al otro. ^4
+- Con él, el montaje se puede repetir aunque falte alguien.
+## Sin nada
+% dib 100 56 | fig 24 32 26 azul persona & linea 34 12 34 46 & t 34 52 un bastón | ! fig 24 32 26 azul persona & linea 32 30 62 18 & t 50 52 una espada | ! fig 24 28 26 azul persona & linea 30 24 56 50 & curva azul 6,46 24,43 42,47 62,43 82,47 96,44 & t 74 52 un remo | ! fig 24 32 26 azul persona & linea 34 8 34 46 & poli rojo 34,8 58,12 34,20 & t 50 52 una bandera
+- En un patio de instituto, sin telón ni focos, un palo basta. ^3
+- Cambia el **uso** y el público ve otra cosa.
+- El teatro nació al aire libre y sin enchufes.
+## Justificar una decisión
+% cadena [eye] Qué pongo => una luz fría y lateral > [zap] Qué provoca => parece un quirófano > [lightbulb] Qué cuenta => en esa casa no hay cariño
+- Recurso, efecto y sentido. Si falta el tercero, es un capricho. ^2
+! Proponer un recurso porque queda bonito: di qué efecto tiene y qué cuenta.
+> Proyecto de montaje de una escena con justificación de cada decisión.
+* Quieres que un personaje parezca solo en el mundo. ¿Qué luz pones? | cenital => Un círculo en el suelo y nada más. | frontal => Se ve todo, sin intimidad. | cálida y general => Da sensación de hogar.
+* ¿Cuál de estas frases justifica una decisión? | la luz fría enseña que no hay cariño => Recurso y sentido. | la luz fría me gusta mucho => Eso es un gusto. | la luz fría viene de la izquierda => Eso solo describe.
+* ¿Desde dónde se dibuja un plano de luces? | desde arriba => Es un mapa del escenario. | desde la butaca => No se verían las posiciones. | desde un lateral => Faltaría la anchura.
+* ¿Para qué sirve el cuaderno de dirección? | para repetir el montaje => Texto y decisiones, juntos. | para vender entradas => Eso es producción. | para dar la crítica => La escribe otra persona.
+? ¿Qué es un cuaderno de dirección? :: El documento con el análisis, los movimientos y las decisiones del montaje.
+? ¿Qué efecto tiene una luz cenital? :: Aísla al personaje: cae desde arriba y lo deja solo.
+? ¿Qué efecto tiene un contraluz? :: Convierte al personaje en silueta y da misterio.
+? ¿Qué es un plano de luces? :: El dibujo del escenario visto desde arriba con la posición de cada foco.
+? ¿Qué es un pie en teatro? :: La palabra o el gesto que avisa de que toca hablar, entrar o cambiar la luz.
+guia: Montáis una obra en el patio del instituto, sin telón ni focos.
+ver: dib 100 56 | poli claro 6,10 94,10 94,46 6,46 & fig 40 32 22 azul persona & fig 62 32 22 rosa mujer & t 50 52 el patio | t 50 5 suena un tambor: otra escena | flecha 30 20 12 20 verde & flecha 72 20 90 20 verde & t 50 18 proyectar la voz | caja 80 38 8 6 tierra cajón ^0
+paso: ¿Cómo marcas los cambios de escena? | con sonido o un objeto => El límite se vuelve lenguaje. | bajando el telón => No hay telón. | con un apagón general => Es de día.
+paso: ¿Qué cuidas más? | que se os oiga => Al aire libre la voz se pierde. | que el programa tenga color => Es secundario. | que el suelo brille => Nadie lo mira.
+paso: ¿Cómo haces un barco? | con un cajón y vuestros cuerpos => El público pone el resto. | con un barco de madera real => No cabe ni hace falta. | con una frase en el programa => Es mejor verlo que leerlo.
+fin: Adaptar el montaje al espacio es diseñar.
+
+# raices-autores | El teatro griego | De Grecia a la escena española
+idea: Un coro canta a Dioniso, alguien se separa y contesta: ha nacido el teatro.
+## De un canto nace el teatro
+% dib 100 56 | fig 30 16 16 lila persona & fig 40 12 16 lila persona & fig 50 10 16 lila persona & fig 60 12 16 lila persona & fig 70 16 16 lila persona & t 50 29 ditirambo: todos cantan | fig 50 44 18 rojo persona & t 72 46 uno responde
+- El **ditirambo** era un canto en honor de **Dioniso**, dios del vino. Lo cantaba y bailaba un coro. ^0
+- Un día alguien se separó y **contestó** al coro. La tradición lo llama Tespis: el primer actor. ^1
+## La tragedia griega, por partes
+% cadena [door-open] Prólogo => de qué va > [log-in] Párodo => entra el coro > [messages-square] Episodios => hablan los actores > [music] Estásimos => canta el coro > [log-out] Éxodo => final y salida
+- Es la pregunta más fácil de asegurar: cinco palabras en orden. ^0
+- El coro entra cantando en el **párodo**. ^1
+- **Episodios** y **estásimos** se turnan: acción y reflexión. ^3
+- El **éxodo** cierra. ^4
+## Para qué sirve una máscara
+% red [drama] La máscara griega | [eye] verla desde la última grada ; [users] un actor, varios papeles ; [user-round-plus] hombres que hacen de mujeres ; [church] recuerdo del rito
+- El teatro era enorme: la cara tenía que leerse de lejos. ^1
+- Con tres actores como mucho, cambiar de máscara era cambiar de personaje. ^2
+- Solo actuaban hombres. ^3
+- Y venía de una fiesta religiosa. ^4
+## Un dios con grúa
+% dib 100 56 | poli papel 10,14 90,14 90,48 10,48 & fig 30 39 16 azul persona & fig 44 39 16 rojo mujer & t 37 27 no hay salida | linea 70 4 70 22 tinta & linea 56 4 84 4 tinta & fig 70 30 16 ambar rey & t 70 43 todo resuelto
+- El enredo no tiene solución. ^0
+- Entonces una grúa baja a un dios que lo arregla. Eso es ***deus ex machina***: «dios desde la máquina». ^1
+- Hoy se llama así a cualquier final caído del cielo, sin preparar. ^1
+! Llamar *deus ex machina* a cualquier sorpresa. Solo lo es si la solución llega de fuera, sin que nada la preparase.
+> Preguntas cortas de definir, enumerar o contextualizar, a elegir entre varias.
+orden: Partes de una tragedia griega | prólogo > párodo > episodios > estásimos > éxodo
+* En una comedia todo está perdido y, de pronto, llega una herencia de un tío del que nadie había hablado. ¿Qué recurso es? | *deus ex machina* => La solución cae del cielo. | anagnórisis => Eso es reconocer a alguien. | catarsis => Eso le pasa al público.
+* ¿Quién fue el primer actor, según la tradición? | Tespis => Se separó del coro y le contestó. | Sófocles => Añadió el tercer actor. | Dioniso => Es el dios al que se cantaba.
+* ¿Para qué cambiaba de máscara un actor griego? | para hacer otro personaje => Había tres actores como mucho. | para descansar la cara => No era el motivo. | para señalar el final => Lo señalaba el éxodo.
+* ¿Cómo se llama el canto con el que entra el coro? | párodo => Después vienen episodios y estásimos. | éxodo => Es la salida. | prólogo => Va antes de que entre.
+? ¿Qué es el ditirambo? :: Un canto coral en honor de Dioniso. De él se cree que nació la tragedia griega.
+? ¿Cuáles son las partes de la tragedia griega? :: Prólogo, párodo, episodios, estásimos y éxodo.
+? ¿Qué es el párodo de una tragedia? :: El canto con el que entra el coro en escena.
+? ¿Qué funciones tenía la máscara en el teatro griego? :: Que se viera el personaje de lejos, que un actor hiciera varios papeles y que los hombres representaran a mujeres.
+? ¿Qué es un *deus ex machina*? :: Una solución que llega de fuera, sin preparar. En Grecia era un dios bajado con una grúa.
+guia: «Enumere las partes de la tragedia griega.»
+ver: cadena [door-open] Prólogo > [log-in] Párodo > [messages-square] Episodios > [music] Estásimos > [log-out] Éxodo ^1
+paso: ¿Qué va antes de que entre el coro? | el prólogo => Presenta la situación. | el éxodo => Es el final. | el estásimo => Es un canto del coro ya dentro.
+paso: ¿Con qué se turnan los episodios? | con los estásimos => Acción hablada y canto del coro. | con los entremeses => Son del Siglo de Oro. | con los prólogos => Solo hay uno.
+paso: ¿Cómo se llama la salida final? | éxodo => En griego, «salida». | párodo => Es la entrada del coro. | epílogo => Es un término posterior.
+fin: Prólogo, párodo, episodios, estásimos y éxodo: cinco palabras en orden.
+
+# italia-siglo-oro | Comedia italiana y Siglo de Oro | De Grecia a la escena española
+idea: Un viejo avaro, una tarde entera de teatro y cuatro reglas para gustar.
+## Pantalone, el viejo avaro
+% obra pantalone | P 36 14 ambar nariz de gancho y barbita | P 50 45 rojo traje rojo y ceñido | P 78 60 azul capa negra
+- En la ***commedia dell'arte*** cada personaje es un tipo fijo, con su máscara y su manera de andar. ^0
+- **Pantalone**: comerciante de **Venecia**, rico, viejo y tacaño. ^1
+- Va encorvado, y siempre lo engañan sus criados. ^2
+- No había texto escrito entero: improvisaban sobre un guion. ^3
+## Una tarde en el corral
+% cadena [mic] Loa => saludo al público > [theater] Acto 1 > [laugh] Entremés => broma corta > [theater] Acto 2 > [music] Baile o jácara > [theater] Acto 3 > [party-popper] Mojiganga => fin de fiesta
+- Entre los actos se hacían piezas breves: nadie se aburría. ^2
+- **Entremés**: escena cómica con gente corriente. ^2
+- **Jácara**: romance cantado sobre pícaros y matones. ^4
+- **Mojiganga**: final loco, con música, disfraces y figuras de animales. ^6
+- En el siglo XVIII el entremés deja paso al **sainete**. ^6
+## Lope, en cuatro reglas
+% compara filas: El tono ; Los actos ; El tiempo y el lugar ; El verso | [scroll] La norma clásica: tragedia o comedia ; cinco ; un día y un sitio ; uno elevado | [feather] El *Arte nuevo*, 1609: mezcladas ; tres ; los que hagan falta ; uno para cada situación
+- Mezcla lo trágico y lo cómico, porque la vida también lo hace. ^1
+- Tres actos: planteamiento, nudo y desenlace. ^2
+- Rompe las unidades de **tiempo** y **lugar**; mantiene la de **acción**. ^3
+- El público paga, así que hay que gustarle. ^4
+! Decir que el entremés es un descanso: es una obrita cómica que se hacía en el descanso.
+parejas: Teatro breve del Siglo de Oro | loa = abre la tarde ; entremés = entre actos, cómico ; jácara = romance de rufianes ; mojiganga = cierre con máscaras y música
+* Un viejo rico quiere casarse con la novia de su hijo y su criado le quita la bolsa. ¿Qué personaje es? | Pantalone => Avaro y enamoradizo. | Arlequín => Es el criado. | el Capitán => Es el soldado fanfarrón.
+* ¿Qué pieza cerraba una tarde de teatro en el siglo XVII? | la mojiganga => Música, disfraces y risas. | la loa => Abría la función. | el párodo => Es de la tragedia griega.
+* ¿Qué defecto define a Pantalone? | la avaricia => Y se cree joven. | la cobardía => Es más del Capitán. | la pedantería => Es del Doctor.
+* ¿Cuántos actos propone Lope? | tres => Planteamiento, nudo y desenlace. | cinco => Es el modelo clásico. | uno => Es el del auto sacramental.
+? ¿Cómo es Pantalone en la *commedia dell'arte*? :: Un comerciante veneciano, viejo, rico, avaro y enamoradizo, al que engañan sus criados.
+? ¿Qué es una mojiganga? :: Una pieza breve, cómica y musical, con disfraces grotescos, que cerraba la función en el Siglo de Oro.
+? ¿Qué cuatro géneros de teatro breve había en el Siglo de Oro? :: Loa, entremés, jácara y mojiganga.
+? ¿Qué cuatro ideas defiende Lope en el *Arte nuevo*? :: Mezclar lo trágico y lo cómico, tres actos, libertad de tiempo y lugar, y versos distintos para cada situación.
+
+# espana-directoras | El siglo XX en España y las directoras | De Grecia a la escena española
+idea: Una furgoneta con clásicos, tres sombreros de copa y tres mujeres que cambiaron la manera de dirigir.
+## La Barraca
+% atlas es | p madrid rojo Madrid, 1932 | f madrid > soria azul & f madrid > salamanca azul :: En camión, con decorados plegables | f madrid > santander azul & f madrid > murcia azul :: Lope, Cervantes y Calderón en la plaza
+- **La Barraca** fue un teatro universitario de la Segunda República, fundado en **1932**. ^0
+- La dirigían **Federico García Lorca** y Eduardo Ugarte. ^1
+- Llevaba teatro clásico a pueblos donde nadie lo había visto. ^2
+## Escribir en la España del XX
+% libros [scan-line] Luces de bohemia / Ramón María del Valle-Inclán / 1920 => esperpento ; [wine] Tres sombreros de copa / Miguel Mihura / 1952 => humor del absurdo ; [building] Historia de una escalera / Antonio Buero Vallejo / 1949 => realismo social ; [shield] Escuadra hacia la muerte / Alfonso Sastre / 1953 => teatro de protesta
+- **Valle-Inclán**: deforma para enseñar la verdad. También *Divinas palabras*. ^0
+- **Mihura**: humor que se ríe de lo «normal». La escribió en 1932 y tardó veinte años en estrenarla. También *Maribel y la extraña familia*. ^1
+- **Buero Vallejo**: lo que se puede decir con censura. También *El tragaluz*. ^2
+- **Sastre**: choca de frente con el régimen. También *La mordaza*. ^3
+## Mujeres que dirigen
+% compara col filas: De dónde es ; Qué hace | [users] Ariane Mnouchkine: Francia ; el Théâtre du Soleil, compañía sin estrellas, desde 1964 | [footprints] Pina Bausch: Alemania ; danza-teatro en Wuppertal, desde 1973 | [flame] Angélica Liddell: España ; escribe, dirige y actúa, desde 1993
+- **Mnouchkine**: creación **colectiva**; todo el mundo cobra lo mismo. ^0
+- **Bausch**: preguntaba a sus bailarines y montaba la obra con las respuestas. ^1
+- **Angélica Liddell**: fundó la compañía Atra Bilis. Usa su cuerpo y su dolor para incomodar al público. ^2
+! Decir que La Barraca era una obra: era una compañía universitaria.
+> Contextualizar a un autor o una directora y citar una obra suya.
+parejas: ¿Quién la escribió? | Luces de bohemia = Valle-Inclán ; Tres sombreros de copa = Mihura ; El tragaluz = Buero Vallejo ; La mordaza = Sastre ; Pic-Nic = Arrabal
+* ¿Qué llevaba La Barraca por los pueblos? | teatro clásico español => Con estudiantes y en plena República. | cine mudo => Eso lo hacían otras misiones. | óperas italianas => No era su repertorio.
+* ¿De qué se ríe Mihura en *Tres sombreros de copa*? | de la vida «normal» => De sus normas absurdas. | de los reyes godos => No es teatro histórico. | de los pobres => No es su blanco.
+* ¿Cómo creaba Pina Bausch sus piezas? | con preguntas a sus bailarines => Y montaba la obra con las respuestas. | con una partitura cerrada => Partía de las personas. | con marionetas => Trabajaba con cuerpos.
+* ¿Qué forma de trabajo define al Théâtre du Soleil? | la creación colectiva => Lo dirige Ariane Mnouchkine. | la estrella principal => Nadie está por encima. | el monólogo => Trabaja con grupos grandes.
+? ¿Quién es Angélica Liddell? :: Una autora, directora y actriz española, fundadora de Atra Bilis, con un teatro extremo y muy personal.
+? ¿Quién dirige el Théâtre du Soleil? :: Ariane Mnouchkine, que lo fundó en 1964 como compañía colectiva.
+? ¿Qué fue La Barraca? :: Un teatro universitario fundado en 1932 y dirigido por García Lorca y Eduardo Ugarte, que llevó los clásicos por los pueblos.
+? ¿Quién fue Miguel Mihura? :: Dramaturgo español del humor absurdo: *Tres sombreros de copa* y *Maribel y la extraña familia*.
+? ¿Quién fue Alfonso Sastre? :: Dramaturgo del realismo social, enfrentado a la censura franquista: *Escuadra hacia la muerte* y *La mordaza*.
+
+# corrientes-siglo-xx | Del teatro dramático al épico | Las corrientes del siglo XX
+idea: Una pregunta, para qué sirve el teatro, y una respuesta por cada autor.
+## Una pregunta y muchas respuestas
+% red [users] ¿Qué le pasa al público? | [heart] Stanislavski: que se emocione ; [brain] Brecht: que piense ; [zap] Artaud: que tiemble ; [megaphone] Boal: que actúe ; [help-circle] Beckett: que no entienda para qué
+- Si recuerdas la respuesta de cada uno, puedes contestar casi cualquier pregunta corta. ^0
+- **Stanislavski** quiere que te creas al personaje. ^1
+- **Brecht**, que lo juzgues. ^2
+- **Artaud**, que lo sientas en el cuerpo. ^3
+- **Boal**, que subas y lo cambies. ^4
+- **Beckett** te deja esperando, como a sus personajes. ^5
+## Dramático, épico y posdramático
+% tabla Teatro ; Dramático ; Épico ; Posdramático / Qué hay ; una historia ; una historia contada ; imágenes y cuerpos / El público ; se emociona ; juzga ; une las piezas / Un nombre ; Aristóteles ; Brecht ; Heiner Müller | col 2 | col 3 | col 4
+- **Dramático** o aristotélico: conflicto, causa y efecto, y al final la catarsis. ^1
+- **Épico**: alguien te cuenta la historia y la para cuando quiere. ^2
+- **Posdramático**: el texto deja de mandar. Es una pieza más, como la luz, la música o el movimiento. ^3
+- El nombre lo puso el crítico Hans-Thies Lehmann en 1999. **Heiner Müller** es el ejemplo clásico, con *Máquina Hamlet*. ^3
+## Para qué está el narrador
+% teatro Teatro épico | fondo noche & e Narrador 20 ambar & e Madre 58 rojo & e Hijo 78 azul | d Narrador Hoy perderá a su hijo. | d Madre ¡Vendo correas! | d Narrador ¿Por qué sigue vendiendo?
+- **Adelanta** lo que va a pasar. Ya no hay intriga: te fijas en el porqué. ^1
+- La escena sigue. ^2
+- **Corta** la acción y te **pregunta**. No te deja olvidar que estás en un teatro. ^3
+- Es una de las herramientas del **distanciamiento** o extrañamiento: ver raro lo que parecía normal. ^3
+! Decir que en el teatro épico no hay emoción. La hay, pero se corta para que el público piense.
+> Preguntas cortas: contextualizar a un autor y citar dos obras, o explicar los rasgos de una corriente.
+* Un actor deja de actuar, enciende la luz de sala y explica lo que va a pasar. ¿Qué busca? | distanciar al público => Es un recurso del teatro épico. | emocionar al público => Lo saca de la emoción. | ahorrar decorado => No tiene que ver.
+* ¿Qué pierde el público cuando el narrador adelanta el final? | la intriga => Y gana atención al porqué. | la emoción => Sigue habiéndola. | la historia => Se la están contando.
+* ¿Cómo encadena sus escenas el teatro aristotélico? | por causa y efecto => Hasta la catarsis. | al azar => Eso sería un *happening*. | por números de circo => Son independientes.
+* ¿Qué hace el teatro posdramático con el texto? | deja de ponerlo en el centro => Es un elemento más. | lo respeta palabra por palabra => Es lo contrario. | lo canta siempre => Eso es la ópera.
+? ¿Qué es el teatro posdramático? :: El que ya no gira alrededor de un texto y una historia: palabra, cuerpo, imagen y sonido tienen el mismo peso. Ejemplo: Heiner Müller.
+? ¿Quién formuló la teoría del distanciamiento o extrañamiento? :: Bertolt Brecht. Busca que el público no se deje llevar por la emoción y juzgue lo que ve.
+? ¿Qué funciones tiene el narrador en el teatro épico? :: Adelanta los hechos, une escenas, comenta la acción y recuerda al público que está en un teatro.
+? ¿Qué propone Augusto Boal? :: El teatro del oprimido: el público sube a escena, cambia lo que pasa y ensaya cómo defenderse en la vida.
+guia: «Contextualice a Bertolt Brecht y cite dos de sus obras.»
+ver: hoja {a:Dramaturgo alemán del siglo XX,} {b:creador del teatro épico.} {c:Busca que el público juzgue, no que se emocione.} {d:Madre Coraje y sus hijos y La ópera de los tres centavos.} | m a azul época y lugar | m b ambar corriente | m c verde rasgo | m d rosa dos obras ^1
+paso: ¿Por dónde empiezas? | por la época y el lugar => Contextualizar es situar. | por el argumento de una obra => Se te irá el espacio. | por tu opinión => No la piden.
+paso: ¿Qué corriente le pones? | teatro épico => Lo define él mismo. | teatro del absurdo => Ese es Beckett. | teatro de la crueldad => Ese es Artaud.
+paso: ¿Qué rasgo no puede faltar? | el distanciamiento => Es su idea más conocida. | la memoria emotiva => Es de Stanislavski. | la escritura automática => Es del surrealismo.
+fin: Época, corriente, un rasgo explicado y dos títulos: así se contesta cualquier «contextualice».
+
+# politico-crueldad | Teatro político, existencial y de la crueldad | Las corrientes del siglo XX
+idea: Denunciar, elegir sin instrucciones y que te sacuda.
+## Teatro político y teatro documento
+% cadena [newspaper] Un hecho real => un juicio, una guerra > [file-text] Los papeles => actas, cartas, noticias > [scissors] El montaje => se elige y se ordena > [theater] La escena => sin inventar lo que se dice
+- **Teatro político**: usa el escenario para denunciar y mover a la acción. Lo impulsó **Erwin Piscator** en Alemania, con películas y carteles en escena. ^0
+- **Teatro documento**: además, trabaja solo con materiales reales. ^1
+- *La indagación*, de **Peter Weiss** (1965), usa las actas del juicio a los guardianes de Auschwitz. ^3
+## Una vida sin instrucciones
+% compara col filas: La pregunta ; Cómo se cuenta ; Una obra | [door-closed] Existencialista: ¿qué hago con mi libertad? ; historia ordenada ; *A puerta cerrada*, Sartre | [clock] Absurdo: ¿tiene sentido algo? ; diálogos que no llevan a nada ; *Esperando a Godot*, Beckett
+- El **existencialismo** pone a alguien al límite y lo obliga a elegir. **Sartre** y **Camus** (*Calígula*). ^0
+- El **absurdo** rompe también la forma: ni trama, ni lógica, ni final. **Beckett** e **Ionesco** (*La cantante calva*). ^1
+- **Jean Genet** suele ponerse cerca del absurdo, con un teatro de ceremonias y espejos: *Las criadas* y *El balcón*. ^1
+## Que te sacuda
+% dib 100 56 | caja 50 29 24 18 papel & t 50 29 público | fig 12 25 18 rojo persona & fig 88 25 18 rojo persona & fig 50 8.5 11 rojo persona & fig 50 48.5 11 rojo persona | flecha 18 30 36 30 rojo & flecha 82 30 64 30 rojo :: Luz, gritos y ritmo desde todas partes
+- En el **teatro de la crueldad**, de **Antonin Artaud**, el público está en el centro. ^1
+- «Crueldad» no es sangre: es que nadie salga igual que entró. ^2
+- Menos palabra y más rito: cuerpo, sonido y luz. Lo explicó en *El teatro y su doble* (1938). ^2
+- El **Living Theatre** (Julian Beck y Judith Malina, Nueva York, 1947) recogió la idea: creación colectiva, pacifismo y actores que se meten entre el público. ^2
+! Decir que el teatro político es dar un mitin: usa recursos escénicos para que tomes postura.
+clasifica: ¿De qué corriente es? | Político o documento: Piscator, un juicio palabra por palabra ; Existencialista: Sartre, Camus ; Absurdo: Beckett, Ionesco ; Crueldad: Artaud
+* Una obra se hace solo con frases de un juicio real. ¿Qué es? | teatro documento => Todo sale de materiales reales. | teatro del absurdo => Ahí la lógica se rompe. | teatro gestual => Aquí manda la palabra.
+* Tres personas encerradas descubren que su castigo son las otras dos. ¿De qué corriente es? | existencialista => Es *A puerta cerrada*, de Sartre. | costumbrista => No pinta costumbres. | documental => La situación es inventada.
+* ¿Quién impulsó el teatro político en Alemania? | Erwin Piscator => Metió películas y máquinas en escena. | Antonin Artaud => Es francés, y del teatro de la crueldad. | Samuel Beckett => Es del absurdo.
+* ¿Qué coloca Artaud en el centro? | al público => Quiere sacudirlo. | al texto => Le quita peso. | al decorado pintado => No le interesa.
+? ¿Qué rasgos tiene el teatro documento? :: Usa materiales reales, como actas o testimonios, los monta sin inventar lo que se dice y toma postura crítica. Ejemplo: *La indagación*, de Peter Weiss.
+? ¿Qué es el teatro político? :: El que usa la escena para denunciar y mover a la acción. Lo impulsaron Erwin Piscator y Bertolt Brecht.
+? ¿Qué rasgos tiene el teatro existencialista? :: Personajes en situaciones límite, obligados a elegir, que se preguntan por la libertad y la culpa. Sartre, *A puerta cerrada*; Camus, *Calígula*.
+? ¿Qué dos autores representan el teatro del absurdo? :: Samuel Beckett, con *Esperando a Godot*, y Eugène Ionesco, con *La cantante calva*.
+? ¿Quién fue Jean Genet? :: Dramaturgo francés, cercano al teatro del absurdo, de obras llenas de ceremonia y juegos de identidad: *Las criadas* y *El balcón*.
+? ¿Qué fue el Living Theatre? :: Una compañía fundada en Nueva York en 1947 por Julian Beck y Judith Malina: creación colectiva, protesta pacifista y ruptura de la barrera con el público.
+
+# happening-mimo | Happening, performance y mimo | Las corrientes del siglo XX
+idea: Pasa de verdad, delante de ti, y a veces sin una palabra.
+## Pasa de verdad
+% compara col filas: Qué es ; Quién decide ; Un nombre | [shuffle] *Happening*: algo que pasa ; el público participa y hay azar ; Allan Kaprow, 1959 | [timer] *Performance*: una acción ; la artista y su cuerpo ; Marina Abramović
+- ***Happening***: un suceso preparado a medias, único, en el que el público entra. ^0
+- ***Performance***: la artista hace una acción real con su cuerpo. ^1
+- En *The Artist Is Present* (2010), Abramović se sentaba y miraba a quien se sentara enfrente. ^1
+## Teatro sin apenas palabras
+% dib 100 56 | fig 18 24 24 azul persona & t 18 49 mimo & punt 30 14 30 42 | fig 50 24 24 rosa mujer & fig 60 24 24 lila persona & t 55 49 danza-teatro | fig 84 24 24 naranja persona & flecha 89 24 96 14 naranja & flecha 79 24 72 14 naranja & t 84 49 teatro gestual
+- **Mimo**: el cuerpo inventa lo que no está. Maestros: **Étienne Decroux**, **Marcel Marceau** y su personaje Bip, y **Jacques Lecoq** como pedagogo. ^0
+- **Danza-teatro**: bailarines que caminan, hablan o repiten un gesto de la vida. **Pina Bausch**, *Café Müller* (1978). ^1
+- **Teatro gestual**: toda la obra se cuenta con el cuerpo, con o sin alguna palabra. ^2
+## Representar o hacer
+% compara filas: Quien actúa ; El tiempo ; La sangre | [theater] Teatro: hace de otra persona ; finge una hora ; es pintura | [timer] Performance: es ella misma ; pasa una hora ; sería de verdad
+- En la ***performance*** nadie hace de nadie. ^1
+- Si alguien corre una hora, **corre** una hora. ^2
+- Marina Abramović se sentó en silencio frente al público del MoMA durante casi tres meses, en 2010.
+## Decir es hacer
+% teatro Una boda | fondo salon & e Ana 26 rosa & e Juez 50 tinta & e Eva 74 azul | d Juez Os declaro casadas. | v Ana 38 & v Eva 62 :: Con decirlo, el mundo ha cambiado
+- Hay frases que no describen: **hacen**. «Te lo prometo», «Queda abierta la sesión». ^2
+- A eso se le llama **performatividad**.
+- También nuestra manera de vestir y movernos construye quiénes somos ante los demás.
+! Decir que en una *performance* se actúa: quien camina una hora, camina una hora.
+parejas: ¿De quién es? | teatro del oprimido = Augusto Boal ; teatro de la crueldad = Antonin Artaud ; teatro documento = Peter Weiss ; danza-teatro = Pina Bausch ; teatro épico = Bertolt Brecht
+* Alguien camina descalzo sobre nieve durante una hora ante el público. ¿Qué es? | una performance => El frío es de verdad. | una tragedia => No hay personaje ni historia. | un sainete => Es una pieza cómica con texto.
+* «Queda inaugurado este puente.» ¿Qué hace esa frase? | crea un hecho nuevo => Es performativa. | describe el puente => No dice cómo es. | expresa una duda => Es una declaración.
+* ¿Qué diferencia un *happening* de una función normal? | que es irrepetible => El público forma parte. | que tiene guion cerrado => Se prepara a medias. | que exige un teatro => Puede ser en cualquier sitio.
+* ¿Quién creó el personaje de Bip? | Marcel Marceau => El mimo de la cara blanca. | Pina Bausch => Es danza-teatro. | Jacques Lecoq => Fue un gran maestro del cuerpo.
+? ¿Qué diferencia una *performance* de una obra de teatro? :: En la performance la acción ocurre de verdad y nadie hace de otra persona.
+? ¿Qué es la performatividad? :: La capacidad de crear realidad al hablar o actuar, como decir «os declaro casadas».
+? ¿Qué es un *happening*? :: Un acontecimiento artístico único, abierto al azar y a la participación del público. El nombre es de Allan Kaprow (1959).
+? ¿Quién es Marina Abramović? :: Artista serbia de *performance*, que usa su propio cuerpo y su resistencia. *The Artist Is Present*, 2010.
+? ¿Qué es la danza-teatro? :: Danza que incorpora palabra, gesto cotidiano y situaciones teatrales. Su gran nombre es Pina Bausch.
+? ¿Quiénes son los grandes maestros del mimo del siglo XX? :: Étienne Decroux, Marcel Marceau y Jacques Lecoq.
+
+# performance-critica | Fiestas y cuerpos sin palabra | Escena actual y propuesta propia
+idea: Una torre humana, un ángel que baja del techo y una bailarina descalza.
+## Una torre de personas
+% dib 100 56 | fig 35 44 13 rojo persona & fig 50 44 13 rojo persona & fig 65 44 13 rojo persona & t 50 54 piña: la base | fig 42 33 13 naranja persona & fig 58 33 13 naranja persona | fig 50 22 13 ambar persona | fig 50 12 10 verde nino & t 78 11 enxaneta: arriba
+- Un **castell** no se ensaya para contar una historia: se hace de verdad. ^2
+- Hay reglas, vestuario, música y público. ¿Es teatro? Es **ritual**. ^3
+- Son Patrimonio de la Humanidad desde 2010.
+## Un ángel que baja del techo
+% dib 100 56 | poli cielo 20,4 80,4 80,16 20,16 & poli tierra 4,46 96,46 96,52 4,52 & fig 30 36 18 azul mujer & fig 70 36 18 lila persona< & t 50 10 el cielo de la iglesia | linea 50 16 50 28 & fig 50 32 12 ambar persona & t 68 21 baja cantando
+- El **Misteri d'Elx**: un drama sacro cantado, cada agosto, en la basílica de Elche. ^1
+- Viene de la Edad Media y usa máquinas para volar.
+- Es Patrimonio de la Humanidad.
+## Sin una palabra
+% dib 100 56 | fig 20 32 24 azul persona & punt 32 12 32 46 & t 22 51 mimo & t 22 55 no hay muro | fig 52 34 16 rosa mujer & linea 44 8 60 8 & linea 46 8 47 32 & linea 58 8 57 32 & t 52 51 títere & t 52 55 alguien tira | bola 82 12 4 ambar & bola 76 18 4 rojo & bola 88 18 4 verde & fig 82 36 20 naranja persona & t 82 51 circo & t 82 55 riesgo real
+- **Mimo**, **títeres**, **circo** y **danza** cuentan con el cuerpo. ^2
+## La danza se quita los zapatos
+% obra isadora | m 18 8 60 30 ambar brazos y cuello, libres | m 42 90 18 9 azul descalza
+- **Isadora Duncan** dejó el corsé y las zapatillas de punta. ^1
+- Nace la **danza moderna**: primero la emoción, después el paso.
+! Contar el final en una reseña.
+! Llamar teatro a toda fiesta popular: piensa si hay historia, personajes o solo acción real.
+clasifica: ¿Con texto o sin él? | Con palabra: monólogo, verbatim ; Sin palabra: mimo, danza, circo
+* ¿Dónde se representa el *Misteri d'Elx*? | en una basílica => En Elche, cada agosto. | en un corral => Es un drama sacro. | en la playa => No sale de la iglesia.
+* ¿Qué tiene un *castell* en común con el teatro? | público, música y vestuario => Pero no representa una historia. | un texto que memorizar => No hay palabras. | personajes inventados => Cada cual es quien es.
+* ¿Qué dejó de usar Isadora Duncan? | el corsé y las puntas => Bailaba descalza. | la música => Bailaba con ella. | el escenario => Actuaba en teatros.
+* ¿Con qué cuenta un mimo que hay una pared? | con las manos => Y con todo el cuerpo: la pared no está. | con un decorado => No lo necesita. | con una frase => No habla.
+? ¿Qué es el Misteri d'Elx? :: Un drama sacro cantado que se representa cada agosto en Elche, Patrimonio de la Humanidad.
+? ¿Qué aportó Isadora Duncan a la danza? :: Bailar descalza y con movimientos libres, lejos del ballet clásico: abrió la danza moderna.
+? ¿Qué es un *castell*? :: Una torre humana tradicional de Cataluña, coronada por una niña o un niño.
+
+# inmersivo-critica | Teatro inmersivo y crítica | Escena actual y propuesta propia
+idea: Eliges qué puerta abres. Y después explicas por qué te ha gustado.
+## Meterte dentro
+% dib 100 56 | poli papel 6,6 44,6 44,26 6,26 & poli papel 50,6 94,6 94,26 50,26 & poli papel 6,32 44,32 44,50 6,50 & poli papel 50,32 94,32 94,50 50,50 & t 25 10 cocina & t 72 10 baile & t 25 36 cárcel & t 72 36 jardín & bola a 12 20 2.6 rojo & bola b 18 20 2.6 rojo & bola c 60 20 2.6 rojo | mueve a 66 20 & mueve b 14 44 | mueve a 66 44 & mueve c 24 20
+- En el teatro **inmersivo** no hay butaca: tú eliges qué puerta abres. ^1
+- Dos personas salen del mismo espectáculo habiendo visto cosas distintas. ^2
+## Con sus propias palabras
+% cadena [mic] Entrevista => alguien cuenta algo real > [file-text] Transcripción => con sus dudas y pausas > [scissors] Montaje => se elige y se ordena > [theater] Escena => un actor lo dice igual
+- Es teatro ***verbatim***: palabra por palabra. ^3
+- Hoy también hay vídeo en directo, creación colectiva y repartos diversos.
+## Del gusto a la razón
+% hoja ~ Antes / {a:Me gustó mucho la luz.} / ~ Después / {b:La luz, fría y lateral,} {c:convierte la cocina en un quirófano} {d:y explica por qué esa madre no abraza a nadie.} | m a gris un gusto | m b azul recurso | m c ambar efecto | m d verde sentido
+- «Me gustó» no se puede discutir. Un argumento, sí. ^1
+- **Recurso, efecto, sentido**: vale para cualquier arte. ^4
+## Las partes de una crítica
+% cadena [ticket] Ficha => título, autoría, lugar > [book-open] De qué va => sin destriparlo > [target] Qué propone > [lightbulb] Cómo lo hace => actuación, espacio, luz > [scale] Valoración => con razones
+- Primero informa, después opina. ^4
+! Quedarse en «me gustó»: un argumento dice qué recurso, qué efecto y qué sentido.
+> Análisis de un espectáculo en foto o vídeo, o reseña.
+orden: Una crítica teatral | ficha: título, autoría y lugar > de qué va, sin destriparlo > qué propone > cómo lo hace: interpretación, espacio y luz > valoración con razones
+* En una obra, tú eliges en qué habitación entras. ¿Qué tipo de teatro es? | inmersivo => El público camina por dentro. | a la italiana => Estarías sentado enfrente. | verbatim => Eso habla de las palabras.
+* ¿De dónde sale el texto del teatro *verbatim*? | de entrevistas reales => Palabra por palabra. | de la imaginación => Es lo contrario. | de un poema épico => No es literatura previa.
+* «Me gustó la luz.» ¿Qué le falta a esa crítica? | decir qué efecto tenía => Recurso, efecto y sentido. | poner más adjetivos => No argumentan. | contar el final => Se evita.
+* ¿Qué va primero en una crítica? | la información => Título, autoría y lugar. | la opinión => Viene después. | el final de la obra => No se cuenta.
+? ¿Qué es el teatro *verbatim*? :: El hecho con palabras exactas de personas entrevistadas.
+? ¿Qué es el teatro inmersivo? :: El que el público recorre por dentro, entre los personajes, eligiendo su camino.
+? ¿Qué tres pasos sostienen un argumento en una crítica? :: Recurso, efecto y sentido: qué se usa, qué provoca y qué significa.
+guia: Tu primera frase de la crítica es «Me gustó mucho la luz».
+ver: hoja {a:Me gustó mucho la luz.} / {b:Era fría y lateral.} / {c:La cocina parecía un quirófano.} / {d:En esa casa nadie se abraza.} | m a gris gusto | m b azul recurso | m c ambar efecto | m d verde sentido ^1
+paso: ¿Qué le falta? | un porqué => Una crítica argumenta. | más entusiasmo => No convence a nadie. | el final de la obra => No lo cuentes.
+paso: ¿Qué añades primero? | cómo era esa luz => Nombrar el recurso: fría y lateral. | cuánto costó la entrada => No explica nada. | quién se sentó a tu lado => No es parte de la obra.
+paso: ¿Y qué la remata? | lo que significa en la obra => En esa casa nadie se abraza. | lo larga que fue la función => Es un dato suelto. | lo que cenaste después => Mejor en otro texto.
+fin: Recurso, efecto y sentido: vale para cualquier arte.
+
+# dirigir-escena | Dirigir una escena: la propuesta de cuatro puntos | Escena actual y propuesta propia
+idea: Una idea central y cuatro decisiones que la obedezcan.
+## Lo que pide la pregunta más larga
+% puntos 10 | 4 Propuesta de dirección ; 3 Preguntas de teoría ; 3 Una pregunta larga
+- La **propuesta** vale cuatro puntos. ^0
+- Eliges **cuatro aspectos** entre ocho. ^0
+- Conflicto, espacio, personajes, luz, vestuario, sonido… ^0
+## Primero, una idea que mande
+% cambia a Quiero que / b quede bonito => a Quiero que / b no se pueda salir de ahí
+- «Bonito» no decide **nada**. ^0
+- «No se puede salir» decide luz, puerta, ritmo y distancia. ^1
+## Conflicto y personajes
+% dib 100 56 | fig 22 34 24 azul persona & t 22 50 quiere irse | fig 78 34 24 rojo persona & t 78 50 quiere que se quede | flecha 34 34 46 34 azul & flecha 66 34 54 34 rojo & t 50 22 el choque | t 50 12 ¿quién gana? cambia tres veces
+- **Qué quiere** cada personaje. ^1
+- **Dónde** chocan. ^2
+- Quién tiene el **poder** y cuándo cambia de manos. ^3
+## Espacio y movimiento
+% dib 100 56 | poli papel 14,8 86,8 86,42 14,42 & t 50 49 visto desde arriba | caja 50 16 14 6 tierra mesa & caja 80 24 3 10 naranja & t 80 34 puerta | bola 30 30 2.6 azul & bola 66 18 2.6 rojo | punt 30 30 48 27 & punt 48 27 72 26 & flecha 72 26 76 25 azul
+- Un **plano** sencillo vale más que un párrafo. ^0
+- Coloca lo que **obliga** a moverse: una mesa, una puerta. ^1
+- Y dibuja por dónde **van**. ^2
+## Luz, sonido y vestuario
+% focos cenital Interrogatorio: la mesa es una isla | lateral Media cara oculta: miente | fria Se ha ido: la casa se enfría
+- De dónde viene, qué color tiene y **qué provoca**. ^0
+- Un cambio de luz para el **giro** de la escena. ^1
+- El sonido también puede **callarse**. ^2
+## Escribirlo: recurso, efecto, sentido
+% cadena [lamp] Recurso => una lámpara muy baja > [eye] Efecto => solo se ven las manos > [target] Sentido => nadie enseña la cara: todos ocultan algo
+- **Qué** pones. ^0
+- **Qué** ve o siente el público. ^1
+- **Por qué** en esta escena. ^2
+! Describir un decorado entero sin decir para qué: cada elemento necesita su sentido.
+> En Madrid: dirigir una escena dada, desarrollando cuatro aspectos de ocho.
+orden: Una propuesta de dirección | leer y buscar el conflicto > idea central > elegir cuatro aspectos > recurso, efecto y sentido de cada uno > revisar que encajan
+* ¿Qué indicación puede actuar una actriz? | «Convéncele.» => Es una acción. | «Ponte triste.» => Es un estado. | «Sé más profunda.» => No dice qué hacer.
+* Tu idea es «nadie puede salir». ¿Qué espacio la contradice? | un muro con tres puertas => Ofrece salidas. | un círculo de sillas => Encierra. | un cuarto sin ventanas => También encierra.
+* Escribes: «pongo luz roja». ¿Qué falta? | el efecto y el sentido => Solo está el recurso. | la marca del foco => No importa. | otra luz más => No lo arregla.
+* ¿Qué se decide antes de elegir luz y vestuario? | la idea que manda => De ella salen los demás recursos. | el precio => Es de producción. | el reparto de camerinos => No es una decisión de sentido.
+? En Artes Escénicas, ¿qué es la idea o concepto de dirección? :: Una frase sacada del texto que guía todas las decisiones del montaje.
+? ¿Por qué se usan verbos para dirigir a un personaje? :: Porque una acción se puede actuar y un adjetivo no.
+? ¿Qué tres pasos justifican un recurso escénico? :: Recurso, efecto y sentido.
+? ¿Qué es una unidad dentro de una escena? :: Un tramo con una misma situación, que acaba cuando algo cambia.
+? ¿Qué diferencia hay entre un sonido que oyen los personajes y otro que solo oye el público? :: El primero es parte de la ficción, como una radio; el segundo comenta la escena, como una música de fondo.
+guia: Escena: una hija vuelve a casa y la madre sigue pelando patatas sin mirarla. Propón la dirección.
+ver: dib 100 56 | caja 30 36 24 5 tierra & fig 30 23 20 gris mujer & t 30 46 la madre & caja 86 26 4 24 naranja & fig 74 26 22 azul mujer & t 74 46 la hija ^0
+paso: ¿Qué idea central elegirías? | el silencio como muro => Está en el texto: no la mira. | una casa bonita => No decide nada. | un barrio antiguo => Es un lugar, no una idea.
+paso: ¿Qué sonido la refuerza? | solo el cuchillo sobre la tabla => Marca el tiempo y el enfado. | una canción alegre => Contradice sin motivo. | una explicación grabada => Rompería el silencio.
+paso: ¿Cómo muestras el giro? | el cuchillo se detiene => Algo cambia, sin palabras. | se apaga todo => Cierra en lugar de girar. | la madre explica lo que siente => Rompe la idea.
+fin: Silencio como muro, mesa entre las dos, cuchillo que marca el ritmo y que se para cuando la hija dice su primera palabra.
+`);

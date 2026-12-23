@@ -1,0 +1,451 @@
+TEMARIO_DE('coro', String.raw`
+# voz | De dónde sale la voz | La voz
+idea: El aire sube, dos pliegues vibran y tu cabeza hace de altavoz.
+## El recorrido del aire
+% fonador aire | sube | cuerdas | resuena | articula
+- El **diafragma** baja y el aire entra. ^0
+- Al soltarlo, sube por la tráquea. ^1
+- Las **cuerdas vocales** se juntan y vibran: ahí nace el sonido. ^2
+- Garganta, boca y nariz lo **amplifican**, como la caja de una guitarra. ^3
+- Lengua y labios le dan forma: palabras. ^4
+## Respirar abajo, no arriba
+% fonador aire | hombros
+- Bien: se ensancha el **abdomen** y las costillas. Es la respiración **costodiafragmática**. ^0
+- Mal: suben los **hombros**. Entra poco aire y se tensa el cuello. ^1
+- Pruébalo: una mano en el pecho y otra en la tripa. Debe moverse la de abajo.
+## Apoyo e impostación
+% compara filas: Qué es ; Para qué | [wind] Apoyo: soltar el aire poco a poco ; que la frase no se caiga | [volume-2] Impostación: colocar la voz en los resonadores ; que suene con cuerpo y sin esfuerzo
+- **Apoyo**: el aire sale controlado, no de golpe. ^2
+- **Impostación**: no es fingir otra voz, es aprovechar tus cavidades. ^2
+## Las seis voces
+% teclado r do4 do6 rosa Soprano | r la3 la5 naranja Mezzosoprano | r fa3 fa5 rojo Contralto | r do3 do5 azul Tenor | r sol2 sol4 verde Barítono | r mi2 mi4 lila Bajo
+- De agudo a grave: **soprano**, **mezzosoprano**, **contralto**. ^2
+- **Tenor**, **barítono**, **bajo**. ^5
+- Los límites son aproximados: cada garganta es distinta. ^5
+- La **tesitura** es la zona donde cantas cómodo. La **extensión**, todo lo que alcanzas.
+! Respirar subiendo los hombros.
+> Análisis de una partitura coral y criterios de interpretación.
+orden: Del aire a la palabra | El diafragma baja y entra aire > El aire sube por la tráquea > Las cuerdas vocales vibran > El sonido resuena > Lengua y labios articulan
+* ¿Qué parte del cuerpo produce el sonido de la voz? | las cuerdas vocales => Vibran al pasar el aire. | el diafragma => Mueve el aire. | la lengua => Da forma a las palabras.
+ver: fonador aire | sube | cuerdas ^1
+* ¿Qué voz canta la parte más grave de un coro mixto? | el bajo => Está por debajo del barítono. | el tenor => Es la masculina aguda. | la contralto => Es la femenina grave.
+* Al respirar para cantar, ¿qué se ensancha? | el abdomen => Y las costillas: el diafragma ha bajado. | los hombros => Si suben, entra poco aire. | el cuello => Se tensa y molesta.
+* Un cantante tiene una voz masculina ni muy aguda ni muy grave. ¿Qué es? | barítono => Está entre tenor y bajo. | tenor => Es la aguda. | contralto => Es femenina.
+? ¿Qué es el empaste de un coro? :: Que las voces suenen como una sola, sin que destaque ninguna.
+? ¿Dónde nace el sonido de la voz? :: En las cuerdas vocales, dentro de la laringe, al vibrar con el aire.
+? ¿Qué es la respiración costodiafragmática? :: La que baja el diafragma y ensancha costillas y abdomen, sin subir los hombros.
+? ¿Cuáles son las tres voces femeninas, de aguda a grave? :: Soprano, mezzosoprano y contralto.
+? ¿Cuáles son las tres voces masculinas, de aguda a grave? :: Tenor, barítono y bajo.
+? ¿Qué es la impostación de la voz? :: Colocarla para que use los resonadores y suene con cuerpo y sin esfuerzo.
+guia: En el ensayo, una compañera se queda sin aire a mitad de frase. Mira cómo respira.
+ver: fonador hombros | aire | sube | cuerdas ^0
+paso: ¿Qué está pasando? | sube los hombros => Entra poco aire y se tensa el cuello. | baja el diafragma => Eso es lo correcto. | articula demasiado => No gasta tanto aire.
+paso: ¿Qué ejercicio le propones? | respirar tumbada, con una mano en la tripa => Así nota cómo se mueve el abdomen. | coger todo el aire posible de golpe => Aumenta la tensión. | cantar la frase más fuerte => Gasta antes el aire.
+paso: Y una vez dentro, ¿cómo sale el aire? | poco a poco => Eso es el apoyo. | todo de golpe => La frase se cae al final. | a trompicones => La línea se rompe.
+fin: Aire abajo, hombros quietos y salida lenta.
+
+# cuidar-la-voz | Calentar y cuidar la voz | La voz
+idea: Seis minutos de lo suave a lo exigente, agua y nada de gritar.
+## Calentar en seis minutos
+% cadena [person-standing] Cuello y hombros => soltar > [wind] Respirar => abajo y lento > [audio-lines] Labios que vibran => brrr > [music] Notas cómodas => vocales > [trending-up] Subir y bajar => medio tono cada vez > [users] Un canon sencillo
+- De lo suave a lo exigente, como en el gimnasio. ^3
+- Nunca se empieza por los agudos. ^4
+## Vocalizar: cinco notas
+% pauta 120 voz sol 4/4 do4:.5 re4:.5 mi4:.5 fa4:.5 sol4 _ / fa4:.5 mi4:.5 re4:.5 do4:.5 do4 _ / do#4:.5 re#4:.5 fa4:.5 fa#4:.5 sol#4 _ | m 1-5 azul sube cinco notas | m 7-11 verde y baja | m 13-17 ambar igual, medio tono más arriba
+- Cinco notas arriba. ^1
+- Cinco abajo. ^2
+- Y se repite un poco más agudo, sin forzar. ^3
+## Lo que la cuida y lo que la rompe
+% balanza [heart] Cuida: agua ; dormir ; calentar | [x] Daña: gritar ; tabaco ; carraspear
+- Las cuerdas son dos pliegues que chocan cientos de veces por segundo. Necesitan estar húmedas. ^3
+- Si hay ronquera más de dos semanas, consulta médica. ^6
+## Cuando algo va mal
+% cadena [volume-2] Gritar o forzar > [flame] Las cuerdas se inflaman > [volume-x] Disfonía => voz ronca o que se corta > [glass-water] Reposo y agua => y médico si dura más de dos semanas
+- **Disfonía**: alteración de la voz. **Afonía**: perderla del todo. ^2
+- Evítala calentando, bebiendo agua y no gritando. ^3
+! Empezar a calentar por las notas agudas: se empieza por las cómodas.
+orden: Un calentamiento | Estirar cuello y hombros > Respirar con la espalda baja > Labios que vibran > Vocalizar en notas cómodas > Subir y bajar poco a poco > Un canon sencillo
+clasifica: ¿Le va bien a la voz? | La cuida: agua, dormir, calentar ; La daña: gritar, tabaco, carraspear
+* ¿Por qué se empieza a calentar en notas cómodas? | para no forzar en frío => Igual que un músculo. | para cantar más fuerte => El volumen llega después. | para gastar el aire => No se trata de vaciarse.
+* ¿Qué le va peor a unas cuerdas vocales cansadas? | gritar => Las hace chocar con fuerza. | beber agua => Las mantiene húmedas. | dormir bien => Las recupera.
+* Alguien ha perdido la voz del todo. ¿Cómo se llama eso? | afonía => No sale sonido. | disfonía => Es una voz alterada, pero suena. | melisma => Son muchas notas en una sílaba.
+* En una vocalización de cinco notas, ¿qué cambia en cada repetición? | la altura => Un poco más agudo cada vez. | el idioma => Se usa la misma vocal. | el volumen, hasta gritar => Nunca se fuerza.
+? ¿Qué es la tesitura de una voz? :: La zona de notas en la que canta cómoda.
+? ¿Qué es una disfonía? :: Una alteración de la voz, como la ronquera, por esfuerzo, infección o mal uso.
+? ¿Por qué hay que beber agua para cantar? :: Porque las cuerdas vocales necesitan estar húmedas para vibrar sin rozarse.
+
+# registros | Tesitura, registros y recursos | La voz
+idea: Tu sitio en el teclado, dónde notas que vibra y tres cosas que hacer con una nota larga.
+## Tu sitio en el teclado
+% teclado r do4 do6 rosa Soprano | r fa3 fa5 rojo Contralto | r do3 do5 azul Tenor | r sol2 sol4 verde Barítono | r mi2 mi4 lila Bajo
+- La **tesitura** es la zona donde cantas a gusto. De ella sale el nombre de tu voz. ^0
+- **Barítono**: la voz masculina de en medio, entre tenor y bajo. ^3
+- **Bajo**: la más grave de todas. ^4
+- **Contratenor**: un hombre que canta en la zona de la contralto, usando la voz de cabeza. Muy apreciado en el Barroco. ^4
+## De una nota a otra
+% dib 100 56 | bola 16 42 4 azul & bola 40 14 4 azul & flecha 20 42 36 14 gris & t 28 53 salto limpio | bola 60 42 4 rojo & bola 90 14 4 rojo & curva rojo 60,42 68,36 74,28 82,20 90,14 & t 76 53 deslizando
+- ***Glissando***: pasar de una nota a otra **deslizando**, por todos los sonidos de en medio. ^1
+- **Portamento**: lo mismo, pero breve y suave, como adorno al unir dos notas. ^1
+## Dónde vibra
+% fonador aire | cuerdas | resuena
+- **Diafragma**: músculo bajo los pulmones. Al bajar, entra aire; al controlarlo, el canto se sostiene. ^0
+- **Voz de pecho**: grave; notas que vibra el pecho. ^1
+- ***Vocal fry***: el registro más grave, como un crujido. ^1
+- **Voz de cabeza**: aguda y ligera. ^2
+- **Impostar**: colocar la voz en los resonadores para que suene llena sin forzar. ^2
+## Tres cosas que hace una nota larga
+% dib 100 56 | curva azul 6,16 10,12 14,20 18,12 22,20 26,12 30,16 & t 18 30 vibrato | poli ambar 38,16 50,8 62,16 50,24 & t 50 30 messa di voce | linea 72 24 82 24 rojo & linea 82 8 94 8 rojo & punt 82 24 82 8 & t 83 30 falsete
+- **Vibrato**: la altura sube y baja un poco, muy deprisa. En un coro se usa poco, para que las voces se fundan. ^0
+- ***Messa di voce***: la misma nota empieza suave, crece y vuelve a apagarse. ^1
+- **Falsete**: registro muy agudo y ligero, en el que solo vibra el borde de las cuerdas. ^2
+! Decir que el diafragma «empuja el aire». Al inspirar baja; al cantar sube despacio, y los músculos del abdomen lo controlan.
+clasifica: ¿Altura o intensidad? | Cambia la altura: vibrato, *glissando*, portamento ; Cambia la intensidad: *messa di voce*, *crescendo*
+* La voz sube de una nota a otra como una sirena. ¿Qué recurso es? | *glissando* => Pasa por todos los sonidos. | *staccato* => Son notas cortas y separadas. | melisma => Son notas distintas en una sílaba.
+* ¿Dónde notas la vibración en los graves? | en el pecho => De ahí, voz de pecho. | en la frente => Eso ocurre más en los agudos. | en los pies => No vibran.
+* Una nota empieza suave, crece y vuelve a apagarse. ¿Qué es? | *messa di voce* => Exige mucho control del aire. | vibrato => Es una oscilación de la altura. | *glissando* => Es deslizarse a otra nota.
+* ¿Qué es un contratenor? | un hombre que canta en agudo => En la zona de contralto o mezzo. | el segundo tenor de un coro => Es otra cosa. | un bajo muy grave => Es el extremo contrario.
+? ¿Qué es un *glissando* en el canto? :: Pasar de una nota a otra deslizando la voz por todos los sonidos intermedios.
+? ¿Qué es un portamento en el canto? :: Un deslizamiento breve y suave que une dos notas.
+? ¿Qué tesitura tiene un barítono? :: La masculina intermedia, entre el tenor y el bajo.
+? ¿Qué es un contratenor? :: Un cantante masculino que canta en registro de contralto o soprano con la voz de cabeza.
+? ¿Qué papel tiene el diafragma al cantar? :: Baja al tomar aire y sube despacio al cantar, lo que permite controlar la salida del aire.
+? ¿Qué es impostar la voz? :: Colocarla en los resonadores para que suene plena, clara y sin esfuerzo.
+? ¿Qué es el *vocal fry*? :: El registro más grave de la voz, con un sonido de crujido porque las cuerdas vibran muy despacio.
+? ¿Qué es el vibrato? :: Una oscilación rápida y pequeña de la altura de una nota.
+? ¿Qué es la *messa di voce*? :: Cantar una nota que empieza suave, crece y vuelve a apagarse sin cambiar de altura.
+? ¿Qué es el falsete? :: Un registro muy agudo y ligero en el que solo vibra el borde de las cuerdas vocales.
+
+# cantar-juntos | Entrar a la vez y mirar a quien dirige | Cantar juntos
+idea: La misma vocal, el mismo ataque y una mano que avisa antes de que suene nada.
+## Empezar y acabar a la vez
+% voces 72 4 | voz azul Voz 1: do5:2.5 _:1.5 do5:4 | voz ambar Voz 2: _:.5 sol4:2.75 _:.75 sol4:4 | voz verde Voz 3: _:.25 mi4:1.5 _:2.25 mi4:4 | = m 0-4 rojo cada cual a su aire & m 4-8 verde ataque y corte juntos
+- Tres personas cantan el mismo acorde. ^2
+- Primero cada una entra y corta cuando quiere: suena sucio. ^3
+- Después, **ataque** y **corte** a la vez. Pulsa y compara. ^3
+## La misma vocal
+% compara filas: Boca ; Resultado | [frown] Cada cual su «a»: unas abiertas, otras cerradas ; suena desafinado | [smile] La misma «a»: todas con la misma forma ; suena una sola voz
+- El sonido dura en la **vocal**. La consonante es un instante.
+- Si cada boca hace una forma distinta, el acorde no encaja, aunque las notas estén bien. ^2
+- Eso es el **empaste**.
+## Las manos de quien dirige
+% cadena [hand] Mano arriba y respira => preparar la entrada > [circle] Cerrar el círculo => cortar > [arrow-down] Palma hacia abajo => más suave > [arrow-up] Palma que sube => crecer
+- El gesto va **antes** que el sonido: avisa. ^0
+- Quien dirige respira con el coro. Si respiras a la vez, entras a la vez.
+## Dibujar el compás
+% dib 100 56 | T 12 7 a dos & T 42 7 a tres & T 80 7 a cuatro | flecha 9 15 9 44 rojo 1 & flecha 15 44 15 15 azul 2 | flecha 38 15 38 44 rojo 1 & flecha 40 44 52 35 ambar 2 & flecha 51 31 41 15 azul 3 | flecha 82 15 82 44 rojo 1 & flecha 80 44 68 37 ambar 2 & flecha 69 32 96 32 verde 3 & flecha 95 28 85 15 azul 4
+- El **uno** siempre cae: hacia abajo. ^1
+- A tres: abajo, fuera, arriba. ^2
+- A cuatro: abajo, dentro, fuera, arriba. ^3
+- El último siempre sube, para poder volver a caer.
+! Mirar solo la partitura: la entrada y el corte los da quien dirige.
+parejas: Gestos de quien dirige | Levantar la mano y respirar = preparar la entrada ; Cerrar el círculo con los dedos = cortar ; Palma hacia abajo = más suave ; Palma que sube = crecer
+* La mano de quien dirige baja con la palma hacia el suelo. ¿Qué pide? | cantar más suave => Es un gesto de dinámica. | cantar más rápido => Lo marcaría el pulso. | empezar la pieza => Subiría la mano y respiraría.
+* Suena mal, pero todas las notas son correctas. ¿Qué revisas primero? | las vocales => Si cada boca abre distinto, no empasta. | la letra => Las palabras no desafinan. | el título => No cambia el sonido.
+* ¿Qué parte de una sílaba dura al cantar? | la vocal => La consonante es un instante. | la consonante => Casi no tiene duración. | el silencio => No suena.
+* En un compás de tres, ¿cuál es el gesto? | abajo, fuera, arriba => El uno siempre cae. | arriba, abajo, arriba => El uno no puede subir. | dentro, dentro, fuera => Falta el golpe hacia abajo.
+? ¿Qué es la percusión corporal? :: Usar palmas, pecho, muslos y pies como instrumentos.
+? ¿Por qué se unifican las vocales en un coro? :: El sonido dura en la vocal: si cada persona la abre distinto, no empasta.
+? ¿En qué dirección se marca siempre el primer tiempo del compás? :: Hacia abajo.
+
+# montar-una-pieza | Afinar, respirar y montar una pieza | Cantar juntos
+idea: Oír la distancia antes de cantarla y respirar sin que nadie lo note.
+## Oír la distancia antes de cantarla
+% teclado n do4 mi4 verde Tercera mayor | ! n do4 fa4 ambar Cuarta justa | ! n do4 sol4 azul Quinta justa | ! n do4 do5 rojo Octava
+- Un **intervalo** es la distancia entre dos notas. ^0
+- Tercera mayor: cuatro teclas más allá, contando las negras. ^0
+- Cuarta, quinta, octava: cada una tiene su color. ^3
+- Escúchala por dentro **antes** de abrir la boca.
+## Por qué el coro se cae
+% cadena [wind] Falta aire > [trending-down] La vocal pierde energía > [arrow-down] La nota baja un poco > [users] Todo el coro la sigue
+- Nadie desafina de golpe: se baja **un poquito cada frase**. ^2
+- Peligro especial en las notas repetidas.
+- Remedio: aire abajo y vocales vivas.
+## Un canon para afinar el oído
+% voces 120 4 | voz azul Grupo 1: do4 re4 mi4 do4 do4 re4 mi4 do4 mi4 fa4 sol4:2 mi4 fa4 sol4:2 | voz rojo Grupo 2: _:4 do4 re4 mi4 do4 do4 re4 mi4 do4 mi4 fa4 sol4:2 | voz verde Grupo 3: _:8 do4 re4 mi4 do4 do4 re4 mi4 do4 :: Frère Jacques
+- Un grupo empieza. ^0
+- Otro entra dos compases después, o uno, con **lo mismo**. ^1
+- Y otro. Cantas tu parte mientras oyes las demás. ^2
+- Es el mejor ejercicio para aprender a escuchar.
+## Respirar sin que se note
+% voces 72 4 | voz azul Voz 1: sol4:3 _:.5 sol4:8.5 | voz ambar Voz 2: mi4:6 _:.5 mi4:5.5 | voz verde Voz 3: do4:9 _:.5 do4:2.5 | = m 0-12 lila el acorde nunca se corta
+- Cada persona respira en un momento **distinto**. ^2
+- El público oye un acorde que no acaba nunca. ^3
+- Es la **respiración escalonada**.
+## Montar una pieza
+% cadena [flame] Calentar > [user] Por voces => cada cuerda, su línea > [users] De dos en dos > [message-circle] Texto => pronunciación > [volume-2] Fraseo y dinámica > [star] De memoria => al concierto
+- No se empieza todos juntos: se **suman** líneas. ^2
+- El matiz llega cuando las notas ya están. ^4
+! Cantar siempre fuerte para «ayudar».
+> Preparar una pieza y explicar qué decisiones interpretativas se toman.
+clasifica: ¿Dinámica o articulación? | Dinámica: piano, forte, crescendo ; Articulación: ligado, picado
+* Un acorde larguísimo no puede cortarse. ¿Qué hace el coro? | respira por turnos => Respiración escalonada. | respira a la vez => Se oiría un hueco. | aguanta sin respirar => Acabaría sin aire.
+ver: voces 72 4 | voz azul Voz 1: sol4:3 _:.5 sol4:8.5 | voz ambar Voz 2: mi4:6 _:.5 mi4:5.5 | voz verde Voz 3: do4:9 _:.5 do4:2.5 ^0
+* ¿Por qué un coro sin instrumentos va bajando de tono? | se cae un poco en cada frase => Sobre todo en notas repetidas. | alguien canta mal aposta => No hace falta. | la sala está fría => No es la causa principal.
+* ¿En qué orden se monta una pieza? | voz por voz, y después juntas => El matiz llega al final. | todas juntas desde el principio => Nadie se oiría. | primero los matices => Faltan las notas.
+* En un canon, ¿qué canta el segundo grupo? | la misma melodía => Más tarde, y encaja con la primera. | una melodía nueva => Eso es otro contrapunto. | solo los acordes => Canta el tema entero.
+? ¿Qué hace un pianista repertorista? :: Acompaña los ensayos y enseña las notas.
+? ¿Qué es la respiración escalonada de un coro? :: Cada voz respira en un momento distinto para que el sonido no se corte.
+? ¿Qué es un intervalo en música? :: La distancia entre dos notas.
+? ¿Qué es un canon musical? :: Una melodía que varios grupos cantan igual, entrando por turnos.
+guia: Contraltos y tenores se pierden en cuanto entran las sopranos.
+ver: cadena [user] Contraltos solas > [users] Con los tenores > [star] Con las sopranos ^0
+paso: ¿Qué juntas primero? | contraltos y tenores => Se apoyan en la voz vecina. | todo el coro => Es justo donde se pierden. | solo las sopranos => Ellas no tienen el problema.
+paso: ¿Qué nota buscan para entrar? | una que ya suene en otra voz => Afinar es relacionar. | la más aguda que alcancen => No les orienta. | la que dé el móvil => En el concierto no estará.
+paso: ¿Cuándo añades las sopranos? | cuando las dos líneas aguanten solas => Se suma, no se amontona. | desde el primer minuto del ensayo => Vuelven a perderse. | el mismo día del concierto => Llega tarde.
+fin: Aprender a oír al otro es la mitad del trabajo.
+
+# agrupaciones | Empaste, texturas y agrupaciones | Cantar juntos
+idea: Sonar como uno, moverse juntos o cruzarse, y con qué nombre se llama a cada grupo.
+## Sonar como uno
+% compara col filas: Qué es ; Cómo se consigue | [blend] Empaste: que no destaque nadie ; escuchar y copiar la vocal | [music] Afinación: la misma altura ; oír el diapasón y a los demás | [volume-1] Matices: suave o fuerte ; seguir la mano de quien dirige
+- **Empaste**: las voces se funden y parecen una. ^0
+- **Diapasón**: horquilla de metal que da el **la** (440 vibraciones por segundo) para afinar. ^1
+- **Matices**: cambios de intensidad, de *pianissimo* a *fortissimo*. ^2
+## Juntos, de dos maneras
+% voces 92 4 | voz azul Voz 1: do5 re5 mi5:2 _:2 & voz rojo Voz 2: _:2 do4 re4 mi4:2 | = m 0-6 ambar cada voz va a lo suyo
+- **Contrapunto**: varias melodías distintas a la vez, todas importantes. ^1
+- **Homofonía**: todas las voces se mueven juntas, con el mismo ritmo. ^1
+- **A capela**: sin instrumentos. ^1
+## Agrupaciones y estilos
+% compara col filas: Qué es ; Dónde | [church] Capilla musical: cantores de una catedral o corte ; Renacimiento | [users] Orfeón: gran coro de aficionados ; siglo XIX | [scissors] *Barbershop*: cuatro voces sin instrumentos ; Estados Unidos
+- **Capilla musical**: músicos y cantores al servicio de una iglesia o un rey. La dirige el **maestro de capilla**. ^0
+- **Orfeón**: sociedad coral, a menudo obrera. En España, desde mediados del XIX. ^1
+- ***Barbershop***: cuarteto a capela, con acordes muy apretados. ^2
+! Decir que un orfeón es un instrumento: es una gran agrupación coral de aficionados.
+> Definir en una o dos líneas términos de técnica vocal y práctica coral, y un test corto (Madrid).
+parejas: ¿Qué grupo es? | capilla musical = cantores de una iglesia o un rey ; orfeón = gran coro de aficionados ; *barbershop* = cuatro voces a capela ; coro mixto = voces de hombre y mujer
+* Un coro canta y siempre distingues a una soprano por encima. ¿Qué falla? | el empaste => Una voz no se funde. | la letra => No depende del texto. | el compás => Van a la vez.
+* Cuatro personas cantan sin instrumentos, con acordes muy juntos y chaleco a rayas. ¿Qué estilo es? | *barbershop* => Cuarteto a capela de Estados Unidos. | *bel canto* => Es de ópera. | *scat* => Es improvisar con sílabas.
+* ¿Qué nota da un diapasón? | un la => 440 vibraciones por segundo. | un do => No es la de referencia. | un sol => No es la de referencia.
+* ¿Quién dirigía la música en una catedral? | el maestro de capilla => Al frente de cantores y músicos. | el repertorista => Acompaña ensayos al piano. | el regidor => Es del teatro.
+? ¿Para qué sirve un diapasón? :: Para dar una nota de referencia, el la, y afinar con ella.
+? ¿Qué es el contrapunto? :: La combinación de varias melodías independientes que suenan a la vez.
+? ¿Qué era una capilla musical? :: El conjunto de cantores y músicos al servicio de una catedral o una corte.
+? ¿Qué es un orfeón? :: Una gran agrupación coral de aficionados, nacida en el siglo XIX.
+
+# repertorio | Cantar cada época a su manera | Texto y estilo
+idea: Cuatro voces, una frase que va hacia su palabra importante y un idioma que hay que entender.
+## Mil años de coros
+% cadena [church] Edad Media => gregoriano, Llibre Vermell > [users] Renacimiento => motete, madrigal > [layers] Barroco => coral de Bach > [flame] Romanticismo => Mendelssohn, Brahms > [globe] Hoy => espiritual, folclore, pop
+- Cada época pide cantar de una manera.
+- Gregoriano: una voz, fluida. ^0
+- Renacimiento: voces iguales y ligeras. ^1
+- Coral: texto claro y armonía firme. ^2
+- Romanticismo: grandes arcos de volumen. ^3
+## Cuatro voces: SATB
+% voces 100 4 | voz azul Soprano: si4 si4 do5 re5 re5 do5 si4 la4 sol4 sol4 la4 si4 si4:1.5 la4:.5 la4:2 | voz ambar Alto: re4 re4 fa#4 sol4 sol4 fa#4 re4 re4 re4 re4 fa#4 sol4 sol4:1.5 fa#4:.5 fa#4:2 | voz verde Tenor: si3 si3 la3 si3 si3 la3 si3 la3 si3 si3 la3 re4 re4:1.5 re4:.5 re4:2 | voz rojo Bajo: sol3 sol3 re3 sol3 sol3 re3 sol3 fa#3 sol3 sol2 re3 sol3 sol3:1.5 re3:.5 re3:2 :: Himno a la alegría
+- **S**oprano: suele llevar la melodía. ^0
+- **A**lto o contralto. ^1
+- **T**enor. ^2
+- **B**ajo: el suelo de la armonía. ^3
+- Si no hay instrumentos, es ***a cappella***.
+## La curva de tensión
+% dib 100 56 | linea 8 46 92 46 gris & t 14 51 empieza & t 88 51 acaba | curva naranja 8,44 25,38 45,26 60,11 75,27 92,43 | bola 60 11 2.4 rojo | t 60 5 la palabra importante | flecha 24 30 40 20 verde crecer & flecha 72 17 86 30 azul soltar
+- Una frase no es plana: **va hacia un punto**. ^1
+- Ese punto casi siempre es la palabra que más importa. ^3
+- Creces hasta ahí y luego sueltas. ^4
+## El latín de los coros
+% tabla Se escribe ; Se canta / caelum ; chélum / agnus ; áñus / gratia ; grátsia / excelsis ; ekshélsis | fila 1 | fila 2 | fila 3 | fila 4
+- Se canta con pronunciación **italiana**, no con la de clase de latín. ^4
+- Antes de cantar en un idioma, entérate de qué dice.
+## Uno pregunta, todos responden
+% voces 84 4 | voz ambar Solista: mi4:.5 do5 do5:.5 si4:.5 si4:.5 do5 do5:.5 la4:1.5 _:4.5 | voz azul Coro: _:6 mi4:.5 mi4:.5 mi4+sol#4+si4 mi4+sol#4+si4:.5 do4+mi4+la4:2 :: Go Down, Moses
+- El **espiritual** nace entre la población negra esclavizada de Estados Unidos. ^0
+- Alguien canta un verso y el grupo contesta: **llamada y respuesta**. ^1
+- De ahí salen el góspel y el blues.
+! Cantar en un idioma sin saber qué dice.
+> Comentario de una pieza coral y propuesta de interpretación.
+parejas: Latín de coro (pronunciación italiana) | caelum = chélum ; agnus = áñus ; gratia = grátsia ; excelsis = ekshélsis
+* En un coro mixto, ¿qué voz suele llevar la melodía? | la soprano => Al ser la más aguda, se oye mejor. | el bajo => Sostiene la armonía. | el tenor => Suele ir por dentro.
+* Una persona canta un verso y el grupo contesta siempre igual. ¿Qué es? | llamada y respuesta => Propio del espiritual. | un canon => Repetirían la misma melodía por turnos. | un unísono => Cantarían todos a la vez.
+ver: voces 84 4 | voz ambar Solista: mi4:.5 do5 do5:.5 si4:.5 si4:.5 do5 do5:.5 la4:1.5 _:4.5 | voz azul Coro: _:6 mi4:.5 mi4:.5 mi4+sol#4+si4 mi4+sol#4+si4:.5 do4+mi4+la4:2 ^1
+* ¿Hacia dónde crece una frase cantada? | hacia su palabra importante => Después descansa. | hacia la primera sílaba => Empezaría en lo más alto. | hacia el silencio => Se apaga al final.
+* ¿Cómo se pronuncia el latín en casi todos los coros? | a la italiana => Es la costumbre. | como en clase de latín => Es la clásica. | como en inglés => No se hace.
+? ¿Qué es un espiritual? :: Canto religioso de la población negra esclavizada en Estados Unidos, con llamada y respuesta.
+? ¿Qué se necesita para cantar en público una obra con derechos? :: Autorización, que normalmente se paga a la SGAE u otra entidad.
+? ¿Qué significa cantar *a cappella*? :: Cantar sin instrumentos.
+? ¿Qué significan las siglas SATB? :: Soprano, contralto (alto), tenor y bajo: un coro mixto a cuatro voces.
+
+# silabico-melismatico | Silábico, melismático y otras maneras de cantar | Texto y estilo
+idea: Una nota por sílaba o doce en la misma. Y cantar hacia abajo cuando el texto cae.
+## Una nota por sílaba
+% pauta 112 voz sol 4/4 do4 re4 mi4 do4 / do4 re4 mi4 do4 | t 1 Frè- & t 2 re & t 3 Jac- & t 4 ques, & t 5 Frè- & t 6 re & t 7 Jac- & t 8 ques
+- Cada sílaba, una nota: canto **silábico**. ^1
+- El texto se entiende a la primera. Por eso lo usan himnos y corales.
+## Muchas notas en una sílaba
+% pauta 132 voz sol 4/4 re4 fa4 sol4 la4:.5 sol4:.5 / la4:.5 sib4:.5 la4:.5 sol4:.5 fa4 re4 | t 1 A- & t 2 le- & t 3-9 lu- & t 10 ya | m 3-9 lila todo esto es «lu»
+- La voz se queda en una sola sílaba y la adorna. ^1
+- Es el canto **melismático**: un aleluya gregoriano o un quejío flamenco. ^2
+- El texto se entiende menos; la emoción, más.
+## Pintar la palabra
+% pauta 96 voz sol 4/4 do4 mi4 sol4 do5 / do5:2 si4 sol4 / mi4 re4 do4:2 | t 1 su- & t 2 be & t 3 al & t 4-5 cie- & t 6 lo & t 7 y & t 8 ca- & t 9-10 e | m 1-5 azul «cielo»: la nota más alta | m 8-10 rojo «cae»: baja
+- El texto dice *cielo*… y la melodía sube. ^2
+- Dice *cae*… y baja. ^3
+- Es **pintar la palabra**. Los madrigales están llenos.
+## Una sílaba, muchas notas
+% pauta 96 voz sol 4/4 sol4 la4 si4:2 / sol4:.5 la4:.5 si4:.5 do5:.5 si4:.5 la4:.5 sol4 | m 1-3 azul una nota por sílaba & t 1 san & t 2 to & t 3 es | m 4-10 ambar una sílaba para todas & t 4-10 a
+- Canto **silábico**: cada sílaba, una nota. ^1
+- **Melisma**: muchas notas sobre **una** sola sílaba. Es típico del gregoriano y del flamenco. ^2
+## Cantar sin palabras, o con otra voz
+% compara col filas: Qué hace la voz ; De dónde viene | [mic] *Scat*: improvisa sílabas ; jazz | [drum] *Beatbox*: imita la batería ; hip hop | [flame] Voz afillá: ronca y rozada ; flamenco | [sparkles] *Bel canto*: línea limpia y adornos ; ópera italiana
+- **Aria**: la canción de un solista en una ópera, para lucir la voz y contar lo que siente. ^3
+- ***Bel canto***: técnica italiana que busca belleza, agilidad y notas ligadas. ^3
+! Decir que el melisma es un error de dicción: es un adorno sobre una sola sílaba.
+clasifica: ¿Silábico o melismático? | Silábico: un coral, un himno ; Melismático: un aleluya gregoriano, un canto flamenco
+parejas: ¿Qué es? | melisma = muchas notas en una sílaba ; glissando = deslizarse entre dos notas ; scat = improvisar con sílabas ; empaste = voces que se funden ; diapasón = da la nota la
+* Una sola sílaba se estira durante doce notas. ¿Qué tipo de canto es? | melismático => Adorna la sílaba. | silábico => Sería una nota por sílaba. | hablado => No tendría notas fijas.
+ver: pauta 132 voz sol 4/4 re4 fa4 sol4 la4:.5 sol4:.5 / la4:.5 sib4:.5 la4:.5 sol4:.5 fa4 re4 | t 1 A- & t 2 le- & t 3-9 lu- & t 10 ya ^1
+* ¿Por qué los himnos son casi siempre silábicos? | para que se entiendan => Una nota por sílaba: el texto llega claro. | para lucir la voz => Eso hace el melisma. | para ir más lentos => No depende de eso.
+* Un cantante de jazz improvisa con sílabas sin sentido. ¿Cómo se llama? | *scat* => Usa la voz como un instrumento. | *bel canto* => Es técnica italiana de ópera. | *beatbox* => Imita percusión.
+* En un madrigal, la melodía sube al decir «cielo». ¿Qué recurso es? | pintar la palabra => La música dibuja el texto. | modular => Es cambiar de tono. | improvisar => Está escrito.
+? ¿Qué es un canto silábico? :: El que pone una nota en cada sílaba.
+? ¿Qué es un melisma? :: Varias notas cantadas sobre una sola sílaba.
+? En un madrigal, ¿qué es pintar la palabra? :: Hacer que la música imite el sentido del texto: subir en «cielo», bajar en «muerte».
+? ¿Qué es el *bel canto*? :: Una manera de cantar italiana que busca un sonido bello, ligado y con mucha agilidad.
+? ¿Qué es la voz afillá? :: La voz ronca y rozada propia de algunos cantaores flamencos. El nombre viene de El Fillo.
+? ¿Qué es el *scat*? :: Improvisar una melodía con sílabas sin significado, típico del jazz.
+? ¿Qué es el *beatbox*? :: Imitar con la boca y la voz los sonidos de una batería.
+guia: En un madrigal, la melodía baja, se frena y casi desaparece al llegar a la palabra *muerte*.
+ver: pauta 76 voz sol 4/4 la4 sol4 fa4 mi4 / re4:2 do4:2 / _:1 do4:3 | m 1-6 lila la melodía baja | c 8 rojo muerte ^0
+paso: ¿Qué está haciendo quien compone? | pintar la palabra => La música imita el sentido. | cambiar de compás => El compás sigue igual. | escribir una fuga => No hay otra voz que persiga.
+paso: ¿Cómo la cantas? | muy suave, sin prisa por seguir => La interpretación apoya el texto. | con todo el volumen posible => Lo contradice. | igual que el resto de la pieza => Pierdes el momento.
+paso: ¿Qué te da la pista antes que la partitura? | el poema => Léelo en voz alta primero. | el título => A veces ni siquiera tiene. | la portada => No dice nada del fraseo.
+fin: El texto te da la dinámica antes que la partitura.
+guia: «Defina melisma.»
+ver: pauta 96 voz sol 4/4 sol4:.5 la4:.5 si4:.5 do5:.5 si4:.5 la4:.5 sol4 | t 1-7 a ^1
+paso: ¿Cuántas sílabas se cantan? | una => Solo la «a». | siete => Siete son las notas. | ninguna => Entonces sería tarareo.
+paso: ¿Qué es lo contrario? | el canto silábico => Una nota por sílaba. | el canto a capela => Es sin instrumentos. | el canto a coro => Es en grupo.
+paso: ¿Dónde lo oyes mucho? | en el gregoriano => Sobre todo en los aleluyas. | en el rap => Va sílaba a sílaba. | en un himno de estadio => Suele ser silábico.
+fin: «Conjunto de notas sobre una sola sílaba, típico del gregoriano»: definición y ejemplo.
+
+# partitura-coral | Seguir una partitura coral mientras suena | Escuchar, definir y comentar
+idea: No hace falta leer cada nota: basta con saber qué voz miras, en qué compás estás y qué cambia.
+## Cuatro pentagramas, cuatro voces
+% voces 84 4 | voz rosa Soprano: sol4 la4 si4 la4 sol4:4 :: Arriba: casi siempre lleva la melodía | voz rojo Contralto: re4 re4 re4 re4 re4:4 | voz azul Tenor: si3 do4 re4 do4 si3:4 | voz verde Bajo: sol3 fa#3 sol3 re3 sol3:4 :: Abajo: el suelo del acorde
+- **Soprano** arriba, **bajo** abajo. ^0
+- En medio, **contralto** y **tenor**. ^2
+- Lo que está en **vertical** suena a la vez. ^3
+## La clave dice dónde empieza todo
+% pauta 90 voz sol 4/4 sol4 do5 sol4:2 ; fa do3 sol3 do3:2 | m 1 azul clave de sol: el sol, en la segunda línea | m 1 rojo clave de fa: el fa, en la cuarta
+- **Clave de sol**: soprano, contralto y tenor. ^1
+- **Clave de fa**: bajo, y a veces tenor. ^2
+- El tenor en clave de sol suena una **octava más grave** de lo escrito. ^2
+## No perderse: tres faros
+% red [compass] Para no perderte | [hash] Compás => cuenta los fuertes ; [type] Texto => sigue las sílabas ; [pause] Silencios => avisan de una entrada
+- El **compás**: marca el uno con el pie. ^1
+- El **texto**: las sílabas van debajo de su nota. ^2
+- Los **silencios**: después de uno, alguien entra. ^3
+## Signos que oyes
+% tabla Signo ; Nombre ; Qué se oye / p ; piano ; suave / f ; forte ; fuerte / < ; crescendo ; crece / > ; diminuendo ; se apaga / arco con punto ; calderón ; la nota se alarga | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+- ***Piano*** y ***forte***: volumen. ^2
+- Las **horquillas**: crece o se apaga. ^4
+- El **calderón**: la nota espera a la mano de quien dirige. ^5
+## Qué está pasando en este compás
+% voces 88 4 | voz azul Soprano: do5:2 re5 mi5 fa5:4 & voz rojo Bajo: do3:2 si2 do3 fa3:4 | = m 0-4 ambar homofonía: cambian juntas | ! voz verde Tenor: _:4 sol3 la3 si3 do4 | = m 4-8 lila una se mueve sola: contrapunto
+- Las notas caen **alineadas**: homofonía. ^1
+- Una voz se **mueve sola**: contrapunto. ^3
+! Seguir la melodía siempre arriba: puede estar en el tenor o ir pasando de voz.
+> En Madrid, una de las audiciones se sigue con partitura.
+orden: Antes y durante la audición | mirar clave y compás > contar las voces > localizar el texto > seguir el uno > marcar lo que cambia
+* Ves cuatro voces con las sílabas perfectamente alineadas. ¿Qué textura es? | homofonía => Se mueven en bloque. | contrapunto => Irían desplazadas. | monodia => Hay más de una voz.
+* Una horquilla se abre hacia la derecha. ¿Qué oirás? | que el volumen crece => Es un *crescendo*. | que el volumen baja => Se cerraría. | que el tempo sube => Sería *accelerando*.
+* Te has perdido siguiendo la partitura. ¿Qué haces? | esperar a la siguiente entrada => Vuelves a engancharte ahí. | volver al principio de la hoja => La música ya no está ahí. | leer deprisa nota a nota => Vas aún más tarde.
+* ¿Qué va escrito justo debajo de cada nota en una partitura coral? | su sílaba => Es uno de tus faros. | su número => No se numeran. | su duración en segundos => La da la figura.
+? En una partitura coral, ¿qué voz va en el pentagrama de abajo? :: El bajo.
+? ¿Qué es un sistema en una partitura? :: Los pentagramas que suenan a la vez, unidos por una llave.
+? ¿Cómo suena el tenor escrito en clave de sol? :: Una octava más grave de lo escrito.
+? ¿Qué indica un calderón sobre una nota? :: Que se alarga lo que decida quien dirige.
+? ¿Cómo se ve la homofonía en una partitura? :: Las notas y las sílabas de todas las voces están alineadas en vertical.
+? ¿Qué significa una raya larga después de una sílaba en una partitura vocal? :: Que esa sílaba se mantiene durante varias notas: un melisma.
+guia: En la partitura, soprano y contralto cantan «Glo-ria» a la vez, y un compás después entran tenor y bajo con el mismo dibujo.
+ver: voces 92 4 | voz rosa Soprano: do5 re5 mi5:2 _:4 & voz rojo Contralto: la4 si4 do5:2 _:4 & voz azul Tenor: _:4 do4 re4 mi4:2 & voz verde Bajo: _:4 la3 si3 do4:2 ^0
+paso: ¿Cómo se mueven soprano y contralto entre ellas? | a la vez => Homofonía de dos en dos. | por separado => Sus sílabas coinciden. | en unísono => Cantan notas distintas.
+paso: ¿Qué hacen después tenor y bajo? | imitan => Repiten el mismo dibujo más tarde. | acompañan => Tendrían notas largas. | improvisan => Está escrito.
+paso: ¿Cómo describes la textura? | imitación por parejas => Muy típica del Renacimiento. | monodia => Hay varias voces. | melodía acompañada => Nadie acompaña.
+fin: Dos parejas que se responden con el mismo motivo: textura imitativa, habitual en la polifonía del siglo XVI.
+
+# generos-corales | Motete, madrigal, cantata: qué suena | Escuchar, definir y comentar
+idea: El idioma, los instrumentos y el tema del texto casi siempre delatan el género.
+## Tres preguntas para acertar
+% compara col filas: Texto ; Géneros | [church] Religioso: a Dios, a los santos ; misa, motete, oratorio | [heart] Profano: amor, burla, fiesta ; madrigal, villancico, *chanson*
+- ¿El texto es **religioso** o profano? ^1
+- ¿Hay **instrumentos**? ^1
+- ¿En qué **idioma** se canta? ^1
+## La misa: cinco partes fijas
+% cadena [hand-heart] Kyrie => ten piedad > [sparkles] Gloria => alabanza > [book-open] Credo => la fe > [bell] Sanctus => santo > [feather] Agnus Dei => cordero de Dios
+- **Kyrie**, **Gloria**, **Credo**, **Sanctus**, **Agnus Dei**. ^4
+- Es el **ordinario**: el texto no cambia nunca. ^4
+## Motete y madrigal
+% compara col filas: Texto ; Idioma ; Rasgo | [church] Motete: religioso ; latín ; sereno, imitativo | [heart] Madrigal: amoroso o poético ; italiano ; pinta cada palabra
+- **Motete**: sacro, en latín, voces que se imitan. ^0
+- **Madrigal**: profano, en italiano, muy expresivo. ^1
+## Cantata, oratorio y pasión
+% compara col filas: Qué cuenta ; Duración | [church] Cantata: reflexiona sobre un texto ; media hora, más o menos | [book-open] Oratorio: una historia sagrada ; más de una hora | [cross] Pasión: la muerte de Cristo ; hasta tres horas
+- **Cantata**: breve, con arias, recitativos y coros. ^0
+- **Oratorio**: narra, pero **sin actuar**. ^1
+- **Pasión**: un oratorio sobre la muerte de Cristo. ^2
+## Del siglo XIX a la calle
+% galeria beethoven Novena sinfonía: un coro dentro de una sinfonía ; mozart *Ave verum corpus*: motete del Clasicismo
+- En **1824**, Beethoven mete un coro en una sinfonía. ^0
+- El XIX trae grandes masas corales y el ***lied*** a varias voces. ^1
+- El XX suma habaneras, espirituales, bandas sonoras y pop a cappella. ^1
+! Llamar ópera a un oratorio: el oratorio no se representa, solo se canta.
+> Audiciones breves con preguntas de género, época y textura.
+clasifica: ¿Sacro o profano? | Sacro: motete, misa, pasión ; Profano: madrigal, *lied*, habanera
+* Suena «Sanctus, sanctus» con gran orquesta y solistas. ¿Qué es? | una parte de una misa => Es el cuarto número del ordinario. | un madrigal => Es profano. | un espiritual => Se canta en inglés.
+* Un coro y una orquesta cuentan la historia de Sansón, sin decorado. ¿Qué género es? | oratorio => Narra sin representar. | ópera => Tendría escena. | motete => No narra con orquesta.
+* ¿Qué pista separa mejor un motete de un madrigal? | el idioma => Latín frente a italiano. | el número de voces => Puede ser igual. | la velocidad => Varía en los dos.
+* ¿Cuál de estas partes pertenece al ordinario de la misa? | Kyrie => Con Gloria, Credo, Sanctus y Agnus Dei. | Aleluya => Es del propio: cambia según el día. | Recitativo => Es de la ópera y la cantata.
+? ¿Qué cinco partes tiene el ordinario de la misa cantada? :: Kyrie, Gloria, Credo, Sanctus y Agnus Dei.
+? ¿Qué diferencia un motete de un madrigal? :: El motete es religioso y en latín; el madrigal, profano y en italiano.
+? ¿Qué diferencia un oratorio de una ópera? :: El oratorio se canta sin escena, vestuario ni acción.
+? ¿Qué sinfonía incluye un coro con la *Oda a la alegría*? :: La Novena de Beethoven, de 1824.
+? ¿Qué es un réquiem? :: Una misa de difuntos con música.
+? ¿Qué hace el recitativo en una cantata o un oratorio? :: Hace avanzar la historia con una voz que casi habla.
+guia: Suenan cuatro voces sin instrumentos, en italiano. En «morire», la música se detiene y suena una disonancia.
+ver: cadena [languages] italiano > [volume-x] sin instrumentos > [heart] amor y muerte > [music] pinta la palabra ^0
+paso: ¿Qué clase de texto es? | profano => Italiano y tema amoroso. | religioso => Sería casi siempre latín. | patriótico => Habla de amor, no de un país.
+paso: ¿Cómo se llama lo que hace la música en «morire»? | pintar la palabra => También madrigalismo. | melisma => Serían muchas notas en una sílaba. | cadencia plagal => Es un tipo de final.
+paso: ¿Qué género es? | madrigal => Todo encaja, siglo XVI. | motete => Es sacro y en latín. | cantata => Llevaría instrumentos.
+fin: Madrigal italiano del Renacimiento: profano, a cappella y con madrigalismos.
+
+# definir-comentar | Definir en dos líneas y comentar un coro | Escuchar, definir y comentar
+idea: Una buena definición dice qué es, en qué se distingue y pone un ejemplo.
+## La fórmula de tres piezas
+% cadena [box] Qué es => «Textura» > [split] En qué se distingue => «en la que todas las voces cambian de nota a la vez» > [quote] Ejemplo => «como en un coral de Bach»
+- La **clase**: textura, voz, género, técnica… ^0
+- El **rasgo** que la separa de las demás. ^1
+- Un **ejemplo**. ^2
+## Mal, regular y bien
+% compara filas: Definición de *empaste* | [x] Mal: es cuando cantan bien | [minus] Regular: las voces suenan juntas | [check] Bien: fusión de las voces en un solo sonido, igualando vocales, volumen y vibrato
+- «Es cuando cantan bien» **no distingue** nada. ^1
+- «Suenan juntas» vale para cualquier coro. ^1
+- La buena dice **qué** y **cómo**. ^1
+## Comentar lo que suena
+% cadena [users] Quién canta => voces, solista, coro > [layers] Cómo se juntan => textura > [type] Texto => idioma, silábico o melismático > [activity] Cómo se mueve => ritmo, matices > [calendar] De cuándo => época, género
+- De lo que **se oye** a lo que **se deduce**. ^4
+- La época va al **final**, apoyada en lo anterior. ^4
+## Palabras que hacen falta
+% tabla Para hablar de ; Usa / textura ; homofonía, contrapunto, unísono / texto ; silábico, melismático / volumen ; *crescendo*, *subito piano* / movimiento ; por grados, por saltos | fila 1 | fila 2 | fila 3 | fila 4
+- **Textura**: tres palabras. ^1
+- **Texto**: dos. ^2
+- **Volumen** y **movimiento**, dos más. ^4
+! Empezar una definición con «es cuando»: usa un nombre, como textura, voz o género.
+> En Madrid se definen seis términos, además de las audiciones y el test.
+parejas: Cada término, con su clase | Contralto = voz ; Homofonía = textura ; Motete = género ; Falsete = registro
+* ¿Cuál de estas definiciones distingue mejor *soprano*? | la voz femenina más aguda => No vale para ninguna otra. | una voz aguda => También el tenor lo es entre los hombres. | alguien que canta muy bien => No dice nada de la voz.
+* ¿Qué frase de comentario tiene prueba? | Las voces entran una tras otra. => Dice qué se oye. | Es una obra preciosa y relajante. => Es una impresión. | Es famosa en todo el mundo. => Eso no se oye.
+* ¿Con qué palabra NO deberías empezar una definición? | cuando => «Es cuando» no da la clase. | textura => Es una clase. | voz => También es una clase.
+* ¿Qué va al final del comentario de una audición coral? | la época => Se deduce de lo anterior. | las voces que suenan => Es lo primero. | la textura => Va en el centro.
+? ¿Qué tres piezas tiene una buena definición de un término musical? :: La clase a la que pertenece, el rasgo que lo distingue y un ejemplo.
+? Define *homofonía*. :: Textura en la que todas las voces cambian de nota a la vez, con el mismo ritmo.
+? Define *contralto*. :: La voz femenina más grave.
+? Define *a cappella*. :: Canto sin acompañamiento de instrumentos.
+? En el comentario de una audición coral, ¿por qué la época va al final? :: Porque es una conclusión que se apoya en lo que se ha oído.
+guia: Define *orfeón* en dos líneas.
+ver: cadena [box] Qué es > [split] En qué se distingue > [quote] Ejemplo ^0
+paso: ¿A qué clase pertenece? | agrupación => Es gente que canta junta. | textura => Dice quién canta, no cómo. | registro => No es una zona de la voz.
+paso: ¿Qué rasgo lo distingue de una capilla? | son aficionados, sin vínculo con la Iglesia => Nace en el siglo XIX, entre obreros. | cantan en latín y en la catedral => Eso es la capilla. | son siempre cuatro => Es un coro grande.
+paso: ¿Qué ejemplo pones? | el Orfeón Donostiarra => Fundado en 1897. | un cuarteto barbershop => Es otra agrupación. | la Capilla Sixtina => Es una capilla.
+fin: Agrupación coral numerosa de aficionados, sin instrumentos, nacida en el siglo XIX con fines culturales y sociales, como el Orfeón Donostiarra.
+`);

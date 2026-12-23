@@ -1,70 +1,4 @@
 FONDO('musical', String.raw`
-# escalas-acordes
-## Dos repartos de tonos y semitonos
-Las dos escalas usan aquí las mismas teclas blancas; lo que cambia es desde dónde se empieza. El oído decide si es mayor o menor por la tercera: dos tonos, mayor; tono y medio, menor.
-La menor armónica sube el séptimo grado para tener sensible (sol sostenido en la menor). Por eso aparecen alteraciones que no están en la armadura.
-ej: Do-mi es una tercera mayor. La-do, menor. Toca las dos y compara.
-## Otras escalas que se oyen
-En la pentatónica no hay semitonos, así que ninguna nota tira de otra con fuerza: cualquier combinación suena bien. De ahí que se use tanto para improvisar.
-La cadencia andaluza (la menor, sol, fa, mi) descansa en el mi del modo frigio. Es la progresión más reconocible de la música española.
-ej: Toca solo las teclas negras de un piano: estás en una pentatónica.
-## Tres notas: un acorde
-La tríada se construye apilando terceras sobre una nota, la fundamental. La tercera decide si es mayor o menor; la quinta, si es estable o no.
-Si la nota más grave no es la fundamental, el acorde está invertido. Suena menos firme, y sirve para que el bajo se mueva por pasos.
-ej: Do-mi-sol está en estado fundamental. Mi-sol-do es la primera inversión del mismo acorde.
-## La séptima que empuja
-El si sube a do y el fa baja a mi: las dos notas inestables se mueven medio tono hacia el reposo. Es el motor de la música tonal desde el Barroco.
-El blues usa acordes de séptima sin resolverlos: los trata como reposo, y de ahí su sabor ambiguo.
-ej: El tritono se llamó *diabolus in musica* por lo inestable que suena.
-## Cifrado americano y grados
-El cifrado americano sirve para tocar; los grados, para analizar. La progresión C–G–Am–F y la G–D–Em–C tienen letras distintas y los mismos grados: I–V–VI–IV.
-Esa secuencia de cuatro acordes sostiene una cantidad enorme de canciones. Decir los grados demuestra que ves la estructura.
-ej: G7 → C se lee «quinto con séptima que resuelve en primero».
-
-# epocas-oido
-## Edad Media y Renacimiento
-En el gregoriano no hay acento regular: el ritmo sigue al texto. En la polifonía renacentista hay calma, pocos saltos y ningún contraste brusco de volumen.
-También hay música instrumental: danzas con percusión en la Edad Media, vihuela y laúd en el Renacimiento. Los timbres sencillos y el modo antiguo ayudan a situarla.
-ej: Coro sin instrumentos, en latín, con entradas escalonadas: Victoria o Palestrina, siglo XVI.
-## Barroco: el motor no se para
-El bajo continuo es la prueba más segura: un instrumento grave y otro que rellena los acordes, de principio a fin. La melodía avanza en secuencias, repitiendo una fórmula cada vez más aguda o más grave.
-Los contrastes son de grupo: solista contra orquesta, fuerte contra suave, sin transición. El clave no puede hacer *crescendo*.
-ej: Un violín que corre sobre un clave que no calla: Vivaldi o Bach.
-## Clasicismo: frases que respiran
-La claridad es la norma: se distingue bien la melodía, hay silencios que separan las frases y las cadencias son muy evidentes. La orquesta es mediana, con cuerda y parejas de viento.
-Se confunde con el Barroco por el tamaño de la orquesta. La diferencia es que aquí la música se detiene y respira.
-ej: Cuatro compases que preguntan y cuatro que contestan: Haydn o Mozart.
-## Romanticismo: todo más grande
-El *rubato* es la libertad de adelantar o retrasar el pulso para expresar. Junto con los cromatismos y las modulaciones lejanas, da esa sensación de emoción que se desborda.
-También hay nacionalismo: melodías y danzas populares dentro de la orquesta, como en Grieg, Dvořák, Albéniz o Falla, ya entrando en el siglo XX.
-ej: Un piano que se detiene, corre y susurra: Chopin. Una masa de trompas y trombones: Wagner.
-## Siglo XX: ¿dónde está la casa?
-Lo que une a casi todos es que abandonan la relación tensión y reposo de la música tonal, o la usan de otra manera. Cada corriente la sustituye por otra cosa: color, ritmo, serie o repetición.
-Las técnicas nuevas de los instrumentos también delatan: cuerdas golpeadas, ruidos, electrónica, voz que habla y grita.
-ej: *La consagración de la primavera* (1913) repite un acorde áspero con acentos que nunca caen donde se esperan.
-
-# urbana-jazz
-## Doce compases de blues
-El blues nace en el sur de Estados Unidos, en la población afroamericana, a partir de cantos de trabajo y espirituales. Las *blue notes*, tercera y séptima rebajadas, le dan su color agridulce.
-Con esta rueda se tocan miles de canciones y buena parte del primer rock and roll.
-ej: Entre verso y verso, la guitarra contesta a la voz: otra vez llamada y respuesta.
-## Jazz: el tema y las vueltas
-La improvisación no es libre del todo: la rueda de acordes se repite, y cada solista inventa melodías nuevas encima. El *swing* reparte las corcheas en larga y corta.
-Estilos en orden: Nueva Orleans (años 20), *swing* con *big bands* (30), *bebop* rápido y complejo (40), *cool* (50), *free* (60).
-ej: Un trompetista toca algo que no reconoces mientras el contrabajo repite el mismo recorrido: está improvisando sobre el tema.
-## Rock y pop: el peso en el dos y el cuatro
-Ese acento en los tiempos débiles se llama *backbeat* y es la base de casi toda la música urbana. Quien viene de la marcha clásica da palmas en el uno y el tres, y se nota.
-La forma habitual es estrofa, preestribillo, estribillo y puente. Se comenta igual que un rondó: qué vuelve, qué contrasta y qué crece.
-ej: En un estribillo suelen entrar todos los instrumentos y subir la melodía: textura y registro hacen el clímax.
-## Flamenco: el reloj de doce
-Es el compás de la soleá y, con otro punto de partida, de la bulería. Mezcla grupos de tres y de dos: la hemiolia convertida en sistema. Otros palos van a cuatro (tangos) o en ritmo libre (malagueña).
-Nace en Andalucía, con aportación decisiva del pueblo gitano, y la Unesco lo reconoció como patrimonio inmaterial en 2010.
-ej: Cuenta en voz alta: un dos **tres** cuatro cinco **seis** siete **ocho** nueve **diez** once **doce**.
-## El estudio es un instrumento
-Desde los años sesenta, un disco ya no es la foto de una actuación: se construye. En el hip hop y la electrónica, quien produce es tan autor como quien canta.
-En un comentario, trata la producción como un parámetro más: qué hay en primer plano, qué lejos, qué procesado lleva la voz.
-ej: La voz con *autotune* extremo no corrige un defecto: es un timbre elegido.
-
 # analisis
 ## Tres escuchas, tres preguntas
 La memoria musical es corta, y por eso el orden importa. En la primera escucha se busca el mapa: qué se repite y qué cambia. En la segunda, los colores. La tercera confirma o corrige.
@@ -86,6 +20,8 @@ ej: Las danzas de una suite de Bach son binarias. Un minueto con trío, ternario
 El rondó tiene éxito porque alterna seguridad y novedad. El estribillo vuelve en la tonalidad principal; los episodios se van a otras.
 Es muy habitual como último movimiento de sonatas y conciertos clásicos, por su carácter vivo.
 ej: La *Marcha turca* de Mozart alterna secciones con un estribillo muy reconocible.
+
+# variaciones-fuga
 ## Un tema que cambia de traje
 En un tema con variaciones, algo se mantiene (el bajo, la armonía o el perfil de la melodía) y todo lo demás puede cambiar. Se comenta diciendo qué queda y qué se transforma.
 Puede haber variaciones ornamentales, que añaden notas, o de carácter, que cambian el modo o el tempo y convierten un tema alegre en una marcha fúnebre.
@@ -116,6 +52,8 @@ ej: Una fanfarria usa las notas de un acorde: do, mi, sol, do.
 La frase clásica se parece a una frase hablada: ocho compases, dos mitades de cuatro. El antecedente acaba en semicadencia, como con una coma, y el consecuente, en cadencia perfecta.
 Reconocerlo de oído ayuda a encontrar el Clasicismo: la regularidad es su sello.
 ej: Muchos temas de Mozart se pueden dividir exactamente en cuatro más cuatro.
+
+# ritmo
 ## Compás: cada cuánto cae el golpe
 El compás se siente en el acento, no en la velocidad. Una marcha lenta y una rápida son binarias las dos. Si dudas entre dos y cuatro, busca un acento medio en el tercer pulso.
 Hay además compases de subdivisión ternaria, como el 6/8, donde cada pulso se divide en tres y todo suena balanceado.
@@ -136,6 +74,8 @@ ej: En una bossa nova, la voz casi nunca cae donde cae la guitarra.
 La hemiolia cambia la agrupación sin cambiar la velocidad: seis partes iguales pasan de dos grupos de tres a tres de dos. El efecto es de freno o de giro.
 En el Barroco anuncia el final de una sección. En la música española y latinoamericana alterna todo el tiempo.
 ej: «América», de *West Side Story*, alterna 6/8 y 3/4: *I like to be in A-me-ri-ca*.
+
+# textura
 ## Textura monofónica
 La monofonía no significa un solo intérprete: cien personas cantando lo mismo son monofonía, y se llama unísono. Si además hay un sonido grave sostenido debajo, es un bordón.
 Es la textura del gregoriano, de los trovadores y de mucha música tradicional.
@@ -152,6 +92,30 @@ ej: Canon, motete y fuga son tres formas contrapuntísticas.
 La melodía acompañada nace hacia 1600, cuando la ópera necesita que se entienda lo que dice un personaje. Desde entonces domina la música occidental.
 El acompañamiento tiene sus propias fórmulas: acordes repetidos, arpegios, bajo Alberti (grave, agudo, medio, agudo). Nombrarlas suma en un comentario.
 ej: Una guitarra que rasguea y una voz que canta: melodía acompañada.
+
+# escalas-acordes
+## Dos repartos de tonos y semitonos
+Las dos escalas usan aquí las mismas teclas blancas; lo que cambia es desde dónde se empieza. El oído decide si es mayor o menor por la tercera: dos tonos, mayor; tono y medio, menor.
+La menor armónica sube el séptimo grado para tener sensible (sol sostenido en la menor). Por eso aparecen alteraciones que no están en la armadura.
+ej: Do-mi es una tercera mayor. La-do, menor. Toca las dos y compara.
+## Otras escalas que se oyen
+En la pentatónica no hay semitonos, así que ninguna nota tira de otra con fuerza: cualquier combinación suena bien. De ahí que se use tanto para improvisar.
+La cadencia andaluza (la menor, sol, fa, mi) descansa en el mi del modo frigio. Es la progresión más reconocible de la música española.
+ej: Toca solo las teclas negras de un piano: estás en una pentatónica.
+## Tres notas: un acorde
+La tríada se construye apilando terceras sobre una nota, la fundamental. La tercera decide si es mayor o menor; la quinta, si es estable o no.
+Si la nota más grave no es la fundamental, el acorde está invertido. Suena menos firme, y sirve para que el bajo se mueva por pasos.
+ej: Do-mi-sol está en estado fundamental. Mi-sol-do es la primera inversión del mismo acorde.
+## La séptima que empuja
+El si sube a do y el fa baja a mi: las dos notas inestables se mueven medio tono hacia el reposo. Es el motor de la música tonal desde el Barroco.
+El blues usa acordes de séptima sin resolverlos: los trata como reposo, y de ahí su sabor ambiguo.
+ej: El tritono se llamó *diabolus in musica* por lo inestable que suena.
+## Cifrado americano y grados
+El cifrado americano sirve para tocar; los grados, para analizar. La progresión C–G–Am–F y la G–D–Em–C tienen letras distintas y los mismos grados: I–V–VI–IV.
+Esa secuencia de cuatro acordes sostiene una cantidad enorme de canciones. Decir los grados demuestra que ves la estructura.
+ej: G7 → C se lee «quinto con séptima que resuelve en primero».
+
+# cadencias
 ## Punto final
 Las cadencias son la puntuación de la música. La auténtica o perfecta (V–I) cierra del todo; la plagal (IV–I) cierra con más suavidad, y se asocia al «amén».
 Si el bajo salta de la quinta nota a la primera al final, casi seguro es auténtica.
@@ -190,6 +154,8 @@ ej: Un quinteto con piano suele ser un cuarteto de cuerda más el piano.
 Los tres cuentan una historia en escena, y se distinguen por el papel de la palabra hablada y del baile. La opereta y el *singspiel* también alternan canto y diálogo.
 La zarzuela nace en el siglo XVII en el palacio de la Zarzuela, y revive en el XIX con obras largas y con el género chico, en un acto.
 ej: *La verbena de la Paloma*, de Bretón, es género chico.
+
+# instrumentos
 ## Cuatro familias en el escenario
 La colocación tiene motivo acústico: lo más suave delante y lo más potente detrás. El oboe da el la para afinar porque su sonido es estable y se oye bien.
 La flauta y el saxofón son de viento madera aunque sean de metal: cuenta cómo se produce el sonido, no el material.
@@ -206,6 +172,50 @@ ej: Bajo continuo con clave: casi seguro, Barroco.
 En musicoterapia hay objetivos, sesiones y evaluación, y la dirige una persona formada. Puede ser activa, haciendo música, o receptiva, escuchándola.
 Se usa, entre otros campos, con personas con demencia, en rehabilitación del habla y del movimiento y en salud mental.
 ej: Caminar siguiendo un pulso marcado ayuda a personas con párkinson a mantener el paso.
+
+# urbana-jazz
+## Doce compases de blues
+El blues nace en el sur de Estados Unidos, en la población afroamericana, a partir de cantos de trabajo y espirituales. Las *blue notes*, tercera y séptima rebajadas, le dan su color agridulce.
+Con esta rueda se tocan miles de canciones y buena parte del primer rock and roll.
+ej: Entre verso y verso, la guitarra contesta a la voz: otra vez llamada y respuesta.
+## Jazz: el tema y las vueltas
+La improvisación no es libre del todo: la rueda de acordes se repite, y cada solista inventa melodías nuevas encima. El *swing* reparte las corcheas en larga y corta.
+Estilos en orden: Nueva Orleans (años 20), *swing* con *big bands* (30), *bebop* rápido y complejo (40), *cool* (50), *free* (60).
+ej: Un trompetista toca algo que no reconoces mientras el contrabajo repite el mismo recorrido: está improvisando sobre el tema.
+## Rock y pop: el peso en el dos y el cuatro
+Ese acento en los tiempos débiles se llama *backbeat* y es la base de casi toda la música urbana. Quien viene de la marcha clásica da palmas en el uno y el tres, y se nota.
+La forma habitual es estrofa, preestribillo, estribillo y puente. Se comenta igual que un rondó: qué vuelve, qué contrasta y qué crece.
+ej: En un estribillo suelen entrar todos los instrumentos y subir la melodía: textura y registro hacen el clímax.
+## Flamenco: el reloj de doce
+Es el compás de la soleá y, con otro punto de partida, de la bulería. Mezcla grupos de tres y de dos: la hemiolia convertida en sistema. Otros palos van a cuatro (tangos) o en ritmo libre (malagueña).
+Nace en Andalucía, con aportación decisiva del pueblo gitano, y la Unesco lo reconoció como patrimonio inmaterial en 2010.
+ej: Cuenta en voz alta: un dos **tres** cuatro cinco **seis** siete **ocho** nueve **diez** once **doce**.
+## El estudio es un instrumento
+Desde los años sesenta, un disco ya no es la foto de una actuación: se construye. En el hip hop y la electrónica, quien produce es tan autor como quien canta.
+En un comentario, trata la producción como un parámetro más: qué hay en primer plano, qué lejos, qué procesado lleva la voz.
+ej: La voz con *autotune* extremo no corrige un defecto: es un timbre elegido.
+
+# epocas-oido
+## Edad Media y Renacimiento
+En el gregoriano no hay acento regular: el ritmo sigue al texto. En la polifonía renacentista hay calma, pocos saltos y ningún contraste brusco de volumen.
+También hay música instrumental: danzas con percusión en la Edad Media, vihuela y laúd en el Renacimiento. Los timbres sencillos y el modo antiguo ayudan a situarla.
+ej: Coro sin instrumentos, en latín, con entradas escalonadas: Victoria o Palestrina, siglo XVI.
+## Barroco: el motor no se para
+El bajo continuo es la prueba más segura: un instrumento grave y otro que rellena los acordes, de principio a fin. La melodía avanza en secuencias, repitiendo una fórmula cada vez más aguda o más grave.
+Los contrastes son de grupo: solista contra orquesta, fuerte contra suave, sin transición. El clave no puede hacer *crescendo*.
+ej: Un violín que corre sobre un clave que no calla: Vivaldi o Bach.
+## Clasicismo: frases que respiran
+La claridad es la norma: se distingue bien la melodía, hay silencios que separan las frases y las cadencias son muy evidentes. La orquesta es mediana, con cuerda y parejas de viento.
+Se confunde con el Barroco por el tamaño de la orquesta. La diferencia es que aquí la música se detiene y respira.
+ej: Cuatro compases que preguntan y cuatro que contestan: Haydn o Mozart.
+## Romanticismo: todo más grande
+El *rubato* es la libertad de adelantar o retrasar el pulso para expresar. Junto con los cromatismos y las modulaciones lejanas, da esa sensación de emoción que se desborda.
+También hay nacionalismo: melodías y danzas populares dentro de la orquesta, como en Grieg, Dvořák, Albéniz o Falla, ya entrando en el siglo XX.
+ej: Un piano que se detiene, corre y susurra: Chopin. Una masa de trompas y trombones: Wagner.
+## Siglo XX: ¿dónde está la casa?
+Lo que une a casi todos es que abandonan la relación tensión y reposo de la música tonal, o la usan de otra manera. Cada corriente la sustituye por otra cosa: color, ritmo, serie o repetición.
+Las técnicas nuevas de los instrumentos también delatan: cuerdas golpeadas, ruidos, electrónica, voz que habla y grita.
+ej: *La consagración de la primavera* (1913) repite un acorde áspero con acentos que nunca caen donde se esperan.
 
 # comentario-musical
 ## El guion
@@ -224,6 +234,12 @@ ej: «Suena inquietante por los trémolos de la cuerda y las disonancias sin res
 Los verbos ayudan a separar las dos cosas. «Se oye», «aparece», «entra» introducen datos; «sugiere», «evoca», «puede entenderse como» introducen interpretaciones.
 No está prohibido interpretar. Está mal hacerlo como si fuera un dato.
 ej: «Entra un oboe solo» es un dato. «Parece un pastor» es una interpretación, razonable si se explica.
+## Repartir el tiempo
+Dejar tiempo para ordenar evita el error más caro: escribir mucho sobre lo primero que se ha oído y quedarse sin sitio para la forma o el contexto.
+Dos minutos de esquema antes de redactar y dos de lectura al final son una buena inversión.
+ej: Escribe en sucio cuatro verbos (identificar, describir, explicar, valorar) y debajo de cada uno, dos notas.
+
+# derechos-musica
 ## ¿Puedo usar esta canción?
 Los derechos de autor protegen a quien crea; los derechos conexos, a quien interpreta y a quien graba. Una misma canción puede tener la partitura libre y la grabación protegida.
 Las licencias Creative Commons permiten usos concretos: citar al autor, no comercial, sin obras derivadas. Hay que leer cuál es.
@@ -232,8 +248,4 @@ ej: Para poner una canción en un vídeo hacen falta dos permisos: el de la obra
 En España, el plazo general es la vida del autor y setenta años más. Para quienes murieron antes del 7 de diciembre de 1987 se aplican los ochenta de la ley anterior. El plazo cuenta desde el 1 de enero del año siguiente a la muerte.
 Al acabar, la obra pasa al dominio público: se puede usar sin permiso, citando la autoría.
 ej: Manuel de Falla murió en 1946: con ochenta años, su obra queda libre en España el 1 de enero de 2027.
-## Repartir el tiempo
-Dejar tiempo para ordenar evita el error más caro: escribir mucho sobre lo primero que se ha oído y quedarse sin sitio para la forma o el contexto.
-Dos minutos de esquema antes de redactar y dos de lectura al final son una buena inversión.
-ej: Escribe en sucio cuatro verbos (identificar, describir, explicar, valorar) y debajo de cada uno, dos notas.
 `);

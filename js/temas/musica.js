@@ -1,0 +1,589 @@
+TEMARIO_DE('musica', String.raw`
+# historia-musica | De la voz sola al bajo continuo | Reconocer una época
+idea: Mil años en una línea: una voz, muchas voces iguales y un bajo que no para.
+## Mil años en una línea
+% tiempo 1000 [church] canto gregoriano ; 1500 [users] voces que se imitan ; 1607 [drama] primera gran ópera: L'Orfeo ; 1750 [feather] muere Bach ; 1824 [mic] Novena de Beethoven ; 1913 [zap] La consagración de la primavera ; 1952 [timer] 4′33″, de Cage
+- Edad Media, Renacimiento, Barroco, Clasicismo, Romanticismo y siglo XX. ^6
+- Las fechas son orientativas: nadie cambió de estilo un 1 de enero.
+## Una sola voz: Edad Media
+% voces 132 4 | voz k Una melodía: fa4 mi4 fa4 re4 mi4 do4 re4 re4:3 :: Nadie más suena
+- Una línea sola, sin acompañamiento. Se llama **monodia**. ^0
+- En latín, serena, sin compás marcado. ^0
+- Es el canto gregoriano. Esto es el comienzo del *Dies irae*. Pulsa «Escuchar». ^0
+## Voces que se persiguen: Renacimiento
+% voces 150 4 | voz azul Soprano: re5:2 sol4:2 re5:3 do5 sib4:2 re5:2 sib4:2 do5:2 sib4:4 re5:2 la4:2 sol4:4 | voz rojo Contralto: _:4 sol4:2 re4:2 sol4:3 fa4 re4:2 mib4:2 fa4:2 sol4:2 re4:2 fa#4:2 re4:4 | voz verde Tenor: _:12 re4:2 sol3:2 re4:3 do4 sib3:2 la3:2 si3:4 & voz naranja Bajo: _:20 sol3:2 re3:2 sol2:4
+- Empieza una voz. ^0
+- Entra otra con **el mismo dibujo**, más abajo. ^1
+- Y otra, y otra. Todas importan igual: **polifonía**. ^2
+## Un bajo que no para: Barroco
+% voces 76 4 | chelo rojo Bajo: re3:2 la2:2 si2:2 fa#2:2 sol2:2 re3:2 sol2:2 la2:2 re3:2 | clave ambar Clave: fa#3+la3+re4:2 mi3+la3+do#4:2 re3+fa#3+si3:2 do#3+fa#3+la3:2 re3+sol3+si3:2 fa#3+la3+re4:2 re3+sol3+si3:2 mi3+la3+do#4:2 fa#3+la3+re4:2 | violin azul Violín: fa#5:2 mi5:2 re5:2 do#5:2 si4:2 la4:2 si4:2 do#5:2 re5:2 :: Canon de Pachelbel
+- Abajo, una línea grave que camina sin parar. ^0
+- El **clave** rellena los acordes encima. Los dos juntos son el **bajo continuo**. ^1
+- Y arriba, la melodía. Si oyes un clave, piensa en Barroco. ^2
+! Dar la época por la fecha del disco o del intérprete: se decide por lo que suena.
+> En una audición se pide época, textura y los rasgos que lo demuestran.
+clasifica: ¿Qué oyes? | Edad Media: una sola melodía sin acompañar ; Barroco: clave y bajo que no para ; Romanticismo: orquesta enorme, grandes contrastes ; Siglo XX: disonancia sin resolver, sonidos electrónicos
+* Oyes una sola voz en latín, sin instrumentos ni compás marcado. ¿De qué época es? | Edad Media => Es canto gregoriano. | Barroco => Tendría bajo continuo. | Romanticismo => Tendría orquesta o piano.
+ver: voces 132 4 | voz k ¿?: fa4 mi4 fa4 re4 mi4 do4 re4 re4:3 ^0
+* ¿Qué nombre recibe un grupo de voces que entran una tras otra con el mismo dibujo? | imitación => Es lo propio del Renacimiento. | monodia => Es una sola voz. | cadencia => Es un final.
+ver: voces 150 4 | voz azul Voz 1: re5:2 sol4:2 re5:3 do5 sib4:2 re5:2 sib4:2 do5:2 sib4:4 | voz rojo Voz 2: _:4 sol4:2 re4:2 sol4:3 fa4 re4:2 mib4:2 fa4:4 ^1
+* ¿Qué instrumento rellena los acordes en el Barroco? | el clave => Junto al bajo, forma el continuo. | el piano => Llega con el Clasicismo. | la guitarra eléctrica => Es del siglo XX.
+* ¿Qué textura es típica del Renacimiento? | varias voces iguales => Se imitan unas a otras. | una melodía sola => Eso es la Edad Media. | melodía con acordes => Eso es el Clasicismo.
+? ¿Qué es el bajo continuo? :: Una línea de bajo que no se detiene, con acordes improvisados encima. Es la marca del Barroco.
+? ¿Qué es la monodia? :: Una sola melodía, sin acompañamiento, como el canto gregoriano.
+? ¿Qué instrumento de tecla delata al Barroco? :: El clave.
+? ¿Qué es la polifonía? :: Varias melodías que suenan a la vez.
+guia: Suena un violín muy rápido, un grupo de cuerda y un clave que no deja de sonar.
+ver: voces 92 4 | clave ambar Clave: sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 & chelo rojo Bajo: mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 | violin azul Violín solista: sol#5:.5 sol#5:.5 sol#5:.5 fa#5:.25 mi5:.25 si5:1.5 si5:.25 la5:.25 sol#5:.5 sol#5:.5 sol#5:.5 fa#5:.25 mi5:.25 si5:2 ^0
+paso: ¿Qué instrumento te da la época? | el clave => Con el bajo forma el continuo: Barroco. | el violín => Está en casi todas las épocas. | el violonchelo => También está en muchas.
+paso: Un violín se separa del grupo. ¿Qué género es? | concierto => Un solista frente a los demás. | sinfonía => No hay solista. | lied => Es para voz y piano.
+paso: ¿A quién propondrías? | Vivaldi => Es *La primavera*. Escribió cientos de conciertos. | Wagner => Es del XIX y escribe ópera. | Machaut => Es del siglo XIV.
+fin: Timbre, época, género y autor: en ese orden.
+
+# clasicismo-siglo-xx | Del Clasicismo al siglo XX | Reconocer una época
+idea: Primero la melodía se silba, luego la orquesta crece y al final cae la regla.
+## Melodía clara: Clasicismo
+% voces 118 4 | piano azul Melodía: do5:2 mi5 sol5 si4:1.5 do5:.25 re5:.25 do5:2 la5:2 sol5 do6 sol5 fa5:.5 mi5:.25 fa5:.25 mi5:2 | piano ambar Acompañamiento: do4:.5 sol4:.5 mi4:.5 sol4:.5 do4:.5 sol4:.5 mi4:.5 sol4:.5 re4:.5 sol4:.5 fa4:.5 sol4:.5 do4:.5 sol4:.5 mi4:.5 sol4:.5 do4:.5 la4:.5 fa4:.5 la4:.5 do4:.5 sol4:.5 mi4:.5 sol4:.5 si3:.5 sol4:.5 re4:.5 sol4:.5 do4:.5 sol4:.5 mi4:.5 sol4:.5 | = m 0-8 verde pregunta & m 8-16 naranja respuesta :: Sonata K. 545, de Mozart
+- La melodía manda y se puede silbar. ^0
+- Debajo, un piano que mece los acordes. El clave ha desaparecido. ^1
+- Frases iguales, como pregunta y respuesta. ^2
+## Más gente en el escenario
+% orquesta barroca | clasica | romantica
+- Barroco: un grupo pequeño alrededor del clave. ^0
+- Clasicismo: maderas por parejas, trompas y timbales. ^1
+- Romanticismo: el escenario se llena. Más volumen, más contrastes. ^2
+## Las reglas se rompen: siglo XX
+% serie tonal | doce | 0 11 3 4 8 7 9 5 6 1 2 10
+- Durante siglos, una nota era la casa y las demás volvían a ella. ^0
+- En el XX hay quien trata igual a las doce. ^1
+- Y quien las ordena para que ninguna mande. ^2
+- También entran el jazz, los sonidos grabados y los electrónicos.
+! Confundir Clasicismo, que es una época, con «música clásica» en general.
+orden: Los instrumentos que delatan | Voz sola: Edad Media > Voces que se imitan: Renacimiento > Clave: Barroco > Piano que mece acordes: Clasicismo > Orquesta enorme: Romanticismo
+* Oyes una melodía al piano con frases muy simétricas y sin clave. ¿Qué época propones? | Clasicismo => Claridad y equilibrio. | Barroco => El clave estaría sonando. | Edad Media => El piano no existía.
+* ¿Cómo es la orquesta romántica comparada con la clásica? | mucho mayor => Más metal, arpa y percusión. | más pequeña => Crece durante todo el siglo. | igual => Se amplía mucho.
+* ¿Qué ocurre con la nota principal en parte de la música del siglo XX? | deja de mandar => Las doce valen igual. | suena más fuerte => No es cuestión de volumen. | se canta en latín => Eso es la Edad Media.
+* Frases iguales, melodía clara y un piano que mece los acordes. ¿Qué época es? | Clasicismo => Simetría y claridad. | Barroco => Llevaría clave y bajo continuo. | Romanticismo => Sería más libre y con contrastes.
+? ¿Entre qué fechas se sitúa, más o menos, el Clasicismo musical? :: Entre 1750 y 1820. En el centro están Haydn y Mozart.
+? ¿Cómo cambia la orquesta del Barroco al Romanticismo? :: Crece mucho: más cuerda, más viento y más percusión.
+? ¿Qué cambia en la música del siglo XX respecto a la nota principal? :: Una parte de los compositores deja de tenerla: es la atonalidad.
+
+# edad-media-renacimiento | Una sola voz: de Grecia a los trovadores | Edad Media y Renacimiento
+idea: Las musas, un monasterio, una abadesa que compone y un rey que canta milagros.
+## Canto gregoriano: el texto manda
+% voces 120 4 | voz k Una sola melodía: fa4 mi4 fa4 re4 mi4 do4 re4 re4:2 _ fa4 fa4 sol4 mi4 fa4 mi4 re4:3 :: Latín, a una voz, sin instrumentos
+- Una melodía, en latín, sin instrumentos. ^0
+- No hay compás: sigue el ritmo de la **frase**, como quien lee en voz alta. ^0
+- Es una oración cantada, no un concierto.
+## Hildegarda de Bingen
+% obra hildegarda | m 28 45 44 40 azul Hildegarda, en su celda | p 47 40 rojo el fuego que la inspira
+- Abadesa del siglo XII. Escribe de medicina, de visiones y de música. ^1
+- Compone cantos propios, con melodías que vuelan más alto que el gregoriano. ^2
+## Fuera de la iglesia también se canta
+% obra cantigas | m 3 4 94 92 ambar músicos de la corte de Alfonso X
+- Los **trovadores** cantan al amor y a la guerra, en la lengua de la gente.
+- La corte de **Alfonso X** reúne más de cuatrocientas *Cantigas de Santa María*. ^1
+- Mira las miniaturas: enseñan qué instrumentos se tocaban. ^1
+## Grecia: música, poesía y danza eran lo mismo
+% obra lira | P 62 52 ambar lira: caja de tortuga y cuerdas
+- **Mousiké**: para los griegos, el arte de las **musas**: música, poesía y danza juntas. ^0
+- **Lira**: cuerda pulsada, para acompañar al poeta. Es el instrumento de Apolo. ^1
+- **Aulos**: viento de doble tubo, con lengüeta, para Dioniso. ^1
+- **Epitafio de Seikilos**: la canción completa con notación más antigua que se conserva. Está grabada en piedra. ^1
+! Decir que en la Edad Media solo había música religiosa: es la que más se escribió.
+> Audición o partitura: textura, texto, función y época.
+> Definir términos o autores en dos o tres líneas: época, qué es y un ejemplo.
+clasifica: ¿Iglesia o corte? | Iglesia: canto gregoriano, Hildegarda de Bingen ; Corte: trovadores, Cantigas de Alfonso X
+* ¿Por qué el gregoriano no tiene compás? | sigue el ritmo del texto => Es una oración cantada. | se tocaba muy deprisa => Es sereno. | lo llevaba un tambor => No hay instrumentos.
+* ¿Quién reunió las *Cantigas de Santa María*? | Alfonso X => En su corte, en el siglo XIII. | Palestrina => Es italiano y del XVI. | Lutero => Impulsa el coral.
+* ¿En qué lengua cantaban los trovadores? | en la de la gente => Lenguas romances, no latín. | en latín => Es la del gregoriano. | en griego => Es la de la Antigüedad.
+* ¿Qué unía la *mousiké* griega? | música, poesía y danza => El arte de las musas. | música, pintura y escultura => Son artes distintas. | canto, rezo y liturgia => Eso es el gregoriano.
+? ¿Quién fue Hildegarda de Bingen? :: Una abadesa del siglo XII, compositora y escritora.
+? ¿Qué son las *Cantigas de Santa María*? :: Más de cuatrocientas canciones en gallego-portugués, de la corte de Alfonso X.
+? ¿Qué significaba *mousiké* en la Grecia antigua? :: El arte de las musas: música, poesía y danza unidas.
+? ¿Qué es el Epitafio de Seikilos? :: Una canción griega grabada en una columna funeraria, la más antigua que se conserva completa con su música.
+? ¿Qué estudia la iconografía musical? :: Las imágenes de instrumentos y músicos en el arte, para saber cómo era la música de otra época.
+
+# polifonia-partitura | Nacen la polifonía y la partitura | Edad Media y Renacimiento
+idea: Alguien canta lo mismo más grave y todo cambia. Después hace falta escribirlo.
+## Se añade una voz
+% voces 120 4 | voz k Melodía: fa4 mi4 fa4 re4 mi4 do4 re4:3 | voz rojo Organum: sib3 la3 sib3 sol3 la3 fa3 sol3:3 :: La misma melodía, una quinta más abajo
+- Primero, una sola línea. ^0
+- Después alguien canta lo mismo **en paralelo**, más grave. Es el *organum*: nace la polifonía. ^1
+## De una voz a cuatro
+% cadena [user] Monodia => gregoriano > [users] Organum => una voz añadida > [church] Notre Dame => Léonin y Pérotin > [music-4] Ars Nova => Machaut: ritmos complejos > [layers] Renacimiento => polifonía de voces iguales
+- En París, **Léonin** y **Pérotin** escriben a dos, tres y cuatro voces. ^2
+- En el siglo XIV, **Machaut** complica el ritmo. ^3
+## Notas en líneas
+% pauta 110 voz sol 4/4 do4 re4 mi4 fa4 / sol4 la4 sol4:2 | m 1-6 ambar cada línea o hueco, una nota & nombres
+- **Guido de Arezzo**, siglo XI, pone las notas en líneas y les da nombre: *ut, re, mi, fa, sol, la*. ^1
+- Desde entonces una melodía se puede aprender sin haberla oído.
+## Edad Media: una voz, y luego dos
+% voces 80 4 | voz azul Monodia: re4 mi4 fa4 mi4 re4:2 :: Una sola melodía | voz rojo Organum: la4 si4 do5 si4 la4:2 :: Se le suma otra, en paralelo
+- **Monodia**: una sola línea melódica. Así es el **canto gregoriano**. ^0
+- **Organum**: la primera **polifonía**: una segunda voz sigue a la primera. ^1
+- **Tropo**: texto o música añadidos a un canto que ya existía. ^1
+- **Juglar**: actúa por los pueblos. **Trovador**: compone, a menudo noble. ^1
+- **Guido d'Arezzo** (siglo XI): da nombre a las notas y ordena el **hexacordo**, seis notas seguidas. ^1
+- **Hildegard von Bingen** (siglo XII): abadesa y compositora. **Alfonso X** (siglo XIII): *Cantigas de Santa María*. ^1
+! Llamar polifonía a un coro que canta la misma melodía: hacen falta voces distintas a la vez.
+clasifica: ¿De qué época es? | Edad Media: tropo, organum, juglar ; Renacimiento: madrigal, vihuela, gallarda ; Barroco: bajo continuo, cantata, clavicémbalo ; Siglo XX: serialismo, música concreta
+* Escuchas dos voces que hacen el mismo dibujo en paralelo. ¿Qué es? | un organum => El primer paso de la polifonía. | un madrigal => Las voces serían independientes. | una sinfonía => Sería para orquesta.
+ver: voces 120 4 | voz k Voz 1: fa4 mi4 fa4 re4 mi4 do4 re4:3 | voz rojo Voz 2: sib3 la3 sib3 sol3 la3 fa3 sol3:3 ^1
+* ¿De dónde salen los nombres de las notas? | de un himno en latín => Los fijó Guido de Arezzo. | de los planetas => No tienen relación. | de un rey francés => No fue así.
+* ¿Dónde trabajaron Léonin y Pérotin? | en París => En la escuela de Notre Dame. | en Viena => Será importante siglos después. | en Toledo => No es su ciudad.
+* ¿Qué permite el pentagrama? | cantar algo sin haberlo oído => La melodía queda escrita. | tocar más fuerte => No tiene que ver. | afinar los instrumentos => Eso se hace de oído o con aparatos.
+? ¿Qué aportó Guido de Arezzo a la música? :: El nombre de las notas y un sistema para leerlas sobre líneas.
+? ¿Qué es un *organum*? :: Una melodía gregoriana a la que se añade otra voz.
+? ¿Qué es un tropo en música medieval? :: Un texto o una melodía que se añade a un canto litúrgico ya existente.
+
+# renacimiento-musical | Renacimiento: voces iguales y baile | Edad Media y Renacimiento
+idea: Una voz propone, otra la imita y, en el salón, se baila por parejas.
+## Renacimiento: voces iguales
+% voces 150 4 | voz azul Soprano: re5:2 sol4:2 re5:3 do5 sib4:2 re5:2 sib4:2 do5:2 sib4:4 re5:2 la4:2 sol4:4 | voz rojo Contralto: _:4 sol4:2 re4:2 sol4:3 fa4 re4:2 mib4:2 fa4:2 sol4:2 re4:2 fa#4:2 re4:4 | voz verde Tenor: _:12 re4:2 sol3:2 re4:3 do4 sib3:2 la3:2 si3:4 & voz naranja Bajo: _:20 sol3:2 re3:2 sol2:4
+- Una voz propone. Otra la **imita**. ^1
+- Ninguna acompaña a las demás: cada una es una melodía. ^2
+- Es el **contrapunto imitativo** de Josquin, Palestrina y **Tomás Luis de Victoria**.
+## ¿Iglesia o salón?
+% compara filas: Dónde ; Idioma ; Géneros | [church] Religioso: en la iglesia ; latín ; misa y motete | [wine] Profano: en casa y en la corte ; la lengua de cada país ; madrigal y villancico
+- **Motete**: polifonía religiosa en latín. ^1
+- **Madrigal**: polifonía sobre un poema de amor. ^2
+- En España, **Juan del Encina** y la **vihuela**.
+- Lutero quiere que cante todo el mundo: nace el **coral**.
+## Bailar por parejas
+% pulso 2 3 | 0-2 2-1 3-1 4-2 azul pavana: lenta, a dos tiempos, casi un paseo | 0-.67 .67-.67 1.33-.67 2-.67 2.67-.67 3.33-.67 4-.67 4.67-.67 5.33-.67 rojo gallarda: rápida, a tres, con saltos
+- La **pavana** es un paseo solemne. ^1
+- La **gallarda** la sigue, viva y con saltos. ^2
+## Renacimiento: baile en pareja
+% pulso 2 3 | 0-2 2-1 3-1 4-2 azul pavana: lenta, casi un paseo | 0-.67 .67-.67 1.33-.67 2-.67 2.67-.67 3.33-.67 4-.67 4.67-.67 5.33-.67 rojo gallarda: rápida, con saltos
+- **Pavana** y **gallarda** se bailaban seguidas: una lenta y otra viva. ^2
+- **Vihuela**: cuerda pulsada, con forma parecida a la guitarra. Reina en la España del XVI. *El Maestro*, de Luis Milán (1536). ^2
+- **Motete**: polifonía religiosa. **Madrigal**: profana, y pinta con música lo que dice el texto. ^2
+- **Villancico**: canción popular con estribillo; no era solo de Navidad. ^2
+- **Tomás Luis de Victoria**: la gran polifonía religiosa española. ^2
+! Decir que el madrigal es religioso: canta un poema de amor en la lengua del país.
+clasifica: ¿Religioso o profano? | Religioso: gregoriano, misa, motete ; Profano: madrigal, canción de trovador
+parejas: ¿Qué es? | Monodia = una sola melodía ; Motete = polifonía religiosa en latín ; Madrigal = polifonía profana sobre un poema ; Pavana = danza lenta de corte
+* ¿Qué forma religiosa en latín canta a varias voces? | el motete => Es polifonía sacra. | el madrigal => Es profano. | la gallarda => Es una danza.
+* ¿Cómo es la pavana? | lenta y solemne => Un paseo elegante. | rápida y con saltos => Eso es la gallarda. | en puntas => Eso es del siglo XIX.
+* ¿Qué instrumento se parece a una guitarra y es del Renacimiento español? | la vihuela => De cuerda pulsada. | el clave => Es de tecla. | el violín => Es de arco.
+* ¿Qué hacen las voces en un contrapunto imitativo? | repiten el tema por turnos => Todas importan igual. | cantan la misma nota => Eso es un unísono. | acompañan a una sola => Eso es melodía acompañada.
+? ¿Qué diferencia un motete de un madrigal? :: El motete es religioso y en latín; el madrigal, profano y sobre un poema.
+? ¿Quién fue Tomás Luis de Victoria? :: El gran polifonista español del Renacimiento.
+? ¿Qué instrumento de cuerda pulsada fue típico del Renacimiento español? :: La vihuela.
+? ¿Qué es una vihuela? :: Un instrumento español de cuerda pulsada del siglo XVI, parecido a la guitarra.
+? ¿Qué es una gallarda? :: Una danza renacentista rápida, de compás ternario y con saltos, que se bailaba tras la pavana.
+? ¿Qué es un madrigal? :: Una composición polifónica profana del Renacimiento que ilustra con música el sentido del texto.
+guia: Suenan cuatro voces sin instrumentos. Entran una tras otra con la misma melodía, en latín.
+ver: voces 150 4 | voz azul Voz 1: re5:2 sol4:2 re5:3 do5 sib4:2 re5:2 sib4:2 do5:2 sib4:4 re5:2 la4:2 sol4:4 | voz rojo Voz 2: _:4 sol4:2 re4:2 sol4:3 fa4 re4:2 mib4:2 fa4:2 sol4:2 re4:2 fa#4:2 re4:4 | voz verde Voz 3: _:12 re4:2 sol3:2 re4:3 do4 sib3:2 la3:2 si3:4 & voz naranja Voz 4: _:20 sol3:2 re3:2 sol2:4 ^0
+paso: ¿Cómo entran las voces? | se imitan => Cada una repite el dibujo de la anterior. | cantan al unísono => Sonaría una sola línea. | una acompaña a otra => Todas tienen la misma importancia.
+paso: ¿Qué época propones? | Renacimiento => Voces iguales y sin instrumentos. | Edad Media, siglo X => Sería una sola voz. | Clasicismo => Mandaría una melodía.
+paso: El texto es religioso y en latín. ¿Qué género es? | motete => Como los de Victoria. | madrigal => Es profano. | lied => Es del siglo XIX.
+fin: Un motete renacentista: textura, idioma y función lo dicen.
+
+# barroco-clasicismo | Continuo, concierto, fuga y suite | Barroco y Clasicismo
+idea: Un suelo que no para, uno contra todos, un tema que se persigue y cuatro bailes.
+## El suelo del Barroco: el bajo continuo
+% voces 76 4 | chelo rojo Bajo: re3:2 la2:2 si2:2 fa#2:2 sol2:2 re3:2 sol2:2 la2:2 re3:2 | clave ambar Clave: fa#3+la3+re4:2 mi3+la3+do#4:2 re3+fa#3+si3:2 do#3+fa#3+la3:2 re3+sol3+si3:2 fa#3+la3+re4:2 re3+sol3+si3:2 mi3+la3+do#4:2 fa#3+la3+re4:2 | violin azul Violín: fa#5:2 mi5:2 re5:2 do#5:2 si4:2 la4:2 si4:2 do#5:2 re5:2 :: Canon de Pachelbel
+- Quien toca el clave solo lee el bajo y unos números, e **improvisa** los acordes. ^1
+- Encima, la melodía adorna. ^2
+- Barroco: hacia 1600-1750.
+## Uno contra todos: el concierto
+% voces 92 4 | violin azul Solista: sol#5:.5 sol#5:.5 sol#5:.5 fa#5:.25 mi5:.25 si5:1.5 si5:.25 la5:.25 sol#5:.5 sol#5:.5 sol#5:.5 fa#5:.25 mi5:.25 si5:2 | chelo rojo Grupo: mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 mi3:.5 & clave ambar Clave: sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 sol#3+si3+mi4 :: La primavera, de Vivaldi
+- Un solista brilla. ^0
+- El grupo contesta y sostiene. ^1
+- **Vivaldi** escribió cientos.
+## Un tema que se persigue: la fuga
+% voces 104 4 | organo azul Sujeto: sol4 re5 sib4:1.5 la4:.5 sol4:.5 sib4:.5 la4:.5 sol4:.5 fa#4:.5 la4:.5 re4 sol4:.5 re4:.5 la4:.5 re4:.5 fa5 mi5 re5:2 fa5 mi5 mi5 do#5 sib4:2 re5:2 sib4:2 la4:2 sol4:2 | organo rojo Respuesta: _:10 re4 la4 fa4:1.5 mi4:.5 re4:.5 fa4:.5 mi4:.5 re4:.5 do#4:.5 mi4:.5 la3 re4:2 sol4:2 re4:2 re4 fa#4 re4:2 | organo verde Sujeto otra vez: _:18 sol3 re4 sib3:1.5 la3:.5 sol3:.5 sib3:.5 la3:.5 sol3:.5 fa#3:.5 la3:.5 re3 sol3:2
+- Una voz sola presenta el **sujeto**. ^0
+- Otra lo repite más abajo: la **respuesta**. La primera sigue con otra cosa. ^1
+- Y vuelve a entrar en el bajo. El maestro es **Bach**. ^2
+## Suite: un baile detrás de otro
+% cadena [footprints] Alemanda => moderada, a cuatro > [wind] Courante => corre, a tres > [moon] Zarabanda => lenta y grave > [zap] Giga => rápida, para acabar
+- Cuatro danzas de países distintos, en la misma tonalidad.
+- Se alternan: moderada, rápida, lenta, rapidísima. ^3
+! Llamar concierto a cualquier obra tocada en público: el concierto barroco enfrenta a un solista con el grupo.
+orden: La suite barroca | Alemanda > Courante > Zarabanda > Giga
+* Oyes un clave que no deja de sonar bajo un violín. ¿Qué época es? | Barroco => Es el bajo continuo. | Clasicismo => El continuo ha desaparecido. | Romanticismo => El clave ya casi no se usa.
+ver: voces 76 4 | clave ambar ¿?: fa#3+la3+re4:2 mi3+la3+do#4:2 re3+fa#3+si3:2 do#3+fa#3+la3:2 & violin azul Violín: fa#5:2 mi5:2 re5:2 do#5:2 ^0
+* Un tema entra en una voz, luego en otra y luego en otra. ¿Qué forma es? | fuga => El sujeto se persigue a sí mismo. | rondó => Vuelve un estribillo. | suite => Es una serie de danzas.
+ver: forma A sujeto ; A sujeto ; A sujeto ^2
+* En un concierto de Vivaldi, ¿quién contesta al solista? | el grupo => Dialogan todo el tiempo. | el coro => Es música instrumental. | el director con la voz => No canta nadie.
+* ¿Cómo se llama el tema de una fuga? | sujeto => Lo contesta la respuesta. | estribillo => Eso es del rondó. | estrofa => Eso es de la canción.
+? ¿Qué es una fuga? :: Una pieza en la que un tema, el sujeto, va entrando en una voz tras otra.
+? ¿Qué es el bajo continuo? :: La línea grave que suena sin parar y sostiene la armonía en la música barroca.
+? ¿Qué cuatro danzas forman la base de una suite barroca? :: Alemanda, courante, zarabanda y giga.
+guia: «Defina bajo continuo.»
+ver: voces 88 4 | violin azul Melodía: mi5:2 re5 do5 si4:4 & clave rojo Bajo: do3 sol3 do3 mi3 sol2 si2 re3 sol3 | = m 0-8 ambar no para nunca ^2
+paso: ¿De qué época es? | del Barroco => De 1600 a 1750, más o menos. | del Romanticismo => Ahí ya no se usa. | de la Edad Media => No existía.
+paso: ¿Qué instrumentos lo tocan? | un clave y un chelo => Uno hace acordes y otro la línea grave. | dos flautas => Son agudas. | un tambor y una tabla => No dan acordes.
+paso: ¿Para qué sirve? | para sostener la armonía => Es el suelo de la melodía. | para marcar los pasos del baile => No es su función. | para cantar el texto => Es instrumental.
+fin: Época, qué es, quién lo toca y para qué: definición completa.
+
+# opera-ballet | Ópera, oratorio y el rey que baila | Barroco y Clasicismo
+idea: Cantar una historia con decorados, cantarla sin ellos y un rey vestido de sol.
+## Cantar una historia
+% compara filas: ¿Se actúa? ; Tema ; Ejemplo | [drama] Ópera: sí, con decorados y vestuario ; mitos, amor, política ; L'Orfeo, de Monteverdi | [church] Oratorio: no, de pie ; casi siempre religioso ; El Mesías, de Händel
+- La **ópera** nace hacia 1600. *L'Orfeo* es de 1607. ^3
+- El **oratorio** tiene solistas, coro y orquesta, pero no se representa. ^3
+- En España aparece la **zarzuela**: se canta y se habla.
+- Barbara Strozzi publicó más música vocal que casi todos sus colegas de Venecia.
+## El rey baila
+% obra luisxiv | m 22 2 56 30 ambar un tocado de rayos: es el Sol | m 24 40 50 30 rojo Luis XIV, con catorce años
+- **Luis XIV** sale a escena como Apolo. De ahí viene lo de Rey Sol. ^2
+- En 1661 funda la Académie Royale de Danse. **Lully** compone.
+- **Beauchamp** fija las cinco posiciones.
+## Las cinco posiciones
+% pies 1 | 2 | 3 | 4 | 5
+- Primera: talones juntos, puntas hacia fuera. ^0
+- Segunda: igual, pero separados. ^1
+- Tercera, cuarta y quinta: un pie delante del otro, cada vez más cruzados. ^4
+- Todo el ballet empieza y acaba en una de estas cinco.
+## Barroco: un bajo que no para
+% voces 88 4 | violin azul Melodía: mi5:2 re5 do5 si4:4 & clave rojo Bajo continuo: do3 sol3 do3 mi3 sol2 si2 re3 sol3 | = m 0-8 ambar arriba, canto; abajo, el suelo
+- **Melodía acompañada**: una voz manda y el resto la sostiene. Con ella nace la **ópera**. *Orfeo*, de **Monteverdi** (1607). ^1
+- **Bajo continuo**: línea grave que no para, con clave y chelo. Es la firma del Barroco. ^1
+- **Clavicémbalo** o clave: pellizca la cuerda. **Pianoforte**: la golpea y deja tocar suave o fuerte. ^1
+- **Oratorio**: como una ópera religiosa sin escena. **Cantata**: más corta. ^1
+- **Fuga**: un tema que entra en una voz y luego en otra. **Bach**. ^1
+- **Concerto grosso**: un grupo pequeño dialoga con toda la orquesta. ^1
+- **Lully**: música y ***ballet de cour*** para Luis XIV. ^1
+! Decir que un oratorio es una ópera religiosa: además, no se representa.
+parejas: ¿Quién lo compuso? | Las cuatro estaciones = Vivaldi ; Pasión según san Mateo = Bach ; La flauta mágica = Mozart ; El Mesías = Händel
+* *El Mesías* tiene solistas, coro y orquesta, pero nadie actúa. ¿Qué es? | un oratorio => Y religioso. | una ópera => Se representaría. | un concierto => Tendría un solista instrumental.
+* ¿Hacia qué año nace la ópera? | hacia 1600 => *L'Orfeo* es de 1607. | hacia 1200 => Es la época de los trovadores. | hacia 1800 => Ya tenía dos siglos.
+* ¿Por qué a Luis XIV lo llamaron Rey Sol? | por bailar como Apolo => Salía a escena vestido de sol. | por vivir en el sur => Vivía en Versalles. | por ser rubio => No es la razón.
+* ¿Quién fijó las cinco posiciones? | Pierre Beauchamp => Maestro de danza de Luis XIV. | Isadora Duncan => Las rompió siglos después. | Marius Petipa => Es del siglo XIX.
+? ¿Qué son los *castrati*? :: Cantantes castrados en la infancia para conservar la voz aguda. Farinelli es el más conocido.
+? ¿Qué es la ópera bufa? :: La cómica, con personajes corrientes, como *Las bodas de Fígaro*.
+? ¿Qué diferencia una ópera de un oratorio? :: El oratorio no se representa y suele ser religioso.
+? ¿Quién compuso *L'Orfeo*, en 1607? :: Claudio Monteverdi.
+? ¿Quién fijó las cinco posiciones del ballet? :: Pierre Beauchamp, en la corte de Luis XIV.
+
+# clasicismo-musical | Clasicismo: orden y claridad | Barroco y Clasicismo
+idea: Una melodía que se silba, un piano que sabe susurrar y dos temas que se pelean.
+## Clasicismo: se puede silbar
+% voces 118 4 | piano azul Melodía: do5:2 mi5 sol5 si4:1.5 do5:.25 re5:.25 do5:2 la5:2 sol5 do6 sol5 fa5:.5 mi5:.25 fa5:.25 mi5:2 | piano ambar Acompañamiento: do4:.5 sol4:.5 mi4:.5 sol4:.5 do4:.5 sol4:.5 mi4:.5 sol4:.5 re4:.5 sol4:.5 fa4:.5 sol4:.5 do4:.5 sol4:.5 mi4:.5 sol4:.5 do4:.5 la4:.5 fa4:.5 la4:.5 do4:.5 sol4:.5 mi4:.5 sol4:.5 si3:.5 sol4:.5 re4:.5 sol4:.5 do4:.5 sol4:.5 mi4:.5 sol4:.5 | = m 0-8 verde pregunta & m 8-16 naranja respuesta :: Sonata K. 545, de Mozart
+- Una melodía manda. ^0
+- El resto la sostiene: **melodía acompañada**. ^1
+- Frases de la misma medida. ^2
+- **Haydn**, **Mozart** y el primer Beethoven, en Viena. Hacia 1750-1820.
+## Clave y piano no son lo mismo
+% timbre clave la cuerda se pellizca: siempre suena igual de fuerte ; piano un martillo la golpea: suave o fuerte, según la tecla
+- **Clave**: una púa pellizca la cuerda. No hay flojo ni fuerte. ^0
+- **Piano**: un martillo la golpea. *Pianoforte* quiere decir suave y fuerte. ^1
+- Por eso el Barroco cambia de volumen **en escalones** y el Clasicismo puede **crecer** poco a poco.
+## La forma sonata
+% forma Exposición: A tema 1, B^ tema 2 ; Desarrollo: D se mezclan ; Reexposición: A tema 1, B tema 2
+- Dos temas. El segundo suena en **otra tonalidad**: por eso está más alto. ^0
+- El desarrollo los revuelve. ^1
+- Vuelven los dos, y ahora **en casa los dos**. ^2
+## Todo junto
+% compara filas: Textura ; Volumen ; Dónde se oye | [layers] Barroco: contrapunto y bajo continuo ; en escalones ; corte e iglesia | [music] Clasicismo: melodía acompañada ; crece y disminuye ; también conciertos de pago
+- La diferencia se oye en diez segundos. ^3
+- En danza, **Noverre** pide que el ballet cuente una historia: el **ballet de acción**.
+## Clasicismo: orden y una pelea
+% forma Exposición: A tema 1, B^ tema 2 ; Desarrollo: D ; Reexposición: A tema 1, B tema 2
+- **Forma sonata**: presentar, mezclar y volver. ^2
+- **Sinfonía**: obra para orquesta, en cuatro movimientos. **Haydn**, **Mozart**, **Beethoven**. ^2
+- **Querella de los bufones** (París, 1752): ¿ópera italiana, cómica y sencilla, o francesa, seria y solemne? ^2
+- **Noverre**: el **ballet de acción**, que cuenta una historia sin palabras. ^2
+- **Marianne Martínez**: compositora de la Viena de Haydn. ^2
+! Confundir clave, de cuerdas pellizcadas, con piano, de cuerdas golpeadas.
+> Audición comparada de Barroco y Clasicismo.
+orden: Ordena estas formas | organum > madrigal > concerto grosso > sinfonía clásica > poema sinfónico > música concreta
+* ¿Qué puede hacer un piano y no un clave? | tocar más fuerte o más flojo => El martillo obedece al dedo. | tocar varias notas a la vez => El clave también puede. | tocar notas agudas => El clave también las tiene.
+* ¿Cuántas secciones principales tiene la forma sonata? | tres => Exposición, desarrollo y reexposición. | dos => Le faltaría el desarrollo. | cinco => Eso se parece más a un rondó.
+* ¿Qué pide Noverre para el ballet? | que cuente una historia => Es el ballet de acción. | que sea solo adorno => Es lo que critica. | que no lleve música => No lo pide.
+* ¿Cuántos movimientos suele tener una sinfonía clásica? | cuatro => Haydn y Mozart fijan el modelo. | uno => Eso es un poema sinfónico. | siete => No es lo habitual.
+? ¿Qué es el ballet de acción? :: El que cuenta una historia con el movimiento. Lo defendió Noverre en el siglo XVIII.
+? ¿Cómo suenan los dos temas de una sonata clásica en la reexposición? :: Los dos en la tonalidad principal.
+? ¿Qué es la Querella de los bufones? :: La polémica de París, en 1752, entre partidarios de la ópera italiana y de la francesa.
+guia: Primer movimiento de una sonata de Mozart: dos melodías, una zona inquieta y vuelven las dos.
+ver: forma Primero: A , B^ ; Después: D ; Al final: A , B ^0
+paso: Hay dos temas, y el segundo suena en otra tonalidad. ¿Qué sección es? | exposición => Se presentan los materiales. | desarrollo => Ahí se mezclan. | coda => Es el añadido del final.
+paso: La zona inquieta cambia de tono sin parar. ¿Cómo se llama? | desarrollo => Trabaja los temas y los lleva lejos. | reexposición => Es la vuelta. | estribillo => Es del rondó.
+paso: Al volver, ¿en qué tonalidad suena el segundo tema? | en la principal => Así se resuelve la tensión. | en la de antes => Entonces no habría vuelta a casa. | en ninguna => Es música tonal.
+fin: Dos temas, un conflicto y una reconciliación.
+
+# romanticismo-musical | Beethoven, el lied y la música que cuenta | Romanticismo
+idea: Cuatro notas, un poema alemán y una sinfonía con argumento.
+## Cuatro notas que llaman a la puerta
+% pauta 104 violin sol 2/4 _:.5 sol4:.5 sol4:.5 sol4:.5 / mib4:2 / _:.5 fa4:.5 fa4:.5 fa4:.5 / re4:3 | m 2-5 rojo tres cortas y una larga | m 7-10 naranja lo mismo, más abajo :: Quinta sinfonía, de Beethoven
+- **Beethoven** es la bisagra entre el Clasicismo y el Romanticismo. ^0
+- Con cuatro notas construye un movimiento entero. ^2
+- Ya no escribe para agradar: escribe para decir.
+## Cómo suena el Romanticismo
+% orquesta clasica | romantica
+- La orquesta crece. ^1
+- Cambia el tempo, se alargan las melodías, hay susurros y estallidos.
+- El **rubato** estira y encoge el tiempo, como quien habla emocionado.
+- Aparece el **virtuoso**: Liszt, Paganini.
+## Lo pequeño: el lied
+% compara filas: Para qué ; Quién lo escribe | [mic] Lied: un poema, una voz y un piano ; Schubert, Clara y Robert Schumann | [piano] Pieza breve: un momento, solo piano ; Chopin, Fanny Mendelssohn
+- En el **lied**, el piano no acompaña: también cuenta. ^1
+- **Clara Schumann** y **Fanny Mendelssohn** componen y tocan, con muchas más trabas que ellos. ^2
+## Lo grande: música que cuenta
+% cadena [book-open] Una historia => un amor imposible > [music] Un tema => la amada tiene su melodía > [route] Cinco escenas => baile, campo, cadalso, aquelarre
+- Es la **música programática**: instrumental, pero con argumento.
+- El ejemplo es la *Sinfonía fantástica*, de **Berlioz**, 1830. ^2
+- Si es de un solo movimiento, se llama **poema sinfónico**.
+! Llamar «canción» a un lied sin explicar la unión de poema, voz y piano.
+> Relacionar música, danza y literatura románticas.
+parejas: ¿Qué es cada cosa? | lied = poema con voz y piano ; rubato = estirar y encoger el tiempo ; música programática = instrumental con argumento ; nocturno = pieza de piano íntima
+* Una sinfonía cuenta cómo un joven sueña con su propia ejecución. ¿Qué música es? | programática => Tiene argumento. | pura => No cuenta nada de fuera. | litúrgica => Es para la misa.
+* Voz, piano y un poema alemán. ¿Qué género es? | lied => Schubert escribió más de seiscientos. | aria => Es de ópera, con orquesta. | motete => Es polifonía religiosa.
+* ¿Entre qué dos épocas está Beethoven? | Clasicismo y Romanticismo => Es la bisagra. | Renacimiento y Barroco => Nació siglo y medio después. | Romanticismo y siglo XX => Muere en 1827.
+* ¿Qué hace el piano en un lied de Schubert? | también cuenta la historia => Imita un galope o el agua. | solo marca el pulso => Hace mucho más. | descansa casi siempre => Suena de principio a fin.
+? ¿Qué es el *rubato*? :: Alargar y acortar un poco el tiempo para dar expresión.
+? ¿Qué es la música programática? :: La instrumental que cuenta o describe algo, como la *Sinfonía fantástica*.
+? ¿Qué es un lied? :: Un poema para voz y piano, propio del Romanticismo alemán.
+? ¿Quién compuso *Iberia*, para piano? :: Isaac Albéniz.
+
+# opera-nacionalismos | Ópera, leitmotiv y nacionalismos | Romanticismo
+idea: Un tema con nombre propio, dos maneras de hacer ópera y cada país con su acento.
+## Leitmotiv: un tema con nombre
+% voces 88 3 | trompeta rojo El motivo: si4:.5 fa#4:.17 si4:.33 re5 si4 re5:.5 si4:.17 re5:.33 fa#5 re5 fa#5:.5 re5:.17 fa#5:.33 la5 la4 re5:.5 la4:.17 re5:.33 fa#5:2 :: Aquí vienen las valquirias
+- **Wagner** da a cada personaje, objeto o idea su propio motivo. ^0
+- Suena, y ya sabes quién llega, aunque no se le vea. ^0
+- El cine lo copió entero: piensa en los malos con música propia.
+## Ópera: dos maneras
+% compara filas: Quién manda ; Cómo avanza ; Obra | [mic] Verdi, Italia: la voz ; arias que se aplauden ; La traviata, Aida | [flame] Wagner, Alemania: el conjunto, la obra de arte total ; orquesta sin pausa y leitmotiv ; Tristán e Isolda
+- **Verdi**: sales tarareando. ^3
+- **Wagner**: poesía, escena y música en una sola cosa. ^3
+- Después, **Puccini** y la *Carmen* de Bizet.
+## Cada país, su acento
+% voces 138 4 | chelo k Peer Gynt, de Grieg: si2:.5 do#3:.5 re3:.5 mi3:.5 fa#3:.5 re3:.5 fa#3 fa3:.5 do#3:.5 fa3 mi3:.5 do3:.5 mi3 si2:.5 do#3:.5 re3:.5 mi3:.5 fa#3:.5 re3:.5 fa#3:.5 si3:.5 la3:.5 fa#3:.5 re3:.5 fa#3:.5 la3:2 :: En la gruta del rey de la montaña
+- Los **nacionalismos** buscan ritmos, danzas y leyendas propias. ^0
+- **Grieg** en Noruega, **Smetana** en Bohemia, los Cinco en Rusia.
+- En España: **Albéniz** con *Iberia*, **Granados** y **Falla**. Y la **zarzuela** de Barbieri y Chapí.
+## Romanticismo: una idea fija
+% pauta 84 trompeta sol 4/4 do4 mi4:.5 sol4:.5 do5:2 / _:4 / do4 mi4:.5 sol4:.5 do5:2 | m 1-4 ambar suena: aparece el héroe | m 6-9 ambar vuelve a sonar: ya sabes quién llega
+- ***Leitmotiv***: un tema musical ligado a un personaje o una idea. **Wagner**. Hoy, en casi todas las películas. ^2
+- ***Lied***: poema alemán para voz y piano. **Schubert**, **Clara Schumann**. ^2
+- **Poema sinfónico**: orquesta que cuenta una historia, en un movimiento. **Liszt**. ^2
+- **Música incidental**: la que acompaña una obra de teatro. *Peer Gynt*, de Grieg. ^2
+- **Zarzuela**: teatro español que canta y habla. **Habanera**: ritmo cubano que cruzó el mar. ^2
+! Decir que el *leitmotiv* es el estribillo: representa a un personaje, un objeto o una idea.
+clasifica: ¿De quién es? | Verdi: La traviata, Aida ; Wagner: Tristán e Isolda ; Chaikovski: El cascanueces ; Falla: El amor brujo
+* ¿Qué compositor pone la voz en el centro de la ópera? | Verdi => Con arias que se aplauden. | Wagner => Manda el conjunto. | Berlioz => Destaca por su música para orquesta.
+ver: compara filas: Quién manda | [mic] ¿?: la voz | [flame] Wagner: el conjunto ^1
+* En una película, cada vez que llega el villano suena la misma melodía. ¿Qué técnica es? | *leitmotiv* => Un tema para cada personaje. | bajo continuo => Acompaña sin parar. | tropo => Es un añadido medieval.
+* ¿Qué quería unir Wagner? | poesía, escena y música => La obra de arte total. | jazz y ópera => El jazz aún no existía. | danza y pintura => No es su idea central.
+* ¿De dónde sacan sus temas los nacionalistas? | de su propio folclore => Danzas y leyendas: Grieg, Smetana, después Falla. | de la Antigua Roma => Buscan lo propio. | de doce notas en fila => Eso es Schönberg.
+* ¿Qué óperas compuso Verdi? | La traviata y Aida => También *Rigoletto*. | Tristán e Isolda y Parsifal => Son de Wagner. | Carmen y Djamileh => Son de Bizet.
+? ¿Qué es un *leitmotiv*? :: Un motivo musical unido a un personaje, un objeto o una idea. Lo usa Wagner.
+? ¿Qué buscan los nacionalismos musicales del XIX? :: Usar danzas, melodías y leyendas de su país.
+? ¿Quién compuso *La traviata*? :: Giuseppe Verdi.
+? ¿Qué es un poema sinfónico? :: Una obra orquestal en un solo movimiento que cuenta una historia o describe algo. Liszt.
+? ¿Qué es la música incidental? :: La que se compone para acompañar una obra de teatro.
+guia: En una ópera, cada vez que se nombra el anillo suena el mismo motivo.
+ver: cadena [circle] El anillo aparece => suena el motivo > [message-circle] Alguien lo nombra => suena el motivo > [help-circle] El anillo no se ve, pero… => ¿? ^0
+paso: ¿Cómo se llama ese motivo? | leitmotiv => Un tema unido a un objeto, una persona o una idea. | estribillo => Es una parte de la canción. | cadencia => Es un final.
+paso: Suena el motivo y el anillo no se ve. ¿Qué te dice? | que alguien piensa en él => La música cuenta lo que el texto calla. | que la obra ha acabado => El motivo no marca el final. | que la orquesta se equivoca => Está escrito así.
+paso: ¿Quién lo convirtió en su sistema? | Wagner => Y de ahí pasó al cine. | Verdi => En él manda la voz. | Mozart => Es del Clasicismo.
+fin: Un motivo, una idea: la orquesta sabe más que los personajes.
+
+# siglo-xx-musica | Debussy, Stravinsky y Schönberg | Del siglo XX a hoy
+idea: Niebla, golpes y doce notas iguales: tres maneras de romper con lo anterior.
+## Una línea de saltos
+% tiempo 1894 [waves] Debussy: Preludio a la siesta de un fauno ; 1913 [zap] Stravinsky: La consagración ; 1923 [grid-3x3] Schönberg: doce notas ; 1948 [disc] música concreta ; 1952 [timer] Cage: 4′33″ ; 1967 [repeat] minimalismo
+- Cada salto rompe una regla distinta. ^5
+- Las fechas de estilo son orientativas.
+## Debussy: niebla en vez de casa
+% voces 60 4 | flauta k Flauta sola: do#5:1.5 si4:.33 la#4:.33 la4:.34 sol#4:.5 sol4:1.5 la4:.33 si4:.33 do#5:2 :: Preludio a la siesta de un fauno
+- Una flauta sola que resbala. ^0
+- No sabes en qué tono está: es color, no camino. ^0
+- Es el **impresionismo**: ambiente antes que forma.
+## La consagración, 1913
+% obra consagracion | m 4 20 92 72 rojo pies hacia dentro, cuerpos pesados
+- **Stravinsky** escribe acordes golpeados y acentos que saltan. **Nijinsky** hace pisar el suelo en vez de volar. ^1
+- El público de París acabó a gritos.
+- Lo encargó **Diáguilev** para sus **Ballets rusos**, donde también pintó decorados Picasso.
+## Doce notas iguales
+% serie tonal | doce | 0 11 3 4 8 7 9 5 6 1 2 10
+- En la música **tonal**, una nota manda. ^0
+- En la **atonal**, ninguna. ^1
+- **Schönberg** las pone en fila: no se repite una hasta que han sonado las doce. Es el **dodecafonismo**. ^2
+- Suena raro porque no hay casa a la que volver. Pruébalo.
+## Siglo XX: adiós a la escala
+% serie tonal | doce | 0 11 3 4 8 7 9 5 6 1 2 10
+- **Atonalismo**: ninguna nota manda. **Schönberg**. ^1
+- **Serialismo** o dodecafonismo: las doce notas en un orden fijo, la **serie**. ^2
+- **Impresionismo**: color y ambiente. Debussy, Ravel. ^2
+- **Neoclasicismo**: volver a las formas antiguas. Stravinski, Falla. ^2
+! Decir que la música atonal «está mal»: sigue otras reglas.
+clasifica: ¿De quién es la idea? | Debussy: armonía como color, melodía que resbala ; Stravinsky: acentos que saltan, acordes golpeados ; Schönberg: serie de doce notas, ninguna nota manda
+* ¿Qué escandalizó en el estreno de *La consagración*? | sus ritmos y su coreografía => Golpes, acentos y pies hacia dentro. París, 1913. | sus cinco horas de duración => Dura poco más de media. | su escenario sin decorados => Los tenía, de Roerich.
+* ¿A qué se parece la música de Debussy? | a una niebla => Color antes que camino. | a un reloj => El pulso se difumina. | a una marcha => No tiene acentos marcados.
+* ¿Cuándo se puede repetir una nota en una serie dodecafónica? | cuando han sonado las doce => Ninguna manda. | en cualquier momento => Rompería la serie. | solo al principio => Tampoco.
+* ¿Quién hizo la coreografía de *La consagración*? | Nijinsky => Pisar el suelo en vez de volar. | Petipa => Es del ballet clásico. | Noverre => Es del siglo XVIII.
+? ¿Qué es una serie dodecafónica? :: Un orden de las doce notas en el que no se repite ninguna hasta que han sonado todas.
+? ¿Quién compuso *La consagración de la primavera*? :: Ígor Stravinsky. Se estrenó en París en 1913.
+? ¿Qué es el serialismo? :: Componer a partir de una serie, un orden fijo de las doce notas. Schönberg.
+
+# ruido-repeticion | Ruido, azar y repetición | Del siglo XX a hoy
+idea: Una estación de tren grabada, un pianista que no toca y dos pianos que se desajustan.
+## Cualquier sonido vale
+% cadena [disc] Música concreta => Schaeffer graba trenes y los corta > [cpu] Electrónica => el sonido se fabrica con máquinas > [dices] Aleatoria => el azar decide el orden > [timer] 4′33″ => Cage no toca: escuchas la sala
+- Primero se graba la realidad. ^0
+- Luego se fabrica el sonido. ^1
+- Y al final se pregunta qué es la música. ^3
+## Repetir y desplazar
+% voces 176 8 | piano azul Piano 1: mi4:.5 fa#4:.5 si4:.5 do#5:.5 re5:.5 fa#4:.5 mi4:.5 do#5:.5 mi4:.5 fa#4:.5 si4:.5 do#5:.5 re5:.5 fa#4:.5 mi4:.5 do#5:.5 mi4:.5 fa#4:.5 si4:.5 do#5:.5 re5:.5 fa#4:.5 mi4:.5 do#5:.5 | piano rojo Piano 2: mi3:.5 fa#3:.5 si3:.5 do#4:.5 re4:.5 fa#3:.5 mi3:.5 do#4:.5 fa#3:.5 si3:.5 do#4:.5 re4:.5 fa#3:.5 mi3:.5 do#4:.5 mi3:.5 si3:.5 do#4:.5 re4:.5 fa#3:.5 mi3:.5 do#4:.5 mi3:.5 fa#3:.5 | = m 0-4 verde juntos & m 4-8 ambar uno se adelanta & m 8-12 naranja un poco más
+- Un dibujo corto, siempre igual. ^0
+- Otro piano toca lo mismo, pero se va **desplazando**. ^1
+- Del choque salen dibujos que nadie ha escrito. Es el **minimalismo** de Reich y Glass. ^2
+## Ruido, azar y repetición
+% compara col filas: Qué usa ; Quién | [disc-3] Concreta: sonidos grabados ; Pierre Schaeffer | [dices] Aleatoria: el azar ; John Cage | [repeat] Minimalismo: repetir y cambiar poco ; Steve Reich
+- **Música concreta** (1948): trenes, puertas y voces, cortados y pegados. ^0
+- **Electroacústica**: mezcla sonidos grabados y electrónicos. ^0
+- **John Cage**: en *4′33″* (1952) nadie toca. La obra es lo que se oye en la sala. ^1
+- **Minimalismo**: células cortas que cambian muy despacio. ^2
+! Decir que *4′33″* es silencio: se oye la sala.
+clasifica: ¿Qué es? | Minimalismo: Steve Reich, Philip Glass ; Dodecafonismo: Schönberg, Webern ; Jazz: Ella Fitzgerald, Miles Davis
+parejas: ¿Con quién va? | *Orfeo* = Monteverdi ; *leitmotiv* = Wagner ; serialismo = Schönberg ; *4′33″* = John Cage ; hexacordo = Guido d'Arezzo
+* Oyes un dibujo corto que se repite y cambia muy poco a poco. ¿Qué corriente es? | minimalismo => Reich y Glass. | dodecafonismo => No repite notas. | impresionismo => Busca color y ambiente.
+ver: voces 176 8 | piano azul Piano: mi4:.5 fa#4:.5 si4:.5 do#5:.5 re5:.5 fa#4:.5 mi4:.5 do#5:.5 mi4:.5 fa#4:.5 si4:.5 do#5:.5 re5:.5 fa#4:.5 mi4:.5 do#5:.5 ^0
+* Alguien graba una estación de tren, corta la cinta y la monta. ¿Qué hace? | música concreta => Parte de sonidos reales. | música atonal => Se escribe con notas. | poema sinfónico => Es para orquesta.
+* ¿Con qué se hace la música electrónica pura? | con sonido fabricado => No se graba la realidad. | con cantos de pájaros => Eso es música concreta. | con una orquesta => No la necesita.
+* ¿Qué deja John Cage en manos del azar? | parte de la obra => Tiradas de monedas, por ejemplo. | el título => Suele decidirlo él. | el precio de la entrada => No es música.
+? ¿Qué es la música concreta? :: La hecha con sonidos grabados de la realidad y manipulados. La inicia Pierre Schaeffer en 1948.
+? ¿Qué es el minimalismo en música? :: Repetir un patrón corto y cambiarlo muy poco a poco.
+? ¿Qué se oye durante *4′33″*, de John Cage? :: Los ruidos de la sala: quien toca no hace sonar ninguna nota.
+? ¿Quién fue John Cage? :: Compositor estadounidense que usó el azar y el silencio. *4′33″*, de 1952.
+guia: En un concierto, el pianista se sienta, abre la tapa y no toca nada durante cuatro minutos y medio.
+ver: cadena [piano] Se sienta y no toca > [ear] En la sala se oye… => ¿? > [help-circle] La pregunta de la obra => ¿? ^0
+paso: ¿Qué se oye? | la sala => Toses, asientos, la calle. | un piano muy flojo => No suena ninguna tecla. | una grabación => No hay altavoces.
+paso: ¿Qué pregunta plantea? | qué cuenta como música => Escuchar también es una acción. | cuánto vale la entrada => No va de eso. | si el piano está roto => Está perfectamente.
+paso: ¿De quién es? | John Cage => *4′33″*, de 1952. | Steve Reich => Trabaja con la repetición. | Claude Debussy => Es de fin del XIX.
+fin: Una idea convertida en concierto.
+
+# jazz-flamenco | Jazz, flamenco y músicas del mundo | Del siglo XX a hoy
+idea: Del campo de algodón al móvil, un ritmo a contrapelo y un grupo de gongs que asombró a Debussy.
+## Del campo de algodón a tu móvil
+% cadena [mic] Espirituales y blues > [music] Jazz > [guitar] Rock and roll > [radio] Pop y soul > [disc-3] Hip hop > [headphones] Electrónica y mezcla de todo
+- Nace de la población negra esclavizada en Estados Unidos. ^0
+- El **jazz** improvisa. El **rock** lo enchufa. El **hip hop** corta y pega. ^4
+## Ritmo a contrapelo
+% voces 92 2 | piano ambar Mano izquierda: do3:.5 do4+mi4+sol4:.5 sol2:.5 do4+mi4+sol4:.5 do3:.5 do4+mi4+sol4:.5 sol2:.5 do4+mi4+sol4:.5 fa2:.5 do4+fa4+la4:.5 sol2:.5 si3+re4+sol4:.5 do3:.5 do4+mi4+sol4:.5 do3 | piano azul Melodía: mi4:.25 do5:.5 mi4:.25 do5:.5 mi4:.25 do5:1.25 _:.25 do5:.25 re5:.25 re#5:.25 mi5:.25 do5:.25 re5:.25 mi5:.5 si4:.25 re5:.5 do5:1.5 :: The Entertainer, de Scott Joplin, 1902
+- La izquierda va como un reloj. ^0
+- La derecha entra **antes o después** del golpe: es la **síncopa**. ^1
+- Este *ragtime* es el abuelo del jazz.
+## España
+% cadena [guitar] Falla => El amor brujo > [users] Generación del 27 => Rosa García Ascot, Ernesto Halffter > [audio-lines] Desde los 50 => Luis de Pablo, Cristóbal Halffter > [flame] Flamenco => cante, toque y baile
+- El **flamenco** es Patrimonio de la Humanidad desde 2010. ^3
+## Más allá de Europa
+% compara col filas: Qué es ; De dónde | [megaphone] Gamelán: orquesta de gongs y metal ; Indonesia | [drum] Yembé: tambor de copa ; África occidental | [music-2] Balafón: láminas con calabazas ; África occidental | [drum] Tabla: dos tambores ; India
+- **Gamelán**: un grupo entero golpea gongs y láminas de metal. Debussy lo oyó en París en 1889. ^0
+- **Yembé** y **balafón**: el tambor se toca con las manos; las láminas de madera, con baquetas. ^2
+- **Microtonos**: intervalos más pequeños que un semitono, comunes en la música árabe o india. ^3
+- **Cumbia**: baile de Colombia, con raíces africanas, indígenas y españolas. ^3
+- **Iconografía musical**: estudiar la música en cuadros y relieves. Así sabemos cómo se tocaba lo que no se grabó. ^3
+! Decir que el jazz está todo escrito: su corazón es la improvisación.
+parejas: Cada música, con su sitio | gamelán = Indonesia ; yembé = África occidental ; flamenco = Andalucía ; blues = sur de Estados Unidos
+* ¿De dónde viene el *blues*? | de personas esclavizadas => Población negra del sur de Estados Unidos. | de los salones de Viena => De allí viene el vals. | de los monasterios => De allí viene el gregoriano.
+* En un *ragtime*, ¿qué hace la mano derecha? | entra a contratiempo => Es la síncopa. | va como un reloj => Eso lo hace la izquierda. | descansa => Lleva la melodía.
+* ¿Desde qué año es el flamenco Patrimonio de la Humanidad? | 2010 => Lo declaró la UNESCO. | 1910 => La lista no existía. | 1975 => Todavía no.
+* ¿Con qué se toca un gamelán? | con gongs y láminas de metal => Es un grupo de Indonesia. | con guitarras y palmas => Eso es el flamenco. | con tambores de mano => Eso es el yembé.
+? ¿Qué es una síncopa? :: Una nota que empieza en parte débil y se alarga sobre la fuerte.
+? ¿Qué es un gamelán? :: Una orquesta tradicional de Indonesia, con gongs, metalófonos y tambores.
+? ¿Qué es una improvisación en el jazz? :: Inventar una melodía en el momento sobre unos acordes conocidos.
+
+# danza-historia | La danza, de las puntas a los pies descalzos | Del siglo XX a hoy
+idea: En el XIX la bailarina no pesa. En el XX se descalza y cae al suelo a propósito.
+## La bailarina que no pesa
+% cadena [feather] La Sylphide, 1832 => María Taglioni, de puntillas > [ghost] Giselle, 1841 => un amor que vuelve de la tumba > [bird] El lago de los cisnes => Chaikovski y Petipa > [gift] El cascanueces, 1892 => Chaikovski
+- Tutú blanco, luz de luna y espíritus. ^1
+- Las **puntas** hacen que parezca flotar. ^0
+- Con **Petipa** y **Chaikovski**, el ballet clásico llega a su cima. ^3
+## Danza de cada época
+% cadena [crown] Renacimiento => pavana y gallarda > [sun] Barroco => ballet de corte, Luis XIV > [drama] Clasicismo => ballet de acción, Noverre > [feather] Romanticismo => Giselle, puntas y tutú > [footprints] Siglo XX => danza moderna: Duncan, Graham
+- La danza va de la mano de la música de su tiempo.
+- En el XIX vuela. En el XX se descalza. ^4
+## La danza se descalza
+% obra isadora | m 20 4 62 90 ambar túnica, pies desnudos y torso libre
+- **Isadora Duncan** se quita las zapatillas y el corsé. ^1
+- **Martha Graham** parte de contraer y soltar el torso.
+- **Merce Cunningham** separa la danza de la música.
+- **Pina Bausch** mezcla danza y teatro.
+## La danza que se rebela
+% compara col filas: Qué cambió ; Una obra o idea | [footprints] Nijinsky: pies hacia dentro y perfil ; *La siesta de un fauno*, 1912 | [heart] Martha Graham: contraer y soltar el torso ; danza moderna | [users] Maurice Béjart: danza para estadios ; *Bolero*, 1961
+- **Coreógrafo**: quien inventa los pasos. **Diáguilev** dirigía la compañía, los *Ballets Rusos*. ^0
+- **Martha Graham**: el torso se contrae y se suelta. Abre camino a la danza moderna. ^1
+- **Maurice Béjart**: lleva la danza a plazas y estadios. ^2
+- **Labanotación**: sistema de Rudolf Laban para escribir el movimiento. ^2
+- **Fabritio Caroso** (siglo XVI): maestro de danza italiano que dejó por escrito los bailes de corte. ^2
+! Confundir a quien compone con quien baila o dirige. Diáguilev no componía ni bailaba: era el empresario de los *Ballets Rusos*.
+> Audición o vídeo: época, género, textura y rasgos.
+> Audición y comentario de contexto, a menudo con danza.
+parejas: Danza | Isadora Duncan = pies descalzos y túnica ; Martha Graham = contracción y relajación ; Pina Bausch = danza-teatro ; Antonia Mercé, la Argentina = danza española en los grandes teatros
+* ¿Qué efecto buscan las puntas en el ballet romántico? | que parezca flotar => Espíritus a la luz de la luna. | que haga más ruido => Buscan ligereza. | que salte menos => No es la idea.
+* ¿De qué movimiento parte Martha Graham? | de contraer y soltar el torso => La fuerza sale del centro. | de girar sobre la punta => Es del ballet. | de caminar por la calle => No es su técnica.
+* ¿Quién compuso *El lago de los cisnes*? | Chaikovski => Con coreografía célebre de Petipa e Ivanov. | Stravinsky => Es de *La consagración*. | Lully => Es del Barroco.
+* ¿Qué separó Merce Cunningham? | la danza y la música => Se creaban por su cuenta. | los hombres y las mujeres => Bailan juntos. | los brazos y las piernas => No es su idea.
+? ¿Quién fundó la Académie Royale de Danse, en 1661? :: Luis XIV.
+? ¿Qué cambió en el ballet con las puntas? :: La bailarina parece flotar, como un ser sobrenatural.
+? ¿Quién fue la pionera de la danza con los pies descalzos? :: Isadora Duncan.
+? ¿Qué hizo Merce Cunningham con la danza y la música? :: Las separó: comparten el tiempo, pero no dependen una de otra.
+? ¿Quién fue Martha Graham? :: Bailarina y coreógrafa estadounidense, pionera de la danza moderna.
+
+# contestar-musica | La audición y el test | El examen
+idea: En noventa segundos: primero lo que no admite duda, después lo que te hace dudar.
+## La audición, en noventa segundos
+% cadena [ear] ¿Voces o instrumentos? > [layers] ¿Una línea o varias? > [activity] ¿Cómo es el pulso? > [music] ¿Qué timbre delata? > [calendar] Época y género
+- Primero, lo que **no** admite duda: voces o instrumentos. ^0
+- Después, **textura** y **pulso**. ^2
+- Un **timbre** delator y ya puedes fechar. ^4
+## Relacionar rasgo y época
+% tabla Si oyes ; Piensa en / latín, una sola línea ; Edad Media / voces que se imitan ; Renacimiento / clave que no calla ; Barroco / frases iguales y claras ; Clasicismo / orquesta enorme, rubato ; Romanticismo / sin tonalidad clara ; siglo XX | fila 1 | fila 2 | fila 3 | fila 4 | fila 5 | fila 6
+- Una **línea** en latín: Edad Media. ^1
+- **Imitación** a voces: Renacimiento. ^2
+- **Clave** continuo: Barroco. ^3
+- **Simetría**: Clasicismo. ^4
+- **Exceso**: Romanticismo. ^5
+- Sin **centro**: siglo XX. ^6
+! Decir la época antes de escuchar los rasgos: el rasgo es la prueba.
+orden: De la escucha a la respuesta | voces o instrumentos > textura > pulso > timbre delator > época > género y autor posible
+* Suena una orquesta con arpa, tuba y una melodía larguísima. ¿Qué época descartas primero? | Barroco => Ni tuba ni esa orquesta. | Romanticismo => Encaja muy bien. | siglo XX => También podría ser.
+* ¿Qué anotas en los primeros segundos de una audición? | si hay voces o instrumentos => No admite duda. | el nombre del compositor => Es lo último. | tu opinión => No se pide.
+* Suena un clave bajo dos violines. ¿Qué época propones? | Barroco => El continuo lo delata. | Romanticismo => No usa el clave. | Edad Media => No hay violines.
+* Suenan varias voces en latín que se imitan, sin instrumentos. ¿Qué época es? | Renacimiento => Contrapunto imitativo a capela. | Clasicismo => Tendría acompañamiento. | Siglo XX => No es su rasgo.
+? ¿Qué rasgos juntos indican Renacimiento en una audición? :: Varias voces iguales que se imitan, sin instrumentos.
+? ¿Por qué rasgo se empieza a contestar una audición? :: Por lo que no admite duda: si hay voces, instrumentos o las dos cosas.
+? ¿Qué rasgos juntos indican Clasicismo en una audición? :: Melodía clara, frases simétricas y un acompañamiento ligero, sin clave.
+guia: Suena una voz de mujer con piano. Cantan en alemán y el piano imita un galope.
+ver: cadena [user] voz sola > [piano] piano con papel propio > [languages] alemán > [heart] un poema ^0
+paso: ¿Qué género es? | lied => Poema para voz y piano. | aria => Llevaría orquesta. | coral => Es para muchas voces.
+paso: ¿De qué época? | Romanticismo => Siglo XIX, música y poesía unidas. | Renacimiento => No hay piano. | Barroco => Sonaría un clave.
+paso: ¿Qué hace el piano? | cuenta parte de la historia => Pinta el galope. | solo marca acordes => Aquí describe. | dobla la voz => Va por su lado.
+fin: Lied romántico: voz y piano al mismo nivel, texto alemán y acompañamiento descriptivo, como *El rey de los elfos* de Schubert.
+
+# definir-desarrollar | Definir y desarrollar un tema | El examen
+idea: Clase, época, rasgo y ejemplo: dos líneas que sirven para cualquier término.
+## Definir en dos líneas
+% cadena [box] Clase => género vocal > [calendar] Época => Romanticismo alemán > [split] Rasgo => poema para voz y piano > [quote] Ejemplo => Schubert
+- **Clase**, **época**, **rasgo** y **ejemplo**. ^3
+- Así se define el *lied* en una frase. ^3
+## El tema largo
+% capas Por qué importa => cierre ; Ejemplos: obras y nombres => dos o tres ; Rasgos: melodía, textura, timbre => el cuerpo ; Contexto: cuándo y dónde => dos frases
+- **Contexto** en dos frases. ^0
+- **Rasgos** musicales: el cuerpo de la respuesta. ^1
+- **Ejemplos** con título y autor. ^2
+- Un **cierre** que relacione con lo que vino después. ^3
+## Repasar por parejas
+% tabla No confundas ; Uno ; Otro / Clave y piano ; pellizca ; golpea / Motete y madrigal ; religioso ; profano / Ópera y oratorio ; con escena ; sin escena / Atonal y dodecafónico ; sin centro ; con serie | fila 1 | fila 2 | fila 3 | fila 4
+- Los fallos del test salen de **parejas** que se parecen. ^4
+- Estudia la **diferencia**, no las dos definiciones. ^4
+! Escribir solo el contexto histórico: la pregunta es de música, así que hay que decir cómo suena.
+> En Madrid: audiciones, test y definiciones, y un tema o comentario.
+parejas: ¿En qué se diferencian? | ópera = se representa ; oratorio = no se representa ; motete = religioso ; madrigal = profano ; concierto = lleva solista
+* ¿Qué frase pertenece al cuerpo de un tema sobre el Clasicismo? | La melodía se apoya en un bajo Alberti. => Dice cómo suena. | Fue una época de reyes ilustrados. => Es contexto. | Me parece la mejor época. => Es una opinión.
+* Una obra sin escena cuenta la historia de Moisés con solistas, coro y orquesta. ¿Qué es? | un oratorio => Narra sin representar. | una ópera => Tendría escena. | una cantata profana => El tema es bíblico y es extensa.
+* ¿Qué le falta a esta definición: «el lied es una canción»? | época y rasgo => Romanticismo, voz y piano sobre un poema. | la opinión => No se pide. | la partitura => No hace falta.
+* ¿Cómo se estudian mejor los términos que se confunden? | por parejas => Motete y madrigal, ópera y oratorio. | por orden alfabético => No enseña la diferencia. | por tamaño => No dice nada.
+? ¿Qué cuatro datos lleva una buena definición de un término de historia de la música? :: Clase, época, rasgo que lo distingue y ejemplo.
+? ¿Qué diferencia un concierto de una sinfonía? :: El concierto tiene solista; la sinfonía, no.
+? ¿Qué diferencia hay entre música atonal y dodecafónica? :: La atonal no tiene centro; la dodecafónica ordena las doce notas en una serie.
+? En un tema de historia de la música, ¿qué parte debe ocupar más? :: Los rasgos musicales, no el contexto.
+`);

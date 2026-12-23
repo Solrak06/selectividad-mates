@@ -15,7 +15,7 @@ function pregunta(k, q, pul) {
   if (!q.o) { if (q.h ? !q.h[0] : !isFinite(q.n)) no(k, `respuesta rota: ${id}`); if (!q.f) no(k, `respuesta sin explicar: ${id}`); return; }
   if (q.o.length < 2 || q.o.some(o => !o.t)) no(k, `pregunta sin opciones: ${id}`); if (q.o.slice(1).some(o => !o.f)) no(k, `opción sin explicar: ${id}`); if (new Set(q.o.map(o => o.t)).size < q.o.length) no(k, `opciones repetidas: ${id}`);
   if (!pul) return; const l = q.o.map(o => plano(o.t).length), mx = Math.max(...l.slice(1)); if (l[0] > mx * 1.35 && l[0] - mx > 9) no(k, `la correcta se delata por larga: ${id}`);
-  const sn = q.o.map(o => /^(sí|no|siempre|nunca)\b/i.test(o.t)); if (sn.some(Boolean) && !sn.every(Boolean)) no(k, `opciones de distinto tipo: ${id}`);
+  const sn = q.o.map(o => /^(sí|no|siempre|nunca)(?![\p{L}])/iu.test(o.t)); if (sn.some(Boolean) && !sn.every(Boolean)) no(k, `opciones de distinto tipo: ${id}`);
 }
 { const V = new Map(); for (const f of ['js/escenas.js', 'js/escenas-mates.js', 'js/escenas-ciencias.js', 'js/escenas-quimica.js', 'js/escenas-bio.js', 'js/escenas-geo.js', 'js/escenas-mundo.js', 'js/escenas-tecno.js', 'js/escenas-dibujo.js', 'js/escenas-mapas.js', 'js/escenas-geografia.js', 'js/escenas-lengua.js', 'js/escenas-figuras.js', 'js/escenas-filosofia.js', 'js/escenas-arte.js', 'js/escenas-empresa.js', 'js/escenas-clasicas.js', 'js/escenas-idiomas.js', 'js/escenas-musica.js', 'js/escenas-taller.js']) for (const m of lee(f).matchAll(/\bT\.(\w+) = /g)) { if (V.has(m[1])) no(f, `escena repetida: ${m[1]} ya está en ${V.get(m[1])}`); else V.set(m[1], f); } }
 function escena(k, e) { F.escenas++; const t = e.trim().split(/\s/)[0]; if (!TIPOS.has(t)) no(k, `escena que no existe: ${t}`);

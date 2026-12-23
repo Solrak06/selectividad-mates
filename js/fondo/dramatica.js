@@ -1,98 +1,4 @@
 FONDO('dramatica', String.raw`
-# comentar-escena
-## El fragmento
-Lo han llevado al palacio dormido y lo han devuelto a la torre dormido. No sabe cuál de las dos cosas fue verdad. Este monólogo es el momento en que saca una conclusión.
-Son versos de una décima: ocho sílabas y rima consonante. Lope recomendaba esa estrofa para las quejas, y aquí encaja.
-ej: Si el examen da otro texto, el método es el mismo: situar, resumir en una frase y seguir los cambios.
-## Seis párrafos con su pregunta
-El reparto del espacio importa: si la mitad del comentario es contexto histórico, falta análisis. Lo que sepas del autor solo entra cuando explica algo del fragmento.
-Si no conoces la obra, dilo de otra forma: «por el verso, el tema del honor y el criado, parece una comedia del Siglo de Oro». Razonar también puntúa.
-ej: Tema en una frase: «Segismundo concluye que la vida es tan incierta como un sueño».
-## Quién quiere qué
-En un monólogo no hay otro personaje en contra, así que el conflicto se busca dentro. Las preguntas retóricas lo muestran: es alguien discutiendo consigo mismo.
-Describe al personaje por lo que hace y dice, no con adjetivos sueltos. «Duda» se prueba con las preguntas; «ha aprendido», con el verso final.
-ej: En una escena con dos, escribe una línea por personaje: «Ella quiere que se vaya; él quiere que le perdone».
-## El lenguaje, con su efecto
-Un recurso sin efecto no puntúa. La columna de la derecha es la que escribe la nota.
-En teatro cuentan además cosas que no están en la poesía: las acotaciones, las réplicas cortas o largas, los silencios y el tratamiento entre personajes.
-ej: Réplicas de una palabra: tensión. Un parlamento largo: alguien domina o se desahoga.
-## La propuesta de puesta en escena
-Tres decisiones bien justificadas valen más que un decorado entero descrito sin motivo. Cada una debería poder terminar con «porque el texto dice…».
-Las propuestas actuales caben si respetan el conflicto: una torre puede ser una habitación de hospital.
-ej: «Una cadena que suena cada vez que se mueve, y que en el último verso deja de sonar.»
-
-# escribir-escena
-## Los ingredientes mínimos
-Con más de tres personajes, en un folio nadie tiene voz. Dos bastan y obligan a que haya choque desde la segunda frase.
-El límite crea tensión sin esfuerzo: el tren sale en diez minutos, alguien está a punto de llegar, solo queda una cerilla.
-ej: Dos hermanos vacían la casa de su madre. Queda una caja. El camión espera abajo.
-## Empezar tarde
-Es un consejo clásico: entra lo más tarde posible y sal lo antes posible. El público completa lo que falta, y le gusta hacerlo.
-La información necesaria se cuela dentro del choque, nunca como explicación. Si un personaje le cuenta a otro algo que los dos saben, suena falso.
-ej: En lugar de «como sabes, somos hermanos», basta «mamá te quería más a ti».
-## Cada voz, distinta
-La voz se construye con el largo de las frases, el vocabulario y lo que cada cual evita. No hacen falta tacos ni acentos exagerados.
-También cuenta quién pregunta y quién contesta: quien pregunta suele tener el mando, y si eso cambia a mitad de escena, ha cambiado el poder.
-ej: Un personaje que nunca contesta a lo que le preguntan ya tiene carácter.
-## Decirlo sin decirlo
-El teatro muestra. Cada emoción que se nombra pierde fuerza; cada emoción que se convierte en gesto u objeto, la gana.
-Una acotación buena se puede hacer: «dobla la carta en ocho». Una mala no: «recuerda con tristeza su infancia».
-ej: En vez de «está nervioso», escribe «ordena los cubiertos otra vez».
-## El giro y el final
-El giro no necesita ser espectacular. Puede ser una palabra que se dice por primera vez, o un personaje que se sienta en lugar de marcharse.
-La última frase es la que se queda. Es mejor cortar un segundo antes de que se explique todo.
-ej: Final: (*Suena la bocina del camión. Ninguno se mueve.*)
-## Presentarlo como teatro
-El formato demuestra que conoces el código. Las acotaciones van en presente y en cursiva o entre paréntesis, y solo cuando hacen falta.
-Si piden un género o una corriente, cúmplelo desde la forma: para el absurdo, repetición y falta de lógica; para lo épico, un narrador que interrumpe.
-ej: La misma escena en clave épica: un cartel dice «Aquí se pelearán por una caja vacía».
-
-# terminos-teatrales
-## Define y señala
-Un término se puntúa en dos mitades, y casi todo el mundo descuida la segunda. El ejemplo no se nombra: se explica. Tres piezas bastan: obra, momento concreto y efecto.
-Entre cinco términos, elige aquellos de los que recuerdes una escena, no los que te parezcan más fáciles de definir. Definir sin ejemplo te deja a la mitad.
-ej: *Aparte*: palabras que oye el público y no otro personaje. En la comedia de enredo, el criado comenta la mentira de su amo, y la risa nace de saber más que la víctima.
-## El coro: la voz de todos
-En la tragedia griega, el coro ocupaba la *orchestra* y cantaba y bailaba entre los episodios. Con el tiempo pierde peso: Eurípides ya lo usa casi como un descanso.
-En el siglo XX vuelve con otras formas: las vecinas de Lorca, los narradores de Brecht. En un comentario, si un grupo opina y no actúa, puedes hablar de función coral.
-ej: Las lavanderas de *Yerma* murmuran sobre la protagonista: son el pueblo que juzga.
-## El gracioso: el miedo de verdad
-El gracioso es el contrapunto del galán. El amo habla de honor y el criado, de comer; el amo se lanza y el criado calcula. Esa pareja permite tratar un tema serio desde dos alturas.
-Además sirve de puente con el público popular, que reconoce su manera de hablar, y a menudo dice la verdad que nadie más se atreve a decir.
-ej: En *El burlador de Sevilla*, Catalinón avisa a don Juan de que lo pagará, y acierta.
-## El auto sacramental: ideas con cuerpo
-El auto es teatro de ideas: los personajes son conceptos y la acción, un argumento. Se representaba sobre carros con decorados complejos, pagado por la ciudad.
-Su época de esplendor es el siglo XVII, con Calderón. Se prohibieron en 1765, cuando los ilustrados consideraron irreverente mezclar religión y espectáculo.
-ej: En *El gran teatro del mundo*, Dios es el autor de la compañía y reparte papeles: rey, pobre, labrador.
-## La pared de aire
-La idea la formula Diderot en el siglo XVIII: actuad como si el telón no se levantara. El realismo la convierte en norma en el XIX, con salones que parecen de verdad.
-Romperla tiene efectos distintos: complicidad en la comedia, reflexión en Brecht, incomodidad en el teatro actual. Lo que puntúa es decir cuál.
-ej: Si un personaje te mira y pregunta «¿tú qué harías?», ya no puedes esconderte en la butaca.
-## Distanciar
-El término de Brecht es *Verfremdungseffekt*, y a veces se traduce como extrañamiento. No elimina la emoción: impide que tape el juicio. El público tiene que salir pensando que las cosas podrían ser de otra manera.
-Lo contrario es la identificación, propia del teatro aristotélico. Ponerlos frente a frente ayuda a definir los dos.
-ej: En *Madre Coraje*, un cartel anuncia que perderá a un hijo. Ya no hay intriga: miras cómo negocia mientras ocurre.
-## Pánico, absurdo y esperpento
-Los tres rompen el realismo, pero por motivos distintos. El esperpento critica una sociedad concreta, la España de su tiempo; el absurdo habla de la condición humana; el pánico busca celebrar el caos.
-Una pista útil es la fecha: esperpento, años veinte; absurdo, años cincuenta; pánico, años sesenta.
-ej: Max Estrella ante los espejos del callejón del Gato es esperpento. Dos vagabundos que esperan a nadie, absurdo.
-## Muñecos casi de tamaño real
-El bunraku separa lo que en Occidente va unido: el cuerpo es un muñeco, la voz es del narrador y la música, del shamisen. El público junta las tres cosas en su cabeza.
-Quien mueve los muñecos está a la vista, y aun así deja de verse. Brecht se interesó por el teatro asiático precisamente porque emociona sin disimular el truco.
-ej: Los operarios visten de negro, que por convención significa «no estoy aquí».
-## Yo, pero no del todo
-La autoficción no es una autobiografía: hay un pacto de duda. El nombre y algunos datos son reales; el resto puede no serlo, y la obra juega con que no lo sepas.
-Interesa hoy porque pregunta qué es la verdad cuando todo el mundo se cuenta en público. En escena se intensifica: el cuerpo de quien habla está ahí.
-ej: Alguien dice en escena «me llamo Sergio y esto me pasó», y al final descubres que no pudo pasar.
-## Tres personas y una habitación
-La frase más citada, «el infierno son los otros», no dice que la gente sea mala, sino que dependemos de cómo nos miran. Los tres personajes necesitan que los demás les absuelvan, y nadie lo hace.
-La forma es clásica (un espacio, un tiempo, tres personajes) y la idea, existencialista: somos la suma de nuestros actos, sin excusas.
-ej: Cuando por fin se abre la puerta, ninguno sale. Podrían irse y no se atreven.
-## Dos cómicos en mitad de una guerra
-La obra junta tres capas: la función que se prepara, la función que se hace y el recuerdo de Paulino. El teatro dentro del teatro permite ver el miedo entre bastidores y la valentía en escena.
-Carmela se niega a burlarse de los prisioneros, y ese gesto le cuesta la vida. Es una reflexión sobre la dignidad y sobre lo que un país olvida.
-ej: Que ella vuelva de la muerte hace visible el tema: la memoria no se va.
-
 # del-texto-a-escena
 ## Dos palabras y una escena
 El texto dramático está escrito para completarse. Por sí solo es literatura; con intérpretes, espacio y público, es teatro. Por eso dos montajes del mismo texto pueden decir cosas opuestas.
@@ -110,6 +16,8 @@ ej: —*¿Te sirvo más?* —*Ya es tarde.* No hablan de la comida.
 El conflicto puede ser con otra persona, con la sociedad, con el destino o con uno mismo. Se detecta preguntando dos cosas: qué quiere el personaje y qué se lo impide.
 Una escena bien construida cambia algo: el personaje entra de una manera y sale de otra. Si nada cambia, sobra.
 ej: En *La casa de Bernarda Alba*, Adela quiere libertad; Bernarda, orden. Bajo el mismo techo no caben las dos.
+
+# tension-espacio
 ## La montaña de una historia
 Es la estructura clásica: exposición, acción creciente, clímax, acción descendente y desenlace. Al situar un fragmento, di en qué punto está y en qué lo notas.
 No todo el teatro la sigue. El épico va por cuadros sueltos, y el del absurdo es circular: acaba donde empezó.
@@ -126,14 +34,6 @@ ej: El monólogo de Segismundo no informa de nada nuevo: enseña a alguien pensa
 La puesta en escena es una interpretación. Cambiar la luz o el ritmo cambia el significado sin tocar una coma. Por eso en el comentario se pide justificar cada propuesta.
 La fórmula es recurso, efecto y sentido: qué pones, qué provoca y qué tiene que ver con el texto.
 ej: Una luz desde abajo deforma la cara: en *Luces de bohemia* encaja con el esperpento; en una comedia de Moratín, no.
-## Dos mil quinientos años en siete personajes
-La historia del teatro va cambiando de motor: el destino en Grecia, la ambición en Shakespeare, el honor en Calderón, la sociedad en Ibsen, el vacío en Beckett.
-Colocar un fragmento en esa línea da la mitad del comentario, porque anticipa el tipo de conflicto, de personaje y de lenguaje.
-ej: Verso, honor y criado gracioso: Siglo de Oro español. Salón, secreto y puerta: Ibsen.
-## El comentario, en seis miradas
-El orden protege: localizar, resumir, estructura, personajes, lenguaje y propuesta escénica. Las cinco primeras miran lo que hay; la última, lo que harías.
-Cada párrafo debe llevar al menos una cita corta del texto. Sin citas, el comentario valdría para cualquier obra.
-ej: «El tratamiento de *usted* marca la distancia: *pase usted*, dice, aunque son hermanos.»
 
 # generos-dramaticos
 ## Dos máscaras
@@ -152,6 +52,12 @@ ej: Edipo maldice al asesino del rey sin saber que se está maldiciendo a sí mi
 *Hybris* (exceso), *hamartia* (error), *anagnórisis* (descubrimiento) y *catarsis* (purificación). A veces se añade la *peripecia*, el giro de la fortuna.
 Son términos de Aristóteles y siguen sirviendo para analizar películas. Lo importante es saber quién vive cada uno: los tres primeros, el héroe; la catarsis, el público.
 ej: Cuando Edipo comprende quién es, anagnórisis. Cuando tú sales del teatro temblando, catarsis.
+## Dos mil quinientos años en siete personajes
+La historia del teatro va cambiando de motor: el destino en Grecia, la ambición en Shakespeare, el honor en Calderón, la sociedad en Ibsen, el vacío en Beckett.
+Colocar un fragmento en esa línea da la mitad del comentario, porque anticipa el tipo de conflicto, de personaje y de lenguaje.
+ej: Verso, honor y criado gracioso: Siglo de Oro español. Salón, secreto y puerta: Ibsen.
+
+# comedia-drama
 ## Comedia: el defecto por las nubes
 La comedia trabaja con la distancia: nos reímos porque nos creemos mejores que el avaro, y a mitad de risa nos reconocemos. Molière lo lleva a la perfección.
 Hay comedia de carácter (un defecto), de enredo (confusiones) y de costumbres (una época retratada).
@@ -168,6 +74,8 @@ ej: Nora no huye de un malvado, sino de una vida en la que siempre la trataron c
 Mezclar tonos parece natural hoy, pero fue una batalla. El clasicismo francés exigía separar géneros por decoro; Lope lo defendió por gusto del público y Víctor Hugo, por verdad.
 La mezcla aumenta la emoción: después de reír, el golpe duele más.
 ej: En *Romeo y Julieta*, Mercucio bromea con su herida mortal.
+
+# tipos-personajes
 ## Bocados de teatro
 Los géneros breves daban ritmo a una tarde larga. Eran populares, directos y a menudo más atrevidos que la comedia principal.
 Quevedo, Cervantes y Quiñones de Benavente los cultivaron. El sainete de Ramón de la Cruz, en el XVIII, recoge esa herencia y prepara el género chico.
@@ -198,6 +106,8 @@ ej: La cazuela tenía entrada propia, y un vigilante llamado apretador colocaba 
 El *Arte nuevo* es una defensa irónica leída ante una academia. Lope conoce las reglas y explica por qué no las sigue: el público paga y tiene derecho a divertirse.
 Adapta también la métrica a la situación: décimas para quejas, sonetos para quien espera, romances para relaciones. La variedad es parte del ritmo.
 ej: Rompe la unidad de lugar y de tiempo, pero mantiene la de acción: una sola historia principal.
+
+# siglo-de-oro-romanticismo
 ## Todo un pueblo responde
 *Fuenteovejuna* se basa en un hecho ocurrido en 1476. El pueblo mata al Comendador y, ante la tortura, todos dan la misma respuesta. Los Reyes acaban perdonando.
 Se ha leído de maneras opuestas: como defensa de la monarquía frente a los nobles o como símbolo de rebelión popular. Las dos lecturas tienen apoyo en el texto.
@@ -214,6 +124,8 @@ ej: En *Valor, agravio y mujer*, doña Leonor persigue ella misma al hombre que 
 El siglo XVIII quiere un teatro útil, con unidades y verosimilitud. *El sí de las niñas* (1806) critica los matrimonios concertados con un tono contenido.
 *Don Juan Tenorio* (1844) hace todo lo contrario: noche, cementerio y pasión. La diferencia con *El burlador* de Tirso es el final: aquel don Juan se condena y este se salva por amor.
 ej: Una obra pasa en una noche y en una posada. La otra salta cinco años y visita el más allá.
+
+# teatro-siglo-xx
 ## El espejo que dice la verdad
 El esperpento es una teoría y una práctica. Max la explica: el sentido trágico de la vida española solo puede darse con una estética deformada. Personas como muñecos, animales como personas, lenguaje de todas las clases mezclado.
 La obra se publicó en 1920 y en versión ampliada en 1924, pero en España no se estrenó hasta 1970.
@@ -248,6 +160,8 @@ ej: En *La ópera de tres centavos*, los actores se paran a cantar y comentan lo
 La comparación entre los dos es la pregunta estrella. Coinciden en rechazar el teatro rutinario; difieren en la relación con el público: identificación frente a distancia.
 En la práctica, casi todos los montajes actuales mezclan los dos: emoción cercana y momentos que recuerdan que es teatro.
 ej: Misma escena de despedida: uno busca que llores; el otro, que preguntes quién los obliga a separarse.
+
+# grotowski-artaud
 ## Grotowski: ¿qué pasa si quitas?
 Grotowski llega al teatro pobre por eliminación, comparándolo con el cine y la televisión, que siempre tendrán más medios. Lo único que ellos no tienen es la presencia.
 El actor se entrena casi como un atleta. En *El príncipe constante*, el público miraba desde arriba, como en una mesa de operaciones.
@@ -260,6 +174,8 @@ ej: Público rodeado, gritos, luces que ciegan: no se explica nada y nadie sale 
 En *Esperando a Godot*, la forma dice el tema: la obra se repite porque la vida se repite. Los personajes hablan para llenar el silencio y deciden irse sin moverse.
 Beckett nunca quiso decir quién es Godot. En un comentario, propón una lectura sin darla por única.
 ej: Acaba con «vámonos», y la acotación indica que no se mueven.
+
+# teatro-dentro
 ## Pirandello: teatro dentro del teatro
 Pirandello pregunta qué es más real: una persona, que cambia, o un personaje, fijo para siempre. En el estreno de Roma, en 1921, hubo peleas en la sala.
 El metateatro existía antes: Hamlet organiza una función para desenmascarar a su tío. Lo nuevo es convertirlo en el tema central.
@@ -272,4 +188,106 @@ ej: Una escena de acoso laboral: alguien sube, ocupa el lugar de la víctima y p
 El teatro documento nace en la Alemania de los años veinte con Piscator y crece en los sesenta con Peter Weiss. El posdramático pone al mismo nivel texto, cuerpo, imagen y sonido.
 Para comentarlos no sirve preguntar «¿qué pasa?», sino «¿qué me hace?» y «¿cómo está construido?».
 ej: Rimini Protokoll pone en escena a personas reales que cuentan su oficio en lugar de actores.
+
+# terminos-teatrales
+## El coro: la voz de todos
+En la tragedia griega, el coro ocupaba la *orchestra* y cantaba y bailaba entre los episodios. Con el tiempo pierde peso: Eurípides ya lo usa casi como un descanso.
+En el siglo XX vuelve con otras formas: las vecinas de Lorca, los narradores de Brecht. En un comentario, si un grupo opina y no actúa, puedes hablar de función coral.
+ej: Las lavanderas de *Yerma* murmuran sobre la protagonista: son el pueblo que juzga.
+## El gracioso: el miedo de verdad
+El gracioso es el contrapunto del galán. El amo habla de honor y el criado, de comer; el amo se lanza y el criado calcula. Esa pareja permite tratar un tema serio desde dos alturas.
+Además sirve de puente con el público popular, que reconoce su manera de hablar, y a menudo dice la verdad que nadie más se atreve a decir.
+ej: En *El burlador de Sevilla*, Catalinón avisa a don Juan de que lo pagará, y acierta.
+## El auto sacramental: ideas con cuerpo
+El auto es teatro de ideas: los personajes son conceptos y la acción, un argumento. Se representaba sobre carros con decorados complejos, pagado por la ciudad.
+Su época de esplendor es el siglo XVII, con Calderón. Se prohibieron en 1765, cuando los ilustrados consideraron irreverente mezclar religión y espectáculo.
+ej: En *El gran teatro del mundo*, Dios es el autor de la compañía y reparte papeles: rey, pobre, labrador.
+
+# cuarta-pared
+## Define y señala
+Un término se puntúa en dos mitades, y casi todo el mundo descuida la segunda. El ejemplo no se nombra: se explica. Tres piezas bastan: obra, momento concreto y efecto.
+Entre cinco términos, elige aquellos de los que recuerdes una escena, no los que te parezcan más fáciles de definir. Definir sin ejemplo te deja a la mitad.
+ej: *Aparte*: palabras que oye el público y no otro personaje. En la comedia de enredo, el criado comenta la mentira de su amo, y la risa nace de saber más que la víctima.
+## La pared de aire
+La idea la formula Diderot en el siglo XVIII: actuad como si el telón no se levantara. El realismo la convierte en norma en el XIX, con salones que parecen de verdad.
+Romperla tiene efectos distintos: complicidad en la comedia, reflexión en Brecht, incomodidad en el teatro actual. Lo que puntúa es decir cuál.
+ej: Si un personaje te mira y pregunta «¿tú qué harías?», ya no puedes esconderte en la butaca.
+## Distanciar
+El término de Brecht es *Verfremdungseffekt*, y a veces se traduce como extrañamiento. No elimina la emoción: impide que tape el juicio. El público tiene que salir pensando que las cosas podrían ser de otra manera.
+Lo contrario es la identificación, propia del teatro aristotélico. Ponerlos frente a frente ayuda a definir los dos.
+ej: En *Madre Coraje*, un cartel anuncia que perderá a un hijo. Ya no hay intriga: miras cómo negocia mientras ocurre.
+## Yo, pero no del todo
+La autoficción no es una autobiografía: hay un pacto de duda. El nombre y algunos datos son reales; el resto puede no serlo, y la obra juega con que no lo sepas.
+Interesa hoy porque pregunta qué es la verdad cuando todo el mundo se cuenta en público. En escena se intensifica: el cuerpo de quien habla está ahí.
+ej: Alguien dice en escena «me llamo Sergio y esto me pasó», y al final descubres que no pudo pasar.
+
+# absurdo-bunraku
+## Pánico, absurdo y esperpento
+Los tres rompen el realismo, pero por motivos distintos. El esperpento critica una sociedad concreta, la España de su tiempo; el absurdo habla de la condición humana; el pánico busca celebrar el caos.
+Una pista útil es la fecha: esperpento, años veinte; absurdo, años cincuenta; pánico, años sesenta.
+ej: Max Estrella ante los espejos del callejón del Gato es esperpento. Dos vagabundos que esperan a nadie, absurdo.
+## Muñecos casi de tamaño real
+El bunraku separa lo que en Occidente va unido: el cuerpo es un muñeco, la voz es del narrador y la música, del shamisen. El público junta las tres cosas en su cabeza.
+Quien mueve los muñecos está a la vista, y aun así deja de verse. Brecht se interesó por el teatro asiático precisamente porque emociona sin disimular el truco.
+ej: Los operarios visten de negro, que por convención significa «no estoy aquí».
+## Tres personas y una habitación
+La frase más citada, «el infierno son los otros», no dice que la gente sea mala, sino que dependemos de cómo nos miran. Los tres personajes necesitan que los demás les absuelvan, y nadie lo hace.
+La forma es clásica (un espacio, un tiempo, tres personajes) y la idea, existencialista: somos la suma de nuestros actos, sin excusas.
+ej: Cuando por fin se abre la puerta, ninguno sale. Podrían irse y no se atreven.
+## Dos cómicos en mitad de una guerra
+La obra junta tres capas: la función que se prepara, la función que se hace y el recuerdo de Paulino. El teatro dentro del teatro permite ver el miedo entre bastidores y la valentía en escena.
+Carmela se niega a burlarse de los prisioneros, y ese gesto le cuesta la vida. Es una reflexión sobre la dignidad y sobre lo que un país olvida.
+ej: Que ella vuelva de la muerte hace visible el tema: la memoria no se va.
+
+# comentar-escena
+## El fragmento
+Lo han llevado al palacio dormido y lo han devuelto a la torre dormido. No sabe cuál de las dos cosas fue verdad. Este monólogo es el momento en que saca una conclusión.
+Son versos de una décima: ocho sílabas y rima consonante. Lope recomendaba esa estrofa para las quejas, y aquí encaja.
+ej: Si el examen da otro texto, el método es el mismo: situar, resumir en una frase y seguir los cambios.
+## Seis párrafos con su pregunta
+El reparto del espacio importa: si la mitad del comentario es contexto histórico, falta análisis. Lo que sepas del autor solo entra cuando explica algo del fragmento.
+Si no conoces la obra, dilo de otra forma: «por el verso, el tema del honor y el criado, parece una comedia del Siglo de Oro». Razonar también puntúa.
+ej: Tema en una frase: «Segismundo concluye que la vida es tan incierta como un sueño».
+## Quién quiere qué
+En un monólogo no hay otro personaje en contra, así que el conflicto se busca dentro. Las preguntas retóricas lo muestran: es alguien discutiendo consigo mismo.
+Describe al personaje por lo que hace y dice, no con adjetivos sueltos. «Duda» se prueba con las preguntas; «ha aprendido», con el verso final.
+ej: En una escena con dos, escribe una línea por personaje: «Ella quiere que se vaya; él quiere que le perdone».
+## El lenguaje, con su efecto
+Un recurso sin efecto no puntúa. La columna de la derecha es la que escribe la nota.
+En teatro cuentan además cosas que no están en la poesía: las acotaciones, las réplicas cortas o largas, los silencios y el tratamiento entre personajes.
+ej: Réplicas de una palabra: tensión. Un parlamento largo: alguien domina o se desahoga.
+## La propuesta de puesta en escena
+Tres decisiones bien justificadas valen más que un decorado entero descrito sin motivo. Cada una debería poder terminar con «porque el texto dice…».
+Las propuestas actuales caben si respetan el conflicto: una torre puede ser una habitación de hospital.
+ej: «Una cadena que suena cada vez que se mueve, y que en el último verso deja de sonar.»
+## El comentario, en seis miradas
+El orden protege: localizar, resumir, estructura, personajes, lenguaje y propuesta escénica. Las cinco primeras miran lo que hay; la última, lo que harías.
+Cada párrafo debe llevar al menos una cita corta del texto. Sin citas, el comentario valdría para cualquier obra.
+ej: «El tratamiento de *usted* marca la distancia: *pase usted*, dice, aunque son hermanos.»
+
+# escribir-escena
+## Los ingredientes mínimos
+Con más de tres personajes, en un folio nadie tiene voz. Dos bastan y obligan a que haya choque desde la segunda frase.
+El límite crea tensión sin esfuerzo: el tren sale en diez minutos, alguien está a punto de llegar, solo queda una cerilla.
+ej: Dos hermanos vacían la casa de su madre. Queda una caja. El camión espera abajo.
+## Empezar tarde
+Es un consejo clásico: entra lo más tarde posible y sal lo antes posible. El público completa lo que falta, y le gusta hacerlo.
+La información necesaria se cuela dentro del choque, nunca como explicación. Si un personaje le cuenta a otro algo que los dos saben, suena falso.
+ej: En lugar de «como sabes, somos hermanos», basta «mamá te quería más a ti».
+## Cada voz, distinta
+La voz se construye con el largo de las frases, el vocabulario y lo que cada cual evita. No hacen falta tacos ni acentos exagerados.
+También cuenta quién pregunta y quién contesta: quien pregunta suele tener el mando, y si eso cambia a mitad de escena, ha cambiado el poder.
+ej: Un personaje que nunca contesta a lo que le preguntan ya tiene carácter.
+## Decirlo sin decirlo
+El teatro muestra. Cada emoción que se nombra pierde fuerza; cada emoción que se convierte en gesto u objeto, la gana.
+Una acotación buena se puede hacer: «dobla la carta en ocho». Una mala no: «recuerda con tristeza su infancia».
+ej: En vez de «está nervioso», escribe «ordena los cubiertos otra vez».
+## El giro y el final
+El giro no necesita ser espectacular. Puede ser una palabra que se dice por primera vez, o un personaje que se sienta en lugar de marcharse.
+La última frase es la que se queda. Es mejor cortar un segundo antes de que se explique todo.
+ej: Final: (*Suena la bocina del camión. Ninguno se mueve.*)
+## Presentarlo como teatro
+El formato demuestra que conoces el código. Las acotaciones van en presente y en cursiva o entre paréntesis, y solo cuando hacen falta.
+Si piden un género o una corriente, cúmplelo desde la forma: para el absurdo, repetición y falta de lógica; para lo épico, un narrador que interrumpe.
+ej: La misma escena en clave épica: un cartel dice «Aquí se pelearán por una caja vacía».
 `);
