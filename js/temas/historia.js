@@ -13,9 +13,9 @@ idea: Antes de España hubo una península de paso: pueblos que llegan, comercia
 - **Celtas y celtíberos**, en el centro, el norte y el oeste. ^2
 - No eran países: eran pueblos distintos, sin un gobierno común. ^2
 ## Íberos y celtas, frente a frente
-% compara filas: Vivían en ; Se dedicaban a ; Escritura | [building-2] Íberos: Ciudades amuralladas ; Agricultura y comercio ; Propia | [tent-tree] Celtas: Castros, aldeas pequeñas ; Ganadería ; Casi no usaban
-- Los íberos comerciaban con griegos y fenicios: de ahí la **Dama de Elche** y su escritura. ^1
-- Los celtas eran más rurales, con sociedad tribal. ^2
+% compara col filas: Vivían en ; Se dedicaban a ; Escritura | [building-2] Íberos: Ciudades amuralladas ; Agricultura y comercio ; Propia | [tent-tree] Celtas: Castros, aldeas pequeñas ; Ganadería ; Casi no usaban
+- Los íberos comerciaban con griegos y fenicios: de ahí la **Dama de Elche** y su escritura. ^0
+- Los celtas eran más rurales, con sociedad tribal. ^1
 ## Los que llegaron por mar
 % atlas prov | f 35.9,4.3 > gadir naranja & p gadir Gadir, fenicia :: Fenicios, en Cádiz | f 41.6,4.4 > emporion azul & p emporion Emporion, griega :: Griegos, en Ampurias | f 36.4,2.5 > cartagonova rojo & p cartagonova Cartago Nova, cartaginesa :: Cartagineses, en Cartagena
 - **Fenicios**: fundan **Gadir**, la actual Cádiz. ^0
@@ -131,9 +131,9 @@ parejas: Quién era quién | Muladí = cristiano convertido al islam ; Mozárabe
 - **Repartimientos**: lotes para quienes ayudaron en la conquista. ^3
 - Ese reparto explica por qué hay más **latifundios** en el sur. ^3
 ## Castilla y Aragón se gobiernan distinto
-% compara filas: El rey ; Las Cortes ; Se llama | [crown] Castilla: Manda más ; Sobre todo votan impuestos ; Monarquía autoritaria | [handshake] Corona de Aragón: Tiene que pactar ; Una en cada reino, con poder sobre las leyes ; Pactismo
-- En Castilla, las Cortes discuten sobre todo **impuestos**. ^1
-- En Aragón, el rey jura las leyes y las **pacta**. ^2
+% compara col filas: El rey ; Las Cortes ; Se llama | [crown] Castilla: Manda más ; Sobre todo votan impuestos ; Monarquía autoritaria | [handshake] Corona de Aragón: Tiene que pactar ; Una en cada reino, con poder sobre las leyes ; Pactismo
+- En Castilla, las Cortes discuten sobre todo **impuestos**. ^0
+- En Aragón, el rey jura las leyes y las **pacta**. ^1
 ## Crisis de los siglos XIV y XV
 % red [cloud-lightning] Crisis bajomedieval | [bug] peste negra, 1348 ; [flame] revueltas sociales ; [house] ataques a juderías, 1391 ; [swords] guerras civiles
 - La **peste negra** mata a una parte enorme de la población. ^1
@@ -422,9 +422,9 @@ idea: Se construye el Estado liberal a golpe de pronunciamiento, con pocos votan
 - Los carlistas tienen el campo; las ciudades son liberales. ^2
 - El **Convenio de Vergara** (1839) cierra la primera guerra. ^3
 ## Dos ideas de país
-% compara filas: Quieren ; Religión ; Territorio ; Apoyos | [church] Carlistas: Absolutismo ; El Estado, católico ; Mantener los fueros ; Campesinos y parte del clero | [scroll-text] Liberales: Una constitución ; Menos poder de la Iglesia ; Leyes iguales ; Ciudades, burguesía y ejército
-- El lema carlista: **Dios, Patria, Rey y Fueros**. ^1
-- La regente necesita apoyo, y se acerca a los **liberales**. ^2
+% compara col filas: Quieren ; Religión ; Territorio ; Apoyos | [church] Carlistas: Absolutismo ; El Estado, católico ; Mantener los fueros ; Campesinos y parte del clero | [scroll-text] Liberales: Una constitución ; Menos poder de la Iglesia ; Leyes iguales ; Ciudades, burguesía y ejército
+- El lema carlista: **Dios, Patria, Rey y Fueros**. ^0
+- La regente necesita apoyo, y se acerca a los **liberales**. ^1
 ## Liberales, pero de dos maneras
 % tabla Tema ; Moderados ; Progresistas / Soberanía ; rey y Cortes ; nacional / Votan ; menos del 1 % ; algo más / Alcalde ; lo nombra el gobierno ; lo elige el pueblo / Constitución ; 1845 ; 1837 / Figura ; Narváez ; Espartero | col 2 Moderados: orden y poder para la Corona | col 3 Progresistas: más derechos y más votantes
 - Los dos quieren constitución y propiedad privada. ^0
@@ -444,10 +444,10 @@ idea: Se construye el Estado liberal a golpe de pronunciamiento, con pocos votan
 - Se venden en **subasta** y en lotes grandes. ^2
 - El dinero va al Estado. No hay reparto a campesinos. ^3
 ## Mendizábal y Madoz
-% compara filas: Año ; De quién eran ; Para qué ; Quién pierde | [church] Mendizábal: 1836 ; Clero regular: conventos ; Pagar la guerra carlista y la deuda ; Las órdenes religiosas | [trees] Madoz: 1855 ; También de los pueblos ; Deuda y ferrocarril ; Vecinos que usaban los comunales
-- **Mendizábal** vende los bienes de conventos y monasterios. ^1
-- **Madoz** añade los de los **ayuntamientos**: leña, pastos y cultivo que usaban todos. ^2
-- Compran burgueses y nobles. Muchos campesinos acaban peor. ^2
+% compara col filas: Año ; De quién eran ; Para qué ; Quién pierde | [church] Mendizábal: 1836 ; Clero regular: conventos ; Pagar la guerra carlista y la deuda ; Las órdenes religiosas | [trees] Madoz: 1855 ; También de los pueblos ; Deuda y ferrocarril ; Vecinos que usaban los comunales
+- **Mendizábal** vende los bienes de conventos y monasterios. ^0
+- **Madoz** añade los de los **ayuntamientos**: leña, pastos y cultivo que usaban todos. ^1
+- Compran burgueses y nobles. Muchos campesinos acaban peor. ^1
 ## El Sexenio Democrático
 % tiempo 1868 [flame] La Gloriosa ; 1869 [scroll-text] Constitución democrática ; 1871 [crown] Amadeo I ; 1873 [landmark] Primera República ; 1874 [swords] Pavía y Martínez Campos
 - **La Gloriosa**: crisis económica y una reina sin apoyos. Isabel II se va. ^0
@@ -676,10 +676,10 @@ idea: El sistema intenta reformarse desde dentro, no puede y acaba en dictadura.
 - **Alfonso XIII** entrega el gobierno a **Primo de Rivera**. ^3
 - Quedan atados: cuando cae uno, arrastra al otro. ^4
 ## La dictadura, en dos etapas
-% compara filas: Quién gobierna ; Qué hace ; Problema | [shield] Directorio militar, 1923-1925: Generales ; Alhucemas, orden público ; Suspende la Constitución | [briefcase-business] Directorio civil, 1925-1930: También civiles ; Carreteras, pantanos, CAMPSA ; Mucho gasto y ningún plan político
-- **Militar**: Cortes cerradas, prensa censurada y Mancomunitat disuelta. ^1
-- **Civil**: obras públicas, monopolios como **CAMPSA** y comités de patronos y obreros con la **UGT**. ^2
-- Intenta un partido único, la Unión Patriótica, sin éxito. ^2
+% compara col filas: Quién gobierna ; Qué hace ; Problema | [shield] Directorio militar, 1923-1925: Generales ; Alhucemas, orden público ; Suspende la Constitución | [briefcase-business] Directorio civil, 1925-1930: También civiles ; Carreteras, pantanos, CAMPSA ; Mucho gasto y ningún plan político
+- **Militar**: Cortes cerradas, prensa censurada y Mancomunitat disuelta. ^0
+- **Civil**: obras públicas, monopolios como **CAMPSA** y comités de patronos y obreros con la **UGT**. ^1
+- Intenta un partido único, la Unión Patriótica, sin éxito. ^1
 ## Alhucemas acaba la guerra
 % atlas prov@37.1,-6.2,34.68,-1.6 | T 35.02,-4.5 Rif, rebelde :: El Rif, en manos de Abd el-Krim | f 34.72,-3.4 > 34.98,-3.75 azul Francia, por el sur :: 1925: España y Francia se ponen de acuerdo | f ceuta > 35.32,-4 rojo & f melilla > 35.3,-3.8 rojo & p alhucemas Alhucemas :: España desembarca en el centro del Rif | ! p alhucemas Alhucemas & T 34.95,-4.5 1927: fin de la guerra :: El Rif queda cercado
 - **1925**: desembarco en **Alhucemas** con ayuda francesa. ^2
@@ -812,10 +812,10 @@ idea: Un golpe que no triunfa del todo se convierte en tres años de guerra.
 - Ni gana ni pierde del todo: empieza la guerra. ^2
 @ linea {"h":[["Jul 1936","Golpe de Estado"],["Nov 1936","Batalla de Madrid"],["Abr 1937","Guernica"],["Dic 1937","Teruel"],["Jul 1938","Batalla del Ebro"],["Abr 1939","Fin de la guerra"]]}
 ## Qué tenía cada bando
-% compara filas: Territorio ; Recursos ; Ejército ; Mando | [building-2] República: Grandes ciudades ; Industria y oro del Banco de España ; Milicias, al principio ; Dividido | [wheat] Sublevados: Interior agrario ; Trigo y ganado ; Ejército de África, profesional ; Único: Franco
-- La República tiene más **dinero e industria**. ^1
-- Los sublevados, un ejército entrenado y **comida**. ^2
-- Desde octubre de 1936 **Franco** concentra todo el poder en su zona. ^2
+% compara col filas: Territorio ; Recursos ; Ejército ; Mando | [building-2] República: Grandes ciudades ; Industria y oro del Banco de España ; Milicias, al principio ; Dividido | [wheat] Sublevados: Interior agrario ; Trigo y ganado ; Ejército de África, profesional ; Único: Franco
+- La República tiene más **dinero e industria**. ^0
+- Los sublevados, un ejército entrenado y **comida**. ^1
+- Desde octubre de 1936 **Franco** concentra todo el poder en su zona. ^1
 ## Quién ayuda a quién
 % atlas eu@62,-12,34,45 | f berlin > burgos rojo Legión Cóndor & f roma > palma rojo tropas y aviones :: Alemania e Italia, con Franco | f kiev > cartagena azul tanques y aviones soviéticos :: La URSS, con la República | f paris > barcelona azul Brigadas Internacionales :: Voluntarios de muchos países | T londres No Intervención & z claro Reino Unido, Francia :: Francia y Reino Unido no venden armas
 - **Hitler y Mussolini** envían hombres, aviones y armas a Franco. ^0
@@ -1128,9 +1128,9 @@ idea: Dos debates que siguen abiertos: cómo encajan los territorios y qué hace
 - El estatuto gallego se votó días antes de la guerra: **no llegó a aplicarse**. ^3
 - **ERC**, republicana, nace en 1931 y gobierna Cataluña con Macià y Companys. ^2
 ## Ni centralista ni federal
-% compara filas: Quién tiene la soberanía ; Las regiones | [square] Centralista: Un solo poder ; Obedecen | [map] Autonómico, España: El pueblo español entero ; Tienen gobierno y parlamento | [blocks] Federal: Suele repartirse en la Constitución ; Son estados
-- España es un Estado **autonómico**. ^2
-- Se parece al federal en lo que gestionan las comunidades. La soberanía es **única**. ^3
+% compara col filas: Quién tiene la soberanía ; Las regiones | [square] Centralista: Un solo poder ; Obedecen | [map] Autonómico, España: El pueblo español entero ; Tienen gobierno y parlamento | [blocks] Federal: Suele repartirse en la Constitución ; Son estados
+- España es un Estado **autonómico**. ^1
+- Se parece al federal en lo que gestionan las comunidades. La soberanía es **única**. ^2
 ## ETA y la respuesta
 % tiempo 1959 [flame] Nace ETA ; 1988 [handshake] Pacto de Ajuria Enea ; 1997 [users] Miguel Ángel Blanco: millones en la calle ; 2011 [check] Fin de la violencia ; 2018 [ban] Se disuelve
 - Asesinó a más de **800 personas**, la mayoría ya en democracia. ^0
@@ -1138,10 +1138,10 @@ idea: Dos debates que siguen abiertos: cómo encajan los territorios y qué hace
 - El asesinato de **Miguel Ángel Blanco** saca a la calle a millones de personas. ^2
 - El **11 de marzo de 2004** España sufre otro terrorismo, el yihadista: 193 víctimas mortales. ^4
 ## Tres leyes para un pasado
-% compara filas: Qué hace ; Límite | [door-open] Amnistía, 1977: Libera a los presos políticos ; Impide juzgar los crímenes de la dictadura | [heart-handshake] Memoria Histórica, 2007: Reconoce a las víctimas ; Las familias llevan el peso | [search] Memoria Democrática, 2022: El Estado busca en las fosas ; Sigue en debate
-- **1977**: se pasa página para poder pactar. ^1
-- **2007**: se reconoce a quien sufrió la guerra y la dictadura. ^2
-- **2022**: el Estado se hace cargo de las **fosas** y anula las sentencias franquistas. ^3
+% compara col filas: Qué hace ; Límite | [door-open] Amnistía, 1977: Libera a los presos políticos ; Impide juzgar los crímenes de la dictadura | [heart-handshake] Memoria Histórica, 2007: Reconoce a las víctimas ; Las familias llevan el peso | [search] Memoria Democrática, 2022: El Estado busca en las fosas ; Sigue en debate
+- **1977**: se pasa página para poder pactar. ^0
+- **2007**: se reconoce a quien sufrió la guerra y la dictadura. ^1
+- **2022**: el Estado se hace cargo de las **fosas** y anula las sentencias franquistas. ^2
 ## Qué es un lugar de memoria
 % dib 100 56 | caja s 50 48 90 10 tierra & ico l 50 30 10 ambar map-pin un lugar real :: Una fosa, una cárcel, un campo de batalla | ico h 18 24 7 rojo skull aquí pasó algo & flecha 25 26 40 29 rojo :: Está ligado a víctimas o hechos | ico p 82 24 7 verde shield se protege & flecha 60 29 75 26 verde & t 50 10 y se explica a quien viene :: Se conserva y se explica
 - Un lugar de memoria **enseña**: no es solo un monumento. ^2

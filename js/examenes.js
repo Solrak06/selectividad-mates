@@ -1,4 +1,5 @@
-/* Exámenes de todas las comunidades: lee los nombres de archivo de FiQuiPedia y los agrupa por convocatoria.
+/* Exámenes de todas las comunidades. data/examenes/<materia>.js trae, por comunidad, los enlaces oficiales (c), los nombres de archivo de
+   FiQuiPedia (q) y las fichas de examenesdepau.com (e); aquí se juntan por año y convocatoria, sin repetir el mismo documento.
    Los PDF no están en esta web: cada enlace lleva al original. Prueba: node pruebas/examenes.mjs */
 (function (raiz) {
   'use strict';
@@ -26,5 +27,32 @@
     return Object.keys(A).sort((a, b) => b - a).map(y => ({ y: +y, convs: Object.values(A[y]).sort((a, b) => a.o - b.o || a.v.localeCompare(b.v)).map(c => { c.l.sort((a, b) => ORD.indexOf(a.t) - ORD.indexOf(b.t)); const n = {}; c.l.forEach(x => { n[x.t] = (n[x.t] || 0) + 1; if (n[x.t] > 1) x.t += ' ' + n[x.t]; }); return c; }) }));
   }
   const web = (ccaa, slug) => `${WEB}${ccaa}/${slug}/`;
-  const API = { lee, lista, web, BASE }; if (typeof module !== 'undefined' && module.exports) module.exports = API; else raiz.EXAM = API;
+  /* ---------- las tres fuentes juntas ---------- */
+  const año = n => n >= 90 ? 1900 + n : 2000 + n, FICHA = 'examenesdepau.com', FIQ = 'FiQuiPedia', ORDEN = ['Examen', 'Examen y criterios', 'Examen y corrección', 'Guía y modelo', 'Con solución', 'Soluciones', 'Corrección', 'Criterios', 'Orientaciones', 'Audio'];
+  const PRUEBA = { andalucia: 'pevau', aragon: 'evau', madrid: 'evau', navarra: 'evau', 'castilla-la-mancha': 'evau', catalunya: 'pau', 'comunidad-valenciana': 'pau', galicia: 'abau', baleares: 'pbau', 'pais-vasco': 'eau' };
+  const VIEJA = { economia: 'Economía de la Empresa', 'tecnologia-industrial': 'Tecnología Industrial', electrotecnia: 'Electrotecnia', mecanica: 'Mecánica', 'ciencias-de-la-tierra': 'Ciencias de la Tierra', 'cultura-audiovisual': 'Cultura Audiovisual', imagen: 'Imagen', arte: 'Fundamentos del Arte', anatomia: 'Anatomía Aplicada', 'literatura-universal': 'Literatura Universal', 'lenguaje-musical': 'Lenguaje y Práctica Musical', 'literatura-catalana': 'Literatura Catalana', 'literatura-castellana': 'Literatura Castellana' };
+  const ficha = (cc, s, y, c, id) => `https://www.examenesdepau.com/examen/${cc}-${s}-${y < 2010 ? 'selectividad' : y < 2017 ? 'pau' : PRUEBA[cc] || 'ebau'}-${y}-${c === 'o' ? 'ordinaria' : 'extraordinaria'}/${id}/`;
+  const datos = id => (raiz.EXA || {})[id], hay = id => { const R = datos(id); return R ? [...new Set([...Object.keys(R.c), ...Object.keys(R.e), ...Object.keys(R.q || {})])] : []; };
+  const NOMBRE = ['Modelo', 'Ordinaria', 'Extraordinaria', 'Todo el año'];
+  /* de('historia', 'madrid') → { años: [{ y, convs: [{ n: 'Ordinaria', v: 'martes', m: 'nombre antiguo de la materia', l: [{ t: 'Examen', u, f: 'fuente' }] }] }], fuentes: [[nombre, web]], total } */
+  function de(id, cc) {
+    const R = datos(id), A = {}, F = new Map(); if (!R) return { años: [], fuentes: [], total: 0 };
+    const caja = (y, c, n, v, m) => { const k = `${c}|${n}|${v}|${m}`, a = (A[y] = A[y] || {}); return a[k] || (a[k] = { c, n, v, m, l: [] }); };
+    for (const [y, c, v, t, n, p, u] of R.c[cc] || []) { const [b, s] = R.p[p]; F.set(R.s[s][0], R.s[s][1]); caja(y ? año(y) : 0, c, y ? NOMBRE[c] : 'Todas las convocatorias', R.v[v], R.n[n]).l.push({ t: R.t[t], u: b + u, f: R.s[s][0] }); }
+    const oficial = new Set(Object.keys(A).flatMap(y => Object.values(A[y]).map(g => `${y}|${g.c}`)));
+    for (const a of lista((R.q || {})[cc])) for (const k of a.convs) {
+      const i = NOMBRE.indexOf(k.n), c = i < 0 ? 3 : i, m = id === 'tecnologia' && a.y < 2024 ? 'Tecnología Industrial' : '', g = caja(a.y, c, k.n, k.v, m), tiene = r => g.l.some(x => r.test(x.t) && x.f !== FIQ);
+      for (const x of k.l) { const t = x.t.replace('Enunciado con solución', 'Con solución').replace('Enunciado y criterios', 'Examen y criterios').replace('Enunciado', 'Examen'); if (/^Examen/.test(t) && tiene(/^Examen/) || /^Criterios/.test(t) && tiene(/riterios|orrección/)) continue; g.l.push({ t, u: x.u, f: FIQ }); F.set(FIQ, 'https://www.fiquipedia.es'); }
+      if (!g.l.length) delete A[a.y][`${c}|${k.n}|${k.v}|${m}`];
+    }
+    for (const s in R.e[cc] || {}) for (const [, y2, c, i] of R.e[cc][s].matchAll(/(\d\d)([oe])(\w{6})/g)) {
+      const y = año(+y2), n = c === 'o' ? 1 : 2, m = VIEJA[s] && !(id === 'geologia' && s === 'geologia') ? VIEJA[s] : id === 'geologia' && y < 2024 ? 'Geología' : '', g = caja(y, n, NOMBRE[n], '', m); g.l.push({ t: oficial.has(`${y}|${n}`) || g.l.length ? 'Otra copia' : 'Ver el examen', u: ficha(cc, s, y, c, i), f: FICHA }); F.set(FICHA, WEB.replace('examenes/', ''));
+    }
+    const pos = t => { const i = ORDEN.indexOf(t.replace(/ \d+$/, '')); return t === 'Otra copia' ? 99 : i < 0 ? 50 : i; };
+    // primero la carpeta con todas las convocatorias (año 0), luego de más nuevo a más viejo
+    const años = Object.keys(A).map(y => ({ y: +y, convs: Object.values(A[y]).sort((a, b) => a.m.localeCompare(b.m) || a.c - b.c || a.n.localeCompare(b.n) || a.v.localeCompare(b.v)) })).filter(a => a.convs.length).sort((a, b) => (a.y ? 1 : 0) - (b.y ? 1 : 0) || b.y - a.y);
+    let total = 0; for (const a of años) for (const g of a.convs) { g.l.sort((x, z) => pos(x.t) - pos(z.t)); total++; }
+    return { años, fuentes: [...F], total };
+  }
+  const API = { lee, lista, web, de, hay, BASE }; if (typeof module !== 'undefined' && module.exports) module.exports = API; else raiz.EXAM = API;
 })(typeof window !== 'undefined' ? window : globalThis);

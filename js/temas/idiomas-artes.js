@@ -341,7 +341,7 @@ idea: You don't learn words one by one: you learn families, partners and little 
 - **In-** se disfraza según lo que viene: *im**p**ossible*, *il**l**egal*, *ir**r**egular*. ^5
 - **Dis-** va mucho con verbos: *disagree*, *disappear*. ^6
 ## Un verbo, muchas vidas
-% declina look | _after azul cuidar => She looks after her brother: cuida de su hermano | _for verde buscar => I'm looking for my keys: busco las llaves | _up naranja consultar => Look it up in a dictionary: búscalo en un diccionario | _forward_to lila esperar con ganas => I look forward to seeing you: tengo ganas de verte
+% declina look | _after azul cuidar => She looks after her brother: cuida de su hermano | _for verde buscar => I'm looking for my keys: busco las llaves | _up naranja consultar => Look it up in a dictionary: búscalo en un diccionario | _forward_to lila tener ganas => I look forward to seeing you: tengo ganas de verte
 - *Look* es *mirar*. Con una palabrita detrás, deja de serlo.
 - *Look **after***, cuidar. *Look **for***, buscar. ^1
 - *Look **up***, consultar. ^2
@@ -2619,10 +2619,10 @@ idea: De los corrales llenos de gente gritando a los escenarios que piden silenc
 - Lorca lleva la **tragedia** a una casa de pueblo.
 clasifica: ¿De quién es? | Lope: Fuenteovejuna, El perro del hortelano ; Calderón: La vida es sueño, El alcalde de Zalamea ; Lorca: Yerma, Bodas de sangre
 ## Escribir con censura
-% compara filas: Qué hace ; Ejemplo | [key] Buero: la esquiva ; Historia de una escalera | [megaphone] Sastre: la desafía ; Escuadra hacia la muerte | [party-popper] Mihura: se ríe por otro lado ; Tres sombreros de copa
-- **Buero Vallejo** dice todo lo que puede sin que lo prohíban: *posibilismo*. ^1
-- **Alfonso Sastre** prefiere que lo prohíban. ^2
-- **Mihura** escribe un humor tan raro que tarda veinte años en estrenarse. ^3
+% compara col filas: Qué hace ; Ejemplo | [key] Buero: la esquiva ; Historia de una escalera | [megaphone] Sastre: la desafía ; Escuadra hacia la muerte | [party-popper] Mihura: se ríe por otro lado ; Tres sombreros de copa
+- **Buero Vallejo** dice todo lo que puede sin que lo prohíban: *posibilismo*. ^0
+- **Alfonso Sastre** prefiere que lo prohíban. ^1
+- **Mihura** escribe un humor tan raro que tarda veinte años en estrenarse. ^2
 ## Hoy
 % red [theater] Siglo XXI | [message-circle] Juan Mayorga => ideas en conflicto ; [flame] Angélica Liddell => cuerpo y dolor propios ; [megaphone] Lola Blasco => memoria y política
 - No hay una sola manera. ^3
@@ -2756,10 +2756,10 @@ idea: En escena todo significa: un silencio, una luz o la distancia entre dos cu
 - El espacio decide cómo se actúa.
 parejas: Tipos de escenario | A la italiana = público enfrente ; Circular = público alrededor ; Corral = patio con público en tres lados ; *Site specific* = un lugar real, como una fábrica
 ## Tres escuelas
-% compara filas: Empieza por ; Ejercicio | [heart] Stanislavski: la mente ; ¿qué haría yo si…? | [dumbbell] Meyerhold: el músculo ; biomecánica | [feather] Grotowski: quitar todo ; hasta el límite del cuerpo
-- **Desde dentro**: siento y entonces me muevo. ^1
-- **Desde fuera**: me muevo y entonces siento. ^2
-- **Con lo mínimo**: solo cuerpo y voz. ^3
+% compara col filas: Empieza por ; Ejercicio | [heart] Stanislavski: la mente ; ¿qué haría yo si…? | [dumbbell] Meyerhold: el músculo ; biomecánica | [feather] Grotowski: quitar todo ; hasta el límite del cuerpo
+- **Desde dentro**: siento y entonces me muevo. ^0
+- **Desde fuera**: me muevo y entonces siento. ^1
+- **Con lo mínimo**: solo cuerpo y voz. ^2
 clasifica: ¿Qué método? | Desde dentro: Stanislavski, memoria emotiva ; Desde el cuerpo: Meyerhold, Lecoq ; Con lo mínimo: Grotowski
 ## Cinco preguntas antes de hablar
 % red [drama] Mi personaje | [user] ¿Quién soy? ; [map-pin] ¿Dónde estoy? ; [clock] ¿Cuándo? ; [target] ¿Qué quiero? ; [ban] ¿Qué me lo impide?
@@ -4013,8 +4013,8 @@ idea: Un cuerpo es una estructura que se equilibra; una habitación, una caja vi
 - Los brazos abiertos miden casi lo mismo que la altura.
 ## Dos griegos, dos medidas
 % compara filas: Cabezas ; Aspecto | [person-standing] Policleto: 7 ; fuerte y compacto | [move-vertical] Lisipo: 8 ; alto y esbelto | [user] Hoy, real: unas 7,5 ; cada cuerpo es distinto
-- Un **canon** es una medida ideal, no la realidad. ^2
-- El ideal cambia: el Greco alarga; hoy se dibuja la diversidad. ^3
+- Un **canon** es una medida ideal, no la realidad. ^1
+- El ideal cambia: el Greco alarga; hoy se dibuja la diversidad. ^2
 ## El peso en una pierna
 % dib 100 56 | bola 50 8 4 azul & linea 50 12 48 30 & linea 48 30 46 50 & t 50 54 toda la fuerza aquí | linea 48 30 58 38 & linea 58 38 58 50 & t 72 44 esta descansa | linea 42 17 58 13 & t 74 13 hombros: bajan | linea 42 27 55 32 & t 74 31 caderas: al revés | punt 50 4 47 50 & t 22 28 eje de equilibrio
 - De pie sobre una pierna, el cuerpo se tuerce para no caer. ^1
@@ -4422,7 +4422,7 @@ orden: Un proyecto artístico | idea > referencias > bocetos pequeños > pruebas
 - Cuenta también lo que salió mal y cómo lo arreglaste.
 ## Copiar no siempre es robar
 % compara filas: Qué hace ; ¿Lo dice? | [copy] Copia: repite para aprender ; sí | [venetian-mask] Falsificación: se hace pasar por otro ; no, engaña | [file-x] Plagio: firma lo ajeno ; no, lo oculta | [quote] Apropiación: cita y transforma ; sí
-- La diferencia está en **decirlo**. ^4
+- La diferencia está en **decirlo**. ^2
 parejas: No es lo mismo | Copia = reproduce y lo dice ; Falsificación = engaña sobre la autoría ; Plagio = usa lo ajeno como propio ; Apropiación artística = cita y transforma con intención
 ## Lo tuyo es tuyo
 % balanza [signature] Morales: que pongan tu nombre ; que no la destrocen ; decidir si se enseña | [coins] De explotación: reproducir ; vender ; difundir

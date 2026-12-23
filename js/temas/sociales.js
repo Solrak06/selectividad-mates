@@ -175,7 +175,7 @@ idea: Una meseta alta en el centro, montañas alrededor y tres tipos de roca que
 - La **Costero-Catalana** va paralela al mar. ^2
 - Entre ellas y la Meseta quedan dos zonas hundidas y rellenas de sedimentos: **Ebro** y **Guadalquivir**. ^4
 ## Las islas
-% compara filas: Origen ; Rasgo | [mountain] Baleares: Prolongan las Béticas ; Calizas y calas | [flame] Canarias: Volcanes ; Teide, 3715 m
+% compara col filas: Origen ; Rasgo | [mountain] Baleares: Prolongan las Béticas ; Calizas y calas | [flame] Canarias: Volcanes ; Teide, 3715 m
 - **Baleares** continúa bajo el mar las Béticas, salvo Menorca. ^0
 - **Canarias** nace de volcanes en el fondo del Atlántico. ^1
 - El **Teide** es el pico más alto de España. ^1
@@ -3806,10 +3806,10 @@ parejas: Ilíada y Odisea | Aquiles = la cólera ; Héctor = la defensa de su ci
 - Al final, la **moraleja**. ^4
 - Le copiaron Fedro, La Fontaine y Samaniego.
 ## Convencer es un oficio
-% compara filas: Dónde habla ; Su truco ; Ejemplo | [landmark] Demóstenes: en la asamblea ; frases como golpes ; *Filípicas*, contra Filipo de Macedonia | [scale] Lisias: escribe para juicios ; habla como habla su cliente ; *Defensa de un inválido*
-- Sin abogados, cada uno se defendía solo. Pero podía comprar el discurso.
-- **Demóstenes** avisa del peligro de Macedonia. ^1
-- **Lisias** se mete en la piel de quien va a hablar. ^2
+% compara col filas: Dónde habla ; Su truco ; Ejemplo | [landmark] Demóstenes: en la asamblea ; frases como golpes ; *Filípicas*, contra Filipo de Macedonia | [scale] Lisias: escribe para juicios ; habla como habla su cliente ; *Defensa de un inválido*
+- Sin abogados, cada uno se defendía solo. Pero podía comprar el discurso. ^0
+- **Demóstenes** avisa del peligro de Macedonia. ^0
+- **Lisias** se mete en la piel de quien va a hablar. ^1
 ! Decir que la *Ilíada* cuenta el final de Troya: acaba con el funeral de Héctor, y la ciudad sigue en pie.
 parejas: ¿De qué trata? | Ilíada = la cólera de Aquiles en Troya ; Odisea = el regreso de Ulises ; Teogonía = el origen de los dioses ; Anábasis = la retirada de diez mil mercenarios griegos
 clasifica: ¿Qué género? | Épica: Homero, Hesíodo ; Lírica: Safo, Píndaro, Arquíloco ; Historia: Heródoto, Tucídides, Jenofonte ; Oratoria: Lisias, Demóstenes
@@ -3938,10 +3938,10 @@ orden: Etapas | Mundo micénico > Época oscura > Época arcaica: nacen las poli
 - Si faltaba tierra, un grupo se embarcaba y fundaba una **colonia**. ^1
 - Platón lo decía así: vivimos alrededor del mar como ranas en torno a una charca. ^2
 ## Atenas y Esparta
-% compara filas: Quién manda ; Qué aprenden ; Dónde son fuertes | [landmark] Atenas: la asamblea ; hablar, leer, competir ; en el mar | [shield] Esparta: dos reyes y un consejo de ancianos ; resistir y obedecer ; en tierra
-- Las dos hablan griego. No se parecen en nada más.
-- **Atenas**: comercio, teatro y discusión. ^1
-- **Esparta**: a los siete años, los niños se van a vivir al cuartel. ^2
+% compara col filas: Quién manda ; Qué aprenden ; Dónde son fuertes | [landmark] Atenas: la asamblea ; hablar, leer, competir ; en el mar | [shield] Esparta: dos reyes y un consejo de ancianos ; resistir y obedecer ; en tierra
+- Comparten la lengua y los dioses. En lo demás, casi todo es distinto. ^0
+- **Atenas**: comercio, teatro y discusión. ^0
+- **Esparta**: a los siete años, los niños se van a vivir al cuartel. ^1
 clasifica: ¿Atenas o Esparta? | Atenas: democracia, teatro, flota ; Esparta: dos reyes, educación militar, infantería
 ## ¿Quién votaba?
 % puntos 100 | 15 pueden votar: ciudadanos varones y adultos ; 85 quedan fuera: mujeres, menores, esclavos y extranjeros

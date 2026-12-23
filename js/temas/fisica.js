@@ -475,10 +475,10 @@ idea: Una onda transporta energía sin transportar materia: cada punto solo osci
 = Onda armónica: $y(x,t)=A\,\text{sen}(\omega t\mp kx+\varphi_0)$
 = Número de onda y pulsación: $k=\dfrac{2\pi}{\lambda},\quad\omega=\dfrac{2\pi}{T}=2\pi f$
 ## Dos velocidades distintas
-% compara [arrow-right] De la onda: $v=\lambda f$ ; Siempre la misma ; La fija el medio | [move-vertical] De un punto: Máxima, $A\omega$ ; Cambia todo el rato ; Depende de la amplitud
-- La onda avanza siempre igual de rápido en el mismo medio. ^1
-- Un punto de la cuerda va rápido en el centro y se para arriba y abajo. ^2
-- La de un punto sale de derivar $y$ respecto al tiempo. ^2
+% compara col [arrow-right] De la onda: $v=\lambda f$ ; Siempre la misma ; La fija el medio | [move-vertical] De un punto: Máxima, $A\omega$ ; Cambia todo el rato ; Depende de la amplitud
+- La onda avanza siempre igual de rápido en el mismo medio. ^0
+- Un punto de la cuerda va rápido en el centro y se para arriba y abajo. ^1
+- La de un punto sale de derivar $y$ respecto al tiempo. ^1
 ## Puntos que van a la vez
 % graf -0.4 13.2 -1.7 1.7 | f sin(x) :: La onda, en una foto | p 1.571 A & p 7.854 B :: A y B, en fase: separados una $\lambda$ | ! f sin(x) & p 1.571 A & p 4.712 C :: A y C, en oposición: separados media $\lambda$
 - Dos puntos separados una longitud de onda hacen lo mismo a la vez: están **en fase**. ^1
@@ -816,7 +816,7 @@ idea: La luz va igual de rápido para todo el mundo, y para que eso cuadre el ti
 - Dentro todo sigue igual: son los demás quienes la miden más corta. ^2
 = Contracción de longitud: $L=\dfrac{L_0}{\gamma}$
 ## Quién mide lo «propio»
-% compara [clock] Tiempo propio: Quien va con el suceso ; Es el más corto | [ruler] Longitud propia: Quien ve quieto el objeto ; Es la más larga
+% compara col [clock] Tiempo propio: Quien va con el suceso ; Es el más corto | [ruler] Longitud propia: Quien ve quieto el objeto ; Es la más larga
 - **Tiempo propio**: lo mide el reloj que está donde pasan las cosas. ^0
 - **Longitud propia**: la mide quien está quieto respecto al objeto. ^1
 - Los demás miden más tiempo y menos longitud. ^1

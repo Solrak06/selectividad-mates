@@ -226,10 +226,10 @@ idea: La mitosis copia; la meiosis baraja y divide por dos.
 - Ahora sí se separan las cromátidas. ^1
 - Resultado: **cuatro** células **haploides**, y ninguna igual a otra. ^2
 ## Las dos, frente a frente
-% compara filas: Divisiones ; Células hijas ; Cromosomas ; Entrecruzamiento ; Para qué | [copy] Mitosis: Una ; 2 iguales ; $2n\to2n$ ; No ; Crecer y reparar | [shuffle] Meiosis: Dos ; 4 distintas ; $2n\to n$ ; Sí ; Formar gametos
-- La mitosis ocurre en las células del cuerpo. ^1
-- La meiosis, solo en las que dan **gametos**: óvulos y espermatozoides. ^2
-- Al unirse dos gametos se recupera el número completo: $n+n=2n$. ^2
+% compara col filas: Divisiones ; Células hijas ; Cromosomas ; Entrecruzamiento ; Para qué | [copy] Mitosis: Una ; 2 iguales ; $2n\to2n$ ; No ; Crecer y reparar | [shuffle] Meiosis: Dos ; 4 distintas ; $2n\to n$ ; Sí ; Formar gametos
+- La mitosis ocurre en las células del cuerpo. ^0
+- La meiosis, solo en las que dan **gametos**: óvulos y espermatozoides. ^1
+- Al unirse dos gametos se recupera el número completo: $n+n=2n$. ^1
 ## Por qué te pareces, pero no eres igual
 % cadena [shuffle] Los homólogos intercambian trozos > [dices] Se reparten al azar entre los gametos > [heart] Se une uno de los muchos óvulos con uno de los muchos espermatozoides > [users] Cada hijo es distinto
 - La meiosis crea variedad dos veces: en la **profase I**, al intercambiar trozos, y en la **anafase I**, al repartir al azar. ^1
@@ -278,7 +278,7 @@ idea: Las células sacan energía rompiendo glucosa y la guardan en ATP; las pla
 - Al soltar un fosfato, el ATP da energía y se convierte en **ADP**. ^1
 - Al volver a unirlo, se recarga. Cada célula lo hace millones de veces por segundo. ^2
 ## Dos direcciones
-% compara [trending-down] Catabolismo: Rompe moléculas grandes ; Libera energía ; Produce ATP ; Respiración celular | [trending-up] Anabolismo: Construye moléculas grandes ; Gasta energía ; Consume ATP ; Fotosíntesis
+% compara col [trending-down] Catabolismo: Rompe moléculas grandes ; Libera energía ; Produce ATP ; Respiración celular | [trending-up] Anabolismo: Construye moléculas grandes ; Gasta energía ; Consume ATP ; Fotosíntesis
 - **Catabolismo**: romper para obtener energía. ^0
 - **Anabolismo**: gastarla para construir. ^1
 - La energía de uno paga las obras del otro. ^1
@@ -548,10 +548,10 @@ idea: Cada progenitor aporta un alelo al azar: con una tabla sacas todas las pro
 - El **cruzamiento prueba** lo descubre: se cruza con un aa. ^0
 - Si la mitad de los hijos son aa, era Aa. Si todos son Aa, era AA. ^2
 ## Cuando ninguno manda
-% compara filas: Qué se ve en Aa ; Ejemplo ; Aa × Aa | [blend] Intermedia: Una mezcla ; Flores rosas ; 1 : 2 : 1 | [copy] Codominancia: Los dos a la vez ; Grupo sanguíneo AB ; 1 : 2 : 1
-- **Herencia intermedia**: el heterocigoto queda a medio camino. ^1
-- **Codominancia**: se ven los dos alelos. ^2
-- En los dos casos, la proporción es 1 : 2 : 1. ^2
+% compara col filas: Qué se ve en Aa ; Ejemplo ; Aa × Aa | [blend] Intermedia: Una mezcla ; Flores rosas ; 1 : 2 : 1 | [copy] Codominancia: Los dos a la vez ; Grupo sanguíneo AB ; 1 : 2 : 1
+- **Herencia intermedia**: el heterocigoto queda a medio camino. ^0
+- **Codominancia**: se ven los dos alelos. ^1
+- En los dos casos, la proporción es 1 : 2 : 1. ^1
 ## Los grupos sanguíneos
 % tabla Grupo ; Genotipos posibles / A ; $I^AI^A$ o $I^Ai$ / B ; $I^BI^B$ o $I^Bi$ / AB ; $I^AI^B$ / 0 ; $ii$ | fila 1 Puede llevar un 0 escondido | fila 2 También | fila 3 Se ven los dos: codominancia | fila 4 Solo con dos recesivos
 - Hay tres alelos: $I^A$, $I^B$ e $i$. Cada persona lleva dos. ^0
@@ -633,11 +633,11 @@ idea: Los microbios nos enferman, nos alimentan y ahora también trabajan para n
 - En buenas condiciones, algunas lo hacen cada 20 minutos. ^0
 - Son copias iguales, así que la variedad la consiguen de otra forma. ^2
 ## Cómo se pasan genes
-% compara filas: Cómo llega el ADN | [link] Conjugación: Por un puente entre dos bacterias | [droplets] Transformación: Lo recogen del medio | [bug] Transducción: Lo lleva un virus
-- **Conjugación**: una le pasa un plásmido a otra. ^1
-- **Transformación**: absorben ADN suelto de bacterias muertas. ^2
-- **Transducción**: un bacteriófago lo transporta por error. ^3
-- Así se extiende la resistencia a los antibióticos. ^3
+% compara col filas: Cómo llega el ADN | [link] Conjugación: Por un puente entre dos bacterias | [droplets] Transformación: Lo recogen del medio | [bug] Transducción: Lo lleva un virus
+- **Conjugación**: una le pasa un plásmido a otra. ^0
+- **Transformación**: absorben ADN suelto de bacterias muertas. ^1
+- **Transducción**: un bacteriófago lo transporta por error. ^2
+- Así se extiende la resistencia a los antibióticos. ^2
 ## Trabajan para nosotros
 % red [bug] Microorganismos | [wheat] *Saccharomyces*: pan, vino, cerveza ; [milk] *Lactobacillus*: yogur y queso ; [pill] *Penicillium*: antibióticos ; [droplets] Bacterias de depuradora: limpian el agua
 - Las levaduras fermentan azúcar: dan alcohol y $CO_2$. ^1
@@ -735,9 +735,9 @@ idea: Primero responde una defensa rápida que no distingue; después, otra lent
 - Quedan **células de memoria**. ^0
 - La segunda vez la respuesta es más rápida y mucho mayor. A menudo ni te enteras. ^1
 ## Vacuna y suero
-% compara filas: Qué lleva ; Cuándo actúa ; Memoria ; Para qué | [syringe] Vacuna: Un antígeno inofensivo ; En días o semanas ; Sí ; Prevenir | [droplet] Suero: Anticuerpos ya hechos ; Enseguida ; No ; Curar
-- La **vacuna** entrena: provoca el primer contacto sin la enfermedad. ^1
-- El **suero** presta anticuerpos: rápido, pero dura semanas. ^2
+% compara col filas: Qué lleva ; Cuándo actúa ; Memoria ; Para qué | [syringe] Vacuna: Un antígeno inofensivo ; En días o semanas ; Sí ; Prevenir | [droplet] Suero: Anticuerpos ya hechos ; Enseguida ; No ; Curar
+- La **vacuna** entrena: provoca el primer contacto sin la enfermedad. ^0
+- El **suero** presta anticuerpos: rápido, pero dura semanas. ^1
 ## Activa o pasiva
 % tabla Inmunidad ; Natural ; Artificial / Activa ; Pasar la enfermedad ; Vacuna / Pasiva ; Anticuerpos de la madre ; Suero | fila 1 Tu cuerpo fabrica los anticuerpos: hay memoria | fila 2 Te los dan hechos: no hay memoria
 - **Activa**: los fabricas tú. Tarda, pero dura. ^0

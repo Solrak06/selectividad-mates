@@ -165,6 +165,30 @@ mozart: Mozart family crop.jpg | *Leopold, Wolfgang y Nannerl Mozart | Louis Car
 kitchener: 30a Sammlung Eybl Großbritannien. Alfred Leete (1882–1933) Britons (Kitchener) wants you (Briten Kitchener braucht Euch). 1914 (Nachdruck), 74 x 50 cm. (Slg.Nr. 552).jpg | *Cartel de reclutamiento británico | Alfred Leete | 1914 |
 gutenberg: Gutenberg Bible, Lenox Copy, New York Public Library, 2009. Pic 01.jpg | *Biblia de Gutenberg | Johannes Gutenberg | hacia 1455 | Biblioteca Pública de Nueva York
 florines: Rembrandt The Hundred Guilder Print.jpg | La estampa de los cien florines | Rembrandt | hacia 1648 | aguafuerte y punta seca
+hermes: Hermes and the infant Dionysus by Praxiteles.jpg | Hermes con Dioniso niño | Praxíteles (o copia) | siglo IV a. C. | Museo Arqueológico, Olimpia
+apoxiomeno: Apoxyomenos Pio-Clementino Inv1185.jpg | Apoxiómeno | Lisipo (copia romana) | original hacia 320 a. C. | Museos Vaticanos
+naranco: Santa María del Naranco 2021.jpg | *Santa María del Naranco | arte asturiano, reinado de Ramiro I | hacia 848 | Oviedo
+gloria: Pantocrator del pórtico de la Gloria en Santiago de Compostela.jpg | Pórtico de la Gloria (detalle) | Maestro Mateo | hacia 1188 | Catedral de Santiago
+anunciacion: La Anunciación (Fra Angelico-Prado).jpg | La Anunciación | Fra Angelico | hacia 1426 | Museo del Prado
+descendimiento: El Descendimiento, by Rogier van der Weyden, from Prado in Google Earth.jpg | El Descendimiento | Rogier van der Weyden | antes de 1443 | Museo del Prado
+paraiso: Lorenzo ghiberti, porta del paradiso, 1425-52, 01 adamo ed eva-edit.jpg | Puertas del Paraíso (Adán y Eva) | Lorenzo Ghiberti | 1425-1452 | Museo dell'Opera del Duomo, Florencia
+muhlberg: Carlos V en Mühlberg, by Titian, from Prado in Google Earth.jpg | Carlos V en la batalla de Mühlberg | Tiziano | 1548 | Museo del Prado
+juni: Entierro de Cristo (Juan de Juni).jpg | Santo Entierro | Juan de Juni | 1541-1544 | Museo Nacional de Escultura, Valladolid
+cristo-cana: Cristo de la Caña - Gregorio Fernández - Iglesia de la Santa Vera Cruz de Valladolid (1).jpg | Ecce Homo (Cristo de la Caña) | Gregorio Fernández | hacia 1623 | Iglesia de la Vera Cruz, Valladolid
+murillo: Murillo immaculate conception.jpg | Inmaculada de Soult | Bartolomé Esteban Murillo | hacia 1678 | Museo del Prado
+murillo-n: Bartolomé Esteban Perez Murillo 004.jpg | Niños comiendo uvas y melón | Bartolomé Esteban Murillo | hacia 1650 | Alte Pinakothek, Múnich
+magos: La adoración de los Reyes Magos (Rubens, Prado).jpg | La adoración de los Magos | Pedro Pablo Rubens | 1609 y 1628-1629 | Museo del Prado
+peeters: Clara Peeters - Presumed self-portrait with a vanitas still life and flowers in a glass vase.jpg | Vanitas, posible autorretrato | Clara Peeters (atribuida) | hacia 1610-1620 | colección particular
+sanesteban: Iglesia San Esteban Salamanca.jpg | *Fachada de San Esteban, Salamanca | Juan de Álava y otros | siglos XVI y XVII | Salamanca
+columpio: Joean Honoré Fragonard - The Swing.jpg | El columpio | Jean-Honoré Fragonard | hacia 1767 | Wallace Collection, Londres
+marat: Death of Marat by David.jpg | La muerte de Marat | Jacques-Louis David | 1793 | Museos Reales de Bellas Artes, Bruselas
+heno: John Constable - The Hay Wain (1821) - National Gallery.jpg | La carreta de heno | John Constable | 1821 | National Gallery, Londres
+galette: Renoir, Pierre-Auguste - Dance at Le Moulin de la Galette, 1876.jpg | Baile en el Moulin de la Galette | Pierre-Auguste Renoir | 1876 | Museo de Orsay, París
+burgueses: The Burghers of Calais MET DP221863.jpg | Los burgueses de Calais | Auguste Rodin | 1884-1889 | Museo Metropolitano, Nueva York
+gris: Juan Gris - Portrait of Pablo Picasso - Google Art Project.jpg | Retrato de Picasso | Juan Gris | 1912 | Instituto de Arte de Chicago
+tassel: Victor Horta Hotel Tassel.JPG | *Casa Tassel, fachada | Victor Horta | 1892-1893 | Bruselas
+pantalone: SAND Maurice Masques et bouffons 06.jpg | Pantalone | Maurice Sand | 1860 | ilustración de «Masques et bouffons»
+lira: Apollo black bird AM Delphi 8140.jpg | Apolo con la lira | cerámica griega | hacia 460 a. C. | Museo Arqueológico, Delfos
 '''
 # autoría de la foto cuando la ficha de Commons pone la de la obra
 FOTO = {'teresa': 'Alvesgaspar', 'judit-c': 'Architas', 'discobolo': 'Valerio Perticone', 'doriforo': 'Marie-Lan Nguyen y Tetraktys', 'willendorf': 'Matthias Kabel', 'madura': 'Pierre André Leclercq'}

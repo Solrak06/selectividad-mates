@@ -1,12 +1,29 @@
 // node pruebas/examenes.mjs
 import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url'; import vm from 'vm';
 const dir = path.dirname(fileURLToPath(import.meta.url)), m = { exports: {} }; vm.runInThisContext(`(function(module){${fs.readFileSync(path.join(dir, '../js/examenes.js'), 'utf8')}\n})`)(m); const E = m.exports;
-const w = {}; vm.runInNewContext(fs.readFileSync(path.join(dir, '../data/examenes.js'), 'utf8'), { window: w });
-let n = 0, nulos = [], sinConv = [], tipos = {}, vars = {}; for (const s in w.PDFS) for (const c in w.PDFS[s]) for (const f of w.PDFS[s][c].f) { n++; const e = E.lee(f); if (!e) { nulos.push(f); continue; } if (e.nom === 'Examen') sinConv.push(f); tipos[e.tipo] = (tipos[e.tipo] || 0) + 1; vars[e.var] = (vars[e.var] || 0) + 1; }
-console.log(n, 'archivos;', nulos.length, 'descartados', nulos.slice(0, 12)); console.log('sin convocatoria', sinConv.length, sinConv.slice(0, 25)); console.log(tipos); console.log(vars);
-const l = E.lista(w.PDFS.fisica.andalucia); console.log(JSON.stringify(l[0], null, 1).slice(0, 900)); let mal = 0; const t = (a, b) => { if (JSON.stringify(a) !== JSON.stringify(b)) { mal++; console.log('✗', a, b); } };
+let mal = 0; const t = (a, b) => { if (JSON.stringify(a) !== JSON.stringify(b)) { mal++; console.log('✗', a, b); } }, no = (...a) => { mal++; console.log('✗', ...a); };
 t(E.lee('2026-ord-madrid-fisica-exam-soluc.pdf'), { y: 2026, conv: 1, nom: 'Ordinaria', var: '', tipo: 'Enunciado con solución' }); t(E.lee('2015-modelo-madrid-fisica-exam.pdf').conv, 0); t(E.lee('2012-09-x-fisica-criterios.pdf'), { y: 2012, conv: 2, nom: 'Extraordinaria', var: '', tipo: 'Criterios' });
-if (nulos.length > n * .02 || sinConv.length > n * .05) { mal++; console.log('✗ demasiados sin clasificar'); } const pw = w.PAUWEB || {}, cc = new Set(Object.values(pw).flat()); if (Object.keys(pw).length < 20 || cc.size < 17 || !pw['historia']) { mal++; console.log('✗ faltan enlaces de examenesdepau.com:', Object.keys(pw).length, 'materias,', cc.size, 'territorios'); }
+// Los enlaces: un archivo por materia. Madrid tiene que estar entero desde 2018 y ningún documento puede salir dos veces en la misma lista.
+for (const f of fs.readdirSync(path.join(dir, '../data/examenes'))) vm.runInThisContext(`(function(window){${fs.readFileSync(path.join(dir, '../data/examenes', f), 'utf8')}\n})`)(globalThis);
+vm.runInThisContext(fs.readFileSync(path.join(dir, '../js/materias.js'), 'utf8').replace(/\bwindow\b/g, 'globalThis'));
+// Tecnología no tuvo examen de 2018 a 2023: Tecnología Industrial no era materia de la EvAU de Madrid
+const LOCAL = { catalan: 'catalunya', valenciano: 'comunidad-valenciana', gallego: 'galicia', euskera: 'pais-vasco' }, NUEVAS = ['generales', 'dibujoaplicado', 'expresion', 'dramatica', 'musical', 'coro', 'escenicas', 'dibujoartistico', 'musica'];
+let docs = 0, grupos = 0; const huecos = [], porCc = {};
+for (const M of MATERIAS) {
+  if (!EXA[M.id]) { no('sin archivo de exámenes', M.id); continue; }
+  for (const cc of E.hay(M.id)) {
+    const R = E.de(M.id, cc), vistos = new Set(); if (!COMUNIDADES.some(c => c.id === cc)) no('comunidad desconocida', M.id, cc); porCc[cc] = (porCc[cc] || 0) + R.total; grupos += R.total;
+    if (!R.total || !R.fuentes.length || R.fuentes.some(f => !/^https:\/\//.test(f[1]))) no('sin exámenes o sin fuente', M.id, cc);
+    for (const a of R.años) { if (a.y && (a.y < 1990 || a.y > 2027)) no('año imposible', M.id, cc, a.y); for (const g of a.convs) { if (!g.l.length) no('fila vacía', M.id, cc, a.y, g.n); for (const x of g.l) { docs++; if (!/^https?:\/\/[^\s"<>]+$/.test(x.u) || !x.t || !x.f) no('enlace mal formado', M.id, cc, a.y, x.t, x.u); const k = `${a.y}|${g.n}|${x.u}`; if (vistos.has(k)) no('enlace repetido', M.id, cc, a.y, g.n, x.u); vistos.add(k); } } }
+  }
+  if (LOCAL[M.id]) { if (E.de(M.id, LOCAL[M.id]).total < 10) no('pocos exámenes de su comunidad', M.id); continue; }
+  const A = E.de(M.id, 'madrid').años; for (let y = NUEVAS.includes(M.id) ? 2025 : 2018; y <= 2026; y++) for (const n of ['Modelo', 'Ordinaria', 'Extraordinaria']) if (!(M.id === 'tecnologia' && y < 2024) && !A.some(a => a.y === y && a.convs.some(g => g.n === n))) huecos.push(`${M.id} ${n.toLowerCase()} ${y}`);
+}
+console.log(Object.keys(EXA).length, 'materias,', grupos, 'exámenes y', docs, 'enlaces;', porCc); console.log('huecos de Madrid desde 2018:', huecos.length, huecos.join(', '));
+if (Object.keys(EXA).length !== MATERIAS.length || Object.keys(porCc).length !== COMUNIDADES.length) no('faltan materias o comunidades'); if (huecos.length > 8) no('demasiados huecos en Madrid');
+// La forma del examen de Madrid: una ficha por materia, diez puntos y un enlace al modelo.
+vm.runInThisContext(fs.readFileSync(path.join(dir, '../data/modelos-madrid.js'), 'utf8').replace(/\bwindow\b/g, 'globalThis'));
+for (const M of MATERIAS) if (!LOCAL[M.id]) { const P = PRUEBA_MADRID[M.id]; if (!P) { no('sin forma del examen', M.id); continue; } if (Math.abs(P.p.reduce((a, x) => a + x[1], 0) - 10) > 1e-9 || !/^https:/.test(P.u) || P.p.some(x => x.length !== 3 || !x[0] || /[!¡]/.test(x[0]))) no('forma del examen mal escrita', M.id); }
 // Las explicaciones de los exámenes resueltos y sus figuras: cada punto está en su curva, cada área cabe en la ventana y los números se leen de una sola forma.
 const x = {}; x.window = x; vm.createContext(x); for (const f of ['explicaciones', 'figuras']) vm.runInContext(fs.readFileSync(path.join(dir, `../data/${f}.js`), 'utf8'), x);
 const falla = (k, q, d = '') => { mal++; console.log('✗', k, q, d); }, FUN = { exp: Math.exp, sin: Math.sin, cos: Math.cos, ln: Math.log, sqrt: Math.sqrt, cbrt: Math.cbrt, abs: Math.abs, pi: Math.PI, e: Math.E };

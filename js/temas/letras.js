@@ -2140,6 +2140,11 @@ idea: Después de Auschwitz, la pregunta es cómo pudo ocurrir en la cultura má
 - Haces una mesa. Seguirá ahí. ^2
 - Hablas en una asamblea: apareces como **alguien único**. ^3
 - La **acción** es la política, y ahí nace la **libertad**. *La condición humana* (1958). ^3
+## Natalidad: siempre se puede empezar
+% compara filas: Qué mira ; Qué dice de ti | [hourglass] Mortalidad: vas a morir ; el tiempo se acaba | [sprout] Natalidad: has nacido ; puedes empezar algo nuevo
+- Muchos filósofos han pensado a la persona desde la muerte. Arendt la piensa desde el **nacimiento**. ^0
+- **Natalidad**: con cada persona llega al mundo alguien capaz de **empezar** algo que nadie esperaba. ^1
+- Por eso la **acción** es libre, y por eso ningún régimen puede controlarlo todo. ^1
 parejas: Las tres actividades de Arendt | Labor = lo necesario para vivir, se consume ; Trabajo = fabricar cosas que duran ; Acción = hablar y actuar con otros, la política
 guia: «Yo solo cumplía órdenes.» Analiza la frase con Arendt.
 ver: dib 100 56 | fig e 30 30 28 gris persona & t 62 12 «solo cumplía órdenes» | t 62 24 no es un monstruo | t 62 34 no se paró a pensar | t 62 44 es responsable ^0
@@ -2158,6 +2163,7 @@ ver: compara filas: Hace | [croissant] Labor: pan | [hammer] Trabajo: una mesa |
 ? ¿Qué es la acción para Hannah Arendt? :: Actuar y hablar entre iguales; con ella aparece quién es cada cual y nace la libertad.
 ? ¿Qué es la banalidad del mal? :: Que alguien corriente puede hacer un mal enorme por no pensar en lo que hace.
 ? ¿Qué es la razón comunicativa de Habermas? :: La que busca el acuerdo mediante un diálogo entre iguales, donde gana el mejor argumento.
+? ¿Qué es la natalidad en Hannah Arendt? :: La capacidad de empezar algo nuevo que trae al mundo cada persona por haber nacido; es la raíz de la libertad.
 ? ¿Quién fue Eichmann? :: El responsable nazi de organizar los transportes a los campos; Arendt escribió sobre su juicio.
 ? ¿Qué diferencia la labor del trabajo en Arendt? :: La labor produce lo que se consume para vivir; el trabajo, cosas que duran.
 ? ¿Qué escribieron juntos Adorno y Horkheimer? :: *Dialéctica de la Ilustración* (1944).
