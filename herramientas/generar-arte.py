@@ -150,7 +150,7 @@ morris: Morris Strawberry Thief 1883 detail.jpg | *«El ladrón de fresas», tel
 epidauro: The great theater of Epidaurus, designed by Polykleitos the Younger in the 4th century BC, Sanctuary of Asklepeios at Epidaurus, Greece (14015010416).jpg | *Teatro de Epidauro | Policleto el Joven | siglo IV a. C. | Epidauro, Grecia
 almagro: Corral de Comedias de Almagro.jpg | *Corral de comedias de Almagro | arquitectura teatral del Siglo de Oro | siglo XVII | Almagro, Ciudad Real
 arlequin: SAND Maurice Masques et bouffons 01.jpg | *Arlequín, en «Masques et bouffons» | Maurice Sand | 1860 |
-capitan: SAND Maurice Masques et bouffons 04.jpg | *Personaje de la comedia del arte, en «Masques et bouffons» | Maurice Sand | 1860 |
+capitan: SAND Maurice Masques et bouffons 04.jpg | *El Doctor de la comedia del arte, en «Masques et bouffons» | Maurice Sand | 1860 |
 cantigas: Cantigas musicians.jpg | *Músicos de las Cantigas de Santa María | taller de Alfonso X | siglo XIII | Biblioteca de El Escorial
 alfonso: Alfonso X el Sabio y su corte.jpg | *Alfonso X y su corte | taller de Alfonso X | siglo XIII |
 hildegarda: Hildegard von Bingen.jpg | *Hildegarda de Bingen recibe una visión | miniatura del Scivias | siglo XII |

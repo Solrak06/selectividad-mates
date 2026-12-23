@@ -9,7 +9,7 @@
    oracion    El vecino que vive arriba me dijo que se mudaba | v 7 | n 3,8 | b 1-5 azul Sujeto | s 3-5 simpático | l 3 > 2 rojo antecedente
               (cuenta palabras; «ha_dicho» es una sola) v verbo · n nexo · b caja debajo · s sustituye por · l flecha por arriba
    libros     [icono] Título / Autor / 1942 => clave ; [icono] Título / Autor / 1945 => clave
-   teatro     Título | fondo casa|escalera|noche|griego|calle & e Nombre 30 azul (entra) | d Nombre frase (habla) | v Nombre 60 (camina) | s Nombre (sale) | o 50 60 icono rojo texto | luz Nombre
+   teatro     Título | fondo casa|salon|escalera|noche|griego|calle & e Nombre 30 azul (entra) | d Nombre frase (habla) | v Nombre 60 (camina) | s Nombre (sale) | o 50 60 icono rojo texto | luz Nombre
    callejon   plano | concavo      (la figura y su reflejo deformado)
    estructura analizante | sintetizante | encuadrada | paralela      («analizante ?» no pone el nombre) */
 (function () {
@@ -99,6 +99,7 @@
     const P = pasos(s), [ti, n0] = P.shift(), O = lee(P), K = P.length + 1, Hh = z.H - NOTA, W = z.W, sue = Hh - 62, te = z.est ? 30 : 58, x0 = te + 14, x1 = W - te - 14, XX = v => x0 + (x1 - x0) * v / 100, QU = {}, al = Math.min(1, W / 760, Hh / 420), gF = z.g(), gP = z.g(), gT = z.g(), op = (e, v) => { e.style.opacity = v; }, r = (x, y, w, h, fill, p, o = {}) => z.s('rect', { x, y, width: w, height: h, fill, ...o }, p);
     r(te - 8, 16, W - 2 * te + 16, sue - 16, mix(C.ln, 55), gF); const FON = {
       casa: g => { [.2, .5, .8].forEach(q => { const x = XX(q * 100); r(x - 34, 70, 68, 92, C.ca, g, { rx: 34 }); [-17, 0, 17].forEach(a => z.linea(x + a, 72, x + a, 160, { c: C.ti, g: 3 }) && g.append(z.svg.lastChild)); }); },
+      salon: g => { const x = XX(26), y = 66; r(x - 46, y, 92, 104, '#cfeaf8', g, { rx: 6, stroke: C.ca, 'stroke-width': 9 }); [[x, y, x, y + 104], [x - 46, y + 46, x + 46, y + 46]].forEach(l => z.linea(...l, { c: C.ca, g: 6 }) && g.append(z.svg.lastChild)); r(XX(57) - 38, y + 6, 76, 54, C.am, g, { stroke: C.te, 'stroke-width': 7 }); z.s('path', { d: `M${XX(57) - 34},${y + 56}l22,-26l16,16l12,-11l24,21Z`, fill: C.ve }, g); r(XX(89) - 32, sue - 146, 64, 146, C.te, g, { rx: 5 }); z.s('circle', { cx: XX(89) - 20, cy: sue - 70, r: 5, fill: C.am }, g); },
       escalera: g => { const n = 7, a = (x1 - x0) / 2 / n, b = (sue - 60) / n; let d = `M${XX(50)},${sue}`; for (let i = 0; i < n; i++) d += `v${-b}h${a}`; g.append(z.via(d + `V${sue}Z`, { c: C.te, fi: C.te, g: 2 })); [18, 36].forEach(x => { r(XX(x) - 28, sue - 128, 56, 128, C.te, g, { rx: 6 }); z.s('circle', { cx: XX(x) + 16, cy: sue - 60, r: 4, fill: C.am }, g); }); },
       noche: g => { r(te - 8, 16, W - 2 * te + 16, sue - 16, '#232a5c', g); z.s('circle', { cx: XX(82), cy: 78, r: 30, fill: C.am }, g); z.s('circle', { cx: XX(82) - 13, cy: 70, r: 26, fill: '#232a5c' }, g); [[12, 60], [30, 100], [46, 52], [62, 92]].forEach(([x, y]) => z.s('circle', { cx: XX(x), cy: y, r: 3.5, fill: '#fff' }, g)); },
       griego: g => { const n = 6; r(te - 8, 16, W - 2 * te + 16, sue - 16, '#bfe3f6', g); for (let i = 0; i < n; i++) { const x = XX(16 + i * 13.6); r(x - 11, 120, 22, sue - 120, '#fff', g); r(x - 17, 110, 34, 12, '#fff', g); } g.append(z.via(`M${XX(8)},104L${XX(50)},44L${XX(92)},104Z`, { c: '#fff', fi: '#fff', g: 4 })); },
