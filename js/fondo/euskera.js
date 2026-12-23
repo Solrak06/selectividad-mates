@@ -1,55 +1,39 @@
 FONDO('euskera', String.raw`
-# hitzak
-## Las terminaciones que más trabajan
-El euskera forma palabras añadiendo piezas al final, y cada pieza tiene un significado estable. Otras muy útiles: *-gile* (quien fabrica o crea: *zinemagile*, cineasta), *-zale* (aficionado: *mendizale*), *-keria* (algo malo: *txikikeria*, menudencia), *-tsu* (lleno de: *osasuntsu*, saludable).
-Ante una palabra larga, corta por el final. La última pieza dice qué clase de cosa es, y la primera, de qué se habla.
-ej: *Interes**garri*** es interesante: que provoca interés. *Beldur**garri***, terrible: que da miedo.
-## Lo contrario: ez y gabe
-*Gabe* funciona también como palabra suelta, detrás del nombre: *azukrerik gabe* (sin azúcar). Pegado forma adjetivos: *lotsagabe* (sinvergüenza), *etxegabe* (sin hogar).
-Otros contrarios se aprenden en pareja: *handi* y *txiki*, *zahar* y *gazte* (personas), *zahar* y *berri* (cosas), *garesti* y *merke*, *erraz* y *zail*, *ireki* e *itxi*.
-ej: *Ezinezkoa da* : es imposible. *Ezin* es «no poder».
-## Ingurumena: el medio ambiente
-*Ingurumen* sale de *inguru* (alrededor), igual que «entorno». Otras palabras del tema: *natura, energia berriztagarriak* (energías renovables), *aurreztu* (ahorrar), *garraio publikoa* (transporte público).
-Con *behar da* (hay que) y estos verbos se escribe un párrafo entero: *zaindu behar da, birziklatu behar da, gutxiago kutsatu behar da*.
-ej: *Ura aurreztu eta hondakinak birziklatu **behar ditugu**.* Tenemos que ahorrar agua y reciclar los residuos.
-## Sareak: las pantallas
-Muchas palabras modernas se han creado con raíces propias: *ordenagailu* (ordenador), *telebista*, *webgune* (sitio web; *gune* es zona), *argazki* (foto; *argi* es luz), *bideo-joko* (videojuego; *joko* es juego).
-Para opinar: *erabilera* (el uso), *arrisku* (riesgo), *abantaila* (ventaja), *desabantaila, denbora galdu* (perder el tiempo), *harremanetan egon* (estar en contacto).
-ej: *Sare sozialek **abantailak** eta **arriskuak** dituzte.* Las redes tienen ventajas y riesgos.
-## Ikasketak eta lana: estudios y trabajo
-*Ikasle* es el estudiante (*ikasi* y *-le*), *irakasle*, el profesor (*irakatsi*, enseñar), *ikaskide*, el compañero de clase (*-kide*, compañero). Las piezas hacen el trabajo.
-Más vocabulario: *soldata* (sueldo), *lan-elkarrizketa* (entrevista de trabajo), *langabezia* (paro), *etorkizuna* (el futuro), *ogibidea* (el oficio; «el camino del pan»).
-ej: *Azterketa **gainditu** ondoren, unibertsitatera joango naiz.* Después de aprobar el examen, iré a la universidad.
-## Frases hechas
-Llevan verbo y se conjugan con su auxiliar: *adarra jo dit* (me ha tomado el pelo), *hanka sartu dut* (he metido la pata). Algunas coinciden con el castellano porque las lenguas vecinas comparten imágenes.
-También hay refranes (*esaera zaharrak*) muy conocidos: *Izena duen guztia omen da*, «todo lo que tiene nombre existe».
-ej: *Ez jo adarrik* : no me tomes el pelo.
+# testua
+## Cuatro palabras para empezar
+Son las cuatro palabras que más aparecen en los enunciados, y cada una pide un trabajo distinto. Confundir *laburpena* con *iritzia* cuesta puntos: en el resumen no se opina.
+Otras que conviene reconocer: *galdera* (pregunta), *erantzun* (responde), *azaldu* (explica), *aukeratu* (elige), *idatzi* (escribe), *gutxienez* (como mínimo), *hitz* (palabra).
+ej: *Idatzi laburpena 50 hitzetan* : escribe el resumen en cincuenta palabras.
+## Un texto por dentro
+Un texto en euskera se lee mejor buscando primero las palabras que ordenan: las de tiempo al principio, las de opinión y los conectores. Con ellas ya sabes qué hace cada frase antes de entenderla entera.
+*-ri buruz* significa «sobre» y va pegado al nombre: *gazteei buruz* (sobre los jóvenes). Cuando aparece en la primera frase, suele señalar el tema.
+ej: ***Nire ustez**, neurriz erabili behar da* : en mi opinión, hay que usarlo con medida. Es la tesis.
+## Laburpena, por piezas
+El vocabulario de examen se construye con piezas, así que aprender el sufijo ayuda más que aprender la lista. *-pen* y *-keta* forman nombres de acción: *irakurketa* (lectura), *hobekuntza* con *-kuntza* (mejora).
+*-tasun* hace nombres abstractos: *eder* (bonito), *edertasun* (belleza); *berdin* (igual), *berdintasun* (igualdad).
+ej: *Aldatu* es cambiar; *aldaketa*, el cambio. *Klima-aldaketa*, el cambio climático.
+## Testu motak: qué busca cada texto
+Los nombres de los tipos terminan en *-tzaile* o *-zko*, y casi todos se reconocen: *narratzailea, deskribatzailea, azalpenezkoa, argudiatzailea*.
+Para justificarlo se citan pistas: verbos en pasado (*zen, zuen*) si es narrativo; adjetivos si es descriptivo; *nire ustez, izan ere* si es argumentativo.
+ej: *Nire ustez, telebista txarra da, **izan ere**…* (en mi opinión, la televisión es mala, de hecho…) es argumentativo.
 
-# konparatu
-## Más, el que más, demasiado
-Cuatro terminaciones sustituyen a cuatro palabras del castellano. Son irregulares los dos adjetivos de siempre: *on* (bueno) da *hobe, onena, onegi*; *asko* (mucho) da *gehiago, gehien, gehiegi*.
-El superlativo suele llevar delante el grupo en partitivo: *etxe**rik** handiena* (la casa más grande) o el lugar con *-ko*: *herri**ko** etxerik handiena* (del pueblo).
-ej: *Kafea **bero** dago, **beroegi**.* El café está caliente, demasiado caliente.
-## Baino y bezain
-El orden es el inverso del castellano: «que Jon, más alta». Con cantidades, la igualdad es *adina* o *beste*: *zuk adina liburu* (tantos libros como tú).
-«Como» sin comparar tamaños es *bezala*: *zuk bezala* (como tú). No se confunde con *bezain*, que siempre lleva un adjetivo o un adverbio detrás.
-ej: *Trena autobusa **baino** azkar**ragoa** da.* El tren es más rápido que el autobús.
-## No hay dinero: la -rik
-El partitivo se usa cuando no se habla de una cantidad concreta y la frase es negativa, interrogativa o condicional. Tras consonante es *-ik*: *lagun**ik*** (ningún amigo).
-También aparece con *badago*: *Bada**go** ogirik?* (¿hay pan?). Y con el superlativo: *munduko mendirik altuena*, el monte más alto del mundo.
-ej: *Ez dago arazo**rik**.* No hay problema.
-## Poder: ahal, daiteke
-*Ezin* se pone delante del auxiliar, y el verbo detrás: *ezin dut ulertu* (no puedo entenderlo). Nunca se dice *ez ahal*.
-Las formas potenciales más útiles para una redacción son dos: *daiteke* (se puede) y *dezakegu* (podemos). *Esan **daiteke*** (se puede decir), *egin **dezakegu*** (podemos hacer).
-ej: *Zer egin **dezakegu** ingurumena zaintzeko?* ¿Qué podemos hacer para cuidar el medio ambiente?
-## Behar y nahi: deber y querer
-Con nombres significan «necesitar» y «querer»: *dirua behar dut, ura nahi dut*. Para lo impersonal se usa *behar da*: *lan egin behar da* (hay que trabajar).
-«Debería» es *beharko nuke, beharko genuke*, y queda muy bien en la conclusión: *gutxiago kontsumitu **beharko genuke*** (deberíamos consumir menos).
-ej: *Etxera joan **nahi dut**, baina lan egin **behar dut**.* Quiero ir a casa, pero tengo que trabajar.
-## Órdenes
-En los enunciados de examen se ven sobre todo participios: *Irakurri testua eta erantzun galderei* (lee el texto y responde a las preguntas). Entenderlos bien ahorra errores.
-Unos pocos verbos tienen imperativo propio: *zatoz* (ven), *zoaz* (vete), *esaidazu* (dime), *emaidazu* (dame).
-ej: ***Aukeratu** gai bat eta **idatzi** 150 hitzeko testua.* Elige un tema y escribe un texto de 150 palabras.
+# lokailuak
+## Lokailuak: los conectores son señales
+Un conector dice qué relación tienen dos ideas. En euskera muchos se colocan detrás del primer bloque y entre comas, no siempre abriendo la frase: *Filma luzea da; polita, **ordea***.
+Para sumar: *gainera, halaber*. Para oponer: *hala ere, aldiz, ordea*. Para la causa: *izan ere*. Para concluir: *beraz, horregatik, ondorioz*.
+ej: *Euria ari du. **Beraz**, etxean geratuko gara.* Llueve. Por tanto, nos quedaremos en casa.
+## Baina y hala ere no van en el mismo sitio
+*Baina* (pero) une dos partes de la misma frase, con una coma delante. *Hala ere* (sin embargo) relaciona dos frases completas, y por eso suele ir detrás de un punto o de un punto y coma.
+Existe además *baizik* (sino), que cierra la frase: *Ez da zuria, beltza **baizik*** (no es blanco, sino negro).
+ej: *Nekatuta nago. **Hala ere**, lagunekin aterako naiz.* Estoy cansado. Sin embargo, saldré con mis amigos.
+## Una redacción en tres partes
+Las tres partes se marcan con fórmulas fijas. Para abrir: *Gaur egun, Azken urteotan*. Para desarrollar: *Alde batetik… Bestetik…*. Para cerrar: *Laburbilduz, Ondorioz, Azken batean*.
+Cada parte ocupa un párrafo. Con una idea y un ejemplo en cada mitad del desarrollo hay texto suficiente.
+ej: ***Alde batetik**, merkea da. **Bestetik**, erraz erabiltzen da.* Por un lado, es barato. Por otro, se usa fácilmente.
+## El orden no es el del castellano
+El orden habitual es sujeto, complementos y verbo. No es una regla rígida: lo que manda es que lo más importante vaya justo delante del verbo.
+Al traducir conviene empezar por el final: primero el verbo y su auxiliar, que dicen quién y cuándo, y después lo demás hacia atrás.
+ej: *Mirenek egunkaria kafetegian irakurtzen du.* Miren, el periódico, en la cafetería, lee.
 
 # idazlana
 ## Seis fórmulas para seis momentos
@@ -73,40 +57,6 @@ Son los cuatro errores que más se repiten en quien piensa en castellano. Búsca
 La concordancia se comprueba con dos preguntas: quién (*nork*) y cuántas cosas (*zer* o *zeintzuk*). El auxiliar tiene que responder a las dos.
 ej: *Ni liburuak irakurri dut* tiene dos fallos: ***Nik** liburuak irakurri **ditut***.
 
-# testua
-## Cuatro palabras para empezar
-Son las cuatro palabras que más aparecen en los enunciados, y cada una pide un trabajo distinto. Confundir *laburpena* con *iritzia* cuesta puntos: en el resumen no se opina.
-Otras que conviene reconocer: *galdera* (pregunta), *erantzun* (responde), *azaldu* (explica), *aukeratu* (elige), *idatzi* (escribe), *gutxienez* (como mínimo), *hitz* (palabra).
-ej: *Idatzi laburpena 50 hitzetan* : escribe el resumen en cincuenta palabras.
-## Un texto por dentro
-Un texto en euskera se lee mejor buscando primero las palabras que ordenan: las de tiempo al principio, las de opinión y los conectores. Con ellas ya sabes qué hace cada frase antes de entenderla entera.
-*-ri buruz* significa «sobre» y va pegado al nombre: *gazteei buruz* (sobre los jóvenes). Cuando aparece en la primera frase, suele señalar el tema.
-ej: ***Nire ustez**, neurriz erabili behar da* : en mi opinión, hay que usarlo con medida. Es la tesis.
-## Laburpena, por piezas
-El vocabulario de examen se construye con piezas, así que aprender el sufijo ayuda más que aprender la lista. *-pen* y *-keta* forman nombres de acción: *irakurketa* (lectura), *hobekuntza* con *-kuntza* (mejora).
-*-tasun* hace nombres abstractos: *eder* (bonito), *edertasun* (belleza); *berdin* (igual), *berdintasun* (igualdad).
-ej: *Aldatu* es cambiar; *aldaketa*, el cambio. *Klima-aldaketa*, el cambio climático.
-## Testu motak: qué busca cada texto
-Los nombres de los tipos terminan en *-tzaile* o *-zko*, y casi todos se reconocen: *narratzailea, deskribatzailea, azalpenezkoa, argudiatzailea*.
-Para justificarlo se citan pistas: verbos en pasado (*zen, zuen*) si es narrativo; adjetivos si es descriptivo; *nire ustez, izan ere* si es argumentativo.
-ej: *Nire ustez, telebista txarra da, **izan ere**…* (en mi opinión, la televisión es mala, de hecho…) es argumentativo.
-## Lokailuak: los conectores son señales
-Un conector dice qué relación tienen dos ideas. En euskera muchos se colocan detrás del primer bloque y entre comas, no siempre abriendo la frase: *Filma luzea da; polita, **ordea***.
-Para sumar: *gainera, halaber*. Para oponer: *hala ere, aldiz, ordea*. Para la causa: *izan ere*. Para concluir: *beraz, horregatik, ondorioz*.
-ej: *Euria ari du. **Beraz**, etxean geratuko gara.* Llueve. Por tanto, nos quedaremos en casa.
-## Baina y hala ere no van en el mismo sitio
-*Baina* (pero) une dos partes de la misma frase, con una coma delante. *Hala ere* (sin embargo) relaciona dos frases completas, y por eso suele ir detrás de un punto o de un punto y coma.
-Existe además *baizik* (sino), que cierra la frase: *Ez da zuria, beltza **baizik*** (no es blanco, sino negro).
-ej: *Nekatuta nago. **Hala ere**, lagunekin aterako naiz.* Estoy cansado. Sin embargo, saldré con mis amigos.
-## Una redacción en tres partes
-Las tres partes se marcan con fórmulas fijas. Para abrir: *Gaur egun, Azken urteotan*. Para desarrollar: *Alde batetik… Bestetik…*. Para cerrar: *Laburbilduz, Ondorioz, Azken batean*.
-Cada parte ocupa un párrafo. Con una idea y un ejemplo en cada mitad del desarrollo hay texto suficiente.
-ej: ***Alde batetik**, merkea da. **Bestetik**, erraz erabiltzen da.* Por un lado, es barato. Por otro, se usa fácilmente.
-## El orden no es el del castellano
-El orden habitual es sujeto, complementos y verbo. No es una regla rígida: lo que manda es que lo más importante vaya justo delante del verbo.
-Al traducir conviene empezar por el final: primero el verbo y su auxiliar, que dicen quién y cuándo, y después lo demás hacia atrás.
-ej: *Mirenek egunkaria kafetegian irakurtzen du.* Miren, el periódico, en la cafetería, lee.
-
 # deklinabidea
 ## Delante o detrás
 En lugar de preposiciones, el euskera tiene terminaciones. La palabra se queda igual y lo que se añade al final dice dónde, con quién, para quién o de qué.
@@ -120,6 +70,8 @@ ej: *Etxe**tik** eskola**ra** noa, eta eskola**n** jaten dut.* Voy de casa a la 
 Cada terminación responde a una pregunta y se aprende con ella: *nor?* (quién), *nork?* (quién hace algo), *nori?* (a quién), *noren?* (de quién), *norekin?* (con quién), *norentzat?* (para quién).
 Para lugares y para personas las terminaciones no son iguales: a una persona se va con *-rengana* y no con *-ra*: *amarengana noa* (voy donde mi madre).
 ej: *Lagun**arekin** joan naiz, lagun**arentzat** opari bat erosi dut.* He ido con el amigo, he comprado un regalo para el amigo.
+
+# ergatiboa
 ## Con la -k, alguien hace algo a algo
 Es la gran diferencia con el castellano. El sujeto de un verbo sin objeto (*etorri*, *joan*) va sin marca; el sujeto que hace algo a algo lleva *-k*. El objeto nunca la lleva.
 La *-k* y el auxiliar van juntos: si el sujeto lleva *-k*, el auxiliar es de la familia de *dut, du, dute*. Si no, de la de *naiz, da, dira*.
@@ -154,6 +106,8 @@ ej: *Ikusi du**gu*** : lo hemos visto. *Ikusi du**te*** : lo han visto.
 El auxiliar concuerda con el objeto, no solo con el sujeto. Con *bat* o en singular, *dut*; con *bi, batzuk* o en plural, *ditut*. En castellano el verbo no cambia nunca por eso.
 La marca de plural es *-it-*: *dut, d**it**ut; dugu, d**it**ugu; du, d**it**u*.
 ej: *Liburua irakurri dut. Liburuak irakurri **ditut**.* He leído el libro, he leído los libros.
+
+# aldiak
 ## La misma raíz, tres momentos
 El verbo principal cambia de final según el momento: el participio para lo que está hecho (*ikusi*), *-ten* o *-tzen* para lo que se hace siempre (*ikusten*), *-ko* o *-go* para lo que se hará (*ikusiko, joango*).
 El auxiliar en presente vale para los tres. Para pasar la frase al pasado se cambia el auxiliar, no el verbo: *ikusten dut, ikusten nuen*.
@@ -162,6 +116,8 @@ ej: *Egunero irakur**tzen** dut. Bihar irakurri**ko** dut.* Leo todos los días.
 *Ikusi dut* sirve para lo de hoy, y *ikusi nuen*, para lo de ayer o antes, igual que en castellano «he visto» y «vi». Lo que se mueve es el auxiliar: *dut, nuen; naiz, nintzen; da, zen*.
 Con costumbre en pasado: *ikusten nuen* (veía). Con futuro visto desde el pasado: *ikusiko nuen* (vería, o iba a ver).
 ej: *Atzo zinemara joan **nintzen**. Gaur etxean geratu **naiz**.* Ayer fui al cine. Hoy me he quedado en casa.
+
+# nori
 ## Me gusta el libro
 *Gustatu* funciona como «gustar»: lo que gusta es el sujeto y a quien le gusta va en dativo. Por eso el auxiliar es de la familia *zait*.
 En presente se usa con *-tzen*: *gustatzen zait*. Otros verbos de la misma familia: *iruditu* (parecer), *ahaztu* (olvidarse), *interesatu*.
@@ -188,6 +144,8 @@ ej: *Liburua irakurri dut* pasa a *Ez dut liburua irakurri*.
 El castellano pone una palabra delante de la subordinada; el euskera pega una terminación al auxiliar, al final. Así, para entender la frase hay que llegar hasta la última letra.
 Al pegarse, el auxiliar puede cambiar un poco: *da* pasa a *dela*, *dut* a *dudala*, *du* a *duela*, *naiz* a *naizela*.
 ej: *Uste dut etorriko **dela*** (creo que vendrá). *Ez dakit etorriko **den*** (no sé si vendrá).
+
+# baldintza-helburua
 ## Si…, y va delante
 La condición se marca con *ba-* pegado delante del auxiliar, y la frase suele ir antes que la principal. Sirve para lo posible: *euria egiten badu*, si llueve.
 Para lo que no es real se usan *-ko balitz* y otro auxiliar en la principal: *Dirua **banu**, etxea erosiko **nuke*** (si tuviera dinero, compraría una casa).
@@ -205,6 +163,58 @@ ej: *Atzo **erosi nuen** liburua interesgarria da.* El libro que compré ayer es
 Las dos dicen que hay un obstáculo que no impide el resultado. En una redacción suben mucho el nivel.
 ej: ***Nekatuta egon arren**, lana amaitu du.* Aunque está cansado, ha terminado el trabajo.
 
+# konparatu
+## Más, el que más, demasiado
+Cuatro terminaciones sustituyen a cuatro palabras del castellano. Son irregulares los dos adjetivos de siempre: *on* (bueno) da *hobe, onena, onegi*; *asko* (mucho) da *gehiago, gehien, gehiegi*.
+El superlativo suele llevar delante el grupo en partitivo: *etxe**rik** handiena* (la casa más grande) o el lugar con *-ko*: *herri**ko** etxerik handiena* (del pueblo).
+ej: *Kafea **bero** dago, **beroegi**.* El café está caliente, demasiado caliente.
+## Baino y bezain
+El orden es el inverso del castellano: «que Jon, más alta». Con cantidades, la igualdad es *adina* o *beste*: *zuk adina liburu* (tantos libros como tú).
+«Como» sin comparar tamaños es *bezala*: *zuk bezala* (como tú). No se confunde con *bezain*, que siempre lleva un adjetivo o un adverbio detrás.
+ej: *Trena autobusa **baino** azkar**ragoa** da.* El tren es más rápido que el autobús.
+## No hay dinero: la -rik
+El partitivo se usa cuando no se habla de una cantidad concreta y la frase es negativa, interrogativa o condicional. Tras consonante es *-ik*: *lagun**ik*** (ningún amigo).
+También aparece con *badago*: *Bada**go** ogirik?* (¿hay pan?). Y con el superlativo: *munduko mendirik altuena*, el monte más alto del mundo.
+ej: *Ez dago arazo**rik**.* No hay problema.
+## Poder: ahal, daiteke
+*Ezin* se pone delante del auxiliar, y el verbo detrás: *ezin dut ulertu* (no puedo entenderlo). Nunca se dice *ez ahal*.
+Las formas potenciales más útiles para una redacción son dos: *daiteke* (se puede) y *dezakegu* (podemos). *Esan **daiteke*** (se puede decir), *egin **dezakegu*** (podemos hacer).
+ej: *Zer egin **dezakegu** ingurumena zaintzeko?* ¿Qué podemos hacer para cuidar el medio ambiente?
+## Behar y nahi: deber y querer
+Con nombres significan «necesitar» y «querer»: *dirua behar dut, ura nahi dut*. Para lo impersonal se usa *behar da*: *lan egin behar da* (hay que trabajar).
+«Debería» es *beharko nuke, beharko genuke*, y queda muy bien en la conclusión: *gutxiago kontsumitu **beharko genuke*** (deberíamos consumir menos).
+ej: *Etxera joan **nahi dut**, baina lan egin **behar dut**.* Quiero ir a casa, pero tengo que trabajar.
+## Órdenes
+En los enunciados de examen se ven sobre todo participios: *Irakurri testua eta erantzun galderei* (lee el texto y responde a las preguntas). Entenderlos bien ahorra errores.
+Unos pocos verbos tienen imperativo propio: *zatoz* (ven), *zoaz* (vete), *esaidazu* (dime), *emaidazu* (dame).
+ej: ***Aukeratu** gai bat eta **idatzi** 150 hitzeko testua.* Elige un tema y escribe un texto de 150 palabras.
+
+# hitzak
+## Las terminaciones que más trabajan
+El euskera forma palabras añadiendo piezas al final, y cada pieza tiene un significado estable. Otras muy útiles: *-gile* (quien fabrica o crea: *zinemagile*, cineasta), *-zale* (aficionado: *mendizale*), *-keria* (algo malo: *txikikeria*, menudencia), *-tsu* (lleno de: *osasuntsu*, saludable).
+Ante una palabra larga, corta por el final. La última pieza dice qué clase de cosa es, y la primera, de qué se habla.
+ej: *Interes**garri*** es interesante: que provoca interés. *Beldur**garri***, terrible: que da miedo.
+## Lo contrario: ez y gabe
+*Gabe* funciona también como palabra suelta, detrás del nombre: *azukrerik gabe* (sin azúcar). Pegado forma adjetivos: *lotsagabe* (sinvergüenza), *etxegabe* (sin hogar).
+Otros contrarios se aprenden en pareja: *handi* y *txiki*, *zahar* y *gazte* (personas), *zahar* y *berri* (cosas), *garesti* y *merke*, *erraz* y *zail*, *ireki* e *itxi*.
+ej: *Ezinezkoa da* : es imposible. *Ezin* es «no poder».
+## Ingurumena: el medio ambiente
+*Ingurumen* sale de *inguru* (alrededor), igual que «entorno». Otras palabras del tema: *natura, energia berriztagarriak* (energías renovables), *aurreztu* (ahorrar), *garraio publikoa* (transporte público).
+Con *behar da* (hay que) y estos verbos se escribe un párrafo entero: *zaindu behar da, birziklatu behar da, gutxiago kutsatu behar da*.
+ej: *Ura aurreztu eta hondakinak birziklatu **behar ditugu**.* Tenemos que ahorrar agua y reciclar los residuos.
+## Sareak: las pantallas
+Muchas palabras modernas se han creado con raíces propias: *ordenagailu* (ordenador), *telebista*, *webgune* (sitio web; *gune* es zona), *argazki* (foto; *argi* es luz), *bideo-joko* (videojuego; *joko* es juego).
+Para opinar: *erabilera* (el uso), *arrisku* (riesgo), *abantaila* (ventaja), *desabantaila, denbora galdu* (perder el tiempo), *harremanetan egon* (estar en contacto).
+ej: *Sare sozialek **abantailak** eta **arriskuak** dituzte.* Las redes tienen ventajas y riesgos.
+## Ikasketak eta lana: estudios y trabajo
+*Ikasle* es el estudiante (*ikasi* y *-le*), *irakasle*, el profesor (*irakatsi*, enseñar), *ikaskide*, el compañero de clase (*-kide*, compañero). Las piezas hacen el trabajo.
+Más vocabulario: *soldata* (sueldo), *lan-elkarrizketa* (entrevista de trabajo), *langabezia* (paro), *etorkizuna* (el futuro), *ogibidea* (el oficio; «el camino del pan»).
+ej: *Azterketa **gainditu** ondoren, unibertsitatera joango naiz.* Después de aprobar el examen, iré a la universidad.
+## Frases hechas
+Llevan verbo y se conjugan con su auxiliar: *adarra jo dit* (me ha tomado el pelo), *hanka sartu dut* (he metido la pata). Algunas coinciden con el castellano porque las lenguas vecinas comparten imágenes.
+También hay refranes (*esaera zaharrak*) muy conocidos: *Izena duen guztia omen da*, «todo lo que tiene nombre existe».
+ej: *Ez jo adarrik* : no me tomes el pelo.
+
 # hizkuntza-gizartea
 ## Una isla entre familias
 El euskera es una lengua aislada: no se ha demostrado parentesco con ninguna otra. Se ha comparado con el ibérico, con lenguas del Cáucaso y con el bereber, y ninguna relación está probada.
@@ -218,6 +228,8 @@ ej: Preguntas de este tema se contestan bien con tres fechas: época romana, sig
 Muchas palabras corrientes son préstamos del latín adaptados al sonido vasco: *liburu* (librum), *gaztelu* (castellum), *errege* (regem), *eliza* (ecclesiam). El contacto fue largo y profundo.
 Lo que no se tomó es el sistema: la declinación, el ergativo y el verbo con varias personas siguen siendo propios. El vocabulario se presta; la gramática, casi nunca.
 ej: *Etxe, ur, mendi, eguzki, esku*: casa, agua, monte, sol y mano son palabras patrimoniales.
+
+# batua
 ## Euskalkiak: cinco dialectos
 La clasificación actual, de Koldo Zuazo, distingue cinco dialectos: occidental, central, navarro, navarro-labortano y suletino. Las antiguas hablaban de vizcaíno y guipuzcoano para los dos primeros.
 Las diferencias son de sonido, de verbo auxiliar y de vocabulario. Hablantes de zonas vecinas se entienden sin problema; entre los extremos cuesta más.
@@ -256,6 +268,8 @@ ej: Lauaxeta fue fusilado en 1937: su muerte simboliza el corte que supuso la gu
 *Nire aitaren etxea defendituko dut* es el poema más conocido del euskera moderno. Repite una promesa cada vez más dura (perder las armas, las manos, los brazos, el alma) y acaba con la casa en pie.
 Aresti dejó atrás el tono culto y escribió con palabras de la calle sobre injusticia y trabajo. Fue también uno de los defensores del batua.
 ej: La gradación es el recurso que hay que señalar: cada estrofa pierde algo más y la promesa no cambia.
+
+# narrativa-eus
 ## Una novela nueva
 *Leturiaren egunkari ezkutua* (1957), de Txillardegi, trae la angustia existencialista a la novela vasca. Hasta entonces dominaba la novela costumbrista, con el caserío como ideal.
 *Egunero hasten delako* (1969), de Ramon Saizarbitoria, habla del aborto con una estructura fragmentada. *Zergatik panpox* (1979), de Arantxa Urretabizkaia, sigue la conciencia de una mujer durante un día.

@@ -1,52 +1,4 @@
 FONDO('catalan', String.raw`
-# verbs-cat
-## Vaig anar: un passat amb cara de present
-El passat perifràstic és una construcció única entre les llengües romàniques: es fa amb formes que s'assemblen a les d'*anar*, però no indica moviment ni futur. Les formes són *vaig, vas, va, vam, vau, van* i un infinitiu.
-Qui té el castellà de referència l'interpreta com «voy a cantar». Per a això el català fa servir el futur (*cantaré*) o *aniré a cantar* si realment hi ha desplaçament.
-ej: *Ahir **vam sopar** a les nou* i *Demà **soparem** a les nou*.
-## Avui he, ahir vaig
-El perfet s'usa per a períodes que encara no s'han tancat: avui, aquesta setmana, enguany. El perifràstic, per a períodes acabats: ahir, l'any passat, el 1999.
-La línia divisòria és la nit. En molts parlars del castellà es diu «hoy desayuné»; en català, *avui vaig esmorzar* sona estrany.
-ej: *Aquest matí **he perdut** l'autobús. Dilluns passat també el **vaig perdre**.*
-## Ser o estar
-La diferència amb el castellà és sobretot la localització. «Está en Girona» es diu *és a Girona*. Amb una durada, en canvi, apareix *estar-se*: *es va estar tres dies a Girona*.
-Amb adjectius, *ser* classifica i *estar* descriu un estat que ha canviat: *la sopa és bona* (de qualitat) i *està bona* s'accepta en el registre col·loquial.
-ej: *Les claus **són** a la taula. El vidre **està** trencat.*
-## Que vingui: el subjuntiu
-L'imperatiu negatiu sempre és subjuntiu: *canta*, però *no **cantis***. I després de *que* amb verbs de voluntat o necessitat, també: *cal que **vinguis***.
-L'imperfet acaba en *-és*, i s'usa en les condicions: *si **tingués** temps*. El condicional va a l'altra meitat: *hi **aniria***. En català occidental i en valencià hi ha també *tinguera*.
-ej: *Si **fossis** més puntual, no **hauríem** d'esperar-te.*
-## Què ha vist: el participi
-La concordança és recomanable, sobretot en femení i en registres formals, i és un tret viu a moltes zones. No fer-la no es considera incorrecte.
-Hi ha participis irregulars que es calquen malament del castellà: *obert* (no *abert*), *escrit, imprès, resolt, mort*, i *sigut* o *estat* per a *ser*.
-ej: *Aquestes cançons, les he **sentides** mil vegades.*
-## El gerundi no explica el que passa després
-El gerundi de posterioritat és un dels errors més buscats en correccions de text. La prova és posar-hi «i després»: si hi encaixa, el gerundi sobra.
-També és incorrecte quan fa d'adjectiu d'un nom que no actua: *una caixa contenint llibres* ha de ser *una caixa **que conté** llibres*.
-ej: *El govern va aprovar la llei, **i va entrar** en vigor al maig*, no *entrant en vigor al maig*.
-
-# sintaxi-cat
-## Compta els verbs
-Una perífrasi compta com un sol verb (*ha de sortir*), i un temps compost, també (*ha sortit*). Comptar-los per separat inventa oracions que no hi són.
-Quan ja saps quantes n'hi ha, mira cada nexe i decideix si uneix iguals (coordinació) o si en fa dependre una de l'altra (subordinació).
-ej: *Vol sortir i no pot* : dues oracions unides per *i*. *Vol que surtis* : dues, i la segona depèn de la primera.
-## Iguals o dependents
-Les coordinades són copulatives (*i, ni*), disjuntives (*o*), adversatives (*però, sinó*) i distributives. *Sinó* corregeix una negació: *No és tard, **sinó** aviat*.
-La juxtaposició és el mateix sense nexe, amb coma o punt i coma: *Plou; fa fred*.
-ej: *Sinó* (adversatiu) i *si no* (condicional) es confonen: *No vull te, **sinó** cafè. **Si no** vens, avisa.*
-## Tres preguntes per a les subordinades
-El mateix *que* pot fer dos oficis. A *Vull que vinguis* és una conjunció i no fa cap funció; a *El llibre que has comprat* és un pronom relatiu i fa de complement directe.
-Per saber-ho, busca un nom just davant. Si *que* es pot substituir per *el qual*, és relatiu.
-ej: *Em sembla **que plourà**: em sembla **això**.* Substantiva.
-## La funció surt fent preguntes
-La comprovació definitiva és el pronom: el directe es canvia per *la* (*l'explicà*), l'indirecte per *els* i el lloc per *hi*. Si el pronom funciona, l'anàlisi és correcta.
-El subjecte es comprova fent-lo plural: el verb ha de canviar amb ell (*les professores explicaren*). Un nom amb preposició no és mai subjecte.
-ej: *M'agrada la música*: el subjecte és *la música*, perquè *m'agrad**en** les cançons*.
-## La coma que canvia el sentit
-La primera és especificativa: tria una part. La segona és explicativa: afegeix una dada que es podria treure. Les comes són l'única diferència escrita, i canvien qui aprova.
-Dues comes prohibides: entre el subjecte i el verb, i entre el verb i el seu complement directe, encara que siguin llargs.
-ej: *Els ciutadans que votin tindran premi* no diu el mateix que *Els ciutadans, que voten, tindran premi*.
-
 # comprensio-cat
 ## Un text, tres preguntes
 Un text d'opinió gairebé sempre parteix d'un fet petit per parlar d'una qüestió gran. Si només expliques el fet, et quedes a la meitat: el que es valora és que diguis per què qui escriu l'ha triat.
@@ -64,6 +16,8 @@ ej: Tema: el turisme a Barcelona. Tesi: la ciutat hauria de limitar els apartame
 Resumir és triar i tornar a dir. Es queden les idees que, si les treus, fan caure el text; se'n van els exemples, les xifres exactes, les cites i les repeticions.
 Un bon resum es llegeix sol, sense necessitat de conèixer l'original. No ha de començar amb «el text parla de», sinó amb la idea mateixa.
 ej: Una llista com «panaderies, ferreteries i merceries» es resumeix amb «el petit comerç».
+
+# connectors-ironia
 ## Quina mena de text és?
 Els tipus de text no són calaixos tancats: un article d'opinió pot tenir un tros narratiu. El que compta és la intenció dominant, la que explica per què s'ha escrit.
 Les pistes són gramaticals. Passats i una successió de fets: narratiu. Adjectius i verbs d'estat: descriptiu. Present i definicions: expositiu. Connectors de causa i verbs d'opinió: argumentatiu. Imperatius: instructiu.
@@ -106,6 +60,8 @@ ej: *Camió, anglès, pastís* porten accent. *Examen* no, perquè és plana i a
 La direcció de l'accent dibuixa la boca. L'accent greu va amb les vocals obertes i l'agut amb les tancades. Amb la *a*, la *i* i la *u* no hi ha mai dubte.
 Ajuda saber algunes tendències: els mots acabats en *-ès* i *-èn* solen portar greu en central (*anglès, comprèn*), i els acabats en *-ó*, agut (*cançó, raó*).
 ej: *Què* i *perquè*, amb accent greu. *També* i *més*, amb accent agut.
+
+# apostrof-dieresi
 ## Quinze parelles que només separa l'accent
 Des de l'ortografia de 2017 els diacrítics són només quinze. Abans n'hi havia uns cent cinquanta, i per això en textos antics encara es veu *dóna* o *vénen*, que ara van sense accent.
 Convé aprendre'ls per parelles, amb una frase que les contingui totes dues. Els compostos i derivats no en porten: *adeu, rodamon, subsol*.
@@ -122,6 +78,34 @@ ej: *Agraït* porta dièresi i *agrair* no: el participi la necessita i l'infini
 La fonètica del català es fixa en el que passa entre paraules. Una *s* final, davant de vocal o de consonant sonora, vibra: *els amics* sona com una sola paraula amb *z*.
 El fenomen contrari és l'ensordiment: a final de mot, les consonants sonores perden la vibració. *Fred* acaba en *t* i *verd*, també. I la *r* de molts infinitius no sona: *cantar*.
 ej: *Els avis* té una essa sonora; *els pares*, una essa sorda. L'ortografia no canvia.
+
+# verbs-cat
+## Vaig anar: un passat amb cara de present
+El passat perifràstic és una construcció única entre les llengües romàniques: es fa amb formes que s'assemblen a les d'*anar*, però no indica moviment ni futur. Les formes són *vaig, vas, va, vam, vau, van* i un infinitiu.
+Qui té el castellà de referència l'interpreta com «voy a cantar». Per a això el català fa servir el futur (*cantaré*) o *aniré a cantar* si realment hi ha desplaçament.
+ej: *Ahir **vam sopar** a les nou* i *Demà **soparem** a les nou*.
+## Avui he, ahir vaig
+El perfet s'usa per a períodes que encara no s'han tancat: avui, aquesta setmana, enguany. El perifràstic, per a períodes acabats: ahir, l'any passat, el 1999.
+La línia divisòria és la nit. En molts parlars del castellà es diu «hoy desayuné»; en català, *avui vaig esmorzar* sona estrany.
+ej: *Aquest matí **he perdut** l'autobús. Dilluns passat també el **vaig perdre**.*
+## Ser o estar
+La diferència amb el castellà és sobretot la localització. «Está en Girona» es diu *és a Girona*. Amb una durada, en canvi, apareix *estar-se*: *es va estar tres dies a Girona*.
+Amb adjectius, *ser* classifica i *estar* descriu un estat que ha canviat: *la sopa és bona* (de qualitat) i *està bona* s'accepta en el registre col·loquial.
+ej: *Les claus **són** a la taula. El vidre **està** trencat.*
+
+# subjuntiu-participi
+## Que vingui: el subjuntiu
+L'imperatiu negatiu sempre és subjuntiu: *canta*, però *no **cantis***. I després de *que* amb verbs de voluntat o necessitat, també: *cal que **vinguis***.
+L'imperfet acaba en *-és*, i s'usa en les condicions: *si **tingués** temps*. El condicional va a l'altra meitat: *hi **aniria***. En català occidental i en valencià hi ha també *tinguera*.
+ej: *Si **fossis** més puntual, no **hauríem** d'esperar-te.*
+## Què ha vist: el participi
+La concordança és recomanable, sobretot en femení i en registres formals, i és un tret viu a moltes zones. No fer-la no es considera incorrecte.
+Hi ha participis irregulars que es calquen malament del castellà: *obert* (no *abert*), *escrit, imprès, resolt, mort*, i *sigut* o *estat* per a *ser*.
+ej: *Aquestes cançons, les he **sentides** mil vegades.*
+## El gerundi no explica el que passa després
+El gerundi de posterioritat és un dels errors més buscats en correccions de text. La prova és posar-hi «i després»: si hi encaixa, el gerundi sobra.
+També és incorrecte quan fa d'adjectiu d'un nom que no actua: *una caixa contenint llibres* ha de ser *una caixa **que conté** llibres*.
+ej: *El govern va aprovar la llei, **i va entrar** en vigor al maig*, no *entrant en vigor al maig*.
 
 # pronoms-cat
 ## Per no repetir el nom
@@ -144,6 +128,8 @@ ej: *Saps que demà fan vaga? Sí que **ho** sé.* *Està cansada? Sí, **ho** e
 El complement indirecte es fa amb *li* en singular i *els* en plural, tant per a masculí com per a femení. L'errada típica és dir *els hi dono* quan només hi ha un complement.
 *Els* pot ser, doncs, directe masculí plural o indirecte plural. La pregunta ho aclareix: *a qui?* o *què?*
 ej: *Dic la veritat als pares: **els** dic la veritat.* *Dic la veritat a la mare: **li** dic la veritat.*
+
+# hi-en-combinacions
 ## HI hi vaig, EN en vinc
 *Hi* i *en* reparteixen els llocs segons la direcció. *Hi* per a on ets o on vas; *en* per a d'on vens o d'on surts. El castellà no té res semblant i per això es descuiden.
 Amb *haver-hi* el pronom forma part del verb: *hi ha*. I pot conviure amb *en*: *N'hi ha tres*.
@@ -160,6 +146,8 @@ ej: *Dono el llibre a l'Anna: **l'hi** dono.* *Dono pomes a l'Anna: **n'hi** don
 El verb conjugat porta el pronom davant; l'infinitiu, el gerundi i l'imperatiu, darrere i units amb guionet o apòstrof: *comprar-lo, comprant-ne, compra'l*.
 En una perífrasi hi ha dues possibilitats i totes dues són bones: *el vull comprar* o *vull comprar-lo*. El que no es pot fer és posar-lo al mig separat.
 ej: *Digues-m'ho* i *No m'ho diguis*: en negatiu ja no és imperatiu afirmatiu, i passa a davant.
+
+# haver-de-relatius
 ## L'obligació
 *Tenir que* és el castellanisme sintàctic que més es penalitza. L'obligació personal és *haver de*; la general, *caldre*: *cal estudiar*. La probabilitat es fa amb *deure*: *deuen ser les cinc*.
 Per això *he d'arribar* és una obligació, i *dec arribar* no vol dir el mateix. En castellà es confonen *deber* i *deber de*; en català són dos verbs diferents.
@@ -177,6 +165,28 @@ El relatiu *que* àtonic, sense accent, serveix per a persones i coses si no hi 
 *El qual, la qual* funcionen sempre i sonen més formals: són una bona sortida quan es dubta. El que no existeix és *lo que*: es diu *el que* o *allò que*.
 ej: *L'amiga amb **qui** visc.* *El tema de **què** parlem*, o *del qual parlem*.
 
+# sintaxi-cat
+## Compta els verbs
+Una perífrasi compta com un sol verb (*ha de sortir*), i un temps compost, també (*ha sortit*). Comptar-los per separat inventa oracions que no hi són.
+Quan ja saps quantes n'hi ha, mira cada nexe i decideix si uneix iguals (coordinació) o si en fa dependre una de l'altra (subordinació).
+ej: *Vol sortir i no pot* : dues oracions unides per *i*. *Vol que surtis* : dues, i la segona depèn de la primera.
+## Iguals o dependents
+Les coordinades són copulatives (*i, ni*), disjuntives (*o*), adversatives (*però, sinó*) i distributives. *Sinó* corregeix una negació: *No és tard, **sinó** aviat*.
+La juxtaposició és el mateix sense nexe, amb coma o punt i coma: *Plou; fa fred*.
+ej: *Sinó* (adversatiu) i *si no* (condicional) es confonen: *No vull te, **sinó** cafè. **Si no** vens, avisa.*
+## Tres preguntes per a les subordinades
+El mateix *que* pot fer dos oficis. A *Vull que vinguis* és una conjunció i no fa cap funció; a *El llibre que has comprat* és un pronom relatiu i fa de complement directe.
+Per saber-ho, busca un nom just davant. Si *que* es pot substituir per *el qual*, és relatiu.
+ej: *Em sembla **que plourà**: em sembla **això**.* Substantiva.
+## La funció surt fent preguntes
+La comprovació definitiva és el pronom: el directe es canvia per *la* (*l'explicà*), l'indirecte per *els* i el lloc per *hi*. Si el pronom funciona, l'anàlisi és correcta.
+El subjecte es comprova fent-lo plural: el verb ha de canviar amb ell (*les professores explicaren*). Un nom amb preposició no és mai subjecte.
+ej: *M'agrada la música*: el subjecte és *la música*, perquè *m'agrad**en** les cançons*.
+## La coma que canvia el sentit
+La primera és especificativa: tria una part. La segona és explicativa: afegeix una dada que es podria treure. Les comes són l'única diferència escrita, i canvien qui aprova.
+Dues comes prohibides: entre el subjecte i el verb, i entre el verb i el seu complement directe, encara que siguin llargs.
+ej: *Els ciutadans que votin tindran premi* no diu el mateix que *Els ciutadans, que voten, tindran premi*.
+
 # lexic-cat
 ## Una paraula feta de peces
 Els afixos canvien el sentit i sovint la categoria: *flor* (nom), *florir* (verb), *florit* (adjectiu). Els prefixos van davant i no canvien la categoria: *fer, desfer*.
@@ -190,14 +200,6 @@ ej: *Roda, rodeta, rodó*: la *o* hi és sempre, encara que en dues paraules son
 Les relacions de significat formen una xarxa. L'hiperònim engloba, l'hipònim concreta, i dos hipònims del mateix grup són cohipònims: *cotxe* i *moto*.
 A més hi ha sinònims, antònims i dues situacions que es confonen: la polisèmia (una paraula amb sentits relacionats) i l'homonímia (dues paraules que coincideixen per casualitat).
 ej: *Ull* de la cara i *ull* de l'agulla: polisèmia. *Vell* i *bell*, que sonen igual en molts llocs: homonímia.
-## Un mapa de parlars
-La divisió principal és entre dos grans blocs, i el criteri és el vocalisme àton. A l'oriental, *a* i *e* àtones es confonen en una neutra, i *o* i *u*, en *u*. A l'occidental se senten diferents.
-Hi ha també trets morfològics: *parlo* (central), *parle* (valencià), *parl* (balear), *parli* (rossellonès). Cap varietat és més correcta que una altra.
-ej: *Noi* a Barcelona, *al·lot* a Mallorca, *xiquet* a Tortosa i València, *xic* a Lleida: tots són catalans.
-## Sa lluna i es mar
-L'article salat ve del llatí *ipse*, i l'article *el, la*, d'*ille*. Tots dos volien dir una cosa semblant, i cada territori va triar. Se sent a les Illes i va existir també a la costa catalana.
-En textos formals les Balears fan servir *el, la*. I alguns noms el reserven sempre per ser únics: *el cel, la mar, el rei*.
-ej: Molts topònims en guarden el rastre: *Sant Joan Despí* ve de «d'es pi».
 ## La mateixa idea, un altre vestit
 El registre depèn de quatre factors: el tema, el canal (oral o escrit), la intenció i la relació entre qui parla i qui escolta. Si en canvia un, el registre es mou.
 Per justificar-lo cal citar marques: frases curtes, exclamacions i paraules com *guai* indiquen col·loquial; subordinades llargues i vocabulari precís, formal.
@@ -206,6 +208,16 @@ ej: «Ei, em passes els apunts?» i «Li agrairia que em fes arribar la document
 N'hi ha de lèxics (*barco* per *vaixell*), de sintàctics (*tenir que*) i de morfològics (*el calor* en lloc de *la calor*). Els lèxics es corregeixen canviant la paraula; els altres, canviant l'estructura.
 Alguns s'han acceptat perquè no tenien alternativa viva. El diccionari normatiu, el de l'Institut d'Estudis Catalans, és qui ho decideix.
 ej: *Entonces*, *bueno* i *vale* es diuen *aleshores*, *bé* i *d'acord*.
+
+# dialectes-societat
+## Un mapa de parlars
+La divisió principal és entre dos grans blocs, i el criteri és el vocalisme àton. A l'oriental, *a* i *e* àtones es confonen en una neutra, i *o* i *u*, en *u*. A l'occidental se senten diferents.
+Hi ha també trets morfològics: *parlo* (central), *parle* (valencià), *parl* (balear), *parli* (rossellonès). Cap varietat és més correcta que una altra.
+ej: *Noi* a Barcelona, *al·lot* a Mallorca, *xiquet* a Tortosa i València, *xic* a Lleida: tots són catalans.
+## Sa lluna i es mar
+L'article salat ve del llatí *ipse*, i l'article *el, la*, d'*ille*. Tots dos volien dir una cosa semblant, i cada territori va triar. Se sent a les Illes i va existir també a la costa catalana.
+En textos formals les Balears fan servir *el, la*. I alguns noms el reserven sempre per ser únics: *el cel, la mar, el rei*.
+ej: Molts topònims en guarden el rastre: *Sant Joan Despí* ve de «d'es pi».
 ## Dues llengües, dos repartiments
 El bilingüisme pot ser individual o social. La diglòssia, en canvi, sempre és social: dues llengües conviuen, però una ocupa els usos formals i l'altra queda per a casa.
 Quan aquest repartiment es viu com un problema i algunes persones volen canviar-lo, es parla de conflicte lingüístic. Té dues sortides: la normalització o la substitució.
@@ -232,6 +244,12 @@ ej: Verdaguer escriu amb la llengua viva del poble i en fa versos solemnes: aque
 *Terra baixa* (1897) és un drama de passions amb una crítica social al dessota. Manelic arriba innocent i descobreix que l'han fet casar per tapar la relació de l'amo amb Marta.
 L'espai és simbòlic: a dalt, la natura i la llibertat; a baix, la propietat i la submissió. El crit final, «He mort el llop!», uneix el pastor que defensava el ramat i l'home que es rebel·la.
 ej: Marta no és un personatge passiu: és qui acaba explicant la veritat i triant marxar amb ell.
+## Abans i després
+La literatura catalana té vuit segles. Ramon Llull (segle XIII) crea la prosa culta; al segle XV coincideixen Ausiàs March i Joanot Martorell, amb *Tirant lo Blanc*.
+Des dels anys setanta, la novel·la s'obre a temes urbans i femenins (Montserrat Roig, Carme Riera), al joc i la ironia (Quim Monzó) i a la memòria de la guerra (Jaume Cabré, Maria Barbal).
+ej: Pere Calders, a l'exili i després, escriu contes on el fantàstic entra a casa com si res.
+
+# modernisme-noucentisme
 ## Modernisme: contra la grisor
 El Modernisme (cap a 1892-1911) vol una cultura moderna i europea. Té dues cares: la regeneracionista, que vol canviar la societat, i l'esteticista, que s'estima l'art per damunt de tot.
 L'artista es veu com un geni incomprès davant del burgès que només pensa en diners. Els temes són la natura, la voluntat i la rebel·lió de l'individu contra la massa.
@@ -244,6 +262,8 @@ ej: El paisatge no és decorat: quan la Mila es troba bé, la muntanya és clara
 El Noucentisme (1906-1923) és el moviment dels qui poden governar. Va lligat a la Lliga i a la Mancomunitat, i construeix institucions: biblioteques, escoles, l'Institut d'Estudis Catalans.
 La literatura ideal és civil, ordenada i ben acabada. La paraula clau és *arbitrarisme*: l'art no copia la natura, la corregeix. Per això la poesia és el gènere preferit i la novel·la, sospitosa.
 ej: A *Els fruits saborosos*, cada fruita es relaciona amb una edat o una actitud davant de la vida.
+
+# avantguarda-postguerra
 ## Avantguarda: el poema es mira
 Les avantguardes arriben del futurisme i el cubisme cap a 1916. Trenquen la mètrica, eliminen la puntuació i converteixen la pàgina en un dibuix.
 Joan Salvat-Papasseit és el cas més popular, perquè combina experiment i emoció: *Poemes en ondes hertzianes* i, després, *El poema de la rosa als llavis*. J. V. Foix barreja tradició medieval i somni.
@@ -256,8 +276,4 @@ ej: El crit del final, a la plaça, és el que ha callat durant tota la novel·l
 *La pell de brau* parla de la península amb imatges bíbliques i del poble jueu per esquivar la censura i donar-hi un sentit més ample. Espriu hi demana respecte entre pobles i llengües.
 És poesia cívica: qui escriu pren una responsabilitat col·lectiva. A la resta de l'obra d'Espriu, el tema central és la mort, i l'espai, el poble mític de Sinera (Arenys, llegit del revés).
 ej: *Sepharad* és el nom que els jueus donaven a la península: evita dir «Espanya» i alhora hi parla.
-## Abans i després
-La literatura catalana té vuit segles. Ramon Llull (segle XIII) crea la prosa culta; al segle XV coincideixen Ausiàs March i Joanot Martorell, amb *Tirant lo Blanc*.
-Des dels anys setanta, la novel·la s'obre a temes urbans i femenins (Montserrat Roig, Carme Riera), al joc i la ironia (Quim Monzó) i a la memòria de la guerra (Jaume Cabré, Maria Barbal).
-ej: Pere Calders, a l'exili i després, escriu contes on el fantàstic entra a casa com si res.
 `);

@@ -1,0 +1,627 @@
+TEMARIO_DE('euskera', String.raw`
+# testua | Testua: entender y resumir | Entender y escribir
+idea: *Gaia*, *laburpena*, *egitura*, *iritzia*: cuatro palabras para empezar cualquier comentario.
+## Cuatro palabras para empezar
+% cadena [tag] Gaia => el tema > [list] Laburpena => el resumen > [layers] Egitura => la estructura > [message-circle] Iritzia => la opinión
+- ***Gaia***: de qué trata, en una frase corta. ^0
+- ***Laburpena***: las ideas principales, con tus palabras y sin opinar. ^1
+- ***Egitura***: las partes. ^2
+- ***Iritzia***: ahora sí, lo que piensas tú. ^3
+## Un texto por dentro
+% hoja {a:Azken urteotan} asko hitz egiten da {b:mugikorrari buruz}. / {c:Nire ustez}, tresna ona da, {d:baina} arduraz erabili behar da. | m a azul en los últimos años | m b verde sobre el móvil | m c ambar en mi opinión | m d rojo pero
+- *Azken urteotan* abre el texto. ^1
+- *Mugikorrari **buruz***: «**sobre** el móvil». Ahí está el tema. ^2
+- *Nire ustez* avisa de que llega la **opinión**. ^3
+- Y *baina* la matiza: es una buena herramienta, **pero** hay que usarla con cuidado. ^4
+## Laburpena, por piezas
+% palabra labur-pen-a / azal-pen-a | parte | 1.1 azul corto & 1.2 verde resultado & 1.3 ambar el, la | 2.1 azul explicar & 2.2 verde resultado & 2.3 ambar el, la
+- *Labur* es **corto**. Con *-pen*, lo que resulta de acortar: el **resumen**. ^2
+- *Azaldu* es explicar. ***Azalpena***, la **explicación**. ^3
+- La *-a* final es el artículo: *el*, *la*.
+## Testu motak: qué busca cada texto
+% tabla Testu mota ; Qué busca ; Pista / Narrazioa ; contar ; verbos en pasado / Deskribapena ; mostrar cómo es ; adjetivos / Azalpena ; informar ; datos / Argudiatzailea ; convencer ; opinión y razones | fila 1 | fila 2 | fila 3 | fila 4
+- Mira primero qué quiere **de ti** quien escribe. ^1
+- *Argudio* es argumento: si hay razones para convencer, es ***argudiatzailea***. ^4
+! Meter tu *iritzia* en el resumen: la opinión va en su propio apartado.
+orden: Un comentario en euskera | *gaia*: el tema > *laburpena*: el resumen > *egitura*: la estructura > *iritzia*: tu opinión
+* ¿Qué es *laburpena*? | el resumen => De *labur*, corto. | el tema => Es *gaia*. | la opinión => Es *iritzia*.
+ver: palabra labur-pen-a | parte | 1 azul corto ^2
+* Un texto da razones para que votes a favor de un parque. ¿De qué tipo es? | argudiatzailea => Quiere convencerte. | narrazioa => Contaría una historia. | deskribapena => Diría cómo es el parque.
+* ¿Qué busca un *argudiatzailea*? | convencerte => Trae *argudioak*, argumentos. | contarte una historia => Eso es un texto narrativo. | explicarte un proceso => Eso es un texto expositivo.
+* ¿Qué va fuera de una *laburpena*? | tu *iritzia* => La opinión no cabe en un resumen. | el *gaia* => El tema tiene que estar. | la idea principal => Es lo que se resume.
+* *Mugikorrari buruz* abre un texto. ¿De qué va a hablar? | del móvil => *-ri buruz* es «sobre». | de los niños => *Haurrak* son los niños. | del tiempo => *Eguraldia* es el tiempo.
+? ¿Cómo se dice «en mi opinión» en euskera? :: *Nire ustez* o *nire iritziz*.
+? ¿Qué significa *laburpena*? :: Resumen. Viene de *labur*, corto.
+? ¿Qué significa *gaia* en un comentario de texto en euskera? :: El tema.
+? ¿Qué significa *mugikorrari buruz*? :: Sobre el móvil: *-ri buruz* es «acerca de».
+? ¿Qué significa *iritzia* en euskera? :: La opinión.
+
+# lokailuak | Conectores y orden de la frase | Entender y escribir
+idea: *Hala ere*, *beraz*, *gainera*: cada uno avisa de lo que viene. Y el verbo, al final.
+## Lokailuak: los conectores son señales
+% red [signpost] El texto gira | [undo-2] Contraste => hala ere, baina, aldiz ; [arrow-right] Consecuencia => beraz, horregatik ; [plus] Añadir => gainera, ere bai ; [flag] Cerrar => azkenik, laburbilduz
+- ***Hala ere***: sin embargo. ^1
+- ***Beraz***: por tanto. ^2
+- ***Gainera***: además. ^3
+- ***Azkenik***: por último. ^4
+## Baina y hala ere no van en el mismo sitio
+% cambia a Euria ari du, / b baina / c irten gara => a Euria ari du. / b Hala ere, / c irten gara
+- *Baina* une **dos oraciones**: «llueve, pero hemos salido». ^0
+- *Hala ere* suele abrir **otra frase**, detrás de un punto. ^1
+## Una redacción en tres partes
+% cadena [door-open] Sarrera => Azken urteotan… > [list] Garapena => Alde batetik… Bestetik… > [door-closed] Ondorioa => Laburbilduz…
+- ***Sarrera***: presentas el tema. ^0
+- ***Garapena***: *por un lado… por otro…* ^1
+- ***Ondorioa***: *resumiendo…* ^2
+## El orden no es el del castellano
+% cambia a He leído / b el libro => b Liburua / a irakurri dut
+- En castellano, primero el verbo. ^0
+- En euskera, el verbo suele ir **al final**. ^1
+! Traducir del castellano palabra por palabra: el orden del euskera es otro.
+! Poner *hala ere* en medio como si fuera «pero»: para unir dos oraciones se usa *baina*.
+> Comprensión de un texto y redacción. El modelo lo publica la universidad de tu comunidad.
+parejas: Lokailuak (conectores) | hala ere = sin embargo ; beraz = por tanto ; gainera = además ; adibidez = por ejemplo ; azkenik = por último ; hau da = es decir
+clasifica: ¿Para qué sirve? | Contraste: hala ere, baina, aldiz ; Consecuencia: beraz, horregatik ; Orden: lehenik, ondoren, azkenik
+* «Euria ari du. ___, irten gara.» («Llueve. Sin embargo, hemos salido».) ¿Qué conector falta? | Hala ere => Contraste, detrás de un punto. | Beraz => Sería «por tanto». | Adibidez => Sería «por ejemplo».
+* Quieres decir «además». ¿Qué conector usas? | gainera => Añade otra idea. | aldiz => Es «en cambio». | azkenik => Es «por último».
+* ¿Qué conector introduce un resultado? | beraz => Significa «por tanto». | hala ere => Significa «sin embargo». | gainera => Significa «además».
+* ¿Cómo se llama la primera parte de una redacción? | sarrera => También significa «entrada». | garapena => Es el desarrollo. | ondorioa => Es la conclusión.
+* ¿Dónde va normalmente el verbo en euskera? | al final => *Nik ogia jan dut*. | al principio => En castellano pasa más. | detrás del sujeto => Así va en castellano.
+? ¿Qué diferencia *baina* de *hala ere*? :: *Baina* une dos oraciones; *hala ere* suele abrir una nueva, detrás de un punto.
+? ¿Cómo se llaman en euskera las tres partes de una redacción? :: *Sarrera*, *garapena* y *ondorioa*.
+? ¿Qué significa *beraz*? :: Por tanto.
+? ¿Con qué palabra empiezas en euskera una conclusión? :: *Laburbilduz* (resumiendo) o *azkenik* (por último).
+guia: Vas a escribir en euskera sobre el uso del móvil en clase.
+ver: cadena [door-open] Empiezas => ¿? > [message-circle] Opinas => ¿? > [door-closed] Acabas => ¿? ^0
+paso: ¿Con qué palabras presentas el tema? | Azken urteotan… => «En los últimos años». | Azkenik… => Es «por último». | Beraz… => Es «por tanto».
+paso: ¿Con cuáles introduces tu opinión? | Nire ustez… => «En mi opinión». | Adibidez… => Es para poner un ejemplo. | Hau da… => Es para aclarar.
+paso: ¿Con cuál cierras? | Laburbilduz… => «Resumiendo». | Lehenik… => Es «en primer lugar». | Gainera… => Añade otra idea.
+fin: Tema, opinión, argumentos y cierre, cada uno con su conector.
+
+# idazlana | Idazlana: una redacción completa | Entender y escribir
+idea: Tres párrafos, seis fórmulas aprendidas y el verbo al final.
+## Seis fórmulas para seis momentos
+% tabla Para ; Fórmula ; Significa / abrir ; Gaur egun ; hoy en día / opinar ; Nire ustez ; en mi opinión / primera razón ; Alde batetik ; por un lado / segunda ; Bestetik ; por otro / oponer ; Hala ere ; sin embargo / cerrar ; Laburbilduz ; resumiendo | fila 1 | fila 2 | fila 3 | fila 4 | fila 5 | fila 6
+- ***Gaur egun*** abre. ^1
+- ***Nire ustez*** da la opinión. ^2
+- ***Alde batetik… bestetik*** reparte las razones. ^4
+- ***Hala ere*** matiza. ^5
+- ***Laburbilduz*** cierra. ^6
+## Una razón con su ejemplo
+% cadena [message-circle] Ideia => el móvil es útil > [help-circle] Arrazoia => porque encuentras todo rápido > [eye] Adibidea => por ejemplo, un mapa
+- La idea en una frase corta. ^0
+- La razón con ***-lako*** o ***izan ere***. ^1
+- El ejemplo con ***adibidez***. ^2
+## Un texto entero, desmontado
+% hoja # Mugikorra, laguna ala etsaia? / {a:Gaur egun, ia gazte guztiek dute mugikorra.} {b:Nire ustez, tresna ona da.} / {c:Alde batetik,} lagunekin hitz egiteko balio du. {d:Bestetik,} informazioa azkar aurkitzen dugu. / {e:Hala ere,} neurriz erabili behar da. / {f:Laburbilduz, mugikorra ona da, ondo erabiltzen badugu.} | m a azul hoy en día, casi todos los jóvenes tienen móvil | m b verde en mi opinión, es una buena herramienta | m c naranja sirve para hablar con amigos & m d naranja encontramos información rápido | m e lila pero hay que usarlo con medida | m f rojo es bueno, si lo usamos bien
+- Tema y opinión en dos frases. ^2
+- Dos razones, una por frase. ^3
+- Un pero, con ***hala ere***. ^4
+- Y el cierre con una condición: ***badugu***. ^5
+## Correo formal y mensaje
+% compara filas: Saludo ; Para pedir ; Despedida | [smile] Lagun bati: Kaixo, Ane ; Lagunduko didazu? ; Muxu bat | [briefcase] Formala: Agur t'erdi ; Mesedez, jakin nahi nuke… ; Adeitasunez
+- A un amigo: ***Kaixo***. ^1
+- Para pedir con respeto: ***jakin nahi nuke***, quisiera saber. ^2
+- De despedida formal, ***adeitasunez***. ^3
+## La lista de repaso
+% red [check] Bukatu aurretik | [user] -k => ¿la lleva quien hace algo? ; [hash] dut o ditut => ¿uno o varios? ; [arrow-right] Aditza => ¿verbo al final? ; [ban] -rik => ¿frase negativa?
+- La ***-k*** de quien hace la acción. ^1
+- *Dut* o *ditut*: cuenta los objetos. ^2
+- El verbo, al final. ^3
+- La ***-rik*** en las negativas. ^4
+! Olvidar la *-k*: *Ane ogia jan du* es incorrecto; es *Anek ogia jan du*.
+> Una redacción de opinión sobre el tema del texto o sobre uno a elegir.
+orden: Una redacción en euskera | Gaur egun > Nire ustez > Alde batetik > Bestetik > Hala ere > Laburbilduz
+* ¿Qué conector abre una segunda razón? | Bestetik => Por otro lado. | Hala ere => Opone. | Laburbilduz => Cierra.
+* *Uste dut film hau ona ___.* ¿Qué falta? | dela => «Que es». | da => Falta la terminación. | delako => Sería «porque es».
+* Quieres decir «quisiera saber». ¿Qué escribes? | jakin nahi nuke => Condicional, cortés. | jakin nahi dut => Es «quiero saber». | jakin behar dut => Es «tengo que saber».
+* ¿Qué fórmula da tu opinión? | *nire ustez* => «En mi opinión». | *gaur egun* => «Hoy en día». | *laburbilduz* => «Resumiendo».
+? ¿Qué significa *gaur egun* en euskera? :: Hoy en día. Sirve para abrir una redacción.
+? ¿Cómo se dice «por un lado… por otro» en euskera? :: *Alde batetik… bestetik*.
+? ¿Qué diferencia hay entre *ala* y *edo*? :: *Ala* se usa en preguntas para elegir; *edo*, en los demás casos.
+? ¿Cómo se despide un correo formal en euskera? :: *Adeitasunez*.
+? ¿Qué lleva el verbo detrás de *uste dut*? :: La terminación *-la*: *uste dut ona dela*.
+? ¿Qué significa *laburbilduz* en euskera? :: Resumiendo. Sirve para cerrar.
+guia: Corrige: *« Jon sagarrak erosi du. »* Jon ha comprado manzanas.
+ver: oracion Jon sagarrak erosi du | b 1 naranja quien compra | b 2 azul varias manzanas | v 3-4 ^0
+paso: ¿Quién hace la acción? | Jon => Y hay un objeto: necesita marca. | sagarrak => Son lo que se compra. | nadie => El verbo es *erosi*.
+paso: ¿Qué le falta a *Jon*? | -ek => Acaba en consonante: *Jonek*. | -k => Tras consonante hace falta la *e*. | -ri => Es el dativo: a Jon.
+paso: ¿Qué auxiliar pide *sagarrak*, en plural? | ditu => Varias cosas. | du => Es para una sola. | dira => Es para verbos sin objeto.
+fin: Jonek sagarrak erosi ditu.
+
+# deklinabidea | La terminación hace de preposición | Los casos
+idea: *En casa* son dos palabras; *etxean*, una. La terminación va pegada detrás.
+## Delante o detrás
+% cambia a en / b casa => b etxe / a -an
+- El castellano pone una palabra **delante**: *en casa*. ^0
+- El euskera la pega **detrás**: *etxe**an***. ^1
+## Una casa, cuatro terminaciones
+% dib 100 56 | fig 50 28 38 tierra casa & t 50 52 etxea: la casa | fig 50 40 14 azul persona & t 50 5 etxean: en casa | flecha 6 38 28 38 verde & t 15 46 etxera: a casa | flecha 72 38 94 38 rojo & t 85 46 etxetik: desde casa | ico 85 14 6 ambar key & t 85 25 etxeko: de casa
+- **Dentro**: *etxe**an***. ^1
+- **Hacia** ella: *etxe**ra***. ^2
+- **Saliendo**: *etxe**tik***. ^3
+- La llave **de** casa: *etxe**ko** giltza*. ^4
+## Una persona, cinco terminaciones
+% declina lagun | a gris nor: quién => *Laguna etorri da*: ha venido | ak rojo nork: quién hace algo => *Lagunak ogia erosi du*: ha comprado pan | ari verde nori: a quién => *Lagunari eman diot*: se lo he dado | aren lila noren: de quién => *Lagunaren etxea*: la casa de mi amiga | arekin naranja norekin: con quién => *Lagunarekin noa*: voy con mi amiga
+- *Lagun* es amigo o amiga. La raíz no se mueve. ^1
+- Cada pregunta tiene su **terminación**. ^3
+- *Nori?* ¿A quién? Es el **dativo**. ^3
+! Poner la preposición delante, como en castellano: en euskera el caso va al final de la palabra.
+> Completar o corregir frases con la terminación correcta.
+> Se completan frases con la terminación correcta: *non*, *nora*, *nondik*, *noren*.
+parejas: Traduce | etxetik = desde casa ; etxera = a casa ; etxean = en casa ; etxeko = de casa ; etxearekin = con la casa
+parejas: ¿Qué pregunta responde? | *etxean* = ¿dónde? ; *etxera* = ¿adónde? ; *etxetik* = ¿desde dónde? ; *lagunarekin* = ¿con quién?
+* *Lagunak etorri dira.* ¿Quién ha venido? | los amigos => El plural lo da *dira*. | el amigo => Sería *laguna etorri da*. | la amiga => Sería *laguna etorri da*.
+* Quieres decir «voy a casa». ¿Qué forma eliges? | etxera noa => *-ra*: hacia. | etxean noa => *-an* es «en». | etxetik noa => *-tik* es «desde».
+ver: dib 100 56 | fig 60 28 38 tierra casa & fig p 14 38 16 azul persona & flecha 22 38 38 38 verde ^0
+* ¿Cómo dices «la casa de mi amigo»? | lagunaren etxea => *Noren*: de quién. | lagunari etxea => *Nori* es a quién. | lagunarekin etxea => *Norekin* es con quién.
+hueco: «En casa»: [etxean] => *Etxe* + *-an*.
+* *Etxetik nator.* ¿Qué dice? | que vengo de casa => *-tik* es «desde». | que voy a casa => Sería *etxera*. | que estoy en casa => Sería *etxean*.
+* *Lagunari eman diot.* ¿A quién responde *lagunari*? | nori: a quién => Es el dativo. | non: dónde => Llevaría *-an*. | nork: quién => Llevaría *-k*.
+? ¿Qué caso del euskera responde a *nori*? :: El dativo: a quién.
+? ¿Cómo se dice «desde casa» en euskera? :: *Etxetik*.
+? ¿Cómo se dice «con mi amigo» en euskera? :: *Lagunarekin*.
+? ¿Qué diferencia *etxean* de *etxera*? :: *Etxean* es «en casa»; *etxera*, «a casa».
+
+# ergatiboa | La -k de quien hace la acción | Los casos
+idea: Si alguien hace algo a algo, lleva *-k*. Y *lagunak* puede ser uno o varios: mira el verbo.
+## Con la -k, alguien hace algo a algo
+% dib 100 56 | fig p 12 30 24 azul persona & mueve p 42 30 & t 50 9 Laguna etorri da & t 50 50 ha venido | ! fig 26 30 24 rojo persona & flecha 36 30 63 30 rojo & ico 74 30 8 ambar book & t 50 9 Lagunak liburua erosi du & t 50 50 ha comprado el libro
+- Viene, y ya está: **sin -k**. ^0
+- Compra **algo**: con ***-k***. Es el **ergativo**. ^1
+## La -k en los nombres propios
+% tabla Nombre ; Acaba en ; Nork / Ane ; vocal ; Anek / Miren ; consonante ; Mirenek / Jon ; consonante ; Jonek | fila 1 | fila 2 | fila 3
+- Tras **vocal**, solo *-k*. ^1
+- Tras **consonante**, *-ek*. ^3
+## Uno o varios
+% tabla Pregunta ; Uno ; Varios / nor ; laguna ; lagunak / nork ; lagunak ; lagunek / nori ; lagunari ; lagunei / noren ; lagunaren ; lagunen / norekin ; lagunarekin ; lagunekin / non ; etxean ; etxeetan / nora ; etxera ; etxeetara / nondik ; etxetik ; etxeetatik | col 2 | col 3
+- En singular manda la **a**. ^1
+- En plural, la **e**. ^2
+- Ojo a la primera y la segunda fila: ***lagunak*** sale dos veces.
+## Lagunak: ¿uno o varios?
+% tabla Frase ; Mira el verbo ; Quién / Lagunak ogia erosi du ; du ; una persona / Lagunak etorri dira ; dira ; varias / Lagunek ogia erosi dute ; dute ; varias, con -ek | fila 1 | fila 2 | fila 3
+- Con ***du***: es una persona, y la -k marca que hace algo. ^1
+- Con ***dira***: son varias. ^2
+- Si varias hacen algo: ***lagunek***. ^3
+! Olvidar la -k del sujeto con *du*.
+clasifica: ¿Con ergativo o sin él? | Nork (con -k): jan du, ikusi du, erosi du ; Nor (sin -k): etorri da, joan da, erori da
+* *___ ogia erosi du.* ¿Cuál encaja, si ha sido Jon? | Jonek => Compra algo, y *Jon* acaba en consonante. | Jon => Sería con *etorri da*. | Joni => Es «a Jon».
+* *___ etorri da.* («Miren ha venido».) ¿Qué encaja? | Miren => Con *da* no hay *-k*. | Mirenek => Haría falta *du*. | Mireni => Sería «a Miren».
+* *Lagunak ogia erosi du.* ¿Cuántos amigos compran? | uno => El verbo es *du*: la *-k* es de ergativo. | varios => Sería *lagunek… dute*. | ninguno => El verbo no está negado.
+* *Ume* acaba en vocal. ¿Cómo queda «los niños» que hacen algo? | umeek => En plural manda la *e*. | umeak => Es «los niños» con *dira*: han venido, son… | umeari => Es «al niño».
+? ¿Cómo sabes si *lagunak* es una persona o varias? :: Por el verbo: *lagunak erosi **du*** (una); *lagunak etorri **dira*** (varias).
+? ¿Cuándo lleva -k el sujeto en euskera? :: Cuando hace algo sobre otra cosa: *lagunak ogia erosi du*. Es el ergativo.
+? ¿Cómo queda *Miren* con ergativo? :: *Mirenek*: acaba en consonante.
+? ¿Qué vocal marca el plural en la declinación vasca? :: La *e*: *lagunei*, *lagunekin*, *etxeetan*.
+guia: Completa: *___ (Miren) ___ (liburu, singular) irakurri du.* «Miren ha leído el libro».
+ver: cambia a ¿Miren? / b ¿liburu? / c irakurri du => a Mirenek / b ¿liburu? / c irakurri du => a Mirenek / b liburua / c irakurri du ^0
+paso: ¿Cómo queda *Miren*? | Mirenek => Lee algo: ergativo. Tras consonante, *-ek*. | Miren => Sería con *etorri da*. | Mireni => Es «a Miren».
+paso: ¿Cómo queda *liburu*? | liburua => Es una sola cosa. | liburuak => Es plural, y pediría *ditu*. | liburuan => Es «en el libro».
+fin: Mirenek liburua irakurri du.
+
+# aditza | El auxiliar: nor, nork, nori | El verbo
+idea: Un auxiliar lleva dentro a quien lo hace, a quien lo recibe y cuántas cosas son.
+## Un auxiliar, por dentro
+% palabra d-i-zu-t / d-izki-zu-t | parte | 1.4 rojo yo | 1.3 verde a ti | 2.2 ambar varias cosas
+- *Eman **dizut***: te lo he dado. ^0
+- La ***-t*** final soy **yo**. ^2
+- *-**zu**-* eres **tú**, que lo recibes. ^3
+- Y si te doy **varias** cosas, entra *-**izki**-*: *dizkizut*. ^4
+## Cuatro tipos según quién participa
+% dib 100 56 | fig 13 22 18 azul persona & t 13 40 nor & t 13 48 joan naiz | fig 33 22 18 azul persona & ico 43 24 4 rojo apple & t 38 40 nor-nork & t 38 48 jan dut | ico 57 24 4 rosa music & fig 67 22 18 verde persona & t 62 40 nor-nori & t 62 48 gustatzen zait | fig 81 22 18 azul persona & ico 88 12 4 ambar gift & fig 95 22 18 verde persona & t 87 40 nori-nork & t 87 48 eman diot
+- Alguien va: ***nor***. ^0
+- Alguien come algo: ***nor-nork***. ^1
+- Algo le gusta a alguien: ***nor-nori***. ^2
+- Alguien da algo a alguien: los tres, ***nor-nori-nork***. ^3
+## La tabla que más se usa
+% tabla Persona ; Nor ; Una cosa ; Varias / ni, nik ; naiz ; dut ; ditut / zu, zuk ; zara ; duzu ; dituzu / hura, hark ; da ; du ; ditu / gu, guk ; gara ; dugu ; ditugu / zuek ; zarete ; duzue ; dituzue / haiek ; dira ; dute ; dituzte | col 2 | col 3 | col 4
+- Ir, venir, ser: *joan **naiz***. ^1
+- Ver **una** cosa: *ikusi **dut***. ^2
+- Ver **varias**: *ikusi **ditut***. ^3
+## Una película, dos películas
+% cambia a Film bat / b ikusi / c dut => a Bi film / b ikusi / c ditut
+- *Bat* es uno: ***dut***. ^0
+- *Bi* es dos: ***ditut***. El auxiliar cuenta los objetos. ^1
+! Usar *dut* con objeto plural.
+> Transformar tiempos o personas y completar auxiliares.
+clasifica: ¿Qué auxiliar? | Nor: joan naiz, etorri da ; Nor-nork: jan dut, ikusi du ; Nor-nori: gustatzen zait ; Nor-nori-nork: eman diot
+* *Bi film ikusi ___.* («He visto dos películas».) ¿Qué auxiliar falta? | ditut => Dos películas: objeto plural. | dut => Es para una. | naiz => *Ikusi* no es de tipo nor.
+* *Kalera joan ___.* («He ido a la calle».) ¿Qué auxiliar falta? | naiz => *Joan* es de tipo nor. | dut => Es para hacer algo a una cosa. | zait => Es para «me gusta».
+* *Nik liburu bat irakurri ___.* («He leído un libro».) ¿Qué falta? | dut => Un objeto, y lo hago yo. | ditut => Serían varios libros. | naiz => Es para verbos como *joan*.
+* En *eman dizut*, ¿quién lo recibe? | tú => Lo dice *-zu-*. | yo => Yo soy la *-t* final. | ellos => Sería *diet*.
+? ¿Qué auxiliar llevan en euskera verbos como *joan* o *etorri*? :: El de tipo nor: *naiz, zara, da, gara, zarete, dira*.
+? ¿Qué diferencia *dut* de *ditut*? :: *Dut* es para una cosa; *ditut*, para varias.
+? En *eman dizut*, ¿qué marca cada parte del auxiliar? :: *-zu-* eres tú, que lo recibes; la *-t* final soy yo, que lo doy.
+
+# aldiak | Costumbre, futuro y pasado | El verbo
+idea: El auxiliar se queda quieto; cambia la terminación del verbo.
+## La misma raíz, tres momentos
+% declina ikus | i rojo ya está hecho => *Ikusi dut*: he visto | ten azul costumbre => *Ikusten dut*: veo, suelo ver | iko verde futuro => *Ikusiko dut*: veré
+- El auxiliar no cambia: cambia la **terminación** del verbo. ^1
+- ***-ten***, costumbre. ^2
+- ***-ko***, futuro. ^3
+## Dónde cae cada uno
+% verbal Pasado ; Ahora ; Futuro | h -12 rojo ikusi dut | r -60 40 6 azul ikusten dut | h 75 verde ikusiko dut | h -85 lila ikusi nuen
+- *Ikusi dut*: hace **poco**. ^1
+- *Ikusten dut*: **una y otra vez**. ^2
+- *Ikusiko dut*: aún **no**. ^3
+- *Ikusi **nuen***: «vi», y queda lejos. Aquí sí cambia el auxiliar. ^4
+! Usar *ikusi dut* para algo de hace años: para lo que queda lejos, *ikusi nuen*.
+> Se pide pasar una frase a otro tiempo.
+clasifica: ¿Qué tiempo es? | Costumbre: ikusten dut, joaten naiz ; Futuro: ikusiko dut, joango naiz ; Pasado: ikusi nuen, joan nintzen
+* *Bihar etorri___ naiz.* («Mañana vendré».) ¿Qué terminación falta? | -ko => Es la del futuro. | -tzen => Marca costumbre. | -ta => No forma el futuro.
+* *Egunero kafea ___ dut.* («Todos los días tomo café».) ¿Qué falta? | hartzen => *-tzen*: costumbre. | hartu => Sería algo ya hecho. | hartuko => Sería futuro.
+* *Atzo film bat ikusi ___.* («Ayer vi una película».) ¿Qué falta? | nuen => Ayer ya es pasado lejano. | dut => Es para hoy o hace poco. | naiz => No lleva objeto.
+* *Joango naiz.* ¿Cuándo ocurre? | más adelante => *-go* es futuro. | ahora mismo => Sería *noa*. | cada semana => Sería *joaten naiz*.
+? Pasa a futuro en euskera: «Joaten naiz». :: *Joango naiz*.
+? ¿Qué terminación marca el futuro en el verbo vasco? :: *-ko* o *-go*: *ikusiko dut*, *joango naiz*.
+? ¿Qué diferencia *ikusi dut* de *ikusten dut*? :: *Ikusi dut* es «he visto»; *ikusten dut*, «veo» o «suelo ver».
+? ¿Cómo se dice «vi» en euskera? :: *Ikusi nuen*.
+
+# nori | Me gusta y te lo doy | El verbo
+idea: *Gustatzen zait*: el «me» va dentro del verbo. Y si son varios, aparece *-zki-*.
+## Me gusta el libro
+% cambia a Me / b gusta / c el libro => c Liburua / b gustatzen / a zait => c Liburuak / b gustatzen / a zaizkit
+- El libro es el **sujeto**, como en castellano. ^0
+- ***Zait*** ya lleva dentro el «me». ^1
+- Si son varios libros, ***zaizkit***. ^2
+## A quién le gusta
+% tabla A quién ; Una cosa ; Varias / niri ; zait ; zaizkit / zuri ; zaizu ; zaizkizu / hari ; zaio ; zaizkio / guri ; zaigu ; zaizkigu / zuei ; zaizue ; zaizkizue / haiei ; zaie ; zaizkie | col 2 | col 3
+- *Niri*, a mí. *Zuri*, a ti. *Hari*, a él o a ella. ^1
+- La marca de plural es siempre la misma: *-**zki**-*. ^2
+## Te lo doy, me lo das
+% dib 100 56 | fig 20 30 24 azul persona & t 20 50 ni & fig 80 30 24 verde persona & t 80 50 zu & ico g 34 26 6 ambar gift & mueve g 64 26 & t 50 9 eman dizut: te lo he dado | mueve g 36 26 & t 50 16 eman didazu: me lo has dado
+- De mí a ti: *eman **dizut***. ^0
+- De ti a mí: *eman **didazu***. ^1
+- A él o a ella: *eman **diot***.
+! Decir *gustatzen naiz* por «me gusta»: el auxiliar es *zait*.
+> Es la tabla que más se falla: *zait, zaizu, zaio* y *dizut, didazu, diot*.
+parejas: ¿A quién? | *zait* = a mí ; *zaizu* = a ti ; *zaio* = a él o a ella ; *zaigu* = a nosotros
+* ¿Cuál significa «se lo he dado»? | eman diot => A él o a ella. | eman dizut => A ti. | eman didazu => Tú, a mí.
+ver: dib 100 56 | fig 20 30 24 azul persona & t 20 50 ni & fig 80 30 24 verde persona & t 80 50 hura & ico g 34 26 6 ambar gift & mueve g 64 26 ^0
+* *Liburuak gustatzen ___.* («Me gustan los libros».) ¿Qué falta? | zaizkit => *-zki-* marca el plural. | zait => Sería un solo libro. | ditut => No es verbo de *nork*.
+* *Hari gustatzen zaio.* ¿A quién le gusta? | a él o a ella => *Hari*. | a mí => Sería *niri… zait*. | a ti => Sería *zuri… zaizu*.
+* ¿Qué significa *eman didazu*? | me lo has dado => De ti a mí. | te lo he dado => Es *eman dizut*. | se lo he dado => Es *eman diot*.
+? ¿Qué quiere decir «eman dizut»? :: Te lo he dado: yo, a ti, una cosa.
+? ¿Cómo se dice «me gusta» en euskera? :: *Gustatzen zait*. Si son varias cosas, *gustatzen zaizkit*.
+? ¿Cómo se dice «me lo has dado» en euskera? :: *Eman didazu*.
+guia: Quieres decir «Me gustan los libros».
+ver: cambia a Me / b gustan / c los libros => c Liburuak / b gustatzen / a ¿? => c Liburuak / b gustatzen / a zaizkit ^0
+paso: ¿Quién es el sujeto en euskera? | los libros => *Liburuak*: son ellos los que gustan. | yo => «A mí» es *niri*: dativo. | tú => No aparece en la frase.
+paso: ¿Qué auxiliar encaja? | zaizkit => A mí, y varias cosas. | zait => Es para un solo libro. | ditut => Es para ver o comprar varias cosas.
+fin: (Niri) liburuak gustatzen zaizkit.
+
+# perpausak | Orden, negación y subordinadas | Frases
+idea: La respuesta va pegada al verbo, *ez* se lleva el auxiliar y cada idea tiene su cola.
+## Galdegaia: el sitio de la respuesta
+% cambia a Nork / b ekarri du / c ogia? => a Anek / b ekarri du / c ogia :: ¿Quién lo ha traído? Ane => a Anek / c ogia / b ekarri du :: ¿Qué ha traído Ane? Pan
+- *Nork ekarri du ogia?* ¿Quién ha traído el pan? ^0
+- La respuesta, *Anek*, va pegada **delante del verbo**. ^1
+- Si preguntan **qué**, el pan ocupa ese sitio. Es el ***galdegaia***. ^2
+## En la negativa, el auxiliar salta
+% cambia a Filma / b ikusi / c dut => d Ez / c dut / a filma / b ikusi
+- *Filma ikusi dut*: he visto la película. ^0
+- Con ***ez***, el auxiliar se va con él al principio: ***ez dut** filma ikusi*. ^1
+## Una cola para cada idea
+% declina de | la azul que => *Etorriko **dela** esan du*: ha dicho que vendrá | n verde si, en una duda => *Ez dakit etorriko **den***: no sé si vendrá | lako naranja porque => *Berandu **delako** noa*: me voy porque es tarde | nean lila cuando => *Gaua **denean***: cuando es de noche
+- El verbo es *da*. Al subordinarlo, le pegas una **cola**. ^0
+- ***-la***: que. ^1
+- ***-n***: una duda. ^2
+- ***-lako***: la causa. ^3
+- ***-nean***: el momento. ^4
+! Dejar el auxiliar al final en una negativa: se dice *ez dut ikusi*, no *ikusi ez dut*.
+> Unir oraciones y colocar el galdegaia.
+clasifica: ¿Qué marca pide? | -(e)la: uste dut, esan du ; -(e)n: ez dakit, galdetu du
+* *Nork idatzi du liburua?* ¿Qué respuesta es natural? | Mirenek idatzi du => El foco va delante del verbo. | Idatzi du Mirenek => El foco queda fuera de sitio. | Liburua idatzi du => No contesta a quién.
+* ¿Cómo dices «no he visto la película»? | ez dut filma ikusi => El auxiliar salta detrás de *ez*. | filma ikusi ez dut => El auxiliar se ha quedado atrás. | filma ez ikusi dut => *Ez* y *dut* van juntos.
+* *Ez dakit etorriko ___.* («No sé si vendrá».) ¿Qué forma falta? | den => Es una duda. | dela => Va con *esan du* o *uste dut*. | delako => Es «porque».
+* Te preguntan *Zer erosi du Anek?*, es decir, qué ha comprado Ane. ¿Qué respuesta es natural? | Anek ogia erosi du => *Ogia* va pegado al verbo. | Ogia Anek erosi du => Respondería a «quién». | Erosi du Anek ogia => El verbo no abre la frase.
+* *Geratu naiz euria ari du___.* («Me he quedado porque llueve».) ¿Qué cola falta? | -elako => *Ari duelako*: la causa. | -ela => Es «que». | -enean => Es «cuando».
+? ¿Cómo se dice «creo que vendrá» en euskera? :: *Etorriko dela uste dut*.
+? ¿Dónde se coloca en euskera la información importante de una frase? :: Justo delante del verbo: es el *galdegaia*.
+? ¿Qué le pasa al auxiliar vasco en una frase negativa? :: Salta detrás de *ez*: *ez dut filma ikusi*.
+? ¿Para qué sirve en euskera la terminación *-(e)lako*? :: Para decir la causa: *berandu delako*, porque es tarde.
+? ¿Qué diferencia *dela* de *den* en una subordinada vasca? :: *Dela* afirma (esan du); *den* va con una duda (ez dakit).
+
+# baldintza-helburua | Si, para, que y aunque | Frases
+idea: *Ba-* delante para el «si», *-teko* detrás para el «para» y la oración entera antes del nombre.
+## Si…, y va delante
+% cambia a etortzen / b da => a etortzen / c ba / b da
+- *Etortzen da*: viene. ^0
+- Con ***ba-*** pegado delante del auxiliar: *etortzen **ba**da*, **si** viene. ^1
+- *Nahi **ba**duzu*: si quieres.
+## Para aprender, para escribir
+% palabra ikas-teko / idaz-teko | parte | 1.1 azul aprender & 1.2 verde para | 2.1 azul escribir & 2.2 verde para
+- *Ikas**teko***: **para** aprender. ^2
+- *Idaz**teko***: **para** escribir. La finalidad es ***-t(z)eko***. ^3
+## La película que he visto
+% cambia a la película / b que he visto => b ikusi dudan / a filma
+- En castellano, el «que» va **detrás** del nombre. ^0
+- En euskera, toda la oración va **delante**: *ikusi duda**n** filma*. ^1
+## Aunque llueva
+% cambia a Aunque / b ha llovido, / c salimos => b Euria egin / a arren, / c irten gara
+- *Aunque* abre la frase en castellano. ^0
+- ***Arren*** la cierra en euskera. ^1
+- También puedes empezar con *nahiz eta*.
+! Colocar la oración de relativo detrás del nombre: en euskera va delante, *ikusi dudan filma*.
+> Se unen dos frases en una con la marca que se pide.
+parejas: ¿Qué expresa? | dagoelako = causa ; ikasteko = finalidad ; etortzen bada = condición ; iristen naizenean = tiempo ; euria egin arren = concesión
+* ¿Qué significa *etortzen bada*? | si viene => *Ba-* es la condición. | porque viene => Sería *etortzen delako*. | cuando viene => Sería *etortzen denean*.
+hueco: «Para aprender»: [ikasteko] => *Ikas* + *-teko*.
+* ¿Cómo dices «el libro que he leído»? | irakurri dudan liburua => La oración va delante. | liburua irakurri dudan => El nombre va al final. | irakurri dut liburua => Es «he leído el libro».
+* *Euria egin ___, joango gara.* («Aunque llueva, iremos».) ¿Qué falta? | arren => Cierra la concesiva. | gabe => Significa «sin». | bezain => Es para comparar.
+* ¿Dónde se pega el *ba-* del «si»? | delante del auxiliar => *Nahi baduzu*. | detrás del nombre => Ahí van los casos. | al final de la frase => Ahí va el verbo.
+? ¿Cómo se dice «si quieres» en euskera? :: *Nahi baduzu*.
+? ¿Cómo se dice «para aprender» en euskera? :: *Ikasteko*.
+? ¿Cómo se dice «la película que he visto» en euskera? :: *Ikusi dudan filma*: la oración va delante del nombre.
+guia: Une con una causal: *Etxean geratu naiz. Euria ari du.* (Me he quedado en casa. Llueve.)
+ver: cambia a Etxean geratu naiz. / b Euria ari du. => a Etxean geratu naiz, / b euria ari du ¿? => a Etxean geratu naiz, / b euria ari duelako ^0
+paso: ¿Qué frase es la causa? | euria ari du => Explica por qué me quedo. | etxean geratu naiz => Es la consecuencia. | las dos a la vez => Una explica a la otra.
+paso: ¿En qué se convierte *du*? | duelako => *Du* más *-elako*. | duela => Es para «que». | duenean => Es para «cuando».
+fin: Etxean geratu naiz, euria ari duelako.
+
+# konparatu | Comparar, poder y mandar | Frases
+idea: *-ago* es más, *-en* es el que más, *-egi* es demasiado; y *ahal* es poder.
+## Más, el que más, demasiado
+% declina handi | a azul el grande => etxe handia: la casa grande | agoa naranja más grande => etxe handiagoa: una casa más grande | ena verde el más grande => etxerik handiena: la casa más grande | egia rojo demasiado grande => etxe handiegia: una casa demasiado grande
+- La raíz ***handi*** no se mueve. ^1
+- ***-ago***: más. ^2
+- ***-en***: el que más. ^3
+- ***-egi***: demasiado. ^4
+## Baino y bezain
+% compara col filas: Fórmula ; Ejemplo | [trending-up] Más que: X baino … -ago ; Ane Jon baino altuagoa da | [equal] Tan como: X bezain … ; Ane Jon bezain altua da
+- ***Baino*** va **detrás** de con quien comparas: *Jon baino*. ^0
+- Y el adjetivo, con ***-ago***. ^0
+- Igual: ***bezain***, y el adjetivo sin nada. ^1
+## No hay dinero: la -rik
+% cambia a Dirua / b daukat => c Ez / b daukat / a dirurik => c Ba al / b daukazu / a dirurik ?
+- En afirmativa: *dirua*. ^0
+- En negativa, ***-rik***: *ez daukat diru**rik***. ^1
+- En preguntas, también. ^2
+## Poder: ahal, daiteke
+% compara col filas: Cómo ; Ejemplo | [check] ahal: con el auxiliar normal ; Etorri ahal naiz | [ban] ezin: no poder ; Ezin naiz etorri | [book-open] daiteke: forma propia, más escrita ; Egin daiteke
+- ***Ahal*** y el auxiliar de siempre. ^0
+- «No poder» tiene palabra propia: ***ezin***. ^1
+- En textos escritos: ***daiteke***, se puede. ^2
+## Behar y nahi: deber y querer
+% cambia a Ikasi / b behar / c dut => a Ikasi / b nahi / c dut => a Joan / b behar / c dugu
+- ***Behar dut***: tengo que. ^0
+- ***Nahi dut***: quiero. ^1
+- El auxiliar es de la familia *dut*, y el verbo queda en participio. ^2
+## Órdenes
+% tabla En castellano ; En euskera / ven ; etorri, zatoz / hazlo ; egin ezazu / no lo hagas ; ez egin / escribid ; idatzi | fila 1 | fila 2 | fila 3 | fila 4
+- Lo más corriente: el **participio** solo. *Etorri*, *idatzi*. ^1
+- Más formal: ***egin ezazu***. ^2
+- Para prohibir: ***ez*** y el participio. ^3
+! Decir *ez ahal dut*: «no puedo» es *ezin dut*.
+> Transformar frases y completar terminaciones.
+clasifica: ¿Qué dice la terminación? | Más: handiago, hobe ; El que más: handien, onena ; Demasiado: handiegi, gehiegi
+* *Mendi hau oso altua da, munduko ___.* ¿Qué falta? | altuena => El más alto del mundo. | altuagoa => Es solo «más alto». | altuegia => Es «demasiado alto».
+* *Ez dut ___.* Quieres decir «no tengo tiempo». | denborarik => En negativa, partitivo. | denbora bat => Sería «un tiempo». | denborak => Es plural.
+* *Ezin naiz joan.* ¿Qué dice? | que no puede ir => *Ezin* es no poder. | que no quiere ir => Sería *ez dut joan nahi*. | que no debe ir => Sería *ez dut joan behar*.
+* ¿Qué terminación convierte *handi*, grande, en «demasiado grande»? | -egi => *Handiegia*. | -ago => Es «más». | -en => Es «el que más».
+? ¿Qué significa la terminación vasca *-ago*? :: Más: *handiago*, más grande.
+? ¿Qué significa la terminación vasca *-egi*? :: Demasiado: *handiegi*, demasiado grande.
+? ¿Cuál es el comparativo de *on* (bueno) en euskera? :: *Hobe*, mejor.
+? ¿Cómo se dice «no puedo» en euskera? :: *Ezin dut*.
+? ¿Dónde va *baino* en una comparación en euskera? :: Detrás de la persona o cosa con la que comparas: *Jon baino altuagoa*.
+? ¿Cómo se dice «no hay problema» en euskera? :: *Ez dago arazorik*, con partitivo.
+? ¿Qué significa *behar da* en euskera? :: Hay que: *lan egin behar da*.
+guia: Traduce: *« Esta película es mejor que el libro. »* Película, *filma*; libro, *liburua*.
+ver: cambia a Esta película / b es / c mejor / d que el libro => a Film hau / d liburua baino / c hobea / b da ^0
+paso: ¿Qué palabra significa «que» al comparar? | baino => Va detrás del libro. | bezain => Es para la igualdad. | -la => Es para «creo que».
+paso: ¿Cómo se dice «mejor»? | hobea => Es irregular. | onagoa => *On* no sigue la regla. | onena => Es «el mejor».
+paso: ¿Dónde va *da*? | al final => El verbo cierra la frase. | al principio => Es el orden del castellano. | detrás de *film hau* => Rompería la comparación.
+fin: Film hau liburua baino hobea da.
+
+# hitzak | Hiztegia: vocabulario por piezas y por temas | Palabras y lengua
+idea: Con diez terminaciones y cuatro temas se descifra casi cualquier texto de examen.
+## Las terminaciones que más trabajan
+% palabra liburu-tegi / irakur-le / eder-tasun / uler-garri | parte | 1.1 ambar libro & 1.2 azul lugar: biblioteca | 2.2 verde quien lo hace: lector | 3.2 lila idea: belleza | 4.2 naranja que se puede: comprensible
+- ***-tegi***: el lugar. *Liburutegi*, biblioteca. ^2
+- ***-le***, ***-tzaile***: la persona. *Irakurle*, lector. ^3
+- ***-tasun***: la idea abstracta. ^4
+- ***-garri***: que se puede, o que lo provoca. ^5
+## Lo contrario: ez y gabe
+% cambia a ezagun / b conocido => c ez / a ezagun / b desconocido => a lan / b trabajo => a lan / c gabe / b sin trabajo
+- ***Ez-*** delante niega: *ezezagun*, desconocido. ^1
+- ***Gabe*** detrás es «sin»: *langabe*, sin trabajo. ^3
+## Ingurumena: el medio ambiente
+% red [leaf] Ingurumena | [thermometer-sun] klima-aldaketa => cambio climático ; [factory] kutsadura => la contaminación ; [trash-2] hondakinak => los residuos ; [recycle] birziklatu => reciclar ; [sprout] zaindu => cuidar
+- ***Klima-aldaketa***: el cambio climático. ^1
+- ***Kutsadura***: la contaminación. ^2
+- ***Hondakinak***, los residuos; ***birziklatu***, reciclar. ^4
+- ***Zaindu***: cuidar. ^5
+## Sareak: las pantallas
+% red [smartphone] Mugikorra | [users] sare sozialak => las redes sociales ; [download] deskargatu => descargar ; [lock] pasahitza => la contraseña ; [shield] pribatutasuna => la privacidad ; [bell-off] mendekotasuna => la dependencia
+- *Mugi* es moverse: ***mugikorra***, el móvil. ^0
+- ***Sare*** es red: *sare sozialak*. ^1
+- ***Pasahitza***: *hitz* es palabra. ^3
+- ***Mendekotasuna***: la dependencia, la adicción. ^5
+## Ikasketak eta lana: estudios y trabajo
+% cadena [school] institutua => el instituto > [graduation-cap] azterketa => el examen > [book-open] unibertsitatea => la universidad > [briefcase] praktikak => las prácticas > [handshake] lana => el trabajo
+- ***Azterketa***: el examen. ***Gainditu***: aprobar. ^1
+- ***Ikasi*** es estudiar y también **aprender**. ^2
+- ***Lana***: el trabajo; ***langile***, quien trabaja. ^4
+## Frases hechas
+% tabla Esamoldea ; Palabra por palabra ; Sentido / adarra jo ; tocar el cuerno ; tomar el pelo / hanka sartu ; meter la pata ; equivocarse / lur jota egon ; estar dado contra el suelo ; estar hundido / hitza eman ; dar la palabra ; prometer | fila 1 | fila 2 | fila 3 | fila 4
+- ***Adarra jo***: tomar el pelo. ^1
+- ***Hanka sartu***: meter la pata, igual que en castellano. ^2
+- ***Lur jota egon***: estar por los suelos. ^3
+- ***Hitza eman***: prometer. ^4
+! Traducir *ikasi* solo por «estudiar»: también es aprender. *Euskara ikasi dut*, he aprendido euskera.
+> Preguntas de léxico: sinónimos, contrarios, derivados y explicación de expresiones del texto.
+parejas: Terminaciones vascas | -tegi = lugar ; -zale = aficionado a ; -tasun = cualidad ; -tsu = lleno de
+* ¿Qué es *liburu-denda*, si *denda* es tienda? | una librería => Donde se compran libros. | una biblioteca => Sería *liburutegi*. | un librero => Sería una persona.
+* ¿Cuál es el contrario de *garesti* (caro)? | merke => Barato. | berri => Es nuevo. | txiki => Es pequeño.
+* *Beldurgarri* sale de *beldur* (miedo). ¿Qué significa? | que da miedo => *-garri*: que lo provoca. | que tiene miedo => Sería *beldurti*. | sin miedo => Sería *beldurgabe*.
+* *Irakasle* e *ikasle* se parecen. ¿Cuál es quien enseña? | irakasle => *Irakatsi* es enseñar. | ikasle => *Ikasi* es aprender. | langile => Es quien trabaja.
+? ¿Qué añade el sufijo vasco *-tegi*? :: El lugar: *liburutegi*, biblioteca.
+? ¿Qué significa *langabe* en euskera? :: Sin trabajo, en paro: *lan* y *gabe*.
+? ¿Cómo se dice «cambio climático» en euskera? :: *Klima-aldaketa*.
+? ¿Qué diferencia hay entre *ikasle* e *irakasle*? :: *Ikasle* es quien estudia; *irakasle*, quien enseña.
+? ¿Qué significa *hanka sartu* en euskera? :: Meter la pata.
+? ¿Qué significa *gainditu* en euskera? :: Superar, aprobar: *azterketa gainditu*.
+? ¿Qué añade el sufijo vasco *-tasun*? :: Una cualidad abstracta: *edertasun*, belleza.
+guia: En el texto pone *« mendizale »*. Descífralo por piezas: *mendi* es monte.
+ver: palabra mendi-zale | parte | 1 ambar monte | 2 azul aficionado ^0
+paso: ¿Qué dice la última pieza, *-zale*? | que es aficionado a algo => Como en *musikazale*. | que es un lugar => Sería *-tegi*. | que es una cualidad => Sería *-tasun*.
+paso: ¿A qué se une? | a mendi, monte => La raíz va delante. | a menda, menta => No es la raíz. | a mende, siglo => Se parece, pero es otra palabra.
+paso: ¿Cómo lo traduces? | montañero => Aficionado al monte. | montaña alta => Sería *mendi garaia*. | leñador => No dice nada de leña.
+fin: *Mendizale* es montañero, quien tiene afición al monte.
+
+# hizkuntza-gizartea | De dónde viene el euskera | Palabras y lengua
+idea: Una isla entre familias. Ya estaba antes de Roma y tomó palabras, no la gramática.
+## Una isla entre familias
+% atlas eu | z naranja España, Portugal, Francia, Italia, Rumanía & e 46.7,2.6 románicas | z azul Reino Unido, Alemania, Países Bajos, Suecia, Noruega, Dinamarca, Austria = germánicas | z verde Polonia, Ucrania, Bulgaria, Serbia, Croacia, Eslovaquia = eslavas | i 43,-2 star rojo euskera :: Mapa simplificado: solo la lengua mayoritaria
+- El castellano y el francés son **hermanos**: vienen del latín. ^1
+- Casi todas las lenguas de Europa son de la familia **indoeuropea**. ^3
+- El **euskera** no. Y no se le conoce familia segura. ^4
+## Ya estaba aquí
+% cadena [mountain] Antes de Roma => ya se habla > [landmark] Época romana => nombres en piedra > [book-open] 1545 => primer libro impreso
+- Estaba antes de que llegaran los **romanos**. ^0
+- En lápidas de época romana hay nombres **aquitanos** que se le parecen mucho. ^1
+- El primer libro impreso es de **Bernat Etxepare**. ^2
+## Tomó palabras, no la gramática
+% tabla Latín ; Euskera ; Castellano / librum ; liburu ; libro / pacem ; bake ; paz / ecclesiam ; eliza ; iglesia | col 1 | col 2
+- Con los romanos llegaron **palabras** nuevas. ^1
+- El euskera las hizo suyas. Pero *etxe*, *ur* o *mendi* son de casa, y la **gramática** es otra. ^2
+! Decir que el euskera viene del latín: ha tomado palabras, pero su gramática es otra.
+> Pregunta de historia de la lengua o sociolingüística.
+> Se pide explicar el origen o el contacto con el latín, con ejemplos.
+clasifica: ¿De casa o del latín? | De casa: etxe, ur, mendi ; Del latín: liburu, eliza
+* *Liburu* viene del latín. ¿Qué demuestra? | que el euskera tomó palabras => Como todas las lenguas vecinas. | que el euskera viene del latín => La gramática es otra. | que el latín viene del euskera => El préstamo va al revés.
+ver: tabla Latín ; Euskera / librum ; liburu / pacem ; bake ^0
+* ¿Qué lenguas son hermanas entre sí? | castellano y francés => Vienen del latín. | euskera y castellano => No son de la misma familia. | euskera y francés => No son de la misma familia.
+* ¿Qué palabra es propia del euskera, no del latín? | mendi => Significa «monte». | liburu => Viene de *liber*. | eliza => Viene de *ecclesia*.
+* ¿De qué época son las lápidas con nombres aquitanos? | romana => Se parecen mucho a palabras vascas. | medieval => Son anteriores. | moderna => Son muy anteriores.
+? ¿Quién publicó el primer libro impreso en euskera? :: Bernat Etxepare, *Linguae Vasconum Primitiae*, en 1545.
+? ¿A qué familia de lenguas pertenece el euskera? :: A ninguna conocida: no es indoeuropeo.
+? ¿Qué significa *elebitasuna*? :: Bilingüismo.
+? ¿Qué son los nombres aquitanos? :: Nombres de persona en lápidas de época romana, emparentados con el euskera.
+
+# batua | Dialectos, batua y uso | Palabras y lengua
+idea: Cinco dialectos, una forma común desde 1968 y una diferencia clave: saber no es usar.
+## Euskalkiak: cinco dialectos
+% atlas prov@42.0,-3.5,43.75,-0.5 | z ambar Vizcaya, Álava, Guipúzcoa, Navarra & e 43.22,-2.85 occidental | e 43.08,-2.2 central | e 42.85,-1.6 navarro | e 43.38,-1.3 navarro-labortano | e 43.08,-.85 suletino :: Clasificación de Koldo Zuazo. Situación aproximada
+- Dos en el oeste: **occidental** y **central**. ^1
+- El **navarro**. ^2
+- Y al otro lado del Pirineo, el **navarro-labortano** y el **suletino**. ^4
+## Batua: una forma para todos
+% red [book-open] Euskara batua | [school] Escuela => libros comunes ; [newspaper] Prensa => un solo texto ; [landmark] Administración => un mismo impreso ; [house] En casa => cada dialecto sigue
+- Con cinco dialectos, ¿cómo escribes **un** libro de texto? ^1
+- El **batua** es el estándar común para escribir. ^3
+- Los dialectos **siguen vivos**. ^4
+## El camino hasta aquí
+% tiempo 1545 [book] Etxepare ; 1919 [landmark] Euskaltzaindia ; 1936 [volume-x] silencio ; 1968 [handshake] Arantzazu ; 1979 [scroll-text] Estatuto ; 1982 [school] ley
+- **Euskaltzaindia** es la academia de la lengua vasca. ^1
+- La dictadura la echa de la vida pública. ^2
+- En **Arantzazu** se acuerdan las bases del batua, con la propuesta de **Koldo Mitxelena**. ^3
+- Con el **Estatuto** es oficial; con la **ley** de 1982, entra en la escuela. ^5
+## Saber no es usar
+% compara filas: Qué haces ; Lengua | [school] En clase: un examen ; euskera | [volleyball] En el recreo: un partido ; castellano
+- La escuela da **conocimiento**. ^1
+- La calle decide el **uso**. ^2
+! Creer que el batua sustituye a los dialectos: es la forma común para escribir, y conviven.
+orden: Camino hacia el batua | Primer libro impreso: Etxepare, 1545 > Se crea Euskaltzaindia: 1919 > Dictadura: fuera de la vida pública > Congreso de Arantzazu: 1968 > Oficial junto al castellano: Estatuto de 1979 > Ley de normalización del uso: 1982
+clasifica: ¿Uso o conocimiento? | Conocimiento: aprobar un examen de nivel, entender un artículo ; Uso: hablarlo en el recreo, chatear con amigos
+parejas: Conceptos | Elebitasuna = bilingüismo ; Diglosia = una lengua para lo formal y otra para casa ; Normalizazioa = recuperar todos los usos ; Euskaltzaindia = academia de la lengua vasca
+* ¿Para qué nació el batua? | para tener una forma escrita común => Escuela, prensa y administración. | para acabar con los dialectos => Conviven con él. | para traducir la Biblia entera => Eso es de 1571, por Leizarraga.
+* ¿Quién redactó la propuesta del batua? | Koldo Mitxelena => En 1968. | Bernat Etxepare => Es del siglo XVI. | Gabriel Aresti => Es poeta.
+* ¿Dónde se habla el dialecto suletino? | en el lado francés => Al norte del Pirineo. | en la costa de Bizkaia => Ahí está el occidental. | en el centro de Gipuzkoa => Ahí está el central.
+* ¿Dónde se acordaron las bases del batua? | en Arantzazu => En 1968. | en Gernika => Allí está el árbol. | en Bilbao => No fue allí.
+* Muchos jóvenes saben euskera y pocos lo hablan en la calle. ¿Qué falla? | el uso => Saber no es usar. | el conocimiento => Lo tienen. | la norma => Está fijada.
+? ¿Qué se acordó en Arantzazu en 1968? :: Las bases del euskara batua, el estándar común para escribir.
+? ¿Qué es el euskara batua? :: La forma estándar del euskera, común para escribir. Los dialectos siguen vivos.
+? ¿Qué es Euskaltzaindia? :: La academia de la lengua vasca, creada en 1919.
+? ¿Qué cinco dialectos del euskera distingue Koldo Zuazo? :: Occidental, central, navarro, navarro-labortano y suletino.
+guia: Un gráfico muestra que cada vez más jóvenes saben euskera, pero su uso en la calle crece mucho menos.
+ver: compara filas: Qué pasa | [school] Saben euskera: cada vez más | [message-circle] Lo usan en la calle: casi igual ^1
+paso: ¿Qué contraste hay? | entre saber y usar => La escuela enseña; la calle decide. | entre campo y ciudad => No es lo que dice el dato. | entre dialectos => El gráfico no los nombra.
+paso: ¿Qué medida ataca el problema? | ocio y redes en euskera => Da motivos para usarlo. | más deberes de gramática => Sube el saber, no el uso. | un examen más difícil => Mide lo que ya saben.
+fin: Dato, concepto, causa y propuesta.
+
+# literatura-eus | De Etxepare a Aresti | Literatura
+idea: Sal a la calle, ya lo haré luego, en el corazón y en los ojos, la casa de mi padre.
+## Línea del tiempo
+% tiempo 1545 [book] Etxepare ; 1643 [hourglass] Axular ; 1932 [heart] Lizardi ; 1964 [house] Aresti ; 1969 [clock] Saizarbitoria ; 1988 [map-pin] Atxaga
+- Al principio, sobre todo **religión**. ^1
+- Antes de la guerra, una **lírica** nueva. ^2
+- En la dictadura, **poesía social** y novela moderna. ^4
+- Después, **Obaba**. ^5
+## Etxepare: sal a la calle
+% poema {a:Euskara}, / {b:jalgi hadi} {c:kanpora} | m a azul le habla a la lengua | m b ambar sal | m c verde fuera
+- Le habla al **euskera** como a una persona. ^1
+- Y le dice: **sal fuera**, que te vea el mundo. ^3
+- Era cura, y en el mismo libro hay versos religiosos y versos de **amor**.
+## Axular: ya lo haré luego
+% cadena [calendar] Hoy => gero > [calendar] Mañana => gero > [hourglass] Siempre => y no llega
+- ***Gero*** significa **después**. ^0
+- El libro habla de quien lo deja todo **para luego**. ^2
+- Es la prosa más cuidada de los clásicos vascos.
+## Lizardi: en el corazón y en los ojos
+% dib 100 56 | ico 24 22 11 verde eye & t 24 42 lo que ve | ico 76 22 11 rosa heart & t 76 42 lo que siente | flecha 38 22 62 22 k & t 50 14 y | t 50 52 biotz-begietan
+- Mira un paisaje. ^0
+- Y encuentra ahí lo que **siente**. ^2
+- El título une las dos cosas: *biotz*, corazón; *begi*, ojo. ^3
+- **Lauaxeta** renueva también la poesía: *Bide barrijak* (1931), «caminos nuevos».
+## Aresti: la casa de mi padre
+% dib 100 56 | fig 64 28 38 tierra casa & fig p 28 34 24 azul persona & t 50 53 defenderé la casa de mi padre | ico 12 14 6 rojo swords | tinte p gris & t 28 12 lo pierde todo | quita p & t 64 6 y la casa sigue en pie
+- Promete **defender** la casa de su padre. ^0
+- Perderá las manos, los brazos, la vida. ^2
+- Y la casa **seguirá en pie**. Es la lengua, la identidad de un pueblo. ^3
+- **Gabriel Aresti**, *Harri eta Herri* (1964): «piedra y pueblo». Es **poesía social**.
+! Citar obras sin decir qué aportaron.
+> Pregunta de autor o época; las lecturas cambian cada curso: compruébalas.
+orden: Obras que marcan época | Linguae Vasconum Primitiae: Etxepare, 1545 > Gero: Axular, 1643 > Biotz-begietan: Lizardi, 1932 > Harri eta Herri: Aresti, 1964 > Egunero hasten delako: Saizarbitoria, 1969 > Obabakoak: Atxaga, 1988
+parejas: ¿De quién es? | Harri eta Herri = Gabriel Aresti ; Obabakoak = Bernardo Atxaga ; Gero = Axular ; Zergatik panpox = Arantxa Urretabizkaia ; Biotz-begietan = Lizardi
+* ¿De qué habla *Gero*? | de dejarlo todo para luego => *Gero* es «después». | de un viaje en avión a Nueva York => Es de Kirmen Uribe. | de un pueblo inventado => Es *Obabakoak*.
+* ¿Qué une el título *Biotz-begietan*? | corazón y ojos => Lo que siente y lo que ve. | piedra y pueblo => Es *Harri eta Herri*. | noche y día => No aparecen en el título.
+* ¿En qué siglo se imprime el primer libro en euskera? | en el XVI => El de Etxepare, en 1545. | en el XIX => Llega mucho antes. | en el XII => No había imprenta.
+* ¿Qué pierde el poeta en *Nire aitaren etxea*? | todo menos la casa => Las manos, los brazos, la vida. | solo la casa => Es lo único que queda en pie. | la memoria => No habla de eso.
+? ¿Qué significa el título *Gero*, de Axular? :: Después: el libro habla de quien lo deja todo para luego.
+? ¿Qué simboliza la casa del padre en el poema de Gabriel Aresti? :: La lengua y la identidad de un pueblo.
+? ¿Quién escribió *Biotz-begietan* y cuándo? :: Lizardi, en 1932.
+? ¿Qué le dice Etxepare al euskera en su libro de 1545? :: Que salga fuera, al mundo: *jalgi hadi kanpora*.
+guia: Aresti escribe un poema en el que promete defender la casa de su padre aunque pierda las manos, los brazos y la vida.
+ver: dib 100 56 | fig 64 28 38 tierra casa & fig p 28 34 24 azul persona | tinte p gris | quita p & t 64 6 sigue en pie ^0
+paso: ¿Qué es la casa? | la lengua y la identidad de un pueblo => *Nire aitaren etxea*: es un símbolo. | una herencia que hay que repartir => No hay ningún pleito. | un piso que va a comprar en Bilbao => Va mucho más allá.
+paso: ¿Qué corriente es? | poesía social => Clara, comprometida y para todo el mundo. | poesía barroca => No tiene su adorno. | poesía infantil => Habla de perderlo todo.
+fin: Símbolo, tono y contexto de dictadura.
+
+# narrativa-eus | Novela moderna, Obaba y bertsos | Literatura
+idea: Un pueblo que no está en ningún mapa y alguien que inventa versos cantados delante de todos.
+## Una novela nueva
+% libros [notebook-pen] Leturiaren egunkari ezkutua / Txillardegi / 1957 => un diario lleno de dudas ; [clock] Egunero hasten delako / R. Saizarbitoria / 1969 => dos voces que se cruzan ; [message-square] Zergatik panpox / A. Urretabizkaia / 1979 => el pensamiento de una mujer, por dentro
+- **Txillardegi** abre la novela moderna: **existencialismo**. ^0
+- **Saizarbitoria** rompe la forma de contar. ^1
+- **Arantxa Urretabizkaia** escribe un **monólogo interior**: un día de una mujer sola con su hijo. ^2
+## Obabakoak, por piezas
+% palabra Obaba-ko-ak | parte | 1 azul un pueblo inventado | 2 verde de & 3 rojo los
+- *Obaba* no está en ningún mapa. ^1
+- *-ko-ak*: «**los de**» Obaba. ^2
+- **Bernardo Atxaga** une muchas historias en ese lugar. Premio Nacional de Narrativa en 1989.
+## Bertsolaritza: improvisar cantando
+% cadena [megaphone] Tema => te lo dan ahora > [music] Doinua => eliges melodía > [flag] Final => el último verso > [mic] Bertsoa => cantas hacia él
+- Un ***bertsolari*** improvisa versos **cantados** ante el público. ^0
+- Con rima y con una melodía fija. ^1
+- El truco: piensa primero el **final**. ^2
+- Y canta hasta llegar a él. ^3
+## Hoy
+% libros [plane] Bilbao-New York-Bilbao / Kirmen Uribe / 2008 => una familia en un vuelo ; [baby] Amek ez dute / Katixa Agirre / 2018 => maternidad y crimen
+- **Kirmen Uribe** cuenta tres generaciones durante un viaje en avión. ^0
+- **Katixa Agirre** mezcla ensayo y novela negra. ^1
+- **Mariasun Landa** es la gran voz de la literatura infantil.
+! Decir que un bertso se lleva aprendido: se improvisa ante el público.
+> Las lecturas cambian cada curso: comprueba las de tu convocatoria.
+clasifica: ¿Género? | Narrativa: Obabakoak, Egunero hasten delako, Zergatik panpox ; Poesía: Harri eta Herri, Biotz-begietan
+* ¿Qué es *Obabakoak*? | historias unidas por un lugar => Obaba, un pueblo imaginario. | un diccionario de dialectos => Es ficción. | un ensayo de historia vasca => Es ficción.
+ver: palabra Obaba-ko-ak | parte | 1 azul un pueblo ^1
+* Alguien canta en un escenario versos que acaba de inventar. ¿Qué es? | bertsolaritza => Rima, melodía y público. | prosa clásica => Se escribe, no se canta. | poesía social => Se escribe y se publica.
+* ¿Quién escribió *Obabakoak*? | Bernardo Atxaga => Premio Nacional de Narrativa. | Kirmen Uribe => Escribió *Bilbao-New York-Bilbao*. | Gabriel Aresti => Es poeta.
+* ¿Qué piensa primero un *bertsolari*? | el final => Es el verso que remata. | el principio => Lo deja para después. | el título => No lleva.
+? ¿Qué es un *bertsolari*? :: Quien improvisa versos cantados ante el público.
+? ¿Qué novela suele citarse como primera moderna en euskera? :: *Leturiaren egunkari ezkutua*, de Txillardegi, de 1957.
+? ¿Qué es Obaba? :: El pueblo imaginario donde Bernardo Atxaga sitúa *Obabakoak*.
+? ¿Qué técnica usa Arantxa Urretabizkaia en *Zergatik panpox*? :: El monólogo interior.
+`);

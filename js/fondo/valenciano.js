@@ -1,4 +1,96 @@
 FONDO('valenciano', String.raw`
+# comentari-val
+## Tres passos
+Les tres preguntes tenen un orde, i convé respectar-lo. Si opines abans d'haver entés el text, acabes discutint una idea que ningú ha dit.
+La segona és la que més es descuida. No n'hi ha prou d'assenyalar un recurs: cal dir per a què servix. «Hi ha una pregunta retòrica» és un inventari; «la pregunta retòrica fa que el lector es senta interpel·lat» és un comentari.
+ej: Text sobre arbres tallats. Què diu: han desaparegut trenta plataners. Com ho diu: amb adjectius de valoració. Què en penses: la teua tesi.
+## Un tema ben dit
+Un bon tema es pot escriure en una línia, sense verb conjugat i sense opinió. Sol començar amb un nom abstracte: *la pèrdua, la defensa, el conflicte, la influència*.
+Per a comprovar-lo, pensa si serviria per a un altre text sobre el mateix assumpte. Si només val per a este, encara és una anècdota.
+ej: Fet: l'ajuntament ha tallat els arbres de la plaça. Tema: la desaparició dels espais verds a la ciutat.
+## El resum, a escala
+Per a fer el resum, subratlla una idea per paràgraf i escriu-les seguides sense mirar el text. Després, unix-les amb connectors perquè no quede una llista.
+Fora queden els exemples, les dates concretes, les cites i qualsevol judici teu. El resum s'escriu en present i en tercera persona.
+ej: «Alacant, Elx, Castelló i Gandia» es pot resumir com «les grans ciutats valencianes».
+## On està la tesi?
+L'estructura diu on ha posat qui escriu la seua idea principal. Si està al principi, és analitzant; al final, sintetitzant; al principi i al final, enquadrada. Si les idees van en paral·lel, sense jerarquia, és paral·lela.
+Cal justificar-ho amb el text: «La tesi apareix en l'última frase, després de tres exemples; per tant, és sintetitzant».
+ej: Un text que comença amb una anècdota i acaba dient «cal protegir els arbres» és sintetitzant.
+
+# marques-registre
+## Qui parla deixa marques
+La modalització és la presència de qui escriu dins del que escriu. Es rastreja en cinc llocs: adjectius valoratius, adverbis, verbs d'opinió, primera persona i signes o preguntes que busquen el lector.
+El text contrari és l'objectiu: tercera persona, dades i present. Molts textos passen d'un a un altre, i val la pena dir on canvia.
+ej: «Es van tallar trenta arbres» i «Es van carregar trenta arbres» conten el mateix fet, però el segon verb ja jutja.
+## Quan vol dir el contrari
+La ironia es detecta per la contradicció entre el que es diu i el que passa. En un text escrit no hi ha to de veu, i per això sol haver-hi alguna pista: una exageració, unes cometes o un elogi fora de lloc.
+En comentar-la, explica també l'efecte: critica amb menys agressivitat i demana la complicitat de qui llig.
+ej: «Quin gran avanç: ara tardem el doble.» L'elogi i la dada no poden ser veritat alhora.
+## Els connectors, com a senyals
+Els connectors fan visible el raonament. Afigen (*a més, així mateix*), oposen (*no obstant això, en canvi*), donen la causa (*com que, ja que*) o la conseqüència (*per tant, per consegüent*), i ordenen (*en primer lloc, finalment*).
+En el teu text, mira que cada paràgraf comence amb un connector diferent i que la relació siga certa.
+ej: *Com que* va sempre davant: ***Com que** plovia, no vam eixir.* *Ja que* pot anar darrere.
+## El registre depén de qui escolta
+El registre no diu com és una persona, sinó en quina situació està. La mateixa jove parla d'una manera amb les amigues i d'una altra en una entrevista.
+En l'examen es demana identificar-lo amb marques concretes o transformar una frase. Per a pujar-lo: evita repeticions, tria verbs precisos i lliga les frases amb subordinades.
+ej: «Passa'm això» es convertix en «Podria acostar-me eixe document, per favor?».
+
+# escriure-val
+## La tesi, en una frase
+La frase de la tesi és la que sosté tot el text, i per això convé escriure-la abans que cap altra cosa. Si et costa, completa: «Jo pense que… perquè…». Després lleva «jo pense que».
+Una tesi massa absoluta (*sempre, mai, tots*) és fàcil de rebatre. Matisar no és dubtar: *en general*, *en la majoria dels casos* la fan més forta.
+ej: «El transport públic hauria de ser gratuït per als menors de vint-i-cinc anys.» Clara, concreta i discutible.
+## Quatre classes de raons
+Dos arguments de tipus diferent convencen més que quatre del mateix. En un examen, sense fonts a mà, els més segurs són l'exemple i la causa.
+No inventes xifres ni cites. Qui corregix ho nota, i un argument fals fa caure els altres. Es pot dir *molts estudis assenyalen* només si és cert.
+ej: Causa: *Si els joves tenen transport barat, usen menys el cotxe, i això reduïx la contaminació.*
+## Contestar abans que t'ho diguen
+Este moviment s'anomena contraargumentació, i és el que distingix un text correcte d'un text bo. Mostra que has pensat en l'altre costat i que la teua postura l'aguanta.
+Ha d'ocupar poc: dos frases. Si li dones més espai que als teus arguments, sembla que defenses l'altra idea.
+ej: *És cert que la mesura té un cost. **Ara bé**, també en té la contaminació, i el paguem en salut.*
+
+# text-revisio
+## Un text sencer, desmuntat
+L'última frase reformula la tesi amb una imatge més ampla. No diu res de nou, però dona sensació de final.
+L'esquelet valdria per a qualsevol tema: canvia la tesi, les raons i l'exemple, i conserva els connectors.
+ej: Uns altres tancaments: *Per tot això, cal…*, *Al capdavall, es tracta de…*, *La pregunta, doncs, és si volem…*
+## Paraules que pesen poc
+La riquesa de vocabulari no vol dir paraules rares, sinó precises. Quatre canvis en un text de dos-centes paraules ja es noten.
+Vigila també els castellanismes que es colen: *bueno* (bé), *entonces* (aleshores), *hasta* (fins), *vale* (d'acord), *a lo millor* (potser), *lo que* (el que).
+ej: *Fan moltes coses per a la gent* millora així: *Organitzen activitats per als veïns*.
+## L'última lectura
+Fes quatre passades curtes i no una de llarga. En cada una busca només una cosa, i l'ull la trobarà.
+Llegir l'última frase de cada paràgraf per separat ajuda a comprovar que l'argument avança i no es repetix.
+ej: *Lo que passa és que tinc que anar* es corregix: ***El que** passa és que **he d'**anar-**hi***.
+
+# llengua-val
+## Set vocals amb força, cinc sense
+El valencià té set vocals tòniques perquè la *e* i la *o* en tenen dos cada una. En posició àtona, la distinció entre oberta i tancada desapareix i en queden cinc.
+A diferència del català oriental, cap vocal es convertix en neutra. Això facilita l'ortografia: si se sent *e*, normalment s'escriu *e*.
+ej: *Os* (de l'esquelet), amb *o* oberta, i *os* (l'animal), amb *o* tancada. Des de 2017 s'escriuen igual, però encara sonen distint.
+## Com sona ací i allà
+Són trets que servixen per a reconéixer d'on és un text o una gravació. El manteniment d'*a* i *e* àtones, la *-r* final sonora i la *v* labiodental en part del territori són els més característics.
+Cap d'estos trets és una incorrecció: formen part de l'estàndard oral valencià que recull l'Acadèmia Valenciana de la Llengua.
+ej: *Pare* i *para* sonen diferents a Castelló; a Barcelona, igual.
+## L'accent que canvia de costat
+Les regles per a saber si una paraula porta accent són idèntiques en tot el domini. El que varia és el costat, perquè l'accent representa la pronúncia de cada lloc. En valencià, moltes *e* que en central són obertes es pronuncien tancades.
+Això afecta sobretot tres grups: els gentilicis i participis en *-és* (*anglés, permés*), els infinitius en *-éixer* (*conéixer*) i els ordinals i verbs en *-én* (*comprén, depén*).
+ej: *Francés, café, interés* en valencià; *francès, cafè, interès* en català central. Les dos grafies són normatives.
+
+# formes-propies
+## Jo cante
+Els verbs de la primera conjugació fan la primera persona en *-e* (*cante*); els de la segona i la tercera, sense vocal: *perd, dorm*, i els incoatius en *-isc*: *servisc*.
+El subjuntiu té una forma pròpia: *cante, cantes, cante*, i l'imperfet en *-ara, -era, -ira*. També *cantàs* és valencià, però més literari i d'algunes comarques.
+ej: *Si **vinguera** ma tia, **aniríem** a la platja.*
+## Este, eixe, aquell
+El sistema valencià té tres graus de distància, igual que el castellà, mentre que en central només n'hi ha dos. Els locatius seguixen el mateix repartiment: *ací, ahí, allí*.
+En registres molt formals també s'admeten *aquest* i *aqueix*. El que no s'ha de fer és barrejar les dos sèries en el mateix text.
+ej: ***Este** llibre que tinc, **eixe** que lliges i **aquell** de la prestatgeria.*
+## Les formes pròpies
+L'estàndard valencià és una tria dins de la llengua comuna. Paraules com *xiquet, espill, eixir, faena, hui, vesprada* o *creïlla* són tan normatives com *noi, mirall, sortir, feina, avui, tarda* o *patata*.
+El que es valora és la coherència. Si comences amb *este* i *servix*, no passes a *aquest* i *serveix* tres línies després.
+ej: *Hui **isc** de casa a les huit* és un model; *Avui **surto** de casa a les vuit*, un altre.
+
 # verbs-val
 ## Servix, patisc, dorm
 La majoria dels verbs en *-ir* són incoatius: porten *-isc, -ixes, -ix* en les persones del singular i en la tercera del plural (*servixen*). També es consideren correctes *serveixes, serveix*, més pròpies d'altres parlars.
@@ -21,91 +113,7 @@ Els irregulars més usats: *vine, digues, fes, ves, estigues, tin (té), sigues*
 El pronom es mou amb la negació: *compra'l* passa a *no **el** compres*, davant i separat.
 ej: ***Fes-me** cas i **no te'n vages** encara.*
 
-# escriure-val
-## La tesi, en una frase
-La frase de la tesi és la que sosté tot el text, i per això convé escriure-la abans que cap altra cosa. Si et costa, completa: «Jo pense que… perquè…». Després lleva «jo pense que».
-Una tesi massa absoluta (*sempre, mai, tots*) és fàcil de rebatre. Matisar no és dubtar: *en general*, *en la majoria dels casos* la fan més forta.
-ej: «El transport públic hauria de ser gratuït per als menors de vint-i-cinc anys.» Clara, concreta i discutible.
-## Quatre classes de raons
-Dos arguments de tipus diferent convencen més que quatre del mateix. En un examen, sense fonts a mà, els més segurs són l'exemple i la causa.
-No inventes xifres ni cites. Qui corregix ho nota, i un argument fals fa caure els altres. Es pot dir *molts estudis assenyalen* només si és cert.
-ej: Causa: *Si els joves tenen transport barat, usen menys el cotxe, i això reduïx la contaminació.*
-## Contestar abans que t'ho diguen
-Este moviment s'anomena contraargumentació, i és el que distingix un text correcte d'un text bo. Mostra que has pensat en l'altre costat i que la teua postura l'aguanta.
-Ha d'ocupar poc: dos frases. Si li dones més espai que als teus arguments, sembla que defenses l'altra idea.
-ej: *És cert que la mesura té un cost. **Ara bé**, també en té la contaminació, i el paguem en salut.*
-## Un text sencer, desmuntat
-L'última frase reformula la tesi amb una imatge més ampla. No diu res de nou, però dona sensació de final.
-L'esquelet valdria per a qualsevol tema: canvia la tesi, les raons i l'exemple, i conserva els connectors.
-ej: Uns altres tancaments: *Per tot això, cal…*, *Al capdavall, es tracta de…*, *La pregunta, doncs, és si volem…*
-## Paraules que pesen poc
-La riquesa de vocabulari no vol dir paraules rares, sinó precises. Quatre canvis en un text de dos-centes paraules ja es noten.
-Vigila també els castellanismes que es colen: *bueno* (bé), *entonces* (aleshores), *hasta* (fins), *vale* (d'acord), *a lo millor* (potser), *lo que* (el que).
-ej: *Fan moltes coses per a la gent* millora així: *Organitzen activitats per als veïns*.
-## L'última lectura
-Fes quatre passades curtes i no una de llarga. En cada una busca només una cosa, i l'ull la trobarà.
-Llegir l'última frase de cada paràgraf per separat ajuda a comprovar que l'argument avança i no es repetix.
-ej: *Lo que passa és que tinc que anar* es corregix: ***El que** passa és que **he d'**anar-**hi***.
-
-# comentari-val
-## Tres passos
-Les tres preguntes tenen un orde, i convé respectar-lo. Si opines abans d'haver entés el text, acabes discutint una idea que ningú ha dit.
-La segona és la que més es descuida. No n'hi ha prou d'assenyalar un recurs: cal dir per a què servix. «Hi ha una pregunta retòrica» és un inventari; «la pregunta retòrica fa que el lector es senta interpel·lat» és un comentari.
-ej: Text sobre arbres tallats. Què diu: han desaparegut trenta plataners. Com ho diu: amb adjectius de valoració. Què en penses: la teua tesi.
-## Un tema ben dit
-Un bon tema es pot escriure en una línia, sense verb conjugat i sense opinió. Sol començar amb un nom abstracte: *la pèrdua, la defensa, el conflicte, la influència*.
-Per a comprovar-lo, pensa si serviria per a un altre text sobre el mateix assumpte. Si només val per a este, encara és una anècdota.
-ej: Fet: l'ajuntament ha tallat els arbres de la plaça. Tema: la desaparició dels espais verds a la ciutat.
-## El resum, a escala
-Per a fer el resum, subratlla una idea per paràgraf i escriu-les seguides sense mirar el text. Després, unix-les amb connectors perquè no quede una llista.
-Fora queden els exemples, les dates concretes, les cites i qualsevol judici teu. El resum s'escriu en present i en tercera persona.
-ej: «Alacant, Elx, Castelló i Gandia» es pot resumir com «les grans ciutats valencianes».
-## On està la tesi?
-L'estructura diu on ha posat qui escriu la seua idea principal. Si està al principi, és analitzant; al final, sintetitzant; al principi i al final, enquadrada. Si les idees van en paral·lel, sense jerarquia, és paral·lela.
-Cal justificar-ho amb el text: «La tesi apareix en l'última frase, després de tres exemples; per tant, és sintetitzant».
-ej: Un text que comença amb una anècdota i acaba dient «cal protegir els arbres» és sintetitzant.
-## Qui parla deixa marques
-La modalització és la presència de qui escriu dins del que escriu. Es rastreja en cinc llocs: adjectius valoratius, adverbis, verbs d'opinió, primera persona i signes o preguntes que busquen el lector.
-El text contrari és l'objectiu: tercera persona, dades i present. Molts textos passen d'un a un altre, i val la pena dir on canvia.
-ej: «Es van tallar trenta arbres» i «Es van carregar trenta arbres» conten el mateix fet, però el segon verb ja jutja.
-## Quan vol dir el contrari
-La ironia es detecta per la contradicció entre el que es diu i el que passa. En un text escrit no hi ha to de veu, i per això sol haver-hi alguna pista: una exageració, unes cometes o un elogi fora de lloc.
-En comentar-la, explica també l'efecte: critica amb menys agressivitat i demana la complicitat de qui llig.
-ej: «Quin gran avanç: ara tardem el doble.» L'elogi i la dada no poden ser veritat alhora.
-## Els connectors, com a senyals
-Els connectors fan visible el raonament. Afigen (*a més, així mateix*), oposen (*no obstant això, en canvi*), donen la causa (*com que, ja que*) o la conseqüència (*per tant, per consegüent*), i ordenen (*en primer lloc, finalment*).
-En el teu text, mira que cada paràgraf comence amb un connector diferent i que la relació siga certa.
-ej: *Com que* va sempre davant: ***Com que** plovia, no vam eixir.* *Ja que* pot anar darrere.
-## El registre depén de qui escolta
-El registre no diu com és una persona, sinó en quina situació està. La mateixa jove parla d'una manera amb les amigues i d'una altra en una entrevista.
-En l'examen es demana identificar-lo amb marques concretes o transformar una frase. Per a pujar-lo: evita repeticions, tria verbs precisos i lliga les frases amb subordinades.
-ej: «Passa'm això» es convertix en «Podria acostar-me eixe document, per favor?».
-
-# llengua-val
-## Set vocals amb força, cinc sense
-El valencià té set vocals tòniques perquè la *e* i la *o* en tenen dos cada una. En posició àtona, la distinció entre oberta i tancada desapareix i en queden cinc.
-A diferència del català oriental, cap vocal es convertix en neutra. Això facilita l'ortografia: si se sent *e*, normalment s'escriu *e*.
-ej: *Os* (de l'esquelet), amb *o* oberta, i *os* (l'animal), amb *o* tancada. Des de 2017 s'escriuen igual, però encara sonen distint.
-## Com sona ací i allà
-Són trets que servixen per a reconéixer d'on és un text o una gravació. El manteniment d'*a* i *e* àtones, la *-r* final sonora i la *v* labiodental en part del territori són els més característics.
-Cap d'estos trets és una incorrecció: formen part de l'estàndard oral valencià que recull l'Acadèmia Valenciana de la Llengua.
-ej: *Pare* i *para* sonen diferents a Castelló; a Barcelona, igual.
-## L'accent que canvia de costat
-Les regles per a saber si una paraula porta accent són idèntiques en tot el domini. El que varia és el costat, perquè l'accent representa la pronúncia de cada lloc. En valencià, moltes *e* que en central són obertes es pronuncien tancades.
-Això afecta sobretot tres grups: els gentilicis i participis en *-és* (*anglés, permés*), els infinitius en *-éixer* (*conéixer*) i els ordinals i verbs en *-én* (*comprén, depén*).
-ej: *Francés, café, interés* en valencià; *francès, cafè, interès* en català central. Les dos grafies són normatives.
-## Jo cante
-Els verbs de la primera conjugació fan la primera persona en *-e* (*cante*); els de la segona i la tercera, sense vocal: *perd, dorm*, i els incoatius en *-isc*: *servisc*.
-El subjuntiu té una forma pròpia: *cante, cantes, cante*, i l'imperfet en *-ara, -era, -ira*. També *cantàs* és valencià, però més literari i d'algunes comarques.
-ej: *Si **vinguera** ma tia, **aniríem** a la platja.*
-## Este, eixe, aquell
-El sistema valencià té tres graus de distància, igual que el castellà, mentre que en central només n'hi ha dos. Els locatius seguixen el mateix repartiment: *ací, ahí, allí*.
-En registres molt formals també s'admeten *aquest* i *aqueix*. El que no s'ha de fer és barrejar les dos sèries en el mateix text.
-ej: ***Este** llibre que tinc, **eixe** que lliges i **aquell** de la prestatgeria.*
-## Les formes pròpies
-L'estàndard valencià és una tria dins de la llengua comuna. Paraules com *xiquet, espill, eixir, faena, hui, vesprada* o *creïlla* són tan normatives com *noi, mirall, sortir, feina, avui, tarda* o *patata*.
-El que es valora és la coherència. Si comences amb *este* i *servix*, no passes a *aquest* i *serveix* tres línies després.
-ej: *Hui **isc** de casa a les huit* és un model; *Avui **surto** de casa a les vuit*, un altre.
+# pronoms-val
 ## Quatre preguntes al verb
 Primer se separa el complement i després es pregunta. El que contesta a «què?» és directe; a «a qui?», indirecte; a «on?», circumstancial. I si hi ha una quantitat, el pronom serà *en*.
 Fer la pregunta en veu alta evita l'error de mirar només si hi ha una *a* davant.
@@ -144,6 +152,8 @@ ej: *Reajustament de plantilla* és un eufemisme de *despatxaments*.
 Els geosinònims són paraules distintes per a la mateixa cosa segons el lloc. No tenen cap diferència de significat ni de categoria; només de geografia.
 En un text formal valencià és preferible la forma pròpia, i en llegir un text d'un altre lloc cal reconéixer l'altra.
 ej: *Xic* i *noi*, *granera* i *escombra*, *corder* i *xai*, *melic* i *llombrígol*.
+
+# parlars-valencians
 ## Una llengua, diversos noms
 La unitat de la llengua és un fet filològic: qui parla a Alacant i qui parla a Girona s'entenen sense traductor. El nom popular i estatutari al territori valencià és *valencià*, i no contradiu això.
 L'AVL ho formula així: és la mateixa llengua que es parla a Catalunya, les Illes i altres territoris, amb denominacions diferents.
@@ -160,6 +170,8 @@ ej: *Gent*, *jove* i *metge* sonen amb *tx* en apitxat; s'escriuen igual que a t
 Les tres dates van en escala: com s'escriu (1932), on s'ensenya (1983) i qui en cuida la norma (1998). La primera va ser un acord entre entitats i escriptors; les altres dos, lleis de les Corts Valencianes.
 Entremig hi ha l'Estatut d'Autonomia de 1982, que fa cooficials el valencià i el castellà.
 ej: Quan una pregunta demane «el procés de normativització», comença per les Normes de Castelló.
+
+# diglossia-prejuis
 ## Una llengua per a casa i una altra per al banc
 La diglòssia no depén de quanta gent sap la llengua, sinó de per a què la fa servir. Una societat pot saber-ne molt i usar-la només a casa.
 Quan una persona canvia de llengua per a semblar més educada, ha assumit la diglòssia. En la vida diària això té un nom: autoodi, quan arriba a avergonyir-se de la pròpia llengua.
@@ -182,6 +194,12 @@ ej: Entre *Tirant lo Blanc* (1490) i *Nosaltres, els valencians* (1962) hi ha qu
 València va ser al segle XV una de les ciutats més riques de la Mediterrània, i la literatura ho reflectix. March parla d'un jo que patix i dubta; Martorell escriu una novel·la amb humor i detalls reals que Cervantes va elogiar en el *Quixot*.
 Isabel de Villena escriu una *Vita Christi* per a les monges del seu convent, en la qual les dones tenen veu pròpia. Jaume Roig, en *Spill*, representa el contrari: la sàtira misògina.
 ej: March firma dins del poema: «jo só aquest que em dic Ausiàs March». El *jo* del poeta passa a primer pla, i això era nou.
+## Veus de la postguerra i la democràcia
+La postguerra va deixar la literatura en valencià quasi sense públic, i alguns autors van escriure en les dos llengües, com Maria Beneyto. La seua poesia parla de les dones i dels qui no tenen veu.
+Amb la democràcia arriben editorials, premis i lectors. Isabel-Clara Simó, Carme Miquel, Josep Lozano, Ferran Torrent o Manuel Baixauli obrin la narrativa a gèneres i mons nous.
+ej: Ferran Torrent porta la novel·la negra i l'humor als carrers de València.
+
+# fuster-estelles
 ## Fuster: pensar és dubtar
 L'assaig és el gènere de Fuster: un text breu en primera persona que pensa en veu alta. Es pregunta per coses quotidianes i desconfia de les veritats solemnes.
 *Nosaltres, els valencians* va canviar la manera d'explicar la història i la identitat del país, i va obrir un debat que encara dura. El seu estil, l'aforisme, busca la frase exacta.
@@ -194,6 +212,8 @@ ej: El títol recorda Ramon Llull, però les meravelles ara són el pa, el carre
 L'inici del poema més conegut, *Els amants*, va contra la tradició: «No hi havia a València dos amants com nosaltres». Sembla que comence una crònica de barri i és una declaració d'amor.
 Els recursos que cal assenyalar són la repetició, l'enumeració, el vocabulari domèstic i el contrast entre un to solemne i un contingut quotidià.
 ej: Comparar-se amb els grans amants de la literatura i acabar rodant per terra a casa és el contrast que explica tot el poema.
+
+# narrativa-teatre
 ## Enric Valor: del foc al llibre
 Enric Valor fa una faena doble. Com a gramàtic, ensenya la llengua amb els seus manuals. Com a narrador, salva una cultura oral que es perdia i la convertix en literatura amb un lèxic riquíssim.
 Les *Rondalles* tenen els elements del conte meravellós: un heroi jove, una prova, un ajudant i un premi, però situats en paisatges reals de les comarques.
@@ -210,8 +230,4 @@ ej: Quan crida a la plaça, buida tot el que ha callat: és el moment en què to
 L'obra té dos personatges i una tensió que no para de créixer. El marqués vol comprovar si el millor actor pot morir de veritat en escena, i convertix el joc en un experiment.
 La idea central és el límit entre realitat i ficció, i també el poder: qui paga pot jugar amb la vida dels altres. Passa a París, poc abans de la Revolució.
 ej: L'espectador queda en la mateixa situació que l'actor: no sap què és veritat fins al final.
-## Veus de la postguerra i la democràcia
-La postguerra va deixar la literatura en valencià quasi sense públic, i alguns autors van escriure en les dos llengües, com Maria Beneyto. La seua poesia parla de les dones i dels qui no tenen veu.
-Amb la democràcia arriben editorials, premis i lectors. Isabel-Clara Simó, Carme Miquel, Josep Lozano, Ferran Torrent o Manuel Baixauli obrin la narrativa a gèneres i mons nous.
-ej: Ferran Torrent porta la novel·la negra i l'humor als carrers de València.
 `);
