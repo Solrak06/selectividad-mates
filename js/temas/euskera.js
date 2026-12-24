@@ -396,7 +396,7 @@ idea: *-ago* es más, *-en* es el que más, *-egi* es demasiado; y *ahal* es pod
 - Y el adjetivo, con ***-ago***. ^0
 - Igual: ***bezain***, y el adjetivo sin nada. ^1
 ## No hay dinero: la -rik
-% cambia a Dirua / b daukat => c Ez / b daukat / a dirurik => c Ba al / b daukazu / a dirurik ?
+% cambia a Dirua / b daukat => c Ez / b daukat / a dirurik => c Ba al / b daukazu / a dirurik?
 - En afirmativa: *dirua*. ^0
 - En negativa, ***-rik***: *ez daukat diru**rik***. ^1
 - En preguntas, también. ^2

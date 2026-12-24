@@ -355,7 +355,7 @@ idea: Cada conector coloca el verbo en un sitio: igual, pegado detrás o al fina
 pre: *Ich bleibe hier, weil ich ___.* ¿Qué orden va? | *keine Zeit habe* => Con *weil*, el verbo al final. | *habe keine Zeit* => Así iría con *denn*. | *keine habe Zeit* => Parte el complemento en dos.
 @ ordenAleman
 ## Contar una pregunta: ob
-% cambia a Kommst / b du / c morgen ? => d Er fragt, ob / b ich / c morgen / a komme => a Wo wohnst / b du ? => d Er fragt, wo / b ich / a wohne
+% cambia a Kommst / b du / c morgen? => d Er fragt, ob / b ich / c morgen / a komme => a Wo wohnst / b du? => d Er fragt, wo / b ich / a wohne
 - Pregunta de sí o no: ***ob***. ^1
 - Con *wo, wann, warum*: se conserva la palabra. ^3
 - Y el verbo, siempre **al final**. ^3
@@ -372,7 +372,7 @@ escribe: Une *Ich bleibe zu Hause* y *Es regnet* con *denn*, *deshalb* y *weil*.
 ? ¿Dónde va el verbo detrás de *deshalb*? :: Justo después: *Deshalb bleibe ich zu Hause*.
 ? ¿Con qué palabra empieza en alemán una pregunta indirecta de sí o no? :: Con *ob*, y el verbo al final.
 guia: Cuéntalo tú: *« Wann beginnt der Film? »* → *Sie fragt, …*
-ver: cambia a Wann / b beginnt / c der Film ? => a wann / c der Film / b beginnt ^0
+ver: cambia a Wann / b beginnt / c der Film? => a wann / c der Film / b beginnt ^0
 paso: ¿Qué palabra une las dos frases? | wann => Se conserva la palabra de la pregunta. | ob => Es para preguntas de sí o no. | wenn => Es condición.
 paso: ¿Dónde va *beginnt*? | al final => Es una subordinada. | en segundo lugar => Eso es en la pregunta directa. | al principio => Ahí va *wann*.
 paso: ¿Qué signo cierra la frase? | un punto => Ya no es una pregunta directa. | una interrogación => Solo si la principal pregunta. | dos puntos => No introducen nada.
