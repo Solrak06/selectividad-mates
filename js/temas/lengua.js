@@ -643,8 +643,8 @@ clasifica: ¿Cómo se formó? | Derivada: panadero, inútil ; Compuesta: sacacor
 escribe: ¿Cómo se han formado *sacacorchos*, *lavable* y *enrojecer*? Justifícalo. | *Sacacorchos* es una palabra compuesta: verbo más nombre ; *Lavable* es derivada: verbo más el sufijo *-ble* ; *Enrojecer* es parasintética: prefijo y sufijo entran a la vez ; La prueba es que no existen *enrojo* ni *rojecer*
 * ¿Qué tipo de palabra es «paraguas»? | Compuesta => Une *parar* y *aguas*. | Derivada => No lleva prefijo ni sufijo. | Parasintética => Le faltaría un sufijo.
 ver: palabra par-aguas | 1 rojo & 2 rojo ^0
-* ¿Cuál de estas palabras es parasintética? | Atardecer => No existen «atarde» ni «tardecer». | Deshonesto => Existe «honesto»: es derivada. | Lavavajillas => Une dos raíces: es compuesta.
-ver: palabra a-tard-ecer / des-honesto / lava-vajillas | parte ^1
+* ¿Cuál de estas palabras es parasintética? | Aterrizar => Quita el prefijo: «terrizar» no existe. | Deshonesto => Existe «honesto»: es derivada. | Lavavajillas => Une dos raíces: es compuesta.
+ver: palabra a-terr-izar / des-honesto / lava-vajillas | parte ^1
 * ¿Cómo se ha formado *enrojecer*? | por parasíntesis => Prefijo y sufijo entran a la vez. | por composición => Solo tiene una raíz. | por acortamiento => No se ha cortado.
 * ¿Qué es *bici*? | un acortamiento => De *bicicleta*. | una sigla => No son iniciales. | un acrónimo => No junta dos palabras.
 ? ¿Qué es la parasíntesis? :: Formar una palabra con prefijo y sufijo a la vez, o con composición y derivación a la vez, sin que exista el paso intermedio.
