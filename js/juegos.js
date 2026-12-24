@@ -81,9 +81,9 @@
       const pila = $('.pila', el), q = $('.cual', el), D = $('.dibn', el), pj = $('.pj', el), pi = pista(() => H[T[n]] && H[T[n]].b), pon = () => { pila.dataset.q = Math.min(3, T.length - n); q.innerHTML = L(T[n]); anima(q, [{ scale: '.94', opacity: .3 }, { scale: '1', opacity: 1 }], { duration: 260 }); };
       // el dibujo, en su último paso y quieto: cada rótulo pedido se esconde y deja un hueco en su sitio
       const pinta = () => {
-        W = D.clientWidth; const S = ESC.monta(D, J.e, m); S.foto(J.k_ === undefined ? S.K - 1 : J.k_); S.quita(); const f = S.z.f, R = [...S.z.d.children].filter(x => x.classList.contains('lt') && +getComputedStyle(x).opacity > .1), t = x => N.norm(x.textContent).replace(/\s+/g, ' ').trim(), d = D.getBoundingClientRect();
+        W = D.clientWidth; const S = ESC.monta(D, J.e, m); S.foto(J.k_ === undefined ? S.K - 1 : J.k_); S.quita(); const f = S.z.f, R = [...S.z.d.children].filter(x => x.classList.contains('lt') && +getComputedStyle(x).opacity > .1), liso = x => N.norm(x).replace(/\s+/g, ' ').trim(), t = x => liso(x.textContent), d = D.getBoundingClientRect(); // el espacio que no parte y el normal valen lo mismo
         J.l.forEach((x, i) => {
-          const e = R.find(r => t(r) === N.norm(x)) || R.find(r => t(r).startsWith(N.norm(x))); if (!e) { console.error('nombra: no está «' + x + '» en', J.e); return; }
+          const e = R.find(r => t(r) === liso(x)) || R.find(r => t(r).startsWith(liso(x))); if (!e) { console.error('nombra: no está «' + x + '» en', J.e); return; }
           const r = e.getBoundingClientRect(), b = document.createElement('button'); b.className = 'hn'; b.dataset.n = i; b.setAttribute('aria-label', `Hueco ${i + 1} de ${J.l.length}`); b.textContent = '?';
           Object.assign(b.style, { left: (r.left + r.width / 2 - d.left) / f + 'px', top: (r.top + r.height / 2 - d.top) / f + 'px' }); H[x] = { e, b }; e.style.opacity = 1; e.style.visibility = ya.has(x) ? '' : 'hidden'; if (!ya.has(x)) S.z.d.append(b);
         });
