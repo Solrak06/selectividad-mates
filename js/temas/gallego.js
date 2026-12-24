@@ -217,6 +217,7 @@ idea: Dúas palabras que se funden e un pronome que non abre nunca a frase.
 - *Con + a*, ***coa***. ^3
 - *Por + os*, ***polos***. ^4
 - *A + o*, ***ao*** ou ***ó***. ^5
+@ contraccionsGal
 ## O pronome vai detrás
 % cambia a Me / b chamo / c Uxía => b Chámo / a me / c Uxía
 - En castelán empeza a frase. ^0

@@ -122,6 +122,7 @@ idea: Lo que pasará, lo que pasaría y lo que quiero que pase.
 - *Si* con presente: futuro. ^1
 - *Si* con imperfecto: condicional. ^2
 - *Si* con pluscuamperfecto: condicional pasado. ^3
+@ siFrances
 ## Subjonctif: lo que quiero, dudo o temo
 % balanza [heart] Subjonctif: il faut que ; je veux que ; bien que ; pour que | [check] Indicatif: je pense que ; parce que ; après que ; pendant que
 - *Il faut que tu **fasses***: es necesario que hagas. ^1

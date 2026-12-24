@@ -51,6 +51,7 @@ idea: La historia sube como una montaña, y el escenario es tres sitios a la vez
 - **Dramático**: el lugar que imaginas. ^1
 - **Lúdico**: la distancia entre los cuerpos. ^2
 - Con el tiempo pasa igual: dos horas de función pueden contar veinte años.
+@ distancia
 ## Hablar solo, hablar aparte
 % teatro Maneras de hablar | fondo calle & e Ana 28 rosa & e Luis 66 azul | d Ana ¿Me has traído el dinero? :: Diálogo: se contestan | d Luis (Al público.) Si supiera que lo he perdido… :: Aparte: Ana no lo oye | s Ana | d Luis ¿Y ahora qué hago yo? :: Monólogo: habla sin esperar respuesta
 - **Diálogo**. ^1

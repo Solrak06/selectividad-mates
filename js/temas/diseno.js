@@ -370,6 +370,7 @@ idea: Qué se lee primero, cuánto blanco hace falta y cómo decirlo sin idioma.
 % cartel revuelto | alinea | jerarquia | contraste
 - Todo del mismo tamaño: el ojo no sabe por dónde entrar. ^0
 - **Jerarquía**: tamaño, peso, color y espacio dicen el orden. ^2
+@ jerarquia
 ## El blanco también se diseña
 % cartel contraste | aire | reticula
 - El vacío alrededor de una cosa la hace importante. ^1

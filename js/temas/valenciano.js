@@ -208,6 +208,7 @@ idea: Les formes del verb són el que més identifica un text valencià, i el qu
 - Primera conjugació: *jo cant**e***. ^1
 - Els incoatius: *jo serv**isc***, *ell serv**ix***. ^2
 - Uns pocs en *-ir* van sense afegit: *dorm, sent, fuig*. ^3
+@ verbsValencia
 ## Vaig dir és passat
 % verbal Passat ; Ara ; Futur | h -60 rojo ahir vaig dir | h -10 azul hui he dit | h 55 verde demà diré
 - *Vaig dir* és **ahir**, no demà. ^1

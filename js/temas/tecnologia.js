@@ -200,6 +200,7 @@ idea: El cortante salta donde hay una fuerza; el flector es máximo donde el cor
 - Salta justo donde hay una fuerza. ^1
 - El **momento flector** dice cuánto se dobla en cada punto. ^2
 - Su máximo está donde el cortante cambia de signo: por ahí se rompería. ^2
+@ viga
 ## Una carga repartida
 % viga 6 ; q 2 | carga | rb | ra | cortante | flector
 - 2 kN en cada metro, durante 6 m, son **12 kN**. ^0
@@ -535,6 +536,7 @@ idea: Síes y noes. Tres preguntas básicas y unas reglas para decir lo mismo co
 - **NAND** y **NOR** son AND y OR con la salida al revés. ^0
 - **XOR** da 1 solo si las entradas son **distintas**. ^2
 - Con puertas NAND se puede construir cualquier otra: es **universal**. ^0
+@ puertas
 ## Las reglas del álgebra de Boole
 % tabla Regla ; Por qué / $A+\overline A=1$ ; O pasa o no pasa / $A\cdot\overline A=0$ ; No puede pasar y no pasar / $A+AB=A$ ; Si A vale 1, B da igual | fila 1 Siempre se cumple una | fila 2 Nunca las dos a la vez | fila 3 Sirve para acortar
 - **+** significa «o»; **·** significa «y»; la **barra** significa «no». ^0

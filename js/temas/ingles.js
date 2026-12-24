@@ -156,6 +156,7 @@ idea: When does it happen? Is it finished? With two answers you choose almost an
 - ***Since*** señala el punto de inicio: *since Monday*. ^1
 - ***For*** mide el tramo: *for three days*. ^2
 - El español dice «la conozco desde…». El inglés, *I **have known** her since…*
+@ tiemposIngles
 ej: I (live) ___ here since 2015. || **have lived** o **have been living**: empezó en el pasado y sigue.
 ! Usar el present perfect con una fecha cerrada: *I have seen it yesterday* es incorrecto.
 clasifica: Since or for? | since: Monday, 2015, last summer ; for: three days, ten years, a long time
@@ -257,6 +258,7 @@ idea: The less real it is, the further back the verb goes.
 % tabla Tipo ; If… ; …la otra mitad ; ¿Es real? / 0 ; heat ; melts ; siempre / 1 ; rains ; will stay ; puede ser / 2 ; had ; would travel ; imaginado / 3 ; had studied ; would have passed ; imposible ya | fila 1 | fila 2 | fila 3 | fila 4
 - Cuanto más irreal, más se va el verbo hacia el pasado.
 - *Will* y *would* viven en la otra mitad, nunca con *if*. ^4
+@ condicionalesIngles
 ! Escribir *If I would have…*: en la parte del *if* nunca va *would*.
 > Rewriting: la frase nueva debe conservar el significado.
 parejas: Completa | If it rains, = I will stay at home ; If I were you, = I would apologise ; If she had called, = I would have answered ; If you mix blue and yellow, = you get green

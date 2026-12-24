@@ -171,6 +171,7 @@ idea: Siempre hay media Luna iluminada. Lo que cambia es cuánto ves, quién se 
 - **Eclipse de Sol**: la Luna se pone delante del Sol. Solo puede ocurrir en luna nueva. ^0
 - **Eclipse de Luna**: la Tierra le hace sombra. Solo en luna llena. ^1
 - No hay eclipse todos los meses porque la órbita de la Luna está un poco inclinada. ^1
+@ luna
 ## Las mareas
 % cielo marea
 - La **Luna** (y algo el Sol) tira del agua del mar y la estira por dos lados.
@@ -239,6 +240,7 @@ idea: Donde se separan nace suelo, donde chocan se destruye o se arruga, y donde
 % tectonica transforma
 - Se atascan y saltan de golpe: **terremotos**.
 - En el sur de España pasa algo parecido: África y Europa se acercan unos milímetros al año.
+@ placas
 ! Decir que todos los choques de placas dan volcanes: entre dos continentes casi no los hay.
 > Un mapa de placas con flechas: di qué borde es y qué ocurre allí.
 clasifica: ¿Qué borde es? | Se separan: dorsal atlántica, Islandia ; Chocan: los Andes, el Himalaya ; Se rozan: falla de San Andrés
@@ -471,6 +473,7 @@ idea: La variedad sale por azar, el ambiente elige, y un antibiótico mal tomado
 - El ambiente no trata a todos igual: unos sobreviven más. ^1
 - Esos tienen más descendencia, y la población cambia: es la **selección natural**. ^2
 - La propusieron **Darwin** y **Wallace**. ^2
+@ seleccion
 ## Virus y bacterias no son lo mismo
 % virus fija :: Un virus es mucho más pequeño que una bacteria | inyecta :: Mete sus instrucciones | copia :: La célula trabaja para él | estalla :: Y salen virus nuevos
 - La **bacteria** es una célula completa: se alimenta y se divide sola.
@@ -593,6 +596,7 @@ idea: Lo que empuja, lo que pasa y lo que estorba. Y una factura que cobra poten
 % circuito serie | paralelo
 - En **serie** comparten el voltaje: lucen menos y, si una se funde, se apagan todas. ^0
 - En **paralelo** cada aparato recibe todo el voltaje y funciona por su cuenta. ^1
+@ circuito
 ## La factura de la luz
 % formula E=\p1{P}\cdot\p2{t} | la potencia, en kilovatios ; las horas encendido
 - La energía es **potencia por tiempo**.

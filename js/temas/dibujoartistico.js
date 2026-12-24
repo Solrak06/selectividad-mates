@@ -288,6 +288,7 @@ idea: Una habitación es una caja, y el horizonte está donde están tus ojos.
 % obra degas | m 2 10 62 68 ambar la bailarina, a un lado | m 52 18 46 22 azul otras, a medias entre bastidores | f 46 58 52 40 y casi medio cuadro es suelo vacío
 - Parece una foto hecha deprisa desde un palco. ^3
 - El hueco la hace girar. ^3
+@ encuadre
 ! Poner el horizonte siempre en la mitad del papel: va a la altura de los ojos de quien mira.
 > Se pide un interior con perspectiva hecha a ojo: horizonte y fuga tienen que coincidir.
 clasifica: ¿Qué transmite el encuadre? | Primer plano: intimidad ; Plano general: soledad o contexto ; Contrapicado: poder

@@ -676,6 +676,7 @@ idea: Primero se decide quién gana. Después se vota.
 - El **encasillado** es la lista de quién ganará, antes de votar. ^0
 - El **cacique** controla su comarca: da trabajo, favores o castigos. ^2
 - El **pucherazo**: votos falsos, urnas cambiadas o muertos que votan. ^3
+@ turno
 flujo: el rey encarga gobierno al otro partido > el ministro de Gobernación reparte los escaños de antemano (encasillado) > gobernadores y caciques consiguen los votos > pucherazo si hace falta > gana siempre quien convoca
 ## La Constitución de 1876
 % tabla Tema ; Qué dice / Soberanía ; compartida: rey y Cortes / Religión ; católica, otras en privado / El rey ; nombra ministros y disuelve Cortes / Voto ; lo decide una ley | fila 1 Como en 1845 | fila 2 Se tolera, sin ceremonias públicas | fila 3 Mucho poder | fila 4 Restringido y, desde 1890, universal masculino

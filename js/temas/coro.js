@@ -84,6 +84,7 @@ idea: Tu sitio en el teclado, dónde notas que vibra y tres cosas que hacer con 
 - **Barítono**: la voz masculina de en medio, entre tenor y bajo. ^3
 - **Bajo**: la más grave de todas. ^4
 - **Contratenor**: un hombre que canta en la zona de la contralto, usando la voz de cabeza. Muy apreciado en el Barroco. ^4
+@ coro4
 ## De una nota a otra
 % dib 100 56 | bola 16 42 4 azul & bola 40 14 4 azul & flecha 20 42 36 14 gris & t 28 53 salto limpio | bola 60 42 4 rojo & bola 90 14 4 rojo & curva rojo 60,42 68,36 74,28 82,20 90,14 & t 76 53 deslizando
 - ***Glissando***: pasar de una nota a otra **deslizando**, por todos los sonidos de en medio. ^1

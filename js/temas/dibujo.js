@@ -97,6 +97,7 @@ idea: Corta un cono en oblicuo o ata una cuerda a dos clavos: sale la misma curv
 - Un poco inclinado: **elipse**. ^1
 - Paralelo a una generatriz, el borde recto del cono: **parábola**. ^2
 - Más de pie: corta las dos mitades y sale una **hipérbola**. ^3
+@ cono
 ## Elipse: dos focos y una cuerda
 % traza p F 34 28 s & p F' 66 28 s :: Dos clavos | e=elipse F F' 44 azul :: Una cuerda atada a los dos y un lápiz | va P e 1 40 & r F P rojo & r P F' verde & t 50 53 {F-P} + {44:F-P} = 44 :: La cuerda no cambia: la suma es siempre la misma
 - Ata una cuerda a dos clavos y mueve el lápiz con ella tensa: sale una **elipse**. ^1

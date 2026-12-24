@@ -158,6 +158,7 @@ idea: La mancha no se corrige: se aprovecha. Y la grasa le cierra el paso al agu
 - **Plumilla**, pincel o rotulador. ^1
 - **Aguada**: tinta con agua, en tonos de gris. ^2
 - La mancha no se corrige: se aprovecha.
+@ trama
 ## Papel gris, dos barras
 % dib 100 56 | poli #a7a39b 14,4 86,4 86,50 14,50 & t 50 54 papel gris: ya es el medio tono | forma #2c2b30 50,12 60,15 66,24 65,34 58,42 48,44 56,36 58,26 & t 74 46 carboncillo: sombra | forma #ffffff 40,14 47,12 44,20 36,30 34,24 & t 25 12 tiza: luz
 - El gris del papel hace el trabajo del medio tono. ^0

@@ -790,6 +790,7 @@ idea: Unos los exige el verbo y otros se pueden quitar.
 - Directo e indirecto: el pronombre. ^3
 - Régimen: la preposición se queda. ^4
 - Atributo: *lo*. Circunstancial: se puede ir. ^6
+@ pruebas
 ! Llamar circunstancial a todo lo que lleva preposición: prueba primero a quitarlo.
 > Diferenciar régimen, atributo, predicativo y circunstancial en un par de oraciones.
 clasifica: ¿Lo pide el verbo o se puede quitar? | Lo pide el verbo: confío en ti, depende de ti ; Se puede quitar: ceno en casa, llegó por la tarde
@@ -1066,6 +1067,7 @@ idea: Uno camina y deja huella. El otro nos pone delante de un espejo torcido.
 - No hay un destino marcado. ^3
 - Se hace al vivirlo. ^4
 - Va de lo íntimo (*Soledades*) al paisaje y la crítica (*Campos de Castilla*). ^4
+@ verso
 ## El esperpento: deformar para ver
 % callejon plano :: El héroe clásico delante de un espejo normal | concavo :: En un espejo cóncavo: grotesco. Así ve Valle-Inclán a España
 - Mírate en un espejo normal: sales como crees que eres. ^0

@@ -53,6 +53,7 @@ idea: El griego lleva el artículo delante del nombre, y el artículo te dice el
 - El **genitivo** se queda con el origen: *de*, *desde*. ^3
 - El **dativo**, con el instrumento y el lugar: *con*, *en*. ^4
 - Queda además un vocativo, para llamar: ὦ φίλε, ¡amigo!
+@ articuloGriego
 ! Confundir τάς, acusativo plural, con τῆς, genitivo singular.
 clasifica: ¿Qué caso marca el artículo? | Nominativo: ὁ, ἡ, οἱ ; Acusativo: τόν, τήν, τούς ; Genitivo: τοῦ, τῆς, τῶν ; Dativo: τῷ, τῇ, τοῖς
 escribe: Analiza *τοῦ ἀνθρώπου* y *τοὺς ἀνθρώπους* y explica para qué sirve el artículo al traducir. | *Τοῦ ἀνθρώπου*: genitivo singular masculino, «del hombre» ; *Τοὺς ἀνθρώπους*: acusativo plural masculino, «a los hombres» ; El artículo dice caso, género y número aunque dudes del nombre ; Todo lo que queda entre el artículo y su nombre va con él

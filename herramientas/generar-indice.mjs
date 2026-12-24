@@ -5,8 +5,10 @@ import fs from 'fs'; import vm from 'vm'; import path from 'path'; import { file
 const raiz = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), lee = f => fs.readFileSync(path.join(raiz, f), 'utf8'), carpeta = d => fs.readdirSync(path.join(raiz, d)).map(f => `${d}/${f}`);
 // Lo que lleva cualquier lección con dibujos, y lo que se trae solo si hace falta, en el orden en que tiene que cargarse
 const BASE = ['js/iconos.js', 'data/climas.js', 'js/escenas.js', 'js/escenas-mates.js', 'js/escenas-ciencias.js'];
-const EXTRA = ['data/mapas.js', 'js/escenas-quimica.js', 'js/escenas-bio.js', 'js/escenas-geo.js', 'js/escenas-mundo.js', 'js/escenas-tecno.js', 'js/escenas-dibujo.js', 'js/escenas-mapas.js', 'js/escenas-geografia.js', 'js/escenas-lengua.js', 'js/escenas-figuras.js', 'js/escenas-filosofia.js', 'data/arte.js', 'js/escenas-arte.js', 'js/escenas-empresa.js', 'js/escenas-clasicas.js', 'js/escenas-idiomas.js', 'js/escenas-musica.js', 'js/escenas-taller.js', 'vendor/katex/katex.min.js', 'vendor/katex/contrib/auto-render.min.js', 'js/plot.js', 'js/widgets.js', 'js/widgets2.js'];
-const SUELTO = { 'js/escenas-arte.js': ['data/arte.js'], 'vendor/katex/katex.min.js': ['vendor/katex/contrib/auto-render.min.js'], 'js/plot.js': ['js/widgets.js', 'js/widgets2.js'] };
+const EXTRA = ['data/mapas.js', 'js/escenas-quimica.js', 'js/escenas-bio.js', 'js/escenas-geo.js', 'js/escenas-mundo.js', 'js/escenas-tecno.js', 'js/escenas-dibujo.js', 'js/escenas-mapas.js', 'js/escenas-geografia.js', 'js/escenas-lengua.js', 'js/escenas-figuras.js', 'js/escenas-filosofia.js', 'data/arte.js', 'js/escenas-arte.js', 'js/escenas-empresa.js', 'js/escenas-clasicas.js', 'js/escenas-idiomas.js', 'js/escenas-musica.js', 'js/escenas-taller.js', 'vendor/katex/katex.min.js', 'vendor/katex/contrib/auto-render.min.js', 'js/plot.js', 'js/widgets.js', 'js/widgets2.js', 'js/lab.js', 'js/lab-ciencias.js', 'js/lab-letras.js', 'js/lab-artes.js'];
+const SUELTO = { 'js/escenas-arte.js': ['data/arte.js'], 'vendor/katex/katex.min.js': ['vendor/katex/contrib/auto-render.min.js'], 'js/plot.js': ['js/widgets.js', 'js/widgets2.js'], 'js/lab-ciencias.js': ['js/lab.js'], 'js/lab-letras.js': ['js/lab.js'], 'js/lab-artes.js': ['js/lab.js', 'js/escenas-musica.js'] };
+// Los laboratorios: nombre → archivo, título y, cuando se sabe, la materia y la lección que lo llevan
+const laboratorios = () => { const L = {}; for (const f of ['ciencias', 'letras', 'artes']) if (fs.existsSync(path.join(raiz, `js/lab-${f}.js`))) for (const m of lee(`js/lab-${f}.js`).matchAll(/^ {2}L\.(\w+) = el => (?:\{.*? )?\w+\(el, \{\s*t: '((?:[^'\\]|\\.)*)'/gm)) L[m[1]] = [f, m[2].replace(/\\'/g, "'")]; return L; };
 const letra = i => i.toString(36);
 
 function contexto() {
@@ -27,17 +29,18 @@ function mapaEscenas() {
 const textos = o => { const t = []; const va = x => { if (typeof x === 'string') t.push(x); else if (x && typeof x === 'object') Object.values(x).forEach(va); }; va(o); return t; };
 
 export function indice() {
-  const { w, run } = contexto(), E = mapaEscenas(); run('js/materias.js'); for (const f of [...carpeta('js/temas'), ...carpeta('js/fondo')]) run(f);
+  const { w, run } = contexto(), E = mapaEscenas(), LABS = laboratorios(); run('js/materias.js'); for (const f of [...carpeta('js/temas'), ...carpeta('js/fondo')]) run(f);
   run('js/temario.js'); const DE = {}; for (const f of carpeta('js/temario').filter(f => !/titulos/.test(f))) { const a = new Set([...Object.keys(w.TOPICS || {}).map(x => 'T' + x), ...Object.keys(w.SESIONES || {}).map(x => 'S' + x)]); run(f); for (const x of [...Object.keys(w.TOPICS || {}).map(x => 'T' + x), ...Object.keys(w.SESIONES || {}).map(x => 'S' + x)]) if (!a.has(x)) DE[x] = f; }
   const usa = (X, fondo) => {
     const S = new Set(), pon = f => E.nec(f).forEach(g => S.add(g)), ver = [...X.secciones.map(s => s.esc), ...[...X.guias, ...X.guias.flatMap(g => g.pasos), ...X.guiadas].map(q => q.ver && q.ver.e)].filter(Boolean), todo = textos([X, fondo]).join('\n');
     for (const e of ver) { const t = e.match(/^\w+/)[0]; if (!E.tipo[t]) throw new Error(`escena desconocida: ${e}`); pon(E.tipo[t]); if (/\bfig\b|\bfigura\b/.test(e)) pon('js/escenas-figuras.js'); if (/^(mapa|atlas)\b/.test(e)) S.add('data/mapas.js'); }
-    if (/\$/.test(todo) || ver.some(e => /^(formula|resuelve|cambia|grafica|graf)\b/.test(e))) pon('vendor/katex/katex.min.js'); if (/data-w=/.test(todo) || (X.widgets || []).length) pon('js/plot.js');
+    if (/\$/.test(todo) || ver.some(e => /^(formula|resuelve|cambia|grafica|graf)\b/.test(e))) pon('vendor/katex/katex.min.js'); for (const [, n] of todo.matchAll(/data-w="(\w+)"/g)) pon(LABS[n] ? `js/lab-${LABS[n][0]}.js` : 'js/plot.js');
     return EXTRA.map((f, i) => S.has(f) ? letra(i) : '').join('');
   };
   const M = w.MATERIAS.filter(m => w.TEMAS[m.id]).map(m => `${m.id}: ${JSON.stringify(w.TEMAS[m.id].map(t => [t.id, t.titulo, t.bloque, t.idea, usa(t, (w.FONDOS[m.id] || {})[t.id])]))}`).join(',\n');
+  for (const m of w.MATERIAS) for (const t of w.TEMAS[m.id] || []) for (const [n] of t.widgets) if (LABS[n]) LABS[n].push(m.id, t.id);
   const V = { secciones: [], guias: [], guiadas: [] }, MT = {}; for (const id in w.TOPICS) MT[id] = [usa({ ...V, ...((w.SESIONES || {})[id] || {}), html: w.TOPICS[id].html }), ...[DE['T' + id], DE['S' + id]].filter(Boolean).map(f => f.replace(/^js\/temario\/|\.js$/g, ''))];
-  return `/* Índice de lecciones: id, título, bloque, idea y archivos de dibujos que usa. Se genera con herramientas/generar-indice.mjs. */\nwindow.INDICE = {\n${M}\n};\nwindow.LEC_MATES = ${JSON.stringify(MT)};\nwindow.LEC_BASE = ${JSON.stringify(BASE)};\nwindow.LEC_EXTRA = ${JSON.stringify(EXTRA)};\n`;
+  return `/* Índice de lecciones: id, título, bloque, idea y archivos de dibujos que usa. Se genera con herramientas/generar-indice.mjs. */\nwindow.INDICE = {\n${M}\n};\nwindow.LEC_MATES = ${JSON.stringify(MT)};\nwindow.LEC_BASE = ${JSON.stringify(BASE)};\nwindow.LEC_EXTRA = ${JSON.stringify(EXTRA)};\n// laboratorio: archivo, título y las lecciones que lo llevan (materia, lección, …)\nwindow.LABS = {\n${Object.entries(LABS).map(([n, x]) => `${n}: ${JSON.stringify(x)}`).join(',\n')}\n};\n`;
 }
 /* Para buscar: los apartados de cada lección y las palabras que lleva en negrita. Se carga al abrir el buscador (js/buscar.js). */
 export function buscable() {

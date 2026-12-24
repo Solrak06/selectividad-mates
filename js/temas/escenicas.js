@@ -144,6 +144,7 @@ idea: Cuatro palos sugieren un sitio, un foco aísla y cada decisión tiene su p
 ## La luz habla
 % focos cenital Aislamiento | contraluz Silueta y misterio | lateral Volumen y duda | calida Tarde, casa, recuerdo | fria Noche, distancia
 - Di siempre las tres cosas: **de dónde** viene, **de qué color** es y **qué provoca**. ^4
+@ luces
 ## Dónde cuelgan los focos
 % dib 100 56 | poli tierra 26,14 74,14 74,36 26,36 & fig 50 27 14 azul persona & t 15 8 desde arriba | ico 50 48 4 ambar lightbulb & flecha 50 43 50 36 ambar & t 64 50 frontal | ico 10 26 4 ambar lightbulb & flecha 15 26 26 26 ambar & t 10 34 lateral | ico 50 9 4 ambar lightbulb & t 66 9 contra
 - Un **plano de luces** es un mapa del escenario visto desde arriba. ^0

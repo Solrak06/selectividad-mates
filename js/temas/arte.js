@@ -640,6 +640,7 @@ idea: Sacaron los huesos del edificio fuera, y las paredes se volvieron luz.
 - **Notre-Dame de París** por detrás y de lado, antes del incendio de 2019. ^0
 - Los arcos que salen del muro son los arbotantes. ^1
 - La ventana redonda es un **rosetón**. ^2
+@ arco
 ## Paredes de cristal
 % obra leon | m 24 30 46 28 ambar vidrieras donde antes había muro | l 49 60 49 2 azul todo sube hacia arriba
 - La **catedral de León**, desde dentro. ^0
@@ -1379,6 +1380,7 @@ idea: Puntos, remolinos, cilindros y suelos rojos. Cada cual por su camino.
 - Te alejas un poco. ^1
 - Un poco más y ves un árbol junto al agua. ^2
 - Es el **puntillismo**: la mezcla no se hace en la paleta, se hace en tu ojo. ^2
+@ puntos
 ## Seurat, punto a punto
 % obra jatte | z 73 12 26 34 :: Acércate: todo son puntos | f 76 10 22 80 figuras quietas como estatuas
 - **Seurat** tardó dos años en este cuadro. ^0

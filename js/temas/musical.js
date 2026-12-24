@@ -123,6 +123,7 @@ idea: Cada cuántos pulsos cae el golpe, y qué pasa cuando la música entra ant
 % pulso 3 3 | 0-1 1-1 2-1 3-1 4-1 5-1 6-1 7-1 8-1 rojo ternario: uno, dos, tres
 - Cuenta en voz alta: **uno**, dos, tres. ^1
 - El número grande es el que pesa.
+@ compas
 ## Empezar antes: la anacrusa
 % pulso 4 2 ante 1 | -1-1 0-1 1-1 2-1 3-2 5-1 6-2 ambar la primera nota cae antes del uno
 - La melodía arranca **antes** del primer tiempo fuerte. ^1

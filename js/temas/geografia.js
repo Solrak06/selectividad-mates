@@ -212,6 +212,7 @@ pre: Una ciudad está a 40° norte. ¿Qué dato es ese? | la latitud => Norte y 
 - Donde las curvas se aprietan, la ladera es empinada. ^2
 - De la planta sale el perfil del monte. ^4
 - Hay más: **isobara** (igual presión), **isoterma** (igual temperatura), **isoyeta** (igual lluvia). ^4
+@ perfil
 ## Dos nortes que no coinciden
 % dib 100 56 | bola 50 48 3 tinta & flecha 50 46 50 8 azul & t 50 4 norte geográfico | flecha 50 46 64 12 rojo & t 78 10 norte magnético | arco 50 46 22 68 90 ambar & t 62 28 declinación
 - El **norte geográfico** está donde se juntan los meridianos. ^0

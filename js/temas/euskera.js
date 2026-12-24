@@ -182,6 +182,7 @@ idea: Si alguien hace algo a algo, lleva *-k*. Y *lagunak* puede ser uno o vario
 - En singular manda la **a**. ^1
 - En plural, la **e**. ^2
 - Ojo a la primera y la segunda fila: ***lagunak*** sale dos veces.
+@ ergatiboa
 ## Lagunak: ¿uno o varios?
 % tabla Frase ; Mira el verbo ; Quién / Lagunak ogia erosi du ; du ; una persona / Lagunak etorri dira ; dira ; varias / Lagunek ogia erosi dute ; dute ; varias, con -ek | fila 1 | fila 2 | fila 3
 - Con ***du***: es una persona, y la -k marca que hace algo. ^1

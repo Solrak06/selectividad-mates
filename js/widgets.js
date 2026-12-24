@@ -12,12 +12,12 @@
     return { cv: q('canvas'), q, qa: (s) => el.querySelectorAll(s), stage: q('.stage') };
   }
   const dec = v => String(v).replace('.', ',').replace('-', '−'); // coma decimal
-  const slider = (id, label, min, max, step, val) => `<label><span class="lab"><span>${label}</span><span class="v" data-v="${id}">${dec(val)}</span></span><input type="range" data-k="${id}" min="${min}" max="${max}" step="${step}" value="${val}"></label>`;
+  const slider = (id, label, min, max, step, val) => `<label><span class="lab"><span>${label}</span><span class="v" data-v="${id}">${dec(val)}</span></span><input type="range" data-k="${id}" min="${min}" max="${max}" step="${step}" value="${val}" style="--p:${(val - min) / (max - min) * 100}%"></label>`; const llena = r => r.style.setProperty('--p', (r.value - r.min) / (r.max - r.min) * 100 + '%');
   function bindSliders(ui, cb) {
-    ui.qa('input[type=range]').forEach(r => r.addEventListener('input', () => { const s = ui.q(`[data-v="${r.dataset.k}"]`); if (s) s.textContent = dec(r.value); cb(); }));
+    ui.qa('input[type=range]').forEach(r => r.addEventListener('input', () => { llena(r); const s = ui.q(`[data-v="${r.dataset.k}"]`); if (s) s.textContent = dec(r.value); cb(); }));
   }
   const val = (ui, k) => +ui.q(`[data-k="${k}"]`).value;
-  const setVal = (ui, k, v) => { const r = ui.q(`[data-k="${k}"]`); if (!r) return; r.value = v; const s = ui.q(`[data-v="${k}"]`); if (s) s.textContent = dec(r.value); };
+  const setVal = (ui, k, v) => { const r = ui.q(`[data-k="${k}"]`); if (!r) return; r.value = v; llena(r); const s = ui.q(`[data-v="${k}"]`); if (s) s.textContent = dec(r.value); };
   const visible = (el, cb) => { const io = new IntersectionObserver(es => es.forEach(e => cb(e.isIntersecting))); io.observe(el); };
   const W = {};
 

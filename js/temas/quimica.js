@@ -150,6 +150,7 @@ idea: Al perder electrones encoge; al ganarlos, se hincha. Y el oxígeno rompe l
 - Estos cuatro iones tienen 10 electrones: son **isoelectrónicos**. ^0
 - Con más protones, el mismo grupo de electrones queda más apretado. ^2
 - A más protones, menor radio: $\text{Mg}^{2+}<\text{Na}^+<\text{F}^-<\text{O}^{2-}$. ^3
+@ atomo
 ## Electronegatividad y afinidad electrónica
 % tp en | ea
 - La **electronegatividad** es la fuerza con que un átomo atrae los electrones de un enlace. El máximo es el flúor. ^0
@@ -224,6 +225,7 @@ idea: Los pares se empujan y se colocan lo más lejos posible. De ahí salen la 
 - El oxígeno tiene 2 enlaces y 2 pares libres. ^1
 - Los átomos forman un ángulo de 104,5°: molécula **angular**. ^2
 - El oxígeno tira más de los electrones, y los dos tirones suman hacia el mismo lado: el agua es **polar**. ^3
+@ molecula
 ## Enlaces polares, molécula apolar
 % mol CO2 | ang | dip
 - El oxígeno es más electronegativo que el carbono: cada enlace es polar. ^0
@@ -469,6 +471,7 @@ idea: No basta con encontrarse: hay que chocar con ganas. Un catalizador rebaja 
 - La salida y la llegada son las mismas: **no cambia** $\Delta H$ ni el equilibrio. ^3
 - Baja igual la barrera de ida que la de vuelta. ^3
 - Al final se recupera: no se gasta. ^3
+@ choques
 ! Decir que un catalizador desplaza el equilibrio: solo hace que se llegue antes.
 > Dibujar el diagrama de energía con y sin catalizador y señalar $E_a$ y $\Delta H$.
 clasifica: Un catalizador… | Cambia: la velocidad, la energía de activación, el mecanismo ; No cambia: la entalpía, la constante de equilibrio, la espontaneidad

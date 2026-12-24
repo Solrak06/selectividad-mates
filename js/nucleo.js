@@ -27,6 +27,7 @@
     temas: Object.keys(INDICE).map(m => `js/temas/${m}.js`), // y 'temas-<materia>': las lecciones de esa materia
     formulas: ['vendor/katex/katex.min.js', 'vendor/katex/contrib/auto-render.min.js'],
     graficos: ['data/climas.js', 'js/plot.js', 'js/widgets.js', 'js/widgets2.js'],
+    'lab-ciencias': ['js/lab.js', 'js/lab-ciencias.js'], 'lab-letras': ['js/lab.js', 'js/lab-letras.js'], 'lab-artes': ['js/escenas.js', 'js/escenas-musica.js', 'js/lab.js', 'js/lab-artes.js'],
     mates: ['algebra', 'geometria', 'analisis1', 'analisis2', 'probabilidad', 'estadistica', 'sesiones-algebra', 'sesiones-geometria', 'sesiones-analisis', 'sesiones-probabilidad', 'sesiones-estadistica'].map(T),
     problemas: ['js/guias.js', 'data/mat.js', 'data/cs.js', 'data/explicaciones.js'],
     figuras: ['data/figuras.js'],
@@ -73,9 +74,10 @@
     requestAnimationFrame(() => teclado(root));
     const mates = /\$|\\\(/.test(root.textContent), w = $$('[data-w]', root);
     if (mates) cargar('formulas').then(() => { if (root.isConnected) { formulas(root); teclado(root); } }).catch(() => { });
-    if (!w.length) return; await cargar('graficos').catch(() => { }); if (!root.isConnected || !window.W) return;
-    if (io) io.disconnect(); io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; io.unobserve(e.target); const el = e.target; if (el.dataset.mounted) return; el.dataset.mounted = 1; try { W[el.dataset.w](el, el.dataset.o ? JSON.parse(el.dataset.o) : {}); } catch (x) { console.error(x); el.remove(); } }), { rootMargin: '300px 0px' });
-    w.forEach(el => W[el.dataset.w] ? io.observe(el) : el.remove());
+    const lab = n => (window.LABS || {})[n], de = n => (window.LAB || {})[n] || (window.W || {})[n];
+    if (!w.length) return; await cargar(...new Set(w.map(el => lab(el.dataset.w) ? 'lab-' + lab(el.dataset.w)[0] : 'graficos'))).catch(() => { }); if (!root.isConnected) return;
+    if (io) io.disconnect(); io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; io.unobserve(e.target); const el = e.target; if (el.dataset.mounted) return; el.dataset.mounted = 1; try { de(el.dataset.w)(el, el.dataset.o ? JSON.parse(el.dataset.o) : {}); } catch (x) { console.error(x); el.remove(); } }), { rootMargin: '300px 0px' });
+    w.forEach(el => de(el.dataset.w) ? io.observe(el) : el.remove());
   }
   const formulas = root => renderMathInElement(root, { delimiters: [{ left: '$$', right: '$$', display: true }, { left: '\\(', right: '\\)', display: false }, { left: '$', right: '$', display: false }], throwOnError: false });
 

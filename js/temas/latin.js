@@ -97,6 +97,7 @@ idea: La declinación con más palabras. El genitivo descubre la raíz y dice a 
 - El **genitivo singular** no falla. ^1
 - **-i**, segunda; **-is**, tercera. ^3
 - **-us**, cuarta; **-ei**, quinta. ^5
+@ casosLatin
 ! Buscar la raíz en el nominativo: *nox* no la enseña; *noctis*, sí.
 parejas: Genitivo y declinación | rosae = primera ; domini = segunda ; consulis = tercera ; manus = cuarta ; rei = quinta
 escribe: ¿Por qué hace falta el genitivo para declinar *miles, militis*? Explícalo. | El nominativo puede esconder la raíz ; Al quitar *-is* al genitivo sale la raíz: *milit-* ; Con ella salen los demás: *militem, milite, militibus* ; El genitivo también dice la declinación: *-ae, -i, -is, -us, -ei*

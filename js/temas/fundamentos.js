@@ -240,6 +240,7 @@ idea: Un punto a la altura de tus ojos y, más tarde, el aire que borra lo lejan
 - Una línea de horizonte, a la altura de los ojos.
 - Un punto en ella: allí van las líneas que se alejan.
 - Lo que está de frente no se deforma: solo se hace pequeño.
+@ fuga
 ## Barroco: el aire también se pinta
 % obra meninas | m 58 68 36 28 verde cerca: nítido | f 36 44 28 20 lejos: borroso y con menos color | l 57 57 40 90 ambar luz desde el fondo
 - La **perspectiva aérea**: con la distancia, los contornos se deshacen. ^1

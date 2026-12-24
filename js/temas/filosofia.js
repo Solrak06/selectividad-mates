@@ -593,6 +593,7 @@ idea: Empuja todo lo que se pueda caer. Lo que quede en pie es un cimiento.
 - En latín, ***cogito, ergo sum***. No es un razonamiento largo: se ve de golpe. ^1
 - ¿Por qué estoy seguro? Porque lo veo con **claridad y distinción**. Ese será el criterio para todo lo demás. ^2
 - Así responde a los escépticos con sus propias armas. ^3
+@ duda
 ## Del yo al mundo
 % torre Yo: algo que piensa | c 1 verde :: Res cogitans | + ambar Dios: perfecto, no me engaña :: Res infinita | + azul El mundo: algo que ocupa espacio :: Res extensa
 - Solo tengo un ladrillo: **yo** pienso. ^0
@@ -793,6 +794,7 @@ idea: Hazlo solo si aceptarías que lo hiciera todo el mundo.
 - Conviértelo en ley: **todo el mundo** miente al prometer. ^1
 - Entonces nadie creería ninguna promesa y tu mentira no funcionaría. Se destruye sola. ^2
 - «Obra solo según una máxima que puedas querer que sea **ley universal**.» Es el **imperativo categórico**. ^2
+@ maxima
 ## Nunca solo un medio
 % compara filas: Orden ; Condición ; Vale | [target] Imperativo hipotético: «Si quieres aprobar, estudia» ; tiene un «si» ; para quien quiera eso | [scale] Imperativo categórico: «No uses a nadie» ; ninguna ; siempre y para todos
 - Un mandato con condición es **hipotético**. ^2

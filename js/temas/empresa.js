@@ -877,6 +877,7 @@ idea: Se puede tener un local estupendo y no llegar a fin de mes.
 - Entre 1 y 2 suele ser cómodo. ^1
 - Mucho más tampoco es bueno: ese dinero podría trabajar. ^2
 - Son valores orientativos: un supermercado cobra al momento y vive con menos. ^2
+@ fondo
 = Liquidez: $\dfrac{\text{activo corriente}}{\text{pasivo corriente}}$
 ## ¿Cuánto es prestado?
 % balance nc Local 60 ; nc Furgoneta 20 ; c Mercancía 12 ; c Clientes 8 ; c Banco 10 / pn Capital 50 ; pn Reservas 10 ; pnc Préstamo 30 ; pc Proveedores 20 | m pnc+pc :: Dinero ajeno: 50 | m pn+pnc+pc :: De un total de 110: el 45 %

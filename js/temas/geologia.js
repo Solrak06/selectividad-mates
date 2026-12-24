@@ -144,6 +144,7 @@ idea: Se separan, chocan o se rozan. Cada borde deja su firma: dorsal, fosa, cor
 - Se deslizan de lado, sin crear ni destruir corteza.
 - Se atascan, acumulan tensión y saltan de golpe: **terremotos** superficiales.
 - Ejemplo: la falla de San Andrés, en California.
+@ placas
 ! Poner volcanes en todos los bordes: en los transformantes no hay y en el Himalaya casi tampoco.
 > Mapa o corte con placas: identifica el borde y los fenómenos asociados.
 clasifica: ¿Qué borde? | Divergente: dorsal atlántica, rift africano ; Convergente: Andes, Himalaya, Japón ; Transformante: San Andrés
@@ -213,6 +214,7 @@ idea: Caliente y despacio, se dobla. Frío y de golpe, se rompe.
 - **Falla inversa**: el terreno se comprime y el bloque de encima del plano sube. ^1
 - **Falla de desgarre**: los bloques se deslizan de lado, sin subir ni bajar, como en San Andrés. ^1
 - Antes de romperse, la roca se deforma y puede volver a su forma: es **elástica**. Al soltarse de golpe produce el terremoto. ^1
+@ esfuerzo
 ! Llamar falla a cualquier grieta: si los bloques no se han movido, es una diaclasa.
 > Reconocer en un dibujo el tipo de falla y el esfuerzo que la causó.
 parejas: Fallas | Normal = se estira, el bloque de arriba baja ; Inversa = se comprime, el bloque de arriba sube ; De desgarre = los bloques se deslizan de lado

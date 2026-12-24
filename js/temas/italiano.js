@@ -184,6 +184,7 @@ idea: El artículo mira la primera letra, y el plural cambia la última.
 - Con vocal: ***l'***, y en plural ***gli***. ^2
 - Con *s* y otra consonante: ***lo***, y ***gli***. ^3
 - También con *z*, *gn*, *ps*. ^4
+@ articulosItaliano
 ## Mia madre, la mia casa
 % compara col filas: Artículo ; Ejemplo | [house] Casi todo: con artículo ; la mia casa, il mio cane | [users] Un familiar: sin artículo ; mia madre, tuo fratello
 - El posesivo lleva **artículo**: *il mio libro*. ^0

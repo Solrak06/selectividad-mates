@@ -117,6 +117,7 @@ idea: Alguien canta lo mismo más grave y todo cambia. Después hace falta escri
 % cadena [user] Monodia => gregoriano > [users] Organum => una voz añadida > [church] Notre Dame => Léonin y Pérotin > [music-4] Ars Nova => Machaut: ritmos complejos > [layers] Renacimiento => polifonía de voces iguales
 - En París, **Léonin** y **Pérotin** escriben a dos, tres y cuatro voces. ^2
 - En el siglo XIV, **Machaut** complica el ritmo. ^3
+@ textura
 ## Notas en líneas
 % pauta 110 voz sol 4/4 do4 re4 mi4 fa4 / sol4 la4 sol4:2 | m 1-6 ambar cada línea o hueco, una nota & nombres
 - **Guido de Arezzo**, siglo XI, pone las notas en líneas y les da nombre: *ut, re, mi, fa, sol, la*. ^1

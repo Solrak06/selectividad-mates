@@ -150,6 +150,7 @@ idea: Alrededor de un punto hay 360°. Y lo que quitas de un lado, lo pones en e
 - **Simetría axial**: se refleja. ^2
 - **Deslizamiento**: se refleja y avanza, como las huellas en la arena. ^3
 - Ninguna cambia la forma ni el tamaño: son **isometrías**.
+@ modulo
 ## Lo que quitas, lo pones
 % tesela cuadrado | corta | mueve | llena
 - Recorta un trozo de un lado y pégalo en el de enfrente. ^2

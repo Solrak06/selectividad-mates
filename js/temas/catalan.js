@@ -136,6 +136,7 @@ idea: Un accent separa el sol del sòl, la *la* s'apostrofa gairebé sempre i do
 - Davant de vocal, *la* s'apostrofa. ^1
 - La **h** no compta. ^2
 - Excepció: davant de ***i*** o ***u*** **sense força** es queda sencera. ^4
+@ apostrof
 ## Dos punts que separen
 % palabra ra-ïm / llen-gües | parte | 1.2 rojo una altra síl·laba | 2.2 verde la u sona
 - *Raïm* són **dues** síl·labes. Sense la dièresi, *ai* aniria en una de sola. ^2

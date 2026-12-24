@@ -183,6 +183,7 @@ idea: Una lata, una viñeta y una idea entran en el museo.
 - Latas, estrellas de cine y viñetas entran en la galería. ^0
 - **Warhol** repite con **serigrafía**, como una fábrica. La técnica ya es el mensaje. ^1
 - Aquí las latas son un esquema: su obra tiene derechos.
+@ serie
 ## Desde 1960: la idea es la obra
 % red [lightbulb] Arte actual | [minus] Minimalismo => lo mínimo ; [message-square] Conceptual => cuenta la idea ; [user] Performance => el cuerpo ; [tv] Videoarte => la pantalla ; [building] Arte urbano => la calle ; [gamepad-2] Videojuegos => decides tú
 - El objeto importa cada vez menos. ^2

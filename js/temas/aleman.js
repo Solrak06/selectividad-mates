@@ -83,6 +83,7 @@ idea: El artículo cambia de cola según el trabajo que hace el nombre.
 - ¿**Quién** da? *Ich*. ^2
 - ¿**A quién**? *Dem Kind*. ^3
 - ¿**Qué**? *Den Ball*. ^4
+@ casosAleman
 ! Decir *ich habe der Hund*: en acusativo es *den Hund*.
 > Leseverstehen, gramática y redacción.
 escribe: Escribe «Le doy el balón al niño» y explica cada caso. | *Ich gebe dem Kind den Ball* ; *Ich*: nominativo, sujeto ; *Den Ball*: acusativo, lo que doy ; *Dem Kind*: dativo, a quién
@@ -340,6 +341,7 @@ idea: Cada conector coloca el verbo en un sitio: igual, pegado detrás o al fina
 - Dos frases, cada una con su verbo en segundo lugar.
 - Con ***weil***, el verbo se va **al final**. ^1
 - Lo mismo con *dass, wenn, obwohl*. ^1
+@ ordenAleman
 ## Contar una pregunta: ob
 % cambia a Kommst / b du / c morgen ? => d Er fragt, ob / b ich / c morgen / a komme => a Wo wohnst / b du ? => d Er fragt, wo / b ich / a wohne
 - Pregunta de sí o no: ***ob***. ^1

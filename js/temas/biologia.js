@@ -122,6 +122,7 @@ idea: Unas moléculas guardan la receta y otras cocinan. Las enzimas lo hacen to
 % enzima encaja | competitivo | nocompetitivo
 - Un inhibidor **competitivo** se parece al sustrato y ocupa su sitio. Con mucho sustrato, se vence. ^1
 - Uno **no competitivo** se une en otro lugar y cambia la forma del centro activo. Añadir sustrato no ayuda. ^2
+@ enzima
 ## Vitaminas
 % arbol Vitaminas > Se disuelven en agua: grupo B, C ; Se disuelven en grasa: A, D, E, K
 - Hacen falta en cantidades muy pequeñas y casi todas hay que comerlas. ^0
@@ -606,6 +607,7 @@ idea: La mutación es al azar; la selección, no. Las bacterias te lo enseñan e
 - La mutación es al azar; la selección, no. ^1
 - Quien está mejor adaptado deja más hijos. ^2
 - Con las generaciones cambia la frecuencia de los genes en la población: eso es **evolucionar**. ^3
+@ seleccion
 ## Lo ves en las bacterias
 % dib 100 56 | bola a 16 14 5 azul & bola b 34 22 5 azul & bola c 20 34 5 azul & bola d 40 42 5 azul & bola r 52 16 5 rojo & bola e 58 34 5 azul & t 84 16 resistente :: Antes del antibiótico: una ya era resistente, por azar | quita a b c d e & T 82 36 antibiótico :: El antibiótico mata a las demás | bola f 16 14 5 rojo & bola g 34 22 5 rojo & bola h 20 34 5 rojo & bola i 40 42 5 rojo & bola j 58 34 5 rojo :: La que queda se multiplica: ahora todas resisten
 - La resistencia ya existía antes del antibiótico: apareció por azar. ^0

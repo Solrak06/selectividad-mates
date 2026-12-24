@@ -439,6 +439,7 @@ idea: Casi toda la electricidad que usas sale de algo que gira.
 - En una central, algo hace girar una espira dentro de un campo. ^0
 - El flujo sube y baja sin parar, así que la corriente cambia de sentido: es **alterna**. ^1
 - Un motor hace lo contrario: le das corriente y gira. ^1
+@ espira
 = Generador de corriente alterna: $\varepsilon=NBS\omega\,\text{sen}(\omega t)$
 ## El transformador
 % dib 100 56 | poli gris 28,8 72,8 72,48 28,48 & poli papel 38,18 62,18 62,38 38,38 & t 50 4 núcleo de hierro | linea 25 22 41 22 naranja & linea 25 28 41 28 naranja & linea 25 34 41 34 naranja & t 12 28 $V_1$, 3 vueltas | linea 59 19 75 19 azul & linea 59 23 75 23 azul & linea 59 27 75 27 azul & linea 59 31 75 31 azul & linea 59 35 75 35 azul & linea 59 39 75 39 azul & t 88 28 $V_2$, 6 vueltas | T 50 28 $V_2=2V_1$ :: El doble de vueltas, el doble de tensión
@@ -486,6 +487,7 @@ idea: Estira un muelle y suelta. La posición dibuja un seno.
 - La altura es la amplitud. ^1
 - De cresta a cresta pasa un periodo. ^2
 - La velocidad es la pendiente: máxima al cruzar el centro. ^3
+@ muelle
 = Posición: $x=A\,\operatorname{sen}(\omega t+\varphi_0)$
 = Velocidad: $v=A\omega\cos(\omega t+\varphi_0)=\pm\omega\sqrt{A^2-x^2}$
 ! Usar grados en la calculadora: en $\operatorname{sen}(\omega t)$ siempre radianes.
@@ -757,6 +759,7 @@ idea: Hay un ángulo a partir del cual la luz no puede salir. De eso vive intern
 - Hay un ángulo en el que sale pegado a la superficie: el **ángulo límite**. ^1
 - Más allá, no sale nada: toda la luz se refleja dentro. ^2
 - Así viaja la luz por la fibra óptica. Solo pasa al ir de mayor a menor índice. ^2
+@ refraccion
 = Ángulo límite: $\text{sen}\,L=\dfrac{n_2}{n_1}$
 ## El prisma separa los colores
 % dib 100 56 | poli suave 50,6 76,48 24,48 | linea 4 38 37 27 tinta :: Entra luz blanca | linea 37 27 61 27 rojo & linea 37 27 62 29 verde & linea 37 27 63.5 31.5 lila | linea 61 27 94 36 rojo & linea 62 29 94 43 verde & linea 63.5 31.5 92 52 lila & t 94 32 rojo & t 95 48 violeta :: El violeta se desvía más

@@ -224,6 +224,7 @@ idea: Todo se suelda, los de cerca son *este* y *esse*, y mi hermano lleva artí
 - *De + ele*, ***dele***: suyo, de él. ^2
 - *Por + o*, ***pelo***: *pelo parque*. ^3
 - *A + a*, ***à***, con tilde hacia atrás. ^4
+@ contracoes
 ## Este, esse, aquele
 % dib 240 130 | fig 40 82 64 azul persona Eu | fig 118 82 64 naranja persona Tu | caja 40 22 50 24 azul este & caja 118 22 50 24 naranja esse | fig 208 82 50 verde arbol & caja 204 22 62 24 verde aquele
 - ***Este***: cerca de quien habla. ^3
