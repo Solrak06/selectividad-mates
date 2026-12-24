@@ -500,7 +500,7 @@ parejas: ¿Qué hace cada enzima? | Helicasa = Separa las hebras ; ADN polimeras
 escribe: Explica cómo se replica el ADN. | Es semiconservativa: cada molécula nueva lleva una hebra vieja ; La helicasa abre la doble hélice y la primasa pone un cebador ; La ADN polimerasa solo añade nucleótidos en sentido 5'→3' ; Una hebra se copia seguida y la otra, en fragmentos de Okazaki que une la ligasa
 * ¿Por qué hay fragmentos de Okazaki? | Porque la polimerasa añade en un solo sentido => De 5′ a 3′. Como las hebras son antiparalelas, una se copia a trozos. | Porque las hebras se rompen al separarse => Las hebras viejas siguen enteras. | Porque los genes llevan intrones por medio => Los intrones se quitan del ARN.
 ver: adn abre :: Las dos hebras van en sentidos contrarios | copia | okazaki ^1
-* Una hebra de ADN dice 5′-ATGC-3′. ¿Cuál es la complementaria? | 3′-TACG-5′ => A con T y C con G, en sentido contrario. | 3′-ATGC-5′ => Son las mismas bases, no sus parejas. | 3′-UACG-5′ => El ADN no lleva uracilo.
+* Una hebra de ADN dice 5′-GGCA-3′. ¿Cuál es la complementaria? | 3′-CCGT-5′ => A con T y C con G, en sentido contrario. | 3′-GGCA-5′ => Son las mismas bases, no sus parejas. | 3′-CCGU-5′ => El ADN no lleva uracilo.
 ver: adn bases :: A con T, C con G ^0
 * ¿Qué quiere decir que la replicación es semiconservativa? | Cada molécula nueva lleva una hebra vieja => La otra es recién hecha. | Solo se copia la mitad del ADN => Se copia entero. | La molécula original queda intacta => Sus dos hebras se separan.
 ver: adn copia | hijas ^0

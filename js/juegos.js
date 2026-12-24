@@ -43,7 +43,7 @@
       const va = k => { const [x, y] = lugar(k), z = `${x}px ${y}px`, a = Q.style.translate; Q.style.translate = z; if (a && a !== z) { const [ax, ay = 0] = a.split(' ').map(parseFloat); anima(Q, [{ translate: a, easing: 'ease-out' }, { translate: `${(ax + x) / 2}px ${Math.min(ay, y) - 30}px`, easing: 'ease-in' }, { translate: z }], { duration: 440, delay: 120, fill: 'backwards', easing: 'linear' }); } };
       const texto = i => `<span>${J.pre ? `<b>${esc(String(J.pre[i]))}</b> ` : ''}${L(J.items[i])}</span>`;
       // el primer escalón, tan alto como pida el texto más largo: así cada uno queda por encima del anterior
-      const mide = () => { if (innerWidth <= 900) return; const s = Math.min(34, innerHeight * .04, 210 / n); E.style.setProperty('--base', Math.max(86, ...P.map((p, i) => { const v = p.innerHTML; if (!v) p.innerHTML = texto(i); const h = p.firstChild.offsetHeight + 58 - i * s; if (!v) p.innerHTML = ''; return Math.ceil(h); })) + 'px'); };
+      const mide = () => { if (innerWidth <= 900) return; const s = Math.min(34, Math.max(14, innerHeight * .1 - 60), 210 / n); E.style.setProperty('--base', Math.max(86, ...P.map((p, i) => { const v = p.innerHTML; if (!v) p.innerHTML = texto(i); const h = p.firstChild.offsetHeight + 58 - i * s; if (!v) p.innerHTML = ''; return Math.ceil(h); })) + 'px'); };
       const ro = new ResizeObserver(() => { if (!E.isConnected) return ro.disconnect(); mide(); const [x, y] = lugar(j); Q.style.translate = `${x}px ${y}px`; }); mide(); ro.observe(E);
       const pon = (b, r = b.getBoundingClientRect()) => {
         const i = +b.dataset.x, p = P[i], foco = document.activeElement === b; p.innerHTML = texto(i); p.classList.add('ya'); montar(p);
