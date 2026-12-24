@@ -1,0 +1,409 @@
+{
+ "fps": 30,
+ "duration_s": 44.4,
+ "energy": "calm",
+ "kit": "opus-sound-layer/audio/kit",
+ "room": {
+  "decay_s": 0.35,
+  "wet_db": -22
+ },
+ "music": {
+  "file": "audio/music.wav",
+  "start_s": 0,
+  "loop": false,
+  "fade_out_s": 0.05
+ },
+ "silence_ok": [
+  [
+   43,
+   44.4
+  ]
+ ],
+ "cues": [
+  {
+   "id": "cae0",
+   "t": 0.741,
+   "sound": "thump/fs-458877-thump-1",
+   "visual": "land",
+   "pan": -0.35,
+   "pitch": 0
+  },
+  {
+   "id": "cae1",
+   "t": 1.296,
+   "sound": "thump/fs-342535-medium-thud-1-1",
+   "visual": "land",
+   "pan": 0.25,
+   "pitch": -2
+  },
+  {
+   "id": "cae2",
+   "t": 1.852,
+   "sound": "thump/fs-435504-body-falling-to-ground-1",
+   "visual": "land",
+   "pan": 0,
+   "pitch": 1
+  },
+  {
+   "id": "cae3",
+   "t": 2.407,
+   "sound": "thump/fs-458877-thump-1",
+   "visual": "land",
+   "pan": 0.5,
+   "pitch": -3
+  },
+  {
+   "id": "cae4",
+   "t": 2.815,
+   "sound": "thump/fs-342535-medium-thud-1-1",
+   "visual": "land",
+   "pan": -0.5,
+   "pitch": 3
+  },
+  {
+   "id": "cae5",
+   "t": 3.37,
+   "sound": "thump/fs-435504-body-falling-to-ground-1",
+   "visual": "land",
+   "pan": 0.15,
+   "pitch": 2
+  },
+  {
+   "id": "entra",
+   "t": 6.074,
+   "sound": "whoosh/fs-327990-processed-swish-swoosh-whoos-1",
+   "visual": "move"
+  },
+  {
+   "id": "prueba0",
+   "t": 6.667,
+   "sound": "pop/fs-244657-pop-5-1",
+   "visual": "land",
+   "pitch": 0,
+   "pan": -0.1
+  },
+  {
+   "id": "prueba1",
+   "t": 7.037,
+   "sound": "pop/fs-244657-pop-5-1",
+   "visual": "land",
+   "pitch": 2,
+   "pan": -0.05
+  },
+  {
+   "id": "prueba2",
+   "t": 7.407,
+   "sound": "pop/fs-244657-pop-5-1",
+   "visual": "land",
+   "pitch": 4,
+   "pan": 0.0
+  },
+  {
+   "id": "prueba3",
+   "t": 7.778,
+   "sound": "pop/fs-244657-pop-5-1",
+   "visual": "land",
+   "pitch": 5,
+   "pan": 0.05000000000000002
+  },
+  {
+   "id": "prueba4",
+   "t": 8.148,
+   "sound": "pop/fs-244657-pop-5-1",
+   "visual": "land",
+   "pitch": 7,
+   "pan": 0.1
+  },
+  {
+   "id": "prueba5",
+   "t": 8.519,
+   "sound": "pop/fs-244657-pop-5-1",
+   "visual": "land",
+   "pitch": 9,
+   "pan": 0.15
+  },
+  {
+   "id": "come0",
+   "t": 10.722,
+   "sound": "whoosh/fs-423798-little-whoosh-3-1",
+   "visual": "move",
+   "pitch": 0
+  },
+  {
+   "id": "coge",
+   "t": 11.852,
+   "sound": "click/fs-399443-mouse-clicks",
+   "visual": "appear"
+  },
+  {
+   "id": "suelta",
+   "t": 13.111,
+   "sound": "tap/fs-369710-wood-knock",
+   "visual": "land"
+  },
+  {
+   "id": "asoma0",
+   "t": 14.296,
+   "sound": "pop/fs-221091-cartoon-pop-or-drip-1",
+   "visual": "appear",
+   "pitch": -3
+  },
+  {
+   "id": "come1",
+   "t": 15.167,
+   "sound": "whoosh/fs-423798-little-whoosh-3-1",
+   "visual": "move",
+   "pitch": -2
+  },
+  {
+   "id": "mando",
+   "t": 16.222,
+   "sound": "click/fs-399443-mouse-clicks",
+   "visual": "appear"
+  },
+  {
+   "id": "ocho",
+   "t": 18.519,
+   "sound": "chime/fs-243701-correct-1",
+   "visual": "land"
+  },
+  {
+   "id": "asoma1",
+   "t": 20.222,
+   "sound": "pop/fs-221091-cartoon-pop-or-drip-1",
+   "visual": "appear",
+   "pitch": 0
+  },
+  {
+   "id": "come2",
+   "t": 21.093,
+   "sound": "whoosh/fs-423798-little-whoosh-3-1",
+   "visual": "move",
+   "pitch": -1
+  },
+  {
+   "id": "dock",
+   "t": 21.407,
+   "sound": "thump/fs-342535-medium-thud-1-1",
+   "visual": "land",
+   "pitch": 2
+  },
+  {
+   "id": "descanso",
+   "t": 25.556,
+   "sound": "chime/fs-571513-soft-notifications-bell-ding-2",
+   "visual": "appear"
+  },
+  {
+   "id": "asoma2",
+   "t": 26.148,
+   "sound": "pop/fs-221091-cartoon-pop-or-drip-1",
+   "visual": "appear",
+   "pitch": 2
+  },
+  {
+   "id": "come3",
+   "t": 27.019,
+   "sound": "whoosh/fs-423798-little-whoosh-3-1",
+   "visual": "move",
+   "pitch": 1
+  },
+  {
+   "id": "gira0",
+   "t": 28.37,
+   "sound": "paper/fs-442857-page-turn-1",
+   "visual": "move",
+   "pitch": 0
+  },
+  {
+   "id": "pulsa0",
+   "t": 29.074,
+   "sound": "click/fs-399443-mouse-clicks",
+   "visual": "appear"
+  },
+  {
+   "id": "va0",
+   "t": 29.519,
+   "sound": "swish/fs-14171-23-wav-1",
+   "visual": "move",
+   "pan": 0.2
+  },
+  {
+   "id": "gira1",
+   "t": 30.222,
+   "sound": "paper/fs-442857-page-turn-1",
+   "visual": "move",
+   "pitch": 1
+  },
+  {
+   "id": "pulsa1",
+   "t": 30.63,
+   "sound": "click/fs-399443-mouse-clicks",
+   "visual": "appear"
+  },
+  {
+   "id": "va1",
+   "t": 30.889,
+   "sound": "swish/fs-14171-23-wav-1",
+   "visual": "move",
+   "pan": 0.4
+  },
+  {
+   "id": "gira2",
+   "t": 31.704,
+   "sound": "paper/fs-442857-page-turn-1",
+   "visual": "move",
+   "pitch": -1
+  },
+  {
+   "id": "pulsa2",
+   "t": 32.37,
+   "sound": "click/fs-399443-mouse-clicks",
+   "visual": "appear"
+  },
+  {
+   "id": "asoma3",
+   "t": 33.556,
+   "sound": "pop/fs-221091-cartoon-pop-or-drip-1",
+   "visual": "appear",
+   "pitch": -1
+  },
+  {
+   "id": "va2",
+   "t": 33.741,
+   "sound": "swish/fs-14171-23-wav-1",
+   "visual": "move",
+   "pan": 0.4
+  },
+  {
+   "id": "come4",
+   "t": 34.426,
+   "sound": "whoosh/fs-423798-little-whoosh-3-1",
+   "visual": "move",
+   "pitch": 0
+  },
+  {
+   "id": "ventana",
+   "t": 34.593,
+   "sound": "whoosh/fs-327990-processed-swish-swoosh-whoos-1",
+   "visual": "move",
+   "pitch": 2
+  },
+  {
+   "id": "sube0",
+   "t": 35.185,
+   "sound": "pop/fs-244657-pop-5-1",
+   "visual": "land",
+   "pitch": 0,
+   "pan": -0.1
+  },
+  {
+   "id": "sube1",
+   "t": 35.556,
+   "sound": "pop/fs-244657-pop-5-1",
+   "visual": "land",
+   "pitch": 2,
+   "pan": 0.01999999999999999
+  },
+  {
+   "id": "sube2",
+   "t": 35.926,
+   "sound": "pop/fs-244657-pop-5-1",
+   "visual": "land",
+   "pitch": 4,
+   "pan": 0.13999999999999999
+  },
+  {
+   "id": "sube3",
+   "t": 36.296,
+   "sound": "pop/fs-244657-pop-5-1",
+   "visual": "land",
+   "pitch": 5,
+   "pan": 0.26
+  },
+  {
+   "id": "sube4",
+   "t": 36.667,
+   "sound": "pop/fs-244657-pop-5-1",
+   "visual": "land",
+   "pitch": 7,
+   "pan": 0.38
+  },
+  {
+   "id": "sube5",
+   "t": 37.037,
+   "sound": "pop/fs-244657-pop-5-1",
+   "visual": "land",
+   "pitch": 9,
+   "pan": 0.5
+  },
+  {
+   "id": "recoge",
+   "t": 38.704,
+   "sound": "whoosh/fs-423798-little-whoosh-3-1",
+   "visual": "move",
+   "pitch": 2
+  },
+  {
+   "id": "logo",
+   "t": 38.926,
+   "sound": "pop/fs-221091-cartoon-pop-or-drip-1",
+   "visual": "appear",
+   "pitch": 4
+  },
+  {
+   "id": "fila0",
+   "t": 39.019,
+   "sound": "thump/fs-458877-thump-1",
+   "visual": "land",
+   "pitch": 0,
+   "pan": -0.5
+  },
+  {
+   "id": "fila1",
+   "t": 39.078,
+   "sound": "thump/fs-458877-thump-1",
+   "visual": "land",
+   "pitch": 1,
+   "pan": -0.3
+  },
+  {
+   "id": "fila2",
+   "t": 39.137,
+   "sound": "thump/fs-458877-thump-1",
+   "visual": "land",
+   "pitch": 2,
+   "pan": -0.09999999999999998
+  },
+  {
+   "id": "fila3",
+   "t": 39.196,
+   "sound": "thump/fs-458877-thump-1",
+   "visual": "land",
+   "pitch": 3,
+   "pan": 0.10000000000000009
+  },
+  {
+   "id": "fila4",
+   "t": 39.256,
+   "sound": "thump/fs-458877-thump-1",
+   "visual": "land",
+   "pitch": 4,
+   "pan": 0.30000000000000004
+  },
+  {
+   "id": "fila5",
+   "t": 39.315,
+   "sound": "thump/fs-458877-thump-1",
+   "visual": "land",
+   "pitch": 5,
+   "pan": 0.5
+  },
+  {
+   "id": "salto",
+   "t": 42.963,
+   "sound": "thump/fs-342535-medium-thud-1-1",
+   "visual": "land"
+  }
+ ]
+}

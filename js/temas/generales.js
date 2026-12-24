@@ -714,10 +714,10 @@ ver: estado liquido :: Agua caliente ^0
 # mol | El mol: contar átomos a peso | Materia y reacciones
 idea: Un paquete con un número enorme de partículas. Gramos, moles, moles, gramos.
 ## El mol: contar átomos a peso
-% cadena [scale] 12 g de carbono > [package] 1 mol > [grip] Unos 602 000 trillones de átomos
+% dib 100 56 | caja h 28 32 40 24 ambar & bola a 13 26 2.7 blanco & bola b 19 26 2.7 blanco & bola c 25 26 2.7 blanco & bola d 31 26 2.7 blanco & bola e 37 26 2.7 blanco & bola f 43 26 2.7 blanco & bola g 13 38 2.7 blanco & bola i 19 38 2.7 blanco & bola j 25 38 2.7 blanco & bola k 31 38 2.7 blanco & bola l 37 38 2.7 blanco & bola m 43 38 2.7 blanco & t 28 14 1 docena & t 28 50 12 huevos :: Una docena es un paquete de 12, sea de lo que sea | caja z 76 32 36 24 azul 1 mol & t 76 14 un paquete enorme & t 76 50 6,022 · 10²³ átomos :: Un mol es lo mismo con un número gigante | ! poli tinta 20,44 80,44 74,50 26,50 & linea 30 44 30 38 tinta & linea 70 44 70 38 tinta & linea 24 38 76 38 tinta & caja z 50 27 32 20 azul 1 mol de C & T 50 9 12 g & t 50 54 M = 12 g/mol :: Como no se pueden contar, se pesan
 - Los átomos son demasiado pequeños para contarlos uno a uno. ^0
 - Un **mol** es un paquete con $6{,}022\cdot10^{23}$ partículas. ^1
-- La **masa molar** ($M$) dice cuántos gramos pesa un mol. ^0
+- La **masa molar** ($M$) dice cuántos gramos pesa un mol. ^2
 = Cantidad de sustancia: $n=\dfrac mM$
 = Molaridad: $M=\dfrac nV$
 = Gas ideal: $pV=nRT$

@@ -137,12 +137,12 @@ idea: La terminación dice el género. Y para comparar basta con una *-er*.
 - Personas en *-er*: ***der***. ^3
 - *-schaft* y *-ion*: otra vez ***die***. ^4
 ## Más rápido, más grande, mejor
-% tabla Normal ; Más ; El más / schnell ; schneller ; am schnellsten / groß ; größer ; am größten / gut ; besser ; am besten / viel ; mehr ; am meisten | fila 1 | fila 2 | fila 3 | fila 4
+% dib 100 56 | linea 6 46 94 46 tinta & fig a 18 38 16 azul persona & T 18 52 groß :: Normal | fig b 48 34 24 verde persona & T 48 52 größer :: Más: se añade -er. Nunca «mehr groß» | fig c 80 29 34 rojo persona & T 80 52 am größten :: El más: am … -sten | ! linea 6 46 94 46 tinta & bola d 18 40 6 azul 6 & bola e 48 37 9 verde 8 & bola f 80 33 13 rojo 10 & T 18 52 gut & T 48 52 besser & T 80 52 am besten :: Este va por libre: bueno, mejor, el mejor
 - Se añade ***-er***, nunca *mehr schnell*. ^1
-- Los cortos ponen **diéresis**: *größer, älter, jünger*. ^2
-- *Gut* y *viel* van por libre. ^4
+- Los cortos ponen **diéresis**: *älter, jünger, größer*. ^1
+- *Gut* y *viel* van por libre: *besser*, *mehr*. ^3
 ## Als o wie
-% compara col filas: Cuándo ; Ejemplo | [trending-up] als: hay diferencia ; älter als ich | [equal] wie: son iguales ; so alt wie ich
+% dib 100 56 | linea 14 46 86 46 tinta & fig a 32 29 34 azul persona & fig b 68 36 20 naranja persona & T 50 26 als & t 50 52 Er ist älter als ich :: Uno gana: als | ! linea 14 46 86 46 tinta & fig c 32 32 28 azul persona & fig d 68 32 28 naranja persona & T 50 26 wie & t 50 52 Er ist so alt wie ich :: Empatan: so … wie
 - Si uno gana, ***als***. ^0
 - Si empatan, ***so… wie***. ^1
 ! Decir *mehr schnell* o *mehr gut*: son *schneller* y *besser*.
@@ -300,11 +300,11 @@ ver: cambia a Ich / b fahre / c morgen / d nach Hamburg => c Morgen / b ¿? / d 
 # feste-praepositionen | Verben mit Präposition und sich | Verben
 idea: Hay verbos que van con su preposición de la mano. Se aprenden juntos.
 ## Verbos con su preposición
-% tabla Verbo ; Caso ; Significa / warten auf ; acusativo ; esperar / denken an ; acusativo ; pensar en / träumen von ; dativo ; soñar con / sich freuen auf ; acusativo ; tener ganas de / Angst haben vor ; dativo ; tener miedo de | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
-- *Ich **warte auf** den Bus*: espero el autobús. ^1
-- *Ich **denke an** dich*: pienso en ti. ^2
-- *Ich **träume von** Berlin*: sueño con Berlín. ^3
-- *Ich **freue mich auf** die Ferien*: tengo ganas de vacaciones. ^4
+% dib 100 56 | linea 6 44 94 44 tinta & fig a 24 30 28 azul persona & fig b 74 32 24 ambar tranvia & flecha 36 28 56 28 rojo & T 50 8 warten auf & t 50 51 + acusativo: den Bus :: Esperar algo | ! linea 6 44 94 44 tinta & fig a 24 30 28 azul persona & bola n 58 24 14 papel & fig b 58 25 18 rosa mujer & bola p 38 20 2 papel & T 50 5 denken an & t 50 51 + acusativo: dich :: Pensar en alguien | ! linea 6 44 94 44 tinta & fig a 24 30 28 azul persona & bola n 62 25 16 lila & fig b 62 25 20 blanco casa & bola p 40 20 2 lila & T 50 5 träumen von & t 50 51 + dativo: von Berlin :: Soñar con algo | ! linea 6 44 94 44 tinta & fig a 24 30 28 azul persona & fig b 74 26 28 ambar sol & flecha 36 28 56 28 verde & T 48 8 sich freuen auf & t 50 51 + acusativo: die Ferien :: Tener ganas de algo que viene | ! linea 6 44 94 44 tinta & fig a 20 34 20 azul persona & fig b 72 28 32 naranja leon & flecha 54 30 34 34 rojo & T 48 8 Angst haben vor & t 50 51 + dativo: dem Löwen :: Tener miedo de algo
+- *Ich **warte auf** den Bus*: espero el autobús. ^0
+- *Ich **denke an** dich*: pienso en ti. ^1
+- *Ich **träume von** Berlin*: sueño con Berlín. ^2
+- *Ich **freue mich auf** die Ferien*: tengo ganas de vacaciones. ^3
 ## Sich: el que se hace algo a sí mismo
 % tabla Person ; Akkusativ ; Dativ / ich ; mich ; mir / du ; dich ; dir / er, sie ; sich ; sich / wir ; uns ; uns | fila 1 | fila 2 | fila 3 | fila 4
 - *Ich wasche **mich***: me lavo. ^1
@@ -441,7 +441,7 @@ fin: Un hombre sin trabajo, en paro.
 # themen | Umwelt, Medien, Schule | Wortschatz und Schreiben
 idea: Las palabras de los tres temas que más salen en los textos.
 ## Umwelt: el planeta
-% red [leaf] Die Umwelt | [thermometer-sun] der Klimawandel => el cambio climático ; [trash-2] der Müll => la basura ; [recycle] trennen => separar ; [factory] verschmutzen => contaminar ; [sprout] schützen => proteger
+% dib 100 56 | poli #bfe3c9 0,42 100,42 100,56 0,56 & fig a 88 32 22 verde arbol & T 50 50 die Umwelt :: El medio ambiente | fig s 14 13 20 ambar sol & t 14 27 der Klimawandel :: El cambio climático | ico m 36 36 6 gris trash-2 & t 36 27 der Müll :: La basura | caja g 55 37 7 9 ambar & caja h 63 37 7 9 azul & caja i 71 37 7 9 verde & t 63 29 trennen :: Separar: der Müll wird getrennt | ico f 50 10 6 tierra factory & bola u 60 6 3 gris & bola v 67 5 2.4 gris & t 50 19 verschmutzen :: Contaminar | fig b 7 37 14 verde arbol & ico p 80 10 6 verde sprout & t 80 19 schützen :: Proteger
 - ***Der Klimawandel***: el cambio climático. ^1
 - ***Müll trennen***: separar la basura. ^3
 - ***Die Umwelt schützen***: proteger el medio ambiente. ^5

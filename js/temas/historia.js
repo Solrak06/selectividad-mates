@@ -490,9 +490,9 @@ ver: cadena [crown] Fernando VII > [crown] Carlos IV > [crown] Napoleón > [crow
 # cadiz-1812 | Las Cortes de Cádiz y la Constitución de 1812 | El siglo XIX: política
 idea: Una ciudad sitiada, un rey preso y una frase: el poder es de la nación.
 ## Cádiz: el poder cambia de manos
-% compara filas: Quién tiene la soberanía ; Quién hace las leyes ; Ante la ley | [crown] Antes: El rey ; El rey ; Privilegios según el estamento | [landmark] Cádiz, 1812: La nación ; Cortes con el rey ; Todos iguales
+% dib 100 56 | fig r 18 32 28 ambar rey & linea 8 14 8 46 gris & linea 15 14 15 46 gris & linea 22 14 22 46 gris & linea 29 14 29 46 gris & t 18 51 preso en Francia & ico c 18 8 5 ambar crown & fig a 62 36 22 azul persona & fig b 73 34 24 rojo mujer & fig d 84 36 22 verde persona & t 73 51 Cortes en Cádiz, 1810 :: El trono está vacío y hay que decidir quién manda | mueve c 46 6 73 11 & t 73 19 soberanía nacional :: El poder pasa a la nación | ! fig a 18 26 26 azul persona & fig r 50 26 28 ambar rey & fig d 82 26 26 verde persona & t 18 6 hacer leyes & t 50 6 gobernar & t 82 6 juzgar & t 18 47 Cortes con el rey & t 50 47 el rey y sus ministros & t 82 47 los tribunales :: El poder se divide: nadie lo tiene entero
 - El rey está preso en Francia. En **1810** se reúnen Cortes en Cádiz, sitiada. ^0
-- Declaran la **soberanía nacional**: el poder es de la nación. ^2
+- Declaran la **soberanía nacional**: el poder es de la nación. ^1
 - También la **división de poderes** y la igualdad ante la ley. ^2
 ## La Constitución de 1812, por dentro
 % red [scroll-text] La Pepa, 1812 | [users] soberanía nacional ; [split] división de poderes ; [vote] voto masculino indirecto ; [newspaper] libertad de imprenta ; [church] religión católica, la única
@@ -595,7 +595,7 @@ idea: ¿De quién es el poder? ¿Y de quién será la tierra?
 - Pregunta clave ante cualquier constitución: **¿de quién es la soberanía?** ^0
 - La de **1869** es la primera democrática: voto de todos los hombres y libertad de cultos. ^4
 ## Desamortizar, paso a paso
-% cadena [church] Tierras que no se pueden vender => de la Iglesia o del pueblo > [landmark] El Estado se las queda > [gavel] Las subasta > [coins] Compra quien tiene dinero
+% dib 100 56 | poli #cfe8d5 4,30 96,30 96,50 4,50 & fig i 16 20 20 lila templo & fig a 78 21 18 tierra persona & fig b 88 21 18 verde persona & t 50 40 huerta, monte y pastos & t 16 6 convento & t 83 8 vecinos :: Tierras de la Iglesia o del pueblo: no se pueden vender | ! poli #cfe8d5 4,30 96,30 96,50 4,50 & fig i 16 20 20 gris templo & ico e 50 14 8 azul landmark & flecha 27 18 40 15 azul & t 78 14 el Estado se las queda :: No las compra: las toma por ley | ! poli #cfe8d5 4,30 96,30 96,50 4,50 & linea 27 30 27 50 blanco & linea 50 30 50 50 blanco & linea 73 30 73 50 blanco & ico m 50 14 8 ambar gavel & t 68 14 subasta & t 15 40 lote 1 & t 38 40 lote 2 & t 61 40 lote 3 & t 84 40 lote 4 :: Lotes grandes, al que más pague | ! poli #cfe8d5 4,30 96,30 96,50 4,50 & linea 27 30 27 50 blanco & linea 50 30 50 50 blanco & linea 73 30 73 50 blanco & ico d 15 40 6 ambar coins & ico f 38 40 6 ambar coins & ico g 61 40 6 ambar coins & ico h 84 40 6 ambar coins & fig r 38 19 22 azul persona & fig q 60 19 22 rosa mujer & t 49 4 burgueses y nobles & fig a 91 22 16 tierra persona :: Compra quien tiene dinero, no quien la trabaja
 - **Desamortizar** es poner en venta tierras que estaban fuera del mercado. ^1
 - Se venden en **subasta** y en lotes grandes. ^2
 - El dinero va al Estado. No hay reparto a campesinos. ^3
@@ -742,7 +742,7 @@ ver: atlas mundo@48,-110,-20,130 | p habana ¿? & p sanjuan ¿? & p manila ¿? ^
 # economia-sociedad-xix | La tierra y las clases | El siglo XIX: economía y sociedad
 idea: La tierra cambia de dueño. Sigue sin ser de quien la trabaja.
 ## De estamentos a clases
-% compara filas: Tu lugar depende de ; La ley ; Se puede cambiar | [crown] Estamentos: Tu nacimiento ; Distinta para cada uno ; Casi nunca | [coins] Clases: Tu dinero ; Igual para todos ; En teoría, sí
+% dib 100 56 | poli ambar 50,4 60,18 40,18 & poli lila 39,20 61,20 71,34 29,34 & poli verde 28,36 72,36 84,52 16,52 & t 50 13 rey & t 50 28 nobleza y clero & t 50 45 campesinos y artesanos & t 88 28 no se puede subir :: Tu lugar lo decide tu nacimiento | ! poli ambar 50,4 60,18 40,18 & poli lila 39,20 61,20 71,34 29,34 & poli verde 28,36 72,36 84,52 16,52 & t 50 13 rica & t 50 28 clase media & t 50 45 jornaleros y obreros & ico m 84 24 7 ambar coins & flecha 82 46 82 34 tinta & t 90 40 ¿subir? :: Ahora lo decide el dinero | ! poli ambar 50,4 55,11 45,11 & poli lila 44,13 56,13 60,19 40,19 & poli verde 39,21 61,21 84,52 16,52 & t 76 8 muy pocos & t 74 16 pocos & t 50 40 casi todos :: Los mismos derechos y una riqueza muy distinta
 - La ley iguala a todos, pero la **riqueza** separa. ^2
 - Arriba, la alta burguesía se une a la vieja nobleza. ^2
 - En medio, pocas clases medias. Abajo, la gran mayoría: campesinos y obreros. ^2
@@ -756,7 +756,7 @@ idea: La tierra cambia de dueño. Sigue sin ser de quien la trabaja.
 - Un **bien comunal** es tierra del pueblo que usan todos: leña, pastos, cultivo. ^2
 - Al venderlos, los más pobres pierden parte de lo que comían. ^2
 ## Por qué el campo acaba en conflicto
-% cadena [gavel] Se venden lotes grandes > [coins] Compran burgueses y nobles > [trees] El pueblo pierde los comunales > [users] Miles de jornaleros > [flame] Conflicto hasta 1936
+% dib 100 56 | poli #cfe8d5 4,16 62,16 62,50 4,50 & linea 23 16 23 50 blanco & linea 43 16 43 50 blanco & ico m 33 8 7 ambar gavel & t 82 34 lotes grandes :: Se vende en trozos que pocos pueden pagar | fig d 13 33 24 azul persona & fig e 33 33 24 rosa mujer & fig f 53 33 24 azul persona & t 82 41 tres dueños :: Compran burgueses y nobles | fig n 82 15 18 verde arbol & linea 73 6 91 25 rojo & linea 91 6 73 25 rojo :: El pueblo pierde el monte y los pastos comunes | quita d e f m & fig j 10 37 20 tierra persona & fig k 21 37 20 tierra mujer & fig l 33 37 20 tierra persona & fig o 45 37 20 tierra mujer & fig p 56 37 20 tierra persona & t 82 48 muchos jornaleros :: Trabajan una tierra que no es suya | fig u 33 14 18 rojo fuego :: Un siglo después sigue sin resolverse
 - La tierra cambia de dueño, pero sigue en **pocas manos**. ^1
 - En el sur, familias enteras viven de un jornal. ^3
 - El problema llega vivo a la Segunda República. ^4
@@ -1058,7 +1058,7 @@ idea: Tierra, escuela, ejército, Iglesia. Cada reforma, un enemigo nuevo.
 - **Religiosa**: se disuelve a los jesuitas y se permite el divorcio. ^4
 - **Laboral**, con Largo Caballero, y **territorial**, con el Estatuto de Cataluña. ^6
 ## A quién molesta cada reforma
-% tabla Reforma ; Molesta a / Agraria ; terratenientes, y también a jornaleros impacientes / Militar ; parte de los oficiales / Religiosa ; Iglesia y católicos / Estatuto catalán ; nacionalistas españoles | fila 1 Unos la ven un robo; otros, demasiado lenta | fila 2 De ahí sale la Sanjurjada | fila 3 De ahí sale la CEDA | fila 4 Hablan de ruptura de España
+% dib 100 56 | caja g 50 28 24 12 ambar gobierno :: Cuatro reformas, cuatro enemigos | ico a 18 12 7 verde wheat Agraria & flecha 26 14 39 22 verde :: Los terratenientes la ven un robo; los jornaleros, demasiado lenta | ico b 82 12 7 azul shield Militar & flecha 74 14 61 22 azul :: Parte de los oficiales: de ahí sale la Sanjurjada | ico c 18 42 7 lila church Religiosa & flecha 26 41 39 34 lila :: Iglesia y católicos: de ahí sale la CEDA | ico d 82 42 7 naranja map Estatuto catalán & flecha 74 41 61 34 naranja & tinte g rojo :: Los nacionalistas españoles hablan de ruptura
 - Cada reforma tenía sentido, y cada una gana **enemigos**. ^0
 - Se acumulan: el gobierno pierde apoyos por los dos lados. ^4
 ## La reforma agraria se atasca
@@ -1197,7 +1197,7 @@ idea: ¿Ganar la guerra o hacer la revolución? Mientras lo discuten, la pierden
 - En mayo de 1937 llegan a combatir entre ellos en Barcelona. ^1
 - Franco une a falangistas y carlistas en **FET y de las JONS**, en abril de 1937. ^2
 ## Quién gobierna la República
-% cadena [user] Giral => julio de 1936 > [user] Largo Caballero => septiembre de 1936 > [user] Negrín => mayo de 1937
+% dib 100 56 | linea 6 40 94 40 tinta & fig g 18 26 28 azul persona Giral & t 18 51 julio de 1936 :: Gobierno de republicanos, con las armas en la calle | fig l 50 26 28 rojo persona Largo Caballero & t 50 51 septiembre de 1936 :: Entran socialistas, comunistas y la CNT | fig n 82 26 28 verde persona Negrín & t 82 51 mayo de 1937 :: Resistir, a la espera de una guerra en Europa
 - **Largo Caballero** intenta reunir a todos y crear un ejército regular. ^1
 - **Negrín** quiere resistir hasta que estalle la guerra en Europa. ^2
 - Azaña sigue de presidente de la República, sin mando real. ^2

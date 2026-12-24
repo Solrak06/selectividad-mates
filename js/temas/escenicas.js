@@ -68,7 +68,7 @@ ver: focos frontal | lateral ^0
 # preparar-personaje | Preparar un personaje | Lenguaje escénico
 idea: Cinco preguntas antes de hablar y tres escuelas para contestarlas.
 ## Tres escuelas
-% compara col filas: Empieza por ; Ejercicio | [heart] Stanislavski: la mente ; ¿qué haría yo si…? | [dumbbell] Meyerhold: el músculo ; biomecánica | [feather] Grotowski: quitar todo ; hasta el límite del cuerpo
+% dib 100 56 | fig a 24 29 38 azul cabeza & ico c 25 20 5.5 rojo heart & flecha 43 29 56 29 rojo & fig b 72 30 34 azul persona & T 26 53 siento & T 72 53 me muevo :: Stanislavski: de dentro hacia fuera | ! fig b 22 30 34 naranja persona & linea 17 25 8 14 naranja & linea 27 25 36 14 naranja & flecha 44 30 58 30 rojo & fig a 78 29 38 naranja cabeza & ico c 79 20 5.5 rojo heart & T 22 53 me muevo & T 79 53 siento :: Meyerhold: de fuera hacia dentro | ! poli lila 38,48 62,48 72,56 28,56 & fig b 50 29 36 verde persona & ico x 14 18 6 gris shirt & ico y 86 18 6 gris lightbulb & linea 7 11 21 25 rojo & linea 79 11 93 25 rojo & t 14 31 vestuario & t 86 31 luces :: Grotowski: fuera todo. Quedan el cuerpo y la voz
 - **Desde dentro**: siento y entonces me muevo. ^0
 - **Desde fuera**: me muevo y entonces siento. ^1
 - **Con lo mínimo**: solo cuerpo y voz. ^2

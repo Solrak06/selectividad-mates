@@ -793,7 +793,7 @@ ver: cumbre 1 > 2 > 3 > 4 > 5 ^4
 # contratar | Seleccionar y contratar | Dirigir y cuidar a las personas
 idea: Primero atraer, después elegir. Y al firmar, lo normal es que sea para quedarse.
 ## Encontrar a la persona
-% cadena [user-x] Qué puesto falta > [megaphone] Reclutar => atraer candidaturas > [user-check] Seleccionar => elegir > [file-signature] Contratar > [graduation-cap] Formar > [clipboard-check] Evaluar
+% dib 100 56 | linea 4 46 96 46 tinta & caja s 88 34 14 24 nada puesto & t 88 51 falta alguien :: Primero, qué puesto hay que cubrir | fig a 10 35 22 azul persona & fig b 22 35 22 rojo mujer & fig c 34 35 22 verde persona & fig d 46 35 22 lila mujer & fig e 58 35 22 naranja persona & T 34 14 reclutar :: Atraer candidaturas | tinte a gris & tinte b gris & tinte c gris & tinte e gris & ico k 46 18 5 verde check & t 66 14 seleccionar :: Elegir entre quienes se han presentado | ! linea 4 46 96 46 tinta & fig d 50 31 30 lila mujer & ico f 18 20 7 azul file-signature contratar :: Firma y ocupa el puesto | ico g 50 7 6 ambar graduation-cap & t 64 7 formar :: Aprende el trabajo | ico h 82 20 7 verde clipboard-check evaluar :: Y se mira cómo va
 - **Reclutar** y **seleccionar** no es lo mismo: primero atraes, después eliges. ^2
 - Y no acaba al firmar. ^3
 - Formar y evaluar también es gestionar personas. ^5
@@ -966,7 +966,7 @@ num: BAII de 30 000 € y activo de 200 000 €. ¿Cuál es la rentabilidad econ
 # finanzas | De dónde sale el dinero | Financiación e inversión
 idea: ¿Es tuyo o hay que devolverlo? ¿Viene de dentro o de fuera?
 ## De dónde sale el dinero
-% arbol Financiación > Propia, de dentro: beneficios guardados, amortización ; Propia, de fuera: ampliar capital, capital riesgo ; Ajena: préstamo, crédito, proveedores
+% dib 100 56 | caja e 50 36 26 20 azul empresa :: La empresa necesita dinero. ¿De dónde sale? | ico b 50 8 6 verde coins & flecha 50 15 50 25 verde & t 74 8 beneficios guardados :: De dentro y suyo: lo que ganó y no repartió | fig s 10 34 18 lila persona & fig q 21 34 18 rosa mujer & flecha 28 36 36 36 verde & t 15 47 socios :: De fuera y suyo: los socios ponen más | fig k 88 33 16 gris templo & t 88 45 banco & flecha 77 32 64 32 rojo & flecha 64 40 77 40 naranja & t 72 51 y se devuelve :: Ajeno: hay que devolverlo, casi siempre con intereses
 - Hay dos preguntas. ¿Es **tuyo** o hay que **devolverlo**? ¿Sale de **dentro** o de **fuera**? ^0
 - **Autofinanciación**: lo que la empresa gana y no reparte. ^1
 - Los socios ponen más, o entran nuevos. ^2

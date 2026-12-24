@@ -395,7 +395,7 @@ idea: Cantas linguas sabes, que lugar ocupa cada unha e quen lla ensina a quen.
 - **Normalizar** é dar **uso**. ^1
 - **Normativizar** é dar **regras**. ^2
 ## A cadea que se rompe
-% cadena [user] Avoa => fala galego > [user] Nai => galego e castelán > [baby] Neta => só castelán
+% dib 100 56 | linea 6 46 94 46 tinta & fig a 18 32 28 lila mujer & t 18 51 avoa & caja g 18 10 20 9 verde galego :: Fala galego con todo o mundo | fig n 50 32 28 azul mujer & t 50 51 nai & caja h 41 10 15 9 verde galego & caja i 60 10 19 9 ambar castelán & flecha 28 30 39 30 verde :: Sabe as dúas | fig f 82 36 20 naranja nino & t 82 51 filla & caja j 84 10 19 9 ambar castelán & flecha 61 32 73 34 ambar :: O galego xa non lle chega: rompeuse a cadea
 - A avoa fálao con todos. ^0
 - A nai sabe os dous, pero á filla fálalle en castelán. ^1
 - Rómpese a **transmisión interxeracional**. É o que sostén unha lingua. ^2

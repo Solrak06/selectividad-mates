@@ -565,17 +565,17 @@ fin: Se cuentan los periodos y se multiplica.
 # eras | Las eras y la historia de España | Historia de la Tierra
 idea: Si la Tierra tuviera un día, los dinosaurios llegarían casi a las once de la noche.
 ## El presente explica el pasado
-% compara filas: Lo que ves | [waves] Hoy: Las olas dejan ondas en la arena | [layers] En la roca: Una arenisca con las mismas ondas
-- Los procesos de hoy son los mismos que los de antes: es el **actualismo**.
-- Si una roca tiene ondas como las de la playa, allí hubo una playa.
+% dib 100 56 | poli azul 2,6 48,6 48,24 2,24 & poli #f1d9a4 2,24 48,24 48,46 2,46 & curva tierra 4,30 9,28 14,30 19,28 24,30 29,28 34,30 39,28 46,30 & curva tierra 4,36 9,34 14,36 19,34 24,36 29,34 34,36 39,34 46,36 & curva tierra 4,42 9,40 14,42 19,40 24,42 29,40 34,42 39,40 46,42 & T 25 52 hoy :: Las olas dejan ondas en la arena | poli #b8713c 54,6 98,6 98,46 54,46 & curva #7a4420 56,14 61,12 66,14 71,12 76,14 81,12 86,14 91,12 96,14 & curva #7a4420 56,24 61,22 66,24 71,22 76,24 81,22 86,24 91,22 96,24 & curva #7a4420 56,34 61,32 66,34 71,32 76,34 81,32 86,34 91,32 96,34 & T 76 52 en la roca :: Una arenisca con las mismas ondas: allí hubo una playa
+- Los procesos de hoy son los mismos que los de antes: es el **actualismo**. ^0
+- Si una roca tiene ondas como las de la playa, allí hubo una playa. ^1
 ## Las eras de la Tierra
-% cadena [circle] Precámbrico: 4550 Ma, vida microscópica > [bug] Paleozoico: 540 Ma, trilobites > [shell] Mesozoico: 252 Ma, dinosaurios y ammonites > [paw-print] Cenozoico: 66 Ma, mamíferos
+% dib 100 56 | poli lila 4,20 88.6,20 88.6,36 4,36 & t 46 28 Precámbrico & t 10 42 4.550 Ma & t 46 13 casi nueve décimas partes :: Vida microscópica durante casi toda la historia | poli azul 88.8,20 94.6,20 94.6,36 88.8,36 & t 86 42 540 Ma & ico p 88 10 6 azul bug :: Paleozoico: trilobites, y al final Pangea | ! poli azul 4,20 53,20 53,36 4,36 & poli verde 53.4,20 85,20 85,36 53.4,36 & t 28 28 Paleozoico & t 69 28 Mesozoico & t 8 42 540 Ma & t 53 42 252 Ma & ico p 28 10 6 azul bug & ico m 69 10 6 verde shell :: De cerca: el Mesozoico, con dinosaurios y ammonites | poli rojo 85.4,20 96,20 96,36 85.4,36 & t 83 42 66 Ma & ico c 90 10 6 rojo paw-print & t 88 50 Cenozoico :: Mamíferos, y se levantan los Pirineos y las Béticas
 - El **Precámbrico** ocupa casi nueve décimas partes de la historia. ^0
 - El **Paleozoico** empieza con una gran variedad de animales con caparazón. Al final ya existe Pangea. ^1
 - El **Mesozoico** acaba con la extinción de los dinosaurios, hace 66 millones de años. ^2
 - En el **Cenozoico** se levantan los Pirineos y las Béticas: **orogenia alpina**. ^3
 ## España en tres piezas
-% tabla Zona ; Qué es ; Cuándo / Macizo Ibérico ; Rocas antiguas y plegadas del oeste ; Orogenia varisca / Cordilleras alpinas ; Pirineos, Béticas, Ibérica ; Orogenia alpina / Cuencas ; Duero, Tajo, Ebro, Guadalquivir ; Se rellenaron después / Canarias ; Islas volcánicas ; Siguen activas | fila 1 La parte más antigua | fila 2 Se levantaron al acercarse África y Europa | fila 3 Llenas de sedimentos | fila 4 Aparte de la península
+% atlas fis | a lila siliceo & T 39.15,-6 Macizo Ibérico & ley lila orogenia varisca :: Lo más antiguo: rocas plegadas del oeste | m rojo Pirineos, Cordilleras Béticas, Sistema Ibérico & ley lila orogenia varisca ; rojo orogenia alpina :: Se levantaron al acercarse África y Europa | a ambar depebro & a ambar depguadalquivir & a ambar 42.5,-5.2 42.4,-4 41.75,-3.4 41.3,-4.2 41.2,-5.3 41.8,-5.7 : Duero & a ambar 40.6,-3.7 40.4,-2.7 39.8,-2.8 39.75,-4.3 40.15,-4.5 : Tajo & ley lila orogenia varisca ; rojo orogenia alpina ; ambar cuencas :: Se rellenaron después de sedimentos | z naranja Canarias & ley lila orogenia varisca ; rojo orogenia alpina ; ambar cuencas ; naranja volcánica :: Aparte de la península, y sigue activa
 - El **Macizo Ibérico** se plegó en la **orogenia varisca**, también llamada hercínica. ^0
 - Las cordilleras **alpinas** son mucho más jóvenes. ^1
 - Entre ellas, cuencas rellenas de sedimentos. ^2

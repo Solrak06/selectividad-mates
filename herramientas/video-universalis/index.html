@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<title>Universalis</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:Gab;src:url(assets/fonts/gabarito-latin.woff2) format("woff2");font-weight:400 900}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#fff}
+#root{position:relative;width:1920px;height:1080px;overflow:hidden;background:#fff;font-family:Gab,sans-serif;color:#1b1b1f}
+#film,.pl{position:absolute;inset:0;overflow:hidden}
+.pl>*,.abs{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+.pl>.mancha{overflow:visible}
+.t{font-weight:800;font-size:176px;line-height:.95;letter-spacing:-.035em;white-space:nowrap}
+.t span{display:block;overflow:hidden;padding:0 .12em .14em .04em;margin-bottom:-.14em}
+.t i{display:block;font-style:normal}
+.vent{border-radius:22px;overflow:hidden;box-shadow:0 40px 90px -30px rgba(20,22,40,.45)}
+.vent img,.cap img{display:block;width:100%;height:100%}
+.cap{overflow:hidden;box-shadow:0 34px 70px -26px rgba(20,22,40,.42)}
+.mu,.cr{overflow:visible}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="44.4" data-width="1920" data-height="1080">
+  <div id="film" class="clip" data-start="0" data-duration="44.4" data-track-index="0"></div>
+</div>
+<script src="assets/pelicula.js"></script>
+<script>
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  const mando = { v: 0, get t() { return this.v; }, set t(x) { this.v = x; window.PINTA(x); } };
+  tl.fromTo(mando, { t: 0 }, { t: 44.4, duration: 44.4, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  window.PINTA(0);
+</script>
+</body>
+</html>
