@@ -15,6 +15,7 @@ idea: Mil años en una línea: una voz, muchas voces iguales y un bajo que no pa
 - Empieza una voz. ^0
 - Entra otra con **el mismo dibujo**, más abajo. ^1
 - Y otra, y otra. Todas importan igual: **polifonía**. ^2
+pre: Cuatro voces cantan lo mismo, pero cada una entra un poco más tarde. ¿Cuál es la importante? | Todas => Es la polifonía del Renacimiento. | La primera => Solo entra antes. | La más grave => Aquí el bajo no manda.
 ## Un bajo que no para: Barroco
 % voces 76 4 | chelo rojo Bajo: re3:2 la2:2 si2:2 fa#2:2 sol2:2 re3:2 sol2:2 la2:2 re3:2 | clave ambar Clave: fa#3+la3+re4:2 mi3+la3+do#4:2 re3+fa#3+si3:2 do#3+fa#3+la3:2 re3+sol3+si3:2 fa#3+la3+re4:2 re3+sol3+si3:2 mi3+la3+do#4:2 fa#3+la3+re4:2 | violin azul Violín: fa#5:2 mi5:2 re5:2 do#5:2 si4:2 la4:2 si4:2 do#5:2 re5:2 :: Canon de Pachelbel
 - Abajo, una línea grave que camina sin parar. ^0
@@ -53,6 +54,7 @@ idea: Primero la melodía se silba, luego la orquesta crece y al final cae la re
 - Barroco: un grupo pequeño alrededor del clave. ^0
 - Clasicismo: maderas por parejas, trompas y timbales. ^1
 - Romanticismo: el escenario se llena. Más volumen, más contrastes. ^2
+pre: Cuentas ocho trompas, tuba y arpa en el escenario. ¿Qué época suena? | El Romanticismo => El escenario se llena. | El Barroco => Sería un grupo pequeño con clave. | El Clasicismo => Maderas por parejas y poco metal.
 ## Las reglas se rompen: siglo XX
 % serie tonal | doce | 0 11 3 4 8 7 9 5 6 1 2 10
 - Durante siglos, una nota era la casa y las demás volvían a ella. ^0
@@ -86,6 +88,7 @@ idea: Las musas, un monasterio, una abadesa que compone y un rey que canta milag
 - Los **trovadores** cantan al amor y a la guerra, en la lengua de la gente.
 - La corte de **Alfonso X** reúne más de cuatrocientas *Cantigas de Santa María*. ^1
 - Mira las miniaturas: enseñan qué instrumentos se tocaban. ^1
+pre: Encuentras una miniatura del siglo XIII con dos músicos y un laúd. ¿Qué te cuenta? | Qué instrumentos había => Las *Cantigas* están llenas. | Cómo era la melodía => El dibujo no suena. | Qué decía la letra => Está en el texto, no en la imagen.
 ## Grecia: música, poesía y danza eran lo mismo
 % obra lira | P 62 52 ambar lira: caja de tortuga y cuerdas
 - **Mousiké**: para los griegos, el arte de las **musas**: música, poesía y danza juntas. ^0
@@ -122,6 +125,7 @@ idea: Alguien canta lo mismo más grave y todo cambia. Después hace falta escri
 % pauta 110 voz sol 4/4 do4 re4 mi4 fa4 / sol4 la4 sol4:2 | m 1-6 ambar cada línea o hueco, una nota & nombres
 - **Guido de Arezzo**, siglo XI, pone las notas en líneas y les da nombre: *ut, re, mi, fa, sol, la*. ^1
 - Desde entonces una melodía se puede aprender sin haberla oído.
+pre: Un monje aprende un canto que nadie le ha cantado nunca. ¿Gracias a quién? | A Guido de Arezzo => Puso las notas en líneas. | A Pérotin => Compuso a varias voces. | A Alfonso X => Reunió canciones.
 ## Edad Media: una voz, y luego dos
 % voces 80 4 | voz azul Monodia: re4 mi4 fa4 mi4 re4:2 :: Una sola melodía | voz rojo Organum: la4 si4 do5 si4 la4:2 :: Se le suma otra, en paralelo
 - **Monodia**: una sola línea melódica. Así es el **canto gregoriano**. ^0
@@ -159,6 +163,7 @@ idea: Una voz propone, otra la imita y, en el salón, se baila por parejas.
 % pulso 2 3 | 0-2 2-1 3-1 4-2 azul pavana: lenta, a dos tiempos, casi un paseo | 0-.67 .67-.67 1.33-.67 2-.67 2.67-.67 3.33-.67 4-.67 4.67-.67 5.33-.67 rojo gallarda: rápida, a tres, con saltos
 - La **pavana** es un paseo solemne. ^1
 - La **gallarda** la sigue, viva y con saltos. ^2
+pre: En un baile de 1550, después del paseo solemne, todos empiezan a saltar. ¿Qué suena? | Una gallarda => Sigue a la pavana, viva y con saltos. | Una pavana => Es el paseo de antes. | Un motete => Es religioso y no se baila.
 ## Renacimiento: baile en pareja
 % pulso 2 3 | 0-2 2-1 3-1 4-2 azul pavana: lenta, casi un paseo | 0-.67 .67-.67 1.33-.67 2-.67 2.67-.67 3.33-.67 4-.67 4.67-.67 5.33-.67 rojo gallarda: rápida, con saltos
 - **Pavana** y **gallarda** se bailaban seguidas: una lenta y otra viva. ^2
@@ -204,6 +209,7 @@ idea: Un suelo que no para, uno contra todos, un tema que se persigue y cuatro b
 - Una voz sola presenta el **sujeto**. ^0
 - Otra lo repite más abajo: la **respuesta**. La primera sigue con otra cosa. ^1
 - Y vuelve a entrar en el bajo. El maestro es **Bach**. ^2
+pre: En una fuga entra el tema en la segunda voz. ¿Qué hace la primera? | Sigue con otra melodía => Así se oyen las dos a la vez. | Se calla => La textura se quedaría en una voz. | Repite lo mismo => Sonarían al unísono.
 ## Suite: un baile detrás de otro
 % cadena [footprints] Alemanda => moderada, a cuatro > [wind] Courante => corre, a tres > [moon] Zarabanda => lenta y grave > [zap] Giga => rápida, para acabar
 - Cuatro danzas de países distintos, en la misma tonalidad.
@@ -246,6 +252,7 @@ idea: Cantar una historia con decorados, cantarla sin ellos y un rey vestido de 
 - Segunda: igual, pero separados. ^1
 - Tercera, cuarta y quinta: un pie delante del otro, cada vez más cruzados. ^4
 - Todo el ballet empieza y acaba en una de estas cinco.
+pre: Una bailarina junta los talones y abre las puntas. ¿En qué posición está? | En primera => Talones juntos, puntas fuera. | En segunda => Los pies estarían separados. | En quinta => Los pies estarían cruzados.
 ## Barroco: un bajo que no para
 % voces 88 4 | violin azul Melodía: mi5:2 re5 do5 si4:4 & clave rojo Bajo continuo: do3 sol3 do3 mi3 sol2 si2 re3 sol3 | = m 0-8 ambar arriba, canto; abajo, el suelo
 - **Melodía acompañada**: una voz manda y el resto la sostiene. Con ella nace la **ópera**. *Orfeo*, de **Monteverdi** (1607). ^1
@@ -286,6 +293,7 @@ idea: Una melodía que se silba, un piano que sabe susurrar y dos temas que se p
 - Dos temas. El segundo suena en **otra tonalidad**: por eso está más alto. ^0
 - El desarrollo los revuelve. ^1
 - Vuelven los dos, y ahora **en casa los dos**. ^2
+pre: En una sonata, al final vuelve el segundo tema. ¿Qué notas distinto? | Que ya está en casa => Ahora suena en la tonalidad principal. | Que es más lento => El tempo no tiene que cambiar. | Que lo toca otro => Puede tocarlo el mismo.
 ## Todo junto
 % compara filas: Textura ; Volumen ; Dónde se oye | [layers] Barroco: contrapunto y bajo continuo ; en escalones ; corte e iglesia | [music] Clasicismo: melodía acompañada ; crece y disminuye ; también conciertos de pago
 - La diferencia se oye en diez segundos. ^3
@@ -332,6 +340,7 @@ idea: Cuatro notas, un poema alemán y una sinfonía con argumento.
 % compara filas: Para qué ; Quién lo escribe | [mic] Lied: un poema, una voz y un piano ; Schubert, Clara y Robert Schumann | [piano] Pieza breve: un momento, solo piano ; Chopin, Fanny Mendelssohn
 - En el **lied**, el piano no acompaña: también cuenta. ^1
 - **Clara Schumann** y **Fanny Mendelssohn** componen y tocan, con muchas más trabas que ellos. ^2
+pre: En un lied sobre un molino, el piano gira sin parar. ¿Qué está haciendo? | Contar el molino => El piano también es personaje. | Marcar el compás => Hace mucho más que eso. | Tapar la voz => La acompaña y la completa.
 ## Lo grande: música que cuenta
 % cadena [book-open] Una historia => un amor imposible > [music] Un tema => la amada tiene su melodía > [route] Cinco escenas => baile, campo, cadalso, aquelarre
 - Es la **música programática**: instrumental, pero con argumento.
@@ -367,6 +376,7 @@ idea: Un tema con nombre propio, dos maneras de hacer ópera y cada país con su
 - Los **nacionalismos** buscan ritmos, danzas y leyendas propias. ^0
 - **Grieg** en Noruega, **Smetana** en Bohemia, los Cinco en Rusia.
 - En España: **Albéniz** con *Iberia*, **Granados** y **Falla**. Y la **zarzuela** de Barbieri y Chapí.
+pre: Una pieza para piano suena a guitarra y a fiesta andaluza. ¿De quién será? | De Albéniz => *Iberia* bebe del folclore español. | De Grieg => Bebe del noruego. | De Smetana => Bebe del bohemio.
 ## Romanticismo: una idea fija
 % pauta 84 trompeta sol 4/4 do4 mi4:.5 sol4:.5 do5:2 / _:4 / do4 mi4:.5 sol4:.5 do5:2 | m 1-4 ambar suena: aparece el héroe | m 6-9 ambar vuelve a sonar: ya sabes quién llega
 - ***Leitmotiv***: un tema musical ligado a un personaje o una idea. **Wagner**. Hoy, en casi todas las películas. ^2
@@ -411,6 +421,7 @@ idea: Niebla, golpes y doce notas iguales: tres maneras de romper con lo anterio
 - **Stravinsky** escribe acordes golpeados y acentos que saltan. **Nijinsky** hace pisar el suelo en vez de volar. ^1
 - El público de París acabó a gritos.
 - Lo encargó **Diáguilev** para sus **Ballets rusos**, donde también pintó decorados Picasso.
+pre: En un ballet de 1913 los pies golpean el suelo y nadie vuela. ¿Qué rompe Nijinsky? | La ligereza clásica => El ballet buscaba no pesar. | El ritmo => Al contrario: lo golpea. | El decorado => El escándalo venía del baile y la música.
 ## Doce notas iguales
 % serie tonal | doce | 0 11 3 4 8 7 9 5 6 1 2 10
 - En la música **tonal**, una nota manda. ^0
@@ -446,6 +457,7 @@ idea: Una estación de tren grabada, un pianista que no toca y dos pianos que se
 - Un dibujo corto, siempre igual. ^0
 - Otro piano toca lo mismo, pero se va **desplazando**. ^1
 - Del choque salen dibujos que nadie ha escrito. Es el **minimalismo** de Reich y Glass. ^2
+pre: Dos pianos tocan lo mismo y, poco a poco, uno se adelanta. ¿Qué empiezas a oír? | Dibujos nuevos => Salen del choque, y nadie los ha escrito. | Notas falsas => Está buscado: es el desfase de Reich. | Una fuga => Aquí no hay un tema que responda.
 ## Ruido, azar y repetición
 % compara col filas: Qué usa ; Quién | [disc-3] Concreta: sonidos grabados ; Pierre Schaeffer | [dices] Aleatoria: el azar ; John Cage | [repeat] Minimalismo: repetir y cambiar poco ; Steve Reich
 - **Música concreta** (1948): trenes, puertas y voces, cortados y pegados. ^0
@@ -494,6 +506,7 @@ idea: Del campo de algodón al móvil, un ritmo a contrapelo y un grupo de gongs
 - **Cumbia**: baile de Colombia, con raíces africanas, indígenas y españolas. ^3
 - **Iconografía musical**: estudiar la música en cuadros y relieves. Así sabemos cómo se tocaba lo que no se grabó. ^3
 ! Decir que el jazz está todo escrito: su corazón es la improvisación.
+pre: París, 1889: Debussy oye un grupo de gongs que no se parece a nada. ¿De dónde viene? | De Indonesia => Es un gamelán. | De Senegal => Traería tambores como el yembé. | De Nueva Orleans => El jazz aún no existía.
 parejas: Cada música, con su sitio | gamelán = Indonesia ; yembé = África occidental ; flamenco = Andalucía ; blues = sur de Estados Unidos
 escribe: Explica el origen del jazz y del flamenco y qué tienen en común. | Jazz: comunidades afroamericanas, Nueva Orleans, blues y espirituales ; Improvisación, *swing* y síncopa ; Flamenco: Andalucía, aportación del pueblo gitano; cante, toque y baile ; Los dos nacen en grupos marginados y se transmiten de oído
 * ¿De dónde viene el *blues*? | de personas esclavizadas => Población negra del sur de Estados Unidos. | de los salones de Viena => De allí viene el vals. | de los monasterios => De allí viene el gregoriano.
@@ -521,6 +534,7 @@ idea: En el XIX la bailarina no pesa. En el XX se descalza y cae al suelo a prop
 - **Martha Graham** parte de contraer y soltar el torso.
 - **Merce Cunningham** separa la danza de la música.
 - **Pina Bausch** mezcla danza y teatro.
+pre: En una pieza, la música va por un lado y los bailarines por otro. ¿Quién la firma? | Merce Cunningham => Separó danza y música. | Marius Petipa => Las quería perfectamente unidas. | Isadora Duncan => Bailaba lo que la música le decía.
 ## La danza que se rebela
 % compara col filas: Qué cambió ; Una obra o idea | [footprints] Nijinsky: pies hacia dentro y perfil ; *La siesta de un fauno*, 1912 | [heart] Martha Graham: contraer y soltar el torso ; danza moderna | [users] Maurice Béjart: danza para estadios ; *Bolero*, 1961
 - **Coreógrafo**: quien inventa los pasos. **Diáguilev** dirigía la compañía, los *Ballets Rusos*. ^0
@@ -559,6 +573,7 @@ idea: En noventa segundos: primero lo que no admite duda, después lo que te hac
 - **Exceso**: Romanticismo. ^5
 - Sin **centro**: siglo XX. ^6
 ! Decir la época antes de escuchar los rasgos: el rasgo es la prueba.
+pre: Oyes frases que se responden, iguales de largas, y un piano. ¿Qué escribes? | Clasicismo, por la simetría => Época y prueba, juntas. | Clasicismo, sin más => Falta decir qué has oído. | Barroco, por el piano => El piano aún no había sustituido al clave.
 orden: De la escucha a la respuesta | voces o instrumentos > textura > pulso > timbre delator > época > género y autor posible
 escribe: Oyes un clave, un violonchelo y dos violines que se imitan sin parar. Sitúa la pieza y justifícalo. | Barroco ; Prueba: clave y violonchelo hacen el bajo continuo ; Prueba: imitación y ritmo constante ; Propones género, como sonata en trío, y un autor posible, sin darlo por seguro
 * Suena una orquesta con arpa, tuba y una melodía larguísima. ¿Qué época descartas primero? | Barroco => Ni tuba ni esa orquesta. | Romanticismo => Encaja muy bien. | siglo XX => También podría ser.
@@ -587,6 +602,7 @@ idea: Clase, época, rasgo y ejemplo: dos líneas que sirven para cualquier tér
 - **Rasgos** musicales: el cuerpo de la respuesta. ^1
 - **Ejemplos** con título y autor. ^2
 - Un **cierre** que relacione con lo que vino después. ^3
+pre: Tienes una hora para «La ópera en el siglo XIX». ¿Dónde pones más líneas? | En los rasgos musicales => Es el cuerpo de la respuesta. | En la vida de Verdi => No es una biografía. | En la Revolución francesa => El contexto son dos frases.
 ## Repasar por parejas
 % tabla No confundas ; Uno ; Otro / Clave y piano ; pellizca ; golpea / Motete y madrigal ; religioso ; profano / Ópera y oratorio ; con escena ; sin escena / Atonal y dodecafónico ; sin centro ; con serie | fila 1 | fila 2 | fila 3 | fila 4
 - Los fallos del test salen de **parejas** que se parecen. ^4

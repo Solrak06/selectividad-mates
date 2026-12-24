@@ -347,8 +347,8 @@ idea: Someone said it, you tell it later: everything takes one step back.
 - Presente a pasado. Pasado a past perfect. ^2
 - *Will* a *would*. ^3
 - También se mueven el día y el lugar. ^5
-pre: *«I'm leaving tomorrow», she said.* Lo cuentas una semana después. ¿Qué pones por *tomorrow*? | *the next day* => El día también da un paso atrás. | *tomorrow* => Sería el día de mañana de verdad. | *yesterday* => Se iba al día siguiente, no al anterior.
 ej: «I will call you tomorrow», Ann said to me. → Ann told me… || Ann told me (that) **she would call me the next day**.
+pre: *«I'm leaving tomorrow», she said.* Lo cuentas una semana después. ¿Qué pones por *tomorrow*? | *the next day* => El día también da un paso atrás. | *tomorrow* => Sería el día de mañana de verdad. | *yesterday* => Se iba al día siguiente, no al anterior.
 ## Las preguntas dejan de serlo
 % cambia a Where / b did / c you / d buy it? => a He asked me where / c I / d had bought it
 - La pregunta directa lleva auxiliar: *did you buy*.

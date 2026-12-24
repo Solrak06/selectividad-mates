@@ -32,6 +32,8 @@ function mira(k, t, mates) {
   if (pul) { if (/\*/.test(t.titulo + t.bloque)) no(k, `título con asteriscos: ${t.titulo}`); t.secciones.forEach(s => { if (!s.esc) no(k, `apartado sin escena: ${s.titulo}`); }); if (t.guiadas.length < (mates ? 5 : 4)) no(k, `prueba con ${t.guiadas.length} preguntas`); t.tarjetas.forEach(([p]) => { if (SUELTA.test(p)) no(k, `tarjeta que depende de otra cosa: ${p.slice(0, 70)}`); }); }
   // una lección es corta y se practica: de 2 a 6 apartados, y al menos un juego, un ejercicio guiado o un gráfico
   if (!mates && PARTIDAS.has(k.split('/')[0])) { if (t.secciones.length > 6 || t.secciones.length < 2) no(k, `lección de ${t.secciones.length} apartados`); if (!t.juegos.length && !t.guias.length && !t.widgets.length) no(k, 'sin práctica'); }
+  // en mitad de la explicación, una sola pregunta que cierra su apartado (así sale sola en pantalla)
+  if (pre.length !== 1) no(k, `${pre.length} preguntas «pre:» (tiene que haber una)`); else if (t.secciones.some(s => (s.pre || []).length && !/<div class="pre" data-pre="0"><\/div>(<div data-w="[^>]*><\/div>)*$/.test(s.html.trim()))) no(k, 'la pregunta «pre:» no cierra su apartado');
   // y se escribe: una pregunta de desarrollo con las claves que tiene que llevar la respuesta
   if (mates || PARTIDAS.has(k.split('/')[0])) { const e = t.escribe; if (!e) no(k, 'sin pregunta para contestar por escrito'); else { F.escritas = (F.escritas || 0) + 1; if (e.c.length < 3 || e.c.length > 5) no(k, `respuesta escrita con ${e.c.length} claves`); if (new Set(e.c).size < e.c.length) no(k, 'claves repetidas'); e.c.forEach(c => { if (c.length > 190) no(k, `clave larga: ${c.slice(0, 60)}`); }); } }
   t.guias.forEach(g => { if (!g.pasos.length || !g.fin) no(k, `guía a medias: ${g.e}`); });

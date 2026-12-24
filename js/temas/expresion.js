@@ -15,6 +15,7 @@ idea: El mismo polvo azul da cinco pinturas. Lo que cambia es lo que lo pega.
 - **Acuarela**: la luz atraviesa el color y rebota en el papel. ^0
 - **Óleo**: capas de aceite que la luz recorre despacio. ^1
 - **Acrílico**: una película de plástico, seca en minutos. ^2
+pre: Un cuadro parece tener luz dentro y tardó meses en secar. ¿Qué técnica es? | Óleo => La luz recorre despacio las capas de aceite. | Acrílico => Seca en minutos. | Acuarela => La luz rebota en el papel, y seca enseguida.
 ## El reloj decide
 % dib 100 56 | punt 6 30 94 30 & bola 14 30 5 cian & t 14 42 acuarela & t 14 47 minutos | bola 38 30 5 rosa & t 38 18 acrílico & t 38 13 minutos | bola 62 30 5 lila & t 62 42 temple & t 62 47 enseguida | bola 88 30 5 ambar & t 88 18 óleo & t 88 13 días o semanas
 - ¿Tienes una hora de examen? El óleo no te da tiempo. ^3
@@ -52,6 +53,7 @@ idea: Guardar el blanco, poner lo graso encima de lo magro y empezar por lo que 
 % dib 100 56 | poli blanco 8,18 28,18 28,38 8,38 & t 18 44 papel fino & curva negro 8,37 13,33 18,37 23,33 28,37 & t 18 12 se ondula | poli blanco 40,18 60,18 60,38 40,38 & poli claro 40,38 60,38 62,41 42,41 & t 50 46 papel de 300 g/m² & t 50 12 aguanta el agua | poli #e6d9bd 72,18 92,18 92,38 72,38 & linea 72 23 92 23 #b9a883 & linea 72 28 92 28 #b9a883 & linea 72 33 92 33 #b9a883 & linea 77 18 77 38 #b9a883 & linea 82 18 82 38 #b9a883 & linea 87 18 87 38 #b9a883 & t 82 44 lienzo & t 82 12 para óleo
 - El **soporte** también decide: el agua pide papel grueso. ^1
 - El óleo pide una **imprimación** que aísle la tela. ^2
+pre: Pintas al óleo sobre un cartón sin preparar y a los días aparece un cerco. ¿Qué faltó? | La imprimación => Aísla el soporte del aceite. | El barniz => Va al final, meses después. | El fijador => Es para el carboncillo.
 ## Del efecto al material
 % cadena [cloud-fog] Efecto => una niebla suave > [droplets] Técnica => acuarela en húmedo > [file] Soporte => papel grueso > [list-ordered] Orden => de claro a oscuro
 - Empieza por lo que quieres que sienta quien mira. ^0
@@ -89,6 +91,7 @@ idea: El ocre es tierra, la goma arábiga pega y la imprimación tapa los poros.
 - **Caballete**: el soporte de tres patas que lo sujeta. ^3
 - **Papel**: hoja de fibras vegetales. Cuanto más **gramaje**, más grueso: 300 g/m² para acuarela. ^3
 ! Llamar «pintura» al pigmento. El pigmento es el polvo; hasta que no lleva aglutinante no pinta.
+pre: Compras papel de 300 gramos en vez de 90. ¿Qué ganas? | Que aguante el agua => Más gramaje, más grueso. | Que sea más blanco => El gramaje no dice el color. | Que sea más grande => Es el peso, no el tamaño.
 > Se definen términos en dos líneas: qué es y para qué sirve.
 parejas: ¿Para qué sirve? | gubia = vaciar la madera ; bastidor = tensar la tela ; goma de enmascarar = reservar blancos ; aceite de linaza = pegar el óleo ; estilógrafo = líneas de grosor igual
 escribe: Define pigmento, colorante, imprimación y gramaje. | Pigmento: polvo que no se disuelve ; Colorante: se disuelve y tiñe ; Imprimación: capa que prepara el soporte para que no absorba ; Gramaje: peso del papel por metro cuadrado
@@ -121,6 +124,7 @@ idea: Grafito, carboncillo, sanguina y pastel: polvo o mina que se queda en el g
 - El carboncillo es polvo encima del papel: con un roce, se va. ^0
 - El **fijador** lo pega. Al final, no antes: luego ya no se borra. ^1
 - Muy cerca hace gotas. ^2
+pre: Pasas la manga por un dibujo recién acabado y se borra medio. ¿Con qué estaba hecho? | Carboncillo => Es polvo: hay que fijarlo. | Tinta => Seca no se mueve. | Cera => Se queda agarrada.
 ## Fundir sin ensuciar
 % dib 100 56 | poli papel 6,8 46,8 46,46 6,46 & linea 12 16 40 16 & linea 12 20 40 20 & linea 12 24 40 24 & linea 12 28 40 28 & linea 12 32 40 32 & t 26 51 trazos | poli papel 54,8 94,8 94,46 54,46 & poli #5b5b64 60,14 88,14 88,20 60,20 & poli #8d8d96 60,20 88,20 88,26 60,26 & poli #bcbcc4 60,26 88,26 88,32 60,32 & t 74 51 difumino: un gris suave
 - El **difumino** es un rollito de papel que funde el trazo. ^1
@@ -158,6 +162,7 @@ idea: La mancha no se corrige: se aprovecha. Y la grasa le cierra el paso al agu
 - **Plumilla**, pincel o rotulador. ^1
 - **Aguada**: tinta con agua, en tonos de gris. ^2
 - La mancha no se corrige: se aprovecha.
+pre: Se te cae una gota de tinta en mitad del cielo. ¿Qué haces? | La conviertes en un pájaro => La mancha no se corrige: se aprovecha. | La borras con goma => La tinta no se borra. | La tapas con fijador => Es transparente.
 @ trama
 ## Papel gris, dos barras
 % dib 100 56 | poli #a7a39b 14,4 86,4 86,50 14,50 & t 50 54 papel gris: ya es el medio tono | forma #2c2b30 50,12 60,15 66,24 65,34 58,42 48,44 56,36 58,26 & t 74 46 carboncillo: sombra | forma #ffffff 40,14 47,12 44,20 36,30 34,24 & t 25 12 tiza: luz
@@ -196,6 +201,7 @@ idea: Cada recurso, con su nombre: rayar, cruzar, frotar, rascar y tapar.
 - **Estilógrafo**: da siempre el mismo grosor. Es el del dibujo técnico. ^0
 - **Rotulador**: lleva la tinta dentro y sale por una punta de fibra. ^1
 - **Aguada**: tinta o acuarela con mucha agua. ^2
+pre: Necesitas cien líneas de 0,3 mm idénticas. ¿Qué coges? | Un estilógrafo => Da siempre el mismo grosor. | Una plumilla => Cambia según aprietas. | Un pincel => Cambia todavía más.
 ## Con agua
 % compara col filas: Cómo es ; Cómo se hace el blanco | [droplets] Acuarela: transparente ; dejando el papel sin pintar | [paintbrush] Gouache: opaco y mate ; con pintura blanca | [pencil] Lápices acuarelables: dibujo que se vuelve mancha ; dejando papel
 - **Goma de enmascarar**: líquido que tapa una zona; pintas encima, la quitas y queda blanca. ^0
@@ -246,6 +252,7 @@ idea: Cal mojada, yema de huevo y cera caliente: tres maneras antiguas de que el
 % obra adan | z 28 26 28 36 | m 36 36 14 14 ambar casi se tocan
 - Un techo entero, al **fresco**. ^0
 - Cada figura, varias jornadas de trabajo. ^2
+pre: En el techo de la Sixtina se notan uniones alrededor de cada figura. ¿Qué son? | Jornadas => Lo que se podía pintar antes de que secara el muro. | Grietas => Siguen el contorno de las figuras. | Correcciones => El fresco casi no se corrige.
 ## Con yema de huevo
 % pintura temple
 - **Temple**: yema y pigmento sobre una tabla. ^0
@@ -282,6 +289,7 @@ idea: Cristal de color encima, pintura que se toca y paciencia para barnizar.
 % obra noche | z 34 24 34 30 | z 76 6 20 24
 - **Empaste**: pintura gruesa, en relieve. ^1
 - Van Gogh pinta a menudo ***alla prima***: en una sesión, con la pintura húmeda.
+pre: Tocas un cuadro y notas surcos del pincel. ¿Qué técnica es? | Empaste => Pintura gruesa, en relieve. | Veladura => Es una capa finísima y transparente. | Imprimación => Está debajo, no se toca.
 ## Un óleo, capa a capa
 % capas [frame] Lienzo => tenso, con imprimación ; [pencil] Dibujo => encaje ; [droplet] Capa magra => casi sin aceite ; [droplets] Capas grasas => más aceite ; [sparkles] Veladuras => finas y transparentes ; [shield] Barniz => meses después
 - Se construye como un edificio: cimientos secos. ^5
@@ -318,6 +326,7 @@ idea: Como un sello: lo que tallas queda blanco, y todo sale del revés.
 - **Durero** no lo vio nunca: lo dibujó por una carta. ^0
 - Cada línea negra es un filo de madera que quedó sin tallar. ^1
 - Se vendieron miles.
+pre: En el rinoceronte de Durero, ¿cómo quedó la madera donde hay una línea negra? | En relieve => No se talló, y cogió la tinta. | Vaciada => Saldría blanca. | Pintada a mano => Se imprimieron miles.
 ## Todo sale del revés
 % dib 100 56 | poli #c98d4e 8,10 42,10 42,44 8,44 & poli papel 29,15 35,15 35,39 15,39 15,33 29,33 & t 25 50 la matriz | flecha 44 27 56 27 rojo | poli papel 58,10 92,10 92,44 58,44 & poli tinta 65,15 71,15 71,33 85,33 85,39 65,39 & t 75 50 la estampa: una L
 - Para que salga una L, la tallas en **espejo**. ^2
@@ -350,6 +359,7 @@ idea: Un surco con tinta, un papel húmedo y una prensa. Con tu mano o con ácid
 % cadena [shield] Barniz => cubre la plancha > [pen-tool] Punta => rayas el barniz > [flask-conical] Ácido => muerde el metal > [eraser] Limpiar => fuera el barniz > [droplet] Entintar => y limpiar la superficie > [printer] Tórculo => con papel húmedo
 - Dibujas sobre barniz blando, casi como con un lápiz. ^1
 - Más tiempo en el ácido, línea más negra. ^2
+pre: Quieres una línea gris y otra muy negra en la misma plancha. ¿Qué cambias? | El tiempo en el ácido => Más tiempo, surco más hondo y más negro. | El color de la tinta => La plancha se entinta entera. | El tamaño del papel => No toca la línea.
 ## Goya junta las dos
 % obra razon | z 8 50 40 26 | m 4 4 92 28 azul fondo en tonos: aguatinta | m 8 52 44 24 ambar figura en líneas: aguafuerte
 - Línea de aguafuerte, niebla de **aguatinta**. ^3
@@ -379,6 +389,7 @@ idea: Agua contra grasa, tinta a través de una malla y dos números en el marge
 % estampa tamiz
 - **Serigrafía**: la tinta atraviesa una malla; lo tapado no pasa. ^1
 - La de las camisetas. ^3
+pre: Tapas con cinta una zona de la malla y pasas la tinta. ¿Cómo sale? | Sin tinta => Lo tapado no deja pasar. | Con el doble de tinta => La cinta la bloquea. | En otro color => Solo hay una tinta.
 ## Lo que dice el margen
 % dib 100 56 | poli papel 14,4 86,4 86,52 14,52 & poli #8fb3d9 22,9 78,9 78,38 22,38 & t 50 24 la imagen | t 26 45 7/50 & flecha 8 50 21 46 rojo & t 6 54 número | t 50 45 «El puerto» & t 74 45 firma, a lápiz
 - **7/50**: la copia 7 de una tirada de 50. ^1
@@ -425,6 +436,7 @@ idea: Lee la etiqueta, lleva el aguarrás al punto limpio y aleja la acuarela de
 % dib 100 56 | caja 18 26 16 18 gris & t 18 26 fregadero & ico 18 10 4 rojo ban & t 18 42 contamina el agua | caja 50 26 16 18 gris & t 50 26 papelera & ico 50 10 4 rojo ban & t 50 42 puede arder | caja 82 26 16 18 verde & t 82 26 punto limpio & ico 82 10 4 verde check & t 82 42 aquí sí
 - El **aguarrás** usado: déjalo reposar, reutiliza lo limpio y lleva el resto al **punto limpio**. ^2
 - Los trapos con aceite de linaza, extendidos o en agua: arrugados pueden calentarse solos y arder.
+pre: Tiras un trapo con aceite de linaza, hecho una bola, a la papelera. ¿Qué puede pasar? | Que arda solo => Se calienta al secar. | Que se endurezca => Pasa, pero no es el peligro. | Que manche el suelo => Es lo de menos.
 ## Que dure
 % dib 100 56 | poli papel 34,10 66,10 66,44 34,44 & forma #5e9fd6 42,20 58,20 58,34 42,34 & t 50 50 tu acuarela | ico 14 14 5 ambar sun & flecha 20 16 32 20 ambar & t 14 24 destiñe | ico 86 14 5 cian droplets & flecha 80 16 68 20 cian & t 86 24 hongos | ico 86 40 5 tierra file-warning & t 84 50 papel ácido: amarillea
 - **Luz**, **humedad** y **acidez**: los tres enemigos del papel. ^3
@@ -454,6 +466,7 @@ idea: Guarda las pruebas, di de dónde copias y firma: los derechos morales no s
 % hoja ~ Antes / {a:Usé tinta porque me gusta.} / ~ Después / {b:Elegí tinta} {c:porque su mancha imprevisible} {d:habla del accidente.} | m a gris un gusto | m b azul qué | m c ambar por qué esa | m d verde qué dice
 - Técnica y sentido, en la misma frase. ^4
 - Cuenta también lo que salió mal y cómo lo arreglaste.
+pre: La acuarela se te corrió y acabó siendo niebla. ¿Lo cuentas en la memoria? | Sí, y qué hiciste con ello => El proceso también puntúa. | No, es un fallo => Contar cómo se arregló demuestra oficio. | No, a nadie le importa => Es de lo que más enseña.
 ## Copiar no siempre es robar
 % compara filas: Qué hace ; ¿Lo dice? | [copy] Copia: repite para aprender ; sí | [venetian-mask] Falsificación: se hace pasar por otro ; no, engaña | [file-x] Plagio: firma lo ajeno ; no, lo oculta | [quote] Apropiación: cita y transforma ; sí
 - La diferencia está en **decirlo**. ^2
@@ -496,6 +509,7 @@ idea: Un motivo, tres técnicas y algo que las una para que se vea una serie y n
 - **Húmeda** para lo que se **funde**. ^0
 - **Seca** para lo que se **toca**. ^1
 - **Mixta**: dos técnicas que se **necesitan**. ^2
+pre: Uno de tus tres dibujos es un río con niebla. ¿Con qué lo haces? | Con acuarela => Lo que se funde pide agua. | Con carboncillo => Da textura seca. | Con plumilla => Da líneas nítidas.
 ## El boceto que decide
 % encaje caja | ejes | formas | contorno
 - Tres **rectángulos** pequeños, uno al lado de otro. ^0
@@ -543,6 +557,7 @@ idea: Cada frase une un material con una intención.
 - **Qué es** y con qué se aglutina. ^0
 - **Cómo** se trabaja. ^1
 - **Qué efecto** da y un **ejemplo**. ^3
+pre: «El aguafuerte es muy bonito y antiguo.» ¿Qué le falta a esa explicación? | Cómo se hace => Barniz, dibujo, ácido y tinta. | Más adjetivos => Ya sobran dos. | La fecha exacta => Ayuda poco si no dices el proceso.
 ## Cinco términos, cinco frases
 % tabla Término ; Clase ; Rasgo / Gubia ; herramienta ; filo curvo, talla madera / Veladura ; procedimiento ; capa transparente sobre seca / Linaza ; aglutinante ; aceite, el del óleo / Tórculo ; prensa ; aprieta papel y plancha / Gramaje ; medida ; peso del papel por metro cuadrado | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
 - Empieza por la **clase**: herramienta, material, procedimiento… ^2

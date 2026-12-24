@@ -24,6 +24,7 @@ idea: Un vector es una instrucción de viaje: cuánto te mueves en cada direcci�
 - El punto que está justo en medio de $A$ y $B$ es su media. ^2
 - Coordenada a coordenada: suma y divide entre 2. ^3
 = Punto medio: $M=\dfrac{A+B}{2}$
+pre: ¿Cuál es el punto medio de $(2,0,4)$ y $(6,2,0)$? | $(4,1,2)$ => Sumas y divides entre 2, coordenada a coordenada. | $(8,2,4)$ => Falta dividir entre 2. | $(4,2,-4)$ => Es el vector que va de uno a otro.
 ## ¿Van en la misma dirección?
 % esp 4 | vec 1 1 1 0 0 0 $\vec u$ | vec 2 2 2 0 -2 -1 $2\vec u$ :: Proporcionales: misma dirección | vec 2 -2 1 $\vec w$ :: No es múltiplo de $\vec u$: otra dirección
 - Si un vector es otro multiplicado por un número, van en la misma dirección: son **proporcionales** o dependientes. ^2
@@ -71,6 +72,7 @@ idea: Tres productos, tres preguntas: qué ángulo forman, qué área encierran 
 - El producto vectorial da **otro vector**. ^1
 - Es perpendicular a los dos: por eso sirve para hallar normales. ^2
 - Y su módulo es el área que encierran. ^3
+pre: $\vec u\times\vec v$ mide 10. ¿Cuánto mide el triángulo que forman los dos vectores? | $5$ => Es medio paralelogramo. | $10$ => Es el paralelogramo entero. | $20$ => El triángulo es la mitad, no el doble.
 ## Cómo se calcula
 % matriz 1 0 2 ; 0 1 1 | todo $\vec u=(1,0,2)$ y $\vec v=(0,1,1)$, uno encima del otro | col 1 Tapa la primera: $0\cdot1-2\cdot1=-2$ | col 2 Tapa la segunda y cambia el signo: $-(1\cdot1-2\cdot0)=-1$ | col 3 Tapa la tercera: $1\cdot1-0\cdot0=1$
 - Escribe un vector debajo del otro. ^1
@@ -121,6 +123,7 @@ idea: Un punto y una dirección. Con eso tienes cualquier recta del espacio.
 - La **vectorial** dice el punto y el vector tal cual. ^0
 - Las **paramétricas** la separan en tres. Son las más útiles para calcular. ^1
 - La **continua** sale de despejar $t$: arriba el punto con el signo cambiado, abajo el vector. ^2
+pre: Una recta es $x=1+2t,\;y=3,\;z=-t$. ¿Qué vector la dirige? | $(2,0,-1)$ => Son los números que van con $t$. | $(1,3,0)$ => Es un punto de la recta. | $(2,3,-1)$ => En $y$ no hay ninguna $t$.
 ## Una recta como corte de dos planos
 % esp 4 | plano 0 0 1 1 | plano 1 1 0 1 | recta 1 0 1 1 -1 0 las implícitas
 - También te la pueden dar como dos ecuaciones de plano: las **implícitas**. ^2
@@ -167,6 +170,7 @@ idea: Para conocer un plano basta un punto y saber hacia dónde apunta su flecha
 % esp 4 | punto 3 0 0 $A$ & punto 0 3 0 $B$ & punto 0 0 3 $C$ | vec -3 3 0 3 0 0 $\overrightarrow{AB}$ & vec -3 0 3 3 0 0 $\overrightarrow{AC}$ | plano 1 1 1 3 | vec 1.5 1.5 1.5 1 1 1 $\vec n$ :: $\vec n=\overrightarrow{AB}\times\overrightarrow{AC}$
 - Con tres puntos haces dos vectores que están **dentro** del plano. ^2
 - Su producto vectorial es perpendicular a los dos: ya tienes la normal. ^4
+pre: Tres puntos están en la misma recta. ¿Qué te sale al buscar la normal? | El vector cero => Con ellos no hay un único plano. | Un vector cualquiera => El producto vectorial de dos paralelos es 0. | El vector de la recta => La normal nunca sale así.
 ## Qué normal usar según lo que te den
 % tabla Te dan… ; La normal es… / Tres puntos ; $\overrightarrow{AB}\times\overrightarrow{AC}$ / Es perpendicular a una recta ; El vector de la recta / Es paralelo a otro plano ; La misma normal / Contiene a $r$ y es paralelo a $s$ ; $\vec v_r\times\vec v_s$
 - Todo el ejercicio está en encontrar la normal. ^0
@@ -217,6 +221,7 @@ idea: Antes de calcular, dos preguntas: ¿van en la misma dirección? y ¿se toc
 - Si no es 0, la recta atraviesa el plano. ^2
 - Si es 0, va paralela. ^3
 - Falta mirar un punto: si está en el plano, la recta entera está dentro. ^4
+pre: $\vec v\cdot\vec n=0$, y un punto de la recta no cumple la ecuación del plano. ¿Cómo están? | Paralelos y separados => La recta va al lado, sin tocarlo. | Uno dentro del otro => El punto tendría que cumplirla. | Cortándose => El producto no saldría 0.
 ## Tres planos
 % esp 4 | plano 1 0 0 1 & plano 0 1 0 1 & plano 0 0 1 1 & punto 1 1 1 :: Un punto: sistema determinado | ! plano 1 0 0 0 & plano 0 1 0 0 & plano 1 1 0 0 & recta 0 0 0 0 0 1 :: Una recta: indeterminado | ! plano 1 0 0 2 & plano 0 1 0 2 & plano 1 1 0 -1 :: Ningún punto común: incompatible
 - Estudiar tres planos es discutir el sistema de sus tres ecuaciones. ^1
@@ -259,6 +264,7 @@ idea: Todos los ángulos salen de dos flechas. Lo importante es elegir bien cuá
 - Pero la normal apunta hacia arriba: con ella sale el otro, el que falta hasta 90°. ^3
 - Por eso aquí se usa el **seno** en vez del coseno. ^3
 = Recta y plano: $\operatorname{sen}\alpha=\dfrac{|\vec v\cdot\vec n|}{|\vec v|\,|\vec n|}$
+pre: El vector de una recta es paralelo a la normal del plano. ¿Qué ángulo forma con el plano? | $90^\circ$ => La recta cae a plomo. | $0^\circ$ => Ese es el ángulo con la normal. | $45^\circ$ => Saldría si estuviera a medio camino.
 ## Resumen
 % tabla Entre… ; Usas… ; Función / Dos rectas ; Sus vectores ; Coseno / Dos planos ; Sus normales ; Coseno / Recta y plano ; Vector y normal ; Seno
 - Dos rectas: vector con vector. ^1
@@ -301,6 +307,7 @@ idea: La distancia es siempre el camino más corto: el que llega en perpendicula
 - Con el vector $\vec v$ hace un paralelogramo. Su **altura** es la distancia. ^3
 - Altura es área entre base. ^3
 = Punto a recta: $d=\dfrac{|\overrightarrow{AP}\times\vec v|}{|\vec v|}$
+pre: El paralelogramo de $\overrightarrow{AP}$ y $\vec v$ tiene área 12, y $\vec v$ mide 3. ¿A qué distancia está $P$ de la recta? | $4$ => Altura es área entre base. | $36$ => No se multiplica. | $6$ => Es la mitad del área, y aquí no hace falta.
 ## Entre dos rectas que se cruzan
 % esp 4 | recta 0 0 0 1 1 0 $r$ & recta 0 0 3 1 -1 0 $s$ | une 0 0 0 0 0 3 $d$ & ang 0 0 1 1 1 0 0 0 0 :: Hay un único segmento perpendicular a las dos
 - Una pasa por encima de la otra. ^1
@@ -349,6 +356,7 @@ idea: Proyectar es dejar caer una plomada. El simétrico es seguir la misma dist
 - Con una recta se hace al revés: usas un **plano**. ^1
 - El que pasa por el punto y tiene como normal el vector de la recta. ^2
 - Donde corta a la recta está la proyección. ^3
+pre: Proyectas $P(1,0,0)$ en una recta de vector $(1,2,3)$. ¿Qué plano usas? | $x+2y+3z=1$ => Normal: el vector de la recta. Y pasa por $P$. | $x+2y+3z=0$ => No pasa por $P$. | $x=1$ => Su normal no es el vector de la recta.
 ## Las cuentas, paso a paso
 % resuelve P(1,1,4),\;\;\pi:\;z=1 => (1,\,1,\,4+t) :: recta por P con la normal (0,0,1) => 4+t=1\;\Rightarrow\;t=-3 :: métela en el plano => M=(1,1,1) => P'=2M-P=(1,1,-2)
 - Escribe la recta en paramétricas. ^1
@@ -390,6 +398,7 @@ idea: El producto vectorial mide baldosas y el mixto mide cajas.
 % esp 4 | vec 3 0 0 $\vec u$ & vec 0 2 0 $\vec v$ & vec 1 1 3 $\vec w$ | caja 3 0 0 0 2 0 1 1 3 :: Volumen: el determinante de los tres, sin signo
 - Tres vectores forman un **paralelepípedo**, una caja inclinada. ^1
 - Su volumen es el producto mixto en valor absoluto. ^2
+pre: El producto mixto te sale $-8$. ¿Cuánto mide la caja? | $8$ => El volumen va en valor absoluto. | $-8$ => Un volumen no es negativo. | $\frac{8}{6}$ => Eso es el tetraedro.
 ## El tetraedro es la sexta parte
 % esp 4 | caja 3 0 0 0 3 0 0 0 3 | ! tetra 0 0 0 3 0 0 0 3 0 0 0 3 un sexto :: $V=\frac16\,|\det(\overrightarrow{AB},\overrightarrow{AC},\overrightarrow{AD})|$
 - Un tetraedro es una pirámide de base triangular. ^2
@@ -431,6 +440,7 @@ idea: Haz un dibujo feo. Te dirá qué fórmula usar.
 % tabla Si vas a… ; Escríbela en… / Cortarla con un plano ; Paramétricas / Buscar un punto que cumple algo ; Paramétricas / Ver si contiene un punto ; Continua
 - Con paramétricas, un punto cualquiera tiene una sola incógnita, $t$. ^1
 - Por eso son la mejor opción casi siempre. ^2
+pre: ¿Dónde corta $x=1+t,\;y=2t,\;z=3$ al plano $x+y+z=10$? | En $(3,4,3)$ => $4+3t=10$, así que $t=2$. | En $(2,2,2)$ => Has puesto $t$ en las tres. | En $(1,0,3)$ => Es el punto con $t=0$.
 ## El truco del punto con t
 % esp 4 | plano 0 0 1 0 & recta -1 0 -1 1 0 1 $r$ | punto 2 0 2 $t=3$ & une 2 0 2 2 0 0 $d$ | punto -2 0 -2 $t=-1$ & une -2 0 -2 -2 0 0 $d$ :: Dos puntos a la misma distancia, uno a cada lado
 - «Halla los puntos de $r$ que están a distancia 2 del plano.» ^1

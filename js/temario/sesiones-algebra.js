@@ -33,10 +33,10 @@ idea: Una matriz es una tabla de números con filas y columnas. Se suma, se mult
 ## El orden importa
 % orden 1 1 ; 0 1 | 1 0 ; 1 1
 - Multiplicamos $A\cdot B$. ^0
-pre: Si ahora hacemos $B\cdot A$, ¿qué saldrá? | Otra matriz distinta => Fila por columna mezcla otros números. | La misma matriz => Con números sí pasaría; con matrices, casi nunca.
 - En general $AB\neq BA$. ^2
 - Por eso $(A+B)^2=A^2+AB+BA+B^2$: los dos del medio no se pueden juntar. ^2
 = Traspuesta de un producto: $(AB)^t=B^tA^t$
+pre: Si ahora hacemos $B\cdot A$, ¿qué saldrá? | Otra matriz distinta => Fila por columna mezcla otros números. | La misma matriz => Con números sí pasaría; con matrices, casi nunca.
 parejas: ¿Qué matriz es? | $A^t=A$ = simétrica ; $A^t=-A$ = antisimétrica ; $AI=A$ = I es la identidad ; ceros bajo la diagonal = triangular superior
 guia: Multiplica $A=\begin{pmatrix}1&2\\3&0\end{pmatrix}$ por $B=\begin{pmatrix}2&1\\1&4\end{pmatrix}$.
 ver: producto 1 2 ; 3 0 | 2 1 ; 1 4
@@ -81,6 +81,7 @@ idea: Nadie multiplica una matriz por sí misma cien veces. Se calculan dos o tr
 - Dos veces es media vuelta: $A^2=-I$. ^2
 - A la cuarta vuelve a su sitio: $A^4=I$. ^4
 - Entonces solo importa **el resto** de dividir el exponente entre 4. ^4
+pre: Con esa misma matriz, la del cuarto de vuelta, ¿cuánto vale $A^{50}$? | $-I$ => 50 entre 4 deja resto 2: media vuelta. | $I$ => Eso sería con resto 0. | $A$ => Eso sería con resto 1.
 ## Patrón 3: sale un múltiplo de ella misma
 % resuelve A^2=3A => A^3=A^2\cdot A=3A\cdot A :: cambia A² por 3A => A^3=3A^2=9A :: otra vez => A^n=3^{n-1}A :: un 3 por cada producto
 - A veces $A^2$ sale igual que $A$, pero multiplicada por un número. ^0
@@ -134,6 +135,7 @@ idea: El determinante resume una matriz cuadrada en un número. Mide cuánto est
 - Las tres diagonales que **bajan** se suman. ^2
 - Las tres que **suben** se restan. ^3
 - La resta es el determinante. ^4
+pre: En un Sarrus, las diagonales que bajan suman 14 y las que suben, 20. ¿Cuánto vale el determinante? | $-6$ => Se resta: $14-20$. | $6$ => El orden de la resta importa. | $34$ => Las que suben no se suman.
 ## Trucos que ahorran cuentas
 % compara filas: Cambiar dos filas de sitio ; Multiplicar una fila por 5 ; Sumar a una fila otra multiplicada ; Trasponer | Qué le pasa al determinante: Cambia de signo ; Se multiplica por 5 ; Nada ; Nada
 - Si cambias dos filas de sitio, el determinante cambia de signo. ^1
@@ -187,6 +189,7 @@ idea: La inversa deshace lo que hace una matriz. Solo existe si el determinante 
 - Calcula el determinante. Si es 0, has terminado: no hay. ^1
 - La diagonal **se intercambia**. Los otros dos **cambian de signo**. ^2
 - Divide todo entre el determinante. ^3
+pre: El determinante de $\begin{pmatrix}4&1\\7&2\end{pmatrix}$ es 1. ¿Cuál es su inversa? | $\begin{pmatrix}2&-1\\-7&4\end{pmatrix}$ => La diagonal se intercambia y los otros cambian de signo. | $\begin{pmatrix}-4&1\\7&-2\end{pmatrix}$ => Has cambiado el signo de la diagonal. | $\begin{pmatrix}2&1\\7&4\end{pmatrix}$ => Faltan los signos.
 ## Orden 3: adjuntos
 % matriz A = 1 2 0 ; 0 1 1 ; 1 0 2 | menor 1 1 Tapa la fila y la columna | menor 1 2 Aquí el signo cambia | traspone Al final, filas por columnas
 - Para cada casilla, tapa su fila y su columna. El determinante de lo que queda es su **menor**. ^1
@@ -238,6 +241,7 @@ idea: Se despeja como siempre, con un cuidado: la inversa se pone en el mismo la
 - Junta todas las $X$ a un lado. ^1
 - Saca factor común. A una matriz no le puedes restar un número suelto, así que escribe $2I$. ^2
 - Multiplica por la inversa, por su lado. ^3
+pre: Te dan $AX-X=B$. ¿Qué queda delante de $X$ al sacar factor común? | $A-I$ => $X$ es lo mismo que $I\cdot X$. | $A-1$ => A una matriz no se le resta un número. | $A$ => Se te ha perdido la otra $X$.
 ## ¿Y si no hay inversa?
 % resuelve \begin{pmatrix}1&1\\2&2\end{pmatrix}X=\begin{pmatrix}3\\6\end{pmatrix} => X=\begin{pmatrix}x\\y\end{pmatrix} :: pon incógnitas => x+y=3,\;\;2x+2y=6 :: multiplica => x+y=3 :: la segunda repite a la primera
 - Si $\det A=0$ no puedes despejar con la inversa. ^0
@@ -283,6 +287,7 @@ idea: El rango cuenta cuántas filas dicen algo nuevo.
 - Haz ceros debajo del primer número. ^1
 - Sigue en escalera. ^2
 - Las filas que no se han quedado a cero son el rango: aquí, 2. ^3
+pre: Haces Gauss y solo queda una fila distinta de cero. ¿Qué eran las otras dos? | Múltiplos de ella => El rango es 1. | Filas de ceros => Podían no serlo antes de operar. | Filas independientes => Entonces habrían sobrevivido.
 ## Calcularlo con determinantes
 % matriz A = 1 2 3 ; 2 4 6 ; 1 0 1 | todo Si el determinante grande no es 0, rango 3 | menor 2 2 Este trozo: $1\cdot1-3\cdot1=-2$ | menor 2 2 No es cero: rango 2
 - Mira primero el determinante de toda la matriz. Aquí vale 0: rango 3 no es. ^1
@@ -323,6 +328,7 @@ idea: Resolver un sistema de tres ecuaciones es buscar dónde se cruzan tres pla
 % esp 4 | plano 1 0 0 2 | plano 0 1 0 2 | plano 1 1 0 -1 :: Se cortan dos a dos, pero nunca los tres
 - Aquí se cortan de dos en dos. ^2
 - Pero no hay ningún punto que esté en los tres a la vez. **No hay solución**. ^3
+pre: Tres planos forman un tubo triangular. ¿Qué rangos tienen $A$ y $A^*$? | 2 y 3 => Distintos: no hay solución. | 2 y 2 => Compartirían una recta. | 3 y 3 => Se cortarían en un punto.
 ## Resolver con Gauss
 % gauss 1 1 1 6 ; 2 1 -1 1 ; 1 -1 1 2 | F2-2F1 :: Primer cero | F3-F1 :: Segundo cero | F3-2F2 :: La última fila ya dice $6z=18$
 - Escribe solo los números. Tras la raya, los que no llevan letra. ^0
@@ -371,6 +377,7 @@ idea: Discutir es decir cuántas soluciones hay según lo que valga el parámetr
 - Iguálalo a cero: las soluciones son los **valores críticos**. ^1
 - Si el parámetro no es ninguno de ellos, rango 3 y una solución. Y luego, cada crítico por separado. ^2
 - Una línea por caso, con los dos rangos y el nombre. ^3
+pre: El determinante sale $m^2+1$. ¿Cuántos casos tienes que estudiar? | Uno => Nunca es cero: siempre hay una solución. | Dos => Harían falta valores críticos, y no los hay. | Tres => $m^2=-1$ no tiene solución real.
 ## Un ejemplo entero
 % arbol $\det A=(m-1)(m+2)$ > Ni 1 ni $-2$: rangos 3 y 3, una solución ; $m=1$: rangos 1 y 1, infinitas ; $m=-2$: rangos 2 y 3, ninguna
 - El determinante se anula en $m=1$ y en $m=-2$. ^0
@@ -412,6 +419,7 @@ idea: Lo difícil no es resolver: es decidir qué son $x$, $y$, $z$ y traducir c
 - «Hay 30 billetes»: se suman las cantidades. ^1
 - «Suman 355 €»: cada billete por lo que vale. ^2
 - «El doble de 10 que de 5»: los de 10 son 2 veces los de 5. ^3
+pre: «Hay el triple de adultos que de niños.» ¿Cómo se escribe? | $a=3n$ => Los adultos son más: tres veces los niños. | $3a=n$ => Es la trampa: habría más niños. | $a+3=n$ => El triple multiplica, no suma.
 ## Expresiones que confunden
 % tabla Dice… ; Escribes… / El doble de $x$, menos 3 ; $2x-3$ / Un 20 % más que $x$ ; $1{,}2x$ / Un 20 % menos que $x$ ; $0{,}8x$ / $x$ es el triple que $y$ ; $x=3y$ / Dentro de 5 años ; $x+5$
 - «Un 20 % más» es multiplicar por 1,2. ^2
@@ -456,6 +464,7 @@ idea: Dibujas todo lo que está permitido, y el mejor resultado está en una esq
 - Quieres que $z=3x+2y$ sea lo más grande posible. ^1
 - Desliza esa recta por la región: $z$ va creciendo. ^2
 - Lo último que toca es una **esquina**. Por eso basta con probar los vértices. ^2
+pre: Pruebas el coste en los cuatro vértices: 12, 30, 25 y 8. Quieres gastar lo mínimo. ¿Cuál es la respuesta? | El punto donde vale 8 => El mínimo también está en una esquina. | El punto donde vale 30 => Ese es el máximo. | Un punto del interior => Dentro nunca se mejora una esquina.
 ## La tabla de vértices
 % tabla Vértice ; $z=3x+2y$ / (0, 0) ; 0 / (4, 0) ; 12 / (4, 2) ; **16** / (0, 6) ; 12 | fila 1 | fila 2 | fila 3 El mayor: 16, con $x=4$ e $y=2$ | fila 4
 - Sustituye cada vértice en la función. ^1
@@ -502,6 +511,7 @@ idea: Reconocer el tipo de ejercicio en diez segundos vale más que calcular dep
 - Multiplica la matriz por su inversa. Tiene que dar $I$. ^0
 - Sustituye la solución en **las tres** ecuaciones, no solo en una. ^1
 - Si hay parámetro, prueba con un valor sencillo. ^2
+pre: Tu solución cumple las dos primeras ecuaciones y falla en la tercera. ¿Qué sabes? | Que está mal => Tiene que cumplir las tres. | Que casi está bien => Una solución cumple todas o no lo es. | Que el sistema no tiene solución => Puede tenerla: es tu cuenta la que falla.
 ## Puntuar aunque te atasques
 % balanza [check] Suma puntos: Escribir los pasos ; Hacer el apartado b) solo ; Decir el método (2) | [x] No suma: Solo el resultado ; Dejarlo en blanco
 - Los apartados casi siempre se pueden separar. Si no sale el a), haz el b). ^3

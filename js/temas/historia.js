@@ -546,8 +546,8 @@ idea: Jura la Constitución, la borra, la vuelve a jurar y la vuelve a borrar.
 - La **Ley Sálica** apartaba a las mujeres del trono. ^0
 - Fernando la deroga con la **Pragmática Sanción** (1830), para que reine su hija. ^1
 - Su hermano **Carlos** no lo acepta. En 1833 empieza la guerra carlista. ^2
-pre: ¿Qué habría pasado sin la Pragmática Sanción de 1830? | Habría reinado Carlos => Con la Ley Sálica, Isabel no podía heredar. | Habría reinado Isabel sin guerra => Sin esa norma ni siquiera tenía derecho al trono. | Habría vuelto José Bonaparte => Se había ido de España en 1813.
 flujo: Fernando VII solo tiene una hija > deroga la Ley Sálica (Pragmática Sanción, 1830) > su hermano Carlos no lo acepta > muere el rey en 1833 > primera guerra carlista
+pre: ¿Qué habría pasado sin la Pragmática Sanción de 1830? | Habría reinado Carlos => Con la Ley Sálica, Isabel no podía heredar. | Habría reinado Isabel sin guerra => Sin esa norma ni siquiera tenía derecho al trono. | Habría vuelto José Bonaparte => Se había ido de España en 1813.
 ## América se independiza
 % atlas mundo@34,-120,-56,-30 | z ambar América española :: 1808: con el rey preso, se forman juntas | f caracas > quito rojo Bolívar & f buenosaires > lima azul San Martín :: Dos avances: desde el norte y desde el sur | z verde América española & z ambar Cuba, Puerto Rico & p ayacucho Ayacucho, 1824 :: Solo quedan Cuba y Puerto Rico, además de Filipinas
 - Los **criollos**, descendientes de españoles, eran ricos pero no mandaban. ^0

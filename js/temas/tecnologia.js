@@ -23,6 +23,7 @@ idea: Se tira de una barra, se mide lo que crece y la gráfica cuenta el resto.
 - Se divide entre la longitud inicial para poder comparar barras distintas. ^2
 - No tiene unidades: son milímetros entre milímetros. ^2
 = Alargamiento unitario: $\varepsilon=\dfrac{\Delta L}{L_0}$
+pre: Una barra de 1 m crece 2 mm y otra de 4 m crece 2 mm. ¿Cuál se ha deformado más? | La de 1 m => El mismo alargamiento, repartido en menos longitud. | La de 4 m => Es la que menos: 2 entre 4000. | Las dos igual => Se alargan igual, pero la deformación es una proporción.
 ## Rigidez: la pendiente
 % graf 0 4 0 850 | f 200*x & p 3 600 acero :: Para estirar el acero hace falta mucho esfuerzo | f 70*x & p 3 210 aluminio :: El aluminio cede el triple
 - En la zona elástica, esfuerzo y deformación crecen a la vez: la gráfica es una **recta**. ^0
@@ -68,6 +69,7 @@ idea: Dejar huella, romper de un golpe o cansar a fuerza de repetir: tres ensayo
 % ensayo fatiga
 - Una carga pequeña, repetida miles de veces, abre una grieta que crece.
 - Por eso se revisan las alas de un avión aunque nunca hayan sufrido un golpe.
+pre: Doblas un clip una vez y no pasa nada; a la vigésima se rompe. ¿Qué ha pasado? | Fatiga => La grieta crece con cada ciclo. | Falta de dureza => La dureza habla de rayar. | Un golpe => No ha recibido ninguno.
 ## Los cuatro ensayos, juntos
 % tabla Ensayo ; Qué mide ; Cómo / Tracción ; Resistencia y elasticidad ; Se estira hasta romper / Dureza ; Resistencia a la huella ; Una bola o una punta / Charpy ; Energía de un golpe ; Un péndulo / Fatiga ; Cargas repetidas ; Miles de ciclos | fila 1 El más completo | fila 2 Brinell, Vickers y Rockwell | fila 3 Resiliencia | fila 4 Vigila lo que pasa con el tiempo
 - Cada ensayo responde a una pregunta distinta. ^0
@@ -98,6 +100,7 @@ idea: Enfriar de golpe endurece, enfriar despacio ablanda, y un poco de carbono 
 - Arriba, todo **líquido**. Abajo, todo **sólido**. ^1
 - En la zona de en medio hay de los dos, y la **regla de la palanca** dice cuánto. ^2
 - La fracción de líquido es el brazo **contrario**, el que va hasta el sólido, dividido entre la palanca entera. ^2
+pre: Una aleación está en la zona de en medio, casi pegada a la línea del líquido. ¿Qué hay más? | Líquido => El brazo contrario, el que va hasta el sólido, es el largo. | Sólido => Lo habría cerca de la otra línea. | Mitad y mitad => Eso pasa justo en el centro.
 ## Acero o fundición: el carbono
 % escala 0 7 % de carbono | 0,2 Acero blando ; 0,8 Acero duro ; 2,1 Frontera ; 4,3 Fundición
 - El acero es hierro con un poco de **carbono**. ^0
@@ -130,6 +133,7 @@ idea: Estirar, aplastar, doblar, retorcer y cortar. Y una fuerza que gira más c
 - Un cuadrado con uniones que giran se **tumba**. ^0
 - Un triángulo no puede cambiar de forma sin que cambie la longitud de un lado. ^1
 - Por eso las grúas y los puentes llevan **diagonales**. ^2
+pre: Una estantería cuadrada baila hacia los lados. ¿Cuál es el arreglo más barato? | Poner una diagonal => Crea triángulos, que no cambian de forma. | Poner más baldas => Siguen siendo cuadrados. | Poner peso encima => Se tumbaría antes.
 ## El momento: la fuerza que hace girar
 % dib 100 56 | bola t 16 30 5 gris & caja l 42 30 52 5 azul & t 32 5 10 N & flecha 32 9 32 26 rojo & cota 16 40 32 40 tinta 0,2 m :: Empujas cerca de la tuerca: gira poco | t 64 5 10 N & flecha 64 9 64 26 naranja & cota 16 48 64 48 tinta 0,6 m :: La misma fuerza, más lejos: gira el triple
 - Lo que gira algo no es solo la fuerza: también la **distancia** al punto de giro. ^1
@@ -170,6 +174,7 @@ idea: Tres ecuaciones, unos apoyos que empujan y un punto bien elegido para suma
 - Una viga de 4 m con 12 kN a 1 m del apoyo A. ^0
 - Mira cómo gira todo alrededor de **A**: la carga hacia un lado, B hacia el otro. $R_B=3$ kN. ^1
 - El resto lo aguanta A: **9 kN**. El apoyo más cercano se lleva más. ^2
+pre: Dos personas llevan una tabla con una mochila encima, cerca de la primera. ¿Quién carga más? | La primera => El apoyo más cercano se lleva más. | La segunda => Está más lejos del peso. | Las dos igual => Eso pasa con el peso en el centro.
 ## ¿Se puede resolver con tres ecuaciones?
 % compara filas: Ejemplo ; Reacciones | [check] Isostática: Un apoyo fijo y uno móvil ; 2 + 1 = 3 | [circle-help] Hiperestática: Dos empotramientos ; 3 + 3 = 6
 - Tienes tres ecuaciones de equilibrio.
@@ -210,6 +215,7 @@ idea: El cortante salta donde hay una fuerza; el flector es máximo donde el cor
 = Carga repartida equivalente: $F=q\,L$, en el centro
 = Flector máximo con carga repartida: $M=\dfrac{qL^2}{8}$
 ! Usar la carga repartida concentrada al dibujar el momento flector: el diagrama real es una parábola.
+pre: Una balda está llena de libros de punta a punta. ¿Por dónde se romperá? | Por el centro => Ahí está el flector máximo. | Junto a los apoyos => Ahí el flector es cero. | Por cualquier sitio => El momento cambia a lo largo de la balda.
 > Suele pedirse calcular reacciones y dibujar los diagramas de cortante y de flector.
 orden: Dibujar los diagramas de una viga | dibujar las fuerzas > calcular las reacciones > trazar el cortante > trazar el flector
 escribe: Una viga de 4 m lleva 1000 N en el centro. Halla las reacciones y el momento flector máximo. | Por simetría, $R_A=R_B=500$ N ; El cortante vale 500 N y cambia de signo en el centro ; $M_{máx}=500\cdot2=1000$ N·m ; El flector es máximo donde el cortante pasa por cero
@@ -242,6 +248,7 @@ idea: Cuatro tiempos, dos vueltas y una sola explosión. Con chispa o a presión
 - Cuanto mayor, más rendimiento ideal. ^1
 - Pero la gasolina explotaría sola antes de tiempo: tiene un límite. ^1
 = Ciclo Otto: $\eta=1-\dfrac{1}{r^{\gamma-1}}$, siendo $r$ la relación de compresión
+pre: El diésel comprime solo aire y mete el combustible al final. ¿Qué consigue? | Comprimir más => No hay nada que explote antes de tiempo. | Gastar menos aire => Suele usar más. | Trabajar en frío => El aire se calienta muchísimo al comprimirlo.
 ## Gasolina o diésel
 % compara filas: Cómo se enciende ; Compresión | [zap] Otto: Con una chispa ; Unas 10 veces | [flame] Diésel: Solo, al comprimir el aire ; Unas 18 veces
 - En el **Otto**, una **bujía** enciende la mezcla.
@@ -277,6 +284,7 @@ idea: Una parte del calor se tira siempre. Y las dos temperaturas ponen el techo
 = Rendimiento de Carnot: $\eta_{max}=1-\dfrac{T_f}{T_c}$, en kelvin
 ej: Un motor trabaja entre 500 °C y 27 °C. ¿Cuál es su rendimiento máximo? || $\eta=1-\dfrac{300}{773}=0{,}61$, un 61 %.
 ! Usar grados Celsius en la fórmula de Carnot.
+pre: Una máquina trabaja entre 127 °C y 27 °C. ¿Con qué temperaturas calculas su límite? | 400 y 300 => Siempre en kelvin: más 273. | 127 y 27 => En Celsius el resultado sale falso. | 100 y 0 => La resta sola no sirve.
 > Rendimiento real frente al de Carnot, consumo de combustible y potencia.
 > Comparar un rendimiento real con el de Carnot y decir si es posible.
 parejas: Cada magnitud del motor, con su sentido | $Q_c$ = calor que entra ; $W$ = trabajo útil ; $Q_f$ = calor que se tira ; $\eta$ = lo útil entre lo que entra
@@ -311,6 +319,7 @@ idea: El calor al revés: con un poco de trabajo se saca de lo frío y se suelta
 - Entrega 40 J gastando 10: eficiencia **4**. Una más que como nevera.
 - Por eso calienta más barato que un radiador, que da 1 J por cada julio.
 = Eficiencia de la bomba de calor: $\text{COP}=\dfrac{Q_c}{W}$
+pre: Una bomba de calor gasta 1000 J y entrega 4000 J. ¿De dónde salen los otros 3000? | Del aire de la calle => Los traslada, no los fabrica. | Del enchufe => De ahí solo salen 1000. | De ningún sitio => La energía no aparece sola.
 ## Las tres máquinas ideales
 % tabla Máquina ; Qué quieres ; Ideal / Motor ; Trabajo ; $1-\frac{T_f}{T_c}$ / Frigorífico ; Enfriar ; $\frac{T_f}{T_c-T_f}$ / Bomba de calor ; Calentar ; $\frac{T_c}{T_c-T_f}$ | fila 1 Siempre menor que 1 | fila 2 Puede ser mayor que 1 | fila 3 Siempre una más que el frigorífico
 - Cada una se mide por lo que **quieres** dividido entre lo que **pagas**. ^0
@@ -352,6 +361,7 @@ idea: Fuerza repartida en una superficie. Un cilindro que vuelve con muelle y ot
 - Tiene dos entradas, una a cada lado del **pistón**. ^0
 - El aire empuja para avanzar… ^1
 - …y también para volver. Así trabaja en los dos sentidos. ^2
+pre: Un cilindro tiene que empujar una caja y tirar de ella después. ¿Cuál eliges? | De doble efecto => El aire trabaja en los dos sentidos. | De simple efecto => Vuelve con un muelle, sin fuerza para tirar. | De cualquier tipo => La vuelta es distinta en cada uno.
 ## Empuja más de lo que tira
 % dib 100 56 | bola a 26 24 16 azul & t 26 46 al avanzar: el círculo entero :: El aire empuja en toda la cara | bola b 74 24 16 azul & bola c 74 24 6 papel & t 74 46 al volver: falta el vástago :: Por el otro lado, la barra ocupa el centro
 - Al avanzar, el aire empuja en el círculo entero, de diámetro $D$. ^0
@@ -389,6 +399,7 @@ idea: Vías y posiciones: el nombre de la válvula lo dice todo. Y el esquema se
 % dib 100 56 | poli #dfe3ee 12,24 40,24 40,36 12,36 & linea 4 30 12 30 tinta & linea 40 30 48 30 tinta & linea 26 17 26 24 tinta & poli #dfe3ee 62,24 90,24 90,36 62,36 & linea 54 30 62 30 tinta & linea 90 30 98 30 tinta & linea 76 17 76 24 tinta & bola p 26 30 4.4 rojo & bola q 66.5 30 4.4 rojo & bola s 85.5 30 4.4 rojo & t 26 46 selectora (O) & t 76 46 simultaneidad (Y) :: Dos entradas a los lados y una salida arriba | flecha 4 30 11 30 azul & flecha 54 30 61 30 azul & mueve p 35.5 30 & mueve q 69 30 & mueve s 88 30 & flecha 26 24 26 13 verde & ico a 26 8 4.6 verde check & ico b 76 11 4.6 rojo ban :: Aire solo por la izquierda: la primera lo deja salir; la otra se tapa | flecha 48 30 41 30 azul & flecha 98 30 91 30 azul & quita b & flecha 76 24 76 13 verde & ico c 76 8 4.6 verde check :: Aire por los dos lados: ahora salen las dos
 - La **selectora** sirve para mandar lo mismo desde dos sitios: basta un botón. ^1
 - La de **simultaneidad** protege: con las dos manos ocupadas no puedes meter una en la prensa. ^2
+pre: Un autobús abre la puerta con un botón delante u otro detrás. ¿Qué válvula los junta? | La selectora => Basta con una de las dos señales. | La de simultaneidad => Harían falta los dos botones a la vez. | El regulador => Cambia la velocidad, no elige señal.
 ## El camino del aire
 % dib 92 76 | ico c 24 68 6 azul fan & t 58 68 compresor: aprieta el aire | flecha 24 61 24 58.5 azul & caja d 24 54 20 8 azul & t 58 54 depósito: lo guarda | flecha 24 49.5 24 46 azul & ico f 24 40 5.4 cian filter & t 58 40 lo limpia, lo ajusta y lo engrasa | flecha 24 34 24 31 azul & poli #ffe39a 12,20 24,20 24,30 12,30 & poli #bfe9fb 24,20 36,20 36,30 24,30 & flecha 18 30 18 21.5 negro & linea 30 30 30 26.5 negro & linea 28 26.5 32 26.5 negro & t 58 25 válvula: decide | flecha 18 20 18 15.5 azul & poli #dfe3ee 10,5 38,5 38,15 10,15 & caja e 14 10 3 9 gris & caja v 25 10 22 2.6 gris & mueve e 28 10 & mueve v 39 10 & t 70 10 cilindro: empuja
 - Los esquemas se leen **de abajo arriba**: abajo la fuente, arriba el cilindro. ^0
@@ -421,6 +432,7 @@ idea: El aceite reparte la presión por igual. Más superficie, más fuerza y me
 - Cada segundo entra y sale la misma cantidad de fluido. ^2
 - Si hay menos sitio, tiene que ir más rápido. ^2
 = Continuidad: $S_1v_1=S_2v_2$
+pre: Un río ancho entra en un cañón estrecho. ¿Qué hace el agua? | Corre más => Tiene que pasar la misma cantidad por menos sitio. | Corre menos => Se acumularía sin parar. | Corre igual => Con menos sección no cabría.
 ## Aire o aceite
 % compara filas: Fluido ; Presión habitual ; Punto fuerte | [wind] Neumática: Aire, se comprime ; 6-8 bar ; Rápida y limpia | [droplet] Hidráulica: Aceite, casi no se comprime ; Cientos de bares ; Mucha fuerza y precisión
 - Una puerta de autobús va con **aire**.
@@ -452,6 +464,7 @@ idea: Una tensión que va y viene cincuenta veces por segundo. Unos llegan tarde
 - En una **resistencia**, la corriente va a la vez que la tensión. ^0
 - Una **bobina** se resiste a los cambios: la corriente llega **tarde**. ^1
 - Un **condensador** se carga antes: la corriente va por **delante**. ^2
+pre: Un altavoz usa una pieza que deja pasar los agudos y frena los graves. ¿Cuál es? | Un condensador => Cuanta más frecuencia, menos se opone. | Una bobina => Hace lo contrario: frena los agudos. | Una resistencia => Trata igual a todas las frecuencias.
 ## Cuánto frena cada uno
 % graf 0 100 0 100 | f 0.9*x & p 80 72 bobina :: Cuanto más rápida la señal, más frena la bobina | f 1800/x en 18 100 & p 25 72 condensador :: El condensador, al revés
 - Lo que frenan bobinas y condensadores se llama **reactancia**. También va en ohmios. ^0
@@ -496,6 +509,7 @@ ej: Un circuito RLC en serie tiene R = 30 Ω, X_L = 80 Ω y X_C = 40 Ω a 230 V.
 = Potencia activa: $P=VI\cos\varphi$
 = Potencia reactiva: $Q=VI\operatorname{sen}\varphi$
 = Potencia aparente: $S=VI$
+pre: En una caña de cerveza, la espuma ocupa sitio y no quita la sed. ¿A qué potencia se parece? | A la reactiva => Circula por los cables y no hace trabajo. | A la activa => Es la cerveza: lo útil. | A la aparente => Es el vaso entero.
 ## El factor de potencia
 % dib 100 56 | poli suave 14,44 64,44 64,10 & linea 14 44 64 44 verde & linea 64 44 64 10 naranja & linea 14 44 64 10 rojo & t 39 50 potencia útil & t 75 39 reactiva :: Un motor pide mucha reactiva | n=linea 14 44 64 34 azul & flecha 80 12 80 30 lila & t 80 7 condensador :: Un condensador la compensa: el triángulo se aplana
 - $\cos\varphi$ dice qué parte de lo que circula hace trabajo. Lo mejor es 1. ^0
@@ -542,6 +556,7 @@ idea: Síes y noes. Tres preguntas básicas y unas reglas para decir lo mismo co
 % tabla Regla ; Por qué / $A+\overline A=1$ ; O pasa o no pasa / $A\cdot\overline A=0$ ; No puede pasar y no pasar / $A+AB=A$ ; Si A vale 1, B da igual | fila 1 Siempre se cumple una | fila 2 Nunca las dos a la vez | fila 3 Sirve para acortar
 - **+** significa «o»; **·** significa «y»; la **barra** significa «no». ^0
 - Con estas reglas se acorta una función sin cambiar lo que hace. ^2
+pre: Una alarma suena si hay humo o si alguien pulsa. ¿Cómo se escribe? | $H+P$ => + significa «o». | $H\cdot P$ => Exigiría las dos cosas a la vez. | $\overline{H}$ => Sonaría cuando no hay humo.
 ## De Morgan: partir la barra
 % resuelve \overline{A+B} :: se parte la barra y la suma pasa a producto => \overline A\cdot\overline B :: igual al revés => \overline{A\cdot B}=\overline A+\overline B
 - «No es verdad que llueva **o** nieve» es lo mismo que «no llueve **y** no nieva». ^1
@@ -579,6 +594,7 @@ idea: El coche que pita: primero la tabla, luego el mapa y al final las puertas.
 - Imagina el mapa enrollado: el borde derecho toca al izquierdo y el de arriba, al de abajo. ^0
 - Las cuatro **esquinas** son vecinas y forman un solo grupo. ^2
 - Cuanto más grande el grupo, más corto el término. ^2
+pre: En un mapa de cuatro variables hay un 1 en cada esquina. ¿Cuántos grupos haces? | Uno => Las cuatro esquinas son vecinas. | Dos => Aún se pueden juntar en uno más grande. | Cuatro => Saldría la función más larga posible.
 ## De la función a las puertas
 % dib 100 56 | t 8 14 $A$ & t 8 23 $C$ & caja p 34 18 18 13 ambar AND & linea 12 14 25 14 tinta & linea 12 23 25 23 tinta & t 52 13 $AC$ :: Un producto es una AND | t 8 36 $A$ & t 8 45 $B$ & caja q 34 40 18 13 ambar AND & linea 12 36 25 36 tinta & linea 12 45 25 45 tinta & t 52 46 $AB$ :: Otro producto, otra AND | caja o 70 29 16 14 cian OR & linea 43 18 54 18 tinta & linea 54 18 54 25 tinta & linea 54 25 62 25 tinta & linea 43 40 54 40 tinta & linea 54 40 54 33 tinta & linea 54 33 62 33 tinta & flecha 78 29 88 29 rojo $S$ :: La suma es una OR
 - Cada producto es una puerta **AND**. ^1
@@ -613,6 +629,7 @@ idea: El timbre olvida; el botón del ascensor se acuerda.
 - La salida $Q$ copia la entrada $D$ **solo** cuando llega el pulso del reloj. ^2
 - Entre pulso y pulso, la recuerda. ^2
 ! Buscar una tabla de verdad sencilla para un contador: su salida depende también de lo anterior.
+pre: Entre dos pulsos de reloj, la entrada D cambia tres veces. ¿Qué hace la salida? | Nada => Solo mira la entrada cuando llega el pulso. | Cambia tres veces => Entonces no tendría memoria. | Se pone a cero => Conserva el último valor.
 > Distinguir combinacional de secuencial y decir qué hace un biestable.
 parejas: Biestables | RS = pone a 1, pone a 0 o mantiene ; JK = con las dos entradas a 1, cambia de estado ; D = copia la entrada en cada pulso ; T = cambia de estado en cada pulso
 escribe: Explica la diferencia entre un circuito combinacional y uno secuencial y cómo funciona un biestable D. | Combinacional: la salida depende solo de las entradas de ahora ; Secuencial: también de lo que pasó antes, tiene memoria ; El biestable D copia D en Q con cada flanco de reloj ; Entre flancos guarda el bit; varios seguidos forman un registro
@@ -641,6 +658,7 @@ idea: Cumplir sin mirar o mirar y corregir. Un termostato compara; un tostador, 
 - Lo que pides se llama **consigna**. ^1
 - El sensor también se llama **transductor**: convierte temperatura en una señal eléctrica. ^0
 flujo: eliges 21 °C (consigna) > el comparador resta la temperatura real > sale el error > el controlador decide > la caldera actúa > el sensor vuelve a medir
+pre: En una nevera, ¿qué es la rueda con números del 1 al 5? | La consigna => Es lo que pides. | El sensor => Es el que mide el frío que hay. | El actuador => Es el compresor.
 ## Y si la salida corrige
 % bloques real G H
 - En **lazo abierto**, la salida no influye en nada.
@@ -672,6 +690,7 @@ idea: En serie se multiplican, en paralelo se suman y, con realimentación, una 
 - La salida vuelve por $H$ y se **resta** de la entrada.
 - El conjunto equivale a un solo bloque.
 = Realimentación negativa: $M=\dfrac{G}{1+GH}$
+pre: Por el camino de vuelta, $H$ vale 1. ¿Qué se resta de la entrada? | La salida tal cual => Multiplicar por 1 no la cambia. | El doble de la salida => Eso sería con $H=2$. | Nada => Entonces no habría realimentación.
 ## Tres maneras de corregir: PID
 % graf 0 20 0 1.6 | f 1 & p 17 1 lo que pides & f 0.75*(1-exp(-x/2)*cos(x)) :: P, proporcional: se acerca, pero se queda corto | f 1-exp(-x/3)*cos(1.1*x) :: Con I, integral: acaba llegando, aunque oscila | f 1-exp(-x/1.5)*cos(0.5*x) :: Con D, derivativa: llega y casi no se pasa
 - **P**: corrige en proporción al error de ahora. ^0
@@ -709,6 +728,7 @@ idea: Un empujón y a esperar. Los polos a la izquierda, calma; uno solo a la de
 - Los **polos** son las soluciones de poner a cero el denominador. ^0
 - Todos con parte real **negativa**: estable. ^1
 - Uno solo a la derecha: inestable. ^2
+pre: Un sistema tiene polos en −5, −2 y −0,1. ¿Cómo es? | Estable => Todos están a la izquierda, aunque uno esté cerca. | Inestable => Haría falta uno a la derecha. | Imposible de saber => Con los polos se sabe todo sobre esto.
 ## Routh: saberlo sin resolver
 % tabla Fila ; Columna 1 ; Columna 2 / $s^3$ ; 1 ; 3 / $s^2$ ; 2 ; $K$ / $s^1$ ; $\frac{6-K}{2}$ ; 0 / $s^0$ ; $K$ ; 0 | fila 2 Los coeficientes, alternados | fila 3 $\frac{2\cdot3-1\cdot K}{2}$ | col 2 Todos con el mismo signo: estable
 - Para $s^3+2s^2+3s+K=0$ no hace falta hallar las soluciones. ^0
@@ -745,6 +765,7 @@ idea: Nadie le escribe la regla: falla, se corrige un poco y vuelve a probar mil
 - Entran números, pasan de capa en capa y sale una respuesta con su probabilidad.
 - Cada conexión tiene un **peso**: cuánto cuenta.
 - Aprender es **cambiar los pesos**. No hay nadie dentro que entienda qué es un gato.
+pre: Una red confunde lobos con perros. ¿Qué se cambia al seguir entrenándola? | Los pesos => Cada error los corrige un poco. | Las fotos => Son los datos, no la red. | El programa => El código es el mismo.
 ## Aprender de memoria no es aprender
 % neurona recta | memoria | nuevo
 - Una regla sencilla falla en alguno, pero sirve para casos nuevos. ^0
@@ -781,6 +802,7 @@ idea: Con respuestas, sin ellas o a base de premios. Y unos datos que nunca son 
 - **Variedad**: textos, fotos, medidas.
 - **Veracidad**: hay que saber si son ciertos.
 - **Valor**: para algo tienen que servir.
+pre: Tienes millones de opiniones, pero la mitad las escribieron robots. ¿Qué V falla? | La veracidad => No sabes si son ciertas. | El volumen => Hay de sobra. | La variedad => No dice que sean todas iguales.
 ## Repartir los datos para no perderlos
 % dib 100 56 | ico a 20 16 8 azul server & ico b 50 16 8 azul server & ico c 80 16 8 azul server & linea 28 16 42 16 tinta & linea 58 16 72 16 tinta & ico u 50 46 6 papel user :: Los mismos datos, en tres equipos | tinte b rojo & t 50 30 averiado :: Uno se estropea | flecha 44 42 26 25 verde & flecha 56 42 74 25 verde :: Los otros dos siguen respondiendo
 - Una **base de datos distribuida** reparte copias entre varios equipos. ^0
@@ -814,6 +836,7 @@ idea: Que no lo lea quien no debe, que nadie lo cambie y que esté cuando hace f
 - **Cifrar** es transformar un mensaje para que solo lo lea quien tiene la clave. ^2
 - Este es muy fácil de romper; los de verdad usan claves enormes. ^2
 - El candado del navegador indica que la conexión va cifrada. ^4
+pre: Un mensaje cifrado cae en manos de otra persona. ¿Qué le falta para leerlo? | La clave => Sin ella solo ve letras sueltas. | El candado => Es el dibujo que avisa de que va cifrado. | La conexión => Ya tiene el mensaje.
 ## Objetos conectados
 % dib 100 56 | poli #b98a5e 4,42 42,42 42,54 4,54 & fig b 13 36 12 verde brote & caja s 30 41 3.4 14 azul & t 27 29 tierra seca :: Un sensor clavado en la maceta mide la humedad | ico w 38 18 5 azul wifi & flecha 32 33 46 16 azul :: Y manda el dato por la red | ico n 57 14 9 azul cloud & ico r 78 13 6 cian cloud-rain & t 67 28 mañana llueve :: Un servidor lo junta con la previsión del tiempo | flecha 64 32 70 41 azul & ico g 80 47 6 cian droplets & ico x 90 47 4 rojo ban & t 85 36 hoy no riega :: Y el riego obedece
 - Es el **internet de las cosas**: riego que mira si va a llover, pulsera que avisa. ^3
@@ -851,6 +874,7 @@ flujo: detectar una necesidad > investigar > proponer ideas > elegir y diseñar 
 - En un proyecto clásico ves el resultado **al final**. ^0
 - Las metodologías **ágiles** entregan algo que funciona cada poco tiempo. ^1
 - En **Scrum**, cada ciclo se llama ***sprint***. ^2
+pre: Un cliente ve la app por primera vez al cabo de un año y no es lo que quería. ¿Qué lo habría evitado? | Enseñarla cada poco => Es lo que hacen las metodologías ágiles. | Escribir más planos => Seguiría sin verla. | Contratar a más gente => Irían más deprisa hacia lo mismo.
 ## El tablero Kanban
 % dib 100 56 | caja x 18 28 28 50 claro & caja y 50 28 28 50 claro & caja z 82 28 28 50 claro & caja h1 18 7 26 6 claro por hacer & caja h2 50 7 26 6 claro en curso & caja h3 82 7 26 6 claro hecho & caja a 18 18 22 9 ambar motor & caja b 18 30 22 9 cian caja & caja c 18 42 22 9 rosa manual :: Cada tarea, una tarjeta | mueve a 50 18 :: Se mueve al empezarla | mueve a 82 18 & mueve b 50 18 :: Y al acabarla
 - Las tareas avanzan por **columnas**. ^0
@@ -878,6 +902,7 @@ idea: Un móvil contamina antes de encenderlo. Para comparar, se mira desde la m
 % red [smartphone] Un móvil | [pickaxe] ¿De dónde sale el litio y el cobalto? ; [battery-charging] ¿Cuánta energía gasta? ; [wrench] ¿Se puede reparar? ; [trash-2] ¿Qué pasa al tirarlo?
 - Cada pregunta es una fase de su vida.
 - Una batería pegada convierte una avería barata en un residuo electrónico.
+pre: Preguntas si a un móvil se le puede cambiar la batería. ¿De qué fase de su vida hablas? | Del uso => Repararlo alarga su vida. | De la extracción => Es cuando se sacan los metales. | Del transporte => Es cuando viaja a la tienda.
 ## Un ejemplo: eléctrico o gasolina
 % graf 0 200 0 50 | f 8+0.2*x & p 160 40 gasolina :: Gasolina: empieza más abajo y sube deprisa | f 14+0.08*x & p 160 26.8 eléctrico :: Eléctrico: fabricarlo cuesta más y usarlo, menos | p 50 18 desde aquí compensa :: Orientativo: el punto depende del coche y de cómo se produzca la electricidad
 - Fabricar la **batería** emite bastante: el eléctrico empieza con desventaja. ^1
@@ -912,6 +937,7 @@ idea: Primero no gastar, después reparar y, solo al final, reciclar.
 % compara filas: Se agota ; Ejemplos | [wind] Renovable: No ; Sol, viento, agua, biomasa | [factory] No renovable: Sí ; Gas, carbón, petróleo, uranio
 - **Renovable**: se repone tan rápido como se gasta.
 - La nuclear casi no emite $CO_2$, pero **no** es renovable: el uranio se acaba.
+pre: ¿Cuál de estas fuentes contamina poco el aire, pero se agota? | La nuclear => El uranio no se repone. | La solar => El Sol sale cada día. | El gas => Se agota, y además emite $CO_2$.
 ## Hecho para durar poco
 % cadena [smartphone] Funciona > [battery-low] La batería falla a los dos años > [lock] No se puede cambiar > [trash-2] Compras otro
 - **Obsolescencia programada**: diseñar algo para que dure poco. ^2

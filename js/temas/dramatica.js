@@ -15,6 +15,7 @@ idea: En el papel hay una frase. Debajo, alguien que quiere algo y alguien que s
 - Arriba, las palabras. ^0
 - Debajo, lo que el personaje siente o quiere y no dice: el **subtexto**. ^3
 - Casi siempre es más grande.
+pre: Ella dobla la misma camisa tres veces mientras dice «me alegro por ti». ¿Qué oyes de verdad? | Que no se alegra => El gesto enseña el subtexto. | Que le gusta el orden => Repetirlo tres veces dice otra cosa. | Que tiene prisa => Si la tuviera, no la doblaría tanto.
 ## El motor: alguien quiere algo
 % dib 100 56 | fig 18 30 28 azul mujer & t 18 50 quiere irse | ico 50 28 7 ambar key & t 50 50 la llave & flecha 28 28 41 28 azul | fig 82 30 28 rojo persona< & t 82 50 no la deja & flecha 72 28 59 28 rojo | T 50 8 conflicto
 - Un personaje tiene un **objetivo**. ^1
@@ -57,6 +58,7 @@ idea: La historia sube como una montaña, y el escenario es tres sitios a la vez
 - **Diálogo**. ^1
 - **Aparte**: lo oyes tú, pero no el otro personaje. ^2
 - **Monólogo**: piensa en voz alta. ^4
+pre: Un criado se vuelve hacia ti y susurra: «Este no sabe la que le espera». ¿Qué gana la escena? | Que sabes más que el amo => El aparte crea complicidad y tensión. | Que el amo se entera => El otro personaje no lo oye. | Que se acaba el conflicto => Lo aviva.
 ## Ponerla en pie
 % focos frontal «Quédate, si quieres»: una charla | lateral La misma frase: ahora esconde algo | contraluz La misma frase: ya se está yendo
 - La misma frase, tres luces, tres sentidos. ^2
@@ -89,6 +91,7 @@ idea: Alguien cae por un error suyo y tú sales de la grada distinto de como ent
 % teatro Edipo rey (versión libre) | fondo griego & e Edipo 30 rojo & e Tiresias 70 lila | d Edipo ¡Encontraré a quien mató al rey! | d Tiresias No quieras saberlo | d Tiresias El asesino que buscas eres tú | luz Edipo :: Cuanto más busca, más cerca está de su ruina
 - El público ya conoce el final. Edipo, no. ^1
 - El héroe no es malo: comete un **error**, la *hamartia*. ^4
+pre: El público sabe quién es el asesino y Edipo promete castigarlo. ¿Qué sientes? | Miedo por él => Sabes que se está condenando. | Curiosidad por el final => Ya lo conoces. | Alegría por la justicia => El castigo caerá sobre él.
 ## Las cuatro piezas de la caída
 % cadena [target] Hamartia => el error > [refresh-cw] Peripecia => la suerte cambia > [eye] Anagnórisis => descubre la verdad > [heart] Catarsis => el público se libera
 - Las nombró **Aristóteles** en la *Poética*. ^3
@@ -125,6 +128,7 @@ idea: Un defecto por las nubes, un portazo y todo mezclado.
 % teatro Casa de muñecas, de Ibsen (resumido) | fondo salon & e Nora 38 verde & e Helmer 72 azul | d Helmer Antes que nada, eres esposa y madre | d Nora Antes que nada, soy un ser humano | s Nora | luz Helmer :: 1879. Se oye un portazo, y se oyó en toda Europa
 - No hay dioses ni malentendidos: hay una sociedad. ^3
 - El conflicto está en el salón de cualquier casa. ^4
+pre: Una mujer cierra la puerta y deja su casa. Nadie muere. ¿Por qué es un drama? | Porque choca con su sociedad => El conflicto está en el salón de cualquiera. | Porque la castigan los dioses => Eso sería tragedia. | Porque hay un malentendido => Eso sería comedia.
 ## Tragicomedia: todo mezclado
 % poema {a:Lo trágico y lo cómico mezclado,} / y Terencio con Séneca, aunque sea / como otro {b:Minotauro} de Pasife, / harán {c:grave una parte, otra ridícula}. / ~ Lope de Vega, *Arte nuevo de hacer comedias*, 1609 | m a rojo juntos en la misma obra | m b azul un monstruo mitad y mitad | m c verde como la vida
 - En *La Celestina*, en Shakespeare y en Lope hay muertos y chistes el mismo día. ^3
@@ -163,6 +167,7 @@ idea: Ves entrar al Doctor y ya sabes que hablará demasiado. Con Hamlet no sabe
 % obra capitan | m 46 8 24 14 ambar máscara solo en la nariz | p 48 58 azul toga negra: presume de sabio
 - El **Doctor** habla mucho y sabe poco. ^1
 - Con él van **Pantalone**, viejo y avaro, y **Colombina**, la criada lista.
+pre: Un médico suelta latines durante diez minutos y no cura a nadie. ¿Quién es? | El Doctor => Habla mucho y sabe poco. | Pantalone => Es el viejo avaro. | Colombina => Es la criada lista.
 ## Del tipo a la persona
 % cadena [drama] Tipo => un rasgo: Harpagón > [user] Persona => dudas: Hamlet > [user-x] En crisis => sin pasado ni nombre claro: Beckett
 - Un tipo hace siempre lo mismo. ^0
@@ -193,6 +198,7 @@ idea: Un patio, un público que silba y un autor que rompe las reglas para gusta
 - En el patio, los **mosqueteros**, de pie. Si no les gustaba, silbaban. ^1
 - En la **cazuela**, las mujeres, separadas. ^2
 - En los **aposentos**, quien podía pagarlos: con ventana propia. ^3
+pre: En un corral, media sala empieza a silbar en mitad del acto. ¿Quiénes son? | Los mosqueteros => Estaban de pie en el patio. | Los de los aposentos => Miraban desde su ventana. | Los actores => Eran los silbados.
 ## Lope rompe tres reglas
 % compara filas: Acción ; Tiempo ; Lugar ; Tono | [scroll] La regla: una ; un día ; un sitio ; uno solo | [zap] Lope: varias ; los años que hagan falta ; muchos ; triste y cómico
 - La regla clásica: las **tres unidades**. ^3
@@ -224,6 +230,7 @@ idea: Un pueblo que no delata, un príncipe que sueña, unas dramaturgas olvidad
 % libros [swords] Valor, agravio y mujer / Ana Caro / siglo XVII => Leonor se viste de hombre y persigue a quien la engañó ; [users] La traición en la amistad / María de Zayas / siglo XVII => las amigas se unen contra un seductor
 - **Ana Caro** cobraba por escribir: era profesional. ^0
 - **María de Zayas** defendía que las mujeres no eran menos, sino menos enseñadas. ^1
+pre: ¿Por qué sorprende que Ana Caro cobrara por sus comedias en el siglo XVII? | Porque era una profesión de hombres => Vivía de escribir. | Porque nadie pagaba el teatro => Los corrales cobraban entrada. | Porque escribía en secreto => Firmaba y estrenaba.
 ## De la razón al fantasma
 % compara filas: Obra ; Reglas ; Final | [scale] Moratín, 1806: El sí de las niñas ; las tres unidades ; razonable | [ghost] Zorrilla, 1844: Don Juan Tenorio ; ninguna ; lo salva un amor muerto
 - **Moratín**: una chica no debe casarse por obligación. Teatro para educar. ^3
@@ -257,6 +264,7 @@ idea: Un espejo que deforma, un silencio que aprieta y una censura que obliga a 
 - **Buero Vallejo** dice todo lo que puede sin que lo prohíban: *posibilismo*. ^0
 - **Alfonso Sastre** prefiere que lo prohíban. ^1
 - **Mihura** escribe un humor tan raro que tarda veinte años en estrenarse. ^2
+pre: Un autor cambia una escena para que la censura la deje pasar, pero el público la entiende. ¿A quién se parece? | A Buero Vallejo => Es el posibilismo. | A Alfonso Sastre => Prefería que se la prohibieran. | A Lope de Vega => No tuvo que lidiar con esa censura.
 ## Hoy
 % red [theater] Siglo XXI | [message-circle] Juan Mayorga => ideas en conflicto ; [flame] Angélica Liddell => cuerpo y dolor propios ; [megaphone] Lola Blasco => memoria y política
 - No hay una sola manera. ^3
@@ -297,6 +305,7 @@ idea: Dos hombres que odiaban el teatro muerto. Uno quería que creyeras; el otr
 - Un cartel te cuenta el final. Ya no miras **qué** pasa, sino **por qué**. ^1
 - Focos a la vista, canciones, actores que comentan. ^2
 - Es el **distanciamiento**: emoción sí, pero con la cabeza despierta. ^3
+pre: Un actor se para, señala el foco y pregunta al público qué haría. ¿Qué busca? | Que pienses => Es el distanciamiento de Brecht. | Que llores => Eso lo busca quien trabaja desde dentro. | Que te vayas => Te quiere despierto, no fuera.
 ## Frente a frente
 % compara filas: Quiere que ; El actor ; El público ; Trucos | [heart] Stanislavski: creas ; vive el papel ; se identifica ; memoria, objetivos | [brain] Brecht: pienses ; lo enseña ; toma distancia ; carteles, canciones
 - Los dos odian el teatro muerto. Eligen puertas distintas. ^4
@@ -322,6 +331,7 @@ idea: Quitarlo todo, sacudirte entero o esperar a alguien que no llega.
 % dib 100 56 | bola 50 28 4 rojo & t 50 38 tú, en el centro | flecha 14 10 42 24 lila & flecha 86 10 58 24 lila & flecha 14 48 42 33 lila & flecha 86 48 58 33 lila & t 14 6 gritos & t 86 6 luz & t 14 53 cuerpos & t 86 53 ruido
 - **Teatro de la crueldad**: no va de sangre, va de sacudirte. ^1
 - La palabra deja de mandar. Cuentan el sonido, el gesto y el rito.
+pre: Sales de una sala aturdido por gritos, tambores y luces, y nadie ha dicho una frase. ¿De quién es la idea? | De Artaud => La palabra deja de mandar. | De Stanislavski => Trabaja la verdad del personaje. | De Grotowski => Quita luces y sonido: deja el cuerpo.
 ## Beckett: esperar
 % dib 100 56 | linea 50 44 50 16 & linea 50 26 40 16 & linea 50 22 60 12 & linea 4 44 96 44 & fig 26 34 20 azul persona & fig 74 34 20 naranja persona< & t 50 52 —¿Vamos? —No podemos. | bola 86 10 5 papel & t 14 8 llega la noche | ! linea 50 44 50 16 & linea 50 26 40 16 & linea 50 22 60 12 & linea 4 44 96 44 & bola 41 15 1.6 verde & bola 59 12 1.6 verde & fig 26 34 20 azul persona & fig 74 34 20 naranja persona< & t 50 52 —¿Vamos? —No podemos. & t 16 8 al día siguiente, igual
 - *Esperando a Godot* (1953): dos hombres esperan a alguien que no llega. ^0
@@ -354,6 +364,7 @@ idea: Personajes que buscan autor, espectadores que suben a escena y juicios pal
 % dib 100 56 | poli suave 34,10 96,10 96,46 34,46 & fig a 56 34 20 azul mujer & fig 82 34 22 rojo persona< & bola 8 24 3 verde & bola 16 24 3 verde & bola 8 34 3 verde & bola b 16 34 3 verde & t 64 52 una injusticia en escena & t 12 46 público | mueve b 44 34 & T 50 5 «¡Alto!» | quita a & quita b & fig 56 34 20 verde persona & t 64 16 prueba otra salida
 - **Teatro del oprimido**: alguien del público para la escena y ocupa el lugar del débil. ^2
 - No es para mirar: es para **ensayar** la vida real.
+pre: En la escena, un jefe humilla a una camarera. ¿Qué te pide Boal? | Que subas y pruebes otra salida => El público ensaya la vida real. | Que aplaudas al final => No es para mirar. | Que escribas una crítica => Quiere que actúes, no que opines.
 ## Cuando el texto ya no manda
 % cadena [file-text] Documento => actas y testimonios reales > [video] Imagen => pantallas en directo > [person-standing] Cuerpo => danza, cansancio, riesgo > [layers] Posdramático => todo pesa igual
 - **Teatro documento**: un juicio de verdad, palabra por palabra. ^0
@@ -381,6 +392,7 @@ idea: Una voz de muchos, un criado con hambre y unas ideas con cuerpo.
 - El **gracioso** es el criado cómico de la comedia del Siglo de Oro. ^1
 - Hace reír, pero también dice lo que su amo no quiere oír. ^1
 - Clarín en *La vida es sueño* o Catalinón en *El burlador de Sevilla*. ^1
+pre: El amo sale a batirse y el criado se esconde bajo la mesa. ¿Qué enseña el gracioso? | El miedo que su amo calla => Dice lo que nadie quiere oír. | La valentía del pueblo => No es valiente: es sincero. | La moraleja religiosa => Eso es del auto sacramental.
 ## El auto sacramental: ideas con cuerpo
 % dib 100 56 | caja 50 45 52 10 tierra & fig 34 31 16 ambar rey & fig 50 31 16 rosa mujer & fig 66 31 16 gris persona & t 34 18 el Rey & t 50 13 la Hermosura & t 66 18 el Pobre | ico 50 5 3.5 ambar sun & t 50 54 en un carro, en plena calle
 - Los personajes son **alegorías**: la Hermosura, el Pobre, el Mundo. ^0
@@ -416,6 +428,7 @@ idea: Una pared de aire, un truco para que pienses y un autor que se pone su pro
 - Con emoción, lloras con ella y se acabó. ^0
 - Con **distanciamiento**, algo no encaja y te preguntas por qué lo hace. ^1
 - Brecht usa carteles, canciones y luces a la vista. *Madre Coraje y sus hijos*. ^1
+pre: Madre Coraje pierde un hijo y sigue regateando. Si te enfadas con ella, ¿qué ha pasado? | Que Brecht lo ha conseguido => Te preguntas por qué lo hace. | Que la actriz lo hace mal => Está buscado. | Que la obra es una comedia => El negocio de la guerra no hace gracia.
 ## Yo, pero no del todo
 % anida [house] Lo que viví > [pencil] Lo que cambio al contarlo > [theater] El personaje que lleva mi nombre
 - **Autoficción**: quien escribe se convierte en personaje, con su nombre, y mezcla lo vivido con lo inventado. ^2
@@ -457,6 +470,7 @@ idea: Tres maneras de deformar, unos muñecos casi de tamaño real y dos obras p
 - ***A puerta cerrada*** (1944), de **Jean-Paul Sartre**. Tres muertos encerrados para siempre. ^1
 - No hay fuego ni demonios. Cada cual vive atrapado en cómo lo miran los demás. ^3
 - **Existencialismo**: nadie nace hecho. Eres lo que haces, y respondes de ello. ^3
+pre: En «A puerta cerrada» la puerta se abre y nadie sale. ¿Por qué? | Se necesitan entre sí => Cada cual vive de cómo lo miran. | Fuera hay un incendio => No hay fuego ni demonios. | Están encadenados => Nadie los sujeta.
 ## Dos cómicos en mitad de una guerra
 % dib 100 56 | caja 50 46 80 8 tierra | fig 38 31 22 rojo mujer & fig 58 31 22 azul persona & t 38 15 Carmela & t 58 15 Paulino | ico 80 18 6 gris swords & t 80 30 guerra civil | t 50 54 en Belchite, 1938
 - ***¡Ay, Carmela!***, de **José Sanchis Sinisterra**, se estrenó en 1987. ^2
@@ -499,6 +513,7 @@ idea: Quién habla, qué quiere, cómo lo dice y cómo lo pondrías en pie.
 - **Pregunta retórica** y **anáfora**: insistencia. ^2
 - **Enumeración**: cada palabra es menos sólida. ^3
 - El cierre **suena** a sentencia. ^4
+pre: Un personaje repite «no» cinco veces seguidas. ¿Cómo lo comentas? | «Insiste porque duda» => Une el recurso con su efecto. | «Dice cinco veces no» => Solo cuenta lo que pasa. | «Hay una repetición» => Nombra el recurso y se queda ahí.
 ## La propuesta de puesta en escena
 % focos cenital Un solo foco: encerrado en su cabeza | lateral Media cara en sombra: no sabe quién es | frontal Luz plena en el último verso: por fin lo entiende
 - Una **decisión** por elemento: luz, espacio, cuerpo, sonido. ^0
@@ -551,6 +566,7 @@ idea: Dos personas, un sitio, algo que quieren y algo que no se dicen.
 - «Te echo de menos» lo **explica**. ^0
 - «He guardado tu taza» lo **enseña**. ^1
 - Y a veces basta una **acción**. ^2
+pre: Quieres enseñar que él tiene celos. ¿Qué escribes? | Coge el móvil de ella y lo suelta => Una acción lo cuenta sin decirlo. | «Tengo muchos celos», dice => Lo explica. | (Está celoso) => El público no lee las acotaciones.
 ## El giro y el final
 % cadena [play] Situación => una caja cerrada > [swords] Choque => ¿quién se la queda? > [shuffle] Giro => está vacía > [flag] Final => ninguno quiere irse
 - Algo **cambia**: se sabe, se rompe o se decide. ^2

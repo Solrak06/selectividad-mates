@@ -17,6 +17,7 @@ idea: Dos reglas resuelven casi todo: el centro está en la perpendicular a la r
 - Todos esos puntos forman la circunferencia de diámetro $OP$: el **arco capaz** de 90°. ^2
 - Donde corta a la tuya están $T_1$ y $T_2$. ^3
 - Ya puedes trazar las dos tangentes. ^4
+pre: Desde P trazas las dos tangentes a una circunferencia. ¿Cuál de las dos es más larga? | Ninguna => De P a los dos puntos de contacto hay lo mismo. | La de arriba => La figura es simétrica respecto a OP. | La de abajo => La figura es simétrica respecto a OP.
 ## Tangente en un punto y que pase por otro
 % traza rr=hz 46 azul & p T 36 46 s & p P 54 22 :: Tiene que tocar la recta en T y pasar por P | v=perp T rr :: El centro está en la perpendicular por T | r T P & b=med T P :: Y también en la mediatriz de TP | x O v b no :: El corte es el centro | c O T rojo :: Y sale la circunferencia
 - Toca la recta en $T$: el centro está en la **perpendicular**. ^1
@@ -64,6 +65,7 @@ idea: Hay un producto que no cambia aunque gires la recta. Con él se resuelven 
 - El **eje radical** son los puntos con la misma potencia respecto a las dos. ^2
 - Es una recta **perpendicular** a la que une los centros. ^1
 - Si las circunferencias se cortan, pasa por los dos puntos de corte. ^2
+pre: Dos circunferencias se tocan en un solo punto. ¿Cuál es su eje radical? | La tangente común en ese punto => Pasa por el contacto y es perpendicular a los centros. | La recta que une los centros => El eje es perpendicular a ella. | La mediatriz de los centros => Solo coincide si los radios son iguales.
 ## Centro radical: con tres
 % traza p A 28 38 s & c A 11 azul & p B 72 38 s & c B 13 ambar & p C 50 13 n & c C 9 verde :: Tres circunferencias | f=rad cA cB rojo fina & g=rad cA cC rojo fina & h=rad cB cC rojo fina :: Tres ejes radicales | x R f g e & tg _s R cA 1 & tg _u R cB 1 & tg _w R cC 1 & r R _s verde & r R _u verde & r R _w verde :: Se cruzan en un punto: el centro radical
 - Cada pareja tiene su eje. Los tres se cruzan en un punto: el **centro radical**. ^2
@@ -110,6 +112,7 @@ idea: Corta un cono en oblicuo o ata una cuerda a dos clavos: sale la misma curv
 - Del extremo del eje menor a cada foco hay $a$: es la mitad de la cuerda. ^2
 - Ahí tienes un triángulo rectángulo: Pitágoras. ^2
 = En la elipse: $a^2=b^2+c^2$
+pre: Una elipse tiene $a=5$ y $b=3$. ¿Dónde están los focos? | A 4 del centro => $5^2=3^2+c^2$. | A 2 del centro => No se restan sin elevar al cuadrado. | A 8 del centro => Quedarían fuera de la elipse.
 ## Una elipse por puntos
 % traza p F 34 28 s & p F' 66 28 s & t 10 5 $2a=40$ :: Focos y eje mayor | c F 14 azul fina & c F' 26 ambar fina :: Un arco de 14 y otro de 26: suman 40 | x P cF cF' 1 n & x Q cF cF' 2 s :: Donde se cortan, dos puntos de la elipse | gg=c F 24 azul fina & hh=c F' 16 ambar fina & x R gg hh 1 n & x S gg hh 2 s :: Otra pareja que sume 40 | elipse F F' 40 rojo :: Con unos cuantos, se unen a mano alzada
 - Parte $2a$ en dos trozos: 14 y 26, por ejemplo. ^1
@@ -154,6 +157,7 @@ idea: Una guarda la resta de distancias; la otra iguala la distancia a un punto 
 - La paralela dice la distancia a la directriz. ^1
 - El arco pone esa **misma** distancia desde el foco. ^1
 - El corte cumple las dos cosas. ^2
+pre: Dibujas una parábola y trazas una paralela a 40 mm de la directriz. ¿Qué abertura das al compás? | 40 mm, desde el foco => Las dos distancias tienen que ser iguales. | 20 mm, desde el foco => Sería la mitad. | 40 mm, desde el vértice => El compás se pincha en el foco.
 ## Por qué una antena es una parábola
 % traza p F 50 20 n & d=hz 40 claro fina & y=parabola F d azul :: Un espejo parabólico | p _a 32 3 & p _1 32 21.9 & r _a _1 ambar & p _b 42 3 & p _2 42 28.4 & r _b _2 ambar & p _c 60 3 & p _3 60 27.5 & r _c _3 ambar & p _d 68 3 & p _4 68 21.9 & r _d _4 ambar :: Rayos que llegan paralelos al eje | r _1 F rojo & r _2 F rojo & r _3 F rojo & r _4 F rojo :: Todos rebotan hacia el foco
 - Todo lo que llega paralelo al eje rebota hacia el **foco**. ^2
@@ -184,6 +188,7 @@ idea: La tangente es una bisectriz. Y con una circunferencia auxiliar se traza s
 - En una elipse, une el punto con los dos focos: esos segmentos son los **radios vectores**. ^0
 - La **tangente** es la bisectriz **exterior**: la perpendicular a la bisectriz del ángulo que forman. ^1
 - En el tema de cónicas está paso a paso. ^1
+pre: Un espejo con forma de elipse tiene una luz en un foco. ¿Adónde van los rayos? | Al otro foco => La tangente forma el mismo ángulo con los dos radios. | Al centro => Allí no hay ningún foco. | A cualquier sitio => El rebote sigue siempre la misma regla.
 ## La circunferencia focal
 % traza p F 40 28 so & p F' 56 28 se & e=elipse F F' 26 azul :: Una elipse con sus focos | c F 26 naranja fina :: Focal: centro en un foco y radio $2a$ | pol G F 26 50 ne & r F' G trazos & tt=med F' G rojo :: Une F' con un punto suyo: la mediatriz es tangente | x P F-G tt n & r F G verde :: Y toca la elipse en la recta FG
 - **Circunferencia focal**: centro en un foco y radio $2a$. ^1
@@ -220,6 +225,7 @@ idea: Dos figuras homólogas son la sombra una de la otra: rectas que se cortan 
 - Una recta y su homóloga se cortan en el **eje**. ^2
 - Los puntos del eje son **dobles**: no se mueven. ^1
 - Con las dos reglas sale cualquier punto. ^3
+pre: Una recta y su homóloga se salen del papel por el mismo lado. ¿Dónde se cortan? | En el eje => Aunque el punto caiga fuera del dibujo. | En el centro => Por ahí pasan las rectas que unen homólogos. | En ningún sitio => Solo si las dos son paralelas al eje.
 ## Una figura entera
 % traza e=hz 43 naranja & t 92 48 eje & p O 54.4 3 n & p A 43.8 9.4 o & p B 49 19.4 e & p C 35.8 19 o & poli A B C azul & r A B azul & r B C azul & r C A azul & en A' O A 3.08 o :: Un triángulo y un punto homólogo | x _d A-B e & x B' O-B _d-A' e & R O B trazos & R A _d trazos & R _d A' trazos :: Primero B, con la recta AB | x _f A-C e & x C' O-C _f-A' o & R O C trazos & R A _f trazos & R _f A' trazos :: Después C, con la recta AC | poli A' B' C' rojo & r A' B' rojo & r B' C' rojo & r C' A' rojo :: Y se unen
 - Alarga cada lado hasta el eje y vuelve hacia $A'$. ^1
@@ -252,6 +258,7 @@ idea: Si el centro se aleja sin fin, las rectas que salían de él se vuelven pa
 % compara filas: Centro ; Conserva paralelas ; Se usa en | [lamp-desk] Homología: Un punto ; No ; Pirámides, conos y abatimientos en cónica | [sun] Afinidad: En el infinito: una dirección ; Sí ; Prismas, cilindros y abatimientos en diédrico
 - Pirámide y cono: las aristas van a un vértice. **Homología**.
 - Prisma y cilindro: las aristas son paralelas. **Afinidad**.
+pre: Cortas una columna redonda con un plano inclinado. ¿Qué une la base con el corte? | Una afinidad => Las líneas del cilindro son paralelas. | Una homología con centro => Necesitaría un vértice, como el cono. | Una simetría => El corte es una elipse, no otro círculo.
 ## Donde aparece sin avisar: abatir
 % abate triangulo | planta | gira | arriba
 - Una figura en un plano inclinado se ve aplastada desde arriba. ^0
@@ -280,6 +287,7 @@ idea: Qué pasa cuando un punto, una recta o el eje se van al infinito.
 % tabla La recta límite… ; Sale una / no la toca ; elipse / la toca en un punto ; parábola / la corta en dos ; hipérbola | fila 1 Ningún punto se va al infinito | fila 2 Un punto se va al infinito: la curva se abre | fila 3 Dos se van: dos ramas
 - Depende de cuántos de sus puntos se van al infinito. ^0
 - En una afinidad la circunferencia da siempre una **elipse**. ^0
+pre: Una circunferencia no toca la recta límite. ¿En qué se transforma? | En una elipse => Ningún punto se va al infinito. | En una parábola => Necesita tocarla en un punto. | En una hipérbola => Necesita cortarla en dos.
 ## Homotecia: el eje, en el infinito
 % traza p O 14 28 o & p A 32 20 n & p B 44 30 s & p C 30 34 s & poli A B C azul & r A B azul & r B C azul & r C A azul :: Una figura y un centro | R O A trazos & R O B trazos & R O C trazos | en A' O A 2.1 n & en B' O B 2.1 s & en C' O C 2.1 s & poli A' B' C' rojo & r A' B' rojo & r B' C' rojo & r C' A' rojo :: La misma forma, el doble de grande
 - Lados **paralelos** y la misma forma: solo cambia el tamaño. ^2
@@ -312,6 +320,7 @@ idea: Dos vistas de la misma cosa, desde arriba y de frente, bastan para saber d
 - **Alejamiento**: lo que se separa de la pared. Se ve desde arriba, en la **planta**. ^1
 - **Cota**: su altura. Se ve de frente, en el **alzado**. ^2
 - $A'$ marca el alejamiento y $A''$ la cota. ^3
+pre: Una mosca se posa en la pared. ¿Qué vale cero? | El alejamiento => No se separa del plano vertical. | La cota => Sería cero en el suelo. | Las dos medidas => Solo pasa en la línea de tierra.
 ## Una recta
 % diedro A 22 14 40 ; B 78 42 14 ; A-B | espacio | proyecta | abre
 - Con dos puntos basta: une $A'$ con $B'$ y $A''$ con $B''$. ^1
@@ -343,6 +352,7 @@ idea: Un plano se dibuja por donde corta al suelo y a la pared. Con eso se halla
 - Truco: mete la recta en un plano **vertical**, que se ve de canto. ^2
 - Ese plano y el tuyo se cortan en una línea. ^3
 - Donde la línea cruza a la recta, está el punto. ^4
+pre: Buscas dónde atraviesa una varilla un tejado inclinado. ¿Qué dibujas primero? | Un plano que lleve la varilla => Con él sacas una línea del tejado, y ahí se cruzan. | El punto de corte => Es justo lo que no se ve. | La verdadera longitud => No hace falta para esto.
 ## Perpendicular a un plano
 % traza LT=hz 28 & p N 14 28 o & p _v 80 4 & p _h 86 50 & a2=r N _v rosa & a1=r N _h rosa :: Un plano, por sus trazas | p A'' 40 6 n & p A' 40 50 s & r A'' A' trazos fina :: Un punto fuera de él | b2=perp A'' a2 azul & b1=perp A' a1 verde & x _p a2 b2 & recto _p A'' N & x _q a1 b1 & recto _q A' N :: Cada proyección, a 90° de su traza
 - Una recta es perpendicular a un plano si sus proyecciones lo son a las **trazas** del mismo nombre. ^2
@@ -380,6 +390,7 @@ idea: Lo que está inclinado se ve más corto. Hay tres maneras de ponerlo de fr
 - Una figura dentro de un plano inclinado se ve aplastada en la planta. ^1
 - Se gira el plano alrededor de su traza, la **charnela**, hasta el suelo. ^2
 - Ahora se mide de verdad. ^3
+pre: Abates un triángulo y mides sus lados. ¿Qué puntos no se han movido? | Los de la charnela => Es la bisagra del giro. | Los más altos => Son los que más se mueven. | Los tres vértices => Solo se quedan los que estén en la charnela.
 ## Qué truco conviene
 % tabla Método ; Qué se mueve ; Cuándo conviene / Abatimiento ; El plano, hasta el papel ; Figuras dentro de un plano / Cambio de plano ; La pared ; Poner un plano de canto / Giro ; El objeto ; Medir un segmento | fila 1 Gira sobre su traza | fila 2 Se elige otra pared | fila 3 Gira sobre un eje
 - Los tres hacen lo mismo: poner la figura **paralela** a una pared. ^0
@@ -421,6 +432,7 @@ idea: Antes de cortar un sólido hay que saber dibujarlo: cuántas caras tiene y
 - La **sección principal** es un triángulo: un lado es la arista y los otros dos, alturas de cara. ^3
 - La altura de ese triángulo es la del tetraedro. Sale con el compás, sin cálculos. ^3
 = Altura del tetraedro: $h=a\sqrt{\dfrac23}\approx0{,}816\,a$
+pre: Un tetraedro se apoya en una cara. ¿Su altura mide lo mismo que la arista? | Mide menos => La arista va inclinada desde la base al vértice. | Mide lo mismo => Solo si subiera en vertical. | Mide más => La perpendicular es siempre el camino más corto.
 ## La diagonal del cubo
 % corta cubo | gira | corte 1 -1 0 0 :: Un corte por dos aristas opuestas | quita | real :: Un rectángulo: un lado es la arista y el otro, la diagonal de la cara
 - Corta el cubo por dos aristas opuestas: sale un **rectángulo**. ^1
@@ -458,6 +470,7 @@ idea: Un punto por cada arista que corta el plano. Unidos en orden, son la secci
 - Se bajan en vertical a la planta, cada uno a su arista. ^3
 - Si no está de canto, se pone con un **cambio de plano**. ^1
 flujo: pon el plano de canto (con un cambio de plano si hace falta) > lee los cortes con las aristas en el alzado > bájalos a la planta > une los puntos en orden > abate para ver la forma real
+pre: El plano se ve de canto en el alzado y corta tres aristas. ¿Dónde lees la altura de cada corte? | En el alzado => Allí el plano es una línea. | En la planta => Allí bajas los puntos después. | En el abatimiento => Sirve para la forma real.
 ## Cortes de un cono
 % conico circulo | elipse | parabola | hiperbola
 - Según la inclinación del plano: circunferencia, elipse, parábola o hipérbola. ^3
@@ -486,6 +499,7 @@ idea: Abrir la superficie como una caja de cartón. Todo lo que se dibuja tiene 
 % desarrolla prisma 6 | cerrado :: Prisma recto | abre :: Un rectángulo y dos bases
 - Alto: la altura del prisma. ^1
 - Largo: el **perímetro** de la base. En un cilindro, $2\pi r$. ^1
+pre: Desenrollas la etiqueta de una lata de 3 cm de radio. ¿Cuánto mide de largo? | Unos 18,8 cm => $2\pi\cdot3$. | 6 cm => Es el diámetro. | 9,4 cm => Es solo media vuelta.
 ## Cono: un trozo de círculo
 % desarrolla cono 3 4 | cerrado :: Un cono de 3 cm de radio y 4 cm de altura | abre :: Un sector circular y la base
 - Su cara lateral es un **sector circular**. ^1
@@ -528,6 +542,7 @@ idea: La perspectiva enseña el volumen de un vistazo; las vistas, las medidas e
 - **Dimétrica**: dos ángulos iguales y dos reducciones iguales. ^1
 - **Trimétrica**: tres ángulos distintos y tres reducciones distintas. ^2
 - Las tres son **ortogonales**: los rayos llegan perpendiculares al papel. ^2
+pre: Los tres ángulos entre los ejes miden 100°, 120° y 140°. ¿Qué axonometría es? | Trimétrica => Tres ángulos distintos, tres reducciones. | Dimétrica => Tendría dos iguales. | Isométrica => Serían los tres de 120°.
 ## Caballera: una cara de verdad
 % axo iso | caballera
 - La cara de delante, la XZ, está **sin deformar**: su círculo es redondo. ^1
@@ -568,6 +583,7 @@ idea: Primero la caja que la envuelve; después se quitan trozos, midiendo siemp
 - Se sustituye por un **óvalo**: cuatro arcos de compás. ^3
 - Los centros grandes son las esquinas de 120° del rombo. ^2
 - Los pequeños, los cortes con la diagonal larga. ^3
+pre: Un agujero redondo está en la cara de arriba. ¿Qué dibujas antes del óvalo? | El rombo que lo encierra => Es el cuadrado visto en isométrica, y da los centros. | El círculo de verdad => En esa cara no se ve redondo. | Las diagonales de la pieza => Hacen falta las del rombo.
 ## De vistas a isométrica
 % pieza 1 1 3 / 1 1 3 / 3 3 3 | vistas | caja | iso
 - Las vistas dicen las medidas. ^0
@@ -613,6 +629,7 @@ idea: Lo que ve un ojo quieto a través de un cristal: lo lejano se hace pequeñ
 - En el dibujo, esas líneas se juntan en un punto del horizonte: el **punto de fuga**. ^0
 - Todas las rectas paralelas entre sí comparten **la misma** fuga. ^0
 - Las horizontales fugan siempre en el horizonte. ^0
+pre: Una calle recta y llana. ¿A qué altura se juntan los bordillos en tu dibujo? | A la de tus ojos => Las horizontales fugan en el horizonte. | A la del suelo => Los bordillos suben hacia el horizonte. | A la de los tejados => También bajan hacia el mismo punto.
 ## Subir y bajar el ojo
 % fuga ojos | alto | bajo
 - El horizonte está siempre a la altura del ojo. ^0
@@ -650,6 +667,7 @@ idea: Una o dos fugas, un punto para el fondo y una vertical que hace de regla.
 - El **punto de distancia** $D$ está en el horizonte, tan lejos de $P$ como el ojo del cuadro. ^2
 - Allí fugan las rectas de **45°**: el corte marca la misma medida que la cara. ^2
 - Con ese punto se cierra el fondo. ^3
+pre: Te alejas del cuadro. ¿Qué le pasa al punto de distancia D? | Se separa de P => Está tan lejos como el ojo del cuadro. | Se acerca a P => Eso ocurre si te acercas. | Sube => Siempre está en el horizonte.
 ## Las alturas, en el cuadro
 % traza e=hz 18 azul & l=hz 48 & p P 74 18 n & p A 20 48 s & p B 20 8 n & r A B rojo & t 11 28 real :: Una altura medida en el cuadro | r A P trazos & r B P trazos :: Pie y punta van a la misma fuga | p _q 44 48 & v=perp _q l trazos fina & x C v A-P s & x D v B-P n & r C D rojo :: Más al fondo, la misma altura se ve menor
 - Una altura solo es **de verdad** en el plano del cuadro. ^0
@@ -694,6 +712,7 @@ idea: Un plano visto desde arriba con números que dicen la altura: así trabaja
 - Lo que hay de uno a otro es el **intervalo** o módulo. ^2
 - Es la inversa de la pendiente. ^2
 = Intervalo (módulo): $i=\dfrac1p$
+pre: Una rampa sube 1 m cada 4 m de planta. ¿Cuánto vale su intervalo? | 4 m => Es lo que avanza para subir uno. | 1/4 => Es la pendiente, su inversa. | 5 m => No se suman.
 ## Un plano, por su línea más empinada
 % traza p _a 50 8 & p _b 50 50 & pm=R _a _b rojo & t 63 8 máxima pendiente :: Por aquí rodaría una bola | p _1 50 14 & p _2 50 26 & p _3 50 38 & c _1 0.9 rojo & c _2 0.9 rojo & c _3 0.9 rojo & t 54 17 (3) & t 54 29 (2) & t 54 41 (1) :: Se gradúa | perp _1 pm azul & perp _2 pm azul & perp _3 pm azul :: Las horizontales, perpendiculares a ella
 - La **línea de máxima pendiente** dice hacia dónde baja el plano y cuánto. ^0
@@ -734,6 +753,7 @@ idea: Un tejado se dibuja siguiendo el agua: cada faldón baja en perpendicular 
 - El faldón de la izquierda es más suave: necesita avanzar más para subir un metro. ^1
 - La arista une el vértice con el cruce de las líneas de **igual cota**. ^2
 - Este método vale siempre, también con pendientes iguales. ^2
+pre: Dos faldones vecinos: uno muy tumbado y otro muy de pie. ¿Hacia cuál se inclina la arista en planta? | Hacia el más de pie => El tumbado avanza más para subir lo mismo. | Hacia el más tumbado => Ese ocupa más planta. | Hacia ninguno => La bisectriz solo sale con pendientes iguales.
 ## Una casa en L
 % tejado L | casa | partes | planta
 - En la esquina de dentro aparece una **limahoya**: ahí se junta el agua. ^1
@@ -766,6 +786,7 @@ idea: Un mapa con curvas dice lo mismo que una maqueta. Solo hay que aprender a 
 - Un **perfil** es el corte vertical del terreno por una línea. ^1
 - Cada cruce con una curva se baja a su altura. ^1
 - Mira la izquierda: curvas juntas arriba, ladera empinada abajo. ^1
+pre: En el mapa tu camino cruza curvas muy separadas y luego muy juntas. ¿Qué notas al andar? | Llano y luego cuesta => Curvas juntas: sube en poco espacio. | Cuesta y luego llano => Es justo al revés. | Todo igual => La separación dice la pendiente.
 ## Una explanada en la ladera
 % dib 100 56 | poli tierra 4,14 96,46 96,54 4,54 :: Una ladera, vista de lado | poli rojo 28,22.3 28,34 61.5,34 & t 34 18 desmonte :: Se quita la tierra que queda por encima: desmonte | poli verde 61.5,34 80,34 88,43.2 & t 82 28 terraplén :: Con ella se rellena lo que falta: terraplén | linea 28 34 82 34 tinta & t 58 14 explanada & flecha 58 17 58 33 tinta :: Queda un suelo llano para construir
 - Para construir en una ladera hace falta un suelo horizontal, la explanada.
@@ -799,6 +820,7 @@ idea: Un plano bien normalizado lo entiende igual quien lo dibuja y quien fabric
 - En Europa se usa el **primer diedro**: la planta va **debajo** del alzado. ^0
 - El perfil izquierdo va a la **derecha**: es la sombra que deja la pieza en la pared del otro lado. ^0
 - Con todas las vistas alineadas, las medidas pasan de una a otra. ^0
+pre: Tienes el alzado y quieres dibujar la planta. ¿Qué medidas ya no hace falta tomar? | Las de anchura => Se bajan en vertical desde el alzado. | Las de altura => En la planta no se ven. | Las de fondo => El alzado no las da.
 ## Cada línea dice algo
 % casquillo contorno | oculta | eje | cota
 - **Continua gruesa**: aristas y contornos que se ven. ^0
@@ -833,6 +855,7 @@ idea: Un plano sin medidas claras no se puede fabricar. La cota dice siempre lo 
 - El dibujo se hace más grande o más pequeño. ^2
 - La cota escribe siempre la **medida real** de la pieza. ^2
 - **Reducción**: 1:2. **Natural**: 1:1. **Ampliación**: 2:1. ^2
+pre: Dibujas a escala 1:2 una pieza de 80 mm. ¿Qué número escribes en la cota? | 80 => La cota dice siempre la medida real. | 40 => Es lo que mide el dibujo. | 160 => Sería otra pieza.
 ## El carné del plano
 % dib 100 56 | poli papel 5,2 95,2 95,52 5,52 & poli suave 18,12 52,12 52,32 18,32 & linea 14 22 56 22 rojo & bola o 35 22 6 papel & caja j 74 43 38 14 claro :: El plano y su cajetín | caja j1 74 38.5 36 4.4 papel Soporte de eje & caja j2 65 43.2 18 4.2 papel Escala 1:2 & caja j3 83.5 43.2 17 4.2 papel Acero & caja j4 65 47.8 18 4.2 papel Fecha & caja j5 83.5 47.8 17 4.2 papel Autoría :: Quién, qué, a qué escala
 - El **cajetín** lleva autoría, título, escala, sistema de vistas, fecha y material. ^1
@@ -868,6 +891,7 @@ idea: Cuando hay demasiadas líneas ocultas, se corta la pieza en el papel y se 
 - **Sección**: solo la superficie que toca el plano.
 - **Medio corte**: en piezas simétricas se ve a la vez lo de fuera y lo de dentro.
 - **Rotura**: acorta piezas largas o descubre un detalle.
+pre: Una lanza de tres metros es igual en casi toda su longitud. ¿Cómo la metes en la lámina? | Con una rotura => Quitas el tramo que se repite. | Con un medio corte => Sirve para ver el interior. | Con una sección => Enseña solo la superficie cortada.
 ## Lo que no se raya
 % dib 100 56 | poli suave 16,11 84,11 84,25 16,25 & poli suave 16,27 84,27 84,41 16,41 & linea 18 25 28 11 gris & linea 28 25 38 11 gris & linea 60 25 70 11 gris & linea 70 25 80 11 gris & linea 18 41 28 27 gris & linea 28 41 38 27 gris & linea 60 41 70 27 gris & linea 70 41 80 27 gris :: Dos chapas cortadas, rayadas | caja c 50 8 20 7 ambar & caja d 50 28 10 34 ambar & caja t 50 46 16 5 ambar & t 76 50 tornillo sin rayar :: El tornillo, entero
 - Cortados a lo largo, no se rayan **nervios, tornillos, ejes, remaches y bolas**. ^1
@@ -898,6 +922,7 @@ idea: El ordenador no piensa la geometría por ti: hace exacto lo que tú sabes 
 % cad revoluciona :: Revolucionar: medio perfil da la vuelta a un eje
 - **Revolucionar**: medio perfil gira alrededor de un eje. ^0
 - Así salen jarrones, copas y poleas. ^0
+pre: Quieres modelar una botella. ¿Qué dibujas? | Medio perfil y un eje => Al girar sale entera. | El perfil entero y una altura => Eso es extruir: saldría una placa. | Dos círculos => Faltaría la curva del cuello.
 ## Quitar y unir
 % cad extruye | resta
 - **Restar** un cilindro deja un agujero. ^1
@@ -929,6 +954,7 @@ idea: Repetir, enlazar medidas, ordenar en capas y enganchar los puntos exactos.
 % capas [ruler] Cotas => Se ocultan para ver solo la pieza ; [circle-dot] Ejes => Trazo y punto, finos ; [square-dashed] Aristas ocultas => De trazos ; [square] Contornos => Gruesos: lo que se ve
 - Las **capas** son hojas transparentes, una encima de otra.
 - Cada una lleva un tipo de línea y se puede apagar o imprimir aparte.
+pre: Quieres imprimir la casa sin los muebles. ¿Qué tenías que haber hecho? | Ponerlos en otra capa => La apagas y listo. | Dibujarlos en gris => Saldrían igual, más claros. | Hacerlos más pequeños => Seguirían ahí.
 ## Que de verdad se toquen
 % traza p O 36 30 s & c O 14 azul & p A 84 30 & p _x 49.2 13.4 & r A _x :: A ojo: parece que se tocan | p _z 46 19.6 & c _z 4 rojo & t 66 9 aquí no se tocan :: De cerca, no | ! p O 36 30 s & c O 14 azul & p A 84 30 & tg T A cO 1 n & r A T verde & r O T & recto T O A :: Con la referencia «tangente», exacto
 - Las **referencias a objetos** buscan el punto exacto: extremo, centro, tangente. ^2
@@ -975,6 +1001,7 @@ idea: Un objeto pasa por un croquis, un modelo, unos planos y un prototipo antes
 - Un buen diseño piensa en el **ciclo de vida**: menos material, piezas que se desmontan y se reparan. ^5
 flujo: boceto en un plano > extrusión o revolución > restar huecos > redondear aristas > sacar vistas y cotas > imprimir en 3D o fabricar
 ! Poner todas las cotas en el plano de conjunto: allí van solo las generales, y las de cada pieza, en su despiece.
+pre: Un equipo empieza por el modelo 3D exacto, sin croquis. ¿Qué pierde? | Probar ideas rápido => Un croquis se tira sin pena. | Exactitud => El modelo la tiene de sobra. | El despiece => Sale del modelo.
 orden: Un proyecto sencillo | Necesidad y datos > Croquis > Planos o modelo > Revisión en equipo > Memoria y presupuesto > Fabricación
 escribe: Explica los documentos de un proyecto, desde el boceto hasta la fabricación. | Boceto a mano alzada para pensar la idea ; Plano de conjunto con marcas y lista de piezas ; Despiece: cada pieza acotada para fabricarla ; Memoria, planos, pliego de condiciones y presupuesto
 * Un plano de conjunto lleva números sobre las piezas. ¿Para qué? | Para buscarlas en la lista => Son las marcas de la lista de materiales. | Para dar sus medidas => Las medidas van en el despiece. | Para ordenar su fabricación => Identifican, no ordenan.

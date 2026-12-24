@@ -13,6 +13,7 @@ idea: Una caja suave que lo contiene todo, un lápiz para comparar y los huecos 
 - Brazo recto, un ojo cerrado y el lápiz de pie. ^2
 - No mides centímetros: **comparas** una cosa con otra. ^3
 - Si doblas el brazo, la medida cambia.
+pre: El lápiz dice que el jarrón mide dos manzanas de alto. En tu papel la manzana mide 4 cm. ¿Y el jarrón? | 8 cm => Se copia la proporción, no el tamaño. | 2 cm => El dos cuenta manzanas. | Lo que mida de verdad => No hace falta saberlo.
 ## Dibuja el hueco
 % dib 100 56 | poli papel 8,6 92,6 92,48 8,48 & poli tierra 30,12 34,12 34,28 62,28 62,46 58,46 58,32 34,32 34,46 30,46 & t 50 53 una silla | poli ambar 34,32 58,32 58,46 34,46 & t 46 39 este hueco | poli azul 34,12 62,12 62,28 34,28 & t 48 20 y este
 - **Espacio negativo**: el hueco entre y alrededor de las cosas. ^1
@@ -50,6 +51,7 @@ idea: Una línea que engorda en la sombra, un cruce de tercios y una liebre que 
 - **Composición**: cómo se reparten las formas en el papel. ^0
 - En los cruces de los **tercios**, la vista se detiene. ^1
 - Decídelo antes de encajar, con un boceto del tamaño de un sello.
+pre: Dibujas un barco solo en un mar inmenso. ¿Dónde lo pones para que se note la soledad? | En un cruce de los tercios => El vacío que lo rodea también cuenta. | En el centro exacto => Queda quieto y sin tensión. | Ocupando todo el papel => El mar desaparecería.
 ## Mirar un maestro
 % obra liebre | z 28 28 50 50 | f 44 12 28 26 cada pelo, un trazo; pero el bulto ya estaba | m 76 60 20 20 azul la sombra la deja en el suelo
 - **Durero** encajó primero la liebre entera. ^0
@@ -81,6 +83,7 @@ idea: La luz delata el material: salta en el metal, se desliza en la tela y se a
 - **Trama cruzada**: una capa encima de otra. ^1
 - **Punteado**: lento, muy controlado. ^2
 - **Modelado**: la línea **sigue la curva** del objeto. ^3
+pre: Quieres que una taza rayada parezca redonda. ¿Cómo van las rayas? | Curvas, siguiendo la taza => Es el modelado. | Rectas y paralelas => La dejan plana. | Al azar => Parecería pelo o hierba.
 ## La goma también dibuja
 % dib 100 56 | poli papel 8,6 92,6 92,46 8,46 | poli #77757f 12,9 88,9 88,43 12,43 & t 28 52 primero, la mancha | poli blanco 28,16 31,16 31,38 28,38 & poli blanco 37,18 39,18 39,26 37,26 & t 70 52 luego, la goma | curva blanco 54,34 60,18 66,14 & curva blanco 60,38 67,22 75,16 & curva blanco 68,39 75,26 83,20
 - Primero, una **mancha** de gris. ^1
@@ -119,6 +122,7 @@ idea: H de duro, B de negro. Y cada material pide su papel.
 - **Tinta**: en papel poroso se corre. ^2
 ! Difuminar todo con el dedo: apaga los contrastes y engrasa el papel.
 ! Encajar con un lápiz blando: mancha y no se borra bien.
+pre: El carboncillo se te cae del papel como polvo. ¿Qué pasa? | El papel es muy liso => Necesita grano donde agarrarse. | El papel es muy grueso => El grosor no lo sujeta. | El carboncillo es muy negro => El color no influye.
 > Se valora elegir el material adecuado y decir por qué.
 parejas: Cada tarea, con su material | encajar = HB ; negro intenso = 6B ; línea clara y dura = 4H ; grandes manchas = carboncillo
 escribe: Explica qué lápiz y qué papel elegirías para un boceto rápido y para un retrato detallado. | H, duro y claro; B, blando y oscuro ; Boceto: 2B a 6B y papel con grano ; Retrato: de HB a 4B y papel liso o de grano fino ; El grano agarra más pigmento y deja textura
@@ -147,6 +151,7 @@ idea: Enciende una lámpara y un círculo ya es una esfera. Con cinco grises bas
 % dib 100 56 | poli blanco 6,14 24,14 24,42 6,42 | poli #cfcfd6 24,14 42,14 42,42 24,42 | poli #9a9aa4 42,14 60,14 60,42 42,42 | poli #5b5b66 60,14 78,14 78,42 60,42 | poli #1f1f26 78,14 96,14 96,42 78,42 & t 15 48 papel & t 87 48 todo el negro
 - Una **escala tonal**: del blanco del papel al negro del lápiz. ^4
 - Si solo usas los grises del medio, el dibujo queda apagado.
+pre: Tu dibujo está bien proporcionado, pero parece hecho con niebla. ¿Qué le falta? | Un negro y un blanco => Solo has usado los grises del medio. | Más detalle => No cambiaría la fuerza. | Más líneas => Es un problema de tono.
 ## Clave alta y clave baja
 % obra amanjean | f 58 14 14 40 solo asoma el perfil | m 0 10 40 88 ambar el resto se hunde en negro
 - **Clave baja**: casi todo oscuro. Misterio, drama. ^2
@@ -180,6 +185,7 @@ idea: Un color son tres, la sombra también tiene color y el mismo gris parece d
 % croma complementarios amarillo :: Mantel amarillo: su sombra tira a violeta | complementarios naranja :: Luz cálida de vela: sombra azulada | complementarios rojo
 - Una sombra no es negro: tiende al **complementario**. ^0
 - Con luz cálida, sombra fría. Y al revés. ^1
+pre: Una manzana roja con luz cálida. ¿Hacia qué color va su sombra? | Hacia un verde frío => Tira al complementario. | Hacia el negro => Queda sucia y sin vida. | Hacia un rojo más vivo => La sombra apaga, no aviva.
 ## El mismo gris, dos veces
 % contraste gris negro blanco | une
 - Parecen dos grises distintos. ^0
@@ -220,6 +226,7 @@ idea: La cabeza es la regla. Y cuando el peso cae en una pierna, hombros y cader
 % compara filas: Cabezas ; Aspecto | [person-standing] Policleto: 7 ; fuerte y compacto | [move-vertical] Lisipo: 8 ; alto y esbelto | [user] Hoy, real: unas 7,5 ; cada cuerpo es distinto
 - Un **canon** es una medida ideal, no la realidad. ^1
 - El ideal cambia: el Greco alarga; hoy se dibuja la diversidad. ^2
+pre: Una figura mide nueve cabezas, y la gente mide unas siete y media. ¿Está mal? | No, si es a propósito => El Greco alargaba para emocionar. | Sí, siempre => Un canon es un ideal, no una ley. | Sí, si es un retrato clásico => También los clásicos eligieron su medida.
 ## El peso en una pierna
 % dib 100 56 | bola 50 8 4 azul & linea 50 12 48 30 & linea 48 30 46 50 & t 50 54 toda la fuerza aquí | linea 48 30 58 38 & linea 58 38 58 50 & t 72 44 esta descansa | linea 42 17 58 13 & t 74 13 hombros: bajan | linea 42 27 55 32 & t 74 31 caderas: al revés | punt 50 4 47 50 & t 22 28 eje de equilibrio
 - De pie sobre una pierna, el cuerpo se tuerce para no caer. ^1
@@ -257,6 +264,7 @@ idea: Los ojos, a media altura. El brazo que viene hacia ti, de un palmo. Y una 
 % obra schiele | f 46 2 32 58 cara de lado, línea rota y tensa | m 2 0 26 96 rojo una rama seca con frutos rojos
 - **Egon Schiele**: contorno anguloso; el cuerpo entero parece nervioso. ^1
 - La línea también cuenta cómo se siente alguien. ^2
+pre: Dibujas a alguien muy nervioso sin tocar su cara. ¿Con qué lo cuentas? | Con un contorno quebrado => Es el recurso de Schiele. | Con un contorno suave => Daría calma. | Con un fondo bonito => Se iría la vista hacia él.
 ## Todo el cuerpo es un abrazo
 % obra kollwitz | m 14 8 72 60 ambar la madre se encierra sobre el niño
 - **Käthe Kollwitz** dibujó el dolor y a la clase obrera. ^1
@@ -284,6 +292,7 @@ idea: Una habitación es una caja, y el horizonte está donde están tus ojos.
 % fuga ojos | alto | bajo
 - El **horizonte** está siempre a la altura de tus ojos. ^0
 - **Picado**: miras desde arriba. **Contrapicado**: desde abajo. Ahí aparece un tercer punto de fuga. ^2
+pre: Quieres que un perro pequeño parezca un gigante. ¿Dónde te colocas? | Tumbado en el suelo => Contrapicado: miras desde abajo. | Subido a una silla => Lo harías aún más pequeño. | De pie, muy lejos => Perdería presencia.
 ## Degas corta la escena
 % obra degas | m 2 10 62 68 ambar la bailarina, a un lado | m 52 18 46 22 azul otras, a medias entre bastidores | f 46 58 52 40 y casi medio cuadro es suelo vacío
 - Parece una foto hecha deprisa desde un palco. ^3
@@ -317,6 +326,7 @@ idea: Primero ensaya, después acusa, luego atrapa el instante y al final se ve 
 % obra degas | m 2 10 62 68 ambar en pleno giro | f 52 18 46 22 al fondo, cortadas como en una foto
 - Llega la **fotografía** y el dibujo deja de copiar. ^2
 - Gana encuadres raros y prisa.
+pre: En un dibujo de Degas, el borde corta a una bailarina por la mitad. ¿De dónde sale la idea? | De la fotografía => Una foto corta lo que no cabe. | De un error => Lo elegía a conciencia. | De Durero => Encajaba la figura entera.
 ## Van Gogh: el trazo se ve
 % obra noche | z 34 24 34 30 | m 13 4 20 92 rojo el trazo sube como el fuego
 - Cada pincelada es una línea dibujada. ^1
@@ -347,6 +357,7 @@ idea: Un punto sale a pasear, un árbol pierde las hojas y la línea se escapa d
 % obra arbol-g | m 38 20 26 70 ambar aún hay un tronco | m 2 30 34 40 azul las ramas ya son arcos
 - 1911: ni árbol ni abstracción del todo. ^2
 - Por el camino perdió el color y las hojas.
+pre: Un dibujo aún parece un árbol, pero ya son casi solo líneas. ¿En qué punto está? | A medio camino => Está abstrayendo: quita lo que sobra. | Al final => Ya no se reconocería el árbol. | Al principio => Aún tendría hojas y color.
 ## Dibujar en el aire
 % dib 100 56 | poli papel 6,8 40,8 40,48 6,48 & curva tinta 12,38 18,18 26,34 34,16 & t 23 53 en el papel | poli claro 56,48 96,48 90,52 62,52 & curva tinta 62,46 66,18 76,34 82,12 90,46 & curva rojo 64,46 74,22 80,40 92,20 & t 76 56 con alambre
 - **Calder** dibujaba con alambre. **Gego** llenaba salas de líneas. ^1
@@ -391,6 +402,7 @@ idea: El boceto decide y el dibujo final demuestra: tres puntos para una idea y 
 - **Una**: lo que ves, bien colocado. ^0
 - **Dos**: más cerca y **cortado** por el borde. ^1
 - **Tres**: descompuesto en **planos**. ^2
+pre: Tus tres miniaturas son la misma vista con distinto sombreado. ¿Qué has perdido? | Comparar ideas => Tienen que ser tres encuadres o tres maneras. | Tiempo de encajar => Las miniaturas son rápidas. | Precisión => Un boceto no la necesita.
 ## El reloj, en seis tramos
 % cadena [eye] Mirar => 5 min > [lightbulb] Miniaturas => 10 min > [pencil] Boceto => 20 min > [ruler] Encaje => 15 min > [contrast] Sombras => 30 min > [check] Acentos => 10 min
 - Mirar y tres **miniaturas**. ^1
@@ -438,6 +450,7 @@ idea: Un estilo es una regla: qué se quita, qué se exagera y cómo se mueve la
 % obra schiele | m 20 20 60 60 rojo línea quebrada y sin fondo
 - Contornos **quebrados** y proporciones alteradas. ^1
 - El fondo se vacía o se llena de tensión. ^1
+pre: Te piden un zapato a la manera expresionista. ¿Qué cambias? | El contorno => Se quiebra, y las proporciones se alargan. | El modelo => El objeto sigue siendo el zapato. | El papel => No tiene que ver con el estilo.
 ## Fauvismo y pop: el color manda
 % mandos 28 90 55 :: El color real de una naranja | 200 90 50 :: La misma naranja, en azul | 320 95 55 :: Y en rosa: ya no describe, impacta
 - **Fauvismo**: color puro y **arbitrario**. ^1

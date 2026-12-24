@@ -14,6 +14,7 @@ idea: Una silla vacía ya es una historia. El cuerpo habla antes que la boca.
 % dib 100 56 | poli suave 4,46 96,46 96,50 4,50 & fig 20 34 22 azul mujer & fig b 80 34 22 naranja persona< & c0=cota 20 14 80 14 & s0=t 50 9 lejos: desconocidos | mueve b 54 34 & quita s0 & quita c0 & c1=cota 20 14 54 14 & s1=t 50 9 a un brazo: amigos o rivales | mueve b 32 34 & quita s1 & quita c1 & cota 20 14 32 14 & t 50 9 pegados: amor o amenaza
 - La **proxémica** estudia la distancia entre cuerpos. ^0
 - Acercarse un paso cuenta una relación sin decir nada. ^2
+pre: Dos personas se hablan con cariño, cada una en una punta del escenario. ¿Qué cuenta la distancia? | Que algo las separa => La proxémica desmiente las palabras. | Que se oyen mal => Es una decisión, no un problema de sonido. | Que son familia => La distancia no dice el parentesco.
 ## Tres maneras de decir «estoy bien»
 % dib 100 56 | t 16 14 estoy bien & curva azul 34,14 54,14 74,13 92,14 & t 63 21 plano: da igual | t 16 30 estoy bien & curva rojo 34,26 54,27 74,32 92,38 & t 58 38 baja: es mentira | t 16 47 estoy bien & curva verde 34,48 50,46 66,52 80,40 92,40 & t 63 55 salta: es broma
 - Las palabras son las mismas. La **entonación** las cambia. ^2
@@ -45,6 +46,7 @@ idea: La luz elige qué miras, la ropa cuenta quién es y las butacas deciden cu
 % dib 100 56 | fig 20 30 30 azul persona & t 20 52 alguien | fig 50 30 30 azul persona & poli ambar 42,14 44,8 47,12 50,6 53,12 56,8 58,14 & t 50 52 con corona, manda | fig 80 30 30 azul persona & caja 80 37 12 13 papel & t 80 52 con delantal, sirve
 - **Vestuario y caracterización**: edad, época y poder en un segundo. ^2
 - **Objeto**: puede hacer de otra cosa. Una escoba es un caballo.
+pre: Un actor se pone un sombrero y ya es su abuelo. ¿Qué ha hecho el vestuario? | Contar edad y época => En un segundo, sin una palabra. | Contar el conflicto => Eso lo hace la acción. | Tapar la luz => La luz sigue igual.
 ## Dónde se sienta la gente
 % sala italiana | circular | corral | calle :: *Site specific*: una fábrica, una plaza, una casa
 - **A la italiana**: el público, enfrente, como en el cine. ^0
@@ -76,6 +78,7 @@ idea: Cinco preguntas antes de hablar y tres escuelas para contestarlas.
 % red [drama] Mi personaje | [user] ¿Quién soy? ; [map-pin] ¿Dónde estoy? ; [clock] ¿Cuándo? ; [target] ¿Qué quiero? ; [ban] ¿Qué me lo impide?
 - Son las **circunstancias dadas** y el objetivo. ^5
 - Sin ellas recitas. Con ellas, actúas.
+pre: Una actriz dice su texto sin fallar y no la crees. ¿Qué no se ha preguntado? | Qué quiere su personaje => Sin objetivo se recita. | Cuántas frases tiene => Se las sabe todas. | Dónde está el foco => No arregla la verdad de la escena.
 ## El método de Stanislavski, en cuatro llaves
 % cadena [help-circle] Circunstancias dadas => quién, dónde, cuándo > [sparkles] El «sí mágico» => ¿y si me pasara a mí? > [target] Objetivo => qué quiero en esta escena > [flag] Superobjetivo => qué quiero en toda la obra
 - El actor empieza por los datos del texto. ^0
@@ -113,6 +116,7 @@ idea: De la idea al estreno, con unas cuentas que cuadran y alguien que da la se
 % balanza [arrow-up] Gastos: sueldos (2) ; materiales ; sala ; transporte | [arrow-down] Ingresos: entradas (2) ; ayudas públicas ; venta a festivales
 - Si no cuadra, no hay función, por buena que sea la idea.
 - Los **derechos de autor** también se pagan.
+pre: Queréis poner una canción famosa en la función. ¿Qué hay que apuntar en las cuentas? | Los derechos de autor => También se pagan. | El volumen => Lo decide el equipo de sonido. | Nada, si es corta => Un trozo también tiene dueño.
 ## Montar un proyecto
 % cadena [lightbulb] Idea => qué queremos contar > [pen-tool] Dramaturgia => ordenar el material > [users] Reparto => quién hace qué > [repeat] Ensayos => probar y cortar > [theater] Estreno => delante de gente > [message-circle] Evaluación => qué ha funcionado
 - Se empieza por la pregunta, no por el decorado. ^0
@@ -153,6 +157,7 @@ idea: Cuatro palos sugieren un sitio, un foco aísla y cada decisión tiene su p
 % hoja MARÍA. {a:(Se levanta.)} No es {b:eso}. / JUAN. {c:Entonces, ¿qué es?} / MARÍA. {d:(Silencio.)} | m a azul va hasta la ventana | m b ambar mirarle aquí | m c verde sin enfado: con miedo | m d rojo cinco segundos y luz 12
 - Texto a un lado, decisiones al otro. ^4
 - Con él, el montaje se puede repetir aunque falte alguien.
+pre: La técnica de luces se pone enferma el día del estreno. ¿Qué salva la función? | El cuaderno de dirección => Dice qué pasa y cuándo. | El programa de mano => Es para el público. | El plano de la sala => No lleva los tiempos.
 ## Sin nada
 % dib 100 56 | fig 24 32 26 azul persona & linea 34 12 34 46 & t 34 52 un bastón | ! fig 24 32 26 azul persona & linea 32 30 62 18 & t 50 52 una espada | ! fig 24 28 26 azul persona & linea 30 24 56 50 & curva azul 6,46 24,43 42,47 62,43 82,47 96,44 & t 74 52 un remo | ! fig 24 32 26 azul persona & linea 34 8 34 46 & poli rojo 34,8 58,12 34,20 & t 50 52 una bandera
 - En un patio de instituto, sin telón ni focos, un palo basta. ^3
@@ -198,6 +203,7 @@ idea: Un coro canta a Dioniso, alguien se separa y contesta: ha nacido el teatro
 - Con tres actores como mucho, cambiar de máscara era cambiar de personaje. ^2
 - Solo actuaban hombres. ^3
 - Y venía de una fiesta religiosa. ^4
+pre: En un teatro griego estás a sesenta metros del actor. ¿Cómo sabes que sufre? | Por la máscara => Su gesto se lee desde lejos. | Por sus lágrimas => Nadie las vería. | Por una pantalla => Faltan veinticinco siglos.
 ## Un dios con grúa
 % dib 100 56 | poli papel 10,14 90,14 90,48 10,48 & fig 30 39 16 azul persona & fig 44 39 16 rojo mujer & t 37 27 no hay salida | linea 70 4 70 22 tinta & linea 56 4 84 4 tinta & fig 70 30 16 ambar rey & t 70 43 todo resuelto
 - El enredo no tiene solución. ^0
@@ -238,6 +244,7 @@ idea: Un viejo avaro, una tarde entera de teatro y cuatro reglas para gustar.
 - **Jácara**: romance cantado sobre pícaros y matones. ^4
 - **Mojiganga**: final loco, con música, disfraces y figuras de animales. ^6
 - En el siglo XVIII el entremés deja paso al **sainete**. ^6
+pre: Tarde de 1630: acaba el primer acto y sale un alcalde tonto a hacer reír. ¿Qué es? | Un entremés => Pieza cómica entre acto y acto. | Una mojiganga => Cierra la tarde. | El segundo acto => El alcalde no es de la comedia.
 ## Lope, en cuatro reglas
 % compara filas: El tono ; Los actos ; El tiempo y el lugar ; El verso | [scroll] La norma clásica: tragedia o comedia ; cinco ; un día y un sitio ; uno elevado | [feather] El *Arte nuevo*, 1609: mezcladas ; tres ; los que hagan falta ; uno para cada situación
 - Mezcla lo trágico y lo cómico, porque la vida también lo hace. ^1
@@ -269,6 +276,7 @@ idea: Una furgoneta con clásicos, tres sombreros de copa y tres mujeres que cam
 - **Mihura**: humor que se ríe de lo «normal». La escribió en 1932 y tardó veinte años en estrenarla. También *Maribel y la extraña familia*. ^1
 - **Buero Vallejo**: lo que se puede decir con censura. También *El tragaluz*. ^2
 - **Sastre**: choca de frente con el régimen. También *La mordaza*. ^3
+pre: Una obra de 1932 espera veinte años para estrenarse porque nadie entiende su humor. ¿De quién es? | De Mihura => *Tres sombreros de copa*. | De Buero Vallejo => Empieza a estrenar en 1949. | De Lorca => Muere en 1936, con obras estrenadas.
 ## Mujeres que dirigen
 % compara col filas: De dónde es ; Qué hace | [users] Ariane Mnouchkine: Francia ; el Théâtre du Soleil, compañía sin estrellas, desde 1964 | [footprints] Pina Bausch: Alemania ; danza-teatro en Wuppertal, desde 1973 | [flame] Angélica Liddell: España ; escribe, dirige y actúa, desde 1993
 - **Mnouchkine**: creación **colectiva**; todo el mundo cobra lo mismo. ^0
@@ -304,6 +312,7 @@ idea: Una pregunta, para qué sirve el teatro, y una respuesta por cada autor.
 - **Épico**: alguien te cuenta la historia y la para cuando quiere. ^2
 - **Posdramático**: el texto deja de mandar. Es una pieza más, como la luz, la música o el movimiento. ^3
 - El nombre lo puso el crítico Hans-Thies Lehmann en 1999. **Heiner Müller** es el ejemplo clásico, con *Máquina Hamlet*. ^3
+pre: Un narrador dice: «Ahora os cuento lo que pasó diez años después». ¿Qué teatro es? | Épico => Alguien cuenta y salta cuando quiere. | Aristotélico => Una escena causa la siguiente. | Posdramático => El texto ya no manda.
 ## Para qué está el narrador
 % teatro Teatro épico | fondo noche & e Narrador 20 ambar & e Madre 58 rojo & e Hijo 78 azul | d Narrador Hoy perderá a su hijo. | d Madre ¡Vendo correas! | d Narrador ¿Por qué sigue vendiendo?
 - **Adelanta** lo que va a pasar. Ya no hay intriga: te fijas en el porqué. ^1
@@ -340,6 +349,7 @@ idea: Denunciar, elegir sin instrucciones y que te sacuda.
 - El **existencialismo** pone a alguien al límite y lo obliga a elegir. **Sartre** y **Camus** (*Calígula*). ^0
 - El **absurdo** rompe también la forma: ni trama, ni lógica, ni final. **Beckett** e **Ionesco** (*La cantante calva*). ^1
 - **Jean Genet** suele ponerse cerca del absurdo, con un teatro de ceremonias y espejos: *Las criadas* y *El balcón*. ^1
+pre: Una pareja habla sin parar y ninguna frase responde a la anterior. ¿Qué rompe la obra? | La lógica => Es el absurdo. | La cuarta pared => Nadie habla al público. | El decorado => Puede ser un salón normal.
 ## Que te sacuda
 % dib 100 56 | caja 50 29 24 18 papel & t 50 29 público | fig 12 25 18 rojo persona & fig 88 25 18 rojo persona & fig 50 8.5 11 rojo persona & fig 50 48.5 11 rojo persona | flecha 18 30 36 30 rojo & flecha 82 30 64 30 rojo :: Luz, gritos y ritmo desde todas partes
 - En el **teatro de la crueldad**, de **Antonin Artaud**, el público está en el centro. ^1
@@ -377,6 +387,7 @@ idea: Pasa de verdad, delante de ti, y a veces sin una palabra.
 - En la ***performance*** nadie hace de nadie. ^1
 - Si alguien corre una hora, **corre** una hora. ^2
 - Marina Abramović se sentó en silencio frente al público del MoMA durante casi tres meses, en 2010.
+pre: En escena alguien pela cien naranjas de verdad. ¿Qué personaje hace? | Ninguno => En una *performance* se hace, no se finge. | Un frutero => No representa a nadie. | Un rey => No hay disfraz ni historia.
 ## Decir es hacer
 % teatro Una boda | fondo salon & e Ana 26 rosa & e Juez 50 tinta & e Eva 74 azul | d Juez Os declaro casadas. | v Ana 38 & v Eva 62 :: Con decirlo, el mundo ha cambiado
 - Hay frases que no describen: **hacen**. «Te lo prometo», «Queda abierta la sesión». ^2
@@ -408,6 +419,7 @@ idea: Una torre humana, un ángel que baja del techo y una bailarina descalza.
 - El **Misteri d'Elx**: un drama sacro cantado, cada agosto, en la basílica de Elche. ^1
 - Viene de la Edad Media y usa máquinas para volar.
 - Es Patrimonio de la Humanidad.
+pre: En una iglesia de Elche, un ángel baja cantando desde la cúpula. ¿De qué época viene? | De la Edad Media => Es el Misteri d'Elx, y sigue vivo. | Del Barroco => Es anterior. | Del siglo XX => Se representa hoy, pero es muy antiguo.
 ## Sin una palabra
 % dib 100 56 | fig 20 32 24 azul persona & punt 32 12 32 46 & t 22 51 mimo & t 22 55 no hay muro | fig 52 34 16 rosa mujer & linea 44 8 60 8 & linea 46 8 47 32 & linea 58 8 57 32 & t 52 51 títere & t 52 55 alguien tira | bola 82 12 4 ambar & bola 76 18 4 rojo & bola 88 18 4 verde & fig 82 36 20 naranja persona & t 82 51 circo & t 82 55 riesgo real
 - **Mimo**, **títeres**, **circo** y **danza** cuentan con el cuerpo. ^2
@@ -441,6 +453,7 @@ idea: Eliges qué puerta abres. Y después explicas por qué te ha gustado.
 % hoja ~ Antes / {a:Me gustó mucho la luz.} / ~ Después / {b:La luz, fría y lateral,} {c:convierte la cocina en un quirófano} {d:y explica por qué esa madre no abraza a nadie.} | m a gris un gusto | m b azul recurso | m c ambar efecto | m d verde sentido
 - «Me gustó» no se puede discutir. Un argumento, sí. ^1
 - **Recurso, efecto, sentido**: vale para cualquier arte. ^4
+pre: «La obra es aburrida.» ¿Cómo lo conviertes en crítica? | Diciendo qué la frena => «Tres escenas repiten lo mismo y el ritmo cae». | Diciéndolo más fuerte => Seguiría siendo un gusto. | Dándole una nota => Un número no explica nada.
 ## Las partes de una crítica
 % cadena [ticket] Ficha => título, autoría, lugar > [book-open] De qué va => sin destriparlo > [target] Qué propone > [lightbulb] Cómo lo hace => actuación, espacio, luz > [scale] Valoración => con razones
 - Primero informa, después opina. ^4
@@ -483,6 +496,7 @@ idea: Una idea central y cuatro decisiones que la obedezcan.
 - Un **plano** sencillo vale más que un párrafo. ^0
 - Coloca lo que **obliga** a moverse: una mesa, una puerta. ^1
 - Y dibuja por dónde **van**. ^2
+pre: Tu escena es una discusión y los dos están sentados sin moverse. ¿Qué añades? | Una mesa entre los dos => Obliga a rodearla: aparece el movimiento. | Un párrafo que lo explique => El público no lo lee. | Otra discusión => Seguirían quietos.
 ## Luz, sonido y vestuario
 % focos cenital Interrogatorio: la mesa es una isla | lateral Media cara oculta: miente | fria Se ha ido: la casa se enfría
 - De dónde viene, qué color tiene y **qué provoca**. ^0

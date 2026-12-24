@@ -20,6 +20,7 @@ idea: Para saber si la sopa está salada no te la bebes entera: pruebas una cuch
 - **Sistemático**: eliges una y luego vas de cinco en cinco. ^2
 - **Estratificado**: un sorteo dentro de cada curso, para que todos estén representados. ^3
 - **Por conglomerados**: sorteas clases y preguntas a la clase entera. ^4
+pre: Metes los 600 nombres del instituto en una caja y sacas 40. ¿Qué muestreo es? | Aleatorio simple => Un solo sorteo entre todas las personas. | Estratificado => Habría un sorteo en cada curso. | Sistemático => Irías por la lista a saltos iguales.
 ## Repartir en proporción
 % resuelve \dfrac{50}{500}=0{,}1 :: muestra entre población: uno de cada diez => 300\cdot0{,}1=30 :: los de la ESO => 200\cdot0{,}1=20 :: los de Bachillerato => 30+20=50 :: comprobación
 - Un instituto tiene 300 personas en la ESO y 200 en Bachillerato. Quieres una muestra de 50. ^0
@@ -72,6 +73,7 @@ idea: Las medias bailan menos que los datos: cuanto mayor es la muestra, más qu
 - Si la población es normal, la media también lo es. ^1
 - Si no lo es, pero la muestra es grande, la media **acaba siendo casi normal**. ^2
 - Eso dice el Teorema Central del Límite. Suele pedirse $n\geq30$. ^2
+pre: Los sueldos de un país no son normales. ¿Con cuántos datos la media ya se porta casi como una normal? | Con 50 => Pasa de 30. | Con 5 => Son muy pocos. | Con ninguno => El Teorema Central del Límite dice que sí se puede.
 ## La misma pregunta, dos respuestas
 % campana 500 4 | menos 492 :: La media de 25 paquetes por debajo de 492 | tip 492
 - ¿Es raro que un paquete pese menos de 492? No: pasa en 1 de cada 3. ^0
@@ -122,6 +124,7 @@ idea: No sabes la media exacta, pero sí una red en la que casi seguro está.
 - Quieres el 95 % **del centro**. Sobra un 5 %, repartido en dos colas de 2,5 %. ^1
 - Por debajo de 1,96 está el centro y la cola izquierda: 97,5 %. ^2
 - Por eso en la tabla se busca **0,975**, no 0,95. ^2
+pre: Bajas a un 90 % de confianza. ¿Cuánto sobra en cada cola? | El 5 % => Sobra un 10 %, repartido en dos. | El 10 % => Es lo que sobra en total. | El 2,5 % => Eso es con el 95 %.
 ## Los tres valores de siempre
 % tabla Confianza ; Buscas en la tabla ; $z_{\alpha/2}$ / 90 % ; 0,95 ; 1,645 / 95 % ; 0,975 ; 1,96 / 99 % ; 0,995 ; 2,575
 - Más confianza, número mayor y red más ancha. ^3
@@ -169,6 +172,7 @@ idea: Afinar el doble cuesta cuatro veces más.
 - Despeja la raíz de $n$. ^1
 - Eleva al cuadrado. **No te lo olvides**: es el fallo más común. ^2
 = Tamaño: $n\geq\left(\dfrac{z_{\alpha/2}\,\sigma}{E}\right)^2$
+pre: Has llegado a $\sqrt n\geq12$. ¿A cuántas personas preguntas? | 144 => Falta elevar al cuadrado. | 12 => Es la raíz, no $n$. | 24 => Elevar al cuadrado no es doblar.
 ## Siempre hacia arriba
 % resuelve n\geq\left(\dfrac{1{,}96\cdot15}{3}\right)^2 => n\geq9{,}8^2 => n\geq96{,}04 :: con 96 personas el error aún pasa de 3 => n=97
 - Con desviación 15, confianza del 95 % y error 3. ^0
@@ -213,6 +217,7 @@ idea: Lo mismo que con la media, pero contando síes.
 - La proporción de la muestra, en el centro. ^0
 - El error, a los dos lados. ^1
 - Entre el 35,2 % y el 44,8 %, con un 95 % de confianza. ^2
+pre: De 400 personas, 160 dicen que sí. ¿Qué número va en el centro del intervalo? | 0,4 => Es la proporción de la muestra. | 160 => Son personas, no una proporción. | 0,5 => Se usa cuando no hay ningún dato.
 ## Si no sabes nada, usa 0,5
 % graf 0 1 0 0.3 | f x*(1-x) | p 0.2 & p 0.8 :: Con 0,2 o 0,8 sale 0,16 | tan 0.5 máximo: 0,25 :: Con 0,5 sale lo máximo posible
 - Para calcular el tamaño necesitas $\hat p(1-\hat p)$, y aún no has preguntado a nadie. ^0
@@ -254,6 +259,7 @@ idea: Tres preguntas deciden el ejercicio: ¿media o proporción?, ¿intervalo o
 - Algunos enunciados dan la **varianza**. ^1
 - En las fórmulas va la desviación: haz la raíz. ^1
 - También se escribe $N(\mu,\sigma)$: el segundo número es la desviación. ^0
+pre: Varianza 25 y muestra de 100 personas. ¿Cuál es la desviación de la media? | 0,5 => $\sigma=5$, entre $\sqrt{100}=10$. | 2,5 => Has usado la varianza sin hacer la raíz. | 0,25 => Has dividido la varianza entre 100.
 ## La frase final
 % frase Con un {95 % de confianza:cuánto te fías} , {la media:de qué hablas} está entre 24,02 y 25,98 {minutos:unidades}
 - El número solo no basta: hay que **interpretarlo**. ^0

@@ -72,9 +72,9 @@
     const paso = (e, j, K) => { const g = e.g[j]; return e.de + j + 1 >= e.tot ? K - 1 : Math.min(K - 1, g.k !== undefined ? g.k : Math.ceil((e.de + j + 1) * K / e.tot) - 1); };
     const pregunta = (g, b) => { // predicción: el reproductor espera la respuesta
       const q = g.q; if (b.firstChild) return; b.innerHTML = `<b>${L(q.q)}</b><div>${baraja(q.o.map((_, i) => i), q.q.length).map(i => `<button class="fic" data-k="${i}">${L(q.o[i].t)}</button>`).join('')}</div><p class="dice" role="status"></p>`; montar(b);
-      $$('.fic', b).forEach(f => { f.onclick = () => { const o = q.o[f.dataset.k]; $$('.fic', b).forEach(x => { x.disabled = true; if (q.o[x.dataset.k].ok) x.classList.add('bien'); }); if (!o.ok) f.classList.add('mal'); const p = $('.dice', b); p.innerHTML = L(o.f || (o.ok ? 'Eso es.' : 'Mira.')); p.className = 'dice ' + (o.ok ? 'si' : 'no'); montar(p); gesto(pz, o.ok ? 'salta' : 'no', o.ok ? 'abierta' : 'triste'); g.g.espera = false; R.t = g.g.ms - tiempo(p.textContent); if (S) S.ir(paso(E[R.i], R.j, S.K)); }; });
+      $$('.fic', b).forEach(f => { f.onclick = () => { const o = q.o[f.dataset.k]; $$('.fic', b).forEach(x => { x.disabled = true; if (q.o[x.dataset.k].ok) x.classList.add('bien'); }); if (!o.ok) f.classList.add('mal'); const p = $('.dice', b); p.innerHTML = L(o.f || (o.ok ? 'Eso es.' : 'Mira.')); p.className = 'dice ' + (o.ok ? 'si' : 'no'); montar(p); p.scrollIntoView({ block: 'nearest', behavior: QUIETO ? 'auto' : 'smooth' }); gesto(pz, o.ok ? 'salta' : 'no', o.ok ? 'abierta' : 'triste'); g.g.espera = false; R.t = g.g.ms - tiempo(p.textContent); if (S) S.ir(paso(E[R.i], R.j, S.K)); }; });
     };
-    const R = new Repro(E.map(e => ({ n: e.n.replace(/[$*]/g, ''), g: e.g.map(g => (g.g = { ms: tiempo(g.x), voz: g.x, espera: !!g.q })) })), {
+    const R = new Repro(E.map(e => ({ n: e.sola ? 'Pregunta' : e.n.replace(/[$*]/g, ''), g: e.g.map(g => (g.g = { ms: tiempo(g.x), voz: g.x, espera: !!g.q })) })), {
       alGolpe(i, j) {
         const e = E[i], de = e.de || 0, nueva = sec !== e.s;
         if (esc_ !== i) {

@@ -17,6 +17,7 @@ idea: El aire sube, dos pliegues vibran y tu cabeza hace de altavoz.
 % compara filas: Qué es ; Para qué | [wind] Apoyo: soltar el aire poco a poco ; que la frase no se caiga | [volume-2] Impostación: colocar la voz en los resonadores ; que suene con cuerpo y sin esfuerzo
 - **Apoyo**: el aire sale controlado, no de golpe. ^2
 - **Impostación**: no es fingir otra voz, es aprovechar tus cavidades. ^2
+pre: Te quedas sin aire a mitad de frase. ¿Qué te falta? | Apoyo => El aire tiene que salir controlado. | Volumen => Cantar más fuerte gasta más aire. | Impostación => Coloca el sonido, no administra el aire.
 ## Las seis voces
 % teclado r do4 do6 rosa Soprano | r la3 la5 naranja Mezzosoprano | r fa3 fa5 rojo Contralto | r do3 do5 azul Tenor | r sol2 sol4 verde Barítono | r mi2 mi4 lila Bajo
 - De agudo a grave: **soprano**, **mezzosoprano**, **contralto**. ^2
@@ -60,6 +61,7 @@ idea: Seis minutos de lo suave a lo exigente, agua y nada de gritar.
 % balanza [heart] Cuida: agua ; dormir ; calentar | [x] Daña: gritar ; tabaco ; carraspear
 - Las cuerdas son dos pliegues que chocan cientos de veces por segundo. Necesitan estar húmedas. ^3
 - Si hay ronquera más de dos semanas, consulta médica. ^6
+pre: Llevas tres semanas ronco. ¿Qué haces? | Ir a consulta => Más de dos semanas no es normal. | Calentar más tiempo => Forzarías unas cuerdas cansadas. | Hablar en susurros => También las cansa.
 ## Cuando algo va mal
 % cadena [volume-2] Gritar o forzar > [flame] Las cuerdas se inflaman > [volume-x] Disfonía => voz ronca o que se corta > [glass-water] Reposo y agua => y médico si dura más de dos semanas
 - **Disfonía**: alteración de la voz. **Afonía**: perderla del todo. ^2
@@ -96,6 +98,7 @@ idea: Tu sitio en el teclado, dónde notas que vibra y tres cosas que hacer con 
 - ***Vocal fry***: el registro más grave, como un crujido. ^1
 - **Voz de cabeza**: aguda y ligera. ^2
 - **Impostar**: colocar la voz en los resonadores para que suene llena sin forzar. ^2
+pre: Cantas una nota aguda y suave, y la notas en la frente. ¿Qué voz usas? | De cabeza => Ligera y aguda. | De pecho => Vibraría abajo, en las graves. | *Vocal fry* => Es un crujido muy grave.
 ## Tres cosas que hace una nota larga
 % dib 100 56 | curva azul 6,16 10,12 14,20 18,12 22,20 26,12 30,16 & t 18 30 vibrato | poli ambar 38,16 50,8 62,16 50,24 & t 50 30 messa di voce | linea 72 24 82 24 rojo & linea 82 8 94 8 rojo & punt 82 24 82 8 & t 83 30 falsete
 - **Vibrato**: la altura sube y baja un poco, muy deprisa. En un coro se usa poco, para que las voces se fundan. ^0
@@ -135,6 +138,7 @@ idea: La misma vocal, el mismo ataque y una mano que avisa antes de que suene na
 % cadena [hand] Mano arriba y respira => preparar la entrada > [circle] Cerrar el círculo => cortar > [arrow-down] Palma hacia abajo => más suave > [arrow-up] Palma que sube => crecer
 - El gesto va **antes** que el sonido: avisa. ^0
 - Quien dirige respira con el coro. Si respiras a la vez, entras a la vez.
+pre: Quien dirige levanta las manos y coge aire. ¿Qué haces? | Respirar a la vez => Así todos entran juntos. | Empezar a cantar => El sonido viene después del gesto. | Mirar la partitura => Te perderías el aviso.
 ## Dibujar el compás
 % dib 100 56 | T 12 7 a dos & T 42 7 a tres & T 80 7 a cuatro | flecha 9 15 9 44 rojo 1 & flecha 15 44 15 15 azul 2 | flecha 38 15 38 44 rojo 1 & flecha 40 44 52 35 ambar 2 & flecha 51 31 41 15 azul 3 | flecha 82 15 82 44 rojo 1 & flecha 80 44 68 37 ambar 2 & flecha 69 32 96 32 verde 3 & flecha 95 28 85 15 azul 4
 - El **uno** siempre cae: hacia abajo. ^1
@@ -171,6 +175,7 @@ idea: Oír la distancia antes de cantarla y respirar sin que nadie lo note.
 - Otro entra dos compases después, o uno, con **lo mismo**. ^1
 - Y otro. Cantas tu parte mientras oyes las demás. ^2
 - Es el mejor ejercicio para aprender a escuchar.
+pre: Tu grupo entra el segundo en un canon y te vas con el primero. ¿Qué te falta practicar? | Cantar oyendo otra cosa => Por eso el canon afina el oído. | Leer más rápido => La melodía ya te la sabes. | Cantar más fuerte => Taparías a los demás.
 ## Respirar sin que se note
 % voces 72 4 | voz azul Voz 1: sol4:3 _:.5 sol4:8.5 | voz ambar Voz 2: mi4:6 _:.5 mi4:5.5 | voz verde Voz 3: do4:9 _:.5 do4:2.5 | = m 0-12 lila el acorde nunca se corta
 - Cada persona respira en un momento **distinto**. ^2
@@ -212,6 +217,7 @@ idea: Sonar como uno, moverse juntos o cruzarse, y con qué nombre se llama a ca
 - **Contrapunto**: varias melodías distintas a la vez, todas importantes. ^1
 - **Homofonía**: todas las voces se mueven juntas, con el mismo ritmo. ^1
 - **A capela**: sin instrumentos. ^1
+pre: En un himno, todos cambian de sílaba en el mismo instante. ¿Qué textura es? | Homofonía => Las voces se mueven juntas. | Contrapunto => Cada una iría por su lado. | Monodia => Solo habría una melodía.
 ## Agrupaciones y estilos
 % compara col filas: Qué es ; Dónde | [church] Capilla musical: cantores de una catedral o corte ; Renacimiento | [users] Orfeón: gran coro de aficionados ; siglo XIX | [scissors] *Barbershop*: cuatro voces sin instrumentos ; Estados Unidos
 - **Capilla musical**: músicos y cantores al servicio de una iglesia o un rey. La dirige el **maestro de capilla**. ^0
@@ -251,6 +257,7 @@ idea: Cuatro voces, una frase que va hacia su palabra importante y un idioma que
 - Una frase no es plana: **va hacia un punto**. ^1
 - Ese punto casi siempre es la palabra que más importa. ^3
 - Creces hasta ahí y luego sueltas. ^4
+pre: «Y al fin llegó la LUZ.» ¿Dónde está la cima de la frase? | En «luz» => Es la palabra que más importa. | En «y» => Es solo el arranque. | En todas igual => Quedaría plana.
 ## El latín de los coros
 % tabla Se escribe ; Se canta / caelum ; chélum / agnus ; áñus / gratia ; grátsia / excelsis ; ekshélsis | fila 1 | fila 2 | fila 3 | fila 4
 - Se canta con pronunciación **italiana**, no con la de clase de latín. ^4
@@ -290,6 +297,7 @@ idea: Una nota por sílaba o doce en la misma. Y cantar hacia abajo cuando el te
 - El texto dice *cielo*… y la melodía sube. ^2
 - Dice *cae*… y baja. ^3
 - Es **pintar la palabra**. Los madrigales están llenos.
+pre: En un madrigal, la palabra «suspiro» se corta con un silencio. ¿Qué hace la música? | Pintar la palabra => Suena como quien coge aire. | Marcar el final => La frase sigue. | Dejar descansar => El silencio cuenta algo.
 ## Una sílaba, muchas notas
 % pauta 96 voz sol 4/4 sol4 la4 si4:2 / sol4:.5 la4:.5 si4:.5 do5:.5 si4:.5 la4:.5 sol4 | m 1-3 azul una nota por sílaba & t 1 san & t 2 to & t 3 es | m 4-10 ambar una sílaba para todas & t 4-10 a
 - Canto **silábico**: cada sílaba, una nota. ^1
@@ -344,6 +352,7 @@ idea: No hace falta leer cada nota: basta con saber qué voz miras, en qué comp
 - El **compás**: marca el uno con el pie. ^1
 - El **texto**: las sílabas van debajo de su nota. ^2
 - Los **silencios**: después de uno, alguien entra. ^3
+pre: Hay un silencio largo en tu línea y de pronto se acaba. ¿Qué viene? | Tu entrada => Después de un silencio, alguien entra. | El final => Se vería la doble barra. | Un cambio de letra => El silencio no lo anuncia.
 ## Signos que oyes
 % tabla Signo ; Nombre ; Qué se oye / p ; piano ; suave / f ; forte ; fuerte / < ; crescendo ; crece / > ; diminuendo ; se apaga / arco con punto ; calderón ; la nota se alarga | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
 - ***Piano*** y ***forte***: volumen. ^2
@@ -389,6 +398,7 @@ idea: El idioma, los instrumentos y el tema del texto casi siempre delatan el g�
 % compara col filas: Texto ; Idioma ; Rasgo | [church] Motete: religioso ; latín ; sereno, imitativo | [heart] Madrigal: amoroso o poético ; italiano ; pinta cada palabra
 - **Motete**: sacro, en latín, voces que se imitan. ^0
 - **Madrigal**: profano, en italiano, muy expresivo. ^1
+pre: Cinco voces cantan en italiano sobre un amor que duele. ¿Qué es? | Un madrigal => Profano y muy expresivo. | Un motete => Sería sacro y en latín. | Un oratorio => Tendría orquesta y contaría una historia.
 ## Cantata, oratorio y pasión
 % compara col filas: Qué cuenta ; Duración | [church] Cantata: reflexiona sobre un texto ; media hora, más o menos | [book-open] Oratorio: una historia sagrada ; más de una hora | [cross] Pasión: la muerte de Cristo ; hasta tres horas
 - **Cantata**: breve, con arias, recitativos y coros. ^0
@@ -436,6 +446,7 @@ idea: Una buena definición dice qué es, en qué se distingue y pone un ejemplo
 % cadena [users] Quién canta => voces, solista, coro > [layers] Cómo se juntan => textura > [type] Texto => idioma, silábico o melismático > [activity] Cómo se mueve => ritmo, matices > [calendar] De cuándo => época, género
 - De lo que **se oye** a lo que **se deduce**. ^4
 - La época va al **final**, apoyada en lo anterior. ^4
+pre: Tu comentario empieza: «Es del Renacimiento». ¿Qué cambias? | El orden => Primero lo que oyes; la época, al final. | La época => Puede estar bien: falta la prueba. | El tema => El tema no es lo que falla.
 ## Palabras que hacen falta
 % tabla Para hablar de ; Usa / textura ; homofonía, contrapunto, unísono / texto ; silábico, melismático / volumen ; *crescendo*, *subito piano* / movimiento ; por grados, por saltos | fila 1 | fila 2 | fila 3 | fila 4
 - **Textura**: tres palabras. ^1

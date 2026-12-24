@@ -15,6 +15,7 @@ idea: Todo empieza con alguien que no encuentra su puerta. Antes de dibujar, se 
 % dib 100 56 | poli claro 6,46 94,46 94,50 6,50 & fig 24 34 22 lila persona & bola 76 20 11 ambar & T 76 20 6 & t 50 8 a tres metros lo confunde | ico 52 16 4 azul glasses & t 52 25 sin gafas | ico 38 14 4 verde clock & t 38 23 con prisa | T 50 54 lo que nadie te contaría
 - Se aprende más en diez minutos de pasillo que en una tarde de mesa. ^1
 - **Observar** y **preguntar**: cada pista cambia la solución. ^3
+pre: En un hospital la gente se pierde. ¿Por dónde empiezas? | Por seguir a alguien que se pierde => Verás en qué esquina duda. | Por elegir la letra de los carteles => Aún no sabes dónde faltan. | Por copiar los de otro hospital => Sus pasillos son otros.
 ## El encargo, por escrito
 % hoja # Briefing / {a:Que las personas mayores encuentren su puerta} / {b:Pacientes de más de 70 años} / {c:Antes de septiembre} / {d:Sin obras y sin tocar las paredes} | m a azul objetivo | m b verde público | m c ambar plazo | m d rojo límites
 - El ***briefing*** dice qué se pide, para quién, cuándo y con qué límites. ^4
@@ -43,6 +44,7 @@ idea: Abrir y cerrar dos veces, dibujar sin borrar y equivocarse cuando aún es 
 - Boceto rápido, sin borrar. ^0
 - Juntas las mejores: número grande **y** color **y** dibujo. ^2
 - Si una pista falla, queda otra.
+pre: Has hecho un boceto que te gusta a la primera. ¿Qué haces? | Dos más => Sin comparar no sabes si es el mejor. | Pasarlo a limpio => Te casas con la primera idea. | Borrar los errores => En esta fase no se borra.
 ## Equivocarse barato
 % dib 100 56 | caja 18 30 18 22 papel & t 18 30 papel & t 18 48 cambiarlo: un minuto | caja 50 30 18 22 tierra & t 50 30 cartón & t 50 8 cambiarlo: una tarde | caja 82 30 18 22 gris & t 82 30 metal & t 82 48 cambiarlo: carísimo
 - Un **prototipo** es una versión barata para aprender. ^0
@@ -72,6 +74,7 @@ idea: Tú callas y miras. Y al final, escribes qué problema resuelve cada decis
 % dib 100 56 | caja 82 28 16 26 verde & T 82 28 6 & fig a 10 32 18 lila persona & t 50 6 «busque la puerta 6» | mueve a 66 32 & flecha 18 44 58 44 verde & t 38 48 a la primera | fig b 10 32 18 rosa mujer & flecha 18 20 40 20 rojo & t 38 14 se para y duda | T 50 55 ahí hay que mirar
 - Tú callas y miras. ^1
 - Donde alguien duda, el diseño falla, no la persona. ^3
+pre: Alguien prueba tu cafetera y pregunta dónde se abre. ¿Qué haces? | Apuntarlo sin contestar => Esa duda es el fallo que buscabas. | Decírselo enseguida => En su casa no estarás para ayudar. | Buscar a alguien más listo => El diseño falla, no la persona.
 ## Tres campos
 % red [pencil-ruler] Diseño | [type] Gráfico => letras, marcas, señales ; [armchair] Producto => objetos y envases ; [house] Espacios => casas, tiendas, salas
 - El método es el mismo. Cambia el material. ^3
@@ -112,6 +115,7 @@ idea: La misma persona puede hacer un libro, una señal y una tienda. Cambia lo 
 - **Escaparatismo**: parar a alguien que camina, en unos segundos. ^1
 - **Escenografía**: contar una historia con el espacio. ^2
 - **Diseño expositivo**: guiar un recorrido y explicar. Es pariente de los tres. ^2
+pre: Una tienda quiere que la gente se pare a mirar desde la calle. ¿A quién llama? | A quien hace escaparates => Tiene unos segundos para parar a alguien. | A quien hace escenografía => Cuenta una historia a un público sentado. | A quien hace exposiciones => Guía un recorrido por dentro.
 ## Dibujar con hilo
 % compara col filas: Cómo se hace el dibujo | [grid-3x3] Jacquard: se teje, hilo a hilo, en el propio telar | [spline] Punto: con un solo hilo que hace bucles | [printer] Estampado: se imprime encima de la tela | [paintbrush] Teñido: se baña la tela o el hilo
 - El **jacquard** nació hacia 1801 con un telar que leía **tarjetas perforadas**. ^0
@@ -162,6 +166,7 @@ idea: La máquina hace miles de sillas, y hacen falta ideas nuevas para que valg
 % obra mucha | m 40 20 46 60 ambar el pelo crece como una planta | m 10 12 78 72 azul el marco también es dibujo
 - Tallos, flores y melenas en carteles, muebles y bocas de metro. ^2
 - Aquí la máquina ya ayuda: el cartel se imprime por miles.
+pre: William Morris huía de la máquina. ¿Y el Art Nouveau? | La usaba => Imprimía carteles por miles. | La prohibía => Vivía de la imprenta. | La copiaba => Copiaba plantas, no máquinas.
 ## Una curva por toda Europa
 % compara col filas: Dónde ; Qué | [house] Victor Horta: Bruselas ; Casa Tassel, 1893 | [gem] René Lalique: París ; joyas con insectos | [lamp] Louis C. Tiffany: Nueva York ; lámparas de vidrio | [church] Antoni Gaudí: Barcelona ; Casa Batlló
 - El **Art Nouveau** cambia de nombre según el país: Modernismo en España, *Jugendstil* en Alemania, Secesión en Viena. ^0
@@ -195,6 +200,7 @@ idea: Artistas y fábricas en la misma mesa. Media esfera, un tubo, un círculo:
 % dib 100 56 | poli azul 34,14 62,14 60,42 36,42 & arco 63 27 8 -90 90 tinta & t 48 28 una taza | flecha 84 14 73 22 rojo & t 84 10 asa: no te quemas | flecha 16 10 34 14 rojo & t 14 6 borde fino: bebes | flecha 16 48 36 42 rojo & t 16 52 base ancha: no cae
 - Cada curva tiene un motivo. ^3
 - La frase es del arquitecto **Louis Sullivan** (1896), no de la Bauhaus.
+pre: Una tetera tiene un pico precioso que gotea. ¿Qué diría Sullivan? | Que no sirve bien => La forma tiene que seguir a la función. | Que le falta adorno => Pedía justo lo contrario. | Que es muy barata => La frase no habla del precio.
 ## Ellas también diseñaban
 % tabla Quién ; Qué diseñó / Marianne Brandt ; tetera y lámparas de la Bauhaus / Anni Albers ; tejidos / Eileen Gray ; mesa ajustable de acero / Ray Eames ; muebles, con Charles Eames / Charlotte Perriand ; mobiliario moderno | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
 - En la Bauhaus, a casi todas las mandaban al taller de **tejidos**. ^2
@@ -243,6 +249,7 @@ idea: Una flor, un rayo de sol, un cuadro de colores, una casa sobre una cascada
 - **Mondrian** lo pinta. **Theo van Doesburg** funda la revista. ^1
 - **Gerrit Rietveld** lo convierte en mueble: la silla **Roja y Azul**. ^1
 - Aquí no hay azar: es todo orden. ^1
+pre: Una silla son tablas rectas pintadas de rojo, azul, amarillo y negro. ¿De quién es? | De Rietveld => Un cuadro de De Stijl hecho mueble. | De Aalto => Curvaba la madera. | De Morris => Quería oficio y motivos de plantas.
 ## Que parezca vivo
 % obra cascada | m 2 42 80 34 ambar terrazas que vuelan | m 3 74 94 24 verde el bosque entra en la casa
 - **Organicismo**: la forma sale del lugar y del cuerpo. ^0
@@ -274,6 +281,7 @@ idea: Después de la guerra, una retícula para la página y ni un botón de má
 % cartel revuelto | alinea | reticula :: Retícula y palo seco
 - En los años cincuenta, Suiza lo ordena todo con una **retícula**. ^2
 - De ahí sale la letra **Helvetica** (1957).
+pre: Alineas títulos, fotos y textos sobre las mismas columnas. ¿Qué has usado? | Una retícula => Es la herramienta del estilo suizo. | Una paleta => Es para los colores. | Una perspectiva => Aquí todo está plano.
 ## Siglo y medio en una línea
 % tiempo 1861 [flower-2] Morris ; 1890 [sprout] Art Nouveau ; 1907 [handshake] Werkbund ; 1919 [square] Bauhaus ; 1953 [ruler] Ulm ; 1981 [party-popper] Memphis ; 2000 [recycle] Sostenible
 - De la mano a la máquina, de la máquina al juego y del juego al planeta. ^6
@@ -308,6 +316,7 @@ idea: Colores chillones contra el buen gusto. Y después, la pregunta que queda:
 - **Posmodernismo**, desde los años setenta: contra el «menos es más». ^0
 - **Ettore Sottsass** lidera **Memphis** (Milán, 1981): plástico, colores y formas que no «sirven». ^0
 - **Frank Gehry**: edificios que parecen desarmarse, como el **Guggenheim de Bilbao** (1997). ^1
+pre: Una lámpara con forma de pato y colores chillones. ¿Qué frase contesta? | «Menos es más» => El posmodernismo se ríe de ella. | «La naturaleza enseña» => Eso es la biónica. | «Reduce y reutiliza» => Eso es el ecodiseño.
 ## Aquí y ahora
 % compara col filas: Quién es ; Por qué se la conoce | [armchair] Patricia Urquiola: Oviedo, 1961 ; muebles y tejidos con formas suaves | [recycle] Álvaro Catalán de Ocón: Madrid, 1975 ; PET Lamp, con botellas usadas | [flame] André Ricard: Barcelona, 1929 ; la antorcha de Barcelona 92 | [smile] Javier Mariscal: Valencia, 1950 ; Cobi, la mascota del 92
 - **Patricia Urquiola** trabaja en Milán: mezcla artesanía e industria. ^0
@@ -341,6 +350,7 @@ idea: Una letra tiene cuerpo, voz y necesita aire alrededor.
 - **Romana**, con remates: textos largos impresos. ^0
 - **Palo seco**, sin remates: señales y pantallas. ^1
 - También hay **egipcias**, de remates cuadrados, y **caligráficas**, que imitan la mano. ^4
+pre: Un cartel de autopista lleva letra de invitación de boda. ¿Por qué no funciona? | Porque se lee despacio => A 120 km/h hace falta palo seco. | Porque es muy moderna => La caligráfica imita la mano. | Porque tiene remates => El problema es que imita la escritura.
 ## El hueco entre dos letras
 % letra kerning
 - **Kerning**: ajustar una pareja que deja un hueco feo. ^1
@@ -379,6 +389,7 @@ idea: Qué se lee primero, cuánto blanco hace falta y cómo decirlo sin idioma.
 % dib 100 56 | poli blanco 8,12 36,12 36,40 8,40 & poli negro 15,36 21,15 23,15 29,36 26,36 22,21 18,36 & poli negro 18,28 26,28 26,31 18,31 & t 22 46 se lee | poli suave 40,12 60,12 60,40 40,40 & poli claro 43,36 49,15 51,15 57,36 54,36 50,21 46,36 & poli claro 46,28 54,28 54,31 46,31 & t 50 46 cuesta | poli negro 64,12 92,12 92,40 64,40 & poli ambar 71,36 77,15 79,15 85,36 82,36 78,21 74,36 & poli ambar 74,28 82,28 82,31 74,31 & t 78 46 se lee
 - El **contraste** mínimo para texto normal en pantalla es **4,5 a 1**. ^0
 - Es el nivel AA de las pautas de accesibilidad WCAG. El máximo posible es 21 a 1. ^2
+pre: Tu texto tiene un contraste de 3 a 1. ¿Qué haces? | Oscurecer la letra => El mínimo para texto normal es 4,5 a 1. | Dejarlo como está => Mucha gente no podrá leerlo. | Bajarlo a 2 a 1 => Se leería todavía peor.
 ## Señales sin idioma
 % dib 100 56 | caja 18 26 20 24 azul & ico 18 26 7 azul accessibility & t 18 46 aquí cabes | caja 42 26 20 24 verde & ico 42 26 7 verde door-open & t 42 46 salida | caja 66 26 20 24 rojo & ico 66 26 7 rojo ban & t 66 46 prohibido | t 88 26 sin leer & t 88 32 nada
 - Un **pictograma** cuenta una idea sin palabras. ^2
@@ -413,6 +424,7 @@ idea: Cuatro maneras de firmar, un manual para no estropearla y dos modos de col
 % dib 100 56 | caja 24 26 30 22 papel & bola 16 26 4 azul & t 28 26 nido & t 24 44 así, sí | caja 60 26 24 22 papel & bola 54 26 4 verde & t 64 26 nido & t 60 44 otro color, no | caja 88 26 18 22 papel & bola 84 26 2 azul & t 90 26 ni & t 88 44 cortada, no
 - El **manual de identidad** fija colores, tamaño mínimo y usos prohibidos. ^2
 - Así la marca es la misma en un bolígrafo y en un camión.
+pre: Una panadería usa cinco marrones distintos en bolsas, web y furgoneta. ¿Qué le falta? | Un manual de identidad => Fija el color exacto. | Un símbolo más grande => Seguiría cambiando de color. | Un eslogan => No arregla los marrones.
 ## Pantalla y papel
 % mezcla luz :: RGB: la pantalla suma luz | tinta :: CMYK: la impresora resta luz
 - **RGB** para web y vídeo. ^0
@@ -447,6 +459,7 @@ idea: Tu ojo agrupa lo cercano, junta lo parecido, sigue la curva y cierra el c�
 - **Continuidad**: ves dos curvas que se cruzan, no cuatro trozos. El ojo sigue el camino más suave. ^0
 - **Cierre**: ves un círculo aunque le falten pedazos. El cerebro lo completa. ^1
 - Muchos logotipos juegan con eso: dejan que lo termines tú. ^1
+pre: Un logotipo dibuja tres trozos de arco y tú ves una rueda. ¿Qué has hecho? | Cerrarla => El cerebro completa lo que falta. | Agruparla por color => Eso es semejanza. | Separarla del fondo => Eso es figura y fondo.
 ## Figura y fondo
 % dib 100 56 | poli tinta 18,6 82,6 82,46 18,46 & forma papel 42,10 58,10 55,18 52,24 55,32 60,42 40,42 45,32 48,24 45,18 & t 50 52 la copa es la figura | ! poli papel 18,6 82,6 82,46 18,46 & forma tinta 42,10 58,10 55,18 52,24 55,32 60,42 40,42 45,32 48,24 45,18 & t 50 52 y ahora, ¿cuál es el fondo?
 - Una parte se ve como **figura**: tiene forma y está delante. La otra es el **fondo**. ^0
@@ -487,6 +500,7 @@ idea: Repetir con orden, equilibrar lo que pesa y saber si sumas luz o restas ti
 - **Peso visual**: la fuerza con que algo llama. Pesa más lo grande, lo oscuro, lo saturado y lo que está solo o en alto. ^0
 - **Composición simétrica**: lo mismo a los dos lados de un eje. Es tranquila y solemne. ^0
 - **Asimétrica**: se equilibra con pesos distintos. Es más viva. ^1
+pre: A la izquierda hay un círculo gris enorme. ¿Qué pones a la derecha para equilibrar? | Un punto rojo pequeño => Lo saturado y solo pesa mucho. | Otro círculo igual => Quedaría simétrico y quieto. | Nada => Todo se caería hacia la izquierda.
 ## Quieto o en marcha
 % dib 100 56 | poli papel 6,8 44,8 44,44 6,44 & linea 6 26 44 26 azul & linea 25 8 25 44 azul & caja 25 26 14 14 azul & t 25 51 estática | poli papel 56,8 94,8 94,44 56,44 & linea 58 42 92 10 rojo & poli rojo 68,34 80,30 84,20 72,24 : & flecha 78 40 90 28 rojo & t 75 51 dinámica
 - **Estática**: horizontales, verticales, simetría, el objeto en el centro. Buena para un centro de meditación. ^0
@@ -534,6 +548,7 @@ idea: Nadie es la persona media. Se diseña para quien llega más bajo y para qu
 % campana 170 10 | menos 186,4 :: Percentil 95: el 95 % mide 186 cm o menos | menos 153,6 :: Percentil 5: solo el 5 % mide 154 cm o menos
 - Se suele diseñar entre el **percentil 5** y el **95**. ^2
 - Los datos del gráfico son un ejemplo: media 170 y desviación 10.
+pre: Una puerta mide lo justo para la altura media. ¿Quién se da con la cabeza? | Media ciudad => La mitad pasa de la media. | Casi nadie => Eso sería con el percentil 95 o más. | Nadie => La media no es el máximo.
 ## Una silla, medida a medida
 % dib 100 56 | caja 50 32 24 3 tierra & caja 40 40 2.5 14 tierra & caja 60 40 2.5 14 tierra & caja 61 20 2.5 24 tierra & t 50 53 una silla | cota 34 33 34 47 & t 16 40 pies en el suelo | flecha 78 22 64 22 azul & t 88 22 espalda | flecha 50 14 50 29 verde & t 46 10 fondo: rodilla libre
 - Cada medida viene de una parte del cuerpo. ^3
@@ -564,6 +579,7 @@ idea: Copiar una semilla, hacer una rampa que usa todo el mundo y doblar un pape
 % desarrolla cubo | cerrado :: La caja, montada | abre :: La misma caja, en plano: así se imprime
 - Protege, informa, vende… y acaba en la basura. ^0
 - Se dibuja en plano, con sus **solapas** y sus líneas de doblez. ^1
+pre: Dibujas una caja en plano. ¿Qué no puede faltar? | Las solapas => Sin ellas, y sin los dobleces, no se arma. | Las sombras => Son para una perspectiva. | Los precios => Los pone la tienda.
 ## Quitar capas
 % dib 100 56 | caja a 30 28 50 42 tierra & caja b 30 28 40 33 claro & caja c 30 28 30 24 rosa & ico 30 28 7 ambar cookie & p1=t 78 14 cartón & p2=t 78 24 plástico & p3=t 78 34 bandeja & s0=t 78 46 ¿una galleta? | quita a & quita c & quita s0 & quita p1 & quita p3 & quita p2 & t 78 28 basta una
 - Menos capas y **un solo material**: así se puede reciclar. ^1
@@ -594,6 +610,7 @@ idea: Se dibujan los pasos, se acorta el triángulo de la cocina y se mezclan tr
 % dib 100 56 | caja 18 14 14 10 cian & t 18 14 nevera | caja 50 46 16 10 azul & t 50 46 fregadero | caja 82 14 14 10 naranja & t 82 14 fuegos | punt 18 20 46 40 & punt 54 40 82 20 & punt 26 14 74 14 & t 50 24 pocos pasos
 - Entre esos tres puntos caminas todo el rato. ^3
 - Si el triángulo es corto y nadie lo cruza, la cocina funciona.
+pre: Entre el fregadero y los fuegos pasa la puerta del jardín. ¿Qué ocurrirá? | Que todos se cruzarán con quien cocina => El triángulo no se debe cortar. | Que la cocina será más grande => La puerta no añade sitio. | Que se caminará menos => Se tropezará más.
 ## Tres luces para una sala
 % dib 100 56 | poli papel 8,6 92,6 92,48 8,48 & poli ambar 44,6 56,6 74,48 26,48 & t 50 53 general: para no chocar | ! poli papel 8,6 92,6 92,48 8,48 & poli ambar 24,16 30,16 38,38 16,38 & caja 27 41 24 5 tierra & t 50 53 puntual: para leer | ! poli papel 8,6 92,6 92,48 8,48 & poli naranja 8,6 14,6 14,48 8,48 & poli naranja 86,6 92,6 92,48 86,48 & fig 50 35 22 azul persona & t 50 53 ambiental: para estar a gusto
 - **General**, **puntual** y **ambiental**: una sala buena mezcla las tres. ^2
@@ -631,6 +648,7 @@ idea: Elige cuatro de la lista y di qué cambia en el objeto por cada uno. Nombr
 % hoja ~ Se queda corto / {a:Hay que pensar en el material.} / ~ Está aplicado / {b:El mango será de plástico reciclado} {c:con la superficie rugosa,} {d:para que no resbale con las manos mojadas.} | m a gris nombra | m b azul decide | m c ambar concreta | m d verde lo razona
 - Nombrar un factor no puntúa entero. ^1
 - **Decide**, **concreta** y di **para qué**. ^4
+pre: «Tendré en cuenta la ecología». ¿Cómo lo mejoras en el examen? | «De un solo cartón, para reciclarlo entero» => Decide, concreta y dice para qué. | «Tendré muy en cuenta la ecología» => Sigue sin decir nada. | «La ecología es fundamental hoy» => Es una opinión, no un diseño.
 ## Las tres clases de función
 % compara col filas: Qué da ; En un reloj de estación | [hand] Práctica: sirve para algo ; ver la hora desde lejos | [eye] Estética: agrada ; encaja con el edificio | [gem] Simbólica: significa algo ; puntualidad
 - Un objeto puede tener las tres a la vez. Una silla sienta, gusta y dice quién eres. ^2
@@ -664,6 +682,7 @@ idea: El gel se abre con las manos mojadas, la marca cabe en un icono y el carte
 - Una marca se ve en un cartel de tres metros y en el icono de un móvil. ^1
 - Tiene que aguantar a **un color**: un sello, un bordado, una factura. ^2
 - Y decir algo de quién es, sin explicarlo todo. ^3
+pre: Tu logotipo solo se entiende en verde y naranja. ¿Qué prueba no pasa? | La del sello de tinta => Una marca aguanta a un solo color. | La del cartel grande => Ahí se vería bien. | La de la pantalla => También tiene color.
 ## Si es un cartel
 % cartel revuelto | jerarquia | contraste | aire
 - Se lee andando y desde lejos: tienes unos **tres segundos**. ^0
@@ -700,6 +719,7 @@ idea: Mira para quién es, qué problema resuelve y dónde falla; luego cambia s
 - El **nombre** se repite: ritmo y memoria. ^1
 - La **figura** clara recorta sobre negro. ^2
 - La silueta en primer plano **empuja** hacia dentro. ^3
+pre: Un cartel repite el nombre del grupo diez veces. ¿Cómo lo escribes en el análisis? | «La repetición crea ritmo» => Dice qué hay y qué consigue. | «Sale mucho el nombre» => Solo dice lo que se ve. | «Me gusta cómo queda» => Es un gusto, no un análisis.
 ## De «no me gusta» a un fallo
 % tabla Dices ; Mejor / es feo ; el título y el fondo tienen poco contraste / es incómodo ; el asa deja fuera los dedos grandes / es caro ; usa tres materiales donde bastaría uno | fila 1 | fila 2 | fila 3
 - Un fallo se puede **comprobar**. ^1
@@ -748,6 +768,7 @@ idea: Tres ideas rápidas, una elegida con motivos y un dibujo que otra persona 
 - **Medidas** principales. ^2
 - **Flechas** con material y mecanismo. ^4
 - Y un **detalle** ampliado de lo que es nuevo. ^4
+pre: Tu lámpara se pliega de una manera nueva. ¿Qué amplías en la lámina? | La bisagra => Es lo que hay que entender. | El logotipo => No explica cómo funciona. | La bombilla => Es una pieza normal.
 ## Escribir las decisiones
 % tabla Decisión ; Porque / lona reciclada ; no cala y pesa poco / cierre enrollado ; se abre con guantes / banda reflectante ; se ve de noche / una sola tela ; se recicla entera | fila 1 | fila 2 | fila 3 | fila 4
 - Una **decisión** por línea, con su **porqué**. ^2

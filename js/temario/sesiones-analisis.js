@@ -24,6 +24,7 @@ idea: Una función es una máquina: entra un número, sale otro. El dominio son 
 - Sumar fuera la sube. ^1
 - Restar **dentro** la lleva a la derecha. Parece al revés, pero para que salga lo mismo, $x$ tiene que ser 2 más grande. ^2
 - Un menos delante la pone boca abajo. ^3
+pre: La parábola $x^2$ tiene el vértice en el origen. ¿Dónde lo tiene $(x-3)^2+1$? | En $(3,1)$ => Tres a la derecha y uno arriba. | En $(-3,1)$ => Restar dentro la lleva a la derecha. | En $(1,3)$ => Lo de dentro mueve la $x$.
 ## Una detrás de otra: composición
 % cadena [log-in] Entra 2 > [plus] $g$: suma 1, sale 3 > [square] $f$: eleva al cuadrado > [log-out] Sale 9
 - $(f\circ g)(2)$ es $f(g(2))$: primero actúa la **de dentro**. ^1
@@ -76,6 +77,7 @@ idea: Un límite no pregunta cuánto vale la función en un punto, sino hacia d�
 - Que salga $\frac00$ quiere decir que arriba y abajo hay un mismo factor que se anula. ^1
 - Factoriza y táchalo. ^2
 - Ahora sí se puede sustituir. ^3
+pre: ¿Cuánto vale $\displaystyle\lim_{x\to2}\frac{x^2-4}{x-2}$? | $4$ => Tachas $x-2$ y queda $x+2$. | $0$ => El de abajo también se anula. | $+\infty$ => Eso saldría si arriba no se anulara.
 ## El atajo: L'Hôpital
 % resuelve \lim_{x\to0}\dfrac{\operatorname{sen}x}{x} => \dfrac00 :: comprueba que lo es => \lim_{x\to0}\dfrac{\cos x}{1} :: deriva arriba y abajo, por separado => \dfrac{\cos 0}{1}=1
 - Si es $\frac00$ o $\frac\infty\infty$, puedes derivar arriba y derivar abajo. ^2
@@ -131,6 +133,7 @@ idea: Una función es continua si puedes dibujarla sin levantar el lápiz.
 - Con un agujero, bastaría rellenar el punto: por eso se llama evitable. ^0
 - Si los lados van a alturas distintas, hay un escalón. ^1
 - Si uno se va al infinito, hay un muro. ^2
+pre: Un aparcamiento cobra 2 € si estás menos de una hora y 4 € desde la hora justa. ¿Cómo es la gráfica del precio ahí? | Con un salto => Los dos lados van a alturas distintas. | Con un agujero => Bastaría rellenar un punto, y no es así. | Con una asíntota => El precio no se va al infinito.
 ## Funciones a trozos
 % graf -2 4 -2 8 | f x^2 en -2 1 :: Primer trozo: $x^2+a$, con $a=0$ | f 3*x-1 en 1 3 & vert 1 :: Segundo trozo: $3x-1$. Hay un salto | ! f x^2+1 en -2 1 & f 3*x-1 en 1 3 & p 1 2 encaja :: Con $a=1$ los dos trozos se tocan
 - Cada trozo tiene su fórmula. Lo delicado es la **unión**. ^1
@@ -181,6 +184,7 @@ idea: La derivada es la pendiente de la curva en un punto: cómo de deprisa sube
 - La derivada de un producto **no** es el producto de las derivadas. ^0
 - Derivas uno, dejas el otro. Después al revés. ^1
 - En el cociente se resta, y el orden importa. ^2
+pre: ¿Cuál es la derivada de $x^2\operatorname{sen}x$? | $2x\operatorname{sen}x+x^2\cos x$ => Derivas uno y dejas el otro, dos veces. | $2x\cos x$ => Has multiplicado las derivadas. | $2x\operatorname{sen}x-x^2\cos x$ => La resta es del cociente.
 ## Una dentro de otra: la cadena
 % resuelve \left((x^2+1)^3\right)' => 3\,(x^2+1)^2\cdot{?} :: por fuera es un cubo; lo de dentro no se toca => 3\,(x^2+1)^2\cdot2x :: y multiplica por la derivada de lo de dentro => 6x\,(x^2+1)^2
 - Deriva la capa de fuera dejando lo de dentro igual. ^1
@@ -234,6 +238,7 @@ idea: Derivable quiere decir continua y además suave: sin esquinas.
 - Con dos números por ajustar, pides dos cosas. ^0
 - Que los trozos se **toquen**: una ecuación. ^1
 - Que lleguen con la misma **pendiente**: la otra. ^2
+pre: Pegas la recta $ax+b$ a la parábola $x^2$ en $x=1$ sin que haya pico. ¿Cuánto vale $a$? | $2$ => La pendiente de $x^2$ en 1 es 2. | $1$ => Es la altura, no la pendiente. | $-1$ => Ese es $b$, que sale después.
 ## Un valor absoluto se dobla
 % graf -4 4 -5 7 | f x^2-4 :: La parábola baja del eje | ! f abs(x^2-4) & p -2 pico & p 2 pico :: Al doblar lo negativo hacia arriba aparecen dos picos
 - $|f(x)|$ dobla hacia arriba lo que estaba por debajo. ^1
@@ -277,6 +282,7 @@ idea: Son garantías. Si se cumplen las condiciones, existe un punto especial, a
 - Empiezas y terminas a la misma altura. ^0
 - Si subes, tienes que bajar. En la cima la pendiente es **0**. ^1
 = Rolle: continua en $[a,b]$, derivable dentro y $f(a)=f(b)$: hay un $c$ con $f'(c)=0$
+pre: Sales a correr por una calle recta y acabas donde empezaste. ¿Qué momento hubo seguro? | Uno con velocidad 0 => Al dar la vuelta. Es Rolle. | Uno con velocidad máxima al final => No tiene por qué. | Uno de descanso largo => Basta un instante.
 ## Valor medio: tu velocidad media
 % graf -0.3 4.3 -0.5 5 | f x^2/4 en 0 4 & p 0 & p 4 | sec 0 4 :: La pendiente media es 1 | tan 2 también 1 :: En algún punto la curva tiene justo esa pendiente
 - Une el principio y el final: esa recta tiene la pendiente media. ^1
@@ -329,6 +335,7 @@ idea: El signo de la derivada te dice si subes o bajas. Donde cambia, hay una ci
 - En $x^3$ la tangente en 0 está tumbada. ^1
 - Pero sube antes y sube después: **no hay** ni máximo ni mínimo. ^1
 - Lo que cuenta es que el signo **cambie**. ^1
+pre: $f'(x)=(x-4)^2$. ¿Qué hay en $x=4$? | Solo un llano => $f'$ se anula, pero es positiva antes y después. | Un máximo => El signo tendría que pasar de $+$ a $-$. | Un mínimo => El signo tendría que pasar de $-$ a $+$.
 ## El atajo de la segunda derivada
 % graf -2.5 2.5 -5 5 | f x^3-3*x | p -1 $f''<0$: máximo & p 1 $f''>0$: mínimo :: Forma de montaña, cima. Forma de cuenco, fondo
 - Si $f'(a)=0$, mira $f''(a)$. ^0
@@ -376,6 +383,7 @@ idea: La segunda derivada dice si la curva tiene forma de cuenco o de montaña.
 % graf -2 2 -1 6 | f x^4 | p 0 $f''(0)=0$ :: Cuenco a los dos lados: no hay inflexión
 - En $x^4$ la segunda derivada se anula en 0. ^1
 - Pero es un cuenco antes y después: no cambia, no hay inflexión. ^1
+pre: $f''(x)=x^2(x-3)$. ¿Dónde hay inflexión? | Solo en $x=3$ => Ahí cambia el signo; en 0, no. | Solo en $x=0$ => $x^2$ no cambia de signo. | En $x=0$ y $x=3$ => Que se anule no basta.
 ## Leer una gráfica en las otras
 % tabla En $f$ ; En $f'$ ; En $f''$ / Crece ; Positiva ; No dice nada / Máximo ; Cruza el eje bajando ; Negativa / Forma de cuenco ; Crece ; Positiva / Inflexión ; Máximo o mínimo ; Cruza el eje
 - Cada propiedad se ve en un sitio distinto. ^0
@@ -419,6 +427,7 @@ idea: Conviertes la historia en una función de una sola variable y buscas su pu
 - Deriva e iguala a 0. ^1
 - Comprueba que es una cima: $A''=-2$, negativa. ^1
 - Contesta con palabras: un cuadrado de 25 m, con 625 m². ^1
+pre: El beneficio es $B(x)=20x-x^2$. ¿Cuántas unidades conviene vender? | 10 => $20-2x=0$, y $B''$ es negativa. | 20 => Ahí el beneficio vuelve a ser 0. | 100 => Ese es el beneficio máximo, no las unidades.
 ## Los clásicos
 % tabla Problema ; Se optimiza… ; Condición / Lata con poco metal ; Superficie ; Volumen fijo / Caja de cartón ; Volumen ; Hoja de tamaño fijo / Punto cercano a una curva ; Distancia ; El punto está en la curva / Dos números ; Producto o suma ; Su suma o producto
 - Siempre hay dos papeles: lo que se hace máximo o mínimo y lo que está fijado. ^0
@@ -461,6 +470,7 @@ idea: Seis datos bien colocados y la gráfica se dibuja sola.
 - Si no hay horizontal, puede haber una recta inclinada, $y=mx+n$. ^1
 - La pendiente $m$ es el límite de $\frac{f(x)}{x}$, y $n$, el de $f(x)-mx$. ^1
 = Oblicua: $m=\lim\dfrac{f(x)}{x}$, $\;n=\lim\,(f(x)-mx)$
+pre: ¿Cuál es la asíntota oblicua de $\frac{2x^2+3}{x}$? | $y=2x$ => Queda $2x+\frac3x$, y lo segundo se apaga. | $y=2x+3$ => El 3 está dividido entre $x$. | $y=2$ => Eso sería una horizontal.
 ## Montar el dibujo
 % graf -6 8 -8 12 | asi v 1 & asi o 1 1 :: Primero, las asíntotas | p 0 0 máximo & p 2 4 mínimo :: Luego, los puntos importantes | f x^2/(x-1) en -6 0.9 & f x^2/(x-1) en 1.1 8 :: Y ahora la curva casi no tiene elección
 - Coloca las asíntotas como guías. ^0
@@ -506,6 +516,7 @@ idea: Integrar es derivar al revés: buscas la función que tiene esa derivada.
 - Con $\frac1x$ no vale: sale el logaritmo. ^2
 - La exponencial se queda igual. ^3
 - Ojo al signo del seno. ^5
+pre: ¿Cuánto vale $\int\operatorname{sen}x\,dx$? | $-\cos x+C$ => Al derivarlo vuelve el seno. | $\cos x+C$ => Su derivada es $-\operatorname{sen}x$. | $-\operatorname{sen}x+C$ => Eso no es una primitiva: es cambiarle el signo.
 ## Cuando lo de dentro tiene su derivada al lado
 % resuelve \int x\,e^{x^2}\,dx :: la derivada de x² es 2x: falta un 2 => \dfrac12\int 2x\,e^{x^2}\,dx :: pon el 2 dentro y compénsalo fuera => \dfrac12\,e^{x^2}+C :: ya es inmediata
 - Busca una función y, multiplicando, **su derivada**. ^0
@@ -560,6 +571,7 @@ idea: Mira la forma y sabrás el método. Un producto pide partes; un cociente d
 - De esta lista, $u$ es la que aparece **antes**. ^0
 - En $x\ln x$, $u$ es el logaritmo. ^1
 - En $x\,e^x$, es el polinomio. ^2
+pre: En $\int x\cos x\,dx$, ¿a quién llamas $u$? | A $x$ => Al derivarla desaparece. | A $\cos x$ => La $x$ crecería a $x^2$. | A $x\cos x$ => No quedaría nada para $dv$.
 ## Fracciones simples
 % resuelve \dfrac{1}{x^2-1}=\dfrac{1}{(x-1)(x+1)} :: factoriza abajo => \dfrac{A}{x-1}+\dfrac{B}{x+1} :: una fracción por cada factor => 1=A(x+1)+B(x-1) :: con x=1, A=½; con x=−1, B=−½ => \tfrac12\ln|x-1|-\tfrac12\ln|x+1|+C :: cada trozo es un logaritmo
 - Factoriza el denominador. ^0
@@ -613,6 +625,7 @@ idea: Sumas infinitos rectángulos muy finos y te da un número: lo acumulado en
 - Lo que está sobre el eje cuenta en positivo. ^1
 - Lo que está debajo, en **negativo**. ^2
 - Por eso una integral puede dar 0 y haber área. ^2
+pre: ¿Cuánto vale $\int_{-2}^{2}x^3\,dx$ sin hacer cuentas? | $0$ => Lo de abajo y lo de arriba son iguales y se anulan. | $8$ => Es el área, contando todo en positivo. | $4$ => Es solo el trozo de la derecha.
 ## Una función hecha con una integral
 % graf 0 5 0 5 | f f(t) = x/2+1 | area 0 2 $F(2)$ :: Lo acumulado hasta 2 | area 0 4 $F(4)$ :: Al mover $x$, crece al ritmo de $f(x)$
 - $F(x)=\int_0^x f(t)\,dt$ es lo acumulado hasta $x$. ^1
@@ -661,6 +674,7 @@ idea: Dibuja primero. El área es siempre la de arriba menos la de abajo.
 % graf -1.6 1.6 -2 2 | f x^3 | area -1 0 trozo de abajo :: $\int_{-1}^0x^3dx=-\frac14$ | area 0 1 trozo de arriba :: $\int_0^1x^3dx=\frac14$. Área: $\frac14+\frac14=\frac12$
 - Si integras todo seguido, lo de abajo resta y sale 0. ^1
 - Parte en el corte y suma los trozos **en positivo**. ^2
+pre: $\int_0^{2\pi}\operatorname{sen}x\,dx=0$ y cada loma encierra 2. ¿Cuánto vale el área? | $4$ => Partes en $\pi$ y sumas en positivo. | $0$ => Es la integral, no el área. | $2$ => Te has dejado una loma.
 ## Tres curvas
 % graf -0.5 4.5 -0.5 5 | f 4 en 0 4.5 & f x en 0 4.5 & f 2*x en 0 2.4 :: Dibuja las tres | f x en 0 2 & f 2*x en 0 2 & area 0 2 entre | f x en 2 4 & f 4 en 2 4 & area 2 4 entre :: Quien va arriba cambia en $x=2$: dos integrales
 - Con tres curvas, el dibujo es obligatorio. ^0
@@ -705,6 +719,7 @@ idea: Beneficio es ingreso menos coste. El resto es buscar máximos.
 % graf 0 30 0 1200 | f C = x^2+20*x+100 en 0 26 | tan 10 pendiente 40 :: $C'(10)=40$: hacer una más cuesta unos 40 €
 - El coste marginal es $C'(q)$: lo que cuesta, más o menos, **una unidad más**. ^1
 - El ingreso marginal es $I'(q)$. ^1
+pre: Una unidad más te cuesta 15 € y te ingresa 20 €. ¿Qué te conviene? | Producir más => El ingreso marginal supera al coste marginal. | Producir menos => Perderías 5 € por cada una. | Quedarte igual => Eso sería si coincidieran.
 ## Coste medio
 % graf 0 40 0 60 | f C_m = x+100/x en 2 40 | tan 10 mínimo :: $C_m(q)=q+\frac{100}{q}$, mínimo en $q=10$
 - Divide el coste total entre las unidades. ^0
@@ -745,6 +760,7 @@ idea: En Análisis casi todo empieza por el dominio y acaba en una frase con uni
 - Pasa por el punto: $f(1)=3$. ^0
 - Y la tangente está tumbada: $f'(1)=0$. ^1
 - Con una inflexión, el dato es $f''=0$. ^1
+pre: «Tiene un máximo en $(2,5)$.» ¿Qué ecuaciones escribes? | $f(2)=5$ y $f'(2)=0$ => Pasa por el punto y la tangente está tumbada. | $f(5)=2$ y $f'(5)=0$ => Has cambiado las coordenadas. | $f(2)=5$ y $f''(2)=0$ => Eso sería una inflexión.
 ## Comprobar rápido
 % cadena [scan-line] ¿Respeta el dominio? > [trending-up] Deriva la primitiva > [dices] Prueba un número en la tabla > [message-circle] Relee la pregunta
 - Una integral se comprueba derivando. ^1

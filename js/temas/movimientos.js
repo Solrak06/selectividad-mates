@@ -15,6 +15,7 @@ idea: Primero el sentimiento ante lo inmenso; después, la gente que trabaja, ta
 - **Turner** no pinta el tren: pinta la sensación. ^1
 - La forma se deshace en el aire. ^2
 - Es de 1844. Faltan treinta años para el Impresionismo y ya está ahí.
+pre: Entrecierras los ojos y el tren de Turner desaparece en la lluvia. ¿Qué anuncia el cuadro? | El Impresionismo => Pinta la sensación, treinta años antes. | El Realismo => Contaría el tren con todo detalle. | El Cubismo => Lo rompería en planos.
 ## Realismo: esto es lo que hay
 % obra picapedreros | m 14 8 28 84 azul demasiado joven | m 46 18 38 78 rojo demasiado viejo :: No se les ve la cara
 - **Courbet** pinta a gente trabajando, a tamaño grande, como si fueran héroes. ^2
@@ -43,6 +44,7 @@ idea: Atrapar un minuto. Monet lo hace con manchas y Debussy, con acordes que fl
 - **Debussy** hace con el sonido lo que Monet con la luz: sin contornos. ^0
 - No sabes dónde empieza ni en qué tono está. Pulsa «Escuchar». ^0
 - A él no le gustaba la etiqueta de impresionista.
+pre: Una pieza de piano flota y no sabes cuándo va a acabar. ¿Qué comparte con Monet? | Que no marca contornos => Debussy difumina el sonido. | Que cuenta una historia => Ninguno de los dos lo busca. | Que suena muy fuerte => Suele ser suave.
 ## El puente entre dos artes
 % cadena [image] Obra => qué ves > [search] Rasgos => qué recursos usa > [lightbulb] Idea => qué piensa esa época > [link] Otro arte => dónde se repite la idea
 - El examen te pide relacionar. El puente es siempre la **idea**, no el tema. ^3
@@ -77,6 +79,7 @@ idea: Una línea que crece como una planta y lo cubre todo, del edificio al pomo
 - **Mucha** vende papel de fumar con una mujer de pelo infinito. ^1
 - Curva, flores, contorno marcado: el estilo se llama *Art Nouveau* en Francia. ^2
 - Está en carteles, bocas de metro, joyas y lámparas.
+pre: En un café ves lámparas con forma de tallo y un cartel de melenas infinitas. ¿Qué estilo es? | *Art Nouveau* => La curva vegetal lo une todo. | *Art Déco* => Sería geométrico. | Cubismo => Rompería las formas en planos.
 ## El oro de Viena
 % obra klimt | m 26 14 24 66 azul él: rectángulos | m 48 18 26 62 rojo ella: círculos y flores | f 34 0 38 24 solo se ven las caras y las manos
 - **Klimt** pega pan de oro, como en un mosaico bizantino. ^0
@@ -113,6 +116,7 @@ idea: Cada vanguardia escribe en un manifiesto qué quiere romper.
 - Un cuerpo que avanza y se deforma con la velocidad. ^1
 - El **futurismo** italiano adora la máquina, el ruido y la prisa. ^2
 - También defendió la guerra, y su fundador, Marinetti, apoyó el fascismo.
+pre: Un manifiesto dice que un coche de carreras es más bello que una estatua griega. ¿De quién es? | De los futuristas => Adoran la máquina y la prisa. | De los surrealistas => Prefieren el sueño. | De los cubistas => Les interesa el punto de vista.
 ## Bauhaus: que funcione
 % obra bauhaus | m 13 18 35 60 azul pared de cristal | m 52 6 30 78 ambar cada parte, según su uso
 - Una escuela que junta arte, taller e industria. ^2
@@ -155,6 +159,7 @@ idea: Reírse de la razón, contar un sueño y pegar dos planos para que nazca u
 - Al lado, un plato de sopa: tiene hambre. ^1
 - La misma cara, ahora con un bebé: siente ternura. ^2
 - Lo descubrió **Kuleshov**. El sentido está en el **corte**, no en el plano.
+pre: Un plano de una puerta cerrada y, después, una niña que tiembla. ¿Quién ha contado que hay peligro? | El corte => El sentido nace al juntar los dos planos. | La puerta => Sola no dice nada. | La niña => Sola podría tener frío.
 ## Un cartel que ataca
 % obra lissitzky | m 12 14 54 46 rojo la cuña roja: el Ejército Rojo | m 42 30 48 58 azul el círculo blanco: sus enemigos | p 48 40 ambar la punta entra
 - Dos formas y tres colores cuentan una guerra. ^2
@@ -189,6 +194,7 @@ idea: Una lata, una viñeta y una idea entran en el museo.
 - El objeto importa cada vez menos. ^2
 - El cuerpo, la calle y la pantalla son materiales. ^5
 - Hoy pesan también las miradas de **género** y **poscolonial**: quién ha contado la historia y a quién dejó fuera. ^6
+pre: Una obra es una frase en la pared: «Imagina que esta sala está llena de agua». ¿Dónde está la obra? | En lo que imaginas => En el arte conceptual, la idea es la obra. | En la letra => Solo la transmite. | En el agua => No hay agua.
 ## Pop: lo popular entra en el museo
 % dib 100 56 | caja 26 27 20 22 papel & fig a 26 27 16 rosa mujer & t 26 42 una viñeta | caja 73 26 48 46 ambar & t 73 53 la viñeta, a tamaño mural & fig b 73 27 38 rosa mujer | bola 52 6 .9 rojo & bola 56 6 .9 rojo & bola 90 6 .9 rojo & bola 94 6 .9 rojo & bola 52 10 .9 rojo & bola 56 10 .9 rojo & bola 90 10 .9 rojo & bola 94 10 .9 rojo & bola 52 14 .9 rojo & bola 56 14 .9 rojo & bola 90 14 .9 rojo & bola 94 14 .9 rojo & bola 52 18 .9 rojo & bola 56 18 .9 rojo & bola 90 18 .9 rojo & bola 94 18 .9 rojo & bola 52 22 .9 rojo & bola 56 22 .9 rojo & bola 90 22 .9 rojo & bola 94 22 .9 rojo & bola 52 26 .9 rojo & bola 56 26 .9 rojo & bola 90 26 .9 rojo & bola 94 26 .9 rojo & bola 52 30 .9 rojo & bola 56 30 .9 rojo & bola 90 30 .9 rojo & bola 94 30 .9 rojo & bola 52 34 .9 rojo & bola 56 34 .9 rojo & bola 90 34 .9 rojo & bola 94 34 .9 rojo & bola 52 38 .9 rojo & bola 56 38 .9 rojo & bola 90 38 .9 rojo & bola 94 38 .9 rojo & bola 52 42 .9 rojo & bola 56 42 .9 rojo & bola 90 42 .9 rojo & bola 94 42 .9 rojo & bola 52 46 .9 rojo & bola 56 46 .9 rojo & bola 90 46 .9 rojo & bola 94 46 .9 rojo :: Los puntos de la imprenta, a la vista
 - Un cómic barato. ^0
@@ -222,6 +228,7 @@ idea: Todo el arte aprende de otro. La cuestión es cómo, y si se reconoce.
 - Son del **reino de Benín**, en la actual Nigeria: siglos XVI y XVII. ^1
 - Los británicos se las llevaron en **1897**, en un ataque militar. Hoy se pide que vuelvan. ^2
 - Picasso y otros miraron el arte africano y cambiaron su pintura. Lo llamaban *primitivo*: esa palabra **juzga**.
+pre: Un museo europeo tiene bronces de Benín y Nigeria los reclama. ¿Qué pesa a su favor? | Cómo salieron => Se los llevaron en un ataque militar, en 1897. | Lo antiguos que son => La edad no dice de quién son. | Que Picasso los miró => Eso habla de su influencia.
 ## ¿Influencia o apropiación?
 % balanza [handshake] Influencia: cita la fuente ; la conoce ; reparte el mérito | [hand] Apropiación: la usa sin decirlo ; la vacía de sentido ; se queda el beneficio
 - Influirse es normal: todo el arte lo hace. ^3
@@ -260,6 +267,7 @@ idea: Un frontón en un banco, Ulises en Dublín y *Las meninas* repetidas más 
 - El **Equipo Crónica** las mete en un salón de los años setenta para criticar la dictadura. ^2
 - Ese diálogo entre obras se llama **intertextualidad**.
 ! Decir que Picasso copió *Las meninas*: cambia tamaños, luz y color, y así las discute.
+pre: El Equipo Crónica sienta a la infanta en un salón con televisor. ¿Qué critica? | La España de la dictadura => Usa un clásico para hablar de su presente. | La pintura de Velázquez => La cita, no la ataca. | La moda del siglo XVII => El salón es de los años setenta.
 clasifica: ¿Homenaje o crítica? | Homenaje: versión de *Las meninas* que estudia su luz ; Crítica: *Las meninas* con electrodomésticos
 escribe: Explica qué es citar una obra clásica con las versiones de *Las meninas*. | Picasso pinta en 1957 una serie de 58 cuadros a partir de Velázquez ; Citar es usar una obra conocida para decir algo nuevo ; Homenaje, análisis o crítica ; No es copiar: el público reconoce el original y ve lo que cambia
 * ¿Cómo se llama el diálogo entre una obra y otra anterior? | intertextualidad => Se usa también en literatura y cine. | falsificación => Engaña sobre la autoría. | restauración => Es conservar.
@@ -285,6 +293,7 @@ idea: Primero se pinta la ola; después, el paisaje entero es el lienzo.
 - Italia, 1967. El nombre lo puso el crítico **Germano Celant**.
 - **Mario Merz** hace iglús con ramas; **Pistoletto** pone una Venus ante un montón de ropa. ^2
 - *Povera* es «pobre»: los materiales, no las ideas.
+pre: Un iglú hecho con ramas y trapos ocupa una sala. ¿Qué es lo pobre? | Los materiales => *Povera* habla de ellos, no de las ideas. | La idea => Es lo que tiene peso. | El artista => El nombre no va de su dinero.
 ## El paisaje es el lienzo: land art
 % dib 100 56 | poli cielo 2,1 98,1 98,55 2,55 & t 84 6 un lago | sp=curva tierra 46,30 46,28 48,26 52,25 55,27 58,30 57,34 53,37 48,38 42,36 39,31 39,25 45,20 53,19 61,22 65,28 64,36 57,42 47,44 37,40 31,33 32,23 40,15 & t 16 51 rocas y tierra :: Una espiral de cientos de metros | fig a 40 14 7 tinta persona & t 24 10 así de grande | ! poli azul 2,1 98,1 98,55 2,55 & caja 50 28 40 9 papel el agua la tapa :: Y años después, vuelve a salir
 - Un lago. ^0
@@ -323,6 +332,7 @@ idea: Envolver, dejar una huella, pintar un bosque y ver cómo se derrite el hie
 - Cada uno lleva un trozo pintado. ^1
 - Desde un punto exacto, los trozos **encajan**. ^2
 - Es la idea del *Bosque de Oma*, de **Agustín Ibarrola**, en Bizkaia.
+pre: En un bosque ves rayas sueltas de color en veinte troncos. ¿Qué haces para entenderlas? | Buscar el punto justo => Desde allí los trozos encajan. | Volver por la noche => La luz no las une. | Acercarte a un tronco => De cerca se separan aún más.
 ## Que se derrita es la obra
 % dib 100 56 | caja h1 28 32 16 24 cian & caja h2 50 32 16 24 cian & caja h3 72 32 16 24 cian & linea 10 45 90 45 gris & t 50 10 hielo del Ártico en una plaza | quita h1 h2 h3 & caja 28 38 14 12 cian & caja 50 38 14 12 cian & caja 72 38 14 12 cian & poli cian 12,45 88,45 82,49 18,49 :: Unos días después | ! linea 10 45 90 45 gris & poli cian 8,45 92,45 86,50 14,50 & t 50 28 solo queda agua
 - Bloques de hielo en medio de la ciudad. ^0
@@ -360,6 +370,7 @@ idea: Un muro puede contar una revolución, abrir una ventana falsa o acabar en 
 - Un muro ciego. ^0
 - Alguien pinta una ventana, con luz y sombra. ^1
 - Y tú te lo crees. Es un **trampantojo**. ^2
+pre: En una pared sin ventanas alguien pinta una con su sombra. ¿Qué te hace creerla? | La luz y la sombra => Es un trampantojo. | El color del muro => Podría ser cualquiera. | El tamaño del edificio => No engaña al ojo.
 ## ¿Dónde se ve arte?
 % compara filas: Para qué ; Cuánto dura | [store] Galería y feria: vender ; semanas o días, como ARCO | [landmark] Museo: conservar y mostrar ; siempre | [calendar] Bienal: ver lo nuevo ; unos meses, como Venecia | [map-pin] Calle: que lo vea cualquiera ; nunca se sabe
 - El lugar **cambia** la obra: un grafiti en una galería ya es otra cosa. ^2
@@ -396,6 +407,7 @@ idea: ¿Que funcione, que encaje o que asombre? Y qué pasa con el barrio despu�
 % obra gugg | m 4 46 46 28 ambar titanio que cambia con la luz | m 32 28 34 24 azul volúmenes que chocan | p 45 84 rojo una araña gigante: «Maman»
 - **Gehry** lo dibuja como una escultura. ^2
 - Bilbao pasa de ciudad industrial en crisis a destino de viaje.
+pre: Tu ciudad quiere un museo espectacular para llenarse de turistas. ¿Qué recuerdas de Bilbao? | Que también subieron los precios => El cambio tiene dos caras. | Que no vino nadie => Vino muchísima gente. | Que el museo era discreto => Es una escultura gigante.
 ## El efecto Bilbao, con sus dos caras
 % cadena [building] Un edificio famoso > [plane] Llegan visitantes > [store] Hoteles y tiendas > [trending-up] Suben los alquileres > [users] Se va quien vivía allí
 - Los tres primeros pasos son los que se copian. ^2
@@ -439,6 +451,7 @@ idea: La obra ya no es una cosa: es lo que alguien hace delante de ti.
 - **Happening**: **Allan Kaprow**, 1959. Nadie sabe bien qué va a pasar. ^2
 - **Performance**: hay una idea y unas reglas. ^2
 - En España, **Esther Ferrer**. En *Cut Piece*, de **Yoko Ono**, el público le corta la ropa a trozos.
+pre: Una artista se sienta quieta y deja que el público le corte la ropa. ¿Qué tipo de obra es? | *Performance* => Hay una idea y unas reglas claras. | *Happening* => Nadie sabría qué va a pasar. | Teatro clásico => No hay personaje.
 ## Cómo se comenta una acción
 % red [camera] Solo tienes una foto | [user] Cuerpo => qué hace ; [clock] Tiempo => cuánto dura ; [map-pin] Espacio => dónde ; [users] Público => qué papel tiene ; [lightbulb] Idea => qué plantea
 - La foto es un **documento**, no la obra. Dilo. ^0
@@ -476,6 +489,7 @@ idea: Televisores apilados, una sala con sol propio y una historia que decides t
 - La gente se tumba, como en la playa. **Sin público, no hay obra**. ^2
 - Es *The Weather Project*, de **Olafur Eliasson**, Tate Modern, 2003.
 - **Yayoi Kusama** hace lo mismo con espejos y puntos de luz.
+pre: Fotografías una sala con sol artificial y se la enseñas a un amigo. ¿Qué se pierde? | Estar dentro => Una instalación necesita a quien la recorre. | El color del sol => Sale en la foto. | El nombre del artista => Puedes decírselo.
 ## Un juego: la historia la decides tú
 % arbol Llegas a un puente > Cruzas: el guardián te ataca, encuentras la espada ; Hablas: te deja pasar, te pide un favor ; Vuelves: el pueblo arde, alguien te sigue
 - En el cine, la historia va en línea recta.
@@ -511,6 +525,7 @@ idea: Cincuenta horas para que alguien cambie, y salas que reaccionan cuando pas
 - La **dirección de arte** decide el color, la luz y el estilo de todo lo que se ve. ^0
 - **Patricia Urquiola**: mezcla tejidos y técnicas artesanas con producción industrial. ^1
 - **Philippe Starck**: objetos corrientes con ironía, como un exprimidor con patas de araña. ^2
+pre: En una serie animada, cada ciudad tiene su color y su luz. ¿Quién lo decide? | La dirección de arte => Cuida el estilo de todo lo que se ve. | La dirección de sonido => Trabaja con lo que se oye. | El reparto => Pone las voces.
 ## Series: tiempo para cambiar
 % barras horas | Una película 2 ; *Una serie de cinco temporadas 50
 - Con cincuenta horas, un personaje puede ser otra persona al final. ^1
@@ -543,6 +558,7 @@ idea: Un jurado decía qué valía. Hasta que los rechazados tuvieron su propio 
 - **Barbizon**: hacia 1830, varios pintores salen del taller al bosque de Fontainebleau. Preparan el camino al **impresionismo**. ^0
 - **Giverny**: Monet diseñó su jardín para poder pintarlo. ^1
 - **Crystal Palace**: hierro y vidrio en piezas iguales, montadas en pocos meses. Arquitectura hecha en fábrica. ^2
+pre: Monet planta nenúfares y construye un puente. ¿Para qué? | Para pintarlos => Diseñó Giverny como un cuadro. | Para venderlos => Vivía de sus pinturas. | Para descansar => Trabajó allí hasta el final.
 ## De modelo a pintora
 % compara col filas: Antes ; Después | [user] Suzanne Valadon: posaba para Renoir y Toulouse-Lautrec ; pintó desnudos y retratos con línea firme
 - **Suzanne Valadon** (1865-1938) aprendió mirando a quienes la pintaban. **Degas** compró sus dibujos. ^0
@@ -584,6 +600,7 @@ idea: Guardar, enseñar, vender y premiar: cada institución da valor de una man
 - Una **casa de subastas** estudia la obra, le pone un precio de salida y cobra una **comisión**. ^0
 - **Sotheby's** (Londres, 1744) y **Christie's** son las dos grandes. ^1
 - El precio lo fijan dos personas que la quieren. Eso puede inflar el valor de un artista. ^2
+pre: Dos coleccionistas pujan y un cuadro acaba costando diez veces más. ¿Qué ha subido? | El precio => Lo han fijado dos personas que lo querían. | La calidad => El cuadro es el mismo. | La comisión del pintor => La cobra la casa de subastas.
 ## Un festival de cine
 % cadena [clapperboard] Estreno => ante prensa y público > [trophy] Premio => la Concha de Oro > [handshake] Mercado => alguien compra los derechos > [ticket] Salas y plataformas => llega a ti
 - **San Sebastián** nació en **1953**. Cannes, Venecia y Berlín son los otros grandes. ^0
@@ -619,6 +636,7 @@ idea: Identificar, describir, situar y decir por qué importó: tres líneas par
 % compara filas: Idea del Romanticismo ; Dónde se ve | [wind] Lo sublime: la naturaleza nos supera ; el tren, pequeño entre la lluvia | [zap] La emoción: antes que el detalle ; todo borroso | [train-front] Su tiempo: llega la máquina ; un tren de 1844
 - Cada **rasgo**, con su **prueba** en la obra. ^2
 - Nada de contar el movimiento **entero**. ^2
+pre: «El Barroco es del siglo XVII y hay mucho contraste.» ¿Qué le falta a la frase? | La prueba en esta obra => «Aquí la luz cae solo en la mano». | Otra fecha => No la acerca a la imagen. | Más movimientos => Se alejaría todavía más.
 ## Por qué importó
 % cadena [paintbrush] Turner => disuelve la forma > [sun] Impresionismo => pinta la luz del instante > [shapes] Abstracción => el color ya no necesita objeto
 - Qué **abrió**: el camino a la mancha. ^1
@@ -665,6 +683,7 @@ idea: Dos cosas se relacionan con un puente: qué comparten, cómo lo hace cada 
 - A la izquierda, **Hiroshige**, 1857. ^0
 - A la derecha, **Van Gogh**, treinta años después. ^0
 - Se queda con el encuadre y **cambia** la materia: óleo, color, marco. ^0
+pre: Van Gogh copia un puente de Hiroshige y lo llena de pasta de óleo. ¿Qué toma y qué cambia? | Toma el encuadre => Y cambia la materia y el color. | Toma la técnica => Hiroshige estampaba con madera. | Toma el tamaño => No es lo que los une.
 ## Un concepto y su obra
 % tabla Concepto ; Obra que lo explica / lo sublime ; *Caminante sobre el mar de niebla* / obra de arte total ; Casa Batlló, de Gaudí / *ready-made* ; *Fuente*, de Duchamp / arte efímero ; Reichstag envuelto / intertextualidad ; *Las meninas* de Picasso | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
 - Define el **concepto** en una línea. ^1

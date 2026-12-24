@@ -21,6 +21,7 @@ idea: Probabilidad es la parte del total que te sirve. Lo difícil es contar bie
 - Si sumas los dos círculos, el centro lo cuentas dos veces. ^3
 - Por eso se resta una vez. ^4
 = Unión: $P(A\cup B)=P(A)+P(B)-P(A\cap B)$
+pre: $P(A)=0{,}6$ y $P(B)=0{,}3$, y no pueden pasar a la vez. ¿Cuánto vale $P(A\cup B)$? | $0{,}9$ => No hay centro que restar. | $0{,}72$ => Has restado $0{,}6\cdot0{,}3$, como si fueran independientes. | $0{,}18$ => Has multiplicado.
 ## El contrario
 % venn A | B | u Al menos uno | n Ninguno :: Juntos lo son todo: suman 1
 - «Al menos uno» y «ninguno» son contrarios. ^2
@@ -83,6 +84,7 @@ idea: Cuando ya sabes algo, el total se encoge.
 - Con dos características, haz una tabla y rellena los huecos restando. ^0
 - La condición te dice en qué **fila** o en qué **columna** quedarte. ^2
 - Divide la casilla entre el total de esa fila o columna. ^3
+pre: En un gimnasio, 30 personas hacen judo y 10 de ellas son chicas. En total hay 40 chicas. ¿Cuánto vale $P(\text{chica}\mid\text{judo})$? | $\frac{10}{30}$ => La condición es el judo: ese es tu total. | $\frac{10}{40}$ => Es al revés: judo entre las chicas. | $\frac{30}{40}$ => Mezcla dos totales.
 ## Independientes: saberlo no cambia nada
 % compara Dependientes: 15 de cada 100 son zurdas ; con gafas, 25 de cada 100 ; saberlo cambia la cuenta | Independientes: sale cara la mitad de las veces ; después de otra cara, también la mitad ; saberlo no cambia nada
 - Llevar gafas cambia la probabilidad de ser zurda en este grupo: son **dependientes**. ^0
@@ -138,6 +140,7 @@ idea: Total: sumas todos los caminos que llegan. Bayes: ya has llegado y pregunt
 - El total ya no es 1: es la suma de los dos caminos que fallan. ^2
 - Divide el camino de M2 entre ese total. ^3
 = Bayes: $P(A_1\mid B)=\dfrac{P(A_1)\,P(B\mid A_1)}{P(B)}$
+pre: El camino «M1 y falla» vale 0,06 y el de «M2 y falla», 0,02. La pieza ha fallado. ¿Cuál es la probabilidad de que sea de M2? | $0{,}25$ => $0{,}02$ entre $0{,}08$. | $0{,}02$ => Falta dividir entre el total que falla. | $0{,}33$ => Has dividido entre el otro camino.
 ## Verlo con 1000 piezas
 % tabla De 1000 piezas ; Fallan ; Van bien ; Total / M1 ; 14 ; 686 ; 700 / M2 ; 15 ; 285 ; 300 / Total ; 29 ; 971 ; 1000 | col 2 Fallan 29 en total: probabilidad 0,029 | celda 2 2 De esas 29, 15 son de M2: algo más de la mitad
 - M2 hace muchas menos piezas. ^0
@@ -191,6 +194,7 @@ idea: Repites lo mismo varias veces, cada vez sale sí o no, y cuentas los síes
 - Cuenta de cuántas maneras eliges 2 sitios entre 5. ^0
 - Atajo: baja desde 5 tantos números como diga el de abajo, y divide entre su factorial. ^2
 - Elegir ninguno o elegir todos: solo hay una manera. ^2
+pre: ¿De cuántas maneras puedes elegir 2 días de entre 6? | 15 => $6\cdot5$ entre 2. | 30 => Falta dividir: el orden no cuenta. | 12 => No es 6 por 2.
 ## Al menos uno: por el contrario
 % binom 5 0,1667 | desde 1 :: Al menos un seis | k 0 :: Ningún seis
 - Tiras un dado 5 veces. «Al menos un seis» son cinco barras. ^1
@@ -249,6 +253,7 @@ idea: Casi todo se amontona en el centro. Tipificar es medir a cuántas desviaci
 - A la izquierda, las unidades y el primer decimal. ^1
 - Arriba, el segundo decimal. ^2
 - Donde se cruzan está el área que queda **a la izquierda** de tu $z$. ^3
+pre: Buscas $P(Z\leq1{,}25)$. ¿Dónde miras? | Fila 1,2 y columna 0,05 => Unidades y primer decimal a la izquierda; el segundo, arriba. | Fila 1 y columna 0,25 => Las columnas solo llegan a 0,09. | Fila 0,5 y columna 1,2 => Están cambiadas.
 ## Las tres colas
 % campana 0 1 | menos 1,2 :: Directo de la tabla | mas 1,2 :: Lo que falta hasta 1 | menos -1,2 :: Igual que la cola derecha, por simetría | entre -1,2 1,2 :: El de arriba menos el de abajo
 - A la izquierda: lo que dice la tabla. ^1
@@ -301,6 +306,7 @@ idea: Con muchas repeticiones, las barras de la binomial dibujan una campana.
 - Quieres de 12 en adelante. ^1
 - Cada barra ocupa desde medio punto antes hasta medio punto después. ^2
 - Si cortas en 12, partes la barra por la mitad. Hay que cortar en **11,5**. ^2
+pre: Quieres $P(X=15)$ con la normal. ¿Entre qué valores mides? | 14,5 y 15,5 => La barra ocupa medio punto a cada lado. | 14 y 16 => Cogerías parte de otras barras. | 15 y 15 => Una línea no tiene área.
 ## Qué lado toca
 % tabla Quieres… ; Con la normal… / $P(X=12)$ ; de 11,5 a 12,5 / $P(X\geq12)$ ; desde 11,5 / $P(X\leq12)$ ; hasta 12,5 / $P(X>12)$ ; desde 12,5
 - Piensa siempre: ¿la barra del 12 entra o no entra? ^0
@@ -345,6 +351,7 @@ idea: Ponles nombre a los sucesos y la mitad del ejercicio está hecha.
 - El número es la probabilidad. ^1
 - «De quienes fuman» es el total sobre el que se cuenta: la **condición**. ^2
 - «Tose» es lo que se mide: $P(T\mid F)=0{,}3$. ^3
+pre: «De quienes tosen, el 60 % fuma.» ¿Cómo se escribe? | $P(F\mid T)=0{,}6$ => «De quienes tosen» es la condición. | $P(T\mid F)=0{,}6$ => La condición está al revés. | $P(F\cap T)=0{,}6$ => Sería el 60 % de todo el mundo.
 ## Comprobar rápido
 % cadena [ruler] ¿Está entre 0 y 1? > [git-branch] ¿Cada punto del árbol suma 1? > [scale] ¿Cuadra con el dibujo? > [message-circle] Frase final
 - Una probabilidad mayor que 1 es un error **seguro**. ^0

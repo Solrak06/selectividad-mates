@@ -750,8 +750,8 @@ idea: Un paquete con un número enorme de partículas. Gramos, moles, moles, gra
 - Las proporciones de una reacción están en **moles**, no en gramos. ^2
 - Por eso se pasa a moles, se compara y se vuelve a gramos. ^4
 - Si faltan de uno, ese manda: es el **reactivo limitante**. ^2
-pre: Una receta pide 2 panes por 1 loncha. Tienes 10 panes y 3 lonchas. ¿Qué limita los bocadillos? | Las lonchas => Con 3 haces 3 y sobra pan. Así funciona el reactivo limitante. | Los panes => Hay para 5 bocadillos. | El plato => No entra en la receta.
 ej: ¿Cuántos gramos de CO₂ salen al quemar 16 g de metano? || CH₄ + 2 O₂ → CO₂ + 2 H₂O. $16/16=1$ mol de CH₄ da 1 mol de CO₂: 44 g.
+pre: Una receta pide 2 panes por 1 loncha. Tienes 10 panes y 3 lonchas. ¿Qué limita los bocadillos? | Las lonchas => Con 3 haces 3 y sobra pan. Así funciona el reactivo limitante. | Los panes => Hay para 5 bocadillos. | El plato => No entra en la receta.
 ## Los nombres que caen siempre
 % tabla Fórmula ; Nombre ; Dónde está / $CO_2$ ; Dióxido de carbono ; En lo que espiras / $H_2SO_4$ ; Ácido sulfúrico ; Baterías de coche / $NaOH$ ; Hidróxido de sodio ; Desatascadores / $NH_3$ ; Amoniaco ; Limpieza y abonos | fila 1 «Di» son dos oxígenos | fila 2 Un ácido muy fuerte | fila 3 También llamado sosa | fila 4 Olor inconfundible
 - Con estos cuatro resuelves muchos ejercicios. ^0

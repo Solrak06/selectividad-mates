@@ -17,6 +17,7 @@ idea: Cada cosa de una imagen pesa y tira de tu mirada. Componer es repartir ese
 - **Simétrico**: calma, orden, poder. Un templo, un retrato de rey. ^0
 - **Asimétrico**: también está quieto, pero con tensión. Funciona como una balanza. ^1
 - Asimétrico no quiere decir desequilibrado.
+pre: A un lado hay un elefante gris; al otro, un niño con globo rojo, lejos del centro. ¿Está equilibrado? | Sí, como una balanza => Lo pequeño y vivo, lejos del centro, pesa mucho. | No, falta otro elefante => Eso sería simetría. | No, sobra el globo => Es lo que lo equilibra.
 ## Líneas que llevan tu ojo
 % obra libertad | l 3 96 55 3 ambar & l 97 96 55 3 ambar todo sube hacia la bandera | m 47 4 24 58 azul arriba, ella
 - Traza las líneas que ves: aquí forman una pirámide. ^0
@@ -55,6 +56,7 @@ idea: Tono, saturación y luminosidad. Y un vecino que lo cambia todo.
 - ¿Qué naranja es más fuerte? Míralos bien. ^0
 - Son iguales. El fondo cambia lo que ves. ^1
 - Sobre su complementario, el azul, el naranja grita.
+pre: Un jersey naranja te parece apagado en la tienda y chillón junto a una pared azul. ¿Qué ha cambiado? | El fondo => Junto a su complementario, el naranja grita. | El jersey => Es el mismo. | La luz del jersey => Lo que cambia es el contraste.
 ## El color que no copia
 % obra marc | m 8 5 57 88 azul un caballo azul | f 8 5 57 88 no lo pinta como es, sino como lo siente
 - **Descriptivo**: un limón amarillo. Copia.
@@ -86,6 +88,7 @@ idea: Primero describe, luego busca el símbolo y al final pregunta por su époc
 - Primero describe, sin interpretar. ^0
 - **Iconografía**: qué tema o símbolo es. ^1
 - **Iconología**: qué cuenta de su tiempo. Los tres niveles son de **Panofsky**. ^2
+pre: Un cuadro tiene una calavera sobre un libro. ¿Qué frase es iconográfica? | «Es un símbolo de la muerte» => Dice qué significa el objeto. | «Hay una calavera y un libro» => Eso es describir. | «La época temía la condena» => Eso es iconología.
 ## El orden del comentario
 % cadena [eye] Ficha => título, autor, fecha > [shapes] Forma => línea, color, espacio > [target] Función => para qué se hizo > [globe] Contexto => época y encargo > [scale] Valoración => con argumentos
 - De lo que ves a lo que piensas, nunca al revés. ^4
@@ -113,6 +116,7 @@ idea: Un triángulo sobre columnas y un cuerpo que descansa en una pierna. Todo 
 % capiteles todos | dorico :: Sin basa, capitel liso: sobrio | jonico :: Dos volutas: elegante | corintio :: Hojas de acanto: rico
 - Mira el **capitel**, la pieza de arriba. ^0
 - Liso, dórico. Con rizos, jónico. Con hojas, corintio. ^3
+pre: El Ayuntamiento de tu ciudad tiene columnas con dos rizos arriba. ¿Qué orden es? | Jónico => Las volutas lo delatan. | Dórico => Su capitel es liso. | Corintio => Lleva hojas de acanto.
 ## El cuerpo ideal
 % obra doriforo | l 26 24 66 18 azul & l 34 46 58 50 rojo hombros y cadera, al revés | m 38 2 22 14 ambar una cara sin edad
 - **Policleto** busca las medidas perfectas: un **canon**. ^1
@@ -144,6 +148,7 @@ idea: Roma añade el arco, la bóveda y las arrugas. Los cristianos se quedan co
 - Columnas y frontón, de Grecia. ^1
 - El arco, la **bóveda** y el **hormigón** permiten espacios enormes. ^2
 - El Partenón se mira desde fuera; el Panteón se vive por dentro.
+pre: Quieres una sala enorme sin columnas en medio. ¿A quién copias? | A Roma => Con arco, bóveda y hormigón. | A Grecia => Sus templos necesitan muchas columnas. | A Egipto => Sus salas son bosques de columnas.
 ## Entre medias, la Edad Media
 % cadena [landmark] Basílica romana => edificio civil, para juicios y negocios > [church] Iglesia cristiana => copia su planta alargada > [shield] Románico => muro grueso y bóveda > [sun] Gótico => estructura ligera y luz
 - Los cristianos no copian el templo: copian la **basílica**, donde cabe la gente. ^1
@@ -181,6 +186,7 @@ idea: Renacimiento, Neoclasicismo, plazas vacías y citas con humor: cada época
 - Todo es clásico y todo inquieta. La perspectiva no cuadra. ^2
 - Es la **pintura metafísica**, y prepara el surrealismo.
 - Este dibujo es un esquema, no un cuadro suyo.
+pre: Una plaza con arcos, una estatua y sombras larguísimas a mediodía. ¿Qué te inquieta? | Que nada cuadra => De Chirico usa lo clásico para desorientar. | Que está sucia => Está limpia y vacía. | Que es muy moderna => Todo lo que hay es clásico.
 ## Cuarto regreso: la cita
 % dib 100 56 | poli rosa 36,18 64,18 64,50 36,50 & linea 42 20 42 48 & linea 47 20 47 48 & linea 53 20 53 48 & linea 58 20 58 48 & t 50 54 un rascacielos de oficinas | poli naranja 36,18 36,11 47,4 47,10 53,10 53,4 64,11 64,18 & t 82 12 un frontón roto | t 82 18 como el de un armario
 - La **posmodernidad**, desde los años 70, pone columnas y frontones como quien hace una cita. ^1
@@ -212,6 +218,7 @@ idea: Egipto pinta lo que sabe, la Edad Media pinta quién manda y Giotto pone l
 % obra tahull | m 22 6 56 80 ambar Cristo, enorme | m 4 12 22 30 azul & m 74 10 22 32 azul los demás, pequeños | f 22 6 56 80 sin suelo ni fondo: es el cielo
 - Importa quién es, no dónde está. ^1
 - El fondo plano o de oro dice que aquello no es este mundo. ^2
+pre: En una tabla medieval, la Virgen es más grande que los árboles y las casas. ¿Por qué? | Porque es la más importante => El tamaño es rango. | Porque está más cerca => No hay cerca ni lejos. | Porque los árboles son bajos => No copia medidas reales.
 ## Giotto pone los pies en el suelo
 % obra giotto | m 40 72 20 22 azul de espaldas: ocupa un sitio | l 97 38 20 74 rojo la roca baja hacia los rostros
 - Hacia 1305, las figuras ya **pesan**. ^0
@@ -240,6 +247,7 @@ idea: Un punto a la altura de tus ojos y, más tarde, el aire que borra lo lejan
 - Una línea de horizonte, a la altura de los ojos.
 - Un punto en ella: allí van las líneas que se alejan.
 - Lo que está de frente no se deforma: solo se hace pequeño.
+pre: Dibujas un pasillo y una puerta que está justo de frente, al fondo. ¿Cómo la pintas? | Rectangular y pequeña => De frente no se deforma, solo encoge. | En forma de trapecio => Eso pasa con las de los lados. | Del mismo tamaño que la primera => Lo lejano se hace pequeño.
 @ fuga
 ## Barroco: el aire también se pinta
 % obra meninas | m 58 68 36 28 verde cerca: nítido | f 36 44 28 20 lejos: borroso y con menos color | l 57 57 40 90 ambar luz desde el fondo
@@ -273,6 +281,7 @@ idea: El ojo puede pasear por la escena, inclinar una mesa o rodear una guitarra
 - **Picasso** y **Braque** siguen a Cézanne: varios puntos de vista en un solo cuadro. ^3
 - **Analítico**: el objeto roto en facetas, casi sin color.
 - **Sintético**: pegan periódico y papel pintado. Nace el ***collage***.
+pre: Una guitarra en trozos grises y marrones, vista por todos lados. ¿Qué cubismo es? | Analítico => Rompe el objeto, casi sin color. | Sintético => Pegaría papel y usaría colores. | Ninguno => Varios puntos de vista a la vez es cubismo.
 ## Fuera de Europa
 % obra benin | m 40 22 22 26 ambar el rey, en el centro y más grande | m 0 0 98 98 azul placas de latón del palacio
 - **Benín**, en la actual Nigeria: jerarquía por tamaño, como en Egipto. ^0
@@ -309,6 +318,7 @@ idea: Mármol que siente y un fusilado con los brazos en cruz.
 - **Bernini** no esculpe a una santa: esculpe lo que siente. ^1
 - Luz dirigida, diagonal, instante máximo. ^2
 - En pintura hace lo mismo **Caravaggio** con la sombra.
+pre: Bernini elige a David justo mientras lanza la piedra. ¿Qué instante habría elegido Miguel Ángel? | El de antes => Su David está quieto y pensando. | El mismo => Eso es lo barroco: el giro. | El de después => Lo hicieron otros, con la cabeza de Goliat.
 ## Romanticismo: el miedo, sin rostro
 % obra tresmayo | f 20 34 30 46 una víctima con luz y con cara | m 46 40 52 48 azul un pelotón sin rostro
 - **Goya** ilumina a quien va a morir y borra a quien dispara. ^1
@@ -342,6 +352,7 @@ idea: Dos grupos sueltan el color a la vez. Uno lo hace con alegría y el otro, 
 - En Múnich, **Der Blaue Reiter** busca algo más interior.
 - **Kandinsky**, Marc y **Gabriele Münter**: color como música.
 - De aquí sale la abstracción.
+pre: Un cuadro ya casi no tiene cosas, solo manchas que suenan como una orquesta. ¿Adónde va Kandinsky? | A la abstracción => El color basta, como en la música. | Al realismo => Se aleja de copiar. | Al cubismo => No rompe objetos: los borra.
 ## Fauvismo o expresionismo
 % compara filas: Dónde ; Color ; Línea ; Ánimo | [sun] Fauvismo: París ; vivo y plano ; curva, suelta ; alegría | [zap] Expresionismo: Alemania ; ácido, que choca ; angulosa ; angustia
 - Los dos inventan el color. ^2
@@ -381,6 +392,7 @@ idea: Tinta negra, recortes, gestos y cuerpos que se deshacen.
 % dib 100 56 | poli suave 6,46 94,46 94,50 6,50 & fig 30 32 28 azul mujer & t 30 54 alguien hace una acción | fig 62 34 22 ambar persona & fig 76 34 22 verde persona< & t 72 54 el público participa | flecha 44 26 54 26 rojo & flecha 54 32 44 32 rojo & t 50 8 y al acabar no queda cuadro
 - Años 60: **George Maciunas** y **Yoko Ono** mezclan música, gesto y vida. ^1
 - No hay objeto que vender. ^2
+pre: Una obra consiste en escuchar un minuto la calle. ¿Qué se puede vender? | Nada => En Fluxus, la obra es lo que pasa. | La calle => Solo es donde ocurre. | El silencio => No hay objeto que llevarse.
 ## Francis Bacon: el cuerpo que se deshace
 % dib 100 56 | linea 20 8 80 8 & linea 20 8 12 50 & linea 80 8 88 50 & linea 30 14 70 14 & linea 30 14 30 44 & linea 70 14 70 44 & linea 30 44 70 44 & t 50 52 una jaula de líneas | poli rosa 40,44 41,34 46,31 43,27 44,18 49,15 56,17 59,24 55,30 58,33 62,44 & curva rojo 41,20 48,27 60,19 & curva papel 43,25 50,20 58,27 & curva tinta 46,20 49,19 51,21 & curva rojo 45,29 52,31 57,26 & T 50 5 y dentro, una cara que se borra
 - Después de la Segunda Guerra Mundial, el **expresionismo figurativo**: aún hay figura, pero deshecha. ^1
@@ -413,6 +425,7 @@ idea: Dos obreros del tamaño de un rey y una calle pintada un rato cada mañana
 - Desde finales de los 60, en Estados Unidos: escaparates, coches, cromados. ^2
 - Tanto detalle acaba pareciendo raro. ^3
 - **Antonio López** no copia fotos: pinta Madrid delante de la calle, durante años.
+pre: Ves un escaparate pintado con tanto detalle que marea. ¿Qué lo hace raro? | Que todo está nítido => El ojo real enfoca una cosa cada vez. | Que está mal copiado => Está copiado de más. | Que es muy grande => El tamaño no es lo que inquieta.
 ## La luz que cambia mientras pintas
 % dib 100 56 | poli cielo 4,4 96,4 96,40 4,40 & poli claro 4,24 30,18 30,48 4,48 & poli suave 70,18 96,24 96,48 70,48 & poli tinta 30,40 70,40 90,54 10,54 & ico sol 24 12 5 ambar sun & t 50 34 una calle, a las 6:30 | mueve sol 50 9 & t 50 14 a otra hora ya no es la misma
 - Para pintar una calle con la misma luz, **Antonio López** solo podía trabajar un rato cada mañana. ^0
@@ -441,6 +454,7 @@ idea: Cosas normales en un sitio imposible y una pipa que no se puede fumar.
 % compara filas: Cómo ; Resultado ; Quién | [pencil] Automatismo: la mano va sola ; signos, manchas ; Miró, Masson | [moon] Imagen de sueño: se pinta con detalle ; escenas imposibles ; Dalí, Magritte
 - **Automatismo**: dibujar sin que la razón mande. ^2
 - O contar el sueño con dibujo de academia. ^3
+pre: Un pintor cierra los ojos y deja correr el lápiz. Otro pinta un reloj blando con todo detalle. ¿Qué comparten? | Que buscan el sueño => Uno sin control, otro contándolo. | Que copian la realidad => Ninguno lo hace. | Que usan automatismo => Solo lo usa el primero.
 ## Esto no es una pipa
 % dib 100 56 | poli papel 14,4 86,4 86,50 14,50 & poli tierra 26,16 38,16 38,28 62,22 74,20 74,23 62,27 40,36 28,34 & t 50 44 Esto no es una pipa | quita s0 & flecha 82 16 72 20 rojo & T 50 10 es un dibujo de una pipa
 - **Magritte** pinta una pipa y escribe que no lo es. ^0
@@ -483,6 +497,7 @@ idea: Un árbol que pierde ramas hasta quedarse en líneas.
 - **Pollock** pone el lienzo en el suelo y camina alrededor, goteando pintura. ^0
 - **Rothko** pinta rectángulos enormes de bordes borrosos. ^1
 - Son esquemas. Los dos, en el Nueva York de los años 40 y 50.
+pre: Te pones muy cerca de un lienzo enorme con dos rectángulos borrosos. ¿Qué quería Rothko? | Que te rodeara el color => Por eso los hace tan grandes. | Que buscaras una figura => No hay ninguna escondida. | Que contaras las gotas => Las gotas son de Pollock.
 ## La que llegó antes
 % obra klint | m 26 16 60 36 ambar formas que crecen | m 38 52 40 38 azul letras, espirales, pétalos
 - La sueca **Hilma af Klint** pinta cuadros abstractos ya en **1906**. ^1
@@ -513,6 +528,7 @@ idea: Un invernadero gigante, una torre de quita y pon y una casa sin rectas.
 % obra eiffel | l 24 86 48 8 rojo & l 76 86 48 8 rojo su forma sale del viento | f 38 14 24 42 la estructura, a la vista
 - 1889. Se levantó para una exposición, por veinte años. ^0
 - El hierro ya no se esconde: es la belleza. ^1
+pre: En 1889 algunos artistas firman contra una torre «inútil». ¿Qué les molestaba? | El hierro a la vista => Hasta entonces se escondía. | La piedra tallada => No lleva. | Que fuera antigua => Era lo más nuevo de París.
 ## Modernismo: la línea que crece
 % obra metro | m 35 30 33 12 ambar hasta las letras son plantas | m 28 8 47 30 azul un tejado como un ala
 - **Guimard** en París, **Horta** en Bruselas, **Gaudí** en Barcelona. ^1
@@ -547,6 +563,7 @@ idea: Un tubo como el de una bicicleta y una escuela donde el arte y la fábrica
 - Ligera, fabricable en serie, fácil de limpiar. ^1
 - El asiento vuela: el acero aguanta sin patas detrás. ^2
 - Es un esquema de una de sus sillas.
+pre: Una silla se sostiene solo por delante y tú pareces flotar. ¿Qué lo permite? | El tubo de acero => Aguanta doblado, sin patas detrás. | La madera maciza => Se partiría. | El asiento blando => El asiento no la sostiene.
 ## Curva contra recta
 % compara filas: Línea ; Adorno ; Se hace ; Para | [flower] Modernismo: curva ; mucho ; a mano ; quien puede pagarlo | [ruler] Bauhaus: recta ; fuera ; en serie ; todo el mundo
 - Los dos quieren unir arte y vida. ^1
@@ -584,6 +601,7 @@ idea: Pilares que liberan el muro, geometría con joyas y una casa encima de la 
 % obra chrysler | m 24 26 18 40 ambar arcos de acero que brillan
 - París, **1925**: zigzags, rayos y materiales caros. ^0
 - Es geométrico, no floral. Rascacielos, cines y transatlánticos.
+pre: Un cine de 1930 tiene rayos dorados y zigzags en la puerta. ¿Qué estilo es? | Art Déco => Geometría con lujo. | Art Nouveau => Llevaría flores y curvas. | Bauhaus => Quitaría los adornos.
 ## Orgánica: que crezca con el sitio
 % obra cascada | m 0 40 84 15 ambar terrazas como rocas | m 30 60 60 36 azul el agua pasa por debajo
 - **Frank Lloyd Wright** pone la casa encima de la cascada, no enfrente. ^1
@@ -618,6 +636,7 @@ idea: Tres segundos para enterarte. Pocos colores, un contorno y una palabra.
 - Las estampas japonesas llegan a París como papel de envolver. ^1
 - Enseñan a aplanar, a cortar y a dejar vacío. ^0
 - Sin ellas no hay cartel moderno.
+pre: Un cartel de Toulouse-Lautrec deja media hoja vacía y corta una figura. ¿De quién lo aprendió? | De las estampas japonesas => Aplanar, cortar y dejar vacío. | De los retablos góticos => Lo llenan todo. | De los frescos romanos => No enseñan ese encuadre.
 ## El dedo que te señala
 % obra kitchener | m 34 26 32 32 ambar te mira a los ojos | m 16 45 30 28 rojo te señala | m 40 62 38 16 azul «TÚ»
 - 1914: el Reino Unido necesita soldados. ^0
@@ -665,6 +684,7 @@ idea: Cien latas en una tarde, tubos de oficina y una tele que hace de pincel.
 - **Dan Flavin** cuelga tubos de los que hay en una oficina. ^0
 - **James Turrell** llena una sala de color hasta que no sabes dónde está la pared. ^1
 - No miras un objeto: estás dentro. ^2
+pre: Entras en una sala llena de azul y no sabes dónde acaba la pared. ¿Qué es la obra? | Estar dentro => Turrell trabaja con la luz, no con objetos. | La pared => Es justo lo que desaparece. | Un cuadro azul => No hay nada colgado.
 ## Videoarte y red
 % cadena [tv] Videoarte => años 60: Nam June Paik > [monitor] Arte digital => hecho con ordenador > [globe] Arte en la red => vive en internet > [smartphone] Interactivo => cambia si tú haces algo
 - La televisión como pincel. ^0
@@ -695,6 +715,7 @@ idea: Una espiral en un lago y siete mil robles plantados entre todos.
 - **Joseph Beuys**, Kassel, 1982: cada persona que quería plantaba uno. ^1
 - Lo llamó **escultura social**: la obra es lo que hace la gente junta.
 - El último lo plantó su hijo, cuando Beuys ya había muerto.
+pre: Cien vecinos tejen una manta para cubrir un puente. ¿Qué diría Beuys? | Que es escultura social => La obra es lo que hacen juntos. | Que no es arte => Decía que cualquiera puede crear. | Que la firme uno => Importa el grupo, no la firma.
 ## De quien firma a quien participa
 % cadena [user] Autor => una firma, una obra > [users] Colaborativo => barrio, escuela, huerto > [leaf] Ecológico => cuida un sitio > [message-circle] Activismo => busca un cambio
 - Lo que cuenta ya no es el objeto: es lo que **mueve**. ^3
@@ -721,6 +742,7 @@ idea: Una caja oscura, ocho horas de luz y unos cuantos nombres que caen a menud
 - **Man Ray**: *El violín de Ingres* (1924). Una espalda convertida en violín, con dos trazos. ^0
 - **Ansel Adams**: paisajes de Yosemite en blanco y negro, nítidos hasta el fondo. ^1
 - **Georges Méliès**: *Viaje a la Luna* (1902), los primeros efectos especiales. ^2
+pre: Una foto en blanco y negro de Yosemite, nítida del primer árbol a la última montaña. ¿De quién? | De Ansel Adams => Sus paisajes son nítidos hasta el fondo. | De Man Ray => Juega con el cuerpo y el sueño. | De Niépce => Su foto apenas se distingue.
 ## Cine en una frase
 % compara col filas: De dónde ; Una película | [laugh] Chaplin: Reino Unido ; *Tiempos modernos* | [eye] Buñuel: España ; *La edad de oro* | [sword] Kurosawa: Japón ; *Los siete samuráis* | [trophy] Garci: España ; *Volver a empezar*
 - **Luis Buñuel** hizo *Un perro andaluz* con Dalí. *La edad de oro* es de 1930. ^1
@@ -754,6 +776,7 @@ idea: Una rampa en espiral, una cúpula de vidrio, un museo colgado y un claustr
 - **Matilde Ucelay** acabó la carrera en 1936. Tras la guerra la inhabilitaron. ^0
 - **Lina Bo Bardi** cuelga un museo entero de dos vigas rojas. ^1
 - **Zaha Hadid**, angloiraquí, premio Pritzker en 2004. ^2
+pre: Un museo cuelga entero de dos grandes vigas rojas y deja la plaza libre debajo. ¿De quién es? | De Lina Bo Bardi => El MASP, en São Paulo. | De Zaha Hadid => Se le reconoce por las curvas fluidas. | De Matilde Ucelay => Hizo sobre todo casas.
 ## Un claustro que cuenta historias
 % dib 100 56 | poli papel 26,8 74,8 74,52 26,52 & poli lima 36,19 64,19 64,41 36,41 & t 50 30 patio | bola 38 17 1 tinta & bola 44 17 1 tinta & bola 50 17 1 tinta & bola 56 17 1 tinta & bola 62 17 1 tinta & bola 38 43 1 tinta & bola 44 43 1 tinta & bola 50 43 1 tinta & bola 56 43 1 tinta & bola 62 43 1 tinta & bola 34 21 1 tinta & bola 34 27 1 tinta & bola 34 33 1 tinta & bola 34 39 1 tinta & bola 66 21 1 tinta & bola 66 27 1 tinta & bola 66 33 1 tinta & bola 66 39 1 tinta & t 87 30 galerías | caja 13 30 18 44 tierra & t 13 30 iglesia
 - **Santo Domingo de Silos**, en Burgos: claustro románico de los siglos XI y XII. ^0
@@ -795,6 +818,7 @@ idea: El dato que delata a cada pintor y tres maneras de hacer una imagen.
 % galeria melencolia Durero, con buril sobre cobre ; rinoceronte Durero, en madera
 - **Grabado**: se dibuja en una plancha, se entinta y se imprime muchas veces. ^0
 - En **madera** la tinta queda en lo que sobresale; en **cobre**, en los surcos. ^1
+pre: Una estampa se vendió por miles en las ferias. ¿Por qué no un cuadro? | Porque la plancha se repite => Un cuadro es único. | Porque el papel es más bonito => Lo que importa es la copia. | Porque se pinta más rápido => Tallar una plancha es lento.
 ## Dos cuadros con nombre propio
 % galeria sofonisba Sofonisba Anguissola se pinta trabajando ; galette Renoir: un baile al aire libre
 - **Sofonisba Anguissola**: retratista en la corte de Felipe II. Durante siglos, sus cuadros se atribuyeron a hombres. ^0
@@ -832,6 +856,7 @@ idea: Una silla de tubos, un desfile que cuenta una historia y un saxofón que n
 - **John Coltrane**: improvisa largo y muy rápido. *A Love Supreme* es de 1965. ^0
 - **Paco de Lucía**: abre el flamenco al jazz y a otras músicas. ^1
 - ***Contact improvisation***: Steve Paxton, 1972. Sin pasos fijos: el punto de contacto guía el baile. ^2
+pre: Dos bailarines se apoyan uno en otro y nadie sabe qué viene ahora. ¿Qué bailan? | *Contact improvisation* => El punto de contacto decide. | Ballet clásico => Los pasos están fijados. | Un vals => Tiene paso y compás fijos.
 ## Una silla de tubos y una caja para mirar
 % compara col filas: Qué es ; Por qué cuenta | [armchair] Silla Wassily: Marcel Breuer, Bauhaus, 1925 ; tubo de acero, como un manillar | [eye] Kinetoscopio: taller de Edison, 1891 ; mira una persona cada vez | [clapperboard] Cinematógrafo: hermanos Lumière, 1895 ; se proyecta y lo ve una sala entera
 - **Wassily**: ligera, barata de repetir y sin adornos. ^0
@@ -872,6 +897,7 @@ idea: Primero lo que se ve, después cómo está hecho, luego qué significa y a
 - Dos **diagonales** se cruzan. ^2
 - Los cuerpos forman una **pirámide** que sube. ^3
 - Color **terroso** y luz lateral, sin adornos. ^3
+pre: «Las figuras forman un triángulo con la base ancha.» ¿Qué añades para que sea análisis? | «Y eso da estabilidad» => Une la forma con su efecto. | «Y son cinco» => Contar es describir. | «Y me gusta mucho» => Es una opinión.
 ## Significado: lo que pasó y lo que dice
 % cadena [ship] Un naufragio real => la fragata Medusa > [user-x] Un capitán inexperto => abandona la balsa > [newspaper] Un escándalo => la prensa lo cuenta > [paintbrush] Un cuadro enorme => víctimas en lugar de héroes
 - El tema: un **suceso reciente**, no un mito. ^0
@@ -923,6 +949,7 @@ idea: Cada autor deja una seña que se ve en tres segundos: luz, línea, color o
 - **Bernini**: en pleno giro. ^1
 - **Rodin**: el barro se nota aunque sea bronce. ^2
 - **Boccioni**: velocidad hecha forma. ^3
+pre: Una figura de bronce parece hecha de barro, con marcas de dedos. ¿De quién es? | De Rodin => Deja la huella a propósito. | De Bernini => Pule el mármol hasta que parece piel. | De Boccioni => Convierte la velocidad en llamas.
 ## Edificios: qué sostiene y qué se ve
 % galeria batllo Gaudí: fachada que ondula ; bauhaus Gropius: vidrio y función ; cascada Wright: terrazas sobre el agua ; gugg Gehry: titanio como escultura ; chrysler Van Alen: Art Déco
 - **Curva** y color: Gaudí. ^0

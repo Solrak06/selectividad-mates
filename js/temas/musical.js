@@ -16,6 +16,7 @@ idea: Primera escucha, letras. Toda la música se hace repitiendo, contrastando 
 - **Contrastar**: llega otra cosa. ^2
 - **Variar**: es ella, con otro traje. ^3
 - Toda forma musical se hace con estas tres. Pulsa «Escuchar».
+pre: El estribillo vuelve, pero más lento y en tono triste. ¿Qué ha hecho quien compone? | Variar => Es el mismo, con otro traje. | Contrastar => Llegaría una música distinta. | Repetir => Sonaría igual que antes.
 ## Binaria y ternaria
 % forma A primera parte ; B algo distinto ; A vuelve entera
 - Dos partes, **AB**: forma binaria. ^1
@@ -63,6 +64,7 @@ idea: Un tema que cambia de traje, uno que se persigue y dos que se pelean por e
 - En medio, todo viaja. ^2
 - Al volver, **los dos en casa**. ^3
 - Para reconocerla, sigue al segundo tema. ^4
+pre: Suena un segundo tema y no sabes si es el principio o el final de la sonata. ¿En qué te fijas? | En su tonalidad => Si está en casa, es la reexposición. | En su volumen => Puede ser el mismo. | En su instrumento => No decide la sección.
 ## Los acordes tiran unos de otros
 % cadencia I IV V I
 - **Tónica** (I): reposo. ^0
@@ -95,6 +97,7 @@ idea: Mira la línea: si sube y baja escalones la canta cualquiera; si salta, su
 - Aquí no hay vecinas: va por **saltos**. ^1
 - Suena a llamada, a fanfarria. ^2
 - Al comentar, di las tres cosas: cómo se mueve, hacia dónde va y qué ámbito tiene.
+pre: Un himno empieza do, mi, sol, do. ¿Cómo es ese comienzo? | Por saltos => Suena a llamada. | Por grados conjuntos => Iría de una nota a su vecina. | Una sola nota => Hay cuatro sonidos distintos.
 ## Pregunta y respuesta
 % voces 112 4 | violin azul La melodía: mi4 mi4 fa4 sol4 sol4 fa4 mi4 re4 do4 do4 re4 mi4 mi4:1.5 re4:.5 re4:2 mi4 mi4 fa4 sol4 sol4 fa4 mi4 re4 do4 do4 re4 mi4 re4:1.5 do4:.5 do4:2 | = m 0-16 ambar acaba en re: abierta | = m 16-32 verde acaba en do: cerrada
 - La primera frase se queda en el aire. ^1
@@ -128,6 +131,7 @@ idea: Cada cuántos pulsos cae el golpe, y qué pasa cuando la música entra ant
 % pulso 4 2 ante 1 | -1-1 0-1 1-1 2-1 3-2 5-1 6-2 ambar la primera nota cae antes del uno
 - La melodía arranca **antes** del primer tiempo fuerte. ^1
 - Es como coger impulso. Piensa en cómo empieza *Cumpleaños feliz*.
+pre: Una canción empieza con un «La» suelto y el golpe cae en la palabra siguiente. ¿Qué es ese «La»? | Una anacrusa => Coge impulso antes del tiempo fuerte. | Una síncopa => Se alargaría sobre el fuerte. | Un silencio => Está sonando.
 ## A contrapelo: la síncopa
 % pulso 4 2 | 0-1 1-1 2-1 3-1 4-1 5-1 6-1 7-1 azul el pulso | .5-1 1.5-1 2.5-1 3.5-1 4.5-1 5.5-1 6.5-1 rojo la síncopa
 - El pulso va aquí. ^1
@@ -168,6 +172,7 @@ idea: Una línea sola, un bloque, varias que se cruzan o una que manda.
 - Una voz empieza. ^0
 - Otra entra a mitad de camino y va **por su cuenta**. ^1
 - Las barras ya no están alineadas: es **contrapunto**. ^2
+pre: En la partitura, una voz sube mientras la otra baja, cada una con su ritmo. ¿Qué textura es? | Contrapunto => Cada una va por su cuenta. | Homofonía => Cambiarían de nota a la vez. | Monofonía => Solo habría una melodía.
 ## Melodía acompañada
 % voces 118 4 | piano azul Melodía: do5:2 mi5 sol5 si4:1.5 do5:.25 re5:.25 do5:2 | piano ambar Acompañamiento: do4:.5 sol4:.5 mi4:.5 sol4:.5 do4:.5 sol4:.5 mi4:.5 sol4:.5 re4:.5 sol4:.5 fa4:.5 sol4:.5 do4:.5 sol4:.5 mi4:.5 sol4:.5
 - Una línea manda. ^0
@@ -203,6 +208,7 @@ idea: Una escala es un reparto de pasos; un acorde, tres notas que se llevan una
 - **Menor**: tercera menor y quinta justa. ^2
 - **Disminuido**: tensión, inestabilidad. ^3
 - **Aumentado**: extraño, sin resolver. ^4
+pre: En una película de miedo suena un acorde extraño que no descansa. ¿Cuál no puede ser? | Mayor => Es el más estable. | Disminuido => Es pura tensión. | Aumentado => Suena sin resolver.
 ## La séptima que empuja
 % pauta 72 piano sol 4/4 sol3+si3+re4:2 sol3+si3+re4+fa4:2 / do4+mi4+sol4:4 | c 2 rojo se añade fa | m 2-3 ambar y pide do
 - A la dominante se le suma una **séptima**. ^1
@@ -249,6 +255,7 @@ idea: Punto final, coma, puntos suspensivos. Y, a veces, mudarse de casa.
 % cadencia V VI :: Rota
 - La dominante promete la casa… ^0
 - …y te lleva a la del vecino. Es la **cadencia rota**. ^1
+pre: Crees que la canción acaba, pero gira y sigue un poco más. ¿Qué ha sonado? | Una cadencia rota => La dominante no va a casa. | Una cadencia perfecta => Habría cerrado. | Un silencio => La música no se ha parado.
 ## Modular: cambiar de casa
 % pauta 108 piano sol 4/4 do4 mi4 sol4 mi4 / fa4 re4 do4:2 / re4 fa#4 la4 fa#4 / sol4 fa#4 sol4:2 | m 1-7 verde do mayor | c 9 rojo un fa sostenido | m 8-14 azul sol mayor
 - Empieza y se siente en do. ^1
@@ -295,6 +302,7 @@ idea: ¿Se canta, solo se toca o se actúa? Y después, ¿cuántos son?
 - Se suman otro violín, la viola y el violonchelo. ^3
 - Goethe lo comparó con cuatro personas razonables que conversan.
 - Es música de **cámara**: cabe en una habitación.
+pre: Dos violines, una viola y un violonchelo tocan en un salón. ¿Quién dirige? | Nadie: se escuchan => Es música de cámara. | Un director con batuta => Es para grupos grandes. | El violonchelo, siempre => Los cuatro conversan.
 ## Ópera, zarzuela, musical
 % compara filas: ¿Se habla? ; De dónde ; Ejemplo | [drama] Ópera: casi todo se canta ; Italia, hacia 1600 ; La traviata | [guitar] Zarzuela: alterna canto y diálogo ; España, siglo XVII ; La verbena de la Paloma | [star] Musical: canto, diálogo y baile ; Estados Unidos y Londres, siglo XX ; West Side Story
 - La **ópera** se canta de principio a fin. ^1
@@ -337,6 +345,7 @@ idea: Cuatro familias, una huella para cada una y una fecha que lo cambia todo.
 - Si oyes un **saxofón**, la obra no puede ser de 1800. ^3
 - El instrumento pone un límite: antes de esa fecha, imposible.
 - Las primeras fechas son aproximadas.
+pre: En una grabación «del siglo XVII» oyes un clarinete. ¿Qué piensas? | Que la fecha está mal => El clarinete aparece hacia 1700. | Que es un oboe muy grave => Es otro timbre. | Que es normal => El instrumento pone un límite.
 ## Música que cuida
 % red [heart-pulse] Musicoterapia | [brain] Memoria => canciones de su juventud ; [footprints] Movimiento => el ritmo ayuda a caminar ; [smile] Ansiedad => respirar con la música ; [user-check] Quién => una persona formada para ello
 - La **musicoterapia** usa la música con un objetivo de salud. ^4
@@ -372,6 +381,7 @@ idea: Se analiza con los mismos parámetros que una sinfonía; cambian el pulso,
 - **Bombo**: uno y tres. ^0
 - **Caja**: dos y cuatro. Ahí se dan las palmas. ^1
 - **Platillo**: corcheas. ^2
+pre: En un concierto de rock, alguien da palmas en el uno y el tres. ¿Por qué suena raro? | Van a destiempo => El peso está en el dos y el cuatro, con la caja. | Son muy fuertes => El problema es el momento. | El compás es de tres => El rock va casi siempre en cuatro.
 ## Flamenco: el reloj de doce
 % pulso 12 1 | 2-1 5-1 7-1 9-1 11-1 rojo acentos en 3, 6, 8, 10 y 12
 - Un ciclo de **doce** tiempos con acentos **irregulares**. ^0
@@ -420,6 +430,7 @@ idea: Cada época deja tres huellas: qué instrumentos suenan, cómo se juntan y
 - Frases **simétricas**: pregunta y respuesta. ^1
 - Melodía clara y acompañamiento **ligero**. ^2
 - Ya hay ***crescendo***, y desaparece el clave. ^2
+pre: Oyes pregunta y respuesta del mismo tamaño, y entre ellas un respiro. ¿Qué descartas? | El Barroco => Su línea no se para. | El Clasicismo => Es justo lo que hace. | La música tonal => Las dos épocas lo son.
 ## Romanticismo: todo más grande
 % orquesta barroca | clasica | romantica
 - La orquesta **crece** en cada época. ^2
@@ -470,6 +481,7 @@ idea: Primero qué es, después cómo está hecho y al final, con pruebas, qué 
 % tabla En lugar de… ; Escribe… / Es bonita ; La melodía por grados conjuntos y el tempo lento dan calma / Es rara ; Evita la tónica y no resuelve las disonancias / Es triste ; El modo menor y el registro grave oscurecen el tema | fila 1 | fila 2 | fila 3
 - La impresión vale, pero **necesita una causa**. ^1
 - La causa siempre es un parámetro: melodía, armonía, registro. ^3
+pre: «Esta música da miedo…» ¿Cómo sigues para que sea análisis? | «…por el registro grave» => La causa es un parámetro. | «…porque es de una película» => No está en el sonido. | «…a mí y a todo el mundo» => Sigue siendo una impresión.
 ## Se oye o se interpreta
 % compara filas: Ejemplo ; ¿Se puede discutir? | [ear] Dato: entra el oboe, hay un crescendo ; no, está ahí | [message-circle] Interpretación: transmite angustia ; sí, por eso se justifica
 - Un **dato** lo oye cualquiera. ^1
@@ -509,6 +521,7 @@ idea: Hay dos cosas con dueño: la obra y la grabación.
 - Para quien murió antes del 7 de diciembre de 1987, son **ochenta**. ^2
 - Todas las músicas que suenan en estos temas están ya libres.
 ! Creer que si la obra es libre también lo es el disco: la grabación tiene sus propios derechos.
+pre: Una compositora murió en España en 2000. ¿Cuándo queda libre su obra? | Setenta años después => Al acabar 2070. | Ochenta años después => Ese plazo es para quien murió antes del 7 de diciembre de 1987. | Ya está libre => Aún faltan décadas.
 > Puede salir una pregunta corta sobre derechos de autor y uso de música.
 clasifica: ¿Puedes usarlo sin pedir permiso? | Sin permiso: una partitura de Bach, tu propia composición ; Con permiso: un éxito actual, un disco reciente de Mozart
 escribe: ¿Puedes usar una canción en un vídeo del instituto? Razónalo. | Hay derechos de autor y derechos de quien la interpreta y la graba ; Hace falta permiso o una licencia, como Creative Commons ; Queda libre 70 años después de la muerte del autor, con carácter general ; La obra puede ser libre y la grabación, no

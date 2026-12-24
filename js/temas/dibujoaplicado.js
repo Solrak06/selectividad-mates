@@ -14,6 +14,7 @@ idea: Detrás de casi todo objeto hay una curva que toca a otra sin que se note 
 % traza p V 26 46 so & p _h 88 46 & p _v 26 5 & h=r V _h azul & v=r V _v azul :: Una esquina que pincha | p _a 46 46 & p _b 26 26 & l=perp _a h fina & j=perp _b v fina & cota V _a 20 :: Dos paralelas, a 20 de cada lado | x O j l ne :: Donde se cortan está el centro | pie T1 O h s & pie T2 O v o & r O T1 trazos & r O T2 trazos :: Las perpendiculares dan los puntos de tangencia | a O T2 T1 rojo :: Y el arco entra y sale sin salto
 - Es la esquina del icono de tu móvil. ^4
 - Primero el **centro**, luego los **puntos de tangencia** y, al final, el arco. ^3
+pre: Redondeas una esquina y el arco no llega a tocar los lados. ¿Qué te saltaste? | Los puntos de tangencia => Dicen dónde empieza y acaba el arco. | El repaso con tinta fina => Es lo último. | La medida del ángulo => La paralela a cada lado ya lo resuelve.
 ## Dos curvas que se dan la mano
 % dib 100 56 | curva azul 8,40 20,40 30,36 38,28 & curva azul 38,28 44,14 56,10 & linea 30 38 46 16 rojo & bola 38 28 1.8 rojo & t 26 50 la misma tangente: ni se nota | curva naranja 62,40 74,40 82,34 & curva naranja 82,34 84,20 94,12 & bola 82 34 1.8 rojo & linea 74 40 90 28 rojo & linea 82 36 84 18 rojo & t 80 50 dos direcciones: hay un pico
 - **Enlace**: en el punto de unión, las dos líneas comparten **tangente**. ^0
@@ -53,6 +54,7 @@ idea: Tres compases hacen un óvalo y dos centros, una espiral. Después, se cue
 % dib 100 56 | bola 48 27 1 rojo & bola 52 27 1 rojo & linea 20 27 84 27 & t 50 53 dos centros | arco 48 27 4 0 180 azul | arco 52 27 8 180 360 azul | arco 48 27 12 0 180 azul | arco 52 27 16 180 360 azul | arco 48 27 20 0 180 azul
 - Medias vueltas: una con cada centro. ^2
 - El radio crece cada vez lo que separa los dos centros. ^5
+pre: En una espiral de dos centros separados 10 mm, la primera media vuelta tiene radio 10. ¿Y la segunda? | 20 mm => Crece lo que separa los centros. | 10 mm => Entonces cerraría un círculo. | 100 mm => Se suma, no se multiplica.
 ## El mismo mueble, dicho de otras maneras
 % pieza 3 1 1 / 3 1 1 / 3 1 1 | iso :: Isométrica: se entiende de un vistazo | vistas :: Vistas: se puede medir y fabricar
 @ diedrico
@@ -83,6 +85,7 @@ idea: Primero los ejes, luego lo que te dan y al final los enlaces.
 - Y a **12 + 10** del otro centro: circunferencia auxiliar. ^2
 - El corte es el **centro**. ^3
 - Marca los **puntos de tangencia** antes del arco. ^4
+pre: Un arco de radio 8 toca una recta. ¿Dónde está su centro? | En una paralela a 8 mm => Todos los puntos de ahí sirven. | En la propia recta => El arco la cortaría. | En una paralela a 16 mm => Ese es el diámetro.
 ## El ovoide: un huevo con cuatro arcos
 % traza p O 38 27 s & c O 15 azul & p _z 80 27 & R O _z trazos :: Una circunferencia y su eje | p A 38 12 n & p B 38 42 s & r A B :: El diámetro perpendicular | p C 53 27 se & R A C trazos & R B C trazos :: Desde A y B, por C | c2=c A B fina trazos & c3=c B A fina trazos :: Dos circunferencias grandes, de radio AB | x D c2 A-C cerca:C se & x E c3 B-C cerca:C ne :: Donde las rectas las cortan, los puntos de unión | p _w 23 27 & a O A _w rojo & a O _w B rojo & a A B D rojo & a B A E rojo & a C D E rojo :: Y la punta, con centro en C
 - Medio círculo da la parte ancha. ^0
@@ -117,6 +120,7 @@ idea: El radio cabe seis veces, Tales cambia el tamaño y la construcción no se
 - Es el teorema de **Tales** hecho herramienta. ^1
 - En un lado, la **razón**; en el otro, tus medidas. ^2
 - Cada **paralela** da la medida nueva. ^3
+pre: Quieres pasar un dibujo a escala 3:5 sin calculadora. ¿Qué pones en el lado de la razón? | 3 y 5 => Las paralelas hacen el resto. | Las medidas del dibujo => Van en el otro lado. | El resultado => Es lo que buscas.
 ## Lo que se entrega
 % red [check] Un trazado limpio | [pencil] Construcción => línea fina y visible ; [pen-line] Resultado => línea gruesa ; [circle-dot] Tangencias => marcadas ; [ruler] Escala => indicada
 - La construcción **no se borra**. ^1
@@ -150,6 +154,7 @@ idea: Alrededor de un punto hay 360°. Y lo que quitas de un lado, lo pones en e
 - **Simetría axial**: se refleja. ^2
 - **Deslizamiento**: se refleja y avanza, como las huellas en la arena. ^3
 - Ninguna cambia la forma ni el tamaño: son **isometrías**.
+pre: Un azulejo pasa a otro sitio sin girar ni reflejarse. ¿Qué movimiento es? | Traslación => Solo se desplaza. | Giro => Daría vueltas alrededor de un punto. | Simetría axial => Se vería como en un espejo.
 @ modulo
 ## Lo que quitas, lo pones
 % tesela cuadrado | corta | mueve | llena
@@ -189,6 +194,7 @@ idea: El hueso nazarí gira 90°, cuatro azulejos hacen un círculo y un triáng
 % dib 100 56 | poli azul 11.2,38.5 14.4,44 52.8,44 36.8,16.3 33.6,21.8 43.2,38.5 | poli ambar 52.8,44 56,38.5 36.8,5.2 20.8,32.9 27.2,32.9 36.8,16.3 | poli rojo 36.8,5.2 30.4,5.2 11.2,38.5 43.2,38.5 40,32.9 20.8,32.9 & t 84 14 cada esquina & t 84 19 es posible | t 84 32 las tres & t 84 37 juntas, no
 - El triángulo de **Penrose**. ^2
 - Tapa una esquina con el dedo: todo encaja. Quita el dedo: ya no. ^3
+pre: Tapas una esquina del triángulo de Penrose y parece normal. ¿Qué demuestra? | Que cada parte es posible => Lo imposible es juntarlas. | Que está mal dibujado => Está dibujado con toda la intención. | Que es un triángulo rectángulo => El truco no está en los ángulos.
 ## Paralelas que se tuercen
 % dib 100 56 | linea 6 14 94 14 & linea 6 28 94 28 & linea 6 42 94 42 & t 50 51 tres rectas paralelas | linea 9.5 10 14.5 18 & linea 17.5 10 22.5 18 & linea 25.5 10 30.5 18 & linea 33.5 10 38.5 18 & linea 41.5 10 46.5 18 & linea 49.5 10 54.5 18 & linea 57.5 10 62.5 18 & linea 65.5 10 70.5 18 & linea 73.5 10 78.5 18 & linea 81.5 10 86.5 18 & linea 14.5 24 9.5 32 & linea 22.5 24 17.5 32 & linea 30.5 24 25.5 32 & linea 38.5 24 33.5 32 & linea 46.5 24 41.5 32 & linea 54.5 24 49.5 32 & linea 62.5 24 57.5 32 & linea 70.5 24 65.5 32 & linea 78.5 24 73.5 32 & linea 86.5 24 81.5 32 & linea 9.5 38 14.5 46 & linea 17.5 38 22.5 46 & linea 25.5 38 30.5 46 & linea 33.5 38 38.5 46 & linea 41.5 38 46.5 46 & linea 49.5 38 54.5 46 & linea 57.5 38 62.5 46 & linea 65.5 38 70.5 46 & linea 73.5 38 78.5 46 & linea 81.5 38 86.5 46 | t 50 55 siguen siendo paralelas
 - Las rayas cortas engañan al ojo. ^1
@@ -226,6 +232,7 @@ idea: Una para medir el mueble, otra para creerte la habitación.
 - El **horizonte** va a la altura de los ojos de quien mira. ^0
 - Si se sienta, baja con él. ^1
 - Decídelo antes de trazar nada.
+pre: Dibujas una cocina para alguien que va en silla de ruedas. ¿Dónde pones el horizonte? | En sus ojos => Más bajo que el de alguien de pie. | En el techo => Sería mirar desde arriba. | En el suelo => Nadie mira desde ahí.
 ## Un círculo tumbado
 % dib 100 56 | poli papel 14,12 42,12 42,40 14,40 & forma azul 28,12 37.9,16.1 42,26 37.9,35.9 28,40 18.1,35.9 14,26 18.1,16.1 & t 28 48 de frente: un círculo | poli papel 74,12 98,26 74,40 50,26 & forma azul 62,19 74,16 86,19 91,26 86,33 74,36 62,33 57,26 & t 74 48 en isométrica: un óvalo
 - El cuadrado se vuelve **rombo** y el círculo, **óvalo**. ^1
@@ -255,6 +262,7 @@ idea: Solo hay cinco cuerpos perfectos. Y la sombra cae donde el rayo se encuent
 % dib 100 56 | linea 16 44 18.6 44 & linea 18.6 44 26 44 & linea 26 44 37 44 & linea 37 44 50 44 & linea 50 44 63 44 & linea 63 44 74 44 & linea 74 44 81.4 44 & linea 81.4 44 84 44 & linea 20 28 22.3 28 & linea 22.3 28 28.8 28 & linea 28.8 28 38.5 28 & linea 38.5 28 50 28 & linea 50 28 61.5 28 & linea 61.5 28 71.2 28 & linea 71.2 28 77.7 28 & linea 77.7 28 80 28 & linea 30 16.5 32.7 16.5 & linea 32.7 16.5 40 16.5 & linea 40 16.5 50 16.5 & linea 50 16.5 60 16.5 & linea 60 16.5 67.3 16.5 & linea 67.3 16.5 70 16.5 & linea 42.9 10.7 46.5 10.7 & linea 46.5 10.7 53.5 10.7 & linea 53.5 10.7 57.1 10.7 & linea 16 44 20 28 & linea 16 44 22.3 28 & linea 18.6 44 20 28 & linea 18.6 44 22.3 28 & linea 26 44 28.8 28 & linea 26 44 22.3 28 & linea 37 44 38.5 28 & linea 37 44 28.8 28 & linea 50 44 50 28 & linea 50 44 38.5 28 & linea 63 44 61.5 28 & linea 63 44 71.2 28 & linea 74 44 71.2 28 & linea 74 44 77.7 28 & linea 81.4 44 80 28 & linea 81.4 44 77.7 28 & linea 84 44 80 28 & linea 84 44 77.7 28 & linea 20 28 30 16.5 & linea 20 28 32.7 16.5 & linea 22.3 28 30 16.5 & linea 22.3 28 32.7 16.5 & linea 28.8 28 30 16.5 & linea 28.8 28 32.7 16.5 & linea 38.5 28 40 16.5 & linea 38.5 28 32.7 16.5 & linea 50 28 50 16.5 & linea 50 28 40 16.5 & linea 61.5 28 60 16.5 & linea 61.5 28 67.3 16.5 & linea 71.2 28 70 16.5 & linea 71.2 28 67.3 16.5 & linea 77.7 28 70 16.5 & linea 77.7 28 67.3 16.5 & linea 80 28 70 16.5 & linea 80 28 67.3 16.5 & linea 30 16.5 42.9 10.7 & linea 30 16.5 46.5 10.7 & linea 32.7 16.5 42.9 10.7 & linea 32.7 16.5 46.5 10.7 & linea 40 16.5 42.9 10.7 & linea 40 16.5 46.5 10.7 & linea 50 16.5 46.5 10.7 & linea 50 16.5 53.5 10.7 & linea 60 16.5 57.1 10.7 & linea 60 16.5 53.5 10.7 & linea 67.3 16.5 57.1 10.7 & linea 67.3 16.5 53.5 10.7 & linea 70 16.5 57.1 10.7 & linea 70 16.5 53.5 10.7 & t 50 52 ligera y muy resistente
 - **Buckminster Fuller** partió las caras del **icosaedro** en triángulos más pequeños. ^0
 - Es la **cúpula geodésica**: mucho espacio con poco material.
+pre: ¿Por qué una cúpula geodésica aguanta tanto con barras tan finas? | Por sus triángulos => No cambian de forma. | Por su gran peso => Pesa muy poco. | Por el hormigón => Suele ser de barras ligeras.
 ## El sol y la bombilla
 % sombra sol 45 | sol 20 | bombilla
 - El **sol**: rayos paralelos, sombras paralelas. ^0
@@ -303,6 +311,7 @@ idea: Primero el suelo, luego las alturas y al final la sombra: en ese orden no 
 - La esquina, delante; las caras se van hacia **dos** fugas. ^0
 - Las dos están en el **horizonte**. ^1
 - Las verticales siguen verticales. ^2
+pre: Una caja está de esquina y dibujas sus aristas verticales. ¿Cómo quedan? | Verticales => Solo fugan las horizontales. | Hacia una fuga => Allí van las de cada cara. | Cruzadas arriba => Eso pasa si miras desde el suelo.
 ## Las alturas se miden en un solo sitio
 % dib 100 56 | linea 6 16 94 16 azul & linea 6 48 94 48 rojo & bola 50 16 1.6 tinta | linea 20 48 20 26 verde & cota 14 48 14 26 & t 22 21 altura real | punt 20 48 50 16 & punt 20 26 50 16 & t 50 11 P | linea 33.5 33.6 33.5 21.5 verde & t 40 40 más lejos, más corta
 - En el cuadro, la **altura real**. ^1
@@ -350,6 +359,7 @@ idea: Mirar la pieza desde tres sitios y dibujar solo lo que cada uno ve.
 % dib 100 56 | poli papel 11,13 45,13 45,43 11,43 & t 28 50 de frente | punt 22 13 22 43 & punt 34 13 34 43 & t 28 8 un agujero la atraviesa | poli papel 57,13 91,13 91,43 57,43 & bola 74 28 6 azul & t 74 50 desde arriba, un círculo
 - Una arista escondida va con **trazos**. ^1
 - Desde otra vista, el mismo agujero se ve **redondo**. ^2
+pre: Miras de frente un cubo con un taladro de lado a lado. ¿Cómo se ve el agujero? | Como dos trazos => Está dentro: va con línea de trazos. | Como un círculo => Eso se ve desde el lado por el que entra. | Como un óvalo => Eso sale en la isométrica.
 ## Contar cubos para no perderse
 % pieza 2 1 2 / 2 1 2 / 2 2 2 | caja | iso | vistas
 - Mete la pieza en su **caja**. ^0
@@ -395,6 +405,7 @@ idea: Cada hoja contesta una pregunta. Las vistas justas, las medidas reales y u
 % dib 100 56 | poli #d9a66c 26,10 44,10 44,42 26,42 & bola 35 17 3 papel & t 35 48 alzado: la forma | poli #d9a66c 60,10 66,10 66,34 76,34 76,42 60,42 & t 68 48 perfil: el gancho
 - Un colgador se entiende con dos vistas. ^1
 - La tercera no diría nada nuevo: sobra.
+pre: El alzado y el perfil de un vaso son iguales. ¿Qué haces? | Dejar uno => El otro no diría nada nuevo. | Dibujar los dos => Repites trabajo. | Quitar los dos => Faltaría la forma del vaso.
 ## Medidas que mandan
 % dib 100 56 | poli #d9a66c 34,12 66,12 66,40 34,40 & bola 50 20 4 papel & t 50 54 un colgador | cota 34 45 66 45 & t 50 49 80 | cota 28 12 28 40 & t 20 26 70 | flecha 72 10 54 18 rojo & t 80 8 Ø 10 & t 82 26 y a 20 & t 82 31 del borde
 - La **cota** lleva la medida **real** en milímetros, no la del dibujo. ^1
@@ -437,6 +448,7 @@ idea: Que quepa en el papel, que se agrande sin romperse y que se pueda tener en
 % pixel igual | amplia
 - **Mapa de bits**: cuadraditos. Bien para fotos. ^0
 - **Vectorial**: puntos y curvas. Se amplía sin perder: logotipos y planos. ^1
+pre: El logotipo de una tienda sale a cuadros en la lona de la fachada. ¿Qué archivo usaron? | Una foto pequeña => El mapa de bits se rompe al ampliar. | Un dibujo vectorial => Se amplía sin perder. | Un plano a escala => La escala no pixela.
 ## De la pantalla a la mano
 % cad extruye | resta | cambia
 - Un modelo **3D** se gira, se corrige y se prueba antes de gastar material. ^2
