@@ -22,6 +22,7 @@ idea: Una caja suave que lo contiene todo, un lápiz para comparar y los huecos 
 > Dibujo del natural o a partir de una imagen, más una interpretación expresiva.
 > La primera cosa que se mira es el encaje: que quepa, y que las proporciones sean las del modelo.
 orden: Un dibujo del natural | caja general > ejes y proporciones > formas geométricas > contorno > sombras > acentos
+escribe: Dibuja un bodegón de tres objetos en diez minutos y escribe cómo lo has encajado. | Empiezas por una caja que envuelve el conjunto ; Mides con el lápiz y el brazo estirado, y comparas alto con ancho ; Compruebas los huecos entre objetos ; Líneas flojas hasta que las proporciones cuadran
 * Un dibujo tiene un ojo perfecto y la cabeza no cabe en el papel. ¿Qué paso faltó? | el encaje => Primero, lo grande. | la sombra => Llega después. | el acento => Es lo último.
 * Alguien dibuja los huecos de una silla en lugar de sus patas. ¿Qué está usando? | el espacio negativo => Del hueco no tiene una idea hecha. | la sombra propia => Sería la zona oscura de la silla. | la regla de los tercios => Eso coloca la silla en el papel.
 ver: dib 100 56 | poli papel 8,6 92,6 92,48 8,48 & poli tierra 30,12 34,12 34,28 62,28 62,46 58,46 58,32 34,32 34,46 30,46 | poli ambar 34,32 58,32 58,46 34,46 & poli azul 34,12 62,12 62,28 34,28 ^0
@@ -56,6 +57,7 @@ idea: Una línea que engorda en la sombra, un cruce de tercios y una liebre que 
 - Sin la sombra, flotaría. ^3
 ! Repasar todo el contorno con el mismo grosor: el dibujo queda plano como una pegatina.
 clasifica: ¿Qué línea usas? | Línea fina y continua: contorno limpio, ilustración ; Línea que cambia de grosor: volumen y peso ; Trama de líneas: sombra
+escribe: Haz tres miniaturas del mismo objeto con composiciones distintas y justifica cuál eliges. | Cambia el sitio y el tamaño del objeto en el formato ; Usas tercios, diagonal o simetría ; El vacío también cuenta ; La línea varía de grosor según la luz y el peso
 * Quieres que una piedra parezca pesada solo con una línea. ¿Cómo la haces? | gruesa por abajo => El peso cae donde la línea engorda. | fina y toda igual => Parecería ligera. | de puntos sueltos => Pierde el borde.
 * ¿Dónde afinas la línea? | donde da la luz => Casi desaparece. | donde hay sombra => Ahí engorda. | donde se apoya => Ahí también pesa.
 * Un bodegón queda en el centro exacto y aburre. ¿Qué pruebas? | llevarlo a un tercio => Los cruces atraen la mirada. | hacerlo más pequeño => Sobraría más papel. | borrar la sombra => Flotaría.
@@ -87,6 +89,7 @@ idea: La luz delata el material: salta en el metal, se desliza en la tela y se a
 ! Dibujar todos los materiales con el mismo difuminado: el metal y la tela acaban siendo lo mismo.
 > La propuesta puede pedir expresamente jugar con las texturas del modelo.
 clasifica: ¿Para qué sirve cada recurso? | Oscurecer: trama cruzada, lápiz 4B ; Dar luz: goma maleable, blanco del papel ; Dar volumen: rayado que sigue la forma, degradado
+escribe: Dibuja un vaso de cristal y un trozo de tela y explica qué has hecho distinto. | Cristal: brillos nítidos, bordes duros y contrastes fuertes ; Tela: pasos suaves de gris y pliegues con dirección ; Trama, puntos o difuminado según el material ; La goma saca luces
 * Has tapado un brillo sin querer. ¿Con qué lo recuperas? | con goma maleable => Levanta el grafito. | con un lápiz H => Añade más gris. | con el difumino => Lo extiende.
 * Vas a dibujar un trapo. ¿Cómo cambian los grises? | despacio => Siguen los pliegues. | de golpe => Así es el metal o el cristal. | sin cambiar => Quedaría plano.
 * Dos capas de rayas cruzadas, ¿qué consiguen? | oscurecer => Cuantas más capas, más oscuro. | aclarar => Lo hace la goma. | borrar => No quitan nada.
@@ -118,6 +121,7 @@ idea: H de duro, B de negro. Y cada material pide su papel.
 ! Encajar con un lápiz blando: mancha y no se borra bien.
 > Se valora elegir el material adecuado y decir por qué.
 parejas: Cada tarea, con su material | encajar = HB ; negro intenso = 6B ; línea clara y dura = 4H ; grandes manchas = carboncillo
+escribe: Explica qué lápiz y qué papel elegirías para un boceto rápido y para un retrato detallado. | H, duro y claro; B, blando y oscuro ; Boceto: 2B a 6B y papel con grano ; Retrato: de HB a 4B y papel liso o de grano fino ; El grano agarra más pigmento y deja textura
 * ¿Con qué lápiz encajas un dibujo sin marcar el papel? | HB => Suave y se borra bien. | 6B => Mancha y se corre. | 9H => Puede rayar el papel.
 * ¿Qué trazo describe mejor la piel de una naranja? | punteado => Imita los poros. | rayado recto => La haría plana. | negro liso => Borra la textura.
 * Necesitas un negro profundo. ¿Qué lápiz coges? | 6B => Blando y oscuro. | 4H => Duro y muy claro. | HB => Se queda en gris medio.
@@ -150,6 +154,7 @@ idea: Enciende una lámpara y un círculo ya es una esfera. Con cinco grises bas
 - Seurat lo hizo con lápiz **conté** sobre papel rugoso. ^0
 ! Poner la sombra propia hasta el borde: junto al filo hay una luz reflejada.
 orden: De más clara a más oscura en una esfera | Brillo > Luz > Medio tono > Sombra propia > Sombra proyectada junto al objeto
+escribe: Dibuja una esfera iluminada desde la izquierda y nombra sus zonas. | Luz, medio tono, sombra propia, luz reflejada y sombra proyectada ; La más oscura no está en el borde: ahí llega luz reflejada ; Bastan unos cinco grises ; Clave alta: casi todo claro; clave baja: casi todo oscuro
 * La luz viene de la izquierda. ¿Dónde cae la sombra proyectada? | a la derecha => Huye del foco. | a la izquierda => Ahí está la luz. | encima del objeto => Cae en la mesa.
 ver: esfera plana | luz -1 -1 ^0
 * El foco está arriba a la derecha. ¿Hacia dónde va la sombra proyectada? | abajo a la izquierda => Huye de la luz. | arriba a la derecha => Ahí está el foco. | justo debajo => Sería una luz cenital.
@@ -188,6 +193,7 @@ idea: Un color son tres, la sombra también tiene color y el mismo gris parece d
 > Interpretación con luz o color de un dibujo de base.
 parejas: Complementarios | Rojo = verde ; Azul = naranja ; Amarillo = violeta
 clasifica: ¿Cálido o frío? | Cálido: naranja, rojo ; Frío: azul, violeta azulado
+escribe: Explica cómo darías profundidad a un paisaje con color. | Lo cercano, más saturado y contrastado ; Lo lejano, más claro, frío y borroso ; Cálidos avanzan, fríos se alejan ; Un color cambia según lo que tiene al lado
 * ¿Qué busca el arte óptico? | crear movimiento con líneas => El ojo hace el trabajo. | copiar fotografías con detalle => Eso es hiperrealismo. | contar una historia real => No hay relato.
 * Quieres que una montaña parezca lejana. ¿Cómo la pintas? | más clara y azulada => El aire se pone por medio. | más oscura y nítida => Se acercaría. | más grande y roja => Se vendría encima.
 * Luz cálida de atardecer. ¿Cómo es la sombra? | fría => Tira al azul. | más cálida => Va al lado contrario. | negra => Casi nunca lo es.
@@ -221,6 +227,7 @@ idea: La cabeza es la regla. Y cuando el peso cae en una pierna, hombros y cader
 - Traza primero la línea del cuello al pie que carga. ^4
 ! Poner la mitad del cuerpo en la cintura: cae en el pubis.
 > Apunte de figura, retrato o interior con perspectiva intuitiva.
+escribe: Dibuja una figura de pie con el peso en una pierna y explica las proporciones. | Adulto real: unas siete cabezas y media; el ideal, ocho ; La cadera sube del lado que carga y el hombro baja ; La línea del cuello cae sobre el pie que sostiene ; La mitad del cuerpo está cerca del pubis
 * ¿Dónde está la mitad de un cuerpo adulto de pie? | en el pubis => No en la cintura. | en el ombligo => Queda por encima. | en las rodillas => Queda muy abajo.
 * Una figura descarga el peso en la pierna derecha. ¿Cómo se inclinan hombros y caderas? | al revés => Es el contrapposto. | igual => Se caería. | nada => Estaría rígida.
 * ¿Qué es un canon? | una medida ideal => Cambia con cada época. | una medida real => La gente no mide así. | una pose fija => Es proporción, no postura.
@@ -256,6 +263,7 @@ idea: Los ojos, a media altura. El brazo que viene hacia ti, de un palmo. Y una 
 - No hay fondo ni adornos: solo peso.
 ! Dibujar el pelo antes que el cráneo.
 parejas: ¿Quién dibujaba así? | Degas = bailarinas en encuadres cortados ; Egon Schiele = línea angulosa y tensa ; Käthe Kollwitz = dolor y clase obrera ; Henri Matisse = una sola línea continua
+escribe: Explica cómo encajas una cara de frente y cómo resuelves un brazo en escorzo. | Los ojos, a media altura de la cabeza ; Entre los ojos cabe otro ojo ; En escorzo, dibujas lo que ves, no lo que sabes: formas cortas que se tapan ; La línea puede expresar, como en Schiele o Kollwitz
 * Un brazo apunta hacia ti y en el papel mide un palmo. ¿Cómo se llama eso? | escorzo => Se acorta al venir hacia ti. | encaje => Es la fase de situar el conjunto. | canon => Es una medida ideal.
 * ¿Cuánto espacio hay entre los dos ojos? | un ojo => Cabe otro igual. | medio ojo => Quedarían muy juntos. | dos ojos => Quedarían muy separados.
 * Käthe Kollwitz dibuja un abrazo sin fondo. ¿Qué consigue? | que mande el dolor => Nada distrae. | que parezca un paisaje => No hay lugar. | que se vea la moda => No hay adornos.
@@ -283,6 +291,7 @@ idea: Una habitación es una caja, y el horizonte está donde están tus ojos.
 ! Poner el horizonte siempre en la mitad del papel: va a la altura de los ojos de quien mira.
 > Se pide un interior con perspectiva hecha a ojo: horizonte y fuga tienen que coincidir.
 clasifica: ¿Qué transmite el encuadre? | Primer plano: intimidad ; Plano general: soledad o contexto ; Contrapicado: poder
+escribe: Dibuja la habitación donde estás con un punto de fuga y explica el encuadre. | Marcas la línea de horizonte a la altura de tus ojos ; Las paralelas que se alejan van al punto de fuga ; Eliges qué dejas fuera ; Punto de vista alto, bajo o cortado, como hace Degas
 * ¿Dónde colocan los ojos casi todas las personas que empiezan? | demasiado arriba => Se olvidan de la frente y el cráneo. | demasiado abajo => Es menos común. | justo a la mitad => Es su sitio, y casi nadie acierta.
 * Miras un edificio desde el suelo y parece caerse hacia atrás. ¿Qué punto de vista es? | contrapicado => De abajo arriba. | picado => Sería desde arriba. | frontal => Las verticales no se inclinan.
 * Miras la esquina de una habitación. ¿Cuántos puntos de fuga hay? | dos => Es una perspectiva oblicua. | uno => Sería mirar una pared de cara. | ninguno => No habría profundidad.
@@ -313,6 +322,7 @@ idea: Primero ensaya, después acusa, luego atrapa el instante y al final se ve 
 - La dirección del trazo **es** la emoción. ^2
 ! Entregar un dibujo «expresivo» sin ninguna decisión que lo explique.
 orden: El dibujo cambia de papel | Goya: caprichos y desastres > Degas: el instante > Van Gogh: trazos que son textura > Klee y la Bauhaus: dibujar para pensar > Dibujo expandido: fuera del papel
+escribe: Compara el dibujo de Goya con el de Van Gogh. | Goya: aguada y tinta, manchas, crítica de su tiempo ; Van Gogh: caña y tinta, trazos cortos con dirección ; En los dos el dibujo vale por sí mismo, no solo como ensayo ; Antes, en Durero, solía ser estudio previo
 * ¿Qué ganó el dibujo con la fotografía? | libertad para no copiar => Degas la aprovecha enseguida. | un papel mucho mejor => No es cosa del material. | más trabajo de retratista => Ese lo perdió.
 * ¿Qué diferencia a *Los desastres de la guerra* de un cuadro de batalla? | enseña víctimas, no héroes => Goya acusa a la guerra misma. | está pintado al óleo => Son grabados. | celebra una victoria => No celebra nada.
 * ¿Para qué dibujó Durero sus manos que rezan? | para preparar un altar => El altar se quemó; el dibujo quedó. | para un cartel => No existían aún. | para una novela => No es una ilustración.
@@ -347,6 +357,7 @@ idea: Un punto sale a pasear, un árbol pierde las hojas y la línea se escapa d
 ! Decir que abstraer es dibujar al azar: es elegir qué se queda.
 > Interpretar un modelo en un estilo dado y justificar los recursos.
 clasifica: ¿Figurativo o abstracto? | Figurativo: Goya, Degas, Kollwitz ; Abstracto: Kandinsky, Mondrian, Gego
+escribe: Haz tres pasos para llevar un árbol hacia la abstracción y explica cada uno. | Primero, dibujo del natural ; Segundo, simplificas en líneas y formas principales ; Tercero, queda un ritmo que ya no parece un árbol ; Citas a Mondrian o a Klee
 * Una escultura está hecha solo con líneas de alambre en el aire. ¿Cómo se llama ese dibujo? | expandido => Ha salido del papel. | preparatorio => Serviría para otra obra. | académico => Seguiría las normas de la escuela.
 * Mondrian dibujó el mismo árbol varias veces. ¿Qué fue quitando? | hojas y color => Quedan los ritmos de las ramas. | las ramas => Son lo que conserva. | el papel => Eso lo hará Calder.
 * ¿Dónde enseñó Paul Klee? | en la Bauhaus => Allí el dibujo analiza forma y material. | en el Bateau-Lavoir => Era un taller de París. | en la Academia de San Fernando => Está en Madrid.
@@ -393,6 +404,7 @@ idea: El boceto decide y el dibujo final demuestra: tres puntos para una idea y 
 ! Gastar media prueba en el boceto: vale tres puntos y el dibujo final, siete.
 > En Madrid: boceto de 3 puntos y dibujo final de 7, cada uno con dos opciones.
 orden: El dibujo final, de principio a fin | encaje suave > proporciones > sombras grandes > medios tonos > acentos
+escribe: Planifica un ejercicio de examen de hora y media con un modelo delante. | Mirar y analizar antes de dibujar ; Dos o tres miniaturas y elegir una ; Encaje, valores grandes y luego detalle ; Diez minutos al final para corregir; en el boceto analítico manda la medida, y en el interpretado, la idea
 * Te quedan veinte minutos y solo tienes el encaje del dibujo final. ¿Qué haces? | Las sombras grandes de todo => Deja el dibujo entero. | Un objeto muy acabado => El resto quedaría vacío. | Un encaje nuevo => No hay tiempo.
 * ¿Cuál de estas es una regla de interpretación? | Todo hecho con círculos => Se aplica a todo el dibujo. | Un objeto sin terminar => Parece un descuido. | La taza más grande => Es un cambio suelto.
 * ¿Qué parte del examen premia más la idea propia? | el boceto => Pide interpretar. | el encaje => Es medida. | la limpieza => Es presentación.
@@ -437,6 +449,7 @@ idea: Un estilo es una regla: qué se quita, qué se exagera y cómo se mueve la
 ! Mezclar tres estilos en un boceto: no se entiende ninguna regla.
 > El boceto pide interpretar el modelo en un estilo, o jugando con el espacio y las texturas.
 parejas: Cada lenguaje, con su regla | Cubismo = varias vistas a la vez ; Expresionismo = deforma para emocionar ; Fauvismo = color arbitrario ; Pop = tintas planas repetidas
+escribe: Interpreta la misma botella a la manera cubista y a la expresionista y explica los cambios. | Cubista: varios puntos de vista, planos y poco color ; Expresionista: línea fuerte, deformación y contraste ; La botella se sigue reconociendo ; Justificas con un autor o una obra
 * Quieres que un bodegón dé miedo sin añadir nada. ¿Qué haces? | alargar y torcer las sombras => Recurso expresionista. | dibujarlo más pequeño => Solo cambia el tamaño. | usar un papel más liso => No cambia el ánimo.
 * Un boceto repite la misma lata cinco veces con colores planos. ¿Qué lenguaje es? | pop => Consumo y repetición. | impresionismo => Busca la luz del momento. | cubismo => Junta varias vistas.
 * ¿Qué recurso convierte una taza en algo monumental? | una figura diminuta al lado => Cambia la escala. | una sombra más oscura => Le da volumen. | un cristal transparente => Cambia el material.

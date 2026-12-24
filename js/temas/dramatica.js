@@ -22,6 +22,7 @@ idea: En el papel hay una frase. Debajo, alguien que quiere algo y alguien que s
 - Sin **conflicto** no hay escena: solo gente hablando. ^3
 ! Contar el argumento en vez de identificar el conflicto.
 clasifica: ¿Qué es? | Texto principal: diálogo, monólogo ; Texto secundario: acotación, reparto, título de la escena
+escribe: «—¿Ya te vas? —Mañana madrugo.» Explica qué se dice, qué se calla y qué quiere cada personaje. | Diálogo: lo que se oye; acotación: lo que se indica ; Subtexto: no quiere que se vaya; quiere irse sin dar motivos ; Objetivo y obstáculo de cada uno ; Propones una acotación que lo muestre
 * ¿Cuál de estas frases describe un conflicto? | ella quiere irse y él esconde la llave => Un deseo y un obstáculo. | ella y él viven en una casa blanca => Eso es una situación. | ella y él hablan del tiempo un rato => No hay nada en juego.
 * ¿Qué parte de un texto teatral no se oye en la función? | las acotaciones => Se hacen, no se dicen. | los monólogos => Se dicen en voz alta. | los apartes => Los oye el público.
 * Un padre dice «vete cuando quieras» y se pone delante de la puerta. ¿Qué enseña su cuerpo? | el subtexto => Lo que siente y no dice. | la acotación => Es lo escrito que lo indica. | el argumento => Es la historia completa.
@@ -63,6 +64,7 @@ idea: La historia sube como una montaña, y el escenario es tres sitios a la vez
 ! Confundir monólogo y aparte: el aparte lo oye el público mientras otro personaje no se entera.
 > En el comentario de un fragmento: conflicto, espacios y una propuesta de puesta en escena.
 parejas: Palabras del teatro | Aparte = lo oye el público y no los demás personajes ; Monólogo = habla un personaje sin esperar respuesta ; *Dramatis personae* = lista de personajes ; Subtexto = lo que se quiere decir sin decirlo
+escribe: Explica la curva dramática y los tipos de espacio con una obra que conozcas. | Planteamiento, nudo, clímax y desenlace ; Espacio escénico, dramático y espacio que se nombra y no se ve ; Monólogo, soliloquio y aparte ; Un ejemplo concreto en cada punto
 * Un personaje habla al público y el otro, a su lado, no se entera. ¿Qué es? | un aparte => Es un pacto con la sala. | un monólogo => El otro no estaría escuchando ni presente. | una acotación => Eso no se dice en voz alta.
 * Los actores pisan tablas, pero tú ves un castillo. ¿Qué espacio es el castillo? | dramático => El lugar imaginado. | escénico => Son las tablas reales. | lúdico => Lo crean los cuerpos al moverse.
 * ¿Qué pasa en el clímax? | ya no hay vuelta atrás => Es el punto de más tensión. | se presentan los personajes => Eso es el planteamiento. | se cierran las historias => Eso es el desenlace.
@@ -98,6 +100,7 @@ idea: Alguien cae por un error suyo y tú sales de la grada distinto de como ent
 ! Llamar tragedia a cualquier obra triste.
 > Situar un fragmento en su género y justificarlo.
 parejas: Las piezas de la caída | hamartia = el error ; anagnórisis = el descubrimiento ; peripecia = el cambio de suerte ; catarsis = lo que siente el público
+escribe: Explica las características de la tragedia con *Edipo rey*. | Héroe noble que cae por su error ; Hibris, hamartia, anagnórisis y catarsis ; Edipo busca al culpable y es él ; El destino es más fuerte que su voluntad
 * Edipo descubre que el asesino es él mismo. ¿Cómo se llama ese momento? | anagnórisis => Reconocimiento de la verdad. | catarsis => Eso le pasa al público. | hamartia => Eso es el error de antes.
 ver: teatro Edipo rey (versión libre) | fondo griego & e Edipo 30 rojo & e Tiresias 70 lila | d Tiresias El asesino que buscas eres tú ^1
 * ¿Dónde ocurre la catarsis? | en el público => Siente miedo y compasión, y se libera. | en el héroe => A él le toca caer. | en el coro => Comenta la acción.
@@ -127,6 +130,7 @@ idea: Un defecto por las nubes, un portazo y todo mezclado.
 - El Neoclasicismo lo prohibirá. El Romanticismo lo recuperará.
 ! Llamar drama a cualquier obra seria: el drama pone el conflicto en la sociedad y en la casa de cualquiera.
 clasifica: ¿Qué género? | Tragedia: Edipo rey, Macbeth ; Comedia: Lisístrata, El avaro ; Drama: Casa de muñecas
+escribe: Compara comedia, drama y tragicomedia. | Comedia: defectos exagerados y final feliz; Molière, *El avaro* ; Drama: conflicto serio de gente corriente; Ibsen, *Casa de muñecas* ; Tragicomedia: mezcla; *La Celestina* o Lope ; La risa también puede criticar
 * ¿Qué separa la comedia crítica de la complaciente? | que la risa cuestione algo => Aristófanes y Molière incomodan. | que la obra dure más => La duración no decide. | que haya música en escena => Tampoco decide.
 * ¿Qué exagera la comedia? | un defecto => Tacañería, vanidad, hipocresía. | una hazaña => Eso es la épica. | una culpa => Eso es la tragedia.
 * ¿Dónde está el conflicto en *Casa de muñecas*? | en un matrimonio => Y en lo que la sociedad espera de Nora. | en el Olimpo => No hay dioses. | en una batalla => Todo ocurre en un salón.
@@ -165,6 +169,7 @@ idea: Ves entrar al Doctor y ya sabes que hablará demasiado. Con Hamlet no sabe
 - En el siglo XX, el personaje se deshace. ^2
 ! Llamar plano a un tipo como si fuera un fallo: está hecho para reconocerlo al instante.
 clasifica: ¿Tipo o persona? | Tipo: Arlequín, el Doctor, Pantalone ; Personaje complejo: Hamlet, Nora, Segismundo
+escribe: Explica la diferencia entre un tipo y un personaje con psicología. | Tipo: rasgos fijos, se reconoce enseguida; Arlequín o el avaro ; Personaje redondo: cambia y tiene contradicciones; Nora ; Entremés: pieza corta y cómica entre actos, como los de Cervantes ; Cada uno sirve a un género
 * Ves entrar a este personaje y ya sabes cómo es. ¿Qué es? | un tipo => Máscara y traje lo dicen todo. | un héroe trágico => Sería noble y con destino. | un personaje en crisis => No tendría rasgos claros.
 ver: obra arlequin~ ^0
 * ¿Cuándo se representaba un entremés? | entre dos actos => Breve y cómico. | en Semana Santa, en la iglesia => Los autos eran del Corpus y en la calle. | después de cenar, en palacio => Era parte de la tarde de teatro.
@@ -194,6 +199,7 @@ idea: Un patio, un público que silba y un autor que rompe las reglas para gusta
 - Tres actos, versos variados, honor y amor.
 ! Decir que Lope respetaba las tres unidades: las rompe a propósito.
 parejas: Cada cual en su sitio | patio = mosqueteros de pie ; cazuela = mujeres ; aposentos = gente rica ; tablado = actores
+escribe: Explica qué cambia Lope de Vega en el teatro y cómo era un corral. | *Arte nuevo de hacer comedias*, 1609 ; Rompe las unidades de tiempo y lugar y mezcla lo trágico con lo cómico ; Tres actos y verso variado según la situación ; Corral: patio con mosqueteros, cazuela para las mujeres y aposentos
 * Una comedia pasa en tres ciudades y dura diez años. ¿Qué rompe? | las tres unidades => La de tiempo y la de lugar. | la cuarta pared => Nadie habla al público. | el verso clásico => No sabemos si está en verso.
 * ¿Por qué se actuaba de día en los corrales? | por la luz del sol => Eran patios sin techo ni focos. | por miedo a los fantasmas => No es la razón. | por respeto al rey => La causa era práctica.
 * ¿Dónde se sentaban las mujeres del pueblo? | en la cazuela => Separadas de los hombres. | en el patio => Ahí estaban los mosqueteros. | en el escenario => Es para los actores.
@@ -223,6 +229,7 @@ idea: Un pueblo que no delata, un príncipe que sueña, unas dramaturgas olvidad
 - **Zorrilla**: cementerio, estatua que cena y un alma salvada en el último segundo. ^3
 ! Decir que Moratín era romántico: escribe para educar, con las reglas clásicas.
 orden: Del Barroco al Romanticismo | Fuenteovejuna: Lope > La vida es sueño: Calderón > El sí de las niñas: Moratín > Don Juan Tenorio: Zorrilla
+escribe: Compara *Fuenteovejuna*, *La vida es sueño* y *Don Juan Tenorio*. | Fuenteovejuna: el honor también es del pueblo, que responde unido ; La vida es sueño: libertad y destino; Segismundo duda de lo real ; Don Juan: rebelde, fantasmas y salvación por amor ; Barroco frente a Romanticismo; y autoras como Ana Caro o María de Zayas
 * ¿Quién es el protagonista de *Fuenteovejuna*? | el pueblo entero => Responden todos a una. | el Comendador => Es a quien matan. | el juez que pregunta => Llega al final.
 ver: teatro Fuenteovejuna | fondo calle & e Juez 26 tinta & e Vecina 58 rosa & e Vecino 78 azul ^1
 * ¿Qué responde Fuenteovejuna cuando preguntan quién mató al Comendador? | que lo hizo el pueblo => Nadie da un nombre. | que fue el alcalde => Nadie señala a nadie. | que fue un accidente => Lo reconocen todos.
@@ -256,6 +263,7 @@ idea: Un espejo que deforma, un silencio que aprieta y una censura que obliga a 
 > Comentario de un fragmento y su contexto histórico.
 clasifica: ¿De quién es? | Lope: Fuenteovejuna, El perro del hortelano ; Calderón: La vida es sueño, El alcalde de Zalamea ; Lorca: Yerma, Bodas de sangre
 orden: Obras que marcan época | El sí de las niñas: Moratín, 1806 > Don Juan Tenorio: Zorrilla, 1844 > Luces de bohemia: Valle-Inclán, 1920 > La casa de Bernarda Alba: Lorca, 1936 > Historia de una escalera: Buero Vallejo, 1949
+escribe: Resume el teatro español del siglo XX. | Valle-Inclán: esperpento, *Luces de bohemia* ; Lorca: *Bodas de sangre*, *Yerma*, *La casa de Bernarda Alba* ; Con la dictadura: Buero, Sastre y Mihura, con la censura ; Hoy: Mayorga, Angélica Liddell y otras voces
 * ¿Qué hace Valle-Inclán con los héroes clásicos? | los refleja en un espejo cóncavo => Deforma para enseñar la verdad. | los copia con respeto => Es justo lo contrario. | los lleva a un final feliz => Max muere en su portal.
 ver: callejon concavo ^0
 * ¿Quién es Max Estrella? | un poeta ciego => Vive su última noche en *Luces de bohemia*. | un torero famoso => No es un personaje de Lorca. | un rey destronado => Es un bohemio pobre.
@@ -294,6 +302,7 @@ idea: Dos hombres que odiaban el teatro muerto. Uno quería que creyeras; el otr
 ! Creer que Brecht no quería emocionar: quería emoción **y** pensamiento.
 > Relacionar un montaje actual con una de estas corrientes.
 clasifica: ¿Qué busca? | Identificación: decorado realista, cuarta pared ; Distancia: un actor habla al público, un cartel anuncia el final
+escribe: Compara a Stanislavski con Brecht. | Stanislavski: el actor vive el papel; cuarta pared ; Brecht: el actor muestra el papel; efecto de distanciamiento ; Uno busca emoción y verdad; el otro, que el público piense ; Canciones, carteles y narrador rompen la ilusión
 * Un cartel anuncia el final antes de que empiece la escena. ¿De quién es el truco? | de Brecht => Te quita el suspense para que pienses. | de Stanislavski => Quiere que olvides el teatro. | de Grotowski => Quitaría hasta el cartel.
 * Un actor se para, mira a una espectadora y le pregunta su nombre. ¿Qué ha roto? | la cuarta pared => El muro que separa sala y escena. | la unidad de tiempo => El reloj sigue igual. | la máscara del tipo => No lleva ninguna.
 * ¿Qué usa el actor de Stanislavski para llorar de verdad? | un recuerdo propio => Es la memoria emotiva. | una cebolla => Sería fingir. | una máscara => Taparía la cara.
@@ -319,6 +328,7 @@ idea: Quitarlo todo, sacudirte entero o esperar a alguien que no llega.
 - **Teatro del absurdo**: no te explica que la vida no tiene sentido; te hace sentirlo.
 - El diálogo del dibujo es un resumen, no una cita.
 ! Entender «crueldad» como sangre: para Artaud es sacudir los sentidos.
+escribe: Compara a Grotowski, Artaud y Beckett. | Grotowski: teatro pobre, solo actor y público ; Artaud: teatro de la crueldad, sentidos antes que texto ; Beckett: absurdo, *Esperando a Godot*, no pasa nada y se espera ; Los tres dudan del teatro de siempre
 * ¿Qué necesita el teatro pobre? | un actor y un espectador => Lo demás se puede quitar. | un decorado barato => No necesita decorado. | un texto muy corto => No depende de la extensión.
 * ¿Qué quita Grotowski del escenario? | decorado y maquillaje => Queda el actor ante el espectador. | actores y cuerpo => Son lo imprescindible. | público y sala => Sin público no hay teatro.
 * ¿Qué pierde importancia en el teatro de Artaud? | la palabra => Cuentan el sonido, el gesto y el rito. | el cuerpo => Es lo principal. | el sonido => Lo usa para sacudir.
@@ -349,6 +359,7 @@ idea: Personajes que buscan autor, espectadores que suben a escena y juicios pal
 - **Posdramático**: puede no haber historia ni personajes. ^3
 ! Llamar metateatro a cualquier obra con actores: tiene que hablar del propio teatro.
 parejas: ¿Quién lo propuso? | Teatro de la crueldad = Artaud ; Teatro pobre = Grotowski ; Teatro del absurdo = Beckett e Ionesco ; Teatro del oprimido = Augusto Boal
+escribe: Explica qué es el metateatro y el teatro del oprimido. | Metateatro: la obra habla de que es teatro ; Pirandello, *Seis personajes en busca de autor* ; Boal: teatro foro, el público sube y cambia la escena ; El espectador deja de ser pasivo
 * ¿Qué piden los personajes de Pirandello? | que alguien los represente => Buscan un autor. | que los dejen en paz => Llegan ellos al ensayo. | que les paguen => No son actores.
 * En el teatro de Boal, ¿qué hace el público? | sube y cambia la escena => Ensaya soluciones. | aplaude y se va => Eso es el teatro de siempre. | vota al mejor actor => No es un concurso.
 * ¿Con qué se escribe el teatro documento? | con materiales reales => Actas, cartas, entrevistas. | con sueños => Eso va con el surrealismo. | con mitos griegos => Eso es la tragedia clásica.
@@ -376,6 +387,7 @@ idea: Una voz de muchos, un criado con hambre y unas ideas con cuerpo.
 - Trata de la Eucaristía. *El gran teatro del mundo*, de **Calderón**. ^1
 ! Decir que el coro es un grupo musical: en la tragedia comenta la acción como si fuera la ciudad.
 clasifica: ¿De qué época es? | Grecia: coro, *deus ex machina*, máscara ; Siglo de Oro: gracioso, auto sacramental, entremés ; Siglos XX y XXI: teatro pánico, teatro documento, autoficción
+escribe: Define coro, gracioso y auto sacramental. | Coro: grupo que comenta y representa a la comunidad ; Gracioso: criado cómico que contrasta con el galán ; Auto sacramental: un acto, alegórico, para el Corpus; Calderón ; Un ejemplo de cada uno
 * La Muerte, el Mundo y el Pobre hablan sobre un carro, en la calle. ¿Qué obra es? | un auto sacramental => Las ideas son personajes. | un esperpento => Deforma personas, no ideas. | un sainete => Pinta costumbres.
 * ¿Qué hace el coro cuando el héroe va a equivocarse? | avisa y lamenta => No decide nada. | lo detiene => No interviene en la acción. | se marcha => Sigue en escena.
 * ¿Qué suele preocupar al gracioso? | comer y salvar el pellejo => Contrasta con el honor de su amo. | la honra de su familia => Eso preocupa al galán. | el destino del reino => Eso preocupa al rey.
@@ -410,6 +422,7 @@ idea: Una pared de aire, un truco para que pienses y un autor que se pone su pro
 - Lo hacen **Sergio Blanco** o **Angélica Liddell**. ^2
 ! Dar un ejemplo sin explicarlo. Medio punto depende de contar qué pasa en la obra y para qué sirve el recurso.
 > Elegir tres términos de cinco, definirlos y explicar un ejemplo de cada uno en las obras de referencia (Madrid).
+escribe: Define cuarta pared, distanciamiento y autoficción. | Cuarta pared: el público mira por una pared que no existe ; Distanciamiento: recursos para no olvidar que es teatro ; Autoficción: quien escribe se pone en la obra con hechos reales e inventados ; Un ejemplo de cada uno
 * Un personaje se vuelve hacia la sala y pide consejo al público. ¿Qué ha roto? | la cuarta pared => Reconoce que estás ahí. | la unidad de lugar => Sigue en el mismo sitio. | la catarsis => Eso es un efecto en quien mira.
 * ¿Qué vale la mitad de cada término en Madrid? | el ejemplo explicado => Definir es la otra mitad. | la fecha exacta => No se pide. | un dibujo => No se pide.
 * ¿Qué hace un actor cuando la cuarta pared está entera? | actúa como si no estuvieras => Miras por un muro invisible. | te saluda al entrar => Eso la rompe. | te pide consejo => Eso la rompe.
@@ -450,6 +463,7 @@ idea: Tres maneras de deformar, unos muñecos casi de tamaño real y dos obras p
 - Carmela vuelve muerta a hablar con Paulino: es **teatro dentro del teatro** y una obra sobre la **memoria**. ^3
 ! Mezclar absurdo y existencialismo: los dos hablan del sinsentido, pero el absurdo rompe también la forma.
 parejas: ¿Quién la escribió? | A puerta cerrada = Sartre ; ¡Ay, Carmela! = Sanchis Sinisterra ; Fando y Lis = Arrabal ; La gaviota = Chéjov ; Himmelweg = Mayorga
+escribe: Define absurdo, teatro pánico y bunraku y comenta *¡Ay, Carmela!*. | Absurdo: situaciones sin lógica; Ionesco y Beckett ; Pánico: Arrabal y Jodorowsky; provocación, humor y terror ; Bunraku: muñecos japoneses manejados por tres personas a la vista ; *¡Ay, Carmela!*, de Sanchis Sinisterra: dos cómicos en la guerra civil y la dignidad
 * Tres personas de negro mueven una marioneta grande y otra narra. ¿Qué es? | bunraku => Teatro japonés de muñecos. | teatro de sombras => Ahí se ven siluetas. | *commedia dell'arte* => Son actores con máscara.
 * ¿Por qué visten de negro los que mueven el muñeco de bunraku? | para que no los mires => El público los olvida. | para señalar un duelo => No es una ceremonia. | para no mancharse => Es una convención.
 * ¿Qué castigo tienen los tres muertos de *A puerta cerrada*? | estar juntos para siempre => Cada uno es el castigo de los otros. | arder en el fuego => No hay llamas. | volver a nacer => No salen de la habitación.
@@ -496,6 +510,7 @@ idea: Quién habla, qué quiere, cómo lo dice y cómo lo pondrías en pie.
 > Comentario de un fragmento con propuesta de puesta en escena.
 > Comentario de un fragmento con preguntas sobre personajes, conflicto y puesta en escena.
 orden: Un comentario teatral | situar > tema > estructura > personajes > lenguaje > propuesta escénica
+escribe: Explica el orden para comentar una escena y qué va en cada párrafo. | Sitúas: autor, obra, época y momento ; Tema, conflicto y personajes ; Lenguaje y acotaciones, con su efecto ; Propuesta de puesta en escena y valoración
 * ¿Qué frase analiza y no solo cuenta? | La pregunta repetida muestra su duda. => Recurso y efecto. | Segismundo habla aquí de la vida. => Solo resume. | Calderón nació en Madrid en 1600. => Es contexto suelto.
 * En una escena, ella dice «estoy tranquila» y rompe un vaso. ¿Qué comentas? | el subtexto => La acción desmiente la palabra. | la métrica => No es verso. | el aparte => Nadie habla al público.
 * Propones que un rey hable sentado en el suelo. ¿Qué falta? | el porqué => Qué sentido tiene ahí. | el color del suelo => Es un detalle. | la fecha del estreno => No justifica nada.
@@ -546,6 +561,7 @@ idea: Dos personas, un sitio, algo que quieren y algo que no se dicen.
 - Nombre, réplica y acotaciones **entre paréntesis**. ^3
 ! Que los personajes expliquen lo que sienten: el público tiene que verlo.
 > Puede pedirse escribir una escena breve con unas condiciones dadas.
+escribe: Escribe una escena de una página: dos hermanos y una maleta. | Dos objetivos que chocan ; Empiezas con el conflicto ya en marcha ; Cada voz es distinta y se calla algo ; Formato de teatro: nombres y acotaciones; y un giro antes del final
 * ¿Qué réplica muestra enfado sin nombrarlo? | Muy puntual, para ser tú. => Lo dice con ironía. | Estoy muy enfadada contigo. => Lo nombra. | Me siento mal por dentro. => También lo explica.
 * Un personaje dice: «Como sabes, soy tu hermano y vivo en Soria». ¿Qué falla? | cuenta lo que ya saben => El otro es su hermano. | es demasiado corta => La longitud no es el problema. | le falta una acotación => No lo arreglaría.
 * ¿Cuál es una acotación que se puede actuar? | Apaga la luz antes de contestar. => Es una acción. | Piensa en su pueblo con nostalgia. => No se ve. | Es una persona muy compleja. => Es una opinión.

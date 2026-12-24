@@ -25,6 +25,7 @@ idea: Cazadores, primeras aldeas y barcos que llegan a comprar metales.
 ! Tratar a íberos y celtas como dos países: eran muchos pueblos sin gobierno común.
 > Suele caer como pregunta corta: define romanización o explica las diferencias entre íberos y celtas.
 clasifica: ¿De quién es cada cosa? | Íberos: Dama de Elche, escritura propia ; Romanos: acueducto de Segovia, calzadas, latín ; Visigodos: concilios de Toledo, Liber Iudiciorum
+escribe: Explica qué pueblos vivían en la Península antes de Roma y qué dejaron los colonizadores. | Íberos en el sur y el Mediterráneo; celtas y celtíberos en la Meseta, el norte y el oeste ; Los íberos tenían escritura, moneda y más comercio ; Fenicios, griegos y cartagineses llegaron por mar en busca de metales ; Trajeron el torno, la escritura, la moneda y nuevos cultivos
 * ¿Qué cambia en el Neolítico? | se empieza a cultivar => Y la gente se queda en un sitio. | se empieza a cazar => Ya se cazaba antes. | se empieza a escribir => Llega mucho después.
 * ¿Quién funda la actual Cádiz? | los fenicios => La llamaron Gadir. | los griegos => Fundaron Emporion. | los romanos => Llegan siglos más tarde.
 * ¿A qué venían los pueblos colonizadores? | a comprar metales => Sobre todo plata, cobre y estaño. | a predicar su religión => No era su objetivo. | a conquistar la Meseta => Se quedan en la costa.
@@ -65,6 +66,7 @@ idea: Doscientos años de conquista y una lengua que todavía hablas.
 ! Confundir romanización (proceso cultural) con conquista (proceso militar).
 > Define romanización y pon dos ejemplos, o explica las unificaciones visigodas.
 orden: Quién llegó antes | Fenicios > Romanos > Visigodos > Musulmanes
+escribe: Explica la romanización de Hispania y qué cambió con los visigodos. | La conquista dura dos siglos, del 218 al 19 a. C. ; Romanizar es adoptar el latín, el derecho, las ciudades y las calzadas ; Los visigodos ponen la capital en Toledo y unifican territorio, religión y ley ; Su punto débil es la monarquía electiva
 * ¿Por qué se considera tan profunda la romanización? | Cambió la lengua, el derecho y las ciudades => No fue solo ocupación militar: sobrevivió a Roma. | Roma conquistó la Península en un año => Tardó dos siglos: de 218 a 19 a. C. | Los romanos expulsaron a los pueblos anteriores => Los integró.
 ver: compara filas: Qué es ; Qué cambia | [swords] Conquista: Proceso militar ; Quién manda | [landmark] Romanización: Proceso cultural ; Cómo se vive ^0
 * ¿Qué consiguió Recaredo en el III Concilio de Toledo? | La unidad religiosa => Pasó del arrianismo al catolicismo, la fe de los hispanorromanos. | La unidad jurídica => Es de Recesvinto, en 654. | La unidad territorial => Es de Leovigildo.
@@ -113,6 +115,7 @@ idea: De provincia de Damasco a Califato, y de Califato a veinte reinos pequeño
 ! Escribir que la Reconquista fue una guerra continua: hubo largos periodos de paz, pactos y comercio.
 > Evolución política de al-Ándalus: las etapas, con una causa para cada cambio.
 orden: Las etapas de al-Ándalus | emirato dependiente > emirato independiente > califato > taifas > reino nazarí
+escribe: Resume la evolución política de al-Ándalus, del 711 al 1492. | Conquista rápida desde el 711 y emirato dependiente de Damasco ; Emirato independiente y califato de Córdoba, desde el 929: el momento de más poder ; Reinos de taifas, que pagan parias, y las invasiones almorávide y almohade ; El reino nazarí de Granada resiste hasta 1492
 * ¿Qué son las parias? | El tributo de las taifas a los cristianos => Oro a cambio de paz: financiaron la expansión cristiana. | Los soldados bereberes del Califato => Eran tropas, pero no se llamaban así. | Las tierras que repartía el rey => Eso son los repartimientos.
 ver: dib 100 56 | ico t 18 26 9 verde castle taifa & ico r 82 26 9 ambar crown reino cristiano ^0
 * ¿Quién proclama el Califato en 929? | Abderramán III => Manda también en lo religioso. | Abderramán I => Creó el emirato independiente. | Almanzor => Gobernó en nombre del califa.
@@ -153,6 +156,7 @@ idea: Vecinos en la misma ciudad, con leyes distintas según la fe de cada cual.
 ! Decir que en 1492 se expulsó a los musulmanes. Ese año fue a los judíos; los moriscos salieron entre 1609 y 1614.
 > Pregunta típica: evolución política de Al-Ándalus o los modelos de repoblación.
 parejas: Quién era quién | Muladí = cristiano convertido al islam ; Mozárabe = cristiano que vive en al-Ándalus ; Mudéjar = musulmán que vive en reino cristiano ; Morisco = musulmán bautizado a la fuerza
+escribe: Explica cómo convivían musulmanes, cristianos y judíos en la Península medieval. | La sociedad andalusí era desigual: árabes, bereberes, muladíes, mozárabes y judíos ; Las minorías conservaban su religión a cambio de impuestos ; Mudéjares son los musulmanes que siguen viviendo en tierra cristiana ; Hubo intercambio cultural, y también violencia, como los asaltos a juderías de 1391
 * Un musulmán vive en Toledo en 1200, bajo un rey cristiano. ¿Cómo se le llama? | Mudéjar => Musulmán en reino cristiano. | Mozárabe => Es el caso contrario: cristiano en al-Ándalus. | Muladí => Es un cristiano convertido al islam.
 ver: dib 100 56 | ico c 30 26 10 ambar crown rey cristiano & ico m 70 26 10 verde moon musulmán ^0
 * Una familia de Estambul habla un castellano muy antiguo. ¿Qué lengua es? | ladino => La de los sefardíes. | mozárabe => Es de cristianos en al-Ándalus. | aragonés => Es una lengua romance del Pirineo.
@@ -209,6 +213,7 @@ idea: El mapa se encoge por el sur y cada reino se organiza a su manera.
 > Los modelos de repoblación y sus consecuencias en la propiedad de la tierra.
 orden: Ordena los hechos | reino de Pamplona > asaltos a las juderías > expulsión de los judíos > conquista de Navarra > primer Pacto de Familia
 parejas: ¿Qué pasó? | 1391 = asaltos a las juderías ; 1492 = expulsión de los judíos ; 1512 = conquista de Navarra ; 1761 = tercer Pacto de Familia
+escribe: Compara cómo se gobernaban Castilla y Aragón al final de la Edad Media. | Castilla: rey con más poder y unas solas Cortes, que votan impuestos ; Aragón: varios territorios, cada uno con sus Cortes y sus fueros ; En Aragón el rey tiene que pactar ; Los dos sufren la crisis de los siglos XIV y XV: peste, hambre y guerras civiles
 * ¿Por qué hay latifundios sobre todo en el sur? | Se repobló con grandes donaciones => A nobles y órdenes militares: mucha tierra tomada muy rápido. | Los musulmanes solo tenían grandes fincas => Predominaban las huertas y explotaciones medianas. | Los campesinos preferían fincas grandes => No pudieron elegir.
 ver: atlas prov~ | z lima Alto Duero & T 42,-5 fincas pequeñas & z ambar Duero-Tajo | z naranja Guadiana & z rojo Guadalquivir & T 38.3,-5.3 fincas grandes ^0
 * ¿Qué consecuencia tuvo la batalla de Las Navas de Tolosa? | Se abrió el valle del Guadalquivir => Se hundió el poder almohade. | Se perdió la ciudad de Toledo => Toledo era cristiana desde 1085. | Nació el Califato de Córdoba => Es tres siglos anterior.
@@ -260,6 +265,7 @@ idea: Una boda une a dos reyes. Los países tardarán mucho más.
 ! Decir que los Reyes Católicos crearon España como Estado unificado.
 > Los Reyes Católicos: unión dinástica y construcción del Estado moderno.
 clasifica: ¿Común o de cada reino? | Común a los dos: la Inquisición, el ejército, la política exterior ; De cada reino: las Cortes, la moneda, las leyes
+escribe: Explica cómo gobernaron los Reyes Católicos y por qué 1492 es una fecha clave. | La unión es de personas: cada reino conserva sus leyes ; Refuerzan el poder real con la Inquisición, la Santa Hermandad, los corregidores y las audiencias ; En 1492 cae Granada, se expulsa a los judíos y Colón llega a América ; Las dos coronas comparten rey, no instituciones
 * ¿Qué unión crearon los Reyes Católicos? | Dinástica => Dos coronas con los mismos reyes y leyes distintas. | Política => Un solo Estado llega con la Nueva Planta, en el XVIII. | Religiosa => También compartían ejército y política exterior.
 ver: atlas prov~ | z ambar España & z rojo Corona de Aragón & T 40.6,-4.2 leyes de Castilla & T 41.2,-.4 leyes de Aragón ^0
 * ¿Qué comparten Castilla y Aragón con los Reyes Católicos? | la Inquisición => Actúa en las dos coronas. | las Cortes => Cada corona tiene las suyas. | la moneda => Sigue siendo distinta.
@@ -302,6 +308,7 @@ idea: Un chico de dieciséis años hereda media Europa. Pagarla será otra histo
 ! Mezclar Comunidades y Germanías: las primeras son de Castilla; las segundas, de Valencia y Mallorca.
 > El imperio de Carlos I y Felipe II: herencia, conflictos y coste.
 clasifica: ¿Con qué rey? | Carlos I: Comunidades, Germanías ; Felipe II: Lepanto, Armada Invencible, unión con Portugal ; Felipe IV: Unión de Armas, rebelión de Cataluña
+escribe: Explica los problemas del imperio de Carlos I y Felipe II y lo que supuso la conquista para América. | Carlos I hereda territorios muy dispersos y se enfrenta a Francia, los turcos y los protestantes ; En Castilla estalla la revuelta de las Comunidades, y en Valencia, las Germanías ; Felipe II suma Portugal, pero sufre la rebelión de Flandes y bancarrotas ; En América la población indígena se hunde por las enfermedades y el trabajo forzado
 * ¿Qué efecto tuvo la plata americana en Europa? | Subieron los precios => Más dinero para las mismas cosas. | Bajaron los precios => Pasaría con menos dinero. | Se acabaron las guerras => Las pagó.
 ver: cadena [pickaxe] Llega mucha plata > [coins] Hay más dinero > [trending-up] ¿Y los precios? ^1
 * ¿Quiénes se levantan en las Comunidades? | ciudades castellanas => Defienden su poder. | artesanos valencianos => Son las Germanías. | campesinos catalanes => Se levantan en 1640.
@@ -332,6 +339,7 @@ idea: Olivares pide que todos paguen la guerra. Dos reinos contestan a la vez.
 flujo: Reyes Católicos > Carlos I hereda cuatro coronas (1516) > Felipe II añade Portugal (1580) > el imperio cuesta más de lo que ingresa > bancarrotas > crisis de 1640 > Paz de Westfalia (1648) > fin de la hegemonía
 ! Decir que Cataluña se independizó: volvió en 1652; quien se fue es Portugal.
 > Crisis de 1640 y conde-duque de Olivares: causas, hechos y consecuencias.
+escribe: Explica la crisis de 1640 y por qué la Monarquía Hispánica perdió su hegemonía. | Los reyes gobiernan con validos, como Lerma u Olivares ; La Unión de Armas de Olivares pedía a todos los reinos hombres y dinero ; En 1640 se rebelan Cataluña y Portugal, que se independiza ; La paz de Westfalia, de 1648, y la de los Pirineos, de 1659, confirman el declive
 * ¿Qué pretendía la Unión de Armas? | Que todos los reinos pagaran la guerra => Cataluña y Portugal lo vieron como un ataque a sus fueros. | Que España se aliara con Francia => Estaban en guerra. | Que se unieran las órdenes militares => Eso lo hicieron los Reyes Católicos.
 ver: balanza [swords] Pagaba la guerra: Castilla ; Castilla ; Castilla | [shield] Pagaba menos: Aragón ^1
 * ¿Qué reino de la Monarquía se separó definitivamente tras 1640? | Portugal => Su independencia se reconoció en 1668. | Cataluña => Volvió a la Monarquía en 1652. | Navarra => Siguió dentro.
@@ -375,6 +383,7 @@ idea: Un rey sin hijos, dos primos lejanos y toda Europa echando cuentas.
 - **Navarra** y las **provincias vascas** los mantienen: apoyaron a Felipe V. ^1
 ! Olvidar que Navarra y las provincias vascas conservaron sus fueros por apoyar a Felipe V.
 > Decretos de Nueva Planta: qué son, por qué se aplican y qué consecuencias tienen.
+escribe: Explica las causas y las consecuencias de la Guerra de Sucesión. | Carlos II muere sin hijos y compiten Felipe de Anjou y el archiduque Carlos ; Es una guerra europea y también civil: la Corona de Aragón apoya sobre todo al archiduque ; En Utrecht, 1713, España pierde sus territorios europeos, Gibraltar y Menorca ; Los Decretos de Nueva Planta eliminan los fueros de la Corona de Aragón
 * ¿Por qué Navarra conservó sus fueros? | Apoyó a Felipe V en la guerra => La Nueva Planta fue también un castigo a quienes apoyaron al archiduque. | Era un reino independiente => Formaba parte de Castilla desde 1515, con leyes propias. | Lo exigió la Paz de Utrecht => No se ocupó de los fueros navarros.
 ver: atlas prov~ | z rojo Corona de Aragón & T 41.2,-.3 con el archiduque & z azul Navarra, País Vasco & T 42.9,-2.2 con Felipe V ^0
 * ¿Qué perdió España en Europa con la Paz de Utrecht? | Flandes y las tierras de Italia => Además de Gibraltar y Menorca. | Las colonias de América y Filipinas => Siguieron siendo españolas. | Los reinos de Navarra y Aragón => Nunca salieron de la Monarquía.
@@ -429,6 +438,7 @@ flujo: Carlos II muere sin hijos (1700) > dos candidatos: Felipe de Borbón y el
 ! Confundir el motín de Esquilache con una protesta por las capas: el pan caro pesaba más.
 > Preguntas breves de los bloques anteriores a 1700 y del siglo XVIII.
 parejas: Cada medida con su efecto | Nueva Planta = fin de los fueros de la Corona de Aragón ; Libre comercio de 1778 = acaba el monopolio de Cádiz ; Catastro de Ensenada = intento de que paguen todos ; Utrecht = Gibraltar pasa a Gran Bretaña
+escribe: Explica las reformas de los Borbones del siglo XVIII y sus límites. | Centralizan el Estado con secretarios e intendentes, al modo francés ; Carlos III representa el despotismo ilustrado: «todo para el pueblo, pero sin el pueblo» ; Se liberaliza el comercio con América y se crean Sociedades Económicas de Amigos del País ; Los privilegios de la nobleza y el clero no se tocan
 * ¿Cuál fue el límite del reformismo ilustrado? | No tocó los privilegios => Por eso el catastro de Ensenada no llegó a aplicarse. | No tuvo apoyo de Carlos III => Fue su gran impulsor. | No quiso mejorar la economía => Era uno de sus objetivos.
 ver: red [lightbulb] Despotismo ilustrado | [graduation-cap] educación ; [road] caminos ; [building-2] ciudades ^3
 * ¿Qué hacía un intendente? | Representar al rey en la provincia => Hacienda, orden y obras. | Representar a la provincia ante el rey => Nadie los elegía. | Representar al rey en América => Allí mandaban los virreyes.
@@ -467,6 +477,7 @@ idea: Los aliados entran por la frontera y ya no se van.
 ! Explicar 1808 solo como guerra contra Francia: también hubo españoles en los dos bandos.
 > La Guerra de la Independencia: causas, bandos y fases.
 clasifica: ¿Del Antiguo Régimen o del liberalismo? | Antiguo Régimen: estamentos, rey absoluto, privilegios ; Liberalismo: igualdad ante la ley, división de poderes, soberanía nacional
+escribe: Explica las causas y las fases de la Guerra de la Independencia. | El tratado de Fontainebleau deja entrar a las tropas francesas ; En Bayona los Borbones renuncian y Napoleón da la corona a su hermano José ; Se levantan Madrid y muchas ciudades, y se forman juntas ; Tras Bailén llega Napoleón; después, guerrillas y ayuda inglesa hasta la victoria de 1814
 * ¿Quiénes eran los afrancesados? | Los que apoyaron a José I => Lo veían como una vía de modernización; muchos acabaron en el exilio. | Los guerrilleros contra Napoleón => Son el bando contrario. | Los diputados absolutistas de Cádiz => A esos se les llamó serviles.
 ver: cadena [crown] Fernando VII > [crown] Carlos IV > [crown] Napoleón > [crown] José I ^3
 * ¿Con qué excusa entran las tropas francesas? | con atacar Portugal => Según el tratado de Fontainebleau. | con defender a Godoy => No fue el motivo oficial. | con proteger Cádiz => Allí se reúnen las Cortes.
@@ -494,6 +505,7 @@ idea: Una ciudad sitiada, un rey preso y una frase: el poder es de la nación.
 - Eliges a alguien que elige a alguien que elige al diputado. ^3
 ! Decir que la Constitución de 1812 daba libertad religiosa: era confesional católica.
 > Comentario de un artículo de la Constitución de 1812: soberanía nacional, división de poderes y contexto de la guerra.
+escribe: Explica la obra de las Cortes de Cádiz y los principios de la Constitución de 1812. | Se reúnen en 1810 y asumen la soberanía nacional en ausencia del rey ; Eliminan los señoríos, la Inquisición y los gremios: acaban con el Antiguo Régimen ; La Constitución recoge la división de poderes y el sufragio masculino indirecto ; El Estado es católico y no permite otra religión
 * La Constitución de 1812 establece una religión oficial. ¿Cuál? | La católica, en exclusiva => No había libertad de cultos. | La católica, con otras toleradas => Es lo de 1876. | Ninguna, era laica => Es la de 1931.
 ver: marca «La religión de la Nación española es y será {perpetuamente:para siempre} la…» | Constitución de 1812, art. 12 ^0
 * ¿Quién tiene la soberanía según la Constitución de 1812? | la nación => Es su artículo 3. | el rey => Es lo que se cambia. | la Iglesia => Tiene un papel religioso.
@@ -532,6 +544,7 @@ flujo: Fernando VII solo tiene una hija > deroga la Ley Sálica (Pragmática San
 ! Colocar el Trienio Liberal al principio del reinado: va de 1820 a 1823, entre dos etapas absolutistas.
 > Las tres etapas del reinado de Fernando VII y el problema de la sucesión.
 orden: De la invasión al absolutismo | Motín de Aranjuez > Dos de mayo > Se reúnen las Cortes de Cádiz > Constitución de 1812 > Vuelve Fernando VII > Pronunciamiento de Riego
+escribe: Resume el reinado de Fernando VII y sus conflictos. | Sexenio Absolutista: anula la obra de Cádiz en 1814 ; Trienio Liberal, tras el pronunciamiento de Riego en 1820 ; Década Ominosa: vuelve el absolutismo con los Cien Mil Hijos de San Luis ; Se pierde casi toda América y queda abierto el pleito por el trono entre Isabel y Carlos
 * ¿Qué conflicto de ideas había detrás de la primera guerra carlista? | Absolutismo contra liberalismo => El pleito por el trono tapaba un choque de modelos. | República contra monarquía => Los dos bandos eran monárquicos. | Catolicismo contra protestantismo => Los dos eran católicos.
 ver: arbol Carlos IV > [crown] Fernando VII: Isabel II ; [swords] Carlos María Isidro ^2
 * ¿Quiénes hacen la independencia americana? | Los criollos => Con poder económico, pero apartados del político. | Los virreyes => Representaban al rey. | Los franceses => Ocupaban España, no América.
@@ -565,6 +578,7 @@ idea: Una reina de tres años, un tío que quiere el trono y muchos generales.
 ! Pensar que el carlismo es solo un pleito de familia: defiende el absolutismo y los fueros.
 > Carlismo y liberalismo: dos ideas de país. Y dentro del liberalismo, moderados y progresistas.
 clasifica: ¿Moderados o progresistas? | Moderados: Narváez, soberanía compartida, voto de muy pocos ; Progresistas: Espartero, soberanía nacional, Milicia Nacional
+escribe: Explica la primera guerra carlista y las diferencias entre moderados y progresistas. | Los carlistas defienden el absolutismo, la religión y los fueros; los isabelinos, el liberalismo ; Acaba en el norte con el Convenio de Vergara, en 1839 ; Moderados: soberanía compartida y voto muy limitado; progresistas: soberanía nacional y más votantes ; El cambio de gobierno llega con pronunciamientos o por decisión de la Corona
 * ¿Cómo llegaban al poder los progresistas con Isabel II? | Con pronunciamientos => Apenas los llamaba la reina. | Con elecciones limpias => Las ganaba quien las convocaba. | Con referéndums => No se usaban.
 ver: ciclo [crown] La reina llama a los moderados > [ban] Los progresistas, fuera > [megaphone] ¿…? > [vote] Gobiernan ^1
 * ¿Dónde eran fuertes los carlistas? | en el campo del norte => País Vasco, Navarra y el Maestrazgo. | en los puertos del sur => Eran liberales. | en Madrid capital => Era liberal.
@@ -592,6 +606,7 @@ idea: ¿De quién es el poder? ¿Y de quién será la tierra?
 - Compran burgueses y nobles. Muchos campesinos acaban peor. ^1
 ! Presentar la desamortización como una reforma agraria: no repartió tierras.
 > Las desamortizaciones y sus consecuencias es uno de los temas más preguntados.
+escribe: Compara las desamortizaciones de Mendizábal y de Madoz. | Desamortizar es quitar bienes a la Iglesia o a los ayuntamientos y venderlos en subasta ; Mendizábal, 1836: bienes del clero, para pagar deuda y ganar apoyos en la guerra ; Madoz, 1855: también bienes de los municipios, con dinero para el ferrocarril ; Compran quienes ya tenían dinero y el campesinado pierde los comunales
 * ¿Qué fue la desamortización de Mendizábal? | La venta de bienes del clero regular => En 1836, para pagar la guerra carlista y la deuda. | El reparto de tierras a campesinos => Se subastaron: las compró quien ya tenía dinero. | La venta de bienes de los ayuntamientos => Esa es sobre todo la de Madoz, en 1855.
 ver: cadena [church] Conventos y sus tierras > [landmark] El Estado > [gavel] Subasta ^2
 * ¿Qué novedad trajo la Constitución de 1869? | El voto de todos los hombres => Por eso se la considera la primera democrática. | La república federal => Hubo un proyecto en 1873 que no se aprobó. | El voto de las mujeres => Llega con la de 1931.
@@ -628,6 +643,7 @@ flujo: crisis económica y descrédito de la reina > La Gloriosa (1868) > Consti
 ! Decir que la Primera República duró todo el Sexenio: fueron once meses de 1873.
 > El Sexenio Democrático: etapas y razones del fracaso de Amadeo I y de la República.
 orden: El Sexenio, paso a paso | La Gloriosa > Constitución de 1869 > Reinado de Amadeo I > Primera República > Golpe de Pavía > Vuelve la monarquía con Alfonso XII
+escribe: Resume las etapas del Sexenio Democrático y explica por qué fracasó. | La revolución Gloriosa de 1868 echa a Isabel II ; Constitución de 1869, con sufragio universal masculino y muchos derechos ; Reinado de Amadeo I y Primera República, con cuatro presidentes en once meses ; Lo hunden tres guerras, la carlista, la cantonal y la de Cuba, y la falta de apoyos
 * ¿Qué querían los cantones de 1873? | Una federación desde abajo => Cada ciudad se gobierna y luego se une al resto. | Una monarquía absoluta => Eso, los carlistas. | Una unión con Francia => Nadie lo propuso.
 ver: atlas prov~ | i cartagena flag naranja Cartagena & i valencia flag naranja Valencia & i cadiz flag naranja Cádiz ^0
 * ¿Quién se marcha de España con la Gloriosa? | Isabel II => En septiembre de 1868. | Amadeo I => Renuncia en 1873. | Alfonso XIII => Se va en 1931.
@@ -668,6 +684,7 @@ flujo: el rey encarga gobierno al otro partido > el ministro de Gobernación rep
 ! Decir que hubo elecciones libres porque había sufragio universal.
 > Texto o esquema del turno: explica cómo se pasaba del encargo del rey al resultado electoral.
 orden: Cómo se cambia de gobierno en 1885 | El rey encarga gobierno > El ministro hace el encasillado > Los gobernadores avisan a los caciques > Se vota > Gana quien convocó
+escribe: Explica cómo funcionaba el sistema político de la Restauración. | Lo diseña Cánovas sobre la Constitución de 1876, de soberanía compartida ; Conservadores y liberales se turnan en el poder por acuerdo ; El rey encarga gobierno y después las elecciones se amañan ; El encasillado, los caciques y el pucherazo aseguran el resultado
 * ¿Para qué servía el turno pacífico? | Para alternarse sin pronunciamientos => Estabilidad a costa de falsear las elecciones. | Para que ganara el más votado => El resultado se pactaba antes de votar. | Para dar entrada a los socialistas => Se montó para dejarlos fuera.
 ver: ciclo [crown] El rey encarga gobierno > [vote] Convoca elecciones > [check] Gana > [battery-low] Se desgasta | turno ^3
 * Desde 1890 votan todos los hombres. ¿Por qué no cambian los resultados? | Los caciques siguen controlando el voto => El pucherazo valía igual con más votantes. | Los hombres no fueron a votar => Votaban, o alguien votaba por ellos. | Las mujeres votaban lo contrario => No podían votar.
@@ -711,6 +728,7 @@ idea: Los que no caben en el sistema crecen, y un barco estalla en La Habana.
 ! Decir que el 98 hundió la economía: el golpe fue sobre todo político y moral.
 > La crisis del 98: causas, desarrollo y consecuencias.
 parejas: Cada nombre, con lo suyo | Sabino Arana = el PNV ; Lliga Regionalista = Cataluña ; Rosalía de Castro = el Rexurdimento ; Joaquín Costa = el regeneracionismo
+escribe: Explica las causas y las consecuencias del desastre del 98. | Cuba se rebela en 1895 por la falta de autonomía y el proteccionismo ; Estados Unidos entra en la guerra tras la explosión del Maine ; España pierde Cuba, Puerto Rico y Filipinas en el tratado de París ; Surge el regeneracionismo y crecen los nacionalismos
 * ¿Qué fue el regeneracionismo? | La corriente que pide modernizar España => Joaquín Costa denuncia «oligarquía y caciquismo». | El partido que dirigía Sagasta => Era el Liberal. | El movimiento para recuperar Cuba => Nadie lo planteó en serio.
 ver: red [pencil] Regeneracionismo | [graduation-cap] escuela ; [wheat] despensa ^2
 * ¿Qué territorios se pierden en 1898? | Cuba, Puerto Rico y Filipinas => Por el Tratado de París. | Cuba, México y Perú => Los dos últimos eran independientes desde los años veinte. | Marruecos, Guinea y el Sáhara => Son colonias africanas posteriores.
@@ -746,6 +764,7 @@ idea: La tierra cambia de dueño. Sigue sin ser de quien la trabaja.
 ! Confundir Mendizábal (Iglesia, 1836) con Madoz (también pueblos, 1855).
 > Suele caer un texto del decreto de Mendizábal o de la ley de Madoz, o una gráfica de ferrocarril, población o industria.
 parejas: Cada cosa, con lo que era | señorío = poder de un noble sobre un territorio ; mayorazgo = herencia que no se vende ; bien comunal = tierra que usan todos ; subasta = venta al que más ofrece
+escribe: Explica cómo cambió la propiedad de la tierra en el siglo XIX y qué consecuencias tuvo. | Desaparecen los señoríos y los mayorazgos: la tierra se puede comprar y vender ; Las desamortizaciones ponen en venta bienes de la Iglesia y de los pueblos ; Crecen los latifundios en el sur y el número de jornaleros sin tierra ; El campo produce poco y crece la conflictividad social
 * ¿A quién benefició más la desamortización? | A burgueses y nobles con dinero => Se vendió en subasta y en lotes grandes. | A campesinos sin tierra => No pudieron comprar, y perdieron los comunales. | A los conventos y monasterios => Perdieron buena parte de su patrimonio.
 ver: cadena [gavel] Subasta de lotes grandes > [coins] ¿Quién puede pagar? ^0
 * ¿Qué era un señorío? | el poder de un noble local => Sobre un territorio y su gente. | una finca con mucho riego => No depende del agua. | una venta en subasta => Es la desamortización.
@@ -778,6 +797,7 @@ idea: Un barco lleva hierro a Gales y vuelve cargado de carbón.
 - El Estado gastaba en guerras y en intereses de la deuda. ^4
 ! Decir que España no tenía recursos: tenía hierro, y lo exportaba.
 > Las causas del retraso industrial, o el comentario de un mapa de la industria.
+escribe: ¿Por qué la industrialización española fue lenta y desigual? | Se concentra en Cataluña, con el textil, y en el País Vasco, con el hierro ; Faltan capital, buen carbón y compradores con dinero ; El ferrocarril, con la ley de 1855, se hace con capital y material extranjeros ; El proteccionismo guarda el mercado, pero no obliga a competir
 * ¿Por qué se dice que la industrialización fue incompleta? | Se concentró en pocas zonas => Cataluña, Vizcaya y poco más, con un campo que apenas compraba. | Se quedó sin hierro => Tenía mucho, y lo exportaba. | Se prohibieron las fábricas => Se protegieron con aranceles.
 ver: atlas prov | i barcelona shirt azul textil & i bilbao flame rojo hierro ^0
 * ¿Qué consigue un arancel sobre las telas inglesas? | Que las catalanas se vendan mejor => Lo de fuera sale más caro. | Que las inglesas sean más baratas => Es lo contrario. | Que se fabriquen menos telas => La industria propia crece.
@@ -813,6 +833,7 @@ flujo: destrucción de máquinas (Alcoy, 1821) > sociedades de ayuda mutua > lle
 ! Meter a anarquistas y socialistas en el mismo saco: solo los segundos se presentan a elecciones.
 > Orígenes del movimiento obrero: condiciones de vida, etapas y corrientes.
 clasifica: ¿Anarquistas o socialistas? | Anarquistas: rechazan los partidos, Bakunin, CNT ; Socialistas: participan en elecciones, Marx, UGT, Pablo Iglesias
+escribe: Explica el nacimiento del movimiento obrero en España y sus dos corrientes. | Jornadas muy largas, salarios bajos y trabajo de niños en las fábricas ; Primeras protestas contra las máquinas y primeras asociaciones de ayuda ; Anarquistas, fuertes en Cataluña y Andalucía: contra el Estado y las elecciones ; Socialistas: PSOE desde 1879 y UGT desde 1888, que participan en la política
 * ¿Qué separa a anarquistas y socialistas? | La participación en política => Los socialistas crean un partido y se presentan a elecciones. | El uso de la huelga => Los dos la usan. | La defensa de los obreros => Los dos los defienden.
 ver: compara filas: Pensador ; El Estado | [flame] Anarquistas: Bakunin ; Abolirlo | [flag] Socialistas: Marx ; Conquistarlo ^2
 * ¿Qué hacían los primeros obreros contra las fábricas? | destruir máquinas => Creían que quitaban trabajo. | votar a los socialistas => El PSOE es de 1879. | comprar acciones => No tenían ahorros.
@@ -843,6 +864,7 @@ idea: Nacen muchos niños. Mueren casi tantos.
 ! Decir que la población bajó: creció, pero mucho menos que en Gran Bretaña.
 > Relacionar un plano, una gráfica o una tabla de población con las transformaciones del siglo XIX (Madrid).
 clasifica: ¿Frena o empuja el crecimiento? | Lo frena: el cólera, las malas cosechas, la emigración ; Lo empuja: la vacuna, más alimentos, mejor higiene
+escribe: Explica por qué la población española creció poco en el siglo XIX. | Pasa de unos 11 millones a unos 18,6 en 1900, menos que otros países de Europa ; La mortalidad sigue siendo muy alta ; Epidemias de cólera, malas cosechas y poca higiene ; Mucha gente emigra a América o a las ciudades industriales
 * ¿Qué zona modernizó antes su población? | Cataluña => Bajó antes la mortalidad. | Extremadura => Fue más tarde. | Canarias => Fue más tarde.
 * ¿Qué enfermedad causó varias epidemias en el siglo XIX? | el cólera => La última grande, en 1885. | la peste negra => Es del siglo XIV. | la gripe de 1918 => Es del siglo XX.
 * ¿Adónde emigran muchos gallegos y asturianos? | a Argentina y Cuba => Desde 1880, sobre todo. | a Alemania y Suiza => Es de los años sesenta. | a Rusia y Polonia => No era un destino.
@@ -878,6 +900,7 @@ idea: Cae la muralla y, al otro lado, alguien traza calles con regla.
 ! Decir que con el liberalismo todos fueron iguales. Lo fueron ante la ley; no en el voto ni en la riqueza.
 clasifica: ¿De qué sociedad es? | Estamental: privilegios, diezmo, nacer noble ; De clases: igualdad ante la ley, sufragio censitario, burguesía
 orden: Cómo crece una ciudad | llega gente del campo > no cabe dentro de la muralla > se derriba la muralla > se traza el ensanche
+escribe: Explica cómo pasó la sociedad española de los estamentos a las clases y cómo cambiaron las ciudades. | La ley iguala a todos: ya no manda el nacimiento, sino el dinero ; Arriba, nobleza terrateniente y alta burguesía; abajo, obreros y jornaleros ; Se derriban murallas y se hacen ensanches, como los de Barcelona y Madrid ; Los barrios burgueses y los obreros quedan separados
 * Un jornalero de 1850 es igual ante la ley, pero no puede votar. ¿Por qué? | por el sufragio censitario => Hace falta renta. | por ser del estado llano => Los estamentos ya no cuentan. | por vivir en el campo => No era el criterio.
 * ¿Qué problema quería resolver un ensanche? | el hacinamiento => La ciudad vieja estaba llena. | la falta de habitantes => Sobraban. | la defensa militar => Se quitaban las murallas.
 * ¿Quién proyecta un barrio a lo largo de un tranvía? | Arturo Soria => La Ciudad Lineal. | Ildefonso Cerdá => El ensanche de Barcelona. | Carlos María de Castro => El de Madrid.
@@ -927,6 +950,7 @@ idea: Barcelona arde, el ejército protesta y en el Rif mueren miles de soldados
 ! Presentar 1917 como una sola revolución: fueron tres protestas que no se unieron.
 > Las crisis del reinado de Alfonso XIII: 1909, 1917 y 1921.
 orden: De crisis en crisis | Semana Trágica > crisis de 1917 > jornada de ocho horas > Annual
+escribe: Explica las crisis de la Restauración entre 1909 y 1921. | 1909: la Semana Trágica de Barcelona, por el envío de reservistas a Marruecos ; 1917: protestan militares, parlamentarios y obreros, pero cada uno por su lado ; Trienio Bolchevique en el campo y pistolerismo en Barcelona ; 1921: el desastre de Annual, con miles de muertos y responsabilidades sin aclarar
 * ¿Por qué fracasa la crisis de 1917? | Los tres grupos no se unen => Militares, parlamentarios y obreros querían cosas distintas. | Los tres grupos se arrepienten => Siguieron protestando después. | Los tres grupos eran muy pequeños => Pararon el país, pero por separado.
 ver: dib 100 56 | ico m 18 16 8 rojo shield militares & ico p 50 16 8 azul landmark parlamentarios & ico o 82 16 8 verde hammer obreros & caja g 50 45 34 10 ambar gobierno ^0
 * ¿Contra qué protesta Barcelona en la Semana Trágica? | El envío de reservistas a Marruecos => Era una guerra que pagaban los pobres. | La pérdida de Cuba y Filipinas => Había pasado once años antes. | El golpe de Primo de Rivera => Llega en 1923.
@@ -967,6 +991,7 @@ idea: El rey acepta un golpe. Siete años después, la factura es suya.
 ! Olvidar el papel del rey: aceptó el golpe, y eso hundió a la monarquía.
 > Causas del golpe de 1923: Annual, conflictividad social, nacionalismos y desgaste del turno.
 orden: De Annual a la República | Desastre de Annual > Golpe de Primo de Rivera > Desembarco de Alhucemas > Dimisión de Primo de Rivera > Pacto de San Sebastián > Elecciones del 12 de abril
+escribe: Explica la dictadura de Primo de Rivera y cómo llevó a la República. | Golpe de septiembre de 1923, aceptado por Alfonso XIII ; Directorio Militar y, desde 1925, Directorio Civil ; El desembarco de Alhucemas encarrila la guerra de Marruecos ; Pierde apoyos y dimite en 1930; las municipales de abril de 1931 traen la República
 * ¿Por qué trajeron la República unas elecciones municipales? | Se vivieron como un voto sobre el rey => Los republicanos ganan en las capitales y Alfonso XIII se marcha. | Lo ordenaba la Constitución de 1876 => No existía ese mecanismo. | Ganaron también los pueblos => En muchas zonas rurales ganaron los monárquicos.
 ver: cadena [handshake] Pacto de San Sebastián > [vote] Elecciones municipales > [flag] 14 de abril ^1
 * ¿Qué logró la dictadura de Primo de Rivera? | Acabar la guerra de Marruecos => Con el desembarco de Alhucemas, en 1925. | Aprobar una constitución => Lo intentó y no salió. | Dar tierras a los jornaleros => No hubo reforma agraria.
@@ -1007,6 +1032,7 @@ idea: Clara Campoamor sube a la tribuna. Su propio partido no la aplaude.
 ! Reducir la República a sus conflictos: hay que explicar las reformas y a quién afectaban.
 orden: La República, paso a paso | Se proclama la República > Se aprueba el voto femenino > Sanjurjada > Ganan las derechas > Revolución de Asturias > Frente Popular
 clasifica: ¿En qué bienio? | Reformista: ley de reforma agraria, Estatuto de Cataluña, ley de divorcio ; Radical-cedista: se frenan las reformas, revolución de Asturias, amnistía a Sanjurjo
+escribe: Explica los principios de la Constitución de 1931 y el debate sobre el voto femenino. | Soberanía popular, una sola cámara y Estado laico ; Permite Estatutos de autonomía y reconoce muchos derechos, como el divorcio ; Clara Campoamor defiende el voto de las mujeres; Victoria Kent pide aplazarlo ; Las mujeres votan por primera vez en unas generales en 1933
 * ¿Quién defendió el voto femenino en las Cortes de 1931? | Clara Campoamor => Lo hizo incluso contra su propio partido, el Radical. | Victoria Kent => Pidió aplazarlo. | Dolores Ibárruri => Fue diputada desde 1936.
 ver: marca «¿Votar ahora o esperar?» / 161 votos {a favor:gana el sí} y 121 {en contra:pedían esperar} | Cortes, 1 de octubre de 1931 ^0
 * ¿De quién es la soberanía en la Constitución de 1931? | del pueblo => Es democrática. | del rey => Se ha marchado. | del rey y las Cortes => Es la de 1876.
@@ -1047,6 +1073,7 @@ idea: Tierra, escuela, ejército, Iglesia. Cada reforma, un enemigo nuevo.
 ! Decir que la reforma agraria repartió la tierra: en dos años asentó a muy pocas familias.
 > Reformas del primer bienio y reacciones que provocaron.
 parejas: Cada reforma, con quien se opone | agraria = los terratenientes ; religiosa = la Iglesia ; militar = parte de los oficiales ; estatuto catalán = los centralistas
+escribe: Explica las reformas del primer bienio republicano y quién se opuso. | Reforma militar, educativa, religiosa, laboral, agraria y territorial ; Se molesta a militares, Iglesia y propietarios ; La reforma agraria avanza despacio y decepciona a los jornaleros ; En agosto de 1932 fracasa el golpe de Sanjurjo
 * ¿Por qué la reforma agraria descontentó también a los jornaleros? | Iba demasiado lenta => Pocas familias recibieron tierra, y tarde. | Les quitaba sus fincas => No tenían. | Les bajaba los salarios => Con los jurados mixtos subieron.
 ver: cadena [scroll-text] Ley de 1932 > [snail] Aplicación > [flame] Casas Viejas ^1
 * ¿Qué fue la Sanjurjada? | Un golpe militar fallido => Agosto de 1932, en Sevilla. | Una reforma del ejército => La hizo Azaña. | Una huelga de mineros => Eso es Asturias en 1934.
@@ -1078,6 +1105,7 @@ idea: Gira a la derecha, estalla Asturias, gira a la izquierda. Y los generales 
 ! Decir que el asesinato de Calvo Sotelo causó el golpe: se preparaba desde la primavera.
 > El bienio radical-cedista, la revolución de octubre y el Frente Popular.
 orden: De 1933 a 1936 | gana la derecha > entra la CEDA en el gobierno > revolución de Asturias > gana el Frente Popular > golpe militar
+escribe: Explica la evolución de la República entre 1933 y julio de 1936. | En 1933 ganan el centro y la derecha: Partido Radical y CEDA ; Se frenan las reformas del bienio anterior ; Revolución de octubre de 1934, sobre todo en Asturias, y proclamación de Companys en Cataluña ; En febrero de 1936 gana el Frente Popular y un grupo de militares prepara el golpe
 * ¿Qué hecho desencadena la revolución de octubre de 1934? | La entrada de la CEDA en el gobierno => La izquierda temía un régimen autoritario. | La victoria del Frente Popular => Es de febrero de 1936. | La aprobación del Estatuto catalán => Es de 1932.
 ver: atlas prov | i gijon flame rojo Asturias & i barcelona flag naranja Cataluña ^0
 * ¿Quién dirigía la CEDA? | Gil Robles => Partido católico y conservador. | Lerroux => Era del Partido Radical. | Largo Caballero => Era socialista.
@@ -1109,6 +1137,7 @@ idea: Un golpe pensado para tres días que se queda a medias.
 - El **Comité de No Intervención** perjudica a la República: las dictaduras no lo cumplen. ^3
 ! Limitarse a contar batallas y dejar fuera la dimensión internacional y la evolución de cada zona.
 clasifica: ¿A qué bando ayudaron? | A los sublevados: Alemania, Italia, Legión Cóndor ; A la República: URSS, Brigadas Internacionales
+escribe: Explica por qué el golpe de julio de 1936 se convirtió en una guerra civil y qué ayudas recibió cada bando. | El golpe triunfa solo en parte del país y lo parte en dos ; La República conserva las grandes ciudades y la industria; los sublevados, el ejército de África ; Alemania, Italia y Portugal ayudan a Franco ; La URSS y las Brigadas Internacionales, a la República; Francia y el Reino Unido no intervienen
 * ¿Qué efecto tuvo la No Intervención? | Perjudicó a la República => Alemania e Italia siguieron ayudando a Franco. | Perjudicó a los sublevados => Siguieron recibiendo tropas y aviones. | Cortó toda la ayuda => Hubo tropas italianas y material soviético.
 ver: atlas eu@62,-12,34,45 | f berlin > burgos rojo & f roma > palma rojo & f kiev > cartagena azul | z claro Reino Unido, Francia & T londres No Intervención ^0
 * ¿Por qué un golpe acaba en guerra? | Triunfa solo en una parte del país => Las grandes ciudades siguen con la República. | Triunfa en todo el país en un día => No habría habido guerra. | Fracasa en todo el país en un día => Sería otra Sanjurjada.
@@ -1144,6 +1173,7 @@ idea: Madrid aguanta, el norte cae, el Ebro se lo traga todo.
 ! Fechar la caída de Madrid en 1936: resistió hasta marzo de 1939.
 > Mapa de la guerra o texto: identifica la fase y explica por qué ganó un bando.
 orden: Las grandes batallas | Avance hacia Madrid (1936) > Guernica (abril de 1937) > Caída del norte (octubre de 1937) > Teruel y llegada al Mediterráneo (1938) > Batalla del Ebro (1938) > Caída de Cataluña (1939)
+escribe: Resume las fases de la Guerra Civil. | 1936: avance hacia Madrid, que resiste ; 1937: campaña del norte y bombardeo de Guernica ; 1938: los sublevados llegan al Mediterráneo y parten en dos la zona republicana; batalla del Ebro ; 1939: cae Cataluña y la guerra acaba el 1 de abril
 * ¿Por qué fue decisiva la batalla del Ebro? | Agotó al ejército republicano => Después, Cataluña cayó en pocas semanas. | Dio Madrid a los sublevados => Madrid resistió hasta marzo de 1939. | Dio la victoria a la República => Avanzó al principio, pero perdió.
 ver: atlas prov~@42.2,-1.4,40,2.7 | z rojo Aragón, Castellón, Lérida & z azul Barcelona, Gerona, Tarragona & l cian zaragoza 41.35,-.3 41.25,.15 41.36,.35 41.18,.5 41.08,.63 40.81,.52 40.72,.87 : Ebro & ley rojo Franco ; azul República :: Julio de 1938 ^0
 * ¿Qué zona industrial cae en 1937? | el norte => Bilbao, Santander, Gijón. | el Levante => Resiste más. | Cataluña => Cae en 1939.
@@ -1179,6 +1209,7 @@ idea: ¿Ganar la guerra o hacer la revolución? Mientras lo discuten, la pierden
 ! Hablar de represión en un solo lado: hubo en los dos, aunque la franquista fue mayor y siguió después.
 > Consecuencias de la guerra: humanas, económicas, políticas y culturales.
 clasifica: ¿En qué zona? | Republicana: colectivizaciones, enfrentamientos de mayo de 1937, gobierno de Negrín ; Sublevada: partido único, mando de Franco, apoyo de la Iglesia
+escribe: Compara la política y la represión en las dos zonas durante la guerra. | Zona republicana: revolución social al principio y gobiernos de Largo Caballero y Negrín ; Zona sublevada: Franco concentra todo el poder y unifica los partidos en 1937 ; Hubo represión en las dos; en la sublevada estuvo dirigida por las autoridades y siguió tras la guerra ; Consecuencias: cientos de miles de muertos, exilio y un país arruinado
 * ¿Qué defendía la CNT en la zona republicana? | Hacer la revolución durante la guerra => Con el POUM. | Dejar la revolución para después => Comunistas y Negrín. | Rendirse para acabar cuanto antes => Fue la postura de Casado, en 1939.
 ver: compara filas: Economía | [flag] Zona republicana: Colectivizaciones | [shield] Zona sublevada: Al servicio del ejército ^1
 * ¿Quién une a falangistas y carlistas en 1937? | Franco => Crea un partido único. | Negrín => Preside la República. | Mola => Muere ese año.
@@ -1218,6 +1249,7 @@ idea: Sin elecciones, sin partidos y con todos los hilos en una mano.
 ! Llamar constitución a las Leyes Fundamentales: nadie las votó en libertad.
 > Los apoyos sociales y las bases ideológicas del franquismo.
 orden: El régimen, paso a paso | Racionamiento > Pactos con Estados Unidos > Entrada en la ONU > Plan de Estabilización > Asesinato de Carrero Blanco
+escribe: Explica las bases ideológicas y políticas de la dictadura franquista. | Franco reúne la jefatura del Estado, del Gobierno, del ejército y del partido ; Se apoya en el Ejército, la Iglesia y la Falange ; Ideología: nacionalcatolicismo, unidad de España y anticomunismo ; Leyes Fundamentales en lugar de Constitución y represión de quienes se oponen
 * ¿Qué diferencia las Leyes Fundamentales de una constitución? | No las hacen unas Cortes libres => Tampoco limitan el poder de Franco. | No se publican en ningún sitio => Eran públicas. | No hablan del trabajo => El Fuero del Trabajo es la primera.
 ver: capas [hammer] 1938 => Fuero del Trabajo ; [landmark] 1942 => Ley de Cortes ; [crown] 1947 => Ley de Sucesión ^2
 * ¿Qué grupo gana peso en 1957? | los tecnócratas => Expertos en economía. | los falangistas => Pesan más en 1939. | los republicanos => Están fuera del régimen.
@@ -1259,6 +1291,7 @@ idea: De la cartilla de racionamiento al Seiscientos, con la maleta en medio.
 ! Atribuir el crecimiento de los sesenta a la autarquía: fue justo al abandonarla.
 > Plan de Estabilización de 1959: por qué se hace, qué medidas tiene y qué efectos sociales produce.
 clasifica: ¿Autarquía o desarrollismo? | Autarquía: cartillas de racionamiento, estraperlo, INI ; Desarrollismo: turismo de masas, SEAT 600, emigración a Alemania, polos industriales
+escribe: Explica el paso de la autarquía al desarrollismo. | Autarquía: el Estado controla precios y comercio; hay hambre, racionamiento y estraperlo ; Los acuerdos de 1953 con Estados Unidos rompen el aislamiento ; El Plan de Estabilización de 1959 abre la economía ; Crece gracias al turismo, las inversiones y el dinero de los emigrantes, y se vacía el campo
 * ¿Qué hizo el Plan de Estabilización de 1959? | Abrió la economía y devaluó la peseta => Deja atrás la autarquía. | Cerró las fronteras al comercio => Eso es la autarquía. | Repartió las grandes fincas => No hubo reforma agraria.
 ver: compara filas: Comercio ; Dinero de fuera | [ban] Autarquía: Cerrado ; No entra | [help-circle] Plan de 1959: ¿? ; ¿? ^1
 * ¿Por qué dejó de estar aislado el régimen? | Era anticomunista en plena Guerra Fría => Estados Unidos cambia bases por apoyo en 1953. | Convocó elecciones libres con partidos => No hubo hasta 1977. | Entró en la Comunidad Europea => Lo pidió en 1962 y no fue admitido.
@@ -1296,6 +1329,7 @@ idea: Una firma del marido, una huelga en la mina y un coche que vuela por los a
 ! Creer que no hubo oposición: cambió de sitio, del monte a la fábrica y la universidad.
 > La oposición al franquismo desde los años sesenta y la crisis final del régimen.
 orden: El final del régimen | crisis del petróleo y atentado de Carrero > Marcha Verde > muerte de Franco > Juan Carlos I, rey
+escribe: Explica cómo evolucionó la oposición al franquismo hasta 1975. | En los cuarenta, el maquis y el exilio ; Desde los sesenta, obreros con Comisiones Obreras, estudiantes y parte de la Iglesia ; ETA asesina a Carrero Blanco en 1973 ; Franco muere en noviembre de 1975, con el régimen dividido y en crisis
 * ¿Para qué educaba la Sección Femenina? | para ser esposa y madre => Era su modelo de mujer. | para entrar en la política => Estaba vedada. | para dirigir empresas => No era su idea.
 * ¿Qué sindicato clandestino crece en las fábricas? | Comisiones Obreras => Desde los años sesenta. | la UGT de Primo => Es de los años veinte. | el sindicato vertical => Es el del régimen.
 * ¿Quién muere en un atentado en 1973? | Carrero Blanco => Presidía el gobierno. | Calvo Sotelo => Muere en 1936. | Eduardo Dato => Muere en 1921.
@@ -1329,6 +1363,7 @@ idea: Unas Cortes votan su propia desaparición.
 - **Ley de Amnistía**: salen los presos políticos y no se juzgan los crímenes de la dictadura. ^3
 ! Presentar la Transición como un proceso sin violencia ni tensiones: hubo atentados, muertos y un golpe.
 orden: De Franco a la Constitución | Juan Carlos I, rey > Suárez, presidente > Ley para la Reforma Política > Legalización del PCE > Elecciones de junio > Constitución
+escribe: Explica cómo se pasó de la dictadura a la democracia entre 1975 y 1978. | Había tres caminos: seguir igual, romper o reformar desde dentro ; Suárez y la Ley para la Reforma Política, aprobada en referéndum en 1976 ; Se legalizan los partidos, incluido el PCE en 1977 ; Elecciones de junio de 1977 y Constitución por consenso
 * ¿Quién aprobó primero la Ley para la Reforma Política? | Las Cortes franquistas => Después la confirmó un referéndum: «de la ley a la ley». | Las Cortes elegidas en 1977 => Esas hicieron la Constitución. | El Congreso de 1982 => Es posterior.
 ver: cadena [landmark] ¿Qué Cortes? > [vote] Referéndum > [door-open] Elecciones de 1977 ^0
 * ¿Qué se pactó en la Moncloa en 1977? | Medidas contra la crisis económica => Contener precios y salarios a cambio de reformas. | El texto de la Constitución => La escribieron siete ponentes. | La entrada en Europa => Se firmó en 1985.
@@ -1359,6 +1394,7 @@ idea: Siete personas que no se ponen de acuerdo escriben una ley para todos.
 - En **1983** ya hay 17 comunidades. Ceuta y Melilla son ciudades autónomas desde 1995. ^2
 ! Decir que España es laica en 1978: es aconfesional, y coopera con las religiones.
 > Texto de la Constitución de 1978: naturaleza jurídica, contexto, ideas principales y consecuencias.
+escribe: Explica los principios de la Constitución de 1978 y el Estado de las autonomías. | España es un Estado social y democrático de Derecho, y la soberanía es del pueblo ; La forma política es la monarquía parlamentaria ; División de poderes, y un Tribunal Constitucional que vigila las leyes ; Autonomía por dos vías, la rápida del artículo 151 y la lenta del 143
 * ¿Qué ventaja daba el artículo 151 a una comunidad? | Más competencias desde el principio => Era la vía rápida. | Menos impuestos para siempre => No trata de eso. | Independencia en diez años => La soberanía es de todo el pueblo español.
 ver: atlas es | z verde Cataluña, País Vasco, Galicia, Andalucía & T 37.5,-4.7 151 | z ambar resto & T 40,-4 143 ^0
 * ¿Quién puede echar a un gobierno con una moción de censura? | el Congreso => Es del poder legislativo. | el rey => Reina, pero no gobierna. | el Tribunal Constitucional => Vigila las leyes.
@@ -1392,6 +1428,7 @@ idea: Un guardia civil con pistola en la tribuna. Y, al año siguiente, un cambi
 ! Cerrar la historia en 1978: el 23-F y el cambio de 1982 también son Transición.
 > La consolidación de la democracia: 23-F, alternancia y entrada en Europa.
 orden: La democracia, por fechas | 23-F > victoria del PSOE > entrada en la CEE > euro en los bolsillos > cese de ETA
+escribe: Resume los gobiernos de la democracia desde el 23-F. | El golpe del 23 de febrero de 1981 fracasa ; Gobiernos socialistas de Felipe González desde 1982: reformas y entrada en Europa ; Aznar, desde 1996; Zapatero, desde 2004; Rajoy, desde 2011; Sánchez, desde 2018 ; Aparecen nuevos partidos y gobiernos de coalición
 * ¿Qué fue el 23-F? | El intento de golpe de 1981 => Tejero asalta el Congreso, y fracasa. | La entrada en la OTAN => Fue en mayo de 1982. | La legalización del PCE => El 9 de abril de 1977.
 ver: tiempo 1978 [book-open] Constitución ; 1981 [help-circle] 23 de febrero ; 1982 [flag] Gana el PSOE ^1
 * ¿Quién saca los tanques en Valencia el 23-F? | Milans del Bosch => Mandaba esa región. | Gutiérrez Mellado => Se enfrentó a los golpistas. | Carrero Blanco => Había muerto en 1973.
@@ -1422,6 +1459,7 @@ idea: Una línea que sube despacio, da un salto y, de pronto, se rompe.
 ! Contar esta historia como una línea recta: entre 1939 y 1975 se pierden derechos ya conseguidos.
 > La situación de las mujeres antes de la República, con dos ejemplos.
 orden: El primer tramo | Código Civil de 1889 > universidad sin permiso > voto en la Constitución > primera ministra
+escribe: Explica los avances de las mujeres en España hasta la Segunda República. | En el siglo XIX la ley las somete al padre o al marido y casi no estudian ; Concepción Arenal y Emilia Pardo Bazán piden educación ; Desde 1910 pueden matricularse en la universidad sin permiso especial ; La República trae el voto, el divorcio y la igualdad ante la ley
 * ¿Cuándo votaron las mujeres por primera vez en unas generales? | En noviembre de 1933 => El derecho se aprobó en 1931 y se estrenó dos años después. | En abril de 1931 => Aún no podían votar. | En junio de 1977 => Fue la primera vez tras la dictadura.
 ver: tiempo 1910 [graduation-cap] Universidad ; 1931 [scroll-text] Se aprueba el voto ; 1936 [landmark] Montseny ^1
 * ¿Qué necesitaba una universitaria antes de 1910? | un permiso especial => Desde ese año ya no. | un título nobiliario => No era la condición. | ser extranjera => No era necesario.
@@ -1451,6 +1489,7 @@ idea: Lo que tardó cuarenta años en llegar se borró en uno. Hubo que empezar 
 > Aparece como pregunta breve o dentro de la Segunda República y el franquismo; muchos modelos incluyen un texto de Campoamor.
 orden: Del permiso a la igualdad | Universidad sin permiso especial (1910) > Voto aprobado (1931) > La dictadura anula el divorcio (1939) > Fin del permiso marital (1975) > Constitución (1978) > Ley de igualdad (2007)
 parejas: Quién hizo qué | Clara Campoamor = defendió el voto en las Cortes ; Federica Montseny = primera ministra de España ; Concepción Arenal = reforma de las cárceles y educación ; Mariana Pineda = ejecutada por una bandera liberal
+escribe: Compara la situación legal de las mujeres en el franquismo y en la democracia. | La dictadura elimina el divorcio, el matrimonio civil y la coeducación ; La mujer casada necesita permiso del marido para trabajar o abrir una cuenta, hasta 1975 ; La Constitución de 1978 prohíbe discriminar por sexo ; Después: divorcio en 1981, violencia de género en 2004 e igualdad en 2007
 * ¿Qué era el permiso marital? | La firma del marido para poder trabajar => Y para abrir una cuenta. Se suprime en mayo de 1975. | Los días libres que daban por casarse => Entonces casarse solía suponer dejar el trabajo. | La ley que permitía divorciarse => El divorcio estaba prohibido.
 ver: dib 100 56 | ico m 24 28 10 ambar user ella & ico b 78 28 10 azul landmark banco & flecha 36 28 66 28 tinta & t 50 20 ¿puede abrir una cuenta? ^0
 * ¿Qué defendía Victoria Kent sobre el voto femenino en 1931? | Aplazarlo => Temía que votaran influidas por la Iglesia. | Aprobarlo ya => Eso lo defendía Campoamor. | Prohibirlo siempre => Estaba a favor, pero más tarde.
@@ -1491,6 +1530,7 @@ idea: Un péndulo que lleva tres siglos yendo del centro a los bordes.
 ! Decir que España es un Estado federal: es autonómico, con soberanía única del pueblo español.
 > Comparar los nacionalismos catalán, vasco y gallego en origen, partido y estatuto.
 orden: Del Estado uniforme a las autonomías | Fin de los fueros vascos (1876) > Mancomunitat (1914) > Estatuto catalán (1932) > La dictadura los suprime (1939) > Constitución (1978)
+escribe: Explica la cuestión territorial en la España contemporánea. | El Estado liberal del siglo XIX se construye centralista ; Cataluña, País Vasco y Galicia: de movimientos culturales a partidos políticos ; Hay autonomía con la República y centralismo con la dictadura ; El modelo de 1978 está a medio camino entre el centralista y el federal
 * ¿En qué se parecen los tres nacionalismos en su origen? | Empiezan por la cultura => Lengua y literatura primero; partidos, después. | Empiezan por la guerra => Son anteriores a la Guerra Civil. | Empiezan por la industria => Encaja con Cataluña, no con Galicia.
 ver: atlas es | z azul Cataluña & T 41.8,1.5 Renaixença & z verde Galicia & T 42.8,-8 Rexurdimento & z rojo País Vasco ^0
 * ¿Quién fundó el nacionalismo vasco? | Sabino Arana => Con el PNV, en 1895. | Francesc Macià => Es de Esquerra, catalán. | Castelao => Es gallego.
@@ -1525,6 +1565,7 @@ idea: Hay pasados que se cierran con una ley y otros que siguen en una cuneta.
 ! Atribuir a ETA los atentados del 11 de marzo de 2004: fueron de un grupo yihadista.
 > Puede caer como tema breve, como texto de un estatuto o como imagen de un lugar de memoria.
 clasifica: ¿1977, 2007 o 2022? | Amnistía (1977): libertad de presos políticos, impide juzgar crímenes de la dictadura ; Memoria (2007 y 2022): reconocimiento de víctimas, búsqueda en fosas, nulidad de sentencias franquistas
+escribe: Explica qué es la memoria democrática y qué leyes la han desarrollado. | Es recordar y reparar a las víctimas de la guerra y la dictadura ; La amnistía de 1977 perdonó los delitos políticos y también los de la dictadura ; Leyes de 2007 y 2022, con exhumaciones y retirada de símbolos ; ETA mató a más de ochocientas personas y se disolvió en 2018
 * ¿Qué añade la ley de 2022 respecto a la de 2007? | El Estado asume la búsqueda en fosas => Antes dependía sobre todo de familias y asociaciones. | El Estado libera a los presos políticos => Eso es la amnistía de 1977. | El Estado permite los partidos => Son legales desde 1977.
 ver: tiempo 1977 [door-open] Ley de Amnistía ; 2007 [heart-handshake] Memoria Histórica ; 2022 [help-circle] Memoria Democrática ^2
 * ¿Qué efecto tuvo la Ley de Amnistía sobre los crímenes de la dictadura? | Impidió juzgarlos => También liberó a los presos políticos. | Obligó a juzgarlos => Hizo lo contrario. | Los dejó en manos del rey => No interviene en juicios.
@@ -1554,6 +1595,7 @@ idea: Una carta enviada en 1962. La respuesta tardó veinticuatro años.
 ! Confundir Consejo de Europa (1977, derechos humanos) con Unión Europea (1986).
 > El proceso de integración de España en Europa y su significado.
 orden: España entra en el mundo | ONU (1955) > Consejo de Europa (1977) > OTAN (1982) > Comunidad Económica Europea (1986) > Euro en los bolsillos (2002)
+escribe: Explica la entrada de España en Europa y sus efectos. | La dictadura lo impedía: la Comunidad pedía democracia ; Firma en 1985 y entra el 1 de enero de 1986, junto con Portugal ; Entra también en la OTAN en 1982, confirmada en referéndum en 1986 ; Recibe fondos para infraestructuras, a cambio de reconvertir industria y campo
 * ¿Por qué se rechazó la petición de 1962? | España no era una democracia => La Comunidad exigía instituciones democráticas. | España no quería comerciar => El régimen sí buscaba el acuerdo. | España no estaba en la OTAN => No era requisito.
 ver: cadena [mail] 1962: España pide entrar > [ban] Respuesta: no ^1
 * ¿A qué se dedica el Consejo de Europa? | A los derechos humanos => España entra en 1977. No es la Unión Europea. | A la moneda única => Eso, la Unión Europea. | A la defensa militar => Eso, la OTAN.
@@ -1589,6 +1631,7 @@ idea: Autovías nuevas, altos hornos apagados y un país que construyó demasiad
 ! Leer una curva de paro sin decir la causa: al dato hay que ponerle lo que pasaba ese año.
 > Como tema breve, como gráfico de crecimiento o paro, o como mapa de la ampliación de la UE.
 clasifica: ¿Ventaja o coste de entrar en la CEE? | Ventaja: fondos para carreteras, mercado sin aranceles ; Coste: reconversión de astilleros, cuotas de leche
+escribe: Explica los principales problemas económicos y sociales de la España actual. | Crece hasta 2008, con mucho peso de la construcción ; La crisis dispara el paro, sobre todo el juvenil ; Envejecimiento, despoblación rural, vivienda y cambio climático ; Forma parte de la zona euro y de misiones internacionales
 * ¿Qué supuso la reconversión industrial? | Cerrar o reducir fábricas que no competían => Con miles de despidos en Sagunto o los astilleros. | Abrir fábricas textiles en Cataluña => Es del siglo XIX. | Volver a producirlo todo dentro => Eso es la autarquía.
 ver: balanza [coins] Se gana: fondos ; mercado | [hammer] Se paga: reconversión ^1
 * ¿Qué provoca el frenazo de los años setenta? | el precio del petróleo => Crisis de 1973. | la burbuja inmobiliaria => Es de 2008. | la pandemia => Es de 2020.
@@ -1626,6 +1669,7 @@ idea: Cinco pasos, siempre en el mismo orden. Los dos primeros se hacen con el b
 ! Copiar frases del texto y llamarlo resumen: hay que decirlo con tus palabras.
 orden: Pasos de un comentario | Clasifica el texto > Resume la idea principal > Explica los conceptos > Sitúalo en su contexto > Consecuencias y conclusión
 clasifica: ¿Fuente primaria o secundaria? | Primaria: decreto de 1836, foto de 1936, carta de un soldado, cartel electoral ; Secundaria: libro de un historiador actual, documental de 2020
+escribe: ¿Cómo se clasifica un texto histórico? Explícalo con el Manifiesto de Sandhurst, de 1874. | Por su naturaleza: político, jurídico, narrativo… Este es político ; Por su origen: es una fuente primaria, de la época ; Autor y destinatario: lo firma el príncipe Alfonso y se dirige a los españoles ; Idea principal: ofrece una monarquía constitucional para acabar con el desorden
 * ¿Qué convierte un resumen en un comentario? | Explicar el texto con su contexto => Relaciona lo que dice con lo que pasaba. | Copiar las frases importantes => Eso es citar. | Contar todo el tema => El texto tiene que estar presente.
 ver: cadena [tag] Clasifica > [quote] Ideas > [lightbulb] Conceptos > [calendar] Contexto > [flag] Conclusión ^1
 * «Se convoca al pueblo a las armas contra el invasor». ¿De qué tipo sería este texto? | Político => Un manifiesto busca convencer y mover a la acción. | Jurídico => No fija una norma ni una ley. | Historiográfico => No analiza el pasado.
@@ -1670,6 +1714,7 @@ idea: ¿Qué pasaba antes? ¿Qué cambió después? Y mira el reloj.
 ! Confundir la fecha del documento con la de los hechos que cuenta.
 > Los criterios valoran que relaciones causas y consecuencias, no que sueltes fechas.
 clasifica: Decreto de 1836: ¿contexto o consecuencia? | Contexto: la guerra carlista, la deuda del Estado ; Consecuencia: la burguesía compra tierras, se pierden obras de arte
+escribe: Explica la diferencia entre el contexto y las consecuencias en un comentario de texto y cómo se escriben. | El contexto cuenta qué pasaba antes y durante el texto ; Las consecuencias, qué cambió después, a corto y a largo plazo ; Hay que unirlos al texto, no soltar el tema entero ; La fecha del texto y la de los hechos que cuenta pueden no coincidir
 * Un historiador publica en 2015 un libro sobre 1812. ¿Qué tipo de fuente es? | Secundaria => Se escribe después de los hechos. | Primaria => Tendría que ser de 1812. | Jurídica => Es historiográfica: analiza, no ordena.
 ver: dib 100 56 | flecha 6 30 94 30 tinta & bola h 20 30 3 rojo & t 20 22 1812 & t 20 38 los hechos & bola d 82 30 3 azul & t 82 22 2015 & t 82 38 el libro ^0
 * ¿Dónde va el dato de que había una guerra en marcha? | en el contexto => Explica por qué nace el texto. | en la clasificación => Es para tipo y autor. | en el resumen => Solo recoge lo que dice.
@@ -1708,6 +1753,7 @@ idea: Tres preguntas, diez líneas y ni una sola de relleno.
 > «Explique brevemente el tipo de fuente, la localización cronológica y el contenido» y, después, relacionarla con un epígrafe (Madrid).
 orden: Pasos para comentar una imagen | decir qué tipo de fuente es > situarla en el tiempo > describir lo que se ve > relacionarla con el tema
 clasifica: ¿Primaria o secundaria? | Primaria: un cartel de 1937, una foto de la época, un discurso de Azaña ; Secundaria: un mapa de un libro actual, un manual, un documental de hoy
+escribe: En una caricatura de la Restauración, un cacique lleva a los votantes atados con una cuerda. Escribe un párrafo que relacione la imagen con el sistema político. | Dice qué tipo de fuente es: una caricatura, que exagera para criticar ; Describe lo que se ve y qué representa cada figura ; Lo une con el caciquismo y el fraude electoral del turno ; Señala la intención de quien la dibuja y lo que la imagen no cuenta
 * Un mapa de la Reconquista dibujado en 2020. ¿Qué fuente es? | secundaria => Se hizo siglos después. | primaria => No es de la época. | oral => Es una imagen.
 * Una foto de 1909 muestra barricadas en Barcelona. ¿Con qué la relacionas? | con la Semana Trágica => Julio de 1909. | con el Desastre de 1898 => Es la pérdida de Cuba y Filipinas. | con el golpe de 1923 => Fue sin barricadas.
 * Una gráfica sube de 2 a 9. ¿Qué te falta para comentarla? | la unidad y los años => Sin ellos no dice nada. | el color de las barras => No aporta información. | el nombre del dibujante => Ayuda poco.

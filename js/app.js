@@ -176,7 +176,7 @@
   function fondo() { const o = aj.tema === 'oscuro' || (aj.tema === 'auto' && oscuroSis.matches); raizDoc.dataset.tema = o ? 'oscuro' : 'claro'; $('meta[name=theme-color]').content = o ? '#171a36' : '#ffffff'; setTimeout(() => dispatchEvent(new Event('themechange')), 60); }
   oscuroSis.addEventListener('change', () => { if (aj.tema === 'auto') fondo(); });
 
-  const vNada = () => { app.innerHTML = '<h1>Eso no está aquí</h1><p class="entra">El enlace puede ser antiguo.</p><p><a class="btn" href="#/">Volver al inicio</a></p>'; };
+  const vNada = () => { const m = misMaterias()[0], k = m && materia(m) ? m : 'geografia'; app.innerHTML = `<div class="nada" style="--k:${color(k)}"><div class="pj">${pieza(k)}</div><h1>Eso no está aquí</h1><p class="entra">El enlace puede ser antiguo o la lección ha cambiado de nombre. Todas están en Materias.</p><p class="fila"><a class="btn" href="#/materias">Ver las materias</a><a class="enlace" href="#/">Ir al inicio</a></p></div>`; };
 
   /* ---------- enrutador ---------- */
   const TIT = { '': 'Inicio', materias: 'Materias', examenes: 'Exámenes', elegir: 'Mis materias', repaso: 'Repaso', nota: 'Calcular la nota', pau: 'Cómo es la PAU', ajustes: 'Ajustes', creditos: 'Créditos', universalis: 'Universalis', tablas: 'Tablas y formulario' };

@@ -22,6 +22,7 @@ idea: Què diu, com ho diu i què en penses. El tema és curt i general; el resu
 ! Fer un resum més llarg que mig text.
 > Comprensió, anàlisi de recursos i redacció. Consulta el model d'examen vigent.
 orden: Un comentari de text | dir el tema > resumir > explicar l'estructura > mirar com ho diu > opinar
+escribe: «Tenim més pantalles que mai i menys paciència que mai. Llegir un llibre sencer s'ha tornat un acte de rebel·lia». Escriu el tema, el resum i l'estructura. | Tema: la pèrdua d'atenció i de lectura amb les pantalles ; Resum amb paraules teues, sense opinar ; La tesi està al final: estructura inductiva ; Dius les parts i què fa cada una
 * Quin tema està ben formulat? | la destrucció de l'arbratge urbà => Curt, general i sense opinió. | talar els arbres està molt mal fet => És una opinió. | han talat trenta arbres => És un fet concret.
 * Un text explica tres exemples i acaba amb la idea. On està la tesi? | al final => És una estructura inductiva. | al principi => Aniria abans dels exemples. | en cada exemple => Els exemples la preparen.
 * Què sobra en este resum: «L'autora diu, i té raó, que falten arbres»? | «i té raó» => És la teua opinió. | «l'autora diu» => Pot quedar-se. | «falten arbres» => És la idea principal.
@@ -64,6 +65,7 @@ idea: Un *malauradament* et diu què sent qui escriu. I un «quina sort» pot vo
 > Es demana trobar marques de modalització i explicar-ne l'efecte.
 clasifica: Subjectiu o objectiu? | Subjectiu: malauradament, crec que, un èxit increïble ; Objectiu: el 40 %, segons l'informe, trenta plataners
 parejas: Connectors | no obstant això = contrast ; per consegüent = conseqüència ; ja que = causa ; a més = addició ; en definitiva = conclusió
+escribe: «Quina sort, tornem a tindre obres a les set del matí». Explica la ironia, les marques de qui parla i el registre. | Diu el contrari del que pensa ; Primera persona del plural: *tornem*, inclou els veïns ; *Quina sort* és una valoració: modalització ; Registre col·loquial o estàndard, segons el context
 * «Segons l'informe, el 40 % dels arbres està malalt.» Com és esta frase? | objectiva => Dona una dada i diu d'on ix. | subjectiva => No valora res. | irònica => No diu el contrari del que pensa.
 * «Plovia. No obstant això, eixírem.» Què indica *no obstant això*? | un contrast => Plovia, però eixiren igualment. | una causa => Seria *com que*. | un exemple => Seria *per exemple*.
 ver: cadena [cloud-rain] Plovia > [undo-2] no obstant això > [footprints] eixírem ^2
@@ -95,6 +97,7 @@ idea: Una frase que algú puga discutir, dos raons bones i una resposta abans qu
 - Gira amb ***ara bé*** o ***no obstant això***. ^1
 - I respon. ^2
 ! Inventar-se un percentatge: si no saps la dada, posa un exemple proper.
+escribe: Escriu un text de 120 paraules: «Ha de ser gratuït el transport públic?» | Tesi clara des del principi ; Dos arguments de classe diferent ; Una objecció i la resposta ; Conclusió i connectors: *en primer lloc, a més a més, no obstant això*
 * Quina frase és una tesi? | Les biblioteques haurien d'obrir de nit. => Es pot discutir. | Les biblioteques del meu barri. => No té verb. | Hi ha tres biblioteques al barri. => És un fet.
 * Quina raó és més segura si no saps cap dada? | un exemple proper => El pots explicar bé. | un percentatge inventat => Et poden desmentir. | una frase feta => No demostra res.
 * *És cert que costa diners; ___, estalvia temps.* Què hi va? | ara bé => Gira cap a la teua idea. | a més => Sumaria una raó igual. | per exemple => Introduiria un cas.
@@ -134,6 +137,7 @@ idea: Tesi, dos raons, un exemple i una objecció contestada. Després, l'últim
 > Redacció d'un text argumentatiu a partir del tema del text.
 > Es valora el text sencer: ordre, connectors variats i un sol model de llengua.
 orden: Un text argumentatiu en valencià | la tesi > en primer lloc > a més > és cert que… ara bé > en definitiva
+escribe: Revisa: «En la meua opinió pense que les coses que fan son bones». Millora-la i explica els canvis. | *En la meua opinió* i *pense que* diuen el mateix: en sobra una ; *Coses* i *bones* pesen poc: paraules més precises ; *Són*, amb accent diacrític, del verb ser ; Última lectura: accents, concordances i repeticions
 * *___, els lloguers han pujat molt.* Vols sumar una raó. Què hi poses? | A més => Afig. | En canvi => Oposa. | Per tant => Conclou.
 * Quina paraula concreta millor *una cosa mala*? | un inconvenient => Diu de què es tracta. | una cosa roïna => Continua sent vaga. | algo dolent => *Algo* és un castellanisme.
 * Quina parella barreja models de llengua? | *este* i *aquest* => Tria'n un i mantin-lo. | *este* i *eixe* => Són del mateix model. | *cante* i *servisc* => Són del mateix model.
@@ -159,6 +163,7 @@ idea: Set vocals amb força, cinc sense, i moltes *e* tancades que porten l'acce
 - Continuen obertes *què, perquè, València, cinquè*.
 ! Escriure *cafè* i *café* en el mateix text: tria el model valencià i mantin-lo.
 clasifica: Accent obert o tancat, en valencià? | Obert: què, perquè, València ; Tancat: café, francés, anglés
+escribe: Accentua i explica: *cafe, angles, interes, arros, camio, telefon*. | *Café, anglés, interés*: e tancada, forma pròpia valenciana ; *Arròs*: aguda acabada en vocal més s, o oberta ; *Camió*: aguda acabada en vocal, o tancada ; *Telèfon*: plana acabada en consonant
 * Quina paraula manté l'accent obert en valencià? | perquè => Com *què* i *València*. | café => En valencià, tancat. | francés => En valencià, tancat.
 * Què distinguix el valencià quan la vocal no té força? | la *a* de la *e* => No hi ha vocal neutra. | la *è* de la *é* => Només es distingixen amb força. | res de res => Això passa en l'oriental.
 * Com s'escriu en valencià? | anglés => L'*e* és tancada. | anglès => És la forma del català oriental. | angles => Li falta l'accent.
@@ -187,6 +192,7 @@ idea: *Jo cante*, *si jo cantara*, *este* ací i *eixe* allà: totes són normat
 ! Mesclar *este* i *aquest* en la mateixa redacció.
 > En la redacció es valora mantindre un sol model del principi al final.
 clasifica: Formes valencianes o d'altres varietats? | Valencianes: este, huit, vindre, jo cante ; D'altres varietats: aquest, vuit, venir, jo canto
+escribe: Passa a formes valencianes: «Jo canto aquesta cançó, tu tens la teva i ells serveixen aquell plat». | *Jo cante esta cançó* ; *Tu tens la teua* ; *Ells servixen aquell plat* ; Este, eixe i aquell: a prop, a prop de tu i lluny
 * Quina redacció manté un sol model? | *este matí cante amb ma germana* => *Este* i *cante* van junts. | *aquest matí cante amb ma germana* => *Aquest* és d'un altre model. | *este matí canto amb ma germana* => *Canto* és d'un altre model.
 hueco: Present de *cantar*, model valencià: jo [cante] => La primera persona fa *-e*.
 * El llibre el tens tu a la mà. Com el nomenes? | eixe llibre => Prop de qui escolta. | este llibre => Prop de qui parla. | aquell llibre => Lluny de tots dos.
@@ -224,6 +230,7 @@ idea: Les formes del verb són el que més identifica un text valencià, i el qu
 ! Escriure *vaig a estudiar* per a dir que ho faràs després: és *estudiaré*.
 > Conjugar una forma, corregir castellanismes verbals i transformar un temps.
 clasifica: Quin model de llengua? | Valencià: servisc, vinga, cantara, hui ; Català central: serveixo, vingui, cantés, avui
+escribe: Escriu quatre frases: un passat perifràstic, un subjuntiu, un imperatiu negatiu i una amb *haver-hi*. | *Vaig dir la veritat*: és passat, no futur ; *Vull que vingues* o *si vinguera* ; *No cantes*: el negatiu va amb subjuntiu ; *Hi ha molta gent*: en el registre formal, *hi ha* no canvia amb el plural
 * *Vull que ___ a la festa.* (vindre, tu) Què hi va? | vingues => Subjuntiu, segona persona. | vens => És indicatiu. | vindràs => És futur.
 * *Ella ___ la porta cada matí.* (obrir) Què hi va? | obri => No és incoatiu. | obrix => No porta *-ix*. | òbric => És la primera persona.
 * *Si ___ més, aprovaries.* Què hi va? | estudiares => Imperfet de subjuntiu. | estudiaries => El condicional va a l'altra part. | estudies => Demanaria un futur.
@@ -270,6 +277,7 @@ idea: Què, quants, a qui, on: quatre preguntes i un mot petit per a cada respos
 ! Dir *els li compre*: en valencià va primer la persona, *li'ls compre*.
 > Transformar, justificar accents o substituir per pronoms.
 clasifica: Quin pronom? | en: vull pa, parle de futbol, tinc dos germans ; ho: no sé què passarà, és simpàtica ; li: escric a l'àvia
+escribe: Substitueix: «Compre el pa», «Compre pa», «Vaig a Alcoi», «Done el llibre a Pere» (els dos pronoms). | *El compre* ; *En compre* ; *Hi vaig*, o *vaig allí* ; *Li'l done*: en valencià, primer a qui i després què
 * Quina frase és correcta? | he d'estudiar => L'obligació es fa amb *haver de*. | tinc que estudiar => És un castellanisme. | hi ha que estudiar => També ho és.
 * «No sé què passarà.» Com queda amb pronom? | no ho sé => És tota una idea. | no el sé => No és un nom concret. | no en sé => No és cap quantitat.
 ver: cambia a No / b sé / c què passarà => a No / c ho / b sé ^0
@@ -306,6 +314,7 @@ idea: Una fulla de paper, un got que et beus i una paraula que amortix el colp.
 ! Confondre metàfora i metonímia: la primera s'assembla; la segona està al costat.
 > Es demana dir quina relació hi ha entre dos paraules o per què una ha canviat de sentit.
 parejas: Relacions | Taronja i fruita = hipònim i hiperònim ; Eixir i entrar = antònims ; Fraula i maduixa = sinònims geogràfics ; Traspassar i morir = eufemisme i paraula directa
+escribe: Explica quin canvi de significat hi ha en *fulla* de paper, en «beure un got» i en «ens ha deixat». | *Fulla* de paper ve de la d'arbre: metàfora, per semblança ; «Beure un got»: metonímia, el recipient pel contingut ; «Ens ha deixat»: eufemisme de *morir* ; El tabú és la paraula que s'evita
 * El *ratolí* de l'ordinador es diu així perquè és menut i té cua. Què és? | una metàfora => El nom ve de la semblança. | una metonímia => No està en contacte amb cap animal. | un eufemisme => No suavitza res.
 ver: dib 100 56 | ico 26 24 10 gris rat & t 26 42 ratolí | flecha 40 24 60 24 rojo & ico 74 24 10 azul mouse & t 74 42 ratolí ^0
 * *Fraula* i *maduixa* són… | sinònims geogràfics => La mateixa fruita en dos territoris. | hipònim i hiperònim => Cap inclou l'altra. | antònims graduals => No són contràries.
@@ -339,6 +348,7 @@ idea: Quatre maneres de parlar valencià, un nom per a cada lloc i una norma com
 ! Dir en un text acadèmic que valencià i català són dos llengües diferents.
 > Pregunta curta: característiques d'un parlar o importància d'una data.
 clasifica: Terme correcte? | Valencià: bústia, llavadora, ordinador ; Castellanisme: buzón, lavadora, ordenador
+escribe: Explica els parlars valencians i les dates de la norma. | Septentrional, apitxat o central, meridional i alacantí ; L'apitxat ensordix les consonants sonores ; 1932: Normes de Castelló ; 1998-2001: creació i constitució de l'Acadèmia Valenciana de la Llengua
 * Quina norma ortogràfica adopten les Normes de Castelló? | la de Pompeu Fabra => El 1932. | la de Joan Fuster => Era assagista, i més jove. | la de l'AVL => Naix molt després.
 * A Alacant, quin parlar trobaràs? | l'alacantí => És el més al sud. | l'apitxat => És el de València i l'Horta. | el septentrional => És el de Castelló.
 * Quina és la institució que fixa hui la norma del valencià? | l'AVL => Creada per llei el 1998. | el TSJ => És un tribunal. | l'IVAM => És un museu.
@@ -366,6 +376,7 @@ idea: Una llengua per a casa i una altra per al banc. Normalitzar és que servis
 ! Confondre bilingüisme amb diglòssia: en la diglòssia, una llengua té més prestigi que l'altra.
 > Pregunta teòrica curta, de vegades a partir d'un text.
 clasifica: Ajuda a normalitzar? | Hi ajuda: sèries en valencià, atenció mèdica en valencià ; No hi ajuda: canviar de llengua sempre, reservar-la per a festes
+escribe: «El valencià no servix per a res». Respon amb conceptes de sociolingüística. | És un prejuí: jutja la llengua sense dades ; Diglòssia: una llengua per a usos formals i l'altra per a casa ; Normalitzar: que servisca per a tot, a l'escola, als mitjans i a l'administració ; Totes les llengües valen per a tot si se'ls dona l'espai
 * «El valencià és aspre.» Què és esta frase? | un prejuí lingüístic => Jutja sense cap base. | una regla de gramàtica => No diu com s'escriu res. | un tret dialectal => No descriu cap so.
 * Què fa una campanya perquè els comerços atenguen en valencià? | normalitza => Porta la llengua a un ús nou. | normativitza => Seria fixar regles. | substituïx => Seria perdre-la.
 * «Esta llengua no servix per a la ciència.» Com ho desmuntes? | amb un exemple real => Hi ha tesis escrites en valencià. | amb un insult => No demostra res. | donant-li la raó => És un prejuí.
@@ -399,6 +410,7 @@ idea: March, Martorell i sor Isabel de Villena; i cinc segles després, Beneyto 
 ! Recitar la biografia i oblidar-se de l'obra.
 orden: Una mirada llarga | Ausiàs March: segle XV > Renaixença: Teodor Llorente > Postguerra: Estellés i Fuster > Democràcia: Sirera, Simó
 parejas: De qui és? | Llibre de meravelles = Vicent Andrés Estellés ; Nosaltres, els valencians = Joan Fuster ; Vita Christi = Isabel de Villena ; Tirant lo Blanc = Joanot Martorell ; El verí del teatre = Rodolf Sirera
+escribe: Explica què va ser el Segle d'Or valencià i quines veus hi ha després de la guerra. | Segle XV: Ausiàs March, Joanot Martorell, Jaume Roig i sor Isabel de Villena ; *Tirant lo Blanc*, 1490: cavaller creïble i amb humor ; Postguerra: Estellés, Fuster i Valor ; Democràcia: més autors i autores, i teatre
 * Què fa diferent el *Tirant lo Blanc* d'altres llibres de cavalleries? | un cavaller humà i creïble => Menja, dorm, dubta i fa testament. | dracs i mags a cada pàgina => És el que evita. | versos dedicats a Déu => És prosa, i de cavalleries.
 * Qui escriu una *Vita Christi* on les dones tenen un paper central? | Isabel de Villena => Era abadessa a València. | Maria Beneyto => És del segle XX. | Carmelina Sánchez-Cutillas => És del segle XX.
 * Quina novetat porta Ausiàs March? | deixa el provençal => Escriu en la llengua del carrer. | inventa la novel·la => Escriu poesia. | escriu en castellà => Escriu en valencià.
@@ -427,6 +439,7 @@ idea: Un que pregunta amb ironia i un altre que fa cabre l'amor en una ciutat tr
 - I un to **col·loquial i solemne** alhora: ho diu amb paraules planes, però ho diu en gran. ^3
 ! Dir que Estellés només parla d'amor: darrere hi ha la fam, la por i el silenci de la postguerra.
 > Es pregunta per l'assaig de Fuster i per la poesia d'Estellés: trets i un exemple.
+escribe: Comenta l'obra de Fuster i la d'Estellés. | Fuster: assaig, dubte i ironia; *Nosaltres, els valencians*, 1962 ; Aforismes: idees breus que fan pensar ; Estellés: *Llibre de meravelles*, 1971; amor, fam i por a la València de postguerra ; Llengua de cada dia dins del vers
 * Què caracteritza l'assaig de Fuster? | ironia, dubte i frases curtes => Escèptic i clar. | versos rimats i solemnes => L'assaig és prosa. | aventures de cavallers => Això és el *Tirant*.
 * Quin fons històric té el *Llibre de meravelles*? | la postguerra => Fam, por i silenci. | la conquesta de Jaume I => És del segle XIII. | la Transició => Es publica abans.
 * Quin gènere conrea sobretot Joan Fuster? | l'assaig => Pensa en veu alta i dubta. | el teatre => No és el seu gènere. | la rondalla => És d'Enric Valor.
@@ -467,6 +480,7 @@ idea: Un conte vora el foc, una infantesa vora la mar, una casa plena de coloms 
 ! Llegir *Matèria de Bretanya* com una autobiografia ordenada: són records solts, amb mirada de xiqueta.
 > Exposició sobre autors i obres. La llista oficial pot canviar cada curs: comprova-la.
 clasifica: Gènere? | Assaig: Joan Fuster ; Poesia: Vicent Andrés Estellés, Ausiàs March ; Rondalla: Enric Valor ; Teatre: Rodolf Sirera
+escribe: Explica les *Rondalles valencianes* de Valor i *El verí del teatre* de Sirera. | Valor arreplega contes populars i els reescriu amb llengua rica ; *Matèria de Bretanya*, de Sánchez-Cutillas: records d'infantesa a Altea ; *El verí del teatre*, 1978: un marqués i un actor, a París, abans de la Revolució ; Tema: realitat i representació, i poder
 * Un llibre arreplega contes que la gent es contava vora el foc. De qui podria ser? | d'Enric Valor => Són les *Rondalles valencianes*. | de Joan Fuster => Escriu assaig. | de Rodolf Sirera => Escriu teatre.
 ver: cadena [flame] Vora el foc => algú conta > [ear] Algú escolta > [book-open] Un llibre ^2
 * Què ofega la Natàlia a *La plaça del Diamant*? | els coloms => Omplin la casa que no ha triat. | la mar => No hi ha mar. | el verí => És de l'obra de Sirera.

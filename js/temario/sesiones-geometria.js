@@ -40,6 +40,7 @@ paso: ¿Cuánto vale $\overrightarrow{AB}$? | $(1,1,1)$ => Final menos inicial: 
 paso: ¿Cuánto vale $\overrightarrow{AC}$? | $(3,3,3)$ => $C-A$. | $(2,2,2)$ => Ese es $\overrightarrow{BC}$. | $(5,5,3)$ => Has sumado en vez de restar.
 paso num: ¿Por qué número hay que multiplicar $\overrightarrow{AB}$ para que salga $\overrightarrow{AC}$? | 3 | => Las tres coordenadas se multiplican por lo mismo.
 fin: Son proporcionales y salen del mismo punto: están alineados.
+escribe: ¿Son linealmente independientes $\vec u=(1,0,1)$, $\vec v=(0,1,1)$ y $\vec w=(1,1,0)$? | Pones los tres como filas de un determinante ; Vale $-2$ ; Como no es cero, son independientes ; Forman una base del espacio
 num: ¿Cuánto mide $\vec v=(2,3,6)$? | 7 | => $\sqrt{4+9+36}=\sqrt{49}=7$.
 * $A(4,1,2)$ y $B(1,3,2)$. ¿Cuánto vale $\overrightarrow{AB}$? | $(-3,2,0)$ => Final menos inicial. | $(3,-2,0)$ => Ese es $\overrightarrow{BA}$. | $(5,4,4)$ => Has sumado. | $(4,3,4)$ => Has multiplicado.
 * ¿Qué vector es proporcional a $(1,-2,3)$? | $(-2,4,-6)$ => Todo multiplicado por $-2$. | $(2,-4,3)$ => El último no se ha multiplicado. | $(1,2,3)$ => Cambia un solo signo. | $(3,-2,1)$ => Está en otro orden.
@@ -89,6 +90,7 @@ paso num: ¿Cuál es su primera coordenada? | 1 | => $1\cdot1-0\cdot0=1$.
 paso num: ¿Y la segunda? Recuerda el cambio de signo. | -2 | => $-(2\cdot1-0\cdot1)=-2$.
 paso num: ¿Y la tercera? | -1 | => $2\cdot0-1\cdot1=-1$.
 fin: $(1,-2,-1)$. Se comprueba con el escalar: $2-2+0=0$ y $1+0-1=0$.
+escribe: $\vec u=(1,2,0)$ y $\vec v=(0,1,1)$. Halla un vector perpendicular a los dos y el área del paralelogramo. | $\vec u\times\vec v=(2,-1,1)$ ; Compruebas que el escalar con $\vec u$ y con $\vec v$ da 0 ; Área: $|\vec u\times\vec v|=\sqrt6$ ; Un triángulo sería la mitad
 num: ¿Cuánto vale $(1,2,-1)\cdot(3,0,4)$? | -1 | => $3+0-4=-1$.
 * $\vec u\cdot\vec v=0$ y ninguno es nulo. ¿Cómo son? | Perpendiculares => El coseno del ángulo es 0. | Paralelos => Entonces sería 0 el vectorial. | Iguales => El escalar sería el módulo al cuadrado.
 * ¿Qué da el producto vectorial de dos vectores? | Otro vector => Perpendicular a los dos. | Un número => Eso lo da el escalar. | Un punto => Los productos no dan puntos.
@@ -134,6 +136,7 @@ paso: ¿Qué vector director usas? | $(2,1,0)$ => $B-A$. | $(4,1,4)$ => Has suma
 paso: ¿Cuáles son sus paramétricas? | $x=1+2t,\;y=t,\;z=2$ => El punto suelto y el vector con $t$. | $x=2+t,\;y=1,\;z=2t$ => Están intercambiados punto y vector. | $x=1+2t,\;y=t,\;z=2t$ => La tercera coordenada del vector es 0.
 paso num: ¿Qué valor de $t$ te lleva al punto $(-1,-1,2)$? | -1 | => $1+2t=-1$ da $t=-1$, y encaja en las otras dos.
 fin: Un mismo $t$ tiene que valer para las tres ecuaciones.
+escribe: Escribe la recta que pasa por $A(1,2,3)$ y $B(3,2,4)$ en paramétricas y mira si $C(5,2,5)$ está en ella. | Vector $\overrightarrow{AB}=(2,0,1)$ ; $x=1+2t$, $y=2$, $z=3+t$ ; Con $t=2$ sale $(5,2,5)$ ; $C$ está en la recta: los tres están alineados
 * En $\frac{x-1}{2}=\frac{y+3}{-1}=\frac{z}{4}$, ¿qué punto se lee? | $(1,-3,0)$ => Cambia el signo de lo que acompaña a cada letra. | $(-1,3,0)$ => Los signos van al revés. | $(2,-1,4)$ => Ese es el vector.
 * En $\frac{x-1}{2}=\frac{y+3}{-1}=\frac{z}{4}$, ¿qué vector se lee? | $(2,-1,4)$ => Los números de abajo. | $(1,-3,0)$ => Ese es el punto. | $(2,1,4)$ => El signo de abajo cuenta.
 * ¿Qué recta pasa por el origen? | $x=2t,\;y=t,\;z=-t$ => Con $t=0$ sale $(0,0,0)$. | $x=1+t,\;y=t,\;z=t$ => Para que $x$ sea 0 hace falta $t=-1$, y entonces $y$ no es 0. | $x=t,\;y=2,\;z=t$ => La $y$ siempre vale 2.
@@ -180,6 +183,7 @@ paso: ¿Qué dos vectores del plano usas? | $\overrightarrow{AB}=(-1,2,0)$ y $\o
 paso: ¿Cuánto vale $\overrightarrow{AB}\times\overrightarrow{AC}$? | $(2,1,2)$ => $(2\cdot1-0,\;-(-1\cdot1-0),\;0+2)$. | $(2,-1,2)$ => Falta cambiar el signo de la segunda. | $(1,0,0)$ => Has multiplicado coordenada a coordenada.
 paso num: El plano es $2x+y+2z+d=0$. Sustituye $A$. ¿Cuánto vale $d$? | -2 | => $2+0+0+d=0$.
 fin: $2x+y+2z-2=0$. Los otros dos puntos también lo cumplen.
+escribe: Halla el plano que pasa por $A(1,0,0)$, $B(0,2,0)$ y $C(0,0,3)$. | $\overrightarrow{AB}=(-1,2,0)$ y $\overrightarrow{AC}=(-1,0,3)$ ; Normal: $\overrightarrow{AB}\times\overrightarrow{AC}=(6,3,2)$ ; $6x+3y+2z=6$ ; Compruebas que los tres puntos lo cumplen
 * ¿Cuál es la normal del plano $3x-z+5=0$? | $(3,0,-1)$ => Falta la $y$: su coeficiente es 0. | $(3,-1,5)$ => El 5 no forma parte. | $(3,-1,0)$ => El $-1$ acompaña a la $z$.
 * ¿Qué plano es paralelo a $x+2y-z=1$? | $2x+4y-2z=7$ => Los coeficientes son el doble. | $x-2y+z=1$ => Cambian dos signos: otra normal. | $x+2y+z=1$ => La $z$ cambia de signo.
 * Una recta tiene vector $(1,2,-1)$. ¿Qué plano le es perpendicular? | $x+2y-z=4$ => Su normal es el vector de la recta. | $x-y-z=4$ => $1-2+1=0$: ese es paralelo a la recta. | $2x-y=4$ => $2-2=0$: ese también es paralelo.
@@ -225,6 +229,7 @@ paso: ¿Cómo son sus vectores directores? | Independientes => $\frac11\neq\frac
 paso num: El determinante de $(1,1,0)$, $(1,-1,0)$ y $\overrightarrow{PQ}=(0,0,2)$. ¿Cuánto vale? | -4 | => $2\cdot(1\cdot(-1)-1\cdot1)=-4$.
 paso: ¿Cuál es la posición de $r$ y $s$? | Se cruzan => Ni paralelas ni en un mismo plano. | Se cortan => El determinante sería 0. | Son paralelas => Sus vectores no lo son.
 fin: Una va por el suelo y la otra, dos metros más arriba.
+escribe: Estudia la posición de la recta $x=1+t$, $y=2t$, $z=3$ y el plano $2x-y+z=5$. | Vector de la recta $(1,2,0)$ y normal $(2,-1,1)$ ; Su producto escalar es 0: paralela o contenida ; El punto $(1,0,3)$ cumple $2+3=5$ ; La recta está contenida en el plano
 * $\vec v\cdot\vec n=0$ para una recta y un plano. ¿Qué falta por mirar? | Si un punto de la recta está en el plano => Decide entre contenida y paralela. | Si los vectores son proporcionales => Eso sería perpendicular al plano. | Cuánto mide el vector => La longitud no influye.
 * Dos rectas no son paralelas y no se tocan. ¿Cómo se llaman? | Se cruzan => Van a distinta altura. | Secantes => Esas se cortan en un punto. | Coincidentes => Esas son la misma.
 * Tres planos tienen rango 2 en las dos matrices. ¿Qué tienen en común? | Una recta => Queda un parámetro libre. | Un punto => Haría falta rango 3. | Nada => Los rangos coinciden.
@@ -265,6 +270,7 @@ paso: ¿Cuál es la normal del plano $z=0$? | $(0,0,1)$ => Solo aparece la $z$. 
 paso: ¿Qué función usas? | El seno => Recta y plano: seno. | El coseno => Daría el ángulo con la normal. | La tangente => No sale del producto escalar.
 paso num: $\operatorname{sen}\alpha=\frac{1}{\sqrt2}$. ¿Cuántos grados son? | 45 | grados => La recta sube lo mismo que avanza.
 fin: Con un plano y una recta, seno.
+escribe: Halla el ángulo entre el plano $x+z=1$ y la recta de vector $(1,0,0)$. | Normal $(1,0,1)$ ; Con la recta y la normal se usa el seno: $\operatorname{sen}\alpha=\frac{|1|}{\sqrt2\cdot1}$ ; $\alpha=45^\circ$ ; El valor absoluto da siempre el ángulo agudo
 * ¿Qué vectores usas para el ángulo entre dos planos? | Sus normales => El ángulo de los planos es el de sus normales. | Dos vectores contenidos en ellos => Depende de cuáles elijas. | El corte de los dos => Esa es una recta.
 * $\vec n_1\cdot\vec n_2=0$. ¿Qué ángulo forman los dos planos? | $90^\circ$ => Normales perpendiculares, planos perpendiculares. | $0^\circ$ => Eso es con normales proporcionales. | $45^\circ$ => El coseno sería $0{,}71$.
 num: Dos rectas tienen vectores $(1,1,0)$ y $(1,0,0)$. ¿Cuántos grados forman? | 45 | grados => $\cos\alpha=\frac{1}{\sqrt2\cdot1}$.
@@ -311,6 +317,7 @@ paso num: ¿Cuánto mide la normal $(1,2,2)$? | 3 | => $\sqrt{1+4+4}=3$.
 paso num: ¿Cuál es la distancia? | 4 | => $\frac{12}{3}=4$.
 fin: Punto dentro de la ecuación, entre el módulo de la normal.
 ver: resuelve P(1,2,3),\;\;x+2y+2z+1=0 => |1+4+6+1|=12 => \sqrt{1+4+4}=3 => d=\dfrac{12}{3}=4 ^0
+escribe: Halla la distancia de $P(1,2,3)$ al plano $2x-y+2z=0$ y explica cómo harías la de un punto a una recta. | Sustituyes en $\frac{|2-2+6|}{\sqrt{4+1+4}}$ ; $d=\frac63=2$ ; A una recta: $\frac{|\overrightarrow{AP}\times\vec v|}{|\vec v|}$ ; Es el área del paralelogramo entre la base
 * La distancia de un punto a un plano sale 0. ¿Qué significa? | Que el punto está en el plano => Cumple su ecuación. | Que la normal vale 0 => Una normal nunca es nula. | Que la recta es paralela => Aquí no hay ninguna recta.
 * ¿Qué mides para hallar la distancia entre dos planos paralelos? | De un punto de uno al otro plano => Sirve cualquier punto. | De una normal a la otra => Son vectores: no tienen sitio. | De un término independiente al otro => Solo si las normales son iguales y de módulo 1.
 * Buscas los puntos de una recta a distancia 2 de un plano. ¿Cuántos esperas normalmente? | Dos => Uno a cada lado del plano. | Uno => El valor absoluto da dos ecuaciones. | Infinitos => Solo si la recta fuera paralela y estuviera a esa distancia.
@@ -355,6 +362,7 @@ paso num: La recta es $(2+t,\,0,\,1+t)$. ¿Qué $t$ la lleva al plano? | -1 | =>
 paso: ¿Cuál es el punto $M$? | $(1,0,0)$ => $2-1$, $0$, $1-1$. | $(3,0,2)$ => Eso es con $t=1$. | $(2,0,1)$ => Ese es $P$, con $t=0$.
 paso: ¿Cuál es el simétrico $P'$? | $(0,0,-1)$ => $2M-P=(2-2,\,0,\,0-1)$. | $(1,0,0)$ => Ese es $M$, la proyección. | $(3,0,1)$ => Has sumado $M+P$.
 fin: $M$ está justo en medio de $P$ y $P'$.
+escribe: Halla el simétrico de $P(3,0,1)$ respecto al plano $x+z=0$. | Recta perpendicular: $(3+t,\,0,\,1+t)$ ; Corta al plano: $4+2t=0$, $t=-2$; proyección $M(1,0,-1)$ ; $M$ es el punto medio: $P'=2M-P$ ; $P'=(-1,0,-3)$
 * ¿Qué usas para proyectar un punto sobre una **recta**? | Un plano perpendicular a la recta => Pasa por el punto y corta a la recta en la proyección. | Una recta paralela => No la toca. | Una recta perpendicular cualquiera => Hay infinitas y casi ninguna la corta.
 * $M(1,2,0)$ es la proyección de $P(3,2,4)$. ¿Cuál es el simétrico? | $(-1,2,-4)$ => $2M-P$. | $(2,2,2)$ => Ese es el punto medio de $P$ y $M$. | $(4,4,4)$ => Has sumado $P+M$.
 * La proyección de $P$ sobre un plano es el propio $P$. ¿Dónde está $P$? | En el plano => Ya está en el suelo: no cae. | En el origen => No hace falta. | Lejos del plano => Entonces la proyección sería otro punto.
@@ -397,6 +405,7 @@ paso: ¿Cuánto vale $\overrightarrow{AB}\times\overrightarrow{AC}$? | $(0,0,6)$
 paso num: ¿Cuánto mide ese vector? | 6 | => Es el área del paralelogramo.
 paso num: ¿Cuál es el área del triángulo? | 3 | => La mitad.
 fin: Es un triángulo rectángulo de catetos 2 y 3: también sale $\frac{2\cdot3}{2}$.
+escribe: Halla el volumen del tetraedro de vértices $O(0,0,0)$, $A(2,0,0)$, $B(0,3,0)$ y $C(0,0,4)$. | Producto mixto de $\vec{OA}$, $\vec{OB}$ y $\vec{OC}$: 24 ; Es el volumen del paralelepípedo ; El tetraedro es la sexta parte: 4 ; Dices unidades cúbicas
 num: $\det(\overrightarrow{AB},\overrightarrow{AC},\overrightarrow{AD})=-30$. ¿Cuánto vale el volumen del tetraedro? | 5 | => $\frac16\cdot|-30|=5$.
 * El volumen de un tetraedro sale 0. ¿Qué pasa con los cuatro puntos? | Están en un mismo plano => No hay altura. | Son el mismo punto => No hace falta tanto. | Están alineados siempre => Basta con que estén en un plano.
 * ¿Qué calculas para el área de un paralelogramo de lados $\vec u$ y $\vec v$? | $|\vec u\times\vec v|$ => El módulo del vectorial. | $|\vec u\cdot\vec v|$ => El escalar mide el ángulo. | $|\vec u|\cdot|\vec v|$ => Solo si son perpendiculares.
@@ -433,6 +442,7 @@ paso: ¿Cómo escribes un punto cualquiera de $r$? | Con $t$: $(1+t,\,2,\,-t)$ =
 paso: ¿Qué ecuación planteas? | $d(P_t,\pi)=3$ => Queda un valor absoluto con $t$. | $P_t\in\pi$ => Eso es distancia 0. | $\vec v\cdot\vec n=3$ => Eso no mide distancias.
 paso num: ¿Cuántas soluciones esperas normalmente? | 2 | => Una a cada lado del plano.
 fin: Punto con $t$, distancia y dos soluciones.
+escribe: Halla la recta que pasa por $P(1,1,1)$ y es paralela a los planos $x+y=0$ e $y+z=2$. | Su vector es perpendicular a las dos normales ; $(1,1,0)\times(0,1,1)=(1,-1,1)$ ; $x=1+t$, $y=1-t$, $z=1+t$ ; Compruebas que el vector da 0 con cada normal
 * Buscas el plano perpendicular a una recta. ¿Qué normal le pones? | El vector de la recta => La recta ya va en perpendicular. | Un vector perpendicular al de la recta => Ese estaría dentro del plano. | El punto de la recta => Un punto no es una dirección.
 * Vas a cortar una recta con un plano. ¿En qué forma la escribes? | Paramétricas => La sustituyes en el plano y despejas $t$. | Continua => Tendrías que despejar igualmente. | Implícitas => Te quedaría un sistema de tres ecuaciones.
 * ¿Qué se escribe junto a cada vector en el examen? | De dónde sale => «La normal es el vector de $r$ porque son perpendiculares». | Cuánto mide => Solo si lo piden. | En qué unidades está => Los vectores no llevan unidades aquí.

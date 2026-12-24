@@ -22,6 +22,7 @@ idea: Una respuesta provisional que se puede comprobar, un experimento que cambi
 - Los grupos se reparten **al azar**, para que las diferencias se compensen.
 ! Olvidar las unidades o dar más decimales de los que mide el aparato.
 > Describen un experimento y te piden cada variable, o qué le falta.
+escribe: Diseña un experimento para saber si una planta crece más con música. | Hipótesis que se pueda comprobar ; Dos grupos iguales: uno con música y otro de control ; Cambia solo una cosa: misma luz, agua, tierra y especie ; Muchas plantas, medidas y repetición
 * Pruebas un abono nuevo en 20 plantas. ¿Qué te falta para comparar? | Un grupo sin abono => Es el grupo de control. | Un abono más caro => No sirve de referencia. | Una planta más grande => Cambiaría otra variable.
 ver: dib 100 56 | ico a 20 26 8 verde sprout & ico b 38 26 8 verde sprout & t 29 42 con abono & caja v 72 26 30 20 papel ¿? :: ¿Qué falta al otro lado? ^0
 * Una balanza de cocina marca 152 g. ¿Cómo lo escribes? | 152 g => Solo las cifras que mide el aparato. | 152,000 g => Promete una precisión que no tiene. | 152 => Sin unidad no significa nada.
@@ -68,6 +69,7 @@ idea: Una teoría no es una ocurrencia, ir juntos no es ser la causa y no todas 
 > Diseñar un experimento o detectar errores en uno ya descrito.
 clasifica: ¿Qué es? | Hipótesis: «si riego más, crecerá más» ; Teoría: evolución, tectónica de placas ; Ley: gravitación universal
 parejas: ¿Quién lo hizo? | Marie Curie = radio y polonio ; Rosalind Franklin = la imagen de rayos X del ADN ; Lynn Margulis = origen simbiótico de la mitocondria ; Severo Ochoa = síntesis de ARN en el laboratorio
+escribe: «Cuando se venden más helados hay más ahogamientos: los helados son peligrosos». Responde. | Que dos cosas suban juntas no quiere decir que una cause la otra ; Hay una causa común: el calor ; Haría falta un estudio que controle esa variable ; Una teoría científica no es una suposición: explica muchas pruebas
 * En ciencia, ¿qué es una **teoría**? | Una explicación muy comprobada => No es una corazonada. | Una idea aún sin pruebas => Eso, como mucho, es una hipótesis. | Una ley ya aprobada => Las leyes describen; las teorías explican.
 ver: red [network] Teoría de la evolución | [bone] Fósiles ; [dna] ADN ; [map] Geografía ; [bug] Bacterias resistentes ^0
 * Los helados y los ahogamientos suben a la vez. ¿Qué concluyes? | Que los dos dependen del calor => Correlación no es causa. | Que el helado causa ahogamientos => Falta la tercera variable. | Que los datos están mal => Son correctos, pero no indican causa.
@@ -109,6 +111,7 @@ idea: El espacio se estira, una nube se encoge, un matraz fabrica aminoácidos y
 ! Imaginar el Big Bang como una explosión en un lugar: es el propio espacio el que se estira.
 > Relacionar datos o gráficas con el origen del universo o la dinámica terrestre.
 orden: Del principio a hoy | Big Bang: hace 13 800 millones de años > Primeras estrellas > Sistema solar: 4600 millones > Primeros seres vivos: más de 3500 millones > Animales > Ser humano
+escribe: Explica las pruebas del Big Bang y cómo se formó el sistema solar. | Las galaxias se alejan: el espacio se estira ; Radiación de fondo y cantidad de hidrógeno y helio ; Una nube de gas y polvo giró y se aplastó: en el centro, el Sol ; Alrededor, choques de polvo y roca formaron los planetas, hace unos 4600 millones de años
 * La radiación de fondo llega de todas las direcciones. ¿Qué apoya? | El Big Bang => Es el resplandor de cuando el universo era joven y caliente. | La tectónica de placas => No tiene relación. | La panspermia => Trata del origen de la vida.
 ver: cielo fondo ^0
 * Un planeta está tan lejos de su estrella que todo es hielo. ¿Dónde está? | Más allá de la zona habitable => Demasiado frío para el agua líquida. | Dentro de la zona habitable => Ahí el agua sería líquida. | Pegado a la estrella => Se evaporaría.
@@ -141,6 +144,7 @@ idea: Una vuelta sobre sí misma, una vuelta al Sol y un eje inclinado. La dista
 - Las estaciones necesitan dos cosas: dar la vuelta y estar **inclinada**. ^1
 ! Decir que las estaciones se deben a la distancia al Sol: se deben a la inclinación del eje.
 > Te dan una situación, como un verano en Buenos Aires, y piden la explicación.
+escribe: «En verano hace calor porque la Tierra está más cerca del Sol». Corrige esta idea. | Es falsa: en el hemisferio norte, el Sol está más lejos en julio ; La causa es la inclinación del eje, unos $23{,}5^\circ$ ; En verano los rayos llegan más directos y el día dura más ; En el hemisferio sur es invierno a la vez
 * ¿Qué movimiento causa el día y la noche? | la rotación => La Tierra gira sobre sí misma. | la traslación => Es la vuelta al Sol. | la marea => Es del agua del mar.
 * En enero la Tierra está más cerca del Sol. ¿Qué estación hay en Madrid? | invierno => La inclinación pesa más que la distancia. | verano => Es lo que pasa en el hemisferio sur. | primavera => Empieza en marzo.
 * ¿Por qué calienta más el Sol en junio, en España? | cae más de frente => Los rayos se reparten en menos suelo. | está más cerca => En junio está más lejos. | brilla más => Su luz es la misma.
@@ -175,6 +179,7 @@ idea: Siempre hay media Luna iluminada. Lo que cambia es cuánto ves, quién se 
 ! Explicar las fases con la sombra de la Tierra: esa sombra solo aparece en los eclipses de Luna.
 > Se pide relacionar un dibujo del Sol, la Tierra y la Luna con lo que se ve desde aquí.
 clasifica: ¿En qué fase puede ocurrir? | Luna nueva: eclipse de Sol, no se ve la Luna ; Luna llena: eclipse de Luna, se ve entera
+escribe: Explica por qué vemos fases en la Luna y por qué no hay un eclipse cada mes. | El Sol ilumina siempre media Luna; cambia la parte que vemos ; Las fases no son la sombra de la Tierra ; Eclipse: los tres se alinean ; La órbita de la Luna está inclinada unos $5^\circ$; las mareas se deben sobre todo a ella
 * ¿Cuándo hay un eclipse de Sol? | Cuando la Luna tapa el Sol => Solo en luna nueva. | Cuando la Tierra tapa a la Luna => Eso es un eclipse de Luna. | Cada vez que hay luna nueva => La órbita lunar está inclinada: casi nunca coinciden.
 ver: dib 100 56 | bola S 12 28 10 ambar Sol & bola T 84 28 7 azul Tierra & bola L 60 10 3 gris Luna :: Normalmente la Luna pasa por encima o por debajo | mueve L 56 28 :: A veces se alinean ^0
 num: Entre una pleamar y la siguiente pasan unas 12 horas. ¿Cuántas pleamares hay al día? | 2 | => El agua se abomba por dos lados y pasas por los dos.
@@ -210,6 +215,7 @@ idea: Una cáscara rota sobre un manto que fluye despacio. Y unos continentes qu
 ! Decir que el manto es líquido: es sólido, pero fluye muy despacio.
 > Interpretar un mapa de placas, un perfil o un caso de riesgo.
 parejas: Cada capa, con lo que es | corteza = cáscara de roca ; manto = roca sólida que fluye ; núcleo externo = hierro líquido ; núcleo interno = hierro sólido
+escribe: Explica las pruebas que dio Wegener y qué le faltaba. | Las costas encajan ; Fósiles y rocas iguales en continentes separados, y restos de glaciares ; No sabía qué movía los continentes ; Hoy se explica con las placas: calor interno, convección y tirón de la placa que se hunde
 * ¿Cómo está el núcleo externo de la Tierra? | líquido => Es hierro fundido. | sólido => Lo está el interno. | gaseoso => No hay capas de gas dentro.
 * ¿Qué arrastra las placas? | el calor del interior => Y el peso de las que se hunden. | la fuerza del viento => Solo mueve lo de fuera. | la atracción de la Luna => Mueve el agua.
 * ¿Qué le faltó a Wegener para convencer? | explicar el motor => Se supo medio siglo después. | enseñar fósiles => Los tenía a los dos lados del Atlántico. | comparar las costas => Fue su primera pista.
@@ -236,6 +242,7 @@ idea: Donde se separan nace suelo, donde chocan se destruye o se arruga, y donde
 ! Decir que todos los choques de placas dan volcanes: entre dos continentes casi no los hay.
 > Un mapa de placas con flechas: di qué borde es y qué ocurre allí.
 clasifica: ¿Qué borde es? | Se separan: dorsal atlántica, Islandia ; Chocan: los Andes, el Himalaya ; Se rozan: falla de San Andrés
+escribe: Explica qué ocurre en cada tipo de borde de placa y pon un ejemplo. | Se separan: sale magma y se crea corteza; Islandia ; Chocan: subducción, volcanes y terremotos; Andes ; Chocan dos continentes: Himalaya ; Rozan: terremotos; falla de San Andrés
 * ¿Por qué hay terremotos en el sur de España? | Por el límite entre dos placas => La africana y la euroasiática se acercan unos milímetros al año. | Por el calor del verano => El clima no influye. | Por los volcanes de la zona => No es la causa.
 ver: dib 100 56 | caja e 50 14 90 18 verde Europa & caja a 50 42 90 18 naranja África & linea 5 28 95 28 rojo :: El límite pasa cerca de Andalucía | flecha 50 38 50 30 tinta :: África empuja ^0
 * ¿Dónde se destruye suelo oceánico? | En las zonas de subducción => La placa se hunde en el manto. | En las dorsales => Ahí se crea. | En las cordilleras de continentes => Ahí se arruga.
@@ -270,6 +277,7 @@ idea: El interior levanta y el agua rebaja. En medio, unos centímetros de suelo
 ! Usar meteorización y erosión como sinónimos: romper no es lo mismo que llevarse.
 clasifica: ¿Interno o externo? | Proceso interno: volcán, terremoto, formación de una cordillera ; Proceso externo: dunas, valle de un río, cueva caliza
 parejas: Las capas fluidas | Atmósfera = filtra rayos ultravioleta y guarda calor ; Hidrosfera = reparte el calor y disuelve sustancias ; Ciclo del agua = evaporar, condensar, llover, volver
+escribe: Explica cómo se forma un suelo y por qué hay que cuidarlo. | La roca se rompe y se altera ; Se mezcla con agua, aire y restos de seres vivos ; Tarda siglos y se pierde deprisa con la erosión ; Sostiene plantas y cultivos; la vegetación lo protege
 * Un valle tiene el fondo ancho y las paredes empinadas, como una U. ¿Quién lo hizo? | Un glaciar => El hielo ensancha el fondo. | Un río => Lo haría en V. | El mar => Hace acantilados.
 ver: dib 100 56 | poli tierra 4,54 4,8 18,8 26,36 32,42 68,42 74,36 82,8 96,8 96,54 ^0
 * Un río lleva arena hasta el mar. ¿Qué proceso es? | transporte => Después vendrá la sedimentación. | meteorización => Es romper la roca sin moverla. | subducción => Ocurre entre placas.
@@ -305,6 +313,7 @@ idea: La energía pasa de largo y se va gastando; la materia da vueltas.
 - En el ciclo del **nitrógeno**, unas bacterias del suelo capturan el gas del aire. ^3
 ! Dibujar la flecha de la red al revés: va de la comida a quien se la come.
 > Red trófica o gráfica de poblaciones: predecir qué ocurre si desaparece una especie.
+escribe: Explica por qué hay más hierba que conejos y más conejos que linces. | Productores, consumidores y descomponedores ; En cada paso se aprovecha en torno al 10 % de la energía ; El resto se gasta en vivir y se pierde como calor ; La materia sí se recicla: ciclos del carbono y del nitrógeno
 * ¿Qué pasaría sin descomponedores? | Los nutrientes quedarían atrapados en los restos => El ciclo de la materia se cortaría. | Las plantas crecerían con más fuerza => Faltarían nutrientes. | Los animales vivirían más tiempo => No depende de ellos.
 ver: ciclo [sprout] La planta toma nutrientes > [rabbit] El animal come > [leaf] Quedan restos | ¿y ahora? ^2
 * En un prado hay 10 000 kJ en la hierba. ¿Cuántos llegan a los conejos? | unos 1000 => De media, un 10 %. | unos 9000 => Se pierde mucho más. | los 10 000 => Nunca pasa todo.
@@ -340,6 +349,7 @@ idea: Unos ganan, otros pierden y otros se reparten el trabajo. Y dos curvas que
 ! Confundir hábitat (dónde vive) con nicho (qué hace y cómo).
 > Una gráfica de presa y depredador: di quién es cada curva y por qué va con retraso.
 clasifica: Relaciones entre seres vivos | Beneficio para los dos: mutualismo, abeja y flor ; Uno gana y otro pierde: parasitismo, depredación ; Los dos pierden: competencia
+escribe: Explica la diferencia entre hábitat y nicho y cómo se regulan depredador y presa. | Hábitat: dónde vive; nicho: qué papel tiene ; Dos especies con el mismo nicho compiten y una acaba desplazada ; Si sube la presa, después sube el depredador, y baja la presa ; Otras relaciones: mutualismo, parasitismo, comensalismo
 * ¿Por qué dos especies muy parecidas no suelen convivir? | Compiten por el mismo nicho => Una acaba desplazando a la otra. | Se comen la una a la otra => Eso es depredación. | Se contagian enfermedades => Puede pasar, pero no es la razón general.
 ver: dib 100 56 | ico a 24 20 9 papel squirrel & ico b 76 20 9 naranja squirrel & bola c 50 42 6 tierra piñas & flecha 32 26 43 37 rojo & flecha 68 26 57 37 rojo :: Dos ardillas distintas y la misma comida ^0
 * Desaparecen los linces de un monte. ¿Qué pasa primero con los conejos? | Aumentan => Nadie los caza. | Desaparecen => Han perdido a su depredador, no su comida. | Se quedan igual => Los linces los limitaban.
@@ -372,6 +382,7 @@ idea: Un hielo que se derrite y calienta más, un acuerdo que funcionó y un pue
 = Riesgo: $\text{peligrosidad}\times\text{exposición}\times\text{vulnerabilidad}$
 ! Culpar al agujero de ozono del calentamiento: son dos problemas distintos.
 > Noticias de actualidad: causa, consecuencia y una medida.
+escribe: Explica qué es un proceso que se alimenta a sí mismo en el cambio climático y diferencia peligro y riesgo. | Si el hielo se funde, queda suelo o mar oscuro ; Absorbe más calor y se funde más hielo ; Causa principal actual: gases de efecto invernadero por quemar combustibles ; Riesgo: peligro, personas expuestas y vulnerabilidad
 * El hielo se derrite, el mar oscuro absorbe más luz y se derrite más hielo. ¿Qué es? | un cambio que se refuerza => Es una retroalimentación positiva. | un ciclo que se cierra => No vuelve al inicio. | un equilibrio estable => Se aleja de él.
 * ¿Qué gas retiene calor en la atmósfera? | el dióxido de carbono => Y también el metano. | el nitrógeno => Es el más abundante, pero no lo retiene. | el argón => No influye.
 * Prohibir construir en una rambla, ¿qué baja? | la exposición => Nadie estará en medio. | la peligrosidad => Lloverá igual. | la erosión => No es un factor del riesgo.
@@ -404,6 +415,7 @@ idea: Una fábrica con núcleo o sin él, y tres grandes ramas que se descubren 
 - Los **cinco reinos** son una clasificación anterior: moneras, protistas, hongos, plantas y animales.
 ! Decir que las plantas no tienen mitocondrias: tienen mitocondrias y cloroplastos.
 clasifica: ¿Con núcleo o sin él? | Eucariota: hongo, planta, animal ; Procariota: bacteria, arquea
+escribe: Compara una célula procariota con una eucariota y di cómo se clasifican los seres vivos. | Procariota: sin núcleo, pequeña; bacterias ; Eucariota: con núcleo y orgánulos; animales, plantas, hongos y protistas ; Cloroplastos y pared de celulosa: solo en vegetales y algas ; Nombre científico: género y especie, en latín
 * ¿En qué se basan los tres dominios de la vida? | En comparar el ADN => Bacterias, arqueas y eucariotas. | En el tamaño del cuerpo => No sirve para clasificar. | En el lugar donde viven => El hábitat no indica parentesco.
 ver: arbol Seres vivos > Bacterias ; Arqueas ; Eucariotas ^0
 * ¿Dónde se obtiene la energía de los alimentos en la célula? | en las mitocondrias => Es la respiración celular. | en el núcleo => Guarda el ADN. | en la membrana => Controla lo que pasa.
@@ -441,6 +453,7 @@ idea: Cuatro letras que se copian, se leen de tres en tres y se pueden cortar y 
 ! Decir que el ADN sale del núcleo: sale su copia, el ARN mensajero.
 > Texto divulgativo sobre biotecnología con preguntas de comprensión y argumentación.
 orden: Fabricar insulina con bacterias | cortar el gen humano > pegarlo en un anillo de ADN > meterlo en una bacteria > dejar que se multiplique
+escribe: Explica cómo una bacteria puede fabricar insulina humana. | Un gen es un trozo de ADN con la receta de una proteína ; El ADN se copia a ARN y el ribosoma lo lee de tres en tres ; Se corta el gen humano y se pega en un plásmido ; El código es casi universal: la bacteria lo entiende y la produce
 * Un gen es una receta. ¿Qué plato sale? | Una proteína => Es la que hace el trabajo en la célula. | Una célula entera => Hacen falta miles de genes. | Un azúcar => Los genes codifican proteínas y ARN.
 ver: cadena [dna] Gen > [scroll-text] ARN mensajero > [circle-help] ¿? ^2
 * Una hebra de ADN dice ATG. ¿Qué dice la otra? | TAC => A con T, y G con C. | ATG => Sería igual, y no lo es. | UAC => La U es del ARN.
@@ -475,6 +488,7 @@ idea: La variedad sale por azar, el ambiente elige, y un antibiótico mal tomado
 ! Decir que las bacterias se vuelven resistentes *para* defenderse. Ya había resistentes, y el antibiótico las selecciona.
 orden: Cómo actúa la selección natural | Hay individuos distintos > El ambiente aprieta > Algunos sobreviven más > Tienen más descendencia > La población cambia
 clasifica: ¿Qué sirve? | Contra bacterias: antibiótico ; Contra virus: antiviral, vacuna antes del contagio ; Contra los dos: lavarse las manos
+escribe: «Las bacterias se acostumbran al antibiótico». Corrige la frase con la selección natural. | No se acostumbra cada bacteria: algunas ya eran resistentes por una mutación ; El antibiótico mata a las demás ; Las resistentes se reproducen y quedan más ; Los antibióticos no sirven contra virus; hay que acabar el tratamiento pautado
 * Una jirafa tiene el cuello largo. ¿Cómo lo explica la selección natural? | Las de cuello largo dejaron más crías => Comían mejor y sobrevivían más. | Lo estiraron y lo heredaron sus hijos => Lo adquirido en vida no se hereda así. | Lo necesitaban, así que les creció => La evolución no tiene un propósito.
 ver: dib 100 56 | caja t 88 34 5 34 tierra & bola h 88 12 11 verde & caja q10 10 37 11 6 naranja & linea 6 39 6 50 naranja & linea 14 39 14 50 naranja & linea 15 36 17 29 naranja & bola j10 18 29 2.4 naranja & caja q34 34 37 11 6 naranja & linea 30 39 30 50 naranja & linea 38 39 38 50 naranja & linea 39 36 41 23 naranja & bola j34 42 23 2.4 naranja & caja q60 60 37 11 6 naranja & linea 56 39 56 50 naranja & linea 64 39 64 50 naranja & linea 65 36 67 14 naranja & bola j60 68 14 2.4 naranja :: Las hay con el cuello más y menos largo ^0
 * ¿Qué necesita un virus para multiplicarse? | entrar en una célula => Solo no puede. | comer azúcar => No se alimenta. | dividirse en dos => Lo hacen las bacterias.
@@ -515,6 +529,7 @@ idea: Lo que se mueve sigue, más fuerza es más aceleración y, si empujas, te 
 ! Pensar que acción y reacción se anulan: actúan sobre cuerpos diferentes.
 > Un dibujo de un objeto: marca las fuerzas y di si se compensan.
 parejas: Fuerzas del día a día | Rozamiento = frena y también permite caminar ; Peso = tira hacia el centro de la Tierra ; Normal = la superficie te sostiene ; Empuje = el agua te sube
+escribe: Explica las tres leyes de Newton con un viaje en coche. | Primera: al frenar sigues hacia delante; por eso el cinturón ; Segunda: $F=ma$; más masa, más fuerza para acelerar ; Tercera: la rueda empuja el suelo hacia atrás y el suelo empuja el coche hacia delante ; Las fuerzas de acción y reacción actúan en cuerpos distintos
 * Un libro está quieto en una mesa. ¿Qué pasa con las fuerzas? | Actúan dos y se compensan => Peso y normal son iguales y contrarias. | Ninguna actúa sobre él => Hay dos, compensadas. | Actúa solamente el peso => Entonces caería.
 ver: dib 100 56 | caja m 50 46 80 8 tierra & caja l 50 34 26 14 azul libro :: Está quieto | flecha 50 34 50 54 rojo & flecha 50 28 50 6 verde :: Iguales y contrarias ^0
 * El autobús frena y te vas hacia delante. ¿Por qué? | por la inercia => Tu cuerpo sigue como iba. | porque te empujan => Nadie te empuja hacia delante. | por tu peso => Tira hacia abajo.
@@ -546,6 +561,7 @@ ej: ¿Con qué velocidad llega al suelo un objeto que cae desde 20 m? || $mgh=\t
 - El freno tiene que quitar cuatro veces más energía. ^1
 ! Doblar la energía cuando se dobla la velocidad: se multiplica por cuatro.
 > Un caso de tráfico: compara energías a dos velocidades.
+escribe: Un coche frena en 15 m a 50 km/h. ¿Cuánto necesita a 100 km/h? Explícalo. | La energía cinética es $\frac12mv^2$ ; El doble de velocidad es cuatro veces más energía ; Si la fuerza de frenado es la misma, hacen falta cuatro veces más metros: 60 m ; Falta sumar lo que recorres mientras reaccionas
 * Una vagoneta baja por una montaña rusa. ¿Qué energía pierde? | potencial => Está cada vez más baja. | cinética => Va cada vez más rápido. | mecánica => Sin rozamiento se conserva.
 * Subes dos veces la misma escalera; la segunda, corriendo. ¿Qué cambia? | la potencia => La misma energía en menos tiempo. | el trabajo => Es el mismo peso y la misma altura. | la masa => Eres la misma persona.
 num: ¿Qué energía cinética tiene un cuerpo de 2 kg que va a 3 m/s? | 9 | J => $\tfrac12\cdot2\cdot3^2=9$.
@@ -586,6 +602,7 @@ ej: ¿Cuánto cuesta tener un horno de 2000 W encendido 1,5 h si el kWh vale 0,2
 ! Confundir kW con kWh: el primero es potencia; el segundo, energía.
 > Situaciones cotidianas: frenado, electricidad en casa, consumo energético.
 parejas: Cada magnitud, con su unidad | voltaje = voltio ; intensidad = amperio ; resistencia = ohmio ; potencia = vatio
+escribe: Una estufa de 2000 W funciona 3 horas a 0,15 € el kWh, a 230 V. Halla el coste y la intensidad. | Energía: $2\cdot3=6$ kWh ; Coste: $6\cdot0{,}15=0{,}90$ € ; $I=\frac{2000}{230}=8{,}7$ A ; Los enchufes van en paralelo: todos a 230 V, y si uno se apaga, los demás siguen
 * ¿Qué gasta más: 1000 W durante 1 hora o 100 W durante 10 horas? | Lo mismo => Los dos gastan 1 kWh. | El de 1000 W => También cuenta el tiempo. | El de 100 W => Diez veces menos potencia, diez veces más tiempo.
 ver: compara filas: Potencia ; Tiempo | [microwave] Horno: 1000 W ; 1 hora | [lamp] Lámpara: 100 W ; 10 horas ^2
 num: Una bombilla de 6 Ω se conecta a 12 V. ¿Qué corriente pasa? | 2 | A => $I=V/R=12/6$.
@@ -612,6 +629,7 @@ idea: Por contacto, subiendo o sin nada en medio. Siempre del caliente al frío.
 ! Decir que el frío entra por la ventana: es el calor el que sale.
 > Te preguntan por qué algo aísla: di qué forma de transmisión corta.
 clasifica: ¿Cómo viaja el calor? | Conducción: cuchara en la sopa ; Convección: agua que hierve, radiador ; Radiación: el Sol, una hoguera de lado
+escribe: Explica las tres formas de transmitir calor en una cocina y la diferencia entre calor y temperatura. | Conducción: la cuchara que se calienta en la olla ; Convección: el agua que sube y baja ; Radiación: el calor del horno o del fuego a distancia ; Calor es energía que pasa del cuerpo caliente al frío; temperatura mide la agitación de las partículas
 * Metes una cuchara de metal en la sopa y el mango se calienta. ¿Cómo llegó el calor? | Por conducción => Las partículas se lo pasan unas a otras. | Por convección => Necesita un líquido o un gas que se mueva. | Por radiación => No hace falta contacto.
 ver: dib 100 56 | caja p 50 42 50 16 naranja sopa & linea 50 42 78 8 gris & bola m 78 8 3 rojo & t 89 8 mango ^0
 * El aire caliente de un radiador sube. ¿Qué forma de transmisión es? | convección => El fluido se mueve. | conducción => Es por contacto. | radiación => No necesita aire.
@@ -646,6 +664,7 @@ idea: Unas cien piezas, ordenadas por protones, que se dan, comparten o reparten
 - **Metálico**: electrones de todos. Conduce y se deforma sin romperse. ^2
 ! Buscar el elemento por sus electrones: lo que no cambia es el número de protones.
 clasifica: ¿Qué es? | Elemento: oxígeno, hierro ; Compuesto: agua, sal común ; Mezcla homogénea: aire, agua del mar ; Mezcla heterogénea: ensalada, granito
+escribe: Explica cómo es un átomo y los tres tipos de enlace. | Núcleo con protones y neutrones; electrones alrededor ; El número de protones dice qué elemento es ; Iónico: uno cede electrones; covalente: los comparten ; Metálico: electrones libres entre todos
 * ¿Qué enlace hay en la sal común? | Iónico => Un metal (sodio) con un no metal (cloro). | Covalente => Se da entre no metales. | Metálico => Se da entre metales.
 ver: dib 100 56 | bola a 34 28 10 lila Na & bola b 66 28 10 verde Cl & t 34 46 metal & t 66 46 no metal ^0
 * Un átomo tiene 11 protones. ¿Qué lo hace ser sodio? | esos protones => Con 12 sería magnesio. | sus neutrones => Pueden cambiar. | sus capas => Dependen de los electrones.
@@ -680,6 +699,7 @@ idea: Derretirse no cambia la sustancia; oxidarse, sí. Y los átomos de antes s
 - Los pequeños dicen qué sustancia es: $H_2O_2$ no es agua. ^2
 ! Ajustar cambiando los números pequeños de la fórmula: convertirías el agua en otra cosa.
 clasifica: ¿Cambio físico o químico? | Físico: hielo que se derrite, azúcar en el café ; Químico: hierro que se oxida, pan en el horno
+escribe: Diferencia un cambio físico de uno químico y ajusta la combustión del metano. | Físico: la sustancia es la misma, como fundir hielo ; Químico: aparecen sustancias nuevas, como quemar ; $\text{CH}_4+2\text{O}_2\to\text{CO}_2+2\text{H}_2\text{O}$ ; Los átomos son los mismos: la masa se conserva
 * ¿Por qué se conserva la masa en una reacción? | Porque los átomos solo se reordenan => Ley de Lavoisier. | Porque se crean átomos nuevos => No se crean ni se destruyen. | Porque los gases no pesan nada => Sí pesan.
 ver: balanza [flame] Reactivos: 16 g de metano ; 64 g de oxígeno | [cloud] Productos: 44 g de $CO_2$ ; 36 g de agua ^1
 * Calientas agua hirviendo con más fuego. ¿Qué pasa con su temperatura? | Sigue en 100 °C => La energía se usa en separar partículas. | Sube a 120 °C => A presión normal, no mientras hierve. | Baja un poco => Se está calentando.
@@ -713,6 +733,7 @@ ej: ¿Cuántos gramos de CO₂ salen al quemar 16 g de metano? || CH₄ + 2 O₂
 ! Trabajar con gramos en las proporciones de la reacción: las proporciones son en moles.
 > Ajustar reacciones, calcular masas o interpretar un proceso industrial o ambiental.
 parejas: Nombres | $CO_2$ = dióxido de carbono ; $H_2SO_4$ = ácido sulfúrico ; $NaOH$ = hidróxido de sodio ; $NH_3$ = amoniaco
+escribe: ¿Cuántos moles y moléculas hay en 36 g de agua? ¿Cuántos gramos de $\text{H}_2$ hacen falta para formarla? | Masa molar del agua: 18 g/mol ; $\frac{36}{18}=2$ mol, $1{,}2\cdot10^{24}$ moléculas ; $2\text{H}_2+\text{O}_2\to2\text{H}_2\text{O}$: un mol de hidrógeno por cada mol de agua ; 2 mol de $\text{H}_2$ son 4 g
 num: El agua tiene masa molar 18 g/mol. ¿Cuántos moles hay en 36 g? | 2 | => $n=m/M=36/18$.
 * En $CH_4+2\,O_2\rightarrow CO_2+2\,H_2O$, ¿cuántos moles de oxígeno gastan 3 moles de metano? | 6 => El doble. | 3 => La proporción no es uno a uno. | 2 => Es lo que gasta uno solo.
 * ¿Qué fórmula tiene el ácido sulfúrico? | $H_2SO_4$ => Lleva azufre. | $HCl$ => Es el clorhídrico. | $NaOH$ => Es una base.

@@ -20,6 +20,7 @@ idea: Primero las preguntas, después el texto. La respuesta está siempre en un
 ! Copiar una frase entera cuando piden *avec vos propres mots*.
 > Preguntas de comprensión, sinónimos y verdadero o falso con justificación.
 clasifica: ¿Qué indica? | Opposition: mais, cependant, pourtant ; Cause: car, parce que, à cause de ; Conséquence: donc, c'est pourquoi, par conséquent
+escribe: Lisez : « La bibliothèque sera fermée lundi, mais on pourra rendre les livres à l'accueil. » Peut-on rendre un livre lundi ? Répondez avec vos mots. | Contestas que sí con una frase completa ; Dices dónde: *à l'accueil* ; Explicas el contraste: está cerrada, pero hay otra solución ; Cambias palabras: *Oui, il est possible de les laisser à l'entrée*
 * *Il est arrivé en retard car il y avait une grève.* ¿Qué anuncia *car*? | la causa => Llegó tarde **porque** había huelga. | el resultado => Sería *donc*. | un vehículo => Es la trampa: *car* también es autocar.
 ver: cadena [clock] Il est arrivé en retard > [arrow-left] car ¿? > [megaphone] il y avait une grève ^1
 * *Bien qu'il pleuve, ils sortent.* ¿Qué hacen? | Salen, aunque llueve => *Bien que* pone un obstáculo que no los para. | Se quedan, porque llueve => *Bien que* no indica causa. | Salen cuando deja de llover => La frase no habla de esperar.
@@ -55,6 +56,7 @@ idea: Palabras que suenan a español y dicen otra cosa, y un *no* partido en dos
 ! Ver solo el *ne* y olvidar la segunda mitad: *ne… plus* no dice lo mismo que *ne… pas*.
 > Preguntas de vocabulario: qué significa una palabra del texto o cómo se diría de otra manera.
 parejas: Faux amis | la carte = el mapa o la carta de un restaurante ; attendre = esperar ; la salade = la lechuga o la ensalada ; subir = sufrir ; le nom = el apellido ; entendre = oír
+escribe: Écrivez quatre phrases avec *entendre*, *rester*, *ne… plus* et *ne… jamais*. | *Entendre* es oír, no entender ; *Rester* es quedarse, no restar ; *Je n'habite plus ici*: ya no ; *Je ne mens jamais*: la negación abraza al verbo
 * *J'attends le train depuis une heure.* ¿Qué hace? | espera el tren => *Attendre* es esperar. | atiende el tren => Es el falso amigo. | pierde el tren => Sería *rater le train*.
 * *Je n'ai vu personne.* ¿A quién vio? | a nadie => *Ne… personne* es nadie. | a una persona => Sería *j'ai vu une personne*. | a todos => Sería *tout le monde*.
 ver: cambia a J' / b ai vu / c tout le monde => a Je / d n' / b ai vu / e personne ^0
@@ -89,6 +91,7 @@ idea: El imparfait pinta la escena y el passé composé cuenta el golpe. Y el pa
 ! Escribir *j'ai allé*: los verbos de ir y venir llevan *être*.
 > Compréhension écrite, transformaciones y production écrite.
 clasifica: ¿Être o avoir en passé composé? | Être: aller, venir, naître, se lever ; Avoir: manger, voir, finir, parler
+escribe: Racontez votre dernier week-end en 60 mots. | *Passé composé* para lo que pasó: *je suis allé(e), j'ai vu* ; *Imparfait* para la escena: *il faisait beau* ; Con *être*, el participio concuerda: *elles sont parties* ; Usas *d'abord, ensuite, enfin*
 * *Hier, il ___ quand je suis sorti.* | pleuvait => El imperfecto describe la escena. | a plu => Contaría un hecho terminado. | pleut => Es presente.
 ver: verbal Passé ; Maintenant ; Futur | h -48 rojo je suis sorti | b -88 -20 azul la pluie ^1
 * *Marie et Julie sont ___ hier.* | arrivées => Dos chicas: femenino plural. | arrivés => Sería con algún chico. | arrivée => Sería una sola.
@@ -127,6 +130,7 @@ idea: Lo que pasará, lo que pasaría y lo que quiero que pase.
 ! Poner condicional detrás de *si*: *si j'aurais* es incorrecto; es *si j'avais*.
 > Transformar una frase: pasar a futuro, completar un *si* o poner un subjuntivo.
 parejas: Si… | Si tu viens, = je serai content ; Si tu venais, = je serais content ; Si tu étais venu, = j'aurais été content
+escribe: Écrivez trois phrases : un futur, une condition avec *si* et une avec *il faut que*. | Futuro: infinitivo más cola, *je parlerai* ; *Si* + *imparfait*, condicional: *Si j'avais le temps, je viendrais* ; Nunca condicional detrás de *si* ; *Il faut que tu fasses*: subjuntivo
 * *Si j'___ riche, je voyagerais.* | étais => Detrás de *si*, imperfecto. | serais => El condicional va en la otra mitad. | serai => El futuro no va con *si*.
 * *Je veux que tu ___.* | viennes => *Vouloir que* pide subjuntivo. | viens => Es indicativo. | viendras => Es futuro.
 ver: balanza [heart] Subjonctif: il faut que ; je veux que | [check] Indicatif: je pense que ; parce que ^2
@@ -165,6 +169,7 @@ idea: Palabras muy cortas que evitan repetir. Cada una esconde una preposición 
 > Unir dos frases con un relativo o sustituir una parte por un pronombre.
 parejas: Relativos | qui = sujeto: l'homme qui parle ; que = complemento directo: le film que j'ai vu ; dont = con *de*: le livre dont je parle ; où = lugar o tiempo: le jour où je suis né
 parejas: Qué sustituye cada pronombre | y = à y un lugar ; en = de y una cosa ; lui = à y una persona ; dont = de, dentro de un relativo
+escribe: Reliez : « C'est le film. Je t'ai parlé de ce film. » Puis remplacez : « Je pense à mes vacances » et « Je donne le livre à Paul ». | *C'est le film dont je t'ai parlé* ; *J'y pense* ; *Je le lui donne* ; Los pronombres van delante del verbo, en su orden
 * *J'ai besoin de ce stylo.* ¿Cómo queda con un pronombre? | J'en ai besoin => *Avoir besoin **de***. | Je l'ai besoin => El verbo lleva *de*. | J'y ai besoin => *Y* sustituye a *à*.
 ver: cambia a J' / b ai besoin / c de ce stylo => a J' / c ¿? / b ai besoin ^0
 * *La fille ___ chante est ma sœur.* | qui => Detrás viene el verbo: es el sujeto. | que => Detrás vendría otro sujeto. | dont => El verbo *chanter* no lleva *de*.
@@ -209,6 +214,7 @@ idea: Lo que importa va delante. Y si no sabes quién lo hizo, *on*.
 ! Dejar el participio sin concordar en la pasiva: *la lettre est écrite*.
 > Transformación de frases: pasiva, indirecto, relativos.
 clasifica: Negaciones | Persona: ne… personne ; Cosa: ne… rien ; Tiempo: ne… jamais, ne… plus
+escribe: Mettez au passif « La ville a construit ce pont » et dites la même idée avec *on*. | *Ce pont a été construit par la ville* ; *Être* toma el tiempo y el participio concuerda ; *On a construit ce pont* ; Negación en el pasado: *on n'a pas construit*
 * *Il ne fume plus.* ¿Qué sabes de él? | que antes fumaba => *Ne… plus*: ya no. | que fuma más que antes => Sería *il fume plus*. | que nunca ha fumado => Sería *il n'a jamais fumé*.
 * *Le chat a mangé la souris.* ¿Cómo queda en pasiva? | La souris a été mangée par le chat => *Souris* es femenino: *mangée*. | La souris est mangée par le chat => Eso es presente. | La souris a mangé le chat => Cambia el sentido.
 ver: cambia a Le chat / b a mangé / c la souris => c La souris / b ¿? / a par le chat ^0
@@ -237,6 +243,7 @@ idea: Él lo dijo, tú lo cuentas después: cada verbo da un paso atrás.
 - *Qu'est-ce qui*, en ***ce qui***.
 ! Mantener la inversión en la pregunta indirecta: *il demande où tu vas*, no *où vas-tu*.
 orden: Pasar al estilo indirecto | Pon *il a dit que* > Cambia la persona > Da un paso atrás al verbo > Cambia *demain* y *hier*
+escribe: Rapportez au passé : « Je suis fatigué », « Je viendrai demain », « Où habites-tu ? » | *Il a dit qu'il était fatigué* ; *Il a dit qu'il viendrait le lendemain* ; *Il m'a demandé où j'habitais*, sin inversión ; Los tiempos dan un paso atrás
 * *« J'ai fini », dit-elle hier.* ¿Cómo lo cuentas? | Elle a dit qu'elle avait fini => Passé composé a plus-que-parfait. | Elle a dit qu'elle a fini => Falta el paso atrás. | Elle a dit qu'elle finirait => Sería un futuro.
 ver: verbal Passé ; Maintenant ; Futur | h -40 azul « J'ai fini » | a -40 -82 rojo ¿? ^1
 * *« Je suis fatigué », a-t-il dit.* ¿Cómo lo cuentas? | Il a dit qu'il était fatigué => Presente a imparfait. | Il a dit qu'il est fatigué => Falta el paso atrás. | Il a dit que je suis fatigué => Cambia quién está cansado.
@@ -271,6 +278,7 @@ idea: Por qué pasa algo y qué viene después. Cada conector pide una cosa detr
 ! Decir *grâce à* con algo malo: para eso está *à cause de*.
 > Transformación de frases con un conector dado, y riqueza de conectores en la redacción.
 clasifica: ¿Qué va detrás? | Una frase con verbo: parce que, puisque, comme ; Un nombre: grâce à, à cause de, malgré
+escribe: Écrivez quatre phrases avec *grâce à*, *à cause de*, *puisque* et *donc*. | *Grâce à*: causa buena; *à cause de*: causa mala ; *Puisque*: causa que ya se sabe ; *Donc*: consecuencia ; *À cause de* + nombre; *parce que* + frase
 * *___ ton aide, j'ai réussi.* ¿Qué falta? | Grâce à => El resultado es bueno. | À cause de => Es para resultados malos. | Parce que => Necesita un verbo detrás.
 * *___ il pleuvait, nous sommes restés.* | Comme => Abre la frase y da la causa. | Donc => Anuncia un resultado. | À cause de => Pide un nombre detrás.
 * *Le train est en retard ___ la neige.* | à cause de => Un resultado malo, y detrás un nombre. | grâce à => Es para lo que sale bien. | parce que => Pide una frase con verbo.
@@ -299,6 +307,7 @@ idea: Para qué, a pesar de qué y mientras qué: tres maneras de alargar una fr
 ! Escribir *malgré que*: detrás de *malgré* va un nombre. Con frase, *bien que*.
 > Unir dos frases con *bien que*, *pour que* o un gerundio.
 clasifica: ¿Qué piden detrás? | Subjuntivo: bien que, pour que ; Indicativo: même si, si bien que ; Un nombre: malgré, grâce à
+escribe: Écrivez une phrase avec chaque élément : *pour que*, *bien que*, *malgré*, *en* + participe présent. | *Pour que tu comprennes*: subjuntivo ; *Bien qu'il pleuve*: subjuntivo ; *Malgré la pluie*: nombre ; *En écoutant*: dos cosas a la vez, mismo sujeto
 * *Je t'écris pour que tu ___.* ¿Qué forma de *venir* falta? | viennes => Subjuntivo detrás de *pour que*. | viens => Es indicativo. | venir => Con dos personas no va infinitivo.
 * *Elle a appris le français ___ des films.* ¿Qué falta? | en regardant => La manera de aprender. | pour regarder => Sería el objetivo. | bien que => Pide una frase entera.
 * *___ il soit tard, je continue.* | Bien que => Con subjuntivo: *soit*. | Même si => Pide indicativo: *même s'il est*. | Malgré => Pide un nombre.
@@ -343,6 +352,7 @@ idea: Un trozo de algo, un femenino que no es una *e* y un *mon* delante de *ami
 ! Escribir *je ne mange pas du pain*: en negativa es *pas **de** pain*.
 > Preguntas de gramática para completar huecos: artículos, adjetivos, comparativos y preposiciones.
 parejas: Masculino y femenino | heureux = heureuse ; actif = active ; bon = bonne ; beau = belle ; blanc = blanche
+escribe: Corrigez : « Je mange de le pain et ma amie boit de la eau. C'est contente. » | *Je mange du pain* ; *Mon amie boit de l'eau* ; *Elle est contente*: con adjetivo que describe a alguien, *elle est* ; Repasas masculino, femenino y plural
 * *Il n'y a pas ___ lait.* ¿Qué falta? | de => Detrás de una negación, *de*. | du => Es la forma de la frase afirmativa. | le => Hablaría de una leche concreta.
 * *___ une excellente actrice.* ¿Cómo empieza? | C'est => Detrás hay artículo. | Elle est => Iría sin artículo: *elle est actrice*. | Il est => Es para masculinos, y sin artículo.
 * *Je voudrais ___ eau.* | de l' => Una cantidad sin contar, ante vocal. | une => El agua no se cuenta así. | des => Es plural.
@@ -374,6 +384,7 @@ idea: Más que, en qué país y desde cuándo.
 ! Decir *plus bon* o *plus bien*: son *meilleur* y *mieux*.
 > Completar huecos con la preposición o el comparativo que falta.
 parejas: Expresiones de tiempo | depuis deux ans = desde hace dos años, y sigue ; pendant deux ans = durante dos años, y se acabó ; il y a deux ans = hace dos años ; dans deux ans = dentro de dos años
+escribe: Comparez deux pays où vous êtes allé(e) ou que vous connaissez, et dites depuis quand vous étudiez le français. | *Plus… que, moins… que, aussi… que* y *meilleur* ; *En France, au Maroc, aux États-Unis, à Paris* ; *J'étudie le français depuis trois ans*, en presente ; *Il y a deux ans* para un momento pasado
 * *Cette note est ___ que la mienne.* ¿Qué falta? | meilleure => Compara un nombre, y concuerda. | mieux => Acompaña a un verbo. | plus bonne => *Bon* no admite *plus*.
 * *Il habite ___ Japon.* | au => País masculino. | en => Es para los femeninos en *-e*. | à => Es para las ciudades.
 * *J'ai vu ce film ___ deux ans.* | il y a => Un momento de hace dos años. | depuis => Pediría algo que sigue. | pendant => Pediría algo que duró dos años.
@@ -409,6 +420,7 @@ idea: De una raíz salen cinco palabras. Y hay frases que no se traducen palabra
 ! Traducir *poser un lapin* por poner un conejo: es dar plantón.
 > Preguntas de léxico: sinónimo, contrario, definición o palabra de la misma familia.
 parejas: Expresiones | poser un lapin = no ir a una cita ; avoir le cafard = estar triste ; tomber dans les pommes = desmayarse ; être dans la lune = estar distraído
+escribe: Donnez la famille de *protéger* et le contraire de *possible*, *heureux* et *utile*, puis une phrase. | *Protection, protecteur, protégé* ; *Impossible, malheureux, inutile* ; Una frase que use una palabra de cada tipo ; Una expresión hecha bien usada, sin traducirla palabra por palabra
 * ¿Qué palabra es de la familia de *polluer*? | pollution => El nombre de la acción. | politesse => Es cortesía. | poulet => Es pollo.
 * ¿Cuál es el contrario de *légal*? | illégal => Delante de *l*, *il-*. | inlégal => La *n* se convierte en *l*. | délégal => *Dé-* va con acciones.
 * ¿Qué significa *malheureux*? | infeliz => *Mal-* le da la vuelta a *heureux*. | muy feliz => El prefijo resta, no suma. | con suerte => Eso es *chanceux*.
@@ -448,6 +460,7 @@ idea: El planeta, las pantallas, el instituto y la salud: de eso hablan casi tod
 ! Traducir *passer un examen* por aprobarlo: es presentarse. Aprobar es *réussir*.
 > El vocabulario del tema sirve para la comprensión y para la redacción.
 parejas: Vocabulario por temas | trier les déchets = separar la basura ; un mot de passe = una contraseña ; un stage = unas prácticas ; télécharger = descargar ; le réchauffement = el calentamiento
+escribe: « Faut-il interdire les écrans avant 12 ans ? » Donnez votre avis en 80 mots. | *À mon avis…*, y una postura clara ; Una razón y un ejemplo ; Léxico del tema: *écran, réseaux sociaux, dépendance* ; Un matiz: *il est vrai que… mais…*
 * *Il a raté son examen.* ¿Qué le ha pasado? | que ha suspendido => *Rater* es fallar. | que ha aprobado => Sería *réussir*. | que se ha presentado => Sería *passer*.
 * *Le médecin m'a donné une ordonnance.* ¿Qué te ha dado? | una receta médica => La de cocina es *une recette*. | una orden escrita => Eso es *un ordre*. | un ordenador nuevo => Eso es *un ordinateur*.
 * *Il ne faut pas gaspiller l'eau.* ¿Qué no hay que hacer? | malgastarla => *Gaspiller* es usar de más. | ensuciarla => Eso es *polluer*. | beberla => Eso es *boire*.
@@ -480,6 +493,7 @@ idea: Presenta, da dos razones con su ejemplo y cierra. Entre 120 y 150 palabras
 ! Dar tres razones sin desarrollar ninguna: valen más dos con su ejemplo.
 > Redacción de opinión sobre un tema del texto.
 orden: Un texto de opinión | Présenter le sujet > À mon avis: tu opinión > D'une part: primer argumento con ejemplo > D'autre part: segundo argumento > En conclusion
+escribe: Écrivez un texte d'opinion de 120 mots : « Le lycée prépare-t-il à la vie ? » | Introducción, dos ideas y conclusión ; Cada idea con razón y ejemplo ; *Tout d'abord, de plus, cependant, pour conclure* ; Al menos un subjuntivo y un condicional
 * ¿Qué conector abre el segundo argumento? | D'autre part => Hace pareja con *d'une part*. | En conclusion => Cierra el texto. | À mon avis => Da la opinión.
 * ¿Qué frase cierra mejor una redacción? | En somme, il faudrait limiter leur usage => Propone algo. | D'abord, je vais parler du sujet => Es de introducción. | Par exemple, mon frère => Es un ejemplo.
 * Has dado una idea y su razón. ¿Qué falta en el argumento? | un ejemplo => *Par exemple…* lo hace creíble. | otra idea => Va en el párrafo siguiente. | una despedida => Es de las cartas.
@@ -528,6 +542,7 @@ idea: El tono que pide cada carta y los errores que se cazan en tres minutos.
 ! Mezclar *tu* y *vous* en la misma carta: elige uno y mantenlo.
 > Redacción de 120 a 150 palabras: opinión, carta o experiencia, a elegir entre dos.
 orden: Un texto de opinión en francés | De nos jours… > À mon avis… > D'une part… > Certes… mais… > En somme…
+escribe: Écrivez une lettre formelle pour demander un stage dans une entreprise. | *Madame, Monsieur,* y *vous* en toda la carta ; Quién eres, qué pides y por qué ; *Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées* ; Repasas concordancias, acentos y negaciones
 * Escribes a un director. ¿Qué frase encaja? | Je vous remercie de votre réponse => *Vous* y *votre*: coherente. | Je te remercie de votre réponse => Mezcla *tu* y *vous*. | Merci pour ta réponse => Es para un amigo.
 * *Il ___ téléphoné ___ sa mère.* ¿Qué falta? | a, à => *Avait téléphoné* funciona; la segunda es preposición. | à, a => Están al revés. | a, a => La segunda no es el verbo.
 * *___ dix-sept ans.* ¿Cómo empieza? | J'ai => La edad va con *avoir*. | Je suis => Es el error del español. | Je fais => No se usa para la edad.

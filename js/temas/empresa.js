@@ -28,6 +28,7 @@ idea: Compra algo, lo mejora y lo vende por más. Alguien se arriesga para que e
 ! Confundir valor añadido con beneficio: del valor añadido salen también sueldos e impuestos.
 > Definir empresa o valor añadido, o reconocer una teoría del empresario en un texto.
 parejas: Teorías del empresario | Knight = cobra por asumir riesgo ; Schumpeter = innova y rompe el mercado ; Kirzner = está alerta a oportunidades ; Galbraith = decide un equipo de directivos: la tecnoestructura
+escribe: Explica qué hace una empresa, sus áreas y qué factores pesan al elegir dónde instalarse. | Une recursos para producir bienes o servicios y crear valor ; Áreas: producción, comercial, financiera y recursos humanos ; El beneficio paga el riesgo o la innovación, según el autor ; Localización: clientes, proveedores, transporte, coste del suelo y personal
 num: Una carpintería compra madera por 40 € y vende la mesa por 190 €. ¿Cuál es el valor añadido? | 150 | € => $190-40$.
 * Alguien monta un negocio con un invento que cambia su mercado. ¿Qué teoría lo describe? | la de Schumpeter => Innovar rompe el mercado. | la de Knight => Habla de asumir riesgo. | la de Galbraith => Habla de la tecnoestructura.
 * Una empresa tiene 40 personas. ¿Qué tamaño tiene en la Unión Europea? | pequeña => De 10 a 49 personas. | micro => Menos de 10. | mediana => De 50 a 249.
@@ -53,6 +54,7 @@ idea: Entre la deuda y tu casa puede haber un escudo, o no haberlo.
 ! Creer que una S. L. protege siempre: el banco puede pedir un aval personal.
 > Caso breve de una empresa real para identificar su forma jurídica, su entorno o su estrategia de crecimiento.
 clasifica: ¿Quién responde con su patrimonio? | Responsabilidad ilimitada: empresario individual, sociedad colectiva ; Responsabilidad limitada: sociedad limitada, sociedad anónima
+escribe: Dos amigas montan un taller con 5000 € y no quieren responder con su casa. ¿Qué forma jurídica les conviene? Razónalo. | Una sociedad limitada: responde solo con lo aportado ; Desde 2022 se puede crear con un capital de 1 €, con algunas obligaciones hasta llegar a 3000 € ; Autónomas o sociedad colectiva: responderían con sus bienes ; La anónima pide 60 000 €
 * Una autónoma debe 20 000 € y su negocio solo tiene 5000. ¿Con qué responde del resto? | con sus bienes personales => Responsabilidad ilimitada. | con el dinero de sus clientes => No tienen nada que ver. | con nada más => Eso pasa en una sociedad.
 * ¿Cómo se divide el capital de una sociedad anónima? | en acciones => Se pueden vender con facilidad. | en participaciones => Son de la S. L. | en votos iguales => Es la regla de la cooperativa.
 * En una cooperativa alguien aporta el triple que otra persona. ¿Cuántos votos tiene? | uno => Un socio, un voto. | tres => Eso pasa en una S. A. | ninguno => Todas las personas socias votan.
@@ -90,6 +92,7 @@ idea: Lo de fuera no lo eliges. Lo que haces con ello, sí.
 ! Llamar responsabilidad social a cumplir la ley: es lo que se hace de más.
 > Caso de una empresa: distinguir entorno general y específico, o valorar su responsabilidad social.
 clasifica: ¿Qué entorno es? | General: una subida del IVA, una ley nueva ; Específico: el bar de enfrente, quien te vende el café
+escribe: Explica la diferencia entre entorno general y específico y qué es la responsabilidad social. | General: afecta a todas; economía, leyes, tecnología, sociedad ; Específico: clientes, proveedores, competidores ; Responsabilidad social: tener en cuenta a personas y medio ambiente, más allá de la ley ; Innovar puede ser cambiar el producto, el proceso o la organización
 * ¿Qué forma parte del entorno **específico**? | Los proveedores => Afectan de cerca a tu empresa. | La inflación => La sufren todas: es entorno general. | Las leyes del país => También es entorno general.
 ver: anida Entorno general > Entorno específico > Tu empresa ^2
 * Alquilar taladros en vez de venderlos, ¿qué tipo de innovación es? | De modelo de negocio => Cambia de qué cobras. | De producto => El taladro es el mismo. | De proceso => No cambia cómo se fabrica.
@@ -118,6 +121,7 @@ idea: Dos preguntas: ¿producto nuevo?, ¿mercado nuevo? Con eso ya sabes el rie
 ! Llamar diversificación a lanzar un producto nuevo al mismo público: eso es desarrollo de producto.
 > Decir qué estrategia de Ansoff sigue la empresa del texto y justificarlo.
 parejas: ¿Qué estrategia es? | descuento en la misma tienda = penetración ; nuevo sabor en la misma tienda = desarrollo de producto ; la misma tienda en otro país = desarrollo de mercado ; una heladería que abre gimnasios = diversificación
+escribe: Una cafetería quiere crecer. Pon un ejemplo de cada estrategia de Ansoff. | Penetración: vender más a los mismos, con una tarjeta de cliente ; Desarrollo de mercado: abrir en otro barrio ; Desarrollo de producto: vender comidas ; Diversificación: producto nuevo y mercado nuevo, como catering para empresas; es la de más riesgo
 * Una marca de zapatillas empieza a venderlas en Japón. ¿Qué estrategia es? | Desarrollo de mercado => Mismo producto, clientela nueva. | Desarrollo de producto => Las zapatillas no han cambiado. | Diversificación => Haría falta cambiar también el producto.
 ver: cuadro Mercado actual ; Mercado nuevo / Producto actual ; Producto nuevo ^0
 * Un fabricante de relojes abre una cadena de hoteles. ¿Qué estrategia es? | diversificación no relacionada => Otro negocio y otro mercado. | penetración de mercado => Sería vender más relojes. | integración vertical => El hotel no está en su cadena.
@@ -156,6 +160,7 @@ idea: Construir despacio o comprar deprisa. Y decidir si subes o bajas por la ca
 ! Confundir fusión con absorción: en la absorción, la empresa que compra sigue existiendo.
 > Definir crecimiento interno y externo y decir cuál sigue la empresa del caso.
 clasifica: ¿Cómo crece? | Por dentro: abrir otra tienda, comprar más máquinas ; Por fuera: absorber a un rival, fusionarse con otra empresa
+escribe: Compara el crecimiento interno y el externo de una empresa. | Interno: invierte en su propia capacidad; más lento y con más control ; Externo: compra, fusión o alianza; más rápido y con choque de culturas ; Integración vertical: proveedores o clientes; horizontal: competidores ; Multinacional: produce en varios países; ventajas y críticas
 * Una cadena de gimnasios compra a otra con 40 locales. ¿Qué crecimiento es? | externo => Los locales ya existían. | interno => Los abriría ella. | negativo => Está creciendo.
 * Dos bancos desaparecen y nace uno nuevo. ¿Qué ha ocurrido? | una fusión => Las dos dejan de existir. | una absorción => Una de las dos seguiría. | una participación => Las dos seguirían.
 * Una marca de ropa abre sus propias tiendas. ¿Qué integración es? | vertical hacia delante => Se acerca a la clientela. | vertical hacia atrás => Sería comprar la fábrica de tela. | horizontal => Sería unirse a otra marca.
@@ -199,6 +204,7 @@ idea: Primero lo que no decides y después quien te aprieta.
 ! Dejar un PESTEL en una lista de palabras: cada factor necesita un hecho y su efecto.
 > Analizar el sector de un caso con las cinco fuerzas y decir si es atractivo.
 clasifica: ¿Barrera alta o baja? | Alta: fabricar aviones, abrir un hospital ; Baja: vender ropa por internet, dar clases particulares
+escribe: Haz un análisis PESTEL breve de una tienda de bicicletas eléctricas y di dos de las cinco fuerzas. | Político y legal: ayudas y normas de circulación ; Económico y social: precio de la gasolina, interés por la salud ; Tecnológico y ecológico: baterías, menos emisiones ; Fuerzas: rivalidad con otras tiendas, sustitutos como el autobús, poder de clientes y proveedores o nuevos competidores
 * Para una cafetería, ¿qué es un producto sustitutivo? | Una lata de té frío => Cubre la misma necesidad con otra cosa. | El café del bar de al lado => Es un rival directo. | El azúcar que compra => Es un proveedor.
 ver: fuerzas Tu cafetería | rivales | nuevos | sustitutivos ^2
 * ¿Qué hace alta una barrera de entrada? | Una gran inversión inicial => Pocas empresas pueden pagarla. | Un producto fácil de copiar => Facilita que lleguen rivales. | Una clientela muy cambiante => También ayuda a quien llega.
@@ -234,6 +240,7 @@ idea: Dentro o fuera, ayuda o perjudica. Y luego, un verbo para cada casilla.
 ! Poner en el DAFO una opinión sin datos.
 > Caso práctico: hacer un DAFO y proponer una estrategia razonada.
 clasifica: Una librería de barrio | Fortaleza: trato personal, buena fama ; Debilidad: poco dinero para invertir ; Oportunidad: ayudas al comercio local ; Amenaza: venta por internet
+escribe: Haz el DAFO de una librería de barrio y propón una estrategia. | Fortalezas y debilidades son internas ; Amenazas y oportunidades vienen de fuera ; Ejemplo: trato cercano, poco espacio, venta por internet, interés por los clubes de lectura ; La estrategia une dos casillas: usar el trato para crear un club
 * En el DAFO de una empresa, ¿qué es una bajada de impuestos? | Una oportunidad => Viene de fuera y ayuda. | Una fortaleza => Las fortalezas están dentro de la empresa. | Una debilidad => Ni está dentro ni perjudica.
 ver: cuadro Dentro ; Fuera / Ayuda ; Perjudica ^0
 * ¿Qué estrategia sigue una compañía aérea de bajo coste? | Liderazgo en costes => Quita servicios para bajar el precio. | Diferenciación => Ofrecería algo único. | Enfoque en un nicho => Se dirige a casi todo el mundo.
@@ -274,6 +281,7 @@ idea: Una idea es una hipótesis hasta que alguien paga por ella.
 > Proponer un producto mínimo viable para un caso o decir cómo se protege una creación.
 parejas: ¿Cómo se protege? | Un invento = patente ; Un nombre o logo = marca ; Una canción o un programa = derechos de autor ; La forma de un producto = diseño industrial
 orden: Validar una idea | Escribir la hipótesis > Construir lo mínimo > Medir qué hace la gente > Aprender > Seguir o pivotar
+escribe: Explica qué es un producto mínimo viable y cómo se protege una idea. | Versión sencilla que sirve para aprender de clientes reales ; Se mide algo concreto y se decide seguir o cambiar ; Patente: invento; marca: nombre y logo; derechos de autor: obras ; Una idea sola no se puede registrar: hace falta concretarla
 * Pones una web con un botón «Comprar» antes de fabricar. ¿Qué compruebas? | si hay interés => Mide lo que la gente hace. | si el producto es seguro => Aún no existe. | si la marca está libre => Se mira en el registro.
 * ¿Cómo se protege el nombre de una cafetería? | con una marca => Se puede renovar siempre. | con una patente => Es para inventos. | con un derecho de autor => Es para obras.
 * Cambias de público porque el primero no compraba. ¿Qué has hecho? | pivotar => Cambias una parte y sigues. | converger => Es elegir entre ideas. | absorber => Es comprar otra empresa.
@@ -316,6 +324,7 @@ idea: Toda una empresa en una hoja, con lo que gana la persona en el centro.
 > Completar o corregir un Canvas a partir de un texto.
 orden: Rellenar el lienzo, por el camino habitual | Segmentos de clientes > Propuesta de valor > Canales > Relación con clientes > Fuentes de ingresos > Recursos clave > Actividades clave > Asociaciones clave > Estructura de costes
 clasifica: El lienzo de una cafetería que vende por suscripción | Propuesta de valor: café recién tostado sin salir de casa ; Canales: web, reparto en bici ; Ingresos: cuota mensual ; Costes: café, alquiler, sueldos
+escribe: Rellena el lienzo Canvas de una app para compartir coche. | Propuesta de valor: viajes baratos y sencillos ; Clientes: quien conduce y quien viaja ; Ingresos: una comisión por viaje; costes: desarrollo y atención ; Dices canales, relación, recursos, actividades y socios
 * ¿Qué casilla del lienzo es la señalada? | Canales => Está a la derecha, entre el valor y la clientela: cómo llegas. | Costes => Están abajo a la izquierda. | Socios clave => Ocupan la columna de la izquierda.
 ver: lienzo canales ? ^0
 * En el lienzo de una pizzería, ¿dónde va el horno? | en recursos clave => Hace falta para trabajar. | en canales => Son las vías para llegar al cliente. | en socios clave => Son personas o empresas.
@@ -354,6 +363,7 @@ idea: Escuchar, abrir el abanico y después cerrarlo. En ese orden.
 ! Juzgar las ideas mientras se inventan: se pierden las buenas.
 > Rellenar un mapa de empatía para el caso de una persona concreta.
 orden: Las fases del *design thinking* | empatizar > definir > idear > prototipar > probar
+escribe: Explica las fases del pensamiento de diseño con un ejemplo. | Empatizar: observar y preguntar ; Definir el problema en una frase ; Idear muchas soluciones y elegir ; Prototipar y probar con usuarios, y volver atrás si hace falta
 * ¿Qué se hace al **divergir**? | Proponer muchas ideas => Sin juzgarlas todavía. | Elegir la mejor idea => Eso es convergir. | Calcular los costes => Llega más tarde.
 * Una persona dice que come sano, pero cena galletas. ¿Dónde se ve en el mapa de empatía? | en lo que dice y hace => No siempre coincide. | en lo que oye => Es lo que le dicen. | en lo que ve => Es lo que la rodea.
 * ¿Por dónde empieza el *design thinking*? | por la persona => Empatizar es la primera fase. | por el prototipo => Es la cuarta. | por el presupuesto => No es una de sus fases.
@@ -388,6 +398,7 @@ idea: Pregunta siempre lo mismo: quién paga, cuándo y por qué.
 ! Decir que una app gratis no gana dinero: puede cobrar a quien se anuncia o a una parte de la gente.
 > Identificar el modelo de negocio de una empresa conocida y sus ingresos.
 parejas: ¿Cómo gana dinero? | Freemium = lo básico gratis, lo extra se paga ; Plataforma = una comisión por juntar a dos partes ; Cebo y anzuelo = aparato barato, recambio caro ; Franquicia = cobra a otros por usar su marca
+escribe: Compara tres modelos de ingresos y prepara una presentación de un minuto. | Venta directa, suscripción, publicidad, comisión o *freemium* ; Plataforma: une a dos grupos y cobra por ello ; La presentación dice problema, solución, para quién y cómo gana dinero ; Acaba con lo que pides
 * ¿Qué modelo usa una consola barata con juegos caros? | Cebo y anzuelo => Se gana en lo que se compra después. | Franquicia => Nadie paga por usar la marca. | Suscripción => No hay una cuota fija.
 num: Una plataforma cobra una comisión del 12 %. ¿Cuánto se queda de una venta de 250 €? | 30 | € => $250\cdot0{,}12$.
 * Una app de música es gratis y cobra por quitar los anuncios. ¿Qué modelo es? | *freemium* => Lo básico es gratis. | franquicia => Es abrir un local de otra marca. | cebo y anzuelo => Vende algo barato y su recambio caro.
@@ -424,6 +435,7 @@ idea: Abrir ya cuesta. Hay una venta concreta a partir de la cual empiezas a gan
 ! Restar los costes fijos del precio: el margen es precio menos coste variable.
 > Calcular el umbral y dibujarlo, señalando pérdidas y beneficios.
 clasifica: ¿Fijo o variable? | Fijo: alquiler, seguro, sueldo de la gerente ; Variable: materia prima, comisión por venta, embalaje
+escribe: Costes fijos de 6000 €, precio de 20 € y coste variable de 8 €. Halla el umbral de rentabilidad y el beneficio con 800 unidades. | $Q=\frac{6000}{20-8}=500$ unidades ; Por debajo hay pérdidas y por encima, beneficio ; Beneficio: $800\cdot12-6000=3600$ € ; El margen de cada unidad, 12 €, paga primero los costes fijos
 * ¿Qué pasa con el umbral si sube el alquiler? | Hay que vender más => Hay más coste fijo que cubrir. | Hay que vender menos => Sería si bajara. | Se queda igual => El alquiler es un coste fijo: cuenta.
 ver: umbral 12000 12 20 3000 | fijo | total | ingreso | punto ? ^3
 num: Costes fijos de 9000 €, precio de 25 € y coste variable de 10 €. ¿Cuál es el umbral? | 600 | unidades => $9000/(25-10)$.
@@ -465,6 +477,7 @@ idea: Con pocas unidades, que lo haga otro. Con muchas, hazlo tú.
 ! Decidir solo por el precio: cuentan también la calidad, el plazo y depender de otro.
 > Umbral con gráfica, y decidir si conviene fabricar o comprar.
 parejas: Maneras de producir | Por encargo = un traje a medida ; En cadena = coches ; Just in time = casi sin almacén, llega cuando hace falta ; Por lotes = pan de cada tipo por tandas
+escribe: Comprar una pieza cuesta 15 €. Fabricarla, 9 € cada una más 12 000 € fijos. ¿Qué conviene con 1500 piezas? | Igualas: $15Q=9Q+12\,000$ ; $Q=2000$ unidades ; Con 1500, por debajo, conviene comprar: 22 500 € frente a 25 500 € ; También cuentan la calidad, los plazos y depender de otro
 num: Fabricar cuesta 3000 € fijos y 5 € por pieza. Comprarla, 8 €. ¿A partir de cuántas piezas conviene fabricar? | 1000 | => $3000+5q=8q$.
 * Necesitas menos piezas que las del punto de corte. ¿Qué conviene? | comprarlas => Te ahorras el coste fijo. | fabricarlas => Compensa con muchas. | da igual => Solo en el punto de corte.
 * ¿Qué manera de producir usa una central eléctrica? | continua => No se para nunca. | por lotes => Va por tandas. | por encargo => Hace piezas a medida.
@@ -500,6 +513,7 @@ ej: Una tienda vende 10 000 unidades al año; cada pedido cuesta 50 € y guarda
 ! Confundir producción con productividad.
 > Calcular la productividad de dos años y decir cuánto ha variado.
 orden: El ciclo de Deming | planificar > hacer > comprobar > actuar
+escribe: Un taller hizo 1200 sillas con 400 horas y ahora hace 1430 con 440. Halla la productividad y su variación. | Antes: $\frac{1200}{400}=3$ sillas por hora ; Ahora: $\frac{1430}{440}=3{,}25$ ; Sube un $\frac{3{,}25-3}{3}=8{,}33\,\%$ ; Con varios factores se divide el valor de lo producido entre el coste de todos
 * Produces 100 sillas con 5 personas y pasas a 132 con 6. ¿Cuánto cambia la productividad? | Sube un 10 % => De 20 a 22 sillas por persona. | Sube un 32 % => Eso sube la producción. | Sube un 20 % => Eso sube la plantilla.
 ver: reparto silla | 5 100 Antes ? | 6 132 Ahora ? ^1
 num: En 40 horas se hacen 100 sillas. ¿Cuántas salen por hora? | 2,5 | => $100/40$.
@@ -537,6 +551,7 @@ idea: Pedir mucho llena el almacén; pedir poco gasta en portes. Y lo que queda 
 - Lo vendido: 150 × 2,5 = **375 €**. Lo que queda: 50 × 2,5 = **125 €**. ^3
 ! Calcular el PMP como media simple de los precios: hay que contar las unidades de cada compra.
 > Calcular existencias por FIFO y PMP, el periodo medio de maduración o el resultado del ejercicio, e interpretarlo.
+escribe: Hay 100 unidades a 10 € y compras 200 a 13 €. Vendes 150. Valora la salida y lo que queda por FIFO y por PMP. | FIFO, salida: $100\cdot10+50\cdot13=1650$ € ; Queda: $150\cdot13=1950$ € ; PMP: $\frac{1000+2600}{300}=12$ € ; Salida $150\cdot12=1800$ €, y queda lo mismo
 * Una empresa pide mercancía 100 veces al año en vez de 20. ¿Qué coste baja? | El de almacenar => Guarda menos cada vez. | El de hacer pedidos => Al contrario: paga más envíos. | El de comprar la mercancía => Compra lo mismo en total.
 num: Compras 10 a 4 € y 30 a 6 €. ¿Cuál es el precio medio ponderado? | 5,5 | € => (40 + 180) : 40 = 5,5.
 num: Compras 100 a 2 € y 100 a 3 €. Vendes 150. Con FIFO, ¿cuánto han costado? | 350 | € => $100\cdot2+50\cdot3$.
@@ -584,6 +599,7 @@ idea: Antes de anunciar nada, pregunta. Después elige a quién y qué hueco ocu
 ! Confundir primaria con «importante». Primaria es la que recoges tú para esa investigación.
 > Proponer una investigación de mercado o segmentar el público de un producto.
 clasifica: ¿Qué fuente es? | Primaria: una encuesta propia, una entrevista a clientes, observar una tienda ; Secundaria: datos del INE, un informe del sector, un artículo de prensa
+escribe: Explica cómo investigarías y segmentarías el mercado de un gimnasio. | Datos secundarios, ya publicados, y primarios, como una encuesta propia ; Segmentar por edad, ingresos, horario u objetivo ; Eliges a quién te diriges ; Posicionamiento: qué lugar ocupas en la mente del cliente frente a otros
 * ¿Qué es la segmentación? | Dividir el mercado en grupos parecidos => Por edad, zona, estilo de vida o uso. | Repartir el mercado con la competencia => Eso es ilegal. | Dividir la empresa en departamentos => Es organización.
 * ¿Qué miras primero para saber cuántas personas mayores viven en tu barrio? | datos del INE => Ya existen y son gratis. | una encuesta propia => Cara para algo que ya se sabe. | un grupo de discusión => Sirve para opiniones.
 * ¿Por dónde empieza el marketing? | por investigar => Primero se escucha. | por el anuncio => Es de lo último. | por el precio => Se decide después.
@@ -622,6 +638,7 @@ idea: Producto, precio, distribución y promoción. Las cuatro tienen que contar
 ! Llamar publicidad a todo el marketing: es solo una parte de la promoción.
 > Proponer una estrategia de marketing para el caso de una empresa.
 parejas: Las cuatro P | Producto = qué vendes y qué necesidad cubre ; Precio = cuánto cuesta ; Distribución = dónde y cómo llega ; Promoción = cómo se comunica
+escribe: Diseña las cuatro P de un champú sólido. | Producto: qué necesidad cubre, marca y envase ; Precio: entre el coste y lo que el cliente pagaría, mirando a la competencia ; Distribución: canal corto por internet o largo con tiendas ; Comunicación: publicidad, promoción, redes o relaciones públicas
 * Producir cuesta 8 € y la gente pagaría hasta 20. ¿Entre qué valores puede estar el precio? | entre 8 y 20 € => Suelo y techo. | entre 0 y 8 € => Perderías dinero. | por encima de 20 € => Nadie compraría.
 * Una granja vende por su web y envía a casa. ¿Qué canal usa? | directo => No hay intermediarios. | corto => Tendría una tienda en medio. | largo => Tendría dos o más.
 * ¿Cuál de las cuatro P trae ingresos? | el precio => Las otras tres cuestan dinero. | la promoción => Es un gasto. | la distribución => También cuesta.
@@ -648,6 +665,7 @@ idea: Todo producto nace, crece, se estanca y cae. Mira también si el mercado c
 ! Alegrarse solo porque suben las ventas: si el mercado crece más, pierdes cuota.
 > Decir en qué fase está un producto y proponer qué hacer.
 orden: La vida de un producto | Lanzamiento: gasta más de lo que gana > Crecimiento > Madurez: el máximo > Declive: renovar o retirar
+escribe: Explica el ciclo de vida de un producto. Una empresa vende 40 000 € en un mercado de 500 000 €. Halla su cuota. | Introducción, crecimiento, madurez y declive ; En cada fase cambian las ventas, el beneficio y la publicidad ; Cuota: $\frac{40\,000}{500\,000}=8\,\%$ ; La relativa se compara con la del líder
 * ¿En qué fase está un producto que ya no crece y vende más que nunca? | Madurez => Ventas en el máximo. | Crecimiento => Todavía estaría subiendo. | Declive => Ya estaría bajando.
 ver: vida lanzamiento | crecimiento ? | madurez ? | declive ? ^3
 num: Vendes 50 000 € en un mercado de 400 000 €. ¿Qué cuota tienes, en tanto por ciento? | 12,5 | % => $50/400\cdot100$.
@@ -686,6 +704,7 @@ idea: Pensar adónde vas, repartir, animar y comprobar. Y vuelta a empezar.
 ! Decir que un estilo de dirección es siempre mejor: depende de la urgencia y del equipo.
 > Dada una frase, decir qué función de la dirección es.
 parejas: ¿Qué función es? | fijar un objetivo de ventas = planificar ; repartir tareas = organizar ; motivar al equipo = gestionar ; comparar ventas con lo previsto = controlar
+escribe: Explica las funciones de la dirección y los estilos de mando. | Planificar, organizar, gestionar personas y controlar ; Se repiten en ciclo: el control corrige el plan ; Autocrático: decide solo; democrático: consulta ; Dejar hacer: el equipo decide; conviene uno u otro según la situación
 * ¿Qué función cumple quien reparte las tareas de un proyecto? | organizar => Dice quién hace qué. | planificar => Es fijar el objetivo. | controlar => Es comprobar al final.
 * Un incendio obliga a decidir en segundos. ¿Qué estilo conviene? | autoritario => No hay tiempo de votar. | participativo => Es más lento. | liberal => Deja a cada cual a su aire.
 * Comparas lo vendido con lo previsto. ¿Qué función es? | controlar => Mide y corrige. | planificar => Es fijar lo previsto. | organizar => Es repartir tareas.
@@ -727,6 +746,7 @@ idea: Una cosa es quién manda en el dibujo y otra por dónde corren las noticia
 ! Decir que el *staff* manda. Asesora: la decisión la toma quien tiene la línea de mando.
 > Definir una función, enumerar sus fases o dar dos diferencias entre estilos de dirección.
 clasifica: Organización | Formal: organigrama, jefa de ventas ; Informal: el grupo que desayuna junto
+escribe: Compara la organización lineal, la funcional y la matricial, y explica la comunicación informal. | Lineal: un solo jefe, clara y rígida ; Funcional: especialistas mandan en su materia, con riesgo de órdenes cruzadas ; Matricial: función y proyecto a la vez ; Informal: relaciones que no salen en el organigrama y difunden rumores o ayudan
 * Una abogada aconseja a la directora, pero no da órdenes a nadie. ¿Qué es? | *staff* => Asesora sin mandar. | línea de mando => Tendría gente a su cargo. | organización informal => Su puesto es oficial.
 * Una ingeniera depende de su departamento y también de un proyecto. ¿Qué modelo es? | matricial => Cruza las dos líneas. | lineal => Tendría un solo jefe. | informal => No sale en el organigrama.
 * La plantilla usa un buzón de sugerencias. ¿Qué comunicación es? | ascendente => Va de abajo arriba. | descendente => Va de arriba abajo. | horizontal => Va entre iguales.
@@ -760,6 +780,7 @@ idea: Quitar el malestar no es dar ganas. Y según lo que creas de tu gente, as�
 ! Creer que subir el sueldo motiva siempre: para Herzberg evita el enfado, poco más.
 > Aplicar Maslow, Herzberg o McGregor al caso de una empresa con mal ambiente.
 clasifica: Herzberg: ¿higiene o motivación? | Higiene: sueldo, horario, temperatura ; Motivación: un logro, un reto, reconocimiento
+escribe: Compara las teorías de Maslow, Herzberg y McGregor. | Maslow: necesidades por orden, de las básicas a la autorrealización ; Herzberg: los factores de higiene evitan el malestar; los motivadores animan ; McGregor: teoría X, desconfianza; teoría Y, confianza ; Un ejemplo: subir el sueldo no basta si el trabajo aburre
 * Según Herzberg, ¿qué motiva de verdad? | Un proyecto propio => Logro y responsabilidad. | Un horario cómodo => Evita el malestar, pero no motiva por sí solo. | Un sueldo puntual => Es un factor de higiene.
 * ¿Qué necesidad de Maslow cubre un contrato estable? | Seguridad => El segundo piso. | Reconocimiento => Eso lo da que valoren tu trabajo. | Autorrealización => Está en lo más alto.
 ver: cumbre 1 > 2 > 3 > 4 > 5 ^4
@@ -785,6 +806,7 @@ idea: Primero atraer, después elegir. Y al firmar, lo normal es que sea para qu
 ! Decir que el contrato normal es el temporal: desde 2021 lo es el indefinido.
 > Ordenar un proceso de selección o decir qué contrato corresponde a un caso.
 orden: Del puesto a la persona | definir el puesto > reclutar > seleccionar > contratar > formar > evaluar
+escribe: Explica el proceso de selección y los tipos de contrato principales. | Definir el puesto, reclutar, preseleccionar, entrevistar y elegir ; Reclutamiento interno, desde dentro, o externo ; Desde la reforma de 2021 lo normal es el contrato indefinido ; Temporales por causa concreta y contratos formativos
 * ¿Cuándo se puede hacer un contrato temporal? | Para cubrir una baja => Es una sustitución: hay causa. | Para probar si la persona encaja => Para eso está el periodo de prueba. | Para ahorrar en el despido => No es una causa legal.
 * Publicas una oferta y llegan 80 currículums. ¿Qué has hecho? | reclutar => Has atraído candidatos. | seleccionar => Es elegir entre ellos. | evaluar => Es medir a quien ya trabaja.
 * Un hotel de playa contrata a la misma gente cada verano. ¿Qué contrato encaja? | el fijo discontinuo => Es indefinido y de temporada. | el de sustitución => Es para cubrir una baja. | el formativo => Es para aprender un oficio.
@@ -823,6 +845,7 @@ idea: Dos columnas que miden siempre lo mismo. Todo lo que hay lo ha pagado algu
 ! Poner el capital de los socios en el pasivo: va en el patrimonio neto.
 > Ordenar un balance con una lista de partidas y hallar la que falta.
 clasifica: ¿Dónde va? | Activo no corriente: furgoneta, ordenadores, patente ; Activo corriente: mercaderías, clientes, dinero en el banco ; Patrimonio neto: capital social, reservas ; Pasivo: proveedores, préstamo del banco
+escribe: Una empresa tiene: local 80 000 €, existencias 6000 €, banco 9000 €, préstamo a 10 años 40 000 € y deuda con proveedores 10 000 €. Haz el balance. | Activo no corriente 80 000 y corriente 15 000: total 95 000 € ; Pasivo no corriente 40 000 y corriente 10 000 ; Patrimonio neto: $95\,000-50\,000=45\,000$ € ; Activo = patrimonio neto + pasivo
 * ¿En qué masa del balance va lo que te deben los clientes? | Activo corriente => Se cobrará en menos de un año. | Pasivo corriente => Eso es lo que debes tú. | Patrimonio neto => Es lo que ponen los socios y lo que se guarda.
 ver: balance nc Local 80 ; c Clientes 30 / pn Capital 60 ; pnc Préstamo 30 ; pc Proveedores 20 | origen ^0
 * ¿Dónde va una furgoneta de reparto? | en el activo no corriente => Se queda más de un año. | en el activo corriente => Rota en menos de un año. | en el pasivo => No es una deuda.
@@ -864,6 +887,7 @@ idea: Se puede tener un local estupendo y no llegar a fin de mes.
 ! Interpretar un ratio sin compararlo con un valor de referencia.
 > Ejercicio fijo: ordenar el balance, calcular fondo de maniobra y ratios, y **comentarlos**.
 clasifica: ¿Qué hace con el colchón? | Lo aumenta: ampliar capital, pasar deuda corta a larga ; Lo reduce: comprar una máquina al contado, pedir una deuda a tres meses
+escribe: Activo corriente 30 000 €, pasivo corriente 20 000 €, existencias 14 000 €. Halla el fondo de maniobra, la liquidez y la tesorería, e interprétalos. | Fondo de maniobra: $30\,000-20\,000=10\,000$ €, positivo ; Liquidez: $\frac{30\,000}{20\,000}=1{,}5$ ; Sin existencias: $\frac{16\,000}{20\,000}=0{,}8$ ; Puede pagar, pero si no vende el almacén irá justa
 * Una empresa tiene un activo corriente de 30 000 € y un pasivo corriente de 40 000 €. ¿Qué riesgo corre? | Quedarse sin dinero para pagar => Su fondo de maniobra es negativo. | Tener demasiado dinero parado => Le falta, no le sobra. | Deber más de lo que tiene en total => No se sabe: falta el resto del balance.
 num: Activo corriente de 45 000 € y pasivo corriente de 30 000 €. ¿Cuál es la liquidez? | 1,5 | => $45\,000/30\,000$.
 num: Una empresa debe 60 000 € y su total es de 150 000 €. ¿Cuál es su endeudamiento? | 0,4 | => $60/150$.
@@ -892,6 +916,7 @@ idea: Entran 100 y van bajando escalones. Lo que llega al suelo es el beneficio.
 ! Meter los intereses en el BAII.
 > Calcular BAII, BAI y beneficio neto con los datos de un año.
 orden: De las ventas al beneficio neto | Ventas > Restar compras, sueldos y amortización: BAII > Restar intereses: BAI > Restar el impuesto > Beneficio neto
+escribe: Ingresos 90 000 €, gastos de explotación 60 000 €, amortización 5000 €, intereses 3000 € e impuesto del 25 %. Halla el resultado del ejercicio. | Resultado de explotación (BAII): $90\,000-60\,000-5000=25\,000$ € ; Antes de impuestos: 22 000 € ; Impuesto: 5500 € ; Resultado del ejercicio: 16 500 €; amortizar es repartir el coste de un bien en sus años
 * ¿Qué efecto tiene la amortización de una máquina? | Baja el beneficio, no la caja => Es un gasto sin salida de dinero. | Baja la caja, no el beneficio => Al revés: el dinero ya salió al comprarla. | Baja la deuda con el banco => Esa es otra amortización, la del préstamo.
 num: Una máquina cuesta 20 000 € y durará 5 años, sin valor al final. ¿Cuánto se amortiza cada año? | 4000 | € => $20000/5$.
 * El BAI es de 40 000 € y el impuesto, del 25 %. ¿Cuál es el beneficio neto? | 30 000 € => $40000\cdot0{,}75$. | 10 000 € => Es el impuesto. | 40 000 € => Falta restar el impuesto.
@@ -929,6 +954,7 @@ idea: Ganar 25 000 € no dice nada hasta que sabes cuánto hizo falta.
 ! Usar el beneficio neto en la rentabilidad económica: lleva el BAII.
 > Calcular las dos rentabilidades y explicar por qué son distintas.
 parejas: ¿Qué mide cada ratio? | Liquidez = si puede pagar a corto plazo ; Endeudamiento = qué parte del dinero es ajena ; Rentabilidad económica = lo que rinde el negocio ; Rentabilidad financiera = lo que ganan los socios
+escribe: BAII 25 000 €, beneficio neto 16 500 €, activo 200 000 € y patrimonio neto 110 000 €. Halla las rentabilidades e interprétalas. | Económica: $\frac{25\,000}{200\,000}=12{,}5\,\%$ ; Financiera: $\frac{16\,500}{110\,000}=15\,\%$ ; La económica mide el negocio; la financiera, lo que ganan los dueños ; Endeudarse ayuda si el interés es menor que la rentabilidad económica
 num: Beneficio neto de 9000 € con un patrimonio neto de 60 000 €. ¿Cuál es la rentabilidad financiera? | 15 | % => $9000/60\,000\cdot100$.
 * ¿Qué beneficio usas para la rentabilidad económica? | el BAII => Antes de intereses. | el BAI => Ya descuenta intereses. | el neto => Es para la financiera.
 num: BAII de 30 000 € y activo de 200 000 €. ¿Cuál es la rentabilidad económica, en tanto por ciento? | 15 | % => $30/200\cdot100$.
@@ -961,6 +987,7 @@ idea: ¿Es tuyo o hay que devolverlo? ¿Viene de dentro o de fuera?
 > Clasificar fuentes de financiación y elegir la adecuada para un caso.
 clasifica: ¿De dónde sale el dinero? | Interna: beneficios guardados, amortización ; Externa propia: ampliación de capital, capital riesgo ; Externa ajena: préstamo, línea de crédito, proveedores
 parejas: Fuentes de financiación | Leasing = alquiler con opción de compra ; Factoring = vender las facturas pendientes ; Crowdfunding = muchas aportaciones pequeñas ; Business angel = particular que invierte y aconseja
+escribe: Clasifica las fuentes de financiación y di cómo pagarías una nave y las mercancías. | Propias o ajenas, internas o externas, a corto o a largo plazo ; Autofinanciación: beneficios guardados ; La nave, con recursos a largo: préstamo, *leasing* o capital ; Las mercancías, a corto: proveedores, póliza de crédito o descuento
 * ¿Qué fuente de financiación es **ajena**? | Un préstamo bancario => Hay que devolverlo. | Los beneficios no repartidos => Son de la propia empresa. | Una ampliación de capital => La ponen los socios: no se devuelve.
 * ¿Cómo conviene pagar una nave industrial? | con un préstamo a largo plazo => Tarda años en pagarse sola. | con el crédito de proveedores => Vence en semanas. | con la tarjeta de la empresa => Vence al mes y es cara.
 * Los socios ponen más dinero en la empresa. ¿Qué financiación es? | propia y externa => Es suya, pero viene de fuera. | propia e interna => Serían beneficios guardados. | ajena y externa => Habría que devolverla.
@@ -1006,6 +1033,7 @@ idea: Cien euros de hoy valen más que cien de mañana. Trae todo a hoy y compar
 ej: Se invierten 1000 € y se cobran 600 € el primer año y 700 € el segundo, con $k=10\,\%$. ¿Conviene? || $VAN=-1000+\dfrac{600}{1{,}1}+\dfrac{700}{1{,}21}=-1000+545{,}45+578{,}51=123{,}97$ €. Sí, es positivo.
 ! Sumar los cobros de varios años sin actualizarlos: no valen lo mismo.
 > Calcular VAN, TIR o *pay-back* de dos proyectos y decir cuál eliges y por qué.
+escribe: Inviertes 10 000 € y recibes 6000 € cada uno de los dos años siguientes. Halla el VAN al 10 % y el plazo de recuperación. | $VAN=-10\,000+\frac{6000}{1{,}1}+\frac{6000}{1{,}1^2}$ ; $VAN=413{,}22$ € ; Positivo: conviene ; Recuperas lo puesto en 1 año y 8 meses; la TIR es el tipo que hace el VAN cero
 * ¿Por qué 100 € de hoy valen más que 100 € de dentro de un año? | Porque hoy podrías invertirlos => Y además hay inflación y riesgo. | Porque el billete se desgasta => No tiene que ver con el papel. | Porque los bancos cobran por guardarlos => No es la razón del cálculo.
 ver: dib 100 56 | ico a 18 28 10 verde banknote & t 18 46 100 € hoy & ico b 82 28 10 verde banknote & t 82 46 100 € en un año ^0
 * Si el VAN de un proyecto al 10 % es positivo, ¿cómo es su TIR? | Mayor que el 10 % => Hace falta un tipo más alto para dejar el VAN en cero. | Menor que el 10 % => Entonces el VAN sería negativo. | Igual al 10 % => Entonces el VAN sería cero.
@@ -1039,6 +1067,7 @@ idea: Desde que pagas hasta que cobras, el dinero está fuera. Cuenta los días.
 ! Sumar los días de pago a proveedores: se restan, porque son días que te prestan.
 > Calcular los dos periodos de maduración y proponer cómo acortarlos.
 parejas: ¿Qué mide? | FIFO = coste según el orden de entrada ; PMP = coste medio de las compras ; periodo económico = días hasta cobrar ; periodo financiero = días que financias tú
+escribe: Una empresa tarda 20 días en vender y 40 en cobrar, y paga a los 30. Halla los periodos medios de maduración. | Económico: $20+40=60$ días ; Financiero: $60-30=30$ días ; Son los días que la empresa adelanta el dinero ; Se acorta vendiendo o cobrando antes, o pagando más tarde
 num: Compras, vendes y cobras en 60 días, y pagas a los 45. ¿Cuántos días financias tú? | 15 | días => 60 − 45 = 15.
 * Una tienda cobra al contado y paga a 60 días. ¿Cómo es su maduración financiera? | muy corta o negativa => La financian sus proveedores. | muy larga y costosa => Sería si cobrara tarde. | igual que la económica => Lo sería si pagara al contado.
 * El almacén se vende en 10 días en vez de 20. ¿Qué pasa con la maduración económica? | baja 10 días => El dinero vuelve antes. | sube 10 días => Sería al revés. | sube 20 días => El almacén tarda menos, no más.

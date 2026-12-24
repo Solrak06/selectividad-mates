@@ -26,6 +26,7 @@ idea: Una molécula con dos lados que se agarra a sus vecinas. De ahí sale casi
 ! Confundir el sentido de la ósmosis: se mueve el agua, no el soluto.
 > Relacionar una propiedad del agua con su función, o decir qué le pasa a una célula en agua salada.
 clasifica: ¿Qué pasa con el agua? | Entra en la célula: medio hipotónico, agua destilada ; Sale de la célula: medio hipertónico, agua muy salada
+escribe: Explica qué propiedades del agua la hacen imprescindible para la vida y qué le pasa a un glóbulo rojo en agua pura. | Es un dipolo y forma puentes de hidrógeno ; Por eso disuelve, regula la temperatura y sube por las plantas ; El agua pura es hipotónica respecto a la célula ; El agua entra por ósmosis y el glóbulo rojo estalla
 * Pones un glóbulo rojo en agua destilada. ¿Qué le ocurre? | Se hincha y puede estallar => Entra agua, porque dentro hay más sales. | Se arruga y encoge => Eso pasa en agua muy salada. | Se queda igual => Solo en un medio isotónico.
 ver: osmosis iso :: Antes, en su medio normal | hipo estalla :: En agua destilada ^0
 * ¿Por qué flota el hielo? | sus moléculas dejan huecos => Ocupa más con la misma masa. | sus moléculas pesan menos => Son las mismas. | sus moléculas se rompen => Siguen enteras.
@@ -61,6 +62,7 @@ idea: Energía rápida en cadenas de azúcar, energía guardada en grasa y una b
 ! Decir que todos los lípidos son saponificables: el colesterol no tiene ácidos grasos.
 > Reconocer la molécula de un dibujo y señalar el enlace que une sus piezas.
 parejas: Cada molécula, con su función | almidón = reserva en plantas ; glucógeno = reserva en animales ; celulosa = pared vegetal ; fosfolípido = membranas
+escribe: Compara el almidón y la celulosa, y explica por qué los fosfolípidos forman membranas. | Los dos son polímeros de glucosa ; Almidón: enlaces α, reserva; celulosa: enlaces β, soporte ; No digerimos la celulosa porque nos falta la enzima ; El fosfolípido es anfipático: cabeza que busca el agua y colas que la evitan, y forma bicapas
 * ¿Por qué los humanos no digerimos la celulosa? | Por sus enlaces β entre glucosas => Nos falta la enzima que los rompe. | Por estar hecha de proteína => Es un polisacárido de glucosa. | Por su falta de glucosa => Es solo glucosa.
 ver: dib 100 56 | poli naranja 18,24 24,20 30,24 30,31 24,35 18,31 & poli naranja 44,24 50,20 56,24 56,31 50,35 44,31 & poli naranja 70,24 76,20 82,24 82,31 76,35 70,31 & linea 30 30 44 25 tinta & linea 56 30 70 25 tinta & t 50 46 celulosa: glucosas unidas | T 37 12 β & T 63 12 β :: Ninguna enzima nuestra encaja aquí ^0
 * ¿Qué polisacárido guarda energía en los animales? | el glucógeno => Está en el hígado y los músculos. | el almidón => Lo guardan las plantas. | la celulosa => Da estructura.
@@ -92,6 +94,7 @@ idea: Veinte piezas y una cadena que se pliega. Si pierde la forma, pierde el tr
 ! Decir que la desnaturalización rompe los enlaces peptídicos.
 > Reconocer una molécula dibujada, señalar su enlace y dar dos funciones.
 parejas: Une cada pieza con el enlace que la une a la siguiente | Monosacárido = O-glucosídico ; Aminoácido = Peptídico ; Nucleótido = Fosfodiéster ; Ácido graso y glicerina = Éster
+escribe: Explica los niveles de estructura de una proteína y qué es la desnaturalización. | Primaria: la secuencia de aminoácidos, unidos por enlace peptídico ; Secundaria: hélice α o lámina β, con puentes de hidrógeno ; Terciaria y cuaternaria: forma en el espacio y unión de varias cadenas ; Desnaturalizar es perder la forma, y con ella la función, sin romper los enlaces peptídicos
 * ¿Qué conserva una proteína desnaturalizada? | La estructura primaria => Los enlaces peptídicos aguantan. | La estructura terciaria => Es lo primero que se pierde. | La función => Se pierde con la forma.
 ver: proteina terciaria :: Proteína plegada | desnatura :: Desplegada, con la cadena entera ^0
 * ¿Qué sujeta la hélice α de una proteína? | enlaces de hidrógeno => Entre partes de la misma cadena. | enlaces peptídicos => Sujetan la estructura primaria. | enlaces éster => Son de los lípidos.
@@ -127,6 +130,7 @@ ej: Una enzima deja de funcionar al calentarla a 80 °C. ¿Qué ha pasado y qué
 ! Decir que la enzima se gasta en la reacción: sale igual que entró.
 > Gráfica de velocidad de una enzima, con y sin inhibidor, para comentar.
 clasifica: ¿A qué familia pertenece? | Glúcidos: almidón, celulosa, lactosa ; Lípidos: colesterol, triglicérido, fosfolípido ; Proteínas: hemoglobina, colágeno, amilasa ; Ácidos nucleicos: ADN, ARN mensajero
+escribe: Explica cómo funciona una enzima y qué diferencia hay entre los dos tipos de inhibición. | Es un catalizador: baja la energía de activación y no se gasta ; El sustrato encaja en el centro activo; es específica ; Competitiva: ocupa el centro activo y se vence con más sustrato ; No competitiva: se une a otro sitio y cambia la forma
 * ¿Qué hace una enzima con la energía de activación? | La disminuye => Así la reacción va más rápida a la misma temperatura. | La aumenta => La reacción iría más lenta. | La elimina => Siempre queda una barrera.
 ver: perfil -40 70 | ea | cat ^1
 * Añades mucho sustrato y la enzima frenada vuelve a funcionar. ¿Qué inhibidor era? | uno competitivo => Ocupaba el sitio del sustrato. | uno no competitivo => Añadir sustrato no ayudaría. | uno irreversible => No se soltaría nunca.
@@ -164,6 +168,7 @@ idea: Una fábrica en una centésima de milímetro: planos, máquinas, almacén 
 > Dibujo mudo de una célula: poner nombre a cada parte y dar su función.
 orden: El camino de una proteína que sale de la célula | Ribosoma: la fabrica > Retículo rugoso: la pliega > Vesícula: la transporta > Aparato de Golgi: la empaqueta > Membrana: la suelta fuera
 parejas: ¿Qué hace cada orgánulo? | Mitocondria = Produce ATP ; Cloroplasto = Fabrica azúcar con luz ; Lisosoma = Digiere restos ; Aparato de Golgi = Empaqueta y reparte ; Ribosoma = Fabrica proteínas
+escribe: Explica el camino de una proteína que la célula va a expulsar. | Se fabrica en los ribosomas del retículo rugoso ; Viaja en vesículas al aparato de Golgi ; Allí se modifica y se empaqueta ; Sale por exocitosis cuando la vesícula se une a la membrana
 * ¿Qué orgánulo está señalado? | Una mitocondria => Se reconoce por los pliegues interiores: las crestas. | Un cloroplasto => Sería verde y con pilas de discos. | Un lisosoma => Es una bolsa redonda, sin pliegues.
 ver: celula animal | mitocondria? | mitocondria ^0
 * ¿Dónde se forman los ribosomas? | en el nucléolo => Está dentro del núcleo. | en el Golgi => Empaqueta proteínas. | en el lisosoma => Digiere restos.
@@ -201,6 +206,7 @@ ej: ¿Por qué un glóbulo rojo estalla en agua destilada y una célula vegetal 
 ! Decir que las células vegetales no tienen mitocondrias. Tienen mitocondrias y cloroplastos.
 > Dibujo de una célula o de un orgánulo con números: nombra y da la función.
 clasifica: ¿Qué célula lo tiene? | Solo animal: centriolos ; Solo vegetal: cloroplastos, pared de celulosa ; Las dos: mitocondrias, ribosomas, retículo
+escribe: Compara la célula procariota con la eucariota y explica la teoría endosimbiótica. | La procariota no tiene núcleo ni orgánulos con membrana ; Sus ribosomas son 70S y su ADN, circular ; Mitocondrias y cloroplastos vienen de bacterias que quedaron dentro de otra célula ; Pruebas: doble membrana, ADN circular propio y ribosomas 70S
 * ¿Qué dato apoya la teoría endosimbiótica? | Las mitocondrias tienen ADN circular => Igual que las bacterias. | Las mitocondrias tienen núcleo => No tienen. | Las bacterias tienen mitocondrias => Son procariotas: no tienen orgánulos con membrana.
 ver: celula bacteria | nucleoide? :: Fíjate en su ADN | nucleoide :: Un círculo, como el de la mitocondria ^0
 * ¿Con qué instrumento verías un ribosoma? | Con un microscopio electrónico => Mide unos 25 nm, y el óptico no baja de unos 200. | Con un microscopio óptico => Es demasiado pequeño. | Con una lupa => Ni siquiera verías la célula.
@@ -229,6 +235,7 @@ idea: Dos capas que se mueven y puertas con vigilancia. Cuesta abajo es gratis; 
 - **Endocitosis**: la membrana envuelve una partícula grande y la mete en una vesícula. **Exocitosis**: al revés, para sacarla. También gastan energía. ^1
 ! Decir que la difusión facilitada gasta ATP: usa una proteína, pero va a favor del gradiente.
 > Esquema de una membrana con flechas: decir qué tipo de transporte es cada una.
+escribe: Compara el transporte pasivo y el activo a través de la membrana. | La membrana es una bicapa de fosfolípidos con proteínas, un mosaico fluido ; Pasivo: a favor de gradiente y sin gastar ATP; difusión simple o facilitada ; Activo: en contra de gradiente y con ATP, como la bomba de sodio y potasio ; Las partículas grandes entran por endocitosis y salen por exocitosis
 * ¿Qué transporte gasta ATP? | La bomba de sodio y potasio => Mueve iones contra gradiente. | La difusión de oxígeno => Pasa solo, a favor de gradiente. | La entrada de glucosa por un canal => Es difusión facilitada: a favor de gradiente.
 ver: membrana mosaico :: Tres formas de cruzar | activo :: Contra gradiente, hace falta energía ^0
 * ¿Cómo atraviesa el oxígeno la membrana? | por difusión simple => Es pequeño y sin carga. | por una bomba => No hace falta gastar energía. | por endocitosis => Es para partículas grandes.
@@ -275,6 +282,7 @@ ej: Una célula tiene 2n = 8. ¿Cuántos cromosomas y cromátidas hay en la meta
 ! Contar cromátidas como si fueran cromosomas: una X es un solo cromosoma.
 > Dibujo de una célula en división con 2n = 4 o 6: identifica la fase y justifícalo.
 orden: Las fases de la mitosis | Profase: se condensan los cromosomas > Metafase: se alinean en el centro > Anafase: se separan las cromátidas > Telofase: se forman dos núcleos > Citocinesis: se divide el citoplasma
+escribe: Describe las fases de la mitosis y di para qué sirve. | Antes, en la fase S, se copia el ADN ; Profase: se condensan los cromosomas; metafase: se colocan en el centro ; Anafase: se separan las cromátidas; telofase: se forman dos núcleos ; Da dos células iguales: crecer y reparar; si el control falla, aparece un tumor
 * ¿En qué fase está esta célula? | En metafase => Los cromosomas están alineados en el centro. | En anafase => Las cromátidas estarían separándose. | En profase => Estarían condensándose, sin orden.
 ver: mitosis metafase :: ¿Qué fase es? | metafase ^0
 * Una célula con 8 cromosomas hace la mitosis. ¿Cuántos tiene cada hija? | 8 => El mismo número que la madre. | 4 => Sería una meiosis. | 16 => Son las cromátidas antes de separarse.
@@ -318,6 +326,7 @@ idea: Dos repartos seguidos y ningún gameto igual. Por eso te pareces, pero no 
 ! Decir que en la anafase I se separan cromátidas: se separan los cromosomas homólogos.
 > Dibujo de una célula con pares en el centro: decir si es metafase I, II o mitosis.
 clasifica: ¿Mitosis o meiosis? | Mitosis: dos células iguales, curar una herida, una sola división ; Meiosis: cuatro células distintas, formar un óvulo, homólogos emparejados
+escribe: Compara la mitosis y la meiosis y explica de dónde sale la variabilidad. | Mitosis: una división, dos células iguales, $2n$ ; Meiosis: dos divisiones, cuatro células distintas, $n$ ; En la profase I los homólogos intercambian trozos: sobrecruzamiento ; En la anafase I se reparten al azar
 * ¿Qué fase de la meiosis ves aquí? | Anafase I => Se separan homólogos enteros, con sus dos cromátidas. | Anafase II => Se separarían cromátidas sueltas. | Metafase I => Las parejas estarían en el centro.
 ver: meiosis anafase1 :: ¿Qué fase es? | anafase1 ^0
 * ¿Cuándo intercambian trozos los cromosomas homólogos? | En la profase I => Están emparejados: es el entrecruzamiento. | En la metafase II => Ya no están juntos los homólogos. | En la fase S => Ahí se copia el ADN.
@@ -358,6 +367,7 @@ idea: Una pila que se recarga sin parar y un azúcar que se desmonta en dos etap
 > Esquema de una ruta con huecos: nombra moléculas, localiza y compara el rendimiento.
 clasifica: ¿Mitocondria o cloroplasto? | Mitocondria: ciclo de Krebs, consume oxígeno, beta-oxidación ; Cloroplasto: ciclo de Calvin, libera oxígeno, fotólisis del agua
 orden: De la glucosa al ATP | Glucólisis en el citosol > Piruvato a acetil-CoA > Ciclo de Krebs > Cadena respiratoria > ATP sintasa
+escribe: Explica qué es el ATP y qué ocurre en la glucólisis y en el ciclo de Krebs. | El ATP guarda y entrega energía al ganar o perder un fosfato ; Catabolismo: romper y obtener energía; anabolismo: construir y gastarla ; Glucólisis, en el citosol: de glucosa a dos piruvatos, con 2 ATP netos ; Krebs, en la matriz mitocondrial: suelta $\text{CO}_2$ y carga NADH y $\text{FADH}_2$
 * ¿Dónde ocurre la glucólisis? | en el citosol => Fuera de la mitocondria. | en la matriz => Allí está el ciclo de Krebs. | en el núcleo => No interviene.
 * ¿Qué gas sale del ciclo de Krebs? | dióxido de carbono => Es el que espiras. | oxígeno => Se gasta al final de la cadena. | nitrógeno => No participa.
 * Fabricar una proteína a partir de aminoácidos, ¿qué es? | anabolismo => Construye y gasta energía. | catabolismo => Rompe y la libera. | fermentación => Es una vía sin oxígeno.
@@ -386,6 +396,7 @@ idea: Una presa de protones y una turbina diminuta. Sin oxígeno, un plan de eme
 - **Alcohólica**: levaduras. El $CO_2$ hace subir el pan. ^2
 ! Creer que la fermentación da ATP extra: solo recupera el NAD⁺ para que siga la glucólisis.
 > Comparar cuánto ATP se obtiene con oxígeno y sin él, y explicar por qué.
+escribe: Explica la cadena respiratoria y compárala con la fermentación. | Está en la membrana interna de la mitocondria ; Los electrones bajan de energía y se bombean protones; al volver por la ATP sintasa se fabrica ATP ; El último en recibir electrones es el oxígeno, que forma agua ; La fermentación va sin oxígeno, da solo 2 ATP y produce lactato o etanol
 * ¿Qué papel tiene el oxígeno en la respiración celular? | Recoge los electrones al final => Con ellos y protones forma agua. | Rompe la glucosa al principio => De eso se encarga la glucólisis, sin oxígeno. | Se convierte en $CO_2$ => El $CO_2$ sale de los carbonos de la glucosa.
 ver: respira electrones :: Los electrones llegan al final de la cadena | agua ^0
 * ¿Qué mueve la ATP sintasa? | El paso de protones => Vuelven a favor de gradiente y la hacen girar. | El paso de glucosa => No llega a la mitocondria: entra piruvato. | El calor del cuerpo => La temperatura es la misma a los dos lados.
@@ -426,6 +437,7 @@ ej: ¿Por qué un músculo produce ácido láctico en un esfuerzo muy intenso? |
 ! Creer que las plantas no respiran. Respiran siempre, de día y de noche.
 > Comparar las dos fases: dónde ocurren, qué gastan y qué producen.
 parejas: ¿Dónde ocurre? | Glucólisis = Citosol ; Ciclo de Krebs = Matriz mitocondrial ; Cadena respiratoria = Crestas mitocondriales ; Fase luminosa = Tilacoides ; Ciclo de Calvin = Estroma
+escribe: Explica las dos fases de la fotosíntesis y cómo se conectan. | Fase luminosa, en los tilacoides: la luz mueve electrones y se rompe agua ; Produce oxígeno, ATP y NADPH ; Ciclo de Calvin, en el estroma: fija el $\text{CO}_2$ con la enzima RuBisCO ; Gasta el ATP y el NADPH de la primera para fabricar azúcares
 * ¿De dónde sale el oxígeno que producen las plantas? | Del agua => La luz la rompe en la fase luminosa. | Del $CO_2$ => Su oxígeno acaba en los azúcares y en agua. | De la glucosa => La glucosa es el producto.
 ver: tilacoide luz :: La luz arranca electrones a la clorofila | agua :: El agua los repone y suelta oxígeno ^0
 * ¿Qué pasa con el ciclo de Calvin si se apaga la luz? | Se para poco después => Se agotan el ATP y el NADPH de la fase luminosa. | Sigue toda la noche => Necesita lo que fabrica la luz. | Va más deprisa => Nada lo acelera en la oscuridad.
@@ -466,6 +478,7 @@ idea: Si conoces una hebra, conoces la otra. Por eso se puede copiar.
 > Dar la hebra complementaria con sus extremos, o completar un dibujo de replicación.
 orden: La replicación | La helicasa abre la doble hélice > La primasa pone un cebador > La ADN polimerasa añade nucleótidos en sentido 5′-3′ > Se sustituyen los cebadores > La ligasa une los fragmentos de Okazaki
 parejas: ¿Qué hace cada enzima? | Helicasa = Separa las hebras ; ADN polimerasa = Añade nucleótidos de ADN ; Ligasa = Une fragmentos ; ARN polimerasa = Copia un gen a ARN
+escribe: Explica cómo se replica el ADN. | Es semiconservativa: cada molécula nueva lleva una hebra vieja ; La helicasa abre la doble hélice y la primasa pone un cebador ; La ADN polimerasa solo añade nucleótidos en sentido 5'→3' ; Una hebra se copia seguida y la otra, en fragmentos de Okazaki que une la ligasa
 * ¿Por qué hay fragmentos de Okazaki? | Porque la polimerasa añade en un solo sentido => De 5′ a 3′. Como las hebras son antiparalelas, una se copia a trozos. | Porque las hebras se rompen al separarse => Las hebras viejas siguen enteras. | Porque los genes llevan intrones por medio => Los intrones se quitan del ARN.
 ver: adn abre :: Las dos hebras van en sentidos contrarios | copia | okazaki ^1
 * Una hebra de ADN dice 5′-ATGC-3′. ¿Cuál es la complementaria? | 3′-TACG-5′ => A con T y C con G, en sentido contrario. | 3′-ATGC-5′ => Son las mismas bases, no sus parejas. | 3′-UACG-5′ => El ADN no lleva uracilo.
@@ -500,6 +513,7 @@ idea: Una copia sale del núcleo y un ribosoma la lee de tres en tres.
 ! Buscar el codón de inicio en el ADN molde como AUG: en el molde se lee TAC.
 > Pasar una hebra molde a ARN mensajero y del ARN a aminoácidos con la tabla.
 clasifica: ¿Replicación, transcripción o traducción? | Replicación: se copia todo el ADN, fragmentos de Okazaki ; Transcripción: se fabrica ARN mensajero, ARN polimerasa ; Traducción: ocurre en los ribosomas, anticodones
+escribe: Explica cómo se pasa de un gen a una proteína en una célula eucariota. | Transcripción: la ARN polimerasa copia el gen a ARN, en el núcleo ; Maduración: se quitan los intrones y se unen los exones ; Traducción: el ribosoma lee codones y el ARNt trae los aminoácidos ; Empieza en AUG y termina en un codón de parada
 * ¿Dónde se fabrican las proteínas? | En los ribosomas => Leen el ARN mensajero codón a codón. | En el núcleo => Ahí se transcribe. | En los lisosomas => Ahí se digieren restos.
 ver: traduce TACGGACTTATC | codones :: El ARN mensajero, listo para leer | lee 1 | lee 2 ^0
 * La hebra molde dice 3′-TAC-5′. ¿Qué pone el ARN mensajero? | 5′-AUG-3′ => Frente a A va U. | 5′-ATG-3′ => El ARN no lleva T. | 5′-UAC-3′ => Cada base va con su pareja.
@@ -527,6 +541,7 @@ idea: Un diccionario de 64 palabras para 20 significados. Y genes que solo se en
 ej: La hebra molde es 3′-TAC GGA ATT-5′. ¿Cuál es el ARN mensajero? || 5′-AUG CCU UAA-3′: metionina, prolina y codón de parada.
 ! Decir que el código es ambiguo: varios codones dan el mismo aminoácido, pero cada codón da solo uno.
 > Te dan una secuencia y la tabla del código genético, y preguntan qué pasa si cambia una base.
+escribe: Explica las características del código genético y qué puede causar el cambio de una base. | Tres bases, un codón, equivalen a un aminoácido ; Es casi universal y degenerado: varios codones para el mismo aminoácido ; Por eso algunos cambios no se notan, y otros cambian un aminoácido o crean una parada ; Los genes se encienden y se apagan, como en el operón lac
 * Cambia una base y el aminoácido es el mismo. ¿Qué mutación es? | silenciosa => El código es degenerado. | sin sentido => Crearía un codón de parada. | de lectura => Haría falta quitar o añadir una base.
 * ¿Cuándo se enciende el operón *lac*? | con lactosa y sin glucosa => Solo si hace falta. | con glucosa y sin lactosa => No serviría de nada. | sin ninguna de las dos => No hay lactosa que aprovechar.
 num: ¿Cuántos aminoácidos da un mensajero de 12 bases que empieza en AUG y acaba en UAA? | 3 | => Son 4 codones y el último es de parada.
@@ -572,6 +587,7 @@ idea: Una letra, un trozo o un cromosoma entero. Unos no se notan; otros lo camb
 ! Creer que toda mutación es mala: muchas no se notan y algunas ayudan.
 > Clasificar una mutación a partir de un dibujo de cromosomas o de una secuencia.
 clasifica: ¿Qué tipo de mutación? | Génica: cambia una base, se pierde un nucleótido ; Cromosómica: se invierte un fragmento, un trozo pasa a otro cromosoma ; Genómica: trisomía 21, planta con cuatro juegos de cromosomas
+escribe: Clasifica las mutaciones y explica cuáles se heredan. | Génicas: cambian, sobran o faltan bases ; Cromosómicas: trozos perdidos, repetidos o cambiados de sitio ; Genómicas: cambia el número de cromosomas, como la trisomía 21 ; Solo se heredan las de las células que dan los gametos; las causan errores, radiación o sustancias químicas
 * ¿Qué mutación suele ser más grave en un gen? | Perder una base => Desplaza la lectura de todo lo que sigue. | Cambiar una base => A veces ni cambia el aminoácido. | Cambiar la última base de un codón => Suele ser silenciosa.
 ver: traduce TACGGACTTATC | fin :: El gen original | cambia 9 G :: Cambiar una | quita 4 :: Perder una ^0
 * ¿Qué tipo de mutación es la trisomía 21? | Genómica => Cambia el número de cromosomas. | Génica => Cambiarían una o pocas bases. | Cromosómica => Cambiaría un trozo de un cromosoma.
@@ -610,6 +626,7 @@ ej: ¿Por qué perder una base suele ser más grave que cambiarla? || Porque el 
 ! Decir que un individuo evoluciona: evolucionan las poblaciones.
 > Suele caer clasificar mutaciones o relacionarlas con evolución y con cáncer.
 orden: Cómo aparece una población resistente | Una mutación al azar hace resistente a una bacteria > Se usa un antibiótico > Mueren las sensibles > Se multiplica la resistente > Casi toda la población resiste
+escribe: Explica por selección natural por qué aparecen bacterias resistentes a un antibiótico. | Ya había variabilidad: alguna mutación previa daba resistencia ; El antibiótico no crea la mutación, selecciona ; Mueren las sensibles y se reproducen las resistentes ; Con el tiempo, casi toda la población es resistente
 * ¿Por qué son distintas una neurona y una célula de la piel? | Tienen encendidos genes distintos => El ADN es el mismo. | Tienen genes distintos => Las dos vienen de la misma primera célula. | Tienen distinto número de cromosomas => Las dos tienen 46.
 ver: dib 100 56 | bola n 28 28 10 azul neurona & bola p 72 28 10 naranja piel :: Las dos vienen de la misma primera célula | t 28 45 mismo ADN & t 72 45 mismo ADN ^0
 * ¿Cuándo apareció la resistencia de una bacteria al antibiótico? | antes de usarlo => Por una mutación al azar. | al usarlo => El antibiótico no la crea. | después de usarlo => Ya estaba en algunas.
@@ -655,6 +672,7 @@ idea: El verde no se había ido: estaba escondido.
 > Un cruce completo: genotipos, gametos, cuadro y proporciones.
 parejas: Une cada cruce con lo que sale | Aa × Aa = 3 : 1 ; Aa × aa = 1 : 1 ; AaBb × AaBb = 9 : 3 : 3 : 1 ; AA × aa = Todos iguales
 clasifica: ¿Homocigoto o heterocigoto? | Homocigoto: AA, aa, $I^AI^A$, $ii$ ; Heterocigoto: Aa, $I^AI^B$, $I^Bi$
+escribe: Cruzas dos plantas de guisante amarillo y salen 75 amarillas y 25 verdes. Explica los genotipos. | El amarillo es dominante: A; el verde, a ; La proporción es 3 a 1: los dos padres son Aa ; Descendientes: 1 AA, 2 Aa y 1 aa ; Para saber si una amarilla es AA o Aa se cruza con una aa
 num: Cruzas Aa con aa. ¿Qué fracción de la descendencia es aa? | 1/2 | => Dos casillas de cuatro.
 ver: cruce A a ; a a | padres | hijos | marca aa ^0
 num: Cruzas dos plantas Aa y salen 200 descendientes. ¿Cuántas esperas con el carácter recesivo? | 50 | => La cuarta parte.
@@ -686,6 +704,7 @@ idea: A veces se reparten dos cosas a la vez, y a veces ninguno de los dos alelo
 ! Aplicar 9 : 3 : 3 : 1 a genes del mismo cromosoma: viajan juntos.
 > Problema de grupos sanguíneos: qué hijos puede tener una pareja.
 parejas: ¿Qué proporción sale? | Aa × Aa con dominancia = 3 : 1 ; Aa × Aa intermedia = 1 : 2 : 1 ; AaBb × AaBb = 9 : 3 : 3 : 1 ; Aa × aa = 1 : 1
+escribe: Un hombre AB y una mujer 0 tienen hijos. Explica qué grupos sanguíneos pueden tener. | A y B son codominantes y 0 es recesivo ; El padre da $I^A$ o $I^B$; la madre, siempre $i$ ; Hijos: la mitad del grupo A y la mitad del grupo B ; Ninguno puede ser AB ni 0
 * Dos personas del grupo A tienen un hijo del grupo 0. ¿Cómo son sus genotipos? | $I^Ai$ y $I^Ai$ => Cada una llevaba un $i$ escondido. | $I^AI^A$ y $I^AI^A$ => Solo podrían tener hijos del grupo A. | $I^AI^A$ e $I^Ai$ => El hijo tendría siempre un $I^A$.
 ver: arbol Padres del grupo A > $I^AI^A$: nunca da $i$ ; $I^Ai$: puede dar $i$ ^0
 * Cruzas una flor roja y una blanca y todas salen rosas. ¿Qué herencia es? | intermedia => El heterocigoto queda a medias. | dominante => Todas serían rojas. | ligada al sexo => El color no depende de eso.
@@ -711,6 +730,7 @@ idea: Un hombre tiene un solo X y no puede esconder nada. El árbol lo cuenta.
 ej: Una mujer portadora de daltonismo y un hombre que ve bien tienen un hijo varón. ¿Qué probabilidad hay de que sea daltónico? || $X^DX^d\times X^DY$. De los varones, la mitad reciben $X^d$: probabilidad 1/2. Sobre el total de descendientes sería 1/4.
 ! Confundir «probabilidad de un hijo varón daltónico» con «probabilidad de que un varón sea daltónico».
 > Árbol genealógico: decide si es dominante o recesivo, autosómico o ligado al X, y da genotipos.
+escribe: Una mujer portadora de daltonismo tiene hijos con un hombre que ve bien los colores. Explica la descendencia. | El gen está en el cromosoma X y el alelo es recesivo ; Madre $X^DX^d$ y padre $X^DY$ ; Todas las hijas ven bien, y la mitad son portadoras ; La mitad de los hijos varones son daltónicos, porque solo tienen un X
 * Dos personas sanas tienen una hija enferma. ¿Cómo es la herencia? | Autosómica recesiva => El padre sano no podría dar un X enfermo. | Dominante => Alguno de los dos estaría enfermo. | Ligada al cromosoma Y => Las hijas no lo reciben.
 ver: dib 100 56 | caja a 36 14 9 9 papel & bola b 62 14 4.8 papel & linea 40.5 14 57 14 tinta & linea 49 14 49 34 tinta & bola d 49 39 4.8 rojo | t 36 23 Aa & t 62 23 Aa & t 49 50 aa ^0
 * ¿De quién recibe un hijo varón su cromosoma X? | de su madre => El padre le da el Y. | de su padre => A él le da el Y. | de los dos => Solo tiene uno.
@@ -758,6 +778,7 @@ idea: Una cápsula con instrucciones que no hace nada hasta que encuentra una c�
 ! Decir que los antibióticos sirven contra los virus.
 > Dibujo de un ciclo vírico: ordenar los pasos y decir si es lítico o lisogénico.
 clasifica: ¿Ciclo lítico o lisogénico? | Lítico: la célula se rompe enseguida, salen muchos virus ; Lisogénico: el ADN viral se integra y espera, se copia con la célula
+escribe: Compara el ciclo lítico y el lisogénico de un virus y explica por qué un virus no es una célula. | Un virus es ácido nucleico y una cápside; no tiene metabolismo propio ; Lítico: se fija, inyecta su ADN, se copia y rompe la célula ; Lisogénico: su ADN se integra y se copia con el de la bacteria, hasta que se activa ; El VIH es un retrovirus: pasa de ARN a ADN con la transcriptasa inversa
 * ¿Por qué los antibióticos no curan la gripe? | Porque la causa un virus => Los antibióticos atacan partes de las bacterias. | Porque la causa un hongo => La gripe es vírica. | Porque la gripe es demasiado leve => La gravedad no importa: no tienen dónde actuar.
 ver: compara filas: Pared ; Ribosomas 70S | [bug] Bacteria: Sí ; Sí | [shield-off] Virus: No ; No ^1
 * ¿Qué hace la transcriptasa inversa? | Fabrica ADN a partir de ARN => Justo al revés de lo habitual. | Fabrica ARN a partir de ADN => Eso hace la ARN polimerasa. | Fabrica proteínas a partir de ARN => Eso hacen los ribosomas.
@@ -791,6 +812,7 @@ idea: Se copian cada veinte minutos y se pasan genes. También hacen yogur y lim
 ! Pensar que la conjugación es reproducción: pasa genes, pero no nacen bacterias nuevas.
 > Explicar cómo se extiende la resistencia a los antibióticos.
 clasifica: ¿Para qué se usa? | Alimentos: yogur, pan, vino ; Medicina: penicilina, insulina ; Medio ambiente: depuradoras, vertidos de petróleo
+escribe: Explica cómo intercambian genes las bacterias y para qué las usamos. | Se reproducen por bipartición, sin mezclar genes ; Conjugación: por un pelo o puente; transformación: ADN suelto ; Transducción: lo lleva un virus ; Usos: yogur, depuración de aguas, antibióticos o insulina
 * Una bacteria recoge ADN suelto de otra muerta. ¿Cómo se llama? | transformación => Lo absorbe del medio. | conjugación => Hace falta contacto entre dos vivas. | transducción => Lo lleva un virus.
 num: Una bacteria se divide cada 20 minutos. ¿Cuántas hay al cabo de 2 horas? | 64 | => Seis divisiones: $2^6$.
 * ¿Qué microorganismo hace subir el pan? | una levadura => Suelta $CO_2$ al fermentar. | una bacteria láctica => Hace yogur. | un bacteriófago => Es un virus.
@@ -830,6 +852,7 @@ ej: ¿Por qué una bacteria puede fabricar insulina humana? || Porque el código
 > Pasos para que una bacteria produzca insulina humana.
 orden: Un ciclo de PCR | Desnaturalizar: 95 °C, se separan las hebras > Hibridar: unos 55 °C, se unen los cebadores > Extender: 72 °C, la polimerasa Taq copia
 parejas: ¿Para qué sirve cada herramienta? | Enzima de restricción = Cortar ADN ; Ligasa = Pegar ADN ; PCR = Copiar un fragmento ; CRISPR-Cas9 = Editar un gen
+escribe: Explica cómo se consigue que una bacteria fabrique insulina humana. | Se corta el gen con una enzima de restricción ; Se une a un plásmido con la ligasa: ADN recombinante ; El plásmido entra en la bacteria, que se multiplica y fabrica la proteína ; Se eligen las que lo llevan con un gen marcador; la PCR sirve para copiar el gen
 num: Partes de una molécula de ADN y haces 5 ciclos de PCR perfectos. ¿Cuántas tienes? | 32 | => $2^5$: se duplica en cada ciclo.
 ver: pcr copia :: Un ciclo: de una molécula, dos | cuenta ^0
 * ¿Por qué se corta el plásmido con la misma enzima que el gen? | para que encajen los bordes => Son complementarios. | para que se copie antes => No influye en eso. | para que la bacteria no muera => No es la razón.
@@ -872,6 +895,7 @@ ej: ¿Por qué la segunda vez que entra el mismo virus no enfermas? || Porque tr
 ! Tratar la inflamación solo como un problema: es la defensa innata trabajando.
 > Clasificar una defensa: externa, innata o adaptativa.
 orden: Cómo se defiende el cuerpo de un virus | Un macrófago lo engulle > Enseña el antígeno > Un T colaborador da la alarma > Los B fabrican anticuerpos > Quedan células de memoria
+escribe: Explica las tres líneas de defensa del cuerpo y qué ocurre en una inflamación. | Barreras: piel, mucosas, ácido del estómago ; Innata: fagocitos, inflamación y fiebre, igual contra todo ; Adaptativa: linfocitos B y T, específica y con memoria ; En la inflamación los vasos se dilatan y llegan más fagocitos: calor, rojez e hinchazón
 * ¿Qué célula es la que da la alarma aquí? | Un linfocito T colaborador => Reconoce el antígeno y activa a B y a T citotóxicos. | Una célula plasmática => Esa fabrica anticuerpos. | Un glóbulo rojo => Transporta oxígeno.
 ver: defensa come :: El macrófago enseña el antígeno | avisa ^0
 * ¿En qué línea de defensa está la piel? | en la primera => Impide que entren. | en la segunda => Son los fagocitos. | en la tercera => Son los linfocitos.
@@ -902,6 +926,7 @@ idea: Una llave para cada cerradura. Y para lo que se esconde dentro, otro equip
 ! Confundir antígeno con anticuerpo: el antígeno provoca la respuesta y el anticuerpo es la respuesta.
 > Dibujar un anticuerpo y señalar cadenas, zona variable y zona constante.
 parejas: ¿Qué hace cada célula? | Macrófago = Engulle y enseña el antígeno ; T colaborador = Da la alarma ; T citotóxico = Destruye células infectadas ; Célula plasmática = Fabrica anticuerpos
+escribe: Compara la inmunidad humoral y la celular. | Humoral: linfocitos B que se hacen células plasmáticas y sueltan anticuerpos ; El anticuerpo se une al antígeno y lo neutraliza o lo marca ; Celular: linfocitos T citotóxicos que matan células infectadas ; Los T colaboradores activan a los dos
 * ¿Qué defensa actúa contra una célula ya infectada? | Los linfocitos T citotóxicos => La destruyen con el virus dentro. | Los anticuerpos de la sangre => No pueden entrar en la célula. | Las lágrimas y la saliva => Solo protegen la entrada.
 ver: dib 100 56 | bola c 60 28 14 ambar & bola v 60 28 3.5 rojo & t 60 49 célula infectada :: El virus está dentro | bola t 20 28 9 azul T & mueve t 37 28 & tinte c gris ^0
 * ¿Qué parte del anticuerpo encaja con el antígeno? | las puntas de la Y => Son las zonas variables. | el pie de la Y => Es la zona constante. | la cadena pesada entera => Solo su extremo.
@@ -935,6 +960,7 @@ idea: La segunda vez ganas antes de enterarte. Una vacuna consigue eso sin la pr
 ! Decir que un suero deja memoria: los anticuerpos son prestados y duran semanas.
 > Gráfica de anticuerpos tras dos contactos: explica la memoria y por qué funcionan las vacunas.
 clasifica: ¿Qué inmunidad es? | Activa natural: pasar el sarampión ; Activa artificial: una vacuna ; Pasiva natural: anticuerpos de la madre ; Pasiva artificial: un suero antiofídico
+escribe: Compara una vacuna con un suero y explica por qué la segunda respuesta es mejor. | Vacuna: lleva antígenos y el cuerpo fabrica memoria; es activa y dura ; Suero: lleva anticuerpos ya hechos; es pasiva, rápida y corta ; La segunda respuesta es más rápida e intensa por las células de memoria ; Fallos: alergia, autoinmunidad e inmunodeficiencia, como el sida
 * ¿Por qué la segunda curva es mucho más alta? | Por las células de memoria => Reconocen el antígeno y responden enseguida. | Por un virus más fuerte => El virus es el mismo. | Por la fiebre => No fabrica anticuerpos.
 ver: graf 0 60 0 110 | f 8*(x-5)*exp(-(x-5)/6) en 5 30 & f 100*(x-30)*exp(-(x-30)/5)/2 en 30 60 :: Anticuerpos tras dos contactos con el mismo virus ^0
 * ¿Qué hace una vacuna? | Entrena las defensas sin enfermar => Y deja memoria. | Mata los virus que ya tienes => No es un tratamiento. | Aporta anticuerpos ya hechos => Eso es un suero.

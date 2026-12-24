@@ -18,6 +18,7 @@ idea: Parece fácil porque suena a español. Ahí está la trampa.
 ! Fiarse de una palabra porque suena igual que en español.
 > Preguntas abiertas, verdadero o falso y sinónimos.
 parejas: Falsi amici | gamba = pierna ; largo = ancho ; imbarazzata = avergonzada ; carta = papel ; nudo = desnudo ; topo = ratón
+escribe: Leggi: «Il museo apre alle dieci, tranne il lunedì. Salire in terrazza costa due euro in più». Quando è chiuso e quanto costa la terrazza? Rispondi con parole tue. | *È chiuso il lunedì*: *tranne* significa «menos» ; *Per la terrazza si pagano due euro in più* ; *Salire* es subir, no salir ; Frases completas y con otras palabras
 * *Vorrei del pane e del burro.* ¿Qué quiere? | pan y mantequilla => *Burro* es mantequilla. | pan y un burro => Es el falso amigo. | pan y queso => Sería *formaggio*.
 * *Sali sull'autobus!* ¿Qué te piden? | que subas al autobús => *Salire* es subir. | que salgas del autobús => Sería *scendi*. | que saludes al conductor => Sería *saluta*.
 * *Il fiume è largo.* ¿Cómo es el río? | ancho => «Largo» es *lungo*. | largo => Es la trampa. | profundo => Eso es *profondo*.
@@ -54,6 +55,7 @@ idea: *Tuttavia*, *siccome*, *anzi*: tres palabras que cambian el rumbo de la fr
 ! Traducir *anzi* por «antes»: es «al contrario» o «es más». «Antes» es *prima*.
 > Buscar en el texto un sinónimo o explicar una frase con otras palabras.
 clasifica: ¿Qué indica? | Contrasto: però, tuttavia, invece ; Causa: perché, poiché, siccome ; Conseguenza: quindi, perciò, dunque
+escribe: Scrivi quattro frasi con *però*, *anzi*, *invece* e *infatti*. | *Però*: contraste ; *Anzi*: corrige o refuerza, «es más» ; *Invece*: en cambio ; *Infatti*: confirma lo dicho, «de hecho»
 * *Siccome pioveva, siamo rimasti a casa.* ¿Qué anuncia *siccome*? | la causa => Como llovía, nos quedamos. | el resultado => El resultado es quedarse en casa. | un contraste => Sería *però*.
 ver: cadena [cloud-rain] Siccome pioveva ¿? > [house] siamo rimasti a casa ^0
 * *Non è stupido, anzi, è geniale.* ¿Qué piensa de él? | que es brillante => *Anzi* corrige y va más lejos. | que antes era tonto => *Anzi* no habla del tiempo. | que es normal => *Geniale* dice mucho más.
@@ -83,6 +85,7 @@ idea: L'imperfetto pinta la escena; il passato prossimo cuenta el golpe.
 ! Usar *avere* con *andare*, *venire* o *partire*.
 > Comprensión de texto, gramática y redacción breve.
 clasifica: ¿Essere o avere? | Essere: andare, nascere, piacere, alzarsi ; Avere: mangiare, vedere, dormire, camminare
+escribe: Racconta la tua ultima vacanza in 60 parole. | *Passato prossimo* para los hechos: *sono andato/a, ho visto* ; *Imperfetto* para la escena: *faceva caldo* ; Con *essere*, el participio concuerda ; *Prima, poi, alla fine*
 * *Da bambino ___ sempre a calcio.* | giocavo => Una costumbre: imperfetto. | ho giocato => Sería un hecho concreto. | gioco => Es presente.
 * *Maria è ___ a casa tardi.* | tornata => Con *essere*, concuerda con Maria. | tornato => Es masculino. | tornate => Es plural.
 * *Ieri ___ una pizza.* | ho mangiato => *Mangiare* va con *avere*. | sono mangiato => *Essere* no va con este verbo. | mangiavo => Sería una escena de fondo.
@@ -116,6 +119,7 @@ idea: Lo que sé, en indicativo. Lo que pienso, dudo o imagino, en congiuntivo.
 > Completar con el modo adecuado o transformar una condición.
 clasifica: ¿Indicativo o congiuntivo? | Congiuntivo: sebbene, prima che, affinché, penso che ; Indicativo: perché de causa, mentre, dopo che, so che
 clasifica: ¿Qué modo piden? | Congiuntivo: penso che, credo che, voglio che ; Indicativo: so che, è certo che, vedo che
+escribe: Scrivi tre frasi con *penso che*, *se avessi* e *sono sicuro che*. | *Penso che sia vero*: congiuntivo, opinión ; *Se avessi tempo, verrei*: congiuntivo imperfetto y condicional ; *Sono sicuro che è vero*: indicativo, certeza ; Nunca condicional detrás de *se*
 * *Penso che Marco ___ ragione.* | abbia => *Penso che* pide congiuntivo. | ha => Iría con *so che*. | avrebbe => Es condicional.
 ver: balanza [help-circle] Congiuntivo: penso che ; credo che | [check] Indicativo: so che ; dico che ^1
 * *Se ___ tempo, verrei.* | avessi => Congiuntivo detrás de *se*. | avrei => El condicional va en la otra mitad. | ho => Iría con *vengo*.
@@ -147,6 +151,7 @@ idea: Qué está pasando ahora, qué está a punto de pasar y cómo contar lo qu
 ! Traducir «dijo que vendría» con condicional simple.
 > Pasar a estilo indirecto una frase entre comillas.
 orden: Pasar al estilo indirecto | Pon *ha detto che* > Cambia la persona > Da un paso atrás al verbo > Cambia *domani* por *il giorno dopo*
+escribe: Riporta al passato: «Sono stanco», «Verrò domani», «Hai fame?» | *Ha detto che era stanco* ; *Ha detto che sarebbe venuto il giorno dopo* ; *Mi ha chiesto se avevo fame* ; El futuro pasa a condicional compuesto
 * *Sto per partire.* ¿Cuándo se va? | dentro de un momento => *Stare per*, a punto de. | ahora mismo se está yendo => Eso es *sto partendo*. | se fue hace un momento => Eso es *sono appena partito*.
 * *«Sono stanca», ha detto Anna.* ¿Cómo lo cuentas? | Ha detto che era stanca => Presente a imperfetto. | Ha detto che è stata stanca => Cambia el tiempo de otra manera. | Ha detto che sono stanca => Cambia quién está cansado.
 * *Cosa fai? — ___ leggendo.* | Sto => *Stare* y gerundio. | Sono => *Essere* no hace esta forma. | Ho => *Avere* tampoco.
@@ -188,6 +193,7 @@ idea: El artículo mira la primera letra, y el plural cambia la última.
 > Uso de la lengua: completar con artículos, posesivos, relativos y comparativos.
 > Completar huecos con el artículo o la preposición articulada.
 parejas: Plurales raros | la mano = le mani ; l'uovo = le uova ; il problema = i problemi ; l'uomo = gli uomini
+escribe: Metti l'articolo e fai il plurale: *studente, zaino, amica, libro*. Poi scrivi «voy a la escuela». | *Lo studente, gli studenti; lo zaino, gli zaini* ; *L'amica, le amiche; il libro, i libri* ; *Vado a scuola*, sin artículo ; *Mia madre*, sin artículo; *la mia casa*, con artículo
 * *Il libro è ___ zaino.* (in + lo) | nello => *In* y *lo* se sueldan. | in lo => Hay que juntarlos. | nel => Es con *il*.
 * *___ amici di Luca sono simpatici.* | Gli => Plural delante de vocal. | I => Va delante de consonante normal. | Le => Es femenino.
 * *Vengo ___ cinema.* (da + il) | dal => Se sueldan. | dello => Es *di + lo*. | da il => El italiano no lo deja suelto.
@@ -223,6 +229,7 @@ idea: Cuatro palabras mínimas que evitan repetir.
 ! Decir *la ragazza con che parlo*: detrás de preposición va *cui*.
 > Sustituir o unir dos frases con un relativo.
 clasifica: ¿Che o cui? | che: il film ___ ho visto, la donna ___ parla ; cui: il film di ___ parlo, l'amico con ___ esco, la casa in ___ vivo
+escribe: Sostituisci: «Vado a Roma», «Ho tre libri» e unisci: «È l'amico. Parlo con lui». | *Ci vado* ; *Ne ho tre* ; *È l'amico con cui parlo* ; *Qualche libro* va en singular; *alcuni libri*, en plural
 * *Quanti fratelli hai?* — *___ ho tre.* | Ne => Tres de ellos: cantidad. | Ci => Es para lugares. | Li => Sin número sí: *li ho*.
 * *La città ___ vivo è piccola.* ¿Qué falta? | in cui => Vivo **en** ella. | che => No admite la preposición que falta. | cui => Falta la preposición.
 * *Ogni ___ faccio sport.* ¿Qué falta? | giorno => *Ogni* va con singular. | giorni => Sería *tutti i giorni*. | i giorni => *Ogni* no lleva artículo.
@@ -254,6 +261,7 @@ idea: Primero la persona, luego la cosa. Y la *i* se vuelve *e*.
 ! Escribir *gli lo*: se funden en *glielo*.
 > Transformar frases y sustituir por pronombres.
 parejas: Junta los dos pronombres | mi + lo = me lo ; ti + la = te la ; gli + lo = glielo ; ci + ne = ce ne ; vi + li = ve li
+escribe: Sostituisci con i pronomi: «Do il libro a te», «Do la penna a Maria», «Mandiamo le foto a loro». | *Te lo do* ; *Gliela do* ; *Gliele mandiamo* ; *Mi, ti, ci, vi* pasan a *me, te, ce, ve* delante de *lo, la, li, le, ne*
 * *Dai il libro a Paola?* — *Sì, ___ do.* | glielo => *Le* y *lo* se funden. | le lo => No se dicen separados. | la lo => *La* no es «a ella».
 ver: cambia a Do / b il libro / c a Paola => c ¿? / a do ^0
 * *Mi presti la penna?* — *Sì, ___ presto.* | te la => *Ti* pasa a *te*. | ti la => La vocal cambia. | la te => Primero la persona.
@@ -292,6 +300,7 @@ idea: Más que, hecho por, me gusta y hay: cuatro construcciones que delatan al 
 ! Decir *più buono* al comparar notas o calidad: lo normal es *migliore*.
 > Transformar en pasiva, comparar o corregir una frase.
 clasifica: ¿C'è o ci sono? | C'è: un problema, molta gente ; Ci sono: due ragioni, molti studenti
+escribe: Scrivi quattro frasi: un confronto, una frase passiva, una con *mi piacciono* e una con *ci sono*. | *Roma è più grande di Siena*; entre dos cualidades, *più bella che comoda* ; *Il giornale è letto da molti* ; *Mi piacciono i film*: el verbo va con lo que gusta ; *Ci sono due bar*
 * *In piazza ___ molta gente.* | c'è => *Gente* es singular en italiano. | ci sono => Iría con *molte persone*. | hanno => Es «tienen».
 ver: compara filas: Cuántos ; Ejemplo | [circle] c'è: uno solo ; c'è un problema | [circle-ellipsis] ci sono: varios ; ci sono due problemi ^1
 * *Mi piace più nuotare ___ correre.* ¿Qué falta? | che => Compara dos verbos. | di => Va con nombres y pronombres. | come => Es para la igualdad.
@@ -329,6 +338,7 @@ idea: Por qué, aunque y para qué. Cada conector elige su modo.
 - Una sola: ***per*** e infinitivo. *Studio per imparare*.
 ! Poner indicativo detrás de *sebbene* o *benché*: piden *congiuntivo*.
 clasifica: ¿Qué modo piden? | Congiuntivo: sebbene, affinché, purché, prima che ; Indicativo: anche se, siccome, dopo che, mentre
+escribe: Scrivi una frase con *siccome*, *benché*, *anche se* e *affinché*. | *Siccome piove, resto a casa*: va delante ; *Benché sia tardi*: congiuntivo ; *Anche se è tardi*: indicativo ; *Affinché tu capisca*: congiuntivo; con el mismo sujeto, *per capire*
 * *___ il traffico, siamo arrivati in tempo.* ¿Qué falta? | Nonostante => Va con un nombre. | Anche se => Necesita un verbo. | Sebbene => Necesita un verbo en congiuntivo.
 * *Te lo ripeto perché tu lo ___.* ¿Qué forma falta? | ricordi => Congiuntivo: para que. | ricorderai => Es futuro. | ricordare => Es infinitivo.
 * *___ era tardi, abbiamo preso un taxi.* | Siccome => La causa que abre la frase. | Perché => Va detrás, no delante. | Quindi => Anuncia un resultado.
@@ -363,6 +373,7 @@ idea: Antes de que, con tal de que, mientras: tres matices que suben la nota.
 ! Traducir *a meno che non* con una negación: el *non* no niega.
 > Uso de la lengua: transformar frases con el conector que te dan.
 parejas: Une cada conector con su significado | purché = con tal de que ; a meno che non = a no ser que ; altrimenti = de lo contrario ; prima che = antes de que ; finché = mientras, hasta que
+escribe: Scrivi una frase con *prima di*, *dopo*, *a patto che* e un gerundio. | *Prima di uscire*: mismo sujeto; *prima che tu esca*, si cambia ; *Dopo aver mangiato* ; *A patto che tu venga*: congiuntivo ; *Camminando ho visto…*: mismo sujeto
 * *Esco prima che ___ mio padre.* ¿Qué falta? | torni => *Prima che* pide congiuntivo. | torna => Es indicativo. | tornare => Cambia la persona: no vale el infinitivo.
 * *Dopo ___ mangiato, usciamo.* | aver => *Dopo* e infinitivo pasado. | avendo => El gerundio va sin *dopo*. | mangiare => Falta el participio.
 * *Vengo purché ___ anche tu.* | venga => *Purché* pide congiuntivo. | vieni => Es indicativo. | verrai => Es futuro.
@@ -397,6 +408,7 @@ idea: Una raíz da muchas palabras, una letra doble cambia otra y un lobo te des
 ! Leer *in bocca al lupo* como una amenaza: es *mucha suerte*.
 > Vocabulario: sinónimo, contrario o palabra de la misma familia dentro del texto.
 parejas: Expresiones italianas | in bocca al lupo = mucha suerte ; acqua in bocca = guarda el secreto ; essere al verde = no tener dinero ; prendere in giro = tomar el pelo
+escribe: Dai la famiglia di *lavoro* e il contrario di *felice*, *utile* e *possibile*; poi usa un modo di dire. | *Lavorare, lavoratore, lavorativo* ; *Infelice, inutile, impossibile* ; *In bocca al lupo*, y se contesta *crepi* ; Las dobles cambian la palabra: *pala* y *palla*
 * *Mia ___ ha ottant'anni.* | nonna => Mi abuela, con doble n. | nona => Es *novena*. | nonno => Es masculino.
 * ¿Cuál es el nombre de *felice*? | felicità => Con *-ità*. | felicezza => No existe. | felicemente => Es un adverbio.
 * *Spegni la luce.* ¿Qué te piden? | que la apagues => *Spegnere*. | que la enciendas => Sería *accendi*. | que la limpies => Sería *pulisci*.
@@ -434,6 +446,7 @@ idea: El planeta, las pantallas, el instituto y el trabajo: los temas de los tex
 ! Traducir *essere promosso* por ascender: en la escuela es aprobar el curso.
 > Un sinónimo o un contrario de una palabra del texto.
 parejas: Vocabulario por temas | la raccolta differenziata = el reciclaje ; lo schermo = la pantalla ; il cellulare = el móvil ; il lavoro = el trabajo ; il riscaldamento globale = el calentamiento global
+escribe: «I telefoni a scuola: sì o no?» Dai la tua opinione in 80 parole. | *Secondo me…* con indicativo o *penso che* con congiuntivo ; Una razón y un ejemplo ; Léxico: *schermo, dipendenza, compiti* ; Un matiz con *tuttavia*
 * *Luca è stato promosso.* ¿Qué le ha pasado? | que pasa de curso => *Promosso* es aprobado. | que repite curso => Sería *bocciato*. | que cambia de colegio => No dice eso.
 * *Non sprecare l'acqua.* ¿Qué te piden? | no malgastarla => *Sprecare* es usar de más. | no beberla => Eso es *bere*. | no ensuciarla => Eso es *inquinare*.
 * *Ho scaricato una canzone.* ¿Qué has hecho? | descargarla => *Scaricare*. | borrarla => Eso es *cancellare*. | escucharla => Eso es *ascoltare*.
@@ -461,6 +474,7 @@ idea: De un párrafo a una línea: sustituir en vez de recortar.
 ! Copiar frases del texto en el resumen: hay que decirlo con otras palabras.
 > Un resumen de las ideas del texto (2 puntos) y una redacción de 140 a 180 palabras (3 puntos).
 clasifica: ¿Entra en un resumen? | Entra: la idea principal, la razón, la conclusión del autor ; No entra: un ejemplo, una cifra exacta, tu opinión
+escribe: Riassumi in 30 parole un articolo che hai letto questa settimana. | Una idea por párrafo, sin ejemplos ni cifras secundarias ; Tercera persona y presente ; Palabras tuyas: sustituyes, no recortas ; Sin opinión
 * Te faltan veinte palabras. ¿Qué añades? | un ejemplo a un argumento => Desarrolla lo que ya hay. | una tercera idea suelta => Queda sin explicar. | la introducción repetida => No aporta.
 * ¿Qué se queda fuera de un resumen? | los ejemplos => Y también las cifras. | la idea principal => Es lo primero que entra. | las razones => Son lo que sostiene la idea.
 * ¿Qué frase abre mejor un resumen? | L'autore sostiene che… => Dice qué hace el autor. | Secondo me… => El resumen no lleva tu opinión. | C'era una volta… => Es de los cuentos.
@@ -500,6 +514,7 @@ idea: Unas 160 palabras: presenta, da dos razones con ejemplo y cierra.
 > Redacción breve: opinión, carta o correo.
 orden: Un texto de opinión | Introduzione: presento il tema > Secondo me: la mia opinione > In primo luogo: primo argomento > Inoltre: secondo argomento > In conclusione
 orden: Un texto de opinión en italiano | Oggi… > Secondo me… > In primo luogo… > È vero che… tuttavia… > Insomma…
+escribe: Scrivi un testo di 160 parole: «È meglio vivere in città o in campagna?» | Introducción con la pregunta, dos ideas, objeción y conclusión ; Conectores: *innanzitutto, inoltre, tuttavia, in conclusione* ; Un congiuntivo y un condicional ; Repasas dobles, artículos y concordancias
 * Escribes a la directora de un museo. ¿Cómo te despides? | Distinti saluti => Formal. | Un bacio => Muy íntimo. | Ciao ciao => Para amigos.
 * *___, il telefono distrae.* Es tu segunda razón. ¿Qué conector pones? | Inoltre => Añade otra idea. | In conclusione => Cierra el texto. | Tuttavia => Daría la vuelta a la primera.
 * ¿Qué frase es de un resumen? | L'autore critica l'abuso del cellulare. => Tercera persona y actitud. | Secondo me l'autore ha ragione. => Es tu opinión. | Per esempio, a Milano nel 2020 è successo. => Es un ejemplo.

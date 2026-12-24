@@ -42,6 +42,7 @@ idea: Primero lo que ves. El nombre, al final.
 ! Contar solo la historia que representa el cuadro.
 > Dos o tres imágenes para comentar y un tema o términos por definir.
 clasifica: ¿De qué habla? | Forma: línea, color, composición ; Técnica: óleo, fresco, talla en madera ; Significado: tema, símbolos, encargo
+escribe: Elige una obra que tengas delante y coméntala en cinco pasos. | Identificas qué es y con qué está hecha, sin adivinar ; Describes la composición, la luz y el color ; Explicas el tema, la función y para quién se hizo ; Acabas con el estilo, la fecha aproximada y el autor, y lo justificas con lo descrito
 * En esta obra, ¿qué recurso se señala con las líneas? | La composición en pirámide => Las figuras forman un triángulo. | La perspectiva aérea => Trata de los contornos borrosos del fondo. | El contrapposto => Es una postura del cuerpo.
 ver: obra libertad~ | l 3 96 55 3 ambar & l 97 96 55 3 ambar ^1
 * ¿Qué frase es de análisis formal? | «La luz se concentra en el centro» => Habla de cómo está hecha. | «Representa la revolución de 1830» => Es el tema: significado. | «Se conserva en el Louvre» => Es identificación.
@@ -79,6 +80,7 @@ idea: Tres palabras para un edificio, dos para una estatua y cuatro para un cuad
 - Relacionar la forma con la función es lo que más sube la nota. ^5
 ! Decir solo «es muy realista»: explica cómo lo consigue, con luz, volumen o perspectiva.
 parejas: Vocabulario que da puntos | Claroscuro = contraste fuerte de luz y sombra ; Escorzo = figura vista en profundidad, acortada ; Contrapposto = peso en una pierna, cadera y hombros en sentido contrario ; Sfumato = contornos difuminados
+escribe: Escribe seis palabras técnicas para un edificio, tres para una escultura y tres para una pintura, y úsalas. | Edificio: planta, alzado, soporte, cubierta, vano, muro ; Escultura: bulto redondo o relieve, material y técnica ; Pintura: soporte, técnica y perspectiva o claroscuro ; Las usas en frases sobre una obra concreta, no en una lista
 * ¿Qué recurso domina en este cuadro? | El claroscuro => Un foco de luz sobre un fondo oscuro. | El sfumato => Los contornos serían suaves y neblinosos. | La perspectiva lineal => No hay líneas que huyan hacia un punto.
 ver: obra mateo~ | m 8 38 54 34 ambar ^0
 * Una estatua que puedes rodear, ¿cómo se llama? | de bulto redondo => Se ve por todos los lados. | en altorrelieve => Sale de un fondo. | en bajorrelieve => Sobresale muy poco.
@@ -131,6 +133,7 @@ idea: Si sabes dibujarla, ya la sabes definir.
 ! Definir solo con un sinónimo. Di qué es, dónde está y un ejemplo.
 > Definir términos en dos o tres líneas, con un ejemplo.
 clasifica: ¿Dónde lo buscas? | En la portada: tímpano, arquivolta, parteluz ; En el templo griego: triglifo, metopa, arquitrabe ; En al-Ándalus: alfiz, mocárabe ; Bajo una cúpula: pechina, trompa
+escribe: Define estos términos y di dónde los ves: arquivolta, pechina, entablamento, girola y sebka. | Arquivolta: cada arco de una portada abocinada ; Pechina: triángulo curvo que pasa del cuadrado a la cúpula ; Entablamento: arquitrabe, friso y cornisa sobre las columnas ; Girola: pasillo tras el altar; sebka: red de rombos del arte almohade
 * Un arco de la Alhambra está metido en un marco rectangular. ¿Cómo se llama el marco? | alfiz => Rodea el arco. | tímpano => Está dentro de una portada. | friso => Está sobre las columnas.
 * ¿Cómo se llama la columna que divide una portada en dos? | parteluz => Está en el centro. | arquivolta => Es un arco. | tímpano => Es el espacio con relieves.
 * ¿Qué forma tiene un anfiteatro romano? | ovalada => Gradas por todos lados. | semicircular => Es el teatro. | cuadrada => No es romano.
@@ -180,6 +183,7 @@ idea: Una tabla, dos tablas, tres tablas. Cada cosa tiene su nombre.
 - **Gárgola**: desagüe con forma de monstruo, típico del Gótico. ^2
 ! Llamar fresco a cualquier pintura en la pared: solo lo es si se pinta con el yeso húmedo.
 parejas: Cada palabra, con lo que es | tesela = piececita de un mosaico ; talla = esculpir quitando ; fresco = pintar sobre yeso húmedo ; escorzo = cuerpo acortado por la perspectiva
+escribe: Explica qué son el tetramorfos, el escorzo y la veladura. | Tetramorfos: los símbolos de los cuatro evangelistas alrededor de Cristo ; Ángel, Mateo; león, Marcos; toro, Lucas; águila, Juan ; Escorzo: figura vista de punta, que parece salir o entrar en el cuadro ; Veladura: capa fina y transparente de pintura que matiza la de debajo
 * Un pie enorme en primer plano y la cabeza al fondo, muy pequeña. ¿Qué recurso es? | escorzo => El cuerpo viene hacia ti. | sfumato => Es de los contornos. | collage => No hay nada pegado.
 * Un desagüe de catedral con cara de monstruo. ¿Qué es? | una gárgola => Aleja el agua del muro. | una trompa => Sostiene una cúpula. | una metopa => Es de un templo griego.
 * ¿Qué animal acompaña a san Marcos en el tetramorfos? | el león => Es su símbolo. | el toro => Es de san Lucas. | el águila => Es de san Juan.
@@ -224,6 +228,7 @@ idea: Un dedo con ocre rojo en una cueva sin luz. Nadie sabe para qué.
 ! Afirmar para qué servían las cuevas: no hay textos, solo interpretaciones.
 > Suele servir para comparar funciones: arte y poder, arte y muerte.
 clasifica: ¿Cueva del norte o abrigo levantino? | Cueva del norte: bisontes, varios colores, animales sueltos ; Abrigo levantino: personas, un solo color, escenas de caza
+escribe: Compara la pintura de Altamira con la del arco levantino. | Altamira: Paleolítico, en cuevas; animales sueltos, con varios colores y el relieve de la roca ; Levantina: en abrigos al aire libre; figuras humanas en escena ; Altamira es naturalista; la levantina, esquemática y con movimiento ; Función: se cree que ritual, sin seguridad
 * ¿Qué colores dominan en Altamira? | rojo y negro => Ocre y carbón. | azul y verde => No los usaban. | blanco y dorado => Son de otras épocas.
 * ¿Qué aparece en el arte levantino que apenas hay en Altamira? | personas en acción => Cazan, corren, bailan. | bisontes enormes => Son de Altamira. | letras y números => No hay escritura.
 * Una losa apoyada sobre varias piedras de pie. ¿Qué es? | un dolmen => Es una tumba. | un menhir => Es una sola piedra. | un crómlech => Es un círculo.
@@ -261,6 +266,7 @@ idea: Una montaña de barro para subir al dios y una de piedra para no morir del
 - El arte egipcio se hace para la **eternidad**: piedra, tamaño enorme y formas que no se caen. ^3
 ! Confundir zigurat y pirámide: el primero es un templo; la segunda, una tumba.
 clasifica: ¿De dónde es? | Egipto: pirámide, sala hipóstila ; Mesopotamia: zigurat, puerta de Ishtar ; Prehistoria: dolmen, bisontes de Altamira
+escribe: Compara el zigurat y la pirámide. | Zigurat: Mesopotamia, ladrillo, escalonado y con un templo arriba ; Pirámide: Egipto, piedra, tumba del faraón ; Evoluciona de la mastaba a la escalonada de Zoser y a la de Guiza ; Los dos muestran el poder y unen la tierra con el cielo
 * ¿Qué tipo de construcción es esta? | Un zigurat => Una plataforma escalonada de ladrillo con el templo arriba. | Una mastaba => Esa es una tumba egipcia baja. | Un dolmen => Es una tumba de grandes losas de piedra.
 ver: obra ur~ | f 8 24 82 50 ^0
 * ¿Con qué se construye en Mesopotamia? | con ladrillo de barro => Casi no hay piedra. | con mármol pulido => Es más propio de Grecia. | con hormigón => Es de Roma.
@@ -297,6 +303,7 @@ idea: La cara de lado, el ojo de frente y un santuario donde casi nadie entra.
 - El cuello y la corona hacen la figura muy esbelta. ^3
 - Dura poco. Su sucesor, **Tutankamón**, vuelve a las normas de siempre. ^3
 ! Decir que la pintura egipcia está «mal hecha»: sigue unas reglas distintas.
+escribe: Explica las características del templo egipcio y de la representación de la figura. | Avenida de esfinges, pilonos, patio, sala hipóstila y santuario ; Cada espacio es más bajo, oscuro y reservado ; Figura: rostro y piernas de perfil, ojo y torso de frente; tamaño según el rango ; Amarna rompe la norma con más naturalidad durante un tiempo breve
 * ¿Por qué las estatuas egipcias parecen inmóviles? | Porque están pensadas para la eternidad => De ahí el bloque cerrado, frontal y simétrico. | Porque nadie sabía tallar mejor => Las figuras de trabajadores son muy vivas. | Porque se quedaron sin terminar => Son obras acabadas y pulidas.
 * En esta pintura egipcia, ¿qué parte del cuerpo se ve de frente? | Los hombros => La cara y las piernas se ven de lado. | La cara => Está de perfil, aunque el ojo sea frontal. | Las piernas => Se ven de perfil, una delante de otra.
 ver: obra nebamun~ | f 46 24 34 16 ^0
@@ -343,6 +350,7 @@ idea: Todo recto, todo exacto y todo un poquito curvado para que lo parezca.
 - El resultado: lo ves perfecto. Son los **refinamientos ópticos**. ^2
 ! Buscar arcos en un templo griego: es arquitectura de columnas y dinteles.
 clasifica: ¿Qué orden griego es? | Dórico: sin basa, capitel liso, triglifos y metopas ; Jónico: volutas, friso continuo ; Corintio: hojas de acanto
+escribe: Comenta el Partenón. | Templo dórico, períptero y octástilo, de mármol, del siglo V a. C., en la Acrópolis ; Ictino y Calícrates, con Fidias al frente, en tiempos de Pericles ; Refinamientos ópticos: columnas algo inclinadas y más gruesas en el centro ; Dedicado a Atenea; friso de las Panateneas
 * ¿A qué orden pertenece la columna B? | Jónico => Las dos volutas lo delatan. | Dórico => Tendría un capitel liso y no llevaría basa. | Corintio => Tendría hojas de acanto.
 ver: capiteles ? ^0
 * ¿Cómo se llama la parte iluminada? | Frontón => Es el triángulo que cierra la fachada. | Friso => Es la banda horizontal que hay debajo. | Arquitrabe => Es la viga que apoya en las columnas.
@@ -381,6 +389,7 @@ idea: Un pie adelantado, una cadera que baja y, al final, un grito.
 - La **Victoria de Samotracia** es de la misma época: viento, telas y movimiento. ^3
 ! Llamar rígido al Doríforo: descansa en una pierna, y eso ya es movimiento.
 orden: La escultura griega cobra vida | Kuros arcaico: rígido, sonrisa fija > Discóbolo, de Mirón: instante en tensión > Doríforo, de Policleto: canon de siete cabezas > Hermes, de Praxíteles: curva y suavidad > Laocoonte: dolor y movimiento
+escribe: Explica la evolución de la escultura griega con una obra de cada etapa. | Arcaica: kuroi rígidos y sonrisa arcaica ; Clásica: el *Doríforo* de Policleto, con contraposto y canon de siete cabezas ; Siglo IV: Praxíteles, más blando y humano ; Helenística: el *Laocoonte*, movimiento y dramatismo
 * ¿De qué periodo es esta escultura? | Helenístico => Tensión, diagonales y dolor en el rostro. | Arcaico => Sería rígida y frontal, como un kuros. | Clásico => Habría equilibrio y una cara serena.
 ver: obra laocoonte~ | l 14 88 52 5 rojo ^0
 * ¿Qué escultor hace el Discóbolo? | Mirón => El instante antes de lanzar. | Policleto => Hace el Doríforo. | Fidias => Dirige el Partenón.
@@ -413,6 +422,7 @@ idea: Época, dos rasgos y una obra. Con eso ya tienes la nota.
 ! Decir «gran escultor» o «muy importante». No es un rasgo: un rasgo se ve en la obra.
 > «Defina o caracterice» cinco términos o artistas: época, estilo, rasgos y una obra (Madrid).
 parejas: ¿De quién es? | Doríforo = Policleto ; Hermes con Dioniso niño = Praxíteles ; Apoxiómeno = Lisipo ; Pórtico de la Gloria = Maestro Mateo ; Puertas del Paraíso = Ghiberti
+escribe: Caracteriza a Policleto y a Praxíteles. | Policleto: siglo V, escribe un canon, equilibrio y contraposto; *Doríforo* ; Praxíteles: siglo IV, curva en S, superficies suaves; *Hermes con el niño Dioniso* ; Policleto muestra atletas ideales; Praxíteles, dioses con gesto humano ; Casi todo se conoce por copias romanas
 * Un cuerpo esbelto, con la cabeza pequeña y un brazo hacia delante. ¿De quién será? | de Lisipo => Ocho cabezas y espacio. | de Policleto => Es más macizo. | de Canova => Es neoclásico.
 * ¿Quién fija un canon de siete cabezas? | Policleto => En el siglo V a. C. | Lisipo => Alarga el cuerpo. | Praxíteles => Es el de la curva.
 * Un dios joven, apoyado, con el cuerpo en forma de S. ¿De quién es? | de Praxíteles => Es la curva praxiteliana. | de Mirón => Busca el instante. | de Fidias => Es más solemne.
@@ -440,6 +450,7 @@ idea: Una piedra en el centro lo sujeta todo. Se llama clave.
 - Cabían unas 50 000 personas, y salían deprisa por sus muchas puertas. ^3
 ! Olvidar que un arco empuja hacia los lados: si nadie lo sujeta, se abre.
 orden: Construir un arco | se levantan los pilares > se monta un armazón de madera > se colocan las dovelas > se pone la clave > se quita el armazón
+escribe: Explica por qué el arco cambió la arquitectura romana y pon ejemplos. | El arco de medio punto reparte el peso hacia los lados y salva más distancia que el dintel ; Repetido da la bóveda y, girado, la cúpula ; Con hormigón, permite espacios enormes ; Acueducto de Segovia, Coliseo, arcos de triunfo
 * ¿Qué une los sillares del acueducto de Segovia? | su propio peso => No llevan mortero. | cemento romano => Allí no se usó. | barras de hierro => No las hay.
 * ¿Para qué servía el Coliseo? | para luchas y espectáculos => Es un anfiteatro. | para representar tragedias => Es el teatro. | para carreras de carros => Es el circo.
 * ¿Qué órdenes se superponen en el Coliseo? | toscano, jónico y corintio => De abajo arriba. | corintio, jónico y dórico => Es al revés. | solo el dórico => Hay más de uno.
@@ -478,6 +489,7 @@ idea: Una esfera de aire con un agujero en el techo. Y un emperador que nunca en
 - Y a Roma le interesa quién eres, con tus arrugas. ^4
 ! Decir que el Partenón es romano o que el Panteón es griego.
 > Partenón, Doríforo, Panteón o Augusto de Prima Porta.
+escribe: Comenta el Panteón de Roma. | Reinado de Adriano, siglo II, sobre otro anterior de Agripa ; Pórtico con columnas y una gran sala circular con cúpula de hormigón de unos 43 m ; Altura y diámetro iguales: cabe una esfera; luz por el óculo ; Casetones que aligeran; templo de todos los dioses, y hoy iglesia
 * ¿Por dónde entra la luz en el Panteón? | por el óculo => Un agujero en la cúpula. | por vidrieras => Son del Gótico. | por la columnata => Está fuera.
 * ¿Qué busca el Augusto de Prima Porta? | mostrar su poder => Es propaganda. | contar una derrota => Celebra éxitos. | retratar su vejez => Sale joven.
 * ¿Qué aporta Roma al retrato? | el realismo => Con arrugas y defectos. | la belleza ideal => Es más griega. | la figura sin rostro => No es romana.
@@ -518,6 +530,7 @@ idea: Una cúpula que parece colgada del cielo y un palacio en un monte de Astur
 - **Bóveda de cañón** con arcos fajones y **contrafuertes**, dos siglos antes del Románico. ^2
 ! Decir que el arco de herradura lo trajeron los musulmanes: los visigodos ya lo usaban.
 parejas: Cada obra, con su arte | Santa Sofía = bizantino ; San Pedro de la Nave = visigodo ; Santa María del Naranco = asturiano ; Mezquita de Córdoba = hispanomusulmán
+escribe: Comenta Santa Sofía de Constantinopla. | Siglo VI, Justiniano, de Antemio de Tralles e Isidoro de Mileto ; Cúpula sobre pechinas, sostenida por medias cúpulas ; La luz de la base hace que parezca flotar; mosaicos ; Fue iglesia, mezquita y museo, y desde 2020 vuelve a ser mezquita
 hueco: Los triángulos curvos que permiten poner una cúpula sobre un cuadrado se llaman [pechinas]. => Las usa Santa Sofía.
 * ¿Quién encarga Santa Sofía? | Justiniano => Emperador bizantino. | Augusto => Vivió cinco siglos antes. | Carlomagno => Es posterior.
 * ¿Dónde están los mosaicos de San Vital? | en Rávena => Es una ciudad italiana. | en Toledo => Fue la capital visigoda. | en Oviedo => Fue la capital asturiana.
@@ -553,6 +566,7 @@ idea: Un bosque de columnas y un palacio hecho de agua, yeso y poemas.
 - Techos con piezas que cuelgan como estalactitas: **mocárabes**. ^3
 ! Buscar figuras humanas en una mezquita: la decoración es geometría, plantas y escritura.
 orden: El recorrido de una mezquita | el alminar > el patio con agua > la sala de columnas > la quibla > el mihrab
+escribe: Comenta la mezquita de Córdoba. | Empieza en el siglo VIII con Abderramán I y se amplía hasta Almanzor ; Bosque de columnas con dobles arcos, de herradura abajo y de medio punto arriba ; Muro de la quibla y mihrab con mosaicos ; Dentro se construyó una catedral en el siglo XVI
 * ¿Hacia dónde se reza en una mezquita? | hacia la quibla => El muro donde está el mihrab. | hacia el patio => Es para lavarse. | hacia el alminar => Es la torre de la llamada.
 * ¿Qué arcos se superponen en Córdoba? | herradura y medio punto => Uno abajo y otro arriba. | dos apuntados => Son góticos. | dos parabólicos => Son de Gaudí.
 * ¿Qué materiales cubren las paredes de la Alhambra? | yeso y azulejo => Baratos y muy trabajados. | oro y marfil => Son de la Atenea de Fidias. | hierro y vidrio => Son del siglo XIX.
@@ -593,6 +607,7 @@ idea: El techo pesa tanto que manda en todo lo demás.
 - Por detrás del altar, un pasillo para los peregrinos: la **girola**. ^5
 ! Llamar cimborrio a cualquier torre: es solo la que se levanta sobre el crucero.
 clasifica: ¿Sostiene o cubre? | Sostiene: muro, pilar, contrafuerte ; Cubre: bóveda de cañón, bóveda de arista, cúpula
+escribe: Explica las características de la arquitectura románica con un ejemplo. | Siglos XI y XII, unida al Camino de Santiago y a los monasterios ; Bóveda de cañón y arco de medio punto, que pesan mucho ; Muros gruesos, contrafuertes y pocas ventanas ; San Martín de Frómista: tres naves, tres ábsides y cimborrio
 * ¿Qué arco es propio del Románico? | el de medio punto => Es un semicírculo. | el apuntado => Es gótico. | el de herradura => Es visigodo e islámico.
 * ¿Qué sale al cruzar dos bóvedas de cañón? | una de arista => El peso va a cuatro puntos. | una de crucería => Lleva además nervios. | una cúpula => Es un arco que gira.
 * ¿Para qué sirve un contrafuerte románico? | para sujetar el muro => Contra el empuje de la bóveda. | para dejar pasar luz => No abre huecos. | para colgar campanas => Es la espadaña.
@@ -634,6 +649,7 @@ idea: Sacaron los huesos del edificio fuera, y las paredes se volvieron luz.
 ! Llamar arbotante al contrafuerte: el arbotante es el arco que lleva el empuje hasta él.
 > Pórtico de la Gloria, catedral de León o Mezquita de Córdoba.
 parejas: Obra y lugar | Pórtico de la Gloria = Santiago de Compostela, maestro Mateo ; San Clemente de Tahull = pintura mural, hoy en el MNAC ; Catedral de León = vidrieras góticas ; San Vital = mosaicos bizantinos de Rávena
+escribe: Explica cómo consigue la catedral gótica su altura y su luz. | Arco apuntado y bóveda de crucería, que llevan el peso a los pilares ; Los arbotantes sacan el empuje fuera, hasta los contrafuertes ; El muro ya no sostiene: se abre con vidrieras ; Ejemplos: Chartres, Reims, León, Burgos
 * ¿Qué hace la pieza señalada? | Lleva el empuje de la bóveda afuera => Es un arbotante, y termina en un contrafuerte. | Recoge el agua de la lluvia => De eso se encargan las gárgolas. | Sirve solo para adornar => Decora, pero trabaja.
 ver: nave gotica | p arbotante ? | peso ^1
 * ¿Qué tipo de bóveda es esta? | De crucería => Arcos apuntados y nervios cruzados. | De cañón => Sería un túnel continuo. | De arista => No llevaría nervios.
@@ -670,6 +686,7 @@ idea: Un Cristo que no pestañea y, un siglo después, un profeta que sonríe.
 - La escultura del Pórtico de la **Gloria**, del maestro **Mateo**, está justo en medio: los apóstoles ya se miran y sonríen. ^4
 ! Decir que el pintor románico «no sabía»: no quería copiar el mundo, sino enseñar una verdad.
 clasifica: ¿Románico o gótico? | Románico: bóveda de cañón, arco de medio punto, pantocrátor rígido ; Gótico: arbotante, vidriera, rosetón, figuras que se miran
+escribe: Compara la escultura románica y la gótica. | Románica: rígida, frontal, simbólica, adaptada al marco ; Gótica: más natural, con gestos y relación entre las figuras ; Las dos enseñan la doctrina a quien no sabe leer ; El *Pórtico de la Gloria*, del Maestro Mateo, marca el paso
 * ¿Cómo mira el Pantocrátor de Tahull? | de frente y fijo => Está fuera del tiempo. | de lado y con pena => Sería ya gótico. | hacia abajo y riendo => No es su papel.
 * ¿Dónde está el Pórtico de la Gloria? | en Santiago => En la catedral. | en León => Tiene las vidrieras. | en Burgos => Es gótica.
 * ¿Qué cambia en la escultura gótica? | las figuras se relacionan => Se miran y sonríen. | las figuras desaparecen => Hay más que nunca. | las figuras se hacen planas => Ganan volumen.
@@ -715,6 +732,7 @@ idea: En Italia aprenden a llorar. En Flandes, a contar los pelos del perro.
 ! Decir que Van Eyck inventó el óleo: ya existía; él lo llevó a la perfección.
 > Caracterizar a un pintor en pocas líneas, o relacionar a dos.
 parejas: Cada pintor, con su rasgo | Giotto = emoción y volumen ; Van Eyck = detalle al óleo ; Van der Weyden = dolor contenido ; El Bosco = fantasía moral
+escribe: Compara la pintura de Giotto con la de Van Eyck. | Giotto: siglo XIV, fresco, volumen y emoción en las figuras ; Van Eyck: siglo XV, óleo sobre tabla, detalle y brillo ; Giotto busca el espacio con el volumen; Van Eyck, con la luz y los objetos ; En *El matrimonio Arnolfini* los objetos tienen significado
 * ¿Dónde se pinta con óleo en capas finísimas hacia 1434? | en Flandes => Con Van Eyck. | en Castilla => Llegará por influencia. | en Bizancio => Allí domina el mosaico.
 * ¿Qué hay en la tabla derecha de *El jardín de las delicias*? | el infierno => Con instrumentos que torturan. | el paraíso => Es la izquierda. | el placer => Es el centro.
 * ¿Qué obra es de Rogier van der Weyden? | *El Descendimiento* => Está en el Prado. | *La Trinidad* => Es de Masaccio. | *La Gioconda* => Es de Leonardo.
@@ -755,6 +773,7 @@ idea: Alguien traza unas líneas en una pared y la pared se abre.
 - Debajo, un aviso: también tú morirás. ^3
 ! Dar por hecho que Renacimiento es volver a Roma y ya: suma humanismo, perspectiva y mecenas.
 orden: El Renacimiento en cinco obras | Cúpula de Florencia (1436) > El nacimiento de Venus (hacia 1485) > La última cena (1498) > David, de Miguel Ángel (1504) > El entierro del señor de Orgaz (1588)
+escribe: Explica qué aporta Florencia en el siglo XV con Brunelleschi y Masaccio. | El ser humano es la medida y se vuelve a la Antigüedad ; Brunelleschi cierra la cúpula de Santa María del Fiore con doble capa y sin cimbra completa ; Descubre la perspectiva lineal, con un punto de fuga ; Masaccio la usa en *La Trinidad*: la pared parece un hueco
 * ¿Cómo se llama el punto donde se juntan las líneas? | Punto de fuga => Está sobre la línea del horizonte. | Punto de apoyo => Es de una palanca, no de un cuadro. | Punto de luz => Es el foco que ilumina.
 ver: dib 100 56 | linea 4 22 96 22 azul & linea 6 54 50 22 tinta & linea 28 54 50 22 tinta & linea 50 54 50 22 tinta & linea 72 54 50 22 tinta & linea 94 54 50 22 tinta & bola f 50 22 2 rojo ^0
 * ¿Quién paga a los artistas en Florencia? | familias como los Médici => Son mecenas. | los faraones => Son de Egipto. | la burguesía holandesa => Es del siglo XVII.
@@ -793,6 +812,7 @@ idea: Una diosa sobre una concha, una sonrisa que no se deja atrapar y una sala 
 - Retrata a sus contemporáneos como sabios griegos. ^3
 - Orden, equilibrio y admiración por la Antigüedad: Renacimiento puro. ^4
 ! Decir que la perspectiva «ya la usaban» los egipcios: ellos usaban el tamaño para indicar importancia.
+escribe: Comenta *La escuela de Atenas*, de Rafael. | Fresco en las estancias del Vaticano, hacia 1510, para Julio II ; Perspectiva central: el punto de fuga cae entre Platón y Aristóteles ; Platón señala arriba y Aristóteles, la tierra ; Equilibrio, arquitectura clásica y retratos de artistas de su tiempo
 * ¿Qué técnica borra el contorno de esta boca? | El sfumato => Capas finísimas que pasan de la luz a la sombra. | El fresco => Es pintura sobre yeso húmedo; esto es óleo. | El tenebrismo => Sería un contraste fuerte, no suave.
 ver: obra gioconda~ | z 34 15 28 26 ^1
 * ¿Qué manda en la pintura de Botticelli? | la línea => El dibujo elegante. | la mancha => Es más veneciana. | la sombra => Es de Caravaggio.
@@ -832,6 +852,7 @@ idea: Dentro del bloque hay un gigante. Solo hay que quitar lo que sobra.
 ! Decir que el *David* de Miguel Ángel ya ha vencido: está justo antes del combate.
 > Comparar una obra renacentista con otra barroca del mismo tema, como los David de Miguel Ángel y Bernini.
 parejas: Cada obra, con su autor | *Puertas del Paraíso* = Ghiberti ; *Gattamelata* = Donatello ; *Moisés* = Miguel Ángel ; cúpula de Florencia = Brunelleschi
+escribe: Compara el *David* de Donatello con el de Miguel Ángel. | Donatello: bronce, siglo XV, un muchacho tras la victoria, con la cabeza de Goliat ; Miguel Ángel: mármol, 1501-1504, antes del combate, en tensión ; Los dos son desnudos con contraposto, vuelta a lo clásico ; El de Miguel Ángel mide más de 5 m y fue símbolo de Florencia
 * ¿Por qué el *David* de Miguel Ángel tiene la mano tan grande? | Para dar fuerza y verse desde abajo => La estatua se pensó para un lugar alto. | Por un error al medir el bloque => Todo está calculado. | Porque representa a Goliat, el gigante => Es David, antes del combate.
 ver: obra david-ma~ | m 24 54 14 12 ambar ^1
 * ¿Quién ganó el concurso de las puertas de 1401? | Ghiberti => Venció a Brunelleschi. | Donatello => Era ayudante suyo. | Bramante => Es arquitecto.
@@ -867,6 +888,7 @@ idea: Del círculo perfecto de Bramante a la línea recta de El Escorial.
 ! Llamar plateresco a todo lo recargado. El Plateresco es del siglo XVI; lo de Churriguera, de finales del XVII.
 > Definir un estilo o caracterizar a un arquitecto en pocas líneas.
 parejas: ¿Quién lo hizo? | Cúpula de Florencia = Brunelleschi ; El nacimiento de Venus = Botticelli ; Capilla Sixtina = Miguel Ángel ; Villa Rotonda = Palladio
+escribe: Comenta el monasterio de El Escorial. | Felipe II, entre 1563 y 1584, de Juan Bautista de Toledo y Juan de Herrera ; Planta en parrilla con torres en las esquinas; iglesia en el centro ; Estilo herreriano: granito, líneas rectas y casi sin adorno ; Es monasterio, palacio, biblioteca y panteón: poder y religión juntos
 * Una fachada del XVI llena de medallones y animales fantásticos, como de joyería. ¿De qué estilo es? | Plateresco => Adorno menudo y plano. | Herreriano => Casi no tiene adornos. | Neoclásico => Prefiere columnas lisas.
 * ¿Quién diseñó la Villa Rotonda? | Palladio => Cuatro fachadas iguales. | Herrera => Termina El Escorial. | Bernini => Es del Barroco.
 * ¿Qué reúne El Escorial? | palacio, monasterio y panteón => Por orden de Felipe II. | mercado, teatro y termas => Sería una ciudad romana. | mezquita, baños y jardín => Recuerda a la Alhambra.
@@ -909,6 +931,7 @@ idea: Dibujo en Florencia, color en Venecia y una llama en Toledo.
 ! Pensar que manierista es «mal dibujado»: el cuerpo se alarga a propósito.
 parejas: ¿Qué costumbre tiene? | Leonardo = sfumato ; Caravaggio = tenebrismo ; Seurat = puntillismo ; Masaccio = perspectiva lineal ; Tiziano = color veneciano
 orden: Del más antiguo al más reciente | Giotto > Masaccio > Leonardo > Caravaggio > David > Monet
+escribe: Explica qué es el Manierismo y qué rasgos tiene El Greco. | Rompe el equilibrio del Renacimiento: figuras alargadas y espacio raro ; El Greco se forma en Creta, Venecia y Roma, y trabaja en Toledo ; Figuras como llamas, colores fríos y luz irreal ; *El entierro del señor de Orgaz*: abajo la tierra, arriba el cielo
 * ¿Qué rasgo manierista tienen estas figuras? | Cuerpos alargados => Se estiran y se retuercen: se rompe el equilibrio. | Perspectiva central => No hay un punto de fuga que ordene. | Proporción clásica => Es justo lo que se abandona.
 ver: obra orgaz~ | f 8 4 84 46 ^1
 * ¿Quién usó bordes difuminados, como de humo? | Leonardo => Es el *sfumato*. | Mondrian => Usa líneas negras. | Botticelli => Marca el contorno.
@@ -943,6 +966,7 @@ idea: El mismo David. Uno piensa; el otro ya está girando.
 ! Explicar el Barroco solo como adorno: busca emocionar y convencer.
 > Comparar una obra renacentista y otra barroca del mismo tema: los *David* de Miguel Ángel y de Bernini son el ejemplo clásico.
 clasifica: ¿Renacimiento o Barroco? | Renacimiento: equilibrio, claridad, calma ; Barroco: movimiento, sombras fuertes, teatro
+escribe: Explica qué cambia del Renacimiento al Barroco. | Del equilibrio al movimiento; de lo cerrado a lo abierto ; Contrastes fuertes de luz ; Quiere emocionar: la Contrarreforma y los reyes lo usan para convencer ; El *David* de Bernini lanza la piedra; el de Miguel Ángel espera
 * ¿Cuál de estos dos *David* es barroco? | El de la derecha => Diagonal, giro y máxima tensión. | El de la izquierda => Está en reposo: es el renacentista de Miguel Ángel. | Los dos por igual => Los separan ciento veinte años y dos ideas del arte.
 ver: obra david-ma~ + david-b | 2l 20 88 70 28 rojo ^0
 * ¿Qué quería conseguir la Iglesia con el arte barroco? | emocionar al creyente => Frente a la Reforma. | ahorrar en encargos => Gastó más que nunca. | prohibir las imágenes => Lo hacen algunos protestantes.
@@ -975,6 +999,7 @@ idea: Los dedos se hacen hojas y el mármol parece temblar.
 - **Bernini** (Barroco): el instante exacto, la ropa que vuela, el teatro. ^2
 - *David*, *Apolo y Dafne*, *Éxtasis de santa Teresa*. ^2
 ! Comentar el *Éxtasis de santa Teresa* sin hablar de la capilla: luz, escultura y arquitectura van juntas.
+escribe: Comenta *El éxtasis de santa Teresa*, de Bernini. | Mármol, hacia 1650, capilla Cornaro, en Roma ; Momento de más emoción: el ángel con la flecha y la santa desvanecida ; Pliegues que se mueven, luz natural escondida y rayos dorados ; Une arquitectura, escultura y luz como un teatro
 * ¿En qué se convierte Dafne? | en un árbol => En un laurel. | en una fuente => Es otro mito. | en una estatua => No es su historia.
 * ¿Qué atraviesa el corazón de santa Teresa, según contó? | la flecha de un ángel => De ahí el éxtasis. | la lanza de un soldado => No es su relato. | un rayo de tormenta => La luz es dorada, no un rayo.
 * ¿Qué diferencia a Bernini de Miguel Ángel? | elige el instante => Miguel Ángel, la fuerza contenida. | trabaja en madera => Es la escuela española. | evita el mármol => Es su material.
@@ -1014,6 +1039,7 @@ idea: Dos brazos de piedra que abrazan una plaza y una pared que respira.
 - Su apellido dio nombre a un estilo: **churrigueresco**. ^3
 ! Llamar salomónica a cualquier columna decorada: es la que gira en espiral.
 parejas: Artista y rasgo | Caravaggio = luz violenta sobre fondo negro ; Borromini = fachadas que ondulan ; Vermeer = calma y luz de ventana ; Rubens = energía, carne y color
+escribe: Compara a Bernini y a Borromini como arquitectos. | Bernini: columnata de San Pedro, amplia y clara, como unos brazos ; Borromini: San Carlos de las Cuatro Fuentes, muro que ondula en poco espacio ; Bernini usa materiales ricos; Borromini, formas complejas ; Los dos buscan movimiento y sorpresa; en España, el retablo churrigueresco
 * ¿Qué tiene de barroca esta fachada? | Que la pared ondula => Entra y sale como una ola. | Que es simétrica => También lo eran las renacentistas. | Que usa columnas => Se usan desde Grecia.
 ver: obra sancarlo~ | m 6 48 90 12 rojo ^0
 * Una iglesia pequeña con paredes que se curvan hacia dentro y hacia fuera. ¿De quién es? | de Borromini => Hace ondular el muro. | de Brunelleschi => Usa líneas rectas y claras. | de Herrera => Es recto y desnudo.
@@ -1052,6 +1078,7 @@ idea: Un rayo entra en una taberna. En Delft, una mujer echa leche en un cuenco.
 - **Rubens**: Flandes católico. Diagonales, cuerpos grandes, color cálido. ^1
 - **Rembrandt**: Holanda protestante. Retratos, grabado y una luz dorada. ^2
 ! Creer que *La ronda de noche* ocurre de noche: es un barniz oscurecido.
+escribe: Compara a Caravaggio, Rubens y Vermeer. | Caravaggio: tenebrismo y personas de la calle en escenas sagradas ; Rubens: color, movimiento en diagonal y cuerpos grandes ; Vermeer: interiores en calma y luz de ventana ; Cambia el cliente: Iglesia, cortes y burguesía holandesa
 * ¿Qué efecto de luz usa Caravaggio aquí? | Tenebrismo => Fondo oscuro y un foco violento. | Sfumato => Sería un difuminado suave. | Puntillismo => Son puntos de color, dos siglos y medio después.
 ver: obra mateo~ | l 97 27 26 46 ambar ^1
 * ¿Qué clientela explica un cuadro como este? | La burguesía holandesa => Quería escenas de su propia vida. | La Iglesia católica => Encargaba santos y milagros. | Un rey absoluto => Pediría retratos y batallas.
@@ -1099,6 +1126,7 @@ idea: De unos huevos friéndose a un cuarto lleno de aire.
 - Y pinta algo que nadie había pintado así: el **movimiento**. ^3
 ! Atribuir el tenebrismo a Velázquez en toda su obra: solo aparece en su etapa sevillana.
 clasifica: ¿Quién lo pintó? | Velázquez: Las hilanderas, La rendición de Breda ; Caravaggio: La vocación de san Mateo ; Rembrandt: La ronda de noche
+escribe: Comenta *Las meninas*. | Óleo sobre lienzo, 1656, Museo del Prado ; La infanta Margarita, sus damas, el pintor y los reyes en el espejo ; Perspectiva aérea: el aire desdibuja lo lejano; pincelada suelta ; Juega con quién mira a quién y defiende la nobleza de la pintura
 * ¿Qué se refleja en el espejo de *Las meninas*? | los reyes => Felipe IV y Mariana. | el pintor => Está de pie, a la izquierda. | la infanta => Está en el centro.
 * ¿Qué gesto cuenta *La rendición de Breda*? | el respeto al vencido => Una mano en el hombro. | la burla al vencido => Es lo que evita. | la huida del vencido => Entrega la llave.
 * ¿Qué pinta Velázquez en la rueca de *Las hilanderas*? | su movimiento => No se ven los radios. | su sombra => No es lo llamativo. | su madera => No se detiene en ella.
@@ -1147,6 +1175,7 @@ idea: Lágrimas de cristal, monjes de blanco y un limón que casi se huele.
 - Si recuerda que todo se acaba, se llama ***vanitas***. ^2
 ! Llamar barroco a todo lo recargado: hay Barroco sobrio, como el de Zurbarán.
 parejas: Cada artista, con su ciudad | Gregorio Fernández = Valladolid ; Martínez Montañés = Sevilla ; Alonso Cano = Granada ; Salzillo = Murcia
+escribe: Compara la escultura castellana con la andaluza en el Barroco. | Madera policromada para procesiones y retablos ; Castilla, Gregorio Fernández: dramatismo, sangre y dolor ; Andalucía, Martínez Montañés y Alonso Cano: serenidad y belleza ; En pintura, Zurbarán, Ribera y Murillo
 * Una escultura de madera pintada, con ojos de cristal y sangre en las rodillas. ¿De dónde es? | del Barroco español => Policromía y postizos. | de la Grecia clásica => Buscaba serenidad. | del Neoclasicismo => Prefiere el mármol blanco.
 * Un cuadro con ostras, copas y flores, y nadie en la escena. ¿Qué género es? | bodegón => Objetos sin vida. | retrato => Falta la persona. | paisaje => No hay lugar.
 * ¿Qué busca Gregorio Fernández? | el dolor => Es la escuela castellana. | la dulzura => Es más de Murillo. | la risa => No es su tema.
@@ -1179,6 +1208,7 @@ idea: Un zapato que vuela en un columpio. Veinte años después, tres espadas en
 - El dibujo es limpio y la escena parece un relieve antiguo. **Jacques-Louis David** pide virtud y sacrificio, cinco años antes de la Revolución. ^4
 ! Meter Rococó y Neoclasicismo juntos por ser del XVIII: el segundo nace contra el primero.
 parejas: ¿Quién lo hizo? | San Carlos de las Cuatro Fuentes = Borromini ; Museo del Prado = Villanueva ; El Escorial = Juan de Herrera ; Casa de la Cascada = Wright ; Villa Savoye = Le Corbusier
+escribe: Comenta *El juramento de los Horacios*, de David, frente al Rococó. | Rococó: gracia, placer y colores suaves, como *El columpio* de Fragonard ; David, 1784: escena romana sobre el deber ; Dibujo claro, fondo sencillo y tres arcos que ordenan los grupos ; Anuncia los valores de la Revolución
 * ¿A qué estilo pertenece este cuadro? | Al Neoclasicismo => Orden, dibujo limpio, tema romano y virtud. | Al Romanticismo => Habría movimiento, color y emoción. | Al Impresionismo => Habría pincelada suelta y luz del momento.
 ver: obra horacios~ ^0
 * ¿Qué ambiente pinta el Rococó? | fiestas de la nobleza => Jardines, telas, coqueteo. | obreros en la fábrica => Es del Realismo. | santos en el desierto => Es del Barroco.
@@ -1217,6 +1247,7 @@ idea: Una balsa a la deriva, un hombre ante la niebla y nadie que pida calma.
 - **Turner** y **Constable**: el paisaje inglés abre la puerta al Impresionismo. ^3
 ! Entender romántico como «de amor»: habla de emoción, libertad y naturaleza inmensa.
 orden: Un siglo de rupturas | Neoclasicismo: razón y Antigüedad > Romanticismo: emoción y libertad > Realismo: la vida como es > Impresionismo: la luz del instante > Posimpresionismo: cada cual por su camino
+escribe: Comenta *La Libertad guiando al pueblo*, de Delacroix. | Óleo, 1830, sobre la revolución de julio en París ; Composición en pirámide con la Libertad y la bandera ; Color y pincelada suelta por encima del dibujo ; Romanticismo: emoción, historia del momento y lucha por la libertad
 * ¿Qué cuenta *La balsa de la Medusa*? | un naufragio real => Ocurrió en 1816. | un mito griego => El nombre es el del barco. | una batalla naval => No hay enemigos.
 * ¿Por qué pinta Friedrich a alguien de espaldas? | para ponerte en su lugar => Miras lo que mira. | para ocultar un error => Es a propósito. | para ahorrar trabajo => No es la razón.
 * ¿Qué manda en la pintura de Delacroix? | el color => Sobre el dibujo. | la línea => Es de David. | la geometría => Es de Cézanne.
@@ -1260,6 +1291,7 @@ idea: Empieza con una sombrilla al sol y acaba con un dios que se come a su hijo
 - Del quitasol a esto: una vida y medio siglo de España. ^2
 ! Hablar de Goya como si tuviera un solo estilo: cambia de los cartones a las pinturas negras.
 > Goya completo: evolución y una obra concreta.
+escribe: Comenta *El 3 de mayo en Madrid*, de Goya. | Óleo, 1814, sobre los fusilamientos de 1808 ; El farol ilumina a la víctima de blanco, con los brazos en cruz ; Los soldados no tienen rostro: son una máquina ; Pincelada suelta y denuncia de la guerra: anuncia el Expresionismo
 * ¿Para qué se pintó *El quitasol*? | como modelo de un tapiz => Para un palacio. | como cartel de guerra => No lo es. | como retablo => No es religioso.
 * ¿A quién ilumina la luz en *El 3 de mayo*? | a un hombre corriente => Con los brazos en alto. | a un general => No hay ninguno. | a los soldados => Están de espaldas.
 * ¿Dónde pintó Goya las pinturas negras? | en las paredes de su casa => Nadie se las encargó. | en el palacio de los reyes => Ya no trabaja allí. | en una iglesia de Zaragoza => Es de joven.
@@ -1295,6 +1327,7 @@ idea: Dos hombres pican piedra en un cuadro del tamaño de un rey.
 - No es un impresionista típico: es quien les abre la puerta. ^3
 ! Decir que Manet es un impresionista típico: es su precursor.
 parejas: Cada cuadro, con su autor | *Los picapedreros* = Courbet ; *Las espigadoras* = Millet ; *Olympia* = Manet ; *La balsa de la Medusa* = Géricault
+escribe: Explica qué busca el Realismo y por qué Manet es un puente. | Realismo: la vida de la gente que trabaja, sin adornarla ; Courbet, *Los picapedreros*; Millet, *Las espigadoras* ; Manet: zonas planas de color y temas de su tiempo; *Olympia* escandaliza ; Abre la puerta al Impresionismo
 * ¿Qué molestó de los cuadros de Courbet? | el tema en gran tamaño => Obreros como si fueran héroes. | el color demasiado vivo => Son tonos apagados. | la falta de figuras => Las hay.
 * ¿Qué recogen las mujeres de Millet? | las espigas que sobran => Es trabajo de pobres. | las uvas maduras => No es la vendimia. | las flores del campo => No es un paseo.
 * ¿Por qué escandalizó *Olympia*? | por mirar de frente => No es una diosa. | por ir vestida => Está desnuda. | por ser muy pequeña => No era el problema.
@@ -1327,6 +1360,7 @@ idea: Un tubo de pintura en el bolsillo, un tren y el sol sobre el agua.
 - **Berthe Morisot**: expuso en casi todas las muestras del grupo. ^3
 ! Confundir a Manet con Monet. Manet pinta figuras con manchas planas (*Olympia*); Monet, la luz sobre el paisaje.
 parejas: Obra y artista | El juramento de los Horacios = David ; La Libertad guiando al pueblo = Delacroix ; Las espigadoras = Millet ; Impresión, sol naciente = Monet ; La noche estrellada = Van Gogh
+escribe: Explica las características del Impresionismo con una obra. | Pintan al aire libre un instante de luz ; Pinceladas sueltas de color puro, sombras con color ; *Impresión, sol naciente*, de Monet, da nombre al grupo en 1874 ; Influyen la fotografía, la estampa japonesa y los tubos de pintura
 * ¿Qué busca esta forma de pintar? | Captar la luz de un instante => Por eso la pincelada es rápida y suelta. | Contar un hecho histórico => No hay relato, solo un amanecer. | Mostrar una belleza ideal => Es la meta del Neoclasicismo.
 ver: obra impresion~ | m 54 52 12 34 ambar ^1
 * Un paisaje con pinceladas sueltas, sin negro y pintado al aire libre. ¿De qué movimiento es? | Impresionismo => Capta un momento de luz. | Neoclasicismo => Cuida el dibujo. | Manierismo => Alarga figuras.
@@ -1376,6 +1410,7 @@ idea: Puntos, remolinos, cilindros y suelos rojos. Cada cual por su camino.
 - **Gauguin**, al **Fauvismo**. ^3
 ! Tratar el Posimpresionismo como un grupo: son artistas muy distintos que parten del mismo sitio.
 clasifica: Posimpresionistas | Cézanne: cilindros, esferas y conos, el camino al cubismo ; Van Gogh: pincelada que gira, color como emoción ; Gauguin: color plano, Tahití ; Seurat: puntos de color
+escribe: Compara a Seurat, Van Gogh y Cézanne. | Seurat: puntos de color puro que se mezclan en el ojo ; Van Gogh: color y pincelada para expresar lo que siente ; Cézanne: reduce la naturaleza a volúmenes y anuncia el Cubismo ; Todos parten del Impresionismo y van más allá
 * ¿Quién pintó este cuadro? | Van Gogh => El cielo gira porque es emoción, no observación. | Seurat => Usaría puntos pequeños y ordenados. | Cézanne => Construiría la escena con planos y volúmenes.
 ver: obra noche~ ^0
 * ¿Dónde se mezclan los colores en el puntillismo? | en el ojo => Desde lejos. | en la paleta => Es lo habitual. | en el agua => Es la acuarela.
@@ -1407,6 +1442,7 @@ idea: Uno pule hasta que no queda huella. El otro deja todas las suyas.
 - **Camille Claudel**: trabajó con él y tiene obra propia, intensa y personal. ^3
 ! Creer que Rodin dejaba obras sin terminar por descuido: el acabado rugoso es buscado.
 clasifica: ¿De qué época es? | Grecia: Policleto, Lisipo ; Renacimiento: Donatello, Ghiberti ; Barroco: Bernini, Gregorio Fernández ; Siglo XIX: Rodin, Canova
+escribe: Compara a Canova con Rodin. | Canova: Neoclasicismo, mármol pulido y belleza ideal, como *Eros y Psique* ; Rodin: finales del XIX, superficie viva y formas sin acabar ; Rodin busca la emoción: *El pensador*, *Los burgueses de Calais* ; Camille Claudel trabaja con él y tiene obra propia, como *La edad madura*
 * Un bronce lleno de huellas de dedos que recogen la luz. ¿A quién te recuerda? | a Rodin => Deja ver el modelado. | a Canova => Lo pule todo. | a Ghiberti => Su relieve es fino y pulido.
 * ¿Qué estilo sigue Canova? | el Neoclasicismo => Calma y mármol pulido. | el Barroco => Es de Bernini. | el Modernismo => Es de Gaudí.
 * ¿Por qué no pule Rodin la superficie? | para que la luz vibre => Tropieza en los bultos. | para que pese menos => No cambia el peso. | para que cueste menos => No es el motivo.
@@ -1440,6 +1476,7 @@ idea: Trescientos metros de hierro a la vista y un esqueleto que aguanta doce pi
 - **Escuela de Chicago**: tras el incendio de **1871**. Esqueleto de acero, ascensor y ventanas grandes. **Louis Sullivan**: «la forma sigue a la función». ^2
 ! Decir que en un rascacielos sostiene el muro: sostiene el esqueleto de acero.
 clasifica: ¿Qué busca? | Adornar: Plateresco, Churriguera, Rococó ; Ordenar: Herrera, Villanueva ; Usar materiales nuevos: Eiffel, Paxton, Escuela de Chicago
+escribe: Explica cómo cambian la arquitectura el hierro y el vidrio en el siglo XIX. | La Revolución Industrial da materiales baratos y en serie ; Crystal Palace, 1851, y torre Eiffel, 1889, para exposiciones ; Escuela de Chicago: esqueleto de acero, ascensor y rascacielos ; La fachada ya no sostiene y se llena de ventanas
 * ¿Por qué la torre Eiffel escandalizó en 1889? | Porque enseñaba el hierro sin taparlo => La arquitectura de ingeniería entraba en el centro de París. | Porque parecía demasiado baja => Fue la más alta del mundo durante cuatro décadas. | Porque imitaba un templo de piedra => Justo lo contrario: no imita nada.
 ver: obra eiffel~ | f 38 14 24 42 ^0
 * ¿Qué hizo posible el rascacielos, además del acero? | el ascensor => Nadie subiría veinte pisos a pie. | el arbotante => Es medieval. | la cúpula => No ayuda a subir.
@@ -1464,6 +1501,7 @@ idea: Columnas como árboles y un tejado que parece un dragón.
 - *Casa Batlló*, *La Pedrera*, *Park Güell*, *Sagrada Familia*. ^2
 ! Decir que la fachada de la Casa Milà sostiene el edificio: detrás hay pilares.
 clasifica: ¿Gaudí o torre Eiffel? | Gaudí: curvas, cerámica, formas de plantas ; Torre Eiffel: piezas en serie, hierro a la vista, remaches
+escribe: Comenta la Sagrada Familia, de Gaudí. | Barcelona, desde 1882; Gaudí la dirige desde 1883 ; Columnas inclinadas que se ramifican como árboles, sin arbotantes ; Formas de la naturaleza y simbolismo cristiano en las fachadas ; Modernismo: une estructura, luz y artes decorativas
 * ¿Qué es el *trencadís*? | mosaico de trozos => De cerámica rota. | un arco apuntado => Es gótico. | una bóveda de hierro => No es eso.
 * ¿En qué se inspira el Modernismo? | en la naturaleza => Plantas, huesos, olas. | en las máquinas => Es el Futurismo. | en los templos griegos => Es el Neoclasicismo.
 * ¿Qué edificio llaman *La Pedrera*? | la Casa Milà => Por su aspecto de cantera. | la Casa Batlló => Es la del dragón. | el Park Güell => Es un parque.
@@ -1509,6 +1547,7 @@ idea: Una cámara copia mejor. ¿Entonces? Un cielo que grita y una cara verde.
 ! Decir que un fauvista se equivoca de color: lo elige aunque la cosa no sea así.
 parejas: ¿De qué ismo es? | Matisse = Fauvismo ; Kirchner = Expresionismo ; Juan Gris = Cubismo ; Boccioni = Futurismo ; Duchamp = Dadaísmo
 orden: Ordena los movimientos | Fauvismo, 1905 > Futurismo, 1909 > Dadaísmo, 1916 > Surrealismo, 1924
+escribe: Compara el Fauvismo y el Expresionismo. | Los dos nacen en 1905 y usan color no realista ; Fauvismo, Matisse: alegría y equilibrio ; Expresionismo, Kirchner: angustia, formas rotas y crítica de la ciudad ; Precedentes: Van Gogh, Gauguin y Munch
 * Un caballo azul pintado en Alemania en 1911. ¿Por qué es azul? | porque el color expresa una idea => Es de *Der Blaue Reiter*. | porque faltaba pintura marrón => Fue una elección. | porque así era ese animal => No copia la realidad.
 * ¿Quién pinta *El grito*? | Munch => Es el antecedente del Expresionismo. | Matisse => Es fauvista. | Mondrian => Es abstracto.
 * ¿Qué quiere decir *fauves*? | fieras => Los llamó así un crítico. | puentes => Es *Die Brücke*. | sueños => Sería más surrealista.
@@ -1554,6 +1593,7 @@ idea: Una taza vista por todos sus lados y un perro con veinte patas.
 ! Llamar abstracto al Cubismo. El Cubismo rompe el objeto, pero el objeto sigue ahí.
 > *Guernica* y *Las señoritas de Avignon* son fijas.
 clasifica: ¿Analítico o sintético? | Analítico: ocres y grises, muchas facetas ; Sintético: más color, papeles pegados
+escribe: Comenta *Las señoritas de Avignon*, de Picasso. | Óleo, 1907, cinco mujeres en un burdel ; Rompe el cuerpo en planos y junta varios puntos de vista ; Influyen Cézanne, la escultura ibera y las máscaras africanas ; Abre el Cubismo: se acaba la perspectiva única
 * ¿Qué busca el cubismo? | Juntar varios puntos de vista => Como la taza de frente, de lado y desde arriba. | Dar sensación de velocidad => Es la meta del futurismo. | Pintar lo que se sueña => Es la meta del surrealismo.
 * Un retrato con la nariz de perfil y los dos ojos de frente. ¿De qué movimiento es? | Cubismo => Junta varios puntos de vista. | Fauvismo => Ahí cambia el color. | Impresionismo => Ahí importa la luz.
 * ¿Qué exalta el Futurismo? | la velocidad => Y las máquinas. | el silencio => Es lo contrario. | la vida rural => La desprecian.
@@ -1584,6 +1624,7 @@ idea: Un color que suena y una regla que lo ordena todo.
 - **Malévich**: el **Suprematismo**, un cuadrado negro. ^3
 ! Decir que un cuadro abstracto «no significa nada»: no representa cosas, pero transmite.
 clasifica: ¿Con emoción o con regla? | Con emoción: Kandinski, manchas, ritmo ; Con regla: Mondrian, líneas rectas, colores primarios
+escribe: Compara a Kandinsky con Mondrian. | Los dos dejan de representar objetos ; Kandinsky: formas y colores libres, como música; abstracción lírica ; Mondrian: líneas rectas y colores primarios; abstracción geométrica ; Uno busca la emoción interior y el otro, el orden universal
 * ¿A qué vanguardia pertenece este cuadro? | A la abstracción => Solo líneas rectas y colores primarios. | Al surrealismo => Habría objetos reales en un mundo soñado. | Al expresionismo => Habría figuras deformadas por la emoción.
 ver: obra mondrian~ ^0
 * ¿Con qué compara Kandinski la pintura? | con la música => Colores como sonidos. | con el cine => No es su idea. | con la cocina => No es su idea.
@@ -1622,6 +1663,7 @@ idea: Un urinario en una exposición y unos relojes que se derriten.
 ! Llamar surrealista a todo lo raro: el Surrealismo busca el inconsciente y los sueños.
 > Definir un ismo con fecha, rasgos y autor, o caracterizar a Picasso, Dalí, Miró, Matisse o Kandinsky.
 clasifica: ¿De qué vanguardia hablamos? | Cubismo: varios puntos de vista, Juan Gris ; Surrealismo: sueños, Dalí ; Abstracción: sin figura, Mondrian ; Dadaísmo: provocación, Duchamp
+escribe: Explica qué es un *ready-made* y qué quiere el Surrealismo. | Duchamp elige un objeto corriente y lo presenta como arte: *Fuente*, 1917 ; Dadá se burla de la razón tras la Primera Guerra Mundial ; El Surrealismo, desde 1924, busca el inconsciente y el sueño, con Freud ; Dalí pinta con detalle lo imposible; Miró usa signos
 * ¿Por qué un urinario puede ser arte? | Porque importa la idea y la elección => Es el *ready-made* de Duchamp. | Porque es un objeto muy bello => Precisamente no iba de belleza. | Porque es una pieza antigua => Era un objeto industrial nuevo.
 hueco: Un objeto corriente que el artista elige y presenta como arte se llama [ready-made/ready made/readymade]. => En inglés, «ya hecho».
 * Un artista firma una pala de nieve y la cuelga en una sala. ¿Qué es? | un *ready-made* => Objeto elegido, no hecho. | un *collage* => No hay nada pegado. | un *dripping* => No hay pintura.
@@ -1657,6 +1699,7 @@ idea: Casi ocho metros de blanco, negro y gris. Y ni una sola bomba.
 - La República le había encargado un mural para la **Exposición Internacional de París**. ^2
 - No pinta aviones ni bombas. Pinta el dolor. Por eso sirve para cualquier guerra. ^3
 ! Describir el *Guernica* sin explicar el bombardeo de 1937 ni la Exposición de París.
+escribe: Comenta el *Guernica*. | Óleo de gran tamaño, 1937, para el pabellón español de la Exposición de París ; Denuncia el bombardeo de Guernica del 26 de abril ; Blanco, negro y grises; planos rotos del Cubismo y dolor expresionista ; Madre con el hijo, caballo, toro y lámpara: es símbolo contra toda guerra
 * ¿Por qué está en blanco, negro y gris? | recuerda a un periódico => Y al luto. | faltaba pintura de color => Fue una decisión. | se borró con el tiempo => Era así desde el principio.
 * ¿Quién encargó el mural a Picasso? | la República => Para la Exposición de París. | el ejército de Franco => Era el otro bando. | el museo del Prado => Estuvo allí después.
 * ¿Dónde se puede ver hoy el *Guernica*? | en el Reina Sofía => En Madrid. | en el MoMA => Estuvo allí hasta 1981. | en el Louvre => No es su sitio.
@@ -1707,6 +1750,7 @@ idea: Una casa sobre pilares y otra encima de una cascada.
 - *Villa Savoye*, 1929-1931. *Unidad de Habitación* de Marsella, 1952. ^5
 ! Confundir racionalismo y organicismo: el primero parte de la función; el segundo, del lugar.
 parejas: Arquitectura | Villa Saboya = Le Corbusier ; Casa de la Cascada = Frank Lloyd Wright ; Pabellón de Barcelona = Mies van der Rohe ; Guggenheim de Bilbao = Frank Gehry ; Heydar Aliyev (Bakú) = Zaha Hadid
+escribe: Compara la arquitectura de Le Corbusier con la de Wright. | Le Corbusier: la casa como máquina; *Villa Savoye* y sus cinco puntos ; Pilotis, planta libre, fachada libre, ventana corrida y terraza jardín ; Wright: arquitectura orgánica, unida al paisaje; *Casa de la cascada* ; Los dos usan materiales nuevos y espacio abierto
 * ¿Cómo se llaman las terrazas que sobresalen sin apoyo? | Voladizos => Los permite el hormigón armado. | Pilotis => Son los pilares que levantan la casa. | Arbotantes => Son arcos góticos que llevan el empuje fuera.
 ver: obra cascada~ | m 0 40 84 15 ambar ^1
 * ¿Quién construye la Casa de la Cascada? | Frank Lloyd Wright => Arquitectura orgánica. | Le Corbusier => Hace la Villa Saboya. | Walter Gropius => Funda la Bauhaus.
@@ -1746,6 +1790,7 @@ idea: Pintura que gotea, latas de sopa repetidas y un museo con escamas.
 - Y cambia la ciudad entera: se habla del «efecto Bilbao». ^3
 ! Decir que en el arte conceptual «no hay obra»: la obra es la idea y cómo se presenta.
 orden: Después de 1945 | Expresionismo abstracto: Pollock > Arte pop: Warhol > Minimalismo > Arte conceptual e instalación > Arte digital
+escribe: Explica dos corrientes artísticas posteriores a 1945. | Expresionismo abstracto: gesto y goteo de Pollock ; Informalismo: materia, con Tàpies ; Pop Art: consumo y repetición, con Warhol ; Dices qué rompe cada una y citas una obra
 * ¿Qué mira el arte pop? | El consumo y los famosos => Latas, cómics y estrellas repetidos en serie. | La naturaleza salvaje => Le interesan la ciudad y la publicidad. | La vida de los santos => Son imágenes de supermercado, no de iglesia.
 * ¿A qué ciudad se traslada el centro del arte tras la guerra? | a Nueva York => Desde París. | a Berlín => Estaba destruida. | a Roma => Lo fue siglos antes.
 * ¿Cómo pinta Pollock? | dejando caer la pintura => El lienzo está en el suelo. | con puntos ordenados => Es Seurat. | con una regla => Es Mondrian.
@@ -1784,6 +1829,7 @@ idea: Se pinta pintando. No hay mejor respuesta.
 - Y en la de Artemisia las dos mujeres trabajan **juntas**. ^3
 ! Explicar a Artemisia solo por su biografía: era una pintora de primera que conocía a Caravaggio.
 > El currículo actual lo pide expresamente: puede caer una obra de una artista o una pregunta sobre la representación de la mujer.
+escribe: ¿Por qué hay tan pocas pintoras en la historia del arte tradicional? Explícalo con Artemisia Gentileschi. | No podían estudiar el desnudo ni entrar en muchas academias ; Muchas aprendieron en el taller familiar y su obra se atribuyó a otros ; Artemisia: Barroco, luz de Caravaggio, *Judit decapitando a Holofernes* ; Sus mujeres actúan y tienen fuerza
 * ¿Por qué muchas pintoras hacían bodegones y retratos? | Porque se les prohibía estudiar desnudos => Sin anatomía no había grandes cuadros de historia. | Porque les interesaba menos lo difícil => Era una limitación impuesta. | Porque esos cuadros se pagaban mejor => Los de historia tenían más prestigio y precio.
 * ¿Qué quiere mostrar la artista en este autorretrato? | Que es una profesional => Se pinta con los pinceles y la obra a medias. | Que pertenece a la nobleza => No enseña joyas ni títulos. | Que busca marido => No hay nada que apunte a eso.
 ver: obra sofonisba~ | m 24 36 26 56 azul ^1
@@ -1829,6 +1875,7 @@ idea: Barro, reinas, cunas y un hueco entre dos manos.
 - Durante décadas se habló de ella solo como pareja de **Rodin**. Es una de las grandes de su tiempo. ^3
 ! Presentar a estas artistas solo como «hija de» o «pareja de».
 parejas: Artista y obra | Sofonisba Anguissola = retratos en la corte de Felipe II ; Berthe Morisot = La cuna ; Camille Claudel = La edad madura ; Louise Bourgeois = Maman, la araña gigante
+escribe: Caracteriza la obra de Luisa Roldán y de Berthe Morisot. | La Roldana: Barroco andaluz, barro y madera policromada, escultora de cámara ; Escenas delicadas y pequeñas de gran detalle ; Morisot: impresionista desde la primera exposición, de 1874 ; Pinta la vida íntima con pincelada suelta, desde dentro
 * ¿Qué cuenta el hueco entre las manos? | La separación => La juventud pierde lo que quiere. | Un reencuentro => El hombre se aleja, no vuelve. | Un baile => La figura de rodillas suplica.
 ver: obra madura~ | z 52 36 22 22 ^1
 * ¿Con qué materiales trabaja la Roldana? | barro y madera => Escenas pequeñas y tallas. | hierro y vidrio => Son del XIX. | bronce y titanio => No son de su época.
@@ -1866,6 +1913,7 @@ idea: Una araña enorme que cuida y un grupo de gorilas que cuenta cuadros.
 ! Confundir mujer pintada con mujer artista: ser tema de un cuadro no es ser su autora.
 clasifica: ¿Artista o tema? | Artista: Artemisia Gentileschi, Luisa Roldán, Maruja Mallo ; Representada: la Gioconda, la Venus del espejo, las tres Gracias
 orden: De más antigua a más reciente | Sofonisba Anguissola > Artemisia Gentileschi > Luisa Roldán > Berthe Morisot > Maruja Mallo > Zaha Hadid
+escribe: Comenta *Maman*, de Louise Bourgeois. | Araña de bronce, acero y mármol, de 1999, de unos 9 m ; Homenaje a su madre, que reparaba tapices ; Protege y a la vez da miedo ; Se puede pasar por debajo: el espectador entra en la obra
 * ¿Qué denunciaron las Guerrilla Girls? | Que había muchas más mujeres desnudas que artistas => Lo contaron sala por sala. | Que los museos cobraban una entrada muy cara => No era su tema. | Que se exponía poco arte antiguo => Hablaban de las salas de arte moderno.
 * ¿Qué representa la araña *Maman*? | a la madre de la artista => Tejía y protegía. | a una diosa griega => Aracne es otra historia. | a la ciudad de Bilbao => Solo está allí.
 * ¿Quién hizo de su propia vida el tema de su pintura? | Frida Kahlo => Con muchos autorretratos. | Zaha Hadid => Es arquitecta. | Louise Bourgeois => Es sobre todo escultora.
@@ -1899,6 +1947,7 @@ idea: Horas de sol para una mancha. Un siglo después, una foto que mueve a un p
 - Es **fotografía documental**. En la guerra civil española harán fotoperiodismo **Gerda Taro** y **Robert Capa**. ^2
 ! Creer que una foto no miente: quien la hace elige encuadre, momento y luz.
 orden: La fotografía, paso a paso | la ventana de Niépce > la calle de Daguerre > el caballo de Muybridge > la madre de Dorothea Lange
+escribe: Explica cómo cambió la fotografía la manera de ver. | Niépce, hacia 1826, y Daguerre, en 1839 ; Libera a la pintura de copiar la realidad ; Muybridge muestra movimientos que el ojo no ve ; Es documento y denuncia, pero también encuadra y elige
 * ¿Por qué solo se ve a una persona en esta calle? | Porque la foto tardó minutos => Lo que se movía no quedó grabado. | Porque era de madrugada => Había carros y gente pasando. | Porque borraron a los demás => No se retocó.
 ver: obra daguerre~ | f 26 78 12 18 ^1
 * ¿Qué demostró Muybridge con sus cámaras? | que el caballo vuela un instante => Con las cuatro patas en el aire. | que el caballo ve en color => No lo estudió. | que el caballo corre de lado => No es eso.
@@ -1930,6 +1979,7 @@ idea: Una cara que no cambia y tú, que ves en ella hambre o pena.
 ! Hablar de una película solo por su argumento: comenta plano, luz y montaje.
 orden: Imágenes que cambian el arte | Niépce fija la primera fotografía conservada: hacia 1826 > Daguerrotipo: 1839 > Los Lumière proyectan cine: 1895 > Méliès inventa trucos: *Viaje a la Luna*, 1902 > Eisenstein: el montaje, *El acorazado Potemkin*, 1925 > Buñuel y Dalí: *Un perro andaluz*, 1929
 parejas: Planos de cine | Plano general = sitúa el lugar ; Primer plano = muestra una emoción ; Picado = desde arriba: empequeñece ; Contrapicado = desde abajo: da poder
+escribe: Explica tres recursos del lenguaje del cine con un ejemplo. | Plano y ángulo: el picado empequeñece, el contrapicado engrandece ; Montaje: dos planos juntos crean una idea; Eisenstein, *El acorazado Potemkin* ; Trucos: Méliès, *Viaje a la Luna* ; La luz y los decorados: expresionismo alemán
 * ¿Qué aporta Eisenstein al cine? | El montaje como lenguaje => Juntar dos planos crea una idea nueva. | Las películas en color => Llegaron después y no son suyas. | Las primeras películas con sonido => Se extienden a partir de 1927.
 * ¿Qué efecto tiene un contrapicado? | Da poder al personaje => Se le mira desde abajo. | Hace pequeño al personaje => Es lo que consigue un picado. | Muestra dónde ocurre la escena => De eso se encarga el plano general.
 * ¿Qué plano enseña solo un rostro? | el primer plano => Dice qué siente. | el plano general => Enseña el lugar. | el plano americano => Llega a las rodillas.
@@ -1972,6 +2022,7 @@ idea: Alguien dibujó también las calles. Y alguien tiene que cuidarlas.
 ! Restaurar «para que quede como nuevo»: lo añadido debe notarse de cerca y poder quitarse.
 > Puede caer como pregunta temática: arte y tecnología, urbanismo o conservación.
 clasifica: Amenazas al patrimonio | Naturales: humedad, terremoto ; Humanas: guerra, expolio, turismo masivo
+escribe: Explica qué es el patrimonio y la diferencia entre conservar y restaurar. | Bienes que una sociedad hereda y quiere transmitir ; Conservar: evitar el daño; restaurar: intervenir en lo dañado ; Se debe intervenir lo justo, de forma reconocible y reversible ; Lo protegen leyes y la UNESCO
 * ¿Quién diseñó el Ensanche de Barcelona? | Ildefonso Cerdá => Manzanas iguales, con las esquinas cortadas. | Georges Haussmann => Reformó París. | Ebenezer Howard => Propuso la ciudad jardín.
 ver: trama orto ^0
 * ¿Qué propone la ciudad de los quince minutos? | tenerlo todo cerca => Andando o en bici. | separar las zonas => Es Le Corbusier. | vivir en el campo => Es más la ciudad jardín.

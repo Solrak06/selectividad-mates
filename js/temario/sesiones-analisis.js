@@ -40,6 +40,7 @@ paso: ¿Qué condición pone el logaritmo? | $x>-1$ => Lo de dentro, $x+1$, tien
 paso: ¿Qué condición pone el denominador? | $x\neq2$ => No se divide entre 0. | $x>2$ => Puede ser negativo. | $x\neq-2$ => Resuelve $x-2=0$.
 paso: ¿Cuál es el dominio? | $(-1,2)\cup(2,+\infty)$ => Se cumplen las dos a la vez. | $(-1,+\infty)$ => Falta quitar el 2. | $(2,+\infty)$ => Entre $-1$ y 2 también vale.
 fin: Cada pieza pone su condición y se cumplen todas a la vez.
+escribe: Halla el dominio de $f(x)=\frac{\sqrt{x-1}}{x-3}$ y la inversa de $g(x)=2x-6$. | Raíz: $x-1\geq0$ ; Denominador: $x\neq3$ ; Dominio: $[1,3)\cup(3,+\infty)$ ; $g^{-1}(x)=\frac{x+6}{2}$
 num: $f(x)=x^2$ y $g(x)=x+1$. ¿Cuánto vale $(f\circ g)(3)$? | 16 | => Primero $g(3)=4$ y luego $f(4)=16$.
 * ¿Hacia dónde se mueve $f(x+3)$ respecto a $f(x)$? | 3 a la izquierda => Sumar dentro va al revés de lo que parece. | 3 a la derecha => Eso es $f(x-3)$. | 3 hacia arriba => Eso es $f(x)+3$. | 3 hacia abajo => Eso es $f(x)-3$.
 * ¿Cuál es el dominio de $\sqrt{x-4}$? | $[4,+\infty)$ => Lo de dentro puede ser 0. | $(4,+\infty)$ => La raíz de 0 sí existe. | $(-\infty,4]$ => Ahí lo de dentro es negativo. | Todo $\mathbb R$ => Con negativos no hay raíz.
@@ -99,6 +100,7 @@ paso: ¿Qué sale al sustituir? | $\frac00$ => Arriba: $1-1-0=0$. | $\frac10$ =>
 paso: Aplica L'Hôpital. ¿Qué queda? | $\frac{e^x-1}{2x}$ => Se deriva arriba y abajo por separado. | $\frac{e^x}{2x}$ => La derivada de $-x$ es $-1$, no 0. | $\frac{e^x-1}{x}$ => La derivada de $x^2$ es $2x$.
 paso num: Vuelve a salir $\frac00$. Repite y sustituye. ¿Cuánto da? | 1/2 | => $\frac{e^0}{2}=\frac12$.
 fin: Mientras siga saliendo $\frac00$, L'Hôpital se repite.
+escribe: Calcula $\displaystyle\lim_{x\to2}\frac{x^2-4}{x-2}$ y $\displaystyle\lim_{x\to+\infty}\frac{3x^2+1}{x^2-x}$ e indica la indeterminación. | La primera da $\frac00$: factorizas y queda $x+2$ ; Vale 4 ; La segunda da $\frac{\infty}{\infty}$: mismo grado ; Vale 3
 num: ¿Cuánto vale $\displaystyle\lim_{x\to+\infty}\frac{3x^2-1}{x^2+5x}$? | 3 | => Mismo grado: $\frac31$.
 num: ¿Cuánto vale $\displaystyle\lim_{x\to3}\frac{x^2-9}{x-3}$? | 6 | => $\frac{(x-3)(x+3)}{x-3}=x+3$, y en 3 vale 6.
 ver: graf -1 6 -1 9 | f x+3 & hueco 3 6 :: En $x=3$ hay un agujero | p 2.4 & p 3.6 & p 2.75 & p 3.25 :: Por los dos lados va a 6
@@ -141,6 +143,7 @@ paso: ¿En qué punto puede fallar? | En $x=1$ => Cada trozo es un polinomio: so
 paso num: ¿A qué altura llega el segundo trozo en $x=1$? | 2 | => $3\cdot1-1=2$.
 paso num: El primero llega a $1+a$. ¿Cuánto tiene que valer $a$? | 1 | => $1+a=2$.
 fin: Igualar los laterales: una ecuación por cada punto de unión.
+escribe: $f(x)=x^2+a$ si $x<2$ y $f(x)=3x$ si $x\geq2$. Halla $a$ para que sea continua y justifícalo. | Fuera de 2 es continua, por ser polinomios ; Límite por la izquierda: $4+a$ ; Por la derecha y valor en 2: 6 ; $a=2$, porque los tres coinciden
 * $f$ no está definida en $x=2$. ¿Cómo es ahí? | Discontinua => Falla la primera condición: no existe $f(2)$. | Continua si hay límite => Falta el valor $f(2)$. | Continua por la derecha => Tampoco existe $f(2)$.
 * Los laterales en $x=3$ son 5 y 5, y $f(3)=1$. ¿Qué discontinuidad es? | Evitable => Hay límite, pero no coincide con el punto. | De salto finito => Los laterales son iguales. | De salto infinito => Ningún lado se escapa.
 num: $f(x)=\frac{x^2-4}{x-2}$ si $x\neq2$ y $f(2)=k$. ¿Qué valor de $k$ la hace continua? | 4 | => El límite es $x+2$ en $x=2$.
@@ -197,6 +200,7 @@ paso num: ¿Qué altura tiene la curva en $x=1$? | 2 | => $f(1)=1+1$.
 paso num: $f'(x)=2x$. ¿Cuál es la pendiente en $x=1$? | 2 | => $f'(1)=2$.
 paso: ¿Cuál es la recta? | $y=2x$ => $y-2=2(x-1)$. | $y=2x+2$ => Falta restar $2\cdot1$. | $y=x+1$ => Esa tiene pendiente 1.
 fin: Punto de $f$, pendiente de $f'$ y ecuación.
+escribe: Halla la recta tangente a $f(x)=x\,e^{x}$ en $x=0$. | $f'(x)=e^x+x\,e^x$, por la regla del producto ; $f(0)=0$ y $f'(0)=1$ ; $y-0=1\cdot(x-0)$ ; La recta es $y=x$
 num: $f(x)=x^3-2x$. ¿Cuánto vale $f'(2)$? | 10 | => $3x^2-2$ en $x=2$: $12-2$.
 * ¿Cuál es la derivada de $x\,e^x$? | $(x+1)e^x$ => Producto: $e^x+x\,e^x$. | $e^x$ => Eso es multiplicar las derivadas. | $x\,e^x$ => Falta un sumando.
 * ¿Cuál es la derivada de $\ln(x^2+1)$? | $\frac{2x}{x^2+1}$ => Derivada de dentro, entre lo de dentro. | $\frac{1}{x^2+1}$ => Falta la derivada de dentro. | $\frac{1}{2x}$ => Lo de dentro no se cambia por su derivada.
@@ -241,6 +245,7 @@ paso: ¿Qué ecuación dan las derivadas? | $2a=4$ => $2ax$ en $x=1$, igual a 4.
 paso num: ¿Cuánto vale $a$? | 2 | => $2a=4$.
 paso num: ¿Cuánto vale $b$? | 1 | => $2+b=3$.
 fin: Continuidad primero, derivadas después.
+escribe: Estudia la derivabilidad de $f(x)=|x-1|$ en $x=1$. | La escribes a trozos: $1-x$ y $x-1$ ; Es continua: los dos lados dan 0 ; Derivadas laterales: $-1$ y $1$ ; No es derivable: hay un pico
 * $f$ es continua en $x=3$ y sus derivadas laterales son 2 y 5. ¿Cómo es ahí? | Continua pero no derivable => Hay un pico. | Continua y derivable => Las pendientes tendrían que coincidir. | Ni continua ni derivable => El enunciado dice que es continua.
 * ¿Dónde no es derivable $|x^2-9|$? | En $x=3$ y $x=-3$ => Ahí se dobla la parábola. | En $x=0$ => Ahí es suave. | En $x=9$ => Ahí vale 72 y es suave. | En ningún punto => Hay dos picos.
 * $f$ no es continua en $x=1$. ¿Qué puedes decir de $f'(1)$? | Que no existe => Derivable obliga a ser continua. | Que vale 0 => No hay tangente. | Que es infinita siempre => Simplemente no existe.
@@ -289,6 +294,7 @@ paso: ¿En qué intervalo aplicas Bolzano a $f(x)=x^3+x-1$? | En $[0,1]$ => $f(0
 paso: ¿Qué hay que escribir antes de usarlo? | Que $f$ es continua => Es un polinomio. | Que $f$ es derivable => Bolzano no lo pide. | Que $f(0)=f(1)$ => Eso lo pide Rolle.
 paso: ¿Cómo pruebas que solo hay una? | Con $f'(x)=3x^2+1>0$ => Siempre crece: no puede cruzar dos veces. | Con que es de grado 3 => Podría tener tres. | Con Bolzano otra vez => Solo asegura que hay alguna.
 fin: Condiciones, teorema y conclusión. La monotonía da la unicidad.
+escribe: Demuestra que $x^3+x-1=0$ tiene una única solución real. | $f$ es continua y $f(0)=-1$, $f(1)=1$: por Bolzano hay una en $(0,1)$ ; $f'(x)=3x^2+1>0$ siempre ; Si hubiera dos, por Rolle $f'$ se anularía en algún punto ; Por tanto, es única
 * ¿Qué teorema prueba que una ecuación tiene solución? | Bolzano => Cambia de signo sin saltos. | Rolle => Da tangentes horizontales. | Weierstrass => Da máximo y mínimo.
 * ¿Qué condición falla al aplicar Bolzano a $\frac1x$ en $[-1,1]$? | La continuidad => En 0 no existe. | El cambio de signo => Sí cambia: $-1$ y 1. | La derivabilidad => Bolzano no la pide.
 * $f$ cumple Rolle en $[1,5]$. ¿Qué existe seguro dentro? | Un punto con $f'(c)=0$ => Una tangente horizontal. | Un punto con $f(c)=0$ => Eso es de Bolzano. | Un punto con $f''(c)=0$ => Rolle no habla de $f''$.
@@ -338,6 +344,7 @@ paso: ¿Dónde se anula la derivada? | En $x=2$ y $x=-2$ => $3x^2-12=0$. | Solo 
 paso: ¿Qué signo tiene $f'$ entre $-2$ y 2? | Negativo => $f'(0)=-12$. | Positivo => Prueba con $x=0$. | Cero => Solo se anula en los bordes.
 paso num: Entonces hay un máximo en $x=-2$. ¿A qué altura está? | 16 | => $f(-2)=-8+24$.
 fin: Máximo en $(-2,16)$ y mínimo en $(2,-16)$. Da siempre el punto entero.
+escribe: Estudia el crecimiento y los extremos de $f(x)=x^3-3x$. | $f'(x)=3x^2-3$ se anula en $-1$ y $1$ ; Crece en $(-\infty,-1)$ y $(1,+\infty)$; decrece en $(-1,1)$ ; Máximo relativo en $(-1,2)$ ; Mínimo relativo en $(1,-2)$
 * $f'(2)=0$. ¿Qué hay seguro en $x=2$? | Una tangente horizontal => Falta ver si cambia el signo. | Un máximo => Puede ser mínimo, o nada. | Un corte con el eje X => Eso es $f(2)=0$.
 * $f'$ pasa de negativa a positiva en $x=5$. ¿Qué hay ahí? | Un mínimo => Bajaba y empieza a subir. | Un máximo => Sería de positiva a negativa. | Una inflexión => Eso lo dice $f''$.
 * $f'(1)=0$ y $f''(1)=-6$. ¿Qué hay en $x=1$? | Un máximo => Forma de montaña. | Un mínimo => Haría falta $f''>0$. | Una inflexión => $f''$ tendría que anularse.
@@ -382,6 +389,7 @@ paso num: ¿En qué $x$ se anula? | 2 | => $6x-12=0$.
 paso: ¿Qué signo tiene $f''$ antes de 2? | Negativo => En $x=0$ vale $-12$: montaña. | Positivo => Prueba con $x=0$. | Cero => Solo se anula en 2.
 paso num: Cambia de signo: hay inflexión. ¿A qué altura está? | -11 | => $f(2)=8-24+5$.
 fin: Inflexión en $(2,-11)$.
+escribe: Halla los puntos de inflexión de $f(x)=x^4-6x^2$. | $f''(x)=12x^2-12$ ; Se anula en $x=-1$ y $x=1$ ; El signo de $f''$ cambia en los dos ; Puntos $(-1,-5)$ y $(1,-5)$
 * $f''(x)>0$ en un intervalo. ¿Qué forma tiene ahí la gráfica? | De cuenco ∪ => Se abre hacia arriba. | De montaña ∩ => Eso es con $f''<0$. | De recta => Eso es con $f''=0$ en todo el intervalo.
 * ¿Por qué $x^4$ no tiene inflexión en 0? | Porque $f''$ no cambia de signo => $12x^2$ es positiva a los dos lados. | Porque $f''(0)\neq0$ => Sí se anula. | Porque no es derivable => Es un polinomio.
 * La gráfica de $f'$ tiene un máximo en $x=3$. ¿Qué tiene $f$ ahí? | Una inflexión => $f''$ cambia de signo. | Un máximo => Para eso $f'$ tiene que cruzar el eje. | Un corte con el eje => Eso no se ve en $f'$.
@@ -423,6 +431,7 @@ paso: ¿Cómo queda con una sola letra? | $P(x)=x(20-x)$ => Porque $y=20-x$. | $
 paso num: $P'(x)=20-2x=0$. ¿Cuánto vale $x$? | 10 | => Y entonces $y=10$.
 paso: ¿Cómo justificas que es un máximo? | Porque $P''=-2<0$ => Forma de montaña. | Porque $P(10)$ es positivo => Eso no lo prueba. | Porque es el único punto => Podría ser un mínimo.
 fin: Los dos números son 10 y 10, con producto 100.
+escribe: Con 40 m de valla cercas un rectángulo contra una pared, que no hay que vallar. Halla las medidas de mayor área. | Dos lados $x$ y uno $y$: $2x+y=40$ ; $A(x)=x(40-2x)$ ; $A'(x)=40-4x=0$, $x=10$ e $y=20$ ; $A''=-4<0$: máximo, con 200 m²
 * Quieres la lata de 500 cm³ con menos metal. ¿Qué es el 500? | La condición => El volumen está fijado. | Lo que se optimiza => Eso es la superficie. | La derivada => Es un dato del enunciado.
 * Quieres hacer mínima una distancia $\sqrt{g(x)}$. ¿Qué puedes derivar en su lugar? | $g(x)$ => La raíz crece: el mínimo está en el mismo sitio. | $\frac{1}{g(x)}$ => Ese tiene ahí un máximo. | $x$ => No tiene que ver.
 num: El beneficio es $B(x)=-x^2+12x-20$. ¿Para qué $x$ es máximo? | 6 | => $-2x+12=0$.
@@ -465,6 +474,7 @@ paso num: ¿En qué $x$ se anula el denominador? | 3 | => Y el numerador ahí va
 paso num: ¿A qué altura tiende cuando $x\to+\infty$? | 2 | => Mismo grado: $\frac21$.
 paso: ¿Cuántas asíntotas oblicuas tiene? | Ninguna => Si hay horizontal hacia un lado, no hay oblicua hacia ese lado. | Una => Hacia el mismo lado no pueden estar las dos. | Dos => Hacia los dos lados tiene ya la horizontal.
 fin: Vertical $x=3$ y horizontal $y=2$.
+escribe: Estudia y dibuja $f(x)=\frac{x}{x-1}$. | Dominio: todo menos 1; corta en $(0,0)$ ; Asíntota vertical $x=1$ y horizontal $y=1$ ; $f'(x)=\frac{-1}{(x-1)^2}<0$: siempre decrece ; El dibujo tiene dos ramas que respetan las asíntotas
 * ¿Qué asíntota tiene $\frac{x^2+1}{x}$ cuando $x\to+\infty$? | Oblicua => El grado de arriba es uno más que el de abajo. | Horizontal => Harían falta grados iguales o menor arriba. | Vertical => Esa está en $x=0$, no en el infinito.
 * ¿Qué rectas puede cortar una gráfica? | Su asíntota horizontal => Solo importa lo que hace a lo lejos. | Su asíntota vertical => Ahí la función no existe.
 num: ¿A qué altura corta al eje Y la función $f(x)=\frac{x-6}{x+2}$? | -3 | => Con $x=0$: $\frac{-6}{2}$.
@@ -513,6 +523,7 @@ paso: ¿A qué forma se parece? | A $\frac{u'}{u}$ => Abajo $x^2+4$; arriba, cas
 paso num: La derivada de $x^2+4$ es $2x$. ¿Qué número falta arriba? | 2 | => Lo pones dentro y divides fuera.
 paso: ¿Cuál es el resultado? | $\frac12\ln(x^2+4)+C$ => Derívalo y vuelves al principio. | $\ln(x^2+4)+C$ => Falta el $\frac12$. | $\frac{1}{x^2+4}+C$ => Su derivada no es esa.
 fin: Derivar el resultado es la mejor comprobación.
+escribe: Halla la primitiva de $f(x)=3x^2-4x+1$ que pasa por $(1,5)$. | $F(x)=x^3-2x^2+x+C$ ; $F(1)=0+C=5$ ; $F(x)=x^3-2x^2+x+5$ ; Compruebas derivando
 * ¿Cuánto vale $\int x^4\,dx$? | $\frac{x^5}{5}+C$ => Exponente más uno, y divides entre él. | $4x^3+C$ => Eso es derivar. | $\frac{x^5}{4}+C$ => Se divide entre el exponente nuevo.
 * ¿Cuánto vale $\int e^{5x}\,dx$? | $\frac{e^{5x}}{5}+C$ => Falta un 5 dentro: se compensa. | $5e^{5x}+C$ => Eso es derivar. | $e^{5x}+C$ => Su derivada tendría un 5 de más.
 num: $F'(x)=2x$ y $F$ pasa por $(1,4)$. ¿Cuánto vale $C$ en $F(x)=x^2+C$? | 3 | => $1+C=4$.
@@ -569,6 +580,7 @@ paso: $dv=\cos x\,dx$. ¿Cuánto vale $v$? | $\operatorname{sen}x$ => Es su inte
 paso: ¿Cómo queda al aplicar la fórmula? | $x\operatorname{sen}x-\int\operatorname{sen}x\,dx$ => $uv$ menos la integral de $v\,du$. | $x\operatorname{sen}x+\int\operatorname{sen}x\,dx$ => La fórmula lleva un menos. | $x\cos x-\int\operatorname{sen}x\,dx$ => $uv$ usa $v$, no $dv$.
 paso: ¿Cuál es el resultado? | $x\operatorname{sen}x+\cos x+C$ => $-\int\operatorname{sen}x=+\cos x$. | $x\operatorname{sen}x-\cos x+C$ => La integral del seno es menos coseno, y restarla suma. | $x\operatorname{sen}x+C$ => Falta la segunda integral.
 fin: Si la nueva integral es más fácil, elegiste bien.
+escribe: Calcula $\int x\,e^{x}\,dx$ y $\int\frac{2x}{x^2+1}\,dx$ y di qué método usas. | Partes: $u=x$, $dv=e^x\,dx$ ; $x\,e^x-e^x+C$ ; La segunda es inmediata, tipo $\frac{f'}{f}$ ; $\ln(x^2+1)+C$
 * En $\int x^2\ln x\,dx$, ¿a quién llamas $u$? | A $\ln x$ => El logaritmo va antes que el polinomio. | A $x^2$ => Habría que integrar el logaritmo. | A $x^2\ln x$ => Hay que repartir en dos.
 * ¿Qué es lo primero en $\int\frac{x^3}{x^2-1}\,dx$? | Dividir los polinomios => Arriba el grado es mayor. | Buscar $A$ y $B$ => Antes el grado de arriba tiene que ser menor. | Hacerla por partes => Es un cociente de polinomios.
 num: $\frac{5}{(x-2)(x+3)}=\frac{A}{x-2}+\frac{B}{x+3}$. ¿Cuánto vale $A$? | 1 | => Con $x=2$: $5=A\cdot5$.
@@ -618,6 +630,7 @@ paso num: ¿Cuánto vale la primitiva en 3? | 12 | => $9+3$.
 paso num: ¿Y en 1? | 2 | => $1+1$.
 paso num: ¿Cuánto vale la integral? | 10 | => Arriba menos abajo: $12-2$.
 fin: Es un trapecio: también sale con $\frac{3+7}{2}\cdot2=10$.
+escribe: Calcula $\displaystyle\int_0^2(3x^2-2)\,dx$ y halla el valor medio de la función en $[0,2]$. | Primitiva: $x^3-2x$ ; Barrow: $(8-4)-0=4$ ; Valor medio: $\frac{4}{2-0}=2$ ; La constante no hace falta: se va al restar
 num: ¿Cuánto vale $\displaystyle\int_0^2 3x^2\,dx$? | 8 | => $x^3$ entre 0 y 2.
 * $F(x)=\int_0^x\ln(t+1)\,dt$. ¿Cuánto vale $F'(x)$? | $\ln(x+1)$ => Se cambia $t$ por $x$. | $\frac{1}{x+1}$ => Eso es derivar el logaritmo. | $\ln(t+1)$ => El resultado depende de $x$.
 * $F(x)=\int_0^{x^3}e^{t}\,dt$. ¿Cuánto vale $F'(x)$? | $3x^2e^{x^3}$ => Sustituyes y multiplicas por la derivada del límite. | $e^{x^3}$ => Falta la derivada de $x^3$. | $e^{x}$ => El límite es $x^3$.
@@ -661,6 +674,7 @@ paso: ¿Quién va por arriba entre los cortes? | La parábola => En $x=0$ vale 4
 paso num: Integra $4-x^2$ entre 0 y 2. ¿Cuánto da? | 16/3 | => $8-\frac83$.
 paso num: El otro lado es igual. ¿Cuál es el área total? | 32/3 | => El doble, por simetría.
 fin: $\frac{32}{3}$ unidades cuadradas.
+escribe: Halla el área encerrada entre $y=x^2$ e $y=2x$. | Se cortan en $x=0$ y $x=2$ ; Entre medias, $2x$ va por encima ; $\int_0^2(2x-x^2)\,dx=4-\frac83$ ; $\frac43$ unidades cuadradas
 * ¿Cuánto vale el área entre $y=x^3$ y el eje X, de $-1$ a 1? | $\frac12$ => Dos trozos de $\frac14$. | $0$ => Esa es la integral, no el área. | $2$ => Integra cada trozo.
 * El área te sale $-6$. ¿Qué ha pasado? | Has restado al revés => Era abajo menos arriba. | El área es negativa => Un área no puede serlo. | Los límites no existen => Entonces no saldría un número.
 num: ¿Cuál es el área entre $y=x$ e $y=x^2$? | 1/6 | => $\int_0^1(x-x^2)dx=\frac12-\frac13$.
@@ -703,6 +717,7 @@ paso: ¿Cuál es el beneficio? | $B(q)=-q^2+40q-75$ => $50q$ menos todo el coste
 paso num: ¿Cuántas unidades dan el beneficio máximo? | 20 | => $-2q+40=0$.
 paso num: ¿Cuánto se gana entonces, en euros? | 325 | € => $-400+800-75$.
 fin: Cantidad, beneficio y unidades.
+escribe: $C(q)=q^2+20q+100$ e ingreso $I(q)=60q$. Halla la producción de máximo beneficio y cuándo hay pérdidas. | $B(q)=-q^2+40q-100$ ; $B'(q)=-2q+40=0$: $q=20$, con beneficio 300 ; $B''<0$: es máximo ; Hay pérdidas fuera de las raíces: $q<2{,}68$ o $q>37{,}32$, más o menos
 * ¿Qué significa $C'(50)=12$? | Producir una unidad más cuesta unos 12 € => Es el coste marginal. | Producir 50 unidades cuesta 12 € => Eso sería $C(50)$. | Cada unidad ha costado 12 € de media => Eso sería $\frac{C(50)}{50}$.
 * ¿Cuál es el coste fijo si $C(q)=2q^2+5q+300$? | 300 € => Lo que pagas con $q=0$. | 5 € => Ese acompaña a $q$. | 307 € => Es la suma de los coeficientes.
 num: Conoces el coste marginal $C'(q)=2q+3$ y el coste fijo, 10 €. ¿Cuánto cuesta producir 5 unidades? | 50 | € => $C(q)=q^2+3q+10$, y $25+15+10$.
@@ -742,6 +757,7 @@ paso num: ¿Cuántas ecuaciones salen de ese dato? | 2 | => $f(1)=3$ y $f'(1)=0$
 paso num: $f'(1)=2+b=0$. ¿Cuánto vale $b$? | -2 | => El signo cambia al pasar.
 paso num: $f(1)=1-2+c=3$. ¿Cuánto vale $c$? | 4 | => $c=3+1$.
 fin: Cada dato del enunciado es una ecuación.
+escribe: Halla $a$ y $b$ para que $f(x)=x^3+ax^2+b$ tenga un extremo en $(2,1)$. | Pasa por el punto: $8+4a+b=1$ ; Derivada cero: $12+4a=0$, $a=-3$ ; $b=5$ ; $f''(2)=12-6=6>0$: es un mínimo
 * ¿Qué frase justifica un máximo en $x=2$? | «$f'$ pasa de positiva a negativa en $x=2$» => Es la razón. | «En el dibujo se ve que es el más alto» => Un dibujo no es una prueba. | «$f'(2)=0$» => También pasa en un mínimo.
 * «La tangente en $x=2$ es paralela a $y=5x$». ¿Qué ecuación da? | $f'(2)=5$ => Paralela: misma pendiente. | $f(2)=5$ => Eso es la altura. | $f(5)=2$ => Están cambiados.
 * «Tiene un punto de inflexión en $x=-1$». ¿Qué ecuación da? | $f''(-1)=0$ => La segunda derivada se anula. | $f'(-1)=0$ => Eso es un extremo. | $f(-1)=0$ => Eso es un corte con el eje.

@@ -21,6 +21,7 @@ idea: Todo empieza con alguien que no encuentra su puerta. Antes de dibujar, se 
 - Sin él, cada persona del equipo imagina una cosa.
 ! Empezar a dibujar sin saber quién lo va a usar.
 orden: De la idea al objeto | detectar el problema > investigar > generar ideas > hacer un prototipo > probar > producir
+escribe: Escribe el encargo, o *briefing*, para la señalización de un instituto. | Qué problema hay y a quién le pasa ; Qué se pide, dónde y con qué límites de dinero y plazo ; Cómo se sabrá que funciona ; Has observado y preguntado antes de proponer
 * Un documento dice el objetivo, el público, el plazo y los límites. ¿Cómo se llama? | *briefing* => El encargo por escrito. | boceto => Es un dibujo rápido. | prototipo => Es una versión para probar.
 * Una señal se confunde de lejos con otra. ¿Qué tienes delante? | un problema de diseño => Alguien se pierde por culpa de la forma. | un fallo del usuario => Quien duda no se equivoca: falla la señal. | un asunto de gusto => Se puede comprobar midiendo.
 * ¿Qué haces antes de dibujar la primera idea? | observar a quien lo usa => De ahí salen las pistas. | elegir la tipografía => Es una decisión posterior. | preparar la imprenta => Es el último paso.
@@ -49,6 +50,7 @@ idea: Abrir y cerrar dos veces, dibujar sin borrar y equivocarse cuando aún es 
 ! Enamorarse de la primera idea: hacen falta varias para poder elegir.
 > En la prueba se piden bocetos: se valora que haya ideas distintas, no una sola repetida.
 clasifica: ¿Divergir o convergir? | Abrir posibilidades: lluvia de ideas, investigar ; Cerrar: elegir, definir el problema
+escribe: Explica por qué se hacen varios bocetos y prototipos baratos antes de elegir. | Primero se abre: muchas ideas; luego se cierra: elegir ; El boceto cuesta poco y permite comparar ; El prototipo enseña fallos que en el papel no se ven ; Equivocarse pronto sale más barato
 * El equipo apunta cincuenta ideas sin descartar ninguna. ¿En qué fase está? | divergente => Abre posibilidades. | convergente => Elegiría una. | producción => Ya estaría fabricando.
 ver: dib 100 56 | bola 10 28 4 azul & flecha 16 26 40 8 azul & flecha 16 27 44 18 azul & flecha 16 28 46 28 azul & flecha 16 29 44 38 azul & flecha 16 30 40 48 azul & ico 48 8 4 ambar lightbulb & ico 52 18 4 ambar lightbulb & ico 54 28 4 ambar lightbulb & ico 52 38 4 ambar lightbulb & ico 48 48 4 ambar lightbulb ^0
 * ¿Cuándo sale más barato descubrir un fallo? | en el prototipo => Es una maqueta de cartón. | en la fábrica => Ya hay moldes y piezas. | en la tienda => Habría que retirarlo todo.
@@ -80,6 +82,7 @@ idea: Tú callas y miras. Y al final, escribes qué problema resuelve cada decis
 > Proyecto con bocetos y memoria justificada.
 > Se pide una memoria: por qué ese material, esa medida y ese color.
 clasifica: ¿De qué ámbito es? | Gráfico: un cartel, una señal ; Producto: una silla, unas tijeras ; Interiores: una cafetería, un escaparate
+escribe: Escribe la memoria breve de una lámpara de mesa para estudiar. | Necesidad y persona a la que se dirige ; Decisiones de forma, material y color, cada una con su motivo ; Qué cambió después de probarla ; Los tres campos: gráfico, producto y espacios, y a cuál pertenece
 * Una persona prueba tu señal y se queda parada. ¿Qué falla? | el diseño => Si duda, la señal no es clara. | la persona => Es quien la va a usar. | la prueba => Ha servido: ya sabes dónde mirar.
 * Durante la prueba, ¿qué hace quien diseña? | callar y mirar => Las dudas son la información. | explicar cómo se usa => Taparía el fallo. | terminar la tarea => La hace la persona.
 * Una lámpara, ¿a qué ámbito pertenece? | producto => Es un objeto. | gráfico => Sería un cartel. | interiores => Sería la habitación entera.
@@ -122,6 +125,7 @@ idea: La misma persona puede hacer un libro, una señal y una tienda. Cambia lo 
 ! Confundir envase con embalaje: el envase toca el producto; el embalaje lo protege en el transporte.
 > Emparejar campos con descripciones y clasificar objetos en artesanales, artísticos o industriales.
 clasifica: ¿De qué rama es? | Editorial: una revista, una novela ; Identidad: un logotipo, un manual de marca ; Señalética: el plano de un hospital, las flechas de un aeropuerto ; Espacios: un escaparate, un decorado
+escribe: Explica la diferencia entre arte, artesanía y diseño y nombra ramas del diseño. | Arte: expresa; artesanía: a mano y piezas distintas ; Diseño: resuelve una necesidad y se puede producir en serie ; Ramas: gráfico, producto, interiores, moda ; Ecodiseño: piensa en todo el ciclo de vida desde el principio
 * Una vasija torneada a mano, firmada y con pequeñas diferencias entre piezas. ¿Qué es? | artesanía => Manos expertas y pocas unidades. | producto industrial => Serían todas idénticas. | diseño gráfico => No es una imagen impresa.
 * ¿Quién decide el margen y el tamaño de letra de una novela? | quien hace el diseño editorial => Piensa en horas de lectura. | quien hace la señalética => Piensa en orientarse. | quien hace la escenografía => Piensa en un escenario.
 * Una silla que se atornilla y se desmonta, ¿qué facilita? | repararla y reciclarla => Es ecodiseño. | que pese más => Los tornillos apenas pesan. | que sea única => Se fabrica en serie.
@@ -165,6 +169,7 @@ idea: La máquina hace miles de sillas, y hacen falta ideas nuevas para que valg
 ! Decir que el Art Nouveau rechaza la máquina: imprimía carteles por miles. Quien la rechazaba era Arts and Crafts.
 > Análisis de un objeto y su contexto.
 parejas: El mismo estilo, según el país | España = Modernismo ; Alemania = *Jugendstil* ; Viena = Secesión ; Francia = Art Nouveau
+escribe: Compara Arts and Crafts con Art Nouveau. | Los dos reaccionan a los productos industriales feos ; Arts and Crafts, William Morris: volver a la artesanía ; Problema: hecho a mano sale caro ; Art Nouveau: línea curva de planta en toda Europa, y acepta materiales nuevos
 * Tallos, flores y una melena que se enrosca. ¿Qué estilo es? | Art Nouveau => La línea imita a las plantas. | estilo suizo => Es retícula y orden. | Bauhaus => No llevaría adornos.
 ver: obra mucha~ ^0
 * ¿Qué ganó la gente con la fábrica? | objetos más baratos => Aunque muchos, mal pensados. | objetos hechos a mano => Eso se perdió. | objetos únicos => Salían miles iguales.
@@ -204,6 +209,7 @@ idea: Artistas y fábricas en la misma mesa. Media esfera, un tubo, un círculo:
 - Mies la cerró en 1933, bajo la presión nazi. ^3
 ! Atribuir «la forma sigue a la función» a la Bauhaus.
 parejas: ¿Qué hizo? | Marianne Brandt = tetera y lámparas de la Bauhaus ; Anni Albers = tejidos ; Eileen Gray = mesa ajustable de acero y vidrio ; Ray Eames = muebles, con Charles Eames ; Charlotte Perriand = mobiliario moderno
+escribe: Explica las ideas de la Bauhaus con un objeto y nombra a dos diseñadoras. | 1919-1933; une arte e industria ; La forma sigue a la función y no hay adorno ; Lámpara de Wagenfeld, tetera de Marianne Brandt o silla de Breuer ; Mujeres: Marianne Brandt, Gunta Stölzl, Anni Albers
 * ¿Qué criticaba William Morris? | los productos feos de la fábrica => Defendía la artesanía. | los muebles hechos a mano => Era justo lo que hacía. | el arte de la Edad Media => Lo admiraba.
 ver: obra morris~ ^0
 * ¿Quién fundó la Bauhaus? | Walter Gropius => En Weimar, en 1919. | William Morris => Había muerto en 1896. | Dieter Rams => Es de otra generación.
@@ -246,6 +252,7 @@ idea: Una flor, un rayo de sol, un cuadro de colores, una casa sobre una cascada
 > Verdadero o falso y emparejar autores con obras o movimientos.
 parejas: ¿Quién lo diseñó? | silla Wassily = Marcel Breuer ; silla Roja y Azul = Gerrit Rietveld ; Casa Tassel = Victor Horta ; silla Tulip = Eero Saarinen ; Guggenheim de Bilbao = Frank Gehry
 parejas: ¿De qué movimiento es? | William Morris = Arts and Crafts ; René Lalique = Art Nouveau ; Mondrian = Neoplasticismo ; Ettore Sottsass = Memphis ; Ródchenko = Constructivismo
+escribe: Compara De Stijl con el diseño orgánico. | De Stijl: líneas rectas, colores primarios; silla de Rietveld ; Orgánico: curvas inspiradas en lo vivo; Aalto, Saarinen, los Eames ; Uno busca el orden; el otro, la comodidad y el cuerpo ; Citas un objeto de cada uno
 * «Todo son curvas, flores y mujeres de pelo largo.» ¿De qué estilo es el cartel? | Art Nouveau => Como los de Mucha. | Neoplasticismo => Solo usa rectas. | estilo suizo => Es retícula y palo seco.
 * ¿Qué movimiento nace como protesta contra los productos de la Revolución Industrial? | Arts and Crafts => Morris vuelve al taller. | Memphis => Protesta contra el diseño sobrio. | Art Déco => Celebra la máquina.
 * Una casa se construye encima de una cascada, con la piedra del lugar. ¿Qué idea sigue? | la del organicismo => El edificio crece con el sitio. | la del constructivismo => Es geometría y propaganda. | la del Art Déco => Es adorno geométrico.
@@ -275,6 +282,7 @@ idea: Después de la guerra, una retícula para la página y ni un botón de má
 > Se compara el funcionalismo con el posmodernismo: qué defiende cada uno.
 orden: Escuelas y movimientos | Arts and Crafts: William Morris > Art Nouveau: curvas de planta > Deutscher Werkbund: 1907 > Bauhaus: 1919-1933 > Escuela de Ulm: 1953 > Memphis: 1981
 clasifica: ¿Qué defiende cada uno? | Quitar lo que sobra: Dieter Rams, Escuela de Ulm ; Adornar y jugar: Memphis, Ettore Sottsass
+escribe: Explica qué es el estilo suizo y los principios de Dieter Rams. | Suizo: retícula, letra sin remates, fotografía y texto a la izquierda ; Rams: «menos, pero mejor» ; Buen diseño: útil, comprensible, discreto y duradero ; Su trabajo para Braun influye en productos actuales
 * ¿Qué ordena la página en el estilo suizo? | una retícula => Líneas invisibles que lo alinean todo. | un adorno floral => Es del Art Nouveau. | un marco dorado => Es más del Art Déco.
 * ¿De qué año es la letra Helvetica? | 1957 => Nació en Suiza. | 1919 => Es el año de la Bauhaus. | 1981 => Es el año de Memphis.
 * Una radio blanca con dos botones y nada más. ¿A quién recuerda? | Dieter Rams => «Menos, pero mejor». | Ettore Sottsass => La llenaría de color. | William Morris => Buscaría la artesanía.
@@ -308,6 +316,7 @@ idea: Colores chillones contra el buen gusto. Y después, la pregunta que queda:
 ! Confundir obsolescencia programada con percibida: en la percibida el objeto funciona, pero parece viejo.
 clasifica: ¿Qué defiende? | Volver a lo hecho a mano: Arts and Crafts ; Unir arte e industria: Bauhaus, Werkbund ; Romper el buen gusto: Memphis
 orden: Del posmodernismo a hoy, y lo de antes | Arts and Crafts > Bauhaus > Escuela de Ulm > Memphis
+escribe: Compara el grupo Memphis con el funcionalismo y explica qué es la obsolescencia. | Memphis, Milán, 1981, Sottsass: color, humor y formas absurdas ; Contesta al «menos es más» ; Obsolescencia: el objeto dura poco por diseño o por moda ; Hoy: sostenibilidad, accesibilidad y diseño digital
 * Una estantería rosa, verde y con patas torcidas. ¿A qué grupo recuerda? | Memphis => Color, humor y formas absurdas. | Bauhaus => Sería geometría sobria. | Escuela de Ulm => Quitaría todo lo que sobra.
 * Cambias de móvil porque el tuyo «parece viejo». ¿Cómo se llama eso? | obsolescencia percibida => El aparato funciona. | diseño inclusivo => Habla de que sirva a todo el mundo. | ecodiseño => Haría que durase más.
 * ¿Quién escribió *Diseñar para el mundo real*? | Victor Papanek => Contra el diseño que vende lo que no hace falta. | Patricia Urquiola => Es diseñadora actual. | Louis Sullivan => Escribió que la forma sigue a la función.
@@ -344,6 +353,7 @@ idea: Una letra tiene cuerpo, voz y necesita aire alrededor.
 - Las tres cosas se arreglan antes de cambiar de letra.
 ! Estirar una letra para que quepa: se deforma.
 parejas: ¿Qué espacio es? | *kerning* = entre dos letras ; *tracking* = en toda la palabra ; interlineado = entre líneas ; margen = alrededor del texto
+escribe: Explica qué son el cuerpo, el interletrado y el interlineado y qué letra usarías en un libro y en una señal. | Cuerpo: tamaño de la letra ; Interletrado: aire en toda la palabra; *kerning*: entre dos letras concretas ; Interlineado: aire entre renglones ; Libro: con remates; señal: sin remates y grande
 * En la palabra «AVE», la A y la V parecen demasiado separadas. ¿Qué ajustas? | el *kerning* => Es el hueco de una pareja. | el interlineado => Separa líneas, no letras. | la retícula => Ordena la página.
 * ¿Qué letra pondrías en una señal de carretera? | palo seco => Limpia y legible de lejos. | caligráfica => Se confunde a distancia. | romana muy fina => Los remates se pierden.
 * ¿Para qué texto elegirías una letra con remates? | una novela impresa => Los remates ayudan en textos largos. | una señal de tráfico => Mejor palo seco. | un icono de móvil => Se perderían los remates.
@@ -377,6 +387,7 @@ idea: Qué se lee primero, cuánto blanco hace falta y cómo decirlo sin idioma.
 - Mirada, gesto y tres tamaños de letra. ^3
 - Un buen cartel se entiende en tres segundos, desde la otra acera.
 ! Rellenar todo el espacio: el blanco también dirige la mirada.
+escribe: Diseña sobre papel el cartel de un concierto y justifica la jerarquía. | Un elemento manda: se ve primero ; Orden de lectura: qué, quién, cuándo y dónde ; Contraste suficiente entre letra y fondo ; El espacio en blanco separa y da importancia
 * ¿Qué consigue el espacio vacío alrededor de un titular? | que destaque => Nada compite con él. | que parezca pequeño => Ocurre lo contrario. | que falte texto => No es un hueco por llenar.
 * Texto gris claro sobre blanco. ¿Qué falla? | el contraste => No llega a 4,5 a 1. | el tamaño del papel => No tiene que ver. | la retícula => Puede estar bien alineado.
 * Un dibujo de una maleta indica la consigna. ¿Qué es? | un pictograma => Se entiende sin idioma. | un logotipo => Son letras de una marca. | una textura => Es una superficie.
@@ -409,6 +420,7 @@ idea: Cuatro maneras de firmar, un manual para no estropearla y dos modos de col
 > Proyecto de cartel, marca o doble página con memoria.
 parejas: Partes de una marca | Logotipo = solo letras ; Isotipo = solo símbolo ; Imagotipo = letras y símbolo separables ; Isologo = letras y símbolo fundidos
 clasifica: ¿CMYK o RGB? | CMYK: cartel impreso, revista ; RGB: web, vídeo
+escribe: Diseña la marca de una panadería y explica sus versiones y su color. | Dices el tipo: logotipo, isotipo, imagotipo o isologo ; Área de respeto y tamaño mínimo ; Versión en un color ; RGB para pantalla, CMYK o Pantone para papel
 * Vas a imprimir un cartel. ¿En qué modo de color preparas el archivo? | CMYK => Son las tintas de la imprenta. | RGB => Es para pantallas. | escala de grises => Perderías el color.
 * El símbolo de una marca se puede usar solo o junto al nombre. ¿Qué es? | un imagotipo => Letras y símbolo, separables. | un isologo => No se podrían separar. | un logotipo => Solo tendría letras.
 ver: logos imagotipo ^0
@@ -441,6 +453,7 @@ idea: Tu ojo agrupa lo cercano, junta lo parecido, sigue la curva y cierra el c�
 - Si no se separan bien, el cartel no se entiende. Si se confunden a propósito, engancha. ^1
 ! Nombrar la ley de la Gestalt y no dibujarla, cuando el enunciado pide un ejemplo visual.
 parejas: ¿Qué ley es? | cerca = proximidad ; parecido = semejanza ; camino suave = continuidad ; falta un trozo = cierre
+escribe: Explica cuatro leyes de la Gestalt con un ejemplo. | Proximidad: lo cercano se agrupa ; Semejanza: lo parecido va junto ; Continuidad y cierre: el ojo completa ; Figura y fondo: el jarrón y las dos caras
 * En una carta de restaurante, cada precio está pegado a su plato. ¿Qué ley se usa? | proximidad => Lo cercano se lee junto. | cierre => No falta ningún trozo. | figura y fondo => No hay nada que separar.
 * Un logotipo dibuja un panda con manchas negras sin contorno, y aun así lo ves entero. ¿Qué ley es? | cierre => Tu cerebro lo completa. | semejanza => No agrupa cosas parecidas. | proximidad => No agrupa cosas cercanas.
 * Todos los enlaces de una web son azules. ¿Qué ley los agrupa? | semejanza => Mismo color, mismo grupo. | cierre => Completa formas abiertas. | continuidad => Sigue un camino.
@@ -484,6 +497,7 @@ idea: Repetir con orden, equilibrar lo que pesa y saber si sumas luz o restas ti
 ! Creer que equilibrio es lo mismo que simetría: un punto rojo pequeño puede equilibrar una mancha gris grande.
 > Definir una ley de la Gestalt, el ritmo, el módulo o el peso visual, a menudo con un dibujo pequeño.
 clasifica: ¿Qué transmite? | Composición estática: simetría, horizontal, objeto centrado ; Composición dinámica: diagonal, curva, ritmo creciente
+escribe: Explica la diferencia entre módulo y ritmo y entre mezcla aditiva y sustractiva. | Módulo: pieza que se repite; ritmo: el orden de la repetición ; Equilibrio: lo grande u oscuro pesa más ; Aditiva: luz, RGB, suma blanco ; Sustractiva: tinta, CMY, tiende a negro
 num: Un cartel áureo mide 50 cm de ancho. ¿Cuántos centímetros mide de alto, redondeando? | 81 | cm => 50 × 1,618 = 80,9.
 * ¿Qué mezcla usa la pantalla de un móvil? | aditiva => Suma luz roja, verde y azul. | sustractiva => Esa es de las tintas. | neutra => No existe.
 * ¿Qué pesa más en una composición? | una mancha oscura y grande => Tira de la mirada. | una mancha gris y pequeña => Pasa más desapercibida. | un hueco en blanco => Da aire, no peso.
@@ -525,6 +539,7 @@ idea: Nadie es la persona media. Se diseña para quien llega más bajo y para qu
 - Si los pies cuelgan, la silla está mal, no tú. ^1
 ! Olvidar qué pasa con el objeto cuando se rompe.
 clasifica: ¿Para qué medida diseñas? | Para la persona más alta: puerta, cama ; Para la más baja: estante alto, botón del ascensor ; Ajustable: silla de oficina, volante
+escribe: Explica qué es un percentil y cuál usarías para una puerta y para un estante. | Percentil 95: el 95 % mide igual o menos ; La puerta, para los altos: percentil alto ; El estante, para que llegue la gente baja: percentil bajo ; La silla, regulable; nadie es la persona media
 * ¿Por qué diseñar para la persona media es un error? | casi nadie es medio en todo => Se usan percentiles y piezas ajustables. | la media no se puede calcular => Se calcula, pero engaña. | la media sale muy cara => No es la razón.
 * Vas a colocar el botón de un ascensor. ¿Para quién calculas la altura? | para quien llega más bajo => Si llega esa persona, llegan todas. | para la persona más alta => Muchas no llegarían. | para la persona media => La mitad tendría problemas.
 * Sentado en una silla, te cuelgan los pies. ¿Qué está mal? | la silla => Es demasiado alta para ti. | tus piernas => El objeto se adapta a la persona. | el suelo => No tiene la culpa.
@@ -557,6 +572,7 @@ idea: Copiar una semilla, hacer una rampa que usa todo el mundo y doblar un pape
 ! Añadir capas al envase para que parezca mejor: cada material pegado lo hace más difícil de reciclar.
 > Proyecto de objeto, envase o espacio con vistas y justificación.
 orden: Diseñar un envase | conocer el objeto > medirlo y protegerlo > desplegar la caja en plano > colocar los gráficos > prototipo en cartulina > prueba de uso y reciclaje
+escribe: Explica qué tiene que cumplir un buen envase y qué es el diseño para todos. | Protege, informa, se transporta y se abre bien ; Menos material y fácil de reciclar ; Diseño para todos: lo puede usar el mayor número de personas sin adaptarlo ; Se protege con patente, diseño industrial o marca
 * Una caja lleva cartón, plástico y espuma pegados. ¿Qué problema tiene? | no se puede reciclar bien => Hay que separar materiales. | no protege el producto => Protege de más. | no se puede imprimir => El cartón se imprime.
 * ¿De dónde salió la idea del velcro? | de semillas pegajosas => Se enganchaban al pelo de un perro. | de una cremallera rota => No es el origen. | de una telaraña => No es el origen.
 * Una rampa ayuda a quien va en silla y a quien lleva un carrito. ¿Qué diseño es? | inclusivo => Sirve a todo el mundo. | exclusivo => Dejaría gente fuera. | decorativo => Tiene una función clara.
@@ -583,6 +599,7 @@ idea: Se dibujan los pasos, se acorta el triángulo de la cocina y se mezclan tr
 - Importan también la **acústica** y los materiales.
 ! Iluminar una sala con una sola lámpara en el techo: aplana y deja sombras donde se trabaja.
 clasifica: ¿Qué luz es? | General: plafón del techo, luz del día ; Puntual: flexo, foco sobre un cuadro ; Ambiental: tira detrás de un mueble, vela
+escribe: Explica cómo organizarías una cocina pequeña. | Zonas según los pasos: guardar, lavar, cocinar ; Triángulo de trabajo entre nevera, fregadero y placa ; Circulación libre y medidas del cuerpo ; Luz general, de trabajo y de ambiente
 * En una clínica, el pasillo del público se cruza con el del personal. ¿Qué falla? | el recorrido => Alguien se estorba en cada cruce. | la fachada => No tiene que ver. | el logotipo => No tiene que ver.
 * ¿Qué une el triángulo de trabajo de una cocina? | nevera, fregadero y fuego => Entre ellos se camina sin parar. | mesa, silla y ventana => Es la zona de comer. | puerta, pasillo y salón => Es el resto de la casa.
 * Lees en una butaca. ¿Qué luz necesitas? | puntual => Dirigida a la página. | general => Ilumina todo por igual. | ambiental => Crea clima, no alumbra el libro.
@@ -619,6 +636,7 @@ idea: Elige cuatro de la lista y di qué cambia en el objeto por cada uno. Nombr
 ! Escribir una lista de palabras sueltas: «ergonomía, estética, función, material». Falta aplicarlas al objeto que te piden.
 > «¿Qué factores deben tenerse en cuenta en el diseño de…? Indique al menos cuatro y explíquelos» y, después, bocetos y propuesta final.
 orden: Del encargo al objeto | entender quién lo usa > fijar los requisitos > hacer bocetos > probar un prototipo > corregir y fabricar
+escribe: Analiza una mochila escolar con los cuatro factores del diseño. | Funcional: qué hace y cómo se usa ; Formal: forma, color y material ; Económico y técnico: fabricación y precio ; Social y ambiental: a quién llega y qué pasa al tirarla
 * «Pensaría en el usuario.» ¿Qué le falta a esa respuesta? | decir qué cambia en el objeto => Hay que aplicarlo. | una palabra en inglés => No añade nada. | más factores iguales => Repetir no suma.
 * Unas tijeras solo sirven a diestros. ¿Qué factor falla? | la ergonomía => El hueco no se adapta a la otra mano. | la estética => Pueden ser bonitas igual. | el transporte => No tiene que ver.
 * Una silla de oro en un palacio dice quién manda. ¿Qué función cumple? | simbólica => Habla de quien la tiene. | práctica => Sería sentarse. | estética => Sería gustar.
@@ -653,6 +671,7 @@ idea: El gel se abre con las manos mojadas, la marca cabe en un icono y el carte
 ! Diseñar solo para la pantalla: la marca también irá en un sello, en un bordado o en una lona.
 > Los tres encargos que más salen: un envase, una marca y un cartel.
 clasifica: ¿Qué cuidas antes? | Envase: abrirlo con una mano, reciclarlo ; Marca: que valga a un color, que sea reconocible ; Cartel: que se lea de lejos, un solo mensaje
+escribe: Elige un envase de tu casa y analízalo. | Forma, material y cómo se abre ; Etiqueta: jerarquía, color y letra ; Marca: tipo y cómo se reconoce ; Impacto y una mejora concreta
 * Un guante de cocina se resbala al coger una fuente. ¿Qué factor falló primero? | la seguridad => El riesgo de quemarse manda. | la estética => Puede ser precioso y peligroso. | la marca => No influye en el agarre.
 * Una marca lleva un degradado de siete colores. ¿Dónde dará problemas? | en un sello de goma => Solo tiene una tinta. | en una pantalla => Ahí se ve bien. | en un vídeo => También funciona.
 * Un bote de gel se abre en la ducha. ¿Qué cuidas? | que no resbale => Las manos están mojadas. | que pese mucho => Se caería más. | que sea de cristal => Rompe y corta.
@@ -693,6 +712,7 @@ idea: Mira para quién es, qué problema resuelve y dónde falla; luego cambia s
 ! Criticar por gusto personal: cada pega necesita una persona afectada y una prueba.
 > En Madrid: análisis crítico de un diseño y propuesta de mejora, 2,5 puntos.
 orden: Un análisis crítico | describir lo que se ve > para quién y para qué > aciertos > fallos por importancia > mejora con dibujo
+escribe: Elige un cartel que no funcione y propón una mejora justificada. | Describes por capas: imagen, texto, color, composición ; Dices el fallo con un término: contraste, jerarquía, ruido ; Cambias lo justo ; Explicas qué efecto tendrá en quien lo lee
 * ¿Qué frase es un fallo de diseño bien dicho? | La letra gris sobre blanco no se lee al sol. => Se comprueba y afecta a alguien. | La letra me parece bastante aburrida. => Es gusto. | La letra es del tipo palo seco. => Solo describe.
 * Has criticado que un envase mezcla cartón y plástico pegados. ¿Qué mejora encaja? | hacerlo de un solo material => Responde a ese fallo. | cambiarle el color => No resuelve nada. | hacerlo más grande => Aumenta el residuo.
 * ¿Qué va primero en un análisis? | lo que se ve => Es la base de todo. | tu opinión => Va después de los datos. | la mejora => Va al final.
@@ -740,6 +760,7 @@ idea: Tres ideas rápidas, una elegida con motivos y un dibujo que otra persona 
 ! Presentar una sola idea sin decir qué otras se probaron: falta el método.
 > En Madrid, el proyecto vale 4,5 puntos y parte del diseño que se analiza.
 orden: Un proyecto de diseño en el examen | subrayar requisitos > tres bocetos > elegir con criterios > lámina con medidas > memoria > comprobar requisitos
+escribe: Un examen pide un soporte para el móvil. Escribe el plan de tu lámina. | Subrayas quién, qué, dónde y condiciones ; Tres ideas rápidas y la elegida, con motivo ; Dibujo que explica: vistas, medidas, detalle y uso ; Memoria breve y tiempo reservado para la presentación
 * El encargo pide que el objeto sea plegable. Tu mejor idea no se pliega. ¿Qué haces? | buscar otra o modificarla => Es un requisito. | presentarla igual => Incumple el encargo. | quitar la palabra del enunciado => No se puede cambiar.
 * ¿Qué dibujo aclara mejor el tamaño de una mochila? | una persona llevándola => Da la escala de un vistazo. | la mochila sola => No se sabe cuánto mide. | el logotipo de la marca => No informa del tamaño.
 * ¿Qué línea pertenece a la memoria? | Cierre de imán, para abrir con una mano. => Decisión y motivo. | La mochila es la que se ve arriba. => Repite el dibujo. | Me ha gustado mucho este proyecto. => No explica nada.

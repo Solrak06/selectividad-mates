@@ -23,6 +23,7 @@ idea: Cada cosa de una imagen pesa y tira de tu mirada. Componer es repartir ese
 - Tu mirada sube sola hasta la bandera. ^1
 - Horizontal: calma. Vertical: solemnidad. Diagonal: movimiento.
 ! Usar «bonito» o «impactante» en lugar de vocabulario técnico.
+escribe: Analiza una imagen que tengas cerca con cuatro elementos del lenguaje visual. | Punto, línea, plano y textura: dices cuál manda ; Peso visual: lo grande, oscuro o aislado pesa más ; Equilibrio simétrico o asimétrico ; Líneas que guían el ojo y dónde acaba la mirada
 * ¿Qué línea transmite calma? | la horizontal => Como un horizonte o alguien tumbado. | la diagonal => Da movimiento. | la quebrada => Da tensión.
 * Un punto pequeño, solo, en una esquina. ¿Por qué pesa tanto? | por estar aislado => Nada compite con él. | por ser pequeño => El tamaño restaría peso. | por ser redondo => La forma apenas influye.
 * ¿Qué suele transmitir una composición simétrica? | orden y poder => Templos y retratos de reyes. | prisa y caos => Eso lo dan las diagonales. | risa y juego => No es lo habitual.
@@ -62,6 +63,7 @@ idea: Tono, saturación y luminosidad. Y un vecino que lo cambia todo.
 ! Creer que un color se ve igual en todas partes: depende de lo que tiene al lado.
 parejas: Contrastes de color | Rojo y verde = complementarios ; Azul y naranja claro = frío y cálido ; Blanco y negro = luminosidad ; Rojo puro y rojo grisáceo = saturación
 clasifica: ¿Qué función tiene el color? | Descriptiva: un limón amarillo, el césped verde ; Expresiva: un caballo azul de Franz Marc ; Simbólica: el azul del manto de la Virgen, el luto negro
+escribe: Explica las tres propiedades del color y qué ocurre al poner juntos dos complementarios. | Tono, saturación y luminosidad ; Complementarios: opuestos en el círculo, como rojo y verde ; Juntos se refuerzan; mezclados se apagan ; El color puede ser simbólico o expresivo, no solo copia
 * En este cuadro, ¿qué función tiene el color? | expresiva => Marc pinta lo que siente, no lo que ve. | descriptiva => Los caballos no son azules. | decorativa => No rellena: es el centro del cuadro.
 ver: obra marc~ ^0
 * ¿Qué ha cambiado entre estos dos rojos? | la saturación => El segundo tiene menos color. | la luminosidad => Los dos son igual de claros. | el tono => Los dos siguen siendo rojos.
@@ -90,6 +92,7 @@ idea: Primero describe, luego busca el símbolo y al final pregunta por su époc
 ! Empezar por la interpretación: primero va lo que se ve.
 > Análisis formal, funcional y de contexto de una obra.
 orden: Comentar una obra | Describe lo que se ve > Analiza la forma > Busca los símbolos > Relaciona con su época > Valora con razones
+escribe: Explica los pasos de un comentario de obra y la diferencia entre describir e interpretar. | Identificar, describir, analizar, explicar el significado y valorar ; Describir: lo que cualquiera ve ; Interpretar: lo que significa, con pruebas de la imagen ; El estilo se justifica con rasgos concretos
 * Alguien dice que el perro de este retrato representa la fidelidad. ¿Qué está haciendo? | iconografía => Reconoce un símbolo. | iconología => Eso explicaría la época. | análisis formal => Eso hablaría de línea y color.
 ver: obra arnolfini~ | m 38 78 28 20 ambar ^1
 * ¿Qué va primero en un comentario? | la descripción => Lo que se ve, sin interpretar. | la valoración => Va al final. | el contexto => Va después del análisis.
@@ -117,6 +120,7 @@ idea: Un triángulo sobre columnas y un cuerpo que descansa en una pierna. Todo 
 ! Decir que el templo griego era para que entraran los fieles: era la casa del dios, y el culto se hacía fuera.
 > Comparar una obra clásica con otra que la retoma.
 parejas: Cada orden, con su seña | dórico = capitel liso ; jónico = dos volutas ; corintio = hojas de acanto
+escribe: Compara los tres órdenes griegos y explica qué es el canon. | Dórico: sin basa, capitel liso, sobrio ; Jónico: basa y volutas; corintio: hojas de acanto ; Canon: proporciones ideales del cuerpo, según partes que se repiten ; Policleto, *Doríforo*
 * El peso cae en una pierna y los hombros se inclinan al revés que la cadera. ¿Cómo se llama? | contrapposto => Da vida a una figura quieta. | escorzo => Es ver algo en profundidad. | canon => Es la medida ideal.
 ver: obra doriforo~ | l 26 24 66 18 azul & l 34 46 58 50 rojo ^1
 * ¿Qué orden lleva hojas en el capitel? | corintio => Hojas de acanto. | jónico => Lleva volutas. | dórico => Es liso.
@@ -145,6 +149,7 @@ idea: Roma añade el arco, la bóveda y las arrugas. Los cristianos se quedan co
 - Los cristianos no copian el templo: copian la **basílica**, donde cabe la gente. ^1
 - El arte clásico no desaparece: sigue debajo. ^3
 ! Decir que Roma solo copió a Grecia: el hormigón y la cúpula le dan espacios que Grecia no tuvo.
+escribe: Compara el retrato griego con el romano y di qué añade Roma a la arquitectura. | Grecia idealiza; Roma, en la República, retrata arrugas y edad ; En el Imperio, el retrato es propaganda: *Augusto de Prima Porta* ; Arco, bóveda, cúpula y hormigón ; Edad Media: la imagen enseña la fe
 * Un busto muestra a un hombre mayor, con papada y arrugas. ¿De dónde será? | de Roma => Buscaba el parecido. | de Atenas => Buscaba el ideal. | de Bizancio => Hacía figuras planas.
 * ¿Qué permite a Roma cubrir espacios enormes? | el arco y el hormigón => Con ellos se hacen bóvedas y cúpulas. | las columnas dóricas => Son de origen griego. | las vigas de hierro => Llegan en el siglo XIX.
 * ¿Qué era una basílica romana antes de ser iglesia? | un edificio público => Tribunal y lugar de negocios. | un templo pequeño => El templo se usaba de otra manera. | una casa rica => Eso es una *domus*.
@@ -183,6 +188,7 @@ idea: Renacimiento, Neoclasicismo, plazas vacías y citas con humor: cada época
 ! Usar «clásico» como sinónimo de «antiguo».
 parejas: Obra y arquitecto | Partenón = Ictino y Calícrates ; Cúpula de Florencia = Brunelleschi ; Museo del Prado = Juan de Villanueva ; Templete de San Pietro in Montorio = Bramante
 orden: Lo clásico vuelve | Renacimiento: proporción y perspectiva, siglo XV > Neoclasicismo: David y Canova, siglo XVIII > Pintura metafísica: De Chirico, siglo XX > Posmodernidad: columnas como cita
+escribe: Explica dos regresos de lo clásico en la historia del arte. | Renacimiento: el ser humano como medida, proporción y perspectiva ; Neoclasicismo: razón y virtud; David y Canova ; Pintura metafísica de De Chirico: plazas vacías ; Posmodernidad: cita con humor, como la Piazza d'Italia
 * ¿Qué añade De Chirico a lo clásico? | inquietud => Arcos y estatuas en plazas sin nadie. | alegría => Son espacios silenciosos. | realismo => Las perspectivas no cuadran.
 * ¿Para qué usa David una historia romana? | para hablar del deber en su época => Pinta poco antes de la Revolución francesa. | para decorar un templo romano => Es un cuadro del siglo XVIII. | para enseñar arqueología => No es un estudio científico.
 * ¿Qué ordena Bramante en su templete? | columnas y cúpula => Vocabulario romano con compás renacentista. | hierro y vidrio => Son del siglo XIX. | gárgolas y agujas => Son del gótico.
@@ -212,6 +218,7 @@ idea: Egipto pinta lo que sabe, la Edad Media pinta quién manda y Giotto pone l
 - Aún no hay perspectiva exacta, pero hay un lugar. ^1
 ! Decir que el arte medieval «no sabía» hacer perspectiva: buscaba otra cosa.
 clasifica: ¿Cómo resuelven el espacio? | Egipto: cada parte por su mejor lado, sin fondo ; Edad Media: fondo de oro, tamaño según el rango ; Giotto: figuras con peso, un lugar reconocible
+escribe: Explica cómo se representa el espacio en Egipto, en la Edad Media y en Giotto. | Egipto: cada parte por su lado más claro, sin profundidad ; Edad Media: tamaño según importancia y fondo dorado ; Giotto: volumen, suelo y arquitecturas donde caben las figuras ; No es torpeza: cada época quiere contar algo distinto
 * ¿Por qué esta figura tiene el pecho de frente y la cara de perfil? | por claridad => Cada parte, por su lado más reconocible. | por falta de técnica => Se repitió tres mil años a propósito. | por el movimiento => La postura es solemne y fija.
 ver: obra nebamun~ | m 47 25 32 14 azul & m 54 14 14 14 ambar ^1
 * ¿Por qué el faraón es más grande que los demás? | porque importa más => Es la perspectiva jerárquica. | porque está más cerca => Egipto no usa la distancia. | porque era más alto => No es un dato real.
@@ -239,6 +246,7 @@ idea: Un punto a la altura de tus ojos y, más tarde, el aire que borra lo lejan
 - El Barroco también saca el cuadro del marco: tú estás donde los reyes. ^2
 ! Poner el punto de fuga en cualquier sitio: va en la línea del horizonte, a la altura de los ojos.
 orden: Dibujar una calle en perspectiva | Traza el horizonte > Marca el punto de fuga > Lleva a él las líneas que se alejan > Dibuja de frente lo que está de cara
+escribe: Explica la perspectiva lineal y la aérea con un ejemplo de cada una. | Lineal: las paralelas se juntan en un punto de fuga ; *La Trinidad*, de Masaccio, o *La última cena*, de Leonardo ; Aérea: lo lejano, más claro, azulado y borroso ; *Las meninas*, de Velázquez
 * ¿Dónde se juntan estas líneas? | en el punto de fuga => Está en la cabeza de Jesús. | en el centro de la mesa => Míralas: pasan por encima. | en el borde del cuadro => Van hacia dentro.
 ver: obra cena~ | l 14 4 50 48 rojo & l 86 4 50 48 rojo & l 3 22 50 48 rojo & l 97 22 50 48 rojo ^0
 * Las montañas del fondo se ven azuladas y borrosas. ¿Qué recurso es? | perspectiva aérea => El aire se interpone. | perspectiva lineal => Usa puntos de fuga. | perspectiva jerárquica => Usa el tamaño como rango.
@@ -273,6 +281,7 @@ idea: El ojo puede pasear por la escena, inclinar una mesa o rodear una guitarra
 > Analizar la representación del espacio en dos obras de épocas distintas.
 clasifica: Cubismos | Analítico: colores apagados, objeto casi irreconocible ; Sintético: papel pegado, colores vivos
 orden: Del contorno a la faceta | Impresionismo: la luz deshace el contorno > Cézanne: planos de color > Cubismo analítico: facetas > Cubismo sintético: collage
+escribe: Explica tres maneras de representar el espacio sin punto de fuga. | China y Japón: rollos que se recorren, vista alta y vacíos ; Cézanne: varios puntos de vista en una misma mesa ; Cubismo: todas las caras a la vez ; La perspectiva es una convención, no la única forma de ver
 * Un cuadro lleva un trozo de periódico pegado y colores vivos. ¿Qué cubismo es? | sintético => Suma materiales reales. | analítico => Descompone, casi sin color. | órfico => Trabaja con discos de color.
 * ¿Cómo se alejan las cosas en muchas estampas japonesas? | con líneas paralelas => No se juntan en un punto. | con un punto de fuga => Es el sistema del Renacimiento. | con sombras largas => Casi no hay sombras.
 * ¿Qué se propone Cézanne con su mesa inclinada? | construir el cuadro => Junta varios puntos de vista. | copiar la mesa => Entonces no se inclinaría. | pintar un sueño => Eso es surrealismo.
@@ -305,6 +314,7 @@ idea: Mármol que siente y un fusilado con los brazos en cruz.
 - Pincelada suelta, color de tierra, nada de héroes a caballo.
 ! Decir que el Barroco es solo adorno: usa la luz y la diagonal para emocionar.
 orden: La emoción manda | Barroco: Bernini y Caravaggio > Romanticismo: Goya, Turner y Delacroix > Fauvismo y Die Brücke, 1905 > Der Blaue Reiter, 1911 > Expresionismo figurativo: Francis Bacon
+escribe: Compara cómo emocionan Bernini y Goya. | Bernini: teatro, luz escondida y gesto en su punto más alto ; Goya: soldados sin rostro y víctima iluminada ; Bernini quiere acercar a la fe; Goya, denunciar ; Los dos usan la luz para dirigir la mirada
 * La luz cae solo sobre un hombre con los brazos en cruz. ¿Qué consigue? | que lo mires como a una víctima => Recuerda a un crucificado. | que se vea mejor la hora => La hora da igual. | que parezca más rico => Lleva ropa humilde.
 ver: obra tresmayo~ | f 20 34 30 46 ^1
 * ¿Qué instante elige Bernini para esculpir? | el de máxima emoción => El punto más alto de la historia. | el de reposo, antes de actuar => Eso hace el Renacimiento. | el del nacimiento => No es lo habitual.
@@ -338,6 +348,7 @@ idea: Dos grupos sueltan el color a la vez. Uno lo hace con alegría y el otro, 
 ! Confundir el expresionismo alemán (1905) con el expresionismo abstracto (Pollock, años 40 y 50).
 > Comentario de una obra expresiva: qué recurso produce qué emoción.
 clasifica: ¿Fauvismo o expresionismo? | Fauvismo: color alegre y decorativo, Matisse ; Expresionismo: angustia y líneas duras, Kirchner
+escribe: Compara el fauvismo con los dos grupos expresionistas alemanes. | Fauvismo, París, 1905: Matisse, color puro y gozo ; Die Brücke, Dresde, 1905: Kirchner, formas afiladas y angustia ; Der Blaue Reiter, Múnich, 1911: Kandinsky y Marc, color espiritual ; Todos separan el color de la realidad
 * Un cuadro de 1905 con una playa roja y árboles azules, muy alegre. ¿Qué es? | fauvismo => Color libre y gozoso. | expresionismo => Sería tenso. | realismo => No copia el color.
 * ¿Qué grupo pintó animales de color azul? | Der Blaue Reiter => Franz Marc era uno de ellos. | Die Brücke => Pintaba la ciudad. | Fluxus => Hacía acciones.
 ver: obra marc~ ^0
@@ -376,6 +387,7 @@ idea: Tinta negra, recortes, gestos y cuerpos que se deshacen.
 - Es un esquema.
 ! Decir que dadá no significa nada: su burla es una protesta contra la guerra.
 clasifica: ¿De quién se habla? | Käthe Kollwitz: grabados del dolor de las madres ; Hannah Höch: fotomontajes dadá ; Yoko Ono: acciones de Fluxus ; Francis Bacon: cuerpos deformados
+escribe: Explica qué quieren Dadá y Fluxus. | Dadá, Zúrich, 1916: contra la guerra y la razón que la permitió ; Azar, absurdo, collage y objetos encontrados ; Fluxus, años sesenta: arte como acción, juego y vida diaria; Yoko Ono ; Los dos atacan la idea de obra única y cara
 * ¿Qué une a dadá y Fluxus? | borran el límite entre arte y vida => Con humor y contra el mercado. | recuperan la belleza clásica => La atacan. | pintan paisajes al aire libre => Eso es el Impresionismo.
 * ¿Por qué Käthe Kollwitz graba en blanco y negro? | porque basta para el dolor => La expresión no necesita color. | porque no había tintas de color => Las había. | porque copiaba fotografías => Trabaja con sus propias figuras.
 * ¿Qué queda después de una acción de Fluxus? | casi nada que vender => La obra es lo que ha pasado. | una estatua de bronce => No hace objetos así. | un edificio => No es arquitectura.
@@ -406,6 +418,7 @@ idea: Dos obreros del tamaño de un rey y una calle pintada un rato cada mañana
 - Por eso tardó años en un cuadro de la Gran Vía. ^1
 ! Usar «realista» como sinónimo de «muy detallado»: el Realismo es un movimiento que mira a la gente corriente.
 parejas: ¿Qué enseña cada uno? | Courbet = obreros a tamaño de héroe ; Antonio López = una calle con la misma luz ; el hiperrealismo = cromados y reflejos
+escribe: Compara el Realismo de Courbet con el hiperrealismo. | Courbet, siglo XIX: gente corriente en gran formato, con intención social ; Hiperrealismo, desde los años sesenta: parte de fotos y es frío y exacto ; Uno enseña lo que nadie quería ver; el otro nos hace dudar de la imagen ; Ejemplos: *Los picapedreros* y Antonio López o Richard Estes
 * ¿Qué escandalizó de este cuadro en 1850? | dar tamaño de héroe a unos obreros => Lo grande se guardaba para reyes y santos. | pintar un paisaje con montañas => Era de lo más normal. | usar colores sin mezclar => Los colores son apagados.
 ver: obra picapedreros~ ^0
 * ¿Por qué Antonio López tardaba años en un cuadro de calle? | por buscar siempre la misma luz => Solo duraba un rato cada mañana. | por pintar de memoria => Pintaba en el sitio. | por usar piezas de mosaico => Es óleo.
@@ -436,6 +449,7 @@ idea: Cosas normales en un sitio imposible y una pipa que no se puede fumar.
 ! Llamar surrealista a cualquier imagen rara: el surrealismo busca el inconsciente.
 > Identificar y comparar tres maneras de tratar la realidad.
 clasifica: ¿Quién es? | Surrealista: Magritte, Remedios Varo ; Abstracto: Mondrian, Rothko ; Hiperrealista: Antonio López
+escribe: Explica las dos maneras de pintar surrealista y comenta *La traición de las imágenes*. | Automatismo: dejar que salga solo; Miró, Masson ; Sueño pintado con detalle: Dalí, Magritte ; Magritte pinta una pipa y escribe que no lo es: es una imagen ; Freud y el inconsciente; manifiesto de Breton, 1924
 * Un piano lleno de hormigas flota en una playa, pintado con todo detalle. ¿Qué es? | surrealismo => Cosas reales en un lugar imposible. | realismo => No podría pasar. | abstracción => Se reconocen los objetos.
 * ¿Qué intenta el automatismo? | dibujar sin control => Que la razón no mande. | copiar con máquinas => No tiene que ver con aparatos. | repetir un modelo => Es lo contrario.
 * «Esto no es una pipa.» ¿Por qué tiene razón Magritte? | porque es una imagen => No se puede fumar. | porque es un sombrero => Está pintada una pipa. | porque está rota => No lo está.
@@ -474,6 +488,7 @@ idea: Un árbol que pierde ramas hasta quedarse en líneas.
 - Pidió que no se enseñaran hasta veinte años después de su muerte. Por eso los libros la olvidaron.
 ! Buscar «qué se parece» en una obra abstracta.
 parejas: Tipos de abstracción | Kandinsky = lírica ; Mondrian = geométrica ; Pollock = gestual ; Rothko = campos de color
+escribe: Explica dos caminos hacia la abstracción y qué aportó Hilma af Klint. | Mondrian simplifica el árbol hasta líneas y colores primarios ; Kandinsky busca una emoción como la de la música ; Tras 1945: gesto de Pollock y campos de color de Rothko ; Af Klint hizo obras abstractas desde 1906, antes que ellos, y casi no se conocieron
 * ¿Qué busca la abstracción? | emocionar u ordenar sin representar => Como la música sin letra. | esconder un objeto para que lo adivines => No es un acertijo. | copiar la realidad con más detalle => Eso es el hiperrealismo.
 ver: obra kandinsky~ ^0
 * Rectas negras y colores primarios. ¿Qué abstracción es? | geométrica => Es de Mondrian. | gestual => No se ve el movimiento del brazo. | lírica => No hay curvas ni manchas.
@@ -508,6 +523,7 @@ idea: Un invernadero gigante, una torre de quita y pon y una casa sin rectas.
 ! Decir que el Modernismo es lo mismo que el Movimiento Moderno: uno adorna, el otro quita.
 > Análisis de un objeto o edificio: forma, función, material y época.
 orden: Del vidrio a la curva | Crystal Palace, 1851 > Torre Eiffel, 1889 > Bocas de metro de Guimard, hacia 1900 > Casa Batlló, 1906
+escribe: Compara la arquitectura del hierro con el Modernismo. | Hierro y vidrio: piezas en serie, montaje rápido y estructura a la vista; Crystal Palace, 1851 ; Torre Eiffel, 1889: pensada para desmontarse ; Modernismo: línea curva, artesanía y naturaleza; Horta, Gaudí ; Los dos rechazan copiar estilos antiguos
 * ¿De qué estilo es esta entrada de metro? | Art Nouveau => Curvas y formas de planta. | Art Déco => Sería geométrica. | Bauhaus => No tendría adorno.
 ver: obra metro~ ^0
 * ¿Qué era por dentro el Crystal Palace? | un invernadero gigante => Piezas de hierro y vidrio montadas en meses. | un palacio de cristal de reyes => Fue para una exposición. | una estación de tren => Usaban la misma técnica, pero no lo era.
@@ -535,6 +551,7 @@ idea: Un tubo como el de una bicicleta y una escuela donde el arte y la fábrica
 - Los dos quieren unir arte y vida. ^1
 - Uno llena; el otro quita. ^4
 ! Llamar estilo Bauhaus a todo lo que es blanco y cuadrado: fue una escuela, de 1919 a 1933.
+escribe: Explica qué fue la Bauhaus y comenta la silla Wassily. | Escuela alemana, 1919-1933, fundada por Gropius en Weimar; después, Dessau y Berlín ; Une arte, artesanía e industria ; Silla de Breuer, 1925-1926: tubo de acero, como el de una bicicleta ; Ligera, en serie y sin adorno; la cerró la presión nazi
 * ¿Qué buscaba la Bauhaus? | unir arte e industria => Buen diseño que se pudiera fabricar. | volver a la Edad Media => Eso atraía a William Morris. | decorar palacios => Quería objetos para todos.
 ver: obra bauhaus~ ^0
 * ¿De dónde sacó Breuer la idea de su silla? | del manillar de su bicicleta => Tubo de acero doblado. | de un trono antiguo => No lleva adornos. | de una rama curva => Eso es el Modernismo.
@@ -573,6 +590,7 @@ idea: Pilares que liberan el muro, geometría con joyas y una casa encima de la 
 ! Confundir Art Nouveau (curvo) con Art Déco (geométrico).
 orden: La arquitectura se moderniza | Crystal Palace: Paxton, 1851 > Torre Eiffel: 1889 > Modernismo: Gaudí, Horta y Guimard > Bauhaus: Gropius, 1919 > Estilo internacional: Mies y Le Corbusier
 clasifica: ¿De qué estilo? | Modernismo: Casa Batlló, bocas de metro de París ; Art Déco: edificio Chrysler ; Movimiento Moderno: Villa Saboya
+escribe: Compara el Movimiento Moderno, el Art Déco y la arquitectura orgánica. | Moderno: función y sin adorno; Le Corbusier y Mies, «menos es más» ; Art Déco: geometría lujosa; edificio Chrysler ; Orgánica: crece con el lugar; Wright y Aalto ; Cada una responde de forma distinta a la época de la máquina
 * Uno de estos no es de los cinco puntos de Le Corbusier. ¿Cuál? | vidrieras de colores => Los cinco son pilotes, planta libre, fachada libre, ventana alargada y terraza jardín. | planta libre => Sí es suyo. | terraza jardín => Sí es suyo.
 * ¿Qué hace que esta casa sea orgánica? | se une al sitio => La cascada pasa por debajo. | copia un templo => No tiene columnas ni frontón. | usa solo madera => Es de hormigón y piedra.
 ver: obra cascada~ ^0
@@ -611,6 +629,7 @@ idea: Tres segundos para enterarte. Pocos colores, un contorno y una palabra.
 ! Analizar un cartel como si fuera un cuadro de museo: hay que decir qué anuncia y a quién.
 > Comentario de un cartel o una obra digital, con función y público.
 orden: Arte y medios | Carteles de Chéret y Toulouse-Lautrec > Carteles de la Primera Guerra Mundial > Pop art: Warhol y Lichtenstein > Arte en la red
+escribe: Explica cómo funciona un cartel y qué toma Toulouse-Lautrec de Japón. | Se lee en segundos: una imagen, poco texto y contraste ; Lautrec: colores planos, silueta, contorno y encuadre cortado ; El cartel político señala a quien mira, como el del Tío Sam ; Vende, informa o convence: es arte y comunicación
 * ¿Qué representa la cuña roja? | al Ejército Rojo => Rompe el círculo de los blancos. | a una flecha de tráfico => Es propaganda de guerra. | al fuego de una batalla => Es pura geometría.
 ver: obra lissitzky~ | m 12 14 54 46 rojo ^1
 * ¿Qué recurso usa este cartel para que no escapes? | mirada y dedo hacia ti => Te habla de tú a tú. | muchos datos juntos => Apenas hay texto. | un paisaje lejano => El fondo está vacío.
@@ -652,6 +671,7 @@ idea: Cien latas en una tarde, tubos de oficina y una tele que hace de pincel.
 - El público deja de mirar y empieza a tocar. ^3
 ! Separar el mensaje de la técnica: en el pop son lo mismo.
 clasifica: ¿Qué emplea? | Luz: James Turrell, Dan Flavin ; Tierra y piedra: Robert Smithson ; Serigrafía: Andy Warhol ; Participación: Joseph Beuys
+escribe: Explica cómo usan nuevos materiales Warhol, Flavin y Nam June Paik. | Warhol: serigrafía, repetición y marcas ; Flavin: tubos fluorescentes; la luz es la obra ; Paik: televisores y vídeo ; El arte entra en la era de los medios y la tecnología
 * ¿Por qué usa Warhol la serigrafía? | para repetir como una fábrica => La técnica dice lo mismo que el tema. | para lograr una pieza única => Es justo lo contrario. | para imitar el óleo antiguo => Deja colores planos.
 ver: estampa tamiz ^3
 * ¿Cómo funciona la serigrafía? | la tinta pasa por una malla => Solo por las partes abiertas. | se talla una piedra => Eso es otra técnica. | se pinta con pincel cada copia => Entonces no sería rápida.
@@ -679,6 +699,7 @@ idea: Una espiral en un lago y siete mil robles plantados entre todos.
 - Lo que cuenta ya no es el objeto: es lo que **mueve**. ^3
 ! Buscar el objeto en la escultura social de Beuys: la obra es lo que hace la gente.
 clasifica: ¿Quién hace la obra? | Una sola persona: un óleo firmado, un busto de mármol ; Mucha gente: siete mil robles plantados, un mural vecinal
+escribe: Compara *Spiral Jetty* con *7000 robles*. | Smithson, 1970: espiral de roca en un lago salado de Utah ; Beuys, 1982: plantar 7000 árboles en Kassel, con ayuda de la gente ; Una cambia el paisaje; la otra, la ciudad y a quien participa ; La obra no se vende ni cabe en un museo
 * Miles de personas plantan un roble cada una. ¿Dónde está la obra? | en la acción de todas => Es escultura social. | en la foto del árbol => Es solo un recuerdo. | en la firma del autor => Aquí pesa menos que nunca.
 * ¿Con qué está hecha *Spiral Jetty*? | con tierra y roca => En un lago de Utah. | con hierro y vidrio => No es un edificio. | con hielo => No se derrite.
 * ¿Quién plantaba los robles de Beuys? | cualquiera que quisiera => La participación era la obra. | solo el artista => Eran siete mil. | una empresa de jardines => Perdería el sentido.
@@ -706,6 +727,7 @@ idea: Una caja oscura, ocho horas de luz y unos cuantos nombres que caen a menud
 - **Pedro Almodóvar**: *Todo sobre mi madre*. ^3
 ! Decir que la cámara oscura es una cámara de fotos: proyecta la imagen, pero no la guarda.
 parejas: ¿Quién lo hizo? | El violín de Ingres = Man Ray ; Spiral Jetty = Robert Smithson ; Tintín = Hergé ; Viaje a la Luna = Georges Méliès ; Columna sin fin = Brancusi
+escribe: Explica qué es la cámara oscura y caracteriza a dos fotógrafos. | Caja o cuarto con un agujero por el que entra la imagen invertida ; Con un material sensible a la luz se fija: la fotografía ; Cartier-Bresson: el instante decisivo ; Dorothea Lange: la Gran Depresión; o Robert Capa, la guerra
 * ¿Qué hace que una imagen de cámara oscura salga del revés? | el cruce de los rayos => Lo de arriba va abajo. | el color de la caja => Solo evita otra luz. | el blanco del papel => Solo recoge la imagen.
 * ¿Quién hizo la primera fotografía que se conserva? | Niépce => Hacia 1826, con horas de luz. | Man Ray => Es del siglo XX. | Lumière => Son los del cinematógrafo.
 * ¿Con quién hizo Buñuel *Un perro andaluz*? | con Salvador Dalí => En 1929. | con Pablo Picasso => No participó. | con Akira Kurosawa => Es un director japonés posterior.
@@ -740,6 +762,7 @@ idea: Una rampa en espiral, una cúpula de vidrio, un museo colgado y un claustr
 ! Atribuir los dos Guggenheim a la misma persona: el de Nueva York es de Wright; el de Bilbao, de Gehry.
 > Preguntas de una línea: quién hizo una obra, a qué movimiento pertenece o qué es un término (Madrid).
 clasifica: ¿Cuál es su oficio? | Arquitectura: Zaha Hadid, Norman Foster, Lina Bo Bardi ; Cine: Kurosawa, Garci ; Moda: McQueen, Galliano ; Música: Coltrane, Paco de Lucía
+escribe: Elige tres edificios del siglo XX, di quién los hizo y qué los distingue. | Nombre, autor o autora, ciudad y fecha aproximada ; *Villa Savoye*, Le Corbusier: pilotis ; *Casa de la cascada*, Wright: sobre el río ; Incluyes una arquitecta, como Zaha Hadid o Lina Bo Bardi
 * ¿Quién es arquitecta? | Lina Bo Bardi => Museo de Arte de São Paulo. | Tamara de Lempicka => Es pintora. | Dorothea Lange => Es fotógrafa.
 * ¿Quién fue la primera arquitecta titulada en España? | Matilde Ucelay => Acabó la carrera en 1936. | Zaha Hadid => Nació en Irak y trabajó en Londres. | Lina Bo Bardi => Italiana, trabajó en Brasil.
 * ¿Qué forma tiene por dentro el Guggenheim de Nueva York? | una rampa en espiral => Se recorre bajando. | una sala circular vacía => La recorre una rampa. | una torre de pisos iguales => No tiene plantas separadas.
@@ -777,6 +800,7 @@ idea: El dato que delata a cada pintor y tres maneras de hacer una imagen.
 - **Renoir**: luz que se cuela entre las hojas, en manchas. Impresionismo y gente corriente. ^1
 ! Decir que un mosaico está pintado: está hecho con piezas pequeñas.
 parejas: La seña de cada pintor | Zurbarán = monjes blancos ; De Chirico = plazas vacías ; Thomas Cole = paisajes de América ; Renoir = fiestas con luz
+escribe: Compara fresco, óleo y grabado. | Fresco: pigmento con agua sobre cal húmeda; hay que ir deprisa ; Óleo: pigmento con aceite; seca despacio y permite veladuras ; Grabado: plancha entintada y muchas copias ; Cada técnica condiciona el resultado
 * Una plaza vacía, un tren al fondo y sombras larguísimas. ¿Quién la pintó? | Giorgio de Chirico => Pintura metafísica. | Otto Dix => Pinta la guerra. | Thomas Cole => Pinta paisajes de América.
 * ¿Qué ventaja tiene un grabado? | da muchas copias => Con una sola plancha. | es más grande => El tamaño no es lo importante. | se hace sin dibujo => Se dibuja en la plancha.
 * Monjes de hábito blanco en silencio, sobre fondo oscuro. ¿De quién son? | Zurbarán => Barroco español. | Renoir => Impresionista: fiestas y luz. | De Chirico => Plazas vacías.
@@ -812,6 +836,7 @@ idea: Una silla de tubos, un desfile que cuenta una historia y un saxofón que n
 - **Wassily**: ligera, barata de repetir y sin adornos. ^0
 - **Kinetoscopio** contra **cinematógrafo**: la diferencia es el **público**. ^2
 ! Mezclar *land art* y *arte povera*: uno trabaja con el paisaje; el otro, con materiales pobres.
+escribe: Explica cómo cambian la danza y la moda en el siglo XX con un ejemplo de cada una. | Isadora Duncan baila descalza y libre ; Ballets Rusos: música, pintura y danza juntas ; Chanel simplifica la ropa y da comodidad ; Los dos liberan el cuerpo
 * ¿Qué instrumento tocaba John Coltrane? | el saxofón => *A Love Supreme* es de 1965. | la guitarra => Eso es Paco de Lucía. | el piano => No era su instrumento.
 * ¿Qué diferencia al cinematógrafo del kinetoscopio? | proyecta para un público => El kinetoscopio lo mira una sola persona. | funciona con sonido => Los dos eran mudos. | usa dibujos => Los dos usaban película.
 * ¿Qué hace Paco de Lucía con el flamenco? | lo abre al jazz => Sin dejar de tocar flamenco. | lo prohíbe en el teatro => Hizo lo contrario. | lo pasa al piano => Tocaba la guitarra.
@@ -858,6 +883,7 @@ idea: Primero lo que se ve, después cómo está hecho, luego qué significa y a
 ! Empezar por la opinión: sin descripción ni análisis no se sostiene.
 > En Madrid: análisis de una lámina con un pequeño informe, 3 puntos.
 orden: El informe de una lámina | ficha > descripción > análisis formal > significado y contexto > valoración
+escribe: Escribe el informe de una lámina, en cinco párrafos cortos, sobre *La gran ola de Kanagawa*. | Ficha: Hokusai, xilografía, hacia 1831, Japón ; Descripción: de la ola grande a las barcas y al Fuji, pequeño, al fondo ; Análisis: diagonal, espiral, azul de Prusia y vacío ; Significado y valoración: fuerza de la naturaleza e influencia en los impresionistas
 * ¿Cuál es una frase de análisis formal? | Las diagonales dan inestabilidad. => Recurso y efecto. | Hay varios hombres en una balsa. => Es descripción. | Ocurrió tras un naufragio real. => Es contexto.
 * No recuerdas el año de la obra. ¿Qué escribes? | el siglo o el periodo => Es suficiente y es seguro. | un año al azar => Puede ser un error. | una disculpa => No aporta nada.
 * ¿Qué valoración está argumentada? | Da a la gente corriente el tamaño de los reyes. => Dice qué cambia. | Es uno de los cuadros más bonitos del mundo. => Es gusto. | Todo el mundo debería ir a verlo al museo. => Es una recomendación.
@@ -911,6 +937,7 @@ idea: Cada autor deja una seña que se ve en tres segundos: luz, línea, color o
 ! Fiarse del tema: muchos pintan caballos o mujeres; lo que delata es cómo.
 > En Madrid: relacionar cinco autores o movimientos con cinco imágenes, 2 puntos.
 parejas: Cada seña, con su nombre | Oro y dibujo plano = Klimt ; Retícula y primarios = Mondrian ; Voladizos sobre el agua = Wright ; Cuerpo que deja estela = Boccioni
+escribe: Explica cómo reconocerías una obra de Van Gogh, una de Mondrian y una escultura de Giacometti. | Van Gogh: pincelada gruesa que ondula y color intenso ; Mondrian: líneas negras rectas y rojo, azul y amarillo ; Giacometti: figuras muy delgadas, de superficie rugosa ; Justificas con lo que se ve, no solo con el nombre
 * Una imagen tiene un único cuadrado oscuro sobre fondo claro. ¿Quién? | Malévich => Lo mínimo, sin red. | Mondrian => Pondría una retícula. | Monet => Pintaría la luz.
 * Una escultura camina y su cuerpo parece llama. ¿Quién? | Boccioni => Futurismo en bronce. | Rodin => Sus cuerpos no se deshacen por la velocidad. | Bernini => Es barroco y en mármol.
 * Una fachada de vidrio con talleres detrás y letras verticales. ¿Qué es? | la Bauhaus de Gropius => El edificio de Dessau. | la Casa Batlló de Gaudí => Es curva y de color. | el Chrysler de Van Alen => Es un rascacielos.

@@ -40,6 +40,7 @@ paso num: ¿Qué probabilidad hay de que estudie al menos uno? | 0,7 | => $0{,}6
 paso num: ¿Y de que no estudie ninguno? | 0,3 | => El contrario: $1-0{,}7$.
 paso num: ¿Y de que estudie solo inglés? | 0,4 | => $0{,}6-0{,}2$.
 fin: Con el centro y el contrario salen las cuatro zonas: 0,4, 0,2, 0,1 y 0,3.
+escribe: $P(A)=0{,}5$, $P(B)=0{,}4$ y $P(A\cap B)=0{,}2$. Halla $P(A\cup B)$, $P(\overline A\cap\overline B)$ y di si son independientes. | $P(A\cup B)=0{,}5+0{,}4-0{,}2=0{,}7$ ; Ninguno de los dos: $1-0{,}7=0{,}3$ ; $P(A)\cdot P(B)=0{,}2$ ; Coincide con la intersección: son independientes
 num: Tiras dos monedas. ¿Qué probabilidad hay de sacar al menos una cara? | 3/4 | => El contrario es dos cruces, $\frac14$.
 ver: tabla Primera ; Segunda ; ¿Alguna cara? / cara ; cara ; sí / cara ; cruz ; sí / cruz ; cara ; sí / cruz ; cruz ; no | fila 4 Solo una de las cuatro no sirve ^0
 * $P(A)=0{,}5$, $P(B)=0{,}4$ y $P(A\cap B)=0{,}1$. ¿Cuánto vale $P(A\cup B)$? | $0{,}8$ => $0{,}5+0{,}4-0{,}1$. | $0{,}9$ => Has contado dos veces el centro. | $0{,}2$ => Es el producto, no la unión.
@@ -101,6 +102,7 @@ paso num: ¿Qué probabilidad hay de que toque un instrumento, sabiendo que hace
 paso num: ¿Y de que haga deporte, sabiendo que toca un instrumento? | 6/10 | => Ahora el total son 10.
 paso: $P(\text{instrumento})=\frac{10}{30}=\frac13$. ¿Cómo son los dos sucesos? | Independientes => Saber que hace deporte no cambia el $\frac13$. | Dependientes => Las dos probabilidades son iguales. | Incompatibles => Hay 6 personas que cumplen los dos.
 fin: El mismo 6 de arriba, dividido entre totales distintos.
+escribe: En una urna hay 5 bolas rojas y 3 azules. Sacas dos sin devolver. Halla la probabilidad de que sean del mismo color. | Árbol con dos ramas en cada paso ; Dos rojas: $\frac58\cdot\frac47=\frac{20}{56}$ ; Dos azules: $\frac38\cdot\frac27=\frac{6}{56}$ ; Total: $\frac{26}{56}=0{,}464$
 num: Baraja de 40 cartas con 4 ases. Ha salido un as y no lo devuelves. ¿Qué probabilidad hay de que la segunda sea as? | 3/39 | => Quedan 39 cartas y 3 ases.
 * ¿Qué significa $P(A\mid B)$? | La probabilidad de A sabiendo que ha pasado B => B es el nuevo total. | La probabilidad de B sabiendo que ha pasado A => Está al revés. | La probabilidad de que pasen A y B => Eso es $P(A\cap B)$.
 * $P(A\cap B)=0{,}12$ y $P(B)=0{,}3$. ¿Cuánto vale $P(A\mid B)$? | $0{,}4$ => $\frac{0{,}12}{0{,}3}$. | $0{,}036$ => Hay que dividir, no multiplicar. | $0{,}18$ => No se resta.
@@ -148,6 +150,7 @@ paso num: ¿Qué probabilidad hay de que sea publicidad y lo marque? | 0,36 | =>
 paso num: ¿Qué probabilidad hay de que marque un correo cualquiera? | 0,39 | => $0{,}36+0{,}6\cdot0{,}05=0{,}36+0{,}03$.
 paso: Lo ha marcado. ¿Cuál es la probabilidad de que sea publicidad? | $\frac{0{,}36}{0{,}39}\approx0{,}923$ => Su camino, entre todos los que llegan. | $0{,}9$ => Esa es al revés: marcar, sabiendo que es publicidad. | $0{,}36$ => Falta dividir entre el total.
 fin: Multiplicar, sumar y, si preguntan hacia atrás, dividir.
+escribe: El 2 % tiene una enfermedad. La prueba acierta en el 95 % de los enfermos y da falso positivo en el 4 % de los sanos. Si da positivo, ¿qué probabilidad hay de estar enfermo? | Positivo: $0{,}02\cdot0{,}95+0{,}98\cdot0{,}04=0{,}0582$ ; Bayes: $\frac{0{,}019}{0{,}0582}=0{,}326$ ; Árbol con las cuatro ramas ; Es baja porque hay muchísimos más sanos que enfermos
 * ¿Cuánto suman las ramas que salen de un mismo punto? | $1$ => Son todas las posibilidades. | Lo que valía la rama anterior => Eso pasa después de multiplicar. | Depende del problema => Siempre suman lo mismo.
 * Una pieza ha salido defectuosa y piden la probabilidad de que sea de M1. ¿Qué usas? | Bayes => Sabes el final y preguntas por el principio. | La probabilidad total => Esa da la de salir defectuosa. | La regla de Laplace => Los casos no son igual de probables.
 * ¿Entre qué se divide en la fórmula de Bayes? | Entre la probabilidad total de lo que ya sabes => Suma todos los caminos que llegan. | Entre la probabilidad de la rama de la que preguntas => Esa va arriba, multiplicando. | Entre el número de ramas => No es una media.
@@ -206,6 +209,7 @@ paso num: ¿Qué probabilidad hay de que no salga ninguna mala? Con tres decimal
 paso num: ¿Y de que salga al menos una? Con tres decimales. | 0,344 | => $1-0{,}6561$.
 paso num: ¿Y de que salga justo una? Con tres decimales. | 0,292 | => $4\cdot0{,}1\cdot0{,}9^3$.
 fin: Primero $n$ y $p$. Después, qué barras te piden.
+escribe: Un test tiene 5 preguntas con 4 opciones y contestas al azar. Halla la probabilidad de acertar exactamente 2 y la de acertar alguna. | $X\sim B(5;\,0{,}25)$: ensayos iguales e independientes ; $P(X=2)=\binom52\,0{,}25^2\cdot0{,}75^3=0{,}264$ ; $P(X\geq1)=1-0{,}75^5=0{,}763$ ; Esperanza: $5\cdot0{,}25=1{,}25$ aciertos
 num: ¿Cuánto vale $\dbinom{6}{2}$? | 15 | => $\frac{6\cdot5}{2}$.
 num: Lanzas 50 tiros con un 40 % de acierto. ¿Cuántos aciertos esperas? | 20 | => $\mu=50\cdot0{,}4$.
 * ¿Cuál de estas situaciones es una binomial? | Tirar 10 veces un dado y contar los seises => Intentos fijos, independientes y con la misma $p$. | Tirar un dado hasta que salga un 6 => El número de intentos no está fijado. | Sacar 5 cartas sin devolverlas y contar ases => La probabilidad cambia en cada carta.
@@ -264,6 +268,7 @@ paso num: ¿A cuántas desviaciones de la media está 70? | 2 | => $\frac{70-60}
 paso num: La tabla da $P(Z\leq2)=0{,}9772$. ¿Cuánto vale la cola derecha? | 0,0228 | => $1-0{,}9772$.
 paso: ¿Cómo lo escribes con palabras? | Tarda más de 70 segundos el 2,28 % de los cafés => El área es la parte del total. | Tarda más de 70 segundos el 97,72 % de los cafés => Esos son los que tardan menos. | Cada café tarda 2,28 segundos más => El área no son segundos.
 fin: Dibuja la campana antes: así sabes si tiene que salir mucho o poco.
+escribe: Las alturas siguen $N(170;\,8)$. ¿Qué porcentaje mide entre 162 y 182? ($P(Z\leq1)=0{,}8413$, $P(Z\leq1{,}5)=0{,}9332$) | Tipificas: $z=-1$ y $z=1{,}5$ ; $P(Z\leq-1)=1-0{,}8413=0{,}1587$ ; $0{,}9332-0{,}1587=0{,}7745$ ; Un 77,45 %, con la campana dibujada
 num: $X$ es $N(50,4)$. ¿Cuánto vale $z$ para $X=44$? | -1,5 | => $\frac{44-50}{4}$: está por debajo de la media.
 * $P(Z\leq0{,}8)=0{,}7881$. ¿Cuánto vale $P(Z\leq-0{,}8)$? | $0{,}2119$ => Por simetría: $1-0{,}7881$. | $0{,}7881$ => Esa es la del lado positivo. | $-0{,}7881$ => Una probabilidad no puede ser negativa.
 * ¿Qué valor $z$ deja por debajo el 97,5 %? | $1{,}96$ => Se busca 0,975 dentro de la tabla. | $0{,}975$ => Eso es el área. | $1{,}645$ => Ese deja el 95 %.
@@ -310,6 +315,7 @@ paso: ¿Desde dónde mides el área? | Desde 59,5 => La barra del 60 empieza ah�
 ver: campana 50 5 | mas 59,5 :: Desde 59,5: así entra toda la barra del 60 | tip 59,5 ^0
 paso num: $z=1{,}9$ y $P(Z\leq1{,}9)=0{,}9713$. ¿Cuánto vale la probabilidad? | 0,0287 | => $1-0{,}9713$.
 fin: Comprobar, media y desviación, medio punto, tipificar.
+escribe: Lanzas una moneda 100 veces. Halla la probabilidad de sacar 60 caras o más. ($P(Z\leq1{,}9)=0{,}9713$) | $B(100;\,0{,}5)$: $np$ y $nq$ valen 50, así que se puede aproximar ; $\mu=50$ y $\sigma=\sqrt{25}=5$ ; Corrección: $P(X'\geq59{,}5)$, $z=1{,}9$ ; $1-0{,}9713=0{,}0287$
 * ¿En qué se convierte $P(X>20)$ al pasar a la normal? | $P(X'\geq20{,}5)$ => El 20 no entra: empiezas donde acaba su barra. | $P(X'\geq19{,}5)$ => Así entraría el 20. | $P(X'\geq21{,}5)$ => Perderías el 21.
 * ¿Por qué no se puede aproximar $B(50;\,0{,}04)$ por una normal? | Porque $np=2$ => Tiene que llegar a 5. | Porque $n$ es menor que 100 => No hay un mínimo de 100. | Porque $n(1-p)=48$ => Esa sí pasa de 5.
 num: Una binomial $B(400;\,0{,}5)$ se cambia por una normal. ¿Qué desviación típica tiene? | 10 | => $\sqrt{400\cdot0{,}25}$.
@@ -352,6 +358,7 @@ paso: ¿Qué dato es «el 30 % de quienes fuman tose»? | $P(T\mid F)=0{,}3$ => 
 paso num: ¿Qué probabilidad hay de que una persona fume y tosa? | 0,06 | => $0{,}2\cdot0{,}3$.
 paso num: ¿Qué probabilidad hay de que una persona tosa? | 0,1 | => $0{,}06+0{,}8\cdot0{,}05$.
 fin: «De quienes» marca la condición; «y» pide multiplicar.
+escribe: Dos personas aciertan un blanco con probabilidad 0,7 y 0,6, sin influirse. Halla la probabilidad de que acierte al menos una. | Contrario: que fallen las dos ; Son independientes: $0{,}3\cdot0{,}4=0{,}12$ ; $1-0{,}12=0{,}88$ ; Defines los sucesos antes de calcular
 * Una probabilidad te sale 1,2. ¿Qué ha pasado? | Hay un error en la cuenta => Va siempre de 0 a 1. | Es un suceso muy probable => No puede pasar de 1. | Hay que redondear a 1 => Hay que buscar el fallo.
 * ¿Qué dibujo ayuda con «sacas una bola y, sin devolverla, otra»? | Un árbol => Una cosa y después otra. | Una tabla => Sirve para dos características a la vez. | Una campana => Eso es para la normal.
 * «El 40 % son mujeres y el 25 % del total son mujeres deportistas». ¿Qué es el 25 %? | $P(M\cap D)$ => Las dos cosas, sobre el total. | $P(D\mid M)$ => Sería el 25 % de las mujeres. | $P(D)$ => Faltarían los hombres deportistas.

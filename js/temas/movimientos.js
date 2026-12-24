@@ -22,6 +22,7 @@ idea: Primero el sentimiento ante lo inmenso; después, la gente que trabaja, ta
 - Nada de ruinas ni tormentas: la calle.
 ! Llamar romántico a un cuadro porque sale una pareja: el Romanticismo habla del yo, la naturaleza y lo sublime.
 clasifica: ¿Romántico o realista? | Romántico: la tormenta, el yo solitario, las ruinas ; Realista: el taller, la calle, los campesinos
+escribe: Compara el Romanticismo y el Realismo con una obra de cada uno. | Romanticismo: emoción, individuo y naturaleza inmensa ; *El caminante sobre el mar de nubes*, de Friedrich ; Realismo: la vida cotidiana y el trabajo, sin adornos ; *Las espigadoras*, de Millet; y Turner pinta la velocidad en *Lluvia, vapor y velocidad*
 * Un hombre de espaldas mira un mar de niebla. ¿Qué siente el Romanticismo ante la naturaleza? | asombro y pequeñez => Es lo sublime. | control científico => Eso es propio de la Ilustración. | indiferencia => La naturaleza refleja su interior.
 * ¿Por qué escandalizó Courbet con *Los picapedreros*? | por pintar obreros a gran tamaño => Ese formato era para héroes y reyes. | por usar colores imposibles => Son tierras y grises. | por pintar un sueño => Pinta una escena de trabajo real.
 * ¿Qué pinta Turner en su cuadro del tren? | la sensación de velocidad => La forma se deshace en lluvia y vapor. | los detalles de la máquina => Apenas se distinguen. | la vida de los viajeros => No se los ve.
@@ -48,6 +49,7 @@ idea: Atrapar un minuto. Monet lo hace con manchas y Debussy, con acordes que fl
 - Un caminante solo y una canción de viaje comparten soledad, aunque uno sea óleo y otra, piano.
 ! Analizar una pintura sin relacionarla con la música, la literatura o la técnica de su época.
 > Relacionar dos obras de distintas disciplinas del mismo movimiento.
+escribe: Compara el Impresionismo en pintura y en música. | Pintura: instante de luz, pincelada suelta, aire libre; Monet ; Música: Debussy, acordes que valen por su color y ritmo poco marcado ; Los dos prefieren sugerir a definir ; Ejemplos: *Impresión, sol naciente* y *Preludio a la siesta de un fauno*
 * El cuadro no tiene contornos y el sol es una sola pincelada. ¿Qué movimiento es? | Impresionismo => Captura un instante de luz. | Neoclasicismo => Dibuja contornos muy limpios. | Realismo => Describe con detalle.
 ver: obra impresion~ | m 54 52 12 34 ambar ^1
 * ¿Quién junta las manchas de un cuadro impresionista? | el ojo de quien mira => De cerca, manchas; de lejos, imagen. | el barniz final => No mezcla los colores. | el dibujo previo => No hay contorno que las encierre.
@@ -82,6 +84,7 @@ idea: Una línea que crece como una planta y lo cubre todo, del edificio al pomo
 - En Viena, el movimiento se llamó **Secesión**.
 ! Confundir el Modernismo artístico con «lo moderno»: es un estilo de 1890 a 1910.
 clasifica: ¿De qué movimiento? | Romanticismo: Friedrich, Verdi, Bécquer ; Realismo: Courbet, Galdós ; Impresionismo: Monet, Debussy, Morisot ; Modernismo: Gaudí, Klimt
+escribe: Explica qué tienen en común Gaudí, Mucha y Klimt. | Línea curva inspirada en las plantas ; Arte total: edificio, mueble, cartel y joya siguen el mismo estilo ; Gaudí: la estructura nace de la naturaleza; Mucha: carteles con figuras femeninas ; Klimt, Secesión de Viena: oro y adorno plano, *El beso*
 * ¿Por qué el Modernismo diseña hasta los pomos de las puertas? | busca una obra de arte total => Todo con un mismo lenguaje. | busca gastar menos dinero => Era un estilo caro. | busca fabricar en serie => Reaccionaba contra eso.
 ver: obra batllo~ ^0
 * Un hombre y una mujer cubiertos de oro, con dibujos planos. ¿De quién es? | Klimt => El pan de oro es su firma. | Monet => No usa oro. | Courbet => Pinta trabajadores.
@@ -121,6 +124,7 @@ idea: Cada vanguardia escribe en un manifiesto qué quiere romper.
 ! Llamar vanguardia a todo el arte del siglo XX: son los grupos que rompen entre 1905 y 1930, más o menos.
 clasifica: ¿Qué hace cada vanguardia? | Rompe la forma: cubismo ; Rompe la lógica: dadá, surrealismo ; Celebra la máquina: futurismo ; Busca la función: Bauhaus
 orden: Un siglo de rupturas | Cubismo: 1907 > Dadá: 1916 > Bauhaus: 1919 > Surrealismo: 1924 > Pop art: años 50 y 60 > Arte digital
+escribe: Compara cubismo, futurismo y Bauhaus. | Cubismo: varios puntos de vista a la vez; Picasso y Braque ; Futurismo: velocidad y máquina; Boccioni, y un manifiesto por delante ; Bauhaus, 1919-1933: une arte e industria; la forma sigue a la función ; Los tres rompen con copiar la realidad
 * ¿Qué vanguardia muestra un objeto desde varios lados a la vez? | cubismo => Picasso y Braque, desde 1907. | surrealismo => Pinta sueños. | futurismo => Pinta velocidad.
 ver: dib 100 56 | poli azul 34,12 54,16 50,44 38,40 & poli verde 52,18 70,14 66,42 50,40 & bola 52 14 9 ambar ^0
 * Un cuerpo de bronce avanza y se deforma con el aire. ¿Qué movimiento es? | futurismo => Busca la velocidad. | dadá => Busca el absurdo. | pop art => Mira el consumo.
@@ -156,6 +160,7 @@ idea: Reírse de la razón, contar un sueño y pegar dos planos para que nazca u
 - Dos formas y tres colores cuentan una guerra. ^2
 - Es **constructivismo** ruso, de 1919-1920. No hace falta leer: se entiende. ^3
 ! Decir que un *ready-made* no tiene autor: la obra es la elección del artista.
+escribe: Explica cómo usan el montaje Dadá, el cine y el cartel político. | Fotomontaje: Hannah Höch y John Heartfield recortan y pegan fotos ; Al juntar imágenes nace una idea que no estaba en ninguna ; Cine: Eisenstein une planos que chocan ; Heartfield ataca al nazismo; el Surrealismo busca el sueño
 * ¿Qué cambió con el cine sonoro? | el gesto dejó de exagerarse => La voz ya contaba. | la película pasó a color => Es otra innovación. | el montaje desapareció => Se siguió cortando.
 * ¿Contra qué nace dadá? | contra la razón => En 1916, en plena guerra, en Zúrich. | contra la fotografía => La usan en sus montajes. | contra los sueños => De los sueños se ocupará el surrealismo.
 * La misma cara, junto a un plato de sopa, parece hambrienta. ¿Qué lo provoca? | el montaje => El sentido nace de juntar dos planos. | la actuación => La cara no cambia. | la música => El experimento era mudo.
@@ -191,6 +196,7 @@ idea: Una lata, una viñeta y una idea entran en el museo.
 ! Decir que el arte conceptual «no tiene técnica» sin explicar que la idea es la obra.
 > Comentario comparado de una obra audiovisual y una plástica.
 parejas: Del mundo popular al museo | Warhol = latas y estrellas ; Lichtenstein = viñetas ; Duchamp = objetos corrientes ; Equipo Crónica = cuadros famosos con crítica
+escribe: Compara el pop art con el arte conceptual. | Pop: imágenes del consumo y los medios; Warhol, *Latas de sopa Campbell* ; Conceptual: la idea pesa más que el objeto; Kosuth, *Una y tres sillas* ; El pop se reconoce de un vistazo; el conceptual pide pensar ; Los dos preguntan qué es arte
 * ¿De dónde saca Lichtenstein sus imágenes? | de los cómics => Las amplía y pinta los puntos de la imprenta. | de la Biblia => No es su mundo. | de sus sueños => Eso es surrealismo.
 * ¿Qué parte de la producción industrial imita Warhol? | la repetición => Serigrafía, como en una fábrica. | la artesanía => Busca lo contrario de lo único. | el reciclaje => No es su tema.
 * En el arte conceptual, ¿qué es lo principal? | la idea => El objeto puede ser mínimo. | la dificultad técnica => Puede no haberla. | el valor del material => No importa.
@@ -223,6 +229,7 @@ idea: Todo el arte aprende de otro. La cuestión es cómo, y si se reconoce.
 ! Hablar de arte africano como si fuera uno solo: son muchas culturas.
 > Comparar una obra con su referencia y explicar qué cambia.
 parejas: Influencias | Estampas japonesas = Monet y Van Gogh ; Máscaras africanas = Picasso ; Islas del Pacífico = Gauguin ; Escultura antigua = De Chirico
+escribe: ¿Influencia o apropiación? Razónalo con la estampa japonesa y las máscaras africanas. | La estampa influye en Van Gogh y en los carteles: planos de color y encuadres ; Picasso mira esculturas africanas ; Los bronces de Benín se saquearon en 1897 y se pide devolverlos ; Hay apropiación cuando se toma sin reconocer ni respetar el origen
 * Una marca vende un dibujo sagrado de un pueblo indígena sin nombrarlo ni pagarle. ¿Qué es? | apropiación => Falta reconocimiento y hay desigualdad. | homenaje => Un homenaje cita la fuente. | restauración => No conserva nada.
 * ¿Qué rasgo de este cartel viene de la estampa japonesa? | los colores planos con contorno => Sin sombras ni volumen. | la perspectiva con punto de fuga => El espacio está aplastado. | el claroscuro muy marcado => No hay luces y sombras.
 ver: obra goulue~ ^0
@@ -253,6 +260,7 @@ idea: Un frontón en un banco, Ulises en Dublín y *Las meninas* repetidas más 
 - Ese diálogo entre obras se llama **intertextualidad**.
 ! Decir que Picasso copió *Las meninas*: cambia tamaños, luz y color, y así las discute.
 clasifica: ¿Homenaje o crítica? | Homenaje: versión de *Las meninas* que estudia su luz ; Crítica: *Las meninas* con electrodomésticos
+escribe: Explica qué es citar una obra clásica con las versiones de *Las meninas*. | Picasso pinta en 1957 una serie de 58 cuadros a partir de Velázquez ; Citar es usar una obra conocida para decir algo nuevo ; Homenaje, análisis o crítica ; No es copiar: el público reconoce el original y ve lo que cambia
 * ¿Cómo se llama el diálogo entre una obra y otra anterior? | intertextualidad => Se usa también en literatura y cine. | falsificación => Engaña sobre la autoría. | restauración => Es conservar.
 * ¿Por qué un banco pone un frontón griego en su fachada? | para parecer sólido y serio => El templo da autoridad. | para proteger de la lluvia => No es su función. | para homenajear a Atenea => Nadie la adora allí.
 * ¿Qué obra griega está detrás del *Ulises* de Joyce? | la *Odisea* => El viaje se convierte en un día en Dublín. | la *Ilíada* => Cuenta la guerra de Troya. | *Edipo rey* => Es una tragedia de Sófocles.
@@ -285,6 +293,7 @@ idea: Primero se pinta la ola; después, el paisaje entero es el lienzo.
 - Así funciona *Spiral Jetty*, de **Robert Smithson**, 1970. Este dibujo es un esquema.
 ! Llamar land art a cualquier escultura en un jardín: tiene que trabajar con el lugar.
 clasifica: ¿Pinta la naturaleza o trabaja con ella? | La pinta: *La gran ola*, un paisaje romántico ; Trabaja con ella: una espiral de piedras, un iglú con ramas, un camino en un lago
+escribe: Compara un paisaje romántico con una obra de *land art*. | Friedrich pinta la naturaleza para sentir lo pequeños que somos ; Smithson, *Spiral Jetty*, 1970: rocas en el lago, el paisaje es el material ; Uno se mira en el museo; el otro cambia con el tiempo y se conoce por fotos ; Arte povera: materiales pobres
 * ¿Por qué el arte povera usaba materiales pobres? | para oponerse al lujo del mercado => Lo cotidiano también emociona. | para imitar mejor la naturaleza => No imita: presenta. | para gastar menos en el taller => Fue una elección de sentido.
 * Tres opciones en un parque. ¿Cuál es land art? | un camino de piedras hecho para ese lago => Trabaja con el lugar. | una estatua de bronce sobre un pedestal => Podría estar en otro sitio. | un banco de madera con respaldo => Es mobiliario.
 * ¿Qué ves en esta estampa japonesa que resume su idea? | la ola es mayor que el monte => La naturaleza nos supera. | las barcas son mayores que la ola => Son diminutas. | el monte ocupa el centro => Está pequeño y lejos.
@@ -322,6 +331,7 @@ idea: Envolver, dejar una huella, pintar un bosque y ver cómo se derrite el hie
 ! Creer que una obra efímera ha fracasado porque desaparece: que dure poco es el plan.
 > Comentario de una obra con preguntas sobre su mensaje ecológico.
 clasifica: ¿Efímero o duradero? | Efímero: envolver un edificio, dibujo en la arena ; Duradero: escultura en un parque
+escribe: Explica qué aporta que una obra sea efímera. | Christo y Jeanne-Claude envuelven el Reichstag en 1995 durante dos semanas ; Al desaparecer importa la experiencia ; Queda en fotos, vídeos y dibujos ; Olafur Eliasson deja hielo en la calle para hablar del clima
 * ¿Qué consigue Christo al tapar un edificio? | que lo vuelvas a mirar => Al quitar la tela, lo ves de nuevo. | que nadie lo use nunca => Es temporal. | que cambie de dueño => No tiene que ver.
 * En el Bosque de Oma, ¿qué tienes que hacer para ver el dibujo entero? | ponerte en un punto exacto => Los trozos de cada tronco encajan. | subir en avión => Se ve andando entre los árboles. | esperar a la noche => No lleva luces.
 * ¿Qué dice un bloque de hielo que se derrite en una plaza? | que el clima cambia ahora => El material es el mensaje. | que en la plaza hace frío => Dice lo contrario. | que el agua es cara => No es su tema.
@@ -355,6 +365,7 @@ idea: Un muro puede contar una revolución, abrir una ventana falsa o acabar en 
 ! Usar grafiti y mural como sinónimos: el mural suele ser un encargo; el grafiti, no.
 orden: Pintar muros | Frescos de iglesias y palacios > Muralismo mexicano > Grafiti en el metro de Nueva York: años 70 > Haring y Basquiat: de la calle a la galería > Festivales de murales
 clasifica: ¿Dónde se ve arte? | Para vender: galería, feria ARCO ; Para conservar y mostrar: museo ; Para un tiempo corto: bienal de Venecia, festival
+escribe: Explica la diferencia entre grafiti, mural y trampantojo y su papel en la ciudad. | Grafiti: firma o letra, muchas veces sin permiso ; Mural: obra grande, casi siempre encargada ; Trampantojo: engaña al ojo con perspectiva ; Llega a quien no va a museos y puede ser crítico, como Banksy; también puede encarecer un barrio
 * Un mural parece una puerta abierta a un jardín, pero es pintura. ¿Qué es? | un trampantojo => Engaña al ojo. | un collage => Pega materiales. | un grafiti => Suele ser firma o dibujo libre.
 ver: dib 100 56 | poli claro 4,4 96,4 96,48 4,48 & linea 4 48 96 48 tinta & poli cielo 38,14 58,14 58,48 38,48 & poli azul 59,14 67,9 67,53 59,48 & fig b 48 38 18 verde arbol ^0
 * ¿De qué depende que un grafiti se considere arte? | de la intención y del lugar => No hay acuerdo, y sin permiso puede ser delito. | del tamaño de la pared => Los hay enormes y diminutos. | del precio de la pintura => No lo decide el material.
@@ -398,6 +409,7 @@ idea: ¿Que funcione, que encaje o que asombre? Y qué pasa con el barrio despu�
 ! Describir un edificio solo por fuera: habla de cómo se recorre.
 > Debate razonado o comentario de una intervención urbana.
 parejas: Cada edificio, con su idea | Casa de la Cascada = unirse al paisaje ; Guggenheim de Bilbao = asombrar como una escultura ; Bauhaus de Dessau = que funcione ; Casa Batlló = que todo sea obra de arte
+escribe: Explica el «efecto Bilbao». | Museo Guggenheim, de Frank Gehry, 1997, titanio y formas curvas ; Una zona industrial en crisis se renueva y llega turismo ; No fue solo el museo: también transporte y limpieza de la ría ; Crítica: precios más altos y ciudades que lo copian sin plan
 * ¿Qué arquitecto pone la casa encima del agua? | Wright => La Casa de la Cascada, de 1935 a 1939. | Gehry => Hizo el Guggenheim de Bilbao. | Le Corbusier => Hizo la Villa Saboya.
 ver: obra cascada~ | m 0 40 84 15 ambar ^1
 * ¿Qué parte del efecto Bilbao se suele olvidar? | que suben los alquileres => Y los vecinos de siempre se van. | que llegan turistas => Es lo primero que se cuenta. | que el edificio es famoso => Es justo lo que se copia.
@@ -433,6 +445,7 @@ idea: La obra ya no es una cosa: es lo que alguien hace delante de ti.
 ! Decir «eso lo hace cualquiera» como único argumento.
 > Comentario de una obra actual o texto de opinión argumentado.
 clasifica: ¿Qué es? | Performance: una artista se sienta y mira en silencio a cada visitante ; Instalación: una sala llena de niebla de colores ; Videoarte: una torre de televisores
+escribe: Compara un happening con una performance. | Los dos son acciones en vivo ; Happening: Kaprow, participa el público y hay azar ; Performance: quien actúa usa su cuerpo con una idea preparada; Marina Abramović, *La artista está presente* ; Se comentan diciendo qué pasa, dónde, cuánto dura y qué provoca
 * El público participa y nadie sabe cómo acabará. ¿Qué es? | un happening => Hay azar y participación. | un videoarte => Se ve en pantalla. | un mural => Está pintado en un muro.
 * ¿Qué es la foto de una performance? | un documento => La obra fue la acción. | la obra original => La obra ya ha terminado. | una falsificación => Informa de algo que ocurrió.
 * ¿Con qué material trabaja sobre todo una performance? | con el cuerpo y el tiempo => Alguien hace algo durante un rato. | con el óleo y el lienzo => Eso es la pintura. | con el mármol => Eso es la escultura.
@@ -470,6 +483,7 @@ idea: Televisores apilados, una sala con sol propio y una historia que decides t
 - Se analizan: imagen, sonido, historia y, sobre todo, **reglas**.
 ! Llamar instalación a cualquier objeto grande: tiene que transformar el espacio y meterte dentro.
 clasifica: ¿Qué lenguaje es? | Videoarte: televisores apilados, imagen manipulada ; Instalación: una sala con niebla, un sol artificial ; Videojuego: reglas, decisiones del jugador
+escribe: Explica qué cambia para quien mira en el videoarte, la instalación y el videojuego. | Videoarte: Nam June Paik usa televisores como escultura ; Instalación: entras y recorres la obra ; Videojuego: tus decisiones cambian la historia ; Se pasa de mirar a participar
 * Entras en una sala llena de niebla de colores. ¿Qué tipo de obra es? | una instalación => Transforma el espacio. | una performance => Necesita un cuerpo que actúe. | un grabado => Es una estampa sobre papel.
 ver: dib 100 56 | poli negro 3,2 97,2 97,52 3,52 & bola 30 24 14 rosa & bola 52 30 16 ambar & bola 72 24 14 cian & fig a 50 44 9 naranja persona ^0
 * ¿Qué analizas en un videojuego que no existe en una película? | las reglas => Deciden qué puedes hacer. | la música => Las dos la tienen. | la imagen => También está en ambas.
@@ -502,6 +516,7 @@ idea: Cincuenta horas para que alguien cambie, y salas que reaccionan cuando pas
 - Las horas son orientativas: son para comparar.
 ! Decir que una serie es una película larga: cambia la estructura, no solo la duración.
 parejas: Palabras de las pantallas | trama serial = historia que sigue en varios capítulos ; *cliffhanger* = final en alto ; dirección de arte = decide el color y el aspecto ; inmersivo = que te rodea
+escribe: Compara una serie con una película y da tu opinión sobre las exposiciones inmersivas. | La serie tiene más tiempo para que cambien los personajes ; Cada capítulo cierra algo y deja algo abierto ; Inmersiva: proyección gigante y sonido; acerca a mucha gente ; No sustituye al original: se pierden tamaño, materia y pincelada
 * Entras en una sala y las flores proyectadas se abren cuando las pisas. ¿Qué tipo de arte es? | inmersivo => Te rodea y reacciona. | abstracto => Ves flores. | conceptual => Aquí importa la experiencia.
 * ¿Qué puede hacer una serie que una película apenas puede? | cambiar a alguien poco a poco => Tiene muchas horas. | usar música y silencio => Las dos los usan. | tener un protagonista => También lo tiene una película.
 * ¿Para qué sirve un *cliffhanger*? | para que quieras ver el siguiente => El capítulo acaba en alto. | para resumir lo anterior => Eso va al principio. | para presentar al equipo => Eso son los créditos.
@@ -533,6 +548,7 @@ idea: Un jurado decía qué valía. Hasta que los rechazados tuvieron su propio 
 - Pintó cuerpos reales, sin idealizar, y también desnudos masculinos: algo muy raro en una mujer de su época. ^0
 ! Contar qué es la institución y olvidar su función. Casi siempre preguntan para qué sirve o qué cambió.
 > Pregunta breve: qué fue el Salón de los Rechazados, para qué sirve un museo o un festival, qué es el arte inmersivo.
+escribe: Explica qué fue el Salón de los Rechazados y qué lugares cambiaron el arte moderno. | París, 1863: exponen los cuadros que el jurado oficial no quiso ; Manet, *Almuerzo sobre la hierba*, escandaliza ; La institución decidía qué era arte y pierde poder ; Suzanne Valadon pasa de modelo a pintora; Exposición de 1889 y torre Eiffel
 * ¿Quién decidía qué se exponía en el Salón de París? | un jurado => Quien se quedaba fuera apenas vendía. | el público => Solo podía visitarlo. | los propios pintores nuevos => Eran los que se quedaban fuera.
 * ¿Para qué se levantó la torre Eiffel? | para una exposición universal => La de París de 1889. | para la radio => Ese uso la salvó más tarde. | para vigilar la ciudad => No tuvo función militar al principio.
 * ¿Qué hicieron los pintores de Barbizon? | salir a pintar al bosque => Prepararon el camino al impresionismo. | pintar solo retratos de corte => Les interesaba el paisaje. | fundar un museo => Era un pueblo donde se reunían.
@@ -574,6 +590,7 @@ idea: Guardar, enseñar, vender y premiar: cada institución da valor de una man
 ! Decir que un museo solo guarda obras: también elige qué se recuerda.
 orden: De más antiguo a más reciente | Salón de los Rechazados > torre Eiffel > Bienal de Venecia > MoMA > Tate Modern
 parejas: ¿Dónde está? | MoMA = Nueva York ; Tate Modern = Londres ; Reina Sofía = Madrid ; Concha de Oro = San Sebastián ; León de Oro = Venecia
+escribe: Explica qué función tienen un museo, una bienal y una subasta. | Museo: conserva, estudia y enseña ; Bienal, como la de Venecia, desde 1895: presenta lo que se hace hoy, por países ; Subasta: pone precio, que no es lo mismo que valor artístico ; Todos deciden, en parte, qué se ve
 * Un museo compra una obra de un artista desconocido y su precio se multiplica. ¿Qué demuestra? | que el museo también da valor => Elige qué se recuerda. | que la obra ha cambiado => Es la misma. | que los museos venden arte => Lo compran y lo guardan.
 * Una obra se vende en una subasta. ¿Quién se lleva una comisión? | la casa que la organiza => Es su negocio. | quien compra => Es quien paga. | el museo de la ciudad => No interviene.
 * ¿Dónde se presentan los países con su propio pabellón? | la Bienal de Venecia => Desde 1895 es la gran cita. | la casa Sotheby's => Es una casa de subastas. | el MoMA de Nueva York => Es un museo.
@@ -612,6 +629,7 @@ idea: Identificar, describir, situar y decir por qué importó: tres líneas par
 ! Contar la vida del autor: la pregunta es sobre la imagen y su movimiento.
 > En Madrid: una imagen, de doce a quince líneas, dos puntos.
 orden: Un comentario de imagen | identificar > describir > situar en su movimiento > explicar su importancia
+escribe: Escribe un comentario de doce líneas de *El beso*, de Klimt. | Identificas: óleo y pan de oro, 1907-1908, Viena ; Describes: pareja abrazada en un manto dorado, fondo plano ; Sitúas: Secesión vienesa, Modernismo ; Explicas por qué importó: une pintura y adorno, y acabas con un juicio razonado
 * ¿Qué frase sitúa la obra sin soltarla? | Aquí la niebla lo borra todo, como quiere lo sublime. => Rasgo y prueba. | El Romanticismo surgió a finales del siglo dieciocho. => Vale para cualquier cuadro. | Turner nació en Londres y fue hijo de un barbero. => Es biografía.
 * No sabes el título de la obra. ¿Qué haces? | nombrar su movimiento => Se deduce de los rasgos. | inventar un título => Es un error seguro. | dejar todo en blanco => Pierdes también lo demás.
 * ¿Cuál es una razón de importancia? | Influyó en los impresionistas. => Es una consecuencia. | Es un cuadro muy famoso. => No explica nada. | Está en un museo de Londres. => Es un dato de lugar.
@@ -654,6 +672,7 @@ idea: Dos cosas se relacionan con un puente: qué comparten, cómo lo hace cada 
 ! Escribir dos descripciones seguidas sin unirlas: falta el puente.
 > En Madrid: tres relaciones entre autores, obras y conceptos, un punto cada una.
 parejas: Cada concepto, con su obra | Lo sublime = *Caminante sobre el mar de niebla* ; *Land art* = *Spiral Jetty* ; *Ready-made* = *Fuente* ; Japonismo = copia de Van Gogh
+escribe: Relaciona *Las meninas* de Velázquez con las de Picasso, usando un concepto. | Nombras autores, fechas y estilos ; Eliges un tipo de relación: aquí, cita o influencia ; Dices qué se conserva: personajes y sala ; Dices qué cambia: perspectiva rota y sin aire, y por qué importa
 * Bauhaus y Memphis. ¿Qué clase de relación es? | oposición => Memphis se burla del «buen gusto» funcional. | copia => No la rehace. | coincidencia => Defienden lo contrario.
 * ¿Cuál es una idea común y no solo un tema? | la ciudad vuelve anónimo => Afirma algo. | la ciudad y sus calles => Es un tema. | el siglo veinte europeo => Es una época.
 * ¿Qué frase une de verdad dos obras? | Ambas deforman el cuerpo, una por rabia y otra por velocidad. => Idea común y diferencia. | La primera es un óleo y la segunda es una escultura de bronce. => Solo las describe. | Las dos son obras muy importantes del arte del siglo veinte. => Vale para miles.

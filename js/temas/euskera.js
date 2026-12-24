@@ -24,6 +24,7 @@ idea: *Gaia*, *laburpena*, *egitura*, *iritzia*: cuatro palabras para empezar cu
 - *Argudio* es argumento: si hay razones para convencer, es ***argudiatzailea***. ^4
 ! Meter tu *iritzia* en el resumen: la opinión va en su propio apartado.
 orden: Un comentario en euskera | *gaia*: el tema > *laburpena*: el resumen > *egitura*: la estructura > *iritzia*: tu opinión
+escribe: Elige una noticia en euskera y escribe su *gaia* y un *laburpena* de cinco líneas. | *Gaia*: el tema en pocas palabras ; *Testu honen arabera…* para empezar el resumen ; Ideas principales con tus palabras, sin copiar ; Sin opinión, y dices qué tipo de texto es
 * ¿Qué es *laburpena*? | el resumen => De *labur*, corto. | el tema => Es *gaia*. | la opinión => Es *iritzia*.
 ver: palabra labur-pen-a | parte | 1 azul corto ^2
 * Un texto da razones para que votes a favor de un parque. ¿De qué tipo es? | argudiatzailea => Quiere convencerte. | narrazioa => Contaría una historia. | deskribapena => Diría cómo es el parque.
@@ -62,6 +63,7 @@ idea: *Hala ere*, *beraz*, *gainera*: cada uno avisa de lo que viene. Y el verbo
 > Comprensión de un texto y redacción. El modelo lo publica la universidad de tu comunidad.
 parejas: Lokailuak (conectores) | hala ere = sin embargo ; beraz = por tanto ; gainera = además ; adibidez = por ejemplo ; azkenik = por último ; hau da = es decir
 clasifica: ¿Para qué sirve? | Contraste: hala ere, baina, aldiz ; Consecuencia: beraz, horregatik ; Orden: lehenik, ondoren, azkenik
+escribe: Escribe cuatro frases con *baina*, *hala ere*, *izan ere* y *beraz*. | *Baina*: entre las dos ideas ; *Hala ere*: «sin embargo», con coma o al final ; *Izan ere*: explica la causa ; *Beraz*: consecuencia
 * «Euria ari du. ___, irten gara.» («Llueve. Sin embargo, hemos salido».) ¿Qué conector falta? | Hala ere => Contraste, detrás de un punto. | Beraz => Sería «por tanto». | Adibidez => Sería «por ejemplo».
 * Quieres decir «además». ¿Qué conector usas? | gainera => Añade otra idea. | aldiz => Es «en cambio». | azkenik => Es «por último».
 * ¿Qué conector introduce un resultado? | beraz => Significa «por tanto». | hala ere => Significa «sin embargo». | gainera => Significa «además».
@@ -112,6 +114,7 @@ idea: Tres párrafos, seis fórmulas aprendidas y el verbo al final.
 ! Olvidar la *-k*: *Ane ogia jan du* es incorrecto; es *Anek ogia jan du*.
 > Una redacción de opinión sobre el tema del texto o sobre uno a elegir.
 orden: Una redacción en euskera | Gaur egun > Nire ustez > Alde batetik > Bestetik > Hala ere > Laburbilduz
+escribe: Escribe un *idazlana* de 150 palabras: *Mugikorrak eskolan, bai ala ez?* | *Sarrera*, *garapena* y *ondorioa* ; *Nire ustez…* y dos razones con ejemplo: *adibidez* ; *Alde batetik… bestetik…* ; Repasas *-k*, auxiliares y orden
 * ¿Qué conector abre una segunda razón? | Bestetik => Por otro lado. | Hala ere => Opone. | Laburbilduz => Cierra.
 * *Uste dut film hau ona ___.* ¿Qué falta? | dela => «Que es». | da => Falta la terminación. | delako => Sería «porque es».
 * Quieres decir «quisiera saber». ¿Qué escribes? | jakin nahi nuke => Condicional, cortés. | jakin nahi dut => Es «quiero saber». | jakin behar dut => Es «tengo que saber».
@@ -151,6 +154,7 @@ idea: *En casa* son dos palabras; *etxean*, una. La terminación va pegada detr�
 > Se completan frases con la terminación correcta: *non*, *nora*, *nondik*, *noren*.
 parejas: Traduce | etxetik = desde casa ; etxera = a casa ; etxean = en casa ; etxeko = de casa ; etxearekin = con la casa
 parejas: ¿Qué pregunta responde? | *etxean* = ¿dónde? ; *etxera* = ¿adónde? ; *etxetik* = ¿desde dónde? ; *lagunarekin* = ¿con quién?
+escribe: Declina *etxe* y *Miren* en cinco casos y tradúcelos. | *Etxean*, en casa; *etxera*, a casa ; *Etxetik*, de casa; *etxeko*, de la casa ; *Mirenekin*, con Miren; *Mirenentzat*, para Miren ; *Mireni*, a Miren; *Mirenen*, de Miren: con personas no valen las mismas que con lugares
 * *Lagunak etorri dira.* ¿Quién ha venido? | los amigos => El plural lo da *dira*. | el amigo => Sería *laguna etorri da*. | la amiga => Sería *laguna etorri da*.
 * Quieres decir «voy a casa». ¿Qué forma eliges? | etxera noa => *-ra*: hacia. | etxean noa => *-an* es «en». | etxetik noa => *-tik* es «desde».
 ver: dib 100 56 | fig 60 28 38 tierra casa & fig p 14 38 16 azul persona & flecha 22 38 38 38 verde ^0
@@ -185,6 +189,7 @@ idea: Si alguien hace algo a algo, lleva *-k*. Y *lagunak* puede ser uno o vario
 - Si varias hacen algo: ***lagunek***. ^3
 ! Olvidar la -k del sujeto con *du*.
 clasifica: ¿Con ergativo o sin él? | Nork (con -k): jan du, ikusi du, erosi du ; Nor (sin -k): etorri da, joan da, erori da
+escribe: Explica por qué se dice *Anek liburua irakurri du* y *Ane etorri da*. | *Irakurri* tiene quien hace y lo que se hace: sujeto con *-k* ; *Etorri* no tiene objeto: sin *-k* ; El auxiliar cambia: *du* y *da* ; *Lagunak*: «los amigos» o «el amigo» con *-k*; lo aclara el verbo
 * *___ ogia erosi du.* ¿Cuál encaja, si ha sido Jon? | Jonek => Compra algo, y *Jon* acaba en consonante. | Jon => Sería con *etorri da*. | Joni => Es «a Jon».
 * *___ etorri da.* («Miren ha venido».) ¿Qué encaja? | Miren => Con *da* no hay *-k*. | Mirenek => Haría falta *du*. | Mireni => Sería «a Miren».
 * *Lagunak ogia erosi du.* ¿Cuántos amigos compran? | uno => El verbo es *du*: la *-k* es de ergativo. | varios => Sería *lagunek… dute*. | ninguno => El verbo no está negado.
@@ -225,6 +230,7 @@ idea: Un auxiliar lleva dentro a quien lo hace, a quien lo recibe y cuántas cos
 ! Usar *dut* con objeto plural.
 > Transformar tiempos o personas y completar auxiliares.
 clasifica: ¿Qué auxiliar? | Nor: joan naiz, etorri da ; Nor-nork: jan dut, ikusi du ; Nor-nori: gustatzen zait ; Nor-nori-nork: eman diot
+escribe: Explica qué dice cada parte de *dizkiot* y escribe una frase. | *Nork*: yo; *nori*: a él o a ella; *nor*: varias cosas ; *-zki-* marca que son varias ; *Lagunari liburuak eman dizkiot* ; Los cuatro tipos: *da, du, zaio, dio*
 * *Bi film ikusi ___.* («He visto dos películas».) ¿Qué auxiliar falta? | ditut => Dos películas: objeto plural. | dut => Es para una. | naiz => *Ikusi* no es de tipo nor.
 * *Kalera joan ___.* («He ido a la calle».) ¿Qué auxiliar falta? | naiz => *Joan* es de tipo nor. | dut => Es para hacer algo a una cosa. | zait => Es para «me gusta».
 * *Nik liburu bat irakurri ___.* («He leído un libro».) ¿Qué falta? | dut => Un objeto, y lo hago yo. | ditut => Serían varios libros. | naiz => Es para verbos como *joan*.
@@ -249,6 +255,7 @@ idea: El auxiliar se queda quieto; cambia la terminación del verbo.
 ! Usar *ikusi dut* para algo de hace años: para lo que queda lejos, *ikusi nuen*.
 > Se pide pasar una frase a otro tiempo.
 clasifica: ¿Qué tiempo es? | Costumbre: ikusten dut, joaten naiz ; Futuro: ikusiko dut, joango naiz ; Pasado: ikusi nuen, joan nintzen
+escribe: Escribe tres frases con *ikasi* en costumbre, futuro y pasado. | *Egunero ikasten dut* ; *Bihar ikasiko dut* ; *Atzo ikasi nuen* ; Cambian la terminación del verbo y el auxiliar
 * *Bihar etorri___ naiz.* («Mañana vendré».) ¿Qué terminación falta? | -ko => Es la del futuro. | -tzen => Marca costumbre. | -ta => No forma el futuro.
 * *Egunero kafea ___ dut.* («Todos los días tomo café».) ¿Qué falta? | hartzen => *-tzen*: costumbre. | hartu => Sería algo ya hecho. | hartuko => Sería futuro.
 * *Atzo film bat ikusi ___.* («Ayer vi una película».) ¿Qué falta? | nuen => Ayer ya es pasado lejano. | dut => Es para hoy o hace poco. | naiz => No lleva objeto.
@@ -277,6 +284,7 @@ idea: *Gustatzen zait*: el «me» va dentro del verbo. Y si son varios, aparece 
 ! Decir *gustatzen naiz* por «me gusta»: el auxiliar es *zait*.
 > Es la tabla que más se falla: *zait, zaizu, zaio* y *dizut, didazu, diot*.
 parejas: ¿A quién? | *zait* = a mí ; *zaizu* = a ti ; *zaio* = a él o a ella ; *zaigu* = a nosotros
+escribe: Traduce: «Me gusta el libro», «A Jon le gustan los perros», «Te lo doy». | *Liburua gustatzen zait* ; *Joni txakurrak gustatzen zaizkio* ; *Ematen dizut* ; Lo que gusta es el sujeto y la persona va con *-i*
 * ¿Cuál significa «se lo he dado»? | eman diot => A él o a ella. | eman dizut => A ti. | eman didazu => Tú, a mí.
 ver: dib 100 56 | fig 20 30 24 azul persona & t 20 50 ni & fig 80 30 24 verde persona & t 80 50 hura & ico g 34 26 6 ambar gift & mueve g 64 26 ^0
 * *Liburuak gustatzen ___.* («Me gustan los libros».) ¿Qué falta? | zaizkit => *-zki-* marca el plural. | zait => Sería un solo libro. | ditut => No es verbo de *nork*.
@@ -312,6 +320,7 @@ idea: La respuesta va pegada al verbo, *ez* se lleva el auxiliar y cada idea tie
 ! Dejar el auxiliar al final en una negativa: se dice *ez dut ikusi*, no *ikusi ez dut*.
 > Unir oraciones y colocar el galdegaia.
 clasifica: ¿Qué marca pide? | -(e)la: uste dut, esan du ; -(e)n: ez dakit, galdetu du
+escribe: Traduce: «No he visto la película», «Creo que vendrá», «No sé si vendrá». | *Ez dut filma ikusi*: el auxiliar salta delante ; *Uste dut etorriko dela* ; *Ez dakit etorriko den* ; Lo importante va justo delante del verbo: *galdegaia*
 * *Nork idatzi du liburua?* ¿Qué respuesta es natural? | Mirenek idatzi du => El foco va delante del verbo. | Idatzi du Mirenek => El foco queda fuera de sitio. | Liburua idatzi du => No contesta a quién.
 * ¿Cómo dices «no he visto la película»? | ez dut filma ikusi => El auxiliar salta detrás de *ez*. | filma ikusi ez dut => El auxiliar se ha quedado atrás. | filma ez ikusi dut => *Ez* y *dut* van juntos.
 * *Ez dakit etorriko ___.* («No sé si vendrá».) ¿Qué forma falta? | den => Es una duda. | dela => Va con *esan du* o *uste dut*. | delako => Es «porque».
@@ -346,6 +355,7 @@ idea: *Ba-* delante para el «si», *-teko* detrás para el «para» y la oraci�
 ! Colocar la oración de relativo detrás del nombre: en euskera va delante, *ikusi dudan filma*.
 > Se unen dos frases en una con la marca que se pide.
 parejas: ¿Qué expresa? | dagoelako = causa ; ikasteko = finalidad ; etortzen bada = condición ; iristen naizenean = tiempo ; euria egin arren = concesión
+escribe: Traduce: «Si llueve, me quedaré en casa», «He venido para aprender», «Aunque llueva, saldré». | *Euria egiten badu, etxean geratuko naiz* ; *Ikasteko etorri naiz* ; *Euria egin arren, aterako naiz* ; La frase de relativo va delante: *ikusi dudan filma*
 * ¿Qué significa *etortzen bada*? | si viene => *Ba-* es la condición. | porque viene => Sería *etortzen delako*. | cuando viene => Sería *etortzen denean*.
 hueco: «Para aprender»: [ikasteko] => *Ikas* + *-teko*.
 * ¿Cómo dices «el libro que he leído»? | irakurri dudan liburua => La oración va delante. | liburua irakurri dudan => El nombre va al final. | irakurri dut liburua => Es «he leído el libro».
@@ -396,6 +406,7 @@ idea: *-ago* es más, *-en* es el que más, *-egi* es demasiado; y *ahal* es pod
 ! Decir *ez ahal dut*: «no puedo» es *ezin dut*.
 > Transformar frases y completar terminaciones.
 clasifica: ¿Qué dice la terminación? | Más: handiago, hobe ; El que más: handien, onena ; Demasiado: handiegi, gehiegi
+escribe: Escribe cuatro frases: más que, tan como, el más y «no hay dinero». | *Jon Ane baino altuagoa da* ; *Jon Ane bezain altua da* ; *Gelako altuena da* ; *Ez dago dirurik*: partitivo *-rik* en la negación
 * *Mendi hau oso altua da, munduko ___.* ¿Qué falta? | altuena => El más alto del mundo. | altuagoa => Es solo «más alto». | altuegia => Es «demasiado alto».
 * *Ez dut ___.* Quieres decir «no tengo tiempo». | denborarik => En negativa, partitivo. | denbora bat => Sería «un tiempo». | denborak => Es plural.
 * *Ezin naiz joan.* ¿Qué dice? | que no puede ir => *Ezin* es no poder. | que no quiere ir => Sería *ez dut joan nahi*. | que no debe ir => Sería *ez dut joan behar*.
@@ -452,6 +463,7 @@ idea: Con diez terminaciones y cuatro temas se descifra casi cualquier texto de 
 ! Traducir *ikasi* solo por «estudiar»: también es aprender. *Euskara ikasi dut*, he aprendido euskera.
 > Preguntas de léxico: sinónimos, contrarios, derivados y explicación de expresiones del texto.
 parejas: Terminaciones vascas | -tegi = lugar ; -zale = aficionado a ; -tasun = cualidad ; -tsu = lleno de
+escribe: Forma palabras con *-tasun*, *-garri* y *-gabe*, y usa una en una frase sobre *ingurumena*. | *Askatasun*, libertad ; *Interesgarri*, interesante ; *Etxegabe*, sin casa ; Frase con *kutsadura*, *birziklatu* o *klima-aldaketa*
 * ¿Qué es *liburu-denda*, si *denda* es tienda? | una librería => Donde se compran libros. | una biblioteca => Sería *liburutegi*. | un librero => Sería una persona.
 * ¿Cuál es el contrario de *garesti* (caro)? | merke => Barato. | berri => Es nuevo. | txiki => Es pequeño.
 * *Beldurgarri* sale de *beldur* (miedo). ¿Qué significa? | que da miedo => *-garri*: que lo provoca. | que tiene miedo => Sería *beldurti*. | sin miedo => Sería *beldurgabe*.
@@ -490,6 +502,7 @@ idea: Una isla entre familias. Ya estaba antes de Roma y tomó palabras, no la g
 > Pregunta de historia de la lengua o sociolingüística.
 > Se pide explicar el origen o el contacto con el latín, con ejemplos.
 clasifica: ¿De casa o del latín? | De casa: etxe, ur, mendi ; Del latín: liburu, eliza
+escribe: Explica qué se sabe del origen del euskera y cómo ha convivido con otras lenguas. | No es indoeuropea y no se le conoce familia ; Se hablaba antes de llegar los romanos ; Tomó muchas palabras del latín y de las lenguas romances ; Conservó su gramática: ergativo y declinación
 * *Liburu* viene del latín. ¿Qué demuestra? | que el euskera tomó palabras => Como todas las lenguas vecinas. | que el euskera viene del latín => La gramática es otra. | que el latín viene del euskera => El préstamo va al revés.
 ver: tabla Latín ; Euskera / librum ; liburu / pacem ; bake ^0
 * ¿Qué lenguas son hermanas entre sí? | castellano y francés => Vienen del latín. | euskera y castellano => No son de la misma familia. | euskera y francés => No son de la misma familia.
@@ -526,6 +539,7 @@ idea: Cinco dialectos, una forma común desde 1968 y una diferencia clave: saber
 orden: Camino hacia el batua | Primer libro impreso: Etxepare, 1545 > Se crea Euskaltzaindia: 1919 > Dictadura: fuera de la vida pública > Congreso de Arantzazu: 1968 > Oficial junto al castellano: Estatuto de 1979 > Ley de normalización del uso: 1982
 clasifica: ¿Uso o conocimiento? | Conocimiento: aprobar un examen de nivel, entender un artículo ; Uso: hablarlo en el recreo, chatear con amigos
 parejas: Conceptos | Elebitasuna = bilingüismo ; Diglosia = una lengua para lo formal y otra para casa ; Normalizazioa = recuperar todos los usos ; Euskaltzaindia = academia de la lengua vasca
+escribe: Explica qué es el *euskara batua* y la situación del euskera hoy. | Forma común que empieza a fijarse en Arantzazu, en 1968, con Euskaltzaindia ; Koldo Mitxelena dirigió la propuesta ; Sirve para la escuela, los medios y la administración; los dialectos siguen vivos ; Hay más hablantes que uso: saberlo no es usarlo
 * ¿Para qué nació el batua? | para tener una forma escrita común => Escuela, prensa y administración. | para acabar con los dialectos => Conviven con él. | para traducir la Biblia entera => Eso es de 1571, por Leizarraga.
 * ¿Quién redactó la propuesta del batua? | Koldo Mitxelena => En 1968. | Bernat Etxepare => Es del siglo XVI. | Gabriel Aresti => Es poeta.
 * ¿Dónde se habla el dialecto suletino? | en el lado francés => Al norte del Pirineo. | en la costa de Bizkaia => Ahí está el occidental. | en el centro de Gipuzkoa => Ahí está el central.
@@ -575,6 +589,7 @@ idea: Sal a la calle, ya lo haré luego, en el corazón y en los ojos, la casa d
 > Pregunta de autor o época; las lecturas cambian cada curso: compruébalas.
 orden: Obras que marcan época | Linguae Vasconum Primitiae: Etxepare, 1545 > Gero: Axular, 1643 > Biotz-begietan: Lizardi, 1932 > Harri eta Herri: Aresti, 1964 > Egunero hasten delako: Saizarbitoria, 1969 > Obabakoak: Atxaga, 1988
 parejas: ¿De quién es? | Harri eta Herri = Gabriel Aresti ; Obabakoak = Bernardo Atxaga ; Gero = Axular ; Zergatik panpox = Arantxa Urretabizkaia ; Biotz-begietan = Lizardi
+escribe: Explica la importancia de Etxepare, Axular, Lizardi y Aresti. | Etxepare: *Linguae Vasconum Primitiae*, 1545, primer libro impreso en euskera ; Axular: *Gero*, 1643, prosa sobre dejarlo todo para después ; Lizardi: *Biotz-begietan*, 1932, lírica ; Aresti: *Harri eta Herri*, 1964, poesía social; «Nire aitaren etxea defendituko dut»
 * ¿De qué habla *Gero*? | de dejarlo todo para luego => *Gero* es «después». | de un viaje en avión a Nueva York => Es de Kirmen Uribe. | de un pueblo inventado => Es *Obabakoak*.
 * ¿Qué une el título *Biotz-begietan*? | corazón y ojos => Lo que siente y lo que ve. | piedra y pueblo => Es *Harri eta Herri*. | noche y día => No aparecen en el título.
 * ¿En qué siglo se imprime el primer libro en euskera? | en el XVI => El de Etxepare, en 1545. | en el XIX => Llega mucho antes. | en el XII => No había imprenta.
@@ -615,6 +630,7 @@ idea: Un pueblo que no está en ningún mapa y alguien que inventa versos cantad
 ! Decir que un bertso se lleva aprendido: se improvisa ante el público.
 > Las lecturas cambian cada curso: comprueba las de tu convocatoria.
 clasifica: ¿Género? | Narrativa: Obabakoak, Egunero hasten delako, Zergatik panpox ; Poesía: Harri eta Herri, Biotz-begietan
+escribe: Explica *Obabakoak* y qué es el bertsolarismo. | Bernardo Atxaga, 1988, relatos en torno a Obaba ; Mezcla memoria, fantasía y otros libros; Premio Nacional de Narrativa ; La novela moderna empieza con *Leturiaren egunkari ezkutua*, de Txillardegi, 1957 ; Bertsolaritza: improvisar versos cantados, con medida, rima y melodía
 * ¿Qué es *Obabakoak*? | historias unidas por un lugar => Obaba, un pueblo imaginario. | un diccionario de dialectos => Es ficción. | un ensayo de historia vasca => Es ficción.
 ver: palabra Obaba-ko-ak | parte | 1 azul un pueblo ^1
 * Alguien canta en un escenario versos que acaba de inventar. ¿Qué es? | bertsolaritza => Rima, melodía y público. | prosa clásica => Se escribe, no se canta. | poesía social => Se escribe y se publica.

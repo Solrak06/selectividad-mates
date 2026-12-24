@@ -24,6 +24,7 @@ idea: El mismo polvo azul da cinco pinturas. Lo que cambia es lo que lo pega.
 parejas: Toda pintura tiene tres partes | Pigmento = da el color ; Aglutinante = lo pega al soporte ; Disolvente = lo hace más líquido
 clasifica: ¿Se diluye con agua? | Con agua: acuarela, gouache, acrílico ; Con disolvente: óleo, barniz graso
 parejas: Cada pintura, con su aglutinante | acuarela = goma arábiga ; óleo = aceite de linaza ; temple = yema de huevo ; acrílico = resina plástica
+escribe: Explica de qué se compone una pintura y compara acuarela, óleo y acrílico. | Pigmento, aglutinante y disolvente ; Acuarela: goma arábiga y agua; transparente ; Óleo: aceite y esencia de trementina; seca despacio, por oxidación ; Acrílico: resina y agua; seca deprisa y no se vuelve a disolver
 * El mismo polvo azul se mezcla con yema de huevo. ¿Qué pintura sale? | temple => El aglutinante da el nombre. | óleo => Llevaría aceite. | acuarela => Llevaría goma arábiga.
 * Tienes una hora y quieres corregir por encima. ¿Qué eliges? | acrílico => Seca en minutos y tapa. | óleo => Seguiría húmedo mañana. | acuarela => Casi no se puede corregir.
 * ¿Qué parte de la pintura se evapora al secar? | el disolvente => Solo la hacía más líquida. | el pigmento => Es el color, y se queda. | el aglutinante => Es lo que lo pega.
@@ -56,6 +57,7 @@ idea: Guardar el blanco, poner lo graso encima de lo magro y empezar por lo que 
 - Empieza por lo que quieres que sienta quien mira. ^0
 ! Pintar óleo magro sobre graso: se cuartea. La regla es **graso sobre magro**.
 > Obra con una técnica propuesta y breve memoria.
+escribe: Un cielo luminoso con manchas suaves: ¿qué técnica eliges y por qué? | Acuarela: el blanco es el papel, así que lo reservas ; Mojado sobre mojado para que se funda ; Papel grueso, para que no se ondule ; Al óleo, la regla es graso sobre magro
 * Un óleo tiene debajo una capa muy grasa y encima otra magra. ¿Qué le pasará? | se agrietará => La de abajo sigue moviéndose. | brillará más => El brillo lo da el aceite de arriba. | se borrará => El óleo no se borra solo.
 * Quieres una nube blanca en una acuarela. ¿Qué haces? | dejar el papel sin pintar => El blanco es el papel. | pintarla de blanco al final => La acuarela blanca no tapa. | rascarla con una llave => Rompería el papel.
 * ¿Por qué el papel de acuarela es grueso? | para que no se ondule => Aguanta el agua. | para que brille => Es mate. | para que pese => El peso es la consecuencia.
@@ -89,6 +91,7 @@ idea: El ocre es tierra, la goma arábiga pega y la imprimación tapa los poros.
 ! Llamar «pintura» al pigmento. El pigmento es el polvo; hasta que no lleva aglutinante no pinta.
 > Se definen términos en dos líneas: qué es y para qué sirve.
 parejas: ¿Para qué sirve? | gubia = vaciar la madera ; bastidor = tensar la tela ; goma de enmascarar = reservar blancos ; aceite de linaza = pegar el óleo ; estilógrafo = líneas de grosor igual
+escribe: Define pigmento, colorante, imprimación y gramaje. | Pigmento: polvo que no se disuelve ; Colorante: se disuelve y tiñe ; Imprimación: capa que prepara el soporte para que no absorba ; Gramaje: peso del papel por metro cuadrado
 * El ocre se saca de la tierra. ¿Qué tipo de pigmento es? | natural => Está hecho por la naturaleza. | sintético => Se fabricaría en un laboratorio. | líquido => Un pigmento es un polvo.
 * Pintas al óleo sobre tela sin imprimar. ¿Qué pasa? | la tela chupa el aceite => El color queda apagado y la tela sufre. | la tela se tensa => Eso lo hace el bastidor. | el color brilla más => Ocurre lo contrario.
 * ¿Qué pieza mantiene tensa la tela? | el bastidor => Es un marco de madera. | el paspartú => Es cartón para enmarcar. | el tórculo => Es una prensa de grabado.
@@ -129,6 +132,7 @@ idea: Grafito, carboncillo, sanguina y pastel: polvo o mina que se queda en el g
 ! Difuminar con el dedo sin pensar: la grasa de la piel ensucia el papel.
 > Memoria: justificar por qué has elegido esa técnica.
 orden: De más duro a más blando | 4H > H > HB > 2B > 6B
+escribe: Compara carboncillo, grafito y pastel. | Carboncillo: rama quemada, negro mate, se borra con facilidad ; Grafito: gris con brillo, preciso, de H a B ; Pastel: pigmento con muy poco aglutinante, color intenso ; Carboncillo y pastel se fijan con *spray*
 * Vas a encajar un dibujo con líneas que luego se borrarán. ¿Qué lápiz usas? | un HB => Suave y fácil de borrar. | un 8B => Muy negro, mancha. | un pastel => Deja demasiado polvo.
 * ¿Qué se hace al final con un dibujo al carboncillo? | fijarlo => Es polvo suelto. | lavarlo => Desaparecería. | barnizarlo con aceite => El papel se mancha.
 * ¿Qué barra elegirías para dibujar piel con calidez? | sanguina => Es rojiza. | carboncillo => Da negros mates. | grafito => Da grises fríos.
@@ -162,6 +166,7 @@ idea: La mancha no se corrige: se aprovecha. Y la grasa le cierra el paso al agu
 ! Intentar borrar una mancha de tinta: se integra en el dibujo o se empieza de nuevo.
 > La técnica mixta más agradecida: cera debajo, acuarela o tinta encima.
 clasifica: ¿Seca o húmeda? | Seca: sanguina, pastel, grafito ; Húmeda: aguada, plumilla
+escribe: Explica qué es la reserva con cera y cómo trabajarías sobre papel gris. | La cera repele el agua: lo que tapa queda del color del papel ; La tinta no se borra: se planifica ; Papel gris: es el medio tono ; Añades luz con blanco y sombra con negro
 * La acuarela resbala sobre una zona del papel. ¿Qué había debajo? | cera => La grasa repele el agua. | grafito => El agua pasaría por encima. | papel gris => El color no cambia la absorción.
 * Quieres un cielo gris en degradado con tinta. ¿Qué técnica usas? | aguada => Tinta con más o menos agua. | plumilla => Da líneas, no manchas. | rotulador => Da un tono plano.
 * Dibujas en papel gris. ¿Qué pones con la barra blanca? | las luces => El medio tono ya lo da el papel. | las sombras => Van con la barra oscura. | el contorno entero => Aplanaría el dibujo.
@@ -202,6 +207,7 @@ idea: Cada recurso, con su nombre: rayar, cruzar, frotar, rascar y tapar.
 - **Textura táctil**: se nota con el dedo. **Visual**: solo se ve. ^3
 ! Llamar *frottage* al esgrafiado: uno frota sobre un relieve y el otro rasca una capa.
 > Definir cinco palabras en dos líneas cada una y explicar una técnica con su proceso y materiales (Madrid).
+escribe: Define *frottage*, *sfumato*, trama y aguada. | *Frottage*: frotar sobre un papel puesto en una superficie con relieve ; *Sfumato*: paso suave sin línea entre luz y sombra ; Trama: líneas cruzadas que oscurecen ; Aguada: tinta o color diluido en agua
 * Quieres que una estrella quede blanca en un cielo de acuarela. ¿Qué usas? | goma de enmascarar => Reserva el papel. | aceite de linaza => Es del óleo. | un rodillo => Extiende tinta.
 * Un dibujo de sombras hechas solo con líneas cruzadas. ¿Qué técnica es? | trama => Cruza líneas. | aguada => Usa agua. | frottage => Copia una textura.
 * Pones una moneda bajo el papel y frotas con el lápiz. ¿Qué técnica es? | *frottage* => La usó Max Ernst. | esgrafiado => Es rascar una capa. | estarcido => Es pintar por un hueco.
@@ -250,6 +256,7 @@ idea: Cal mojada, yema de huevo y cera caliente: tres maneras antiguas de que el
 ! Decir que el fresco es pintar con la pintura fresca: lo fresco es la pared.
 > Obra con técnica dada y memoria del proceso.
 parejas: Cada técnica, con lo que la hace única | fresco = cal húmeda ; temple = yema de huevo ; encáustica = cera caliente ; gouache = opaco y mate
+escribe: Compara el fresco, el temple y la encáustica. | Fresco: pigmento en agua sobre cal húmeda, por jornadas; queda dentro del muro ; Temple: yema de huevo; seca muy rápido, mate y con trazo fino ; Encáustica: cera caliente; brillante y resistente ; Un ejemplo de cada: la Sixtina, un retablo, los retratos de El Fayum
 * ¿Por qué hay que pintar el fresco deprisa? | el color se fija al secar la cal => Se trabaja por jornadas. | el color se evapora con el sol => Queda dentro de la pared. | el agua se congela en la pared => No tiene que ver.
 * Un retrato romano de El Fayum está hecho con cera caliente. ¿Qué técnica es? | encáustica => La cera es el aglutinante. | temple => Lleva yema de huevo. | fresco => Se pinta sobre cal.
 * ¿Por qué el temple se pinta con rayitas finas? | porque seca enseguida => No da tiempo a fundir. | porque es transparente => Se podría fundir igual. | porque la tabla es áspera => Va bien lijada.
@@ -281,6 +288,7 @@ idea: Cristal de color encima, pintura que se toca y paciencia para barnizar.
 parejas: Palabras de taller | Veladura = capa transparente sobre otra seca ; Empaste = pintura gruesa que se ve en relieve ; Alla prima = terminar en una sesión, con la pintura húmeda ; Imprimación = base que prepara el soporte
 clasifica: ¿Qué permite? | Corregir encima: óleo, acrílico, gouache ; Apenas corregir: acuarela, fresco
 orden: Un cuadro al óleo | tensar el lienzo y dar imprimación > dibujo o encaje > capa delgada > capas con más aceite > veladuras > secar meses > barniz
+escribe: Explica las capas de un óleo y la diferencia entre veladura y empaste. | Imprimación, dibujo, mancha, capas y barniz ; Graso sobre magro: cada capa, con más aceite que la de debajo ; Veladura: capa fina y transparente ; Empaste: pintura gruesa que se nota
 * Una capa fina de azul sobre amarillo seco se ve verde. ¿Qué es? | una veladura => Transparente sobre seco. | un empaste => Sería gruesa y en relieve. | una imprimación => Va debajo de todo.
 ver: dib 100 56 | poli #f3d24b 14,12 62,12 62,44 14,44 & poli #5e9fd6 38,8 86,8 86,40 38,40 & poli #5fa657 38,12 62,12 62,40 38,40 ^0
 * Acabas de terminar un óleo. ¿Cuándo lo barnizas? | dentro de unos meses => Tiene que secar por dentro. | esa misma tarde => Atraparías aceite fresco. | antes de la última capa => El barniz va al final.
@@ -317,6 +325,7 @@ idea: Como un sello: lo que tallas queda blanco, y todo sale del revés.
 > Diseñar una estampa y explicar su proceso.
 > Se explica un proceso de estampación por pasos: matriz, entintado e impresión.
 orden: Una estampa en relieve | dibujar en espejo > vaciar con la gubia > entintar lo que sobresale > apretar el papel
+escribe: Explica el grabado en relieve y por qué la imagen sale al revés. | Se quita lo que va a quedar blanco ; La tinta se queda en lo que sobresale ; Xilografía, en madera; linóleo ; Al apoyar el papel, la imagen se invierte: las letras se graban al revés; Durero, *Rinoceronte*
 * En linóleo tallas la palabra «SOL». ¿Cómo la dibujas? | en espejo => Al estampar se invierte. | tal como se lee => Saldría invertida. | boca abajo => No basta con girarla.
 * Tallas una línea en la madera. ¿Cómo sale en el papel? | blanca => Allí no llega la tinta. | negra => Lo negro es lo que queda en alto. | gris => El relieve no da grises.
 * ¿Con qué se vacía una plancha de linóleo? | una gubia => Tiene el filo curvo. | un buril => Se usa sobre metal. | un difumino => Es para fundir trazos.
@@ -346,6 +355,7 @@ idea: Un surco con tinta, un papel húmedo y una prensa. Con tu mano o con ácid
 ! Confundir aguafuerte con aguatinta: el primero da líneas; la segunda, manchas de gris.
 > Goya es el ejemplo que más se pide: línea de aguafuerte y sombra de aguatinta.
 orden: Un aguafuerte | Cubrir la plancha con barniz > Dibujar rayando el barniz > Baño de ácido > Quitar el barniz > Entintar y limpiar la superficie > Pasar por el tórculo con papel húmedo
+escribe: Explica paso a paso un aguafuerte y qué añade la aguatinta. | Barniz sobre la plancha de metal ; Se dibuja con punta y el ácido muerde lo descubierto ; Se entinta, se limpia y se pasa por el tórculo con papel húmedo ; Aguatinta: resina que da manchas de gris, como en Goya
 * La tinta está en los surcos y la superficie, limpia. ¿Qué sistema es? | hueco => El papel húmedo entra a buscarla. | relieve => Estaría en lo que sobresale. | tamiz => Atravesaría una malla.
 ver: estampa hueco ^1
 * Rayas el cobre directamente con una punta de acero. ¿Qué técnica es? | punta seca => Es directa: no usa ácido. | aguafuerte => Lo muerde el ácido. | litografía => Es sobre piedra.
@@ -385,6 +395,7 @@ idea: Agua contra grasa, tinta a través de una malla y dos números en el marge
 ! Creer que una estampa numerada es una fotocopia: cada copia sale de la matriz y es obra original.
 clasifica: ¿Qué sistema? | Relieve: xilografía, linóleo ; Hueco: aguafuerte, punta seca ; Plano: litografía ; Tamiz: serigrafía
 clasifica: ¿De qué familia es? | Seca: grafito, sanguina, pastel ; Con agua: acuarela, gouache, aguada ; Estampación: xilografía, monotipo, litografía
+escribe: Compara litografía y serigrafía y explica qué significa 12/50. | Litografía: piedra o plancha; el agua repele la grasa ; Serigrafía: la tinta pasa por una malla donde no hay reserva ; Litografía, Toulouse-Lautrec; serigrafía, Warhol ; 12/50: copia doce de una tirada de cincuenta; P/A, prueba de artista
 * ¿En qué se basa la litografía? | la grasa repele el agua => La tinta se agarra solo a la grasa. | el ácido muerde el metal => Eso es el aguafuerte. | la madera se puede tallar => Eso es la xilografía.
 * Una estampa de la que solo puede existir una copia. ¿Qué es? | un monotipo => La plancha no guarda la imagen. | una xilografía => Permite muchas copias. | una litografía => Permite muchas copias.
 * ¿Con qué se estampa casi siempre una camiseta? | serigrafía => La tinta pasa por una malla. | aguafuerte => Es sobre papel húmedo. | xilografía => Es posible, pero raro.
@@ -422,6 +433,7 @@ idea: Lee la etiqueta, lleva el aguarrás al punto limpio y aleja la acuarela de
 - Y lejos del sol.
 ! Dejar trapos con aceite de linaza arrugados: pueden calentarse solos y arder.
 clasifica: ¿Qué estropea? | Al papel: humedad, luz directa, acidez ; Al óleo: golpes, cambios bruscos de humedad
+escribe: Explica cinco normas de seguridad y conservación en un taller. | Ventilar y guardar los disolventes cerrados ; Guantes y mascarilla con ácidos y polvo ; Residuos en su recipiente, no por el desagüe ; Papel sin ácido, poca luz y humedad estable ; Marco con paspartú, para que el cristal no toque la obra
 * ¿Qué haces con el aguarrás usado? | llevarlo al punto limpio => Contamina mucho. | tirarlo por el desagüe => Llega al agua. | echarlo a la papelera => Es inflamable.
 * Tu acuarela ha perdido color en dos años. ¿Qué pudo pasar? | le daba el sol => La luz destiñe. | tenía paspartú => Eso la protege. | estaba en un cajón => A oscuras se conserva mejor.
 * Trabajas con polvo de pastel. ¿Qué te pones? | mascarilla => No se respira el polvo. | gafas de sol => No protegen de nada. | guantes de lana => Mancharían el dibujo.
@@ -452,6 +464,7 @@ idea: Guarda las pruebas, di de dónde copias y firma: los derechos morales no s
 > Memoria del proyecto con materiales, proceso y referencias.
 orden: Un proyecto artístico | idea > referencias > bocetos pequeños > pruebas de color y material > obra > memoria > exposición
 parejas: No es lo mismo | Copia = reproduce y lo dice ; Falsificación = engaña sobre la autoría ; Plagio = usa lo ajeno como propio ; Apropiación artística = cita y transforma con intención
+escribe: Explica qué lleva la memoria de una obra y qué derechos tiene su autor. | Idea, referencias, proceso, técnica y valoración ; Derechos morales: que figure su nombre y que no se altere ; Derechos de explotación: copiar, exponer, vender ; Duran 70 años tras la muerte; citar o versionar no es lo mismo que plagiar
 * Un cuadro nuevo se vende como si fuera de Goya. ¿Qué es? | una falsificación => Engaña sobre la autoría. | una apropiación => Lo diría y lo transformaría. | una veladura => Es una técnica de pintura.
 * Vendes un cuadro tuyo. ¿Qué conservas siempre? | ser quien lo hizo => Es un derecho moral. | el lienzo => Se lo lleva quien compra. | el marco => Va con el cuadro.
 * ¿Qué se cuenta en la memoria sobre lo que salió mal? | cómo se arregló => Enseña el proceso. | nada: se esconde => Perderías un argumento. | quién tuvo la culpa => No aporta nada.
@@ -495,6 +508,7 @@ idea: Un motivo, tres técnicas y algo que las una para que se vea una serie y n
 ! Hacer tres dibujos buenos que no tienen nada que ver entre sí: falta el hilo de la serie.
 > En Madrid: un boceto y tres dibujos con técnica húmeda, seca y mixta.
 orden: Una serie en el examen | elegir motivo e hilo > boceto de las tres > húmeda y base de la mixta > seca mientras seca > rematar con las tres juntas
+escribe: Planifica en diez líneas una serie de tres dibujos sobre «el viaje». | Una idea común y algo que se repite: formato, color o personaje ; Algo que cambia en cada una ; Una técnica por imagen, y por qué ; Tiempo: boceto, orden de secado y acabado
 * ¿Cuál de estas series tiene un hilo claro? | un árbol en tres estaciones => Se repite el motivo y cambia el tiempo. | un árbol, un coche y un pez => No se repite nada. | el mismo árbol copiado tres veces => No cambia nada.
 * ¿Qué combinación es técnica mixta? | cera y acuarela => Una seca y una húmeda que se ayudan. | acuarela azul y roja => Es una sola técnica. | lápiz 2H y 6B => Los dos son grafito.
 * Quedan quince minutos y falta la acuarela, sin empezar. ¿Qué falló? | el orden de trabajo => Lo húmedo va primero. | la calidad del papel => No es el problema. | la elección del tema => El tema no quita tiempo.
@@ -536,6 +550,7 @@ idea: Cada frase une un material con una intención.
 ! Escribir en la justificación lo que se ve en el dibujo en lugar de la razón.
 > Hasta ocho líneas de justificación, cuatro para una técnica y cinco definiciones.
 parejas: Cada efecto, con la propiedad que lo explica | Humo = grano del carboncillo ; Niebla = acuarela sobre mojado ; Luz interior = veladuras ; Relieve = empaste
+escribe: Justifica una serie en ocho líneas y explica la acuarela en cuatro. | Idea, composición, técnica y relación entre las tres ; Cada decisión lleva su efecto: «uso esto para…» ; Acuarela: pigmento, goma arábiga, agua y papel que da la luz ; Nada de solo describir lo que se ve
 * ¿Qué frase justifica? | Uso tinta para que el contraste sea duro. => Dice para qué. | Uso tinta en el segundo dibujo. => Solo informa. | Uso tinta china de color negro. => Solo describe.
 * Definen *veladura* como «una capa de pintura». ¿Qué falta? | que es transparente => Es su rasgo propio. | que es de un color => Todas lo son. | que se da con pincel => Casi todas también.
 * ¿Qué dato demuestra que conoces el temple? | se aglutina con yema de huevo => Es lo que lo define. | es una técnica muy antigua => Vale para muchas. | la usaron grandes pintores => También vale para muchas.

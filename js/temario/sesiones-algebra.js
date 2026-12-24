@@ -45,6 +45,7 @@ paso num: Fila 1 por columna 2. ¿Qué número sale? | 9 | => $1\cdot1+2\cdot4=9
 paso num: Fila 2 por columna 1. ¿Qué número sale? | 6 | => $3\cdot2+0\cdot1=6$.
 paso num: Fila 2 por columna 2. ¿Qué número sale? | 3 | => $3\cdot1+0\cdot4=3$.
 fin: $AB=\begin{pmatrix}4&9\\6&3\end{pmatrix}$.
+escribe: $A=\begin{pmatrix}1&2\\0&1\end{pmatrix}$ y $B=\begin{pmatrix}1&0\\3&1\end{pmatrix}$. Calcula $AB$ y $BA$ y di qué demuestran. | $AB=\begin{pmatrix}7&2\\3&1\end{pmatrix}$ ; $BA=\begin{pmatrix}1&2\\3&7\end{pmatrix}$ ; No son iguales: el producto de matrices no es conmutativo ; Multiplicas filas de la primera por columnas de la segunda
 * ¿Qué número es $a_{12}$ en esta matriz? | 5 => Fila 1, columna 2. | 3 => Ese es $a_{21}$: primero la fila. | 2 => Ese es $a_{11}$. | 7 => Ese es $a_{22}$.
 ver: matriz A = 2 5 ; 3 7 | el 1 2 Fila 1, columna 2
 * $A$ es $2\times3$ y $B$ es $3\times4$. ¿De qué tamaño es $AB$? | $2\times4$ => Quedan los números de fuera. | $3\times3$ => Esos son los de dentro. | $4\times2$ => Está al revés. | $6\times12$ => Los tamaños no se multiplican.
@@ -97,6 +98,7 @@ paso num: ¿A qué exponente vuelve a salir $I$ por primera vez? | 4 | => Cuatro
 paso num: ¿Qué resto deja 50 al dividirlo entre 4? | 2 | => $50=4\cdot12+2$.
 paso: ¿Cuánto vale entonces $A^{50}$? | $-I$ => Es como $A^2$: las 12 vueltas enteras no cuentan. | $I$ => Eso sería con resto 0. | $A$ => Eso sería con resto 1.
 fin: Exponente grande, resto pequeño.
+escribe: $A=\begin{pmatrix}1&3\\0&1\end{pmatrix}$. Halla $A^n$ y justifícalo. | $A^2=\begin{pmatrix}1&6\\0&1\end{pmatrix}$ y $A^3=\begin{pmatrix}1&9\\0&1\end{pmatrix}$ ; $A^n=\begin{pmatrix}1&3n\\0&1\end{pmatrix}$ ; Lo compruebas multiplicando $A^n\cdot A$: sale $3n+3=3(n+1)$
 * Si $A^2=3A$, ¿cuánto vale $A^4$? | $27A$ => $A^4=3^{3}A$: hay tres productos. | $81A$ => Hay un producto menos que el exponente. | $12A$ => Los treses se multiplican, no se suman. | $9A$ => Eso es $A^3$.
 num: $A=\begin{pmatrix}1&3\\0&1\end{pmatrix}$. ¿Qué número hay arriba a la derecha en $A^{10}$? | 30 | => La casilla va de 3 en 3: 3, 6, 9… hasta $3\cdot10$.
 ver: resuelve A=\begin{pmatrix}1&3\\0&1\end{pmatrix} => A^2=\begin{pmatrix}1&6\\0&1\end{pmatrix} => A^3=\begin{pmatrix}1&9\\0&1\end{pmatrix} => A^{10}=\begin{pmatrix}1&30\\0&1\end{pmatrix} ^1
@@ -150,6 +152,7 @@ paso num: Suma los productos de las que bajan. ¿Cuánto da? | 8 | => $1\cdot1\c
 paso num: Suma los productos de las que suben. ¿Cuánto da? | 24 | => $2\cdot1\cdot0+0\cdot1\cdot1+4\cdot3\cdot2=0+0+24$.
 paso num: ¿Cuánto vale el determinante? | -16 | => $8-24=-16$.
 fin: Las que bajan menos las que suben.
+escribe: Halla el determinante de $\begin{pmatrix}1&2&0\\3&1&1\\0&2&1\end{pmatrix}$ y di si las filas dependen unas de otras. | Sarrus, con los productos positivos: $1+0+0=1$ ; Los negativos: $0+2+6=8$ ; El determinante vale $1-8=-7$ ; Como no es cero, las filas son independientes
 num: ¿Cuánto vale $\begin{vmatrix}2&3\\4&6\end{vmatrix}$? | 0 | => $12-12=0$: la segunda fila es el doble de la primera.
 ver: det 2 3 ; 4 6
 num: $A$ es de orden 3 y $\det A=2$. ¿Cuánto vale $\det(3A)$? | 54 | => El 3 sale una vez por fila: $3^3\cdot2=54$.
@@ -201,6 +204,7 @@ ver: det 4 1 ; 2 1
 paso: ¿Cómo queda tras cambiar la diagonal y los signos? | $\begin{pmatrix}1&-1\\-2&4\end{pmatrix}$ => El 4 y el 1 se cambian; el 1 y el 2 se vuelven negativos. | $\begin{pmatrix}4&-1\\-2&1\end{pmatrix}$ => Falta intercambiar la diagonal. | $\begin{pmatrix}1&1\\2&4\end{pmatrix}$ => Faltan los signos.
 paso: ¿Qué falta para terminar? | Dividir entre 2 => El determinante. | Multiplicar por 2 => Es al revés. | Trasponer => En el atajo de orden 2 ya está hecho.
 fin: $A^{-1}=\begin{pmatrix}\frac12&-\frac12\\-1&2\end{pmatrix}$.
+escribe: ¿Para qué valores de $m$ tiene inversa $\begin{pmatrix}m&2\\3&1\end{pmatrix}$? Hállala para $m=7$. | Tiene inversa si su determinante no es cero: $m-6\neq0$ ; Para todo $m\neq6$ ; Con $m=7$ el determinante es 1 ; $A^{-1}=\begin{pmatrix}1&-2\\-3&7\end{pmatrix}$, y compruebas que $A\cdot A^{-1}=I$
 * ¿Para qué valores de $m$ no tiene inversa $\begin{pmatrix}m&2\\2&m\end{pmatrix}$? | $m=2$ y $m=-2$ => $m^2-4=0$ tiene dos soluciones. | Solo $m=2$ => Falta la solución negativa. | $m=0$ => El determinante sería $-4$. | $m=4$ => El determinante sería 12.
 ver: det m 2 ; 2 m ^0
 * ¿A qué es igual $(AB)^{-1}$? | $B^{-1}A^{-1}$ => Para deshacer, empiezas por lo último que hiciste. | $A^{-1}B^{-1}$ => El orden se invierte. | $\frac{1}{AB}$ => Las matrices no se dividen.
@@ -246,6 +250,7 @@ ver: det 2 1 ; 0 3
 paso: ¿Cuál es su inversa? | $\frac16\begin{pmatrix}3&-1\\0&2\end{pmatrix}$ => Diagonal cambiada, signo en el 1 y dividir entre 6. | $\frac16\begin{pmatrix}2&-1\\0&3\end{pmatrix}$ => Falta intercambiar la diagonal. | $6\begin{pmatrix}3&-1\\0&2\end{pmatrix}$ => Se divide, no se multiplica.
 paso: ¿Cuánto vale $X$? | $\begin{pmatrix}1\\2\end{pmatrix}$ => $\frac16(3\cdot4-6)=1$ y $\frac16(2\cdot6)=2$. | $\begin{pmatrix}2\\1\end{pmatrix}$ => Revisa el orden: fila por columna. | $\begin{pmatrix}6\\12\end{pmatrix}$ => Falta dividir entre 6.
 fin: Comprueba: $AX+X=\begin{pmatrix}3\\4\end{pmatrix}+\begin{pmatrix}1\\2\end{pmatrix}=\begin{pmatrix}4\\6\end{pmatrix}$.
+escribe: Despeja $X$ en $AX+B=C$ y di qué condición hace falta. | $AX=C-B$ ; Multiplicas por $A^{-1}$ por la izquierda en los dos lados ; $X=A^{-1}(C-B)$ ; Hace falta que $\det A\neq0$
 * ¿Cómo se despeja $X$ en $XA=B$? | $X=BA^{-1}$ => La $A$ estaba a la derecha. | $X=A^{-1}B$ => Ese es el lado contrario. | $X=\frac{B}{A}$ => No existe dividir matrices. | $X=B-A$ => Estaba multiplicando, no sumando.
 * ¿Cómo se despeja $X$ en $AXB=C$? | $X=A^{-1}CB^{-1}$ => Cada inversa por su lado. | $X=B^{-1}CA^{-1}$ => Están cambiadas de lado. | $X=A^{-1}B^{-1}C$ => La $B$ estaba a la derecha.
 * En $AX=3X+B$, ¿qué factor multiplica a $X$ al juntarlas? | $A-3I$ => El 3 lleva la identidad. | $A-3$ => A una matriz no se le resta un número. | $A+3I$ => Al pasar el $3X$ cambia de signo.
@@ -289,6 +294,7 @@ paso: ¿Qué operación hace un cero en la tercera fila? | $F_3-F_1$ => $1-1=0$.
 paso: La tercera fila es ahora $0\;\;2\;\;2$. ¿Qué haces? | $F_3-2F_2$ => Quita el 2 con el 1 de arriba. | $F_3-F_1$ => Volvería a estropear el cero. | $F_2-2F_3$ => Eso cambia la segunda.
 paso num: Queda una fila de ceros. ¿Cuál es el rango? | 2 | => Dos filas con algo distinto de cero.
 fin: Filas que quedan en pie: ese es el rango.
+escribe: Estudia el rango de $\begin{pmatrix}1&2&1\\2&4&m\end{pmatrix}$ según $m$. | El menor de las dos primeras columnas es cero ; Con la primera y la tercera: $m-2$ ; Si $m\neq2$, rango 2 ; Si $m=2$, la segunda fila es el doble de la primera y el rango es 1
 * Una matriz es $3\times5$. ¿Cuál es el rango más alto que puede tener? | 3 => No puede pasar del número de filas. | 5 => Solo hay 3 filas. | 8 => Ni filas ni columnas llegan a tanto. | 15 => Ese es el número de casillas.
 num: ¿Cuál es el rango de $\begin{pmatrix}2&6\\1&3\end{pmatrix}$? | 1 | => La primera fila es el doble de la segunda.
 * El determinante de una matriz $3\times3$ vale 7. ¿Cuál es su rango? | 3 => Con determinante distinto de cero, ninguna fila sobra. | 7 => El rango cuenta filas. | 2 => Eso sería con determinante 0.
@@ -337,6 +343,7 @@ paso: ¿Y en la tercera? | $F_3-2F_1$ => $2-2\cdot1=0$. | $F_3-F_1$ => Dejaría 
 paso: La tercera es $0\;-1\;-3\mid-3$. ¿Cómo quitas el $-1$? | $F_3+F_2$ => $-1+1=0$. | $F_3-F_2$ => Daría $-2$. | $F_3+F_1$ => Estropea el primer cero.
 paso num: La última fila dice $-3z=-2$. ¿Cuánto vale $z$? | 2/3 | => $z=\frac{-2}{-3}=\frac23$.
 fin: La segunda da $y=1$ y la primera, $x=4-1-\frac23=\frac73$.
+escribe: Resuelve por Gauss $x+y+z=6$, $x-y+z=2$, $2x+y-z=1$ y comprueba. | Restas la primera a la segunda: $-2y=-4$, $y=2$ ; Quedan $x+z=4$ y $2x-z=-1$ ; Sumando: $3x=3$, $x=1$ y $z=3$ ; Sustituyes en las tres ecuaciones y se cumplen
 * Tras Gauss, la última fila queda $0\;\;0\;\;0\mid5$. ¿Qué dice esa fila? | $0=5$ => Los tres coeficientes son cero: es imposible. | $z=5$ => El coeficiente de $z$ es 0. | $5z=0$ => El 5 es el término independiente.
 * Tres incógnitas, rango de $A$ 2 y rango de $A^*$ 2. ¿Cuántas soluciones hay? | Infinitas => Coinciden, pero son menos que las incógnitas. | Una => Haría falta rango 3. | Ninguna => Los rangos coinciden.
 * Rango de $A$ 2 y rango de $A^*$ 3. ¿Cuántas soluciones hay? | Ninguna => Los rangos no coinciden. | Una => El rango de $A$ tendría que ser 3. | Infinitas => Tendrían que coincidir.
@@ -377,6 +384,7 @@ paso: ¿Cómo es el sistema si $m\neq1$? | Compatible determinado => El determin
 paso num: Con $m=1$ las tres ecuaciones quedan $x+y+z=1$. ¿Cuál es el rango? | 1 | => Las tres dicen lo mismo.
 paso: ¿Cómo es el sistema si $m=1$? | Indeterminado con dos parámetros => $3-1=2$. | Indeterminado con un parámetro => El rango es 1, no 2. | Incompatible => Los rangos coinciden.
 fin: Dos casos, dos líneas y una conclusión en cada una.
+escribe: Discute según $m$ el sistema $x+y=2$, $x+my=m+1$. | El determinante de los coeficientes es $m-1$ ; Si $m\neq1$: compatible determinado ; Si $m=1$, las dos dicen $x+y=2$ ; En ese caso es compatible indeterminado; nunca es incompatible
 * $\det A=m^2-9$. ¿Cuáles son los valores críticos? | $3$ y $-3$ => $m^2=9$ tiene dos soluciones. | Solo $3$ => Falta la negativa. | $9$ => Ahí el determinante vale 72. | $0$ => Ahí vale $-9$.
 * Has comprobado que $\det A=0$ para $m=2$. ¿Qué miras ahora? | Los rangos de $A$ y de $A^*$ => Puede ser indeterminado o incompatible. | Nada, es incompatible => Puede tener infinitas soluciones. | Nada, es indeterminado => Puede no tener ninguna.
 * ¿Qué línea está bien escrita en un examen? | «Si $m=1$, rg A = 2 y rg A* = 3: incompatible» => Caso, rangos y conclusión. | «Si $m=1$, no tiene solución porque $\det A=0$» => Con determinante 0 podría tener infinitas. | «Si $m=1$, el sistema es incompatible» => Falta justificarlo con los rangos.
@@ -417,6 +425,7 @@ paso: ¿Cómo se escribe «suman 355 €»? | $5x+10y+20z=355$ => Cantidad por v
 paso: ¿Cómo se escribe «el doble de 10 que de 5»? | $y=2x$ => Si hay 1 de 5, hay 2 de 10. | $x=2y$ => Está al revés: prueba con $x=1$. | $y=x+2$ => Es el doble, no dos más.
 paso num: Sustituye y resuelve. ¿Cuántos billetes de 5 € hay? | 7 | => Con $y=2x$ y $z=30-3x$: $5x+20x+600-60x=355$, así que $35x=245$.
 fin: 7 de 5 €, 14 de 10 € y 9 de 20 €. Cuadra: $35+140+180=355$.
+escribe: Tres entradas de adulto y dos de niño cuestan 38 €. Una de adulto y cuatro de niño, 26 €. Halla cada precio. | Defines: $x$, precio de adulto; $y$, precio de niño ; $3x+2y=38$ y $x+4y=26$ ; $x=10$ e $y=4$ ; Contestas con una frase y sus unidades, y compruebas
 num: Un abrigo de 80 € sube un 25 %. ¿Cuánto cuesta ahora? | 100 | € => $80\cdot1{,}25=100$.
 * Un precio sube un 10 % y luego baja un 10 %. ¿Cómo queda? | Un 1 % más barato => $1{,}1\cdot0{,}9=0{,}99$. | Igual que al principio => El segundo 10 % es de una cantidad mayor. | Un 1 % más caro => 0,99 es menos que 1.
 * «Ana tiene 5 años más que Luis». Ana es $a$ y Luis es $l$. ¿Qué ecuación es? | $a=l+5$ => La mayor es Ana. | $l=a+5$ => Así Luis sería mayor. | $a+l=5$ => Eso es la suma de edades.
@@ -464,6 +473,7 @@ paso num: Las rectas $x+y=8$ y $2x+y=10$ se cortan. ¿Cuánto vale $x$ ahí? | 2
 paso num: ¿Cuánto gana en el vértice (2, 6)? | 180 | € => $30\cdot2+20\cdot6=180$.
 paso: En (0, 8) gana 160 € y en (5, 0), 150 €. ¿Qué respondes? | 2 mesas y 6 sillas: 180 € => Cantidades y valor, con palabras. | 0 mesas y 8 sillas: 160 € => Se puede ganar más. | 5 mesas y 0 sillas: 150 € => Es el peor de los tres.
 fin: Vértices, tabla y frase final.
+escribe: Maximiza $z=3x+2y$ con $x+y\leq6$, $x\leq4$, $x\geq0$, $y\geq0$. | Dibujas la región: vértices $(0,0)$, $(4,0)$, $(4,2)$ y $(0,6)$ ; Evalúas $z$: 0, 12, 16 y 12 ; Máximo 16 en $(4,2)$ ; Justificas que el óptimo está en un vértice
 * «Al menos 10 coches». ¿Cómo se escribe? | $x\geq10$ => De 10 para arriba. | $x\leq10$ => Eso es «como máximo 10». | $x=10$ => Pueden ser más.
 * ¿Dónde está el máximo de una función lineal en una región cerrada? | En un vértice => O en todo un lado, si dos empatan. | En el centro => Siempre se puede mejorar yendo hacia un borde. | En el (0, 0) => Solo por casualidad.
 * La función vale lo mismo, y es máxima, en dos vértices vecinos. ¿Dónde está el máximo? | En todo el lado que los une => Hay infinitas soluciones. | Solo en el primero => El otro da lo mismo. | En ninguno => Los dos valen.
@@ -501,6 +511,7 @@ guia: Apartado a) «Discute el sistema según $m$». Apartado b) «Resuélvelo p
 paso: No te sale el a). ¿Qué haces? | Pasar al b) y resolverlo => Sustituyes $m=2$: no necesitas el a). | Dejar el ejercicio entero => Regalas el b). | Inventar los rangos del a) => No puntúa.
 paso: ¿Qué escribes en cada caso del a)? | Los rangos y el tipo de sistema => Es lo que se corrige. | Solo el tipo de sistema => Falta la justificación. | Solo el valor del determinante => No basta en los casos críticos.
 fin: Separar apartados salva puntos.
+escribe: $A$ es cuadrada y cumple $A^2=3A-2I$. Demuestra que tiene inversa y halla $A^{-1}$. | Pasas todo a un lado: $3A-A^2=2I$ ; Sacas factor común: $A(3I-A)=2I$ ; $A^{-1}=\frac12(3I-A)$ ; No hace falta conocer los números de $A$
 * ¿Cuál es la forma más rápida de comprobar una inversa? | Multiplicarla por la original => Tiene que dar $I$. | Repetir los adjuntos => Repetirías el mismo fallo. | Mirar si los números son bonitos => No prueba nada.
 * El enunciado dice «calcula $A^{100}$». ¿Por dónde empiezas? | Por $A^2$ y $A^3$ => Para ver el patrón. | Por el determinante => No dice cómo es la potencia. | Por la inversa => No hace falta.
 * El enunciado dice «según los valores de $k$». ¿Qué tipo de ejercicio es? | Una discusión => Determinante, valores críticos y rangos. | Una ecuación matricial => Ahí aparece una $X$. | Un problema de planteamiento => Ahí hay una historia.

@@ -26,6 +26,7 @@ idea: El aire sube, dos pliegues vibran y tu cabeza hace de altavoz.
 ! Respirar subiendo los hombros.
 > Análisis de una partitura coral y criterios de interpretación.
 orden: Del aire a la palabra | El diafragma baja y entra aire > El aire sube por la tráquea > Las cuerdas vocales vibran > El sonido resuena > Lengua y labios articulan
+escribe: Explica cómo se produce la voz y nombra las seis voces. | Pulmones y diafragma empujan el aire ; Las cuerdas vocales vibran en la laringe ; Resuena en faringe, boca y nariz, y se articula ; Soprano, mezzosoprano, contralto, tenor, barítono y bajo
 * ¿Qué parte del cuerpo produce el sonido de la voz? | las cuerdas vocales => Vibran al pasar el aire. | el diafragma => Mueve el aire. | la lengua => Da forma a las palabras.
 ver: fonador aire | sube | cuerdas ^1
 * ¿Qué voz canta la parte más grave de un coro mixto? | el bajo => Está por debajo del barítono. | el tenor => Es la masculina aguda. | la contralto => Es la femenina grave.
@@ -66,6 +67,7 @@ idea: Seis minutos de lo suave a lo exigente, agua y nada de gritar.
 ! Empezar a calentar por las notas agudas: se empieza por las cómodas.
 orden: Un calentamiento | Estirar cuello y hombros > Respirar con la espalda baja > Labios que vibran > Vocalizar en notas cómodas > Subir y bajar poco a poco > Un canon sencillo
 clasifica: ¿Le va bien a la voz? | La cuida: agua, dormir, calentar ; La daña: gritar, tabaco, carraspear
+escribe: Prepara un calentamiento de seis minutos y tres normas para cuidar la voz. | Cuerpo, respiración, sonidos suaves y vocalizaciones ; De lo cómodo a lo agudo y lo grave, sin forzar ; Beber agua, dormir y no gritar ni susurrar ; Si la ronquera dura más de dos semanas, consulta médica
 * ¿Por qué se empieza a calentar en notas cómodas? | para no forzar en frío => Igual que un músculo. | para cantar más fuerte => El volumen llega después. | para gastar el aire => No se trata de vaciarse.
 * ¿Qué le va peor a unas cuerdas vocales cansadas? | gritar => Las hace chocar con fuerza. | beber agua => Las mantiene húmedas. | dormir bien => Las recupera.
 * Alguien ha perdido la voz del todo. ¿Cómo se llama eso? | afonía => No sale sonido. | disfonía => Es una voz alterada, pero suena. | melisma => Son muchas notas en una sílaba.
@@ -100,6 +102,7 @@ idea: Tu sitio en el teclado, dónde notas que vibra y tres cosas que hacer con 
 - **Falsete**: registro muy agudo y ligero, en el que solo vibra el borde de las cuerdas. ^2
 ! Decir que el diafragma «empuja el aire». Al inspirar baja; al cantar sube despacio, y los músculos del abdomen lo controlan.
 clasifica: ¿Altura o intensidad? | Cambia la altura: vibrato, *glissando*, portamento ; Cambia la intensidad: *messa di voce*, *crescendo*
+escribe: Explica la diferencia entre extensión, tesitura y registro. | Extensión: todas las notas que alcanzas ; Tesitura: la zona donde cantas con comodidad ; Registro: de pecho, de cabeza y mixto ; Recursos: *vibrato*, *messa di voce* y *portamento*
 * La voz sube de una nota a otra como una sirena. ¿Qué recurso es? | *glissando* => Pasa por todos los sonidos. | *staccato* => Son notas cortas y separadas. | melisma => Son notas distintas en una sílaba.
 * ¿Dónde notas la vibración en los graves? | en el pecho => De ahí, voz de pecho. | en la frente => Eso ocurre más en los agudos. | en los pies => No vibran.
 * Una nota empieza suave, crece y vuelve a apagarse. ¿Qué es? | *messa di voce* => Exige mucho control del aire. | vibrato => Es una oscilación de la altura. | *glissando* => Es deslizarse a otra nota.
@@ -139,6 +142,7 @@ idea: La misma vocal, el mismo ataque y una mano que avisa antes de que suene na
 - El último siempre sube, para poder volver a caer.
 ! Mirar solo la partitura: la entrada y el corte los da quien dirige.
 parejas: Gestos de quien dirige | Levantar la mano y respirar = preparar la entrada ; Cerrar el círculo con los dedos = cortar ; Palma hacia abajo = más suave ; Palma que sube = crecer
+escribe: Explica los gestos de dirección y cómo se empieza y se acaba a la vez. | Anacrusa: el gesto de antes marca aire, tempo y carácter ; Dibujos de dos, tres y cuatro tiempos ; Corte: gesto claro para cerrar juntos la consonante ; Vocales iguales para que suene una sola voz
 * La mano de quien dirige baja con la palma hacia el suelo. ¿Qué pide? | cantar más suave => Es un gesto de dinámica. | cantar más rápido => Lo marcaría el pulso. | empezar la pieza => Subiría la mano y respiraría.
 * Suena mal, pero todas las notas son correctas. ¿Qué revisas primero? | las vocales => Si cada boca abre distinto, no empasta. | la letra => Las palabras no desafinan. | el título => No cambia el sonido.
 * ¿Qué parte de una sílaba dura al cantar? | la vocal => La consonante es un instante. | la consonante => Casi no tiene duración. | el silencio => No suena.
@@ -178,6 +182,7 @@ idea: Oír la distancia antes de cantarla y respirar sin que nadie lo note.
 ! Cantar siempre fuerte para «ayudar».
 > Preparar una pieza y explicar qué decisiones interpretativas se toman.
 clasifica: ¿Dinámica o articulación? | Dinámica: piano, forte, crescendo ; Articulación: ligado, picado
+escribe: Explica los pasos para montar una pieza coral de cero. | Leer el texto y su sentido ; Aprender ritmo, notas y voces por separado y luego juntas ; Afinar oyendo a los demás, y en los semitonos con cuidado ; Respiración por turnos, dinámica y memoria
 * Un acorde larguísimo no puede cortarse. ¿Qué hace el coro? | respira por turnos => Respiración escalonada. | respira a la vez => Se oiría un hueco. | aguanta sin respirar => Acabaría sin aire.
 ver: voces 72 4 | voz azul Voz 1: sol4:3 _:.5 sol4:8.5 | voz ambar Voz 2: mi4:6 _:.5 mi4:5.5 | voz verde Voz 3: do4:9 _:.5 do4:2.5 ^0
 * ¿Por qué un coro sin instrumentos va bajando de tono? | se cae un poco en cada frase => Sobre todo en notas repetidas. | alguien canta mal aposta => No hace falta. | la sala está fría => No es la causa principal.
@@ -214,6 +219,7 @@ idea: Sonar como uno, moverse juntos o cruzarse, y con qué nombre se llama a ca
 ! Decir que un orfeón es un instrumento: es una gran agrupación coral de aficionados.
 > Definir en una o dos líneas términos de técnica vocal y práctica coral, y un test corto (Madrid).
 parejas: ¿Qué grupo es? | capilla musical = cantores de una iglesia o un rey ; orfeón = gran coro de aficionados ; *barbershop* = cuatro voces a capela ; coro mixto = voces de hombre y mujer
+escribe: Explica qué es el empaste y compara un coro mixto, uno de voces iguales y un ochote. | Empaste: ninguna voz sobresale y suena un solo instrumento ; Mixto: voces femeninas y masculinas, SATB ; Voces iguales: solo agudas o solo graves ; Ochote: ocho voces graves; las texturas pueden ser homofónica o contrapuntística
 * Un coro canta y siempre distingues a una soprano por encima. ¿Qué falla? | el empaste => Una voz no se funde. | la letra => No depende del texto. | el compás => Van a la vez.
 * Cuatro personas cantan sin instrumentos, con acordes muy juntos y chaleco a rayas. ¿Qué estilo es? | *barbershop* => Cuarteto a capela de Estados Unidos. | *bel canto* => Es de ópera. | *scat* => Es improvisar con sílabas.
 * ¿Qué nota da un diapasón? | un la => 440 vibraciones por segundo. | un do => No es la de referencia. | un sol => No es la de referencia.
@@ -256,6 +262,7 @@ idea: Cuatro voces, una frase que va hacia su palabra importante y un idioma que
 ! Cantar en un idioma sin saber qué dice.
 > Comentario de una pieza coral y propuesta de interpretación.
 parejas: Latín de coro (pronunciación italiana) | caelum = chélum ; agnus = áñus ; gratia = grátsia ; excelsis = ekshélsis
+escribe: Explica cómo cambiarías la manera de cantar en una pieza renacentista y en un espiritual. | Renacimiento: poco vibrato, voces iguales y frase larga ; Latín bien pronunciado y tensión que va hacia la palabra importante ; Espiritual: ritmo marcado, pregunta y respuesta, balanceo ; El estilo sale de la época y del texto
 * En un coro mixto, ¿qué voz suele llevar la melodía? | la soprano => Al ser la más aguda, se oye mejor. | el bajo => Sostiene la armonía. | el tenor => Suele ir por dentro.
 * Una persona canta un verso y el grupo contesta siempre igual. ¿Qué es? | llamada y respuesta => Propio del espiritual. | un canon => Repetirían la misma melodía por turnos. | un unísono => Cantarían todos a la vez.
 ver: voces 84 4 | voz ambar Solista: mi4:.5 do5 do5:.5 si4:.5 si4:.5 do5 do5:.5 la4:1.5 _:4.5 | voz azul Coro: _:6 mi4:.5 mi4:.5 mi4+sol#4+si4 mi4+sol#4+si4:.5 do4+mi4+la4:2 ^1
@@ -293,6 +300,7 @@ idea: Una nota por sílaba o doce en la misma. Y cantar hacia abajo cuando el te
 ! Decir que el melisma es un error de dicción: es un adorno sobre una sola sílaba.
 clasifica: ¿Silábico o melismático? | Silábico: un coral, un himno ; Melismático: un aleluya gregoriano, un canto flamenco
 parejas: ¿Qué es? | melisma = muchas notas en una sílaba ; glissando = deslizarse entre dos notas ; scat = improvisar con sílabas ; empaste = voces que se funden ; diapasón = da la nota la
+escribe: Explica canto silábico, neumático y melismático y qué es el madrigalismo. | Silábico: una nota por sílaba; se entiende el texto ; Neumático: dos o más notas; melismático: muchas ; Madrigalismo: la música pinta la palabra, como subir en «cielo» ; Otras maneras: vocalización, *scat*, falsete
 * Una sola sílaba se estira durante doce notas. ¿Qué tipo de canto es? | melismático => Adorna la sílaba. | silábico => Sería una nota por sílaba. | hablado => No tendría notas fijas.
 ver: pauta 132 voz sol 4/4 re4 fa4 sol4 la4:.5 sol4:.5 / la4:.5 sib4:.5 la4:.5 sol4:.5 fa4 re4 | t 1 A- & t 2 le- & t 3-9 lu- & t 10 ya ^1
 * ¿Por qué los himnos son casi siempre silábicos? | para que se entiendan => Una nota por sílaba: el texto llega claro. | para lucir la voz => Eso hace el melisma. | para ir más lentos => No depende de eso.
@@ -347,6 +355,7 @@ idea: No hace falta leer cada nota: basta con saber qué voz miras, en qué comp
 ! Seguir la melodía siempre arriba: puede estar en el tenor o ir pasando de voz.
 > En Madrid, una de las audiciones se sigue con partitura.
 orden: Antes y durante la audición | mirar clave y compás > contar las voces > localizar el texto > seguir el uno > marcar lo que cambia
+escribe: Explica cómo seguirías una partitura SATB mientras suena. | Cada voz, su línea; el tenor suele sonar una octava más grave de lo escrito ; La clave y la armadura dicen dónde empieza todo ; Faros: texto, silencios y entradas ; Signos de dinámica, calderón y respiración
 * Ves cuatro voces con las sílabas perfectamente alineadas. ¿Qué textura es? | homofonía => Se mueven en bloque. | contrapunto => Irían desplazadas. | monodia => Hay más de una voz.
 * Una horquilla se abre hacia la derecha. ¿Qué oirás? | que el volumen crece => Es un *crescendo*. | que el volumen baja => Se cerraría. | que el tempo sube => Sería *accelerando*.
 * Te has perdido siguiendo la partitura. ¿Qué haces? | esperar a la siguiente entrada => Vuelves a engancharte ahí. | volver al principio de la hoja => La música ya no está ahí. | leer deprisa nota a nota => Vas aún más tarde.
@@ -392,6 +401,7 @@ idea: El idioma, los instrumentos y el tema del texto casi siempre delatan el g�
 ! Llamar ópera a un oratorio: el oratorio no se representa, solo se canta.
 > Audiciones breves con preguntas de género, época y textura.
 clasifica: ¿Sacro o profano? | Sacro: motete, misa, pasión ; Profano: madrigal, *lied*, habanera
+escribe: Compara motete, madrigal, cantata y oratorio. | Motete: religioso, en latín; madrigal: profano ; Cantata: varios números, con instrumentos ; Oratorio: historia religiosa, larga y sin escena ; Misa: Kyrie, Gloria, Credo, Sanctus y Agnus Dei
 * Suena «Sanctus, sanctus» con gran orquesta y solistas. ¿Qué es? | una parte de una misa => Es el cuarto número del ordinario. | un madrigal => Es profano. | un espiritual => Se canta en inglés.
 * Un coro y una orquesta cuentan la historia de Sansón, sin decorado. ¿Qué género es? | oratorio => Narra sin representar. | ópera => Tendría escena. | motete => No narra con orquesta.
 * ¿Qué pista separa mejor un motete de un madrigal? | el idioma => Latín frente a italiano. | el número de voces => Puede ser igual. | la velocidad => Varía en los dos.
@@ -433,6 +443,7 @@ idea: Una buena definición dice qué es, en qué se distingue y pone un ejemplo
 ! Empezar una definición con «es cuando»: usa un nombre, como textura, voz o género.
 > En Madrid se definen seis términos, además de las audiciones y el test.
 parejas: Cada término, con su clase | Contralto = voz ; Homofonía = textura ; Motete = género ; Falsete = registro
+escribe: Define «textura contrapuntística» y comenta un coro que conozcas. | Definición: qué es, qué la distingue y un ejemplo ; Dices voces, textura, forma y relación con el texto ; Época y función, con una prueba que se oiga ; Términos exactos, sin adjetivos vacíos
 * ¿Cuál de estas definiciones distingue mejor *soprano*? | la voz femenina más aguda => No vale para ninguna otra. | una voz aguda => También el tenor lo es entre los hombres. | alguien que canta muy bien => No dice nada de la voz.
 * ¿Qué frase de comentario tiene prueba? | Las voces entran una tras otra. => Dice qué se oye. | Es una obra preciosa y relajante. => Es una impresión. | Es famosa en todo el mundo. => Eso no se oye.
 * ¿Con qué palabra NO deberías empezar una definición? | cuando => «Es cuando» no da la clase. | textura => Es una clase. | voz => También es una clase.

@@ -26,6 +26,7 @@ idea: Léelo dos veces. Después dilo en una línea y, luego, en cinco.
 ! Escribir el tema como un titular, como una pregunta o empezando por «El texto trata de…».
 ! Copiar frases enteras del texto o colar tu opinión en el resumen.
 > Escribir el tema en una línea y un resumen breve con tus palabras.
+escribe: «Prohibir el móvil en clase no enseña a usarlo: lo esconde. Educar es acompañar, y nadie aprende a nadar fuera del agua». Escribe el tema y la tesis de este texto. | Tema, sin tomar partido: el uso del móvil en clase o su prohibición ; Tesis, con postura: prohibirlo no educa, hay que enseñar a usarlo ; El tema va en un sintagma nominal y la tesis en una oración completa ; No copias frases del texto
 * ¿Qué le falta a este tema: «El autor habla de los móviles»? | Decir qué aspecto trata => Mejor: «La dependencia del móvil en la vida familiar». | Ocupar más líneas => El tema cabe en una: le falta precisión, no longitud. | Dar una opinión => El tema nunca opina.
 ver: hoja {a:El autor habla de los móviles} | x a ^0
 * ¿Qué debe quedar fuera de un resumen? | Los ejemplos y las cifras => Ilustran las ideas, no son las ideas. | La tesis del texto => Es lo primero que debe estar. | Los argumentos => Van, dichos con tus palabras.
@@ -77,6 +78,7 @@ idea: Busca dónde está la tesis. Lo demás son columnas que la sujetan.
 ! Decir «es sintetizante» y parar ahí: hay que explicar qué hace cada parte y en qué líneas está.
 > Casi todas las comunidades piden tema, resumen, estructura y una valoración personal argumentada.
 parejas: ¿Qué argumento es? | «un estudio con 2000 personas» = de datos ; «mi vecina lo dejó y mejoró» = de ejemplo ; «es como regar en plena lluvia» = de analogía ; «si no duermes, no recuerdas» = de causa y efecto
+escribe: «Leer poesía no sirve para nada, dicen. Tampoco sirve un abrazo, y nadie lo suprime del presupuesto. Hay cosas inútiles sin las que no se vive». Explica dónde está la tesis y con qué convence. | La tesis está al final: hay cosas sin utilidad que son imprescindibles ; Es una estructura inductiva, porque va de los ejemplos a la idea ; Usa una analogía: compara la poesía con un abrazo ; Recoge primero lo que dicen otros para rebatirlo
 * «Es como querer aprender a nadar leyendo.» ¿Qué argumento es? | De analogía => Compara dos situaciones. | De autoridad => No cita a nadie. | De datos => No da ninguna cifra.
 ver: hoja «Es {a:como} querer aprender a nadar leyendo.» | m a lila ^0
 * Un texto afirma algo, da tres razones y lo repite al final. ¿Qué estructura es? | Encuadrada => La tesis abre y cierra. | Analizante => Solo la diría al principio. | Paralela => No habría una idea principal.
@@ -119,6 +121,7 @@ idea: Puede estar bien cosido y no decir nada. Hacen falta las dos cosas.
 ! Hacer una lista de recursos sin decir qué efecto tienen en el texto.
 > Localiza tres mecanismos de cohesión, pon un ejemplo exacto con su línea y explica qué une a qué.
 parejas: Nombra el mecanismo | «Vi a Marta. Ella no me vio» = anáfora pronominal ; «El perro… el animal» = hiperónimo ; «Ana estudia y Luis también» = elipsis ; «Sin embargo» = conector contraargumentativo ; «coche… automóvil» = sinonimia
+escribe: «Marta abrió el paraguas. Este no le sirvió de nada: el viento se lo arrancó». Señala los mecanismos que cosen estas frases y explica dos. | «Este» señala hacia atrás: es una anáfora de «paraguas» ; «Lo» y «le» son pronombres que evitan repetir los nombres ; El sujeto de «abrió» se calla en lo que sigue porque ya se sabe quién es ; Paraguas y viento son del mismo campo de sentido
 * «Te diré esto: vete.» ¿Qué es «esto»? | Una catáfora => Anuncia lo que viene detrás. | Una anáfora => Señalaría hacia atrás. | Una elipsis => No falta ninguna palabra.
 ver: hoja Te diré {a:esto}: {b:vete}. | m a ambar | l a > b rojo ^1
 * Un texto enlaza bien las frases, pero cambia de tema en cada una. ¿Qué le falta? | Coherencia => No forma un todo con sentido. | Cohesión => Las frases sí están unidas. | Adecuación => Eso depende de la situación.
@@ -157,6 +160,7 @@ idea: Unas palabras giran, otras señalan y otras se mojan.
 ! Decir que un texto es subjetivo sin citar ninguna palabra que lo demuestre.
 > Señalar conectores y marcas de subjetividad y explicar su efecto.
 clasifica: Conectores | Suman: además, incluso ; Oponen: sin embargo, no obstante ; Causa y efecto: por tanto, ya que ; Ordenan: en primer lugar, por último
+escribe: «Quizá me equivoque, pero aquí nadie escucha a los jóvenes; es más, se les ridiculiza». Explica el conector, la deixis y las marcas de opinión. | «Es más» añade un argumento más fuerte que el anterior ; «Pero» opone la duda a la afirmación ; «Aquí» y la primera persona son deixis: dependen de quién habla y dónde ; «Quizá» y «ridiculiza» dejan ver la opinión de quien escribe
 * «Es indignante que nadie haga nada.» ¿Qué marca la subjetividad? | El adjetivo «indignante» => Valora, no describe. | El verbo «haga» => El verbo por sí solo no opina. | El orden de la frase => No tiene nada de especial.
 ver: hoja «Es indignante que nadie haga nada.» | p 1 ambar ^0
 * «Llovía; no obstante, salieron.» ¿Qué indica «no obstante»? | oposición => Cambia de dirección. | consecuencia => Sería «por tanto». | adición => Sería «además».
@@ -203,6 +207,7 @@ idea: Presenta, prueba, prueba otra vez, concede y cierra. Cinco movimientos.
 ! Opinar sin argumentar: «yo creo que está mal porque no está bien».
 > Escribir un texto argumentativo sobre un tema de actualidad con la extensión pedida.
 orden: Tu texto en cinco movimientos | Presenta el tema con un gancho > Di tu tesis > Da dos argumentos distintos > Reconoce una objeción y respóndela > Cierra con una conclusión que avance
+escribe: ¿Debería ser obligatorio un voluntariado para acabar el Bachillerato? Escribe un texto argumentativo de unas 200 palabras. | La tesis toma partido y se entiende desde el principio ; Dos argumentos de tipo distinto, como un dato y un ejemplo ; Una idea contraria, reconocida y contestada ; Una conclusión que no repite la tesis con las mismas palabras
 * Defiendes ampliar el recreo con dos ejemplos de tu clase. ¿Qué mejorarías? | Cambiar uno por otra clase de argumento => Dos del mismo tipo parecen uno. | Añadir un tercer ejemplo de tu misma clase => Seguiría siendo el mismo tipo de razón. | Quitar los dos ejemplos y dejar solo la opinión => Una opinión sin razones no convence.
 ver: hoja {a:Tesis} / {b:Ejemplo de mi clase} / {c:Otro ejemplo de mi clase} | m b ambar & m c ambar ^1
 * ¿Qué cierre funciona mejor? | Uno que añada una propuesta => La conclusión avanza un paso más. | Uno que copie la introducción => Repetir no cierra. | Uno que abra un tema nuevo => Deja el texto sin terminar.
@@ -245,6 +250,7 @@ idea: Un buen conector guía. Una falacia engaña. Y cinco minutos de repaso sal
 ! Poner «por tanto» de adorno: solo vale si lo que sigue es una consecuencia.
 > La ortografía se penaliza según los criterios de cada comunidad: reserva cinco minutos para releer.
 clasifica: ¿Para qué sirve cada conector? | Sumar: además, a esto se añade ; Oponer: ahora bien, sin embargo ; Concluir: en definitiva, en suma
+escribe: «Todos mis amigos aprueban sin estudiar, así que estudiar no sirve. Y quien diga lo contrario es un empollón». ¿Qué trampas tiene este razonamiento? | Generaliza a partir de unos pocos casos ; Convierte una coincidencia en una regla ; Ataca a la persona en vez de responder a su argumento ; Una versión limpia necesitaría datos de mucha más gente
 * ¿Qué falacia es «No le hagas caso, suspendió dos veces»? | Ataque a la persona => También llamada *ad hominem*: no responde a lo que dijo. | Generalización => Sería sacar una regla de un caso. | Falso dilema => Daría solo dos opciones.
 ver: dialogo filosofia Leo: Habría que ampliar el recreo. / lengua Vera: No le hagas caso, suspendió dos veces. ^1
 * ¿Qué conector abre una objeción? | Es cierto que => Admite algo antes de responder. | Por tanto => Saca una consecuencia. | En primer lugar => Ordena argumentos.
@@ -281,6 +287,7 @@ idea: Una coma puede salvar a dos soldados o comerse a unos niños.
 ! Poner coma entre el sujeto y el verbo: es uno de los fallos de puntuación que más penalizan.
 > La ortografía resta en todos los exámenes de la PAU: el máximo y la forma los fija cada comunidad.
 clasifica: ¿Cuántos se rinden? | Solo algunos: Los soldados que estaban heridos se rindieron ; Todos: Los soldados (que estaban heridos) se rindieron
+escribe: Corrige y explica: «Los alumnos que llegaron tarde, no entraron, Juan abre la puerta». | Sobra la coma entre el sujeto y el verbo ; Entre las dos oraciones hace falta punto, o punto y coma ; «Juan» es un vocativo y se separa con coma: «Juan, abre la puerta» ; Con comas en «que llegaron tarde» el sentido cambiaría: habrían llegado tarde todos
 * «Los estudiantes de esta clase, aprobaron.» ¿Qué sobra? | La coma => Separa el sujeto del verbo. | El punto => La frase termina ahí. | El artículo => «Los» hace falta.
 ver: hoja Los estudiantes de esta clase{a:,} aprobaron. | m a ambar ^0
 * ¿Qué frase está bien puntuada? | «Hola, Marta, pasa» => El nombre va entre comas. | «Hola Marta, pasa» => Falta la primera coma. | «Hola Marta pasa» => Faltan las dos.
@@ -317,6 +324,7 @@ idea: Cambia por «eso» y oirás si falta o sobra el «de».
 ! Corregir de oído: usa la prueba de «eso» o la de «por qué razón».
 > Corregir oraciones con errores y explicar la regla.
 parejas: Corrige | Pienso de que = pienso que ; Me di cuenta que = me di cuenta de que ; Habían muchas personas = había muchas personas ; Contra más leo = cuanto más leo ; Detrás mío = detrás de mí
+escribe: Corrige y explica cada error: «Habían muchas personas y no me dijeron el por que. Haber si me entero». | «Había muchas personas»: haber, como único verbo, va en singular ; «El porqué», junto y con tilde, porque es un nombre ; «A ver si me entero»: es la preposición con el verbo ver
 * ¿Cuál está bien escrita? | Hubo muchos problemas => «Haber» impersonal va siempre en singular. | Hubieron muchos problemas => «Problemas» no es el sujeto. | Habían muchos problemas => El mismo error en otro tiempo.
 ver: hoja {a:___} muchos problemas | m a ambar ^0
 * «Me alegro que vengas.» ¿Qué error tiene? | Queísmo => Falta «de»: «me alegro de eso». | Dequeísmo => Sería poner un «de» que sobra. | Leísmo => No hay ningún «le».
@@ -355,6 +363,7 @@ idea: Di la palabra en voz alta, busca la fuerza y mira cómo acaba.
 - Preguntan y exclaman con tilde: *qué, cuándo, cómo, dónde*. ^4
 ! Poner tilde a palabras de una sílaba como *fue*, *vio* o *ti*.
 clasifica: ¿Qué clase de palabra es? | Aguda: camión, jamás ; Llana: árbol, mesa ; Esdrújula: médico, exámenes
+escribe: Explica por qué llevan o no llevan tilde estas palabras: *baúl*, *examen*, *exámenes*, *tú* y *guion*. | *Baúl* rompe el diptongo: cerrada tónica junto a una abierta ; *Examen* es llana acabada en n, y *exámenes* es esdrújula ; *Tú* la lleva para distinguirse del posesivo *tu* ; *Guion* cuenta como monosílabo a efectos de ortografía
 * ¿Por qué lleva tilde «país»? | Por ser hiato con la i fuerte => La i cerrada tónica junto a una vocal abierta siempre la lleva. | Por ser aguda y acabar en s => Eso también encajaría, pero la regla que manda es la del hiato. | Por distinguirse de otra palabra => No hay otra palabra «pais».
 ver: palabra pa-ís ^0
 * ¿Por qué lleva tilde «árbol»? | es llana y acaba en *l* => No acaba en vocal, *n* ni *s*. | es aguda y acaba en *l* => La fuerza está en la *a*. | es esdrújula => Solo tiene dos sílabas.
@@ -394,6 +403,7 @@ idea: Decir «hace frío» puede ser informar o pedir que cierres la ventana.
 - Vera acepta la objeción y mejora su propuesta. Eso es **cortesía**. ^2
 ! Escribir una sola función del lenguaje como si fuera la única: di cuál domina.
 > Se pregunta el tipo de texto, el ámbito, la función dominante y las marcas de cada una en el fragmento.
+escribe: Una médica le escribe a un paciente un mensaje para cambiarle la cita. Explica los elementos de la comunicación y las funciones del lenguaje que aparecen. | Emisora, la médica; receptor, el paciente; canal, el mensaje escrito ; El código es la lengua española y el contexto, una cita médica ; Función representativa: informa de la nueva hora ; Función apelativa: le pide que confirme
 * Alguien repite «hola, hola» al teléfono para saber si le oyen. ¿Qué función domina? | Fática => Comprueba que el canal funciona. | Apelativa => Tiene forma de pregunta, pero no pide nada más. | Expresiva => No muestra emociones.
 ver: dib 100 56 | ico a 14 26 8 azul user & ico b 86 26 8 verde user & caja m 50 26 30 12 papel hola, hola & flecha 24 26 34 26 tinta & flecha 66 26 76 26 tinta ^0
 * «La palabra *azul* es aguda.» ¿Qué función domina? | Metalingüística => Usa la lengua para hablar de una palabra. | Poética => No busca belleza. | Fática => No comprueba el canal.
@@ -446,6 +456,7 @@ idea: El mismo hecho puede ser una noticia, una columna o una mentira muy compar
 ! Decir que un texto «es objetivo» solo porque lleva datos: fíjate en cuáles elige.
 > Decir el género de un texto periodístico y justificarlo con tres rasgos.
 clasifica: ¿Información u opinión? | Información: noticia, reportaje ; Opinión: editorial, columna, carta al director ; Mixto: crónica, crítica de cine
+escribe: Un periódico titula «El Ayuntamiento planta 200 árboles» y otro «El Ayuntamiento arrasa la plaza para poner árboles». Explica qué hace distinto cada titular. | El primero es informativo: cuenta el hecho sin valorarlo ; El segundo opina con el verbo «arrasa» ; Los dos eligen qué dato va primero, y eso ya orienta ; Para contrastar harían falta la fuente, los datos y otra versión
 * Un texto sin firma que fija la postura del periódico es… | Un editorial => El responsable es el medio. | Una columna => La columna va firmada. | Una crónica => Cuenta hechos con mirada personal.
 ver: hoja ~ Página de opinión / {a:Cerrar la biblioteca es un error.} / ~ (sin firma) | m a ambar ^0
 * ¿Qué parte de la noticia responde a qué, quién, cuándo y dónde? | La entradilla => Resume lo esencial en el primer párrafo. | El titular => Solo da el dato principal. | El cuerpo => Desarrolla los detalles.
@@ -484,6 +495,7 @@ idea: Cuatro hermanas hijas del latín y una lengua sin familia conocida.
 ! Llamar «dialectos» al catalán, al gallego o al euskera: son lenguas.
 > Cae como pregunta teórica corta o para identificar rasgos en un fragmento.
 parejas: Cada lengua, con un lugar donde se habla | gallego = Galicia ; euskera = norte de Navarra ; catalán = Baleares ; aranés = Valle de Arán
+escribe: Explica la situación de las lenguas de España: cuáles son, de dónde vienen y qué dice de ellas la Constitución. | Castellano, catalán y gallego vienen del latín; el euskera, no ; El castellano es la lengua oficial del Estado; las demás lo son en sus comunidades, según sus Estatutos ; El artículo 3 las trata como patrimonio cultural que hay que proteger ; Bilingüismo no es diglosia: en la diglosia una de las lenguas tiene menos prestigio
 * ¿Qué es la diglosia? | Un reparto desigual entre dos lenguas => Una para la oficina, otra para casa. | El dominio perfecto de dos lenguas => Eso sería bilingüismo. | La mezcla de dos lenguas en una frase => Se llama cambio de código.
 ver: balanza [languages] A: oficina (2) ; juzgado (2) | [languages] B: casa ^3
 * ¿Qué lengua de España no viene del latín? | El euskera => Es anterior a la llegada de Roma. | El gallego => Es una lengua románica. | El aranés => Es una variedad del occitano, románico.
@@ -525,6 +537,7 @@ idea: De Sevilla a Canarias y de Canarias a América. El acento también se emba
 ! Confundir seseo (todo suena *s*) con ceceo (todo suena *z*).
 > Señalar los rasgos dialectales de un texto y decir de qué zona son.
 clasifica: ¿Qué rasgo es de dónde? | Septentrionales: leísmo, distinguir s y z ; Meridionales: aspirar la s final, seseo o ceceo ; Canario: guagua, ustedes por vosotros ; América: voseo en varias zonas, diminutivos frecuentes
+escribe: «En mi pueblo se habla mal porque no pronunciamos las eses». Responde a esta frase con lo que sabes de las variedades del español. | Aspirar o perder la ese final es un rasgo de los dialectos meridionales y de parte de América ; Ninguna variedad es mejor que otra: todas siguen sus propias reglas ; Hay una norma culta en cada zona, y no una sola para todo el español ; Lo que cambia con la situación es el registro, no la calidad de la lengua
 * «Los andaluces hablan mal.» ¿Qué se responde desde la lingüística? | Es un prejuicio: sus rasgos siguen reglas => El seseo o la aspiración son sistemáticos en esa variedad. | Es cierto: se comen las eses por descuido => No es descuido, cumple reglas. | Es cierto al hablar, aunque no al escribir => También hay norma culta oral andaluza.
 ver: atlas es | z naranja Andalucía = Andalucía ^0
 * Hablas de una forma con tus amigos y de otra en una entrevista. ¿Qué cambias? | El registro => Lo eliges según la situación. | El dialecto => Depende del lugar, y sigue siendo el mismo. | El sociolecto => Depende del grupo social, y tampoco cambia.
@@ -573,6 +586,7 @@ idea: Una raíz y lo que se le pega. Con pocas piezas salen miles de palabras.
 ! Decir que *-s* crea una palabra nueva: solo cambia el número.
 > Segmentar palabras y decir qué morfemas son flexivos y cuáles derivativos.
 clasifica: ¿Se puede contar? | Contable: libro, mesa, idea ; No contable: agua, harina, paciencia
+escribe: Separa en morfemas *niñitas* y *deshacer* y explica de qué tipo es cada pieza. | *Niñ-* es la raíz; *-it-*, un sufijo apreciativo ; *-a-* marca el género y *-s* el número: son flexivos ; *Des-* es un prefijo derivativo que da la idea contraria ; *-er* es la desinencia de infinitivo, con su vocal temática
 * ¿Qué nombre no se puede contar? | harina => Es una materia. | galleta => Una, dos, tres. | cuchara => Una, dos, tres.
 * ¿Qué morfema es derivativo? | *-ería* en *panadería* => Crea una palabra nueva. | *-s* en *panes* => Solo cambia el número. | *-a* en *gata* => Solo cambia el género.
 * ¿Qué nombre es colectivo? | rebaño => En singular nombra un grupo. | ovejas => Está en plural. | lana => Es una materia.
@@ -606,6 +620,7 @@ idea: Pegar un trozo, juntar dos raíces o cortar por la mitad.
 ! Llamar parasintética a cualquier palabra que lleve prefijo y sufijo. *Desigualdad* es derivada: existen *desigual* e *igualdad*.
 > Te dan tres o cuatro palabras para segmentar, clasificar y decir su categoría.
 clasifica: ¿Cómo se formó? | Derivada: panadero, inútil ; Compuesta: sacacorchos, agridulce ; Parasintética: enrojecer, pordiosero ; Acortada o sigla: bici, ONU
+escribe: ¿Cómo se han formado *sacacorchos*, *lavable* y *enrojecer*? Justifícalo. | *Sacacorchos* es una palabra compuesta: verbo más nombre ; *Lavable* es derivada: verbo más el sufijo *-ble* ; *Enrojecer* es parasintética: prefijo y sufijo entran a la vez ; La prueba es que no existen *enrojo* ni *rojecer*
 * ¿Qué tipo de palabra es «paraguas»? | Compuesta => Une *parar* y *aguas*. | Derivada => No lleva prefijo ni sufijo. | Parasintética => Le faltaría un sufijo.
 ver: palabra par-aguas | 1 rojo & 2 rojo ^0
 * ¿Cuál de estas palabras es parasintética? | Atardecer => No existen «atarde» ni «tardecer». | Deshonesto => Existe «honesto»: es derivada. | Lavavajillas => Une dos raíces: es compuesta.
@@ -649,6 +664,7 @@ idea: Contrarias, una dentro de otra, con varias caras o con la misma cara.
 ! Definir un sustantivo empezando por «es cuando…».
 > Decir qué relación de significado hay entre dos palabras del texto.
 clasifica: Tipos de antónimos | Graduales: frío y caliente, alto y bajo ; Complementarios: vivo y muerto, par e impar ; Recíprocos: comprar y vender, padre e hijo
+escribe: Explica qué relación hay entre *vivo* y *muerto*, entre *flor* y *rosa*, y entre los dos sentidos de *ratón*. | *Vivo* y *muerto* son antónimos complementarios: negar uno afirma el otro ; *Flor* es el hiperónimo y *rosa*, el hipónimo ; *Ratón* es polisemia: el aparato se llama así por su parecido con el animal ; En la homonimia los dos significados no estarían relacionados
 * «Par» e «impar», ¿qué clase de antónimos son? | Complementarios => No hay un número intermedio. | Graduales => Habría puntos medios. | Recíprocos => Uno exigiría al otro, como padre e hijo.
 ver: dib 100 56 | caja v 30 28 28 14 azul par & caja m 70 28 28 14 naranja impar ^0
 * ¿Qué es *mueble* respecto a *silla*? | su hiperónimo => Es la palabra general. | su hipónimo => Sería al revés. | su antónimo => No son contrarios.
@@ -698,6 +714,7 @@ idea: Escuálida, delgada, esbelta. El cuerpo es el mismo; la palabra ya ha opin
 ! Decir que dos sinónimos significan exactamente lo mismo: casi siempre cambia lo que sugieren.
 > Te piden el significado de una expresión dentro del texto, con un sinónimo adecuado al contexto.
 parejas: ¿De dónde sale cada palabra? | *almohada* = del árabe ; *ojo* = del latín, muy gastada ; *óculo* = del latín, casi intacta ; *wifi* = del inglés
+escribe: «Dejó este mundo rodeado de los suyos». Explica qué evita decir la frase y por qué cambian de significado las palabras. | Evita *morir*: es un eufemismo ; Lo que se evita es una palabra tabú ; Las palabras cambian por metáfora, por metonimia, por el paso del tiempo o por motivos sociales ; La denotación es la misma y la connotación, más suave
 * ¿Qué sugiere «régimen» frente a «gobierno»? | Autoritarismo => Elegir una u otra ya opina. | Eficacia => No es lo que evoca. | Modernidad => No tiene ese matiz.
 ver: escala -10 10 | -7 régimen ; 3 gobierno ^1
 * ¿Qué es «cátedra» respecto a «cadera»? | Su doblete => Las dos vienen del latín *cathedra*, silla. | Su sinónimo => No significan lo mismo. | Su hiperónimo => No la incluye.
@@ -739,6 +756,7 @@ idea: Busca el verbo y haz pruebas. Las funciones no se adivinan.
 ! Confundir la pasiva refleja con la impersonal: en la pasiva hay sujeto que concuerda (*se venden pisos*).
 > Señalar las funciones de una oración simple y demostrarlas.
 parejas: Cada función, con su prueba | sujeto = concuerda con el verbo ; directo = se cambia por lo o la ; indirecto = se cambia por le ; predicado = todo menos el sujeto
+escribe: Analiza «A Luis le regalaron sus primas un libro» y di cómo reconoces cada función. | El sujeto es «sus primas»: si cambia a singular, cambia el verbo ; «Un libro» es complemento directo: se sustituye por *lo* ; «A Luis» es complemento indirecto y «le» lo repite ; El predicado es verbal
 * «Me duelen las muelas.» ¿Cuál es el sujeto? | las muelas => En singular, «me duele la muela». | me => Es el complemento indirecto. | yo => No aparece ni cambia el verbo.
 * «Vi a tu hermana.» ¿Qué función hace «a tu hermana»? | complemento directo => La vi. | complemento indirecto => Se cambiaría por «le». | complemento de régimen => Quedaría la preposición.
 * «Escribí una carta a Leo.» ¿Qué función hace «a Leo»? | complemento indirecto => Le escribí. | complemento directo => Es «una carta». | sujeto => Es «yo».
@@ -775,6 +793,7 @@ idea: Unos los exige el verbo y otros se pueden quitar.
 ! Llamar circunstancial a todo lo que lleva preposición: prueba primero a quitarlo.
 > Diferenciar régimen, atributo, predicativo y circunstancial en un par de oraciones.
 clasifica: ¿Lo pide el verbo o se puede quitar? | Lo pide el verbo: confío en ti, depende de ti ; Se puede quitar: ceno en casa, llegó por la tarde
+escribe: Explica la diferencia entre las palabras destacadas: «Ana es **alta**», «Ana llegó **cansada**» y «Ana confía **en ti**». | «Alta» es atributo: va con un verbo copulativo y se sustituye por *lo* ; «Cansada» es predicativo: habla de Ana y del verbo a la vez, y concuerda con ella ; «En ti» es complemento de régimen: *confiar* pide *en* ; Este último se sustituye por la preposición más un pronombre
 * «Confío en que vengas.» ¿Qué función hace «en que vengas»? | Complemento de régimen => «Confío en ello»: el verbo pide «en». | Complemento directo => No se puede decir «lo confío». | Circunstancial de lugar => No indica un sitio.
 ver: oracion Confío en que vengas | v 1,4 | n 2,3 ^2
 * «Ana está contenta.» ¿Qué función hace «contenta»? | atributo => Lo está. | predicativo => Iría con un verbo no copulativo. | circunstancial => No dice dónde ni cuándo.
@@ -806,6 +825,7 @@ idea: Dos oraciones de la mano, o una metida dentro de la otra.
 - Y al final, las funciones de cada trozo. ^4
 ! Contar dos oraciones donde hay una perífrasis: *voy a salir* es un solo verbo.
 > Una oración compuesta con dos o tres verbos, para analizar completa o para explicar solo las relaciones.
+escribe: Analiza la relación entre las oraciones de «Dice que vendrá, pero no lo creo». | Hay dos coordinadas adversativas unidas por *pero* ; «Que vendrá» es una subordinada sustantiva ; Hace de complemento directo de *dice*: se sustituye por *eso* o *lo* ; El *que* es aquí una conjunción: une y no tiene función propia
 * «Me preocupa que no llames.» ¿Qué función hace «que no llames»? | Sujeto => «Me preocupa eso», y «me preocupan esas cosas»: concuerda. | Complemento directo => No se puede decir «me lo preocupa». | Circunstancial de causa => No responde a por qué, sino a qué preocupa.
 ver: oracion Me preocupa que no llames | v 2,5 | n 3 | s 3-5 eso ^2
 * «No sé si vendrá.» ¿Qué es «si vendrá»? | Subordinada sustantiva => «No lo sé»: es una interrogativa indirecta, complemento directo. | Subordinada condicional => No pone una condición: se cambia por «eso». | Subordinada concesiva => Llevaría «aunque».
@@ -851,6 +871,7 @@ idea: Si señala a un nombre, es de relativo. Si dice cuándo o por qué, adverb
 ! Confundir *que* pronombre relativo (tiene función) con *que* conjunción (solo une).
 > Clasificar los «que» de un texto o las subordinadas de una oración larga.
 clasifica: Adverbiales | Causal: No salgo porque llueve, Como llueve no salgo ; Concesiva: Aunque llueva salgo ; Condicional: Si llueve no salgo ; Final: Vengo para verte ; Consecutiva: Llovió tanto que se inundó
+escribe: Explica la diferencia entre el *que* de «el libro que me dejaste» y el de «quiero que vengas». | En la primera es un pronombre relativo con antecedente, *libro* ; Se puede sustituir por *el cual* y tiene función: complemento directo ; En la segunda es una conjunción que solo une ; La primera subordinada es adjetiva y la segunda, sustantiva
 * En «La casa que compré», ¿qué clase de palabra es «que»? | Pronombre relativo => Se cambia por «la cual» y señala a «casa». | Conjunción => Se cambiaría el bloque por «eso». | Pronombre interrogativo => No pregunta y no lleva tilde.
 ver: oracion La casa que compré | n 3 | l 3 > 2 rojo ^1
 * «Mi hermana, que vive en Soria, vino.» ¿Qué relativa es? | Explicativa => Va entre comas y se puede quitar. | Especificativa => Elegiría a una hermana entre varias, sin comas. | Sustantivada => Le faltaría el antecedente.
@@ -894,6 +915,7 @@ ej: Analiza *deshumanización*. || Des- (prefijo) + human (raíz) + -iza- (sufij
 ! Contestar «porque suena mal». Hace falta la regla: concordancia, régimen, impersonalidad o tiempo.
 > Decidir cuál de dos oraciones es gramatical y explicarlo, o distinguir nombres contables y no contables.
 clasifica: ¿Qué falla? | Concordancia: *la gente vinieron, *me gusta los gatos ; Régimen o queísmo: *me alegro que vengas, *confío de ti ; Impersonal: *habían dudas, *hubieron problemas
+escribe: ¿Por qué no es correcta «Me gusta los domingos»? ¿Y qué valor tiene *se* en «Se venden pisos»? | «Los domingos» es el sujeto y está en plural ; El verbo tiene que concordar: «Me gustan los domingos» ; En «Se venden pisos» el *se* es marca de pasiva refleja ; Lo demuestra que *pisos* concuerda con el verbo: es su sujeto
 * «Se busca a los culpables.» ¿Qué «se» es? | Impersonal => El verbo va en singular y no hay sujeto. | Pasiva refleja => Sería «se buscan culpables». | Reflexivo => Nadie se busca a sí mismo.
 ver: oracion Se busca a los culpables | n 1 | v 2 | b 3-5 azul Complemento directo ^1
 * ¿Cuál es gramatical? | «Hubo tres accidentes» => Impersonal, en singular. | «Hubieron tres accidentes» => «Accidentes» no es sujeto. | «Han habido tres accidentes» => Pasa lo mismo.
@@ -943,6 +965,7 @@ idea: Se acabaron los castillos. Ahora hay mercados, deudas y vecinas que miran.
 ! Llamar realista a cualquier texto con descripciones: busca además crítica social y narrador que observa.
 > Entra dentro de la literatura de 1875 a 1936: se pide relacionar un fragmento con su movimiento.
 parejas: Cada obra, con quien la escribió | *Fortunata y Jacinta* = Galdós ; *Los pazos de Ulloa* = Pardo Bazán ; *Pepita Jiménez* = Valera ; *Cañas y barro* = Blasco Ibáñez
+escribe: Explica las características de la novela realista en España y cita autores y obras. | Refleja la sociedad de su tiempo a partir de la observación ; Narrador casi siempre omnisciente, descripciones detalladas y personajes con psicología ; Galdós, con *Fortunata y Jacinta*; Clarín, con *La Regenta*; Pardo Bazán, con *Los pazos de Ulloa* ; Es la reacción al Romanticismo, en la segunda mitad del siglo XIX
 * ¿Qué añade el Naturalismo al Realismo? | Que herencia y ambiente determinan a la persona => Zola quería una novela casi científica. | Que la imaginación importa más que los hechos => Va en la dirección opuesta. | Que se escriba en verso y no en prosa => Se escribe en prosa.
 ver: compara filas: Mira hacia | [eye] Realismo: la calle | [microscope] Naturalismo: ¿? ^1
 * ¿Qué novela retrata el Madrid de dos mujeres unidas al mismo hombre? | *Fortunata y Jacinta* => De Galdós, en 1887. | *Los pazos de Ulloa* => Ocurre en la Galicia rural. | *Peñas arriba* => Ocurre en la montaña cántabra.
@@ -977,6 +1000,7 @@ idea: Una ciudad que duerme la siesta y no deja vivir a nadie.
 ! Contar solo el argumento de *La Regenta*: explica también la crítica a la ciudad y cómo está narrada.
 > Comentar un fragmento de *La Regenta*: narrador, ironía, espacio y crítica.
 parejas: ¿Quién es quién? | Ana Ozores = La Regenta ; Fermín de Pas = el Magistral de Vetusta ; Benina = Misericordia ; Julián = Los pazos de Ulloa
+escribe: Explica el conflicto de Ana Ozores en *La Regenta* y cómo lo cuenta Clarín. | Ana está casada con un hombre mayor y vive insatisfecha en Vetusta ; La disputan el Magistral, Fermín de Pas, y el donjuán Álvaro Mesía ; La ciudad, hipócrita y cerrada, es casi otro personaje ; El narrador omnisciente usa el estilo indirecto libre para entrar en los pensamientos
 * «Se asomó. ¡Qué ciudad tan triste! Cerró la ventana.» ¿Qué estilo es? | Indirecto libre => El pensamiento aparece sin raya ni «dijo que». | Directo => Llevaría raya o comillas. | Indirecto => Diría «pensó que era una ciudad triste».
 ver: hoja Se asomó. {a:¡Qué ciudad tan triste!} Cerró la ventana. | m a ambar ^1
 * ¿Qué ciudad real se esconde tras Vetusta? | Oviedo => Donde vivía Clarín. | Madrid => Es la de Galdós. | Sevilla => No sale en la novela.
@@ -1023,6 +1047,7 @@ idea: Un cisne en un estanque y un pueblo seco de Castilla. La misma época.
 ! Separar 98 y Modernismo como dos bandos: Machado y Valle-Inclán pasaron por los dos.
 > Tema para desarrollar o relación de un texto con su época y su autor.
 parejas: Obra y autoría | Luces de bohemia = Valle-Inclán ; Niebla = Unamuno ; Campos de Castilla = Antonio Machado ; Poeta en Nueva York = García Lorca ; La realidad y el deseo = Cernuda ; El árbol de la ciencia = Baroja
+escribe: Compara el Modernismo y la Generación del 98. | Nacen a la vez, a finales del siglo XIX, del mismo malestar ; El Modernismo busca la belleza, la musicalidad y lo exótico: Rubén Darío ; El 98 se preocupa por España y por el sentido de la vida, con un estilo más sobrio: Unamuno, Baroja, Azorín ; Hay autores que pasan por los dos, como Machado y Valle-Inclán
 * Princesas, cisnes y versos muy musicales. ¿De qué movimiento hablamos? | Del Modernismo => Busca belleza y evasión. | Del 98 => Prefiere la sobriedad y Castilla. | Del Novecentismo => Prefiere las ideas y el rigor.
 ver: poema La princesa está triste… ¿Qué tendrá la princesa? / Los suspiros se escapan de su boca de fresa ^0
 * ¿Qué perdió España en 1898? | sus últimas colonias en América y Asia => Cuba, Puerto Rico y Filipinas. | la guerra contra Francia y Portugal => No la hubo entonces. | la isla de Menorca => Es del siglo XVIII, y volvió.
@@ -1061,6 +1086,7 @@ idea: Uno camina y deja huella. El otro nos pone delante de un espejo torcido.
 ! Creer que el esperpento solo busca hacer reír: deforma para criticar.
 > Explicar qué es el esperpento a partir de *Luces de bohemia*.
 clasifica: ¿De quién es? | Machado: *Soledades*, el camino como vida ; Valle-Inclán: *Luces de bohemia*, los espejos cóncavos
+escribe: Explica qué es el esperpento y cómo aparece en *Luces de bohemia*. | Es una forma de deformar la realidad para mostrar lo absurda que es ; Max Estrella lo define en el callejón del Gato, con sus espejos cóncavos ; Los personajes se tratan como animales o muñecos, y se mezclan lo trágico y lo grotesco ; La obra recorre la última noche de Max en un Madrid injusto
 * ¿Para qué deforma la realidad el esperpento? | Para enseñar lo que está mal => La caricatura saca a la luz la verdad. | Para embellecer lo cotidiano => Eso lo buscaba el Modernismo. | Para contar un sueño => Eso lo haría el surrealismo.
 ver: callejon concavo ^0
 * ¿Dónde pasa *Luces de bohemia*? | en Madrid => Durante una noche. | en Sevilla => No sale en la obra. | en Oviedo => Es la ciudad de *La Regenta*.
@@ -1098,6 +1124,7 @@ idea: Primero, la cabeza fría. Después, romper el juguete para ver qué hay de
 ! Meter a Juan Ramón Jiménez entre las vanguardias: es novecentista y busca la palabra exacta.
 > Relacionar un poema o una greguería con su movimiento y sus rasgos.
 parejas: Cada movimiento, con su idea | futurismo = velocidad y máquinas ; surrealismo = sueños ; dadaísmo = absurdo ; novecentismo = rigor e inteligencia
+escribe: Explica qué fueron las vanguardias y qué aportó Ramón Gómez de la Serna. | Son movimientos de principios del siglo XX que rompen con el arte anterior ; Ejemplos: futurismo, cubismo, ultraísmo, creacionismo y surrealismo ; Gómez de la Serna las dio a conocer en España ; Inventó la greguería: humor más metáfora
 * ¿Qué defiende Ortega y Gasset? | un arte sin sentimentalismo => Para una minoría. | un arte para el pueblo => Llegará con la poesía social. | un arte religioso => No habla de eso.
 * ¿Qué vanguardia explora los sueños? | el surrealismo => Y la escritura automática. | el futurismo => Canta a las máquinas. | el cubismo => Rompe las formas.
 * ¿Qué mezcla una greguería? | metáfora y humor => En una sola línea. | noticia y opinión => Eso es una crónica. | rima y estribillo => No es una canción.
@@ -1143,6 +1170,7 @@ idea: Un romance muy viejo y un viento verde. Lo de siempre, dicho como nunca.
 ! Hacer una lista de autores y obras sin explicar rasgos ni evolución.
 > Desarrollar la Generación del 27: nombre, rasgos, etapas y autores con una obra.
 orden: Las etapas del 27 | juego y poesía pura > rehumanización y surrealismo > guerra y compromiso > exilio
+escribe: Explica las características y la evolución de la Generación del 27, con autores. | Une la tradición, como Góngora o el Romancero, con la vanguardia ; Pasa de la poesía pura al surrealismo y después al compromiso social y político ; Lorca, Alberti, Cernuda, Salinas, Guillén y Aleixandre, entre otros ; Con ellos, las Sinsombrero: Concha Méndez, Ernestina de Champourcín, Maruja Mallo o María Teresa León
 * ¿Qué une a la generación del 27? | Mezclar tradición y vanguardia => De ahí romances con imágenes surrealistas. | Rechazar a los clásicos => Admiraban a Góngora y el romancero. | Escribir solo novela => Fue sobre todo un grupo de poetas.
 ver: poema {a:Verde que te quiero verde.} / Verde viento. Verdes ramas. / ~ Lorca | m a ambar ^0
 * ¿Quién escribió *Marinero en tierra*? | Alberti => Echa de menos el mar. | Salinas => Escribió *La voz a ti debida*. | Guillén => Escribió *Cántico*.
@@ -1175,6 +1203,7 @@ idea: Una casa blanca, un calor de agosto y una puerta que no se abre.
 - Las dos primeras llevan verso y símbolos. La última, casi solo prosa: Lorca quiso «un documental fotográfico». ^2
 ! Decir que *La casa de Bernarda Alba* se estrenó en vida de Lorca: lo asesinaron en agosto de 1936.
 > Comentar un fragmento de Lorca: conflicto, símbolos y personajes.
+escribe: Explica el conflicto de *La casa de Bernarda Alba* y sus símbolos. | Chocan la autoridad de Bernarda y el deseo de libertad de sus hijas, sobre todo de Adela ; Ocho años de luto encierran a las mujeres en la casa ; Símbolos: el blanco de las paredes, el bastón, el agua y el caballo ; Termina en tragedia, con la muerte de Adela y la orden de silencio
 * ¿Qué color lleva Adela para rebelarse? | verde => En una casa de luto. | negro => Es el del luto. | blanco => Es el de las paredes.
 * ¿Qué choca en las tres tragedias de Lorca? | el deseo y la autoridad => Lo sufren sobre todo mujeres. | la ciudad y el campo => No es el centro. | la ciencia y la fe => Es más propio de Unamuno.
 * ¿Quién mandaba en el teatro de antes de 1936? | la burguesía que pagaba => Por eso era difícil renovar. | el Estado con sus becas => No era lo habitual. | los propios actores => No decidían solos.
@@ -1216,6 +1245,7 @@ idea: Primero, una persona sola que no puede más. Diez años después, una ciud
 - Los dos asuntos tienen su propio tema. ^2
 ! Colocar mal las fechas: *La colmena* es de 1951 y *Tiempo de silencio*, de 1962.
 > Situar una novela de los años 40 o 50 y explicar sus rasgos.
+escribe: Explica la evolución de la novela española de los años cuarenta a los cincuenta. | Años 40: novela existencial y del malestar, con un protagonista solo ; *La familia de Pascual Duarte*, de Cela, y *Nada*, de Laforet ; Años 50: novela social, con protagonista colectivo y crítica de la sociedad ; *La colmena*, de Cela, y *El Jarama*, de Sánchez Ferlosio
 * ¿Qué es el tremendismo? | Contar lo más crudo y violento de la vida => *La familia de Pascual Duarte* es su modelo. | Exagerar las cosas para hacer reír => Eso sería humor o esperpento. | Escribir con frases larguísimas => Es un rasgo de estilo, no una tendencia.
 ver: libros [skull] La familia de Pascual Duarte / Camilo José Cela / 1942 ^0
 * ¿Dónde se publicó *La colmena*? | en Buenos Aires => Aquí la prohibió la censura. | en Barcelona => No la dejaron. | en Ciudad de México => No fue allí.
@@ -1252,6 +1282,7 @@ idea: Primero desordenan las piezas. Después vuelve el placer de saber qué pas
 ! Llamar experimental a toda novela difícil: di qué técnica usa, como el monólogo interior.
 > Evolución de un género desde 1939: organiza por décadas, con dos rasgos y dos obras en cada una.
 clasifica: ¿Qué década? | Años 40: Nada, Hijos de la ira ; Años 50: La colmena, El Jarama ; Años 60: Tiempo de silencio, Cinco horas con Mario
+escribe: ¿Qué cambia en la novela española de los años sesenta y qué vuelve a partir de 1975? | En los 60 se rompen el tiempo, el narrador y la puntuación ; Aparecen el monólogo interior y la segunda persona ; *Tiempo de silencio*, de Martín-Santos, y *Cinco horas con Mario*, de Delibes ; Desde 1975 vuelve el gusto por contar una historia: *La verdad sobre el caso Savolta*, de Mendoza
 * ¿Qué rasgos tiene la novela experimental de los 60? | Monólogo interior y saltos de tiempo => Lo que Joyce y Faulkner hicieron antes. | Final feliz y narrador que lo sabe todo => Es justo lo que abandona. | Protagonista colectivo y denuncia directa => Eso es la novela social.
 ver: libros [flask-conical] Tiempo de silencio / Luis Martín-Santos / 1962 ; [clock] Cinco horas con Mario / Miguel Delibes / 1966 ^1
 * ¿Qué novela abre la etapa experimental en 1962? | *Tiempo de silencio* => De Luis Martín-Santos. | *Nada* => Es de los años 40. | *El Jarama* => Es de los años 50.
@@ -1287,6 +1318,7 @@ idea: Unos escriben desde lejos. Otros, desde dentro, gritan, consuelan o cuenta
 ! Decir que toda la poesía de posguerra es social: antes hay arraigada y desarraigada.
 > Relacionar un poema con su corriente y su década.
 parejas: Cada poesía, con un nombre | desarraigada = Dámaso Alonso ; social = Gabriel Celaya ; del 50 = Jaime Gil de Biedma ; de la experiencia = Luis García Montero
+escribe: Explica las corrientes de la poesía española desde la guerra hasta los años setenta. | Años 40: poesía arraigada, con Rosales o Panero, y desarraigada, con Dámaso Alonso ; Años 50: poesía social de Blas de Otero, Gabriel Celaya y Gloria Fuertes ; Generación del 50: tono más íntimo, con Gil de Biedma, Ángel González o Claudio Rodríguez ; Hacia 1970, los novísimos vuelven a la cultura y al experimento
 * ¿Qué poesía encuentra consuelo en la fe y el orden tras la guerra? | La arraigada => Luis Rosales es su nombre más citado. | La desarraigada => Expresa angustia y rabia. | La social => Quiere denunciar y cambiar las cosas.
 ver: balanza [church] Consuelo: fe ; orden | [cloud-lightning] Angustia: rabia ; duda ^0
 * ¿Qué libro grita que el mundo no tiene orden? | *Hijos de la ira* => De Dámaso Alonso, 1944. | *Cántico* => Celebra existir. | *Marinero en tierra* => Añora el mar.
@@ -1326,6 +1358,7 @@ idea: Una escalera por la que suben y bajan tres generaciones sin llegar a ning�
 ! Fechar *Tres sombreros de copa* solo en 1952: Mihura la escribió veinte años antes.
 > Suele caer por lecturas obligatorias, que cambian por comunidad: mira la lista de la tuya.
 orden: El teatro, de la guerra a hoy | humor de los años 40 > *Historia de una escalera*, 1949 > experimentos de los 60 > teatro sin censura desde la democracia
+escribe: Explica qué cuenta *Historia de una escalera* y su importancia en el teatro español. | Sigue a varias familias vecinas a lo largo de treinta años ; La escalera es el símbolo de una vida que no avanza ; Se estrenó en 1949 y trajo al escenario los problemas reales de la gente corriente ; Buero Vallejo inaugura así un teatro serio y crítico frente al de evasión
 * ¿Qué supuso *Historia de una escalera* en 1949? | El regreso de la vida real al escenario => Tres generaciones atrapadas en la misma escalera. | El nacimiento del teatro del absurdo => Más cerca de eso está Mihura. | El final de la censura en el teatro => Siguió hasta 1978.
 ver: teatro 1949 | fondo escalera ^1
 * ¿Qué obra escribió Mihura en 1932 y no se estrenó hasta 1952? | *Tres sombreros de copa* => Su humor era demasiado nuevo. | *Los intereses creados* => Es de Benavente. | *El tragaluz* => Es de Buero Vallejo.
@@ -1362,6 +1395,7 @@ idea: Una mujer sube al cielo tendiendo sábanas y la familia se queja por las s
 ! Llamar realismo mágico a todo lo raro: si el hecho inquieta, es fantástico.
 > Entra como tema de literatura contemporánea o a partir de la lectura obligatoria.
 clasifica: ¿Realismo mágico o fantástico? | Realismo mágico: una mujer sube al cielo tendiendo sábanas y nadie se asombra, llueve cuatro años seguidos ; Fantástico: algo imposible entra en una casa normal y da miedo
+escribe: Explica qué es el realismo mágico y pon un ejemplo de *Cien años de soledad*. | Lo extraordinario se cuenta como algo normal ; Nadie se sorprende: por eso no es literatura fantástica ; Ejemplo: Remedios la Bella sube al cielo mientras dobla las sábanas ; García Márquez cuenta la historia de los Buendía en Macondo
 * ¿Qué fue el *boom* hispanoamericano? | La difusión mundial de su novela en los sesenta => Con Barcelona como centro editorial. | La unión de sus poetas de vanguardia => Fueron sobre todo novelistas. | La primera novela escrita en América => Se escribía desde mucho antes.
 ver: atlas mundo@56,-120,-42,20 | p mexico & p bogota & p lima & p buenosaires | f bogota > barcelona rojo & f buenosaires > barcelona rojo ^0
 * ¿Cómo reacciona la gente ante lo imposible en el realismo mágico? | con naturalidad => Lo cuenta sin asombro. | con terror => Es más propio de lo fantástico. | con burla => No es el efecto buscado.
@@ -1399,6 +1433,7 @@ idea: Una biblioteca infinita, un dictador y una novela que se lee a saltos.
 ! Meter a Borges en el realismo mágico: lo suyo es la literatura fantástica e intelectual.
 > Explicar qué fue el *boom* con tres autores y una obra de cada uno.
 parejas: ¿De quién es? | Rayuela = Cortázar ; Ficciones = Borges ; Pedro Páramo = Rulfo ; Canto general = Neruda ; Soldados de Salamina = Javier Cercas
+escribe: ¿Qué fue el boom de la novela hispanoamericana? Explica sus rasgos y cita autores. | Es el éxito internacional de esa novela en los años sesenta ; Rompen el orden del tiempo, cambian de narrador y piden un lector activo ; García Márquez, Vargas Llosa, Cortázar y Carlos Fuentes ; Antes habían abierto el camino Borges, Rulfo o Carpentier
 * ¿Qué distingue a *Rayuela*? | Se puede leer en varios órdenes => Cortázar propone un tablero de lectura. | Se cuenta en un solo capítulo => Tiene 155. | Se escribió entera en verso => Está en prosa.
 ver: libros [shuffle] Rayuela / Julio Cortázar / 1963 ^0
 * Un cuento sobre una biblioteca infinita que contiene todos los libros posibles. ¿Quién lo escribiría? | Borges => «La biblioteca de Babel», de *Ficciones*. | Neruda => Fue sobre todo poeta. | Allende => Lo suyo es la memoria familiar.
@@ -1438,6 +1473,7 @@ idea: Cinco voces que cruzaron el mar y una narrativa donde ya cabe todo.
 ! Decir que después de 1975 hay una sola tendencia: conviven memoria, intriga, autoficción y cómic.
 > Situar una novela actual en una tendencia y justificarlo con dos rasgos.
 parejas: Cada novela, con su tendencia | *Soldados de Salamina* = memoria ; una de Carvalho = policíaca ; *Arrugas* = novela gráfica ; *Corazón tan blanco* = intimista
+escribe: Explica las tendencias de la novela española desde 1975, con autores. | Conviven muchas líneas: policiaca, histórica, íntima y de la memoria ; Montalbán y Mendoza en la intriga; Marías en la reflexión ; La guerra y la memoria: Almudena Grandes, Cercas ; Más voces de mujeres: Carmen Martín Gaite, Rosa Montero
 * ¿Quién escribió *Canto general*? | Pablo Neruda => Nobel en 1971. | Octavio Paz => Escribió *Piedra de sol*. | César Vallejo => Escribió *Trilce*.
 * ¿Quién escribió *La casa de los espíritus*? | Isabel Allende => Memoria familiar y política. | Gabriela Mistral => Es poeta. | Rosa Montero => Es española.
 * Un escritor se hace protagonista de su propia novela inventada. ¿Qué es? | autoficción => Mezcla vida e invención. | autobiografía => Contaría solo lo vivido. | crónica => Informaría de un hecho.

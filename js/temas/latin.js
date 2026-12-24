@@ -31,6 +31,7 @@ idea: En latín el orden no manda: el final de cada palabra dice qué hace en la
 - Dativo y ablativo, iguales: **-is**. ^4
 ! Dar por hecho que la primera palabra es el sujeto: lo es la que va en nominativo.
 > Análisis morfológico de cuatro o cinco palabras del texto.
+escribe: Analiza y traduce: *Puella rosas dominae dat*. | *Puella*: nominativo singular, sujeto ; *Rosas*: acusativo plural, complemento directo ; *Dominae*: dativo singular, complemento indirecto ; «La niña da rosas a la señora»: el orden no dice la función, la dice el final
 * *Puella rosam videt.* ¿Qué función tiene *rosam*? | Complemento directo => La -am es de acusativo. | Sujeto => El sujeto es *puella*, en nominativo. | Complemento del nombre => Sería *rosae*, en genitivo.
 * *Rosae* puede ser varios casos. ¿Cuál no puede ser? | Acusativo plural => Ese es *rosas*. | Genitivo singular => Sí: *de la rosa*. | Nominativo plural => Sí: *las rosas*.
 * ¿Qué caso latino indica a quién se da algo? | El dativo => *Filiae rosas dat*: da rosas a su hija. | El ablativo => Indica con qué, dónde o desde dónde. | El vocativo => Sirve para llamar.
@@ -66,6 +67,7 @@ idea: Casi todos los masculinos en *-us*, los neutros y unas pocas palabras muy 
 - En plural: *manus, manuum, manibus*; *res, rerum, rebus*.
 ! Tomar *templa* por un singular de la primera: es neutro plural.
 clasifica: ¿De qué declinación es? | Segunda: dominus, domini ; Cuarta: manus, manus ; Quinta: dies, diei
+escribe: Declina *templum* en singular y plural y explica qué tienen en común los neutros. | *Templum, templum, templum, templi, templo, templo* ; *Templa, templa, templa, templorum, templis, templis* ; Nominativo, vocativo y acusativo son iguales ; En plural esos tres casos acaban en *-a*
 * *Templa* es una forma de *templum*. ¿Qué forma es? | Nominativo o acusativo plural => En los neutros son iguales y acaban en -a. | Nominativo singular femenino => *Templum* es neutro y de la segunda. | Ablativo singular femenino => El ablativo es *templo*.
 ver: declina templ | um azul Nominativo singular => *Templum magnum est* | a naranja ¿? => *Templa magna sunt* ^1
 * *Dominorum.* ¿Qué significa? | De los dueños => La -orum es genitivo plural de la segunda. | A los dueños => Sería *dominis* o *dominos*. | Del dueño => Sería *domini*.
@@ -97,6 +99,7 @@ idea: La declinación con más palabras. El genitivo descubre la raíz y dice a 
 - **-us**, cuarta; **-ei**, quinta. ^5
 ! Buscar la raíz en el nominativo: *nox* no la enseña; *noctis*, sí.
 parejas: Genitivo y declinación | rosae = primera ; domini = segunda ; consulis = tercera ; manus = cuarta ; rei = quinta
+escribe: ¿Por qué hace falta el genitivo para declinar *miles, militis*? Explícalo. | El nominativo puede esconder la raíz ; Al quitar *-is* al genitivo sale la raíz: *milit-* ; Con ella salen los demás: *militem, milite, militibus* ; El genitivo también dice la declinación: *-ae, -i, -is, -us, -ei*
 * El diccionario dice *dux, ducis*. ¿Cuál es el acusativo? | ducem => Raíz *duc-* más -em. | ducum => Es el genitivo plural. | duxem => La raíz sale del genitivo, no del nominativo.
 ver: palabra duc-is | 2 naranja genitivo | 1 verde la raíz ^2
 * *Exercitus, exercitus* (ejército). ¿De qué declinación es? | De la cuarta => El genitivo acaba en -us. | De la segunda => El genitivo acabaría en -i. | De la tercera => El genitivo acabaría en -is.
@@ -130,6 +133,7 @@ idea: El adjetivo copia el caso del nombre, no su terminación. Y con *-ior* o *
 - **-issimus**: superlativo. ^2
 ! Buscar un adjetivo con el mismo final que el nombre: en *agricola bonus* concuerdan y acaban distinto.
 parejas: ¿Qué grado o qué señala? | altus = alto ; altior = más alto ; altissimus = altísimo ; hic = este ; ille = aquel
+escribe: Analiza y traduce: *Hic miles fortior est quam ille*. | *Hic* y *miles*: nominativo singular masculino, sujeto ; *Fortior*: comparativo, atributo ; *Quam ille*: segundo término de la comparación, en nominativo ; «Este soldado es más valiente que aquel»
 * ¿Qué forma de *magnus* acompaña a *consulem*? | magnum => Acusativo masculino singular, como *consulem*. | magnem => El adjetivo sigue su propia declinación. | magnus => Es nominativo y *consulem* es acusativo.
 ver: palabra consul-em / magn-?? | 1.2 verde acusativo masculino & 2.2 ambar ¿? ^1
 * *Altior est quam frater.* ¿Qué dice? | Es más alto que su hermano => *-ior* es comparativo; *quam*, que. | Es altísimo como su hermano => El superlativo sería *altissimus*. | Es tan alto como su hermano => Sería *tam altus quam*.
@@ -168,6 +172,7 @@ idea: El final dice quién. Un trozo en medio dice cuándo.
 - La **mixta** parece de la 3.ª, pero guarda una *i*: *capiunt*. ^5
 ! Confundir *-bi-*, futuro, con *-ba-*, imperfecto.
 clasifica: ¿Qué tiempo es? | Presente: amat, monent, audis ; Imperfecto: amabat, monebant, audiebas ; Futuro: amabit, monebunt
+escribe: Compara *amabat* y *amavit*: morfología y sentido. | Los dos son 3.ª persona del singular, activa, indicativo ; *Ama-ba-t*: imperfecto, del tema de presente; «amaba» ; *Amav-it*: perfecto; «amó» o «ha amado» ; El imperfecto dura; el perfecto ve la acción acabada
 * *Laudabimus.* ¿Qué significa? | Elogiaremos => *-bi-* es futuro y *-mus*, nosotros. | Elogiábamos => Sería *laudabamus*. | Elogiaréis => Sería *laudabitis*.
 * ¿Qué persona marca la *-tis* de *amatis*? | Vosotros => Segunda del plural. | Tú => Es *-s*. | Ellos => Es *-nt*.
 * *Audire* y *amare*. ¿Qué te dice el infinitivo? | A qué conjugación pertenecen => *Audire* es de la cuarta; *amare*, de la primera. | En qué tiempo ocurren => Eso lo dice la forma personal. | Quién hace la acción => El infinitivo no tiene persona.
@@ -199,6 +204,7 @@ idea: El diccionario da tres raíces. Si reconoces la de perfecto, la acción ya
 ! Buscar *amaverat* en el diccionario por *amaver-*: se busca *amo* y se reconoce el tema *amav-*.
 clasifica: ¿De qué tema sale? | Presente: amabam, amabo, amem ; Perfecto: amavi, amaveram, amavisset ; Supino: amatus, amaturus
 parejas: Irregulares que salen siempre | sum, esse, fui = ser ; possum, posse, potui = poder ; fero, ferre, tuli, latum = llevar ; eo, ire, ii = ir ; volo, velle, volui = querer
+escribe: Explica los tres temas de *duco, ducis, ducere, duxi, ductum* y forma un tiempo con cada uno. | Tema de presente *duc-*: *ducebat*, «llevaba» ; Tema de perfecto *dux-*: *duxerat*, «había llevado» ; Tema de supino *duct-*: *ductus est*, «fue llevado» ; El enunciado del diccionario da los tres
 * ¿Qué significa *monebat*? | avisaba => *Mone-ba-t*: imperfecto, él. | avisará => Sería *monebit*. | avisó => Sería *monuit*, con el tema de perfecto.
 ver: palabra mone-ba-t | parte | 1 ambar avisar | 3 azul él | 2 naranja pasado que dura ^3
 * *Fuit.* ¿Qué significa? | Fue => Perfecto de *sum*. | Es => Sería *est*. | Era => Sería *erat*.
@@ -230,6 +236,7 @@ idea: Las desinencias en *-r* cambian la dirección de la acción. Y hay verbos 
 ! Traducir *amatus est* como «es amado»: es perfecto, «fue amado» o «ha sido amado».
 > Reconocer formas verbales y cambiarlas de voz o de tiempo.
 orden: Pasar una frase activa a pasiva | El complemento directo pasa a nominativo > El sujeto pasa a ablativo con *a* o *ab* > El verbo toma las desinencias en -r
+escribe: Pasa a pasiva *Caesar hostes vincit* y explica el cambio. | *Hostes a Caesare vincuntur* ; El complemento directo pasa a sujeto, en nominativo ; El sujeto pasa a agente: *a* con ablativo ; Los deponentes, como *sequor*, tienen forma pasiva y significado activo
 * *Urbs capta est.* ¿Cómo se traduce? | La ciudad fue tomada => Participio con *est*: perfecto pasivo. | La ciudad es tomada => Sería *capitur*. | La ciudad tomó => La forma es pasiva.
 ver: version Urbs cap·ta est | 1 azul sujeto: la ciudad | 2-3 rojo perfecto pasivo: fue tomada ^1
 * *Hostes a militibus vincuntur.* ¿Quién vence? | Los soldados => *A militibus* es el complemento agente. | Los enemigos => Son el sujeto, pero de una pasiva. | Los generales => No aparecen en la frase.
@@ -268,6 +275,7 @@ idea: Un cambio de vocal para lo que se desea, y tres participios de los que sal
 - Quedan muchos: *agenda*, lo que hay que hacer; *leyenda*, lo que hay que leer.
 ! Traducir *amaturus* como «amado»: es futuro, *el que va a amar*.
 clasifica: ¿Qué participio es? | Presente: amans, legens ; Perfecto: amatus, lectus ; Futuro: amaturus, lecturus
+escribe: Analiza *Carthago delenda est* y di qué forma es *amet*. | *Delenda*: gerundivo de *deleo*, nominativo femenino singular ; Con *sum* indica obligación ; «Cartago debe ser destruida» ; *Amet*: 3.ª singular del presente de subjuntivo; en la 1.ª conjugación la *a* pasa a *e*
 * ¿Qué forma es *amet*? | Presente de subjuntivo => La *a* de *amat* pasa a *e*. | Presente de indicativo => Sería *amat*. | Futuro de indicativo => Sería *amabit*.
 ver: tabla Tiempo ; Indicativo ; Subjuntivo / Presente ; amat ; amet ^0
 * *Memorandum* sale de *memorare*, recordar. ¿Qué quiere decir? | Lo que debe recordarse => Gerundivo: obligación. | Lo que se ha olvidado => La raíz es la de recordar. | Lo que alguien recordó => Sería el participio *memoratum*.
@@ -305,6 +313,7 @@ idea: Verbos, sujeto, complementos y, al final, buen español. Siempre en ese or
 ! Traducir palabra por palabra de izquierda a derecha: en latín el verbo suele ir al final.
 > Traducir un texto de César, Salustio, Cicerón o Eutropio. En muchas comunidades es la pregunta que más puntúa.
 orden: Traducir una frase latina | Marca los verbos y los nexos > Busca el sujeto en nominativo > Encuentra el acusativo > Coloca genitivos, dativos y ablativos > Reescribe en español
+escribe: Escribe los pasos para traducir una frase latina y aplícalos a *Milites urbem ceperunt*. | Buscas el verbo: *ceperunt*, 3.ª plural del perfecto de *capio* ; Buscas el sujeto: *milites*, nominativo plural ; Buscas el complemento: *urbem*, acusativo singular ; «Los soldados tomaron la ciudad»
 * En el diccionario lees *hostis, hostis, m*. ¿Qué te dice la segunda forma? | El genitivo: es de la tercera => El *-is* lo marca. | El plural: *enemigos* => El plural es *hostes*. | El femenino: *enemiga* => El género lo da la *m*.
 * ¿Qué se busca después de encontrar el verbo? | Un nominativo que concuerde con él => Ese es el sujeto. | La primera palabra de la frase => Puede ser cualquier cosa. | Un ablativo con preposición => Los circunstanciales van al final.
 * *Gallia est omnis divisa.* ¿Con qué concuerda *divisa*? | Con *Gallia* => Las dos son femenino singular en nominativo. | Con *omnis* => También concuerda con *Gallia*. | Con *est* => Es el verbo auxiliar.
@@ -331,6 +340,7 @@ idea: Tres construcciones que el español no tiene igual, y que caen en casi tod
 - Concuerda con *hostes*: los dos, en acusativo plural. ^3
 - Eso es un **participio concertado**: tiene de quién depender. ^4
 ! Traducir el infinitivo con acusativo palabra por palabra: «dice a César venir».
+escribe: Analiza y traduce: *Urbe capta, Caesar dixit hostes fugere*. | *Urbe capta*: ablativo absoluto, nombre y participio en ablativo ; *Hostes fugere*: oración de infinitivo; su sujeto va en acusativo ; La oración es complemento directo de *dixit* ; «Tomada la ciudad, César dijo que los enemigos huían»
 * *Milites pugnant ut patriam defendant.* ¿Qué expresa *ut*? | Finalidad => Con subjuntivo: para defender la patria. | Comparación => Llevaría indicativo. | Causa => Sería *quod* o *quia*.
 ver: version Milites pugnant ut patriam defendant | 2 rojo verbo: luchan | 1 azul sujeto: los soldados | 3 ambar nexo | 4 verde directo: la patria & 5 naranja subjuntivo: defiendan ^3
 * *Sciebat amicum venturum esse.* ¿Quién va a venir? | El amigo => Acusativo sujeto del infinitivo. | Quien lo sabía => Es el sujeto de *sciebat*, no de *venturum esse*. | Los amigos => *Amicum* es singular.
@@ -385,6 +395,7 @@ idea: *Qui*, *cum*, *ut* y tres preguntas: dónde, adónde y desde dónde.
 ! Traducir *cum* siempre por «con»: si detrás hay un verbo, es una conjunción.
 > El nexo decide la pregunta de sintaxis: di qué une y qué tipo de oración abre.
 clasifica: Subordinadas | Final: ut patriam defendant, ne pereat ; Causal: quod pluebat, quia timet ; Temporal: postquam venit, ubi vidit ; Condicional: si vis pacem
+escribe: Traduce *Ut* en *Ut vidit, fugit* y en *Venit ut videret*, y explica la diferencia. | Con indicativo es temporal: «Cuando lo vio, huyó» ; Con subjuntivo es final: «Vino para ver» ; El modo del verbo decide ; *Cum* con subjuntivo suele ser «como» o «al»; con indicativo, «cuando»
 * *Cum amicis cenabat.* ¿Qué significa *cum*? | con => Detrás hay un ablativo: con los amigos. | cuando => Haría falta un verbo detrás de *cum*. | aunque => Haría falta un verbo en subjuntivo.
 ver: version Cum amicis cenabat | 3 rojo verbo: cenaba | 1-2 lila ablativo: ¿?  ^2
 * *Milites in castra venerunt.* ¿Qué indica *in castra*? | Adónde van => Acusativo con *in*: movimiento hacia dentro. | Dónde están => Sería ablativo: *in castris*. | De dónde salen => Sería *ex castris*.
@@ -430,6 +441,7 @@ idea: Tres frases de Eutropio, del latín al castellano: verbo, sujeto, lo demá
 ! Buscar en el diccionario todas las palabras en orden: se agota el tiempo en la primera línea.
 > En Madrid: un texto de dos, con diccionario, cinco puntos.
 orden: Traducir un texto latino | leerlo entero > marcar verbos y nexos > separar oraciones > buscar el sujeto de cada verbo > resolver lo demás > escribirlo en buen castellano
+escribe: Traduce y comenta: *Romulus, condita civitate, vicinos ad spectaculum invitavit*. | *Romulus*, sujeto; *invitavit*, verbo principal en perfecto ; *Condita civitate*: ablativo absoluto, «fundada la ciudad» ; *Vicinos*, complemento directo; *ad spectaculum*, finalidad o dirección ; «Rómulo, tras fundar la ciudad, invitó a los vecinos a un espectáculo»
 * *Quam* en *civitate, quam vocavit* va en acusativo. ¿Por qué? | por su función propia => Es lo que él llama. | por su antecedente => Este va en ablativo. | por la preposición => No hay ninguna.
 * *Haec* junto a *egit*, sin nombre, ¿qué es? | un neutro plural => Estas cosas. | un femenino singular => Sería el sujeto. | un masculino plural => Sería *hi*.
 * ¿Qué se hace primero ante un texto latino? | leerlo entero => Da el tema y las piezas. | buscar la primera palabra => Aún no sabes qué función tiene. | escribir en limpio => Es lo último.
@@ -480,6 +492,7 @@ idea: Cada palabra se contesta con un molde fijo; cada oración, con su verbo, s
 ! Dar todos los casos posibles de una forma «por si acaso»: se pide el que tiene en el texto.
 > En Madrid: cinco palabras del texto, un punto. Dos décimas cada una.
 clasifica: ¿Es de un nombre o de un verbo? | Se dice de un nombre: caso, género, declinación ; Se dice de un verbo: voz, modo, persona, conjugación
+escribe: Escribe el análisis morfológico completo de *militibus* y de *habuerunt*. | *Militibus*: sustantivo, 3.ª declinación, masculino, dativo o ablativo plural, de *miles, militis* ; Explicas que solo la frase dice cuál de los dos es ; *Habuerunt*: verbo, 3.ª plural, pretérito perfecto de indicativo, activa ; De *habeo, habes, habere, habui, habitum*, 2.ª conjugación
 * En *Puellae cantant*, ¿qué caso es *puellae*? | nominativo plural => El verbo está en plural y pide sujeto. | genitivo singular => No depende de ningún nombre. | dativo singular => Nadie recibe nada.
 * ¿Qué dato no se dice de un nombre? | la voz => Es propia del verbo. | el género => Siempre se dice. | el número => Siempre se dice.
 * *Amatus est* se analiza como… | perfecto pasivo => Participio y *sum*. | presente pasivo => Sería *amatur*. | perfecto activo => Sería *amavit*.
@@ -529,6 +542,7 @@ idea: Los finales caen, las vocales se parten y las consonantes se ablandan. Sie
 - Las dos vocales que quedan se juntan. ^4
 ! Hacer varios cambios a la vez: en el examen se escribe un paso en cada línea.
 orden: *Lupum* hasta *lobo* | lupum > lupu: cae la -m > lupo: -u final pasa a -o > lopo: la u breve tónica pasa a o > lobo: la -p- entre vocales suena b
+escribe: Explica la evolución al castellano de *rotam* y de *vitam*. | *Rotam*: cae la *-m* ; La *o* breve tónica diptonga en *ue* y la *t* entre vocales se hace *d*: *rueda* ; *Vitam*: cae la *-m* y la *t* pasa a *d*: *vida* ; La *i* larga no cambia
 * *Rotam* dio una palabra con diptongo. ¿Cuál? | rueda => La o tónica da *ue*, y la *-t-* suena *d*. | rota => Viene de otra palabra, *ruptam*. | rotar => Es un cultismo de la misma familia.
 ver: muda rotam > rota :: cae la -m final > roda :: la -t- entre vocales suena d > rueda :: la o breve tónica se abre en ue ^0
 * *Lupum* dio *lobo*. ¿Qué le pasó a la *p*? | Se hizo sonora => Entre vocales, -p- da -b-. | Se perdió => Las que se pierden son las que ya eran sonoras. | Se convirtió en *f* => No ocurre en castellano.
@@ -562,6 +576,7 @@ idea: Las parejas de consonantes dejan una marca: *ch*, *ll*, *j* o una hache mu
 - Quedan juntas *c* y *l*: dan **j**. ^5
 - Igual en *speculum*, espejo, y *vetulum*, viejo.
 ! Olvidar que la hache de *hijo* viene de una *f*: en latín era *filium*.
+escribe: Explica la evolución de *noctem* y de *filium*. | *Noctem*: cae la *-m* y el grupo *-ct-* da *ch* ; La *-e* final se mantiene: *noche* ; *Filium*: *f-* pasa a *h-* y el grupo *-li-* da *j* ; Cae la *-m* y la *u* final pasa a *o*: *hijo*
 * *Plenum* pasó al castellano. ¿Qué palabra dio? | lleno => *Pl-* inicial da *ll-*, y *-u* pasa a *-o*. | pleno => Es el cultismo, tomado de los libros. | chleno => No es un resultado del castellano.
 ver: muda plenum > plenu :: cae la -m final > pleno :: la -u final pasa a -o > lleno :: pl- inicial da ll- ^0
 * *Octo* dio *ocho*. ¿Qué regla se ve? | -ct- da -ch- => Como *noctem*, noche. | cl- da ll- => No hay grupo cl-. | f- pasa a h- => No empieza por f.
@@ -600,6 +615,7 @@ idea: Muchas palabras latinas entraron dos veces: por la calle y por los libros.
 > Evolución de una palabra paso a paso, y derivados o expresiones latinas.
 clasifica: ¿Popular o culta? | Patrimonial: ojo, llave, delgado, hecho ; Cultismo: óculo, clave, delicado, factor
 parejas: Expresiones latinas | alter ego = otro yo ; in extremis = en el último momento ; sine qua non = condición imprescindible ; ex aequo = en empate ; motu proprio = por propia iniciativa ; curriculum vitae = carrera de la vida
+escribe: Explica qué es un doblete con *íntegro* y *entero* y usa dos latinismos. | Vienen de la misma palabra, *integrum* ; *Íntegro* es un cultismo: casi no cambió; *entero*, patrimonial ; Suelen tener significados algo distintos ; Latinismos bien usados: *a priori*, *currículum*, *déficit*
 * *Digitum* dio *dedo* y *dígito*. ¿Cuál es el cultismo? | dígito => Está casi igual que en latín. | dedo => Perdió la *g* y cambió las vocales. | los dos => Uno de ellos cambió mucho.
 ver: tabla Latín ; Castellano ; Castellano / digitum ; dedo ; dígito ^0
 * *Afonía* e *insecticida* tienen orígenes distintos. ¿Cuál es latina? | *insecticida* => *-cida*, que mata. | *afonía* => Es griega: sin voz. | Las dos => *A-* negativa y *phoné* son griegas.
@@ -638,6 +654,7 @@ idea: Roma aprende de Grecia y le pone su sello. Virgilio cuenta de dónde viene
 - Dos serpientes lo matan a él y a sus hijos. Los troyanos meten el caballo. ^3
 ! Decir que la *Eneida* es una copia de Homero: toma el molde, pero canta el destino de Roma.
 > Tema de desarrollo sobre un género o un autor. La lista depende de tu comunidad.
+escribe: Explica las características de la épica romana y la *Eneida*. | Narra en verso, en hexámetros, hazañas de héroes ; Virgilio la escribe en tiempos de Augusto ; Doce cantos: los seis primeros, el viaje, como la *Odisea*; los otros, la guerra, como la *Ilíada* ; Eneas huye de Troya y llega al Lacio: une Roma con los dioses
 * ¿A qué obra griega recuerda la primera mitad de la *Eneida*? | A la *Odisea* => Las dos cuentan un viaje por mar. | A la *Ilíada* => Recuerda a la segunda mitad, la de la guerra. | A la *Medea* => Es una tragedia, no épica.
 ver: atlas mundo@46,8,32,30 | p troya Troya | f troya > creta azul & f creta > 38.02,12.5 azul & f 38.02,12.5 > cartago azul | f cartago > 41.67,12.5 verde & p 41.67,12.5 Lacio ^2
 * ¿Qué abandona Eneas para cumplir su destino? | A Dido, reina de Cartago => El deber pesa más que el amor. | A Helena, esposa de Menelao => Es de la *Ilíada*. | A Penélope, en Ítaca => Es la esposa de Ulises.
@@ -679,6 +696,7 @@ idea: Catulo odia y ama, Horacio pide que no aplaces la vida y Ovidio transforma
 - Es la gran mina de la pintura y la escultura europeas.
 ! Traducir *carpe diem* como «haz locuras»: es aprovechar el día y no aplazar la vida.
 parejas: Tópicos latinos | carpe diem = aprovecha el día ; tempus fugit = el tiempo huye ; beatus ille = feliz quien vive en el campo ; locus amoenus = el lugar ideal ; aurea mediocritas = el justo medio
+escribe: Explica la obra de Catulo, Horacio y Ovidio. | Catulo: amor y odio por Lesbia, tono personal ; Horacio: *Odas*, el *carpe diem* y el *beatus ille* ; Ovidio: *Metamorfosis*, mitos de transformaciones, y *Arte de amar* ; Sus tópicos llegan a Garcilaso y a Góngora
 * Un poema invita a disfrutar de la juventud antes de que pase. ¿Qué tópico es? | carpe diem => Aprovecha el día. | beatus ille => Es el elogio de la vida retirada. | locus amoenus => Es la descripción de un lugar ideal.
 * La ninfa de esta escultura se convierte en árbol. ¿De qué obra sale la historia? | De las *Metamorfosis* => De Ovidio: Apolo y Dafne. | De las *Catilinarias* => Son discursos políticos. | De los *Anales* => Son historia, de Tácito.
 ver: obra dafne ^0
@@ -712,6 +730,7 @@ idea: César cuenta la guerra que ganó, Cicerón acusa en el Senado y Séneca a
 ! Atribuir a los romanos obras griegas: la *Eneida* es latina, la *Ilíada* no.
 ! Decir que las *Catilinarias* son un relato histórico: son cuatro discursos.
 parejas: ¿Quién lo escribió? | Eneida = Virgilio ; Metamorfosis = Ovidio ; La guerra de las Galias = César ; Catilinarias = Cicerón ; Ab urbe condita = Tito Livio ; Anales = Tácito
+escribe: Explica la historiografía latina con tres autores. | César: *Guerra de las Galias*, claro y en tercera persona ; Salustio: *La conjuración de Catilina*, breve y moral ; Tito Livio: *Ab urbe condita*, la historia de Roma desde su origen ; Tácito, crítico con los emperadores; la historia enseña y también defiende intereses
 * ¿Por qué escribe César «César ordenó» y no «ordené»? | Para parecer objetivo => Suena a informe, pero se elogia a sí mismo. | Porque lo escribió otra persona => Lo escribió él, salvo el último libro. | Porque el latín no tiene «yo» => *Ego* existe, y las desinencias también.
 ver: hoja # La guerra de las Galias / {a:César} manda romper el puente. {b:César} llega a marchas forzadas. | m a ambar ¿quién escribe? & m b ambar ^0
 * ¿Contra quién van las *Catilinarias*? | Contra un senador que conspira => Catilina, en 63 a. C. | Contra Julio César => Era un aliado incómodo, no el acusado. | Contra los cartagineses => Llevaban un siglo vencidos.
@@ -737,6 +756,7 @@ idea: Reírse del viejo tacaño, del soldado fanfarrón y del vecino, con el gol
 ! Mezclar el epigrama con la sátira: el primero son unos pocos versos; la segunda, un poema largo.
 > Tema de desarrollo sobre un género: define, nombra dos autores y cuenta una obra.
 clasifica: ¿Verso o prosa? | Verso: épica, lírica, sátira, fábula de Fedro ; Prosa: historia, oratoria, epistolario
+escribe: Explica la comedia de Plauto y qué ha dejado en el teatro posterior. | Adapta comedias griegas para el público romano ; Personajes tipo: el esclavo astuto, el viejo avaro, el soldado fanfarrón ; *Aulularia* y *Miles gloriosus* ; Influye en Molière y en Shakespeare; Marcial y Juvenal hacen epigrama y sátira
 * En la comedia de Plauto, ¿quién resuelve el enredo? | El esclavo => Es más listo que su amo. | El senador => No aparecen cargos romanos. | El dios => Eso pasa en alguna tragedia.
 * *Panem et circenses.* ¿Qué critica Juvenal? | Que el pueblo solo pida comida y juegos => Y deje de pensar en la política. | Que en Roma falten el pan y los circos => Los emperadores los daban a menudo. | Que los gladiadores cobren demasiado => No habla de sueldos.
 * ¿Qué tiene de particular un epigrama de Marcial? | Es breve y pica al final => El último verso da el golpe. | Es largo y habla de dioses => Eso es la épica. | Es un diálogo para actores => Eso es la comedia.
@@ -774,6 +794,7 @@ idea: Género, autor, obra y huella: cuatro piezas y un ejemplo concreto en cada
 ! Escribir solo títulos y fechas: sin contar una obra no se demuestra que la conoces.
 > En Madrid: una pregunta de literatura de dos, 2 puntos.
 parejas: Cada autor, con lo suyo | Virgilio = la *pietas* de Eneas ; Plauto = el esclavo listo ; Tácito = desconfianza del poder ; Ovidio = cuerpos que se transforman
+escribe: Escribe en doce líneas la respuesta «La épica en Roma». | Defines el género ; Sitúas: Livio Andrónico, Nevio y Ennio, antes de Virgilio ; Explicas la *Eneida*: autor, época, argumento y sentido ; Cierras con la huella: Lucano, Dante
 * ¿Qué frase demuestra que conoces la obra? | Euclión esconde una olla de oro. => Cuenta algo de ella. | Es una comedia muy divertida. => Vale para cualquiera. | La escribió un autor romano. => No distingue.
 * ¿Quién escribe la historia de los emperadores con más dureza? | Tácito => Desconfía del poder. | Livio => Cuenta desde los orígenes. | César => Habla de sí mismo.
 * Un poema breve que acaba en burla es de… | Marcial => El epigrama. | Virgilio => Escribe épica. | Livio => Escribe en prosa.
@@ -819,6 +840,7 @@ idea: Roma prueba tres maneras de mandar. En la segunda nadie manda solo; en la 
 - Une a Virgilio, las estatuas y los templos en un solo mensaje. ^4
 ! Llamar «emperador» a Julio César: fue dictador; el primero es Augusto.
 orden: Historia de Roma | Monarquía: desde 753 a. C. > República: desde 509 a. C. > Imperio: desde 27 a. C. > Caída de Occidente: 476
+escribe: Resume las etapas políticas de Roma y explica qué cambió con Augusto. | Monarquía, desde 753 a. C.; República, desde 509; Imperio, desde 27 a. C. ; En la República: magistrados por un año, senado y asambleas ; *Cursus honorum*: cuestor, edil, pretor, cónsul ; Augusto conserva las formas, pero reúne los poderes
 * ¿Por qué eligen los romanos dos cónsules, y no uno? | Para que se frenen entre ellos => Cada uno puede parar al otro. | Para repartirse el Imperio => El Imperio es muy posterior. | Para que uno sea el rey => Justo eso querían evitar.
 * ¿Cuál es el cargo más alto del *cursus honorum* ordinario? | El consulado => Se comparte entre dos y dura un año. | La cuestura => Es el primer peldaño. | La edilidad => Está a mitad de camino.
 * ¿En qué orden se suceden los regímenes de Roma? | Monarquía, República e Imperio => Desde 753, 509 y 27 a. C. | República, Monarquía e Imperio => Primero hubo reyes. | Imperio, República y Monarquía => Está del revés.
@@ -845,6 +867,7 @@ idea: De una ciudad del Lacio a un imperio alrededor del mar. Hispania tarda dos
 - Las fronteras del mapa son aproximadas.
 ! Decir que Hispania se conquistó en una campaña: hicieron falta casi doscientos años.
 orden: Roma crece | Domina Italia > Vence a Cartago > Conquista Grecia > Augusto somete el norte de Hispania
+escribe: Explica la conquista y la romanización de Hispania. | Empieza en 218 a. C., en la guerra contra Cartago, y acaba con Augusto, en 19 a. C. ; Resistencia de Viriato y de Numancia ; Provincias: primero dos, Citerior y Ulterior; con Augusto, tres ; Latín, ciudades, calzadas y derecho; emperadores como Trajano y Adriano
 * ¿Qué hizo Augusto con la República? | La vació por dentro => Dejó los cargos, pero decidía él. | La abolió por ley => Presumía de haberla restaurado. | La extendió a Hispania => Hispania se gobernaba como provincia.
 * ¿Contra qué ciudad luchó Roma en las guerras púnicas? | Contra Cartago => La rival por el Mediterráneo occidental. | Contra Atenas => Grecia fue vencida más tarde, en otras guerras. | Contra Troya => Es una leyenda, no un enemigo.
 * ¿Por dónde desembarcan los romanos en Hispania? | Por Ampurias => En 218 a. C., en plena guerra con Cartago. | Por Cádiz => Era un puerto fenicio y luego cartaginés. | Por Tarifa => Por ahí entrarán los musulmanes en 711.
@@ -880,6 +903,7 @@ idea: Quién mandaba en casa, cómo se llamaba la gente y por qué llovía en el
 - La mayoría vivía en **insulae**: bloques de pisos de alquiler.
 ! Creer que plebeyo significa pobre: había plebeyos muy ricos, y llegaron a ser cónsules.
 > Pregunta breve de cultura, a menudo relacionada con el patrimonio de tu zona.
+escribe: Describe las clases de la sociedad romana y las partes de una *domus*. | Patricios y plebeyos, libres; libertos y esclavos ; El *pater familias* manda en la casa ; Tres nombres: *praenomen, nomen, cognomen* ; *Atrium*, *tablinum*, *triclinium* y *peristylium*
 * En una domus llueve dentro de una sala, y está hecho a propósito. ¿Cuál es? | El atrio => Tiene un hueco en el techo y un estanque debajo. | El triclinio => Es el comedor. | El tablino => Es el despacho del dueño.
 ver: dib 100 56 | caja m 50 28 88 46 papel & caja e 12 28 10 9 claro & caja a 32 28 22 22 cian & caja i 32 28 8 5 azul & caja t 50 28 10 16 ambar & caja p 74 28 32 22 lima | t 32 20 atrio ^0
 * *Gaius Iulius Caesar.* ¿Cuál es el nombre de la familia? | Iulius => El *nomen*: la gens Julia. | Gaius => Es el suyo, el *praenomen*. | Caesar => Es el *cognomen*, el de la rama.
@@ -917,6 +941,7 @@ idea: Un óvalo para las luchas, medio círculo para el teatro, un canal con arc
 > Una imagen de un monumento de España con dos preguntas: qué es y para qué servía.
 parejas: Huellas en España | Segovia = acueducto ; Mérida = teatro ; Itálica = anfiteatro ; Tarragona = circo ; Alcántara = puente
 clasifica: ¿Qué nos dejaron? | Lengua: castellano, catalán, gallego ; Derecho: presunción de inocencia, contratos ; Ingeniería: calzadas, acueductos, cloacas
+escribe: Explica la diferencia entre teatro, anfiteatro y circo y pon un ejemplo de Hispania. | Teatro: semicircular, comedias y tragedias; Mérida ; Anfiteatro: ovalado, gladiadores y fieras; Itálica o Tarragona ; Circo: alargado, carreras de carros; Mérida o Toledo ; El acueducto lleva agua con una pendiente muy suave; Segovia
 * Un edificio romano tiene forma de óvalo cerrado, con gradas alrededor. ¿Qué es? | Un anfiteatro => Para gladiadores y fieras. | Un teatro => Es solo medio círculo. | Un circo => Es muy alargado, con un muro en medio.
 ver: dib 100 56 | poli azul 64.5,27.0 64.1,29.7 63.1,32.2 61.3,34.5 59.0,36.4 56.3,37.8 53.2,38.7 50.0,39.0 46.8,38.7 43.7,37.8 41.0,36.4 38.7,34.5 36.9,32.2 35.9,29.7 35.5,27.0 35.9,24.3 36.9,21.8 38.7,19.5 41.0,17.6 43.7,16.2 46.8,15.3 50.0,15.0 53.2,15.3 56.3,16.2 59.0,17.6 61.3,19.5 63.1,21.8 64.1,24.3 64.5,27.0 & poli ambar 57.0,27.0 56.8,28.1 56.3,29.2 55.5,30.1 54.4,30.9 53.0,31.5 51.6,31.9 50.0,32.0 48.4,31.9 47.0,31.5 45.6,30.9 44.5,30.1 43.7,29.2 43.2,28.1 43.0,27.0 43.2,25.9 43.7,24.8 44.5,23.9 45.6,23.1 47.0,22.5 48.4,22.1 50.0,22.0 51.6,22.1 53.0,22.5 54.4,23.1 55.5,23.9 56.3,24.8 56.8,25.9 57.0,27.0 | t 50 46 anfiteatro ^0
 * ¿Qué se veía en un circo romano? | Carreras de carros => De ahí su forma alargada. | Luchas de gladiadores => Eran en el anfiteatro. | Comedias y tragedias => Eran en el teatro.

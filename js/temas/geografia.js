@@ -26,6 +26,7 @@ idea: Dos mares, un estrecho y una puerta a África. El sitio explica media hist
 ! Comparar países solo con el PIB por habitante: es una media y no dice cómo se reparte.
 > Explicar la situación de España y tres consecuencias: de clima, de economía y de población.
 clasifica: ¿Ventaja o riesgo de la globalización? | Oportunidad: exportar aceite, atraer turismo, compartir tecnología ; Riesgo: deslocalizar una fábrica, depender del gas de fuera
+escribe: Explica la posición geográfica de España y qué consecuencias tiene. | Está en el suroeste de Europa, en la zona templada, entre el Atlántico y el Mediterráneo ; Une dos continentes y dos mares: es lugar de paso, de comercio y de migraciones ; Trae variedad de climas y de paisajes ; En la globalización ocupa un lugar alto en desarrollo humano y depende del exterior en energía
 * ¿Qué mide el IDH? | Salud, educación y renta => Va de 0 a 1. | Solo la riqueza de un país => Eso es el PIB por habitante. | El tamaño del ejército => No forma parte del índice.
 ver: capas [heart] ¿? ; [graduation-cap] ¿? ; [coins] ¿? ; [trending-up] IDH ^3
 * ¿Qué separa la Península de África? | el estrecho de Gibraltar => Unos 14 km de agua. | el golfo de Cádiz => Está al oeste del Estrecho. | el mar Cantábrico => Está en el norte.
@@ -71,6 +72,7 @@ idea: Seis países que no querían otra guerra. Hoy son veintisiete y comparten 
 > Pregunta de desarrollo o mapa: situación de España y consecuencias de entrar en la Unión Europea.
 orden: España y Europa | Entrada en la Comunidad Europea: 1986 > Tratado de Maastricht: 1992 > Billetes y monedas de euro: 2002 > Sale el Reino Unido y quedan 27 países: 2020
 parejas: Instituciones europeas | Comisión = propone las leyes ; Parlamento = lo elige la ciudadanía ; Consejo Europeo = presidentes que marcan el rumbo ; Tribunal de Justicia = interpreta las leyes
+escribe: Explica cómo ha influido la Unión Europea en la economía y el territorio de España. | Entra en 1986 ; Llegan fondos para carreteras, trenes y zonas menos desarrolladas ; La PAC cambia el campo y se reconvierte la industria ; Comparte moneda desde 1999, en billetes desde 2002, y decide junto con otros países
 * ¿Qué institución propone las leyes europeas? | La Comisión => El Parlamento y el Consejo las aprueban. | El Parlamento => Vota las leyes, no las propone. | El Consejo Europeo => Marca el rumbo general.
 ver: cadena [help-circle] ¿? => propone > [vote] Parlamento y Consejo de la UE => aprueban > [flag] Países => aplican ^2
 * ¿En qué año entró España en la Comunidad Europea? | 1986 => El mismo día que Portugal. | 1957 => Es el año en que la fundan seis países. | 2002 => Es el año de las monedas de euro.
@@ -120,6 +122,7 @@ idea: Cajas dentro de cajas. Cada una con su gobierno y sus tareas.
 parejas: Quién gobierna | Municipio = ayuntamiento ; Provincia = Diputación ; Isla canaria = cabildo ; Comunidad autónoma = Parlamento y Gobierno propios
 orden: De menor a mayor | municipio > comarca > provincia > comunidad autónoma > Estado
 clasifica: ¿De qué hablan? | De población: saldo migratorio, tasa de dependencia, censo ; De territorio: municipio, comarca, NUTS ; De ciudad: plano ortogonal, gentrificación, ciudad dormitorio
+escribe: Explica la organización territorial de España según la Constitución. | Municipios, provincias y comunidades autónomas; 17 comunidades y dos ciudades autónomas ; Cada comunidad tiene Estatuto, parlamento y gobierno propios ; Competencias exclusivas del Estado, exclusivas de la comunidad y compartidas ; Financiación: régimen común y régimen foral en País Vasco y Navarra
 * ¿Qué es el estado del bienestar? | Los servicios públicos que cubren necesidades básicas => Sanidad, educación, pensiones y dependencia. Se paga con impuestos y cotizaciones. | El grado de felicidad que declara la población => No mide emociones. | El Gobierno propio de cada comunidad autónoma => Las comunidades gestionan parte de esos servicios.
 ver: red [help-circle] ¿? | [hospital] sanidad ; [graduation-cap] educación ; [coins] pensiones ; [user-check] dependencia ^3
 * ¿Qué son Ceuta y Melilla? | Ciudades autónomas => Tienen Estatuto y Asamblea, pero no son provincia ni comunidad. | Provincias andaluzas => Dejaron de depender de Andalucía. | Comunidades autónomas => Las comunidades son diecisiete.
@@ -166,6 +169,7 @@ idea: Un mapa oscuro por los bordes, un punto en el centro y mucho blanco alrede
 ! Explicar la despoblación solo por el clima: pesan más la industria, los transportes y la falta de servicios.
 > Mapa de comunidades, o pregunta sobre desequilibrios y políticas para corregirlos.
 clasifica: ¿De qué hablan? | Indicador económico: PIB por habitante, tasa de paro ; Indicador social: esperanza de vida, camas de hospital por habitante
+escribe: Explica los desequilibrios territoriales de España. | La población y la riqueza se concentran en Madrid, la costa y los valles del Ebro y del Guadalquivir ; El interior se vació con el éxodo rural de los años sesenta ; Los ejes con más actividad son el mediterráneo y el del Ebro ; Se mide con la renta, el paro, los servicios o la densidad
 * ¿Dónde se concentra la población española? | en la costa y en Madrid => Es una distribución periférica con una excepción. | en las dos mesetas => Son de lo menos poblado. | en los Pirineos => Hay pocos pueblos.
 * ¿Qué zona tira de la economía además de Madrid y la costa mediterránea? | el valle del Ebro => Une Cataluña con el País Vasco. | la frontera con Portugal => Pierde población. | el Sistema Ibérico => Es de lo más despoblado.
 * ¿Entre qué años fue más fuerte el éxodo rural? | entre 1950 y 1975 => Millones de personas dejan el campo. | entre 1900 y 1914 => Entonces se emigraba a América. | entre 2000 y 2015 => El campo ya estaba vacío.
@@ -217,6 +221,7 @@ pre: Una ciudad está a 40° norte. ¿Qué dato es ese? | la latitud => Norte y 
 > Definir cinco de diez conceptos (Madrid), o conceptos sueltos dentro de un comentario de mapa o de paisaje.
 parejas: ¿Qué une cada línea? | curva de nivel = la misma altitud ; isobara = la misma presión ; isoterma = la misma temperatura ; isoyeta = la misma lluvia
 clasifica: ¿Mapa o terreno? | Está en el mapa: escala, leyenda, curva de nivel, proyección ; Está en el terreno: falla, vega, berrocal, páramo
+escribe: Explica qué es la escala de un mapa y calcula: 4 cm en un mapa 1:50 000, ¿cuánto son en el terreno? | La escala es la relación entre el dibujo y la realidad ; 1 cm son 50 000 cm, o sea, 500 m ; $4\cdot500=2000$ m, 2 km ; Una definición lleva a qué clase pertenece, qué lo distingue y un ejemplo
 num: En un mapa 1:25 000, dos pueblos están a 4 cm. ¿Cuántos kilómetros hay entre ellos? | 1 | km => 4 × 25 000 = 100 000 cm, que son 1 000 m.
 * En un mapa, las curvas de nivel están muy separadas. ¿Cómo es el terreno? | casi llano => Hay que andar mucho para subir un poco. | muy empinado => Entonces estarían juntas. | una costa => Eso no lo dicen las curvas.
 * ¿Qué mapa enseña más detalle de un pueblo? | 1:5 000 => Un centímetro son solo 50 metros. | 1:50 000 => Un centímetro son 500 metros. | 1:1 000 000 => Un centímetro son 10 kilómetros.
@@ -272,6 +277,7 @@ idea: Una llanura alta, montañas alrededor, dos valles hundidos y dos archipié
 > Corte topográfico o mapa: di las unidades, su origen y su roquedo.
 clasifica: ¿Dónde está? | Dentro de la Meseta: Sistema Central, Montes de Toledo ; Bordea la Meseta: Cordillera Cantábrica, Sistema Ibérico, Sierra Morena ; Fuera de la Meseta: Pirineos, Béticas, Cordilleras Costero-Catalanas
 parejas: Pico y cordillera | Teide = Tenerife ; Mulhacén = Béticas ; Aneto = Pirineos ; Almanzor = Sistema Central ; Torre Cerredo = Cordillera Cantábrica
+escribe: Explica las grandes unidades del relieve peninsular. | La Meseta, el núcleo antiguo, partida por el Sistema Central ; La rodean la cordillera Cantábrica, el Sistema Ibérico y Sierra Morena ; Fuera quedan los Pirineos y las Béticas ; Entre medias, las depresiones del Ebro y del Guadalquivir
 * ¿Cuál es el pico más alto de la Península? | El Mulhacén => 3479 m aproximadamente, en Sierra Nevada. | El Teide => Es el más alto de España, pero está en Tenerife. | El Aneto => Es el más alto de los Pirineos, con unos 3400 m.
 ver: relieve ns ^0
 * ¿Qué cordillera bordea la Meseta por el sur? | Sierra Morena => Un escalón hacia el Guadalquivir. | Los Montes de Toledo => Están dentro de la Meseta. | Las Béticas => Quedan fuera, más al sur.
@@ -312,6 +318,7 @@ idea: Una montaña vieja y gastada recibe un empujón. Lo blando se dobla y lo d
 ! Decir que todas las montañas españolas se formaron igual: unas son pliegues y otras, bloques levantados.
 > Explicar la formación del relieve por eras o comentar el mapa de los tres tipos de roca.
 orden: La historia del relieve | cordillera del Paleozoico > erosión y mar del Mesozoico > plegamiento alpino > ríos y glaciares del Cuaternario
+escribe: Explica cómo se formó el relieve de la Península, por eras. | Paleozoico: la orogenia herciniana levanta el Macizo Hespérico ; Mesozoico: calma, erosión y sedimentos calizos en los bordes ; Terciario: la orogenia alpina levanta Pirineos y Béticas y rompe la Meseta en bloques ; Cuaternario: glaciares en las montañas y terrazas en los ríos
 * ¿Por qué el Sistema Central se fracturó en vez de plegarse? | Porque su roca es vieja y rígida => El empuje alpino la rompió en bloques. | Porque está hecho de arcilla blanda => Las rocas blandas se pliegan. | Porque es un volcán apagado => No tiene origen volcánico.
 ver: atlas fis | m rojo Sistema Central ^0
 * Un bloque de terreno queda en alto entre dos fallas. ¿Cómo se llama? | *horst* => La sierra de Guadarrama es un ejemplo. | sinclinal => Eso es un pliegue. | vega => Es la orilla baja de un río.
@@ -352,6 +359,7 @@ idea: Bolas, cuevas y zanjas. Dime la forma y te digo la roca.
 ! Llamar páramo a cualquier sitio frío y vacío: es una mesa llana de caliza.
 > Foto de un paisaje: di la roca, la forma, cómo se creó y dónde hay otras parecidas.
 parejas: Cada forma, con su roca | berrocal = granito ; dolina = caliza ; cárcava = arcilla ; malpaís = lava
+escribe: Compara el relieve silíceo, el calizo y el arcilloso. | Silíceo, al oeste: granito, berrocales y bolas ; Calizo, en forma de Z invertida: karst, cuevas, dolinas y cañones ; Arcilloso, en las depresiones y las llanuras: campiñas y cárcavas ; El volcánico está en Canarias, Olot, Cabo de Gata y Campo de Calatrava
 * ¿Qué roca forma dolinas y cuevas? | La caliza => El agua la disuelve poco a poco. | El granito => Da bolos y berrocales. | La arcilla => Da campiñas y cárcavas.
 ver: karst dolina :: Un hoyo redondo sobre una cueva hundida ^0
 * ¿Qué roca deja un berrocal? | el granito => Se redondea por las esquinas. | la caliza => Forma cuevas y surcos. | la arcilla => Forma cárcavas.
@@ -397,6 +405,7 @@ idea: Barras de lluvia, una línea de temperatura y tres cuentas. El nombre va a
 > El climograma es la práctica más frecuente.
 parejas: Factores | Latitud = más al sur, más calor ; Altitud = unos 0,6 °C menos cada 100 m ; Distancia al mar = más contraste entre invierno y verano ; Relieve en barrera = ladera lluviosa y ladera seca (efecto foehn)
 clasifica: ¿De qué clima es el dato? | Oceánico: más de 800 mm, ningún mes seco ; Mediterráneo de interior: invierno frío y verano seco ; Subtropical: ningún mes baja de 17 °C
+escribe: Explica los pasos para comentar un climograma. | Precipitación: total anual y reparto, con el máximo y el mínimo ; Temperatura: media anual, amplitud, verano e invierno ; Meses secos: cuando la lluvia es menos del doble de la temperatura ; Clasificas el clima, lo localizas y explicas las causas
 * ¿Qué clima representa este climograma? | Oceánico => Mucha lluvia repartida por el año. | Mediterráneo costero => Tendría sequía en verano. | Subtropical => Llovería poco y haría más calor.
 ver: climo 9,7 9,8 11,3 12,4 15,1 17,8 19,8 20,3 18,6 16,1 12,5 10,5 / 106 92 88 102 78 58 52 73 83 120 157 118 | lluvia | temp ^1
 * Si a nivel del mar hay 20 °C, ¿qué temperatura cabe esperar a 1000 m? | Unos 14 °C => Baja unos 0,6 °C cada 100 m: 6 °C en total. | Unos 20 °C => Con la altura siempre refresca. | Unos 26 °C => Al subir, la temperatura baja.
@@ -434,6 +443,7 @@ idea: Al norte llueve siempre. En el resto, el verano se queda sin agua.
 ! Llamar oceánico a un clima solo porque está en la costa: Valencia también lo está.
 > Comparar dos climogramas de ciudades distintas y explicar por qué se diferencian.
 clasifica: ¿Qué clima es? | Oceánico: ningún mes seco, más de 800 mm ; Mediterráneo: verano seco, máximo de lluvia en otoño
+escribe: Compara el clima oceánico con el mediterráneo de interior. | Oceánico: más de 800 mm, repartidos todo el año, y ningún mes seco ; Temperaturas suaves y amplitud baja ; Interior: menos lluvia, con máximos en otoño y primavera y verano seco ; Inviernos fríos y veranos calurosos: amplitud alta, por estar lejos del mar
 * ¿Qué tienen en común los climas mediterráneos? | la sequía en verano => Es su marca. | el invierno muy frío => Solo en el interior. | la lluvia todo el año => Es propio del oceánico.
 * ¿Por qué Madrid tiene más amplitud térmica que Valencia? | está lejos del mar => El agua suaviza las temperaturas. | está más al norte => Están casi a la misma latitud. | recibe más lluvia => Las cantidades son parecidas.
 * ¿En qué estación llueve más en Valencia? | en otoño => El mar aún está templado. | en verano => Es la estación seca. | en primavera => Es el segundo máximo del interior.
@@ -461,6 +471,7 @@ idea: Un rincón sin lluvia, unas islas sin invierno y unas cumbres sin verano.
 ! Decir que en Canarias llueve poco en todas partes: el norte de las islas altas es húmedo.
 > Reconocer el climograma menos habitual: Almería, Canarias o una cumbre.
 clasifica: ¿Qué clima es? | Árido: menos de 300 mm, casi todo el año seco ; Subtropical: ningún mes baja de 17 °C ; De montaña: más de 1000 mm, media por debajo de 10 °C
+escribe: Explica los climas árido, subtropical y de montaña en España y sus causas. | Árido, en Almería y Murcia: menos de 300 mm, a la sombra de las Béticas ; Subtropical, en Canarias: suave todo el año, por la latitud, los alisios y la corriente fría ; De montaña: frío y lluvioso, por la altura ; La temperatura baja unos 0,6 °C cada 100 m
 * Este lugar recibe 200 mm de lluvia al año. ¿Qué clima tiene? | Árido => Menos de 300 mm y casi todo el año seco. | De montaña => Llovería más de 1000 mm. | Oceánico => Llovería más de 800 mm.
 ver: climo 12,6 13,3 15,1 17 19,7 23,5 26,1 26,7 24,2 20,4 16,4 13,8 / 24 25 16 17 12 5 1 1 14 27 28 30 | lluvia | temp ^1
 * Ningún mes baja de 17 °C y casi no llueve. ¿Qué lugar es? | Tenerife => En la costa, clima subtropical. | Almería => En enero baja a unos 12 °C. | Navacerrada => En invierno ronda los 0 °C.
@@ -503,6 +514,7 @@ idea: Una A grande sobre las Azores decide si este mes llevas paraguas.
 ! Confundir **clima** con **tiempo**: el tiempo es lo de hoy; el clima, lo habitual durante unos treinta años.
 > Comentar un mapa del tiempo: centros de presión, isobaras y qué tiempo hará.
 parejas: ¿Qué es cada palabra? | anticiclón = alta presión ; borrasca = baja presión ; umbría = ladera a la sombra ; solsticio = día más largo o más corto
+escribe: Explica qué es el efecto foehn con un ejemplo. | El aire húmedo choca con una montaña y sube ; Al subir se enfría, se condensa y llueve en barlovento ; Al bajar por sotavento se calienta y llega seco ; Ejemplo: la cordillera Cantábrica, verde al norte y más seca al sur
 * Es agosto y hay un anticiclón sobre la Península. ¿Qué tiempo hace? | seco y soleado => El aire baja y no forma nubes. | lluvioso y fresco => Eso lo trae una borrasca. | con nieve => Ni con borrasca, en agosto.
 * ¿En qué ladera de una sierra madrileña dura más la nieve? | en la umbría => Mira al norte y le da poco el sol. | en la solana => Ahí se derrite antes. | en las dos igual => Reciben sol muy distinto.
 * ¿Por qué suele haber sequía en verano en España? | el anticiclón sube hacia el norte => Desvía las borrascas. | el anticiclón desaparece => Está más presente que nunca. | el mar se queda sin agua => El vapor existe igual.
@@ -536,6 +548,7 @@ idea: Aire frío arriba, mar caliente abajo. Y un clima que se mueve.
 ! Culpar de una riada solo a la DANA: también cuenta lo que se ha construido en la rambla.
 > Explicar qué es una DANA o proponer medidas ante el cambio climático.
 clasifica: ¿Mitigar o adaptarse? | Mitigar: usar energía renovable, ir en tren ; Adaptarse: dar sombra a las calles, avisar de las crecidas
+escribe: Explica qué es una DANA y por qué causa inundaciones en el Mediterráneo. | Es una bolsa de aire frío en altura, separada de la corriente general ; En otoño el mar está caliente y el aire, cargado de humedad ; El aire sube deprisa y descarga lluvias muy intensas ; El daño crece con cauces ocupados y suelo asfaltado; el mar más caliente las hace más intensas
 * ¿Qué es una DANA? | Una bolsa de aire frío en altura => Separada de la corriente general. En otoño puede causar lluvias torrenciales. | Un anticiclón que no se mueve => Da tiempo estable. | Un viento seco del desierto => Eso sería la calima.
 ver: dib 100 56 | poli cian 4,44 96,44 96,52 4,52 & t 50 48 Mediterráneo caliente & bola f 50 11 7 azul & ico n 50 28 8 papel cloud-lightning ^0
 * ¿En qué época son más frecuentes las DANA dañinas en el Mediterráneo? | al final del verano => El mar está caliente. | al final del invierno => El mar está frío. | al final de la primavera => El mar empieza a calentarse.
@@ -579,6 +592,7 @@ idea: La Meseta está inclinada y casi todos los ríos grandes se van a Portugal
 > Mapa de cuencas o hidrograma: régimen, caudal y factores.
 > Definir cinco de diez conceptos. El tiempo, el agua y las plantas aparecen casi siempre.
 clasifica: ¿En qué mar desemboca? | Cantábrico: Nalón, Nervión, Bidasoa ; Atlántico: Duero, Tajo, Guadiana, Guadalquivir, Miño ; Mediterráneo: Ebro, Júcar, Segura, Turia
+escribe: Compara los ríos cantábricos con los mediterráneos. | Cantábricos: cortos, caudalosos y regulares, porque llueve todo el año ; Mediterráneos: cortos, con poco caudal, estiaje en verano y crecidas en otoño ; El Ebro es la excepción: largo y caudaloso ; Los atlánticos son largos, por la inclinación de la Meseta hacia el oeste
 * ¿Por qué el Duero y el Tajo van hacia el oeste? | Porque la Meseta está inclinada => Baja hacia el Atlántico. | Porque el viento sopla del este => El viento no mueve los ríos. | Porque el oeste es más lluvioso => Decide la pendiente, no la lluvia.
 ver: atlas fis | r naranja Duero, Tajo, Guadiana ^0
 * ¿Por qué los ríos cantábricos son cortos? | nacen muy cerca del mar => Las montañas están al lado. | reciben muy poca lluvia => Llueve todo el año. | se secan cada verano => Su caudal es regular.
@@ -622,6 +636,7 @@ idea: Bajo tus pies hay agua. Se puede sacar, mover y también agotar.
 ! Creer que un acuífero es inagotable: si sale más agua de la que entra, baja.
 > Comentar un conflicto por el agua dando las razones de los dos lados.
 clasifica: ¿Quién gana y quién pierde con un trasvase? | A favor: riego para la huerta, empleo en el sureste ; En contra: menos caudal en el Tajo, menos agua para su cuenca
+escribe: Explica los usos del agua en España y el problema de los trasvases. | La agricultura gasta la mayor parte, en torno al 80 % ; El agua está mal repartida: sobra en el norte y falta en el sureste ; Embalses, trasvases, como el Tajo-Segura, desaladoras y acuíferos ; El trasvase ayuda a la zona seca, pero enfrenta a las cuencas y afecta al río
 * ¿Qué es un trasvase? | Llevar agua de una cuenca a otra => Como el Tajo-Segura. | Sacar agua dulce del mar => Eso lo hace una desaladora. | Guardar agua detrás de un muro => Eso es un embalse.
 ver: atlas fis | r azul Tajo, Segura ^0
 * ¿Qué le pasa a un pozo de la costa si se saca demasiada agua? | Se vuelve salado => El agua del mar ocupa el hueco. | Se llena antes => El nivel baja, no sube. | Se calienta => La temperatura casi no cambia.
@@ -669,6 +684,7 @@ idea: Mira la hoja. Fina, llueve. Dura y con pinchos, falta agua.
 > Foto de un bosque o una cliserie: di las especies, el clima y sus adaptaciones.
 parejas: Paisaje y árbol | Oceánico = roble y haya ; Mediterráneo = encina y alcornoque ; Alta montaña = pino negro ; Canario húmedo = laurisilva
 clasifica: ¿Qué hoja tienen? | Caducifolios: haya, roble, castaño ; Perennifolios: encina, alcornoque, laurel ; Coníferas: pino, abeto, sabina
+escribe: Explica los grandes paisajes vegetales de España. | Oceánico: bosque caducifolio, haya y roble, landa y prado ; Mediterráneo: bosque perennifolio, encina y alcornoque, y matorral ; Las hojas pequeñas y duras y las raíces largas ayudan a aguantar la sequía ; De montaña: cambia por pisos; en Canarias, la laurisilva
 * ¿Qué árbol es típico del paisaje mediterráneo? | La encina => Hoja perenne, pequeña y dura. | El haya => Es del paisaje oceánico. | El drago => Es de Canarias.
 ver: dib 100 56 | poli tierra 4,40 96,40 96,54 4,54 & ico s 82 12 8 ambar sun & caja t 46 34 4 14 tierra & bola c 46 20 11 verde & t 46 48 verano seco ^0
 * ¿Cómo ahorra agua una encina? | con hojas pequeñas y duras => Pierden poca. | con hojas grandes y finas => Perderían mucha. | con raíces cortas => Las tiene muy hondas.
@@ -698,6 +714,7 @@ idea: Bosque, matorral, hierba, roca. El camino de ida es rápido y el de vuelta
 ! Usar desertización y desertificación como iguales: en la segunda, la causa somos sobre todo las personas.
 > Proponer causas, consecuencias y soluciones de un problema ambiental español.
 orden: Un bosque mediterráneo que se degrada | encinar > maquia > garriga > estepa
+escribe: Explica las causas y las consecuencias de la deforestación y las medidas de protección. | Causas: incendios, talas y cambio de uso del suelo ; Consecuencias: erosión, desertificación y pérdida de especies ; Medidas: repoblar con especies propias y prevenir incendios ; Parques Nacionales, Red Natura 2000 y estudios de impacto ambiental
 * ¿Qué aparece primero cuando se degrada un encinar? | la maquia => Matorral alto y denso. | la estepa => Es el último paso. | la laurisilva => Es de Canarias.
 * ¿Cuántos parques nacionales tiene España? | 16 => El último, la Sierra de las Nieves. | 50 => Son las provincias. | 5 => Hay más del triple.
 * ¿Qué pierde el suelo cuando desaparece el bosque? | la protección ante la lluvia => El agua se lo lleva. | la luz del sol => Le llega más. | el contacto con el aire => Queda al descubierto.
@@ -738,6 +755,7 @@ idea: Cada barra es una generación. Las muescas son guerras y los bultos, buena
 ! Describir la pirámide sin explicar las muescas: cada una pide una fecha y una causa.
 > Comentario de pirámide: forma, entrantes (Guerra Civil), salientes (*baby boom*) y previsiones.
 parejas: Forma de la pirámide | Progresiva = base ancha ; Estacionaria = base y centro iguales ; Regresiva = base estrecha
+escribe: Comenta la pirámide de población actual de España. | Forma de urna: base estrecha y cima ancha ; La parte más ancha son los nacidos en el baby boom, de 1957 a 1977 ; Más mujeres arriba, porque viven más ; Pocos nacimientos y mucha esperanza de vida: población envejecida
 * Una pirámide tiene la base muy ancha. ¿Qué indica? | que nacen muchos => Es un país joven. | que mueren pocos => Se ve en la cima. | que llega mucha gente => Se ve en el centro.
 * ¿Por qué hay más mujeres en la cima? | viven más años => Su esperanza de vida es mayor. | nacen más => Nacen algo más de niños. | emigran menos => No es la causa principal.
 * En una pirámide de 2020 hay una muesca a los 81 años. ¿Con qué la relacionas? | con la Guerra Civil => 2020 menos 81 es 1939. | con la gripe de 1918 => Tendrían más de 100 años. | con la crisis de 2008 => Tendrían unos 12.
@@ -786,6 +804,7 @@ idea: Nacen, mueren, llegan y se van. Con cuatro números sabes si un pueblo cre
 ej: Un pueblo de 5000 habitantes tiene en un año 40 nacimientos y 65 muertes. Calcula su crecimiento natural. || Natalidad: $\frac{40}{5000}\cdot1000=8$ ‰. Mortalidad: $\frac{65}{5000}\cdot1000=13$ ‰. Crecimiento natural: $8-13=-5$ ‰. Sin gente de fuera, el pueblo pierde 5 personas de cada 1000 al año.
 ! Calcular la tasa de paro sobre toda la población. Se divide solo entre la población activa.
 > Calcular tasas con los datos de una tabla y decir qué significan.
+escribe: Una ciudad de 200 000 habitantes tiene 1600 nacimientos y 2000 muertes en un año, y llegan 900 personas más de las que se van. Halla las tasas y el crecimiento. | Natalidad: $\frac{1600}{200\,000}\cdot1000=8$ ‰ ; Mortalidad: 10 ‰ ; Crecimiento natural: $-400$ personas, $-2$ ‰ ; Crecimiento real: $-400+900=500$ personas: crece gracias a la inmigración
 num: Un pueblo de 5000 habitantes tiene 40 nacimientos en un año. ¿Cuál es su tasa de natalidad? | 8 | ‰ => $\frac{40}{5000}\cdot1000=8$ por mil.
 ver: formula \text{natalidad}=\dfrac{\p1{\text{nacimientos}}}{\p2{\text{población}}}\cdot\p3{1000} | nacidos ; habitantes ; por mil ^2
 num: La provincia de Teruel tiene unos 135 000 habitantes y 14 810 km². ¿Cuál es su densidad? | 9,1 | hab/km² => 135 000 : 14 810 ≈ 9,1. La media de España ronda los 97.
@@ -833,6 +852,7 @@ idea: Primero dejaron de morir niños. Después, nacieron menos. El resto es la 
 ! Creer que en la transición baja primero la natalidad: baja antes la mortalidad, y por eso la población crece.
 > Explicar causas y consecuencias del envejecimiento o de la despoblación rural.
 clasifica: Migraciones | Favorecen la salida: paro, guerra, falta de servicios ; Favorecen la llegada: empleo, paz, familia ya instalada
+escribe: Explica la transición demográfica en España y las consecuencias del envejecimiento. | Régimen antiguo: natalidad y mortalidad altas; casi no crece ; Transición, de 1900 a 1975: baja la mortalidad y la población crece ; Régimen moderno: las dos bajas y menos de 1,3 hijos por mujer ; Consecuencias: más gasto en pensiones, sanidad y cuidados, y menos población activa
 * ¿Qué pasa si la fecundidad es de 2,1 hijos por mujer? | La población se mantiene => Es el nivel de reemplazo. | La población se duplica => Haría falta mucho más. | La población se reduce => Eso ocurre por debajo de 2,1.
 ver: barras hijos por mujer | Reemplazo 2,1 ^0
 * En la transición demográfica, ¿qué tasa baja primero? | La mortalidad => Gracias a la higiene, las vacunas y la mejor comida. | La natalidad => Tarda más, porque depende de costumbres. | La inmigración => No forma parte del modelo.
@@ -866,6 +886,7 @@ idea: Primero, un barco a Buenos Aires. Luego, un tren a Fráncfort. Hoy, un avi
 ! Pensar que España siempre ha recibido gente: hasta los años setenta fue un país de salida.
 > Ordenar las etapas migratorias y explicar causas, destinos y consecuencias.
 orden: Movimientos migratorios de España | Emigración a América: hasta 1930 > Éxodo rural y emigración a Europa: 1950-1973 > Retornos: tras la crisis de 1973 > Llegada de inmigrantes: desde los años 90
+escribe: Resume las migraciones en España desde 1900. | De 1900 a 1930, a América, y del campo a las primeras ciudades industriales ; De 1959 a 1973, a Europa y éxodo rural hacia Madrid, Barcelona y el País Vasco ; Desde los años noventa, España recibe inmigrantes de América Latina, Marruecos y el este de Europa ; Desde 2008, también salen jóvenes con estudios
 * ¿Adónde emigraban sobre todo los españoles en 1910? | a América => Argentina, Cuba y Brasil. | a Alemania => Fue en los años sesenta. | a Australia => Fueron muy pocos.
 * ¿Qué frenó la emigración a Europa en 1973? | la crisis del petróleo => Cerraron fábricas y muchas personas volvieron. | la entrada en la Comunidad => Fue en 1986. | la Guerra Civil => Fue en 1936.
 * En un año nacen 320 000 personas, mueren 430 000 y la población crece. ¿Por qué? | llega más gente de la que se va => El saldo migratorio es positivo. | aumenta la fecundidad => Seguirían muriendo más. | baja la esperanza de vida => Moriría más gente.
@@ -906,6 +927,7 @@ idea: Una ciudad crece como un árbol, por anillos. Las calles torcidas suelen s
 > Comentar un plano: zonas, época, trama y uso de cada una.
 parejas: Tipos de plano | Ortogonal = calles en cuadrícula: Ensanche de Barcelona ; Radiocéntrico = calles que salen de un centro: Vitoria ; Irregular = sin orden: cascos medievales y musulmanes ; Lineal = a lo largo de una vía: Ciudad Lineal de Madrid
 orden: Una ciudad española crece | Casco antiguo con muralla > Ensanche del siglo XIX > Polígonos de bloques de los años 60 > Urbanizaciones y centros comerciales
+escribe: Explica las partes de una ciudad española y el tipo de plano de cada una. | Casco antiguo: plano irregular, calles estrechas y usos mezclados ; Ensanche del siglo XIX: plano en cuadrícula, para la burguesía ; Periferia desde los años sesenta: barrios obreros, polígonos y urbanizaciones ; Analizas el plano, los edificios y los usos del suelo
 * ¿Quién proyectó el Ensanche de Barcelona? | Ildefonso Cerdá => El de Madrid es de Carlos María de Castro. | Antoni Gaudí => Hizo edificios dentro de él. | Arturo Soria => Ideó la Ciudad Lineal.
 ver: trama orto ^0
 * ¿Qué tipo de plano es este? | Radiocéntrico => Las calles salen de un punto central. | Ortogonal => Las calles formarían una cuadrícula. | Lineal => Todo iría a lo largo de una vía.
@@ -951,6 +973,7 @@ idea: El pan, en tu pueblo. El hospital, en la capital. El trasplante, en la met
 ! Confundir área metropolitana con conurbación: en la primera manda una ciudad; en la segunda se juntan varias.
 > Plano de una ciudad: identifica zonas, época y función.
 clasifica: ¿Qué rango tiene? | Metrópolis nacional: Madrid, Barcelona ; Metrópolis regional: Valencia, Sevilla, Bilbao ; Ciudad pequeña: Soria, Teruel
+escribe: Explica la jerarquía de las ciudades españolas. | Metrópolis nacionales, Madrid y Barcelona; regionales, como Valencia, Sevilla o Zaragoza ; Ciudades medias y pequeñas ; Cada una da servicios a un área de influencia ; Red desequilibrada: forma radial, con peso de la costa y vacío en el interior
 * ¿Qué es un área metropolitana? | Una gran ciudad y los municipios que dependen de ella => Comparten trabajo, transporte y servicios. | El centro histórico y las calles que lo rodean => Es solo una parte de la ciudad. | Una provincia entera con su capital => No coincide con sus límites.
 ver: dib 100 56 | bola c 50 28 12 rojo & bola a 18 14 6 naranja & bola b 82 14 6 naranja & bola d 18 44 6 naranja & bola e 82 44 6 naranja | flecha 25 17 38 23 azul & flecha 75 17 62 23 azul & flecha 25 41 38 34 azul & flecha 75 41 62 34 azul ^1
 * ¿Cuáles son las dos metrópolis nacionales? | Madrid y Barcelona => Mandan sobre todo el país. | Sevilla y Valencia => Son regionales. | Vigo y Granada => Son ciudades medias.
@@ -986,6 +1009,7 @@ idea: Arreglar un barrio sin echar a quien ya vivía en él.
 ! Llamar gentrificación a cualquier obra: lo es si la gente de antes tiene que irse.
 > Caso de un barrio: explicar el problema urbano y proponer soluciones.
 clasifica: ¿Problema o solución? | Problema: gentrificación, atascos ; Solución: carril bici, rehabilitar edificios
+escribe: Explica qué es la gentrificación y qué medidas tomarías. | Un barrio degradado se renueva y suben los precios ; Los vecinos de siempre se tienen que ir ; El alquiler turístico lo acelera ; Medidas: vivienda pública, límites al alquiler turístico y rehabilitar contando con el vecindario
 * Suben los alquileres de un barrio y se va la gente de siempre. ¿Qué ocurre? | gentrificación => Cambia quien vive allí. | conurbación => Es unir ciudades. | rehabilitación => Es arreglar edificios.
 * Cada casa está en medio de su tierra. ¿Qué hábitat es? | disperso => Típico de Galicia. | concentrado => Las casas están juntas. | urbano => Es el de la ciudad.
 * ¿Qué busca la ciudad de 15 minutos? | tener cerca lo diario => A un paseo de casa. | llegar antes al aeropuerto => No es la idea. | trabajar menos horas => Habla de distancias.
@@ -1022,6 +1046,7 @@ idea: Cuánta tierra tienes y cómo la trabajas son dos preguntas distintas.
 ! Confundir extensivo con latifundio: uno es la forma de cultivar; el otro, el tamaño de la finca.
 > Definir latifundio, regadío o monocultivo y poner un ejemplo español.
 clasifica: ¿De qué habla? | Tamaño de la finca: minifundio, latifundio ; Forma de cultivar: intensivo, extensivo ; Agua: secano, regadío
+escribe: Compara la agricultura intensiva y la extensiva en España. | Intensiva: mucha producción en poca tierra, con riego, abono e invernaderos ; Extensiva: mucha tierra con poca inversión, como el cereal de la Meseta ; Regadío y secano ; Latifundio en el sur y minifundio en el norte
 * ¿Cómo se llama una finca de más de 100 hectáreas? | Latifundio => Frecuente en Andalucía y Extremadura. | Minifundio => Es muy pequeña. | Barbecho => Es dejar descansar la tierra.
 ver: dib 100 56 | caja l 50 26 60 36 ambar & t 50 50 una sola finca ^0
 * Una comarca solo cultiva olivos y este año el aceite se paga mal. ¿Qué riesgo se ha cumplido? | el del monocultivo => Todo depende de un producto. | el de la estabulación => Eso es de ganado. | el del regadío => El problema aquí es el precio.
@@ -1061,6 +1086,7 @@ idea: Hierba con vacas, un mar de olivos, encinas con cerdos y plástico que se 
 > Comentar un paisaje agrario en foto o un mapa de cultivos.
 clasifica: ¿Secano o regadío? | Secano: trigo, cebada, olivar tradicional, viñedo ; Regadío: arroz, naranjo, tomate, maíz
 parejas: Paisaje y producto | Oceánico = leche y carne ; Mediterráneo de interior = trigo, vid y olivo ; Costa mediterránea = naranja y tomate ; Canarias = plátano
+escribe: Compara el paisaje agrario atlántico con el de la Meseta y el mediterráneo. | Atlántico: parcelas pequeñas y cerradas, prados y vacas; pueblos dispersos ; Meseta: campos abiertos, cereal, barbecho y ovejas; pueblos concentrados ; Mediterráneo: regadío de frutas y hortalizas, invernaderos y secano de olivo, vid y almendro ; Dehesa: encinas, ganado y pastos juntos
 * ¿Qué paisaje combina encinas, pasto y ganado? | La dehesa => En Extremadura, Huelva y Salamanca. | La huerta => Verduras y frutas de regadío. | El páramo => Llanura alta y fría de la Meseta.
 ver: dib 100 56 | poli lima 4,40 96,40 96,54 4,54 & caja t1 26 36 3 12 tierra & bola c1 26 24 9 verde & caja t2 74 36 3 12 tierra & bola c2 74 24 9 verde & ico p 50 38 7 rosa paw-print ^0
 * Ves un prado verde con setos y vacas. ¿Qué paisaje es? | oceánico => Hay hierba todo el año. | mediterráneo de costa => Tiene huerta y naranjos. | de interior => Domina el cereal.
@@ -1103,6 +1129,7 @@ idea: Europa paga por cuidar la tierra y reparte cuántos peces se pueden sacar 
 ! Llamar pesca a la acuicultura: en la acuicultura se cría.
 > Explicar qué es la PAC, cómo ha cambiado y qué problemas tiene el campo.
 clasifica: ¿Pesca o acuicultura? | Pesca: merluza de Gran Sol, sardina de bajura ; Acuicultura: mejillón en batea, dorada de criadero
+escribe: Explica la influencia de la PAC en el campo español y los problemas de la pesca. | Ayudas directas a agricultores y precios más estables ; Modernización, y a la vez abandono de fincas pequeñas ; Desarrollo rural: turismo, denominaciones de origen y cuidado del medio ; Pesca: caladeros agotados, cuotas y acuicultura como alternativa
 * ¿Qué pide hoy la PAC a cambio de sus ayudas? | Cuidar el medio ambiente => Rotar cultivos, proteger suelos y agua. | Producir lo máximo posible => Eso era al principio, y creó excedentes. | Vender solo en España => El mercado es común.
 ver: cadena [flag] Unión Europea => pone dinero > [tractor] Agricultor => lo recibe > [help-circle] ¿a cambio de qué? ^2
 * ¿Qué fijan las cuotas pesqueras? | Cuánto puede pescar cada país => Para que los caladeros no se agoten. | Cuánto cuesta el pescado => El precio lo pone la lonja. | Cuántos puertos se construyen => No tienen que ver con las obras.
@@ -1141,6 +1168,7 @@ idea: Un telar de vapor, un alto horno, un Seiscientos y una fábrica que cierra
 ! Decir que España se industrializó a la vez que Inglaterra: llegó tarde y solo en algunas zonas.
 > Ordenar las etapas de la industria española con sus causas y sus zonas.
 orden: La industria española | Arranque del siglo XIX: textil catalán y siderurgia vasca > Desarrollismo, 1959-1975: automóvil y polos de desarrollo > Crisis y reconversión, 1975-1985: cierran astilleros y altos hornos > Hoy: globalización, tecnología e industria verde
+escribe: Explica las etapas de la industrialización española. | Siglo XIX: tardía, en Cataluña y el País Vasco ; De 1959 a 1975: desarrollo, con capital extranjero y polos industriales ; Desde 1975: crisis y reconversión de la siderurgia, los astilleros y el textil ; Hoy: automóvil, alimentación y química, y competencia global
 * ¿Qué fue la reconversión industrial? | Cerrar o modernizar industrias en crisis => Mucho paro en siderurgia, minería y astilleros. | Abrir fábricas nuevas en los años 60 => Eso es el desarrollismo. | Pasar del campo a la fábrica => Eso es la industrialización.
 ver: tiempo 1959 [trending-up] Desarrollismo ; 1975 [trending-down] Crisis ; 1983 [help-circle] ¿? ^2
 * ¿Qué industria arrancó primero en Cataluña? | la textil => Con máquinas de vapor. | la siderúrgica => Creció en el País Vasco. | la del automóvil => Es del siglo XX.
@@ -1182,6 +1210,7 @@ idea: Antes la fábrica iba detrás del carbón. Ahora va detrás de la autopist
 ! Confundir parque tecnológico con polígono: el primero reúne investigación; el segundo, naves.
 > Mapa de áreas industriales o gráfico de fuentes de energía para comentar.
 clasifica: Factores para instalar una fábrica | Clásicos: cerca de la mina, cerca del puerto ; Actuales: personal formado, buena conexión, universidades cerca
+escribe: Explica dónde se localiza la industria en España y por qué. | Ejes: Madrid, el Mediterráneo, el Ebro y el País Vasco ; Antes mandaban las materias primas y la energía ; Hoy, los transportes, los trabajadores formados, el mercado y el suelo ; Deslocalización: algunas fábricas se van a países con menos costes
 * ¿Qué es un parque tecnológico? | Una zona de empresas innovadoras => Con centros de investigación, como La Cartuja. | Un museo de máquinas antiguas => No se visita, se trabaja. | Una central de molinos => Produce energía.
 ver: dib 100 56 | ico a 26 28 9 azul building-2 empresas & ico b 74 28 9 verde graduation-cap universidad & cota 38 28 62 28 tinta ^0
 * ¿Qué buscaba una siderurgia del siglo XIX para instalarse? | Estar cerca del carbón => Pesaba mucho y era caro moverlo. | Estar cerca de la universidad => Es un factor actual. | Tener buena conexión a internet => No existía.
@@ -1219,6 +1248,7 @@ idea: Más de la mitad de la luz es renovable, pero los coches siguen bebiendo p
 > Definir conceptos, y comentar gráficos de energía, turismo o empleo por sectores.
 > Comentar un gráfico de fuentes de energía: describir, explicar la dependencia y proponer.
 parejas: Fuente y pega | Solar = no produce de noche ; Hidráulica = depende de la lluvia ; Nuclear = deja residuos ; Gas = se importa y contamina
+escribe: Explica las fuentes de energía en España y el problema de la dependencia. | El petróleo y el gas se importan casi por completo ; La electricidad sale ya en más de la mitad de renovables: eólica, solar e hidráulica ; Dependencia exterior en torno al 70 % ; Soluciones: renovables, ahorro y almacenamiento
 * ¿Cuál de estas energías se agota? | el gas natural => Tarda millones de años en formarse. | la solar => El sol sigue llegando. | la biomasa => Las plantas vuelven a crecer.
 * ¿Qué parte de la electricidad fue renovable en España en 2024? | más de la mitad => Según Red Eléctrica. | casi toda => Aún hay nuclear y gas. | una décima parte => Es bastante más.
 * ¿Cómo guarda energía una presa? | con agua en alto => Se suelta cuando hace falta. | con baterías de litio => Es otra manera. | con vapor caliente => Lo usa una central térmica.
@@ -1255,6 +1285,7 @@ idea: De la lana al jersey, cada mano suma un poco. Esa suma es la riqueza de un
 ! Olvidar que administración, sanidad y educación también son sector terciario.
 > Definir PIB, valor añadido o balanza comercial, o comentar un gráfico de sectores.
 clasifica: ¿De qué sector es? | Primario: pesca, agricultura ; Secundario: fábrica de coches, construcción ; Terciario: hospital, tienda, escuela
+escribe: Explica qué son el PIB y la balanza comercial y el peso de los sectores en España. | PIB: valor de lo producido en un país en un año ; Balanza comercial: exportaciones menos importaciones ; Terciarización: los servicios suponen unas tres cuartas partes del empleo ; El turismo compensa parte del déficit comercial
 * ¿A qué sector pertenece una profesora? | Al terciario => La educación es un servicio. | Al secundario => Es la industria y la construcción. | Al primario => Es el campo, el mar y las minas.
 ver: compara filas: Qué hace | [sprout] Primario: Saca de la naturaleza | [factory] Secundario: Transforma | [users] Terciario: Da un servicio ^2
 num: Una región produce 60 000 millones de euros y tiene 2 millones de habitantes. ¿Cuánto toca por persona? | 30000 | € => 60 000 millones ÷ 2 millones.
@@ -1308,6 +1339,7 @@ idea: Sol barato y un avión. Casi noventa y cuatro millones de visitas después
 clasifica: Efectos del turismo | Positivos: empleo, entrada de dinero, recuperar patrimonio ; Negativos: empleo temporal, presión sobre el agua, subida de alquileres
 parejas: Turismo y lugar | Sol y playa = Costa del Sol ; Cultural = Granada ; De nieve = Pirineos ; Rural = Picos de Europa
 orden: El turismo en España | Años 60: sol barato y avión > Se llena la costa > Se construye demasiado > Hoy: repartir y cuidar
+escribe: Explica las causas y los efectos del turismo en España. | Causas: sol, playa, patrimonio, precios y cercanía a Europa; despega en los años sesenta ; Se concentra en verano y en la costa, Baleares y Canarias ; Bueno: empleo, divisas e infraestructuras ; Malo: estacionalidad, presión sobre el agua y el suelo, y vivienda más cara
 * ¿Qué islas notan menos la estacionalidad? | las Canarias => Tienen buen tiempo todo el año. | las Baleares => Casi todo ocurre en verano. | las Cíes => Se visitan en verano.
 * ¿Qué turismo ayuda más a reducir la estacionalidad? | el de congresos => Funciona en invierno. | el de playa => Se concentra en verano. | el de segunda residencia => Se usa en vacaciones.
 * ¿Para qué sirve una ecotasa? | para compensar el impacto => Se paga por noche. | para atraer más turistas => Encarece un poco el viaje. | para pagar el avión => No va a las aerolíneas.
@@ -1344,6 +1376,7 @@ idea: Todos los caminos salen de Madrid. Para ir de costa a costa hay que dar un
 ! Decir que el tren lleva casi todas las mercancías: las lleva la carretera.
 > Comentar un mapa de transportes: forma de la red, ventajas, problemas y propuestas.
 parejas: Cada transporte, con lo que mejor hace | barco = contenedores de otros continentes ; avión = turistas de otros países ; camión = mercancías puerta a puerta ; tren rápido = viajes entre grandes ciudades
+escribe: Explica las características de la red de transporte española. | Red radial, con centro en Madrid ; La carretera mueve casi todos los viajeros y mercancías ; Alta velocidad extensa, con poco peso del tren de mercancías ; Puertos como Algeciras y Valencia y aeropuertos como Madrid y Barcelona
 * ¿Qué inconveniente tiene una red de transporte radial? | Obliga a pasar por el centro => Para ir entre dos ciudades de la costa hay que dar un rodeo. | Deja sin conexión a la capital => Es justo donde llega todo. | Necesita muchos más barcos => Habla de carreteras y trenes.
 ver: dib 100 56 | bola m 50 28 7 rojo Madrid & bola a 14 12 4 azul & bola b 86 12 4 azul & bola c 14 46 4 azul & bola d 86 46 4 azul & linea 18 14 43 25 tinta & linea 82 14 57 25 tinta & linea 18 44 43 31 tinta & linea 82 44 57 31 tinta ^0
 * ¿Qué ciudades unió el primer AVE, en 1992? | Madrid y Sevilla => Coincidió con la Exposición Universal. | Madrid y Barcelona => Llegó en 2008. | Barcelona y Valencia => Es parte del corredor mediterráneo.

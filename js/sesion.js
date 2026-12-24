@@ -89,7 +89,7 @@
     C.p.innerHTML = '<div class="man"></div><button class="btn" data-sig>Ahora yo</button>'; R.controles($('.man', C.p)); $('[data-sig]', C.p).onclick = () => C.ir(1); C.R = R; C.fin = () => S && S.quita(); R.ir(0, !QUIETO());
   }
 
-  /* ---------- Practica: gráficos, juegos y, al final, el ejercicio guiado ---------- */
+  /* ---------- Practica: gráficos, juegos, el ejercicio guiado y, al final, una respuesta escrita ---------- */
   const baraja = (a, s = 7) => { const b = [...a]; let h = Math.imul(s + 1, 2654435761) >>> 0; for (let i = b.length - 1; i > 0; i--) { h = Math.imul(h ^ (h >>> 15), 2246822519) + 2654435769 >>> 0; h = (h ^ (h >>> 13)) >>> 0; const j = Math.floor(h / 4294967296 * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
   const mezcla = a => { let b = a; for (let s = 3; s < 40; s += 7) { b = baraja(a, s); if (b.some((x, i) => x !== a[i])) break; } return b; };
   const HACER = {
@@ -115,7 +115,7 @@
   }
   function verPractica(C, X) {
     // una cronología se ordena en vez de mirarse; si el tema ya trae un juego de ordenar, sobra
-    const W = X.widgets.filter(w => w[0] !== 'linea').map(w => ({ w })), C_ = X.widgets.filter(w => w[0] === 'linea' && !X.juegos.some(j => j.k === 'orden')).map(w => ({ k: 'orden', n: 'Del más antiguo al más reciente', items: (JSON.parse(w[1] || '{}').h || []).slice(0, 7).map(h => h[1]), pre: (JSON.parse(w[1] || '{}').h || []).map(h => h[0]) })).filter(j => j.items.length > 2), J = [...C_, ...X.juegos], T = [...W, ...(J.length || W.length ? J : [juegoDe(X)].filter(Boolean))]; const sigue = () => X.guias.length ? verGuia(C, X, T.length ? .5 : 0) : C.ir(2), otro = X.guias.length ? 'Ahora, un ejercicio' : 'Ir a la prueba', salta = X.guias.length ? 'Saltar al ejercicio' : 'Saltar a la prueba', parte_ = X.guias.length ? .5 : 1; if (!T.length) return sigue(); let i = 0;
+    const W = X.widgets.filter(w => w[0] !== 'linea').map(w => ({ w })), C_ = X.widgets.filter(w => w[0] === 'linea' && !X.juegos.some(j => j.k === 'orden')).map(w => ({ k: 'orden', n: 'Del más antiguo al más reciente', items: (JSON.parse(w[1] || '{}').h || []).slice(0, 7).map(h => h[1]), pre: (JSON.parse(w[1] || '{}').h || []).map(h => h[0]) })).filter(j => j.items.length > 2), J = [...C_, ...X.juegos], T = [...W, ...(J.length || W.length ? J : [juegoDe(X)].filter(Boolean))]; const sigue = () => X.guias.length ? verGuia(C, X, T.length ? .5 : 0) : X.escribe ? verEscribe(C, X) : C.ir(2), otro = X.guias.length ? 'Ahora, un ejercicio' : X.escribe ? 'Ahora, por escrito' : 'Ir a la prueba', salta = 'Saltar', parte_ = X.guias.length ? .5 : X.escribe ? .7 : 1; if (!T.length) return sigue(); let i = 0;
     const pon = () => {
       const t = T[i]; C.avance(1, i / T.length * parte_); C.m.innerHTML = '<div class="mesa"></div>'; const el = $('.mesa', C.m); C.p.innerHTML = `<span class="muted">${T.length > 1 ? `${i + 1} de ${T.length}` : ''}</span><button class="btn" data-sig style="margin-left:auto">${i < T.length - 1 ? 'Siguiente' : otro}</button>`; const b = $('[data-sig]', C.p); b.onclick = () => { i++; if (i < T.length) pon(); else sigue(); };
       if (t.w) { el.innerHTML = `<div data-w="${t.w[0]}"${t.w[1] ? ` data-o='${t.w[1].replace(/'/g, '&#39;')}'` : ''}></div>`; montar(el); return; }
@@ -148,11 +148,21 @@
 
   /* ---------- el ejercicio guiado: paso a paso, y se insiste hasta acertar ---------- */
   function verGuia(C, X, base) {
-    const Q = X.guias.flatMap(g => g.pasos.map((p, k) => ({ ...p, g, k }))); let i = 0;
+    const Q = X.guias.flatMap(g => g.pasos.map((p, k) => ({ ...p, g, k }))), fin_ = X.escribe ? .8 : 1; let i = 0;
     const pon = () => {
-      const P = Q[i], g = P.g, V = P.ver || g.ver, ult = P.k === g.pasos.length - 1, k0 = V ? V.k + (P.ver ? 0 : P.k) : 0; C.avance(1, base + (1 - base) * i / Q.length);
-      pregunta(C, P, { semilla: i * 5 + P.q.length + 2, base: k0, final: P.ver || ult ? 99 : k0 + 1, pie: `<span class="muted">Ejercicio, paso ${P.k + 1} de ${g.pasos.length}</span>`, boton: i < Q.length - 1 ? 'Siguiente' : 'Ir a la prueba', cola: ult ? ` ${g.fin}` : '', alFin() { C.avance(1, base + (1 - base) * (i + 1) / Q.length); }, sigue() { i++; if (i < Q.length) pon(); else C.ir(2); } });
+      const P = Q[i], g = P.g, V = P.ver || g.ver, ult = P.k === g.pasos.length - 1, k0 = V ? V.k + (P.ver ? 0 : P.k) : 0; C.avance(1, base + (fin_ - base) * i / Q.length);
+      pregunta(C, P, { semilla: i * 5 + P.q.length + 2, base: k0, final: P.ver || ult ? 99 : k0 + 1, pie: `<span class="muted">Ejercicio, paso ${P.k + 1} de ${g.pasos.length}</span>`, boton: i < Q.length - 1 ? 'Siguiente' : X.escribe ? 'Ahora, por escrito' : 'Ir a la prueba', cola: ult ? ` ${g.fin}` : '', alFin() { C.avance(1, base + (fin_ - base) * (i + 1) / Q.length); }, sigue() { i++; if (i < Q.length) pon(); else if (X.escribe) verEscribe(C, X); else C.ir(2); } });
     }; pon();
+  }
+
+  /* ---------- por escrito: se contesta como en el examen y se compara con las claves; cada clave marcada llena la línea del suelo ---------- */
+  function verEscribe(C, X) {
+    const E = X.escribe, k = `esc:${C.m_}:${C.t}`, g = store.get(k, ''); C.avance(1, .85);
+    C.m.innerHTML = `<div class="haz escribe"><div><h2 class="larga">${L(E.q)}</h2><label><span class="oculto">Tu respuesta</span><textarea rows="7" spellcheck="true" placeholder="Escríbelo aquí o en papel, sin mirar.">${esc(g)}</textarea></label><div class="claves" hidden><h3 tabindex="-1">Marca lo que has puesto</h3><ul>${E.c.map(c => `<li><label><input type="checkbox"><i>${N.TIC}</i><span>${L(c)}</span></label></li>`).join('')}</ul><p class="dice" role="status"></p></div></div><div class="pj" style="--p:0">${pieza(C.id)}</div></div>`;
+    C.p.innerHTML = `<span class="muted"></span><button class="btn" data-sig style="margin-left:auto">Ver las claves</button>`; if (/\$/.test(C.m.textContent)) montar(C.m);
+    const t = $('textarea', C.m), cl = $('.claves', C.m), b = $('[data-sig]', C.p), pj = $('.pj', C.m), di = $('.dice', cl); t.oninput = () => store.set(k, t.value);
+    b.onclick = () => { if (!cl.hidden) return C.ir(2); cl.hidden = false; C.avance(1, 1); b.textContent = 'Ir a la prueba'; const h = $('h3', cl); h.focus({ preventScroll: true }); cl.scrollIntoView({ block: 'nearest', behavior: QUIETO() ? 'auto' : 'smooth' }); };
+    cl.onchange = () => { const n = $$('input:checked', cl).length, T = E.c.length; pj.style.setProperty('--p', n / T); gesto($('.pz', pj), n === T ? 'salta' : 'asiente', n === T ? 'abierta' : 'contenta'); di.textContent = n === T ? 'Lo llevas todo.' : `${n} de ${T}. Añade lo que falta con tus palabras.`; di.className = 'dice' + (n === T ? ' si' : ''); }; scrollTo(0, 0);
   }
 
   /* ---------- la prueba: un intento por pregunta y, al final, la nota ---------- */

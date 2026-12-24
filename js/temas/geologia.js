@@ -30,6 +30,7 @@ idea: El mismo terreno visto de lado, desde arriba y puesto en orden.
 ! Leer un mapa geológico como uno de carreteras: los colores son rocas que siguen hacia abajo.
 > Comparar un corte con su mapa, o situar capas en una columna.
 parejas: Herramientas | GPS = situar un punto ; Imágenes de satélite = ver cambios en grandes zonas ; Sismógrafo = registrar terremotos ; Microscopio petrográfico = identificar minerales en lámina delgada
+escribe: Explica qué información dan un mapa geológico, un corte y una columna estratigráfica. | El mapa muestra qué rocas asoman, su edad y las fallas, visto desde arriba ; El corte muestra el terreno de lado, en profundidad ; La columna ordena las capas de más antigua, abajo, a más moderna ; Un afloramiento o un fósil único es patrimonio y no se recupera
 * ¿Quién descubrió el núcleo interno estudiando ondas sísmicas? | Inge Lehmann, en 1936 => Unas ondas llegaban donde no debían. | Alfred Wegener, en 1912 => Propuso la deriva continental. | Marie Tharp, en los años 50 => Cartografió el fondo oceánico.
 ver: tierra p :: Las ondas atraviesan la Tierra | interno ^0
 * ¿Qué capa es la más joven en este corte? | La C => Está encima: se depositó la última. | La A => Es la de abajo: la primera. | La B => Quedó en medio.
@@ -63,6 +64,7 @@ idea: Una canica diría hacia dónde cae la capa. Las bandas repetidas delatan u
 - Si en el centro está la **más antigua**, es un **anticlinal**. Si está la más joven, un **sinclinal**. ^4
 ! Confundir dirección con buzamiento: la dirección es la línea horizontal; el buzamiento, la bajada.
 > Cae como ejercicio práctico: leer un mapa o un corte, o reconocer una estructura en una foto.
+escribe: En un mapa, las capas se repiten a los dos lados de una más antigua. ¿Qué pliegue es? Razónalo. | Es un anticlinal: lo más antiguo está en el centro ; En un sinclinal, el centro es lo más moderno ; La dirección es la línea horizontal de la capa; el buzamiento, su ángulo de inclinación ; El símbolo de buzamiento de un anticlinal señala hacia fuera
 * ¿Qué es la dirección de un estrato? | La orientación de su línea horizontal => Es perpendicular al buzamiento. | El lado hacia el que se inclina => Eso es el sentido del buzamiento. | El grosor que tiene la capa => Eso se lee en la columna.
 ver: dib 100 56 | poli naranja 20,14 62,14 80,40 38,40 :: Un estrato inclinado | linea 26 23 68 23 azul :: Su línea horizontal ^0
 * En un mapa, una línea corta las bandas y las desplaza. ¿Qué es? | Una falla => El terreno se rompió y se movió. | Un pliegue => Repite las bandas, no las corta. | Un río => No desplaza las capas.
@@ -107,6 +109,7 @@ idea: Nadie ha bajado, pero los terremotos la han recorrido entera y nos lo han 
 ! Decir que las placas son solo corteza: son **litosfera**, corteza y la parte rígida del manto.
 > Dibujo de la Tierra por capas: nombrarlas y decir su estado.
 orden: De fuera hacia dentro | corteza > manto > núcleo externo > núcleo interno
+escribe: Explica la estructura interna de la Tierra y cómo se conoce. | Por composición: corteza, manto y núcleo ; Por comportamiento: litosfera rígida, astenosfera plástica, núcleo externo líquido ; Se sabe por las ondas sísmicas, que cambian de velocidad; las S no pasan por líquidos ; Las placas son trozos de litosfera y las mueven la convección y el tirón de la placa que se hunde
 * Las ondas S no aparecen al otro lado de la Tierra. ¿Qué demuestra? | Que hay una capa líquida => Las S no atraviesan líquidos: es el núcleo externo. | Que el centro está hueco => Las ondas P sí lo cruzan. | Que la corteza es muy fina => No frena a las ondas S.
 ver: tierra s :: Las ondas S se paran a medio camino | externo ^0
 * ¿Qué capa de la Tierra es líquida? | el núcleo externo => Las ondas S no lo cruzan. | el manto => Es sólido, aunque fluye muy despacio. | el núcleo interno => La presión lo mantiene sólido.
@@ -144,6 +147,7 @@ idea: Se separan, chocan o se rozan. Cada borde deja su firma: dorsal, fosa, cor
 ! Poner volcanes en todos los bordes: en los transformantes no hay y en el Himalaya casi tampoco.
 > Mapa o corte con placas: identifica el borde y los fenómenos asociados.
 clasifica: ¿Qué borde? | Divergente: dorsal atlántica, rift africano ; Convergente: Andes, Himalaya, Japón ; Transformante: San Andrés
+escribe: Explica los tipos de bordes de placa, con un ejemplo de cada uno. | Divergente: se crea corteza en una dorsal, como la atlántica ; Convergente con subducción: fosa, volcanes y terremotos, como en los Andes ; Colisión de continentes: cordilleras como el Himalaya ; Transformante: rozan sin crear ni destruir, como la falla de San Andrés
 * ¿Dónde es más vieja la corteza oceánica? | Lejos de la dorsal => Nació allí y se fue alejando. | Justo en la dorsal => Ahí acaba de nacer. | Igual en todas partes => La edad crece con la distancia.
 ver: tectonica dorsal :: Aquí nace la corteza ^0
 * ¿Por qué se hunde la placa oceánica al chocar con una continental? | es más densa => Por eso va debajo. | es más grande => El tamaño no decide. | es más caliente => Es más fría y pesada.
@@ -181,6 +185,7 @@ idea: Una fila de islas, un mar a rayas y un puzle de continentes.
 ! Decir que Wegener descubrió las placas: propuso que los continentes se movían, sin saber cómo.
 > Dar pruebas de la tectónica de placas o situar un océano actual en su etapa.
 orden: La vida de un océano | Un continente se abomba y se rompe: rift africano > Entra el mar: mar Rojo > Océano maduro: Atlántico > La corteza vieja se hunde: Pacífico > El océano se cierra: Mediterráneo > Chocan los continentes: Himalaya
+escribe: Explica las pruebas de la deriva continental y de la expansión del fondo oceánico. | Encaje de las costas, fósiles iguales y rocas que siguen en otro continente ; El fondo oceánico es más joven cerca de la dorsal ; Bandas magnéticas simétricas a los dos lados ; Ciclo de Wilson: un océano se abre, crece y se cierra; los puntos calientes, como Hawái, marcan el movimiento
 * Hawái está en medio de una placa. ¿Por qué tiene volcanes? | Por un punto caliente => La placa pasa por encima y deja una fila de islas. | Por una subducción => Está lejos de los bordes. | Por una dorsal => Las dorsales son límites de placa.
 ver: dib 100 56 | caja p 50 30 92 8 gris & bola a 78 22 7 rojo & bola b 60 23 5 verde & bola c 44 24 4 verde & bola d 30 25 3 verde :: Una fila de islas, lejos de cualquier borde | flecha 78 54 78 36 rojo :: Algo caliente sube y no se mueve ^0
 * En una fila de islas volcánicas, ¿cuál es la más joven? | la que está activa => Está encima del punto caliente. | la más alejada => Es la más antigua. | la más grande => El tamaño no da la edad.
@@ -211,6 +216,7 @@ idea: Caliente y despacio, se dobla. Frío y de golpe, se rompe.
 ! Llamar falla a cualquier grieta: si los bloques no se han movido, es una diaclasa.
 > Reconocer en un dibujo el tipo de falla y el esfuerzo que la causó.
 parejas: Fallas | Normal = se estira, el bloque de arriba baja ; Inversa = se comprime, el bloque de arriba sube ; De desgarre = los bloques se deslizan de lado
+escribe: Compara una falla normal, una inversa y una de desgarre. | Normal: por estiramiento, el bloque de encima baja ; Inversa: por compresión, el bloque de encima sube ; Desgarre: los bloques se mueven en horizontal ; Un pliegue se forma si la roca se dobla sin romperse
 * Un bloque ha subido respecto al otro por compresión. ¿Qué falla es? | Inversa => El terreno se acorta. | Normal => Sale cuando el terreno se estira. | De desgarre => Se mueve de lado.
 ver: dib 100 56 | caja a 30 34 36 20 tierra & caja b 70 26 36 20 naranja & flecha 4 34 12 34 rojo & flecha 98 26 90 26 rojo :: Empujan desde los dos lados ^0
 * ¿Qué esfuerzo produce una falla normal? | estirar el terreno => El bloque de encima baja. | comprimir el terreno => Da fallas inversas. | rozar de lado => Da fallas de desgarre.
@@ -252,6 +258,7 @@ idea: Una roca es un puñado de minerales. Para saber cuál es cada uno, ráyalo
 ! Confundir mineral con roca: una roca es un conjunto de uno o varios minerales.
 > Identificar un mineral por dureza, brillo, raya y exfoliación.
 clasifica: ¿De qué clase es? | Silicato: cuarzo, feldespato, olivino ; Carbonato: calcita, dolomita ; Óxido: hematites, magnetita ; Elemento nativo: oro, azufre
+escribe: Explica qué es un mineral y cómo distinguirías la calcita del cuarzo. | Mineral: sólido natural, inorgánico, con composición definida y estructura ordenada ; La roca es una mezcla de uno o varios minerales ; El cuarzo raya el vidrio, dureza 7; la calcita no, dureza 3 ; La calcita burbujea con ácido clorhídrico diluido; diamante y grafito son el mismo elemento con distinta estructura
 * Un mineral raya el vidrio y no hace burbujas con ácido. ¿Cuál puede ser? | cuarzo => Tiene dureza 7. | calcita => Se deja rayar y hace burbujas. | talco => Es el más blando.
 * ¿Por qué el vidrio no es un mineral? | sus átomos no están ordenados => Le falta estructura cristalina. | se rompe con facilidad => Muchos minerales también. | le falta un color propio => Al cuarzo también.
 * ¿Qué propiedad engaña más para reconocer un mineral? | el color => El mismo mineral puede tener varios. | la raya => Suele ser fija. | la dureza => Es muy fiable.
@@ -282,6 +289,7 @@ idea: Con tiempo, cristales grandes; con prisa, diminutos; de golpe, vidrio.
 - Al final sale el cuarzo. Este orden son las **series de Bowen**. ^4
 ! Creer que granito y basalto solo se diferencian en el tamaño del cristal: también en la sílice.
 > Foto de una roca ígnea: decir dónde y cómo se enfrió.
+escribe: Compara el granito y el basalto. | Los dos vienen de un magma que se enfría ; Granito: plutónica, se enfría despacio y tiene cristales grandes ; Basalto: volcánica, se enfría deprisa y casi no se ven ; El granito es claro y rico en sílice; el basalto, oscuro y con menos sílice
 * Una roca negra no tiene cristales y parece vidrio. ¿Cómo se enfrió? | De golpe => Los átomos no tuvieron tiempo de ordenarse. | Muy despacio => Tendría cristales grandes. | Sin fundirse => Entonces sería metamórfica.
 ver: roca obsidiana :: Una roca negra y brillante ^0
 * ¿Por qué explota un magma rico en sílice? | Porque es viscoso y atrapa los gases => La presión sube hasta que revienta. | Porque es muy fluido y corre rápido => Ese es el básico, y es tranquilo. | Porque está mucho más caliente => Suele estar menos caliente que el básico.
@@ -327,6 +335,7 @@ idea: Arena que se hace piedra. Y piedra que, sin fundirse, se convierte en otra
 > Identificar rocas en fotografía y justificar su origen.
 orden: Metamorfismo de una arcilla, de menos a más intenso | Pizarra > Filita > Esquisto > Gneis
 clasifica: ¿De qué familia es? | Ígnea: granito, basalto, pumita ; Sedimentaria: caliza, arenisca, yeso, carbón ; Metamórfica: mármol, pizarra, cuarcita
+escribe: Explica cómo se convierte un barro en pizarra y después en gneis. | El barro se entierra, se compacta y se cementa: es una lutita, sedimentaria ; Con presión y temperatura se hace pizarra: metamorfismo sin fundir ; Al aumentar pasa a esquisto y a gneis, con minerales en láminas o bandas ; Si se funde, vuelve a ser magma y sigue el ciclo
 * ¿Cómo distingues el mármol de la cuarcita? | El mármol hace burbujas con ácido => Es calcita; la cuarcita es cuarzo, más duro y sin reacción. | El mármol es siempre más blanco => Los dos pueden ser blancos. | El mármol pesa mucho más => Se parecen bastante.
 ver: roca marmol :: Granos blancos encajados ^0
 * Una roca tiene láminas paralelas y se parte en hojas. ¿De qué familia es? | Metamórfica => Las láminas las ordena la presión: foliación. | Ígnea => Sus cristales no van en paralelo. | Sedimentaria => Tiene estratos, no minerales orientados.
@@ -359,6 +368,7 @@ idea: El viaje de una piedra empieza por deshacerse sin moverse.
 ! Decir «erosión» cuando la roca se rompe sin moverse: eso es meteorización.
 > Decir qué proceso se ve en una foto y si es físico, químico o biológico.
 orden: El viaje de una piedra | meteorización > erosión > transporte > sedimentación
+escribe: Diferencia meteorización, erosión, transporte y sedimentación. | Meteorizar es romper o alterar la roca en el sitio ; Física: el hielo o la sal la parten; química: el agua cambia sus minerales ; Erosionar es arrancar el material ; Después se transporta y se deposita donde el agente pierde fuerza
 * Un granito se deshace en arena sin moverse del sitio. ¿Qué proceso es? | Meteorización => Se altera en el lugar. | Erosión => Exige arrancar y llevarse el material. | Sedimentación => Es depositarlo.
 ver: roca granito :: Los granos empiezan a soltarse ^0
 * El hierro de una roca se vuelve rojizo al aire. ¿Qué es? | meteorización química => El oxígeno lo oxida. | meteorización física => No cambia la composición. | sedimentación => Es soltar materiales.
@@ -390,6 +400,7 @@ idea: Arriba corta, en medio lleva y abajo suelta. Todo depende de la energía q
 ! Decir que todos los ríos acaban en delta: si el mar se lleva la arena, queda un estuario.
 > Foto o bloque diagrama: identificar formas, agente y clima.
 parejas: Cada tramo del río, con lo que hace | curso alto = erosiona ; curso medio = transporta ; curso bajo = deposita
+escribe: Explica cómo cambia el trabajo del río desde la montaña hasta el mar. | Curso alto: mucha pendiente, excava un valle en V ; Curso medio y bajo: meandros, erosiona en la orilla de fuera y deposita en la de dentro ; Llanuras de inundación y terrazas ; En la desembocadura forma un delta o un estuario
 * ¿Por qué un río deposita primero lo más grueso? | Porque al frenarse pierde energía => Lo fino sigue viajando. | Porque lo grueso flota mejor => Rueda por el fondo. | Porque el mar empuja hacia arriba => También ocurre lejos del mar.
 ver: dib 100 56 | curva azul 4,10 24,22 44,38 70,44 96,46 & bola a 40 30 5 gris & bola b 60 38 3 gris & bola c 82 43 1.6 gris :: Los cantos, según el sitio ^0
 * ¿En qué lado de un meandro se deposita la arena? | En el de dentro => Allí el agua va más lenta. | En el de fuera => Ahí va deprisa y arranca. | En los dos por igual => La velocidad no es la misma.
@@ -423,6 +434,7 @@ idea: Tres escultores muy distintos. Cada uno deja su firma en el paisaje.
 ! Confundir valle fluvial y glaciar: en V lo hace el agua; en U, el hielo.
 > Foto de un relieve: nombrar la forma y el agente que la ha hecho.
 clasifica: ¿Qué agente lo hizo? | Glaciar: valle en U, morrena, circo ; Río: meandro, valle en V, terraza ; Agua subterránea: dolina, estalactita
+escribe: Compara un valle glaciar con uno fluvial y cita otra forma del viento y otra del mar. | El glaciar da un valle en U; el río, uno en V ; El hielo deja morrenas, circos y rocas estriadas ; Viento: dunas o rocas pulidas ; Mar: acantilados que retroceden, playas y flechas de arena
 * Un montón de piedras de todos los tamaños mezcladas. ¿Quién lo dejó? | un glaciar => El hielo no ordena. | un río => Las ordena por tamaño. | el viento => Solo mueve granos finos.
 * ¿Por qué cara sube la arena en una duna? | por la suave => Y cae por la empinada. | por la empinada => Por ahí resbala. | por las dos => El viento viene de un lado.
 * ¿Qué es un tómbolo? | arena que une una isla a tierra => La depositan las olas. | un pilar en medio del mar => Es un farallón. | una cueva en un acantilado => La abren las olas.
@@ -452,6 +464,7 @@ idea: Una gota abre la cueva y otra la decora. La roca decide el paisaje.
 ! Decir que el agua pura disuelve la caliza: hace falta el $CO_2$ que la vuelve ácida.
 > Bloque de un paisaje de caliza: nombrar lapiaz, dolina, cueva, estalactita.
 parejas: Cada roca, con su paisaje | granito = bolas ; caliza = cuevas ; arcilla = cárcavas ; yeso = hundimientos
+escribe: Explica cómo se forma una cueva en la caliza. | El agua de lluvia toma $\text{CO}_2$ y se vuelve un poco ácida ; Disuelve la caliza por las grietas: es la carbonatación ; Se forman galerías y simas; en la superficie, dolinas y lapiaz ; El goteo deposita calcita: estalactitas y estalagmitas
 * ¿Cómo se forma una estalactita? | La gota pierde $CO_2$ y deja calcita => Es la disolución al revés. | El agua del techo se congela => Eso es un carámbano. | Cae barro del techo y se seca => Está hecha de calcita.
 ver: dib 100 56 | caja t 50 8 90 12 claro techo & poli papel 44,14 56,14 50,32 & bola g 50 36 2 azul :: Una gota cuelga del techo | mueve g 50 50 :: Cae, pero algo se queda ^0
 * ¿Qué cae del techo de una cueva hacia abajo? | una estalactita => Crece gota a gota. | una estalagmita => Sube desde el suelo. | una dolina => Es un hoyo en la superficie.
@@ -495,6 +508,7 @@ idea: Lo de abajo es más viejo, lo que corta es más joven y a veces falta una 
 - La falla lo corta todo: es lo último. ^5
 ! Olvidar la erosión: una **discordancia** indica un periodo sin sedimentación o con erosión.
 > Interpretar un corte geológico: ordena sedimentación, plegamiento, fallas, intrusiones y erosión.
+escribe: En un corte hay capas plegadas, una falla que las corta y encima capas horizontales sin romper. Cuenta la historia en orden. | Se depositan las capas de abajo, en horizontal ; Se pliegan y después se rompen con la falla ; Se erosionan: queda una discordancia ; Se depositan las capas de arriba, más jóvenes que la falla
 * ¿Qué indica una discordancia? | Un tiempo sin depósito o con erosión => Entre las dos series falta registro. | Un terremoto que partió las capas => Eso sería una falla. | Un magma que atravesó las capas => Eso sería un dique.
 ver: corte A B | pliega | erosiona | C ^3
 * Una falla corta A, B y un dique. ¿Qué es más reciente? | La falla => Corta a todos los demás. | El dique => La falla lo atraviesa. | La capa A => Es la más antigua.
@@ -532,6 +546,7 @@ idea: Unos fósiles dicen de qué época es la capa. Unos átomos dicen de qué 
 = Lo que queda del isótopo padre: $N=N_0\cdot\left(\frac12\right)^{t/T}$
 ! Usar carbono-14 para fechar un dinosaurio: solo sirve hasta unos 50 000 años.
 > Calcular la edad de una roca a partir del isótopo que queda.
+escribe: Explica la diferencia entre edad relativa y absoluta. | Relativa: dice qué es antes y qué es después, sin años ; Usa la superposición, los cortes y los fósiles guía ; Un buen fósil guía vivió poco tiempo y en muchos sitios ; Absoluta: da años con la desintegración de isótopos y su periodo
 * ¿Qué especie sirve como fósil guía? | La A => Duró poco y vivió en muchos sitios: fecha bien en cualquier lugar. | La B => Duró demasiado: no señala una época concreta. | La C => Solo sirve en esa isla.
 ver: compara filas: Cuánto duró ; Dónde vivió | [shell] Especie A: 2 millones de años ; Todos los mares | [fish] Especie B: 200 millones de años ; Todos los mares | [bug] Especie C: 2 millones de años ; Una sola isla ^2
 num: Queda la mitad del isótopo padre y su periodo es de 1300 millones de años. ¿Cuántos millones de años tiene la roca? | 1300 | => Ha pasado justo un periodo.
@@ -569,6 +584,7 @@ idea: Si la Tierra tuviera un día, los dinosaurios llegarían casi a las once d
 > Situar un suceso en su era o una zona de España en su orogenia.
 orden: Las eras, de más antigua a más reciente | Precámbrico > Paleozoico > Mesozoico > Cenozoico
 parejas: ¿Cuándo pasó? | Primeros animales con caparazón abundantes = inicio del Paleozoico ; Pangea ya formada = final del Paleozoico ; Dinosaurios = Mesozoico ; Orogenia alpina: Pirineos y Béticas = Cenozoico
+escribe: Resume la historia geológica de la península ibérica. | Macizo Ibérico: rocas antiguas plegadas en la orogenia Varisca, en el Paleozoico ; Mesozoico: mares que dejan calizas en el este ; Cenozoico: la orogenia Alpina levanta Pirineos y Béticas ; Se rellenan las cuencas del Ebro, el Duero, el Tajo y el Guadalquivir
 * ¿Qué era ocupa la mayor parte de la historia de la Tierra? | el Precámbrico => Casi nueve décimas partes. | el Paleozoico => Dura unos 290 millones de años. | el Cenozoico => Es la más corta.
 * ¿Qué parte de España es la más antigua? | el Macizo Ibérico => Orogenia varisca. | los Pirineos => Orogenia alpina. | las cuencas de los ríos => Son su relleno, más reciente.
 * Una roca conserva ondas como las de la playa. ¿Qué principio usas para interpretarla? | el actualismo => El presente explica el pasado. | la superposición => Ordena capas. | las relaciones de corte => Ordenan fallas y diques.
@@ -604,6 +620,7 @@ idea: El Sol calienta el ecuador, el aire sube, llueve y baja seco sobre el desi
 ! Creer que cuanto más subes en la troposfera, más calor hace por estar más cerca del Sol: enfría.
 > Dibujar la circulación del aire y explicar dónde están selvas y desiertos.
 parejas: Cada capa, con lo que pasa en ella | troposfera = nubes y lluvia ; estratosfera = ozono ; mesosfera = meteoros ; termosfera = auroras
+escribe: Explica las capas de la atmósfera y por qué hay vientos constantes. | Troposfera: el tiempo; estratosfera: la capa de ozono ; El ecuador recibe más calor que los polos ; El aire caliente sube en el ecuador y baja hacia los $30^\circ$: células de circulación ; El efecto Coriolis desvía el viento a la derecha en el hemisferio norte
 * ¿Por qué hay desiertos cerca de los 30° de latitud? | Porque allí baja aire seco => Ya soltó la lluvia en el ecuador. | Porque allí cae más sol que en el ecuador => El máximo está en el ecuador. | Porque allí nunca sopla el viento => De ahí salen los alisios.
 ver: dib 100 56 | caja v 20 50 36 8 verde ecuador & caja d 72 50 48 8 ambar 30° & flecha 20 44 20 14 rojo :: En el ecuador el aire sube y llueve | flecha 24 12 68 12 azul & flecha 72 14 72 44 azul :: Ya seco, viaja y baja ^0
 * ¿Qué gas es el más abundante del aire? | el nitrógeno => 78 de cada 100 partes. | el oxígeno => Son 21 partes. | el dióxido de carbono => Ni la décima parte de una.
@@ -638,6 +655,7 @@ idea: El aire que baja despeja; el que sube, moja. Y el mar reparte calor como u
 ! Mezclar tiempo (lo que hace hoy) con clima (la media de muchos años).
 > Comentar un mapa del tiempo: centros de presión, frentes y viento.
 clasifica: ¿Anticiclón o borrasca? | Anticiclón: el aire desciende, cielo despejado, altas presiones ; Borrasca: el aire asciende, frentes y lluvia, bajas presiones
+escribe: Compara un anticiclón con una borrasca y explica qué hacen las corrientes marinas. | Anticiclón: presión alta, el aire baja y hay tiempo estable ; Borrasca: presión baja, el aire sube, se enfría y llueve ; Casi toda el agua está en el mar; la dulce, sobre todo en hielo ; Las corrientes llevan calor del ecuador a los polos
 * En el mapa del tiempo hay una B sobre España. ¿Qué tiempo hará? | Nubes y lluvia => En una borrasca el aire sube y se condensa. | Cielo despejado => Eso es un anticiclón. | Calma y niebla => Es propio de altas presiones en invierno.
 ver: dib 100 56 | bola a 50 28 22 claro & bola b 50 28 15 suave & T 50 28 B :: Una B: bajas presiones ^0
 * En un mapa del tiempo las isobaras están muy juntas. ¿Qué habrá? | viento fuerte => La presión cambia deprisa. | calma => Estarían separadas. | niebla => Pide aire quieto.
@@ -676,6 +694,7 @@ idea: Demasiada manta, un agujero, una tapadera y un lago sin aire.
 - La **DBO** mide el oxígeno que gastan los microbios: cuanto más alta, más contaminada el agua. ^3
 ! Culpar al agujero de ozono del calentamiento: son dos problemas con causas distintas.
 > Suele pedirse interpretar un gráfico o un esquema y explicar causa y consecuencia.
+escribe: Diferencia el efecto invernadero del agujero de ozono y explica la eutrofización. | Invernadero: los gases retienen el calor que sale de la Tierra; el $\text{CO}_2$ lo aumenta ; Ozono: los CFC destruyen la capa que filtra los rayos ultravioleta ; Eutrofización: sobran nutrientes, crecen algas y tapan la luz ; Al pudrirse gastan el oxígeno y mueren los peces
 * Un lago recibe abono de los campos y mueren los peces. ¿De qué mueren? | De falta de oxígeno => Lo gastan las bacterias al descomponer las algas. | Del veneno del abono => El nitrato alimenta a las algas. | Del frío del agua => No cambia la temperatura.
 ver: cadena [sprout] Llega abono > [waves] Crecen algas > [bug] Las bacterias las descomponen ^1
 * ¿Qué hace un gas de efecto invernadero? | Retiene parte del calor del suelo => Lo absorbe y lo devuelve. | Frena los rayos ultravioleta => Eso lo hace el ozono. | Tapa la luz del Sol => La luz visible pasa.
@@ -718,6 +737,7 @@ idea: No todo lo que hay se puede sacar, y no todo lo que se saca vuelve.
 ! Usar «recurso» y «reserva» como si fueran lo mismo.
 > Clasificar recursos y comparar dos fuentes de energía.
 parejas: No es lo mismo | Recurso = todo lo que hay y podría aprovecharse ; Reserva = la parte que se puede extraer con beneficio hoy ; Yacimiento = lugar donde un mineral está concentrado ; Mena = el mineral que interesa ; Ganga = lo que lo acompaña y se desecha
+escribe: Explica la diferencia entre recurso y reserva, y entre mena y ganga. | Recurso: todo lo que hay; reserva: lo que hoy sale rentable sacar ; Una reserva cambia con el precio y la tecnología ; Mena: el mineral útil; ganga: lo que se tira ; Un recurso es renovable si se repone al ritmo al que se gasta
 * ¿Cuándo es renovable el agua subterránea? | Si sacas menos de lo que entra => Algunas son fósiles y tardan milenios. | Si el pozo es bastante hondo => La profundidad no la repone. | Si se usa solo para regar => Cuenta cuánto se saca, no para qué.
 ver: acuifero lluvia :: La lluvia lo llena | pozo ^0
 * Sube el precio del litio. ¿Qué aumenta? | Las reservas => Compensa extraer más yacimientos. | Los recursos => El litio que hay es el mismo. | La ganga => Es el material que se desecha.
@@ -757,6 +777,7 @@ idea: Un centímetro de suelo tarda siglos. El mejor residuo es el que no existe
 orden: Un perfil, de arriba abajo | Horizonte O: hojas y restos > Horizonte A: humus, oscuro > Horizonte B: arcillas y sales acumuladas > Horizonte C: roca rota > Roca madre
 orden: Qué hacer, de mejor a peor | Prevenir > Reutilizar > Reciclar > Valorizar (sacar energía) > Verter
 clasifica: Medidas frente a un impacto | Preventiva: evaluar el impacto antes de abrir la mina ; Correctora: replantar la ladera ; Compensatoria: proteger otra zona a cambio
+escribe: Explica cómo se forma un suelo, por qué se pierde y cómo se evita. | La roca se altera y se mezcla con materia orgánica, y aparecen horizontes ; Tarda siglos en formarse ; Se pierde por talar, por incendios o por arar a favor de la pendiente ; Se evita con vegetación, terrazas y arado siguiendo las curvas de nivel
 * ¿En qué horizonte está el humus? | En el A => Es la capa oscura y fértil. | En el B => Ahí se acumulan arcilla y sales. | En el C => Es roca rota.
 ver: suelo o :: Un suelo, por capas | marca A ^0
 * Una botella de vidrio vacía. ¿Qué es lo mejor? | Rellenarla y volver a usarla => Reutilizar gasta menos que fundirla. | Fundirla para hacer otra => Reciclar está bien, pero gasta energía. | Llevarla al vertedero => Es la peor opción.
@@ -791,6 +812,7 @@ idea: Una esponja de piedra que se llena despacio y se estropea deprisa.
 - Se recarga solo por donde la capa asoma, así que tarda mucho en limpiarse si se contamina.
 ! Imaginar un acuífero como un lago subterráneo: el agua está en los poros de la roca.
 > Corte con pozos: explicar por qué uno se seca o sale salado.
+escribe: Explica qué es un acuífero y qué ocurre si se saca demasiada agua. | Roca porosa y permeable llena de agua, sobre una impermeable ; El nivel freático es el límite de la zona llena ; Si se extrae más de lo que entra, el nivel baja y se secan fuentes y humedales ; Junto a la costa entra agua del mar: intrusión salina
 * ¿Qué roca deja pasar mejor el agua? | la grava => Sus huecos son grandes y conectados. | la arcilla => Es porosa, pero no la deja pasar. | la pizarra => Es casi impermeable.
 * Un pozo saca más agua de la que entra. ¿Qué le pasa al nivel freático? | baja => Hay sobreexplotación. | sube => Haría falta más lluvia. | se congela => No tiene relación.
 * ¿En qué fase de la depuradora trabajan las bacterias? | en la secundaria => Se comen la materia orgánica. | en la primaria => Se deja posar lo que pesa. | en el pretratamiento => Se quitan los objetos grandes.
@@ -835,6 +857,7 @@ idea: Un volcán en una isla vacía no es un riesgo. Hace falta alguien en su ca
 ! Confundir el agujero de la capa de ozono con el efecto invernadero: son problemas distintos con causas distintas.
 > Caso práctico: separar peligrosidad, exposición y vulnerabilidad y proponer medidas.
 clasifica: ¿Qué factor reduces? | Exposición: no construir en el cauce, evacuar ; Vulnerabilidad: edificios sismorresistentes, simulacros ; Peligrosidad: una presa que lamina la avenida
+escribe: Explica los tres factores del riesgo con un ejemplo. | Peligrosidad: probabilidad e intensidad del fenómeno ; Exposición: personas y bienes que hay en la zona ; Vulnerabilidad: lo fácil que es que se dañen ; El riesgo es el producto: un volcán en una isla vacía no es un riesgo
 * ¿Qué riesgo no se puede predecir hoy? | Un terremoto => Se sabe dónde es probable, pero no cuándo. | Una erupción => Suele avisar con temblores y gases. | Una gran tormenta => Se anuncia con días de margen.
 ver: red [search] ¿Se puede predecir? | [activity] Terremoto ; [mountain] Erupción ; [cloud-lightning] Tormenta ^0
 * Refuerzas los edificios de una ciudad. ¿Qué factor baja? | la vulnerabilidad => Sufrirán menos daño. | la peligrosidad => El terremoto será igual. | la exposición => Vive la misma gente.
@@ -870,6 +893,7 @@ idea: Unos avisan y otros no. La energía es una; los daños dependen de dónde 
 ! Decir que un terremoto tiene varias magnitudes: tiene una; lo que cambia es la intensidad.
 > Diferenciar foco, epicentro, magnitud e intensidad en un caso real.
 clasifica: ¿Magnitud o intensidad? | Magnitud: energía liberada, un solo valor ; Intensidad: daños en un lugar, cambia con la distancia
+escribe: Compara magnitud e intensidad y explica por qué unos volcanes son más peligrosos. | Magnitud: energía liberada; un solo valor por terremoto ; Intensidad: los daños en cada lugar; cambia con la distancia ; Magma viscoso y con gases: erupción explosiva, con nubes ardientes ; Magma fluido: coladas lentas
 * ¿Por qué es menos mortal una erupción como las de Hawái? | Porque la lava es fluida y no explota => Destruye bienes, pero da tiempo a irse. | Porque la lava sale casi fría => Ronda los 1100-1200 °C. | Porque no contiene nada de gas => Sí lo hay, pero escapa sin violencia.
 ver: volcan escudo ^0
 * Un mismo terremoto se siente más en un pueblo que en otro. ¿Qué cambia? | La intensidad => Mide el efecto en cada lugar. | La magnitud => Es una sola para cada terremoto. | El epicentro => Es un punto fijo.
@@ -900,6 +924,7 @@ idea: El río no se sale: vuelve a su sitio. Y a veces el suelo se va hacia abaj
 ! Pensar que una rambla seca es segura: puede llenarse en minutos.
 > Casos prácticos con mapa: inundaciones, deslizamientos o contaminación de un acuífero.
 clasifica: ¿Qué riesgo reduce cada medida? | Inundación: no construir en el cauce, avisar de la crecida ; Deslizamiento: plantar en la ladera, drenar el agua
+escribe: Explica las causas de una inundación y tres medidas para reducir el daño. | Lluvia intensa, cauces ocupados y suelo sin vegetación o asfaltado ; Medida predictiva: avisos meteorológicos y mapas de riesgo ; Preventiva: no construir en la llanura de inundación ; Estructural: presas, diques o limpieza de cauces
 * Construyes una casa en una rambla seca. ¿Qué factor de riesgo aumentas? | La exposición => Pones bienes y personas en el camino del agua. | La peligrosidad => La lluvia será la misma. | La magnitud => Es una medida de los terremotos.
 ver: dib 100 56 | poli lima 2,54 2,26 30,30 42,46 58,46 70,30 98,26 98,54 & t 50 52 rambla seca :: Una rambla lleva agua pocos días al año | caja c 50 41 10 10 naranja casa :: Y en medio, una casa ^1
 * ¿Cuál es el riesgo natural que más daños causa en España? | las inundaciones => Sobre todo en el Mediterráneo. | los volcanes => Solo hay activos en Canarias. | los aludes => Afectan a poca gente.

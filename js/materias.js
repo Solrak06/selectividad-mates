@@ -26,6 +26,7 @@
      pre: preg | bien => … | mal => …                predicción: Míralo se para hasta que respondes
      num: preg | 4,9 | m/s² => por qué               pregunta con respuesta numérica
      hueco: Texto con [palabra/otra válida] => por qué      completar escribiendo
+     escribe: pregunta | clave ; clave ; clave       una por lección: se contesta por escrito y se compara con las claves que tiene que llevar
      paso num: …   paso hueco: …                     lo mismo, como paso de una guía
      ver: tipo argumentos ^1       escena que acompaña a la guía, el paso o la pregunta de arriba; empieza en el paso 1 y se completa al acertar
    En las líneas con « | », « => », « > », « ; » y « = » los separadores llevan espacios y no cuentan dentro de $...$.
@@ -113,7 +114,7 @@
       if ((m = l.match(/^# (.+)$/))) {
         const [id, titulo, bloque] = m[1].split('|').map(x => x.trim());
         if (t && sec) cierra();
-        t = { id, titulo, bloque, idea: '', secciones: [], formulas: [], errores: [], examen: [], tarjetas: [], widgets: [], guiadas: [], guias: [], juegos: [] }; temas.push(t); sec = null; continue;
+        t = { id, titulo, bloque, idea: '', secciones: [], formulas: [], errores: [], examen: [], tarjetas: [], widgets: [], guiadas: [], guias: [], juegos: [], escribe: null }; temas.push(t); sec = null; continue;
       }
       if ((m = l.match(/^idea: (.+)$/))) { t.idea = m[1]; continue; }
       if ((m = l.match(/^## (.+)$/))) { nueva(m[1]); continue; }
@@ -121,6 +122,7 @@
       if ((m = l.match(/^! (.+)$/))) { t.errores.push(m[1]); continue; }
       if ((m = l.match(/^> (.+)$/))) { t.examen.push(m[1]); continue; }
       if ((m = l.match(/^(?:\*|(num|hueco):) (.+)$/))) { t.guiadas.push(ult = TIPO[m[1] || ''](m[2])); continue; }
+      if ((m = l.match(/^escribe: (.+)$/))) { const [q, c = ''] = parte(m[1], ' | '); t.escribe = { q, c: parte(c, ' ; ').filter(Boolean) }; continue; }
       if ((m = l.match(/^guia: (.+)$/))) { t.guias.push(ult = { e: m[1], pasos: [], fin: '' }); continue; }
       if ((m = l.match(/^paso(?: (num|hueco))?: (.+)$/))) { t.guias[t.guias.length - 1].pasos.push(ult = TIPO[m[1] || ''](m[2])); continue; }
       if ((m = l.match(/^ver: (.+)$/))) { ult.ver = conEsc(m[1]); continue; }

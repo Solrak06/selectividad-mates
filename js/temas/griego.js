@@ -22,6 +22,7 @@ idea: Un tercio de las letras ya lo lees sin saberlo. Las demás se aprenden en 
 ! Leer ρ como *p* y ν como *v*: son *r* y *n*.
 > Análisis de sustantivos y verbos del texto.
 parejas: ¿Qué letra es? | φ = f ; θ = z ; χ = j ; ψ = ps ; η = e larga ; ω = o larga
+escribe: Transcribe *Σωκράτης*, *φιλοσοφία* y *Ἑλλάς* y explica qué indican los signos. | Sócrates, filosofía, Hélade ; El espíritu áspero de *Ἑλλάς* suena como una h aspirada ; El espíritu suave no suena ; El acento va sobre la vocal tónica, y la iota suscrita, debajo
 * ¿Qué palabra española se esconde en θέατρον? | teatro => θ dio *t* en español, y ρ es una r. | tratado => Fíjate en la secuencia: θ, ε, α, τ, ρ. | dentro => La primera letra es una zeta griega, θ.
 ver: muda θέατρον > teatro ^0
 * ¿Qué letra griega suena como *n*? | ν => Parece una uve, pero es una ene. | η => Es una *e* larga. | μ => Es la *m*.
@@ -54,6 +55,7 @@ idea: El griego lleva el artículo delante del nombre, y el artículo te dice el
 - Queda además un vocativo, para llamar: ὦ φίλε, ¡amigo!
 ! Confundir τάς, acusativo plural, con τῆς, genitivo singular.
 clasifica: ¿Qué caso marca el artículo? | Nominativo: ὁ, ἡ, οἱ ; Acusativo: τόν, τήν, τούς ; Genitivo: τοῦ, τῆς, τῶν ; Dativo: τῷ, τῇ, τοῖς
+escribe: Analiza *τοῦ ἀνθρώπου* y *τοὺς ἀνθρώπους* y explica para qué sirve el artículo al traducir. | *Τοῦ ἀνθρώπου*: genitivo singular masculino, «del hombre» ; *Τοὺς ἀνθρώπους*: acusativo plural masculino, «a los hombres» ; El artículo dice caso, género y número aunque dudes del nombre ; Todo lo que queda entre el artículo y su nombre va con él
 * τοῖς στρατιώταις. ¿Qué caso es? | Dativo plural => La iota y la sigma del artículo lo marcan. | Acusativo plural => Sería τοὺς στρατιώτας. | Genitivo plural => Sería τῶν στρατιωτῶν.
 * ¿Qué caso griego indica con qué se hace algo? | El dativo => Hereda el instrumento, que en latín iba en ablativo. | El genitivo => Se queda con el origen y la posesión. | El acusativo => Es el complemento directo.
 * αἱ μοῦσαι. ¿Qué función puede tener? | Sujeto => αἱ es nominativo plural femenino. | Complemento directo => Sería τὰς μούσας. | Complemento del nombre => Sería τῶν μουσῶν.
@@ -90,6 +92,7 @@ idea: La raíz se queda quieta y la terminación cambia. Con dos modelos lees la
 - En español hay que pasarlo a plural. ^3
 ! Olvidar que un sujeto neutro plural lleva el verbo en singular.
 parejas: Enunciado y declinación | ἡμέρα, ἡμέρας = primera ; λόγος, λόγου = segunda ; δῶρον, δώρου = segunda, neutro ; φύλαξ, φύλακος = tercera
+escribe: Declina *λόγος* en singular y explica la regla *τὰ ζῷα τρέχει*. | *Λόγος, λόγε, λόγον, λόγου, λόγῳ* ; Es de la segunda declinación, masculino ; Un sujeto neutro plural lleva el verbo en singular ; «Los animales corren»; *ἡμέρα* es de la primera
 * ¿Qué caso es τοῦ λόγου? | Genitivo singular => El artículo τοῦ no deja dudas. | Acusativo singular => Sería τὸν λόγον. | Dativo singular => Sería τῷ λόγῳ, con iota suscrita.
 ver: declina λόγ | ος azul Nominativo | ον verde Acusativo | ου naranja ¿? ^2
 * τὰ δῶρα καλά ἐστιν. ¿Cómo se traduce? | Los regalos son bonitos => Neutro plural con el verbo en singular. | El regalo es bonito => Sería τὸ δῶρον καλόν ἐστιν. | La puerta es bonita => δῶρον es *regalo*; de ahí, *Teodoro*.
@@ -117,6 +120,7 @@ idea: El nominativo despista. La raíz de verdad está en el genitivo, y por eso
 ! Buscar la raíz en el nominativo: hay que mirar el genitivo.
 > Análisis morfológico de sustantivos del texto: caso, número, género y enunciado.
 orden: Encontrar la raíz de un nombre de la tercera | Busca el nominativo en el diccionario > Lee el genitivo que lo acompaña > Quita la terminación -ος > Ya puedes declinarlo
+escribe: Explica por qué *φύλαξ* tiene el genitivo *φύλακος*. | El genitivo muestra la raíz: *φυλακ-* ; En nominativo se añade una sigma: *κ + σ = ξ* ; Dativo plural: *φύλαξι*, con el mismo choque ; Por eso el diccionario da nominativo y genitivo
 * El diccionario dice ἐλπίς, ἐλπίδος (esperanza). ¿De qué declinación es? | De la tercera => El genitivo acaba en -ος. | De la segunda => El genitivo acabaría en -ου. | De la primera => El genitivo acabaría en -ας o -ης.
 ver: palabra ἐλπίδ-ος | 2 naranja genitivo | 1 verde la raíz ^1
 * ¿Qué resulta de juntar κ y ς en φύλαξ? | ξ => Se escribe con una sola letra. | ψ => Esa sale de π, β o φ con sigma. | ζ => Es otra consonante, sin relación.
@@ -152,6 +156,7 @@ idea: Mira el principio, el medio y el final del verbo: cada letra añadida camb
 - Aumento y sigma: aoristo. ^4
 ! Buscar en el diccionario una forma con aumento: primero hay que quitárselo.
 clasifica: ¿Qué pista ves? | Solo aumento: ἔλυον, ἔλυες ; Solo sigma: λύσω, λύσεις ; Aumento y sigma: ἔλυσα, ἔλυσαν ; Reduplicación: λέλυκα, λέλυκας
+escribe: Analiza *λύει*, *ἔλυε*, *λύσει* y *ἔλυσε*. | *Λύει*: presente, «desata» ; *Ἔλυε*: imperfecto, con aumento; «desataba» ; *Λύσει*: futuro, con sigma; «desatará» ; *Ἔλυσε*: aoristo, con aumento y sigma; «desató»
 * ¿Qué significa λύσομεν? | desataremos => Sigma sin aumento, y -ομεν. | desatamos => Sería λύομεν, sin sigma. | desatábamos => Sería ἐλύομεν, con aumento.
 ver: palabra λύ-σ-ομεν | parte | 1 ambar desatar | 3 azul nosotros | 2 verde sigma ^3
 * ¿Qué tiempo es ἤκουον, de ἀκούω? | Imperfecto => La α se ha alargado en η: es un aumento. | Presente => Sería ἀκούω o ἀκούουσιν. | Futuro => El futuro no alarga la vocal inicial.
@@ -193,6 +198,7 @@ idea: Repetir la primera letra, esconder la sigma o cambiar la raíz: tres maner
 - No hay truco: son muy frecuentes y se aprenden.
 ! Confundir imperfecto y aoristo: el imperfecto dura; el aoristo es un hecho entero.
 orden: Identificar una forma verbal | Mira si hay aumento o reduplicación > Busca una sigma o una kappa > Lee la persona al final > Quita todo y busca el presente
+escribe: Compara *λέλυκα*, *ἔλυσα* y *ἔλαβον*. | *Λέλυκα*: perfecto, con reduplicación y kappa ; Dice el resultado que dura: «he desatado, y está desatado» ; *Ἔλυσα*: aoristo con sigma; un hecho puntual ; *Ἔλαβον*: aoristo segundo de *λαμβάνω*, cambia la raíz y lleva finales de imperfecto
 * τέθνηκε viene de θνῄσκω, morir. ¿Qué tiempo es? | Perfecto => Repite la primera letra y lleva κ: ha muerto. | Aoristo => Tendría aumento. | Imperfecto => Tendría aumento.
 ver: palabra τέ-θνη-κ-ε | parte | 2 ambar morir | 1 lila ¿? & 3 naranja kappa ^2
 * ἔλαβον, de λαμβάνω. ¿Qué es? | Un aoristo sin sigma => Cambia la raíz: λαβ- en vez de λαμβαν-. | Un imperfecto regular => Sería ἐλάμβανον. | Un perfecto con κ => No repite la primera letra.
@@ -224,6 +230,7 @@ idea: Quién recibe la acción, un verbo irregular y las formas que más abundan
 ! Traducir ὁ λύων por «el desatado»: es activo, *el que desata*.
 > Formas verbales y traducción de Jenofonte, Esopo o Apolodoro.
 parejas: εἰμί, ser | εἰμί = soy ; εἶ = eres ; ἐστί(ν) = es ; ἐσμέν = somos ; ἐστέ = sois ; εἰσί(ν) = son
+escribe: Explica la diferencia entre *λούω* y *λούομαι* y analiza *λύων*. | *Λούω*: activa, «lavo» a otro ; *Λούομαι*: media, «me lavo»; la acción vuelve al sujeto ; *Λύων*: participio de presente activo, nominativo singular masculino ; «Que desata» o «desatando»
 * ὁ ἵππος λύεται ὑπὸ τοῦ παιδός. ¿Quién desata al caballo? | El niño => ὑπό con genitivo es el agente. | El propio caballo => El agente va detrás de ὑπό. | Su dueño => En la frase no aparece.
 ver: version ὁ ἵππος λύεται ὑπὸ τοῦ παιδός | 3 rojo pasiva: es desatado | 1-2 azul sujeto: el caballo | 4-6 lila ὑπό con genitivo ^2
 * ¿Qué significa ἦν? | era => Es el imperfecto de εἰμί. | es => Sería ἐστί(ν). | ser => Sería εἶναι.
@@ -255,6 +262,7 @@ idea: Cada palabra se contesta con un molde fijo; cada oración, con su verbo y 
 ! Escribir solo «acusativo»: faltan el número, el género y de qué palabra viene.
 > En Madrid, el análisis morfológico y el sintáctico valen un punto cada uno, aparte de la traducción.
 orden: Analizar una palabra en el examen | Di si es nombre o verbo > Da los datos de su forma > Escribe su enunciado > Añade el significado
+escribe: Escribe el análisis morfológico de *τοῖς πολίταις* y de *ἔγραψαν*. | *Τοῖς πολίταις*: dativo plural masculino, de *πολίτης*, primera declinación ; «A los ciudadanos» o «para los ciudadanos» ; *Ἔγραψαν*: 3.ª plural del aoristo de indicativo activo, de *γράφω* ; «Escribieron»: aumento y *φ + σ = ψ*
 * Al analizar un nombre, ¿qué dato dice a qué declinación pertenece? | El genitivo del enunciado => Con -ος, tercera; con -ου, segunda. | El género de la palabra => Hay femeninos en las tres. | El caso del texto => Todas las declinaciones tienen todos los casos.
 * κελεύει τοὺς στρατιώτας μάχεσθαι. ¿Quién lucha? | Los soldados => Son el sujeto del infinitivo, en acusativo. | El general => Es el sujeto de κελεύει. | Los enemigos => No aparecen en la frase.
 * ¿Qué dato no se da al analizar un infinitivo? | La persona => Los infinitivos no tienen persona. | El tiempo => λύειν es presente; λῦσαι, aoristo. | La voz => λύειν es activo; λύεσθαι, medio.
@@ -292,6 +300,7 @@ idea: Las partículas te dicen cómo sigue la frase y los participios, qué pasa
 ! Empezar por el diccionario: primero se marcan verbos, nexos y artículos.
 > Traducción de unas líneas de prosa ática o de mitografía, con diccionario.
 orden: Traducir una frase griega | Marca el verbo personal > Busca el sujeto en nominativo > Une cada artículo con su nombre > Coloca complementos y participios > Reescribe en buen español
+escribe: Traduce y analiza: *ὁ τοῦ βασιλέως υἱὸς τοὺς στρατιώτας φιλεῖ*. | Verbo: *φιλεῖ*, 3.ª singular del presente ; Sujeto: *ὁ… υἱός*, nominativo ; *Τοῦ βασιλέως* va abrazado: genitivo, «del rey» ; «El hijo del rey quiere a los soldados»
 * ὁ τῆς πόλεως νόμος. ¿Qué significa? | La ley de la ciudad => ὁ va con νόμος; en medio, el genitivo. | La ciudad de la ley => πόλεως está en genitivo. | La ley es una ciudad => No hay verbo ni atributo.
 ver: version ὁ τῆς πόλεως νόμος | 1,4 azul nominativo | 2-3 naranja genitivo ^1
 * ¿Qué se marca primero en un texto griego? | Los verbos en forma personal => Cada uno es el centro de una oración. | Las palabras que no conoces => El diccionario va después del análisis. | Los adjetivos en acusativo => Se resuelven al final, con su nombre.
@@ -315,6 +324,7 @@ idea: Un participio puede hablar del sujeto o montar una frase aparte, en geniti
 - Con participio de presente, *mientras*; con aoristo, *después de*. ^4
 - Es el ablativo absoluto latino, en otro caso.
 ! Traducir todos los participios con gerundio: a menudo piden *cuando*, *como* o *aunque*.
+escribe: Compara un participio concertado con un genitivo absoluto. | El concertado va en el mismo caso que un nombre de la oración ; El genitivo absoluto lleva su propio sujeto, también en genitivo ; Ese sujeto no aparece en la oración principal ; Se traduce por gerundio o por «cuando», «como», «aunque»
 * ὁ γράφων lleva artículo y participio. ¿Qué significa? | el que escribe => El artículo lo convierte en nombre. | escribiendo al que => El participio no lleva complementos aquí. | el que fue escrito => γράφων es activo.
 ver: palabra ὁ -γράφ-ων | parte | 2 ambar escribir | 3 verde participio & 1 azul artículo ^2
 * τοῦ στρατηγοῦ φεύγοντος, οἱ στρατιῶται ἔφυγον. ¿Qué construcción es la primera parte? | Genitivo absoluto => Nombre y participio en genitivo, sin depender de nada. | Complemento del nombre => No acompaña a ningún nombre. | Participio concertado => El sujeto está en nominativo, y él no.
@@ -351,6 +361,7 @@ idea: Un infinitivo con su sujeto en acusativo, un subjuntivo con ἵνα y dos 
 - Con ἵνα, siempre μή: ἵνα μή, para que no. ^3
 ! Traducir el sujeto del infinitivo como complemento directo: va en acusativo, pero es quien hace la acción.
 orden: Traducir una oración de infinitivo | Localiza el verbo de decir o pensar > Busca el infinitivo > Encuentra su sujeto en acusativo > Tradúcelo con «que» y un verbo personal
+escribe: Traduce *λέγουσιν ὅτι Σωκράτης σοφός ἐστιν* y explica las dos negaciones. | «Dicen que Sócrates es sabio» ; *Ὅτι* une una subordinada con el verbo en indicativo ; También puede ir con infinitivo y sujeto en acusativo ; *Οὐ* niega hechos; *μή*, deseos, órdenes y finales
 * λέγει τὸν φίλον νικᾶν. ¿Cómo se traduce? | Dice que su amigo vence => El acusativo es el sujeto del infinitivo. | Dice a su amigo que venza => «A su amigo» sería un dativo. | Su amigo dice que vence => «Amigo» está en acusativo.
 ver: version λέγει τὸν φίλον νικᾶν | 1 rojo verbo de decir | 2-3 azul acusativo | 4 naranja infinitivo ^1
 * ἵνα μὴ νικῶσιν. ¿Qué indica? | Para que no venzan => ἵνα con subjuntivo es finalidad, y se niega con μή. | Porque no vencen => Eso sería una causal con ὅτι. | Cuando no vencen => Eso sería una temporal.
@@ -381,6 +392,7 @@ idea: Palabras muy cortas que organizan la frase. El caso que las acompaña camb
 ! Traducir siempre μέν y δέ con «por un lado… por otro»: casi nunca hace falta.
 parejas: Partículas y nexos | καί = y, también ; γάρ = pues, porque ; ἀλλά = pero ; οὖν = así pues ; εἰ = si ; ὅτι = que
 clasifica: ¿Qué caso lleva? | Dativo: ἐν ; Acusativo: εἰς ; Genitivo: ἐκ, ἀπό
+escribe: Explica *μέν… δέ* y los sentidos de *διά* según el caso. | *Μέν… δέ* contrapone dos partes: «por un lado… por otro» ; Muchas veces basta con traducir la segunda por «pero» o «y» ; *Διά* con genitivo: «a través de» ; *Διά* con acusativo: «a causa de»
 * εἰς τὴν οἰκίαν τρέχει. ¿Qué hace? | Corre hacia la casa => εἰς con acusativo: movimiento. | Corre dentro de la casa => Sería ἐν τῇ οἰκίᾳ. | Sale corriendo de casa => Sería ἐκ τῆς οἰκίας.
 ver: version εἰς τὴν οἰκίαν τρέχει | 4 rojo verbo: corre | 1-3 verde acusativo: ¿? ^1
 * διὰ τὸν πόλεμον. ¿Cómo se traduce? | A causa de la guerra => διά con acusativo indica causa. | A través de la guerra => Eso es con genitivo. | Después de la guerra => Eso es μετά con acusativo.
@@ -418,6 +430,7 @@ idea: Dos frases de Jenofonte, del griego al castellano: verbo, sujeto, lo demá
 ! Traducir palabra por palabra y dejar el orden griego: al final hay que reescribir en buen español.
 > En Madrid, la traducción de un texto con diccionario vale cinco puntos de los diez.
 orden: Traducir en el examen | Lee la introducción y el texto > Marca verbos y nexos > Resuelve cada oración con el diccionario > Une las piezas > Relee solo el español
+escribe: Traduce y comenta el comienzo de la *Anábasis*: *Δαρείου καὶ Παρυσάτιδος γίγνονται παῖδες δύο*. | *Γίγνονται*: presente histórico, 3.ª plural; «nacen» ; Sujeto: *παῖδες δύο*, «dos hijos» ; *Δαρείου καὶ Παρυσάτιδος*: genitivos de origen ; «De Darío y Parisatis nacen dos hijos»
 * En «Δαρείου καὶ Παρυσάτιδος γίγνονται παῖδες δύο», ¿cuál es el sujeto? | παῖδες δύο => Está en nominativo plural y concuerda con el verbo. | Δαρείου => Está en genitivo: dice de quién nacen. | Παρυσάτιδος => También es genitivo.
 * «πρεσβύτερος μὲν Ἀρταξέρξης» no lleva verbo. ¿Cuál falta? | El verbo ser => En frases cortas el griego lo omite. | El verbo nacer => Ya está dicho en la frase anterior. | El verbo tener => No tendría sentido con dos nominativos.
 * ¿Qué tipo de oración abre ἐπεί? | Una temporal => Se traduce por *cuando*. | Una final => Sería ἵνα. | Una condicional => Sería εἰ.
@@ -449,6 +462,7 @@ idea: Una palabra técnica son dos o tres piezas griegas. Si reconoces una, ya t
 ! Definir una palabra empezando por la primera pieza: lo principal suele estar al final.
 > Dar derivados de un étimo o definir un término por sus componentes.
 parejas: Descífralas | Hipodermis = debajo de la piel ; Cardiopatía = enfermedad del corazón ; Bibliófilo = amante de los libros ; Oligarquía = gobierno de unos pocos ; Filántropo = que ama a las personas
+escribe: Explica con sus raíces *democracia*, *biblioteca* y *cronómetro* y añade una palabra de cada raíz. | *Demos*, pueblo, y *kratos*, poder; aristocracia ; *Biblion*, libro, y *theke*, depósito; discoteca ; *Khronos*, tiempo, y *metron*, medida; termómetro ; Dices cómo cambian las letras: *χ* da c, *φ* da f, *θ* da t
 * Un *polígono* tiene muchos… ¿qué? | ángulos => γωνία es ángulo: *trigonometría*. | colores => Sería *policromo*. | dioses => Sería *politeísta*.
 ver: palabra polí-gono | parte | 1 azul muchos | 2 ambar ángulo ^2
 * En *fotografía*, ¿qué significa la segunda pieza? | Escribir => γράφω: escribir con luz. | Luz => Esa es la primera pieza, φωτ-. | Imagen => Es lo que resulta, no lo que significa.
@@ -490,6 +504,7 @@ idea: Cuatro familias de raíces que abren cientos de palabras.
 - **ψυχή**: por eso *psicología* lleva una p muda. ^5
 ! Mezclar raíces latinas y griegas al explicar una palabra.
 parejas: ¿Qué raíz es? | κεφαλή = cabeza ; χείρ = mano ; ὕδωρ = agua ; πῦρ = fuego ; δῆμος = pueblo ; χρόνος = tiempo
+escribe: Explica *hepatitis*, *hidrógeno* y *antropología* a partir de sus raíces. | *Hepar*, hígado, e *-itis*, inflamación ; *Hydor*, agua, y *gen-*, que produce ; *Anthropos*, ser humano, y *logos*, estudio ; Añades otra palabra de cada raíz: hepático, hidráulico, filántropo
 * ¿Qué estudia la *ornitología*, si ὄρνις es «pájaro»? | Las aves => ὀρνιθ- y λόγος, estudio. | Los huesos => Es la *osteología*. | Los sueños => Son cosa de la *onirología*.
 ver: palabra ornito-logía | parte | 2 verde estudio | 1 ambar pájaro ^2
 * ¿Qué estudia la *gastronomía* por su raíz γαστήρ? | Lo que tiene que ver con el estómago => γαστήρ es vientre. | Lo que tiene que ver con los gastos => *Gasto* viene del latín. | Lo que tiene que ver con el gusto => El gusto es γεῦσις.
@@ -529,6 +544,7 @@ idea: Las piezas del principio dicen dónde o cuánto; las del final, qué pasa.
 ! Confundir hiper- (exceso) con hipo- (defecto): cambia el diagnóstico.
 > Definir un término por sus componentes: di qué significa cada pieza y después el conjunto.
 clasifica: ¿Griego o latín? | De origen griego: hidráulico, cefalea, hemisferio ; De origen latino: acuático, capital, semicírculo
+escribe: Explica los prefijos de *hipertensión*, *hipotermia*, *periferia* y *anestesia*. | *Hiper-*: por encima; *hipo-*: por debajo ; *Peri-*: alrededor ; *An-*: sin ; *Televisión* es híbrida: *tele* es griego y *visión*, latino
 * *Hipermercado* mezcla dos lenguas. ¿Cuáles? | Griego y latín => ὑπέρ y *mercatus*: es un híbrido. | Griego y árabe => *Mercado* no viene del árabe. | Latín e inglés => En latín «encima» es *super*.
 ver: palabra hiper-mercado | parte | 1 azul por encima | 2 ambar mercado ^1
 * Una *neuralgia* afecta a los nervios. ¿En qué consiste? | En un dolor => -algia es dolor. | En un tumor => Sería -oma. | En una inflamación => Sería -itis: *neuritis*.
@@ -572,6 +588,7 @@ idea: Quince mil versos que nacieron cantados, y una guerra contada a través de
 > Un tema de literatura: rasgos del género, autores, obras y huella posterior.
 parejas: ¿De qué trata? | Ilíada = la cólera de Aquiles en Troya ; Odisea = el regreso de Ulises ; Teogonía = el origen de los dioses ; Anábasis = la retirada de diez mil mercenarios griegos
 clasifica: ¿Qué género? | Épica: Homero, Hesíodo ; Lírica: Safo, Píndaro, Arquíloco ; Historia: Heródoto, Tucídides, Jenofonte ; Oratoria: Lisias, Demóstenes
+escribe: Explica el argumento y el tema de la *Ilíada* y qué es la poesía oral. | Unas semanas del último año de la guerra de Troya ; Tema: la cólera de Aquiles contra Agamenón y, después, por la muerte de Patroclo ; Acaba con el funeral de Héctor, tras devolver el cuerpo a Príamo ; Poesía oral: epítetos y fórmulas que ayudan a recordar; hexámetros
 * «La Aurora de dedos rosados» se repite una y otra vez en Homero. ¿Para qué le servía al aedo? | Para recordar y llenar el verso => Es una fórmula de la poesía oral. | Para marcar el final del poema => Aparece en cualquier punto. | Para nombrar al autor => El autor no se nombra.
 * ¿Con qué escena termina la *Ilíada*? | Con el funeral de Héctor => Aquiles devuelve el cuerpo a Príamo. | Con el caballo de madera => Lo cuentan la *Odisea* y la *Eneida*. | Con la muerte de Aquiles => Ocurre después.
 ver: cadena [flame] Aquiles se retira > [shield] Muere Patroclo > [swords] Aquiles mata a Héctor > [hand-heart] Príamo recupera a su hijo ^2
@@ -618,6 +635,7 @@ idea: Un viaje de vuelta, un campesino que ordena a los dioses y poetas que dice
 ! Contar la *Odisea* en el orden de los hechos: el poema empieza con Telémaco, y Ulises narra sus viajes más tarde.
 parejas: Ilíada y Odisea | Aquiles = la cólera ; Héctor = la defensa de su ciudad ; Ulises = la astucia ; Penélope = la espera ; Príamo = el padre que suplica
 parejas: ¿Quién es quién en la *Odisea*? | Penélope = la esposa que espera ; Telémaco = el hijo que busca ; Polifemo = el cíclope ; Circe = la maga ; Calipso = la ninfa que lo retiene
+escribe: Compara la *Ilíada* con la *Odisea* y caracteriza a Safo. | *Ilíada*: guerra y honor; *Odisea*: viaje y vuelta a casa ; Ulises destaca por su astucia; Aquiles, por su fuerza ; Safo, de Lesbos, escribe poesía para cantar con lira ; Habla en primera persona del amor y de lo que siente el cuerpo
 * Un poema celebra a un atleta que ha ganado en Olimpia. ¿De quién es? | De Píndaro => Escribía odas para los vencedores. | De Safo => Escribe sobre el amor. | De Esopo => Escribe fábulas.
 * ¿Quién cuenta las aventuras del cíclope y de las sirenas? | El propio Ulises => Las narra en primera persona ante los feacios. | Su hijo Telémaco => Él busca noticias de su padre. | La diosa Atenea => Lo protege, pero no lo cuenta.
 * ¿Qué cuenta la *Teogonía*? | El origen de los dioses => Quién nace de quién. | El trabajo en el campo => Eso es *Trabajos y días*. | El regreso de un héroe => Eso es la *Odisea*.
@@ -656,6 +674,7 @@ idea: La prosa llega después del verso: para investigar, enseñar y convencer.
 ! Decir que Heródoto y Tucídides cuentan la misma guerra: uno, las médicas; el otro, la del Peloponeso.
 > Jenofonte y Esopo son de los autores más frecuentes en los textos de traducción.
 clasifica: ¿Qué escribió cada uno? | Historia: Heródoto, Tucídides, Jenofonte ; Fábula: Esopo ; Discursos: Demóstenes, Lisias
+escribe: Compara a Heródoto y Tucídides como historiadores. | Heródoto: guerras médicas; cuenta costumbres, viajes y anécdotas ; Tucídides: guerra del Peloponeso; busca causas y contrasta testigos ; Uno deja sitio a los dioses; el otro explica por motivos humanos ; Jenofonte sigue el relato en las *Helénicas* y narra la *Anábasis*
 * Un historiador escribe: «Contaré lo que me han dicho, aunque no me obligo a creerlo todo». ¿A quién recuerda? | A Heródoto => Recoge relatos, también los dudosos. | A Tucídides => Prefiere lo que puede comprobar. | A Demóstenes => Es un orador, no un historiador.
 ver: compara filas: Tema ; Fuentes | [map] Heródoto: guerras contra los persas ; viajes y relatos | [search] Tucídides: guerra del Peloponeso ; testigos y documentos ^1
 * ¿Quién aplica a la historia la búsqueda de causas y desconfía de los relatos? | Tucídides => Vivió la guerra que cuenta. | Heródoto => Recoge también lo que le cuentan. | Esopo => Escribe fábulas.
@@ -699,6 +718,7 @@ idea: Una ladera, un círculo y un concurso. Todo lo que hoy llamamos teatro emp
 > Tema de desarrollo, casi siempre con comparación entre autores.
 parejas: Partes del teatro griego | Orquestra = donde canta el coro ; Escena = edificio detrás de los actores ; Koilon = las gradas, apoyadas en la ladera ; Párodos = pasillo de entrada, y también el primer canto del coro
 orden: Una tragedia | Prólogo > Párodos: entra el coro > Episodios y estásimos, alternando > Éxodo: salida
+escribe: Explica cómo era una representación de teatro en Atenas. | Fiestas de Dioniso, con concurso y jurado ; Teatro en la ladera: *theatron*, *orkhestra* y *skene* ; Tres actores con máscara, todos hombres, y un coro ; Partes: prólogo, párodo, episodios, estásimos y éxodo
 * En un teatro griego, ¿dónde se coloca el coro? | En la orquestra => El círculo entre las gradas y la escena. | En la escena => Es de donde salen los actores. | En el koilon => Son las gradas del público.
 ver: graderio koilon las gradas | orquestra ? | escena la escena ^1
 * ¿En honor de qué dios se hacía teatro? | De Dioniso => En primavera, en las Grandes Dionisias. | De Apolo => A él se le dedicaban los Juegos Píticos. | De Atenea => Su fiesta eran las Panateneas.
@@ -734,6 +754,7 @@ idea: Tres autores, tres miradas y una misma pregunta: por qué cae alguien que 
 - Quien mira siente miedo y compasión, y sale aliviado: **catarsis**. Lo explicó **Aristóteles**. ^3
 ! Atribuir *Medea* a Sófocles: es de Eurípides.
 ! Contar *Edipo rey* como un castigo por matar a su padre: él no sabía quién era.
+escribe: Compara a Esquilo, Sófocles y Eurípides con una obra de cada uno. | Esquilo, *Orestíada*: los dioses y la justicia; añade el segundo actor ; Sófocles, *Edipo rey* o *Antígona*: el héroe ante su destino; añade el tercero ; Eurípides, *Medea*: pasiones humanas y personajes femeninos ; Tragedia: caída del héroe, compasión y temor, catarsis
 * En una película, un meteorito mata al malo justo a tiempo. ¿Cómo se llama ese final? | Deus ex machina => Una solución caída del cielo. | Catarsis => Es lo que siente el público. | Hybris => Es la desmesura del héroe.
 * Un personaje jura encontrar a un asesino sin saber que es él mismo, y el público lo sabe. ¿Qué es eso? | Ironía trágica => Como en *Edipo rey*. | Comedia nueva => Es un tipo de comedia, el de Menandro. | Un estásimo => Es un canto del coro.
 * ¿Qué defiende Antígona? | Las leyes de los dioses y la familia => Entierra a su hermano aunque lo prohíban. | Las leyes de la ciudad y el orden => Esa es la postura de Creonte. | Su derecho a ocupar el trono => No busca el poder.
@@ -765,6 +786,7 @@ idea: Primero se ríe del poder con nombres y apellidos. Después, de los líos 
 ! Decir que toda la comedia griega es política: la de Menandro ya no lo es.
 > Es habitual comparar la comedia antigua con la nueva, o la comedia con la tragedia.
 clasifica: ¿Tragedia o comedia? | Tragedia: Edipo rey, Medea, Los persas ; Comedia: Lisístrata, Las nubes, Las ranas
+escribe: Compara la comedia antigua con la nueva. | Antigua, Aristófanes, siglo V: crítica política y personas reales ; *Lisístrata* o *Las nubes*, con mucho coro ; Nueva, Menandro, finales del siglo IV: asuntos de familia y amor ; Personajes tipo que después toma Plauto
 * Una obra se burla de un político de la ciudad con su nombre real. ¿De quién es? | De Aristófanes => Es la comedia antigua. | De Menandro => Prefiere los líos de familia. | De Esquilo => Escribe tragedias.
 ver: compara filas: De quién se ríe ; Temas | [megaphone] Comedia antigua: del poder ; guerra, política | [house] Comedia nueva: de la vida diaria ; hijos, amores ^0
 * ¿Qué hacen las mujeres en *Lisístrata*? | Una huelga de sexo por la paz => Se estrenó en plena guerra. | Una guerra contra los hombres => Lo que quieren es acabarla. | Un viaje al Hades => Eso ocurre en *Las ranas*.
@@ -805,6 +827,7 @@ idea: Cientos de ciudades independientes, una lengua común y una idea nueva: de
 ! Decir que en Atenas votaba todo el mundo: quedaban fuera las mujeres, los esclavos y los metecos.
 orden: Etapas | Mundo micénico > Época oscura > Época arcaica: nacen las polis > Época clásica: Pericles y el Partenón > Época helenística: de Alejandro a Roma
 clasifica: ¿Atenas o Esparta? | Atenas: democracia, teatro, flota ; Esparta: dos reyes, educación militar, infantería
+escribe: Compara Atenas y Esparta y explica los límites de la democracia ateniense. | Atenas: democracia, comercio y cultura ; Esparta: dos reyes, consejo de ancianos y vida militar ; Votaban solo los varones ciudadanos adultos ; Quedaban fuera mujeres, esclavos y metecos
 * En Atenas ibas tú mismo a la asamblea a votar las leyes. ¿Cómo se llama esa democracia? | Directa => Sin representantes. | Representativa => Es la nuestra: elegimos diputados. | Hereditaria => Eso es propio de una monarquía.
 ver: puntos 100 | 15 ciudadanos varones y adultos ; 85 el resto ^1
 * Una ciudad griega educa a los niños en el cuartel desde los siete años. ¿Cuál es? | Esparta => Toda su vida gira en torno al ejército. | Atenas => Allí aprendían letras, música y gimnasia en casa o con maestros. | Corinto => Destacó por el comercio.
@@ -839,6 +862,7 @@ idea: Primero, juntos contra Persia. Luego, entre ellos. Al final, un macedonio 
 - El griego se convierte en la lengua común, de Egipto a Asia: época **helenística**. ^4
 ! Confundir las dos guerras: las médicas son contra Persia; la del Peloponeso, entre griegos.
 orden: De Maratón a Alejandro | Batalla de Maratón > Batalla de Salamina > Pericles gobierna Atenas > Guerra del Peloponeso > Conquistas de Alejandro
+escribe: Resume las guerras médicas, la del Peloponeso y la obra de Alejandro. | Médicas: griegos contra persas; Maratón, 490, y Salamina, 480 a. C. ; Peloponeso, 431-404: Atenas contra Esparta, y gana Esparta ; Alejandro, desde 336: conquista hasta la India ; El griego y su cultura se extienden: helenismo
 * ¿Qué guerra cuenta Heródoto? | La de griegos contra persas => Maratón, Termópilas y Salamina. | La de Atenas contra Esparta => La cuenta Tucídides. | La de Alejandro en Asia => Es un siglo posterior a Heródoto.
 * ¿En qué batalla vencen los griegos por mar a los persas? | En Salamina => Temístocles los atrajo a un paso estrecho. | En Maratón => Fue en tierra, diez años antes. | En las Termópilas => Allí perdieron.
 * ¿Quién gana la guerra del Peloponeso? | Esparta => Atenas pierde las murallas y el imperio. | Atenas => Se rinde en 404 a. C. | Macedonia => Aparece más tarde.
@@ -869,6 +893,7 @@ idea: Un mito cuenta algo y, de paso, explica por qué el mundo es como es.
 - **Pandora** suelta todos los males. Dentro queda la esperanza. ^4
 ! Contar el mito sin decir qué explica o dónde sigue vivo.
 parejas: Griego y romano | Zeus = Júpiter ; Hera = Juno ; Atenea = Minerva ; Afrodita = Venus ; Ares = Marte ; Hermes = Mercurio ; Poseidón = Neptuno
+escribe: Cuenta el mito de Teseo y el Minotauro y explica qué es un mito. | Atenas paga a Creta un tributo de jóvenes para el Minotauro ; Teseo entra en el laberinto con el hilo de Ariadna y lo mata ; Olvida cambiar las velas y su padre Egeo se tira al mar ; Mito: relato de dioses y héroes que explica el mundo y transmite valores
 * Alguien abre un correo y desata mil problemas. ¿Qué mito lo resume? | La caja de Pandora => Abre lo que no debía y salen los males. | El hilo de Ariadna => Sirve para salir de un lío. | Los trabajos de Heracles => Son esfuerzos enormes.
 * ¿Qué explica el mito de Aracne? | Por qué las arañas tejen => La diosa la convierte en araña. | Por qué existe el invierno => Eso es el mito de Perséfone. | Por qué hay fuego => Eso es Prometeo.
 * ¿Con qué dios romano se identifica Hermes? | Con Mercurio => El mensajero de los dioses. | Con Marte => Ese es Ares. | Con Júpiter => Ese es Zeus.
@@ -897,6 +922,7 @@ idea: Votar, competir, ir al teatro y construir con columnas: seguimos usando su
 ! Decir que el alfabeto lo inventaron los griegos: lo tomaron de los fenicios y le añadieron las vocales.
 > Pregunta breve de cultura o pervivencia, a veces con una imagen.
 clasifica: ¿Qué orden es? | Dórico: capitel liso, sin basa ; Jónico: dos volutas ; Corintio: hojas de acanto
+escribe: Explica qué nos queda de Grecia en el arte, la política y la ciencia. | Arte: órdenes, templos y canon del cuerpo ; Política: palabras e ideas como democracia y ley igual para todos ; Pensamiento: filosofía, medicina, geometría ; Teatro, juegos olímpicos y miles de palabras
 * ¿A qué diosa está dedicado el Partenón? | A Atenea => Protectora de la ciudad. | A Afrodita => Diosa del amor. | A Hera => Tiene templos en Olimpia y Samos.
 * ¿Qué orden tiene un capitel con dos volutas? | Jónico => Parecen dos rollos de pergamino. | Dórico => Es liso, sin adornos. | Corintio => Lleva hojas de acanto.
 * ¿Qué añadió el alfabeto griego al fenicio? | Las vocales => Por eso se lee sin adivinar. | Las consonantes => Ya las tenía. | Los números => Se escribían con las mismas letras.

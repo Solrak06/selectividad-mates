@@ -21,6 +21,7 @@ idea: Que pasou, por que importa e que pensa quen escribe. O tema é unha etique
 ! Copiar frases do texto no resumo.
 > Preguntas de comprensión, resumo e texto argumentativo. Consulta o modelo da CIUG.
 orden: Comentar un texto | tema > resumo > estrutura > recursos > texto propio
+escribe: «Cada verán arde o monte e cada inverno esquecémolo. O lume non se apaga en agosto: apágase en febreiro». Escribe o tema, a tese e un resumo. | Tema, sen opinión: a prevención dos incendios forestais ; Tese: hai que traballar no inverno para evitar os lumes ; Resumo nunha ou dúas frases, coas túas palabras ; Sen a túa opinión
 * Que enunciado é un tema? | o abandono do mundo rural => Breve, xeral e sen opinión. | a aldea morre e dá pena => Leva unha opinión. | pechou a escola do val => É un feito concreto.
 * «A lei aprobouse en 1983.» Que é? | un feito => Pódese comprobar. | unha opinión => Non valora nada. | unha ironía => Non ten dobre sentido.
 * Que sobra sempre nun resumo? | a túa opinión => Vai noutro apartado. | a idea principal => É o que non pode faltar. | as túas palabras => Xusto hai que usalas.
@@ -55,6 +56,7 @@ idea: Primeiro, que quere de ti quen escribe. Despois, o sinal que o demostra.
 > Pregúntase o tipo de texto coas súas marcas e a función dun conector.
 clasifica: Que tipo de texto? | Argumentativo: editorial, columna de opinión ; Expositivo: enciclopedia, artigo científico ; Narrativo: conto, crónica dunha viaxe
 parejas: Conectores | porén = contraste ; xa que logo = consecuencia ; posto que = causa ; ademais = adición ; é dicir = aclaración
+escribe: «Marabilloso, outra reunión para decidir cando nos reunimos». Explica a ironía e escribe a túa opinión sobre as pantallas en 80 palabras. | Di o contrario do que pensa ; Nótase na esaxeración e no absurdo ; A túa opinión: tese, dúas razóns e peche ; Conectores: *en primeiro lugar, ademais, porén, en conclusión*
 * «Choveu todo o día; porén, saímos.» Que indica *porén*? | un contraste => Chovía, mais saíron igual. | unha causa => Sería *posto que*. | un exemplo => Sería *por exemplo*.
 ver: cadena [cloud-rain] Choveu > [undo-2] porén > [footprints] saímos ^2
 * Que conector anuncia unha causa? | posto que => Vale por *porque*. | xa que logo => Anuncia o resultado. | porén => Anuncia un contraste.
@@ -104,6 +106,7 @@ idea: Unha tese que se poida discutir, dúas razóns que a sosteñan e unha resp
 ! Empezar unha frase co pronome: *Me gusta* é castelán; en galego, *Gústame*.
 > Redacción dun texto argumentativo sobre o tema do comentario.
 orden: Un texto argumentativo en galego | a tese > en primeiro lugar > ademais > é certo que… agora ben > en definitiva
+escribe: Escribe un texto de 150 palabras: «Debería haber máis materias en galego?» | Tese clara nunha frase ; Dous argumentos de clase distinta ; Unha obxección e a resposta ; Conclusión e última lectura: acentos, contraccións e castelanismos
 * Cal destas frases é unha tese? | As bibliotecas deberían abrir de noite. => Pódese discutir. | As bibliotecas do meu barrio. => Non ten verbo. | Hai tres bibliotecas no barrio. => É un feito.
 * *___, os alugueiros subiron moito.* Queres sumar unha razón. Que pos? | Ademais => Engade. | Porén => Opón. | Polo tanto => Conclúe.
 * Cal está ben escrita? | Gústame ler. => O pronome vai detrás. | Me gusta ler. => Empeza co pronome. | Gosta-me ler. => En galego non hai guión aí.
@@ -150,6 +153,7 @@ idea: O castelán entra na lingua sen facer ruído; saber recoñecelo é medio e
 ! Escribir *o viaxe* ou *a leite*: é *a viaxe* e *o leite*.
 > Reflexión lingüística: corrixir castelanismos, dar o plural ou xustificar o xénero dunha palabra.
 clasifica: Que artigo levan? | o: leite, sangue, costume, nariz ; a: viaxe, ponte, árbore, dor
+escribe: Corrixe: «Voy a coller o coche. A viaxe foi moi larga e os animals xa estaban en a casa». | *Vou coller o coche*, sen *a* ; *Na casa*: *en* máis *a* ; *Moi longa*: *largo* é «ancho» ; *Os animais*: plural en *-ais*
 * *Volvín ___ o libro.* Que falta? | ler => *Volver* e infinitivo, sen *a*. | a ler => É un castelanismo. | lendo => Non é a perífrase.
 * Cal é o plural de *azul*? | azuis => Aguda en *-l*. | azules => É castelán. | azuís => O ditongo decrecente non leva til.
 * *___ viaxe foi longa.* Que artigo vai? | A => Os nomes en *-axe* son femininos. | O => É un castelanismo. | Os => Está en singular.
@@ -193,6 +197,7 @@ idea: Parte a palabra, busca a forza e mira o final. E lembra: *cantei* non leva
 ! Poñer til en *cantei* ou *azuis*: rematan en ditongo decrecente.
 > Pídese acentuar un texto ou xustificar por que unha palabra leva til.
 parejas: Que quere dicir | máis = cantidade ; mais = pero ; é = verbo ser ; e = conxunción ; vén = verbo vir ; ven = verbo ver
+escribe: Acentúa e explica: *cafe, cantei, exame, dificil, tamen, pe*. | *Café* e *tamén*: agudas rematadas en vogal ou en -n ; *Cantei*: non leva, porque remata en ditongo decrecente ; *Difícil*: grave rematada en consoante; *exame*: sen til ; *Pé* leva til diacrítico fronte a *pe*, a letra
 * Por que *azuis* non leva til? | remata en ditongo decrecente => Coma *cantei*. | é unha palabra grave => A forza vai ao final. | leva a letra *z* => As consoantes non deciden.
 ver: palabra a-zuis | parte | 2 rojo ditongo ^1
 hueco: Contrae: *vou* (con + a) [coa] miña irmá => *Con* máis *a*.
@@ -232,6 +237,7 @@ idea: Dúas palabras que se funden e un pronome que non abre nunca a frase.
 ! Empezar a frase con *me, te, se*: é o castelanismo que máis resta.
 > Colocar til e pronomes ou corrixir un texto.
 clasifica: Detrás ou diante? | Detrás: vinte onte, déronmo, gústame ; Diante: non te vin, quen cho dixo, quero que mo digas
+escribe: Corrixe: «Lo comprei en a tenda», «Non díxome nada», «Cho dou a ti». Explica o porqué. | *Compreino na tenda*: o pronome vai detrás ; *Non me dixo nada*: a negación atráeo ; *Doucho*: *che* máis *o*, detrás do verbo ; *Te* é complemento directo e *che*, indirecto
 * Que frase está ben escrita? | Chámome Brais => O pronome, detrás. | Me chamo Brais => É a orde do castelán. | Chamo me Brais => Vai unido.
 * «Non ___ vin na festa.» Que encaixa? | te => Ti es o que se ve: complemento directo. | che => Sería para *non che dei nada*. | ti => É a forma tónica.
 * Que contracción fan *por* e *os*? | polos => *Polos camiños*. | poros => Non existe. | por os => Hai que contraela.
@@ -272,6 +278,7 @@ idea: *Hoxe cantei* e *onte cantei*: o mesmo tempo. E *marchara* é o pasado do 
 ! Escribir *he comido* ou *había marchado*: en galego, *comín* e *marchara*.
 > Pídese o valor dunha forma verbal ou corrixir un tempo composto.
 clasifica: Que valor ten? | Antepretérito: marchara, cantara ; Subxuntivo: marchase, cantase ; Condicional: marcharía, cantaría
+escribe: Traduce e explica: «He comido», «Había salido», «He visto esa película muchas veces este mes». | *Comín*: un só pasado ; *Saíra*: antepretérito ; *Levo visto* ou *teño visto*: acción que se repite ; *Teño visto* non equivale sempre a «he visto»
 * «Cando cheguei, el xa ___.» Que encaixa? | marchara => O pasado do pasado. | había marchado => É calco do castelán. | marchase => É subxuntivo.
 ver: verbal Pasado ; Agora ; Futuro | h -40 azul cheguei | h -80 rojo ¿? ^2
 * «Onte ___ a Uxía.» Que encaixa? | vin => O galego non ten tempos compostos. | he visto => Non existe en galego. | teño visto => Quere dicir repetición.
@@ -304,6 +311,7 @@ idea: O infinitivo galego pode dicir quen: *irmos*, *chegares*. Pero dentro dunh
 ! Conxugar o infinitivo dentro dunha perífrase: *podemos irmos* é incorrecto.
 > É a pregunta máis propia do galego: completar cun infinitivo conxugado ou dicir se se pode usar.
 parejas: Que significan | Hei ir = intención de futuro ; Teño que ir = obriga ; Dei feito o traballo = conseguilo con esforzo ; Vou ir = futuro próximo ; Acabo de ir = hai un momento
+escribe: Escribe dúas frases con infinitivo conxugado e dúas perífrases. | *É mellor irmos agora* ; *Trouxen pan para comeres* ; Nunha perífrase non se conxuga: *podemos ir* ; *Ter que*, *haber de*, *estar a* máis infinitivo: *estou a ler*
 * Que frase é correcta? | podemos ir xuntos => Nunha perífrase, o infinitivo non se conxuga. | podemos irmos xuntos => *Podemos* xa di quen. | podemos irdes xuntos => Mestura *nós* e *vós*.
 hueco: Infinitivo conxugado: *para* [chegares] (chegar, ti) *a tempo* => Terminación *-es*.
 * *É mellor ___ xuntos.* (ir, nós) Que encaixa? | irmos => Ten suxeito propio: nós. | irdes => Sería para vós. | iren => Sería para eles.
@@ -333,6 +341,7 @@ idea: Se cabe *isto*, substantiva. Se explica un nome, adxectiva. Se di cando ou
 ! Clasificar pola palabra *que* sen mirar a función: *quero que veñas* e *o libro que lin* non son iguais.
 > Análise sintáctica e valores do *que* e do *se*.
 clasifica: Subordinadas | Substantiva: quero que veñas, di que chove ; Adxectiva: o libro que lin, a casa que mercaron ; Adverbial: cando chegues, porque chove
+escribe: Analiza: «Cando chegou, dixo que o libro que mercara era bo». | *Cando chegou*: adverbial de tempo ; *Que o libro… era bo*: substantiva, complemento directo ; *Que mercara*: adxectiva, con antecedente *libro* ; Conta os verbos: catro
 * «O libro que lin é longo.» Que tipo de subordinada é *que lin*? | adxectiva => Di cal libro. | substantiva => Non cambia por *isto*. | adverbial => Non di cando nin como.
 * *Quero que veñas.* Que tipo de subordinada é *que veñas*? | substantiva => Quero *isto*. | adxectiva => Tería que explicar un nome. | adverbial => Tería que dicir cando ou por que.
 * *Chámame cando chegues.* Que di *cando chegues*? | o momento => É adverbial de tempo. | a persoa => Iso faríao unha de relativo. | a causa => Levaría *porque*.
@@ -365,6 +374,7 @@ idea: Naceu a unha beira e á outra do Miño, calou tres séculos no papel e vol
 - O **Estatuto** faina oficial e a **lei de normalización** lévaa á escola. ^5
 ! Dicir «dialecto» para falar do galego: é unha lingua.
 orden: O galego no tempo | Galego-portugués: cantigas medievais > Séculos Escuros: XVI ao XVIII, case sen escrita > Rexurdimento: século XIX > Irmandades da Fala: 1916 > Ditadura: fóra da vida pública > Estatuto de 1981 e Lei de normalización de 1983
+escribe: Explica a historia do galego da Idade Media ata o Rexurdimento. | Naceu xunto co portugués, do latín da Gallaecia ; Séculos XII a XIV: lírica dos trobadores e uso en documentos ; Séculos Escuros, XVI a XVIII: vive na fala, case sen escrita culta ; Rexurdimento: *Cantares gallegos*, de Rosalía, en 1863
 * Que lles pasou aos textos galegos nos Séculos Escuros? | case deixaron de escribirse => A lingua seguiu na boca da xente. | multiplicáronse en Castela => Iso foi na época das cantigas. | traducíronse todos ao portugués => Non houbo ese proceso.
 * Por que se separan galego e portugués? | Portugal faise reino => Cada lingua segue o seu camiño. | o Miño crece => O río xa estaba. | mestúranse co árabe => Non é a causa.
 * Por que non morreu o galego nos Séculos Escuros? | a xente falábao => Só calou no papel. | o rei protexíao => Non foi así. | estaba nos libros => Case non se escribía.
@@ -392,6 +402,7 @@ idea: Cantas linguas sabes, que lugar ocupa cada unha e quen lla ensina a quen.
 ! Confundir bilingüismo con diglosia: na diglosia, unha das linguas ten máis prestixio.
 > Pregunta aberta de sociolingüística, moitas veces cun gráfico.
 clasifica: Normalizar ou normativizar? | Normalizar: series en galego, atención no centro de saúde ; Normativizar: dicionario, normas ortográficas
+escribe: Explica a diferenza entre bilingüismo e diglosia e entre normalizar e normativizar. | Bilingüismo: saber e usar dúas linguas ; Diglosia: unha para o formal e outra para a casa ; Normativizar: fixar as regras; normalizar: estender o uso ; A substitución comeza cando non se transmite aos fillos
 * «Na aldea todos falan galego, pero os contratos asínanos en castelán.» Que é? | diglosia => Os usos están repartidos por prestixio. | seseo => É un xeito de pronunciar. | normalización => Sería o contrario.
 * Que medida é de normalización? | dobrar series ao galego => Dálle un uso novo. | publicar un dicionario => É fixar a norma. | cambiar unha regra da til => É fixar a norma.
 * A nai sabe galego, pero á filla fálalle en castelán. Que se rompe? | a transmisión => A lingua xa non pasa aos fillos. | a norma => As regras seguen igual. | a gheada => É un trazo do son.
@@ -425,6 +436,7 @@ idea: Tres bloques, dous trazos e unha cortesía que non axuda.
 ! Dicir que a gheada é «falar mal»: é un trazo dunha parte do territorio.
 > Pídese explicar un trazo dialectal ou desmontar un prexuízo con datos.
 parejas: Prexuízos e resposta | «Non serve para a ciencia» = hai teses e revistas en galego ; «É de vellos» = depende de que se transmita ; «Cada un fálao dunha maneira» = pasa en todas as linguas
+escribe: Explica os bloques dialectais do galego e responde a «O galego é de aldea». | Occidental, central e oriental ; Trazos: gheada, seseo e plurais como *cans*, *cas* ou *cais* ; É un prexuízo: asocia unha lingua cun lugar e cunha clase ; Unha lingua serve para todo; cambiar por cortesía fai perder falantes
 * Cambias de lingua porque a outra persoa che fala en castelán. Como se chama? | converxencia => Vas cara á lingua dominante. | normativización => É fixar regras. | seseo => É un trazo fonético.
 * Alguén di *ghato* por *gato*. Que trazo é? | gheada => Da metade occidental. | seseo => Sería *sapato* con *s*. | rotacismo => Cambiaría un *r*.
 * «O galego é de aldea.» Que é esta frase? | un prexuízo => Xulga sen datos. | un feito => Non se pode comprobar. | unha norma => Non regula nada.
@@ -462,6 +474,7 @@ idea: A intimidade, a denuncia e a épica. E unha sombra que non marcha.
 ! Confundir as Irmandades da Fala (1916) co Grupo Nós (1920), aínda que compartan xente.
 > Tema de literatura e relación cun fragmento. O temario concreto publícao a CIUG.
 orden: Etapas | Cantares gallegos: Rosalía, 1863 > Irmandades da Fala: 1916 > Grupo Nós: 1920 > Vangardas: De catro a catro, 1928 > Posguerra: Galaxia, 1950 > Longa noite de pedra: 1962 > Literatura actual
+escribe: Compara as tres voces do Rexurdimento. | Rosalía de Castro: *Cantares gallegos* e *Follas novas*; pobo, emigración e intimidade ; Curros Enríquez: *Aires da miña terra*; crítica social ; Pondal: *Queixumes dos pinos*; pasado celta e épica ; «Negra sombra»: símbolo da dor
 * Quen escribiu a letra do himno galego? | Eduardo Pondal => Do poema *Os Pinos*. | Curros Enríquez => É a voz da denuncia. | Rosalía de Castro => É a voz da intimidade.
 * Que é a «negra sombra»? | algo que Rosalía non explica => Pode ser a dor ou a morte. | unha árbore do camiño => Non é un obxecto. | un personaxe do pobo => Non é unha persoa.
 * Que ten *Follas novas* que non ten *Cantares gallegos*? | unha mirada cara a dentro => É máis íntima e escura. | cantigas populares => Iso é de *Cantares*. | versos en castelán => Está en galego.
@@ -497,6 +510,7 @@ idea: Un debuxo de Castelao, un barco de catro a catro e unha cela de pedra.
 ! Pensar que *Longa noite de pedra* fala só dun cárcere: a pedra é a ditadura enteira.
 > Pídese situar un texto na súa corrente e dicir por que.
 orden: Do Rexurdimento á posguerra | *Cantares gallegos* > Irmandades da Fala > Grupo Nós > *Longa noite de pedra*
+escribe: Explica o Grupo Nós e a vangarda galega. | Nós, revista desde 1920: Risco, Otero Pedrayo e Castelao ; Abrir a cultura galega a Europa; *Os dous de sempre*, *Cousas* ; Vangarda: Manuel Antonio, *De catro a catro*, 1928 ; *Longa noite de pedra*, de Celso Emilio Ferreiro, 1962: poesía social
 * Un poema fala dun teito, un chan e unhas paredes de pedra. Que quere dicir? | que vive sen liberdade => É a ditadura. | que visita unha igrexa => A pedra é unha metáfora. | que lle gusta a montaña => A pedra pecha, non abre.
 ver: dib 100 56 | fig 50 34 22 azul persona & caja 50 6 92 8 gris & caja 50 50 92 8 gris & caja 8 28 8 36 gris & caja 92 28 8 36 gris ^0
 * Versos sen rima, ocos na páxina e un barco. A que corrente se achegan? | vangarda => É o mundo de *De catro a catro*. | Rexurdimento => Busca a voz popular ou épica. | poesía social => Denuncia a inxustiza.
@@ -528,6 +542,7 @@ idea: Merlín en Galicia, tres homes de taberna en taberna e unha Penélope que 
 > O temario concreto cambia cada curso: consulta as lecturas da túa convocatoria.
 clasifica: Que corrente? | Vangarda: Manuel Antonio, Amado Carballo ; Grupo Nós: Otero Pedrayo, Risco, Castelao ; Poesía social: Celso Emilio Ferreiro
 parejas: De quen é? | Follas novas = Rosalía de Castro ; Sempre en Galiza = Castelao ; A esmorga = Eduardo Blanco Amor ; Merlín e familia = Álvaro Cunqueiro ; De catro a catro = Manuel Antonio
+escribe: Explica a narrativa galega desde a posguerra ata hoxe. | Fole, Cunqueiro e Blanco Amor: popular, fantástica e realista ; Nova Narrativa Galega, desde os sesenta: técnicas novas; Méndez Ferrín ; Hoxe: Rivas, *O lapis do carpinteiro*, e moitas autoras ; O 17 de maio, Día das Letras Galegas, por *Cantares gallegos*
 * Que fai Penélope no poema de Xohana Torres? | navega ela tamén => Dálle a volta ao mito. | tece e agarda => É a versión antiga. | morre no mar => O poema é unha saída.
 * Quen escribiu *A esmorga*? | Eduardo Blanco Amor => Vinte e catro horas de tres homes. | Álvaro Cunqueiro => Escribiu *Merlín e familia*. | Xohana Torres => Cambiou o mito de Penélope.
 * Que trae a Nova Narrativa Galega? | técnicas europeas => Monólogo e tempo roto. | cantigas medievais => Son moito anteriores. | contos para nenos => Non é o seu fin.

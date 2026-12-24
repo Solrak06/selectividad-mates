@@ -28,6 +28,7 @@ idea: Read the questions first. The answer is always in one line: find it, then 
 ! Copiar frases enteras cuando piden *in your own words*.
 ! Elegir la opción que repite palabras del texto sin leer qué dice de ellas.
 > True or false con justificación, preguntas abiertas y sinónimos.
+escribe: Read: «The library will close at six during August, so students should return their books earlier». Answer in your own words: how will August affect students? | Contestas con una frase completa y con sujeto ; Dices que cierra a las seis: *it will shut at six* ; Dices que hay que devolver los libros antes: *they need to bring books back before that* ; No copias la frase del texto
 * El texto dice *He turned down the job*. ¿Qué frase lo dice con otras palabras? | He refused the job => *Turn down* es rechazar. | He lost the job => Perderlo es otra cosa. | He looked for a job => Es buscarlo.
 * *The café opens at noon, except on Sundays.* True or false: it opens at noon every day. | False => *Except on Sundays*: ese día no. | True => La excepción cambia la frase. | Not stated => El texto sí lo dice.
 * ¿Qué frase repite la idea de *He failed the exam* con otras palabras? | He didn't pass it => Mismo hecho, otro verbo. | He took the exam again => Eso es otra cosa. | He failed to arrive => Usa el mismo verbo con otro sentido.
@@ -70,6 +71,7 @@ idea: Linkers tell you what comes next. False friends tell you lies.
 > Se piden sinónimos del texto o la palabra que encaja con una definición.
 clasifica: ¿Qué anuncia? | Contrast: however, although, whereas ; Cause: because, since, due to ; Result: so, therefore, as a result ; Addition: moreover, besides
 parejas: Palabras que engañan | actually = en realidad ; eventually = al final ; sensible = sensato ; library = biblioteca ; to realise = darse cuenta ; to attend = asistir
+escribe: Write four sentences, one with each word: *actually*, *few*, *a few* and *however*. | *Actually* significa «en realidad», no «actualmente» ; *Few* da idea de casi ninguno: *Few people came* ; *A few* significa «algunos»: *I have a few friends here* ; *However* va con coma y une dos ideas opuestas
 * *She was exhausted: she had been working since dawn.* ¿Qué significa *exhausted*? | agotada => Llevaba trabajando desde el amanecer. | contenta => Nada en la frase habla de alegría. | expulsada => Se parece a *expelled*, pero no encaja.
 ver: hoja She was {a:exhausted}: {b:she had been working since dawn}. | m b azul trabajaba desde el amanecer ^1
 * *Actually, I live in Leeds.* ¿Cómo se traduce *actually*? | en realidad => Corrige algo que se ha dicho. | actualmente => Sería *currently* o *now*. | al final => Sería *eventually*.
@@ -113,6 +115,7 @@ idea: Un texto corto y todas sus preguntas, resueltas en el orden en que convien
 ! Dejar la redacción para los últimos diez minutos: vale tres puntos de diez.
 > En Madrid: dos de tres frases, 2 puntos, con la prueba copiada.
 orden: Un examen de inglés en su orden | leer las preguntas > leer el texto entero > verdadero o falso con prueba > preguntas abiertas > vocabulario > transformaciones > redacción
+escribe: Write about 50 words: «Is it better to study alone or with other people?» | Tu opinión está en la primera frase ; Das una razón y un ejemplo ; Usas al menos dos conectores: *because*, *however*, *for example* ; Repasas la -s de la tercera persona y el sujeto en cada frase
 * El texto no dice cuánto cuesta alquilar una tienda de campaña concreta. Si te lo afirman, ¿qué es? | not stated => No hay línea que lo confirme ni lo niegue. | false => Haría falta una línea en contra. | true => Haría falta una línea a favor.
 * ¿Qué respuesta está escrita con palabras propias? | *People rarely need a drill.* => Misma idea, otras palabras. | *Drills are used for minutes.* => Es casi una copia. | *Why own one?* => Es la frase del texto.
 * ¿Qué palabra del texto significa *more than*? | over => *Over two thousand*. | hardly => Es casi nada. | instead => Es en su lugar.
@@ -156,6 +159,7 @@ idea: When does it happen? Is it finished? With two answers you choose almost an
 ej: I (live) ___ here since 2015. || **have lived** o **have been living**: empezó en el pasado y sigue.
 ! Usar el present perfect con una fecha cerrada: *I have seen it yesterday* es incorrecto.
 clasifica: Since or for? | since: Monday, 2015, last summer ; for: three days, ten years, a long time
+escribe: Write five sentences about your life: two in the present perfect and three in other tenses. | Present perfect sin fecha, o con *for* y *since*: *I have lived here since 2015* ; Past simple con fecha terminada: *I moved here in 2015* ; Present simple para costumbres y present continuous para ahora mismo ; La -s de *he*, *she*, *it* está en su sitio
 * *I ___ her since 2018.* | have known => Con *since* y un verbo de estado, present perfect simple. | have been knowing => *Know* no se usa en continuo. | know => El español usa el presente; el inglés, no.
 ver: verbal Past ; Now ; Future | v -75 rojo since 2018 | d -75 azul I ¿? her ^1
 * *They ___ to Rome in 2019.* | went => Fecha cerrada: past simple. | have gone => No admite una fecha cerrada. | had gone => Haría falta otro pasado posterior.
@@ -186,6 +190,7 @@ idea: One action is the background, another breaks in, and something happened be
 - *By* pone un límite. ^6
 ! Poner past perfect en todos los verbos de una historia: solo va en lo que pasó antes.
 clasifica: ¿Qué tiempo pide? | Past simple: yesterday, in 2019, two days ago ; Present perfect: since Monday, already, so far ; Future perfect: by next year ; Present continuous: right now, at the moment
+escribe: Write a short story (about 60 words) beginning: «When I got home, the door was open». | Past simple para lo que pasa: *I walked in* ; Past continuous para el fondo: *The TV was making a strange noise* ; Past perfect para lo de antes: *Someone had left the window open* ; Usas *while*, *when* o *by the time*
 * *We ___ dinner when the lights went out.* | were having => El fondo de la escena. | had => Contaría dos hechos seguidos. | have had => Llega hasta hoy.
 ver: verbal Past ; Now ; Future | h -50 rojo the lights went out | b -85 -20 azul dinner ^1
 * *When I got home, my brother ___ all the pizza.* | had eaten => Pasó antes de llegar. | has eaten => El relato está en pasado. | was eaten => El hermano no fue comido.
@@ -221,6 +226,7 @@ idea: A decision now, a plan, an appointment or a timetable: four ways to talk a
 ! Escribir *will* detrás de *when*, *until* o *as soon as*: ahí va el presente.
 > Completar huecos o reescribir frases sin cambiar el significado.
 clasifica: ¿Qué futuro es? | Decisión ahora: I'll help you, I'll have the soup ; Plan: I'm going to study law, We're going to move ; Horario: The film starts at nine, The bus leaves at six
+escribe: Write four sentences about next weekend, each with a different future form. | *Going to* para un plan ya decidido ; Present continuous para una cita acordada ; *Will* para una predicción o algo que decides ahora ; Detrás de *when* va presente: *when I finish*
 * *This time tomorrow I ___ on a beach.* | will be lying => Future continuous: en mitad de la acción. | will lie => No dice que esté en curso. | am lying => Eso es ahora.
 ver: verbal Past ; Now ; Future | v 65 rojo this time tomorrow | b 45 85 azul on a beach ^1
 * *The phone is ringing. I ___ it!* | 'll get => Lo decides ahora mismo. | 'm going to get => Eso es un plan que ya tenías. | get => Un presente simple no sirve para decidir.
@@ -254,6 +260,7 @@ idea: The less real it is, the further back the verb goes.
 ! Escribir *If I would have…*: en la parte del *if* nunca va *would*.
 > Rewriting: la frase nueva debe conservar el significado.
 parejas: Completa | If it rains, = I will stay at home ; If I were you, = I would apologise ; If she had called, = I would have answered ; If you mix blue and yellow, = you get green
+escribe: Write one sentence of each type: first, second and third conditional. | First: *if* + presente, *will* + infinitivo ; Second: *if* + pasado, *would* + infinitivo ; Third: *if* + *had* + participio, *would have* + participio ; Nunca va *will* o *would* detrás de *if*
 * *If I ___ time, I would help you.* | had => Segunda condicional: pasado con *if*. | would have => *Would* no va con *if*. | have => Iría con *will*.
 ver: verbal Past ; Now ; Future | p 0 lila If I ¿? time | p 55 azul I would help you ^2
 * *If you ___ water to 100 °C, it boils.* | heat => Siempre pasa: dos presentes. | will heat => *Will* no va con *if*. | heated => Eso sería algo imaginado.
@@ -277,6 +284,7 @@ idea: One word that hides a *not*, and two words to complain about how things ar
 ! Negar dos veces con *unless*: ya lleva la negación dentro.
 > Suele salir al reescribir: *If you don't…* pasa a *Unless you…*
 orden: Pasar de *if not* a *unless* | Quita *if* > Escribe *unless* > Borra el *not* > Comprueba que dice lo mismo
+escribe: Rewrite: «If you don't hurry, we'll miss the bus» with *unless*, and write two wishes: one about now and one about the past. | *Unless you hurry, we'll miss the bus*, sin negación ; Deseo sobre ahora: *I wish I had more time* ; Deseo sobre el pasado: *I wish I had studied more* ; El verbo va un paso más atrás que el tiempo real
 * *I wish I ___ taller.* | were => *Wish* y pasado para lo que no es verdad ahora. | am => Expresa un deseo irreal. | had been => Sería sobre el pasado.
 * *___ you hurry, you'll miss the bus.* | Unless => Si no te das prisa. | If => Diría lo contrario. | Although => No es un contraste.
 * *I didn't study. I wish I ___.* | had studied => Lamentar algo pasado: past perfect. | studied => Eso habla del presente. | would study => Eso es una queja sobre otro.
@@ -300,6 +308,7 @@ idea: What matters goes first. *Be* carries the tense and the participle never m
 - *Has built* da *has **been** built*. ^4
 ! Olvidar el participio: *The house was build* tiene que ser *was built*.
 > Transformar una frase activa en pasiva sin cambiar el tiempo.
+escribe: Turn into the passive: «They are building a new school», «Someone stole my bike», «People speak English here». | *A new school is being built* ; *My bike was stolen* ; *English is spoken here* ; *Be* lleva el tiempo del verbo activo y detrás va el participio
 * *The letters ___ yesterday.* | were sent => Pasado, plural y participio. | was sent => *Letters* es plural. | were send => Falta el participio, *sent*.
 ver: cambia a They / b sent / c the letters / d yesterday => c The letters / b were sent / d yesterday ^0
 * *They have cancelled the flight.* ¿Cuál es la pasiva? | The flight has been cancelled => *Have* da *has been*. | The flight was cancelled => Cambia el tiempo. | The flight has cancelled => Falta *been*.
@@ -336,6 +345,7 @@ ej: «I will call you tomorrow», Ann said to me. → Ann told me… || Ann told
 - Si se contesta con sí o no: *He asked me **if**…*
 ! Mantener el orden interrogativo en el estilo indirecto.
 clasifica: ¿Qué viene detrás? | Con *that*: say, explain, admit ; Con *to* e infinitivo: tell someone, ask someone, advise ; Con *-ing*: suggest, deny, apologise for
+escribe: Report these words: «I am tired», «I will call you tomorrow», «Where do you live?» | *She said (that) she was tired* ; *He said he would call me the next day* ; *They asked me where I lived*: sin *do* y con orden de afirmación ; Los tiempos dan un paso atrás y cambian pronombres y fechas
 * *«I can swim», said Leo.* ¿Cómo lo cuentas? | Leo said he could swim => *Can* pasa a *could*. | Leo said he can swims => Un modal no lleva *-s* ni la da. | Leo said me he could swim => *Say* no lleva a la persona sin *to*.
 ver: verbal Past ; Now ; Future | h 0 azul «I can swim» | a 0 -55 rojo Leo said… ^1
 * *«I will help you», he said.* ¿Cómo se cuenta? | He said he would help me => *Will* da *would*, y *you* da *me*. | He said he will helped me => *Will* va con infinitivo. | He said I would help him => Cambia quién ayuda.
@@ -384,6 +394,7 @@ idea: Comparar y medir: más, menos, igual, demasiado o lo justo. Son la mitad d
 ! *Enough big*: con adjetivos, *enough* va detrás. *Big enough*.
 > En Madrid: transformar frases sin cambiar el sentido. Eliges cuatro de seis, 2 puntos.
 parejas: Une cada frase con su gemela | He's taller than me = I'm not as tall as him ; It's too heavy to lift = It isn't light enough to lift ; The noise was so loud = It was such a loud noise ; It's the best I've seen = I've never seen a better one
+escribe: Write four sentences comparing two cities. Use a comparative, a superlative, *as… as* and *too* or *enough*. | *Bigger than*, *more expensive than*: con *than*, no con *that* ; *The most beautiful city in Spain*: con *the* y con *in* ; *Not as noisy as* ; *Too crowded* delante del adjetivo y *big enough* detrás
 * *It was ___ a cold day that we stayed in.* | such => Hay un nombre: *day*. | so => Pide adjetivo solo. | too => Haría falta *to*.
 * *She isn't ___ to vote.* | old enough => Adjetivo y *enough*. | enough old => Orden al revés. | too old => Dice lo contrario.
 * *This is ___ film I've ever seen.* | the worst => Superlativo irregular. | the baddest => No existe así. | the worse => Es comparativo.
@@ -434,6 +445,7 @@ idea: Transformar una frase es cambiarle la ropa: el significado tiene que salir
 ! Dejar *because* dentro de una condicional: *if* ya hace ese trabajo.
 > En Madrid eliges cuatro transformaciones de seis: empieza por las dos que veas al momento.
 clasifica: ¿Qué estructura te están pidiendo? | Condicional: If I had, Unless you ; Pasiva: The bridge was, He is said ; Indirecto: She asked me, He told us
+escribe: Rewrite with the same meaning: «I started learning English five years ago» (I have…), «Maybe he forgot» (He may…), «They say she is rich» (She is…). | *I have been learning English for five years* ; *He may have forgotten* ; *She is said to be rich* ; Compruebas el tiempo, el sentido y que no cambias la palabra dada
 * *They are repairing the road.* → *The road…* | is being repaired => *Be* en continuo y participio. | is repaired => Pierde el continuo. | is repairing => La carretera no repara nada.
 * *«Do you like it?», he asked.* → *He asked me…* | if I liked it => Sí o no: *if*, y un paso atrás. | did I like it => Sigue siendo pregunta directa. | that I liked it => Eso es afirmar.
 * *Although he was tired, he went on.* → *Despite…* | being tired => *Despite* con *-ing*. | of being tired => Nunca lleva *of*. | he was tired => Falta *the fact that*.
@@ -472,6 +484,7 @@ idea: Two sentences about the same thing become one with a single word.
 - Sin comas, dice **cuál**. No se puede quitar. ^3
 ! Repetir el pronombre: *the book which I read it* tiene un *it* de más.
 > Unir frases con relativo y elegir la forma verbal.
+escribe: Join with a relative: «That is the girl. Her brother plays in our team» and «My uncle lives in Cádiz. He is a doctor». | *That is the girl whose brother plays in our team* ; *My uncle, who lives in Cádiz, is a doctor* ; La segunda lleva comas porque es información extra ; Entre comas no se puede usar *that*
 * *That's the boy ___ bike was stolen.* | whose => De quién es la bici. | who => Eso sería el sujeto. | which => Va con cosas.
 * *My uncle, ___ lives in York, is a chef.* | who => Entre comas y persona. | that => Nunca detrás de coma. | which => Va con cosas.
 * *The hotel ___ we stayed was cheap.* | where => Un lugar: nos alojamos en él. | which => Necesitaría *in*: *which we stayed in*. | whose => No indica posesión.
@@ -513,6 +526,7 @@ idea: Forbidden, free, advisable, almost certain: one small verb changes everyth
 - *Should have*: un reproche. *You should have called*.
 ! Confundir *mustn't* (prohibido) con *don't have to* (no es necesario).
 parejas: Modales de deducción | It must be true = casi seguro que sí ; It can't be true = casi seguro que no ; It might be true = quizá ; She must have left = seguro que se ha ido
+escribe: Look at this: the lights are off, the car is not there and the dog is barking. Write three guesses and one piece of advice. | *They must be out*: casi seguro que sí ; *They can't be at home*: casi seguro que no ; *Someone might have gone in*: quizá, sobre algo pasado ; *You should call them*: consejo
 * *You ___ pay: it's free.* | don't have to => No es necesario. | mustn't => Significaría que está prohibido. | can't => Significaría que no te dejan.
 * *The lights are off. They ___ be at home.* | can't => Deducción casi segura: no están. | mustn't => Prohíbe; no deduce. | shouldn't => Aconseja o regaña.
 ver: escala 0 100 | 8 ¿?: imposible ; 50 might be: quizá ; 92 must be: seguro ^0
@@ -541,6 +555,7 @@ idea: Some verbs look at what already exists, others look ahead.
 ! Escribir infinitivo detrás de una preposición: *interested in learn* es *in learning*.
 > Completar huecos con la forma correcta del verbo o reescribir con *suggest*, *avoid* o *look forward to*.
 clasifica: Gerundio o infinitivo | Con -ing: enjoy, avoid, mind, look forward to ; Con to: want, decide, hope, refuse ; Cambian de sentido: stop, remember, try
+escribe: Write six sentences with *enjoy*, *decide*, *stop*, *remember*, *look forward to* and *would like*. | *Enjoy* + -ing y *decide* + *to* ; *Stop smoking* es dejarlo; *stop to smoke*, pararse para fumar ; *Remember to* mira al futuro y *remember* + -ing, al pasado ; *Look forward to* + -ing y *would like* + *to*
 * *He stopped to smoke.* ¿Qué hizo? | Se paró para fumar => *Stop* y *to*: el motivo. | Dejó el tabaco => Sería *stopped smoking*. | Siguió fumando => Sería *kept smoking*.
 * *She suggested ___ to the beach.* | going => *Suggest* va con *-ing*. | to go => *Suggest* no admite *to*. | go to => Falta la forma en *-ing*.
 * *I look forward to ___ from you.* | hearing => Aquí *to* es preposición. | hear => Es el error más frecuente. | heard => No es un participio.
@@ -572,6 +587,7 @@ idea: One root, many words. The ending tells you if it is a noun, an adjective o
 - **Dis-** va mucho con verbos: *disagree*, *disappear*. ^6
 ! Aprender listas sin contexto: apunta cada palabra dentro de una frase.
 > Sinónimos del texto, formar palabras, definir o elegir la correcta. En algunas comunidades, también fonética.
+escribe: Write the word family of *help*, *decide* and *possible*, and use one word of each family in a sentence. | *Help, helpful, helpless, helpfully* ; *Decide, decision, decisive* ; *Possible, impossible, possibility, possibly* ; Cada palabra ocupa el lugar que le toca: nombre, adjetivo o adverbio
 * *He made a lot of ___ (improve).* ¿Qué palabra va? | improvements => Nombre con *-ment*, y en plural. | improving => Tras *a lot of* hace falta un nombre. | improvely => No existe.
 ver: palabra improve-ment | parte | 1 azul mejorar | 2 verde ¿? ^1
 * *It's ___ to drive without a licence.* ¿Qué forma de *legal* falta? | illegal => Delante de *l*, *il-*. | unlegal => No existe. | dislegal => *Dis-* va sobre todo con verbos.
@@ -609,6 +625,7 @@ idea: A small word after the verb and the meaning changes completely.
 > Pueden pedir el significado de un *phrasal verb* del texto o que lo uses en la redacción.
 parejas: Significado | give up = dejar de hacer algo, rendirse ; look after = cuidar ; find out = averiguar ; put off = aplazar ; carry on = continuar ; run out of = quedarse sin
 clasifica: ¿Make o do? | Make: a decision, a mistake, an effort ; Do: homework, the shopping, research
+escribe: Write a short paragraph (50 words) about yesterday using *get up*, *look after*, *give up*, *make* and *do*. | Los verbos van en pasado: *got up*, *looked after*, *gave up* ; *Look after* no se separa: *I looked after my cousin* ; *Make* para crear: *make dinner, make a mistake* ; *Do* para tareas: *do homework, do the shopping*
 * *They ___ the match because of the rain.* | put off => Lo aplazaron. | gave up => Es rendirse. | found out => Es averiguar.
 * *Can you ___ my dog this weekend?* | look after => Cuidar. | look for => Buscar. | look up => Buscar en un diccionario.
 * *I need to ___ a decision.* | make => Es algo que creas. | do => Va con tareas: *do homework*. | give => No forma esta pareja.
@@ -638,6 +655,7 @@ idea: *Worked* and *wanted* don't end the same way. *Lose* and *miss* don't eith
 ! Pronunciar una sílaba de más en *worked* o *stopped*: solo se añade tras *t* o *d*.
 > A veces se pide una palabra con el mismo sonido o la terminación *-ed* que suena distinta.
 parejas: No las confundas | win = ganar un partido ; earn = ganar un sueldo ; borrow = pedir prestado ; lend = prestar ; remind = recordar algo a alguien
+escribe: Write one sentence with each pair: *lend/borrow*, *say/tell*, *lose/miss*. | *Can you lend me a pen?* es prestar a otro; *Can I borrow your pen?*, tomar prestado ; *She said hello* y *She told me a story*: *tell* lleva persona ; *I lost my keys* y *I missed the bus* ; Los pasados están bien: *lent, said, told, lost, missed*
 * *She's very ___: she cries at films.* | sensitive => Sensible. | sensible => Significa sensata. | sensational => Es «sensacional».
 * *I ___ my keys at home.* | left => Dejar olvidado en un sitio es *leave*. | forgot => *Forget* no lleva el lugar. | lost => Perder es no saber dónde están.
 * ¿Cuál de estas palabras añade una sílaba al llevar *-ed*? | needed => Acaba en *d*: /ɪd/. | played => Suena /d/, sin sílaba nueva. | watched => Suena /t/, sin sílaba nueva.
@@ -679,6 +697,7 @@ idea: Fifteen minutes, four paragraphs and two reasons with an example each.
 > Elige el tema del que tengas dos argumentos claros, no el que más te guste.
 orden: Los quince minutos de una redacción | Elegir tema: 1 minuto > Apuntar ideas y vocabulario: 3 minutos > Escribir: 8 minutos > Repasar errores típicos: 3 minutos
 clasifica: Dónde va cada conector | Empezar: To begin with, First of all ; Añadir: Moreover, What is more ; Contrastar: However, On the other hand ; Acabar: In conclusion, All in all
+escribe: Write an opinion essay (about 120 words): «Should students have less homework?» | Cuatro párrafos: opinión, dos razones y conclusión ; Cada razón lleva una explicación o un ejemplo ; Conectores variados: *first of all, moreover, however, in conclusion* ; *Although* + frase y *despite* + nombre o -ing
 * *___ the cold, they swam in the sea.* | Despite => Detrás va un nombre. | Although => Necesita una frase con verbo. | However => Empieza frase y lleva coma.
 ver: cambia a Although / b it was cold, / c they swam in the sea => a ¿? / b the cold, / c they swam in the sea ^0
 * ¿Qué lleva el párrafo dos de una redacción de opinión? | Una razón con un ejemplo => Una idea por párrafo. | Todas las razones en lista => Quedarían sin desarrollar. | La conclusión adelantada => Va al final.
@@ -717,6 +736,7 @@ idea: A friend gets contractions; a stranger gets full forms. And nobody gets *p
 ! Traducir literalmente: *I am agree* es *I agree*.
 > Un correo o una carta: se valora que el tono encaje con quien lo recibe.
 orden: Un correo a un amigo | Saludo y coma > Una pregunta por su vida > El motivo del correo > Una propuesta > Despedida corta
+escribe: Write an email to a language school asking for information about a summer course. | Saludo formal y despedida que van juntos: *Dear Sir or Madam… Yours faithfully* ; Dices por qué escribes: *I am writing to ask about…* ; Dos preguntas educadas: *Could you tell me how much it costs?* ; Sin contracciones ni palabras de chat
 * ¿Qué frase está bien escrita? | People are worried about the climate => *People* es plural y *worried* no cambia. | People is worried for the climate => Fallan el verbo y la preposición. | The people is worry with the climate => Fallan el artículo, el verbo y la forma.
 * Escribes a la directora de una escuela que no conoces. ¿Cómo empiezas? | Dear Sir or Madam, => Formal, y sin saber el nombre. | Hi there, => Es para amigos. | Hello director, => No es un saludo de carta.
 * *She has two ___.* ¿Qué va en el hueco? | red cars => El adjetivo no lleva plural y va delante. | reds cars => El adjetivo no cambia. | cars red => El adjetivo va antes del nombre.
@@ -755,6 +775,7 @@ idea: Someone can't read the text. You tell them what they need, in words they u
 - Una frase corta basta. ^3
 ! Traducir palabra por palabra.
 > Desde los modelos nuevos de la PAU puede aparecer una tarea de este tipo. Mira el modelo de tu comunidad.
+escribe: A Spanish sign says: «Prohibido bañarse sin gorro. Se alquilan en recepción por 2 €». Explain it to an English friend. | Dices lo que tu amigo necesita: hace falta gorro para bañarse ; Añades la solución: *you can rent one at reception for two euros* ; No traduces palabra por palabra ; Usas un tono natural: *Just so you know, you need…*
 * El texto dice «Puertas: 17 h». ¿Cómo se lo dices a Tom? | Doors open at five => En inglés se usan las doce horas. | Doors open at seventeen => Nadie lo dice así. | Doors are opened since five => *Since* va con algo que empezó y sigue.
 * Te piden resumir un artículo para la revista del instituto. ¿Qué es un error? | Añadir tu opinión => Transmites lo que dice otra persona. | Quitar detalles => Elegir es parte de la tarea. | Usar frases cortas => Ayuda a que se entienda.
 * Tom quiere saber si puede llevar comida al museo. ¿Qué le cuentas del folleto? | Solo la norma sobre comida => Es lo que necesita. | Todo el folleto, en orden => Le das datos de más. | La historia del museo => No responde a su duda.
@@ -788,6 +809,7 @@ idea: Start with what stands out. And say no without sounding rude.
 ! Confundir *by* y *to*: *rose by 10* es la diferencia; *rose to 10*, donde acaba.
 > Describir un gráfico sencillo o responder con tono formal puede aparecer en la tarea de mediación.
 clasifica: ¿Formal o informal? | Formal: I would like to enquire, Yours faithfully, I look forward to hearing from you ; Informal: Hi there, Can't wait to see you, Let me know
+escribe: A chart says: phone use rose from 2 to 4 hours between 2015 and 2025. Describe it in two sentences and then politely refuse an invitation. | *Phone use rose from two to four hours between 2015 and 2025* ; *It rose by two hours* o *it doubled* ; *By* dice cuánto cambia y *to*, hasta dónde llega ; *I'm afraid I can't, but thank you for asking*
 * *Profits rose ___ £5,000: from £15,000 to £20,000.* | by => Es la diferencia. | to => Sería el valor final, £20,000. | at => No indica cambio.
 ver: dib 100 56 | linea 14 6 14 46 tinta & linea 14 46 92 46 tinta & linea 14 38 40 38 azul & t 27 33 15,000 & linea 40 38 60 14 verde & linea 60 14 90 14 azul & t 75 9 20,000 | flecha 66 38 66 15 verde & punt 40 38 70 38 & t 80 27 5,000 ^0
 * ¿Qué frase suena más amable? | I'm afraid the pool is closed => Es la forma educada de dar una mala noticia. | The pool is closed, go away => Es grosera. | You can't swim. It's closed => Correcta, pero seca.

@@ -37,6 +37,7 @@ paso num: ¿Cuántas personas hay en total? | 200 | => $120+60+20$.
 paso num: ¿Qué parte del total es la muestra? | 0,2 | => $\frac{40}{200}$: una de cada cinco.
 paso num: ¿A cuántas personas de oficina preguntas? | 12 | => $60\cdot0{,}2$.
 fin: 24, 12 y 4: suman 40.
+escribe: Un instituto tiene 240 alumnos de ESO y 160 de Bachillerato. Explica cómo harías una muestra estratificada de 50. | Total 400: cada grupo aporta su proporción ; ESO: $50\cdot\frac{240}{400}=30$ ; Bachillerato: 20 ; Dentro de cada grupo se elige al azar
 * Preguntas por deporte a quien sale de un gimnasio. ¿Qué le pasa a la muestra? | Está sesgada => Quien sale de ahí hace más deporte. | Es demasiado pequeña => El tamaño no es el problema. | Es estratificada => No hay ningún reparto por grupos.
 * ¿Qué tipo de muestreo sortea dentro de cada grupo de edad? | Estratificado => Cada grupo es un estrato. | Sistemático => Eso es ir de $k$ en $k$. | Por conglomerados => Ahí se sortean grupos enteros.
 * Eliges 3 clases al azar y preguntas a todo el alumnado de esas clases. ¿Qué muestreo es? | Por conglomerados => Se sortean grupos y entran enteros. | Estratificado => Habría que sortear dentro de cada clase. | Aleatorio simple => El sorteo sería entre personas.
@@ -83,6 +84,7 @@ paso num: ¿Cuánto vale $z$ para 1015? | 1,5 | => $\frac{1015-1000}{10}$.
 ver: campana 1000 10 | mas 1015 :: La media de 36 bombillas por encima de 1015 | tip 1015 ^0
 paso num: $P(Z\leq1{,}5)=0{,}9332$. ¿Qué probabilidad te piden? | 0,0668 | => $1-0{,}9332$.
 fin: Primero cambia la desviación; después, tipifica como siempre.
+escribe: Un peso sigue $N(500;\,20)$. Halla la probabilidad de que la media de 16 paquetes baje de 490. ($P(Z\leq2)=0{,}9772$) | La media sigue $N\left(500;\,\frac{20}{\sqrt{16}}\right)=N(500;\,5)$ ; $z=\frac{490-500}{5}=-2$ ; $1-0{,}9772=0{,}0228$ ; La media varía menos que un paquete suelto
 * La muestra pasa de 25 a 100 datos. ¿Qué le ocurre a la desviación de la media? | Se divide entre 2 => $\sqrt4=2$. | Se divide entre 4 => Va con la raíz. | Se queda igual => Depende de $n$.
 * ¿Qué desviación usas si preguntan por **una** bombilla elegida al azar? | $\sigma$ => Es un solo dato. | $\frac{\sigma}{\sqrt n}$ => Esa es para la media de una muestra. | $\frac{\sigma}{n}$ => Esa no se usa.
 num: $\sigma=12$ y tomas muestras de 9. ¿Cuál es la desviación de la media muestral? | 4 | => $\frac{12}{3}$.
@@ -137,6 +139,7 @@ paso num: ¿Cuánto vale el error? | 1,96 | => $1{,}96\cdot1$.
 ver: rango 50 1,96 ^0
 paso: ¿Cuál es el intervalo? | $(48{,}04;\;51{,}96)$ => $50\pm1{,}96$. | $(49;\;51)$ => Falta multiplicar por 1,96. | $(50;\;51{,}96)$ => El error va a los dos lados.
 fin: Centro, error y dos cuentas: una suma y una resta.
+escribe: Una muestra de 64 da media 25, con $\sigma=4$. Halla el intervalo de confianza del 95 % e interprétalo. | $z_{\alpha/2}=1{,}96$ ; Error: $1{,}96\cdot\frac{4}{\sqrt{64}}=0{,}98$ ; $(24{,}02;\,25{,}98)$ ; Si repitieras muchas muestras, el 95 % de los intervalos contendría la media real
 * ¿Qué valor se busca en la tabla para una confianza del 95 %? | 0,975 => El 95 % del centro y la cola izquierda. | 0,95 => Ese es para el 90 %. | 0,025 => Es lo que queda en cada cola.
 * ¿Qué significa «95 % de confianza»? | Que unos 95 de cada 100 intervalos hechos así contienen la media => Habla de lo que acierta el método. | Que el 95 % de los datos está dentro del intervalo => El intervalo habla de la media, no de los datos. | Que la media de la muestra acierta el 95 % de las veces => La media de la muestra es solo el centro.
 * Pasas del 95 % al 99 % con la misma muestra. ¿Qué le pasa al intervalo? | Se ensancha => Para fallar menos, abres más la red. | Se estrecha => Eso pasa con una muestra mayor. | Se desplaza => El centro es el mismo.
@@ -179,6 +182,7 @@ paso num: ¿Cuánto da lo de dentro del paréntesis? | 9,8 | => $\frac{1{,}96\cd
 paso num: ¿Y al elevarlo al cuadrado? | 96,04 | => $9{,}8^2$.
 paso num: ¿A cuántas personas hay que preguntar como mínimo? | 97 | => Al entero siguiente.
 fin: Dividir, elevar al cuadrado y redondear hacia arriba.
+escribe: $\sigma=12$. ¿Qué tamaño de muestra hace falta para un error menor que 3 con confianza del 95 %? | $E=1{,}96\cdot\frac{12}{\sqrt n}$ ; $\sqrt n=\frac{1{,}96\cdot12}{3}=7{,}84$ ; $n=61{,}47$ ; Hacen falta 62: se redondea hacia arriba
 * Quieres un error tres veces menor. ¿Cuánto tiene que crecer la muestra? | 9 veces => El error va con la raíz: $3^2$. | 3 veces => Con eso el error baja solo a $\frac{1}{\sqrt3}$. | 6 veces => Se eleva al cuadrado, no se dobla.
 * La cuenta da $n\geq150{,}2$. ¿Cuál es el tamaño mínimo? | 151 => Siempre hacia arriba. | 150 => Con 150 el error aún se pasa. | 150,2 => No hay fracciones de persona.
 * Subes la confianza del 95 % al 99 % sin cambiar el error. ¿Qué le pasa a $n$? | Aumenta => El valor de $z$ es mayor. | Disminuye => Eso pasa si aceptas más error. | Se mantiene => $n$ depende de $z$.
@@ -223,6 +227,7 @@ paso num: ¿Cuánto vale $\sqrt{\frac{0{,}2\cdot0{,}8}{100}}$? | 0,04 | => $\sqr
 paso num: ¿Cuánto vale el error, con cuatro decimales? | 0,0784 | => $1{,}96\cdot0{,}04$.
 ver: rango 0,2 0,0784 proporción ^0
 fin: $0{,}2\pm0{,}0784$: entre el 12,16 % y el 27,84 %.
+escribe: De 400 personas, 240 están a favor. Halla el intervalo de confianza del 95 % para la proporción. | $\hat p=0{,}6$ ; Error: $1{,}96\sqrt{\frac{0{,}6\cdot0{,}4}{400}}=0{,}048$ ; $(0{,}552;\,0{,}648)$ ; La mayoría está a favor, porque todo el intervalo pasa de 0,5
 * ¿Por qué se usa $\hat p=0{,}5$ cuando no hay datos? | Porque da el tamaño más grande que podría hacer falta => $\hat p(1-\hat p)$ es máximo ahí. | Porque la mitad de la gente suele decir que sí => No se supone nada de la gente. | Porque así la muestra sale más pequeña => Sale la mayor.
 * En una encuesta, el 30 % dice que sí. ¿Qué número pones dentro de la raíz? | $0{,}3\cdot0{,}7$ => Síes por noes, en tanto por uno. | $30\cdot70$ => Hay que usar decimales. | $0{,}3\cdot0{,}3$ => El segundo es $1-0{,}3$.
 num: Error máximo 0,05, confianza del 95 % y sin datos previos. ¿A cuántas personas preguntas? | 385 | => $\left(\frac{1{,}96}{0{,}05}\right)^2\cdot0{,}25=384{,}16$, y hacia arriba.
@@ -262,6 +267,7 @@ paso num: ¿Cuál es la media de la muestra? | 25 | => El centro del intervalo.
 paso num: ¿Cuánto vale el error? | 0,98 | => La mitad de la anchura, que es 1,96.
 paso num: $\sqrt n=\frac{1{,}96\cdot5}{0{,}98}=10$. ¿Cuánto vale $n$? | 100 | => Falta elevar al cuadrado.
 fin: Centro, mitad de la anchura y despejar.
+escribe: Un intervalo del 95 % para la media es $(38;\,42)$ con $\sigma=10$. Halla la media de la muestra y su tamaño. | Media: el centro, 40 ; Error: la mitad de la anchura, 2 ; $2=1{,}96\cdot\frac{10}{\sqrt n}$, y $\sqrt n=9{,}8$ ; $n=96{,}04$: 96 o 97 personas
 * ¿Qué frase cierra bien un intervalo? | «Con un 95 % de confianza, la media está entre 24 y 26 minutos» => Confianza, parámetro y unidades. | «El 95 % de las personas tarda entre 24 y 26 minutos en llegar» => El intervalo no habla de las personas, sino de la media. | «La media de la muestra está entre 24 y 26 minutos con seguridad» => La de la muestra ya la sabes, y no hay seguridad.
 * El enunciado dice «con varianza 36». ¿Qué valor pones en la fórmula? | $\sigma=6$ => La raíz de la varianza. | $\sigma=36$ => Esa es la varianza. | $\sigma=18$ => Se hace la raíz, no la mitad.
 * «Halla a cuántas personas hay que encuestar para que el error sea menor que 2». ¿Qué te piden? | El tamaño de la muestra => Te dan el error y buscas $n$. | Un intervalo de confianza => No te dan ninguna media. | Una probabilidad => No preguntan qué opción hay de nada.

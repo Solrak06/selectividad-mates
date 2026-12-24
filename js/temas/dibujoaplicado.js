@@ -23,6 +23,7 @@ idea: Detrás de casi todo objeto hay una curva que toca a otra sin que se note 
 > Se pide la construcción a la vista: centros, puntos de tangencia y arco.
 parejas: ¿Qué curva hay detrás? | Un huevo = ovoide ; Una pista de atletismo = rectas enlazadas con arcos ; Una antena parabólica = parábola ; Una concha de nautilo = espiral
 orden: Redondear una esquina recta | paralelas a los lados, a la distancia del radio > centro donde se cortan > perpendiculares desde el centro > puntos de tangencia > arco
+escribe: Redondea la esquina de un tablero en ángulo recto con radio 30 mm y escribe los pasos. | El centro está a 30 mm de los dos lados: paralelas a esa distancia ; Los puntos de tangencia salen con perpendiculares desde el centro ; Arco de un punto al otro ; Entre dos circunferencias, el punto de tangencia está en la línea de centros
 * Una recta toca una circunferencia en un punto. ¿Qué ángulo forma con el radio? | 90° => Siempre, en el punto de tangencia. | 45° => La cortaría en dos puntos. | 180° => Sería la prolongación del radio.
 ver: traza p O 50 24 n & c O 15 azul & e=hz 39 rojo & pie T O e s | r O T verde & p _q 80 39 & recto T O _q ^0
 * Al unir dos arcos se ve un pico. ¿Qué ha fallado? | no comparten tangente => El cambio de dirección se nota. | no tienen el mismo radio => Pueden tener radios distintos. | no tienen el mismo color => Eso no hace un pico.
@@ -60,6 +61,7 @@ idea: Tres compases hacen un óvalo y dos centros, una espiral. Después, se cue
 > Trazado geométrico de una pieza y su representación en perspectiva.
 orden: Óvalo a partir del eje mayor | Divide el eje en tres partes iguales > Dos circunferencias de radio un tercio > Se cortan en dos puntos > Une esos puntos con los centros y prolonga > Arcos grandes entre los puntos de tangencia
 clasifica: ¿Cónica o no? | Cónica: elipse, parábola, hipérbola ; No cónica: óvalo, espiral, ovoide
+escribe: Dibuja un óvalo de eje mayor 90 mm y una espiral de dos centros, y explica la diferencia con la elipse. | Óvalo: arcos de circunferencia tangentes ; Divides el eje en tres partes y usas dos circunferencias que se cortan ; Espiral: arcos que cambian de centro y de radio ; La elipse no tiene arcos de circunferencia: cumple una suma de distancias
 * ¿Con qué se construye un óvalo? | con arcos de circunferencia => Cuatro, enlazados. | con dos focos y un hilo => Así sale la elipse. | con segmentos muy cortos => Sería un polígono.
 * Una espiral tiene los dos centros a 5 mm. ¿Cuántos milímetros crece el radio en cada media vuelta? | 5 => Lo que separa los dos centros. | 10 => Es lo que crece en una vuelta entera. | 2,5 => Se suma la distancia completa.
 * La curva de una antena parabólica, ¿es una cónica? | es una cónica => La parábola lo es. | es un óvalo => No tiene arcos. | es una espiral => No da vueltas.
@@ -88,6 +90,7 @@ idea: Primero los ejes, luego lo que te dan y al final los enlaces.
 - Con centro en **C**, la punta. ^5
 ! Trazar un arco sin haber marcado el punto de tangencia: el lápiz se pasa y el enlace queda roto.
 > En Madrid, el trazado geométrico vale tres puntos.
+escribe: Explica el orden para resolver un trazado de examen con enlaces. | Analizas: qué está dado y qué se busca ; Centros y puntos de tangencia antes que los arcos ; Recta y circunferencia: el centro está a $r$ de la recta y a $R+r$ del otro centro ; Líneas auxiliares finas y resultado grueso
 * ¿Qué trazas primero en una figura simétrica? | el eje => Todo se mide desde él. | el arco más grande => Puede depender de otros. | las cotas => Van al final.
 * Dos arcos se enlazan. ¿Qué tres puntos están en línea recta? | los dos centros y el punto de unión => Es la condición de tangencia. | los extremos de los arcos => No tienen por qué. | el centro y las dos puntas => Tampoco.
 * Arco de radio 10 que toca por fuera a una circunferencia de radio 12. ¿A qué distancia están los centros? | 22 => Por fuera, los radios se suman. | 2 => Sería por dentro. | 10 => Faltaría el otro radio.
@@ -124,6 +127,7 @@ idea: El radio cabe seis veces, Tales cambia el tamaño y la construcción no se
 > Se valora la limpieza: construcción fina, resultado grueso y puntos marcados.
 orden: Un trazado con enlaces | ejes > circunferencias conocidas > centros de enlace > puntos de tangencia > arcos > repaso con línea gruesa
 orden: Un triángulo equilátero con compás | trazar la circunferencia > llevar el radio seis veces > unir uno sí y uno no
+escribe: Dibuja un hexágono de 40 mm de lado y amplíalo a escala 3:2. | Radio igual al lado: el compás da los seis vértices ; Escala 3:2: 40 pasa a 60 mm ; Escala gráfica o Tales para no calcular ; Entregas limpio, con datos y trazado auxiliar visible
 * Una figura se pide a escala 2:1. ¿Qué pasa con sus ángulos? | siguen igual => La escala solo cambia longitudes. | se duplican => Cambiaría la forma. | se reducen a la mitad => También la cambiaría.
 * ¿Cuántas veces cabe el radio alrededor de su circunferencia, como cuerda? | seis => Sale el hexágono. | cinco => El pentágono pide otra construcción. | ocho => El octógono pide otra construcción.
 * Una figura se amplía a escala 2:1. ¿Qué pasa con un lado de 3 cm? | mide 6 cm => Todos los lados se duplican. | mide 1,5 cm => Sería reducir. | mide 3 cm => Los lados sí cambian.
@@ -155,6 +159,7 @@ idea: Alrededor de un punto hay 360°. Y lo que quitas de un lado, lo pones en e
 > Se pide diseñar un módulo y repetirlo indicando el movimiento.
 clasifica: ¿Cubre el plano él solo? | Sí: triángulo equilátero, cuadrado, hexágono regular ; No: pentágono regular, octógono regular
 orden: Una tesela que encaja | cuadrado > recorta un trozo de un lado > pégalo en el lado opuesto > comprueba que el área no cambia > repítela sin huecos
+escribe: Explica qué polígonos regulares llenan el plano solos y diseña un módulo a partir del cuadrado. | Triángulo, cuadrado y hexágono ; Sus ángulos suman $360^\circ$ en cada vértice; los del pentágono no ; Repetir por traslación, giro, simetría o deslizamiento ; Lo que recortas de un lado lo pones en el opuesto
 * ¿Por qué el octógono regular no llena el plano él solo? | su ángulo, 135°, no divide a 360° => Hace falta añadir cuadrados. | tiene demasiados lados => El hexágono tiene seis y sí sirve. | sus lados no son iguales => Es regular.
 * Unas huellas en la arena: izquierda, derecha, izquierda. ¿Qué movimiento es? | deslizamiento => Refleja y avanza. | giro => No hay un centro. | traslación => Todos los pies serían iguales.
 ver: isometria deslizada ^0
@@ -189,6 +194,7 @@ idea: El hueso nazarí gira 90°, cuatro azulejos hacen un círculo y un triáng
 - El ***op art*** hace cuadros enteros con este truco. Mídelo con una regla. ^2
 ! Llamar mosaico a cualquier repetición: en un mosaico no quedan huecos ni solapes.
 > Diseñar un módulo y su red, indicando los movimientos.
+escribe: Explica cómo se construye el «hueso» de la Alhambra. | Parte de un cuadrado de la red ; Recortas dos trapecios de dos lados opuestos ; Los giras y los pones en los otros dos ; El área no cambia y las piezas encajan alternando su posición
 * ¿Qué giro lleva cada hueso nazarí respecto al de al lado? | 90° => Uno de pie y otro tumbado. | 45° => Dejaría huecos. | 180° => Quedaría igual que antes.
 * Un azulejo lleva un cuarto de círculo en una esquina. ¿Qué forman cuatro? | un círculo => Si giras cada uno 90°. | una espiral => El radio no crece. | un cuadrado => Las curvas miran al centro.
 * ¿Qué busca el *op art*? | engañar al ojo => Las líneas paralelas parecen torcidas. | contar una historia => No es narrativo. | copiar la realidad => Es geometría.
@@ -225,6 +231,7 @@ idea: Una para medir el mueble, otra para creerte la habitación.
 - Toca los cuatro lados justo en su punto medio.
 ! Usar la cónica para dar medidas: lo que está lejos se acorta.
 clasifica: ¿Qué sistema elegirías? | Para medir: un mueble, una pieza de máquina ; Para ambientar: el interior de una sala, una calle con edificios
+escribe: Explica cuándo usarías isométrica y cuándo cónica para un proyecto de interior. | Isométrica: se puede medir sobre los ejes; explica cómo es un mueble ; Cónica: parece lo que ve el ojo; vende el ambiente ; El horizonte se pone a la altura de los ojos ; Un círculo tumbado se ve como un óvalo o una elipse
 * Dibujas un sofá para que alguien lo mida. ¿Qué sistema usas? | isométrica => Las medidas se toman sobre los ejes. | cónica oblicua => Lo lejano se ve más pequeño. | cónica frontal => Solo la cara de delante guarda la proporción.
 * Dibujas una sala vista por un niño. ¿Qué cambia? | el horizonte baja => Va a la altura de sus ojos. | el horizonte sube => Subiría con alguien más alto. | las fugas desaparecen => Siguen ahí.
 * Miras un edificio por la esquina. ¿Cuántos puntos de fuga hay? | dos => Es una cónica oblicua. | uno => Sería mirarlo de frente. | tres => Haría falta mirar hacia arriba.
@@ -260,6 +267,7 @@ idea: Solo hay cinco cuerpos perfectos. Y la sombra cae donde el rayo se encuent
 > Representar un objeto de diseño en perspectiva, con sombras si se piden.
 parejas: Caras | Tetraedro = 4 triángulos ; Cubo = 6 cuadrados ; Octaedro = 8 triángulos ; Dodecaedro = 12 pentágonos ; Icosaedro = 20 triángulos
 clasifica: ¿Rayos paralelos o de un foco? | Paralelos: sol ; De un punto: vela, farola
+escribe: Explica por qué solo hay cinco poliedros regulares y cómo cambia la sombra con el sol y con una bombilla. | En un vértice se juntan al menos tres caras y sus ángulos suman menos de $360^\circ$ ; Tetraedro, cubo, octaedro, dodecaedro e icosaedro ; Sol: rayos paralelos ; Bombilla: rayos que salen de un punto y sombra que se agranda
 * ¿Cuántos triángulos equiláteros en un vértice dejan el papel plano? | seis => 6 · 60° = 360°. | cinco => Queda hueco: sale un icosaedro. | tres => Sale un tetraedro.
 * ¿De qué cuerpo sale la cúpula geodésica? | del icosaedro => Se parten sus caras en triángulos. | del cubo => Daría una caja. | del tetraedro => Tiene muy pocas caras.
 * El Sol baja hacia el horizonte. ¿Qué le pasa a tu sombra? | se alarga => El rayo llega más tumbado. | se acorta => Ocurre a mediodía. | desaparece => Solo de noche.
@@ -307,6 +315,7 @@ idea: Primero el suelo, luego las alturas y al final la sombra: en ese orden no 
 ! Medir una altura en un punto que no toca el cuadro: solo la línea de tierra da medidas reales.
 > En Madrid, la figura en cónica con su sombra es el ejercicio que más vale: cuatro puntos.
 orden: Un cubo en cónica con su sombra | horizonte y línea de tierra > puntos de fuga > planta en el suelo > alturas > sombra > línea final
+escribe: Explica los pasos para dibujar un cubo en cónica oblicua con su sombra. | Línea de tierra, horizonte y dos puntos de fuga ; La arista vertical en el cuadro mide de verdad ; Las demás alturas salen fugando desde ella ; Sombra: rayo de luz y su proyección en el suelo se cruzan
 * Una persona se sienta en el suelo a mirar la escena. ¿Qué cambia en el dibujo? | el horizonte baja => Va con sus ojos. | la línea de tierra sube => Es del cuadro, no del ojo. | las verticales se inclinan => Siguen verticales.
 * El Sol está detrás de los objetos, de frente a ti. ¿Hacia dónde caen las sombras? | hacia ti => Huyen de la luz. | hacia el fondo => Irían hacia el Sol. | hacia un lado => El Sol no está de lado.
 * Dos farolas iguales, una más lejos. ¿Cómo sabes la altura de la segunda? | con las dos fugas de la primera => Las de su base y su punta encierran la misma altura. | con la línea de tierra => La segunda no toca el cuadro. | con un tercio menos => La reducción no es fija.
@@ -353,6 +362,7 @@ idea: Mirar la pieza desde tres sitios y dibujar solo lo que cada uno ve.
 ! Medir una línea inclinada sobre la isométrica: solo valen las paralelas a los ejes.
 > En Madrid, este ejercicio vale tres puntos: sacar las vistas de una pieza o acotarla.
 parejas: Vistas que comparten medida | alzado y planta = anchura ; alzado y perfil = altura ; planta y perfil = profundidad
+escribe: Explica cómo sacas alzado, planta y perfil de una pieza en isométrica. | Eliges el alzado: la cara que más información da ; Planta debajo y perfil izquierdo a la derecha, alineados ; Lo oculto, a trazos ; Cuentas cubos para no perder medidas y acotas sin repetir
 * Un agujero redondo atraviesa la pieza de arriba abajo. ¿En qué vista es un círculo? | en la planta => Se mira en su dirección. | en el alzado => Serían dos trazos. | en el perfil => También dos trazos.
 * La planta te ha salido más ancha que el alzado. ¿Qué significa? | que hay un error => Comparten la anchura. | que la pieza es larga => La anchura es la misma en las dos. | que falta un corte => No tiene que ver.
 * ¿Qué ves si miras una rampa justo de lado? | un triángulo => Se ve la pendiente. | un rectángulo => Así es de frente. | una línea => Así es una cara de canto.
@@ -397,6 +407,7 @@ idea: Cada hoja contesta una pregunta. Las vistas justas, las medidas reales y u
 ! Acotar con la medida del dibujo en vez de la real.
 > Proyecto completo: idea, trazado, vistas y perspectiva.
 orden: Documentos | Croquis a mano alzada > Vistas acotadas > Cortes y detalles > Perspectiva > Prototipo > Memoria
+escribe: Explica qué planos entregarías para fabricar una caja de madera con tapa. | Boceto, conjunto, despiece y perspectiva ; Vistas justas de cada pieza ; Cotas: total, posición y forma ; Un corte para ver el interior y las uniones
 * Una pieza tiene un hueco que no se ve desde fuera. ¿Qué dibujas? | un corte => Enseña el interior. | otra planta igual => Repetiría lo mismo. | una sombra => No explica el hueco.
 ver: casquillo contorno | corta ^0
 * Una arista mide 50 mm y en el papel la has dibujado de 25. ¿Qué cota escribes? | 50 => Siempre la medida real. | 25 => Esa es la del dibujo. | 1:2 => Eso es la escala.
@@ -432,6 +443,7 @@ idea: Que quepa en el papel, que se agrande sin romperse y que se pueda tener en
 ! Ampliar un logotipo en mapa de bits: se ven los cuadraditos.
 > Se pregunta qué escala usar y qué formato entregar, y por qué.
 clasifica: ¿Vectorial o mapa de bits? | Vectorial: logotipo, plano, tipografía ; Mapa de bits: fotografía, textura escaneada
+escribe: Un mueble mide 1800 × 900 mm. ¿Cabe a escala 1:10 en un A4? Explícalo. | A 1:10 mide 180 × 90 mm ; A4: 297 × 210 mm ; Cabe una vista con sus cotas; para tres vistas, mejor A3 o 1:20 ; Cada formato es la mitad del anterior; en vectorial se agranda sin perder calidad
 num: Un estante mide 90 cm y lo dibujas a escala 1:10. ¿Cuántos centímetros mide en el papel? | 9 | cm => 90 : 10 = 9.
 * ¿En qué formato entregas un logotipo a una imprenta? | vectorial => Vale para un bolígrafo y para una fachada. | una foto del móvil => Se pixela. | una captura de pantalla => También se pixela.
 * Un salón de 5 m se dibuja a escala 1:50. ¿Cuántos centímetros mide en el papel? | 10 => 500 cm entre 50. | 50 => Sería a escala 1:10. | 5 => Sería a escala 1:100.

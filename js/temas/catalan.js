@@ -21,6 +21,7 @@ idea: Què passa, per què importa i què en pensa qui escriu. El tema és una e
 ! Confondre tema (de què tracta) amb tesi (què en defensa).
 > Preguntes de comprensió, resum i una redacció argumentativa. Mira el model de la teva comunitat.
 orden: Comentar un text | tema > resum > estructura > lèxic i recursos > opinió
+escribe: «Tancar una biblioteca surt barat avui i molt car d'aquí a vint anys: ningú no compta els lectors que no naixeran». Escriu el tema, la tesi i un resum. | Tema, sense opinió: el tancament de biblioteques ; Tesi: tancar-les és un error a llarg termini ; Resum en una o dues frases, amb paraules teves ; No hi poses la teva opinió
 * «Cada cop llegim més titulars i menys notícies.» Quin n'és el tema? | la lectura superficial => Breu, general i sense opinió. | llegim més titulars => És una frase del text. | llegir poc és un desastre => És una opinió.
 * Què sobra sempre en un resum? | la teva opinió => Va en un altre apartat. | la idea principal => És el que no hi pot faltar. | la tercera persona => És la persona que s'hi fa servir.
 * «La lectura al mòbil ens fa més superficials.» Què és aquesta frase? | una tesi => Té verb i s'hi pot estar en contra. | un tema => Seria més curt i sense verb. | un resum => Recolliria més d'una idea.
@@ -57,6 +58,7 @@ idea: Cada connector avisa del que ve. I de vegades les paraules diuen el contra
 ! Prendre una ironia al peu de la lletra: compara el que es diu amb el que passa.
 parejas: Connectors | tanmateix = contrast ; per tant = conseqüència ; atès que = causa ; a més a més = addició ; és a dir = aclariment
 clasifica: Fet o opinió? | Fet: la llei es va aprovar el 1983, el text té tres paràgrafs, segons l'enquesta ; Opinió: és una llei massa tímida, malauradament, una decisió absurda
+escribe: «Genial, un altre examen dilluns. M'encanta no dormir». Explica la ironia i escriu la teva opinió sobre els deures en 80 paraules. | Diu el contrari del que pensa: està enfadat ; Ho mostren l'exageració i la situació ; La teva opinió: tesi, dues raons i una conclusió ; Connectors: *en primer lloc, a més, tanmateix, en conclusió*
 * «Han obert tres biblioteques noves aquest any.» Què és? | un fet => Es pot comprovar. | una opinió => No valora res. | una ironia => No hi ha doble sentit.
 ver: hoja {a:Han obert tres biblioteques noves aquest any.} | m a azul es pot comprovar ^0
 * «Va ploure tot el dia; tanmateix, vam sortir.» Què indica *tanmateix*? | un contrast => Plovia, però van sortir igualment. | una causa => Seria *atès que*. | un exemple => Seria *per exemple*.
@@ -105,6 +107,7 @@ idea: Vuit sons per a cinc lletres. I l'accent mira cap a un costat o cap a l'al
 - Boca tancada, accent **agut**: *é, í, ó, ú*. ^1
 - La *a* sempre va oberta; la *i* i la *u*, sempre tancades. Només dubtes amb la *e* i la *o*.
 ! Posar accent tancat a *cafè*: l'*e* és oberta i porta accent greu.
+escribe: Accentua i justifica: *cafe, examens, linia, camio, telefon, ma*. | *Cafè* i *camió*: agudes acabades en vocal; e oberta i o tancada ; *Exàmens* i *telèfon*: planes que no acaben en vocal, vocal més s, -en ni -in ; *Línia*: esdrúixola, perquè *lí-ni-a* té tres síl·labes ; *Mà*: accent diacrític, per no confondre-la amb *ma*
 * Quina està ben escrita? | telèfon => Plana acabada en *-on*: porta accent, i la *e* és oberta. | telefón => La força no és al final. | teléfon => En català la *e* és oberta.
 * A *porteta*, com sona la *o* en català central? | com una *u* => No té força. | com una *o* oberta => Això passa a *porta*. | com la neutra => Aquesta és per a la *a* i la *e*.
 * On cau la força a *telèfon*? | a la penúltima => És plana i acaba en *n*: porta accent. | a l'última => Seria aguda. | a l'antepenúltima => Seria esdrúixola.
@@ -147,6 +150,7 @@ idea: Un accent separa el sol del sòl, la *la* s'apostrofa gairebé sempre i do
 > Es demana apostrofar, accentuar o explicar per què una grafia és com és.
 parejas: Què vol dir | bé = correctament ; be = xai ; mà = part del cos ; ma = la meva ; més = major quantitat ; mes = part de l'any
 clasifica: S'apostrofa? | Amb apòstrof: l'escola, l'illa, l'única, l'hora ; Sense apòstrof: la universitat, la inflació, la història
+escribe: Corregeix: «La amiga de el Oriol te l'ungla trencada i estudia al institut». Explica-ho. | *L'amiga de l'Oriol* ; *Té*, del verb tenir, porta accent diacrític ; *A l'institut*: davant de vocal no es contreu ; *La* no s'apostrofa davant d'i o u àtones: *la universitat*
 * Per què *la història* no s'apostrofa? | perquè la *i* no té força => Davant d'*i* o *u* àtones, *la* es manté. | perquè comença amb *h* => La *h* no compta: *l'hora*. | perquè és un nom molt llarg => La llargada no hi té res a veure.
 ver: tabla Article + nom ; Escriu / la + hora ; l'hora / la + illa ; l'illa / la + història ; la història | fila 3 ^0
 num: Quants accents diacrítics té avui el català? | 15 | => De *bé* a *vós*.
@@ -178,6 +182,7 @@ idea: *Vaig cantar* és passat. *He cantat* és avui. I a casa s'hi és.
 > Preguntes de reflexió lingüística: corregir frases, canviar el temps verbal o justificar una forma.
 > Es demana corregir frases amb temps verbals i calcs del castellà.
 clasifica: Perfet o perifràstic | He…: avui, aquesta setmana, enguany ; Vaig…: ahir, l'any passat, el 1999
+escribe: Escriu què has fet avui i què vas fer ahir, i tres frases amb *ser* o *estar*. | Avui: *he esmorzat, he anat* ; Ahir: *vaig anar, vam veure*; no és un futur ; *Soc a casa*: per dir on ets, ser ; *Estic cansat* i *estic assegut*: estats i posicions
 * *L'any passat ___ a Londres.* Què hi va? | vaig viure => L'any passat ja és tancat. | he viscut => És per a períodes oberts. | visc => És present.
 * *Aquest matí ___ un cafè.* Què hi va? | he pres => Encara som dins d'avui. | vaig prendre => És per a ahir o abans. | prendré => És futur.
 * On és la Marta? | És al jardí. => Per dir on, *ser*. | Està al jardí. => És un calc del castellà. | Hi ha al jardí. => *Haver-hi* no localitza la Marta.
@@ -210,6 +215,7 @@ idea: Desigs amb *g*, participis que concorden i un gerundi que no mira endavant
 - Després: **incorrecte**. S'escriu *i va morir l'endemà*. ^3
 ! Escriure *va caure, trencant-se el braç*: és posterior, i ha de ser *i es va trencar el braç*.
 clasifica: Indicatiu o subjuntiu? | Indicatiu: sé que ve, diu que plou ; Subjuntiu: vull que vingui, potser plogui
+escribe: Completa i explica: «Vull que (venir)», «La carta que ha (escriure)» i «Va caure (trencar-se) el braç». | *Vull que vinguis* ; *Ha escrit*: participi irregular ; *Va caure i es va trencar el braç* ; El gerundi no pot dir una conseqüència posterior
 * *Si ___ temps, vindria.* Què hi falta? | tingués => Imperfet de subjuntiu. | tindria => El condicional va a l'altra part. | tinc => Demanaria un futur.
 * Quina frase és correcta? | Va entrar corrent. => El gerundi diu com. | Va caure, trencant-se la cama. => És posterior. | Té una caixa contenint cartes. => Ha de ser *que conté*.
 * *Espero que ___ aviat.* (venir, ell) Què hi va? | vingui => Un desig demana subjuntiu. | ve => És indicatiu. | vindrà => Darrere d'*espero que*, subjuntiu.
@@ -244,6 +250,7 @@ idea: Fes la pregunta al verb: què, quants o a qui. La resposta et diu quin mot
 - Més d'una: ***els***. ^3
 ! Posar *el* quan el nom no porta article: *compro pa* és *en compro*, no *el compro*.
 clasifica: Quin pronom? | en: vull pa, tinc tres gats ; ho: no sé què farà, és alta ; li: parlo a la Rita, dono pa al nen
+escribe: Substitueix: «Compro el pa», «Compro pa», «Compro això» i «Dono el llibre a la Maria» (només a la Maria). | *El compro*: determinat ; *En compro*: sense article ; *Ho compro*: neutre ; *Li dono el llibre*
 * «No sé què farà.» Com queda amb pronom? | no ho sé => *Què farà* és tota una idea. | no el sé => No és un nom masculí. | no en sé => No hi ha quantitat ni *de*.
 ver: cambia a No / b sé / c què farà => a No / c ho / b sé ^0
 hueco: «Compro tres llibres» amb pronom: [En/N'] compro tres => Hi ha un número: és quantitat.
@@ -275,6 +282,7 @@ idea: Cap a un lloc, *hi*. D'un lloc, *en*. I quan se n'ajunten dos, es fonen.
 ! Enganxar el pronom davant d'un verb conjugat: *el compro* s'escriu separat.
 > Substituir complements per pronoms i analitzar oracions.
 clasifica: En o hi? | En: parlo de cinema, tinc tres gats, vinc del metge ; Hi: penso en l'examen, jugo a escacs, viuen a Vic
+escribe: Substitueix: «Vaig a Girona», «Vinc de Girona», «Penso en l'examen» i «Dona el llibre a la Maria» (els dos pronoms, en imperatiu). | *Hi vaig* ; *En vinc* ; *Hi penso*: la preposició és *en* ; *Dona-l'hi*: *li* i *el* es combinen en *l'hi*
 * «Penso en l'examen.» Com queda amb pronom? | hi penso => La preposició és *en*, no *de*. | en penso => *En* és per a la preposició *de*. | el penso => L'examen no és el que respon a *què?*.
 * «Vinc del metge.» Com queda amb pronom? | en vinc => Surts d'un lloc. | hi vinc => Seria anar cap al lloc. | el vinc => *Venir* no respon a *què?*.
 * «Vaig a Girona.» Com queda amb pronom? | hi vaig => Cap a un lloc. | en vaig => És per a sortir-ne. | ho vaig => *Ho* és per a idees.
@@ -311,6 +319,7 @@ idea: Quatre paranys que resten punts en qualsevol redacció.
 ! Escriure *tinc que* en una redacció.
 > Es corregeixen frases: calcs, preposicions davant de *que* i relatius.
 parejas: Corregeix el calc | tinc que marxar = he de marxar ; confio en que = confio que ; per què ho sàpigues = perquè ho sàpigues
+escribe: Corregeix: «Tinc que marxar, perquè no m'escoltes?», «La noia amb la que parlo». | *He de marxar* ; *Per què no m'escoltes?*: pregunta ; *La noia amb qui parlo* ; Davant de *que* la preposició cau: *confio que vindràs*
 * Quina frase és correcta? | he de marxar => L'obligació es fa amb *haver de*. | tinc que marxar => És un calc del castellà. | hi ha que marxar => També ho és.
 * «Estic segur ___ vindrà.» Què hi falta? | que => Davant de *que*, la preposició cau. | de que => Hi sobra *de*. | en que => Hi sobra *en*.
 * «___ plores?» Què hi falta? | Per què => Pregunta: separat i amb accent. | Perquè => Serveix per respondre. | Per que => Hi falta l'accent.
@@ -349,6 +358,7 @@ idea: Compta verbs, troba el nexe i sabràs quantes oracions hi ha i qui mana.
 ! Posar una coma entre el subjecte i el verb: *Els alumnes de segon, han fet l'examen* és incorrecte.
 > Anàlisi sintàctica, substitució per pronoms i identificació del tipus de subordinada.
 clasifica: De quina mena són? | Substantiva: vull que vinguis, diu que plou ; Adjectiva: el noi que canta, la casa on visc ; Adverbial: quan arribis, encara que plogui
+escribe: Analitza: «Quan va arribar, la Marta va dir que tenia gana». | Tres verbs, tres oracions ; *Quan va arribar*: subordinada adverbial de temps ; *Que tenia gana*: substantiva, complement directe ; La coma separa l'adverbial perquè va al davant
 * *Encara que plogui, sortirem.* Quina mena de subordinada és? | adverbial => Expressa un obstacle. | substantiva => No es pot canviar per *això*. | adjectiva => No explica cap nom.
 * *No és blau, ___ verd.* Què hi va? | sinó => Corregeix la negació. | si no => Seria una condició. | però => No corregeix.
 * *M'agraden els gats.* Quin és el subjecte? | els gats => *M'agrada el gat*: el verb hi concorda. | jo => Rep l'emoció, però no concorda. | m' => És complement indirecte.
@@ -393,6 +403,7 @@ idea: Una arrel i un afix, dues arrels juntes, una que n'abraça moltes i un ves
 > Pregunta breu de sociolingüística o de lèxic en context.
 parejas: Relacions | Alt i baix = antònims ; Cotxe i vehicle = hipònim i hiperònim ; Bonic i maco = sinònims ; Banc de seure i banc de diners = polisèmia
 clasifica: Castellanisme o forma correcta? | Correcta: bústia, segell, barret ; Castellanisme: buzón, sello, sombrero
+escribe: Forma tres paraules de la família de *dent* i corregeix: «Vaig a comprar unes gafes i després me'n vaig a la cama». | *Dental, dentista, dentadura* ; Expliques prefixos, sufixos o composició ; *Compraré unes ulleres i després me n'aniré al llit* ; Són castellanismes: *gafes, vaig a* més infinitiu; *cama* és una part del cos
 * Una comunitat deixa la seva llengua i n'adopta una altra. Com se'n diu? | substitució => Passa a poc a poc, en poques generacions. | normalització => És recuperar els usos. | derivació => És una manera de formar paraules.
 * Quina relació hi ha entre *poma* i *fruita*? | la segona inclou la primera => *Fruita* és l'hiperònim. | volen dir el mateix => Això són sinònims. | volen dir el contrari => Això són antònims.
 ver: anida fruita > poma ^0
@@ -429,6 +440,7 @@ idea: Un mapa de parlars, dues llengües que no pesen igual i una cadena que es 
 - Després, la gramàtica i el diccionari: el català modern ja té regles comunes. ^3
 ! Dir que un dialecte és «parlar malament»: tothom en parla algun.
 clasifica: A quin bloc va? | Oriental: central, balear, rossellonès, alguerès ; Occidental: nord-occidental, valencià
+escribe: Explica els dos grans blocs dialectals del català i què és la substitució lingüística. | Oriental: central, rossellonès, balear i alguerès; neutralitza les vocals àtones ; Occidental: nord-occidental i valencià; no les redueix igual ; Substitució: una llengua deixa pas a una altra i es trenca la transmissió als fills ; Pompeu Fabra: normes de 1913, gramàtica de 1918 i diccionari de 1932
 * «Tothom sap català i castellà, però al jutjat només se'n sent un.» Quin concepte és? | diglòssia => Els usos estan repartits per prestigi. | derivació => És formar paraules noves. | dialecte => És una varietat del territori.
 * Quin tret és propi del català occidental? | distingir *a* i *e* sense força => No fa vocal neutra. | fer la *o* sense força com una *u* => És del bloc oriental. | dir *sa lluna* i *es mar* => És l'article salat del balear.
 * On sentiries *sa lluna*? | a les Balears => És l'article salat. | a Lleida => Hi diuen *la lluna*. | a València => Hi diuen *la lluna*.
@@ -473,6 +485,7 @@ idea: Llull pensa en català al segle XIII, Aribau el torna a escriure al XIX i 
 ! Explicar l'argument de *Terra baixa* i oblidar el símbol: el llop és el poder de l'amo.
 > Es demana situar una obra en el seu moviment i explicar-ne un símbol.
 orden: Moviments | Renaixença: Aribau, Verdaguer, Guimerà > Modernisme: Maragall, Víctor Català, Rusiñol > Noucentisme: Eugeni d'Ors, Josep Carner > Avantguardes: Salvat-Papasseit, J. V. Foix > Exili i postguerra: Rodoreda, Espriu, Calders > Des dels setanta: Montserrat Roig, Quim Monzó
+escribe: Explica què va ser la Renaixença i comenta *Terra baixa*. | Moviment del segle XIX per recuperar la llengua i la literatura ; Aribau, Verdaguer, els Jocs Florals de 1859, Guimerà ; *Terra baixa*, de 1897: Manelic, Marta i Sebastià ; Muntanya pura contra terra baixa corrupta; Realisme i Romanticisme barrejats
 * Per què Caterina Albert signava com a Víctor Català? | per escriure sense que la jutgessin per ser dona => L'escàndol va arribar amb *La infanticida*. | per dissimular que era un autor molt conegut => Era una autora jove. | perquè el seu editor es deia Víctor Català => És un nom inventat.
 * En quina llengua escriu Ramon Llull la seva filosofia? | en català => I també en llatí i en àrab. | en castellà => No hi va escriure. | en francès => No és la seva llengua d'obra.
 * Qui escriu *Canigó* i *L'Atlàntida*? | Jacint Verdaguer => Demostra que el català pot fer epopeia. | Àngel Guimerà => Escriu teatre: *Terra baixa*. | Salvador Espriu => És del segle XX.
@@ -501,6 +514,7 @@ idea: El bosc salvatge i el jardí endreçat: dues maneres de voler un país mod
 ! Dir que Modernisme i Noucentisme són el mateix perquè van seguits: un tria la rebel·lia i l'altre l'ordre.
 > Es compara un moviment amb l'altre a partir d'un fragment.
 clasifica: Modernisme o Noucentisme? | Modernisme: natura salvatge, rebel·lia, llum i ombra ; Noucentisme: jardí, ordre, institucions
+escribe: Compara el Modernisme i el Noucentisme. | Modernisme: individu contra la societat, emoció i modernitat ; *Solitud*, de Víctor Català, 1905: la Mila busca la seva llibertat ; Noucentisme: ordre, ciutat i classicisme; Eugeni d'Ors i Josep Carner ; El Noucentisme té el suport de les institucions, com la Mancomunitat
 * Un poema compara la ciutat amb un jardí ben endreçat. A quin moviment s'acosta? | Noucentisme => Ordre, mesura i ciutat. | Modernisme => Hi hauria natura salvatge. | Avantguarda => Hi hauria joc i ruptura.
 * Quina obra retrata una dona que puja a viure a una ermita? | *Solitud* => De Víctor Català, el 1905. | *Terra baixa* => És el drama d'en Manelic. | *Mirall trencat* => És la història d'una família.
 ver: cadena [mountain] Puja => a l'ermita > [user-x] Es veu sola > [footprints] Baixa => i ha triat ^0
@@ -532,6 +546,7 @@ idea: Un poema que es mira, una casa plena de coloms i una pell de brau estesa.
 ! Explicar l'argument sense relacionar-lo amb el tema.
 > Preguntes sobre les lectures obligatòries, que canvien cada curs: consulta la llista de la teva comunitat.
 parejas: Obra i autoria | Solitud = Víctor Català ; La plaça del Diamant = Mercè Rodoreda ; La pell de brau = Salvador Espriu ; Terra baixa = Àngel Guimerà ; L'Atlàntida = Jacint Verdaguer
+escribe: Explica *La plaça del Diamant* i relaciona-la amb el seu temps. | Mercè Rodoreda, 1962, escrita a l'exili ; La Colometa explica la seva vida en primera persona, al barri de Gràcia, de la República a la postguerra ; Símbols: els coloms, l'embut, les balances ; Espriu, *La pell de brau*, 1960; abans, Salvat-Papasseit i els cal·ligrames
 * Què demana Espriu a *La pell de brau*? | diàleg entre els pobles => En plena dictadura. | tornar a l'edat mitjana => No és nostàlgia. | una guerra per la llengua => Demana el contrari.
 * Per què en Quimet diu Colometa a la Natàlia? | per fer-la seva => Li canvia fins el nom. | per fer-la volar => Fa el contrari. | per riure amb ella => No és un joc entre iguals.
 * Un poema té la forma d'una pluja que cau. Què és? | un cal·ligrama => Les paraules dibuixen. | un sonet => Té catorze versos fixos. | una oda => És un cant d'elogi.

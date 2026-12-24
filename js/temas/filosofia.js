@@ -31,6 +31,7 @@ idea: Alguien dejó de contar cuentos sobre el trueno y pidió una razón.
 ! Decir que Heráclito niega el orden: todo cambia, pero siguiendo una ley, el logos.
 > Explicar el problema del cambio en Heráclito y Parménides y cómo lo hereda Platón.
 parejas: Cada idea con su autor | Todo fluye = Heráclito ; El ser es y el no ser no es = Parménides ; El hombre es la medida = Protágoras ; Solo sé que no sé nada = Sócrates
+escribe: Compara lo que dicen Heráclito y Parménides sobre el cambio. | Heráclito: todo cambia y hay una ley que lo ordena, el *logos* ; Parménides: lo que es no puede dejar de ser, así que el cambio es una apariencia ; Uno se apoya en lo que ven los sentidos; el otro, en la razón ; Los pluralistas buscan unir las dos cosas con varios elementos que se mezclan
 * ¿En qué se diferencia el logos del mito? | Da razones que se pueden discutir => Lo decisivo es que se puede criticar y corregir. | Cuenta historias más antiguas => El mito es anterior. | Deja de hablar de la naturaleza => Los primeros filósofos hablan sobre todo de ella.
 ver: dib 100 56 | ico n 50 14 9 gris cloud-lightning & fig z 22 38 20 ambar rey & fig p 78 38 20 azul persona ^0
 * ¿Qué responde Demócrito al problema del cambio? | Que cambian las mezclas de átomos => Los átomos son eternos; sus combinaciones, no. | Que el cambio es solo una apariencia => Eso lo dice Parménides. | Que cambia hasta la última pieza => Eso se acerca a Heráclito.
@@ -77,6 +78,7 @@ idea: Una plaza, un hombre que no cobra y una pregunta que nadie sabe contestar.
 ! Decir que Sócrates escribió: lo conocemos por Platón, Jenofonte y Aristófanes.
 > Suele aparecer como contexto de Platón, al comparar a Sócrates con los sofistas o a Heráclito con Parménides.
 clasifica: ¿Sofistas o Sócrates? | Sofistas: cobran por enseñar, relativismo, retórica para convencer ; Sócrates: diálogo para buscar la verdad, definiciones universales, mayéutica
+escribe: Explica el método de Sócrates y su diferencia con los sofistas. | Los sofistas enseñan a convencer y ven la verdad como algo relativo ; Sócrates busca definiciones válidas para todos ; Su método: ironía, que muestra que no sabes, y mayéutica, que ayuda a encontrar la verdad ; Intelectualismo moral: quien conoce el bien, lo hace
 * ¿Qué es el intelectualismo moral? | La idea de que conocer el bien basta para hacerlo => Por eso nadie hace el mal a sabiendas. | La idea de que solo los sabios deben gobernar => Eso se acerca al filósofo rey de Platón. | La idea de que la moral cambia en cada ciudad => Es la postura de los sofistas.
 ver: cadena [lightbulb] Conoces el bien > [circle-help] ¿? > [check] Lo haces ^1
 * ¿Quién enseña a convencer a cambio de dinero? | un sofista => Forma a quien quiere hacer política. | Sócrates => Conversa gratis. | un pitagórico => Se dedica a los números.
@@ -132,6 +134,7 @@ idea: Unas sombras en una pared, y alguien que se da la vuelta.
 - Nadie se lo ha dicho. Platón concluye que el alma ya lo sabía y lo **recuerda**: es la **reminiscencia**. ^2
 ! Decir que las Ideas son pensamientos nuestros: existen por sí mismas, aunque nadie las piense.
 > Texto de la *República*: identifica el problema, expón las ideas y relaciónalo con la caverna o la línea.
+escribe: Explica la teoría de las Ideas de Platón a partir del mito de la caverna. | Hay dos mundos: el sensible, que cambia, y el inteligible, de las Ideas eternas ; La caverna es el mundo sensible y las sombras, lo que ven los sentidos ; El sol es la Idea de Bien, que permite conocer las demás ; Conocer es recordar, y quien sale tiene el deber de volver a enseñar
 * ¿Qué relación hay entre las cosas y las Ideas? | Las cosas imitan a las Ideas => También dice que participan de ellas. | Las Ideas están dentro de las cosas => Eso lo dirá Aristóteles, con la forma. | Las Ideas son pensamientos nuestros => Existen aunque nadie las piense.
 ver: dib 100 56 | fig a 18 44 16 tierra caballo & fig b 48 45 13 naranja caballo & fig c 80 43 20 gris caballo & poli cielo 28,2 72,2 72,24 28,24 & fig i 50 13 18 blanco caballo ^0
 * Alguien resuelve un problema de geometría sin que nadie se lo explique. ¿Cómo lo entiende Platón? | Su alma lo recuerda => Es la teoría de la reminiscencia. | Lo ha copiado de los sentidos => Los sentidos dan opinión, no ciencia. | Lo ha inventado por su cuenta => Las verdades matemáticas no se inventan: se descubren.
@@ -180,6 +183,7 @@ idea: Un carro con dos caballos y una ciudad con tres grupos. El mismo dibujo.
 ! Decir que el Estado de Platón es democrático: gobiernan quienes conocen el Bien.
 > Relacionar las partes del alma con los grupos de la ciudad y explicar la justicia.
 parejas: Cada parte del alma con su virtud | Razón = sabiduría ; Ánimo = fortaleza ; Deseo = templanza ; Las tres en orden = justicia
+escribe: Explica la relación entre el alma y la ciudad justa en Platón. | El alma tiene tres partes: racional, irascible y concupiscible ; Cada una con su virtud: sabiduría, fortaleza y templanza ; La ciudad tiene tres clases: gobernantes, guardianes y productores ; Hay justicia cuando cada parte hace lo suyo, y por eso deben gobernar los filósofos
 * ¿Cuándo es justa una ciudad para Platón? | Cuando cada grupo cumple su función => Igual que en el alma. | Cuando todos tienen la misma riqueza => No reparte por igual: ordena por funciones. | Cuando deciden todos por votación => Desconfía de la democracia.
 ver: tabla Alma ; Ciudad / Razón ; gobernantes / Ánimo ; guardianes / Deseo ; productores ^0
 * ¿Qué parte del alma lleva las riendas? | la racional => Es el auriga. | la irascible => Es el caballo blanco. | la concupiscible => Es el caballo negro.
@@ -227,6 +231,7 @@ idea: La Idea baja del cielo y se mete dentro de la cosa.
 - Hace falta algo que mueva **sin moverse**: el **motor inmóvil**. Es acto puro y atrae, como lo amado mueve a quien ama. ^2
 ! Explicar la materia y la forma como dos trozos que se pueden separar: solo existen juntas.
 > Explicar una cosa con las cuatro causas o el cambio con potencia y acto.
+escribe: Explica cómo entiende Aristóteles el cambio y en qué se separa de Platón. | La forma no está en otro mundo: está en cada cosa, unida a la materia ; Cambiar es pasar de la potencia al acto ; Todo se explica por cuatro causas: material, formal, eficiente y final ; La cadena de movimientos pide un primer motor inmóvil
 * ¿Qué critica Aristóteles a las Ideas de Platón? | Que separadas no explican las cosas => Duplican el mundo sin aclarar el cambio. | Que no existe ninguna esencia => Sí existen, pero dentro de las cosas. | Que son demasiado pocas => El problema es la separación.
 ver: dib 100 56 | poli cielo 28,2 72,2 72,24 28,24 & fig i 50 13 18 blanco caballo & fig b 50 44 18 tierra caballo & linea 6 29 94 29 rojo ^0
 * Un niño que aún no sabe leer. ¿Qué diría Aristóteles? | Lee en potencia => Puede llegar a hacerlo. | Lee en acto => En acto sería estar leyendo. | Recuerda la lectura => Recordar es la respuesta de Platón.
@@ -277,6 +282,7 @@ idea: ¿Para qué? ¿Y eso para qué? La cadena se para en la felicidad.
 > Compara a Platón y Aristóteles sobre las Ideas, el conocimiento o el gobierno.
 parejas: ¿Qué virtud está en medio? | Entre cobardía y temeridad = valor ; Entre tacañería y derroche = generosidad ; Entre insensibilidad y desenfreno = templanza
 clasifica: ¿Platón o Aristóteles? | Platón: Ideas separadas, alma inmortal, filósofo rey ; Aristóteles: la forma está en la cosa, virtud como hábito, conocimiento desde los sentidos
+escribe: Explica qué es la felicidad y la virtud para Aristóteles. | Todo se hace por un fin, y el último es la felicidad ; La felicidad es vivir según la razón, que es lo propio del ser humano ; La virtud es el hábito de elegir el término medio entre dos excesos ; Solo se logra en la ciudad, porque somos animales políticos
 * ¿Cómo se consigue una virtud ética? | Con la práctica => Es un hábito: se entrena. | Con el estudio => Así se consiguen las virtudes intelectuales. | De nacimiento => No nacemos con ella.
 ver: escala -10 10 | -8 Tacañería ; 8 Derroche ; 0 ¿? ^2
 * ¿Qué alma tiene una planta? | la vegetativa => Se alimenta y crece. | la sensitiva => Es de los animales. | la racional => Es del ser humano.
@@ -310,6 +316,7 @@ idea: Pan, agua, amistad y cuatro miedos menos.
 ! Imaginar a Epicuro como un vividor: su placer es la tranquilidad, no el exceso.
 > Explicar la ética de Epicuro y aplicarla a una situación de hoy.
 clasifica: Los deseos, según Epicuro | Naturales y necesarios: comer, beber agua, descansar ; Naturales, no necesarios: comer un manjar ; Ni una cosa ni otra: la fama, el poder
+escribe: Explica la ética de Epicuro. | El placer es el fin de la vida, pero no vale cualquier placer ; Los mejores son los naturales y necesarios: comer, descansar, la amistad ; La meta es la ataraxia, la tranquilidad del alma ; Hay que librarse del miedo a los dioses, a la muerte, al dolor y al futuro
 * ¿Qué placer busca Epicuro? | El tranquilo, sin dolor ni inquietud => Es casi austero. | El intenso, aunque dure poco => Es la caricatura que hicieron sus rivales. | El de mandar sobre los demás => Aconseja alejarse de la política.
 ver: balanza [party-popper] Fiesta: euforia | [coffee] Charla: calma ; amistad ^3
 * ¿Por qué cambia la filosofía tras Alejandro Magno? | la polis pierde poder => Tu voz ya no decide. | la ciencia desaparece => Florece en Alejandría. | la religión se prohíbe => No ocurre eso.
@@ -350,6 +357,7 @@ idea: El viento no lo eliges. Las velas, sí.
 ! Confundir **ataraxia** (tranquilidad, epicúreos) con **apatheia** (sin pasiones, estoicos).
 > Cae como comparación entre éticas: Epicuro con el utilitarismo, los estoicos con el deber de Kant.
 clasifica: ¿Quién lo diría? | Epicúreo: el placer sereno es el bien, los dioses no intervienen, vive oculto ; Estoico: acepta el destino, cosmopolitismo, domina las pasiones
+escribe: Compara la ética estoica con la epicúrea. | Estoicos: vivir de acuerdo con la naturaleza, que está ordenada por la razón ; Hay que distinguir lo que depende de nosotros de lo que no ; Buscan la apatía, no dejarse llevar por las pasiones; Epicuro, el placer tranquilo ; El estoico participa en la vida pública; el epicúreo se retira con sus amigos
 * ¿Qué depende de nosotros, según el estoicismo? | Nuestros juicios y actitudes => Lo que pasa fuera no se elige; cómo lo tomas, sí. | Nuestra salud y fortuna => Son externas: hay que aceptarlas. | El destino del mundo => Está determinado por el logos.
 ver: dib 100 56 | poli azul 0,42 100,42 100,56 0,56 & corre gris 7 16 2,12 98,12 & fig b 50 30 28 naranja barco ^0
 * «Soy ciudadano del mundo.» ¿Qué escuela lo defiende? | La estoica => Todos compartimos la razón. | La epicúrea => Prefiere un grupo pequeño de amigos. | La sofista => Cada ciudad tiene sus leyes.
@@ -392,6 +400,7 @@ idea: Platón se bautiza y las Ideas se mudan a la mente de Dios.
 ! Decir que Agustín cree en un dios del mal: el mal no es una cosa, es falta de bien.
 > Relacionar a Agustín con Platón: Ideas, conocimiento y alma.
 parejas: ¿De dónde sale la verdad? | Platón = el alma la recuerda ; Agustín = Dios la ilumina ; Aristóteles = se abstrae de los sentidos
+escribe: Explica cómo une Agustín de Hipona a Platón con el cristianismo. | Las Ideas de Platón pasan a estar en la mente de Dios ; La verdad se busca dentro de uno mismo, con la iluminación divina ; El mal no es una cosa: es falta de bien, y viene de la libertad ; Dos ciudades mezcladas: la de Dios y la terrena, según lo que se ama
 * ¿De dónde salen las verdades eternas según Agustín? | De una luz interior que da Dios => Es la iluminación. | De los datos de los sentidos => De ahí parte Tomás. | De un acuerdo entre personas => Eso dirían los sofistas.
 ver: dib 100 56 | fig h 60 30 48 lila cabeza & ico b 62 22 8 ambar lightbulb ^0
 * ¿Dónde están las Ideas para Agustín? | en la mente de Dios => Son modelos de la creación. | en un mundo aparte => Es la postura de Platón. | en las cosas => Es la de Aristóteles.
@@ -432,6 +441,7 @@ idea: Aristóteles da un rodeo por Córdoba y Toledo antes de llegar a París.
 ! Presentar las cinco vías como argumentos a priori: todas parten de la experiencia.
 > Relación entre razón y fe en Tomás de Aquino, o comparación con Agustín.
 parejas: De qué parte cada vía | Primera = el movimiento ; Segunda = las causas eficientes ; Tercera = lo que puede no existir ; Cuarta = los grados de perfección ; Quinta = el orden del mundo
+escribe: Explica la relación entre fe y razón en Tomás de Aquino y una de sus vías. | Fe y razón son caminos distintos que no se contradicen ; Algunas verdades se alcanzan por los dos, como la existencia de Dios ; Primera vía: lo que se mueve es movido por otro, y no se puede seguir hasta el infinito ; Tiene que haber un primer motor, al que llama Dios
 * ¿Qué hace Tomás con Aristóteles? | Lo une al cristianismo => Como Agustín hizo con Platón. | Lo rechaza por pagano => Lo llama «el Filósofo». | Lo traduce del griego => Usó traducciones de otros.
 ver: atlas mundo@56,-14,24,52 | p atenas Aristóteles & p paris Tomás de Aquino & f atenas > paris rojo ^0
 * ¿Quién comentó a Aristóteles en Córdoba? | Averroes => Lo llamaban «el Comentador». | Ockham => Era inglés. | Agustín => Vivió siglos antes.
@@ -472,6 +482,7 @@ idea: Una ley dentro de otra, una navaja que corta lo que sobra y una abadesa qu
 ! Leer la navaja como «lo más fácil es lo verdadero»: dice que no supongas más de lo necesario.
 > Explicar la relación entre ley natural y ley humana con un ejemplo actual.
 clasifica: ¿De quién es la idea? | Tomás de Aquino: la ley natural, las cinco vías ; Ockham: el nominalismo, la separación de fe y razón
+escribe: Explica qué es la ley natural en Tomás de Aquino y qué cambia con Ockham. | Hay una ley eterna, una ley natural y una ley positiva ; La ley natural manda hacer el bien y se conoce por la razón ; La ley humana es justa si respeta la natural ; Ockham separa fe y razón y no admite más explicaciones de las necesarias
 * ¿Qué dice la navaja de Ockham? | Mejor la explicación que supone menos => Deja sin trabajo a las esencias universales. | Mejor la explicación más antigua => La antigüedad no prueba nada. | Mejor la que se demuestra con la fe => Separa la fe de la demostración.
 ver: dib 100 56 | caja a 14 18 16 9 naranja & caja b 34 18 16 9 naranja & caja c 54 18 16 9 naranja & caja d 74 18 16 9 naranja & caja e 24 40 16 9 verde ^0
 * ¿Cuándo es injusta una ley humana según Tomás? | si va contra la ley natural => Deja de obligar. | si no gusta a la mayoría => No es su criterio. | si la dicta un rey => Puede ser justa.
@@ -505,6 +516,7 @@ idea: Se mueve el suelo. Ni la Iglesia ni los antiguos son ya un lugar seguro.
 ! Atribuir a Maquiavelo la frase «el fin justifica los medios»: no la escribió así.
 > Sirve de contexto para Descartes y Hume; a veces se pide relacionar ciencia y filosofía modernas.
 parejas: Cada obra, con quien la escribió | *El príncipe* = Maquiavelo ; *Utopía* = Moro ; *Elogio de la locura* = Erasmo ; *Discurso sobre la dignidad del hombre* = Pico
+escribe: Explica qué cambia en el pensamiento del Renacimiento. | El ser humano pasa al centro: es el humanismo ; Maquiavelo estudia la política como es, separada de la moral ; Moro imagina en *Utopía* una sociedad justa ; Bacon avisa de los ídolos, los prejuicios que estropean el conocimiento
 * ¿Qué pretende Moro con *Utopía*? | criticar su sociedad => Inventa otra para compararla. | describir un país real => Es inventado. | defender al rey => No es su propósito.
 * ¿Qué une a los humanistas? | la vuelta a los clásicos => Y la confianza en las personas. | el rechazo de los libros => La imprenta los multiplica. | la fe en la magia => No es su rasgo común.
 * Crees que tu barrio es como el mundo entero. ¿Qué ídolo de Bacon es? | el de la caverna => Una manía de cada cual. | el del foro => Es de las palabras. | el del teatro => Es de las teorías famosas.
@@ -542,6 +554,7 @@ idea: Un telescopio, cuatro puntos junto a Júpiter y el mundo deja de estar en 
 ! Decir que Copérnico demostró el heliocentrismo: propuso un modelo; las pruebas llegaron con Galileo y Newton.
 > Comparar la ciencia antigua y la moderna en universo, método y causas.
 orden: El método hipotético-deductivo | Observar un problema > Formular una hipótesis matemática > Deducir qué debería pasar > Experimentar > Confirmar o corregir
+escribe: Explica en qué consistió la revolución científica. | Se pasa del geocentrismo de Ptolomeo al heliocentrismo de Copérnico ; Kepler describe las órbitas como elipses ; Galileo une la observación, el experimento y las matemáticas ; La naturaleza deja de explicarse por sus fines y se describe con leyes
 * ¿Qué cambió Kepler? | La forma de las órbitas => De círculos a elipses. | El centro del sistema => Ya lo había hecho Copérnico. | La causa de los movimientos => La gravitación es de Newton.
 ver: cosmos elipse ^0
 * ¿Por qué se dice que la nueva ciencia es mecanicista? | Porque explica sin fines, como una máquina => Piezas, contacto y fuerzas. | Porque la hacen personas que fabrican máquinas => Es una forma de explicar, no un oficio. | Porque niega que exista un dios => Casi todos eran creyentes.
@@ -588,6 +601,7 @@ idea: Empuja todo lo que se pueda caer. Lo que quede en pie es un cimiento.
 - Tres sustancias, y en este orden: yo, Dios, mundo. ^3
 ! Presentar a Descartes como escéptico: su duda es metódica, un medio para llegar a la certeza.
 > Texto del *Discurso del método* o las *Meditaciones*: sitúalo en el paso de la duda al *cogito*.
+escribe: Explica el camino de Descartes desde la duda hasta la primera verdad. | Busca una verdad segura y duda de todo lo que se pueda dudar ; Duda de los sentidos, de si está soñando y de un genio que lo engaña ; Si duda, piensa, y si piensa, existe: «pienso, luego existo» ; De ahí llega a Dios, que garantiza que el mundo existe
 * ¿Qué criterio de verdad obtiene del *cogito*? | La claridad y la distinción => Lo que se ve tan claro como el *cogito* se acepta. | La experiencia repetida => Eso es empirismo. | La autoridad de los clásicos => Es lo primero que abandona.
 ver: torre Pienso, luego existo | c 1 verde ^0
 * Alguien duda de todo y se queda ahí. ¿En qué se diferencia de Descartes? | En que Descartes duda para dejar de dudar => Su duda es un método. | En que Descartes duda de menos cosas => Llega a dudar hasta de las matemáticas. | En que Descartes duda solo de Dios => Dios es lo que lo saca de la duda.
@@ -628,6 +642,7 @@ idea: Dos cosas que no se parecen en nada tienen que mover juntas un brazo.
 ! Entender innata como «que el bebé ya la piensa»: es la que la razón encuentra en sí misma.
 > Explicar el dualismo de Descartes y sus problemas, o comparar racionalismo y empirismo.
 clasifica: Tipos de ideas en Descartes | Innatas: Dios, infinito, el yo ; Adventicias: árbol, sonido ; Facticias: sirena, unicornio
+escribe: Explica la relación entre mente y cuerpo en Descartes y su problema. | Hay dos sustancias: la que piensa y la que ocupa espacio ; El problema es cómo se comunican si son tan distintas ; Descartes las une en la glándula pineal ; Spinoza responde con una sola sustancia; Leibniz, con una armonía ya fijada
 * ¿Qué clase de idea es un dragón? | Facticia => La fabrica la imaginación con piezas de otras. | Adventicia => Tendría que venir de haberlo visto. | Innata => Las innatas son pocas: Dios, infinito, yo.
 ver: dib 100 56 | fig h 66 28 50 ambar cabeza & ico b 68 21 7 papel flame ^0
 * ¿Qué es la *res extensa*? | lo que ocupa espacio => El cuerpo. | lo que piensa => Es la *res cogitans*. | lo que no existe => Existe, dice Descartes.
@@ -660,6 +675,7 @@ idea: Todo lo que tienes en la cabeza empezó quemando, sonando u oliendo.
 ! Llamar idea a la sensación: en Hume lo fuerte y vivo es la impresión; la idea es su copia.
 > Compara racionalismo y empirismo sobre el origen y los límites del conocimiento.
 clasifica: ¿En qué cajón va? | Relaciones de ideas: dos y dos son cuatro, un triángulo tiene tres lados ; Cuestiones de hecho: el hierro se oxida, hoy hace calor
+escribe: Explica la diferencia entre impresiones e ideas en Hume y para qué le sirve. | Todo conocimiento nace de la experiencia ; Las impresiones son vivas; las ideas son copias más débiles ; Una idea sin impresión detrás no tiene valor ; Solo hay relaciones de ideas, como las matemáticas, y cuestiones de hecho
 * «Todos los solteros son personas no casadas.» ¿Qué clase de saber es? | Relación de ideas => Negarlo es contradictorio. | Cuestión de hecho => No hace falta preguntar a nadie. | Creencia por costumbre => No depende de haberlo visto muchas veces.
 ver: tabla Relaciones de ideas ; Cuestiones de hecho / seguras ; probables ^0
 * Recuerdas el dolor de ayer. ¿Qué es, para Hume? | una idea => Es más débil que lo sentido. | una impresión => Lo fue ayer. | una idea innata => Hume las niega.
@@ -703,6 +719,7 @@ idea: Dos bolas de billar, un «yo» que no aparece y un sentimiento que decide.
 - Es el **emotivismo**: los juicios morales nacen de lo que sentimos, y la simpatía nos hace sentirlo por los demás. ^3
 ! Decir que Hume niega que haya causas: niega que podamos **conocer** una conexión necesaria.
 > Explicar la crítica de Hume a la causalidad y compararla con Descartes o Kant.
+escribe: Explica la crítica de Hume a la idea de causa. | Vemos que un hecho sigue a otro, no que uno obligue al otro ; La idea de necesidad nace de la costumbre ; Por eso del futuro hay creencia, no certeza ; También critica el yo, que es un haz de percepciones, y el paso del «es» al «debe»
 * ¿Qué es el emotivismo moral? | Que juzgamos por sentimiento => La razón ayuda, pero no mueve. | Que juzgamos por mandato divino => Hume la busca en la naturaleza humana. | Que juzgamos por cálculo => Eso se acerca al utilitarismo.
 ver: balanza [brain] Razón: informa | [heart] Corazón: aprueba ; mueve ^1
 * «Siempre ha habido pobres, así que está bien que los haya.» ¿Qué falla? | Pasa del «es» al «debe» => Es la falacia naturalista. | Se apoya en un dato falso => Aunque sea cierto, no justifica nada. | Confunde causa y efecto => No habla de causas.
@@ -751,6 +768,7 @@ idea: Llevas unas gafas de nacimiento. No puedes quitártelas para ver cómo es 
 ! Decir que para Kant el mundo lo inventamos: ponemos la forma, y la experiencia pone la materia.
 > Diferencia éticas materiales y formales, o explica el giro copernicano.
 parejas: Cada cosa, con lo que aporta | sensibilidad = espacio y tiempo ; entendimiento = categorías ; razón = ideas de alma, mundo y Dios ; experiencia = la materia del conocer
+escribe: Explica el giro copernicano de Kant. | El objeto se adapta a quien conoce, no al revés ; Espacio, tiempo y categorías los pone el sujeto ; Conocemos el fenómeno, no la cosa en sí ; Une racionalismo y empirismo: hacen falta sensibilidad y entendimiento, y de ahí los juicios sintéticos a priori
 * ¿Qué podemos conocer según Kant? | Las cosas tal como aparecen => El fenómeno. | Las cosas tal como son en sí => El noúmeno queda fuera. | Las ideas que ya traíamos => Sin experiencia no hay conocimiento.
 ver: dib 100 56 | fig m 17 27 19 gris montana & fig g 44 26 12 rojo gafas & fig h 78 27 46 ambar cabeza ^0
 * ¿Qué pone el entendimiento al conocer? | las categorías => Como la causa. | los colores => Vienen de la sensación. | el noúmeno => No se conoce.
@@ -798,6 +816,7 @@ idea: Hazlo solo si aceptarías que lo hiciera todo el mundo.
 ! Confundir *conforme al deber* con *por deber*: el honrado por interés no tiene valor moral.
 > Explicar el imperativo categórico y aplicarlo a un caso, o compararlo con el utilitarismo.
 clasifica: Un comerciante cobra lo justo… | Contra el deber: engaña al que no sabe ; Conforme al deber: es honrado para no perder clientes ; Por deber: es honrado porque es lo correcto
+escribe: Explica el imperativo categórico de Kant. | Lo que da valor moral es actuar por deber, no por el resultado ; Es un mandato sin condiciones ; Obra solo como querrías que obrara todo el mundo ; Trata a las personas siempre como fines, nunca solo como medios
 * ¿Qué es el imperativo categórico? | Una orden sin condiciones => Vale siempre y para todos. | Un consejo para ser feliz => Eso es un imperativo hipotético. | Un mandato que viene de Dios => La ley sale de la propia razón.
 ver: compara filas: Orden | [target] Hipotético: «Si quieres aprobar, estudia» | [scale] Categórico: «No uses a nadie» ^1
 * Ayudas a alguien para que te graben en vídeo. ¿Qué diría Kant? | Que actúas conforme al deber => Haces lo correcto por interés. | Que actúas por deber => El motivo tendría que ser que es lo correcto. | Que actúas contra el deber => Ayudar no va contra el deber.
@@ -844,6 +863,7 @@ idea: Quita el Estado y mira qué pasa. Cada filósofo ve una cosa distinta.
 ! Tomar el estado de naturaleza como un hecho histórico: es una hipótesis para pensar.
 > Relaciona a uno de los tres con un problema actual: vigilancia, desobediencia o participación.
 clasifica: ¿De quién es la idea? | Hobbes: el hombre es un lobo para el hombre, Leviatán ; Locke: derechos naturales, derecho de rebelión ; Rousseau: voluntad general, soberanía popular
+escribe: Compara el estado de naturaleza y el contrato en Hobbes, Locke y Rousseau. | Hobbes: guerra de todos contra todos; se cede el poder a un soberano absoluto ; Locke: ya hay derechos naturales; el Estado los protege y se puede destituir ; Rousseau: el ser humano es bueno y la propiedad lo corrompe ; Para Rousseau, el contrato crea la voluntad general
 * ¿Por qué se considera materialista a Hobbes? | Porque todo lo explica con cuerpos en movimiento => También la mente, el miedo y el deseo. | Porque lo que más le importa es el dinero => No va de riquezas. | Porque no cree que haga falta un Estado => Quería uno fortísimo.
 ver: dib 100 56 | ico a 34 28 13 naranja cog & ico b 58 20 9 azul cog & ico c 72 36 11 verde cog ^0
 * Un gobierno encarcela a quien protesta. ¿Quién justificaría rebelarse? | Locke => Ha violado los derechos que debía proteger. | Hobbes => Rebelarse devuelve a la guerra. | Ninguno de los tres => Locke lo defiende de forma expresa.
@@ -878,6 +898,7 @@ idea: No es lo mismo lo que quiere cada uno que lo que conviene a todos.
 ! Confundir la voluntad general con la suma de voluntades: busca el bien común, no la mayoría de intereses.
 > Aplicar a Hobbes, Locke y Rousseau a un conflicto actual entre seguridad y libertad.
 parejas: Cada filósofo, con lo que busca | Hobbes = seguridad ; Locke = derechos ; Rousseau = libertad en común ; Montesquieu = poderes separados
+escribe: Explica qué es la voluntad general de Rousseau y qué propone Montesquieu. | La voluntad general busca el bien común ; No es lo mismo que la suma de intereses ni que la mayoría ; Al obedecer una ley que te has dado, sigues siendo libre ; Montesquieu separa el poder en legislativo, ejecutivo y judicial para que se frenen
 * ¿Qué es la voluntad general? | Lo que conviene a la comunidad => No es la suma de intereses. | Lo que quiere la mayoría => Rousseau la distingue de la voluntad de todos. | Lo que ordena el soberano => Es el modelo de Hobbes.
 ver: dib 100 56 | bola g 50 27 25 suave & fig d 38 28 18 azul persona & fig e 50 28 18 naranja persona & fig f 62 28 18 rosa persona ^0
 * ¿Quién propuso que el poder frene al poder? | Montesquieu => En *El espíritu de las leyes*. | Hobbes => Lo quiere entero. | Platón => Lo da a quien sabe.
@@ -925,6 +946,7 @@ idea: No falta inteligencia. Falta valor para usarla sin que otro la dirija.
 ! Presentar a Adorno y Horkheimer como enemigos de la razón: critican quedarse solo con el cálculo.
 > Cae al relacionar Ilustración y actualidad, o como posición sobre la igualdad.
 orden: De las ideas a los derechos | la *Enciclopedia* > la independencia de Estados Unidos > la Declaración francesa de 1789 > la respuesta de Olympe de Gouges
+escribe: ¿Qué es la Ilustración según Kant? Explícalo. | Es salir de la minoría de edad de la que uno mismo es culpable ; Consiste en atreverse a pensar por cuenta propia ; Confía en la razón, el progreso, la tolerancia y la educación ; Tuvo límites: dejó fuera a las mujeres y convivió con la esclavitud
 * ¿Qué es la minoría de edad para Kant? | Dejar que otra persona piense por ti => Falta valor, no inteligencia. | Tener menos de dieciocho años cumplidos => Es una imagen, no una edad. | Vivir sin haber aprendido a leer => Se puede leer mucho y no pensar.
 ver: dib 100 56 | fig a 34 26 28 azul persona & fig b 62 32 18 cian nino & linea 40 28 57 34 tinta ^0
 * Una empresa despide a quien enferma porque «es lo más eficiente». ¿Qué razón usa? | La instrumental => Calcula medios y no pregunta por el fin. | La ilustrada => Esa pone a la persona en el centro. | La poética => Es de Zambrano.
@@ -958,6 +980,7 @@ idea: «Todos los hombres nacen libres.» Alguien levantó la mano y preguntó p
 ! Presentar a los ilustrados como feministas: Rousseau y Kant excluían a las mujeres de la ciudadanía.
 > Reconstruir el argumento de Gouges o de Wollstonecraft y relacionarlo con hoy.
 clasifica: ¿Quién quedó dentro y quién fuera en 1791? | Dentro: hombres con propiedades ; Fuera: mujeres, hombres pobres, personas esclavizadas
+escribe: Explica qué reclaman Olympe de Gouges y Mary Wollstonecraft. | Los derechos «universales» de 1789 dejaban fuera a las mujeres ; De Gouges escribe en 1791 la Declaración de los derechos de la mujer y de la ciudadana ; Wollstonecraft pide la misma educación para mujeres y hombres ; Contesta a Rousseau: la diferencia viene de la educación, no de la naturaleza
 * ¿Qué denuncia Olympe de Gouges? | Que la Declaración de 1789 dejaba fuera a las mujeres => Reescribe sus artículos en femenino. | Que los derechos humanos son una idea falsa => Los defiende y pide que se cumplan para todas. | Que la Revolución debía devolver el trono al rey => No es lo que discute su Declaración.
 ver: dib 100 56 | fig a 14 30 24 ambar persona & fig b 38 30 24 gris mujer & fig c 62 30 24 ambar persona & fig d 86 30 24 gris mujer ^0
 * ¿A quién responde Wollstonecraft? | a Rousseau => Educaba a Sofía para gustar. | a Platón => Admitía guardianas. | a Hobbes => No trata ese asunto.
@@ -1002,6 +1025,7 @@ idea: Un edificio de dos plantas y ocho horas de trabajo, de las que solo te pag
 ! Decir que la economía determina todo de forma mecánica: condiciona, y la superestructura también influye.
 > Texto del prólogo a la *Contribución a la crítica de la economía política* o de *La ideología alemana*.
 orden: Los modos de producción | Comunismo primitivo > Esclavismo > Feudalismo > Capitalismo > Socialismo > Comunismo
+escribe: Explica la plusvalía y la alienación en Marx. | La infraestructura económica condiciona las leyes, la política y las ideas ; La historia es una lucha entre clases ; Plusvalía: el valor que produce el obrero y no se le paga ; Alienación: pierde el producto, la actividad, a los demás y a sí mismo
 * Una ley prohíbe las huelgas. ¿En qué planta del edificio está? | En la superestructura => El derecho protege a quien posee. | En la infraestructura => Ahí están la producción y la propiedad. | Fuera del edificio => Las leyes forman parte de la sociedad.
 ver: torre Economía ; Leyes ; Ideas ^0
 * ¿Quién posee los medios de producción en el capitalismo? | la burguesía => Fábricas, tierras, máquinas. | el proletariado => Solo tiene su trabajo. | la nobleza => Mandaba en el feudalismo.
@@ -1046,6 +1070,7 @@ idea: Los filósofos han mirado el mundo. Ahora toca cambiarlo.
 ! Echar a Marx la culpa de todo lo que hicieron en su nombre: separa la teoría de los regímenes del siglo XX.
 > Explicar la relación entre Hegel y Marx o el papel de la ideología con un ejemplo.
 orden: El final que imaginaba Marx | capitalismo > revolución > dictadura del proletariado > sociedad sin clases
+escribe: Explica qué entiende Marx por ideología y qué toma de Hegel. | La ideología son ideas que presentan como natural lo que conviene a la clase dominante ; De Hegel toma la dialéctica: la historia avanza por contradicciones ; Le da la vuelta: lo que mueve la historia es lo material, no las ideas ; La filosofía tiene que transformar el mundo, hasta una sociedad sin clases
 * ¿Qué es la ideología para Marx? | Una visión falsa que justifica el dominio de una clase => Funciona porque parece de sentido común. | Un programa que presenta un partido a unas elecciones => Es el uso corriente, no el suyo. | Una ciencia que explica cómo funciona la economía => La ciencia, para él, la desenmascara.
 ver: dib 100 56 | fig a 24 30 28 azul persona & fig r 76 30 28 ambar rey & flecha 66 26 36 26 rojo ^0
 * ¿Qué toma Marx de Hegel? | La dialéctica => La aplica a lo material, no a las ideas. | El idealismo => Es lo que rechaza. | La religión => La llama opio del pueblo.
@@ -1084,6 +1109,7 @@ idea: Quitaron el clavo y el cuadro sigue un segundo en el aire.
 - El hueco se llama **nihilismo**. Puedes resignarte (**pasivo**) o crear valores nuevos (**activo**). ^3
 ! Leer «Dios ha muerto» como una prueba de que no existe: es un diagnóstico de la cultura.
 > Texto de *El crepúsculo de los ídolos*: crítica a la razón y a los conceptos.
+escribe: Explica la crítica de Nietzsche a la cultura occidental. | Lo apolíneo es el orden y lo dionisíaco, el exceso y la vida; Sócrates apagó lo segundo ; Platón y el cristianismo inventan otro mundo y desprecian este ; Moral de señores, que afirma la vida, y de esclavos, que nace del resentimiento ; «Dios ha muerto»: se hunden los valores que sostenían todo
 * ¿Qué significa «Dios ha muerto»? | Que los valores han perdido su base => Y lo hemos hecho nosotros, sin darnos cuenta de lo que implica. | Que se ha demostrado que no existe => No es una demostración, es un diagnóstico. | Que ya no quedan iglesias => Las iglesias son, dice, sus tumbas.
 ver: torre Dios ; La verdad ; La moral ; El sentido ^0
 * ¿Qué representa Dioniso? | la fuerza que desborda => Música y embriaguez. | la medida y la claridad => Es Apolo. | la razón de Sócrates => Es lo que lo apagó.
@@ -1131,6 +1157,7 @@ idea: Cargar, romper y, por fin, jugar.
 ! Leer al superhombre en clave racial o biológica: es quien crea sus propios valores. El nazismo manipuló sus textos.
 > Comentar un texto de Nietzsche: problema, conceptos y comparación con Platón.
 orden: Las tres transformaciones del espíritu | Camello: carga con el deber > León: dice «yo quiero» y rompe > Niño: juega y crea valores
+escribe: Explica qué son el superhombre y el eterno retorno en Nietzsche. | Tres transformaciones: camello que obedece, león que se rebela y niño que crea ; El superhombre crea sus propios valores y ama esta vida ; Eterno retorno: vive como si todo fuera a repetirse sin fin ; La verdad es una metáfora gastada que olvidamos que lo es
 * ¿Quién es el superhombre? | Quien crea sus valores => Y ama la vida tal como es. | Quien nace superior => Es la manipulación que hizo el nazismo. | Quien tiene más fuerza => Es fuerza para crear.
 ver: dib 100 56 | fig c 18 28 28 ambar camello & fig l 52 28 28 naranja leon & fig n 86 28 26 cian nino ^0
 * Alguien cumple todo lo que le ordenan y está orgulloso de aguantar. ¿Qué transformación es? | El camello => Dice «debo» y carga. | El león => Diría «quiero» y rompería. | El niño => Jugaría y crearía.
@@ -1172,6 +1199,7 @@ idea: Una montaña vista desde dos valles. Las dos vistas son verdad.
 - Ortega intenta no perder ninguna. ^3
 ! Citar la frase a medias: la segunda parte dice que hay que ocuparse de lo que te rodea.
 > Explicar el raciovitalismo o el perspectivismo a partir de un texto de Ortega.
+escribe: Explica «Yo soy yo y mi circunstancia» y el perspectivismo de Ortega. | La realidad radical es la vida de cada uno ; La circunstancia es todo lo que nos rodea y forma parte de nosotros ; La razón vital pone la razón al servicio de la vida ; Cada persona ve una parte de la verdad; no es relativismo, porque los puntos de vista se suman
 * ¿Qué defiende el perspectivismo de Ortega? | Que cada punto de vista capta una parte => Las perspectivas se completan. | Que toda opinión vale lo mismo => Eso es relativismo, y lo rechaza. | Que hay un punto de vista perfecto => Sería una mirada sin nadie: absurda.
 ver: dib 100 56 | poli ambar 22,44 50,10 50,44 & poli cian 50,10 78,44 50,44 & fig a 10 38 16 azul persona & fig b 90 38 16 rojo persona ^0
 * ¿Qué es la realidad primera para Ortega? | mi vida => Yo con mi circunstancia. | las cosas => Es el realismo. | el pensamiento => Es el idealismo.
@@ -1219,6 +1247,7 @@ idea: Una idea se tiene. En una creencia se está. Y hay verdades que solo entra
 ! Decir que el hombre-masa es el pobre: puede ser rico y tener varias carreras.
 > Ortega cae con textos de *El tema de nuestro tiempo* o *La rebelión de las masas*; Zambrano gana sitio en los modelos nuevos.
 clasifica: ¿Ortega o Zambrano? | Ortega: circunstancia, hombre-masa, ideas y creencias ; Zambrano: razón poética, claros del bosque, exilio como experiencia filosófica
+escribe: Explica la diferencia entre ideas y creencias en Ortega y qué es la razón poética de Zambrano. | Las ideas se tienen y se discuten; en las creencias se está sin pensarlo ; El hombre masa se conforma con ser como todos y cree que todo se le debe ; Zambrano: la razón sola no llega a lo más hondo del ser humano ; La razón poética une pensamiento y poesía
 * ¿Quién es el hombre-masa? | Quien no se exige nada => Puede ser rico, pobre o especialista. | Quien trabaja en una fábrica => Ortega avisa de que no habla de clases. | Quien dirige a los demás => Es más bien quien se deja llevar.
 ver: dib 100 56 | fig a 14 30 22 gris persona & fig b 32 30 22 gris persona & fig c 50 30 22 gris persona & fig d 68 30 22 gris persona & fig e 86 30 22 gris persona ^0
 * «Mañana habrá suelo bajo mis pies.» Nunca lo habías pensado. ¿Qué es, para Ortega? | Una creencia => Vives en ella sin darte cuenta. | Una idea => Las ideas se piensan y se discuten. | Una duda => Justo no habías dudado.
@@ -1255,6 +1284,7 @@ idea: Trenes puntuales, listas en orden, y nadie que preguntara adónde iban.
 ! Decir que la Escuela de Fráncfort rechaza la cultura: critica que se fabrique para que no pienses.
 > Relacionar la razón instrumental con un problema actual y con la respuesta de Habermas.
 clasifica: ¿Qué razón es? | Instrumental: despedir a quien enferma, medir solo el beneficio ; Comunicativa: escuchar a los afectados, acordar unas normas
+escribe: Explica la crítica de la Escuela de Fráncfort y la respuesta de Habermas. | La razón que prometía liberar se convirtió en instrumento de dominio ; Solo calcula medios y no se pregunta por los fines ; La industria cultural produce entretenimiento en serie y conformismo ; Habermas propone una razón que dialoga, donde vence el mejor argumento
 * ¿Qué critican Adorno y Horkheimer? | la razón que solo calcula => No pregunta por el fin. | la razón que dialoga => Es la propuesta de Habermas. | la razón que duda => Es la de Descartes.
 * ¿Qué efecto tiene la industria cultural? | vuelve conformista => Distrae y no cambia nada. | vuelve rebelde => Es lo que evita. | vuelve más sabio => No es lo que ven ellos.
 * ¿Cuándo es válido un acuerdo según Habermas? | si todos pueden hablar libres => Sin amenazas ni mentiras. | si lo decide quien más sabe => Eso es Platón. | si se vota muy deprisa => La prisa no lo hace válido.
@@ -1298,6 +1328,7 @@ idea: El mal puede llevar corbata y rellenar formularios.
 ! Tratar «totalitarismo» y «dictadura» como sinónimos: el primero busca dominar la vida entera, también por dentro.
 > Arendt aparece en los modelos de varias comunidades, sobre todo con la condición humana y el totalitarismo.
 parejas: Las tres actividades de Arendt | Labor = lo necesario para vivir, se consume ; Trabajo = fabricar cosas que duran ; Acción = hablar y actuar con otros, la política
+escribe: Explica qué entiende Hannah Arendt por banalidad del mal. | Lo piensa en el juicio a Eichmann, en Jerusalén ; Era un funcionario corriente que obedecía sin pensar ; No quita la culpa: el mal puede venir de no pararse a juzgar ; El totalitarismo destruye a la persona; la acción y la natalidad permiten empezar de nuevo
 * ¿Qué quiere decir «banalidad del mal»? | Que se puede hacer un mal enorme sin pensarlo => No hace falta una maldad especial. | Que el mal tiene poca importancia en la vida => Dice lo contrario: es más peligroso. | Que Eichmann no era culpable de sus actos => Arendt apoyó su condena.
 ver: dib 100 56 | ico a 14 26 7 gris briefcase & flecha 24 26 32 26 tinta & ico b 40 26 7 gris file-text & flecha 50 26 58 26 tinta & ico c 66 26 7 gris train-front ^0
 * ¿Qué necesita el totalitarismo, según Arendt? | Personas aisladas => La soledad las hace disponibles para una ideología. | Personas que participan mucho => La participación es el antídoto. | Personas de otro país => Surge desde dentro.
@@ -1338,6 +1369,7 @@ idea: Unas tijeras se diseñan. A ti nadie te dibujó antes.
 ! Confundir a Heidegger con Sartre: Heidegger pregunta por el ser; Sartre, por la libertad.
 > Beauvoir es habitual en varios modelos; Sartre y Heidegger, según comunidad.
 clasifica: ¿Vida auténtica o inauténtica? | Auténtica: decidir por ti, asumir que hay un final ; Inauténtica: hacer lo que se hace, pensar lo que se dice
+escribe: Explica qué significa «la existencia precede a la esencia». | Un cortapapeles se piensa antes de fabricarlo; el ser humano no ; Primero existe y después se hace con lo que elige ; Heidegger: estamos arrojados al mundo y somos un proyecto ; Vivir como «se» vive es una existencia impropia
 * ¿Qué significa que la existencia precede a la esencia? | Que te haces al elegir => No hay un plano previo. | Que lo primero es sobrevivir => No habla de supervivencia. | Que las cosas no tienen esencia => Los objetos fabricados sí: se piensan antes.
 ver: dib 100 56 | ico a 24 28 9 ambar lightbulb & flecha 38 28 56 28 tinta & ico b 70 28 9 naranja scissors ^0
 * «Todo el mundo lo lleva, así que me lo compro.» ¿Qué diría Heidegger? | Que es vida inauténtica => Decide el «se», no tú. | Que es vida auténtica => Sería elegir por ti. | Que es mala suerte => No es cuestión de suerte.
@@ -1377,6 +1409,7 @@ idea: Varias puertas, ningún guion. Y a algunas personas les cerraron la mitad.
 - Con ella empieza la **segunda ola** del feminismo. ^2
 ! Decir que el existencialismo es pesimista sin más: Sartre lo presentó como un humanismo, porque todo depende de lo que hagamos.
 > Relacionar la libertad de Sartre con la situación de las mujeres en Beauvoir.
+escribe: Explica «No se nace mujer, se llega a serlo», de Beauvoir. | Lo que se espera de una mujer lo construye la sociedad, no la biología ; El varón se ha puesto como lo universal, y la mujer como «lo Otro» ; Parte de Sartre: estamos condenados a ser libres ; La mala fe es fingir que no se elige; hacen falta condiciones reales para ser libre
 * ¿Qué quiere decir que la mujer es «lo Otro»? | Que se la define en relación con el hombre => Él es el sujeto; ella, lo relativo. | Que viene de un país diferente => Es una categoría filosófica. | Que tiene más valor que el hombre => Denuncia una subordinación.
 ver: dib 100 56 | bola a 34 28 17 azul él & bola b 76 28 8 rosa ella & punt 52 28 67 28 tinta ^0
 * «No tenía otra opción», dice quien pudo negarse. ¿Qué es, para Sartre? | mala fe => Finge que no era libre. | angustia => Es notar la libertad. | autenticidad => Sería asumir lo elegido.
@@ -1427,6 +1460,7 @@ idea: Una frase dibuja un hecho. Y una teoría vale si se atreve a poder fallar.
 ! Decir que el *Tractatus* desprecia la ética: la deja fuera de lo decible porque importa demasiado.
 > Aparece en los modelos como autor contemporáneo y en preguntas sobre lenguaje y realidad.
 parejas: Cada cual, con su idea | Frege = un lenguaje sin ambigüedades ; Círculo de Viena = verificar ; Popper = falsar ; primer Wittgenstein = figura del mundo
+escribe: Explica la teoría del lenguaje del primer Wittgenstein y el criterio de Popper. | Una frase con sentido es un dibujo de un hecho posible ; La ética, la estética o la religión no se pueden decir, solo mostrar ; «De lo que no se puede hablar hay que callar» ; Popper: una teoría es científica si se puede refutar
 * Según el *Tractatus*, ¿qué pasa con la ética? | Queda fuera de lo decible => No describe hechos, y aun así era lo más importante. | Se demuestra que es falsa => Para ser falsa tendría que decir algo. | Se estudia como una ciencia => La ciencia dice cómo es el mundo.
 ver: dib 100 56 | bola d 40 28 22 azul & t 40 28 hechos & ico a 80 24 8 ambar scale ética ^0
 * «Hoy te irá bien o mal.» ¿Por qué no es científica, según Popper? | Nada podría hacerla falsa => Acierta pase lo que pase. | Nadie la ha verificado => Popper no pide verificar. | Habla del futuro => La ciencia también predice.
@@ -1468,6 +1502,7 @@ idea: «Agua.» En el desierto es un ruego. En clase, una respuesta.
 ! Mezclar las dos etapas en una misma respuesta: hay que decir de cuál hablas.
 > Comparar las dos etapas de Wittgenstein con un mismo ejemplo.
 clasifica: ¿Primer o segundo Wittgenstein? | Primero: figura del mundo, límites del lenguaje, hechos ; Segundo: juegos de lenguaje, el significado es el uso, parecidos de familia
+escribe: Explica qué son los juegos de lenguaje del segundo Wittgenstein. | El significado de una palabra es su uso ; El lenguaje es una caja de herramientas, no un espejo del mundo ; Cada juego tiene sus reglas dentro de una forma de vida ; Entre los juegos hay parecidos de familia, no una esencia común
 * ¿Qué es un juego de lenguaje? | Una actividad con reglas donde las palabras cobran sentido => Dar órdenes, rezar, contar chistes, medir. | Un pasatiempo que se juega con letras y palabras => La palabra «juego» es una comparación. | Un lenguaje perfecto que solo usan los científicos => Eso buscaba el primero.
 ver: dib 100 56 | caja k 50 44 80 14 tierra palabras & ico a 20 22 7 rojo hammer & ico b 40 22 7 azul ruler & ico c 60 22 7 verde wrench & ico d 80 22 7 ambar scissors ^0
 * ¿Dónde está el significado de una palabra, para el segundo Wittgenstein? | en su uso => Dentro de un juego. | en un objeto => Es la idea del primero. | en una Idea eterna => Es Platón.

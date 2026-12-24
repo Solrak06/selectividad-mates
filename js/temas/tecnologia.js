@@ -33,6 +33,7 @@ ej: Una barra de 10 mm de diámetro y 200 mm de largo soporta 15 kN. Si $E=200$ 
 ! Mezclar mm² con m²: N/mm² equivale a MPa.
 > Ensayo de tracción con gráfica o cálculo de alargamiento y límite elástico.
 orden: Lo que pasa al estirar un acero | Zona elástica: si sueltas, vuelve > Límite elástico > Fluencia: se deforma sin apenas más carga > Zona plástica > Carga máxima y estricción > Rotura
+escribe: Una barra de 2 m y $100\ \text{mm}^2$ soporta 20 000 N y se alarga 2 mm. Halla el esfuerzo, la deformación y el módulo de Young. | $\sigma=\frac{F}{S}=\frac{20\,000}{100}=200$ MPa ; $\varepsilon=\frac{\Delta L}{L}=\frac{2}{2000}=0{,}001$ ; $E=\frac{\sigma}{\varepsilon}=200\,000$ MPa ; Solo vale en la zona elástica, la parte recta de la gráfica
 * Sueltas una probeta que ya ha pasado del límite elástico. ¿Cómo queda? | Más larga que al principio => La deformación plástica no se recupera. | Igual que al principio => Solo si no pasa del límite elástico. | Más corta que al principio => Al estirar nunca se acorta.
 ver: traccion plastica :: Se ha estirado hasta aquí ^0
 num: Una barra de 50 mm² soporta 5000 N. ¿Qué esfuerzo sufre? | 100 | MPa => $5000/50=100$ N/mm².
@@ -74,6 +75,7 @@ idea: Dejar huella, romper de un golpe o cansar a fuerza de repetir: tres ensayo
 ! Decir que lo duro no se rompe: el vidrio es muy duro y se parte de un golpe.
 > Te dan una pieza y su uso: di qué propiedad necesita y con qué ensayo se mide.
 parejas: Cada ensayo, con lo que mide | tracción = resistencia y elasticidad ; Brinell = dureza ; Charpy = tenacidad ; ciclos repetidos = fatiga
+escribe: Explica qué mide cada ensayo: dureza, resiliencia y fatiga. | Dureza: resistencia a que lo rayen o lo penetren; Brinell, Vickers o Rockwell ; Resiliencia: energía que absorbe en un golpe; péndulo Charpy ; Fatiga: cuántos ciclos de carga aguanta, aunque la carga sea pequeña ; Un material puede ser muy duro y romperse con un golpe
 * Un material es muy duro. ¿Qué sabes de él? | Que es difícil de rayar => Dureza es solo eso. | Que aguanta los golpes => Eso es tenacidad: el vidrio es duro y se rompe. | Que se estira mucho => Eso es ductilidad.
 ver: ensayo brinell :: La bola apenas deja huella ^0
 * Un ala de avión se agrieta sin haber recibido ningún golpe. ¿Qué ha pasado? | fatiga => Cargas pequeñas repetidas miles de veces. | fluencia => Se habría deformado a la vista. | choque => No hubo golpe.
@@ -104,6 +106,7 @@ idea: Enfriar de golpe endurece, enfriar despacio ablanda, y un poco de carbono 
 ! Creer que más carbono siempre es mejor: gana dureza, pero pierde ductilidad.
 > Un diagrama de fases: di qué hay a una temperatura y cuánto de cada fase.
 parejas: Tratamientos | Temple = más dureza y más fragilidad ; Revenido = quita fragilidad después del temple ; Recocido = ablanda y elimina tensiones ; Cementación = endurece solo la superficie con carbono
+escribe: Explica qué cambia al templar y revenir un acero y la diferencia entre acero y fundición. | Templar: calentar y enfriar deprisa; se forma martensita, dura y frágil ; Revenir: recalentar menos para quitarle fragilidad ; Acero: hasta un 2 % de carbono, aproximadamente; fundición: más ; El diagrama de fases dice qué hay en cada temperatura y composición
 * Tras el temple, el acero queda frágil. ¿Qué se le hace? | Un revenido => Se recalienta un poco y gana tenacidad. | Otro temple => Seguiría frágil. | Una cementación => Endurece la superficie, no quita fragilidad.
 ver: cadena [flame] Al rojo > [droplets] Agua fría > [hammer] Duro, pero frágil ^2
 * Quieres un engranaje duro por fuera y tenaz por dentro. ¿Qué le haces? | cementarlo => Añade carbono solo a la superficie. | recocerlo => Lo ablandaría entero. | templarlo sin más => Quedaría frágil.
@@ -135,6 +138,7 @@ idea: Estirar, aplastar, doblar, retorcer y cortar. Y una fuerza que gira más c
 ! Olvidar el sentido de giro al sumar momentos.
 > Se dan dibujos de piezas y se pide el tipo de esfuerzo de cada una.
 clasifica: ¿Tracción o compresión? | Tracción: cable de un ascensor, tirante de un puente colgante ; Compresión: pilar, pata de una silla
+escribe: Explica los cinco esfuerzos con un ejemplo y por qué se usan triángulos. | Tracción, un cable; compresión, un pilar ; Flexión, una estantería; torsión, un eje; cortadura, unas tijeras ; El triángulo no se deforma sin cambiar la longitud de sus barras ; El momento es fuerza por distancia
 * ¿Por qué se triangulan las estructuras? | Porque el triángulo no se deforma => Tendría que cambiar la longitud de un lado. | Porque así gastan menos pintura => La razón es la rigidez. | Porque así pesan bastante más => Suelen ser más ligeras.
 ver: marco cuadro :: Sin triángulos ^0
 * Una balda se comba por el peso de los libros. ¿Qué esfuerzo sufre? | Flexión => Se dobla. | Torsión => Tendría que retorcerse. | Cortante => Ahí una parte resbala sobre otra.
@@ -173,6 +177,7 @@ idea: Tres ecuaciones, unos apoyos que empujan y un punto bien elegido para suma
 - Con más, hace falta saber también cómo se deforma: **hiperestática**.
 ! Calcular la segunda reacción sin comprobar la suma vertical: las dos juntas tienen que igualar la carga.
 parejas: ¿Cuántas reacciones? | Apoyo móvil = una ; Apoyo fijo = dos ; Empotramiento = tres
+escribe: Una viga de 4 m apoyada en los extremos lleva 800 N a 1 m del apoyo A. Halla las reacciones. | $\sum F=0$: $R_A+R_B=800$ ; Momentos en A: $R_B\cdot4=800\cdot1$ ; $R_B=200$ N y $R_A=600$ N ; Carga más el apoyo más cercano, como es lógico
 * Una viga apoyada en A y B lleva la carga cerca de A. ¿Qué apoyo aguanta más? | el A => El más cercano se lleva más. | el B => Es el que menos soporta. | los dos igual => Solo con la carga en el centro.
 * Una viga está empotrada por los dos extremos. ¿Qué es? | hiperestática => Seis reacciones y tres ecuaciones. | isostática => Tendría tres reacciones. | un mecanismo => No se puede mover.
 num: Una viga de 6 m lleva 12 kN a 2 m de A. ¿Cuánto vale la reacción en B? | 4 | kN => $12\cdot2=R_B\cdot6$.
@@ -206,6 +211,7 @@ idea: El cortante salta donde hay una fuerza; el flector es máximo donde el cor
 ! Usar la carga repartida concentrada al dibujar el momento flector: el diagrama real es una parábola.
 > Suele pedirse calcular reacciones y dibujar los diagramas de cortante y de flector.
 orden: Dibujar los diagramas de una viga | dibujar las fuerzas > calcular las reacciones > trazar el cortante > trazar el flector
+escribe: Una viga de 4 m lleva 1000 N en el centro. Halla las reacciones y el momento flector máximo. | Por simetría, $R_A=R_B=500$ N ; El cortante vale 500 N y cambia de signo en el centro ; $M_{máx}=500\cdot2=1000$ N·m ; El flector es máximo donde el cortante pasa por cero
 num: Una viga de 4 m lleva 3 kN en cada metro. ¿Cuánta carga soporta en total? | 12 | kN => $3\cdot4$. Para las reacciones, se pone en el centro.
 ver: viga 4 ; q 3 | carga ^0
 * En una viga con una sola carga, ¿dónde salta el cortante? | bajo la carga => Tanto como vale la fuerza. | en el centro siempre => Solo si la carga está ahí. | en ningún sitio => Salta en cada fuerza.
@@ -243,6 +249,7 @@ idea: Cuatro tiempos, dos vueltas y una sola explosión. Con chispa o a presión
 > Cálculo de cilindrada y relación de compresión, y comparar Otto con diésel.
 orden: El motor de cuatro tiempos | Admisión > Compresión > Explosión y expansión > Escape
 clasifica: ¿Otto o diésel? | Otto: bujía, gasolina ; Diésel: se enciende por compresión, mayor relación de compresión
+escribe: Un motor de cuatro cilindros tiene 80 mm de diámetro y 90 mm de carrera. Halla la cilindrada y explica los cuatro tiempos. | Un cilindro: $\frac{\pi\cdot8^2}{4}\cdot9=452\ \text{cm}^3$ ; Cuatro: unos $1810\ \text{cm}^3$ ; Admisión, compresión, expansión y escape ; Gasolina: chispa y ciclo Otto; diésel: se enciende al comprimir
 * ¿En qué tiempo del motor se produce trabajo? | En la explosión => El gas empuja el pistón. | En la compresión => Ahí se gasta. | En la admisión => Solo entra la mezcla.
 ver: motor4 todo ^0
 * En la admisión de un motor de gasolina, ¿qué hace el pistón? | baja => Aspira la mezcla. | sube => Lo hace en la compresión y el escape. | se para => Solo un instante, arriba y abajo.
@@ -272,6 +279,7 @@ ej: Un motor trabaja entre 500 °C y 27 °C. ¿Cuál es su rendimiento máximo? 
 > Rendimiento real frente al de Carnot, consumo de combustible y potencia.
 > Comparar un rendimiento real con el de Carnot y decir si es posible.
 parejas: Cada magnitud del motor, con su sentido | $Q_c$ = calor que entra ; $W$ = trabajo útil ; $Q_f$ = calor que se tira ; $\eta$ = lo útil entre lo que entra
+escribe: Un motor trabaja entre $527\ ^\circ\text{C}$ y $27\ ^\circ\text{C}$ y tiene un rendimiento del 30 %. Compáralo con el máximo posible. | Pasas a kelvin: 800 K y 300 K ; $\eta_{máx}=1-\frac{300}{800}=0{,}625$ ; El real, 30 %, es menor: es posible ; Ninguna máquina puede convertir todo el calor en trabajo
 * Un inventor dice tener un motor entre 800 K y 300 K con un 70 % de rendimiento. ¿Qué le dices? | Que supera el máximo posible => $1-300/800$: 62,5 %. | Que basta con quitar el rozamiento => Ni así se supera a Carnot. | Que depende del combustible => El límite solo depende de las temperaturas.
 ver: dib 100 56 | caja c 50 9 60 12 rojo 800 K & caja f 50 47 60 12 azul 300 K & bola m 50 28 8 ambar motor & flecha 59 28 78 28 verde 70 % ^0
 num: Un motor recibe 500 J de calor y da 150 J de trabajo. ¿Qué rendimiento tiene, en %? | 30 | % => $150/500=0{,}3$.
@@ -309,6 +317,7 @@ idea: El calor al revés: con un poco de trabajo se saca de lo frío y se suelta
 ! Llamar rendimiento al COP: puede ser mayor que 1 porque traslada calor, no lo crea.
 > Calcular el COP de una nevera o de una bomba, casi siempre con temperaturas en kelvin.
 orden: El recorrido del fluido en una nevera | compresor: sube la presión > condensador: suelta calor > válvula: baja la presión > evaporador: absorbe calor
+escribe: Explica cómo funciona una nevera y por qué una bomba de calor puede dar más calor que la electricidad que gasta. | Un fluido se evapora dentro y roba calor ; El compresor lo comprime, se condensa fuera y suelta el calor; la válvula baja la presión ; La bomba no fabrica el calor: lo mueve, con ayuda de un trabajo ; Su eficiencia es $\frac{Q_c}{W}$ y pasa de 1
 * Un radiador eléctrico y una bomba de calor gastan lo mismo. ¿Cuál calienta más? | La bomba de calor => Además del trabajo, trae calor de fuera. | El radiador eléctrico => Da 1 J por cada julio. | Los dos calientan igual => La bomba suma el calor que traslada.
 ver: compara filas: Gasta ; Toma de fuera | [heater] Radiador: 10 J ; Nada | [fan] Bomba de calor: 10 J ; 30 J ^2
 * ¿Qué parte de la nevera absorbe el calor de la comida? | el evaporador => El líquido se evapora y se lo lleva. | el condensador => Es la rejilla caliente. | el compresor => Sube la presión.
@@ -351,6 +360,7 @@ idea: Fuerza repartida en una superficie. Un cilindro que vuelve con muelle y ot
 ! Olvidar restar el vástago en el retroceso.
 > Cálculo de la fuerza de avance y de retroceso de un cilindro.
 clasifica: ¿Simple o doble efecto? | Simple efecto: una entrada de aire, vuelve con muelle ; Doble efecto: dos entradas de aire, empuja y tira
+escribe: Un cilindro de doble efecto tiene émbolo de 50 mm y vástago de 20 mm, a 6 bar. Halla la fuerza de avance y de retroceso. | 6 bar son $0{,}6\ \text{N/mm}^2$ ; Avance: $0{,}6\cdot\frac{\pi\cdot50^2}{4}\approx1178$ N ; Retroceso: se resta el vástago, $0{,}6\cdot\frac{\pi(50^2-20^2)}{4}\approx990$ N ; Empuja más de lo que tira
 * Un cilindro de simple efecto se queda sin aire. ¿Qué lo hace volver? | El muelle => Estaba comprimido. | El vacío => No hay vacío que tire. | La válvula => Solo corta el aire.
 ver: cilindro simple | reposo | avanza ^1
 num: Un émbolo de 10 cm² recibe aire a 6 bar. ¿Qué fuerza hace, en newtons? | 600 | N => $6\cdot10^5\cdot0{,}001$.
@@ -386,6 +396,7 @@ flujo: compresor > depósito > filtro, regulador y lubricador > válvula > cilin
 ! Confundir vías con posiciones: en una 5/2, cinco son los agujeros y dos los cuadrados.
 > Un esquema neumático: nombra los elementos y cuenta el ciclo.
 parejas: Válvulas | 3/2 = tres vías, dos posiciones: cilindro de simple efecto ; 5/2 = cilindro de doble efecto ; Selectora (O) = sale aire si llega por cualquiera de las dos ; Simultaneidad (Y) = solo si llega por las dos
+escribe: Explica qué significa una válvula 5/2 y qué hacen las válvulas selectora y de simultaneidad. | 5 vías y 2 posiciones ; Se usa para mandar un cilindro de doble efecto ; Selectora: basta una de las dos señales, función O ; Simultaneidad: hacen falta las dos, función Y
 * Quieres que una máquina solo arranque con las dos manos en los botones. ¿Qué válvula pones? | Simultaneidad (Y) => Solo deja pasar si llega aire por las dos. | Selectora (O) => Bastaría una mano. | Antirretorno => Solo impide que el aire vuelva.
 ver: dib 100 56 | ico a 24 24 10 verde hand & ico b 76 24 10 verde hand & t 24 42 botón 1 & t 76 42 botón 2 & caja c 50 24 18 14 papel ¿? & flecha 35 24 40 24 tinta & flecha 65 24 60 24 tinta ^0
 * ¿Cuántas posiciones tiene una válvula 5/2? | dos => Es el segundo número. | cinco => Son las vías. | siete => No se suman.
@@ -415,6 +426,7 @@ idea: El aceite reparte la presión por igual. Más superficie, más fuerza y me
 ! Creer que la prensa regala energía: lo que gana en fuerza lo pierde en recorrido.
 > Interpretar un esquema neumático y explicar el ciclo paso a paso.
 clasifica: ¿Neumática o hidráulica? | Neumática: puerta de autobús, taladro del dentista ; Hidráulica: excavadora, gato de un taller
+escribe: En una prensa, el émbolo pequeño tiene $5\ \text{cm}^2$ y el grande, $200\ \text{cm}^2$. Empujas con 100 N. ¿Qué levantas? Explícalo. | Pascal: la presión es la misma en todo el líquido ; $F_2=100\cdot\frac{200}{5}=4000$ N ; El émbolo pequeño tiene que recorrer 40 veces más ; El aceite no se comprime: es más preciso que el aire
 * Una prensa hidráulica multiplica la fuerza por 10. ¿Qué pierdes? | Recorrido => El émbolo grande se mueve 10 veces menos. | Presión => Es la misma en los dos lados. | Energía => Sin rozamiento se conserva.
 ver: prensa fuerza ^0
 * En una manguera, tapas media boquilla con el dedo. ¿Qué hace el agua? | Sale más rápido => Pasa lo mismo por menos sitio. | Sale más despacio => Al revés: tiene que correr. | Sale a la misma velocidad => Depende de la superficie.
@@ -449,6 +461,7 @@ idea: Una tensión que va y viene cincuenta veces por segundo. Unos llegan tarde
 ! Usar 325 V para calcular la potencia de un aparato: se usa el valor eficaz, 230 V.
 > Se pide la reactancia de una bobina o un condensador, o decir quién va antes.
 clasifica: ¿Qué hace la corriente? | Va retrasada: bobina, motor ; Va adelantada: condensador ; Va a la vez: resistencia, estufa
+escribe: Explica cómo se comportan una resistencia, una bobina y un condensador en corriente alterna. | Resistencia: tensión e intensidad van a la vez ; Bobina: la intensidad se retrasa $90^\circ$; $X_L=2\pi fL$ ; Condensador: la intensidad se adelanta $90^\circ$; $X_C=\frac{1}{2\pi fC}$ ; El valor eficaz es $\frac{V_{máx}}{\sqrt2}$
 * La corriente llega después que la tensión. ¿Qué hay en el circuito? | Una bobina => Retrasa la corriente. | Un condensador => La adelantaría. | Solo una resistencia => Irían a la vez.
 ver: ca 90 :: Mira cuál llega antes a lo más alto ^0
 * Sube la frecuencia. ¿Qué le pasa a la reactancia de un condensador? | baja => Deja pasar mejor. | sube => Eso le pasa a la bobina. | sigue igual => Depende de la frecuencia.
@@ -490,6 +503,7 @@ ej: Un circuito RLC en serie tiene R = 30 Ω, X_L = 80 Ω y X_C = 40 Ω a 230 V.
 ! Sumar directamente resistencias y reactancias.
 > Triángulo de potencias y corrección del factor de potencia.
 parejas: Potencias | Activa = vatios (W) ; Reactiva = voltamperios reactivos (VAr) ; Aparente = voltamperios (VA)
+escribe: Un circuito serie tiene $R=30\ \Omega$ y $X=40\ \Omega$ a 230 V. Halla la impedancia, la intensidad y el factor de potencia. | $Z=\sqrt{30^2+40^2}=50\ \Omega$ ; $I=\frac{230}{50}=4{,}6$ A ; $\cos\varphi=\frac{30}{50}=0{,}6$ ; Se mejora con condensadores, para que circule menos corriente
 * ¿Para qué se ponen condensadores junto a los motores de una fábrica? | Para subir el factor de potencia => Compensan la bobina y baja la corriente de la línea. | Para que giren más rápido => No cambian la velocidad. | Para guardar luz para la noche => No son baterías.
 ver: dib 100 56 | ico m 26 22 11 naranja cog & t 26 42 motor & ico c 74 22 11 lila battery & t 74 42 condensador & linea 38 22 62 22 tinta ^0
 num: Un circuito tiene $R=6\ \Omega$ y $X_L-X_C=8\ \Omega$. ¿Cuánto vale la impedancia? | 10 | Ω => $\sqrt{36+64}$.
@@ -533,6 +547,7 @@ idea: Síes y noes. Tres preguntas básicas y unas reglas para decir lo mismo co
 ! Sumar como siempre: en el álgebra de Boole, $1+1=1$.
 > Simplificar una función con las reglas de Boole y De Morgan.
 parejas: Cada puerta, con su regla | AND = las dos a la vez ; OR = al menos una ; NOT = lo contrario ; XOR = distintas
+escribe: Simplifica $\overline{A+B}+\overline{A}B$ y explica las leyes que usas. | De Morgan: $\overline{A+B}=\overline{A}\,\overline{B}$ ; Sacas factor común: $\overline{A}(\overline{B}+B)$ ; $\overline{B}+B=1$ ; Queda $\overline{A}$: basta una puerta NOT
 * $\overline{A+B}$ equivale a… | $\overline A\cdot\overline B$ => De Morgan: se niega cada una y cambia la operación. | $\overline A+\overline B$ => Eso es $\overline{A\cdot B}$. | $A\cdot B$ => Faltan las negaciones.
 * Dos interruptores en una escalera: la luz cambia al tocar cualquiera de ellos. ¿Qué puerta hace eso? | XOR => Encendida si están en posiciones distintas. | AND => Harían falta los dos a la vez. | OR => Con uno encendido, el otro no podría apagarla.
 ver: tabla Abajo ; Arriba ; Luz / 0 ; 0 ; 0 / 0 ; 1 ; 1 / 1 ; 0 ; 1 / 1 ; 1 ; 0 ^0
@@ -568,6 +583,7 @@ idea: El coche que pita: primero la tabla, luego el mapa y al final las puertas.
 ! No aprovechar los bordes opuestos del mapa de Karnaugh: también son vecinos.
 > Problema con sensores: alarma, depósito o ascensor. Tabla, simplificación y puertas.
 orden: Diseñar un circuito digital | Definir entradas y salidas > Hacer la tabla de verdad > Sacar la función > Simplificar con Karnaugh > Dibujar las puertas
+escribe: Una alarma suena si al menos dos de tres sensores están activos. Haz la tabla y simplifica. | Ocho filas, y sale 1 en cuatro: 011, 101, 110 y 111 ; En Karnaugh haces tres grupos de dos ; $S=AB+BC+AC$ ; Se monta con tres puertas Y y una O
 * ¿De cuántas casillas puede ser un grupo de Karnaugh? | 1, 2, 4 u 8 => Potencias de 2, y lo más grandes posible. | 1, 2, 3 o 4 => Un grupo de 3 no elimina variables. | Solo de 2 => Cuanto mayor el grupo, más corto el término.
 ver: karnaugh 3 : 1 3 5 7 | mapa ^0
 * Una función tiene 4 variables. ¿Cuántas filas tiene su tabla? | 16 => $2^4$. | 8 => Son para 3 variables. | 4 => Es el número de variables.
@@ -596,6 +612,7 @@ idea: El timbre olvida; el botón del ascensor se acuerda.
 ! Buscar una tabla de verdad sencilla para un contador: su salida depende también de lo anterior.
 > Distinguir combinacional de secuencial y decir qué hace un biestable.
 parejas: Biestables | RS = pone a 1, pone a 0 o mantiene ; JK = con las dos entradas a 1, cambia de estado ; D = copia la entrada en cada pulso ; T = cambia de estado en cada pulso
+escribe: Explica la diferencia entre un circuito combinacional y uno secuencial y cómo funciona un biestable D. | Combinacional: la salida depende solo de las entradas de ahora ; Secuencial: también de lo que pasó antes, tiene memoria ; El biestable D copia D en Q con cada flanco de reloj ; Entre flancos guarda el bit; varios seguidos forman un registro
 * Sueltas el botón del ascensor y la luz sigue encendida. ¿Qué tipo de circuito es? | Secuencial => Recuerda que pulsaste. | Combinacional => Se apagaría al soltar. | Analógico => Trabaja con ceros y unos.
 ver: dib 100 56 | caja p 50 28 30 48 gris & bola b 50 28 9 papel 3 :: Pulsas | tinte b ambar :: Sueltas, y sigue encendida ^1
 * ¿Cuándo copia la entrada un biestable D? | al llegar el reloj => Entre pulsos, la recuerda. | en todo momento => No tendría memoria. | al apagarlo => Al apagarlo lo pierde.
@@ -629,6 +646,7 @@ flujo: eliges 21 °C (consigna) > el comparador resta la temperatura real > sale
 ! Llamar automático de lazo cerrado a cualquier aparato con reloj: si no mide la salida, es abierto.
 > Te dan un sistema real y nombras consigna, sensor, controlador y actuador.
 clasifica: ¿Lazo abierto o cerrado? | Abierto: tostador con temporizador, semáforo de tiempo fijo ; Cerrado: termostato, control de crucero, cisterna con boya
+escribe: Compara un sistema de lazo abierto con uno de lazo cerrado y di sus elementos con un ejemplo. | Abierto: no mira el resultado, como una tostadora con tiempo ; Cerrado: mide la salida y corrige, como un termostato ; Elementos: consigna, comparador, controlador, actuador, proceso y sensor ; El error es la consigna menos lo medido
 * En un termostato, ¿qué es el error? | lo que falta => La diferencia entre lo pedido y lo medido. | una avería => Es una resta, no un fallo. | el calor perdido => Es la causa de que aparezca.
 * En una calefacción, ¿qué pieza es la caldera? | el actuador => Es quien hace el trabajo. | el sensor => Mide la temperatura. | el comparador => Hace la resta.
 * Un invernadero abre las ventanas si dentro pasan de 30 °C. ¿Qué lazo es? | cerrado => Mide la temperatura y actúa. | abierto => No miraría lo que ocurre dentro. | manual => No lo hace una persona.
@@ -659,6 +677,7 @@ idea: En serie se multiplican, en paralelo se suman y, con realimentación, una 
 ! Olvidar el signo: en realimentación negativa el denominador es $1+GH$.
 > Ejercicio típico: simplificar un diagrama de bloques o aplicar Routh.
 parejas: Las tres letras | Proporcional = responde al error de ahora ; Integral = suma el error pasado ; Derivativa = se adelanta al que viene
+escribe: Halla la función de transferencia de un bloque $G$ con realimentación negativa $H$ y explica qué aporta cada parte de un PID. | $\frac{Y}{X}=\frac{G}{1+GH}$ ; Bloques en serie se multiplican y en paralelo se suman ; Proporcional: corrige según el error; integral: quita el error que se queda ; Derivativo: se adelanta y frena los vaivenes
 * Un horno se queda siempre 5 °C por debajo de lo que pides. ¿Qué parte del PID falta? | La integral => Suma ese error hasta eliminarlo. | La derivativa => Evita pasarse, no elimina el error final. | La proporcional => Es la que ya lo ha acercado.
 ver: graf 0 20 0 1.6 | f 1 & f 0.75*(1-exp(-x/2)*cos(x)) :: Se queda corto ^0
 * Un riego se enciende cada día a las ocho, llueva o no. ¿Qué tipo de sistema es? | De lazo abierto => No mide la humedad. | De lazo cerrado => Tendría que tener un sensor. | Con realimentación => La salida no vuelve.
@@ -695,6 +714,7 @@ idea: Un empujón y a esperar. Los polos a la izquierda, calma; uno solo a la de
 ! Dar por estable un sistema porque todos los coeficientes son positivos: hay que hacer la tabla de Routh.
 > Dada una ecuación con $K$, hallar para qué valores es estable.
 clasifica: ¿Estable o inestable? | Estable: polos en −1 y −2, un péndulo que se para ; Inestable: un polo en 3, un micrófono que pita
+escribe: Estudia con Routh la estabilidad de $s^3+4s^2+5s+K$. | Todos los coeficientes tienen que ser positivos: $K>0$ ; Fila de $s^1$: $\frac{4\cdot5-K}{4}>0$ ; Es estable si $0<K<20$ ; Estable significa que todos los polos tienen parte real negativa
 * Para $s^3+2s^2+3s+K=0$, ¿cuándo es estable el sistema? | $0<K<6$ => La primera columna de Routh queda positiva. | $K>6$ => Aparece un término negativo. | $K<0$ => El último término sería negativo.
 ver: tabla Fila ; Columna 1 ; Columna 2 / $s^3$ ; 1 ; 3 / $s^2$ ; 2 ; $K$ / $s^1$ ; $\frac{6-K}{2}$ ; 0 / $s^0$ ; $K$ ; 0 ^0
 * En una cisterna, la boya cierra el agua cuando está llena. ¿Qué pieza es la boya? | El sensor => Mide el nivel del agua. | La consigna => Es el nivel que quieres. | La perturbación => Sería una fuga.
@@ -730,6 +750,7 @@ idea: Nadie le escribe la regla: falla, se corrige un poco y vuelve a probar mil
 - Por eso se prueba siempre con datos que no ha visto. ^2
 ! Decir que una IA «entiende» como una persona: calcula patrones a partir de datos.
 orden: Entrenar un modelo | reunir ejemplos > probar > contar los fallos > ajustar los pesos > repetir
+escribe: Explica cómo aprende una red neuronal y qué es el sobreajuste. | Aprende de ejemplos, no de reglas escritas ; Cada neurona suma entradas con pesos y aplica una función ; Compara su respuesta con la correcta y ajusta los pesos para fallar menos ; Sobreajuste: se sabe los ejemplos de memoria y falla con datos nuevos
 * Un modelo acierta el 99 % con sus ejemplos y falla con los nuevos. ¿Qué le ocurre? | Tiene sobreajuste => Se ha aprendido los ejemplos de memoria. | Le faltan neuronas => Suele ser al revés. | Está bien entrenado => Lo que importa es acertar con lo nuevo.
 ver: neurona memoria :: Acierta todos sus ejemplos ^0
 * ¿Qué cambia dentro de una red neuronal al aprender? | los pesos => Cuánto cuenta cada conexión. | las fotos => Son siempre las mismas. | los cables => No es un circuito físico.
@@ -765,6 +786,7 @@ idea: Con respuestas, sin ellas o a base de premios. Y unos datos que nunca son 
 > Suele caer como pregunta de concepto: definir, poner un ejemplo y valorar un riesgo.
 > Pregunta de concepto con ejemplo: una V, un tipo de aprendizaje o un caso de sesgo.
 parejas: ¿Cómo aprende? | Supervisado = fotos con la etiqueta «perro» o «gato» ; No supervisado = agrupa clientes parecidos ; Por refuerzo = gana puntos al jugar bien
+escribe: Explica los tipos de aprendizaje automático y cómo entra un sesgo. | Supervisado: ejemplos con respuesta; no supervisado: busca grupos ; Por refuerzo: prueba y recibe premios ; Si los ejemplos no representan a todos, el sistema repite esa injusticia ; Datos masivos: volumen, velocidad, variedad, veracidad y valor
 * La web de un hospital deja de responder por un ataque. ¿Qué se ha roto? | La disponibilidad => No está cuando hace falta. | La confidencialidad => Nadie ha leído datos. | La integridad => Nadie los ha cambiado.
 ver: dib 100 56 | ico h 74 26 11 papel hospital & corre rojo 12 40 6,10 62,24 & corre rojo 12 34 6,28 62,27 & corre rojo 12 38 6,46 62,30 :: Miles de peticiones a la vez ^0
 * Le das a un programa mil fotos con la etiqueta «perro» o «gato». ¿Cómo aprende? | De forma supervisada => Cada ejemplo lleva su respuesta. | De forma no supervisada => No habría etiquetas. | Por refuerzo => Aprendería con premios.
@@ -796,6 +818,7 @@ idea: Que no lo lea quien no debe, que nadie lo cambie y que esté cuando hace f
 ! Fiarse del candado del navegador: dice que la conexión va cifrada, no que la web sea honrada.
 clasifica: ¿Qué principio se rompe? | Confidencialidad: se filtra una lista de contraseñas ; Integridad: alguien cambia una nota en el expediente ; Disponibilidad: la web del hospital no responde
 parejas: Ataques | Phishing = mensaje que se hace pasar por alguien de confianza ; Ransomware = cifra tus archivos y pide un rescate ; Denegación de servicio = satura un servidor con peticiones ; Fuerza bruta = prueba claves hasta acertar
+escribe: Explica qué protege la ciberseguridad y describe tres ataques con una defensa. | Confidencialidad, integridad y disponibilidad ; *Phishing*: mensaje falso; no abrir enlaces y usar doble factor ; *Ransomware*: secuestra los datos; copias de seguridad ; Denegación de servicio: satura un servidor; filtrar el tráfico ; Cifrado: solo quien tiene la clave puede leer
 * ¿Qué protege mejor una cuenta si roban la contraseña? | La verificación en dos pasos => Hace falta algo más que la clave. | Un nombre de usuario raro => No aporta secreto. | La misma clave en todas partes => Si cae una, caen todas.
 ver: dib 100 56 | ico k 26 24 10 ambar key-round & t 26 42 clave robada & ico s 74 24 10 papel lock & t 74 42 tu cuenta & flecha 38 24 62 24 rojo ^0
 * Alguien cambia una nota en la base de datos. ¿Qué se rompe? | la integridad => El dato ya no es el de verdad. | la disponibilidad => La web sigue abierta. | la confidencialidad => El problema es el cambio, no la lectura.
@@ -831,6 +854,7 @@ flujo: detectar una necesidad > investigar > proponer ideas > elegir y diseñar 
 - De un vistazo se ve qué está haciendo cada persona y dónde hay atasco. ^2
 ! Llamar «sostenible» a algo sin decir en qué fase mejora.
 clasifica: ¿Método clásico o ágil? | Clásico: un puente, todo planificado al principio ; Ágil: una aplicación, entregas cada dos semanas
+escribe: Explica las fases de un proyecto tecnológico y qué aporta trabajar con un tablero Kanban. | Detectar el problema, buscar ideas y elegir una ; Diseñar, construir el prototipo, probarlo y mejorarlo ; Los métodos ágiles entregan en ciclos cortos ; Kanban: columnas de pendiente, en curso y hecho, con un límite de tareas en curso
 * Un equipo entrega una versión que funciona cada dos semanas. ¿Cómo trabaja? | Con una metodología ágil => Ciclos cortos con entrega. | Con un plan en cascada => Se entregaría al final. | Con una economía circular => Trata de materiales.
 ver: dib 100 56 | caja d 14 28 18 14 verde v1 & caja e 38 28 18 14 verde v2 & caja f 62 28 18 14 verde v3 & caja g 86 28 18 14 verde v4 ^0
 * ¿De qué parte un proyecto técnico? | de una necesidad => Después vendrán las ideas. | de un invento => Podría no servir a nadie. | de un catálogo => Es una ayuda, no el origen.
@@ -858,6 +882,7 @@ idea: Un móvil contamina antes de encenderlo. Para comparar, se mira desde la m
 - Para comparar hay que mirar **todo** el ciclo de vida. ^2
 ! Comparar dos productos solo por lo que gastan al usarlos: faltan la fabricación y el final.
 orden: Del origen al final | Extracción de materias primas > Fabricación > Transporte > Uso > Reciclaje o residuo
+escribe: Explica el análisis de ciclo de vida de un móvil. | Va de la extracción de materiales al residuo ; Fases: materias primas, fabricación, transporte, uso y final ; Mide energía, agua, emisiones y residuos en cada una ; Sirve para comparar: un coche eléctrico contamina más al fabricarse y menos al usarse
 * Vas a comparar un coche eléctrico y uno de gasolina. ¿Qué cuentas? | Todo el ciclo de vida => Fabricar, usar y desechar. | Lo que sale por el tubo de escape => Se olvida la fabricación. | Lo que cuesta en la tienda => El precio no mide el impacto.
 ver: dib 100 56 | ico a 28 24 11 verde car & t 28 42 eléctrico & ico b 72 24 11 naranja car & t 72 42 gasolina ^0
 * ¿En qué fase contamina más un móvil? | en la fabricación => Materiales y energía antes de venderlo. | en el uso => Gasta poca electricidad. | en el transporte => Pesa muy poco.
@@ -891,6 +916,7 @@ idea: Primero no gastar, después reparar y, solo al final, reciclar.
 ! Creer que reciclar lo arregla todo: gasta energía, y antes están reducir, reparar y reutilizar.
 > Se pide valorar el impacto de una tecnología con argumentos ambientales, sociales y económicos.
 clasifica: ¿Renovable? | Renovable: solar, eólica, hidráulica, biomasa ; No renovable: gas natural, carbón, uranio
+escribe: Compara la economía lineal con la circular y propón tres medidas para un electrodoméstico. | Lineal: extraer, fabricar, usar y tirar ; Circular: los materiales vuelven a usarse ; Medidas: que se pueda reparar, piezas de repuesto y materiales fáciles de separar ; Obsolescencia programada: se diseña para durar poco
 * ¿Qué es la obsolescencia programada? | Diseñar un producto para que dure poco => Aumenta los residuos y el consumo. | Que un producto pase de moda => Eso es obsolescencia percibida. | Reciclar un producto al final => Es otra cosa.
 ver: cadena [smartphone] Funciona > [battery-low] Falla a los dos años > [trash-2] Compras otro ^2
 * La central nuclear casi no emite $CO_2$. ¿Es renovable? | Es no renovable => El uranio se agota. | Es renovable del todo => Confundes emisiones con reservas. | Es renovable si es nueva => No depende de la central.

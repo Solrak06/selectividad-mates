@@ -31,6 +31,7 @@ idea: Dos reglas resuelven casi todo: el centro está en la perpendicular a la r
 ! No marcar los puntos de tangencia: suelen puntuar aparte.
 orden: Tangentes desde un punto exterior | Une el punto con el centro > Halla el punto medio > Circunferencia con ese diámetro > Marca los dos cortes > Une el punto con ellos
 orden: Circunferencias tangentes a una recta en T que pasan por P | Perpendicular a la recta por T > Mediatriz del segmento TP > El corte es el centro > Radio hasta T
+escribe: Dibuja las rectas tangentes a una circunferencia de 30 mm de radio desde un punto a 70 mm del centro. Escribe los pasos. | Unes el punto con el centro y hallas el punto medio ; Con centro ahí trazas la circunferencia que pasa por los dos ; Donde corta a la primera están los puntos de tangencia ; El radio en ese punto es perpendicular a la tangente, y hay dos soluciones
 * Dos circunferencias se tocan por fuera. ¿Dónde está el punto de tangencia? | En la recta que une los centros => Es la primera propiedad que se usa siempre. | En la perpendicular a esa recta => La perpendicular por ese punto es la tangente común. | En el centro de la mayor => Ahí no se tocan.
 ver: traza p A 34 27 s & c A 16 azul & p B 60 27 s & c B 10 ambar | r A B rojo & llev T A B 16 n ^0
 num: Dos circunferencias de radios 5 cm y 3 cm se tocan por fuera. ¿A qué distancia están los centros? | 8 | cm => Se suman los radios.
@@ -70,6 +71,7 @@ idea: Hay un producto que no cambia aunque gires la recta. Con él se resuelven 
 - Los centros no pueden estar en línea: entonces los ejes serían paralelos. ^1
 ! Tomar la potencia como una distancia: es un producto de dos, y se mide en cm².
 > Suele ir dentro de un problema de tangencias: circunferencias que pasan por dos puntos y tocan una recta, o tangentes a otras dos.
+escribe: Explica qué es la potencia de un punto y dibuja el eje radical de dos circunferencias que no se cortan. | $PA\cdot PB$ da lo mismo para cualquier secante por $P$, y es $d^2-r^2$ ; El eje radical son los puntos con la misma potencia respecto a las dos ; Se dibuja una circunferencia auxiliar que corta a ambas: las cuerdas se cruzan en un punto del eje ; El eje es perpendicular a la línea de centros
 * Dos circunferencias se cortan en dos puntos. ¿Por dónde pasa su eje radical? | Por los dos puntos de corte => En ellos, las dos potencias valen cero. | Por los dos centros => Es perpendicular a esa recta. | Por fuera de las dos => Eso pasa si no se tocan.
 ver: traza p A 40 28 s & c A 17 azul & p B 62 28 s & c B 14 ambar & x M cA cB 1 n & x N cA cB 2 s | rad cA cB rojo ^0
 num: Desde P, una recta corta la circunferencia en A y B, con PA = 4 cm y PB = 9 cm. ¿Cuánto mide la tangente desde P? | 6 | cm => La potencia es 4 · 9 = 36, y la tangente es su raíz.
@@ -115,6 +117,7 @@ idea: Corta un cono en oblicuo o ata una cuerda a dos clavos: sale la misma curv
 - Une los puntos con una curva suave. ^4
 ! Confundir $a^2=b^2+c^2$ (elipse) con $c^2=a^2+b^2$ (hipérbola).
 clasifica: ¿Cómo corta el plano al cono? | Elipse: corta todas las generatrices, más tumbado que ellas ; Parábola: paralelo a una sola generatriz ; Hipérbola: corta las dos ramas del cono
+escribe: Dibuja una elipse de eje mayor 100 mm y eje menor 60 mm. Halla los focos y escribe los pasos. | $a=50$ y $b=30$, así que $c=\sqrt{50^2-30^2}=40$ mm ; Los focos se hallan con radio $a$ desde un extremo del eje menor ; Por puntos: cada punto cumple que la suma de distancias a los focos es $2a=100$ ; Unes los puntos a mano alzada, sin picos en los vértices
 num: En una elipse, $a=5$ y $c=3$. ¿Cuánto vale $b$? | 4 | => $b^2=25-9=16$.
 ver: traza p O 44 40 so & p B 44 12 n & p F 65 40 se & r O B azul & r O F verde & r B F rojo & recto O B F & t 38 26 $b$ & t 54 45 $3$ & t 61 24 $5$ ^0
 * Un plano corta un cono en paralelo a una sola generatriz. ¿Qué curva sale? | Una parábola => No llega a cerrarse. | Una elipse => Haría falta un plano más tumbado. | Una hipérbola => Haría falta un plano más de pie.
@@ -156,6 +159,7 @@ idea: Una guarda la resta de distancias; la otra iguala la distancia a un punto 
 - Por eso el receptor de una antena está en el foco, y la bombilla de un faro, también. ^2
 ! Buscar el foco de la hipérbola entre los dos vértices: siempre queda fuera, porque $c$ es mayor que $a$.
 orden: Parábola por puntos | Eje, foco y directriz > Vértice en el punto medio > Paralelas a la directriz > Desde el foco, arco con radio igual a la distancia de cada paralela a la directriz > Unir los puntos a mano alzada
+escribe: Explica cómo se dibuja una parábola por puntos si conoces el foco y la directriz. | Cada punto está a la misma distancia del foco y de la directriz ; El vértice está a mitad de camino entre los dos ; Trazas paralelas a la directriz y, desde el foco, arcos con esa misma distancia ; En la hipérbola lo constante es la diferencia de distancias a los focos
 * En una hipérbola, ¿qué son las asíntotas? | Rectas a las que la curva se acerca => Pasan por el centro y no se llegan a tocar. | Rectas que unen los dos focos => Eso es el eje real. | Rectas tangentes en los vértices => Esas son perpendiculares al eje real.
 ver: traza p F 34 28 o & p F' 66 28 e & hiperbola F F' 22 azul & p _o 50 28 & p _a 61 39.6 & p _b 61 16.4 & R _o _a rojo trazos & R _o _b rojo trazos ^0
 * Un espejo concentra en un punto todos los rayos que llegan paralelos. ¿Qué curva es? | La parábola => Todo rayo paralelo al eje pasa por el foco. | La elipse => Lleva los rayos de un foco al otro. | La hipérbola => Los refleja como si vinieran del otro foco.
@@ -190,6 +194,7 @@ idea: La tangente es una bisectriz. Y con una circunferencia auxiliar se traza s
 > Reproducir una pieza con enlaces o trazar tangentes a una cónica desde un punto.
 > Se pide construir una cónica con pocos datos (un foco, una tangente, un punto) y trazar una tangente desde un punto exterior.
 orden: Tangente a una elipse en un punto P | Halla los dos focos > Une P con cada foco > Alarga uno de los segmentos > Traza la bisectriz del ángulo de fuera
+escribe: Explica cómo se traza la tangente a una elipse en uno de sus puntos. | Unes el punto con los dos focos ; La tangente es la bisectriz exterior de ese ángulo ; La normal es la bisectriz interior, perpendicular a la tangente ; Desde un punto exterior se usa la circunferencia focal, de radio $2a$
 * ¿Qué recta es la tangente a una elipse en un punto P? | La bisectriz exterior de los radios vectores => Forma el mismo ángulo con los dos segmentos que van a los focos. | La bisectriz interior de los radios vectores => Esa es la normal, perpendicular a la tangente. | La perpendicular al eje mayor por P => Solo pasa en los extremos del eje mayor.
 * ¿Qué radio tiene la circunferencia focal de una elipse? | El eje mayor entero, 2a => Centro en un foco y radio 2a. | El semieje mayor, a => Ese es el radio de la principal. | La distancia entre focos, 2c => Con ese radio pasaría por el otro foco.
 * ¿Dónde tiene el centro la circunferencia principal? | En el centro de la curva => Y su radio es a, el semieje mayor. | En uno de los focos => Esa es la focal. | En uno de los vértices => Ninguna de las dos se pincha ahí.
@@ -219,6 +224,7 @@ idea: Dos figuras homólogas son la sombra una de la otra: rectas que se cortan 
 - Alarga cada lado hasta el eje y vuelve hacia $A'$. ^1
 - Punto a punto, sale la figura entera. ^3
 ! Unir un punto de una figura con uno de la otra que no es su pareja.
+escribe: Conoces el centro, el eje y un punto con su homólogo. Explica cómo hallas el homólogo de otro punto. | Cada punto y su homólogo están en línea con el centro ; Unes los dos puntos conocidos con una recta y la llevas hasta el eje ; Su homóloga pasa por ese mismo punto del eje y por el homólogo conocido ; Donde corta al rayo que va del centro al segundo punto está la solución
 * La sección de un cilindro y su base, ¿qué relación tienen? | Son afines => Las generatrices son paralelas. | Son homólogas, con un centro => Eso pasa en el cono, que tiene vértice. | Son iguales => Solo si el corte es paralelo a la base.
 ver: corta cilindro | corte 0.5 0 1 0.1 | quita ^1
 * La recta AB corta al eje en M. ¿Por dónde pasa su homóloga? | Por M y por A′ => M es un punto doble: sirve para las dos rectas. | Por O y por M => El centro no está en las rectas homólogas. | Por A′, paralela a AB => Solo si AB fuera paralela al eje.
@@ -253,6 +259,7 @@ idea: Si el centro se aleja sin fin, las rectas que salían de él se vuelven pa
 ! Olvidar que en la afinidad los puntos se mueven todos en la misma dirección: si uno se desvía, está mal.
 > Cae sola (hallar la figura homóloga) y escondida en secciones y abatimientos.
 clasifica: ¿Qué transformación aparece? | Homología: Sección plana de una pirámide y su base, Sección plana de un cono y su base ; Afinidad: Sección plana de un prisma y su base, Abatimiento de un plano en diédrico
+escribe: Compara la homología y la afinidad y di dónde aparece la afinidad en diédrico. | En la homología, los rayos salen de un centro ; En la afinidad, el centro está en el infinito y los rayos son paralelos ; En las dos, las rectas homólogas se cortan en el eje ; Aparece al abatir: el eje es la charnela, y la afinidad es ortogonal
 * ¿Qué puntos no se mueven en una afinidad? | Los del eje => Son dobles. | Los del centro => El centro está en el infinito. | Los más altos => La altura da igual.
 ver: traza e=hz 30 naranja & p A 34 10 o & p B 60 8 e & r A B azul & p A' 44 46 so & j=par B A-A' trazos & R A A' trazos & x _d A-B e & x B' j _d-A' se & r A' B' rojo ^0
 * Una figura abatida y su planta son afines. ¿Cuál es el eje? | La charnela => Los puntos de la charnela no se mueven al girar el plano. | La línea de tierra => Solo si el plano gira alrededor de ella. | La recta de los centros => En una afinidad no hay centro.
@@ -278,6 +285,7 @@ idea: Qué pasa cuando un punto, una recta o el eje se van al infinito.
 - Es lo que hace un proyector. ^2
 ! Decir que la homóloga de una circunferencia es siempre una elipse: depende de si toca la recta límite.
 clasifica: ¿Qué curva sale de una circunferencia? | Elipse: no toca la recta límite ; Parábola: la toca en un punto ; Hipérbola: la corta en dos puntos
+escribe: Explica qué es una recta límite y en qué se convierte una circunferencia por homología. | Los puntos de la recta límite tienen su homólogo en el infinito ; Es paralela al eje ; Si la circunferencia no la toca, sale una elipse; si es tangente, una parábola; si la corta, una hipérbola ; La homotecia es el caso con el eje en el infinito: figuras semejantes
 * Una circunferencia toca la recta límite en un punto. ¿Qué es su homóloga? | Una parábola => Un solo punto se va al infinito. | Una elipse => Ocurre si no la toca. | Una hipérbola => Ocurre si la corta en dos puntos.
 ver: traza l=hz 14 verde & t 14 9 recta límite & e=hz 46 naranja & t 92 51 eje & p _o 50 27 & c _o 13 azul ^0
 * En una homotecia, ¿cómo son los lados que se corresponden? | Paralelos => El eje está en el infinito. | Perpendiculares => La figura no gira. | Iguales => Cambia el tamaño.
@@ -311,6 +319,7 @@ idea: Dos vistas de la misma cosa, desde arriba y de frente, bastan para saber d
 ! Poner la planta por encima de la línea de tierra: un punto que está delante de la pared tiene la planta por debajo.
 > Es la base de todo el bloque: ningún problema de diédrico empieza sin situar puntos por sus coordenadas.
 orden: Situar un punto por sus coordenadas | Dibuja la línea de tierra > Traza la perpendicular por su distancia al origen > Baja el alejamiento: la planta > Sube la cota: el alzado
+escribe: Un punto tiene cota 20 y alejamiento 30. Explica cómo se representa y qué es la traza de una recta. | La cota se mide en el alzado, desde la línea de tierra hacia arriba ; El alejamiento se mide en la planta, hacia abajo ; Las dos proyecciones están en la misma perpendicular a la línea de tierra ; La traza es donde la recta corta a un plano de proyección: ahí una coordenada vale cero
 * Un punto tiene cota 0. ¿Dónde está? | En el plano horizontal => Su altura es cero: está en el suelo. | En el plano vertical => Eso es alejamiento 0. | En el centro del dibujo => La cota solo dice la altura.
 ver: diedro A 30 30 30 | espacio :: Otro punto, con cota 30 ^0
 * Una recta se ve como un punto en la planta. ¿Cómo está? | Vertical => Mirada desde arriba, se ve de punta. | Horizontal => Desde arriba se vería entera. | Frontal y oblicua => En la planta sería una paralela a la línea de tierra.
@@ -341,6 +350,7 @@ idea: Un plano se dibuja por donde corta al suelo y a la pared. Con eso se halla
 ! Trazar una perpendicular a un plano en la planta y olvidar el alzado: tiene que cumplirse en las dos vistas.
 > Cortar una recta con un plano y trazar una perpendicular son los dos pasos que más se repiten dentro de un problema largo.
 orden: Distancia de un punto a un plano | Recta perpendicular al plano por el punto (sus proyecciones, perpendiculares a las trazas) > Intersección de la recta con el plano > Verdadera magnitud del segmento
+escribe: Explica cómo hallas la intersección de una recta con un plano en diédrico. | Metes la recta en un plano auxiliar, casi siempre proyectante ; Hallas la recta en que se cortan los dos planos ; Donde esa recta corta a la dada está el punto ; Una recta es perpendicular a un plano si sus proyecciones lo son a las trazas del mismo nombre
 * Una recta es perpendicular a un plano. ¿Cómo se nota en el papel? | Sus proyecciones son perpendiculares a las trazas => Cada una, a la del mismo nombre. | Sus proyecciones son paralelas entre sí => Eso no indica perpendicularidad. | Sus proyecciones se juntan en un punto => Solo si el plano es horizontal o vertical.
 ver: traza LT=hz 28 & p N 14 28 o & p _v 80 4 & p _h 86 50 & a2=r N _v rosa & a1=r N _h rosa & t 78 11 $\alpha''$ & t 82 43 $\alpha'$ ^0
 * ¿Qué plano se ve como una línea en el alzado? | Un plano de canto => Es proyectante vertical: todo lo que contiene cae sobre su traza. | Un plano oblicuo => Se ve deformado en las dos vistas. | Un plano frontal => En el alzado se ve en verdadera magnitud.
@@ -374,6 +384,7 @@ idea: Lo que está inclinado se ve más corto. Hay tres maneras de ponerlo de fr
 - Los tres hacen lo mismo: poner la figura **paralela** a una pared. ^0
 ! Medir longitudes sobre una proyección oblicua: solo son reales si la recta es paralela al plano.
 > Sección de un sólido por un plano y su verdadera magnitud.
+escribe: Explica dos formas de hallar la verdadera longitud de un segmento oblicuo. | Un segmento solo se ve de verdad si es paralelo al plano de proyección ; Triángulo: un cateto es la proyección y el otro, la diferencia de cotas; la hipotenusa mide de verdad ; Cambio de plano: se elige uno paralelo al segmento ; Para una figura plana entera conviene abatir
 * Un segmento se ve en planta de su tamaño real. ¿Cómo está? | Horizontal => Es paralelo al suelo. | Vertical => En planta se vería como un punto. | Inclinado => En planta se vería más corto.
 ver: diedro A 25 15 25 ; B 75 38 25 ; A-B | arriba | proyecta ^0
 num: La planta de un segmento mide 40 mm y la diferencia de cotas es de 30 mm. ¿Cuánto mide de verdad? | 50 | mm => Es la hipotenusa: raíz de 1600 + 900.
@@ -418,6 +429,7 @@ idea: Antes de cortar un sólido hay que saber dibujarlo: cuántas caras tiene y
 ! Dibujar el tetraedro con la altura igual a la arista: mide unas ocho décimas partes de ella.
 > El sólido suele darse por su arista y su posición: hay que hallar la altura o la diagonal antes de situarlo.
 orden: Altura de un tetraedro con regla y compás | Dibuja el triángulo de la base > Halla su centro > Traza la perpendicular a un radio por el centro > Corta con un arco de radio igual a la arista
+escribe: Explica cómo hallas la altura de un tetraedro de 60 mm de arista. | La base es un triángulo equilátero y el vértice cae sobre su centro ; Se forma un triángulo rectángulo con la arista y la distancia del centro al vértice de la base ; $h=a\sqrt{\frac23}\approx49$ mm ; En el papel se saca con ese triángulo, sin calcular
 * Un cubo se corta por un plano que pasa por los puntos medios de seis aristas. ¿Qué sale? | Un hexágono regular => El plano es perpendicular a una diagonal. | Un triángulo equilátero => Ocurre cerca de un vértice. | Un cuadrado => Sale con un plano paralelo a una cara.
 ver: corta cubo | gira | corte 1 1 1 0 | quita | real ^0
 num: Un poliedro tiene 5 caras y 5 vértices. ¿Cuántas aristas tiene? | 8 | => $5+5=8+2$: es una pirámide de base cuadrada.
@@ -453,6 +465,7 @@ flujo: pon el plano de canto (con un cambio de plano si hace falta) > lee los co
 ! No marcar las aristas ocultas con línea de trazos.
 > Problema largo: representar el sólido, su sección por un plano y la verdadera magnitud.
 orden: Sección con el plano de canto | Dibuja el plano de canto en el alzado > Lee los cortes con las aristas > Bájalos a la planta de cada arista > Únelos por caras > Abate para ver su forma
+escribe: Un cono de revolución se corta con un plano. Explica qué curva sale según la inclinación. | Paralelo a la base: circunferencia ; Más tumbado que la generatriz: elipse ; Paralelo a una generatriz: parábola ; Más levantado que la generatriz: hipérbola; con el plano de canto se leen los cortes directamente
 * El plano que corta tu pirámide es oblicuo. ¿Para qué haces un cambio de plano? | Para ver el plano de canto => Los cortes se leen directamente. | Para agrandar el dibujo => No cambia la escala. | Para no tener que abatir => Para la verdadera magnitud sigue haciendo falta.
 ver: dib 100 56 | poli suave 18,4 82,4 82,50 18,50 & poli azul 34,44 50,8 66,44 & linea 26 38 74 20 rojo ^0
 * ¿Cuándo se pueden unir dos vértices de la sección? | Cuando están en la misma cara => El lado que los une es el corte de esa cara. | Cuando están a la misma altura => La altura no importa. | Cuando están en aristas paralelas => Pueden estar en caras distintas.
@@ -480,6 +493,7 @@ idea: Abrir la superficie como una caja de cartón. Todo lo que se dibuja tiene 
 = Ángulo del sector del cono: $\alpha=360^\circ\cdot\dfrac{r}{g}$
 ! Llevar al desarrollo una arista medida en la planta: si está inclinada, sale corta.
 clasifica: ¿Cómo es el desarrollo de la cara lateral? | Rectángulo: cilindro recto, prisma recto ; Sector circular: cono recto ; Triángulos iguales: pirámide regular
+escribe: Explica cómo dibujas el desarrollo de un cono de radio 30 mm y generatriz 90 mm. | La superficie lateral es un sector de radio 90, la generatriz ; El arco mide lo mismo que la circunferencia de la base ; Ángulo: $360\cdot\frac{30}{90}=120^\circ$ ; Se añade el círculo de la base; en un cilindro, el lateral es un rectángulo
 * ¿Qué ancho tiene el desarrollo de la cara lateral de un cilindro? | La vuelta entera de la base => Al abrirlo, la circunferencia se estira. | El diámetro de la base => Es lo que se ve de frente. | El radio de la base => Es bastante más.
 ver: desarrolla cilindro | cerrado | abre ^0
 num: Un cono tiene 3 cm de radio y 5 cm de generatriz. ¿Cuántos grados tiene el sector de su desarrollo? | 216 | ° => 360 por 3 entre 5.
@@ -525,6 +539,7 @@ idea: La perspectiva enseña el volumen de un vistazo; las vistas, las medidas e
 - Caballera y militar son **oblicuas**: los rayos llegan inclinados al papel. ^1
 ! Reducir el eje del fondo en una militar o en una isométrica como si fuera caballera: cada una tiene su regla.
 clasifica: ¿Qué cara no se deforma? | En caballera: la frontal, la XZ ; En militar: la planta, la XY ; En isométrica: ninguna
+escribe: Compara la perspectiva isométrica, la caballera y la militar. | Isométrica: tres ejes a $120^\circ$ y las tres caras con la misma deformación ; Caballera: una cara frontal en verdadera forma y el fondo, inclinado y reducido ; Militar: la planta en verdadera forma y las alturas, hacia arriba ; Se elige según la cara que haya que ver sin deformar
 num: En caballera, el eje Y lleva coeficiente 1/2. La pieza tiene 40 mm de fondo. ¿Cuánto mide en el dibujo? | 20 | mm => Se reduce solo en ese eje.
 ver: axo caballera ^0
 * ¿Qué ángulo forman entre sí los ejes en isométrica? | 120° => Tres ángulos iguales que suman 360°. | 90° => Es el ángulo real, no el dibujado. | 135° => Es típico de la caballera.
@@ -561,6 +576,7 @@ flujo: caja con las tres medidas > recortes paralelos a los ejes > líneas incli
 ! Aplicar el coeficiente de reducción cuando el enunciado dice que no.
 ! Colocar mal el perfil: en el sistema europeo, lo que ves desde la izquierda va a la derecha.
 > De vistas a isométrica o al revés, con acotación normalizada.
+escribe: Explica los pasos para pasar de tres vistas a una perspectiva isométrica. | Dibujas la caja que envuelve la pieza con sus medidas ; Llevas las medidas solo en las direcciones de los ejes ; Quitas los trozos que indican las vistas ; Las circunferencias se dibujan como óvalos, inscritos en un rombo
 * ¿Cómo mides una arista inclinada en isométrica? | Por las coordenadas de sus extremos => Se llevan sobre los ejes y se unen. | Con la regla sobre la vista => En esa dirección la escala cambia. | Con el coeficiente 0,816 => Solo vale para los ejes.
 ver: traza p _a 28.68 36 & p _b 54.66 51 & p _c 71.98 41 & p _d 28.68 16 & p _g 46 6 & p P 54.66 46 e & p Q 71.98 36 e & r _a _b & r _b _c & r _a _d & r _d _g & r _b P & r _c Q & r _d P azul & r _g Q azul & r P Q ^0
 * Un círculo en una cara isométrica, ¿qué se dibuja? | Un óvalo de cuatro arcos => Sustituye a la elipse y se traza con compás. | Un círculo del mismo radio => Solo es redondo si la cara está de frente. | Un rombo de ángulos de 60° => El rombo es el cuadrado que lo rodea.
@@ -604,6 +620,7 @@ idea: Lo que ve un ojo quieto a través de un cristal: lo lejano se hace pequeñ
 ! Colocar el horizonte donde quede bonito: va a la altura del ojo que mira.
 > Representar una figura plana o un sólido sencillo dadas las vistas y la posición del ojo.
 clasifica: ¿Dónde pones el horizonte? | Muy alto: vista de pájaro ; A la altura de los ojos: una persona en la calle ; Muy bajo: vista de hormiga
+escribe: Explica los elementos de la perspectiva cónica y qué cambia al subir el punto de vista. | Punto de vista, plano del cuadro, plano geometral y línea de tierra ; La línea de horizonte está a la altura de los ojos ; Las rectas paralelas horizontales se juntan en un punto de fuga del horizonte ; Al subir el ojo, sube el horizonte y se ve más la planta
 * La línea de horizonte está muy arriba en el dibujo. ¿Desde dónde se mira? | Desde un sitio alto => El horizonte está a la altura del ojo. | Desde el suelo => El horizonte estaría muy abajo. | Desde muy lejos => La distancia cambia el tamaño, no la altura del horizonte.
 ver: dib 100 56 | linea 6 8 94 8 azul & t 22 13 horizonte & poli verde 40,30 58,27 66,33 48,37 & poli azul 40,30 48,37 48,50 41,41 & poli ambar 48,37 66,33 64,44 48,50 ^0
 * ¿Dónde fuga una recta perpendicular al cuadro? | En el punto principal => Está en el horizonte, enfrente del ojo. | En el punto de distancia => Ahí fugan las de 45°. | En ningún sitio => Eso pasa con las paralelas al cuadro.
@@ -639,6 +656,7 @@ idea: Una o dos fugas, un punto para el fondo y una vertical que hace de regla.
 - Entre las dos, cualquier vertical mide lo mismo en la realidad. ^2
 flujo: dibuja la planta > lleva los puntos que tocan el cuadro > halla las fugas > traza las rectas hacia ellas > corta para situar la profundidad > levanta las alturas en el cuadro
 ! Medir alturas fuera del plano del cuadro.
+escribe: Explica cómo se halla la profundidad y la altura en una perspectiva cónica. | Frontal: un punto de fuga; oblicua: dos ; El fondo se mide con los puntos de distancia o de medida ; Las alturas solo miden de verdad en el plano del cuadro ; Desde ahí se llevan hacia el fondo con el punto de fuga
 * ¿Qué rectas siguen siendo paralelas en el dibujo? | Las paralelas al cuadro => No tienen punto de fuga en el papel. | Las perpendiculares al cuadro => Van a $P$. | Las que forman 45° => Van a los puntos de distancia.
 ver: cristal escena | rayos | dibujo ^0
 * Dos farolas iguales, una más lejos. ¿Cómo hallas la altura de la segunda? | Con dos rectas a la fuga => Una por el pie y otra por la punta de la primera. | Con la misma medida => La lejana se ve menor. | Con la mitad de altura => Depende de la distancia.
@@ -681,6 +699,7 @@ idea: Un plano visto desde arriba con números que dicen la altura: así trabaja
 - Graduada, ya representa al plano entero. ^1
 - Sus **horizontales** unen puntos de igual cota y son perpendiculares a ella. ^2
 ! Confundir pendiente (sube entre avanza) con intervalo (avanza por cada metro que sube).
+escribe: Dos puntos con cotas 3 y 8 están a 10 m en el plano. Halla la pendiente y el intervalo. | Sube $8-3=5$ m en 10 m ; Pendiente $=\frac{5}{10}=50\,\%$ ; El intervalo es lo que hay que avanzar para subir un metro: 2 m ; Pendiente e intervalo son inversos
 num: Una rampa tiene una pendiente del 25 %. ¿Cuántos metros avanza en horizontal para subir 1 m? | 4 | m => $i=1/0{,}25$.
 ver: traza p _a 14 40 & p _b 86 40 & p _c 86 22 & r _a _b verde & r _b _c rojo & r _a _c azul & t 92 31 1 m & t 44 24 25 % ^0
 num: Un plano tiene una pendiente del 50 %. ¿Cuántos metros mide su intervalo? | 2 | m => El intervalo es la inversa de la pendiente: 1 entre 0,5.
@@ -723,6 +742,7 @@ idea: Un tejado se dibuja siguiendo el agua: cada faldón baja en perpendicular 
 > Cubierta sencilla con aleros a la misma cota, o perfil de un terreno.
 > Resolver la cubierta de una planta en L o en T con todos los aleros a la misma cota.
 parejas: Líneas de un tejado | Alero = borde inferior del faldón ; Cumbrera = arista horizontal más alta ; Limatesa = arista saliente por la que el agua se separa ; Limahoya = arista entrante por la que el agua se junta
+escribe: Explica cómo se resuelve una cubierta con todos los aleros a la misma altura y la misma pendiente. | Cada alero da un faldón ; Con la misma pendiente, las limas van por la bisectriz de los aleros ; Lima tesa: esquina que sobresale; limahoya: rincón que recoge agua ; Donde se juntan dos limas empieza la siguiente línea, muchas veces la cumbrera
 * Dos faldones tienen aleros a la misma altura y distinta pendiente. ¿Dónde se cortan? | Donde coinciden sus cotas => Hay que unir puntos de igual altura de los dos. | En la bisectriz de los aleros => Solo vale con pendientes iguales. | En la mediatriz de un alero => Es de un segmento, no de una esquina.
 ver: traza p V 20 46 so & p _a 88 46 & p _b 20 6 & r V _a & r V _b & p _g 20 34 & p _e 88 34 & p _h 44 46 & p _f 44 6 & r _g _e azul & r _h _f verde & t 78 31 (1) & t 50 9 (1) ^0
 * ¿Dónde aparece una limahoya? | En una esquina entrante de la planta => Allí se junta el agua de dos faldones. | En una esquina saliente de la planta => Ahí hay una limatesa. | En la parte más alta del tejado => Eso es la cumbrera.
@@ -753,6 +773,7 @@ idea: Un mapa con curvas dice lo mismo que una maqueta. Solo hay que aprender a 
 - Los bordes son taludes, planos con pendiente, y se dibujan graduándolos. ^3
 ! Dibujar un perfil con la escala vertical exagerada y medir en él la pendiente: sale más fuerte de lo que es.
 orden: Hacer un perfil | Traza la línea de corte en el mapa > Marca dónde cruza cada curva > Lleva esos puntos a una base horizontal > Levanta cada uno a su cota > Une con una línea suave
+escribe: Explica cómo se dibuja el perfil de un terreno a partir de sus curvas de nivel. | Trazas la línea del corte sobre el plano ; Marcas dónde corta a cada curva y llevas esos puntos a una recta ; Levantas en cada uno su cota y los unes a mano alzada ; Curvas juntas: mucha pendiente; una explanada necesita desmonte y terraplén
 * En un mapa, ¿qué significa que las curvas de nivel estén muy juntas? | Que la cuesta es fuerte => Se sube mucho avanzando poco. | Que el terreno es llano => Entonces casi no habría curvas. | Que la montaña es alta => La altura la dicen las cotas.
 ver: dib 100 56 | curva azul 26,6 30,28 24,50 & curva azul 31,6 35,28 29,50 & curva azul 36,6 40,28 34,50 & curva azul 41,6 45,28 39,50 & curva verde 62,6 66,28 60,50 & curva verde 78,6 82,28 76,50 ^0
 * Dos curvas de nivel de cotas distintas, ¿dónde se cruzan? | En ningún sitio => Un punto no puede tener dos alturas. | En las cimas => En una cima se cierran. | En los ríos => En un río forman una V.
@@ -786,6 +807,7 @@ idea: Un plano bien normalizado lo entiende igual quien lo dibuja y quien fabric
 ! Colocar la planta encima del alzado: eso es el sistema americano, de tercer diedro.
 > Suelen darse unas vistas y pedir la perspectiva, o al revés: croquis acotado a partir de la perspectiva.
 orden: Sacar las vistas de una pieza | Elige el alzado > Dibuja la planta debajo > Añade el perfil al lado, alineado > Marca las aristas ocultas de trazos > Pon los ejes
+escribe: Explica qué vistas elegirías para una pieza y qué significan los tipos de línea. | Las justas para definirla: alzado, planta y perfil en general ; El alzado es la que más información da ; En el sistema europeo la planta va debajo y el perfil izquierdo, a la derecha ; Continua gruesa, lo visible; de trazos, lo oculto; de trazo y punto, los ejes
 * ¿Dónde se coloca la planta en el sistema europeo? | Debajo del alzado => Es el primer diedro. | Encima del alzado => Es el sistema americano, el tercer diedro. | A la derecha del alzado => Ahí va el perfil izquierdo.
 ver: dib 100 56 | caja a 34 18 24 16 ambar alzado & caja p 72 38 24 16 verde ¿planta? ^0
 * ¿Con qué línea se dibuja una arista que no se ve? | De trazos => Indica que está detrás. | Continua fina => Es para cotas y rayados. | De trazo y punto => Es para ejes.
@@ -816,6 +838,7 @@ idea: Un plano sin medidas claras no se puede fabricar. La cota dice siempre lo 
 - Sin la escala, el dibujo no se puede interpretar. ^1
 ! Repetir cotas o cruzar líneas de cota.
 clasifica: ¿Qué escala es? | Reducción: 1:50, 1:2 ; Natural: 1:1 ; Ampliación: 5:1, 2:1
+escribe: Escribe cinco normas para acotar bien y explica qué pasa con la cota al cambiar de escala. | Cada medida, una sola vez y en la vista donde mejor se vea ; Fuera de la pieza y sin que se crucen las líneas ; No se acota sobre líneas ocultas ; La cota dice la medida real: no cambia con la escala ; $\varnothing$ para diámetros y R para radios
 * ¿Qué se pone en el cajetín? | Autoría, título, escala y fecha => Es el carné del plano. | Las cotas de la pieza => Van junto a las vistas. | Los cortes y secciones => Son vistas del dibujo.
 ver: dib 100 56 | poli papel 5,2 95,2 95,52 5,52 & poli suave 18,12 52,12 52,32 18,32 & linea 14 22 56 22 rojo & bola o 35 22 6 papel & caja j 74 43 38 14 claro ^0
 num: Una pieza de 30 mm se dibuja a escala 2:1. ¿Cuánto mide en el papel? | 60 | mm => Es una ampliación: el doble. La cota seguirá diciendo 30.
@@ -851,6 +874,7 @@ idea: Cuando hay demasiadas líneas ocultas, se corta la pieza en el papel y se 
 ! Rayar un tornillo o un eje cortado a lo largo: se dibujan enteros, sin rayado.
 > Aparece al pasar de perspectiva a vistas: una de las vistas se pide en corte, con su rayado y sus cotas.
 clasifica: ¿Se raya o no se raya? | Se raya: la placa cortada, el casquillo cortado, la tapa cortada ; No se raya: el tornillo a lo largo, el nervio a lo largo, el hueco del agujero
+escribe: Explica la diferencia entre corte, sección y medio corte. | El corte enseña la parte cortada y lo que hay detrás ; La sección, solo la superficie cortada ; El medio corte quita un cuarto y se usa en piezas simétricas ; Se raya a $45^\circ$; no se rayan nervios, ejes ni tornillos cortados a lo largo
 * ¿Qué dibuja una sección y qué dibuja un corte? | La sección, solo lo cortado; el corte, también lo de detrás => Es la única diferencia entre los dos. | La sección, lo de detrás; el corte, solo lo cortado => Está al revés. | Los dos dibujan solo la superficie cortada => Eso lo hace la sección.
 * En una pieza simétrica, ¿qué enseña un medio corte? | Lo de fuera y lo de dentro a la vez => Cada mitad enseña una cosa, separadas por el eje. | Solo la mitad de la pieza => Se ve entera. | Solo el interior de la pieza => Eso es un corte completo.
 * ¿Cómo se rayan dos piezas cortadas que se tocan? | En sentidos distintos => Así se ve dónde acaba una y empieza la otra. | Con el mismo rayado => Parecerían una sola pieza. | Con líneas gruesas => El rayado va siempre en línea fina.
@@ -880,6 +904,7 @@ idea: El ordenador no piensa la geometría por ti: hace exacto lo que tú sabes 
 - Con pocas operaciones salen piezas complicadas. ^1
 ! Extruir una figura que no está cerrada: el programa da error o crea una superficie sin grosor.
 clasifica: ¿Qué operación da la forma? | Extrusión: un prisma hexagonal, una placa recortada, una viga en I ; Revolución: un jarrón, una polea, una copa
+escribe: Explica cómo modelarías un vaso y una caja con un agujero. | El vaso: dibujas medio perfil y lo giras alrededor del eje, revolución ; La caja: dibujas un rectángulo y lo extruyes ; El agujero: extruyes un círculo y lo restas, operación booleana ; Desde el modelo salen solas las vistas y los cortes
 * ¿Qué operación crea una copa a partir de medio perfil? | Revolución => El perfil gira alrededor de un eje. | Extrusión => Estira el perfil en línea recta. | Patrón => Repite una pieza ya hecha.
 ver: dib 100 56 | punt 50 4 50 52 rojo & curva azul 50,34 60,30 66,20 64,8 & linea 50 34 54 48 azul & linea 54 48 64 50 azul & t 24 28 medio perfil ^0
 * ¿Qué operación hace un agujero en un taco? | Restar un cilindro => La diferencia quita un sólido de otro. | Unir un cilindro => Le saldría un tetón. | Extruir un círculo => Eso crea el cilindro; falta restarlo.
@@ -916,6 +941,7 @@ idea: Repetir, enlazar medidas, ordenar en capas y enganchar los puntos exactos.
 ! Dibujar a escala dentro del programa y luego acotar: salen medidas falsas.
 > En Madrid el examen se hace a mano. Estos conceptos aparecen, si acaso, en preguntas cortas o en el proyecto de clase.
 parejas: ¿Qué operación usas? | Un cilindro = extruir un círculo ; Un jarrón = revolucionar un perfil ; Un agujero = restar un cilindro ; Un escalón repetido = matriz o patrón
+escribe: Explica tres herramientas que hacen más preciso el dibujo por ordenador. | Referencia a objetos: los extremos se tocan de verdad ; Matrices y simetrías: repiten sin error ; Parámetros: cambias un número y se rehace el dibujo ; Capas: separan ejes, cotas y contornos; las curvas de Bézier se controlan con puntos
 * ¿Para qué se usan las capas? | Para separar tipos de línea => Se ocultan o se imprimen aparte. | Para dar volumen => El volumen lo dan los sólidos. | Para calcular el coste => Eso va en el presupuesto.
 ver: dib 100 56 | poli ambar 30,12 80,12 70,24 20,24 & t 50 18 cotas & poli lila 30,26 80,26 70,38 20,38 & t 50 32 ejes & poli lima 30,40 80,40 70,52 20,52 & t 50 46 contornos ^0
 * ¿A qué escala se dibuja dentro del programa? | A escala 1:1 => La reducción se aplica al imprimir. | A la escala del papel => Las cotas automáticas saldrían falsas. | A cualquiera => Las medidas dejarían de ser reales.
@@ -949,6 +975,7 @@ idea: Un objeto pasa por un croquis, un modelo, unos planos y un prototipo antes
 flujo: boceto en un plano > extrusión o revolución > restar huecos > redondear aristas > sacar vistas y cotas > imprimir en 3D o fabricar
 ! Poner todas las cotas en el plano de conjunto: allí van solo las generales, y las de cada pieza, en su despiece.
 orden: Un proyecto sencillo | Necesidad y datos > Croquis > Planos o modelo > Revisión en equipo > Memoria y presupuesto > Fabricación
+escribe: Explica los documentos de un proyecto, desde el boceto hasta la fabricación. | Boceto a mano alzada para pensar la idea ; Plano de conjunto con marcas y lista de piezas ; Despiece: cada pieza acotada para fabricarla ; Memoria, planos, pliego de condiciones y presupuesto
 * Un plano de conjunto lleva números sobre las piezas. ¿Para qué? | Para buscarlas en la lista => Son las marcas de la lista de materiales. | Para dar sus medidas => Las medidas van en el despiece. | Para ordenar su fabricación => Identifican, no ordenan.
 ver: dib 100 56 | caja a 40 40 40 10 azul & caja b 40 29 18 12 ambar & bola c 40 18 5 rojo & linea 43 18 60 8 tinta & linea 48 29 66 22 tinta & linea 59 40 70 38 tinta & bola m1 63.5 7 4 papel 1 & bola m2 70 21 4 papel 2 & bola m3 74 37.5 4 papel 3 ^0
 * ¿Qué plano dibuja y acota cada pieza por separado? | El de despiece => Lleva todo lo necesario para fabricarla. | El de conjunto => Enseña la máquina montada. | El de situación => Dice dónde está la obra.

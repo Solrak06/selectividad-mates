@@ -29,6 +29,7 @@ idea: Primera escucha, letras. Toda la música se hace repitiendo, contrastando 
 ! Describir sensaciones sin apoyarlas en un parámetro musical.
 > Análisis de partitura y comentario de audición.
 clasifica: ¿Qué forma? | Vuelve un estribillo: rondó ; Vuelve entera al final: ternaria ABA ; Un tema que cambia de traje: variaciones ; Un tema que se persigue: fuga
+escribe: Escucha una canción que te guste y escribe su forma con letras. | Primera escucha: impresión; segunda: secciones; tercera: detalles ; Estrofa, estribillo y puente, con una letra para cada uno ; Dices qué se repite, qué varía y qué contrasta ; Nombras la forma: AB, ABA o rondó ABACA
 * ¿Qué buscas en la primera escucha para hallar la forma? | lo que se repite => De ahí salen las letras. | el volumen máximo => Es dinámica. | el número de músicos => Es plantilla.
 * Oyes A, luego B y otra vez A. ¿Qué forma es? | ternaria => La vuelta de A la cierra. | binaria => Solo tendría dos partes. | rondó => El estribillo volvería más veces.
 * En un rondó, ¿cómo se llama lo que suena entre dos estribillos? | episodio => Trae música nueva. | sujeto => Es el tema de una fuga. | coda => Es el cierre de la obra.
@@ -70,6 +71,7 @@ idea: Un tema que cambia de traje, uno que se persigue y dos que se pelean por e
 - Y vuelve. Es la **cadencia auténtica**, V–I: el punto final. ^3
 ! Decir que la fuga es una repetición: cada entrada llega a otra altura mientras las demás siguen.
 orden: Una forma sonata | exposición: dos temas en tonos distintos > desarrollo: todo viaja > reexposición: los dos en la tónica > coda: cierre
+escribe: Compara tema con variaciones, fuga y sonata. | Variaciones: la misma melodía con otro ritmo, modo o acompañamiento ; Fuga: un tema entra en cada voz, una detrás de otra ; Sonata: exposición, desarrollo y reexposición ; En la sonata el segundo tema vuelve en el tono principal
 * Suena una melodía sencilla. Luego la misma con más notas. Luego la misma, triste. ¿Qué forma es? | variaciones => Cambia el traje, no la persona. | rondó => Habría episodios distintos. | fuga => Las voces entrarían una tras otra.
 ver: forma A ; A1 ; A2 ^1
 * ¿En qué sección suenan los dos temas en la tónica? | reexposición => Los dos, ya en casa. | exposición => El segundo suena fuera. | desarrollo => Todo cambia de tono.
@@ -101,6 +103,7 @@ idea: Mira la línea: si sube y baja escalones la canta cualquiera; si salta, su
 ! Describir una melodía solo como «bonita»: di cómo se mueve, hacia dónde y qué ámbito tiene.
 > Se pide describir la melodía: movimiento, ámbito y frases.
 clasifica: ¿Pasos o saltos? | Por pasos: una nana, un canto gregoriano ; Por saltos: una fanfarria, un toque de corneta
+escribe: Describe la melodía de una canción conocida. | Movimiento por grados o por saltos ; Ámbito: distancia entre la nota más baja y la más alta ; Frases: pregunta y respuesta ; Perfil: sube, baja o en arco, y dónde está el punto más alto
 * Una melodía va de una nota a la vecina. ¿Cómo se mueve? | por grados conjuntos => Es fácil de cantar. | por saltos => Dejaría notas en medio. | por terrazas => Eso se dice del volumen barroco.
 * Una fanfarria de trompeta, ¿cómo suele moverse? | por saltos => Suena a llamada. | por semitonos => Sonaría a queja o misterio. | sin moverse => Repite, pero también salta.
 * ¿Cómo termina una frase antecedente? | en el aire => La consecuente la cierra. | en la tónica => Eso es el consecuente. | con un silencio largo => No es lo que la define.
@@ -137,6 +140,7 @@ idea: Cada cuántos pulsos cae el golpe, y qué pasa cuando la música entra ant
 ! Confundir pulso y ritmo: el pulso es regular; el ritmo es lo que se toca encima.
 > Reconocer el compás de oído o en la partitura y señalar anacrusas y síncopas.
 parejas: Cada término, con lo que oyes | anacrusa = empieza antes del golpe ; síncopa = se alarga sobre el tiempo fuerte ; hemiolia = dos contra tres ; compás ternario = un vals
+escribe: Explica qué son compás, anacrusa, síncopa y hemiolia. | Compás: agrupa pulsos fuertes y débiles; de dos, tres o cuatro ; Anacrusa: notas antes del primer pulso fuerte ; Síncopa: acento donde no se espera ; Hemiolia: tres grupos de dos en el sitio de dos de tres
 * ¿Qué es una síncopa? | una nota que entra entre dos pulsos y tapa el fuerte => Da sensación de ir a contrapelo. | una nota que se repite muchas veces seguidas => Eso es una repetición. | una nota que suena más aguda que las demás => Eso es altura, no ritmo.
 ver: pulso 4 2 | 0-1 1-1 2-1 3-1 4-1 5-1 6-1 7-1 azul el pulso | .5-1 1.5-1 2.5-1 3.5-1 rojo ¿? ^2
 * ¿Cada cuántos pulsos cae el golpe fuerte en un vals? | cada tres => Uno, dos, tres. | cada dos => Es una marcha. | cada cuatro => Es el compás del pop.
@@ -171,6 +175,7 @@ idea: Una línea sola, un bloque, varias que se cruzan o una que manda.
 ! Confundir homofonía con cantar todos lo mismo: en la homofonía las voces dan notas distintas a la vez.
 > Análisis de una partitura breve: tonalidad, cadencias, textura y forma.
 parejas: Texturas | Monofónica = una sola línea ; Homofónica = varias voces con el mismo ritmo ; Contrapuntística = melodías independientes a la vez ; Melodía acompañada = una manda y el resto sostiene
+escribe: Explica los tipos de textura con un ejemplo. | Monofonía: una sola melodía; canto gregoriano ; Homofonía: las voces van juntas; un coral ; Contrapunto: voces independientes; una fuga ; Melodía acompañada: canción con guitarra
 * Cuatro voces cambian de nota exactamente a la vez. ¿Qué textura es? | homofónica => Se mueven en bloque. | monofónica => Habría una sola línea. | contrapuntística => Cada una iría por su lado.
 ver: voces 104 4 | voz azul Voz 1: si4 si4 do5 re5 re5 do5 si4 la4 | voz ambar Voz 2: re4 re4 fa#4 sol4 sol4 fa#4 re4 re4 | voz verde Voz 3: si3 si3 la3 si3 si3 la3 si3 la3 & voz rojo Voz 4: sol3 sol3 re3 sol3 sol3 re3 sol3 fa#3 ^2
 * Una guitarra acompaña a una cantante. ¿Qué textura es? | melodía acompañada => Una línea manda. | monofónica => Sería la voz sola. | contrapuntística => Las dos serían melodías iguales de importantes.
@@ -210,6 +215,7 @@ idea: Una escala es un reparto de pasos; un acorde, tres notas que se llevan una
 ! Decidir el modo por si suena triste o alegre: se decide por la tercera y por la nota de reposo.
 > Preguntas de teoría: tipos de escala, de acorde y funciones.
 clasifica: ¿Qué función tiene en do mayor? | Reposo: C, Am ; Se aleja: F, Dm ; Tensión: G7, B disminuido
+escribe: Construye la escala de do mayor y la de la menor y di los acordes principales. | Mayor: tono, tono, semitono, tono, tono, tono, semitono ; La menor usa las mismas notas y empieza en la ; Tónica, subdominante y dominante: do, fa y sol ; La séptima de sol tira hacia do; cifrado C, F, G7
 * Do – mi bemol – sol. ¿Qué acorde es? | menor => Tercera de tono y medio. | mayor => Tendría mi natural. | aumentado => La quinta sería sol sostenido.
 * En sol mayor, ¿qué acorde es la dominante? | re => El quinto grado. | do => Es el cuarto. | mi => Es el sexto.
 * Una melodía usa solo cinco notas y ningún semitono. ¿En qué escala está? | pentatónica => Cinco notas, sin semitonos. | cromática => Son doce, todas por semitonos. | mayor => Son siete.
@@ -254,6 +260,7 @@ idea: Punto final, coma, puntos suspensivos. Y, a veces, mudarse de casa.
 - Para distinguirlos, mira la **última nota**.
 ! Mirar solo la armadura para decidir el tono: mira también la nota final y las alteraciones.
 clasifica: Cadencias | Conclusivas: V–I, IV–I ; Suspensivas: reposo en V, V–VI
+escribe: Explica las cadencias comparándolas con signos de puntuación y di qué es modular. | Auténtica, V-I: punto final ; Semicadencia, en V: coma ; Rota, V-VI: puntos suspensivos; plagal, IV-I: «amén» ; Modular: cambiar de tono, casi siempre a uno vecino
 * Una partitura no tiene alteraciones y termina en la, con un sol sostenido antes. ¿Qué tono propones? | la menor => La nota final y el sol sostenido lo dicen. | do mayor => Acabaría en do. | sol mayor => Llevaría fa sostenido.
 * La dominante promete la tónica y llega otro acorde. ¿Qué cadencia es? | rota => Da sorpresa. | auténtica => Llegaría a la tónica. | plagal => Va de IV a I.
 * ¿Qué cadencia suena a «amén»? | la plagal => De IV a I. | la semicadencia => Se queda en la dominante. | la rota => Engaña al oído.
@@ -294,6 +301,7 @@ idea: ¿Se canta, solo se toca o se actúa? Y después, ¿cuántos son?
 - El **musical** añade el baile como tercera pata. ^3
 ! Llamar «sinfonía» a cualquier obra para orquesta.
 > Audición: plantilla, género y época con argumentos.
+escribe: Clasifica un cuarteto de cuerda, una sinfonía y una zarzuela. | Culta, popular y tradicional ; Cuarteto: música de cámara, una persona por parte ; Sinfonía: orquesta entera, varios movimientos ; Zarzuela: escénica, española, con partes habladas
 * Un piano toca frente a una orquesta que le responde. ¿Qué género es? | concierto => Hay un solista. | sinfonía => No lo tendría. | cuarteto => Serían cuatro.
 * Un escenario: cantan un número y después hablan en castellano. ¿Qué género propones? | zarzuela => Alterna canto y diálogo. | oratorio => No se actúa. | sinfonía => No tiene texto ni escena.
 * Se canta de principio a fin, con orquesta y decorados. ¿Qué género es? | ópera => Apenas hay diálogo hablado. | zarzuela => Alterna canto y habla. | sinfonía => Es para orquesta.
@@ -335,6 +343,7 @@ idea: Cuatro familias, una huella para cada una y una fecha que lo cambia todo.
 ! Poner la flauta y el saxofón en el metal: son viento madera, aunque estén hechos de metal.
 orden: ¿Cuándo aparecen? | Vihuela y laúd > Piano: hacia 1700 > Saxofón: hacia 1840 > Sintetizador: siglo XX
 clasifica: Familias de instrumentos | Cuerda: violín, arpa, guitarra ; Viento: oboe, trompa, órgano ; Percusión: timbales, xilófono ; Electrónicos: theremín, sintetizador
+escribe: Clasifica los instrumentos y explica cómo ayuda el timbre a fechar una pieza. | Cuerda, viento madera, viento metal y percusión; o por cómo vibran ; Timbre: distingue la misma nota en dos instrumentos ; Clave: Barroco; piano: desde el Clasicismo ; Saxofón, desde mediados del XIX; sintetizador, siglo XX
 * Oyes un saxofón en una obra para orquesta. ¿Qué época descartas? | el Barroco => El saxofón se inventó hacia 1840. | el siglo XX => Es donde más se usa. | la actualidad => Se sigue tocando.
 ver: tiempo 1600 [sun] Barroco ; 1750 [music] Clasicismo ; 1840 [music-2] saxofón ; 1950 [disc] jazz y pop ^0
 * Un violín y una flauta tocan la misma nota y suenan distinto. ¿Qué cambia? | el timbre => Cambia la mezcla de armónicos. | la altura => Es la misma nota. | la duración => Pueden durar igual.
@@ -376,6 +385,7 @@ idea: Se analiza con los mismos parámetros que una sinfonía; cambian el pulso,
 ! Decir que el jazz se improvisa sin reglas: se improvisa sobre una rueda de acordes que se repite.
 > Puede caer una audición de música popular urbana o flamenco.
 parejas: Cada música, con su seña | Blues = doce compases ; Jazz = improvisación ; Rock = *backbeat* ; Flamenco = compás de doce
+escribe: Compara el blues, el jazz, el rock y el flamenco. | Blues: doce compases, tres acordes y notas a medio camino ; Jazz: tema, improvisación y *swing* ; Rock y pop: acento en el dos y el cuatro, y el estudio como instrumento ; Flamenco: compás de doce, cante, toque y baile
 * Un grupo de cuatro músicos toca un tema, luego cada uno inventa por turnos y al final vuelve el tema. ¿Qué es? | jazz => Tema, solos, tema. | flamenco => Se organiza por palos y coplas. | música de cámara => Está escrita.
 * ¿En qué tiempos da palmas el público en una canción de rock? | dos y cuatro => Es el *backbeat*. | uno y tres => Es propio de la marcha. | solo el uno => Sería un acento por compás.
 * Una canción repite un trozo de batería sacado de un disco antiguo. ¿Qué técnica usa? | *sampling* => Reutiliza una grabación. | *rubato* => Es libertad de pulso. | bajo continuo => Es del Barroco.
@@ -423,6 +433,7 @@ idea: Cada época deja tres huellas: qué instrumentos suenan, cómo se juntan y
 ! Fechar solo por si suena antiguo: nombra una prueba, como el bajo continuo o las frases simétricas.
 > Audiciones con preguntas de época, género y autor posible.
 orden: De más antigua a más moderna | gregoriano > polifonía de Victoria > concierto de Vivaldi > cuarteto de Haydn > nocturno de Chopin > *La consagración de la primavera*
+escribe: Explica en qué te fijas para saber de qué época es una pieza. | Edad Media y Renacimiento: voces, sin acordes tensos ; Barroco: bajo continuo y motor que no para ; Clasicismo: frases claras y equilibrio; Romanticismo: gran orquesta y contrastes ; Siglo XX: sin tono claro, ruidos o repetición
 * Una orquesta enorme, trompas y una melodía muy larga que crece y crece. ¿Qué época es? | Romanticismo => Volumen y tensión prolongada. | Clasicismo => Orquesta menor y frases cortas. | Renacimiento => No había orquesta así.
 * Un piano repite la misma célula durante minutos, con cambios mínimos. ¿Qué es? | minimalismo => Repetición y proceso lento. | Barroco => No hay piano. | impresionismo => Busca el color, no la repetición.
 * ¿Qué prueba separa mejor el Barroco del Clasicismo? | las pausas entre frases => El Clasicismo respira; el Barroco no para. | los violines de la orquesta => Los hay en los dos. | la velocidad del pulso => Puede ser igual en ambos.
@@ -469,6 +480,7 @@ idea: Primero qué es, después cómo está hecho y al final, con pruebas, qué 
 ! Dedicar medio comentario a la vida de quien compuso la obra.
 > Comentario escrito de una audición o crítica de un concierto.
 clasifica: ¿Hecho u opinión? | Dato que se oye: compás ternario, entra el oboe, crescendo ; Interpretación: transmite angustia, recuerda a un baile
+escribe: Comenta una audición con guion. | Primero lo que se oye: timbre, textura, ritmo, melodía y forma ; Después lo que se interpreta: época, estilo y función ; Cada afirmación, con su prueba sonora ; Repartes el tiempo entre escuchas y redacción
 * ¿Qué frase es un argumento musical? | el registro grave y el modo menor la oscurecen => Da la causa. | es una canción muy triste y muy bonita => Es una impresión. | me recuerda a un verano en la playa => Es un recuerdo tuyo.
 * «Entra un oboe y el volumen crece». ¿Qué es esa frase? | un dato => Cualquiera lo oye. | una interpretación => No hay opinión. | una valoración => No juzga la obra.
 * ¿Qué frase es una interpretación? | parece una despedida => Depende de quién escucha. | entra un oboe => Lo oye cualquiera. | el compás es ternario => Se puede comprobar.
@@ -498,6 +510,7 @@ idea: Hay dos cosas con dueño: la obra y la grabación.
 ! Creer que si la obra es libre también lo es el disco: la grabación tiene sus propios derechos.
 > Puede salir una pregunta corta sobre derechos de autor y uso de música.
 clasifica: ¿Puedes usarlo sin pedir permiso? | Sin permiso: una partitura de Bach, tu propia composición ; Con permiso: un éxito actual, un disco reciente de Mozart
+escribe: ¿Puedes usar una canción en un vídeo del instituto? Razónalo. | Hay derechos de autor y derechos de quien la interpreta y la graba ; Hace falta permiso o una licencia, como Creative Commons ; Queda libre 70 años después de la muerte del autor, con carácter general ; La obra puede ser libre y la grabación, no
 * Quieres poner una canción actual en tu vídeo. ¿Qué necesitas? | permiso o una licencia => La obra y la grabación tienen dueño. | citar a quien la canta => Citar no da permiso. | usar menos de treinta segundos => Es un mito.
 * Quieres usar una sinfonía de Beethoven grabada hace dos años. ¿Qué necesitas? | permiso por la grabación => La obra es libre; el disco, no. | permiso por la obra => Beethoven murió en 1827. | nada => La grabación tiene dueño.
 * ¿Cuál es el plazo general en España desde la muerte del autor? | setenta años => Con una excepción de ochenta. | veinte años => Eso se parece más a una patente. | cien años => No es el plazo español.
