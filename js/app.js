@@ -32,13 +32,15 @@
 
   /* ---------- Materias ---------- */
   const cuenta = m => { const T = temasDe(m), v = T.filter(t => visto(m, t.id)).length; return !T.length ? 'Exámenes' : v ? `${v} de ${T.length}` : pl(T.length, 'lección', 'lecciones'); };
-  const estante = (n, l, c = '') => l.length ? `<section class="estante ${c}" style="--n:${l.length};--col:${l.length <= 6 ? l.length : [7, 8].includes(l.length) ? 4 : [9, 10].includes(l.length) ? 5 : 6}"><h2>${n}</h2><ul>${l.map(m => `<li ${K(m)}><a href="${ruta(m)}"><div class="pie-z" style="--p:${parte(avance(m).v, temasDe(m).length)}">${pieza(m)}</div><span><strong>${esc(materia(m).corto)}</strong><small>${cuenta(m)}</small></span></a></li>`).join('')}</ul></section>` : '';
+  const estante = (n, l, c = '') => l.length ? `<section class="estante ${c}" style="--n:${l.length > 8 ? Math.ceil(l.length / 2) : l.length};--col:${l.length <= 6 ? l.length : [7, 8].includes(l.length) ? 4 : [9, 10].includes(l.length) ? 5 : 6}"><h2>${n}</h2><ul>${l.map(m => `<li ${K(m)}><a href="${ruta(m)}"><div class="pie-z" style="--p:${parte(avance(m).v, temasDe(m).length)}">${pieza(m)}</div><span><strong>${esc(materia(m).corto)}</strong><small>${cuenta(m)}</small></span></a></li>`).join('')}</ul></section>` : '';
+  // los grupos se reparten en filas: cada uno va a la primera donde cabe, y así no quedan huecos a la derecha
+  const reparte = L => { const F = []; for (const g of L) { const n = g[1].length, w = (n > 8 ? Math.ceil(n / 2) : n) * 160 + 44; let f = F.find(f => f.w + w <= 1384); if (!f) F.push(f = { w: 0, g: [] }); f.w += w; f.g.push(g); } return F.flatMap(f => f.g); };
   // la puerta del laboratorio: un péndulo de Newton hecho con los personajes de sus laboratorios
   const invita = () => { const mias = misMaterias(), D = [...new Set(Object.keys(LABS).map(labDe))].sort((a, b) => mias.includes(b) - mias.includes(a)).slice(0, 5); return `<a class="invita" href="#/laboratorio"><span><strong>Laboratorio</strong><span>${Object.keys(LABS).length} dibujos que se manejan: mueves algo y ves qué cambia.</span></span><span class="newton" aria-hidden="true">${D.map(m => `<i ${K(m)}>${pieza(m)}</i>`).join('')}</span></a>`; };
   function vMaterias() {
     const mias = aj.materias, G = ['Comunes', 'Segunda lengua extranjera', 'Ciencias y Tecnología', 'Humanidades y Ciencias Sociales', 'General', 'Artes', 'Lengua cooficial'];
     app.innerHTML = `<div class="tit-b"><h1>Materias</h1><button class="busca-b" data-buscar><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5,4a6.5,6.5 0 1 0 0,13a6.5,6.5 0 1 0 0,-13M15.5,15.5L20,20"/></svg>Buscar una lección</button></div>
-      ${mias.length ? estante('Las mías', mias, 'mias') : '<p class="fila"><a class="btn" href="#/elegir">Elegir las mías</a></p>'}${invita()}<div class="estantes">${G.map(g => estante(g, MATERIAS.filter(m => m.grupo === g && !mias.includes(m.id)).map(m => m.id))).join('')}</div>`;
+      ${mias.length ? estante('Las mías', mias, 'mias') : '<p class="fila"><a class="btn" href="#/elegir">Elegir las mías</a></p>'}${invita()}<div class="estantes">${reparte(G.map(g => [g, MATERIAS.filter(m => m.grupo === g && !mias.includes(m.id)).map(m => m.id)]).filter(g => g[1].length)).map(g => estante(...g)).join('')}</div>`;
   }
 
   // la mejor nota de una prueba: «4 de 5»
@@ -243,7 +245,7 @@
   function fondo() { const o = aj.tema === 'oscuro' || (aj.tema === 'auto' && oscuroSis.matches); raizDoc.dataset.tema = o ? 'oscuro' : 'claro'; $('meta[name=theme-color]').content = o ? '#171a36' : '#ffffff'; setTimeout(() => dispatchEvent(new Event('themechange')), 60); }
   oscuroSis.addEventListener('change', () => { if (aj.tema === 'auto') fondo(); });
 
-  const vNada = () => { const m = misMaterias()[0], k = m && materia(m) ? m : 'geografia'; app.innerHTML = `<div class="nada" style="--k:${color(k)}"><div class="pj">${pieza(k)}</div><h1>Eso no está aquí</h1><p class="entra">El enlace puede ser antiguo o la lección ha cambiado de nombre. Todas están en Materias.</p><p class="fila"><a class="btn" href="#/materias">Ver las materias</a><a class="enlace" href="#/">Ir al inicio</a></p></div>`; };
+  const vNada = () => { const m = misMaterias()[0], k = m && materia(m) ? m : 'geografia'; app.innerHTML = `<div class="nada" style="--k:${color(k)}"><div><h1>Eso no está aquí</h1><p class="entra">El enlace puede ser antiguo o la lección ha cambiado de nombre. Todas están en Materias.</p><p class="fila"><a class="btn" href="#/materias">Ver las materias</a><a class="enlace" href="#/">Ir al inicio</a></p></div><div class="pj">${DECO(k)}${pieza(k)}</div></div>`; };
 
   /* ---------- enrutador ---------- */
   const TIT = { '': 'Inicio', materias: 'Materias', examenes: 'Exámenes', elegir: 'Mis materias', repaso: 'Repaso', nota: 'Calcular la nota', pau: 'Cómo es la PAU', ajustes: 'Ajustes', creditos: 'Créditos', privacidad: 'Privacidad', universalis: 'Universalis', tablas: 'Tablas y formulario', laboratorio: 'Laboratorio' };

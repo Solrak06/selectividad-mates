@@ -18,7 +18,7 @@
     constructor(partes, o) { Object.assign(this, { partes, o, i: 0, j: 0, t: 0, on: false, voz: store.get('voz', false) && 'speechSynthesis' in window }); this.dur = partes.map(p => p.g.reduce((a, g) => a + g.ms, 0)); }
     controles(el) {
       this.el = el; const n = this.partes.length;
-      el.innerHTML = `<button data-pp></button><button class="sec" data-an aria-label="Anterior">${ICO.ant}</button><button class="sec" data-si aria-label="Siguiente">${ICO.sig}</button><ol class="${n > 9 ? 'muchos' : ''}">${this.partes.map((p, i) => `<li><button data-i="${i}" aria-label="Ir a ${esc(p.n)}"><i></i><span>${i && this.partes[i - 1].n === p.n ? '&nbsp;' : esc(p.n)}</span></button></li>`).join('')}</ol>${'speechSynthesis' in window ? `<button class="sec voz" aria-pressed="${this.voz}">Voz</button>` : ''}`;
+      el.innerHTML = `<button data-pp></button><button class="sec" data-an aria-label="Anterior">${ICO.ant}</button><button class="sec" data-si aria-label="Siguiente">${ICO.sig}</button><ol>${this.partes.map((p, i) => `<li><button data-i="${i}" aria-label="Ir a ${esc(p.n)}"><i></i><span>${esc(p.n)}</span></button></li>`).join('')}</ol>${'speechSynthesis' in window ? `<button class="sec voz" aria-pressed="${this.voz}">Voz</button>` : ''}`;
       if (innerWidth < 620) $('ol', el).inert = true; this.li = $$('li', el); this.li.forEach((l, i) => { l.onclick = () => this.ir(i, this.on || i > this.i); }); $('[data-pp]', el).onclick = () => this.alterna(); $('[data-an]', el).onclick = () => this.paso(-1); $('[data-si]', el).onclick = () => this.paso(1);
       const v = $('.voz', el); if (v) v.onclick = () => { this.voz = !this.voz; store.set('voz', this.voz); v.setAttribute('aria-pressed', this.voz); if (this.voz) { if (!this.on) this.toca(); else this.di(); } else { calla(); this.habla = false; } };
       return this;
@@ -67,7 +67,7 @@
     return E;
   }
   function verMiralo(C, X) {
-    const E = escenas(X); C.m.innerHTML = `<div class="esc-m idea"><div class="esc-t"><h2 data-t></h2><div class="guion" data-g></div><div class="fondo" data-f hidden></div><button class="enlace fo-b" data-fo hidden></button></div><div class="esc-d" aria-hidden="true"></div><div class="pj">${pieza(C.id, 'fija')}</div></div>`; const h = $('[data-t]', C.m), G = $('[data-g]', C.m), pz = $('.pz', C.m), M_ = $('.esc-m', C.m), D = $('.esc-d', C.m); let esc_ = -1, sec = -1, S = null; const Fd = $('[data-f]', C.m), Fb = $('[data-fo]', C.m);
+    const E = escenas(X); C.m.innerHTML = `<div class="esc-m idea"><div class="esc-t"><h2 data-t></h2><div class="guion" data-g></div><div class="fondo" data-f hidden></div><button class="enlace fo-b" data-fo hidden></button></div><div class="esc-d" aria-hidden="true"></div><div class="pj">${DECO(C.id)}${pieza(C.id, 'fija')}</div></div>`; const h = $('[data-t]', C.m), G = $('[data-g]', C.m), pz = $('.pz', C.m), M_ = $('.esc-m', C.m), D = $('.esc-d', C.m); let esc_ = -1, sec = -1, S = null; const Fd = $('[data-f]', C.m), Fb = $('[data-fo]', C.m);
  const aFondo = si => { Fd.hidden = !si; G.hidden = si; Fb.textContent = si ? 'Ver resumen' : 'Más a fondo'; if (si) R.para(); }; Fb.onclick = () => aFondo(Fd.hidden);    // la última frase de un apartado siempre deja la escena entera
     const paso = (e, j, K) => { const g = e.g[j]; return e.de + j + 1 >= e.tot ? K - 1 : Math.min(K - 1, g.k !== undefined ? g.k : Math.ceil((e.de + j + 1) * K / e.tot) - 1); };
     const pregunta = (g, b) => { // predicción: el reproductor espera la respuesta
