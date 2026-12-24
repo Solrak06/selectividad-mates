@@ -10,7 +10,7 @@
      = nombre: $fórmula$           fórmula (va también al formulario)
      ! texto                       error típico (boli rojo)
      > texto                       cómo cae en el examen
-     @ widget                      animación de widgets.js o widgets2.js
+     @ widget                      un laboratorio, la línea del tiempo (linea) o un gráfico de widgets.js
      ej: enunciado || solución     ejercicio resuelto
      ? pregunta :: respuesta       tarjeta de repaso
      flujo: a > b > c              cadena de causas, animada

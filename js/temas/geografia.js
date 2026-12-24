@@ -396,7 +396,7 @@ idea: Barras de lluvia, una línea de temperatura y tres cuentas. El nombre va a
 - La **línea** es la temperatura, en grados. Se lee a la izquierda. ^1
 - La escala de lluvia vale el **doble** que la de temperatura: si la línea pasa por encima de la barra, el mes es **seco**. ^2
 - **Amplitud térmica**: el mes más cálido menos el más frío. ^3
-@ climograma
+@ lluvia
 ## Dónde está cada clima
 % atlas fis | z ambar España & ley ambar interior | a naranja costero & ley ambar interior ; naranja costa mediterránea | a rojo arido & ley ambar interior ; naranja costa mediterránea ; rojo árido | a verde oceanico & ley ambar interior ; naranja costa mediterránea ; rojo árido ; verde oceánico | z lila Canarias & M azul Pirineos, Cordillera Cantábrica, Sistema Central, Sistema Ibérico, Cordilleras Béticas & ley ambar interior ; naranja costa mediterránea ; rojo árido ; verde oceánico ; lila subtropical ; azul montaña
 - El **mediterráneo de interior** ocupa casi todo el centro. ^0
@@ -774,7 +774,7 @@ idea: Cada barra es una generación. Las muescas son guerras y los bultos, buena
 - **Estacionaria** o de campana: base y centro parecidos. ^1
 - **Regresiva** o de urna: la base es más estrecha que el centro. Es la de España. ^2
 pre: Una pirámide tiene la base más estrecha que el centro. ¿Qué pasará en treinta años? | Habrá más jubilados que relevo => El centro ancho sube hacia la cima. | Habrá muchos más niños => Hay menos madres y padres jóvenes. | Será una pirámide progresiva => Para eso tendrían que nacer muchos más.
-@ piramide
+@ edades
 ## Las muescas cuentan historia
 % piramide espana70 :: España, hacia 1975 | marca 35 40 rojo nacidos en la guerra | marca 0 15 ambar baby boom | espana :: España, hoy | marca 45 65 ambar los del baby boom, ya mayores
 - Un **entrante** es una muesca: nació menos gente o murió más. ^0

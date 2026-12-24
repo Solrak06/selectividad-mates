@@ -141,7 +141,7 @@ idea: Una vuelta sobre sí misma, una vuelta al Sol y un eje inclinado. La dista
 - En diciembre, el norte mira hacia fuera: los mismos rayos se reparten en **más suelo** y calientan menos. ^2
 - La distancia no manda: la Tierra está más cerca del Sol a **comienzos de enero**. ^2
 pre: En diciembre es verano en Argentina. ¿Por qué? | El sur mira hacia el Sol => El eje inclinado reparte las estaciones al revés. | La Tierra está más cerca => Eso pasa en todo el planeta a la vez. | El sur gira más despacio => Toda la Tierra tarda un día en girar.
-@ orbita
+@ satelite
 ## El cielo en movimiento, en una tabla
 % tabla Movimiento ; Dura ; Qué produce / Rotación ; Casi 24 horas ; Día y noche / Traslación ; Un año ; Estaciones / Luna alrededor de la Tierra ; Unos 27 días ; Fases y eclipses / Atracción de la Luna y el Sol ; Unas 12 horas ; Mareas | fila 1 La Tierra gira sobre sí misma | fila 2 Con el eje inclinado | fila 3 Vemos distinta parte iluminada | fila 4 Entre pleamar y pleamar
 - Cada fenómeno tiene su movimiento. ^0
@@ -454,7 +454,7 @@ idea: Cuatro letras que se copian, se leen de tres en tres y se pueden cortar y 
 - La copia sale del núcleo y llega al **ribosoma**. ^2
 - Allí se lee de tres en tres letras. ^3
 - Cada trío añade una pieza, y sale una **proteína**, que hace el trabajo. ^4
-@ traduccion
+@ codones
 ## Copiar, cortar y pegar genes
 % tabla Técnica ; Para qué sirve / PCR ; Copiar ADN millones de veces / CRISPR ; Cambiar un gen concreto / Transgénicos ; Que una bacteria fabrique insulina / Células madre ; Regenerar tejidos / Terapia génica ; Corregir un gen defectuoso | fila 1 Para pruebas médicas y criminalística | fila 2 Como buscar y reemplazar en un texto | fila 3 Llevan un gen de otra especie | fila 4 Pueden convertirse en otras células | fila 5 Se usa en algunas enfermedades raras
 - La **PCR** hace copias para poder analizar una muestra mínima. ^0

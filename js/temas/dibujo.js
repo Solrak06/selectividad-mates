@@ -314,7 +314,7 @@ idea: Dos vistas de la misma cosa, desde arriba y de frente, bastan para saber d
 - En el suelo, su sombra es $A'$. En la pared, $A''$. ^1
 - Se abate el suelo y las dos sombras quedan en **un solo papel**. ^2
 - Las dos están en la misma perpendicular a la **línea de tierra**, el borde donde se juntan las paredes. ^2
-@ diedrico
+@ sombras
 ## Cota y alejamiento
 % diedro A 45 40 18 | proyecta :: Un punto cerca del suelo y lejos de la pared | arriba :: Desde arriba se ve el alejamiento | frente :: De frente se ve la cota | abre :: En el papel, los dos a la vez
 - **Alejamiento**: lo que se separa de la pared. Se ve desde arriba, en la **planta**. ^1

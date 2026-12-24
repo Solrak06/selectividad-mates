@@ -37,6 +37,16 @@
   const asa = (k, x, y, c = C.k) => `<g data-a="${k}" class="asa">${ci(x, y, 30, 'transparent')}${ci(x, y, 15, c, { c: C.ca, g: 5 })}${ci(x, y, 5, C.ca)}</g>`;
   const tac = (k, dentro, nombre, on) => `<g data-t="${esc(k)}" class="tac" tabindex="0" role="button" aria-label="${esc(nombre)}"${on === undefined ? '' : ` aria-pressed="${!!on}"`}>${dentro}</g>`;
 
+  const cas = (a, b) => Math.abs(a - b) < 1e-6;
+  // ejes con escala distinta en x y en y; px y py, cada cuánto va una raya
+  const ejes = (W, H, x0, x1, y0, y1, o = {}) => {
+    const l = o.l ?? 10, r = o.r ?? 10, t = o.t ?? 12, b = o.b ?? 28, kx = (W - l - r) / (x1 - x0), ky = (H - t - b) / (y1 - y0), X = x => l + (x - x0) * kx, Y = y => H - b - (y - y0) * ky, e0 = lim(0, y0, y1), x00 = lim(0, x0, x1); let g = '';
+    for (let x = Math.ceil(x0 / (o.px || 1)) * (o.px || 1); x <= x1 + 1e-9; x += o.px || 1) { g += li(X(x), t, X(x), H - b, cas(x, 0) ? C.t2 : C.l1, cas(x, 0) ? 2.5 : 1); if (!o.mudo) g += tx(X(x), Math.min(Y(e0) + (o.baja || 16), H - 10), es(x), { f: 13, c: C.t2 }); }
+    if (o.py !== 0) for (let y = Math.ceil(y0 / (o.py || 1)) * (o.py || 1); y <= y1 + 1e-9; y += o.py || 1) { g += li(l, Y(y), W - r, Y(y), cas(y, 0) ? C.t2 : C.l1, cas(y, 0) ? 2.5 : 1); if (!cas(y, 0) && !o.muda) g += tx(X(x00) - 7, Y(y), es(y), { f: 13, c: C.t2, a: 'd' }); } else g += li(l, Y(e0), W - r, Y(e0), C.t2, 2.5);
+    return { X, Y, g, x: p => x0 + (p - l) / kx, t, b: H - b };
+  };
+  const trazo = (f, a, b, P, o) => { let d = '', on = false; for (let i = 0; i <= 120; i++) { const x = a + (b - a) * i / 120, y = P.Y(f(x)); if (!isFinite(y) || y < -400 || y > 2000) { on = false; continue; } d += (on ? 'L' : 'M') + f1(P.X(x)) + ',' + f1(y); on = true; } return via(d, { g: 5, ...o }); };
+
   /* ---------- el banco ---------- */
   const mando = m => m.r ? `<label data-m><span class="lab"><span>${m.t}</span><span class="v" data-v="${m.r}"></span></span><input type="range" data-r="${m.r}" min="${m.min}" max="${m.max}" step="${m.p || 1}"></label>`
     : m.o ? `<div data-m role="group" aria-label="${esc(m.t)}"><span class="lab"><span>${m.t}</span></span><div class="seg">${m.v.map(([v, t]) => `<button type="button" data-o="${m.o}" value="${esc(v)}">${t}</button>`).join('')}</div></div>`
@@ -92,5 +102,5 @@
     refleja(); mide(); reto(); return { s, cambia, el };
   }
   window.LAB = Object.assign(window.LAB || {}, { banco });
-  window.LABU = { C, lim, mez, es, f1, esc, QUIETO, ancho, tx, li, via, poli, ci, re, fl, cha, asa, tac, banco };
+  window.LABU = { C, lim, mez, es, f1, esc, QUIETO, ancho, tx, li, via, poli, ci, re, fl, cha, asa, tac, banco, ejes, trazo };
 })();

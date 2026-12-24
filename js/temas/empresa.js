@@ -437,7 +437,7 @@ idea: Abrir ya cuesta. Hay una venta concreta a partir de la cual empiezas a gan
 = Ingresos: $IT=P\cdot Q$
 = Beneficio: $B=IT-CT$
 pre: Un puesto alcanza el umbral en 80 bocadillos. Hoy ha vendido 100. ¿De cuántos sale el beneficio? | De 20 => Son los que pasan del umbral. | De 100 => Los 80 primeros solo cubren los costes. | De 80 => Con esos se queda a cero.
-@ umbral
+@ bocadillos
 ## Cómo se calcula
 % resuelve 20Q=12\,000+12Q :: Ingresos igual a costes => 8Q=12\,000 :: Cada mochila deja 8 € => Q=\dfrac{12\,000}{8} :: ¿Cuántas veces 8 hacen falta para cubrir 12 000? => Q=1500 :: Desde la 1501, gana
 - En el umbral no ganas ni pierdes: ingresos = costes. ^0
@@ -1044,7 +1044,7 @@ idea: Cien euros de hoy valen más que cien de mañana. Trae todo a hoy y compar
 - Los del segundo, aún menos: 4959. ^2
 - Sumas, restas lo que pagaste y quedan **413 €**. Positivo: conviene. ^3
 = Valor actual neto: $VAN=-D_0+\dfrac{F_1}{1+k}+\dfrac{F_2}{(1+k)^2}+\dots$
-@ van
+@ inversion
 ## La TIR: hasta dónde aguanta
 % tabla Tipo de interés ; VAN / 0 % ; 2000 € / 10 % ; 413 € / 13,1 % ; casi 0 € / 20 % ; −833 € | fila 1 | fila 2 | fila 3 | fila 4
 - El mismo proyecto, con el dinero cada vez más caro. ^0

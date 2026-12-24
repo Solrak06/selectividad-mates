@@ -57,7 +57,7 @@ idea: Tres compases hacen un óvalo y dos centros, una espiral. Después, se cue
 pre: En una espiral de dos centros separados 10 mm, la primera media vuelta tiene radio 10. ¿Y la segunda? | 20 mm => Crece lo que separa los centros. | 10 mm => Entonces cerraría un círculo. | 100 mm => Se suma, no se multiplica.
 ## El mismo mueble, dicho de otras maneras
 % pieza 3 1 1 / 3 1 1 / 3 1 1 | iso :: Isométrica: se entiende de un vistazo | vistas :: Vistas: se puede medir y fabricar
-@ diedrico
+@ sombras
 - La **perspectiva** convence; las **vistas** mandan en el taller. ^1
 ! Llamar elipse a un óvalo: el óvalo son arcos de circunferencia; la elipse no tiene ninguno.
 > Trazado geométrico de una pieza y su representación en perspectiva.

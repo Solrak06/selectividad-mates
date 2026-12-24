@@ -3,7 +3,7 @@
 import fs from 'node:fs'; import path from 'node:path'; import vm from 'node:vm'; import { fileURLToPath } from 'node:url';
 const raiz = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), solo = process.argv[2]; let sem = 7; const az = () => (sem = sem * 16807 % 2147483647) / 2147483647, uno = L => L[Math.floor(az() * L.length)];
 const nodo = () => ({ dataset: {}, style: { setProperty() { } }, getContext: () => ({ measureText: t => ({ width: String(t).length * 9 }) }) }), w = { console, matchMedia: () => ({ matches: false }), addEventListener() { }, document: { createElement: nodo, addEventListener() { }, querySelectorAll: () => [] } }; w.window = w; const ctx = vm.createContext(w), run = f => vm.runInContext(fs.readFileSync(path.join(raiz, f), 'utf8'), ctx, { filename: f });
-run('js/indice.js'); run('js/lab.js'); let cap = null; w.LABU.banco = (el, o) => { cap = o; return { s: o.s, cambia() { }, el }; }; w.ESC = { SON: { toca() { }, calla() { } } }; for (const f of ['mates', 'ciencias', 'letras', 'artes']) run(`js/lab-${f}.js`);
+run('js/indice.js'); run('js/lab.js'); let cap = null; w.LABU.banco = (el, o) => { cap = o; return { s: o.s, cambia() { }, el }; }; w.ESC = { SON: { toca() { }, calla() { } } }; run('data/climas.js'); for (const f of ['mates', 'ciencias', 'mas', 'letras', 'artes']) run(`js/lab-${f}.js`);
 let bien = 0; const mal = [];
 // los que al azar no salen: los pasos exactos, siempre con mandos o piezas de la pantalla
 const PASOS = {

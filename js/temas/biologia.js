@@ -529,7 +529,7 @@ pre: Un gen mide 3000 bases y su ARN mensajero final, 900. ¿Dónde está el res
 - Un ARN transferente con el **anticodón** que encaja trae cada aminoácido. ^2
 - Los aminoácidos se unen por enlaces peptídicos. ^3
 - UAA, UAG y UGA significan **fin**: no ponen aminoácido. ^4
-@ traduccion
+@ codones
 ! Buscar el codón de inicio en el ADN molde como AUG: en el molde se lee TAC.
 > Pasar una hebra molde a ARN mensajero y del ARN a aminoácidos con la tabla.
 clasifica: ¿Replicación, transcripción o traducción? | Replicación: se copia todo el ADN, fragmentos de Okazaki ; Transcripción: se fabrica ARN mensajero, ARN polimerasa ; Traducción: ocurre en los ribosomas, anticodones
@@ -688,7 +688,7 @@ idea: El verde no se había ido: estaba escondido.
 - Una es aa: el verde reaparece en 1 de cada 4. ^2
 - La proporción es **3 : 1**. Es la ley de la **segregación**. ^3
 pre: Dos plantas de guisante amarillo tienen una hija verde. ¿Qué sabes de sus padres? | Que los dos son Aa => Cada uno escondía el alelo verde. | Que uno es AA => Entonces ninguna saldría verde. | Que los dos son aa => Serían verdes los dos.
-@ punnett
+@ cruce
 ## Averiguar si es AA o Aa
 % cruce A a ; a a | padres :: Se cruza con un recesivo, aa | hijos :: Si salen verdes, era Aa | marca aa :: La mitad
 - Por fuera, AA y Aa son iguales. ^0

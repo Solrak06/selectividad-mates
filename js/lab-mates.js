@@ -1,7 +1,7 @@
 /* Laboratorios de Matemáticas II y Matemáticas aplicadas a las CCSS. El banco está en lab.js. En los temas (HTML) se ponen con <div data-w="nombre"></div>. */
 (function () {
   'use strict';
-  const { C, lim, es, f1, tx, li, via, poli, ci, re, fl, cha, asa, tac, banco } = LABU, L = window.LAB, rd = Math.PI / 180, cas = (a, b, e = 1e-6) => Math.abs(a - b) < e, sg = n => (n < 0 ? '− ' : '+ ') + es(Math.abs(n));
+  const { C, lim, es, f1, tx, li, via, poli, ci, re, fl, cha, asa, tac, ejes, trazo, banco } = LABU, L = window.LAB, rd = Math.PI / 180, cas = (a, b, e = 1e-6) => Math.abs(a - b) < e, sg = n => (n < 0 ? '− ' : '+ ') + es(Math.abs(n));
   // el papel cuadriculado: u píxeles por unidad; X e Y pasan de coordenadas a píxeles
   const papel = (W, H, u, cx = W / 2, cy = H / 2, num = 2) => { const X = x => cx + x * u, Y = y => cy - y * u; let g = ''; for (let i = Math.ceil(-cx / u); X(i) <= W; i++) { g += li(X(i), 0, X(i), H, i ? C.l1 : C.t2, i ? 1 : 2.5); if (i && num && i % num === 0 && X(i) > 12 && X(i) < W - 12) g += tx(X(i), lim(cy + 14, 10, H - 10), es(i), { f: 13, c: C.t2 }); } for (let j = Math.ceil((cy - H) / u); Y(j) >= 0; j++) { g += li(0, Y(j), W, Y(j), j ? C.l1 : C.t2, j ? 1 : 2.5); if (j && num && j % num === 0 && Y(j) > 10 && Y(j) < H - 10) g += tx(lim(cx - 8, 22, W - 6), Y(j), es(j), { f: 13, c: C.t2, a: 'd' }); } return { X, Y, g }; };
   const curva = (f, a, b, P, o, H = 1e4) => { let d = '', on = false; for (let i = 0; i <= 160; i++) { const x = a + (b - a) * i / 160, y = P.Y(f(x)); if (!isFinite(y) || y < -H || y > 2 * H) { on = false; continue; } d += (on ? 'L' : 'M') + f1(P.X(x)) + ',' + f1(y); on = true; } return via(d, { g: 5, ...o }); };
@@ -203,14 +203,6 @@
   });
 
   /* ================= Diez más: álgebra, análisis y probabilidad ================= */
-  // ejes con escala distinta en x y en y; px y py, cada cuánto va una raya
-  const ejes = (W, H, x0, x1, y0, y1, o = {}) => {
-    const l = o.l ?? 10, r = o.r ?? 10, t = o.t ?? 12, b = o.b ?? 28, kx = (W - l - r) / (x1 - x0), ky = (H - t - b) / (y1 - y0), X = x => l + (x - x0) * kx, Y = y => H - b - (y - y0) * ky, e0 = lim(0, y0, y1), x00 = lim(0, x0, x1); let g = '';
-    for (let x = Math.ceil(x0 / (o.px || 1)) * (o.px || 1); x <= x1 + 1e-9; x += o.px || 1) { g += li(X(x), t, X(x), H - b, cas(x, 0) ? C.t2 : C.l1, cas(x, 0) ? 2.5 : 1); if (!o.mudo) g += tx(X(x), Math.min(Y(e0) + (o.baja || 16), H - 10), es(x), { f: 13, c: C.t2 }); }
-    if (o.py !== 0) for (let y = Math.ceil(y0 / (o.py || 1)) * (o.py || 1); y <= y1 + 1e-9; y += o.py || 1) { g += li(l, Y(y), W - r, Y(y), cas(y, 0) ? C.t2 : C.l1, cas(y, 0) ? 2.5 : 1); if (!cas(y, 0) && !o.muda) g += tx(X(x00) - 7, Y(y), es(y), { f: 13, c: C.t2, a: 'd' }); } else g += li(l, Y(e0), W - r, Y(e0), C.t2, 2.5);
-    return { X, Y, g, x: p => x0 + (p - l) / kx, t, b: H - b };
-  };
-  const trazo = (f, a, b, P, o) => { let d = '', on = false; for (let i = 0; i <= 120; i++) { const x = a + (b - a) * i / 120, y = P.Y(f(x)); if (!isFinite(y) || y < -400 || y > 2000) { on = false; continue; } d += (on ? 'L' : 'M') + f1(P.X(x)) + ',' + f1(y); on = true; } return via(d, { g: 5, ...o }); };
   const pa = n => n < 0 ? `(${es(n, 2)})` : es(n, 2), red = (x, p) => +(Math.round(x / p) * p).toFixed(4), orden = (s, k, p, m, M) => { if (s.a < s.b) return; if (k === 'a') { s.b = Math.min(M, +(s.a + p).toFixed(4)); s.a = Math.min(s.a, +(s.b - p).toFixed(4)); } else { s.a = Math.max(m, +(s.b - p).toFixed(4)); s.b = Math.max(s.b, +(s.a + p).toFixed(4)); } };
 
   const PA = s => [[1, s.a], [2, 1]], PB = s => [[1, 2], [s.b, 1]];

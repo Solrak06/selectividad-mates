@@ -10,7 +10,7 @@ idea: Se tira de una barra, se mide lo que crece y la gráfica cuenta el resto.
 - En la **zona plástica** queda deformada para siempre. ^3
 - En la **carga máxima** empieza a estrecharse por un punto: la **estricción**. ^4
 - Y se **rompe**. ^5
-@ traccion
+@ probeta
 ## Esfuerzo: la fuerza repartida
 % dib 100 56 | caja a 34 14 40 7 azul & flecha 55 14 76 14 rojo $F$ :: Una barra fina | caja b 34 38 40 18 azul & flecha 55 38 76 38 rojo $F$ :: Una gruesa, con la misma fuerza | t 34 23 mucho en cada mm² & t 34 51 poco en cada mm² :: No importa solo la fuerza: importa en cuánta superficie se reparte
 - La misma fuerza hace más daño en una barra fina. ^1

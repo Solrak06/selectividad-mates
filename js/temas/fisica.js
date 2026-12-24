@@ -83,7 +83,7 @@ idea: Caer sin llegar nunca al suelo. Y cuanto más lejos, más despacio.
 - Como no hay aire que lo frene, sigue girando sin motor. ^2
 - Basta con igualar la gravedad a la fuerza centrípeta. ^2
 = Velocidad orbital: $\dfrac{GMm}{r^2}=\dfrac{mv^2}{r}\Rightarrow v=\sqrt{\dfrac{GM}{r}}$
-@ orbita
+@ satelite
 ## Más lejos, más despacio
 % orbita dos
 - La velocidad solo depende del planeta y de $r$. La masa del satélite **se va**. ^0
@@ -235,7 +235,7 @@ idea: Las líneas salen del más y entran en el menos. Una carga suelta busca si
 - Cargas del mismo signo se **repelen**. ^3
 - La fuerza baja con el cuadrado de la distancia, igual que la gravedad. ^3
 = Ley de Coulomb: $F=K\dfrac{|q_1q_2|}{r^2}$
-@ cargas
+@ coulomb
 ## El campo sale del más y entra en el menos
 % lineas + 30 ; - 70 | equi :: En naranja, puntos con el mismo potencial
 - Una carga llena de campo el espacio que la rodea. ^0
@@ -566,7 +566,7 @@ idea: Avanza la forma, no la cuerda. Una sola ecuación lo cuenta todo.
 - Fíjate en un punto: sube y baja, pero **no avanza**. ^1
 - Si vibra de lado respecto al avance, la onda es **transversal**: la luz, una cuerda. ^1
 - Si vibra en la misma dirección, es **longitudinal**: el sonido. ^2
-@ onda
+@ olas
 ## Las medidas de una onda
 % onda viaja | amplitud | lambda | punto
 - **Amplitud** $A$: lo que se aparta del centro. ^1
@@ -817,7 +817,7 @@ idea: Dos rayos bastan para saber dónde, cómo y de qué tamaño saldrá la ima
 - Donde se cruzan está la **imagen**. ^3
 - Aquí sale invertida y mayor. Se puede recoger en una pantalla: es **real**. ^3
 = Ecuación de la lente: $\dfrac1{s'}-\dfrac1s=\dfrac1{f'}$
-@ lente
+@ lupa
 ## Los signos
 % dib 100 56 | linea 4 28 96 28 gris & forma k 50,4 54,28 50,52 46,28 | flecha 46 46 8 46 rojo & t 26 52 izquierda: negativo | flecha 54 46 92 46 verde & t 74 52 derecha: positivo | flecha 14 28 14 14 tinta & t 14 9 objeto, $s\lt0$ | flecha 82 28 82 40 azul & t 82 9 imagen real, $s'\gt0$
 - Todo se mide desde la lente y la luz va hacia la derecha: normas DIN. ^0
@@ -902,7 +902,7 @@ idea: Mucha luz roja no arranca nada; un poco de violeta, sí. Lo que cuenta es 
 - Llega en paquetes: los **fotones**. ^1
 - Cuanto mayor es la frecuencia, más energía lleva cada fotón. ^2
 = Energía del fotón: $E=hf=\dfrac{hc}{\lambda}$
-@ fotoelectrico
+@ fotones
 ## Efecto fotoeléctrico: la luz arranca electrones
 % foto roja | roja mucha | violeta | violeta mucha
 - Ilumina un metal con luz roja: no pasa nada. ^0
@@ -1058,7 +1058,6 @@ idea: Un núcleo pesa menos que sus piezas. Lo que falta es lo que lo mantiene u
 - Para separarlos habría que devolver esa energía de enlace. ^2
 = Defecto de masa: $\Delta m=Zm_p+(A-Z)m_n-M$
 = Energía de enlace: $E=\Delta m\,c^2$
-@ desintegracion
 ## Qué núcleos aguantan más
 % nucleon
 - Lo que mide la estabilidad es la energía de enlace **por nucleón**. ^0
@@ -1104,6 +1103,7 @@ idea: Cada cierto tiempo, la mitad. Con esa regla se fecha un hueso o se trata u
 = Ley de desintegración: $N=N_0e^{-\lambda t}$
 = Periodo de semidesintegración: $T_{1/2}=\dfrac{\ln2}{\lambda}$
 = Actividad: $A=\lambda N$ en becquerelios (Bq)
+@ nucleos
 ## Partir un núcleo
 % dib 100 56 | bola u 44 28 10 azul U-235 & bola n 6 28 1.8 gris n :: Un neutrón va hacia el uranio | mueve n 34 28 | quita u n & bola a 38 16 6.5 lila Kr & bola b 38 41 7.5 cian Ba :: Se parte en dos | bola x 56 28 1.8 gris & bola y 55 22 1.8 gris & bola z 55 34 1.8 gris & mueve x 88 28 & mueve y 84 8 & mueve z 84 48 & t 72 54 3 neutrones más: la cadena sigue
 - Un neutrón choca con un núcleo de uranio-235. ^1

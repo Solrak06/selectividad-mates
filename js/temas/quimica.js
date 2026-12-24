@@ -547,7 +547,7 @@ fin: $v=0{,}2\,[A]^2$.
 idea: Parece parado, pero nadie ha dejado de moverse. Una constante dice en qué punto se queda.
 ## Va y vuelve
 % equil A ; B | 20 0 :: Al principio solo hay A | 8 12 :: Ya no cambian las cantidades, pero siguen reaccionando
-@ equilibrio
+@ chatelier
 - Al principio solo hay reactivo, y se va transformando. ^0
 - En cuanto hay producto, algunas moléculas hacen el camino de vuelta. ^1
 - Llega un momento en que van y vuelven **a la misma velocidad**: las cantidades se quedan fijas. ^1
@@ -799,7 +799,7 @@ fin: pH 2,88: solo se ioniza el 1,3 % del ácido.
 idea: Gota a gota hasta el salto. Y una mezcla que aguanta los golpes sin cambiar de pH.
 ## Valorar: contar moles gota a gota
 % valora fuerte
-@ valoracion
+@ goteo
 - Tienes un ácido de concentración desconocida y vas echando base de concentración conocida. ^0
 - Al principio el pH apenas cambia. ^1
 - En el **punto de equivalencia** has echado tantos moles de $OH^-$ como $H^+$ había. El pH da un salto enorme. ^2
@@ -873,7 +873,7 @@ fin: $MnO_4^-+5Fe^{2+}+8H^+\rightarrow Mn^{2+}+5Fe^{3+}+4H_2O$.
 idea: Separa las dos mitades, une con un cable y los electrones trabajan para ti.
 ## La pila: electrones por un cable
 % pila Zn Cu 1,10
-@ pila
+@ electrodos
 - Separa las dos semirreacciones y une los metales con un cable. ^0
 - En el **ánodo** está la oxidación: el zinc suelta electrones. ^1
 - Los electrones recorren el cable. ^2
