@@ -117,7 +117,7 @@ idea: Alguien canta lo mismo más grave y todo cambia. Después hace falta escri
 - Primero, una sola línea. ^0
 - Después alguien canta lo mismo **en paralelo**, más grave. Es el *organum*: nace la polifonía. ^1
 ## De una voz a cuatro
-% cadena [user] Monodia => gregoriano > [users] Organum => una voz añadida > [church] Notre Dame => Léonin y Pérotin > [music-4] Ars Nova => Machaut: ritmos complejos > [layers] Renacimiento => polifonía de voces iguales
+% dib 100 56 | curva azul 3,24 7,21.6 11,26.4 17,23.0 & t 10 42 gregoriano :: Una sola melodía | curva naranja 23,20 27,17.6 31,22.4 37,19.0 & curva azul 23,28 27,27 31,29 37,27.6 & t 30 42 organum :: Se le pone otra voz encima | curva naranja 43,13 47,11 51,15 57,12.2 & curva naranja 43,19 47,17 51,21 57,18.2 & curva naranja 43,25 47,23 51,27 57,24.2 & curva azul 43,32 47,31.4 51,32.6 57,31.8 & t 50 42 Notre Dame & t 50 48 París :: Léonin y Pérotin llegan a tres y cuatro voces | bola r0 64 14 1.8 rojo & bola r1 67 16 1 rojo & bola r2 69 13 1 rojo & bola r3 73 15 1.8 rojo & bola r4 76 13 1 rojo & bola r5 64 22 1 rojo & bola r6 66 24 1 rojo & bola r7 70 21 1.8 rojo & bola r8 75 23 1.8 rojo & bola r9 65 31 1.8 rojo & bola r10 70 32 1 rojo & bola r11 72 30 1 rojo & bola r12 74 32 1 rojo & bola r13 77 31 1 rojo & t 70 42 Ars Nova :: Machaut complica el ritmo: cada voz lleva el suyo | curva verde 83,12 87,10 91,14 97,11.2 & curva verde 83,18 87,16 91,20 97,17.2 & curva verde 83,24 87,22 91,26 97,23.2 & curva verde 83,30 87,28 91,32 97,29.2 & t 89 48 Renacimiento :: Todas las voces valen lo mismo y se imitan
 - En París, **Léonin** y **Pérotin** escriben a dos, tres y cuatro voces. ^2
 - En el siglo XIV, **Machaut** complica el ritmo. ^3
 @ textura

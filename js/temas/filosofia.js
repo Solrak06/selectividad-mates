@@ -173,7 +173,7 @@ idea: Un carro con dos caballos y una ciudad con tres grupos. El mismo dibujo.
 - Cuando cada parte cumple su función hay **justicia**, en la persona y en la ciudad. ^4
 - Los gobernantes no tienen propiedades ni familia, para no buscar su interés. Las mujeres pueden ser guardianas: cuenta el alma. ^4
 ## Cómo se estropea una ciudad
-% cadena [crown] Aristocracia => gobierna el mejor > [medal] Timocracia => el honor > [coins] Oligarquía => el dinero > [users] Democracia => cada cual a lo suyo > [gavel] Tiranía => uno contra todos
+% dib 100 56 | poli gris 4,50 4,14 22.6,14 22.6,50 & ico p0 13.3 8 5 ambar crown & t 13.3 54 el mejor :: Aristocracia: gobierna quien sabe | poli gris 23,50 23,20 41.6,20 41.6,50 & ico p1 32.3 14 5 azul medal & t 32.3 54 el honor :: Timocracia: mandan los que buscan honores | poli gris 42,50 42,26 60.6,26 60.6,50 & ico p2 51.3 20 5 verde coins & t 51.3 54 el dinero :: Oligarquía: mandan los ricos | poli gris 61,50 61,32 79.6,32 79.6,50 & ico p3 70.3 26 5 lila users & t 70.3 54 cualquiera :: Democracia, para Platón: decide cualquiera y cada cual va a lo suyo | poli gris 80,50 80,38 98.6,38 98.6,50 & ico p4 89.3 32 5 rojo gavel & t 89.3 54 uno solo :: Tiranía: el desorden acaba en manos de uno
 - Empieza bien, con quien sabe al frente. ^0
 - Después mandan los que buscan honores. ^1
 - Luego, los ricos. ^2
@@ -405,10 +405,10 @@ idea: Platón se bautiza y las Ideas se mudan a la mente de Dios.
 - El mal es **falta de bien**, no una sustancia. Lo introduce la libertad humana. ^2
 pre: Según Agustín, ¿por qué no creó Dios el mal? | Porque el mal no es una cosa => Es falta de bien, como la sombra es falta de luz. | Porque lo creó otro dios => Eso pensaban los maniqueos, a quienes dejó atrás. | Porque el mal no existe en nada => Se nota, pero como una carencia.
 ## Dos ciudades mezcladas
-% compara filas: Ama ; Vive ; Acaba | [sun] Ciudad de Dios: a Dios sobre sí misma ; de paso ; en la vida eterna | [coins] Ciudad terrena: a sí misma sobre todo ; para el poder y la fama ; con el mundo
+% dib 100 56 | linea 4 42 96 42 tinta & fig c1 14 34 15 gris casa & fig c2 34 34 15 gris casa & fig c3 66 34 15 gris casa & fig c4 86 34 15 gris casa & t 50 49 una misma ciudad :: Roma ha caído y Agustín responde: no mires los muros | fig p0 24 35 13 azul persona & fig p1 45 35 13 naranja persona & fig p2 52 35 13 azul persona & fig p3 76 35 13 naranja persona & f1=flecha 24 26 24 14 azul & f2=flecha 52 26 52 14 azul & a=t 38 9 aman a Dios & b=t 80 20 se aman a sí mismos :: La diferencia no se ve: es lo que cada cual ama | quita f1 f2 & mueve p0 34 19.4 & mueve p2 42 19.4 & mueve p1 74 35 & mueve p3 80 35 :: Viven mezcladas hasta el final de los tiempos
 - Roma ha sido saqueada (410) y muchos culpan a los cristianos. Agustín responde con *La ciudad de Dios*. ^0
 - No son dos lugares, sino dos **amores**. ^1
-- Están mezcladas en cada pueblo hasta el final de los tiempos. ^3
+- Están mezcladas en cada pueblo hasta el final de los tiempos. ^2
 ! Decir que Agustín cree en un dios del mal: el mal no es una cosa, es falta de bien.
 > Relacionar a Agustín con Platón: Ideas, conocimiento y alma.
 parejas: ¿De dónde sale la verdad? | Platón = el alma la recuerda ; Agustín = Dios la ilumina ; Aristóteles = se abstrae de los sentidos
@@ -438,7 +438,7 @@ idea: Aristóteles da un rodeo por Córdoba y Toledo antes de llegar a París.
 - Para **Ockham**, lo que se cree no se puede demostrar. ^2
 - **Averroes** había defendido que la filosofía llega a la misma verdad que el Corán por otra vía. ^2
 ## La primera vía
-% cadena [move] Algo se mueve => lo veo > [arrow-left] Lo movió otra cosa > [infinity] No puede seguir así sin fin > [star] Hay un primer motor => «y a eso llamamos Dios»
+% dib 100 56 | linea 4 36 96 36 tinta & bola a 80 31 5 azul & mueve a 88 31 & t 86 43 esto se mueve :: Es lo que veo | bola b 68 31 5 verde & mueve b 77.6 31 & flecha 58 22 70 22 gris & t 64 16 lo empuja otro :: Nada se mueve a sí mismo | bola c 57 31 5 naranja & mueve c 67 31 & bola d 46 31 5 lila & mueve d 56.6 31 & punt 22 31 48 31 gris & t 40 43 ¿y así sin fin? :: A ese lo movió otro, y a ese, otro. Sin un primero, no se movería nada | ico e 11 27 8 ambar star & t 14 43 primer motor :: Hay algo que mueve sin que nadie lo mueva
 - Parte de lo que **ves**: hay movimiento. ^0
 - Nada se mueve a sí mismo. ^1
 - Una cadena infinita no explicaría nada. ^2
@@ -807,7 +807,7 @@ ver: dib 100 56 | fig m 17 27 19 gris montana & fig g 44 26 12 rojo gafas & fig 
 # etica-kant | Qué debo hacer | Conocer: de Descartes a Kant
 idea: Hazlo solo si aceptarías que lo hiciera todo el mundo.
 ## Un comerciante honrado
-% compara filas: Qué hace ; Por qué ; Valor moral | [ban] Contra el deber: engaña ; gana más ; ninguno | [coins] Conforme al deber: cobra lo justo ; no perder clientes ; ninguno | [heart-handshake] Por deber: cobra lo justo ; es lo correcto ; sí
+% dib 100 56 | fig a 16 33 21 gris persona & caja m1 16 44 24 5 tierra & t 16 51 engaña :: El primero da el cambio mal: gana más | fig b 50 33 21 azul persona & caja m2 50 44 24 5 tierra & fig c 84 33 21 azul persona & caja m3 84 44 24 5 tierra & t 50 51 cobra lo justo & t 84 51 cobra lo justo :: Los otros dos hacen exactamente lo mismo | ico i1 16 11 5.4 ambar coins & ico i2 50 11 5.4 ambar users & ico i3 84 11 5.4 verde heart-handshake & t 50 20 para no perderlos & t 84 20 es lo correcto :: Mira por qué lo hacen | tinte b gris & tinte c verde :: Solo el tercero tiene valor moral: actúa por deber
 - Tres comerciantes. Dos hacen exactamente lo mismo. ^1
 - La diferencia está en el **motivo**. ^2
 - Solo tiene valor moral actuar **por deber**. ^3
@@ -863,7 +863,7 @@ fin: Universalízala y pregunta si usas a alguien: con esas dos pruebas se anali
 # politica-moderna | El contrato social | Vivir juntos: política e Ilustración
 idea: Quita el Estado y mira qué pasa. Cada filósofo ve una cosa distinta.
 ## Un experimento: quita el Estado
-% cadena [ban] Sin Estado => sin leyes, sin policía > [triangle-alert] Un problema => miedo, robos o desigualdad > [handshake] Un pacto => entre iguales > [landmark] Un poder legítimo => ya no viene de Dios
+% dib 100 56 | fig p0 12 14 17 azul persona & fig p1 88 14 17 verde persona & fig p2 14 40 17 lila persona & fig p3 86 40 17 naranja persona & s=t 50 26 sin leyes ni policía :: Imagina que mañana no hay Estado | ico w1 30 14 4.6 rojo triangle-alert & ico w2 70 14 4.6 rojo triangle-alert & ico w3 50 40 4.6 rojo triangle-alert & r=t 50 48 miedo, robos :: Algo iría mal. Cada autor dice qué | quita w1 w2 w3 s r & mueve p0 32 36 & mueve p1 44 36 & mueve p2 56 36 & mueve p3 68 36 & ico h 50 17 5.4 verde handshake & q=t 66 17 un pacto :: Se ponen de acuerdo, como iguales | quita h q & ico g 50 8 6.6 ambar landmark & flecha 34 25 44 13 azul & flecha 66 25 56 13 azul :: El poder sube de la gente. Ya no baja de Dios
 - Imagina que mañana no hay leyes. Es el **estado de naturaleza**: una hipótesis, no un hecho histórico. ^0
 - ¿Qué iría mal? Cada autor responde una cosa. ^1
 - La salida es un acuerdo: el **contrato social**. ^2
@@ -1354,11 +1354,11 @@ idea: El mal puede llevar corbata y rellenar formularios.
 - Arendt asiste a su juicio y no ve a un monstruo, sino a alguien que **no pensaba** lo que hacía. *Eichmann en Jerusalén* (1963). ^3
 pre: Un funcionario cumple una orden terrible y dice: «Yo solo firmaba papeles». ¿Qué falla, según Arendt? | Que no piensa lo que hace => Así el mal puede ser banal. | Que disfruta haciendo daño => No vio a un monstruo, sino a alguien corriente. | Que desobedece las normas => El problema es que obedece sin pensar.
 ## Labor, trabajo y acción
-% compara filas: Hace ; Dura ; Lo compartimos con | [croissant] Labor: lo necesario para vivir ; se consume ; los animales | [hammer] Trabajo: cosas ; años ; quien las usa | [users] Acción: hablar y decidir juntos ; en la memoria ; los demás, como iguales
-- Haces pan. Mañana hay que volver a hacerlo. ^2
-- Haces una mesa. Seguirá ahí. ^2
-- Hablas en una asamblea: apareces como **alguien único**. ^3
-- La **acción** es la política, y ahí nace la **libertad**. *La condición humana* (1958). ^3
+% dib 100 56 | forma #d8a05a 6,30 8,21 17,18 26,21 28,30 17,33 & +linea 11 22 13 28 #8a5a24 & +linea 16 21 18 28 #8a5a24 & +linea 21 22 23 28 #8a5a24 & t 17 42 labor & t 17 48 hoy y mañana :: Haces pan. Mañana hay que volver a hacerlo | poli tierra 37,20 63,20 63,24 37,24 & poli tierra 40,24 43,24 43,36 40,36 & poli tierra 57,24 60,24 60,36 57,36 & t 50 42 trabajo & t 50 48 dura años :: Haces una mesa. Seguirá ahí cuando te vayas | fig a0 73 29 13 azul persona & fig a1 81 24 13 rojo persona & fig a2 89 24 13 verde persona & fig a3 96 29 13 lila persona & ico b 85 10 4.4 ambar message-circle & t 85 42 acción & t 85 48 entre iguales :: Hablas y decides con los demás: ahí nace la libertad
+- Haces pan. Mañana hay que volver a hacerlo. ^0
+- Haces una mesa. Seguirá ahí. ^1
+- Hablas en una asamblea: apareces como **alguien único**. ^2
+- La **acción** es la política, y ahí nace la **libertad**. *La condición humana* (1958). ^2
 ## Natalidad: siempre se puede empezar
 % compara filas: Qué mira ; Qué dice de ti | [hourglass] Mortalidad: vas a morir ; el tiempo se acaba | [sprout] Natalidad: has nacido ; puedes empezar algo nuevo
 - Muchos filósofos han pensado a la persona desde la muerte. Arendt la piensa desde el **nacimiento**. ^0

@@ -199,7 +199,7 @@ idea: El mapa se encoge por el sur y cada reino se organiza a su manera.
 - **Repartimientos**: lotes para quienes ayudaron en la conquista. ^3
 - Ese reparto explica por qué hay más **latifundios** en el sur. ^3
 ## Castilla y Aragón se gobiernan distinto
-% compara col filas: El rey ; Las Cortes ; Se llama | [crown] Castilla: Manda más ; Sobre todo votan impuestos ; Monarquía autoritaria | [handshake] Corona de Aragón: Tiene que pactar ; Una en cada reino, con poder sobre las leyes ; Pactismo
+% dib 100 56 | fig r 25 15 22 ambar rey & flecha 25 28 25 33 rojo & fig c0 13 40 9 gris persona & fig c1 19 40 9 gris persona & fig c2 25 40 9 gris persona & fig c3 31 40 9 gris persona & fig c4 37 40 9 gris persona & t 25 50 Castilla :: El rey manda desde arriba. Las Cortes votan sobre todo impuestos | fig s 62 31 24 ambar rey & fig d0 80 26 13 verde persona & fig d1 87 26 13 verde persona & fig d2 94 26 13 verde persona & fig d3 83 37 13 verde persona & fig d4 91 37 13 verde persona & ico h 71 32 4.4 lila handshake & t 76 50 Corona de Aragón :: El rey jura las leyes y las pacta con las Cortes de cada reino
 - En Castilla, las Cortes discuten sobre todo **impuestos**. ^0
 - En Aragón, el rey jura las leyes y las **pacta**. ^1
 pre: Un rey quiere cambiar una ley sin consultar a nadie. ¿Dónde lo tiene más difícil? | En Aragón => Allí el rey ha jurado las leyes y tiene que pactarlas. | En Castilla => Allí las Cortes pesan menos y se ocupan sobre todo de impuestos. | En los dos por igual => El poder del rey no era el mismo en cada corona.
@@ -266,7 +266,7 @@ idea: Una boda une a dos reyes. Los países tardarán mucho más.
 - La **Inquisición** actúa en los dos reinos. ^4
 pre: ¿Qué tienen en común los corregidores y el Consejo Real lleno de juristas? | Quitan peso a la gran nobleza => El rey gobierna con gente que depende de él. | Dan voz a los campesinos => Ninguno de los dos los representaba. | Sirven para perseguir herejes => De eso se ocupaba la Inquisición.
 ## 1492, el año que lo cambia todo
-% cadena [castle] Enero => se rinde Granada > [door-open] Marzo => decreto de expulsión de los judíos > [ship] Octubre => Colón llega a América
+% dib 100 56 | poli #c98a5a 5,41 5,18 9.4,18 9.4,21 13.8,21 13.8,18 18.2,18 18.2,21 22.6,21 22.6,18 27,18 27,41 & +poli #6d3f22 13,41 13,33 16,30 19,33 19,41 & linea 16 18 16 6 tinta & poli rojo 16.6,6 25,8.6 16.6,11.4 & t 16 46 enero & t 16 51 Granada :: Se rinde el último reino musulmán | fig d 42 30 22 tierra puerta & fig a 52 33 14 azul persona & fig b 58 34 12 lila mujer & fig c 63 36 9 ambar nino & mueve a 55 33 & mueve b 61 34 & mueve c 66 36 & t 50 46 marzo & t 50 51 expulsión :: Quien es judío tiene que bautizarse o marcharse | poli azul 73,37 98,37 98,41.6 73,41.6 & fig v 84 27 24 ambar barco & t 85 46 octubre & t 85 51 América :: Colón llega creyendo que es Asia
 - Enero: termina la guerra de **Granada**. ^0
 - Marzo: los **judíos** deben bautizarse o irse. ^1
 - Octubre: **Colón** llega a América creyendo que era Asia. ^2
@@ -331,7 +331,7 @@ ver: cadena [pickaxe] Llega mucha plata > [coins] Hay más dinero > [trending-up
 # austrias-menores | Los validos y la crisis de 1640 | La monarquía hispánica y el siglo XVIII
 idea: Olivares pide que todos paguen la guerra. Dos reinos contestan a la vez.
 ## Los validos
-% cadena [crown] Felipe III => gobierna Lerma > [crown] Felipe IV => gobierna Olivares > [crown] Carlos II => varios validos y sin hijos
+% dib 100 56 | fig r1 10 33 18 ambar rey & fig v1 22 28 28 azul persona & t 16 47 Felipe III & t 16 52 Lerma :: El rey lleva la corona; quien gobierna es el valido | fig r2 43 33 18 ambar rey & fig v2 55 28 28 rojo persona & t 49 47 Felipe IV & t 49 52 Olivares :: Olivares quiere que todos los reinos paguen la guerra | fig r3 74 34 16 ambar rey & fig v3 83 30 22 verde persona & fig v4 91 30 22 lila persona & t 83 47 Carlos II & t 83 52 varios :: Con Carlos II pasan varios. Y muere sin hijos
 - Un **valido** es una persona de confianza que gobierna en nombre del rey. ^0
 - Con **Lerma** se expulsa a los **moriscos**, en 1609. ^0
 - **Olivares** quiere repartir la carga de la guerra. ^1
@@ -478,7 +478,7 @@ idea: Los aliados entran por la frontera y ya no se van.
 - Las tropas no se van. En marzo de 1808 el **motín de Aranjuez** derriba a Godoy y a Carlos IV. ^1
 - El **2 de mayo** se levanta Madrid. ^2
 ## Bayona: una corona de mano en mano
-% cadena [crown] Fernando VII => la devuelve a su padre > [crown] Carlos IV => se la da a Napoleón > [crown] Napoleón => se la da a su hermano > [crown] José I => rey de España
+% dib 100 56 | fig a 13 30 23 verde persona & fig b 37 30 23 azul persona & fig c 63 30 23 tinta persona & fig d 87 30 23 rojo persona & t 13 46 Fernando VII & t 37 46 Carlos IV & t 63 46 Napoleón & t 87 46 José I & ico k 13 12 4.4 ambar crown & mueve k 25 5 37 12 :: Fernando se la devuelve a su padre | mueve k 50 5 63 12 :: El padre se la da a Napoleón | mueve k 75 5 87 12 :: Y Napoleón, a su hermano. En Bayona han renunciado los dos | ico e 75 24 4.4 lila scroll-text & t 87 52 rey de España :: José I da el Estatuto de Bayona: lo regala el rey, no lo vota la nación
 - En **Bayona**, Napoleón consigue que padre e hijo renuncien. ^2
 - **José I** concede el **Estatuto de Bayona**: una carta otorgada, regalada por el rey y no votada por la nación. ^3
 - Quienes lo apoyan para modernizar el país son los **afrancesados**. ^3
@@ -515,7 +515,7 @@ idea: Una ciudad sitiada, un rey preso y una frase: el poder es de la nación.
 - No hay libertad religiosa: es **confesional católica**. ^5
 pre: Un protestante inglés se instala en Cádiz en 1812. ¿Qué le prohíbe la Constitución? | Practicar su religión => Es liberal, pero solo admite la católica. | Tener propiedades => La propiedad es uno de los derechos que protege. | Publicar ideas políticas => Reconoce la libertad de imprenta en política.
 ## Qué es votar de forma indirecta
-% cadena [users] Vecinos varones => votan en la parroquia > [user-check] Electores => votan en el partido > [user-check] Menos electores => votan en la provincia > [landmark] Diputados
+% dib 100 56 | bola a0 11.2 44 1.9 azul & bola a1 17.8 44 1.9 azul & bola a2 24.2 44 1.9 azul & bola a3 30.8 44 1.9 azul & bola a4 37.2 44 1.9 azul & bola a5 43.8 44 1.9 azul & bola a6 50.2 44 1.9 azul & bola a7 56.8 44 1.9 azul & t 80 44 vecinos varones :: Votan todos los hombres, en su parroquia | linea 11.2 42 14.5 35 gris & linea 17.8 42 14.5 35 gris & linea 24.2 42 27.5 35 gris & linea 30.8 42 27.5 35 gris & linea 37.2 42 40.5 35 gris & linea 43.8 42 40.5 35 gris & linea 50.2 42 53.5 35 gris & linea 56.8 42 53.5 35 gris & bola b0 14.5 32 2.4 cian & bola b1 27.5 32 2.4 cian & bola b2 40.5 32 2.4 cian & bola b3 53.5 32 2.4 cian & t 80 32 electores :: Pero no votan a un diputado: votan a quien votará | linea 14.5 30 21.0 23 gris & linea 27.5 30 21.0 23 gris & linea 40.5 30 47.0 23 gris & linea 53.5 30 47.0 23 gris & bola c0 21.0 20 3 lila & bola c1 47.0 20 3 lila & t 80 20 menos electores :: Y esos eligen a otros, en el partido | linea 21.0 18 34.0 11 gris & linea 47.0 18 34.0 11 gris & ico z 34 7 4.4 rojo landmark & t 80 7 diputado :: Que por fin, en la provincia, eligen al diputado
 - El sufragio era **universal masculino**, pero **indirecto**. ^0
 - Eliges a alguien que elige a alguien que elige al diputado. ^3
 ! Decir que la Constitución de 1812 daba libertad religiosa: era confesional católica.
@@ -657,7 +657,7 @@ idea: En seis años caben una revolución, un rey italiano, una república y cua
 - La República quería ser **federal** y no tuvo tiempo. ^2
 pre: Cartagena se declara cantón en 1873. ¿Qué pretende? | Formar la federación desde abajo => Primero cada ciudad; después, la unión. | Unirse a otro país => Seguían queriendo una España federal. | Traer de vuelta a la reina => Eran republicanos, y de los más radicales.
 ## Cuatro presidentes en once meses
-% cadena [user] Figueras > [user] Pi y Margall => federal > [user] Salmerón => dimite por no firmar penas de muerte > [user] Castelar => más orden
+% dib 100 56 | poli azul 5,30 37.6,30 37.6,39 5,39 & fig a 21 17 20 azul persona & t 21 34.5 Figueras & t 6 45 feb & t 37 45 jun :: Once meses de 1873. El primero dura cuatro | poli verde 38.2,30 47.6,30 47.6,39 38.2,39 & fig b 43 17 20 verde persona & t 43 51 Pi y Margall & t 48 45 jul :: Federal. Poco más de un mes | poli ambar 48.2,30 62,30 62,39 48.2,39 & fig c 55.4 17 20 ambar persona & t 56 4 Salmerón & t 62 45 sep :: Dimite por no firmar penas de muerte | poli rojo 62.6,30 95,30 95,39 62.6,39 & fig d 79 17 20 rojo persona & t 79 34.5 Castelar & t 94 45 ene :: Busca más orden, hasta el golpe de Pavía
 - El cambio constante enseña la **debilidad** del régimen. ^3
 flujo: crisis económica y descrédito de la reina > La Gloriosa (1868) > Constitución de 1869 con sufragio universal masculino > Amadeo I (1871-1873) > Primera República (1873) > cantones, guerra carlista y Cuba > golpe de Pavía > pronunciamiento de Martínez Campos
 ! Decir que la Primera República duró todo el Sexenio: fueron once meses de 1873.
@@ -1159,7 +1159,7 @@ idea: Un golpe pensado para tres días que se queda a medias.
 - Ni gana ni pierde del todo: empieza la guerra. ^2
 @ linea {"h":[["Jul 1936","Golpe de Estado"],["Nov 1936","Batalla de Madrid"],["Abr 1937","Guernica"],["Dic 1937","Teruel"],["Jul 1938","Batalla del Ebro"],["Abr 1939","Fin de la guerra"]]}
 ## Qué tenía cada bando
-% compara col filas: Territorio ; Recursos ; Ejército ; Mando | [building-2] República: Grandes ciudades ; Industria y oro del Banco de España ; Milicias, al principio ; Dividido | [wheat] Sublevados: Interior agrario ; Trigo y ganado ; Ejército de África, profesional ; Único: Franco
+% dib 100 56 | poli gris 6,40 6,24 14,24 14,40 & poli gris 15,40 15,14 24,14 24,40 & poli gris 25,40 25,20 33,20 33,40 & +ico a 12 12 4.6 naranja factory & +ico b 36 12 4.6 ambar coins & linea 3 40 44 40 tinta & fig m1 38 34 11 azul persona & fig m2 43 34 11 rojo persona & t 23 46 República & t 23 52 ciudades, industria y oro :: Dinero y fábricas, pero milicias sin entrenar y un mando dividido | linea 54 40 97 40 tinta & linea 57 40 57 31 ambar & bola tr57 57 30 1.3 ambar & linea 60 40 60 31 ambar & bola tr60 60 30 1.3 ambar & linea 63 40 63 31 ambar & bola tr63 63 30 1.3 ambar & linea 66 40 66 31 ambar & bola tr66 66 30 1.3 ambar & fig s1 75 32 15 verde persona & fig s2 81 32 15 verde persona & fig s3 87 32 15 verde persona & fig s4 93 32 15 verde persona & ico k 84 13 4.6 lila user & t 76 46 sublevados & t 76 52 trigo y tropa profesional :: Comida, el Ejército de África y un solo mando: Franco
 - La República tiene más **dinero e industria**. ^0
 - Los sublevados, un ejército entrenado y **comida**. ^1
 - Desde octubre de 1936 **Franco** concentra todo el poder en su zona. ^1
@@ -1302,7 +1302,7 @@ ver: capas [hammer] 1938 => Fuero del Trabajo ; [landmark] 1942 => Ley de Cortes
 # economia-franquismo | De la autarquía al desarrollo | Franquismo y democracia
 idea: De la cartilla de racionamiento al Seiscientos, con la maleta en medio.
 ## Autarquía: vivir de lo propio
-% cadena [ban] Se cierra el comercio > [wheat] Falta de todo > [ticket] Cartilla de racionamiento > [hat-glasses] Estraperlo => mercado negro
+% dib 100 56 | fig b 9 17 14 gris barco & ico x 20 14 4 rojo ban & linea 24 6 24 40 rojo & t 12 46 frontera cerrada :: Se compra lo mínimo fuera | poli tierra 32,40 32,30 48,30 48,40 & linea 36 30 36 22 ambar & bola q 36 21 1.3 ambar & t 40 46 falta de todo :: Se fijan los precios y se compran las cosechas: no hay bastante | poli #f0e2c0 57,14 72,14 72,38 57,38 & +linea 59 22 62 22 tierra & +linea 59 27 62 27 tierra & +linea 59 32 62 32 tierra & +linea 63 22 66 22 tierra & +linea 63 27 66 27 tierra & +linea 63 32 66 32 tierra & +linea 67 22 70 22 tierra & +linea 67 27 70 27 tierra & +linea 67 32 70 32 tierra & t 64.5 18 cupones & t 65 46 racionamiento :: Una cartilla con cupones dice cuánto pan te toca | poli negro 80,40 80,18 97,18 97,40 & +bola m1 85 30 2.6 #f0c25a & +bola m2 91 30 2.6 #f0c25a & +bola m3 88 25 2.6 #f0c25a & t 88 46 estraperlo :: A escondidas y mucho más caro: el mercado negro
 - **Autarquía** es producirlo todo dentro y comprar lo mínimo fuera. ^0
 - El Estado fija precios y compra las cosechas: faltan alimentos. ^1
 - Quien puede vende a escondidas y más caro: el **estraperlo**. ^3

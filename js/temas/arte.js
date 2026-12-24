@@ -1386,7 +1386,7 @@ escribe: Explica qué busca el Realismo y por qué Manet es un puente. | Realism
 # impresionismo | El Impresionismo | El siglo XIX
 idea: Un tubo de pintura en el bolsillo, un tren y el sol sobre el agua.
 ## ¿Por qué salen a la calle?
-% cadena [palette] Pintura en tubo > [train-front] El tren > [camera] La fotografía > [sun] Pintar la luz
+% dib 100 56 | poli azul 7,14 19,14 17.6,34 8.4,34 & poli #b9bfcc 6.4,9 19.6,9 19.6,14 6.4,14 & poli tinta 10.6,34 15.4,34 15.4,38 10.6,38 & +poli blanco 8,18 18,18 17.4,26 8.6,26 & t 13 46 un tubo :: El color ya no se prepara en el taller: cabe en el bolsillo | fig t 38 26 21 rojo tranvia & linea 26 38 50 38 tinta & t 38 46 un tren :: En una hora estás en el campo | caja c 63 27 18 13 tinta & bola o 63 27 4.6 cian & bola o2 63 27 2 #1b1b1f & caja f 57.6 19 5 3 tinta & t 63 46 una cámara :: La foto ya copia las cosas mejor que nadie | linea 81 42 87 12 tierra & linea 95 42 89 12 tierra & +poli #ffe9a8 78,14 98,14 98,32 78,32 & +bola s 91 20 3 naranja & +curva azul 79,28 84,26 90,29 97,27 & +curva cian 79,30.6 84,29 90,31 97,30 & t 88 46 la luz :: Queda por pintar lo que cambia a cada minuto
 - Antes el color se preparaba en el taller. Ahora cabe en el bolsillo. ^0
 - El **tren** te lleva al campo en una hora. ^1
 - La **fotografía** ya copia las cosas mejor que nadie. ^2
@@ -1693,7 +1693,7 @@ ver: obra mondrian~ ^0
 # dada-surrealismo | Dadaísmo y Surrealismo | El siglo XX
 idea: Un urinario en una exposición y unos relojes que se derriten.
 ## Dadaísmo: ¿y si lo elijo yo?
-% cadena [store] Compro un objeto de fábrica > [mouse-pointer-click] Lo elijo > [pen-line] Lo firmo > [circle-help] ¿Es arte?
+% dib 100 56 | linea 6 34 60 34 tierra & linea 6 16 60 16 tierra & forma blanco 13,34 11,25 14,20 19,20 22,25 20,34 & forma blanco 29,34 27,25 30,20 35,20 38,25 36,34 & forma blanco 45,34 43,25 46,20 51,20 54,25 52,34 & t 24 42 una tienda :: En la tienda hay muchos iguales | ico p 49 38.6 4 rojo mouse-pointer-click & flecha 56 27 68 27 rojo :: Elige uno. No lo fabrica | poli gris 74,46 74,36 94,36 94,46 & forma blanco 78,36 75.6,23 79.6,16 88.4,16 92.4,23 90,36 & +forma #c9d3e6 81,28 80,22 84,19 88,22 87,28 84,31 & t 84 50 R. Mutt, 1917 :: Le da la vuelta, lo firma y lo pone en un pedestal | ico q 84 7 5 ambar circle-help & t 66 7 ¿es arte? :: Ya no importa la mano: importa la idea
 - 1917. **Duchamp** compra un urinario en una tienda. ^0
 - No lo fabrica: lo **escoge**. ^1
 - Lo firma «R. Mutt», lo titula *Fuente* y lo manda a una exposición. ^2
@@ -1750,7 +1750,7 @@ idea: Casi ocho metros de blanco, negro y gris. Y ni una sola bomba.
 - A la derecha, alguien se quema con los brazos en alto. ^5
 - **Blanco, negro y gris**: luto y periódico. ^5
 ## Lo que cuenta sin enseñar
-% cadena [plane] 26 de abril de 1937: bombardean Guernica > [newspaper] Picasso lo lee en París > [landmark] Pabellón español de la Exposición > [megaphone] Denuncia contra toda guerra
+% dib 100 56 | fig c1 8 34 11 gris casa & fig c2 18 34 11 gris casa & fig f1 9 25 9 naranja fuego & fig f2 18 24 11 rojo fuego & t 13 46 la villa & t 13 51 abril, 1937 :: La Legión Cóndor bombardea Guernica | poli papel 29,14 47,14 47,40 29,40 & +linea 31 31 45 31 gris & +linea 31 34 45 34 gris & +linea 31 37 45 37 gris & +poli gris 31,21 45,21 45,28 31,28 & t 38 17.6 PARÍS & t 38 46 la prensa :: Picasso ve las fotos en el periódico | poli #d9dce6 54,40 54,16 74,16 74,40 & +poli #8f94a6 57,24 71,24 71,40 57,40 & t 64 46 el pabellón & t 64 51 Exposición, 1937 :: La República le había encargado un mural | poli negro 79,18 99,18 99,34 79,34 & +poli #f4f1ea 81,33 85,22 89,33 & +poli #9aa0b4 88,33 93,21 97,33 & +bola l 90 21.6 1.6 #f4f1ea & t 89 46 el dolor :: Ni aviones ni bombas: por eso vale para cualquier guerra
 - La **Legión Cóndor** alemana, aliada de Franco, bombardea la villa. ^0
 - Picasso ve las fotos en la prensa. ^1
 - La República le había encargado un mural para la **Exposición Internacional de París**. ^2
