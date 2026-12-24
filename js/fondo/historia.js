@@ -383,7 +383,7 @@ ej: Las Misiones llevaban copias de cuadros del Prado en camión. Lorca dirigía
 Es una pregunta de relación: reforma, a quién perjudica, cómo responde. Terratenientes, Iglesia y militares, por la derecha; anarquistas y jornaleros, por la izquierda.
 ej: La ley de términos municipales obligaba a contratar primero a los del pueblo. Buena para el jornalero; una declaración de guerra para el dueño.
 ## La reforma agraria se atasca
-Hasta finales de 1933 se habían asentado solo unas 12.000 familias, cuando se esperaban decenas de miles al año. Faltaban dinero, técnicos y acuerdo.
+Hasta finales de 1934 se habían asentado solo unas 12.000 familias, cuando se esperaban decenas de miles al año. Faltaban dinero, técnicos y acuerdo.
 ej: Casas Viejas, enero de 1933: una choza ardiendo con una familia dentro y varios vecinos fusilados. El escándalo dañó mucho la imagen de Azaña.
 ## 1932: el primer golpe falla
 Sanjurjo había dirigido la Guardia Civil. Se subleva en Sevilla el 10 de agosto; en Madrid fracasa en horas. Lo condenan a muerte, lo indultan y acaba en Portugal.
