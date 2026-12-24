@@ -372,9 +372,9 @@ idea: Una pila que se recarga sin parar y un azúcar que se desmonta en dos etap
 - Se ganan 2 ATP y 2 **NADH**, que lleva electrones cargados de energía. ^2
 pre: Un corredor se queda sin oxígeno en los músculos. ¿Qué parte sigue dando ATP? | La glucólisis => No necesita oxígeno. | El ciclo de Krebs => Se para si no se recogen los electrones. | La cadena respiratoria => Es la que necesita el oxígeno.
 ## Dentro de la mitocondria: el ciclo de Krebs
-% ciclo [log-in] Entra acetil-CoA: 2 carbonos > [cloud] Salen 2 $CO_2$ > [battery-charging] Se cargan NADH y FADH₂ > [zap] Se forma un ATP o GTP | ciclo de Krebs
-- Ocurre en la **matriz mitocondrial**. Antes, cada piruvato pierde un $CO_2$ y pasa a **acetil-CoA**. ^0
-- El ciclo termina de desmontar la glucosa: sus carbonos salen como $CO_2$. Es el que espiras. ^1
+% ciclo [log-in] Entra acetil-CoA: 2 carbonos > [cloud] Salen 2 $\mathrm{CO_2}$ > [battery-charging] Se cargan NADH y FADH₂ > [zap] Se forma un ATP o GTP | ciclo de Krebs
+- Ocurre en la **matriz mitocondrial**. Antes, cada piruvato pierde un $\mathrm{CO_2}$ y pasa a **acetil-CoA**. ^0
+- El ciclo termina de desmontar la glucosa: sus carbonos salen como $\mathrm{CO_2}$. Es el que espiras. ^1
 - Lo importante que deja son electrones con energía, guardados en **NADH** y **FADH₂**. ^2
 - Da una vuelta por cada piruvato: dos por glucosa. ^3
 ! Decir que el ciclo de Krebs da casi todo el ATP: lo da la cadena respiratoria.
@@ -404,29 +404,29 @@ idea: Una presa de protones y una turbina diminuta. Sin oxígeno, un plan de eme
 - Sin oxígeno, solo los 2 de la glucólisis. ^0
 pre: Una levadura pasa de respirar a fermentar. ¿Qué tiene que hacer para conseguir la misma energía? | Gastar mucha más glucosa => Saca 2 ATP de cada una, en vez de unos 30. | Respirar más despacio => Sin oxígeno no respira. | Fabricar más oxígeno => Las levaduras no lo producen.
 ## Sin oxígeno: fermentar
-% arbol [flask-conical] Piruvato sin oxígeno > [dumbbell] Láctica: ácido láctico, yogur, músculo ; [beer] Alcohólica: etanol y $CO_2$, pan, vino
+% arbol [flask-conical] Piruvato sin oxígeno > [dumbbell] Láctica: ácido láctico, yogur, músculo ; [beer] Alcohólica: etanol y $\mathrm{CO_2}$, pan, vino
 - Sin oxígeno la cadena se atasca y el NADH se acumula. ^0
 - La **fermentación** lo descarga para que la glucólisis pueda seguir. No da más ATP. ^0
 - **Láctica**: bacterias del yogur y tus músculos en un esfuerzo intenso. ^1
-- **Alcohólica**: levaduras. El $CO_2$ hace subir el pan. ^2
+- **Alcohólica**: levaduras. El $\mathrm{CO_2}$ hace subir el pan. ^2
 ! Creer que la fermentación da ATP extra: solo recupera el NAD⁺ para que siga la glucólisis.
 > Comparar cuánto ATP se obtiene con oxígeno y sin él, y explicar por qué.
 nombra: La cadena respiratoria | 1 | entre las dos membranas ; matriz ; ATP sintasa ; NADH ; H⁺ acumulados
 escribe: Explica la cadena respiratoria y compárala con la fermentación. | Está en la membrana interna de la mitocondria ; Los electrones bajan de energía y se bombean protones; al volver por la ATP sintasa se fabrica ATP ; El último en recibir electrones es el oxígeno, que forma agua ; La fermentación va sin oxígeno, da solo 2 ATP y produce lactato o etanol
-* ¿Qué papel tiene el oxígeno en la respiración celular? | Recoge los electrones al final => Con ellos y protones forma agua. | Rompe la glucosa al principio => De eso se encarga la glucólisis, sin oxígeno. | Se convierte en $CO_2$ => El $CO_2$ sale de los carbonos de la glucosa.
+* ¿Qué papel tiene el oxígeno en la respiración celular? | Recoge los electrones al final => Con ellos y protones forma agua. | Rompe la glucosa al principio => De eso se encarga la glucólisis, sin oxígeno. | Se convierte en $\mathrm{CO_2}$ => El $\mathrm{CO_2}$ sale de los carbonos de la glucosa.
 ver: respira electrones :: Los electrones llegan al final de la cadena | agua ^0
 * ¿Qué mueve la ATP sintasa? | El paso de protones => Vuelven a favor de gradiente y la hacen girar. | El paso de glucosa => No llega a la mitocondria: entra piruvato. | El calor del cuerpo => La temperatura es la misma a los dos lados.
 ver: respira protones :: Hay muchos protones a un lado de la membrana | atp ^0
-* ¿Qué hace subir la masa del pan? | el $CO_2$ de las levaduras => Fermentación alcohólica. | el ácido láctico => Es la del yogur. | el oxígeno del aire => La levadura no lo produce.
+* ¿Qué hace subir la masa del pan? | el $\mathrm{CO_2}$ de las levaduras => Fermentación alcohólica. | el ácido láctico => Es la del yogur. | el oxígeno del aire => La levadura no lo produce.
 * ¿Dónde está la cadena respiratoria? | en la membrana interna => En los pliegues de la mitocondria. | en la membrana externa => La bomba está más adentro. | en el citosol => Allí está la glucólisis.
 ? ¿Cuál es el aceptor final de electrones en la respiración aerobia? :: El oxígeno, que se reduce a agua.
 ? ¿Para qué sirve la fermentación, si no da más ATP? :: Para recuperar NAD⁺, y así la glucólisis puede seguir sin oxígeno.
 ? ¿Dónde se produce la mayor parte del ATP de la respiración? :: En la cadena respiratoria, gracias a la ATP sintasa.
 guia: Una levadura tiene mucha glucosa y nada de oxígeno.
 ver: cadena [candy] Glucosa > [split] Glucólisis: dos piruvatos > [beer] Fermentación alcohólica > [zap] 2 ATP por glucosa ^1
-paso: ¿Qué hace con el piruvato? | Lo fermenta a etanol y $CO_2$ => Así recupera NAD⁺ y la glucólisis sigue. | Lo mete en el ciclo de Krebs => Sin oxígeno se atasca la cadena respiratoria. | Lo convierte en lactato => Eso hacen el músculo y las bacterias del yogur.
+paso: ¿Qué hace con el piruvato? | Lo fermenta a etanol y $\mathrm{CO_2}$ => Así recupera NAD⁺ y la glucólisis sigue. | Lo mete en el ciclo de Krebs => Sin oxígeno se atasca la cadena respiratoria. | Lo convierte en lactato => Eso hacen el músculo y las bacterias del yogur.
 paso num: ¿Cuántos ATP gana por glucosa? | 2 | => Solo los de la glucólisis.
-paso: ¿Qué hace subir la masa del pan? | El $CO_2$ => Forma las burbujas. | El etanol => Se evapora en el horno. | El ATP => Se queda dentro de la célula.
+paso: ¿Qué hace subir la masa del pan? | El $\mathrm{CO_2}$ => Forma las burbujas. | El etanol => Se evapora en el horno. | El ATP => Se queda dentro de la célula.
 fin: 2 ATP, alcohol y burbujas: pan, vino y cerveza.
 
 # fotosintesis | La fotosíntesis | El metabolismo
@@ -438,14 +438,14 @@ idea: La luz carga las pilas y el ciclo de Calvin las gasta en hacer azúcar.
 - Para reponerlos se rompe agua: es la **fotólisis**. De ahí sale el oxígeno que respiras. ^1
 - Se obtienen **NADPH** y **ATP**: energía lista para usar. ^3
 ## Fotosíntesis: ciclo de Calvin
-% ciclo [cloud] Entra $CO_2$: lo fija la RuBisCO > [zap] Se gastan ATP y NADPH > [candy] Sale azúcar > [refresh-cw] Se recupera la molécula de partida | ciclo de Calvin
+% ciclo [cloud] Entra $\mathrm{CO_2}$: lo fija la RuBisCO > [zap] Se gastan ATP y NADPH > [candy] Sale azúcar > [refresh-cw] Se recupera la molécula de partida | ciclo de Calvin
 - Ocurre en el **estroma** y no usa la luz directamente. ^0
-- La enzima **RuBisCO** pega el $CO_2$ a una molécula de 5 carbonos. ^0
+- La enzima **RuBisCO** pega el $\mathrm{CO_2}$ a una molécula de 5 carbonos. ^0
 - Con el ATP y el NADPH de la fase luminosa se convierte en azúcar. ^2
-= Fotosíntesis: $6\,CO_2+6\,H_2O+\text{luz}\to C_6H_{12}O_6+6\,O_2$
-pre: El ciclo de Calvin no usa la luz. ¿Por qué no funciona toda la noche? | Porque se le acaba el ATP => El ATP y el NADPH los hace la fase luminosa. | Porque se le acaba el $CO_2$ => De noche hay el mismo en el aire. | Porque se le acaba el agua => El agua se gasta en la fase luminosa.
+= Fotosíntesis: $6\,\mathrm{CO_2}+6\,\mathrm{H_2O}+\text{luz}\to \mathrm{C_6H_{12}O_6}+6\,\mathrm{O_2}$
+pre: El ciclo de Calvin no usa la luz. ¿Por qué no funciona toda la noche? | Porque se le acaba el ATP => El ATP y el NADPH los hace la fase luminosa. | Porque se le acaba el $\mathrm{CO_2}$ => De noche hay el mismo en el aire. | Porque se le acaba el agua => El agua se gasta en la fase luminosa.
 ## Las dos fases, juntas
-% dib 100 56 | forma #cdeaa6 14,28 26,8 52,5 80,9 90,28 80,47 52,51 26,48 & caja g1 32 20 16 4.6 verde & caja g2 32 26 16 4.6 verde & caja g3 32 32 16 4.6 verde & t 32 39 tilacoides & ico s 7 7 5 ambar sun & flecha 11 11 24 19 ambar & flecha 3 33 23 30 azul & t 7 38 $H_2O$ :: La luz rompe el agua | flecha 30 16 26 3 cian & t 34 3 $O_2$ :: El oxígeno sobra y se va: viene del agua | flecha 41 21 56 21 ambar & flecha 41 31 56 31 ambar & t 49 17 ATP & t 49 35 NADPH :: Las pilas cargadas pasan al estroma | arco 67 26 9 60 380 rojo & t 67 26 Calvin & flecha 96 12 77 20 gris & t 95 7 $CO_2$ & flecha 74 34 92 43 rojo & t 92 48 azúcar :: El ciclo de Calvin las gasta para fabricar azúcar
+% dib 100 56 | forma #cdeaa6 14,28 26,8 52,5 80,9 90,28 80,47 52,51 26,48 & caja g1 32 20 16 4.6 verde & caja g2 32 26 16 4.6 verde & caja g3 32 32 16 4.6 verde & t 32 39 tilacoides & ico s 7 7 5 ambar sun & flecha 11 11 24 19 ambar & flecha 3 33 23 30 azul & t 7 38 $\mathrm{H_2O}$ :: La luz rompe el agua | flecha 30 16 26 3 cian & t 34 3 $\mathrm{O_2}$ :: El oxígeno sobra y se va: viene del agua | flecha 41 21 56 21 ambar & flecha 41 31 56 31 ambar & t 49 17 ATP & t 49 35 NADPH :: Las pilas cargadas pasan al estroma | arco 67 26 9 60 380 rojo & t 67 26 Calvin & flecha 96 12 77 20 gris & t 95 7 $\mathrm{CO_2}$ & flecha 74 34 92 43 rojo & t 92 48 azúcar :: El ciclo de Calvin las gasta para fabricar azúcar
 - La fase luminosa carga las pilas; el ciclo de Calvin las gasta. ^2
 - Si apagas la luz, el ciclo de Calvin se para poco después: se queda sin ATP ni NADPH. ^3
 - Algunas bacterias fabrican materia orgánica sin luz, con la energía de reacciones químicas: es la **quimiosíntesis**. ^3
@@ -456,11 +456,11 @@ ej: ¿Por qué un músculo produce ácido láctico en un esfuerzo muy intenso? |
 nombra: Dentro del tilacoide | 1 | FSII ; FSI ; dentro del tilacoide ; estroma ; ATP sintasa ; NADPH ; H⁺ acumulados
 parejas: ¿Dónde ocurre? | Glucólisis = Citosol ; Ciclo de Krebs = Matriz mitocondrial ; Cadena respiratoria = Crestas mitocondriales ; Fase luminosa = Tilacoides ; Ciclo de Calvin = Estroma
 escribe: Explica las dos fases de la fotosíntesis y cómo se conectan. | Fase luminosa, en los tilacoides: la luz mueve electrones y se rompe agua ; Produce oxígeno, ATP y NADPH ; Ciclo de Calvin, en el estroma: fija el $\text{CO}_2$ con la enzima RuBisCO ; Gasta el ATP y el NADPH de la primera para fabricar azúcares
-* ¿De dónde sale el oxígeno que producen las plantas? | Del agua => La luz la rompe en la fase luminosa. | Del $CO_2$ => Su oxígeno acaba en los azúcares y en agua. | De la glucosa => La glucosa es el producto.
+* ¿De dónde sale el oxígeno que producen las plantas? | Del agua => La luz la rompe en la fase luminosa. | Del $\mathrm{CO_2}$ => Su oxígeno acaba en los azúcares y en agua. | De la glucosa => La glucosa es el producto.
 ver: tilacoide luz :: La luz arranca electrones a la clorofila | agua :: El agua los repone y suelta oxígeno ^0
 * ¿Qué pasa con el ciclo de Calvin si se apaga la luz? | Se para poco después => Se agotan el ATP y el NADPH de la fase luminosa. | Sigue toda la noche => Necesita lo que fabrica la luz. | Va más deprisa => Nada lo acelera en la oscuridad.
 ver: cadena [sun] Fase luminosa > [battery-charging] ATP y NADPH > [candy] Ciclo de Calvin: azúcar ^2
-* ¿Qué pasa del tilacoide al ciclo de Calvin? | ATP y NADPH => La energía para fijar el $CO_2$. | glucosa y oxígeno => La glucosa sale del ciclo. | luz y clorofila => Se quedan en el tilacoide.
+* ¿Qué pasa del tilacoide al ciclo de Calvin? | ATP y NADPH => La energía para fijar el $\mathrm{CO_2}$. | glucosa y oxígeno => La glucosa sale del ciclo. | luz y clorofila => Se quedan en el tilacoide.
 * ¿Dónde ocurre la fase luminosa? | en los tilacoides => Allí está la clorofila. | en el estroma => Es el sitio del ciclo de Calvin. | en la matriz => Es de la mitocondria.
 ? ¿Dónde ocurre el ciclo de Calvin? :: En el estroma del cloroplasto.
 ? ¿Qué es la fotólisis del agua? :: La rotura del agua en la fase luminosa: repone electrones y libera oxígeno.
@@ -837,7 +837,7 @@ idea: Se copian cada veinte minutos y se pasan genes. También hacen yogur y lim
 pre: Una bacteria resistente le pasa un plásmido a su vecina. ¿Qué le ocurre a la vecina? | Que se vuelve resistente => Así se extiende la resistencia: por conjugación. | Que muere al recibirlo => El plásmido no la daña. | Que se convierte en virus => El plásmido es ADN de bacteria.
 ## Trabajan para nosotros
 % red [bug] Microorganismos | [wheat] *Saccharomyces*: pan, vino, cerveza ; [milk] *Lactobacillus*: yogur y queso ; [pill] *Penicillium*: antibióticos ; [droplets] Bacterias de depuradora: limpian el agua
-- Las levaduras fermentan azúcar: dan alcohol y $CO_2$. ^1
+- Las levaduras fermentan azúcar: dan alcohol y $\mathrm{CO_2}$. ^1
 - Un hongo dio el primer antibiótico, la penicilina, descubierta por Fleming en 1928. ^3
 - Usar microbios para eliminar contaminantes es la **biorremediación**. ^4
 ! Pensar que la conjugación es reproducción: pasa genes, pero no nacen bacterias nuevas.
@@ -846,7 +846,7 @@ clasifica: ¿Para qué se usa? | Alimentos: yogur, pan, vino ; Medicina: penicil
 escribe: Explica cómo intercambian genes las bacterias y para qué las usamos. | Se reproducen por bipartición, sin mezclar genes ; Conjugación: por un pelo o puente; transformación: ADN suelto ; Transducción: lo lleva un virus ; Usos: yogur, depuración de aguas, antibióticos o insulina
 * Una bacteria recoge ADN suelto de otra muerta. ¿Cómo se llama? | transformación => Lo absorbe del medio. | conjugación => Hace falta contacto entre dos vivas. | transducción => Lo lleva un virus.
 num: Una bacteria se divide cada 20 minutos. ¿Cuántas hay al cabo de 2 horas? | 64 | => Seis divisiones: $2^6$.
-* ¿Qué microorganismo hace subir el pan? | una levadura => Suelta $CO_2$ al fermentar. | una bacteria láctica => Hace yogur. | un bacteriófago => Es un virus.
+* ¿Qué microorganismo hace subir el pan? | una levadura => Suelta $\mathrm{CO_2}$ al fermentar. | una bacteria láctica => Hace yogur. | un bacteriófago => Es un virus.
 * ¿Qué es la biorremediación? | limpiar con microbios => Se comen el contaminante. | curar con antibióticos => Es medicina. | conservar con frío => Solo frena el crecimiento.
 ? ¿Cómo se reproducen las bacterias? :: Por bipartición: copian su ADN y se dividen en dos iguales.
 ? ¿Qué es un antibiótico? :: Una sustancia que mata o frena a las bacterias, como la penicilina.

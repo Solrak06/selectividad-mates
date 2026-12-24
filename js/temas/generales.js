@@ -379,11 +379,11 @@ ver: dib 100 56 | ico m 80 12 7 papel moon & ico b 34 24 9 papel bird & ico r 62
 idea: Un hielo que se derrite y calienta más, un acuerdo que funcionó y un pueblo en el cauce de una rambla.
 ## El calentamiento se alimenta a sí mismo
 % dib 100 56 | poli azul 2,42 98,42 98,54 2,54 & h=poli blanco 42,42 47,33 56,28 66,31 78,42 & bola s 90 9 5.4 ambar & ico f 14 35 6 tierra factory & bola b1 18 26 1.8 gris & bola b2 22 21 2.2 gris & bola b3 27 17 2.6 gris :: Quemamos carbón, petróleo y gas | curva gris 4,16 30,11 55,10 78,13 & t 48 5 CO₂ :: En el aire hay cada vez más | flecha 28 40 32 15 rojo & flecha 35 15 38 38 rojo & t 24 48 calor :: El calor que sube choca y vuelve | quita h & poli blanco 58,42 61,38 66,36 72,42 :: El hielo se derrite | flecha 85 14 52 41 ambar & t 52 48 mar oscuro :: Sin hielo que refleje la luz, el mar la absorbe. Y se calienta más
-- El $CO_2$ y el metano retienen calor. ^2
+- El $\mathrm{CO_2}$ y el metano retienen calor. ^2
 - El hielo blanco refleja la luz. Al derretirse queda mar oscuro, que la absorbe. ^4
 - Un efecto que se refuerza solo es una **retroalimentación positiva**. ^4
 ## Los grandes problemas y qué los frena
-% tabla Problema ; Causa ; Qué lo frena / Calentamiento global ; $CO_2$ y metano ; Menos combustibles fósiles / Agujero de ozono ; CFC ; Protocolo de Montreal / Pérdida de biodiversidad ; Destruir hábitats ; Espacios protegidos / Plásticos en el mar ; Usar y tirar ; Reducir y reutilizar | fila 1 El mayor reto | fila 2 Se está recuperando | fila 3 También la causan las especies invasoras | fila 4 Se rompen en trozos diminutos
+% tabla Problema ; Causa ; Qué lo frena / Calentamiento global ; $\mathrm{CO_2}$ y metano ; Menos combustibles fósiles / Agujero de ozono ; CFC ; Protocolo de Montreal / Pérdida de biodiversidad ; Destruir hábitats ; Espacios protegidos / Plásticos en el mar ; Usar y tirar ; Reducir y reutilizar | fila 1 El mayor reto | fila 2 Se está recuperando | fila 3 También la causan las especies invasoras | fila 4 Se rompen en trozos diminutos
 - El **calentamiento** viene sobre todo de quemar carbón, petróleo y gas. ^0
 - El **ozono** demuestra que un acuerdo mundial funciona. ^1
 - La **biodiversidad** cae al destruir hábitats y con especies invasoras. ^2
@@ -621,7 +621,7 @@ pre: Apagas la tele y la nevera sigue funcionando. ¿Cómo están conectadas? | 
 % formula E=\p1{P}\cdot\p2{t} | la potencia, en kilovatios ; las horas encendido
 - La energía es **potencia por tiempo**.
 - Un aparato de 1000 W durante 1 hora gasta **1 kWh**. Uno de 100 W durante 10 horas, también.
-= Energía consumida: $E=Pt$
+= Energía consumida: $E=P\,t$
 ej: ¿Cuánto cuesta tener un horno de 2000 W encendido 1,5 h si el kWh vale 0,20 €? || $E=2\cdot1{,}5=3$ kWh, así que $3\cdot0{,}20=0{,}60$ €.
 ! Confundir kW con kWh: el primero es potencia; el segundo, energía.
 > Situaciones cotidianas: frenado, electricidad en casa, consumo energético.
@@ -714,25 +714,25 @@ idea: Derretirse no cambia la sustancia; oxidarse, sí. Y los átomos de antes s
 - El hielo derretido sigue siendo agua: cambio **físico**. ^1
 - El óxido ya no es hierro: cambio **químico**, una reacción. ^2
 ## Una reacción: cambiar de pareja
-% dib 100 56 | bola c 18 28 6 gris C & bola h1 10 20 3 papel H & bola h2 26 20 3 papel H & bola h3 10 36 3 papel H & bola h4 26 36 3 papel H & bola o1 44 16 5 rojo O & bola o2 52 16 5 rojo O & bola o3 44 40 5 rojo O & bola o4 52 40 5 rojo O :: Un metano y dos oxígenos | mueve c 70 28 & mueve o1 61 28 & mueve o2 79 28 & mueve o3 32 14 & mueve h1 27 20 & mueve h2 37 20 & mueve o4 32 42 & mueve h3 27 48 & mueve h4 37 48 & t 70 40 $CO_2$ & t 48 14 $H_2O$ & t 48 43 $H_2O$ :: Los mismos átomos, con otras parejas
+% dib 100 56 | bola c 18 28 6 gris C & bola h1 10 20 3 papel H & bola h2 26 20 3 papel H & bola h3 10 36 3 papel H & bola h4 26 36 3 papel H & bola o1 44 16 5 rojo O & bola o2 52 16 5 rojo O & bola o3 44 40 5 rojo O & bola o4 52 40 5 rojo O :: Un metano y dos oxígenos | mueve c 70 28 & mueve o1 61 28 & mueve o2 79 28 & mueve o3 32 14 & mueve h1 27 20 & mueve h2 37 20 & mueve o4 32 42 & mueve h3 27 48 & mueve h4 37 48 & t 70 40 $\mathrm{CO_2}$ & t 48 14 $\mathrm{H_2O}$ & t 48 43 $\mathrm{H_2O}$ :: Los mismos átomos, con otras parejas
 - Antes: un metano y dos moléculas de oxígeno. ^0
-- Después: un $CO_2$ y dos aguas. ^1
+- Después: un $\mathrm{CO_2}$ y dos aguas. ^1
 - Cuenta: hay un carbono, cuatro hidrógenos y cuatro oxígenos antes y después. ^1
 - Por eso la **masa se conserva**: es la ley de **Lavoisier**. ^1
 pre: Quemas papel y la ceniza pesa menos. ¿Dónde está lo que falta? | En los gases => Se han ido al aire: la masa total no cambia. | En la luz de la llama => La luz no se lleva los átomos. | En ningún sitio => Los átomos no desaparecen.
 ## Ajustar: que salgan las cuentas
 % resuelve CH_4+O_2\rightarrow CO_2+H_2O :: un carbono a cada lado: bien => CH_4+O_2\rightarrow CO_2+2\,H_2O :: 4 hidrógenos: hacen falta 2 aguas => CH_4+2\,O_2\rightarrow CO_2+2\,H_2O :: 4 oxígenos a la derecha: 2 moléculas a la izquierda
 - Se cambian los **números de delante**, nunca los pequeños de la fórmula. ^1
-- Los pequeños dicen qué sustancia es: $H_2O_2$ no es agua. ^2
+- Los pequeños dicen qué sustancia es: $\mathrm{H_2O_2}$ no es agua. ^2
 ! Ajustar cambiando los números pequeños de la fórmula: convertirías el agua en otra cosa.
 clasifica: ¿Cambio físico o químico? | Físico: hielo que se derrite, azúcar en el café ; Químico: hierro que se oxida, pan en el horno
 escribe: Diferencia un cambio físico de uno químico y ajusta la combustión del metano. | Físico: la sustancia es la misma, como fundir hielo ; Químico: aparecen sustancias nuevas, como quemar ; $\text{CH}_4+2\text{O}_2\to\text{CO}_2+2\text{H}_2\text{O}$ ; Los átomos son los mismos: la masa se conserva
 * ¿Por qué se conserva la masa en una reacción? | Porque los átomos solo se reordenan => Ley de Lavoisier. | Porque se crean átomos nuevos => No se crean ni se destruyen. | Porque los gases no pesan nada => Sí pesan.
-ver: balanza [flame] Reactivos: 16 g de metano ; 64 g de oxígeno | [cloud] Productos: 44 g de $CO_2$ ; 36 g de agua ^1
+ver: balanza [flame] Reactivos: 16 g de metano ; 64 g de oxígeno | [cloud] Productos: 44 g de $\mathrm{CO_2}$ ; 36 g de agua ^1
 * Calientas agua hirviendo con más fuego. ¿Qué pasa con su temperatura? | Sigue en 100 °C => La energía se usa en separar partículas. | Sube a 120 °C => A presión normal, no mientras hierve. | Baja un poco => Se está calentando.
 ver: estado liquido :: Agua caliente ^0
 * Un clavo se oxida. ¿Qué tipo de cambio es? | químico => Ya no es hierro. | físico => Seguiría siendo la misma sustancia. | de estado => Sigue siendo sólido.
-* ¿Qué número falta en $2\,H_2+O_2\rightarrow\;?\,H_2O$? | 2 => Cuatro hidrógenos y dos oxígenos a cada lado. | 1 => Sobrarían átomos. | 4 => Harían falta más hidrógenos.
+* ¿Qué número falta en $2\,\mathrm{H_2}+\mathrm{O_2}\rightarrow\;?\,\mathrm{H_2O}$? | 2 => Cuatro hidrógenos y dos oxígenos a cada lado. | 1 => Sobrarían átomos. | 4 => Harían falta más hidrógenos.
 ? ¿Qué dice la ley de Lavoisier? :: Que en una reacción química la masa total se conserva.
 ? ¿Qué ocurre con la temperatura durante un cambio de estado? :: No cambia: la energía se usa en separar las partículas.
 ? ¿Qué diferencia un cambio físico de uno químico? :: En el físico la sustancia es la misma; en el químico aparecen sustancias nuevas.
@@ -756,23 +756,23 @@ idea: Un paquete con un número enorme de partículas. Gramos, moles, moles, gra
 ej: ¿Cuántos gramos de CO₂ salen al quemar 16 g de metano? || CH₄ + 2 O₂ → CO₂ + 2 H₂O. $16/16=1$ mol de CH₄ da 1 mol de CO₂: 44 g.
 pre: Una receta pide 2 panes por 1 loncha. Tienes 10 panes y 3 lonchas. ¿Qué limita los bocadillos? | Las lonchas => Con 3 haces 3 y sobra pan. Así funciona el reactivo limitante. | Los panes => Hay para 5 bocadillos. | El plato => No entra en la receta.
 ## Los nombres que caen siempre
-% tabla Fórmula ; Nombre ; Dónde está / $CO_2$ ; Dióxido de carbono ; En lo que espiras / $H_2SO_4$ ; Ácido sulfúrico ; Baterías de coche / $NaOH$ ; Hidróxido de sodio ; Desatascadores / $NH_3$ ; Amoniaco ; Limpieza y abonos | fila 1 «Di» son dos oxígenos | fila 2 Un ácido muy fuerte | fila 3 También llamado sosa | fila 4 Olor inconfundible
+% tabla Fórmula ; Nombre ; Dónde está / $\mathrm{CO_2}$ ; Dióxido de carbono ; En lo que espiras / $\mathrm{H_2SO_4}$ ; Ácido sulfúrico ; Baterías de coche / $\mathrm{NaOH}$ ; Hidróxido de sodio ; Desatascadores / $\mathrm{NH_3}$ ; Amoniaco ; Limpieza y abonos | fila 1 «Di» son dos oxígenos | fila 2 Un ácido muy fuerte | fila 3 También llamado sosa | fila 4 Olor inconfundible
 - Con estos cuatro resuelves muchos ejercicios. ^0
 ! Trabajar con gramos en las proporciones de la reacción: las proporciones son en moles.
 > Ajustar reacciones, calcular masas o interpretar un proceso industrial o ambiental.
-parejas: Nombres | $CO_2$ = dióxido de carbono ; $H_2SO_4$ = ácido sulfúrico ; $NaOH$ = hidróxido de sodio ; $NH_3$ = amoniaco
+parejas: Nombres | $\mathrm{CO_2}$ = dióxido de carbono ; $\mathrm{H_2SO_4}$ = ácido sulfúrico ; $\mathrm{NaOH}$ = hidróxido de sodio ; $\mathrm{NH_3}$ = amoniaco
 escribe: ¿Cuántos moles y moléculas hay en 36 g de agua? ¿Cuántos gramos de $\text{H}_2$ hacen falta para formarla? | Masa molar del agua: 18 g/mol ; $\frac{36}{18}=2$ mol, $1{,}2\cdot10^{24}$ moléculas ; $2\text{H}_2+\text{O}_2\to2\text{H}_2\text{O}$: un mol de hidrógeno por cada mol de agua ; 2 mol de $\text{H}_2$ son 4 g
 num: El agua tiene masa molar 18 g/mol. ¿Cuántos moles hay en 36 g? | 2 | => $n=m/M=36/18$.
-* En $CH_4+2\,O_2\rightarrow CO_2+2\,H_2O$, ¿cuántos moles de oxígeno gastan 3 moles de metano? | 6 => El doble. | 3 => La proporción no es uno a uno. | 2 => Es lo que gasta uno solo.
-* ¿Qué fórmula tiene el ácido sulfúrico? | $H_2SO_4$ => Lleva azufre. | $HCl$ => Es el clorhídrico. | $NaOH$ => Es una base.
+* En $\mathrm{CH_4}+2\,\mathrm{O_2}\rightarrow \mathrm{CO_2}+2\,\mathrm{H_2O}$, ¿cuántos moles de oxígeno gastan 3 moles de metano? | 6 => El doble. | 3 => La proporción no es uno a uno. | 2 => Es lo que gasta uno solo.
+* ¿Qué fórmula tiene el ácido sulfúrico? | $\mathrm{H_2SO_4}$ => Lleva azufre. | $\mathrm{HCl}$ => Es el clorhídrico. | $\mathrm{NaOH}$ => Es una base.
 num: La masa molar del metano es 16 g/mol. ¿Cuántos gramos son 2 moles? | 32 | g => $2\cdot16$.
 ? ¿Cuántas partículas hay en un mol? :: $6{,}022\cdot10^{23}$.
 ? ¿Qué es el reactivo limitante? :: El que se agota primero y decide cuánto producto se forma.
 ? ¿Cómo se calculan los moles a partir de los gramos? :: Dividiendo la masa entre la masa molar: $n=m/M$.
-guia: Quemas 8 g de metano: $CH_4+2\,O_2\rightarrow CO_2+2\,H_2O$. (C = 12, H = 1, O = 16)
-ver: cadena [flame] 8 g de $CH_4$ > [package] Moles de $CH_4$ > [package] Moles de $CO_2$ > [cloud] Gramos de $CO_2$ ^0
+guia: Quemas 8 g de metano: $\mathrm{CH_4}+2\,\mathrm{O_2}\rightarrow \mathrm{CO_2}+2\,\mathrm{H_2O}$. (C = 12, H = 1, O = 16)
+ver: cadena [flame] 8 g de $\mathrm{CH_4}$ > [package] Moles de $\mathrm{CH_4}$ > [package] Moles de $\mathrm{CO_2}$ > [cloud] Gramos de $\mathrm{CO_2}$ ^0
 paso num: ¿Cuántos moles de metano son? | 0,5 | => $M=12+4=16$, y $8/16=0{,}5$.
-paso num: ¿Cuántos moles de $CO_2$ salen? | 0,5 | => Uno por cada metano: mira los coeficientes.
-paso num: ¿Cuántos gramos de $CO_2$ son? | 22 | g => $M=12+32=44$, y $0{,}5\cdot44=22$.
-fin: 8 g de gas natural dan 22 g de $CO_2$: el oxígeno del aire pone el resto.
+paso num: ¿Cuántos moles de $\mathrm{CO_2}$ salen? | 0,5 | => Uno por cada metano: mira los coeficientes.
+paso num: ¿Cuántos gramos de $\mathrm{CO_2}$ son? | 22 | g => $M=12+32=44$, y $0{,}5\cdot44=22$.
+fin: 8 g de gas natural dan 22 g de $\mathrm{CO_2}$: el oxígeno del aire pone el resto.
 `);

@@ -154,7 +154,7 @@ ej: La playa de las Catedrales, en Lugo, tiene arcos. Peñíscola y Gibraltar es
 
 # karst
 ## El karst: agua que disuelve caliza
-Todo depende de una reacción que va y viene: con $CO_2$ el agua disuelve la caliza, y sin él la deposita. Por eso en un paisaje de caliza casi no hay ríos por arriba: van por dentro.
+Todo depende de una reacción que va y viene: con $\mathrm{CO_2}$ el agua disuelve la caliza, y sin él la deposita. Por eso en un paisaje de caliza casi no hay ríos por arriba: van por dentro.
 ej: La Ciudad Encantada de Cuenca, el Torcal de Antequera, las cuevas de Nerja. Una estalactita crece alrededor de un centímetro por siglo.
 ## La roca también manda
 Al describir una foto, separa tres causas: la roca, el clima y las fracturas. La combinación da el nombre: relieve granítico, cárstico, arcilloso o en cuesta, con capas duras y blandas.
@@ -202,7 +202,7 @@ ej: Las Canarias no tienen que ver con las orogenias: la más antigua, Fuerteven
 # capas-fluidas
 ## De qué está hecho el aire
 El vapor de agua va aparte, porque cambia mucho de un sitio a otro: casi nada en un desierto, hasta un 4 % en la selva. Los gases que atrapan calor son una parte mínima, pero deciden la temperatura.
-ej: El $CO_2$ ha pasado de unas 280 partes por millón antes de la industria a más de 420.
+ej: El $\mathrm{CO_2}$ ha pasado de unas 280 partes por millón antes de la industria a más de 420.
 ## La atmósfera por pisos
 Las capas se separan por cómo cambia la temperatura: baja en la troposfera, sube en la estratosfera (el ozono absorbe radiación), vuelve a bajar en la mesosfera y sube en la termosfera.
 ej: En la troposfera baja unos 6,5 °C por kilómetro: con 20 °C en la playa, a 2000 metros de altura hay unos 7.
@@ -235,7 +235,7 @@ ej: Es una manta: con una duermes bien; si te ponen cinco, te sobra calor aunque
 Condiciones: noche larga, cielo despejado, sin viento y, a menudo, un valle. Hay dos tipos de smog: el de invierno, con humo y azufre, y el de verano, fotoquímico, con ozono, que se forma con sol.
 ej: Desde la sierra, la boina gris de Madrid en enero.
 ## Dos problemas que se confunden
-Tabla mental. Ozono: CFC, estratosfera, deja pasar ultravioleta. Efecto invernadero: $CO_2$ y metano, troposfera, retiene calor. El ozono de abajo, en cambio, es un contaminante.
+Tabla mental. Ozono: CFC, estratosfera, deja pasar ultravioleta. Efecto invernadero: $\mathrm{CO_2}$ y metano, troposfera, retiene calor. El ozono de abajo, en cambio, es un contaminante.
 ej: El protocolo de Montreal es de 1987 y se cita como ejemplo de que un acuerdo mundial puede funcionar.
 ## Lluvia ácida
 Efectos: acidifica lagos, quema hojas, quita nutrientes al suelo y deshace la piedra caliza. Como cruza fronteras, hace falta un acuerdo entre países.

@@ -320,7 +320,7 @@ Lo que hace cada una: alfa, $A$ baja 4 y $Z$ baja 2. Beta menos, $A$ igual y $Z$
 ej: El radón en sótanos emite alfa. Fuera del cuerpo no pasa la piel; respirado, es peligroso.
 ## Escribir la reacción
 Escribe los números y resuelve como un puzle: la suma de arriba a la izquierda tiene que ser la de la derecha, y lo mismo abajo. El neutrón es $^1_0n$; el electrón, $^{\ 0}_{-1}e$.
-ej: $^{226}_{88}Ra\rightarrow{}^{222}_{86}Rn+{}^4_2He$. Comprueba: $222+4=226$ y $86+2=88$.
+ej: $^{226}_{88}\mathrm{Ra}\rightarrow{}^{222}_{86}\mathrm{Rn}+{}^4_2\mathrm{He}$. Comprueba: $222+4=226$ y $86+2=88$.
 
 # desintegracion
 ## Cada cierto tiempo, la mitad

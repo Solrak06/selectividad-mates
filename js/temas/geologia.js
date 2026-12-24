@@ -470,20 +470,20 @@ fin: Un valle glaciar, aunque hoy no quede hielo.
 idea: Una gota abre la cueva y otra la decora. La roca decide el paisaje.
 ## El karst: agua que disuelve caliza
 % karst grietas | cueva | estalactitas | dolina
-- La lluvia recoge $CO_2$ y se vuelve algo ácida. Entra por las grietas de la caliza. ^0
+- La lluvia recoge $\mathrm{CO_2}$ y se vuelve algo ácida. Entra por las grietas de la caliza. ^0
 - La va disolviendo: primero surcos (**lapiaz**), luego **cuevas**. ^1
-- Dentro ocurre al revés: la gota pierde $CO_2$ y deja calcita. Arriba, **estalactitas**; abajo, **estalagmitas**. ^2
+- Dentro ocurre al revés: la gota pierde $\mathrm{CO_2}$ y deja calcita. Arriba, **estalactitas**; abajo, **estalagmitas**. ^2
 - Si el techo se hunde, aparece una **dolina**. ^3
 ## La roca también manda
 % dib 100 56 | linea 2 40 98 40 tierra & bola g1 9 34 6 gris & bola g2 20 33 7 gris & bola g3 29 36 4 gris & bola g4 15 22 5.4 gris & t 17 46 granito & t 17 51 bolos :: Se agrieta en bloques y las esquinas se redondean | poli #d9d2c2 36,40 36,14 47,14 50,19 53,14 65,14 65,40 & +forma #3b3a40 40,38 41,28 48,25 57,26 62,31 61,38 & +poli #d9d2c2 46,25 48,25 47,31 & +poli #d9d2c2 53,25 55,25 54,30 & +poli #d9d2c2 46,38 48,38 47,34 & t 50 46 caliza & t 50 51 cuevas y dolinas :: El agua con CO₂ la disuelve por dentro | poli #c9793f 70,40 70,20 74,14 77,26 80,12 84,28 87,13 90,25 94,15 97,22 97,40 & linea 77 27 76 39 #8a4a1e & linea 84 29 83.4 39 #8a4a1e & linea 90 26 90.6 39 #8a4a1e & t 83.5 46 arcilla & t 83.5 51 cárcavas :: La lluvia se la lleva y abre surcos
 - El mismo clima deja paisajes distintos según la roca. ^0
 - El granito acaba en bolas; la caliza, en cuevas; la arcilla, en surcos profundos llamados **cárcavas**. ^2
-! Decir que el agua pura disuelve la caliza: hace falta el $CO_2$ que la vuelve ácida.
+! Decir que el agua pura disuelve la caliza: hace falta el $\mathrm{CO_2}$ que la vuelve ácida.
 pre: Dos montes tienen la misma lluvia. Uno tiene cuevas; el otro, bolas de piedra. ¿Qué cambia? | La roca => Caliza en uno, granito en el otro. | El clima => Es el mismo en los dos. | La edad => No explica formas tan distintas.
 > Bloque de un paisaje de caliza: nombrar lapiaz, dolina, cueva, estalactita.
 parejas: Cada roca, con su paisaje | granito = bolas ; caliza = cuevas ; arcilla = cárcavas ; yeso = hundimientos
 escribe: Explica cómo se forma una cueva en la caliza. | El agua de lluvia toma $\text{CO}_2$ y se vuelve un poco ácida ; Disuelve la caliza por las grietas: es la carbonatación ; Se forman galerías y simas; en la superficie, dolinas y lapiaz ; El goteo deposita calcita: estalactitas y estalagmitas
-* ¿Cómo se forma una estalactita? | La gota pierde $CO_2$ y deja calcita => Es la disolución al revés. | El agua del techo se congela => Eso es un carámbano. | Cae barro del techo y se seca => Está hecha de calcita.
+* ¿Cómo se forma una estalactita? | La gota pierde $\mathrm{CO_2}$ y deja calcita => Es la disolución al revés. | El agua del techo se congela => Eso es un carámbano. | Cae barro del techo y se seca => Está hecha de calcita.
 ver: dib 100 56 | caja t 50 8 90 12 claro techo & poli papel 44,14 56,14 50,32 & bola g 50 36 2 azul :: Una gota cuelga del techo | mueve g 50 50 :: Cae, pero algo se queda ^0
 * ¿Qué cae del techo de una cueva hacia abajo? | una estalactita => Crece gota a gota. | una estalagmita => Sube desde el suelo. | una dolina => Es un hoyo en la superficie.
 * Un paisaje de bolas de piedra redondeadas, ¿de qué roca es? | granito => Se deshace por las esquinas. | caliza => Deja cuevas y surcos. | arcilla => Deja cárcavas.
@@ -621,7 +621,7 @@ idea: El Sol calienta el ecuador, el aire sube, llueve y baja seco sobre el desi
 % puntos 100 | 78 Nitrógeno ; 21 Oxígeno ; 1 Argón y otros
 - De cada 100 partes de aire seco, 78 son **nitrógeno**. ^0
 - 21 son **oxígeno**. ^1
-- El resto es sobre todo argón. El $CO_2$ no llega ni a la décima parte de una de esas cien, y aun así importa mucho. ^2
+- El resto es sobre todo argón. El $\mathrm{CO_2}$ no llega ni a la décima parte de una de esas cien, y aun así importa mucho. ^2
 ## La atmósfera por pisos
 % capas [sparkles] Termosfera => auroras ; [star] Mesosfera => se queman los meteoros ; [shield] Estratosfera => ozono: filtra los rayos ultravioleta ; [cloud] Troposfera => nubes, lluvia y vida
 - **Troposfera**: hasta unos 12 km. Aquí ocurre el tiempo, y cuanto más subes, más frío hace.
@@ -695,7 +695,7 @@ idea: Demasiada manta, un agujero, una tapadera y un lago sin aire.
 ## El efecto invernadero
 % aire invernadero
 - La luz del Sol entra y calienta el suelo.
-- El suelo devuelve calor, y el $CO_2$, el metano y el vapor de agua retienen una parte.
+- El suelo devuelve calor, y el $\mathrm{CO_2}$, el metano y el vapor de agua retienen una parte.
 - Es **natural y necesario**: sin él, la Tierra estaría helada.
 - El problema es su **aumento**, por quemar carbón, petróleo y gas.
 ## La tapadera sobre la ciudad
@@ -707,7 +707,7 @@ idea: Demasiada manta, un agujero, una tapadera y un lago sin aire.
 % dib 100 56 | poli verde 3,38 45,38 45,42 3,42 & poli #ffd9a8 3,24 45,24 45,38 3,38 & +bola g0 9 28 1.7 gris & +bola g1 18 26.6 1.7 gris & +bola g2 27 28 1.7 gris & +bola g3 36 26.6 1.7 gris & +bola g4 42 28 1.7 gris & +flecha 14 36 14 30 rojo & +flecha 24 30 24 36 rojo & +flecha 34 36 34 30 rojo & t 24 12 calentamiento & t 24 18 CO₂ y metano & t 24 47 abajo: troposfera :: Los gases de abajo no dejan salir el calor | poli verde 55,38 97,38 97,42 55,42 & poli #8fb6ff 55,20 71,20 71,24 55,24 & poli #8fb6ff 81,20 97,20 97,24 81,24 & +flecha 76 8 76 36 lila & +flecha 62 8 62 18 lila & +flecha 90 8 90 18 lila & t 63 29 ozono & t 76 4 radiación ultravioleta & t 76 47 arriba: estratosfera :: Los CFC rompen la capa de arriba y entra más radiación
 - Son problemas distintos con causas distintas.
 - Los CFC se usaban en aerosoles y neveras. Se prohibieron con el **protocolo de Montreal** y la capa se está recuperando. ^1
-pre: Dejar de usar CFC, ¿qué problema arregla? | El agujero de ozono => Por eso la capa se está recuperando. | El cambio climático => Su causa principal es el $CO_2$. | La lluvia ácida => Viene de óxidos de azufre y nitrógeno.
+pre: Dejar de usar CFC, ¿qué problema arregla? | El agujero de ozono => Por eso la capa se está recuperando. | El cambio climático => Su causa principal es el $\mathrm{CO_2}$. | La lluvia ácida => Viene de óxidos de azufre y nitrógeno.
 ## Lluvia ácida
 % dib 100 56 | linea 2 42 98 42 tierra & poli gris 5,42 5,30 20,30 20,42 & poli gris 8,30 8,18 11,18 11,30 & poli gris 14,30 14,21 17,21 17,30 & t 13 47 se quema carbón :: Centrales, fábricas y coches | bola h1 10 14 2.6 gris & bola h2 16 17 2.6 gris & mueve h1 28 9 & mueve h2 33 12 & flecha 18 12 25 10 gris & t 28 3.4 óxidos :: Suben óxidos de azufre y de nitrógeno | bola n1 50 12 5 #8f94a6 & bola n2 58 9 6.6 #8f94a6 & bola n3 66 12 5 #8f94a6 & mueve h1 46 11 & mueve h2 48 14 & linea 50 19 48 26 lila & linea 56 19 54 26 lila & linea 62 19 60 26 lila & linea 68 19 66 26 lila & t 58 4 con agua, ácido :: En la nube se mezclan con el agua | poli #7fb2f0 46,42 62,42 60,46 48,46 & fig a1 70 34 15 #b58a4a arbol & fig a2 79 34 15 #b58a4a arbol & fig e 91 33 17 #b9bfcc estatua & t 54 51 lagos & t 74 47 bosques & t 91 47 piedra :: Cae, a veces en otro país, y daña lo que toca
 - Los óxidos de **azufre** y **nitrógeno** se convierten en ácidos en las nubes. ^2
@@ -726,7 +726,7 @@ escribe: Diferencia el efecto invernadero del agujero de ozono y explica la eutr
 ver: cadena [sprout] Llega abono > [waves] Crecen algas > [bug] Las bacterias las descomponen ^1
 * ¿Qué hace un gas de efecto invernadero? | Retiene parte del calor del suelo => Lo absorbe y lo devuelve. | Frena los rayos ultravioleta => Eso lo hace el ozono. | Tapa la luz del Sol => La luz visible pasa.
 ver: aire invernadero :: Sigue las flechas ^0
-* ¿Qué gases dañaron la capa de ozono? | los CFC => De aerosoles y neveras. | el $CO_2$ y el metano => Aumentan el efecto invernadero. | los óxidos de azufre => Dan lluvia ácida.
+* ¿Qué gases dañaron la capa de ozono? | los CFC => De aerosoles y neveras. | el $\mathrm{CO_2}$ y el metano => Aumentan el efecto invernadero. | los óxidos de azufre => Dan lluvia ácida.
 * Un río tiene una DBO muy alta. ¿Qué indica? | mucha materia orgánica => Los microbios gastan más oxígeno. | mucho oxígeno => Es lo que falta. | mucha sal => La DBO no la mide.
 ? ¿Qué mide la DBO? :: El oxígeno que consumen los microorganismos para descomponer la materia orgánica del agua: cuanto mayor, más contaminada.
 ? ¿Qué es una inversión térmica? :: Una capa de aire caliente sobre otra fría que impide que suba la contaminación.
@@ -760,7 +760,7 @@ pre: De una roca se saca cinabrio para obtener mercurio y se tira el cuarzo. ¿Q
 ## De dónde sale la energía
 % dib 100 56 | poli #6b5a4a 3,22 31,22 31,42 3,42 & +poli #1b1b1f 6,33 28,31 28,37 6,39 & linea 17 32 17 12 tinta & poli gris 13,22 17,12 21,22 & bola h1 24 9 2.6 gris & bola h2 28 6 3.4 gris & t 17 47 fósiles & t 17 53 emiten CO₂ :: Restos de seres vivos de hace millones de años. No se reponen | poli #b5bccc 38,42 41,30 40,16 54,16 53,30 56,42 & bola v1 47 11 3 claro & bola v2 52 7 4 claro & ico r 47 32 4.4 ambar radiation & t 48 47 nuclear & t 48 53 deja residuos :: No emite CO₂ al funcionar, pero sus residuos duran muchísimo | linea 78 42 78 18 gris & linea 78 18 78 6 tinta & linea 78 18 68 24 tinta & linea 78 18 88 24 tinta & +bola b 78 18 1.8 gris & ico s 92 9 5 ambar sun & poli #2c57b8 86,42 89,33 98,33 95,42 & t 80 47 renovables & t 82 53 dependen del tiempo :: Sol, viento y agua se reponen solos, pero no siempre hay
 - Las fósiles son restos de seres vivos enterrados hace millones de años. ^0
-- La nuclear no emite $CO_2$ al funcionar, pero deja residuos peligrosos durante muchísimo tiempo. ^1
+- La nuclear no emite $\mathrm{CO_2}$ al funcionar, pero deja residuos peligrosos durante muchísimo tiempo. ^1
 - La **geotérmica** aprovecha el calor interno de la Tierra. ^2
 ! Usar «recurso» y «reserva» como si fueran lo mismo.
 > Clasificar recursos y comparar dos fuentes de energía.
@@ -770,7 +770,7 @@ escribe: Explica la diferencia entre recurso y reserva, y entre mena y ganga. | 
 ver: acuifero lluvia :: La lluvia lo llena | pozo ^0
 * Sube el precio del litio. ¿Qué aumenta? | Las reservas => Compensa extraer más yacimientos. | Los recursos => El litio que hay es el mismo. | La ganga => Es el material que se desecha.
 ver: dib 100 56 | caja r 50 30 90 40 tierra & t 50 6 todo el litio que existe & caja s 28 30 40 32 naranja lo que compensa sacar :: Dos cajas, una dentro de otra | quita s & caja s2 42 30 68 32 naranja lo que compensa sacar :: Con mejor precio, compensa más ^0
-* ¿Cuál de estas energías no emite $CO_2$ al funcionar y no es renovable? | la nuclear => Usa uranio. | la eólica => Es renovable. | la del gas => Emite al quemarse.
+* ¿Cuál de estas energías no emite $\mathrm{CO_2}$ al funcionar y no es renovable? | la nuclear => Usa uranio. | la eólica => Es renovable. | la del gas => Emite al quemarse.
 * Una mina saca 5 kg de cobre por tonelada de roca. ¿Qué son los otros 995 kg? | la ganga => Lo que acompaña a la mena. | la mena => Es el mineral que interesa. | la reserva => Es lo que compensa extraer.
 ? ¿Qué es la capacidad de asimilación del medio? :: La cantidad de residuo que puede absorber sin degradarse. Es limitada.
 ? ¿Qué diferencia un recurso de una reserva? :: El recurso es todo lo que existe; la reserva, la parte que hoy se puede extraer con beneficio.
@@ -882,7 +882,7 @@ pre: Un pueblo monta sirenas para avisar de una crecida. ¿Qué está haciendo? 
 - **Internos**: los mueve el calor de la Tierra. ^0
 - **Externos**: los mueven el agua y la gravedad. ^2
 ## Riesgos que creamos nosotros
-% compara filas: Causa ; Qué ocurre | [thermometer] Clima: $CO_2$ y metano ; Más sequías y lluvias fuertes | [shield-off] Agujero de ozono: CFC ; Más rayos ultravioleta | [droplets] Acuíferos: Extraer de más y abonar ; Intrusión salina y nitratos
+% compara filas: Causa ; Qué ocurre | [thermometer] Clima: $\mathrm{CO_2}$ y metano ; Más sequías y lluvias fuertes | [shield-off] Agujero de ozono: CFC ; Más rayos ultravioleta | [droplets] Acuíferos: Extraer de más y abonar ; Intrusión salina y nitratos
 - El **efecto invernadero** natural es necesario; lo peligroso es su aumento.
 - Un acuífero puede ser **libre** (la lluvia le entra desde arriba) o **confinado** (entre dos capas impermeables).
 - La **eutrofización** la causan los nitratos y los fosfatos.

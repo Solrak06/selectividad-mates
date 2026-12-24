@@ -122,13 +122,13 @@ ej: Dos hermanos comparten de media la mitad de sus genes, pero cada uno recibe 
 La energía está en el enlace entre el segundo y el tercer fosfato. No se almacena: tienes unos pocos gramos y se gastan y rehacen sin parar.
 ej: Al cabo de un día, una persona recicla más o menos su propio peso en ATP.
 ## Dos direcciones
-Las dos direcciones usan mensajeros: el ATP lleva energía, y NADH y NADPH, electrones. Según de dónde saquen el carbono, los seres vivos son autótrofos, del $CO_2$, o heterótrofos, de la materia orgánica.
+Las dos direcciones usan mensajeros: el ATP lleva energía, y NADH y NADPH, electrones. Según de dónde saquen el carbono, los seres vivos son autótrofos, del $\mathrm{CO_2}$, o heterótrofos, de la materia orgánica.
 ej: Digerir y respirar, catabolismo. Fabricar músculo o almidón, anabolismo.
 ## Primera parada: la glucólisis
 Primero se gastan 2 ATP para activar la glucosa y luego se producen 4: por eso el saldo es 2. La hacen casi todos los seres vivos, señal de que es muy antigua.
 ej: Los glóbulos rojos no tienen mitocondrias: viven solo de la glucólisis.
 ## Dentro de la mitocondria: el ciclo de Krebs
-Por glucosa, sumando las dos vueltas: 6 NADH, 2 FADH₂, 2 GTP (equivalen a ATP) y 4 $CO_2$. Los otros 2 $CO_2$ salieron antes, al formarse el acetil-CoA.
+Por glucosa, sumando las dos vueltas: 6 NADH, 2 FADH₂, 2 GTP (equivalen a ATP) y 4 $\mathrm{CO_2}$. Los otros 2 $\mathrm{CO_2}$ salieron antes, al formarse el acetil-CoA.
 ej: Las grasas también entran por aquí: se cortan en trozos de dos carbonos, la β-oxidación, y pasan a acetil-CoA.
 
 # respiracion
@@ -147,11 +147,11 @@ ej: Pan y cerveza usan la misma levadura. En el pan el alcohol se evapora en el 
 Hay dos fotosistemas en serie, el II y el I. El agua repone los electrones del II, y al pasar de uno a otro se bombean protones, igual que en la mitocondria. Se comprobó con agua marcada con oxígeno-18: el oxígeno que salía era el del agua.
 ej: Mete una planta acuática bajo una lámpara: al acercar la luz salen más burbujas.
 ## Fotosíntesis: ciclo de Calvin
-Tres pasos: fijar el $CO_2$, reducirlo con ATP y NADPH, y regenerar la molécula de 5 carbonos. Para sacar una glucosa hay que dar seis vueltas.
+Tres pasos: fijar el $\mathrm{CO_2}$, reducirlo con ATP y NADPH, y regenerar la molécula de 5 carbonos. Para sacar una glucosa hay que dar seis vueltas.
 ej: La RuBisCO es lenta y a veces se equivoca y coge oxígeno. Se compensa con cantidad: es de las proteínas más abundantes del planeta.
 ## Las dos fases, juntas
-Cuando te dan una gráfica de fotosíntesis frente a luz, sube y luego se queda plana: a partir de ahí manda otro factor, el $CO_2$ o la temperatura.
-ej: Compara: respiración, glucosa más oxígeno dan $CO_2$, agua y energía. Fotosíntesis, lo mismo al revés, y la energía la pone la luz.
+Cuando te dan una gráfica de fotosíntesis frente a luz, sube y luego se queda plana: a partir de ahí manda otro factor, el $\mathrm{CO_2}$ o la temperatura.
+ej: Compara: respiración, glucosa más oxígeno dan $\mathrm{CO_2}$, agua y energía. Fotosíntesis, lo mismo al revés, y la energía la pone la luz.
 
 # genetica-molecular
 ## Cómo es el ADN

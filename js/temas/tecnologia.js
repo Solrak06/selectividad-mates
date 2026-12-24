@@ -941,8 +941,8 @@ idea: Primero no gastar, después reparar y, solo al final, reciclar.
 ## De dónde sale la energía
 % compara filas: Se agota ; Ejemplos | [wind] Renovable: No ; Sol, viento, agua, biomasa | [factory] No renovable: Sí ; Gas, carbón, petróleo, uranio
 - **Renovable**: se repone tan rápido como se gasta.
-- La nuclear casi no emite $CO_2$, pero **no** es renovable: el uranio se acaba.
-pre: ¿Cuál de estas fuentes contamina poco el aire, pero se agota? | La nuclear => El uranio no se repone. | La solar => El Sol sale cada día. | El gas => Se agota, y además emite $CO_2$.
+- La nuclear casi no emite $\mathrm{CO_2}$, pero **no** es renovable: el uranio se acaba.
+pre: ¿Cuál de estas fuentes contamina poco el aire, pero se agota? | La nuclear => El uranio no se repone. | La solar => El Sol sale cada día. | El gas => Se agota, y además emite $\mathrm{CO_2}$.
 ## Hecho para durar poco
 % dib 100 56 | caja m 28 26 23 42 negro & caja p 28 26 19 35 cielo & ico b 28 24 6.5 verde battery :: Nuevo, funciona bien | quita b & ico c 28 24 6.5 rojo battery-low & t 28 37 dos años :: A los dos años la batería no aguanta | ico d 28 11 4 ambar lock & t 28 51 va pegada: no se cambia :: Programada: se diseñó para que durase poco | caja n 73 26 23 42 rosa & caja q 73 26 19 35 cielo & ico e 73 22 6.5 rosa megaphone & t 73 34 el nuevo :: Percibida: el tuyo funciona, pero te convencen de que ya es viejo
 - **Obsolescencia programada**: diseñar algo para que dure poco. ^2
@@ -953,7 +953,7 @@ clasifica: ¿Renovable? | Renovable: solar, eólica, hidráulica, biomasa ; No r
 escribe: Compara la economía lineal con la circular y propón tres medidas para un electrodoméstico. | Lineal: extraer, fabricar, usar y tirar ; Circular: los materiales vuelven a usarse ; Medidas: que se pueda reparar, piezas de repuesto y materiales fáciles de separar ; Obsolescencia programada: se diseña para durar poco
 * ¿Qué es la obsolescencia programada? | Diseñar un producto para que dure poco => Aumenta los residuos y el consumo. | Que un producto pase de moda => Eso es obsolescencia percibida. | Reciclar un producto al final => Es otra cosa.
 ver: cadena [smartphone] Funciona > [battery-low] Falla a los dos años > [trash-2] Compras otro ^2
-* La central nuclear casi no emite $CO_2$. ¿Es renovable? | Es no renovable => El uranio se agota. | Es renovable del todo => Confundes emisiones con reservas. | Es renovable si es nueva => No depende de la central.
+* La central nuclear casi no emite $\mathrm{CO_2}$. ¿Es renovable? | Es no renovable => El uranio se agota. | Es renovable del todo => Confundes emisiones con reservas. | Es renovable si es nueva => No depende de la central.
 ver: dib 100 56 | ico n 50 24 12 ambar atom & t 50 44 uranio: se saca de minas ^0
 * ¿Qué va antes en una economía circular? | reducir => Lo que no se gasta no hay que arreglarlo. | reciclar => Es lo último. | tirar => Es lo que se quiere evitar.
 * Un móvil funciona, pero parece anticuado. ¿Qué obsolescencia es? | percibida => Te convencen de cambiarlo. | programada => Estaría hecho para romperse. | ninguna => Es un caso muy común.

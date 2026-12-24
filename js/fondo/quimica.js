@@ -26,7 +26,7 @@ Para escribir la configuración, sigue el diagrama de diagonales y ve sumando el
 ej: Fósforo, $Z=15$: $1s^2\,2s^2\,2p^6\,3s^2\,3p^3$. Por Hund, tres electrones sin emparejar.
 ## Al quitar electrones, salen primero los 4s
 Truco: escribe la configuración ordenada por niveles, no por orden de llenado, y quita desde el final. En los aniones es más fácil: solo hay que añadir.
-ej: $Fe^{3+}$ pierde los dos 4s y un 3d: queda $[Ar]\,3d^5$, a medio llenar. Por eso es tan estable.
+ej: $\mathrm{Fe^{3+}}$ pierde los dos 4s y un 3d: queda $[\mathrm{Ar}]\,3d^5$, a medio llenar. Por eso es tan estable.
 
 # tabla-periodica
 ## Cómo está ordenada
@@ -48,10 +48,10 @@ ej: Valores 738, 1451, 7733 y 10543 kJ/mol. El salto está entre la segunda y la
 # iones
 ## Los iones cambian de tamaño
 Un catión pierde capa o repulsión; un anión gana repulsión con el mismo núcleo. Los metales forman cationes y los no metales, aniones.
-ej: El radio del sodio es de unos 186 pm y el de $Na^+$, 102. El del cloro, unos 99, y el de $Cl^-$, 181.
+ej: El radio del sodio es de unos 186 pm y el de $\mathrm{Na^+}$, 102. El del cloro, unos 99, y el de $\mathrm{Cl^-}$, 181.
 ## Mismos electrones, distinto núcleo
 Pasos: comprueba que tienen los mismos electrones, cuenta los protones de cada uno y ordena al revés. Es de las preguntas más seguras del examen.
-ej: $S^{2-}$, $Cl^-$, $K^+$ y $Ca^{2+}$ tienen 18 electrones. Protones: 16, 17, 19 y 20. El mayor es $S^{2-}$ y el menor, $Ca^{2+}$.
+ej: $\mathrm{S^{2-}}$, $\mathrm{Cl^-}$, $\mathrm{K^+}$ y $\mathrm{Ca^{2+}}$ tienen 18 electrones. Protones: 16, 17, 19 y 20. El mayor es $\mathrm{S^{2-}}$ y el menor, $\mathrm{Ca^{2+}}$.
 ## Electronegatividad y afinidad electrónica
 No las confundas: la electronegatividad es de un átomo dentro de un enlace y no tiene unidades; la afinidad es una energía, de un átomo suelto. La diferencia de electronegatividad dice cómo es un enlace.
 ej: Flúor 4,0 y sodio 0,9: enlace iónico. Cloro 3,2 e hidrógeno 2,2: covalente polar. Dos cloros: apolar.
@@ -61,28 +61,28 @@ ej: Si comparas N y O en el examen, dibuja las cajas de los 2p: tres flechas sue
 
 # enlace
 ## Enlace iónico: uno cede y otro gana
-No se forma una molécula suelta, sino una red enorme: $NaCl$ solo dice que hay un ion de cada. La fórmula sale de equilibrar cargas.
-ej: Magnesio cede dos electrones y cloro gana uno: hacen falta dos cloros, $MgCl_2$. Aluminio y oxígeno: $Al_2O_3$.
+No se forma una molécula suelta, sino una red enorme: $\mathrm{NaCl}$ solo dice que hay un ion de cada. La fórmula sale de equilibrar cargas.
+ej: Magnesio cede dos electrones y cloro gana uno: hacen falta dos cloros, $\mathrm{MgCl_2}$. Aluminio y oxígeno: $\mathrm{Al_2O_3}$.
 ## Enlace covalente: compartir
 Más parejas compartidas, enlace más corto y más fuerte. En el modelo de enlace de valencia, el sencillo es un enlace sigma, de frente; el doble añade un pi, de lado; el triple, dos pi.
-ej: $N_2$ tiene un triple enlace, y romperlo cuesta 945 kJ/mol. Por eso el aire es tan poco reactivo.
+ej: $\mathrm{N_2}$ tiene un triple enlace, y romperlo cuesta 945 kJ/mol. Por eso el aire es tan poco reactivo.
 ## Estructura de Lewis, paso a paso
 Comprobación rápida: suma los electrones que has dibujado (dos por raya, dos por par libre) y mira que coincidan con los del principio. Si es un ion, suma uno por cada carga negativa o resta uno por cada positiva.
-ej: $CO_2$: $4+6+6=16$. Con enlaces sencillos el carbono se queda en 4, así que van dos dobles: O=C=O.
+ej: $\mathrm{CO_2}$: $4+6+6=16$. Con enlaces sencillos el carbono se queda en 4, así que van dos dobles: O=C=O.
 
 # geometria
 ## Los pares se repelen
 Infla globos y átalos por el nudo: con dos se ponen en línea; con tres, en triángulo; con cuatro, en tetraedro. Los pares hacen lo mismo. Un doble o un triple cuenta como un solo grupo.
-ej: $CH_4$: cuatro pares, ninguno libre, tetraedro de 109,5°.
+ej: $\mathrm{CH_4}$: cuatro pares, ninguno libre, tetraedro de 109,5°.
 ## El par libre también empuja
 Dos preguntas distintas: cómo se colocan los pares y qué forma se ve. En el amoniaco los pares forman un tetraedro, pero la forma que se nombra es la de los átomos: pirámide trigonal.
-ej: $PCl_3$ es igual: fósforo con tres enlaces y un par libre.
+ej: $\mathrm{PCl_3}$ es igual: fósforo con tres enlaces y un par libre.
 ## Dos pares libres: el agua
 Dos pares libres aprietan más que uno: de 109,5° a 107° y a 104,5°. Si el agua fuera recta, sería apolar, herviría muy por debajo de cero y no habría vida como la conocemos.
 ej: Acerca un globo frotado a un chorrito de agua: se desvía, porque sus moléculas son polares.
 ## Enlaces polares, molécula apolar
 Regla corta: si alrededor del átomo central todo es igual y no hay pares libres, la molécula es apolar. Si algo rompe la simetría, es polar.
-ej: $CCl_4$ es apolar. Cambia un cloro por un hidrógeno, $CHCl_3$, y pasa a ser polar.
+ej: $\mathrm{CCl_4}$ es apolar. Cambia un cloro por un hidrógeno, $\mathrm{CHCl_3}$, y pasa a ser polar.
 ## La tabla que hay que saber
 Apréndela por número de pares: 2, $sp$, lineal, 180°; 3, $sp^2$, triangular, 120°; 4, $sp^3$, tetraedro, 109,5°. La hibridación se decide con los pares totales; el nombre de la forma, con los átomos.
 ej: El eteno tiene tres grupos en cada carbono: $sp^2$ y plano. El etino, dos: $sp$ y recto.
@@ -96,21 +96,21 @@ El modelo se llama del mar de electrones. Explica las cuatro propiedades típica
 ej: Con un gramo de oro se hace un hilo de más de dos kilómetros.
 ## Redes covalentes
 No los confundas con las sustancias moleculares: los dos tienen enlaces covalentes, pero aquí no hay moléculas. Fundir diamante es romper enlaces fuertes.
-ej: Pregunta típica: por qué $SiO_2$ es un sólido durísimo y $CO_2$, un gas. El primero es una red; el segundo, moléculas sueltas unidas por London.
+ej: Pregunta típica: por qué $\mathrm{SiO_2}$ es un sólido durísimo y $\mathrm{CO_2}$, un gas. El primero es una red; el segundo, moléculas sueltas unidas por London.
 ## Sustancias moleculares
 La pregunta trampa es qué se rompe al hervir. Se rompen las fuerzas entre moléculas, no los enlaces de dentro. Si se rompieran, el agua se convertiría en hidrógeno y oxígeno.
-ej: El vapor de una olla sigue siendo $H_2O$. El yodo pasa directamente de sólido a gas morado.
+ej: El vapor de una olla sigue siendo $\mathrm{H_2O}$. El yodo pasa directamente de sólido a gas morado.
 
 # intermoleculares
 ## Tres fuerzas entre moléculas
 Todas las moléculas tienen London. Las polares, además, dipolo-dipolo. Y algunas de estas, además, enlace de hidrógeno. Al comparar, busca primero si alguna forma enlaces de hidrógeno.
-ej: Etanol, $C_2H_5OH$, y dimetil éter, $CH_3OCH_3$, pesan lo mismo. El etanol hierve a 78 °C y el éter, a −24 °C: el etanol tiene O−H.
+ej: Etanol, $\mathrm{C_2H_5OH}$, y dimetil éter, $\mathrm{CH_3OCH_3}$, pesan lo mismo. El etanol hierve a 78 °C y el éter, a −24 °C: el etanol tiene O−H.
 ## La sorpresa del agua
 Lo mismo ocurre con el amoniaco en su grupo y con el fluoruro de hidrógeno en el suyo. Los enlaces de hidrógeno también explican que el hielo flote: dejan huecos, y el sólido ocupa más que el líquido.
-ej: $H_2O$, 100 °C; $H_2S$, −60 °C; $H_2Se$, −41 °C; $H_2Te$, −2 °C.
+ej: $\mathrm{H_2O}$, 100 °C; $\mathrm{H_2S}$, −60 °C; $\mathrm{H_2Se}$, −41 °C; $\mathrm{H_2Te}$, −2 °C.
 ## Energía reticular y ciclo de Born-Haber
 Es una aplicación de la ley de Hess. Camino largo: evaporar el metal, arrancarle electrones, romper la molécula del no metal, darle electrones y juntar los iones. Vigila los coeficientes: si hay dos cloros, no se pone el medio y la afinidad va por dos.
-ej: Cargas del $MgO$: 2 y 2. Las del $NaCl$: 1 y 1. La atracción es unas cuatro veces mayor: 2852 °C frente a 801 °C.
+ej: Cargas del $\mathrm{MgO}$: 2 y 2. Las del $\mathrm{NaCl}$: 1 y 1. La atracción es unas cuatro veces mayor: 2852 °C frente a 801 °C.
 ## Conductores, semiconductores y aislantes
 En los metales la banda llena y la vacía se tocan. En el silicio hay un salto pequeño y en el diamante, uno enorme. Añadir unos pocos átomos de otro elemento, dopar, mejora mucho un semiconductor.
 ej: Al calentar un metal conduce peor, porque sus iones vibran y estorban. Un semiconductor conduce mejor.
@@ -128,12 +128,12 @@ Ojo: que absorba calor no quiere decir que no ocurra sola. Hay sales que se disu
 ej: Las bolsas de frío instantáneo llevan nitrato de amonio: al romperlas se disuelve y se enfría. La fotosíntesis también es endotérmica: la paga el Sol.
 ## De dónde sale ese calor
 Dibuja las moléculas desarrolladas y cuenta enlaces, multiplicando por los coeficientes. Aquí el orden es rotos menos formados, al revés que con las entalpías de formación.
-ej: $CH_4+2O_2$: se rompen 4 C−H y 2 O=O. Se forman 2 C=O y 4 O−H.
+ej: $\mathrm{CH_4}+2\mathrm{O_2}$: se rompen 4 C−H y 2 O=O. Se forman 2 C=O y 4 O−H.
 
 # hess
 ## Ley de Hess: da igual el camino
 Es como subir a un monte: la altura ganada es la misma por la carretera que por el sendero. En los problemas, coloca cada reacción de forma que al sumar se tache todo lo que no está en la que buscas.
-ej: $C\rightarrow CO_2$, −394 kJ. $CO\rightarrow CO_2$, −283 kJ. Entonces $C\rightarrow CO$ es $-394+283=-111$ kJ.
+ej: $\mathrm{C}\rightarrow \mathrm{CO_2}$, −394 kJ. $\mathrm{CO}\rightarrow \mathrm{CO_2}$, −283 kJ. Entonces $\mathrm{C}\rightarrow \mathrm{CO}$ es $-394+283=-111$ kJ.
 ## Con entalpías de formación
 Antes de sustituir, ajusta la reacción: los coeficientes multiplican. Y mira qué te piden, si por mol o por gramo.
 ej: Metano: $\Delta H=[-394+2(-286)]-[-75]=-891$ kJ por mol. Un mol son 16 g, así que cada gramo da unos 56 kJ.
@@ -141,7 +141,7 @@ ej: Metano: $\Delta H=[-394+2(-286)]-[-75]=-891$ kJ por mol. Un mol son 16 g, as
 # espontaneidad
 ## Entropía: la medida del desorden
 Regla rápida: cuenta los moles de gas a cada lado. Si aumentan, $\Delta S>0$; si bajan, $\Delta S<0$. Si no cambian, la variación es pequeña.
-ej: $N_2+3H_2\rightarrow2NH_3$: de 4 moles de gas a 2, la entropía baja. $CaCO_3\rightarrow CaO+CO_2$: aparece un gas, sube.
+ej: $\mathrm{N_2}+3\mathrm{H_2}\rightarrow2\mathrm{NH_3}$: de 4 moles de gas a 2, la entropía baja. $\mathrm{CaCO_3}\rightarrow \mathrm{CaO}+\mathrm{CO_2}$: aparece un gas, sube.
 ## ¿Ocurrirá sola?
 Negativa, espontánea; positiva, no espontánea; cero, equilibrio. La temperatura va siempre en kelvin, y la entropía, que suele venir en J/K, se divide entre 1000 para llevarla a kJ/K.
 ej: El diamante se convierte en grafito de forma espontánea, pero tarda miles de millones de años. Espontáneo no es rápido.
@@ -166,7 +166,7 @@ ej: El catalizador de un coche convierte monóxido de carbono en dióxido. Las e
 # ecuacion-velocidad
 ## Medir la velocidad
 Se divide entre el coeficiente para que dé lo mismo con cualquier sustancia. Los reactivos llevan signo menos, porque desaparecen. Unidades: mol·L⁻¹·s⁻¹.
-ej: En $N_2+3H_2\rightarrow2NH_3$: $v=-\dfrac{d[N_2]}{dt}=-\dfrac13\dfrac{d[H_2]}{dt}=\dfrac12\dfrac{d[NH_3]}{dt}$. El hidrógeno se gasta tres veces más deprisa que el nitrógeno.
+ej: En $\mathrm{N_2}+3\mathrm{H_2}\rightarrow2\mathrm{NH_3}$: $v=-\dfrac{d[\mathrm{N_2}]}{dt}=-\dfrac13\dfrac{d[\mathrm{H_2}]}{dt}=\dfrac12\dfrac{d[\mathrm{NH_3}]}{dt}$. El hidrógeno se gasta tres veces más deprisa que el nitrógeno.
 ## Los órdenes salen del laboratorio
 Método: elige dos filas de la tabla en las que solo cambie A, divide las velocidades y divide las concentraciones. Pregunta a qué potencia hay que elevar un cociente para obtener el otro.
 ej: [A] se triplica y $v$ se multiplica por 9: orden 2, porque $3^2=9$. Si $v$ también se triplica, orden 1.
@@ -175,7 +175,7 @@ $k$ se calcula con cualquier fila de la tabla, ya sabiendo los órdenes, y siemp
 ej: Orden total 2: $k=\dfrac{\text{mol}\,\text{L}^{-1}\,\text{s}^{-1}}{(\text{mol}\,\text{L}^{-1})^2}=\text{L}\,\text{mol}^{-1}\,\text{s}^{-1}$.
 ## La etapa lenta manda
 La ecuación de velocidad sale de la etapa lenta: por eso los órdenes no coinciden con los coeficientes de la reacción global. Lo que aparece en una etapa y se gasta en otra es un intermedio.
-ej: $NO_2+CO\rightarrow NO+CO_2$ tiene orden 2 en $NO_2$ y 0 en $CO$: en la etapa lenta chocan dos $NO_2$ y el $CO$ aún no ha entrado.
+ej: $\mathrm{NO_2}+\mathrm{CO}\rightarrow \mathrm{NO}+\mathrm{CO_2}$ tiene orden 2 en $\mathrm{NO_2}$ y 0 en $\mathrm{CO}$: en la etapa lenta chocan dos $\mathrm{NO_2}$ y el $\mathrm{CO}$ aún no ha entrado.
 
 # equilibrio
 ## Va y vuelve
@@ -183,7 +183,7 @@ Equilibrio no quiere decir que haya lo mismo de cada cosa, sino que las cantidad
 ej: Una piscina en la que entran y salen diez personas por minuto: siempre hay el mismo número, pero no son las mismas.
 ## La constante de equilibrio
 Los coeficientes suben como exponentes. Si das la vuelta a la reacción, la constante es la inversa; si la multiplicas por 2, la constante va al cuadrado.
-ej: $CaCO_3(s)\rightleftharpoons CaO(s)+CO_2(g)$: solo queda $K_c=[CO_2]$.
+ej: $\mathrm{CaCO_3}(s)\rightleftharpoons \mathrm{CaO}(s)+\mathrm{CO_2}(g)$: solo queda $K_c=[\mathrm{CO_2}]$.
 ## ¿Hacia dónde irá?
 Es la pregunta que hay que hacerse cuando te dan cantidades de todo desde el principio. No supongas que avanza: calcula $Q$.
 ej: Con $K_c=4$, 1 M de A y 2 M de B en $A\rightleftharpoons B$: $Q=2$, menor que 4. Avanza hacia B.
@@ -192,7 +192,7 @@ Tres filas: inicial, cambio y equilibrio. Casi todos los problemas consisten en 
 ej: Si 1 mol se disocia un 20 %, en el equilibrio quedan 0,8 mol y han aparecido 0,4 del producto (con coeficiente 2).
 ## Con presiones
 $R=0{,}082$ con presiones en atmósferas, $T$ en kelvin. $\Delta n$ son moles de gas de los productos menos los de los reactivos, sin contar sólidos ni líquidos. La presión parcial es la fracción molar por la presión total.
-ej: $N_2+3H_2\rightleftharpoons2NH_3$: $\Delta n=2-4=-2$ y $K_p=K_c(RT)^{-2}$.
+ej: $\mathrm{N_2}+3\mathrm{H_2}\rightleftharpoons2\mathrm{NH_3}$: $\Delta n=2-4=-2$ y $K_p=K_c(RT)^{-2}$.
 
 # le-chatelier
 ## Le Châtelier: añadir una sustancia
@@ -200,10 +200,10 @@ Compensa, pero no del todo: queda más reactivo que antes, aunque menos del que 
 ej: Al hacer un éster se va quitando el agua: el equilibrio no para de avanzar.
 ## Le Châtelier: apretar
 Reducir el volumen es lo mismo que aumentar la presión. Añadir un gas que no reacciona, a volumen constante, no desplaza nada: las concentraciones siguen iguales.
-ej: $H_2+I_2\rightleftharpoons2HI$: dos moles de gas a cada lado. Apretar no sirve de nada.
+ej: $\mathrm{H_2}+\mathrm{I_2}\rightleftharpoons2\mathrm{HI}$: dos moles de gas a cada lado. Apretar no sirve de nada.
 ## Le Châtelier: calentar
 Escribe el calor en la reacción: a la derecha si es exotérmica, a la izquierda si es endotérmica. Después, trátalo como una sustancia que añades o quitas.
-ej: $2NO_2\rightleftharpoons N_2O_4$ + calor. Un tubo en agua hirviendo se vuelve marrón, por el $NO_2$; en hielo, casi transparente.
+ej: $2\mathrm{NO_2}\rightleftharpoons \mathrm{N_2O_4}$ + calor. Un tubo en agua hirviendo se vuelve marrón, por el $\mathrm{NO_2}$; en hielo, casi transparente.
 ## Resumen de cambios
 Respuesta modelo en tres partes: qué cambio hay, qué hará el sistema para contrarrestarlo y hacia dónde se desplaza. Y añade si $K$ cambia o no.
 ej: Para el amoniaco, el frío da más producto, pero va lentísimo. Por eso en la industria se usan unos 450 °C, 200 atmósferas y un catalizador de hierro: es un trato entre cantidad y rapidez.
@@ -211,41 +211,41 @@ ej: Para el amoniaco, el frío da más producto, pero va lentísimo. Por eso en 
 # solubilidad
 ## Una sal que casi no se disuelve
 Solo se usa con sales poco solubles: con la sal de cocina no tiene sentido. La solubilidad puede venir en moles o en gramos por litro; se pasa de una a otra con la masa molar.
-ej: $AgCl$: $1{,}3\cdot10^{-5}$ mol/L por 143,3 g/mol son 0,0019 g/L. Menos de dos miligramos en un litro.
+ej: $\mathrm{AgCl}$: $1{,}3\cdot10^{-5}$ mol/L por 143,3 g/mol son 0,0019 g/L. Menos de dos miligramos en un litro.
 ## El tope: el producto de solubilidad
 Escribe siempre primero la disociación ajustada: de ahí salen los exponentes. $K_{ps}$ depende solo de la temperatura y es un número muy pequeño.
-ej: $Ca_3(PO_4)_2\rightleftharpoons3Ca^{2+}+2PO_4^{3-}$, y $K_{ps}=[Ca^{2+}]^3[PO_4^{3-}]^2$.
+ej: $\mathrm{Ca_3}(\mathrm{PO_4})_2\rightleftharpoons3\mathrm{Ca^{2+}}+2\mathrm{PO_4^{3-}}$, y $K_{ps}=[\mathrm{Ca^{2+}}]^3[\mathrm{PO_4^{3-}}]^2$.
 ## De la solubilidad a la constante
 Pon $s$ de sal y calcula cada ion. Para $A_2B_3$: $2s$ y $3s$, así que $K_{ps}=(2s)^2(3s)^3=108s^5$. Solo puedes comparar dos $K_{ps}$ directamente si las sales tienen la misma forma.
-ej: $PbI_2$ con $K_{ps}=8\cdot10^{-9}$: $s=\sqrt[3]{2\cdot10^{-9}}\approx1{,}3\cdot10^{-3}$ M.
+ej: $\mathrm{PbI_2}$ con $K_{ps}=8\cdot10^{-9}$: $s=\sqrt[3]{2\cdot10^{-9}}\approx1{,}3\cdot10^{-3}$ M.
 
 # precipitacion
 ## ¿Precipita o no?
 Tres casos: $Q<K_{ps}$, no saturada; igual, saturada; mayor, precipita. En $Q$ se ponen las concentraciones que hay de verdad, sin suponer que una es el doble de la otra.
-ej: $[Ag^+]=10^{-4}$ y $[Cl^-]=10^{-4}$: $Q=10^{-8}$, mayor que $1{,}8\cdot10^{-10}$. Precipita.
+ej: $[\mathrm{Ag^+}]=10^{-4}$ y $[\mathrm{Cl^-}]=10^{-4}$: $Q=10^{-8}$, mayor que $1{,}8\cdot10^{-10}$. Precipita.
 ## El ion común
 Es Le Châtelier: añadir un producto empuja hacia atrás. En el cálculo, la concentración que ya había es tan grande que la $s$ que se suma se puede despreciar.
-ej: $AgCl$ en $NaCl$ 0,1 M: $s=1{,}8\cdot10^{-10}/0{,}1=1{,}8\cdot10^{-9}$ M. Unas siete mil veces menos que en agua.
+ej: $\mathrm{AgCl}$ en $\mathrm{NaCl}$ 0,1 M: $s=1{,}8\cdot10^{-10}/0{,}1=1{,}8\cdot10^{-9}$ M. Unas siete mil veces menos que en agua.
 ## Al mezclar, el volumen es la suma
 Pasos: moles de cada ion, volumen total, nuevas concentraciones, $Q$ y comparar. El segundo es el que se olvida.
 ej: 100 mL 0,02 M más 300 mL de otra: $0{,}02\cdot100/400=0{,}005$ M.
 ## Cómo redisolver un precipitado
-Maneras de quitar un ion: con un ácido si es $OH^-$ o carbonato; con amoniaco si es $Ag^+$, porque forman un ion complejo; o con una reacción redox. En las tres el equilibrio repone lo que falta y el sólido se disuelve.
-ej: El vinagre quita la cal del grifo: el ácido se lleva el carbonato y sale $CO_2$ en burbujas.
+Maneras de quitar un ion: con un ácido si es $\mathrm{OH^-}$ o carbonato; con amoniaco si es $\mathrm{Ag^+}$, porque forman un ion complejo; o con una reacción redox. En las tres el equilibrio repone lo que falta y el sólido se disuelve.
+ej: El vinagre quita la cal del grifo: el ácido se lleva el carbonato y sale $\mathrm{CO_2}$ en burbujas.
 
 # acido-base
 ## Un protón que cambia de dueño
-Para decidir quién es quién, mira quién ha perdido un $H^+$ al pasar de izquierda a derecha. La misma sustancia puede ser ácido en una reacción y base en otra.
-ej: $NH_3+H_2O\rightleftharpoons NH_4^++OH^-$. El agua cede un protón: aquí es el ácido.
+Para decidir quién es quién, mira quién ha perdido un $\mathrm{H^+}$ al pasar de izquierda a derecha. La misma sustancia puede ser ácido en una reacción y base en otra.
+ej: $\mathrm{NH_3}+\mathrm{H_2O}\rightleftharpoons \mathrm{NH_4^+}+\mathrm{OH^-}$. El agua cede un protón: aquí es el ácido.
 ## Parejas conjugadas
-Para escribir la base conjugada, quita un $H$ y baja una unidad la carga. Para el ácido conjugado, al revés. De un ácido muy fuerte sale una base que no hace nada en agua: por eso el $Cl^-$ no cambia el pH.
-ej: $H_2CO_3/HCO_3^-$, $NH_4^+/NH_3$, $H_2O/OH^-$.
+Para escribir la base conjugada, quita un $H$ y baja una unidad la carga. Para el ácido conjugado, al revés. De un ácido muy fuerte sale una base que no hace nada en agua: por eso el $\mathrm{Cl^-}$ no cambia el pH.
+ej: $\mathrm{H_2CO_3}/\mathrm{HCO_3^-}$, $\mathrm{NH_4^+}/\mathrm{NH_3}$, $\mathrm{H_2O}/\mathrm{OH^-}$.
 ## El pH
-De pH a concentración: $[H_3O^+]=10^{-\text{pH}}$. Si te dan una base, calcula primero el pOH y resta de 14. Comprueba el sentido: una base no puede dar un pH de 3.
-ej: $NaOH$ 0,01 M: pOH 2, pH 12. Limón, 2; café, 5; agua de mar, 8; lejía, 13.
+De pH a concentración: $[\mathrm{H_3O^+}]=10^{-\text{pH}}$. Si te dan una base, calcula primero el pOH y resta de 14. Comprueba el sentido: una base no puede dar un pH de 3.
+ej: $\mathrm{NaOH}$ 0,01 M: pOH 2, pH 12. Limón, 2; café, 5; agua de mar, 8; lejía, 13.
 ## Fuerte no es lo mismo que concentrado
 Fuerte habla de qué parte se disocia; concentrado, de cuánto hay por litro. Un ácido fuerte muy diluido puede tener el mismo pH que uno débil más concentrado.
-ej: $HCl$ 0,1 M: pH 1. Acético 0,1 M: pH 2,9. Los dos necesitan la misma cantidad de sosa para neutralizarse.
+ej: $\mathrm{HCl}$ 0,1 M: pH 1. Acético 0,1 M: pH 2,9. Los dos necesitan la misma cantidad de sosa para neutralizarse.
 
 # acidos-debiles
 ## El pH de un ácido débil
@@ -253,18 +253,18 @@ Comprueba la aproximación al final: si $x$ es menos del 5 % de la concentració
 ej: Acético 0,1 M: $x=\sqrt{1{,}8\cdot10^{-5}\cdot0{,}1}=1{,}34\cdot10^{-3}$. pH 2,87 y grado de disociación, 1,3 %.
 ## Sales que cambian el pH
 Escribe la sal separada en iones y pregunta a cada uno si viene de algo débil. Solo ese reacciona con el agua. Con una reacción basta para justificarlo.
-ej: $CH_3COO^-+H_2O\rightleftharpoons CH_3COOH+OH^-$: aparece $OH^-$, disolución básica.
+ej: $\mathrm{CH_3COO^-}+\mathrm{H_2O}\rightleftharpoons \mathrm{CH_3COOH}+\mathrm{OH^-}$: aparece $\mathrm{OH^-}$, disolución básica.
 ## Qué pH da cada sal
-Fuerte con fuerte, neutra: $NaCl$. Ácido fuerte con base débil, ácida: $NH_4Cl$. Ácido débil con base fuerte, básica: $NaCH_3COO$. Débil con débil, depende de quién tenga la constante mayor.
+Fuerte con fuerte, neutra: $\mathrm{NaCl}$. Ácido fuerte con base débil, ácida: $\mathrm{NH_4Cl}$. Ácido débil con base fuerte, básica: $\mathrm{NaCH_3COO}$. Débil con débil, depende de quién tenga la constante mayor.
 ej: El bicarbonato calma la acidez: viene de un ácido débil y una base fuerte.
 ## Lluvia ácida
-La lluvia normal ya es algo ácida, con pH cercano a 5,6, por el $CO_2$ del aire. La lluvia ácida baja de ahí. Daña bosques y lagos y deshace el mármol, que es carbonato de calcio.
-ej: $SO_3+H_2O\rightarrow H_2SO_4$. Se reduce quitando el azufre a los combustibles y con catalizadores en los coches.
+La lluvia normal ya es algo ácida, con pH cercano a 5,6, por el $\mathrm{CO_2}$ del aire. La lluvia ácida baja de ahí. Daña bosques y lagos y deshace el mármol, que es carbonato de calcio.
+ej: $\mathrm{SO_3}+\mathrm{H_2O}\rightarrow \mathrm{H_2SO_4}$. Se reduce quitando el azufre a los combustibles y con catalizadores en los coches.
 
 # valoraciones
 ## Valorar: contar moles gota a gota
 Material que se pide nombrar: bureta arriba con la disolución conocida, matraz erlenmeyer abajo con la desconocida y unas gotas de indicador. Se agita y se para al cambiar el color.
-ej: 20 mL de $HCl$ gastan 25 mL de $NaOH$ 0,1 M: $c=0{,}1\cdot25/20=0{,}125$ M.
+ej: 20 mL de $\mathrm{HCl}$ gastan 25 mL de $\mathrm{NaOH}$ 0,1 M: $c=0{,}1\cdot25/20=0{,}125$ M.
 ## Si el ácido es débil, la equivalencia pasa de 7
 El indicador se elige para que su cambio de color caiga dentro del salto. Base débil con ácido fuerte es al revés: equivalencia por debajo de 7 y rojo de metilo o naranja de metilo.
 ej: En una gráfica, busca el centro del tramo casi vertical: a esa altura está el pH de equivalencia.
@@ -277,19 +277,19 @@ ej: Tu sangre se mantiene entre 7,35 y 7,45. Unas décimas fuera de ahí son un 
 Para no liarte: quien pierde electrones se oxida y es el reductor; quien los gana se reduce y es el oxidante. Los nombres van cruzados: oxidante es el que oxida a otro.
 ej: Una lámina de zinc en sulfato de cobre: el zinc se come y el cobre aparece como un polvo rojizo. El azul se aclara.
 ## Número de oxidación
-Excepciones: el oxígeno vale −1 en los peróxidos, como $H_2O_2$, y el hidrógeno, −1 con los metales. Se calcula por átomo: divide si hay varios.
-ej: $KMnO_4$: $+1+x+4(-2)=0$, así que el manganeso está en +7.
+Excepciones: el oxígeno vale −1 en los peróxidos, como $\mathrm{H_2O_2}$, y el hidrógeno, −1 con los metales. Se calcula por átomo: divide si hay varios.
+ej: $\mathrm{KMnO_4}$: $+1+x+4(-2)=0$, así que el manganeso está en +7.
 ## Ajustar una semirreacción en medio ácido
 Comprobación final: mismos átomos y misma carga total a los dos lados. Sin mirar la carga no se puede dar por bueno.
-ej: $MnO_4^-+8H^++5e^-\rightarrow Mn^{2+}+4H_2O$. Izquierda: $-1+8-5=+2$. Derecha: $+2$.
+ej: $\mathrm{MnO_4^-}+8\mathrm{H^+}+5e^-\rightarrow \mathrm{Mn^{2+}}+4\mathrm{H_2O}$. Izquierda: $-1+8-5=+2$. Derecha: $+2$.
 
 # pilas
 ## La pila: electrones por un cable
-Dos trucos de memoria: ánodo y oxidación empiezan por vocal; cátodo y reducción, por consonante. En una pila, el ánodo es el polo negativo. Notación: $Zn|Zn^{2+}||Cu^{2+}|Cu$, primero el ánodo.
+Dos trucos de memoria: ánodo y oxidación empiezan por vocal; cátodo y reducción, por consonante. En una pila, el ánodo es el polo negativo. Notación: $\mathrm{Zn}|\mathrm{Zn^{2+}}||\mathrm{Cu^{2+}}|\mathrm{Cu}$, primero el ánodo.
 ej: Con el tiempo, la lámina de zinc adelgaza y la de cobre engorda.
 ## Quién gana los electrones
 El potencial no se multiplica por los coeficientes, aunque multipliques la semirreacción. Un metal con potencial negativo se disuelve en ácido y suelta hidrógeno; uno con potencial positivo, no.
-ej: El zinc, −0,76 V, burbujea en $HCl$. El cobre, +0,34 V, ni se entera.
+ej: El zinc, −0,76 V, burbujea en $\mathrm{HCl}$. El cobre, +0,34 V, ni se entera.
 ## El óxido es una pila sin querer
 La protección con otro metal se llama ánodo de sacrificio: un trozo de zinc o magnesio que se gasta en lugar del hierro. Galvanizar es cubrir el acero con zinc.
 ej: Los barcos llevan bloques de zinc atornillados al casco, y se cambian cuando se gastan.
@@ -297,7 +297,7 @@ ej: Los barcos llevan bloques de zinc atornillados al casco, y se cambian cuando
 # electrolisis
 ## Electrólisis: forzar la reacción
 Se gasta energía eléctrica para obtener una reacción que sola no iría. En agua con sales, compite también el agua: puede salir hidrógeno en el cátodo y oxígeno en el ánodo.
-ej: Cargar la batería del móvil es una electrólisis; usarla, una pila. Con sal fundida, $NaCl$ da sodio y cloro.
+ej: Cargar la batería del móvil es una electrólisis; usarla, una pila. Con sal fundida, $\mathrm{NaCl}$ da sodio y cloro.
 ## Pila y electrólisis, frente a frente
 Pila: la reacción es espontánea y da corriente; el ánodo es negativo. Electrólisis: no es espontánea y consume corriente; el ánodo es positivo. Los iones van siempre igual: cationes al cátodo, aniones al ánodo.
 ## De la corriente a los gramos
@@ -307,24 +307,24 @@ ej: 2 A durante 1930 s: 3860 C, 0,04 mol de electrones, 0,02 mol de cobre, 1,27 
 # organica
 ## El carbono forma siempre cuatro enlaces
 El nombre tiene tres piezas: cuántos carbonos (met-, et-, prop-, but-, pent-, hex-), qué enlaces (-an-, -en-, -in-) y qué grupo. Los hidrógenos no se inventan: son los que faltan para llegar a cuatro enlaces.
-ej: $CH_3-CH=CH_2$: 3 carbonos y un doble, propeno. Alcano, $C_nH_{2n+2}$; alqueno, $C_nH_{2n}$.
+ej: $\mathrm{CH_3}-\mathrm{CH}=\mathrm{CH_2}$: 3 carbonos y un doble, propeno. Alcano, $\mathrm{C}_n\mathrm{H}_{2n+2}$; alqueno, $\mathrm{C}_n\mathrm{H}_{2n}$.
 ## El grupo funcional
 La familia de compuestos con el mismo grupo se llama serie homóloga: se comportan parecido, y al crecer la cadena suben los puntos de ebullición y baja la solubilidad en agua.
-ej: Metano, un gas. Pon un $-OH$ y es metanol, un líquido tóxico. Pon un $-COOH$ y es ácido acético, el del vinagre.
+ej: Metano, un gas. Pon un $-\mathrm{OH}$ y es metanol, un líquido tóxico. Pon un $-\mathrm{COOH}$ y es ácido acético, el del vinagre.
 ## Los que tienes que reconocer
 Terminaciones: ácido, -oico; éster, -oato de -ilo; amida, -amida; aldehído, -al; cetona, -ona; alcohol, -ol; amina, -amina. El éter va con -oxi.
-ej: $CH_3CHO$, etanal. $CH_3COCH_3$, propanona. $CH_3COOCH_3$, etanoato de metilo. Quitaesmalte, vinagre y olor a pegamento.
+ej: $\mathrm{CH_3CHO}$, etanal. $\mathrm{CH_3COCH_3}$, propanona. $\mathrm{CH_3COOCH_3}$, etanoato de metilo. Quitaesmalte, vinagre y olor a pegamento.
 ## Poner nombre, paso a paso
 El número más bajo es para el grupo principal, después para dobles y triples, y al final para las ramas. Las ramas se citan por orden alfabético, sin contar di- ni tri-.
-ej: $CH_3-CH(CH_3)-CH_2-CH_2OH$: el $-OH$ manda, se numera desde él. Es el 3-metilbutan-1-ol.
+ej: $\mathrm{CH_3}-\mathrm{CH}(\mathrm{CH_3})-\mathrm{CH_2}-\mathrm{CH_2OH}$: el $-\mathrm{OH}$ manda, se numera desde él. Es el 3-metilbutan-1-ol.
 
 # isomeria
 ## Isómeros de cadena
 Para encontrarlos todos, empieza por la cadena recta y ve acortándola: cada carbono que quitas lo pones de rama. Si al nombrar te sale el mismo nombre, es la misma molécula girada.
-ej: $C_5H_{12}$ tiene tres: pentano, metilbutano y dimetilpropano.
+ej: $\mathrm{C_5H_{12}}$ tiene tres: pentano, metilbutano y dimetilpropano.
 ## Isómeros de posición y de función
 Parejas que caen: alcohol y éter, aldehído y cetona, ácido y éster, alqueno y cicloalcano.
-ej: $C_3H_6O$: propanal y propanona. $C_2H_4O_2$: ácido etanoico y metanoato de metilo.
+ej: $\mathrm{C_3H_6O}$: propanal y propanona. $\mathrm{C_2H_4O_2}$: ácido etanoico y metanoato de metilo.
 ## Isomería geométrica: cis y trans
 Comprueba los dos carbonos por separado: en cada uno, sus dos grupos tienen que ser diferentes. Cis, los iguales al mismo lado; trans, en lados opuestos.
 ej: But-1-eno no tiene: su primer carbono lleva dos hidrógenos. Las grasas trans de la bollería son ácidos grasos con esa forma.
@@ -334,33 +334,33 @@ ej: Butan-2-ol: el carbono 2 lleva H, OH, metilo y etilo. Dos enantiómeros de u
 
 # reacciones-organicas
 ## Adición: se abre el enlace doble
-Con hidrógeno da un alcano; con cloro o bromo, dos halógenos; con $HX$, un haluro; con agua en medio ácido, un alcohol. Para saber si hay dobles enlaces, se echa bromo: se decolora.
+Con hidrógeno da un alcano; con cloro o bromo, dos halógenos; con $\mathrm{HX}$, un haluro; con agua en medio ácido, un alcohol. Para saber si hay dobles enlaces, se echa bromo: se decolora.
 ej: Propeno más agua: propan-2-ol, por Markovnikov.
 ## Eliminación: aparece un enlace doble
-Reactivos típicos: ácido sulfúrico concentrado y calor para quitar agua a un alcohol; $KOH$ en etanol para quitar $HX$ a un haluro.
+Reactivos típicos: ácido sulfúrico concentrado y calor para quitar agua a un alcohol; $\mathrm{KOH}$ en etanol para quitar $\mathrm{HX}$ a un haluro.
 ej: Butan-2-ol con ácido sulfúrico y calor: sobre todo but-2-eno y un poco de but-1-eno. Es la contraria de la adición de agua.
 ## Sustitución: uno por otro
-En los alcanos, con cloro y luz, un hidrógeno se cambia por un cloro. En los haluros, con $KOH$ en agua, el halógeno se cambia por un $-OH$. En el benceno hace falta un catalizador.
-ej: Fíjate en el disolvente: $KOH$ en agua, sustitución; $KOH$ en etanol, eliminación.
+En los alcanos, con cloro y luz, un hidrógeno se cambia por un cloro. En los haluros, con $\mathrm{KOH}$ en agua, el halógeno se cambia por un $-\mathrm{OH}$. En el benceno hace falta un catalizador.
+ej: Fíjate en el disolvente: $\mathrm{KOH}$ en agua, sustitución; $\mathrm{KOH}$ en etanol, eliminación.
 
 # oxidacion-esteres
 ## Oxidar un alcohol
 Los oxidantes que se usan son el permanganato y el dicromato de potasio en medio ácido. Al revés, reducir un aldehído o una cetona devuelve el alcohol.
 ej: Propan-1-ol: propanal y luego ácido propanoico. Propan-2-ol: propanona. El dicromato pasa de naranja a verde: así funcionaban los primeros alcoholímetros.
 ## Esterificación
-El $-OH$ sale del ácido y el $H$, del alcohol. El nombre se forma con el ácido primero: ácido etanoico y metanol dan etanoato de metilo. Al revés, con agua, es la hidrólisis; con sosa, la saponificación, con la que se hace jabón.
-ej: Combustión ajustada: $C_2H_6O+3O_2\rightarrow2CO_2+3H_2O$.
+El $-\mathrm{OH}$ sale del ácido y el $H$, del alcohol. El nombre se forma con el ácido primero: ácido etanoico y metanol dan etanoato de metilo. Al revés, con agua, es la hidrólisis; con sosa, la saponificación, con la que se hace jabón.
+ej: Combustión ajustada: $\mathrm{C_2H_6O}+3\mathrm{O_2}\rightarrow2\mathrm{CO_2}+3\mathrm{H_2O}$.
 
 # polimeros
 ## Adición: abrir y enganchar
 La adición pasa por tres momentos: arranca con un iniciador, crece y se corta al juntarse dos cadenas. Una sola cadena puede tener miles de unidades.
-ej: $n\,CH_2=CH_2\rightarrow-[CH_2-CH_2]_n-$. El teflón de las sartenes es lo mismo con flúor en lugar de hidrógeno.
+ej: $n\,\mathrm{CH_2}=\mathrm{CH_2}\rightarrow-[\mathrm{CH_2}-\mathrm{CH_2}]_n-$. El teflón de las sartenes es lo mismo con flúor en lugar de hidrógeno.
 ## Condensación: unir y soltar agua
 Dos familias que caen: poliésteres, ácido con alcohol, como el PET; poliamidas, ácido con amina, como el nailon. En las proteínas la unión se llama enlace peptídico, y es la misma que en el nailon.
 ej: Nailon 6,6: un diácido y una diamina de seis carbonos cada uno.
 ## Del monómero al plástico
 Pregunta doble: de monómero a polímero y al revés. Dibuja la unidad con las dos rayas que salen de los corchetes: sin ellas no está bien.
-ej: $-[CH_2-CH(C_6H_5)]_n-$ viene de $CH_2=CH-C_6H_5$, el estireno. Es el corcho blanco.
+ej: $-[\mathrm{CH_2}-\mathrm{CH}(\mathrm{C_6H_5})]_n-$ viene de $\mathrm{CH_2}=\mathrm{CH}-\mathrm{C_6H_5}$, el estireno. Es el corcho blanco.
 
 # tipos-plasticos
 ## Tres maneras de comportarse

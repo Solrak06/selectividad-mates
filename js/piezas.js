@@ -66,5 +66,7 @@
   let raf = 0, ex, ey; addEventListener('pointermove', e => { ex = e.clientX; ey = e.clientY; if (raf) return; raf = requestAnimationFrame(() => { raf = 0; document.querySelectorAll('.pz:not(.fija)').forEach(z => mira(z, ex, ey)); }); }, { passive: true });
   // La bola de las gráficas: sube con esfuerzo, se para y baja contenta
   const BOLA = k => `<g class="bola"><circle r="33" fill="${k}"/><path class="gira" d="M-30,-9A31,31 0 0 1 -9,-30" stroke="#fff" stroke-opacity=".5" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="-11" cy="-7" r="9" fill="#fff"/><circle cx="11" cy="-7" r="9" fill="#fff"/><g class="ob"><circle cx="-11" cy="-7" r="4.5" fill="${T}"/><circle cx="11" cy="-7" r="4.5" fill="${T}"/></g><path class="bb" d="M-10,12q10,9 20,0" stroke="${T}" stroke-width="4" stroke-linecap="round" fill="none"/></g>`;
-  window.PIEZAS = { pieza, color: id => (P[id] || P.mat)[0], gesto, cara, mira, BOLA, QUIETO, ids: Object.keys(P) };
+  // el color de letra que se lee encima de otro
+  const sobre = h => { const [r, g, b] = [1, 3, 5].map(i => { const c = parseInt(h.trim().slice(i, i + 2), 16) / 255; return c <= .03928 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4; }), l = .2126 * r + .7152 * g + .0722 * b; return 1.05 / (l + .05) > (l + .05) / .0605 ? '#fff' : '#1b1b1f'; };
+  window.PIEZAS = { pieza, sobre, color: id => (P[id] || P.mat)[0], gesto, cara, mira, BOLA, QUIETO, ids: Object.keys(P) };
 })();

@@ -240,7 +240,7 @@ Para clasificar, hazte dos preguntas. ¿Se puede separar con métodos físicos, 
 Las mezclas pueden ser homogéneas, si no distingues las partes, como el agua con sal, o heterogéneas, como el granito.
 ## El átomo por dentro
 El número de protones es el atómico, $Z$. Sumando los neutrones sale el másico, $A$. Dos átomos con los mismos protones y distintos neutrones son isótopos del mismo elemento.
-ej: Sodio, $Z=11$ y $A=23$: 11 protones, 12 neutrones y 11 electrones. Si pierde uno, queda $Na^+$, con 10.
+ej: Sodio, $Z=11$ y $A=23$: 11 protones, 12 neutrones y 11 electrones. Si pierde uno, queda $\mathrm{Na^+}$, con 10.
 ## La tabla periódica
 Las filas son periodos y las columnas, grupos. A la izquierda, metales que ceden electrones; arriba a la derecha, no metales que los ganan; en la última columna, los gases nobles, que casi no reaccionan.
 ej: Sodio y potasio están en la misma columna, y los dos reaccionan con el agua con violencia.
@@ -260,7 +260,7 @@ A la izquierda van los reactivos, a la derecha los productos. Las moléculas cam
 Las reacciones que dan calor son exotérmicas; las que lo piden, endotérmicas.
 ## Ajustar: que salgan las cuentas
 Un orden que funciona: primero los metales, luego los no metales, después el hidrógeno y al final el oxígeno. Al terminar, vuelve a contar todo.
-ej: $C_3H_8+O_2\rightarrow CO_2+H_2O$. Tres carbonos: $3\,CO_2$. Ocho hidrógenos: $4\,H_2O$. Oxígenos a la derecha, $6+4=10$: $5\,O_2$.
+ej: $\mathrm{C_3H_8}+\mathrm{O_2}\rightarrow \mathrm{CO_2}+\mathrm{H_2O}$. Tres carbonos: $3\,\mathrm{CO_2}$. Ocho hidrógenos: $4\,\mathrm{H_2O}$. Oxígenos a la derecha, $6+4=10$: $5\,\mathrm{O_2}$.
 
 # mol
 ## El mol: contar átomos a peso
@@ -268,8 +268,8 @@ La masa molar se calcula sumando las masas atómicas de la fórmula. La molarida
 ej: Agua: $2\cdot1+16=18$ g/mol. En un vaso de 180 g hay 10 moles. Si disuelves 0,5 mol de sal en 2 L, la concentración es 0,25 mol/L.
 ## Calcular con una reacción
 Es siempre el mismo puente: gramos, moles, moles, gramos. Los números de delante solo sirven para el paso de en medio.
-ej: Con 1 mol de metano y 1 mol de oxígeno, sobra metano: harían falta 2 de oxígeno. El limitante es el oxígeno y sale solo medio mol de $CO_2$.
+ej: Con 1 mol de metano y 1 mol de oxígeno, sobra metano: harían falta 2 de oxígeno. El limitante es el oxígeno y sale solo medio mol de $\mathrm{CO_2}$.
 ## Los nombres que caen siempre
 Un óxido es algo con oxígeno; un ácido suele empezar por H; una base lleva OH; una sal sale de juntar los dos. El pH mide la acidez: por debajo de 7, ácido; por encima, básico; 7, neutro.
-ej: Ácido más base da sal más agua: $HCl+NaOH\rightarrow NaCl+H_2O$. Es lo que hace un antiácido en el estómago.
+ej: Ácido más base da sal más agua: $\mathrm{HCl}+\mathrm{NaOH}\rightarrow \mathrm{NaCl}+\mathrm{H_2O}$. Es lo que hace un antiácido en el estómago.
 `);

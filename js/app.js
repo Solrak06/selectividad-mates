@@ -18,7 +18,7 @@
   const minus = t => PROPIO.test(t) ? t : t[0].toLowerCase() + t.slice(1);
   const CORTO = { mat: 'Mates II', cs: 'Mates CCSS', dibujo: 'Dibujo', arte: 'Arte', generales: 'Ciencias', dibujoartistico: 'Dibujo', expresion: 'Expresión', dibujoaplicado: 'Dibujo', escenicas: 'Escénicas', dramatica: 'Dramática', musical: 'Análisis', musica: 'Música' };
   // letra blanca u oscura sobre un color de materia: la que más contraste da
-  const sobre = h => { const [r, g, b] = [1, 3, 5].map(i => { const c = parseInt(h.trim().slice(i, i + 2), 16) / 255; return c <= .03928 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4; }), l = .2126 * r + .7152 * g + .0722 * b; return 1.05 / (l + .05) > (l + .05) / .0605 ? '#fff' : '#1b1b1f'; };
+  const sobre = PIEZAS.sobre;
   function vInicio() {
     const ult = (BUSCA.recientes()[0] || {}).m, mias = [...misMaterias()].sort((a, b) => (b === ult) - (a === ult)).slice(0, 8);
     const de = m => { const T = temasDe(m), v = T.filter(t => visto(m, t.id)).length, a = T.find(t => !visto(m, t.id) && store.get(`ses:${m}:${t.id}`, 0)), ex = `<a class="enlace" href="#/examenes/${m}">Exámenes</a>`; const r = BUSCA.recientes().find(x => x.m === m && !visto(m, x.t)), s = r ? tema(m, r.t) : a || (T.length ? siguiente(m) : null), todas = `<a class="enlace" href="${ruta(m)}">${pl(T.length, 'lección', 'lecciones')}${v ? `, ${v} ${v === 1 ? 'hecha' : 'hechas'}` : ''}</a>`;

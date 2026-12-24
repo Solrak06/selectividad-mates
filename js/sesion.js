@@ -189,7 +189,7 @@
     return { titulo: t.titulo, idea: t.sub || '', secciones: [], widgets: W, juegos: [], guias: [], guiadas: [], tarjetas: [], examen: [], errores: [] };
   }
   function abre(app, m, id, e0) {
-    const X = contenido(m, id), pc = [0, 0, 0], M_ = materia(m); app.innerHTML = `<div class="ses" data-m="${m}" style="--k:${PIEZAS.color(m)}"><div class="ses-c"><a href="${ruta(m)}">Salir</a><h1 class="oculto">${esc(tema(m, id).titulo)}</h1><ol class="etapas">${ETAPAS.map((e, i) => `<li><button data-e="${i}"><i></i>${e}</button></li>`).join('')}</ol><a href="${ruta(m, id)}/apuntes">Apuntes</a></div><div class="ses-m"></div><div class="ses-p"></div></div>`;
+    const X = contenido(m, id), pc = [0, 0, 0], M_ = materia(m); app.innerHTML = `<div class="ses" data-m="${m}" style="--k:${PIEZAS.color(m)};--kt:${PIEZAS.sobre(PIEZAS.color(m))}"><div class="ses-c"><a href="${ruta(m)}">Salir</a><h1 class="oculto">${esc(tema(m, id).titulo)}</h1><ol class="etapas">${ETAPAS.map((e, i) => `<li><button data-e="${i}"><i></i>${e}</button></li>`).join('')}</ol><a href="${ruta(m, id)}/apuntes">Apuntes</a></div><div class="ses-m"></div><div class="ses-p"></div></div>`;
     const li = $$('.etapas li', app), C = { m: $('.ses-m', app), p: $('.ses-p', app), id: m, m_: m, t: id, R: null, bien: null, avance(e, p) { pc[e] = Math.max(pc[e], p); li[e].style.setProperty('--p', pc[e]); }, ir(e) { if (C.R) { C.R.para(); C.R = null; } if (C.fin) { C.fin(); C.fin = null; } C.e = e; for (let k = 0; k < e; k++) C.avance(k, 1); li.forEach((l, k) => { l.className = k === e ? 'on' : ''; l.firstChild.toggleAttribute('aria-current', k === e); }); store.set(`ses:${m}:${id}`, e); scrollTo(0, 0); VER[e](C, X); } };
     $$('[data-e]', app).forEach(b => { b.onclick = () => C.ir(+b.dataset.e); }); viva = C; const g = store.get(`ses:${m}:${id}`, 0); C.ir(e0 !== undefined ? e0 : g > 0 && g < 3 ? g : 0); return C;
   }
@@ -197,7 +197,7 @@
   const bloques = m => [...new Set(temasDe(m).map(t => t.bloque))];
   function abreBloque(app, m, n) {
     const B = bloques(m)[n - 1], al = a => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; }, G = al(temasDe(m).filter(t => t.bloque === B).map(t => al(contenido(m, t.id).guiadas))), Q = []; for (let k = 0; Q.length < 10 && G.some(g => g[k]); k++) G.forEach(g => { if (g[k] && Q.length < 10) Q.push(g[k]); });
-    app.innerHTML = `<div class="ses" data-m="${m}" style="--k:${PIEZAS.color(m)}"><div class="ses-c"><a href="${ruta(m)}">Salir</a><h1 class="una">Prueba de ${esc(B)}</h1></div><div class="ses-m"></div><div class="ses-p"></div></div>`;
+    app.innerHTML = `<div class="ses" data-m="${m}" style="--k:${PIEZAS.color(m)};--kt:${PIEZAS.sobre(PIEZAS.color(m))}"><div class="ses-c"><a href="${ruta(m)}">Salir</a><h1 class="una">Prueba de ${esc(B)}</h1></div><div class="ses-m"></div><div class="ses-p"></div></div>`;
     const C = { m: $('.ses-m', app), p: $('.ses-p', app), id: m, m_: m, t: '', bloque: B, R: null, avance() { } }; viva = C; verPrueba(C, { titulo: B, guiadas: Q, tarjetas: [], examen: [], errores: [] }); return C;
   }
   function cierra() { if (viva && viva.R) viva.R.para(); if (viva && viva.fin) viva.fin(); viva = null; calla(); }

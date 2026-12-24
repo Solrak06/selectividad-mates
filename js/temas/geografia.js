@@ -1281,7 +1281,7 @@ idea: Más de la mitad de la luz es renovable, pero los coches siguen bebiendo p
 % dib 100 56 | linea 12 41 12 16 gris & linea 12 16 12 5 azul & linea 12 16 21.5 21.5 azul & linea 12 16 2.5 21.5 azul & bola c 12 16 1.6 tinta & poli azul 18,41 22,31 31,31 27,41 & ico s 27 12 4.6 ambar sun & t 16 47 viento y sol & t 16 52 más, si hay tiempo :: No se agotan, pero dependen del día que haga | poli azul 38,18 55,18 55,41 38,41 & poli gris 55,14 58,14 63,41 55,41 & flecha 60 36 69 39 azul & t 51 47 embalse & t 51 52 se guarda :: Como una batería: se abre la presa cuando hace falta | poli gris 76,41 79,26 78,15 92,15 91,26 94,41 & bola v1 82 10 2.8 claro & bola v2 87 7 3.6 claro & ico r 85 32 4.8 ambar radiation & t 85 47 nuclear & t 85 52 siempre igual :: Constante y sin CO₂ al producir, pero con residuos
 - En 2023 y 2024, más de la mitad de la electricidad española fue **renovable**, según Red Eléctrica. ^0
 - El agua funciona como una batería: se abre la presa cuando hace falta. ^1
-- La nuclear no emite $CO_2$ al producir, pero deja residuos peligrosos. ^2
+- La nuclear no emite $\mathrm{CO_2}$ al producir, pero deja residuos peligrosos. ^2
 ## La dependencia energética
 % atlas mundo@56,-98,-2,34 | p 29.8,-92 gas de Estados Unidos & f 29.8,-92 > bilbao rojo | p 32.9,3.3 gas de Argelia & f 32.9,3.3 > cartagonova rojo | p lagos petróleo de Nigeria & f lagos > cadiz rojo
 - España **importa** casi todo el gas y el petróleo que gasta. ^2
@@ -1302,7 +1302,7 @@ escribe: Explica las fuentes de energía en España y el problema de la dependen
 * ¿Cuál de estas energías se agota? | el gas natural => Tarda millones de años en formarse. | la solar => El sol sigue llegando. | la biomasa => Las plantas vuelven a crecer.
 * ¿Qué parte de la electricidad fue renovable en España en 2024? | más de la mitad => Según Red Eléctrica. | casi toda => Aún hay nuclear y gas. | una décima parte => Es bastante más.
 * ¿Cómo guarda energía una presa? | con agua en alto => Se suelta cuando hace falta. | con baterías de litio => Es otra manera. | con vapor caliente => Lo usa una central térmica.
-* ¿Qué problema deja la energía nuclear? | residuos peligrosos => Duran miles de años. | humo con $CO_2$ => No lo emite al producir. | ruido constante => No es su problema principal.
+* ¿Qué problema deja la energía nuclear? | residuos peligrosos => Duran miles de años. | humo con $\mathrm{CO_2}$ => No lo emite al producir. | ruido constante => No es su problema principal.
 ? ¿Qué es la dependencia energética? :: La parte de la energía que un país tiene que comprar fuera.
 ? ¿Qué pega tienen la energía solar y la eólica? :: Dependen del tiempo: producen cuando hay sol o viento, no cuando se quiere.
 ? ¿Qué son las energías renovables? :: Las que la naturaleza repone al ritmo al que se usan: sol, viento, agua, biomasa.
