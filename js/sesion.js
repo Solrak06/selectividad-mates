@@ -72,7 +72,7 @@
     const paso = (e, j, K) => { const g = e.g[j]; return e.de + j + 1 >= e.tot ? K - 1 : Math.min(K - 1, g.k !== undefined ? g.k : Math.ceil((e.de + j + 1) * K / e.tot) - 1); };
     const pregunta = (g, b) => { // predicción: el reproductor espera la respuesta
       const q = g.q; if (b.firstChild) return; b.innerHTML = `<b>${L(q.q)}</b><div>${baraja(q.o.map((_, i) => i), q.q.length).map(i => `<button class="fic" data-k="${i}">${L(q.o[i].t)}</button>`).join('')}</div><p class="dice" role="status"></p>`; montar(b);
-      $$('.fic', b).forEach(f => { f.onclick = () => { const o = q.o[f.dataset.k]; $$('.fic', b).forEach(x => { x.disabled = true; if (q.o[x.dataset.k].ok) x.classList.add('bien'); }); if (!o.ok) f.classList.add('mal'); const p = $('.dice', b); p.innerHTML = L(o.f || (o.ok ? 'Eso es.' : 'Mira.')); p.className = 'dice ' + (o.ok ? 'si' : 'no'); montar(p); p.scrollIntoView({ block: 'nearest', behavior: QUIETO ? 'auto' : 'smooth' }); gesto(pz, o.ok ? 'salta' : 'no', o.ok ? 'abierta' : 'triste'); g.g.espera = false; R.t = g.g.ms - tiempo(p.textContent); if (S) S.ir(paso(E[R.i], R.j, S.K)); }; });
+      $$('.fic', b).forEach(f => { f.onclick = () => { const o = q.o[f.dataset.k]; $$('.fic', b).forEach(x => { x.disabled = true; if (q.o[x.dataset.k].ok) x.classList.add('bien'); }); if (!o.ok) f.classList.add('mal'); const p = $('.dice', b); p.innerHTML = L(o.f || (o.ok ? 'Eso es.' : 'Mira.')); p.className = 'dice ' + (o.ok ? 'si' : 'no'); montar(p); p.scrollIntoView({ block: 'nearest', behavior: QUIETO() ? 'auto' : 'smooth' }); gesto(pz, o.ok ? 'salta' : 'no', o.ok ? 'abierta' : 'triste'); g.g.espera = false; R.t = g.g.ms - tiempo(p.textContent); if (S) S.ir(paso(E[R.i], R.j, S.K)); }; });
     };
     const R = new Repro(E.map(e => ({ n: e.sola ? 'Pregunta' : e.n.replace(/[$*]/g, ''), g: e.g.map(g => (g.g = { ms: tiempo(g.x), voz: g.x, espera: !!g.q })) })), {
       alGolpe(i, j) {
@@ -92,23 +92,6 @@
 
   /* ---------- Practica: gráficos, juegos, el ejercicio guiado y, al final, una respuesta escrita ---------- */
   const baraja = (a, s = 7) => { const b = [...a]; let h = Math.imul(s + 1, 2654435761) >>> 0; for (let i = b.length - 1; i > 0; i--) { h = Math.imul(h ^ (h >>> 15), 2246822519) + 2654435769 >>> 0; h = (h ^ (h >>> 13)) >>> 0; const j = Math.floor(h / 4294967296 * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
-  const mezcla = a => { let b = a; for (let s = 3; s < 40; s += 7) { b = baraja(a, s); if (b.some((x, i) => x !== a[i])) break; } return b; };
-  const HACER = {
-    orden(el, J, ok, mal) {
-      el.innerHTML = `<h2>${L(J.n)}</h2><p class="ay" role="status">Pulsa en orden, empezando por el primero.</p><ol class="cadena"></ol><ul class="fichas">${mezcla(J.items).map(x => `<li><button class="fic" data-x="${J.items.indexOf(x)}">${L(x)}</button></li>`).join('')}</ul>`; let n = 0;
-      $$('.fic', el).forEach(b => { b.onclick = () => { if (+b.dataset.x !== n) { mal(b, n ? `Después de «${J.items[n - 1].replace(/[$*]/g, '')}» va otra cosa.` : 'Hay algo antes.'); return; } $('.cadena', el).insertAdjacentHTML('beforeend', `<li><span>${J.pre ? `<b>${esc(String(J.pre[n]))}</b> ` : ''}${L(J.items[n])}</span></li>`); montar($('.cadena', el)); b.parentElement.remove(); n++; if (n === J.items.length) ok('En su sitio.'); else ok(); }; });
-    },
-    parejas(el, J, ok, mal) {
-      const D = mezcla(J.pares.map((p, i) => i)); el.innerHTML = `<h2>${L(J.n)}</h2><p class="ay" role="status">Elige uno de la izquierda y luego su pareja.</p><div class="dosc"><ul>${J.pares.map((p, i) => `<li><button class="fic" data-a="${i}" aria-pressed="false">${L(p[0])}</button></li>`).join('')}</ul><ul>${D.map(i => `<li><button class="fic" data-z="${i}">${L(J.pares[i][1])}</button></li>`).join('')}</ul></div>`; let s = null, n = 0;
-      const elige = b => { $$('[data-a]', el).forEach(x => { x.classList.toggle('sel', x === b); x.setAttribute('aria-pressed', x === b); }); s = b; };
-      $$('[data-a]', el).forEach(b => { b.onclick = () => elige(b); }); $$('[data-z]', el).forEach(b => { b.onclick = () => { if (!s) { $('.ay', el).textContent = 'Primero, uno de la izquierda.'; return; } if (b.dataset.z !== s.dataset.a) { mal(b, 'Esa no va con «' + s.textContent.trim().slice(0, 60) + '».'); return; } [s, b].forEach(x => { x.className = 'fic bien'; x.disabled = true; }); s = null; n++; if (n === J.pares.length) ok('Todas emparejadas.'); else ok(); }; });
-    },
-    clasifica(el, J, ok, mal) {
-      const T = baraja(J.grupos.flatMap((g, i) => g.l.map(x => [x, i])), 11); let n = 0; el.innerHTML = `<h2>${L(J.n)}</h2><p class="ay" role="status">${/^¿Dónde/.test(J.n) ? 'Toca su sitio.' : '¿Dónde va?'}</p><p class="cual" data-q></p><div class="cubos">${J.grupos.map((g, i) => `<button class="cubo" data-g="${i}"><strong>${L(g.n)}</strong></button>`).join('')}</div>`; montar($('.cubos', el));
-      const pon = () => { const q = $('[data-q]', el), c = q.cloneNode(); c.innerHTML = L(T[n][0]); q.replaceWith(c); montar(c); }; pon();
-      $$('.cubo', el).forEach(b => { b.onclick = () => { if (+b.dataset.g !== T[n][1]) { mal(b, `«${T[n][0].replace(/[$*]/g, '')}» no va en ${J.grupos[b.dataset.g].n}.`); return; } b.insertAdjacentHTML('beforeend', `<span>${L(T[n][0])}</span>`); montar(b); n++; if (n === T.length) { $('[data-q]', el).remove(); $$('.cubo', el).forEach(x => { x.disabled = true; }); ok('Todo colocado.'); } else { $('.ay', el).textContent = `Quedan ${T.length - n}.`; pon(); ok(); } }; });
-    },
-  };
   // Si un tema no trae juego, sale uno de su primera tabla de dos columnas o de sus tarjetas cortas
   function juegoDe(X) {
     for (const s of X.secciones) { const d = document.createElement('div'); d.innerHTML = s.html; const f = $$('tbody tr', d).map(r => [...r.children].map(c => c.textContent)); if (f.length >= 3 && f[0].length === 2 && f.every(r => r[1].length < 70 && !/\$/.test(r.join('')))) return { k: 'parejas', n: s.titulo || 'Empareja', pares: f.slice(0, 6) }; }
@@ -121,7 +104,7 @@
       const t = T[i]; C.avance(1, i / T.length * parte_); C.m.innerHTML = '<div class="mesa"></div>'; const el = $('.mesa', C.m); C.p.innerHTML = `<span class="muted">${T.length > 1 ? `${i + 1} de ${T.length}` : ''}</span><button class="btn" data-sig style="margin-left:auto">${i < T.length - 1 ? 'Siguiente' : otro}</button>`; const b = $('[data-sig]', C.p); b.onclick = () => { i++; if (i < T.length) pon(); else sigue(); };
       if (t.w) { el.innerHTML = `<div data-w="${t.w[0]}"${t.w[1] ? ` data-o='${t.w[1].replace(/'/g, '&#39;')}'` : ''}></div>`; montar(el); return; }
       b.classList.add('hueco'); b.textContent = i < T.length - 1 ? 'Saltar' : salta; const ay = () => $('.ay', el);
-      HACER[t.k](el, t, fin => { if (!fin) return; ay().textContent = fin; b.classList.remove('hueco'); b.textContent = i < T.length - 1 ? 'Siguiente' : otro; b.focus({ preventScroll: true }); C.avance(1, (i + 1) / T.length * parte_); }, (x, por) => { ay().textContent = por; x.classList.add('mal'); setTimeout(() => x.classList.remove('mal'), 700); }); if (/\$/.test(el.textContent)) montar(el);
+      const pz = () => $('.pz', el), calma = () => setTimeout(() => { const z = pz(); if (z) cara(z, 'contenta'); }, 1100); JUEGOS[t.k](el, t, fin => { gesto(pz(), fin ? 'fiesta' : 'salta', 'abierta'); if (!fin) return calma(); ay().textContent = fin; b.classList.remove('hueco'); b.textContent = i < T.length - 1 ? 'Siguiente' : otro; b.focus({ preventScroll: true }); C.avance(1, (i + 1) / T.length * parte_); }, (x, por) => { gesto(pz(), 'no', 'triste'); calma(); ay().textContent = por; x.classList.add('mal'); setTimeout(() => x.classList.remove('mal'), 700); }, C.id); if (/\$/.test(el.textContent)) montar(el); el.style.minHeight = el.offsetHeight + 'px'; // que nada salte al vaciarse
     }; pon();
   }
 
