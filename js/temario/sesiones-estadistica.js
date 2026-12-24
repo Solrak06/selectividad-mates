@@ -22,7 +22,7 @@ idea: Para saber si la sopa está salada no te la bebes entera: pruebas una cuch
 - **Por conglomerados**: sorteas clases y preguntas a la clase entera. ^4
 pre: Metes los 600 nombres del instituto en una caja y sacas 40. ¿Qué muestreo es? | Aleatorio simple => Un solo sorteo entre todas las personas. | Estratificado => Habría un sorteo en cada curso. | Sistemático => Irías por la lista a saltos iguales.
 ## Repartir en proporción
-% resuelve \dfrac{50}{500}=0{,}1 :: muestra entre población: uno de cada diez => 300\cdot0{,}1=30 :: los de la ESO => 200\cdot0{,}1=20 :: los de Bachillerato => 30+20=50 :: comprobación
+% resuelve \dfrac{50}{500}=0{,}1 :: muestra entre población: 1 de cada 10 => 300\cdot0{,}1=30 :: los de la ESO => 200\cdot0{,}1=20 :: los de Bachillerato => 30+20=50 :: comprobación
 - Un instituto tiene 300 personas en la ESO y 200 en Bachillerato. Quieres una muestra de 50. ^0
 - Calcula qué parte coges: 1 de cada 10. ^0
 - Coge esa misma parte de cada grupo. ^2

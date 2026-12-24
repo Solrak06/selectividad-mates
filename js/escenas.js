@@ -26,7 +26,7 @@
   /* ---------- lienzo ---------- */
   class Z {
     constructor(el, k) {
-      const r = { w: el.clientWidth || 800, h: el.clientHeight || 520 }, f = this.f = lim(Math.min(r.w / 800, r.h / 520), .7, 1.4) * lim(r.w / 350, .84, 1); /* por debajo de 350 px se encoge entera: la composición no cambia */ Object.assign(this, { el, W: r.w / f, H: r.h / f, k, A: [], F: [], P: [], ms: {}, vivo: false, C, PAL });
+      const r = { w: el.clientWidth || 800, h: el.clientHeight || 520 }, f = this.f = lim(Math.min(r.w / 800, r.h / 520), .7, 1.4) * lim(Math.min(r.w / 350, r.h / 300), .84, 1); /* con menos de 350 × 300 px se encoge entera: la composición no cambia */ Object.assign(this, { el, W: r.w / f, H: r.h / f, k, A: [], F: [], P: [], ms: {}, vivo: false, C, PAL });
       el.innerHTML = `<div class="lz" style="width:${this.W}px;height:${this.H}px;scale:${f}"><svg viewBox="0 0 ${this.W} ${this.H}" width="${this.W}" height="${this.H}"></svg></div>`; this.d = el.firstChild; this.svg = this.d.firstChild; this.est = this.W < 640;
     }
     s(t, a = {}, p = this.svg) { const e = document.createElementNS(NS, t); for (const x in a) e.setAttribute(x, a[x]); p.append(e); return e; }
