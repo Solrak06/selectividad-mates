@@ -82,6 +82,8 @@ TOPIC({
 <li><b>Impar</b> (simétrica respecto del origen): $f(-x)=-f(x)$. Ejemplos: $x^3-x$, $\sin x$, $\frac{1}{x}$, $\tan x$.</li></ul>
 <p>Para comprobarlo se calcula $f(-x)$ y se compara. El dominio tiene que ser simétrico: $\sqrt{x}$ no es par ni impar. Una función puede no ser ni par ni impar (p. ej. $x^2+x$). Utilidad: si $f$ es par o impar solo hay que estudiarla para $x\ge0$, y en integrales simétricas $\int_{-a}^{a}f=0$ si $f$ es impar.</p>
 
+<div data-w="mueve"></div>
+
 <h3>Funciones elementales y sus gráficas</h3>
 <div class="tw"><table class="t"><tr><th>Función</th><th>Gráfica y propiedades clave</th></tr>
 <tr><td>Recta $y=mx+n$</td><td>Pendiente $m$, ordenada en el origen $n$.</td></tr>
@@ -348,6 +350,8 @@ TOPIC({
 <div class="box ex"><b>Ejemplo</b>Para $f(x)=x^2$: $TVM[1,3]=\frac{9-1}{3-1}=4$; $TVM[1,2]=\frac{4-1}{1}=3$; $TVM[1;1{,}1]=\frac{1{,}21-1}{0{,}1}=2{,}1$. Al acercar $b$ a $1$, la TVM se aproxima a $2$: esa es la tasa instantánea en $x=1$.</div>
 <p>La <b>tasa de variación instantánea</b> es el límite de la TVM cuando el intervalo se hace infinitamente pequeño. Eso es la derivada.</p>
 
+<div data-w="tangente"></div>
+
 <h3>Definición de derivada e interpretación geométrica</h3>
 <div class="box def"><b>Derivada en un punto</b>$$f'(a)=\lim_{h\to0}\frac{f(a+h)-f(a)}{h}=\lim_{x\to a}\frac{f(x)-f(a)}{x-a}$$ si este límite existe y es finito. En ese caso se dice que $f$ es <b>derivable</b> en $a$.</div>
 <p><b>Interpretación geométrica:</b> las secantes que pasan por $(a,f(a))$ y $(a+h,f(a+h))$ tienden, cuando $h\to0$, a la <b>recta tangente</b>. Por eso $f'(a)$ es la <b>pendiente de la recta tangente</b> a la gráfica en $x=a$. Si $f'(a)\gt0$ la función crece cerca de $a$; si $f'(a)\lt0$, decrece; si $f'(a)=0$, la tangente es horizontal.</p>
@@ -484,6 +488,8 @@ TOPIC({
 <tr><td>$f'(a^-)=-\infty$, $f'(a^+)=+\infty$ (o al revés)</td><td><b>Punto de retroceso</b> (cúspide), tangente vertical</td><td>$\sqrt[3]{x^2}$ en $0$</td></tr>
 </table></div>
 <p>En los tres casos la función es continua pero <b>no derivable</b> en $a$.</p>
+
+<div data-w="empalme"></div>
 
 <h3>Funciones a trozos: receta completa</h3>
 <ol><li><b>Continuidad</b> en los puntos de unión (y dentro de cada trozo). Donde no sea continua, no es derivable.</li>

@@ -79,6 +79,8 @@ $$n_i=n\cdot\frac{N_i}{N}\qquad\Longleftrightarrow\qquad \frac{n_1}{N_1}=\frac{n
 
 <div class="box tip"><b>Si no sale entero</b>Si $n_i$ no es entero, se redondea al entero más próximo y se comprueba que la suma sea $n$. Si no cuadra (por ejemplo, salen $26$; $15{,}5$; $8{,}5$ con $n=50$), se ajusta el estrato cuya parte decimal sea más dudosa y se explica brevemente en el examen.</div>
 
+<div data-w="muestra"></div>
+
 <h3>Muestreo por conglomerados y muestreos no aleatorios</h3>
 <div class="box def"><b>Muestreo por conglomerados</b>La población está dividida de forma natural en grupos llamados <b>conglomerados</b> (aulas, manzanas de casas, municipios), cada uno parecido a una «mini-población» (heterogéneo por dentro). Se eligen al azar <b>algunos conglomerados completos</b> y se estudian todos sus individuos.</div>
 <div class="tw"><table class="t">
@@ -436,6 +438,8 @@ $$E'=\frac{E}{k}\iff\frac{z\sigma}{\sqrt{n'}}=\frac{z\sigma}{k\sqrt n}\iff \sqrt
 </ol>
 <p class="result">Resultado: 400 personas (4 veces más) para la mitad de error; 900 (9 veces más) para la tercera parte.</p></details></div>
 <div class="box warn"><b>Error clásico</b>«Para reducir el error a la mitad, duplico la muestra.» Falso: duplicar $n$ solo divide el error por $\sqrt2\approx1{,}41$.</div>
+
+<div data-w="tamano"></div>
 
 <h3>Relación entre E, n, σ y confianza</h3>
 <div class="tw"><table class="t">

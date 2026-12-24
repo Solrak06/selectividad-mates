@@ -27,7 +27,7 @@
     temas: Object.keys(INDICE).map(m => `js/temas/${m}.js`), // y 'temas-<materia>': las lecciones de esa materia
     formulas: ['vendor/katex/katex.min.js', 'vendor/katex/contrib/auto-render.min.js'],
     graficos: ['data/climas.js', 'js/plot.js', 'js/widgets.js', 'js/widgets2.js'],
-    'lab-ciencias': ['js/lab.js', 'js/lab-ciencias.js'], 'lab-letras': ['js/lab.js', 'js/lab-letras.js'], 'lab-artes': ['js/escenas.js', 'js/escenas-musica.js', 'js/lab.js', 'js/lab-artes.js'],
+    'lab-ciencias': ['js/lab.js', 'js/lab-ciencias.js'], 'lab-mates': ['js/lab.js', 'js/lab-mates.js'], 'lab-letras': ['js/lab.js', 'js/lab-letras.js'], 'lab-artes': ['js/escenas.js', 'js/escenas-musica.js', 'js/lab.js', 'js/lab-artes.js'],
     mates: ['algebra', 'geometria', 'analisis1', 'analisis2', 'probabilidad', 'estadistica', 'sesiones-algebra', 'sesiones-geometria', 'sesiones-analisis', 'sesiones-probabilidad', 'sesiones-estadistica'].map(T),
     problemas: ['js/guias.js', 'data/mat.js', 'data/cs.js', 'data/explicaciones.js'],
     figuras: ['data/figuras.js'],

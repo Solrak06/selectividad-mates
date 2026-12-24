@@ -52,7 +52,7 @@
     const refleja = () => {
       qa('[data-m]').forEach((x, j) => { if (M[j].si) x.hidden = !M[j].si(s); });
       M.forEach(m => { if (m.r) { const x = q(`[data-r="${m.r}"]`); x.value = s[m.r]; const t = (m.f || (y => es(y, 2)))(s[m.r], s); q(`[data-v="${m.r}"]`).textContent = t; x.setAttribute('aria-valuetext', t); x.style.setProperty('--p', (s[m.r] - m.min) / (m.max - m.min) * 100 + '%'); } else if (m.i) q(`[data-i="${m.i}"]`).checked = !!s[m.i]; });
-      qa('[data-o]').forEach(b => b.setAttribute('aria-pressed', String(s[b.dataset.o]) === b.value)); if (sal) sal.innerHTML = o.dice(s);
+      qa('[data-o]').forEach(b => b.setAttribute('aria-pressed', String(s[b.dataset.o]) === b.value)); if (sal) sal.innerHTML = o.dice(s).replace(/([\d)|])·(?=[\d(|√c])/g, '$1\u2009·\u2009');
     };
     const dibuja = () => {
       if (o.html) { o.html(d, v, s, W); return; } const f = document.activeElement && svg.contains(document.activeElement) ? document.activeElement.dataset.t : null;
@@ -65,17 +65,20 @@
       dibuja(); if (sigue) pide();
     };
     const pide = () => { if (!raf) { raf = requestAnimationFrame(paso); } };
-    const mide = () => { const w = Math.round(d.clientWidth); if (!w) return; W = w; H = Math.round(o.alto ? o.alto(W) : W < 480 ? 320 : 400); if (svg) { svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.style.height = H + 'px'; } pide(); };
+    const mide = () => { const w = Math.round(d.clientWidth); if (!w) return; const h = Math.round(o.alto ? o.alto(W) : W < 480 ? 320 : 400), c = q('.ctrl'); if (w !== W) { W = w; H = 0; }
+      // si los mandos van al lado y ocupan más que el dibujo, el dibujo crece hasta su altura (nunca encoge al cambiar un texto)
+      if (svg && c.offsetLeft > d.offsetLeft + 10) { svg.style.height = '0px'; H = Math.max(H, h, Math.min(c.offsetHeight, Math.round(h * 1.5))); } else H = h;
+      if (svg) { svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.style.height = H + 'px'; } pide(); };
 
     /* los retos: se dan por buenos cuando el estado se queda quieto medio segundo */
-    const reto = () => { const r = o.retos[i]; hecho = false; if (r.pon) { r.pon(s); refleja(); pide(); } else if (r.ok(s)) { Object.assign(s, o.s); refleja(); pide(); } q('.lab-q').classList.remove('si', 'pi'); q('.lab-q p').innerHTML = r.q.replace(/ (?=%|metros?\b|\d+(?:[\s,.:]|$))/g, '\u00a0'); q('[data-sg]').hidden = true; q('[data-pi]').hidden = !r.p; P.forEach((x, j) => { x.className = j < i ? 'ya' : j === i ? 'va' : ''; }); };
+    const fijo = t => t.replace(/ (?=%|metros?\b|\d+(?:[\s,.:]|$))/g, '\u00a0'), reto = () => { const r = o.retos[i]; hecho = false; if (r.pon) { r.pon(s); refleja(); pide(); } else if (r.ok(s)) { Object.assign(s, o.s); refleja(); pide(); } q('.lab-q').classList.remove('si', 'pi'); q('.lab-q p').innerHTML = fijo(r.q); q('[data-sg]').hidden = true; q('[data-pi]').hidden = !r.p; P.forEach((x, j) => { x.className = j < i ? 'ya' : j === i ? 'va' : ''; }); };
     const mira = () => {
-      const r = o.retos[i]; if (hecho || agarra || !r.ok(s)) return; hecho = true; const u = i === o.retos.length - 1, z = q('.lab-q'); P[i].className = 'ya'; z.classList.remove('pi'); z.classList.add('si'); z.firstElementChild.innerHTML = typeof r.si === 'function' ? r.si(s) : r.si; q('[data-pi]').hidden = true;
+      const r = o.retos[i]; if (hecho || agarra || !r.ok(s)) return; hecho = true; const u = i === o.retos.length - 1, z = q('.lab-q'); P[i].className = 'ya'; z.classList.remove('pi'); z.classList.add('si'); z.firstElementChild.innerHTML = fijo(typeof r.si === 'function' ? r.si(s) : r.si); q('[data-pi]').hidden = true;
       const b = q('[data-sg]'); b.hidden = false; b.textContent = u ? 'Empezar otra vez' : 'Siguiente reto'; b.classList.toggle('hueco', u); G[nom] = Math.max(G[nom] || 0, i + 1); if (window.N && N.guardaProg) N.guardaProg(); el.dispatchEvent(new CustomEvent('reto', { bubbles: true, detail: { nom, n: i + 1, de: o.retos.length } }));
     };
     const cambia = () => { refleja(); pide(); clearTimeout(espera); espera = setTimeout(mira, 480); };
     q('[data-sg]').onclick = () => { i = (i + 1) % o.retos.length; if (!i) { Object.assign(s, o.s); refleja(); pide(); } reto(); q('.lab-q').scrollIntoView({ block: 'nearest', behavior: QUIETO() ? 'auto' : 'smooth' }); };
-    q('[data-pi]').onclick = () => { const z = q('.lab-q'), on = z.classList.toggle('pi'); z.firstElementChild.innerHTML = on ? o.retos[i].p : o.retos[i].q; q('[data-pi]').textContent = on ? 'Ver el reto' : 'Pista'; };
+    q('[data-pi]').onclick = () => { const z = q('.lab-q'), on = z.classList.toggle('pi'); z.firstElementChild.innerHTML = fijo(on ? o.retos[i].p : o.retos[i].q); q('[data-pi]').textContent = on ? 'Ver el reto' : 'Pista'; };
 
     const c = q('.ctrl'); c.addEventListener('input', e => { const x = e.target; if (x.dataset.r) { s[x.dataset.r] = +x.value; if (o.al) o.al(s, x.dataset.r); cambia(); } else if (x.dataset.i) { s[x.dataset.i] = x.checked; if (o.al) o.al(s, x.dataset.i); cambia(); } });
     c.addEventListener('click', e => { const x = e.target.closest('button'); if (!x) return; if (x.dataset.o) { const n = typeof o.s[x.dataset.o] === 'number'; s[x.dataset.o] = n ? +x.value : x.value; if (o.al) o.al(s, x.dataset.o); cambia(); } else if ('b' in x.dataset) { M[qa('[data-m]').indexOf(x.closest('[data-m]'))].f(s, v, el); cambia(); } });

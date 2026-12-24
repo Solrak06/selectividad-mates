@@ -184,6 +184,8 @@ $$P(A\cap B)=P(A)\cdot P(B)$$</div>
 <div class="box warn"><b>Incompatibles ≠ independientes</b> Si $P(A)\gt0$ y $P(B)\gt0$, dos sucesos incompatibles <b>nunca</b> son independientes: saber que ha ocurrido $A$ hace que $B$ sea imposible, así que influye totalmente ($P(A\cap B)=0\ne P(A)P(B)$).</div>
 <div class="box ex"><b>Ejemplo</b> $A$ y $B$ independientes con $P(A)=0{,}3$ y $P(B)=0{,}5$: $P(A\cap B)=0{,}15$, $P(A\cup B)=0{,}3+0{,}5-0{,}15=0{,}65$. Comprobación con contrarios: $1-0{,}7\cdot0{,}5=1-0{,}35=0{,}65$. ✓</div>
 
+<div data-w="condicion"></div>
+
 <h3>Tablas de contingencia</h3>
 <p>Cuando la población se clasifica según <b>dos características</b> con dos (o más) opciones cada una, una tabla de doble entrada lo organiza todo. Se trabaja con porcentajes o probabilidades y se completa con los totales.</p>
 <p><b>Cómo construirla a partir de porcentajes:</b></p>
@@ -588,6 +590,8 @@ TOPIC({
 $$X\approx X'\sim N\!\left(np,\ \sqrt{npq}\right)$$
 Criterio práctico habitual: $np\gt5$ y $nq\gt5$ (algunos libros usan $np\ge5$ y $nq\ge5$; otros piden $n\ge30$). En el examen basta con comprobar y citar el criterio.</div>
 <div class="box ex"><b>Ejemplo</b> $B(100;\,0{,}3)$: $np=30\gt5$ y $nq=70\gt5$, se puede aproximar por $N(30,\sqrt{21})=N(30;\,4{,}5826)$. En cambio $B(40;\,0{,}05)$ tiene $np=2$: <b>no</b> se debe aproximar por la normal.</div>
+
+<div data-w="campana"></div>
 
 <h3>La corrección de continuidad</h3>
 <p>La binomial solo toma valores enteros y la normal es continua. Cada valor entero $k$ se representa por el intervalo $[k-0{,}5,\ k+0{,}5]$ (la barra del histograma). Por eso, al pasar a la normal, se suma o resta 0,5 según se incluya o no el valor frontera.</p>

@@ -580,6 +580,8 @@ Se puede multiplicar y dividir por un <b>número</b>, nunca por una expresión c
 <li>¿Es un cociente cuyo numerador es (casi) la derivada del denominador? Es un logaritmo.</li>
 <li>¿Un cociente con $1+(\ldots)^2$ abajo y la derivada de lo de dentro arriba? Arcotangente.</li></ol></div>
 
+<div data-w="primitiva"></div>
+
 <h3>Primitiva que pasa por un punto</h3>
 <p>Entre todas las primitivas $F(x)+C$, solo una pasa por un punto dado $(x_0,y_0)$. Se impone $F(x_0)+C=y_0$ y se despeja $C$.</p>
 <div class="worked"><div class="wt">Ejemplo resuelto 1 · primitiva por un punto (CCSS y Mat II)</div>
@@ -1115,6 +1117,8 @@ $O(p)=2p-10$ y $D(p)=50-p$ (miles de unidades, $p$ en euros). Equilibrio: $2p-10
 <li><b>Valor:</b> $\overline C(20)=20+10+20=50$ €/unidad. Observa que coincide con $C'(20)=50$: en el mínimo, coste medio = coste marginal.</li>
 </ol>
 <p class="result">Resultado: coste fijo 400 €; $C'(20)=50$ €; el coste medio es mínimo con 20 unidades y vale 50 € por unidad.</p></details></div>
+
+<div data-w="beneficio"></div>
 
 <h3>Ejemplo 2: beneficio máximo con precio variable</h3>
 <div class="worked"><div class="wt">Ejemplo resuelto 2 · beneficio (tipo PAU CCSS)</div>

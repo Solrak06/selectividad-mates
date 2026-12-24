@@ -57,6 +57,8 @@ Se resta <b>extremo menos origen</b>. Además $\overrightarrow{BA}=-\overrightar
 </ol>
 <p class="result">Resultado: a) LD, $\vec w=2\vec u+\vec v$. b) No son base para $a=1$ y $a=-2$; para cualquier otro $a$ sí lo son.</p></details></div>
 
+<div data-w="combina"></div>
+
 <h3>Bases y coordenadas en una base</h3>
 <div class="box def"><b>Base</b>Tres vectores LI del espacio forman una <b>base</b>: cualquier vector $\vec x$ se escribe de forma <b>única</b> como $\vec x=\alpha\vec u+\beta\vec v+\gamma\vec w$; los números $(\alpha,\beta,\gamma)$ son las coordenadas de $\vec x$ en esa base. La base $\{\vec i,\vec j,\vec k\}$ es la <b>canónica</b>, que además es <b>ortonormal</b> (vectores unitarios y perpendiculares dos a dos).</div>
 <p>Para hallar las coordenadas de un vector en otra base se plantea un sistema 3×3 compatible determinado (su matriz de coeficientes tiene determinante distinto de 0 precisamente porque los vectores son base).</p>
@@ -241,6 +243,8 @@ TOPIC({
 <p>Cada valor del <b>parámetro</b> $\lambda\in\mathbb{R}$ da un punto de la recta: $\lambda=0$ da $P$, $\lambda=1$ da $P+\vec v$, etc. Una misma recta tiene infinitas ecuaciones: puedes cambiar el punto por cualquier otro de la recta y el vector por cualquier múltiplo no nulo.</p>
 <div class="box def"><b>Punto genérico</b>El punto $X_\lambda=(p_1+\lambda v_1,\ p_2+\lambda v_2,\ p_3+\lambda v_3)$ representa a <b>todos</b> los puntos de la recta a la vez. Es la herramienta clave para proyecciones, perpendiculares comunes y puntos que cumplen una condición: escribes el punto genérico, impones la condición y despejas $\lambda$.</div>
 
+<div data-w="parametro"></div>
+
 <h3>Recta que pasa por dos puntos</h3>
 <p>Si pasa por $A$ y $B$, toma $P=A$ y $\vec v=\overrightarrow{AB}$.</p>
 <div class="worked"><div class="wt">Ejemplo resuelto · todas las formas</div>
@@ -348,6 +352,8 @@ $$\pi:\ A(x-p_1)+B(y-p_2)+C(z-p_3)=0.$$</div>
 <li>Si $D=0$, pasa por el origen.</li>
 <li>Forma segmentaria: $\dfrac{x}{a}+\dfrac{y}{b}+\dfrac{z}{c}=1$ corta a los ejes en $(a,0,0)$, $(0,b,0)$, $(0,0,c)$.</li>
 </ul></div>
+
+<div data-w="plano"></div>
 
 <h3>Plano por tres puntos</h3>
 <p>Si $A,B,C$ no están alineados: punto $A$ y vectores $\overrightarrow{AB}$, $\overrightarrow{AC}$; normal $\vec n=\overrightarrow{AB}\times\overrightarrow{AC}$.</p>
@@ -583,6 +589,8 @@ $$\cos\alpha=\frac{|\vec u\cdot\vec v|}{|\vec u|\,|\vec v|}.$$
 Si se cruzan, es el ángulo que forman al trasladar una de ellas paralelamente hasta que corte a la otra.</div>
 <div class="box ex"><b>Ejemplo</b>$\vec u=(1,1,0)$, $\vec v=(1,0,1)$: $\cos\alpha=\dfrac{1}{\sqrt2\sqrt2}=\dfrac12$ ⇒ $\alpha=60^\circ$.</div>
 
+<div data-w="angulo"></div>
+
 <h3>Ángulo entre dos planos</h3>
 <p>Dos planos secantes forman cuatro ángulos diedros iguales dos a dos; se toma el agudo, que coincide con el que forman sus <b>normales</b>:</p>
 $$\cos\alpha=\frac{|\vec n_1\cdot\vec n_2|}{|\vec n_1|\,|\vec n_2|}.$$
@@ -804,6 +812,8 @@ $$P''=2M-P.$$</p>
 </ol>
 <p class="result">Resultado: $H(1,2,2)$, simétrico $(0,1,3)$, $d(P,r)=\sqrt3$ u.</p></details></div>
 
+<div data-w="simetrico"></div>
+
 <h3>Proyección de una recta sobre un plano</h3>
 <p>Si $r$ no es perpendicular a $\pi$, su proyección es una recta $r'$. Dos métodos:</p>
 <ul>
@@ -928,6 +938,8 @@ TOPIC({
 </ol>
 <p class="result">Resultado: a) $a=1$; b) $a=4$ o $a=-2$; c) $h=3\sqrt2$ u.</p></details></div>
 <div class="box warn"><b>Cuidado con el valor absoluto</b>Al imponer «volumen = 2» hay que resolver $|\det|=12$, es decir, $\det=12$ <b>y</b> $\det=-12$. Olvidar el caso negativo es perder la mitad de las soluciones (aquí, $a=-2$).</div>
+
+<div data-w="volumen"></div>
 
 <h3>Problemas de área con parámetro y de vértices sobre una recta</h3>
 <p>Mismo esquema: escribe el vértice desconocido como punto genérico de la recta indicada, calcula el área o el volumen en función del parámetro e iguala.</p>

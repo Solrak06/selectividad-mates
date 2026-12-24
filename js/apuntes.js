@@ -39,12 +39,20 @@
     return `<section class="bloq${V.e ? '' : ' solo'}"${V.e ? ` data-esc="${esc(V.e)}"` : ''}><div class="cuerpo">${s.titulo ? `<h2>${L(s.titulo)}</h2>` : ''}<div class="resumen">${s.html}</div>${f ? `<div class="fondo">${f}</div>` : ''}${errores.map(x => `<p class="fallo"><b>Error típico</b> ${L(x)}</p>`).join('')}</div>${V.e ? '<div class="lamina"></div>' : ''}</section>`;
   }
   function salta(k, suave = true) { const d = $$('.tema .bloq')[k], h = d && $('h2', d); if (!d) return; d.scrollIntoView({ behavior: QUIETO() || !suave ? 'auto' : 'smooth', block: 'start' }); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } }
+  /* El tema completo de Matemáticas es largo: su índice acompaña la lectura y se va llenando con lo leído. */
+  function hilo(sec) {
+    const H = $$('.mates>h3', sec), nav = $('.hilo', sec), ol = $('ol', nav); if (H.length < 3) { nav.hidden = true; return; }
+    ol.innerHTML = H.map(h => `<li><button>${h.innerHTML}</button></li>`).join(''); const B = [...ol.children]; let va = -2, raf = 0;
+    B.forEach((b, i) => { b.firstElementChild.onclick = () => { H[i].scrollIntoView({ behavior: QUIETO() ? 'auto' : 'smooth', block: 'start' }); H[i].tabIndex = -1; H[i].focus({ preventScroll: true }); }; });
+    const mira = () => { raf = 0; let k = -1; H.forEach((h, i) => { if (h.getBoundingClientRect().top < innerHeight * .4) k = i; }); if (k === va) return; va = k; B.forEach((b, i) => { b.className = i < k ? 'ya' : i === k ? 'va' : ''; b.firstElementChild.toggleAttribute('aria-current', i === k); }); }, al = () => { raf = raf || requestAnimationFrame(mira); };
+    addEventListener('scroll', al, { passive: true }); ios.push(() => { removeEventListener('scroll', al); cancelAnimationFrame(raf); }); mira();
+  }
   function vista(app, m, id) {
     limpia(); const M_ = materia(m), t = tema(m, id), T = temasDe(m), i = T.findIndex(x => x.id === id), sig = T[i + 1], mt = esMates(m), X = SESION.contenido(m, id), E = X.errores.slice(), S = X.secciones, n = S.length;
     const cuerpo = S.map((s, k) => bloque(X, m, id, s, k >= n - E.length || n <= E.length ? E.splice(0, k === n - 1 ? E.length : 1) : [])).join('');
-    const nav = S.filter(s => s.titulo).length > 3 ? `<nav class="partes" aria-label="Apartados"><ol>${S.map((s, k) => s.titulo ? `<li><button data-ir="${k}">${L(s.titulo)}</button></li>` : '').join('')}</ol></nav>` : '';
+    const nav = S.filter(s => s.titulo).length > 3 ? `<nav class="partes" aria-label="Apartados"><ol>${S.map((s, k) => s.titulo ? `<li><button data-ir="${k}">${L(s.titulo)}</button></li>` : '').join('')}${mt ? `<li><button data-ir="${n}">El tema completo</button></li>` : ''}</ol></nav>` : '';
     app.innerHTML = `<p class="migas"><a href="${ruta(m)}">${esc(M_.nombre)}</a></p><article class="tema"><h1 class="${t.titulo.length > 34 ? 'largo' : ''}">${esc(t.titulo)}</h1><p class="idea">${L(X.idea)}</p><div class="fila"><a class="btn" href="${ruta(m, id)}">Hacer la lección</a><button class="enlace" data-imp>Imprimir</button></div>${nav}${cuerpo}
-      ${mt ? `<section class="bloq solo todo"><div class="cuerpo mates"><h2>El tema completo</h2>${TOPICS[id].html}</div></section>` : ''}
+      ${mt ? `<section class="bloq solo todo"><h2>El tema completo</h2><nav class="hilo" aria-label="En el tema completo"><ol></ol></nav><div class="cuerpo mates">${TOPICS[id].html}</div></section>` : ''}
       ${X.escribe ? `<section class="cae"><h2>Por escrito</h2><div><p><b>${L(X.escribe.q)}</b></p><details class="preg claves-a"><summary>Qué tiene que llevar la respuesta</summary><ul>${X.escribe.c.map(c => `<li>${L(c)}</li>`).join('')}</ul></details></div></section>` : ''}
       ${X.examen.length ? `<section class="cae"><h2>Cómo cae</h2><div>${X.examen.map(x => `<p>${L(x)}</p>`).join('')}<p><a href="#/examenes/${m}">Exámenes de ${esc(M_.corto)}</a></p></div></section>` : ''}
       ${!mt && X.tarjetas.length ? `<section class="compr"><h2>Compruébalo</h2><div>${X.tarjetas.map(q => `<details class="preg"><summary>${L(q[0])}</summary><p class="resp-t">${L(q[1])}</p></details>`).join('')}</div></section>` : ''}
@@ -52,6 +60,7 @@
     const B = $$('.bloq', app); $$('.pre', app).forEach(x => x.remove()); // las predicciones son de la sesión
     const E_ = B.filter(b => b.dataset.esc).map(b => escenario($('.lamina', b), b.dataset.esc, m, $$('.resumen :is(li,p):not(.flujo li)', b).filter(x => !x.closest('.worked,.tw,.flujo,[data-w]')))), yo = $('.tema', app);
     if (E_.length) cargar(`lec:${m}:${id}`).then(() => { if (yo.isConnected) E_.forEach(f => f()); }).catch(() => { }); // los dibujos, detrás del texto
+    if (mt) hilo($('.todo', app));
     $$('[data-ir]', app).forEach(b => { b.onclick = () => salta(+b.dataset.ir); });
     const b = $('[data-visto]', app), pinta = () => { const v = visto(m, id); b.innerHTML = v ? `Estudiado${TIC}` : 'Marcar como estudiado'; b.setAttribute('aria-pressed', v); }; pinta(); b.onclick = () => { marca(m, id, !visto(m, id)); pinta(); }; $('[data-imp]', app).onclick = () => print(); montar(app);
   }

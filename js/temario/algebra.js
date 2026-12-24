@@ -412,6 +412,8 @@ $$A^{-1}=\frac{1}{|A|}\,\big(\operatorname{Adj}A\big)^t$$
 </table></div>
 <div class="box warn"><b>Cuidado</b> $(A+B)^{-1}\neq A^{-1}+B^{-1}$. Y $A^{-1}$ no es «la matriz de los inversos $1/a_{ij}$».</div>
 
+<div data-w="casa"></div>
+
 <h3>Valores del parámetro para los que $A$ es invertible</h3>
 <p><b>Receta:</b> calcula $|A|$ en función del parámetro, <b>factorízalo</b>, iguálalo a cero y resuelve. La matriz es invertible para todos los valores <b>excepto</b> esas raíces.</p>
 <div class="worked"><div class="wt">Ejemplo resuelto · tipo PAU</div>
@@ -780,6 +782,8 @@ TOPIC({
 <li>Olvidar algún caso (por ejemplo, raíces dobles) o no dar la respuesta final ordenada.</li>
 <li>En el caso S.C.D., hacer Gauss dividiendo por expresiones con $a$ sin justificar que no son 0.</li>
 <li>Confundir «$\operatorname{rg}(A)=2$» con «S.C.I.»: hay que mirar también $\operatorname{rg}(A^*)$.</li></ul></div>
+
+<div data-w="discute"></div>
 
 <h3>Ejemplo 1: el clásico con parámetro en $A$ y en $B$</h3>
 <div class="worked"><div class="wt">Ejemplo resuelto · tipo PAU</div>
