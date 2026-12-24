@@ -137,6 +137,7 @@ pre: Alguien sale de la caverna, entiende el Bien y prefiere quedarse fuera. ¿Q
 - Nadie se lo ha dicho. Platón concluye que el alma ya lo sabía y lo **recuerda**: es la **reminiscencia**. ^2
 ! Decir que las Ideas son pensamientos nuestros: existen por sí mismas, aunque nadie las piense.
 > Texto de la *República*: identifica el problema, expón las ideas y relaciónalo con la caverna o la línea.
+nombra: La línea, peldaño a peldaño | 4 | imaginación ; creencia ; pensamiento ; inteligencia ; opinión ; ciencia
 escribe: Explica la teoría de las Ideas de Platón a partir del mito de la caverna. | Hay dos mundos: el sensible, que cambia, y el inteligible, de las Ideas eternas ; La caverna es el mundo sensible y las sombras, lo que ven los sentidos ; El sol es la Idea de Bien, que permite conocer las demás ; Conocer es recordar, y quien sale tiene el deber de volver a enseñar
 * ¿Qué relación hay entre las cosas y las Ideas? | Las cosas imitan a las Ideas => También dice que participan de ellas. | Las Ideas están dentro de las cosas => Eso lo dirá Aristóteles, con la forma. | Las Ideas son pensamientos nuestros => Existen aunque nadie las piense.
 ver: dib 100 56 | fig a 18 44 16 tierra caballo & fig b 48 45 13 naranja caballo & fig c 80 43 20 gris caballo & poli cielo 28,2 72,2 72,24 28,24 & fig i 50 13 18 blanco caballo ^0
@@ -186,6 +187,7 @@ pre: En una ciudad solo mandan los que tienen más dinero. ¿En qué escalón de
 - Y la **reminiscencia** despierta lo que el alma ya vio. ^3
 ! Decir que el Estado de Platón es democrático: gobiernan quienes conocen el Bien.
 > Relacionar las partes del alma con los grupos de la ciudad y explicar la justicia.
+nombra: El carro del alma | 1 | la razón guía ; el ánimo, noble y obediente ; el deseo tira hacia abajo
 parejas: Cada parte del alma con su virtud | Razón = sabiduría ; Ánimo = fortaleza ; Deseo = templanza ; Las tres en orden = justicia
 escribe: Explica la relación entre el alma y la ciudad justa en Platón. | El alma tiene tres partes: racional, irascible y concupiscible ; Cada una con su virtud: sabiduría, fortaleza y templanza ; La ciudad tiene tres clases: gobernantes, guardianes y productores ; Hay justicia cuando cada parte hace lo suyo, y por eso deben gobernar los filósofos
 * ¿Cuándo es justa una ciudad para Platón? | Cuando cada grupo cumple su función => Igual que en el alma. | Cuando todos tienen la misma riqueza => No reparte por igual: ordena por funciones. | Cuando deciden todos por votación => Desconfía de la democracia.
@@ -236,6 +238,7 @@ pre: «La hizo mi abuelo con madera de pino». ¿Qué causas de la mesa da la fr
 - Hace falta algo que mueva **sin moverse**: el **motor inmóvil**. Es acto puro y atrae, como lo amado mueve a quien ama. ^2
 ! Explicar la materia y la forma como dos trozos que se pueden separar: solo existen juntas.
 > Explicar una cosa con las cuatro causas o el cambio con potencia y acto.
+nombra: Las cuatro causas de una estatua | 3 | ¿de qué? material ; ¿qué es? formal ; ¿quién la hace? eficiente ; ¿para qué? final
 escribe: Explica cómo entiende Aristóteles el cambio y en qué se separa de Platón. | La forma no está en otro mundo: está en cada cosa, unida a la materia ; Cambiar es pasar de la potencia al acto ; Todo se explica por cuatro causas: material, formal, eficiente y final ; La cadena de movimientos pide un primer motor inmóvil
 * ¿Qué critica Aristóteles a las Ideas de Platón? | Que separadas no explican las cosas => Duplican el mundo sin aclarar el cambio. | Que no existe ninguna esencia => Sí existen, pero dentro de las cosas. | Que son demasiado pocas => El problema es la separación.
 ver: dib 100 56 | poli cielo 28,2 72,2 72,24 28,24 & fig i 50 13 18 blanco caballo & fig b 50 44 18 tierra caballo & linea 6 29 94 29 rojo ^0
@@ -450,6 +453,7 @@ pre: ¿De dónde parte la primera vía para llegar a Dios? | De algo que se ve e
 - Solo en Dios **son lo mismo**. Es la gran idea propia de Tomás. ^3
 ! Presentar las cinco vías como argumentos a priori: todas parten de la experiencia.
 > Relación entre razón y fe en Tomás de Aquino, o comparación con Agustín.
+nombra: El viaje de Aristóteles | 1 | Atenas ; Bagdad: Avicena ; Córdoba: Averroes y Maimónides ; Toledo: se traduce ; París: Tomás de Aquino
 parejas: De qué parte cada vía | Primera = el movimiento ; Segunda = las causas eficientes ; Tercera = lo que puede no existir ; Cuarta = los grados de perfección ; Quinta = el orden del mundo
 escribe: Explica la relación entre fe y razón en Tomás de Aquino y una de sus vías. | Fe y razón son caminos distintos que no se contradicen ; Algunas verdades se alcanzan por los dos, como la existencia de Dios ; Primera vía: lo que se mueve es movido por otro, y no se puede seguir hasta el infinito ; Tiene que haber un primer motor, al que llama Dios
 * ¿Qué hace Tomás con Aristóteles? | Lo une al cristianismo => Como Agustín hizo con Platón. | Lo rechaza por pagano => Lo llama «el Filósofo». | Lo traduce del griego => Usó traducciones de otros.
@@ -657,6 +661,7 @@ pre: Decides levantar el brazo y el brazo se levanta. ¿Por qué es un problema 
 - Kant intentará unirlos. ^3
 ! Entender innata como «que el bebé ya la piensa»: es la que la razón encuentra en sí misma.
 > Explicar el dualismo de Descartes y sus problemas, o comparar racionalismo y empirismo.
+nombra: Dos sustancias | 2 | mente ; cuerpo ; piensa, no ocupa sitio ; ocupa sitio, no piensa
 clasifica: Tipos de ideas en Descartes | Innatas: Dios, infinito, el yo ; Adventicias: árbol, sonido ; Facticias: sirena, unicornio
 escribe: Explica la relación entre mente y cuerpo en Descartes y su problema. | Hay dos sustancias: la que piensa y la que ocupa espacio ; El problema es cómo se comunican si son tan distintas ; Descartes las une en la glándula pineal ; Spinoza responde con una sola sustancia; Leibniz, con una armonía ya fijada
 * ¿Qué clase de idea es un dragón? | Facticia => La fabrica la imaginación con piezas de otras. | Adventicia => Tendría que venir de haberlo visto. | Innata => Las innatas son pocas: Dios, infinito, yo.
@@ -1050,6 +1055,7 @@ pre: Una máquina nueva hace que el salario se cubra en dos horas en vez de tres
 - Y el trabajo, que podría ser crear, se convierte en sobrevivir. ^4
 ! Decir que la economía determina todo de forma mecánica: condiciona, y la superestructura también influye.
 > Texto del prólogo a la *Contribución a la crítica de la economía política* o de *La ideología alemana*.
+nombra: La jornada, partida en dos | 3 | una jornada: produces 160 € ; tu salario: 60 € ; plusvalía: 100 €
 orden: Los modos de producción | Comunismo primitivo > Esclavismo > Feudalismo > Capitalismo > Socialismo > Comunismo
 escribe: Explica la plusvalía y la alienación en Marx. | La infraestructura económica condiciona las leyes, la política y las ideas ; La historia es una lucha entre clases ; Plusvalía: el valor que produce el obrero y no se le paga ; Alienación: pierde el producto, la actividad, a los demás y a sí mismo
 * Una ley prohíbe las huelgas. ¿En qué planta del edificio está? | En la superestructura => El derecho protege a quien posee. | En la infraestructura => Ahí están la producción y la propiedad. | Fuera del edificio => Las leyes forman parte de la sociedad.
@@ -1402,6 +1408,7 @@ pre: No elegiste tu época, ni tu país, ni tu cuerpo. ¿Cómo lo llama Heidegge
 - **Auténtica** es la vida de quien decide sabiendo que su tiempo es limitado. ^3
 ! Confundir a Heidegger con Sartre: Heidegger pregunta por el ser; Sartre, por la libertad.
 > Beauvoir es habitual en varios modelos; Sartre y Heidegger, según comunidad.
+nombra: Qué va antes | 1 | idea ; objeto ; primero la idea ; existes ; eliges ; después te haces
 clasifica: ¿Vida auténtica o inauténtica? | Auténtica: decidir por ti, asumir que hay un final ; Inauténtica: hacer lo que se hace, pensar lo que se dice
 escribe: Explica qué significa «la existencia precede a la esencia». | Un cortapapeles se piensa antes de fabricarlo; el ser humano no ; Primero existe y después se hace con lo que elige ; Heidegger: estamos arrojados al mundo y somos un proyecto ; Vivir como «se» vive es una existencia impropia
 * ¿Qué significa que la existencia precede a la esencia? | Que te haces al elegir => No hay un plano previo. | Que lo primero es sobrevivir => No habla de supervivencia. | Que las cosas no tienen esencia => Los objetos fabricados sí: se piensan antes.
@@ -1495,6 +1502,7 @@ pre: «Todo está escrito en las estrellas, pase lo que pase». ¿Por qué no es
 - Una teoría es científica si se puede **falsar**, es decir, si dice qué la haría falsa. ^2
 ! Decir que el *Tractatus* desprecia la ética: la deja fuera de lo decible porque importa demasiado.
 > Aparece en los modelos como autor contemporáneo y en preguntas sobre lenguaje y realidad.
+nombra: A cada lado del límite | 2 | hechos ; se pueden decir ; ética ; religión ; belleza ; se muestran
 parejas: Cada cual, con su idea | Frege = un lenguaje sin ambigüedades ; Círculo de Viena = verificar ; Popper = falsar ; primer Wittgenstein = figura del mundo
 escribe: Explica la teoría del lenguaje del primer Wittgenstein y el criterio de Popper. | Una frase con sentido es un dibujo de un hecho posible ; La ética, la estética o la religión no se pueden decir, solo mostrar ; «De lo que no se puede hablar hay que callar» ; Popper: una teoría es científica si se puede refutar
 * Según el *Tractatus*, ¿qué pasa con la ética? | Queda fuera de lo decible => No describe hechos, y aun así era lo más importante. | Se demuestra que es falsa => Para ser falsa tendría que decir algo. | Se estudia como una ciencia => La ciencia dice cómo es el mundo.

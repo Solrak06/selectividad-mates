@@ -197,6 +197,7 @@ pre: Assenyales una muntanya molt lluny dels dos. Com la nomenes? | *aquella mun
 - Tria un model i mantin-lo fins al final del text.
 ! Mesclar *este* i *aquest* en la mateixa redacció.
 > En la redacció es valora mantindre un sol model del principi al final.
+nombra: Este, eixe, aquell | 2 | este ; eixe ; aquell
 clasifica: Formes valencianes o d'altres varietats? | Valencianes: este, huit, vindre, jo cante ; D'altres varietats: aquest, vuit, venir, jo canto
 escribe: Passa a formes valencianes: «Jo canto aquesta cançó, tu tens la teva i ells serveixen aquell plat». | *Jo cante esta cançó* ; *Tu tens la teua* ; *Ells servixen aquell plat* ; Este, eixe i aquell: a prop, a prop de tu i lluny
 * Quina redacció manté un sol model? | *este matí cante amb ma germana* => *Este* i *cante* van junts. | *aquest matí cante amb ma germana* => *Aquest* és d'un altre model. | *este matí canto amb ma germana* => *Canto* és d'un altre model.
@@ -358,6 +359,7 @@ pre: Un xiquet de València diu *jove* amb *tx*. Com ho ha d'escriure? | *jove* 
 - L'**Acadèmia Valenciana de la Llengua** n'és la institució normativa. ^2
 ! Dir en un text acadèmic que valencià i català són dos llengües diferents.
 > Pregunta curta: característiques d'un parlar o importància d'una data.
+nombra: Els parlars valencians | 2 | septentrional ; apitxat ; meridional ; alacantí
 clasifica: Terme correcte? | Valencià: bústia, llavadora, ordinador ; Castellanisme: buzón, lavadora, ordenador
 escribe: Explica els parlars valencians i les dates de la norma. | Septentrional, apitxat o central, meridional i alacantí ; L'apitxat ensordix les consonants sonores ; 1932: Normes de Castelló ; 1998-2001: creació i constitució de l'Acadèmia Valenciana de la Llengua
 * Quina norma ortogràfica adopten les Normes de Castelló? | la de Pompeu Fabra => El 1932. | la de Joan Fuster => Era assagista, i més jove. | la de l'AVL => Naix molt després.

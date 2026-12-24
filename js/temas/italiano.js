@@ -460,6 +460,7 @@ pre: *Ha una dipendenza dal cellulare.* ¿Qué le pasa? | Está enganchado al m�
 - ***Il tirocinio***: las prácticas. ^3
 ! Traducir *essere promosso* por ascender: en la escuela es aprobar el curso.
 > Un sinónimo o un contrario de una palabra del texto.
+nombra: Le parole del telefonino | 2 | i social ; scaricare ; la password ; la dipendenza ; la privacy
 parejas: Vocabulario por temas | la raccolta differenziata = el reciclaje ; lo schermo = la pantalla ; il cellulare = el móvil ; il lavoro = el trabajo ; il riscaldamento globale = el calentamiento global
 escribe: «I telefoni a scuola: sì o no?» Dai la tua opinione in 80 parole. | *Secondo me…* con indicativo o *penso che* con congiuntivo ; Una razón y un ejemplo ; Léxico: *schermo, dipendenza, compiti* ; Un matiz con *tuttavia*
 * *Luca è stato promosso.* ¿Qué le ha pasado? | que pasa de curso => *Promosso* es aprobado. | que repite curso => Sería *bocciato*. | que cambia de colegio => No dice eso.

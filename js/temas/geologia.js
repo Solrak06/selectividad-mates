@@ -111,6 +111,7 @@ pre: Una placa se desplaza. ¿Qué capa entera se mueve con ella? | La litosfera
 - Resultado: unos centímetros al año, más o menos lo que crecen las uñas. ^1
 ! Decir que las placas son solo corteza: son **litosfera**, corteza y la parte rígida del manto.
 > Dibujo de la Tierra por capas: nombrarlas y decir su estado.
+nombra: Las capas de la Tierra | 3 | corteza ; manto ; núcleo externo ; núcleo interno
 orden: De fuera hacia dentro | corteza > manto > núcleo externo > núcleo interno
 escribe: Explica la estructura interna de la Tierra y cómo se conoce. | Por composición: corteza, manto y núcleo ; Por comportamiento: litosfera rígida, astenosfera plástica, núcleo externo líquido ; Se sabe por las ondas sísmicas, que cambian de velocidad; las S no pasan por líquidos ; Las placas son trozos de litosfera y las mueven la convección y el tirón de la placa que se hunde
 * Las ondas S no aparecen al otro lado de la Tierra. ¿Qué demuestra? | Que hay una capa líquida => Las S no atraviesan líquidos: es el núcleo externo. | Que el centro está hueco => Las ondas P sí lo cruzan. | Que la corteza es muy fina => No frena a las ondas S.
@@ -151,6 +152,7 @@ pre: En el Himalaya hay terremotos, pero casi no hay volcanes. ¿Por qué? | Por
 @ placas
 ! Poner volcanes en todos los bordes: en los transformantes no hay y en el Himalaya casi tampoco.
 > Mapa o corte con placas: identifica el borde y los fenómenos asociados.
+nombra: Cuando chocan dos placas de océano | 2 | fosa ; placa oceánica ; otra placa oceánica ; arco de islas
 clasifica: ¿Qué borde? | Divergente: dorsal atlántica, rift africano ; Convergente: Andes, Himalaya, Japón ; Transformante: San Andrés
 escribe: Explica los tipos de bordes de placa, con un ejemplo de cada uno. | Divergente: se crea corteza en una dorsal, como la atlántica ; Convergente con subducción: fosa, volcanes y terremotos, como en los Andes ; Colisión de continentes: cordilleras como el Himalaya ; Transformante: rozan sin crear ni destruir, como la falla de San Andrés
 * ¿Dónde es más vieja la corteza oceánica? | Lejos de la dorsal => Nació allí y se fue alejando. | Justo en la dorsal => Ahí acaba de nacer. | Igual en todas partes => La edad crece con la distancia.
@@ -447,6 +449,7 @@ pre: Ves una duna con una cara suave al oeste y una empinada al este. ¿De dónd
 - En las zonas tranquilas dejan arena: **playas**, **flechas** y **tómbolos** (arena que une una isla a la costa). ^3
 ! Confundir valle fluvial y glaciar: en V lo hace el agua; en U, el hielo.
 > Foto de un relieve: nombrar la forma y el agente que la ha hecho.
+nombra: Las dos caras de una duna | 2 | viento ; cara suave: sube la arena ; cara empinada: cae
 clasifica: ¿Qué agente lo hizo? | Glaciar: valle en U, morrena, circo ; Río: meandro, valle en V, terraza ; Agua subterránea: dolina, estalactita
 escribe: Compara un valle glaciar con uno fluvial y cita otra forma del viento y otra del mar. | El glaciar da un valle en U; el río, uno en V ; El hielo deja morrenas, circos y rocas estriadas ; Viento: dunas o rocas pulidas ; Mar: acantilados que retroceden, playas y flechas de arena
 * Un montón de piedras de todos los tamaños mezcladas. ¿Quién lo dejó? | un glaciar => El hielo no ordena. | un río => Las ordena por tamaño. | el viento => Solo mueve granos finos.
@@ -600,6 +603,7 @@ pre: Un fósil de dinosaurio aparece en una roca. ¿De qué era es? | Del Mesozo
 - **Canarias** es volcánica. ^3
 ! Poner juntos a dinosaurios y humanos: los separan más de 60 millones de años.
 > Situar un suceso en su era o una zona de España en su orogenia.
+nombra: Las eras, en su orden | 2 | Paleozoico ; Mesozoico ; Cenozoico
 orden: Las eras, de más antigua a más reciente | Precámbrico > Paleozoico > Mesozoico > Cenozoico
 parejas: ¿Cuándo pasó? | Primeros animales con caparazón abundantes = inicio del Paleozoico ; Pangea ya formada = final del Paleozoico ; Dinosaurios = Mesozoico ; Orogenia alpina: Pirineos y Béticas = Cenozoico
 escribe: Resume la historia geológica de la península ibérica. | Macizo Ibérico: rocas antiguas plegadas en la orogenia Varisca, en el Paleozoico ; Mesozoico: mares que dejan calizas en el este ; Cenozoico: la orogenia Alpina levanta Pirineos y Béticas ; Se rellenan las cuencas del Ebro, el Duero, el Tajo y el Guadalquivir
@@ -638,6 +642,7 @@ pre: ¿Por qué llueve tanto en la selva del ecuador? | Porque el aire sube y se
 - Es el **efecto Coriolis**, y por él giran las borrascas.
 ! Creer que cuanto más subes en la troposfera, más calor hace por estar más cerca del Sol: enfría.
 > Dibujar la circulación del aire y explicar dónde están selvas y desiertos.
+nombra: Las capas del aire | 2 | Termosfera ; auroras ; Mesosfera ; se queman los meteoros ; Estratosfera ; Troposfera ; nubes, lluvia y vida
 parejas: Cada capa, con lo que pasa en ella | troposfera = nubes y lluvia ; estratosfera = ozono ; mesosfera = meteoros ; termosfera = auroras
 escribe: Explica las capas de la atmósfera y por qué hay vientos constantes. | Troposfera: el tiempo; estratosfera: la capa de ozono ; El ecuador recibe más calor que los polos ; El aire caliente sube en el ecuador y baja hacia los $30^\circ$: células de circulación ; El efecto Coriolis desvía el viento a la derecha en el hemisferio norte
 * ¿Por qué hay desiertos cerca de los 30° de latitud? | Porque allí baja aire seco => Ya soltó la lluvia en el ecuador. | Porque allí cae más sol que en el ecuador => El máximo está en el ecuador. | Porque allí nunca sopla el viento => De ahí salen los alisios.
@@ -715,6 +720,7 @@ pre: Dejar de usar CFC, ¿qué problema arregla? | El agujero de ozono => Por es
 - La **DBO** mide el oxígeno que gastan los microbios: cuanto más alta, más contaminada el agua. ^3
 ! Culpar al agujero de ozono del calentamiento: son dos problemas con causas distintas.
 > Suele pedirse interpretar un gráfico o un esquema y explicar causa y consecuencia.
+nombra: El efecto invernadero | 1 | CO₂, metano y vapor de agua ; algo de calor escapa ; Tierra
 escribe: Diferencia el efecto invernadero del agujero de ozono y explica la eutrofización. | Invernadero: los gases retienen el calor que sale de la Tierra; el $\text{CO}_2$ lo aumenta ; Ozono: los CFC destruyen la capa que filtra los rayos ultravioleta ; Eutrofización: sobran nutrientes, crecen algas y tapan la luz ; Al pudrirse gastan el oxígeno y mueren los peces
 * Un lago recibe abono de los campos y mueren los peces. ¿De qué mueren? | De falta de oxígeno => Lo gastan las bacterias al descomponer las algas. | Del veneno del abono => El nitrato alimenta a las algas. | Del frío del agua => No cambia la temperatura.
 ver: cadena [sprout] Llega abono > [waves] Crecen algas > [bug] Las bacterias las descomponen ^1
@@ -836,6 +842,7 @@ pre: En una depuradora, ¿qué se hace antes de que entren las bacterias? | Deja
 - Se recarga solo por donde la capa asoma, así que tarda mucho en limpiarse si se contamina.
 ! Imaginar un acuífero como un lago subterráneo: el agua está en los poros de la roca.
 > Corte con pozos: explicar por qué uno se seca o sale salado.
+nombra: Un pozo artesiano | 4 | arcilla: no deja pasar el agua ; acuífero confinado ; recarga ; pozo artesiano
 escribe: Explica qué es un acuífero y qué ocurre si se saca demasiada agua. | Roca porosa y permeable llena de agua, sobre una impermeable ; El nivel freático es el límite de la zona llena ; Si se extrae más de lo que entra, el nivel baja y se secan fuentes y humedales ; Junto a la costa entra agua del mar: intrusión salina
 * ¿Qué roca deja pasar mejor el agua? | la grava => Sus huecos son grandes y conectados. | la arcilla => Es porosa, pero no la deja pasar. | la pizarra => Es casi impermeable.
 * Un pozo saca más agua de la que entra. ¿Qué le pasa al nivel freático? | baja => Hay sobreexplotación. | sube => Haría falta más lluvia. | se congela => No tiene relación.

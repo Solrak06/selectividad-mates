@@ -105,6 +105,7 @@ pre: Cantas una nota aguda y suave, y la notas en la frente. ¿Qué voz usas? | 
 - ***Messa di voce***: la misma nota empieza suave, crece y vuelve a apagarse. ^1
 - **Falsete**: registro muy agudo y ligero, en el que solo vibra el borde de las cuerdas. ^2
 ! Decir que el diafragma «empuja el aire». Al inspirar baja; al cantar sube despacio, y los músculos del abdomen lo controlan.
+nombra: Tres maneras de sostener una nota | 4 | vibrato ; messa di voce ; falsete
 clasifica: ¿Altura o intensidad? | Cambia la altura: vibrato, *glissando*, portamento ; Cambia la intensidad: *messa di voce*, *crescendo*
 escribe: Explica la diferencia entre extensión, tesitura y registro. | Extensión: todas las notas que alcanzas ; Tesitura: la zona donde cantas con comodidad ; Registro: de pecho, de cabeza y mixto ; Recursos: *vibrato*, *messa di voce* y *portamento*
 * La voz sube de una nota a otra como una sirena. ¿Qué recurso es? | *glissando* => Pasa por todos los sonidos. | *staccato* => Son notas cortas y separadas. | melisma => Son notas distintas en una sílaba.

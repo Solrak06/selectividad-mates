@@ -372,6 +372,7 @@ pre: En plena lluvia de ideas alguien dice «eso es carísimo». ¿Qué ha hecho
 - …y enséñalo. Casi siempre hay que volver atrás. ^4
 ! Juzgar las ideas mientras se inventan: se pierden las buenas.
 > Rellenar un mapa de empatía para el caso de una persona concreta.
+nombra: El doble diamante | 2 | problema ; divergir: muchas ideas ; convergir: elegir ; solución
 orden: Las fases del *design thinking* | empatizar > definir > idear > prototipar > probar
 escribe: Explica las fases del pensamiento de diseño con un ejemplo. | Empatizar: observar y preguntar ; Definir el problema en una frase ; Idear muchas soluciones y elegir ; Prototipar y probar con usuarios, y volver atrás si hace falta
 * ¿Qué se hace al **divergir**? | Proponer muchas ideas => Sin juzgarlas todavía. | Elegir la mejor idea => Eso es convergir. | Calcular los costes => Llega más tarde.
@@ -682,6 +683,7 @@ idea: Todo producto nace, crece, se estanca y cae. Mira también si el mercado c
 ! Alegrarse solo porque suben las ventas: si el mercado crece más, pierdes cuota.
 pre: Vendes un 5 % más que el año pasado y el mercado crece un 20 %. ¿Qué pasa con tu cuota? | Baja => Creces menos que los demás. | Sube => Suben tus ventas, no tu trozo. | Sigue igual => Para eso tendrías que crecer también un 20 %.
 > Decir en qué fase está un producto y proponer qué hacer.
+nombra: La vida de un producto | 1 | Lanzamiento ; Crecimiento ; Madurez ; Declive
 orden: La vida de un producto | Lanzamiento: gasta más de lo que gana > Crecimiento > Madurez: el máximo > Declive: renovar o retirar
 escribe: Explica el ciclo de vida de un producto. Una empresa vende 40 000 € en un mercado de 500 000 €. Halla su cuota. | Introducción, crecimiento, madurez y declive ; En cada fase cambian las ventas, el beneficio y la publicidad ; Cuota: $\frac{40\,000}{500\,000}=8\,\%$ ; La relativa se compara con la del líder
 * ¿En qué fase está un producto que ya no crece y vende más que nunca? | Madurez => Ventas en el máximo. | Crecimiento => Todavía estaría subiendo. | Declive => Ya estaría bajando.
@@ -765,6 +767,7 @@ pre: Tres personas de departamentos distintos comen juntas y se cuentan todo. ¿
 - Pero también hay una **informal**: quienes desayunan juntos se cuentan las cosas antes que nadie. ^4
 ! Decir que el *staff* manda. Asesora: la decisión la toma quien tiene la línea de mando.
 > Definir una función, enumerar sus fases o dar dos diferencias entre estilos de dirección.
+nombra: El organigrama | 2 | dirección ; taller ; ventas ; descendente ; ascendente ; horizontal
 clasifica: Organización | Formal: organigrama, jefa de ventas ; Informal: el grupo que desayuna junto
 escribe: Compara la organización lineal, la funcional y la matricial, y explica la comunicación informal. | Lineal: un solo jefe, clara y rígida ; Funcional: especialistas mandan en su materia, con riesgo de órdenes cruzadas ; Matricial: función y proyecto a la vez ; Informal: relaciones que no salen en el organigrama y difunden rumores o ayudan
 * Una abogada aconseja a la directora, pero no da órdenes a nadie. ¿Qué es? | *staff* => Asesora sin mandar. | línea de mando => Tendría gente a su cargo. | organización informal => Su puesto es oficial.
@@ -800,6 +803,7 @@ pre: Una oficina arregla la calefacción y nadie trabaja con más ganas. ¿Qué 
 - Y así te responderán. ^3
 ! Creer que subir el sueldo motiva siempre: para Herzberg evita el enfado, poco más.
 > Aplicar Maslow, Herzberg o McGregor al caso de una empresa con mal ambiente.
+nombra: La pirámide de Maslow | 1 | Fisiológicas ; Seguridad ; Sociales ; Reconocimiento ; Autorrealización
 clasifica: Herzberg: ¿higiene o motivación? | Higiene: sueldo, horario, temperatura ; Motivación: un logro, un reto, reconocimiento
 escribe: Compara las teorías de Maslow, Herzberg y McGregor. | Maslow: necesidades por orden, de las básicas a la autorrealización ; Herzberg: los factores de higiene evitan el malestar; los motivadores animan ; McGregor: teoría X, desconfianza; teoría Y, confianza ; Un ejemplo: subir el sueldo no basta si el trabajo aburre
 * Según Herzberg, ¿qué motiva de verdad? | Un proyecto propio => Logro y responsabilidad. | Un horario cómodo => Evita el malestar, pero no motiva por sí solo. | Un sueldo puntual => Es un factor de higiene.
@@ -1013,6 +1017,7 @@ pre: Compras un camión con un préstamo que vence en tres meses. ¿Qué problem
 - O a una sola persona con dinero y experiencia. ^5
 ! Pagar algo que dura años con una deuda de meses: vence antes de haberlo amortizado.
 > Clasificar fuentes de financiación y elegir la adecuada para un caso.
+nombra: De dónde sale el dinero | 1 | empresa ; beneficios guardados ; socios ; banco
 clasifica: ¿De dónde sale el dinero? | Interna: beneficios guardados, amortización ; Externa propia: ampliación de capital, capital riesgo ; Externa ajena: préstamo, línea de crédito, proveedores
 parejas: Fuentes de financiación | Leasing = alquiler con opción de compra ; Factoring = vender las facturas pendientes ; Crowdfunding = muchas aportaciones pequeñas ; Business angel = particular que invierte y aconseja
 escribe: Clasifica las fuentes de financiación y di cómo pagarías una nave y las mercancías. | Propias o ajenas, internas o externas, a corto o a largo plazo ; Autofinanciación: beneficios guardados ; La nave, con recursos a largo: préstamo, *leasing* o capital ; Las mercancías, a corto: proveedores, póliza de crédito o descuento

@@ -51,6 +51,7 @@ pre: Has hecho un boceto que te gusta a la primera. ¿Qué haces? | Dos más => 
 - Cuanto más tarde descubres el fallo, más cuesta. ^2
 ! Enamorarse de la primera idea: hacen falta varias para poder elegir.
 > En la prueba se piden bocetos: se valora que haya ideas distintas, no una sola repetida.
+nombra: Abrir y cerrar | 1 | abrir: investigar ; cerrar: el problema ; abrir: ideas ; cerrar: elegir
 clasifica: ¿Divergir o convergir? | Abrir posibilidades: lluvia de ideas, investigar ; Cerrar: elegir, definir el problema
 escribe: Explica por qué se hacen varios bocetos y prototipos baratos antes de elegir. | Primero se abre: muchas ideas; luego se cierra: elegir ; El boceto cuesta poco y permite comparar ; El prototipo enseña fallos que en el papel no se ven ; Equivocarse pronto sale más barato
 * El equipo apunta cincuenta ideas sin descartar ninguna. ¿En qué fase está? | divergente => Abre posibilidades. | convergente => Elegiría una. | producción => Ya estaría fabricando.
@@ -128,6 +129,7 @@ pre: Una tienda quiere que la gente se pare a mirar desde la calle. ¿A quién l
 - **Desmontable**: con tornillos, no con cola. ^4
 ! Confundir envase con embalaje: el envase toca el producto; el embalaje lo protege en el transporte.
 > Emparejar campos con descripciones y clasificar objetos en artesanales, artísticos o industriales.
+nombra: Las ramas del diseño gráfico | 2 | editorial ; publicitario ; identidad ; señalética ; tipográfico ; envase
 clasifica: ¿De qué rama es? | Editorial: una revista, una novela ; Identidad: un logotipo, un manual de marca ; Señalética: el plano de un hospital, las flechas de un aeropuerto ; Espacios: un escaparate, un decorado
 escribe: Explica la diferencia entre arte, artesanía y diseño y nombra ramas del diseño. | Arte: expresa; artesanía: a mano y piezas distintas ; Diseño: resuelve una necesidad y se puede producir en serie ; Ramas: gráfico, producto, interiores, moda ; Ecodiseño: piensa en todo el ciclo de vida desde el principio
 * Una vasija torneada a mano, firmada y con pequeñas diferencias entre piezas. ¿Qué es? | artesanía => Manos expertas y pocas unidades. | producto industrial => Serían todas idénticas. | diseño gráfico => No es una imagen impresa.
@@ -214,6 +216,7 @@ pre: Una tetera tiene un pico precioso que gotea. ¿Qué diría Sullivan? | Que 
 - **Lilly Reich** trabajó con **Mies van der Rohe** y dio clase en la escuela. ^3
 - Mies la cerró en 1933, bajo la presión nazi. ^3
 ! Atribuir «la forma sigue a la función» a la Bauhaus.
+nombra: Una taza, pieza a pieza | 3 | asa: no te quemas ; borde fino: bebes ; base ancha: no cae
 parejas: ¿Qué hizo? | Marianne Brandt = tetera y lámparas de la Bauhaus ; Anni Albers = tejidos ; Eileen Gray = mesa ajustable de acero y vidrio ; Ray Eames = muebles, con Charles Eames ; Charlotte Perriand = mobiliario moderno
 escribe: Explica las ideas de la Bauhaus con un objeto y nombra a dos diseñadoras. | 1919-1933; une arte e industria ; La forma sigue a la función y no hay adorno ; Lámpara de Wagenfeld, tetera de Marianne Brandt o silla de Breuer ; Mujeres: Marianne Brandt, Gunta Stölzl, Anni Albers
 * ¿Qué criticaba William Morris? | los productos feos de la fábrica => Defendía la artesanía. | los muebles hechos a mano => Era justo lo que hacía. | el arte de la Edad Media => Lo admiraba.
@@ -511,6 +514,7 @@ pre: A la izquierda hay un círculo gris enorme. ¿Qué pones a la derecha para 
 - **Síntesis sustractiva**: tintas cian, magenta y amarilla (CMY). Cada una quita luz; juntas se acercan al negro. Es la de la **imprenta**. ^3
 ! Creer que equilibrio es lo mismo que simetría: un punto rojo pequeño puede equilibrar una mancha gris grande.
 > Definir una ley de la Gestalt, el ritmo, el módulo o el peso visual, a menudo con un dibujo pequeño.
+nombra: Tres ritmos | 1 | constante ; alterno ; creciente
 clasifica: ¿Qué transmite? | Composición estática: simetría, horizontal, objeto centrado ; Composición dinámica: diagonal, curva, ritmo creciente
 escribe: Explica la diferencia entre módulo y ritmo y entre mezcla aditiva y sustractiva. | Módulo: pieza que se repite; ritmo: el orden de la repetición ; Equilibrio: lo grande u oscuro pesa más ; Aditiva: luz, RGB, suma blanco ; Sustractiva: tinta, CMY, tiende a negro
 num: Un cartel áureo mide 50 cm de ancho. ¿Cuántos centímetros mide de alto, redondeando? | 81 | cm => 50 × 1,618 = 80,9.
@@ -616,6 +620,7 @@ pre: Entre el fregadero y los fuegos pasa la puerta del jardín. ¿Qué ocurrir�
 - **General**, **puntual** y **ambiental**: una sala buena mezcla las tres. ^2
 - Importan también la **acústica** y los materiales.
 ! Iluminar una sala con una sola lámpara en el techo: aplana y deja sombras donde se trabaja.
+nombra: El triángulo de la cocina | 2 | nevera ; fregadero ; fuegos
 clasifica: ¿Qué luz es? | General: plafón del techo, luz del día ; Puntual: flexo, foco sobre un cuadro ; Ambiental: tira detrás de un mueble, vela
 escribe: Explica cómo organizarías una cocina pequeña. | Zonas según los pasos: guardar, lavar, cocinar ; Triángulo de trabajo entre nevera, fregadero y placa ; Circulación libre y medidas del cuerpo ; Luz general, de trabajo y de ambiente
 * En una clínica, el pasillo del público se cruza con el del personal. ¿Qué falla? | el recorrido => Alguien se estorba en cada cruce. | la fachada => No tiene que ver. | el logotipo => No tiene que ver.

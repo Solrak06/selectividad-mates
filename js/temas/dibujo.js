@@ -396,6 +396,7 @@ pre: Abates un triángulo y mides sus lados. ¿Qué puntos no se han movido? | L
 - Los tres hacen lo mismo: poner la figura **paralela** a una pared. ^0
 ! Medir longitudes sobre una proyección oblicua: solo son reales si la recta es paralela al plano.
 > Sección de un sólido por un plano y su verdadera magnitud.
+nombra: Medir en diédrico | 2 | vertical ; horizontal ; en planta ; desnivel ; distancia real
 escribe: Explica dos formas de hallar la verdadera longitud de un segmento oblicuo. | Un segmento solo se ve de verdad si es paralelo al plano de proyección ; Triángulo: un cateto es la proyección y el otro, la diferencia de cotas; la hipotenusa mide de verdad ; Cambio de plano: se elige uno paralelo al segmento ; Para una figura plana entera conviene abatir
 * Un segmento se ve en planta de su tamaño real. ¿Cómo está? | Horizontal => Es paralelo al suelo. | Vertical => En planta se vería como un punto. | Inclinado => En planta se vería más corto.
 ver: diedro A 25 15 25 ; B 75 38 25 ; A-B | arriba | proyecta ^0
@@ -762,6 +763,7 @@ pre: Dos faldones vecinos: uno muy tumbado y otro muy de pie. ¿Hacia cuál se i
 ! Trazar siempre bisectrices: solo valen si los aleros están a la misma altura y los faldones tienen la misma pendiente.
 > Cubierta sencilla con aleros a la misma cota, o perfil de un terreno.
 > Resolver la cubierta de una planta en L o en T con todos los aleros a la misma cota.
+nombra: Las líneas de un tejado | 4 | cumbrera ; limatesa ; limahoya ; alero
 parejas: Líneas de un tejado | Alero = borde inferior del faldón ; Cumbrera = arista horizontal más alta ; Limatesa = arista saliente por la que el agua se separa ; Limahoya = arista entrante por la que el agua se junta
 escribe: Explica cómo se resuelve una cubierta con todos los aleros a la misma altura y la misma pendiente. | Cada alero da un faldón ; Con la misma pendiente, las limas van por la bisectriz de los aleros ; Lima tesa: esquina que sobresale; limahoya: rincón que recoge agua ; Donde se juntan dos limas empieza la siguiente línea, muchas veces la cumbrera
 * Dos faldones tienen aleros a la misma altura y distinta pendiente. ¿Dónde se cortan? | Donde coinciden sus cotas => Hay que unir puntos de igual altura de los dos. | En la bisectriz de los aleros => Solo vale con pendientes iguales. | En la mediatriz de un alero => Es de un segmento, no de una esquina.
@@ -794,6 +796,7 @@ pre: En el mapa tu camino cruza curvas muy separadas y luego muy juntas. ¿Qué 
 - Terraplén: se rellena lo que queda por debajo. ^2
 - Los bordes son taludes, planos con pendiente, y se dibujan graduándolos. ^3
 ! Dibujar un perfil con la escala vertical exagerada y medir en él la pendiente: sale más fuerte de lo que es.
+nombra: Mover la tierra | 3 | desmonte ; terraplén ; explanada
 orden: Hacer un perfil | Traza la línea de corte en el mapa > Marca dónde cruza cada curva > Lleva esos puntos a una base horizontal > Levanta cada uno a su cota > Une con una línea suave
 escribe: Explica cómo se dibuja el perfil de un terreno a partir de sus curvas de nivel. | Trazas la línea del corte sobre el plano ; Marcas dónde corta a cada curva y llevas esos puntos a una recta ; Levantas en cada uno su cota y los unes a mano alzada ; Curvas juntas: mucha pendiente; una explanada necesita desmonte y terraplén
 * En un mapa, ¿qué significa que las curvas de nivel estén muy juntas? | Que la cuesta es fuerte => Se sube mucho avanzando poco. | Que el terreno es llano => Entonces casi no habría curvas. | Que la montaña es alta => La altura la dicen las cotas.
@@ -829,6 +832,7 @@ pre: Tienes el alzado y quieres dibujar la planta. ¿Qué medidas ya no hace fal
 - **Continua fina**: cotas y rayados. ^3
 ! Colocar la planta encima del alzado: eso es el sistema americano, de tercer diedro.
 > Suelen darse unas vistas y pedir la perspectiva, o al revés: croquis acotado a partir de la perspectiva.
+nombra: Las tres vistas | 1 | alzado ; planta ; perfil izquierdo
 orden: Sacar las vistas de una pieza | Elige el alzado > Dibuja la planta debajo > Añade el perfil al lado, alineado > Marca las aristas ocultas de trazos > Pon los ejes
 escribe: Explica qué vistas elegirías para una pieza y qué significan los tipos de línea. | Las justas para definirla: alzado, planta y perfil en general ; El alzado es la que más información da ; En el sistema europeo la planta va debajo y el perfil izquierdo, a la derecha ; Continua gruesa, lo visible; de trazos, lo oculto; de trazo y punto, los ejes
 * ¿Dónde se coloca la planta en el sistema europeo? | Debajo del alzado => Es el primer diedro. | Encima del alzado => Es el sistema americano, el tercer diedro. | A la derecha del alzado => Ahí va el perfil izquierdo.

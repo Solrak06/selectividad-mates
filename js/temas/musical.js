@@ -267,6 +267,7 @@ pre: Crees que la canción acaba, pero gira y sigue un poco más. ¿Qué ha sona
 - El menor está una tercera menor por debajo del mayor. Son **relativos**.
 - Para distinguirlos, mira la **última nota**.
 ! Mirar solo la armadura para decidir el tono: mira también la nota final y las alteraciones.
+nombra: Las tres funciones | 2 | tónica: en casa ; subdominante: se aleja ; dominante: pide volver
 clasifica: Cadencias | Conclusivas: V–I, IV–I ; Suspensivas: reposo en V, V–VI
 escribe: Explica las cadencias comparándolas con signos de puntuación y di qué es modular. | Auténtica, V-I: punto final ; Semicadencia, en V: coma ; Rota, V-VI: puntos suspensivos; plagal, IV-I: «amén» ; Modular: cambiar de tono, casi siempre a uno vecino
 * Una partitura no tiene alteraciones y termina en la, con un sol sostenido antes. ¿Qué tono propones? | la menor => La nota final y el sol sostenido lo dicen. | do mayor => Acabaría en do. | sol mayor => Llevaría fa sostenido.
@@ -395,6 +396,7 @@ pre: En un concierto de rock, alguien da palmas en el uno y el tres. ¿Por qué 
 - Los **efectos** cambian el timbre. ^4
 ! Decir que el jazz se improvisa sin reglas: se improvisa sobre una rueda de acordes que se repite.
 > Puede caer una audición de música popular urbana o flamenco.
+nombra: Los tres golpes de una batería | 3 | bombo: uno y tres ; caja: dos y cuatro ; platillo: corcheas
 parejas: Cada música, con su seña | Blues = doce compases ; Jazz = improvisación ; Rock = *backbeat* ; Flamenco = compás de doce
 escribe: Compara el blues, el jazz, el rock y el flamenco. | Blues: doce compases, tres acordes y notas a medio camino ; Jazz: tema, improvisación y *swing* ; Rock y pop: acento en el dos y el cuatro, y el estudio como instrumento ; Flamenco: compás de doce, cante, toque y baile
 * Un grupo de cuatro músicos toca un tema, luego cada uno inventa por turnos y al final vuelve el tema. ¿Qué es? | jazz => Tema, solos, tema. | flamenco => Se organiza por palos y coplas. | música de cámara => Está escrita.

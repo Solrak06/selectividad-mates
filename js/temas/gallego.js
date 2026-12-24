@@ -448,6 +448,7 @@ pre: «En galego non se pode falar de física.» Como respondes? | Cun exemplo =
 - …e cambia. É **converxencia cara á lingua dominante**: parece cortesía, pero vaille quitando usos ao galego. ^2
 ! Dicir que a gheada é «falar mal»: é un trazo dunha parte do territorio.
 > Pídese explicar un trazo dialectal ou desmontar un prexuízo con datos.
+nombra: Os tres bloques do galego | 1 | occidental ; central ; oriental
 parejas: Prexuízos e resposta | «Non serve para a ciencia» = hai teses e revistas en galego ; «É de vellos» = depende de que se transmita ; «Cada un fálao dunha maneira» = pasa en todas as linguas
 escribe: Explica os bloques dialectais do galego e responde a «O galego é de aldea». | Occidental, central e oriental ; Trazos: gheada, seseo e plurais como *cans*, *cas* ou *cais* ; É un prexuízo: asocia unha lingua cun lugar e cunha clase ; Unha lingua serve para todo; cambiar por cortesía fai perder falantes
 * Cambias de lingua porque a outra persoa che fala en castelán. Como se chama? | converxencia => Vas cara á lingua dominante. | normativización => É fixar regras. | seseo => É un trazo fonético.

@@ -91,6 +91,7 @@ pre: Quieres que una taza rayada parezca redonda. ¿Cómo van las rayas? | Curva
 - Sirve para brillos, pelo y reflejos. ^3
 ! Dibujar todos los materiales con el mismo difuminado: el metal y la tela acaban siendo lo mismo.
 > La propuesta puede pedir expresamente jugar con las texturas del modelo.
+nombra: Cuatro maneras de rayar | 2 | rayado ; trama cruzada ; punteado ; sigue la forma
 clasifica: ¿Para qué sirve cada recurso? | Oscurecer: trama cruzada, lápiz 4B ; Dar luz: goma maleable, blanco del papel ; Dar volumen: rayado que sigue la forma, degradado
 escribe: Dibuja un vaso de cristal y un trozo de tela y explica qué has hecho distinto. | Cristal: brillos nítidos, bordes duros y contrastes fuertes ; Tela: pasos suaves de gris y pliegues con dirección ; Trama, puntos o difuminado según el material ; La goma saca luces
 * Has tapado un brillo sin querer. ¿Con qué lo recuperas? | con goma maleable => Levanta el grafito. | con un lápiz H => Añade más gris. | con el difumino => Lo extiende.
@@ -158,6 +159,7 @@ pre: Tu dibujo está bien proporcionado, pero parece hecho con niebla. ¿Qué le
 - **Clave alta**: casi todo claro. Ligereza, calma.
 - Seurat lo hizo con lápiz **conté** sobre papel rugoso. ^0
 ! Poner la sombra propia hasta el borde: junto al filo hay una luz reflejada.
+nombra: Las cinco luces de una esfera | 1 | luz ; medio tono ; sombra propia ; luz reflejada ; sombra proyectada
 orden: De más clara a más oscura en una esfera | Brillo > Luz > Medio tono > Sombra propia > Sombra proyectada junto al objeto
 escribe: Dibuja una esfera iluminada desde la izquierda y nombra sus zonas. | Luz, medio tono, sombra propia, luz reflejada y sombra proyectada ; La más oscura no está en el borde: ahí llega luz reflejada ; Bastan unos cinco grises ; Clave alta: casi todo claro; clave baja: casi todo oscuro
 * La luz viene de la izquierda. ¿Dónde cae la sombra proyectada? | a la derecha => Huye del foco. | a la izquierda => Ahí está la luz. | encima del objeto => Cae en la mesa.
@@ -234,6 +236,7 @@ pre: Una figura mide nueve cabezas, y la gente mide unas siete y media. ¿Está 
 - Traza primero la línea del cuello al pie que carga. ^4
 ! Poner la mitad del cuerpo en la cintura: cae en el pubis.
 > Apunte de figura, retrato o interior con perspectiva intuitiva.
+nombra: El contraposto | 3 | toda la fuerza aquí ; esta descansa ; hombros: bajan ; caderas: al revés ; eje de equilibrio
 escribe: Dibuja una figura de pie con el peso en una pierna y explica las proporciones. | Adulto real: unas siete cabezas y media; el ideal, ocho ; La cadera sube del lado que carga y el hombro baja ; La línea del cuello cae sobre el pie que sostiene ; La mitad del cuerpo está cerca del pubis
 * ¿Dónde está la mitad de un cuerpo adulto de pie? | en el pubis => No en la cintura. | en el ombligo => Queda por encima. | en las rodillas => Queda muy abajo.
 * Una figura descarga el peso en la pierna derecha. ¿Cómo se inclinan hombros y caderas? | al revés => Es el contrapposto. | igual => Se caería. | nada => Estaría rígida.
@@ -462,6 +465,7 @@ pre: Te piden un zapato a la manera expresionista. ¿Qué cambias? | El contorno
 - También puedes **aplanar**: sin fuga, todo pegado al papel. ^2
 ! Mezclar tres estilos en un boceto: no se entiende ninguna regla.
 > El boceto pide interpretar el modelo en un estilo, o jugando con el espacio y las texturas.
+nombra: El mismo modelo, cuatro veces | 1 | tal cual ; cubista ; expresionista ; geométrica
 parejas: Cada lenguaje, con su regla | Cubismo = varias vistas a la vez ; Expresionismo = deforma para emocionar ; Fauvismo = color arbitrario ; Pop = tintas planas repetidas
 escribe: Interpreta la misma botella a la manera cubista y a la expresionista y explica los cambios. | Cubista: varios puntos de vista, planos y poco color ; Expresionista: línea fuerte, deformación y contraste ; La botella se sigue reconociendo ; Justificas con un autor o una obra
 * Quieres que un bodegón dé miedo sin añadir nada. ¿Qué haces? | alargar y torcer las sombras => Recurso expresionista. | dibujarlo más pequeño => Solo cambia el tamaño. | usar un papel más liso => No cambia el ánimo.

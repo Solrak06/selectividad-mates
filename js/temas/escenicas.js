@@ -168,6 +168,7 @@ pre: La técnica de luces se pone enferma el día del estreno. ¿Qué salva la f
 - Recurso, efecto y sentido. Si falta el tercero, es un capricho. ^2
 ! Proponer un recurso porque queda bonito: di qué efecto tiene y qué cuenta.
 > Proyecto de montaje de una escena con justificación de cada decisión.
+nombra: Cuatro sitios para un foco | 3 | desde arriba ; frontal ; lateral ; contra
 escribe: Propón la escenografía y la luz de una escena de despedida y justifícalas. | Pocos elementos que signifiquen algo ; Luz: ángulo, color e intensidad, y cómo cambia ; Cuaderno de dirección: movimientos y avisos anotados ; Cada decisión con su efecto en el público
 * Quieres que un personaje parezca solo en el mundo. ¿Qué luz pones? | cenital => Un círculo en el suelo y nada más. | frontal => Se ve todo, sin intimidad. | cálida y general => Da sensación de hogar.
 * ¿Cuál de estas frases justifica una decisión? | la luz fría enseña que no hay cariño => Recurso y sentido. | la luz fría me gusta mucho => Eso es un gusto. | la luz fría viene de la izquierda => Eso solo describe.

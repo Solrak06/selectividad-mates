@@ -413,6 +413,7 @@ pre: «Bueno, pues… eso, que mañana vamos». ¿En qué se nota que es oral? |
 - Vera acepta la objeción y mejora su propuesta. Eso es **cortesía**. ^2
 ! Escribir una sola función del lenguaje como si fuera la única: di cuál domina.
 > Se pregunta el tipo de texto, el ámbito, la función dominante y las marcas de cada una en el fragmento.
+nombra: Los elementos de la comunicación | 1 | emisor ; receptor ; mensaje ; canal: aire, papel, pantalla
 escribe: Una médica le escribe a un paciente un mensaje para cambiarle la cita. Explica los elementos de la comunicación y las funciones del lenguaje que aparecen. | Emisora, la médica; receptor, el paciente; canal, el mensaje escrito ; El código es la lengua española y el contexto, una cita médica ; Función representativa: informa de la nueva hora ; Función apelativa: le pide que confirme
 * Alguien repite «hola, hola» al teléfono para saber si le oyen. ¿Qué función domina? | Fática => Comprueba que el canal funciona. | Apelativa => Tiene forma de pregunta, pero no pide nada más. | Expresiva => No muestra emociones.
 ver: dib 100 56 | ico a 14 26 8 azul user & ico b 86 26 8 verde user & caja m 50 26 30 12 papel hola, hola & flecha 24 26 34 26 tinta & flecha 66 26 76 26 tinta ^0
@@ -506,6 +507,7 @@ pre: ¿Dónde es oficial el gallego? | En Galicia => Junto al castellano, según
 - **Normalización**: medidas para que la lengua en desventaja recupere todos los usos. Escuela, medios y administración son sus motores. ^6
 ! Llamar «dialectos» al catalán, al gallego o al euskera: son lenguas.
 > Cae como pregunta teórica corta o para identificar rasgos en un fragmento.
+nombra: Cada lengua, en su tierra | 1 | catalán / valenciano ; gallego ; euskera ; aranés
 parejas: Cada lengua, con un lugar donde se habla | gallego = Galicia ; euskera = norte de Navarra ; catalán = Baleares ; aranés = Valle de Arán
 escribe: Explica la situación de las lenguas de España: cuáles son, de dónde vienen y qué dice de ellas la Constitución. | Castellano, catalán y gallego vienen del latín; el euskera, no ; El castellano es la lengua oficial del Estado; las demás lo son en sus comunidades, según sus Estatutos ; El artículo 3 las trata como patrimonio cultural que hay que proteger ; Bilingüismo no es diglosia: en la diglosia una de las lenguas tiene menos prestigio
 * ¿Qué es la diglosia? | Un reparto desigual entre dos lenguas => Una para la oficina, otra para casa. | El dominio perfecto de dos lenguas => Eso sería bilingüismo. | La mezcla de dos lenguas en una frase => Se llama cambio de código.
@@ -549,6 +551,7 @@ pre: Una persona de Cádiz y otra de Burgos pronuncian distinto «casas». ¿A q
 - La lengua **estándar** es la de la escuela y los medios. Sirve para entenderse, no para llamar incorrectas a las demás. ^1
 ! Confundir seseo (todo suena *s*) con ceceo (todo suena *z*).
 > Señalar los rasgos dialectales de un texto y decir de qué zona son.
+nombra: Cada rasgo, en su zona | 1 | distinguen s y z ; seseo o ceceo ; aspiran la s ; seseo, ustedes, guagua
 clasifica: ¿Qué rasgo es de dónde? | Septentrionales: leísmo, distinguir s y z ; Meridionales: aspirar la s final, seseo o ceceo ; Canario: guagua, ustedes por vosotros ; América: voseo en varias zonas, diminutivos frecuentes
 escribe: «En mi pueblo se habla mal porque no pronunciamos las eses». Responde a esta frase con lo que sabes de las variedades del español. | Aspirar o perder la ese final es un rasgo de los dialectos meridionales y de parte de América ; Ninguna variedad es mejor que otra: todas siguen sus propias reglas ; Hay una norma culta en cada zona, y no una sola para todo el español ; Lo que cambia con la situación es el registro, no la calidad de la lengua
 * «Los andaluces hablan mal.» ¿Qué se responde desde la lingüística? | Es un prejuicio: sus rasgos siguen reglas => El seseo o la aspiración son sistemáticos en esa variedad. | Es cierto: se comen las eses por descuido => No es descuido, cumple reglas. | Es cierto al hablar, aunque no al escribir => También hay norma culta oral andaluza.
@@ -1430,6 +1433,7 @@ pre: Un personaje sube al cielo entre sábanas y nadie se asombra. ¿Qué es? | 
 - Si nadie se asombra, es realismo mágico. Si inquieta, es fantástico. ^3
 ! Llamar realismo mágico a todo lo raro: si el hecho inquieta, es fantástico.
 > Entra como tema de literatura contemporánea o a partir de la lectura obligatoria.
+nombra: Cada nombre, en su país | 1 | Juan Rulfo ; García Márquez ; Vargas Llosa ; Neruda y Mistral ; Borges y Cortázar
 clasifica: ¿Realismo mágico o fantástico? | Realismo mágico: una mujer sube al cielo tendiendo sábanas y nadie se asombra, llueve cuatro años seguidos ; Fantástico: algo imposible entra en una casa normal y da miedo
 escribe: Explica qué es el realismo mágico y pon un ejemplo de *Cien años de soledad*. | Lo extraordinario se cuenta como algo normal ; Nadie se sorprende: por eso no es literatura fantástica ; Ejemplo: Remedios la Bella sube al cielo mientras dobla las sábanas ; García Márquez cuenta la historia de los Buendía en Macondo
 * ¿Qué fue el *boom* hispanoamericano? | La difusión mundial de su novela en los sesenta => Con Barcelona como centro editorial. | La unión de sus poetas de vanguardia => Fueron sobre todo novelistas. | La primera novela escrita en América => Se escribía desde mucho antes.

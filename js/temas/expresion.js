@@ -93,6 +93,7 @@ idea: El ocre es tierra, la goma arábiga pega y la imprimación tapa los poros.
 ! Llamar «pintura» al pigmento. El pigmento es el polvo; hasta que no lleva aglutinante no pinta.
 pre: Compras papel de 300 gramos en vez de 90. ¿Qué ganas? | Que aguante el agua => Más gramaje, más grueso. | Que sea más blanco => El gramaje no dice el color. | Que sea más grande => Es el peso, no el tamaño.
 > Se definen términos en dos líneas: qué es y para qué sirve.
+nombra: Lo que sostiene un cuadro | 2 | bastidor de madera ; lienzo ; caballete
 parejas: ¿Para qué sirve? | gubia = vaciar la madera ; bastidor = tensar la tela ; goma de enmascarar = reservar blancos ; aceite de linaza = pegar el óleo ; estilógrafo = líneas de grosor igual
 escribe: Define pigmento, colorante, imprimación y gramaje. | Pigmento: polvo que no se disuelve ; Colorante: se disuelve y tiñe ; Imprimación: capa que prepara el soporte para que no absorba ; Gramaje: peso del papel por metro cuadrado
 * El ocre se saca de la tierra. ¿Qué tipo de pigmento es? | natural => Está hecho por la naturaleza. | sintético => Se fabricaría en un laboratorio. | líquido => Un pigmento es un polvo.
@@ -214,6 +215,7 @@ pre: Necesitas cien líneas de 0,3 mm idénticas. ¿Qué coges? | Un estilógraf
 - **Textura táctil**: se nota con el dedo. **Visual**: solo se ve. ^3
 ! Llamar *frottage* al esgrafiado: uno frota sobre un relieve y el otro rasca una capa.
 > Definir cinco palabras en dos líneas cada una y explicar una técnica con su proceso y materiales (Madrid).
+nombra: Tres maneras de hacer un gris | 2 | rayado ; trama ; degradado
 escribe: Define *frottage*, *sfumato*, trama y aguada. | *Frottage*: frotar sobre un papel puesto en una superficie con relieve ; *Sfumato*: paso suave sin línea entre luz y sombra ; Trama: líneas cruzadas que oscurecen ; Aguada: tinta o color diluido en agua
 * Quieres que una estrella quede blanca en un cielo de acuarela. ¿Qué usas? | goma de enmascarar => Reserva el papel. | aceite de linaza => Es del óleo. | un rodillo => Extiende tinta.
 * Un dibujo de sombras hechas solo con líneas cruzadas. ¿Qué técnica es? | trama => Cruza líneas. | aguada => Usa agua. | frottage => Copia una textura.
@@ -405,6 +407,7 @@ pre: Tapas con cinta una zona de la malla y pasas la tinta. ¿Cómo sale? | Sin 
 - **Monotipo**: se pinta en una plancha lisa y se estampa **una** sola vez. ^3
 - **Estarcido**: pintar a través de una plantilla recortada, como en un grafiti. ^3
 ! Creer que una estampa numerada es una fotocopia: cada copia sale de la matriz y es obra original.
+nombra: El pie de una estampa | 4 | la imagen ; número ; «El puerto» ; firma, a lápiz
 clasifica: ¿Qué sistema? | Relieve: xilografía, linóleo ; Hueco: aguafuerte, punta seca ; Plano: litografía ; Tamiz: serigrafía
 clasifica: ¿De qué familia es? | Seca: grafito, sanguina, pastel ; Con agua: acuarela, gouache, aguada ; Estampación: xilografía, monotipo, litografía
 escribe: Compara litografía y serigrafía y explica qué significa 12/50. | Litografía: piedra o plancha; el agua repele la grasa ; Serigrafía: la tinta pasa por una malla donde no hay reserva ; Litografía, Toulouse-Lautrec; serigrafía, Warhol ; 12/50: copia doce de una tirada de cincuenta; P/A, prueba de artista

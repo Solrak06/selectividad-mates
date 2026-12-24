@@ -63,6 +63,7 @@ pre: Un jersey naranja te parece apagado en la tienda y chillón junto a una par
 - **Expresivo**: un caballo azul. Siente. ^1
 - **Simbólico**: el manto azul de la Virgen. Significa.
 ! Creer que un color se ve igual en todas partes: depende de lo que tiene al lado.
+nombra: Los tres mandos del color | 2^0 | tono ; saturación ; luminosidad
 parejas: Contrastes de color | Rojo y verde = complementarios ; Azul y naranja claro = frío y cálido ; Blanco y negro = luminosidad ; Rojo puro y rojo grisáceo = saturación
 clasifica: ¿Qué función tiene el color? | Descriptiva: un limón amarillo, el césped verde ; Expresiva: un caballo azul de Franz Marc ; Simbólica: el azul del manto de la Virgen, el luto negro
 escribe: Explica las tres propiedades del color y qué ocurre al poner juntos dos complementarios. | Tono, saturación y luminosidad ; Complementarios: opuestos en el círculo, como rojo y verde ; Juntos se refuerzan; mezclados se apagan ; El color puede ser simbólico o expresivo, no solo copia
@@ -123,6 +124,7 @@ pre: El Ayuntamiento de tu ciudad tiene columnas con dos rizos arriba. ¿Qué or
 - El peso cae en una pierna y el cuerpo se ondula: es el ***contrapposto***. ^0
 ! Decir que el templo griego era para que entraran los fieles: era la casa del dios, y el culto se hacía fuera.
 > Comparar una obra clásica con otra que la retoma.
+nombra: Los tres órdenes | 2^0 | Dórico ; Jónico ; Corintio
 parejas: Cada orden, con su seña | dórico = capitel liso ; jónico = dos volutas ; corintio = hojas de acanto
 escribe: Compara los tres órdenes griegos y explica qué es el canon. | Dórico: sin basa, capitel liso, sobrio ; Jónico: basa y volutas; corintio: hojas de acanto ; Canon: proporciones ideales del cuerpo, según partes que se repiten ; Policleto, *Doríforo*
 * El peso cae en una pierna y los hombros se inclinan al revés que la cadera. ¿Cómo se llama? | contrapposto => Da vida a una figura quieta. | escorzo => Es ver algo en profundidad. | canon => Es la medida ideal.
@@ -359,6 +361,7 @@ pre: Un cuadro ya casi no tiene cosas, solo manchas que suenan como una orquesta
 - La diferencia está en el **ánimo**. ^4
 ! Confundir el expresionismo alemán (1905) con el expresionismo abstracto (Pollock, años 40 y 50).
 > Comentario de una obra expresiva: qué recurso produce qué emoción.
+nombra: La mitad cálida del círculo | 1 | amarillo ; amarillo anaranjado ; naranja ; rojo anaranjado ; rojo ; rojo violáceo
 clasifica: ¿Fauvismo o expresionismo? | Fauvismo: color alegre y decorativo, Matisse ; Expresionismo: angustia y líneas duras, Kirchner
 escribe: Compara el fauvismo con los dos grupos expresionistas alemanes. | Fauvismo, París, 1905: Matisse, color puro y gozo ; Die Brücke, Dresde, 1905: Kirchner, formas afiladas y angustia ; Der Blaue Reiter, Múnich, 1911: Kandinsky y Marc, color espiritual ; Todos separan el color de la realidad
 * Un cuadro de 1905 con una playa roja y árboles azules, muy alegre. ¿Qué es? | fauvismo => Color libre y gozoso. | expresionismo => Sería tenso. | realismo => No copia el color.
@@ -569,6 +572,7 @@ pre: Una silla se sostiene solo por delante y tú pareces flotar. ¿Qué lo perm
 - Los dos quieren unir arte y vida. ^1
 - Uno llena; el otro quita. ^4
 ! Llamar estilo Bauhaus a todo lo que es blanco y cuadrado: fue una escuela, de 1919 a 1933.
+nombra: La silla de tubo | 2 | tubo de acero, de una pieza ; rejilla o cuero ; sin patas atrás
 escribe: Explica qué fue la Bauhaus y comenta la silla Wassily. | Escuela alemana, 1919-1933, fundada por Gropius en Weimar; después, Dessau y Berlín ; Une arte, artesanía e industria ; Silla de Breuer, 1925-1926: tubo de acero, como el de una bicicleta ; Ligera, en serie y sin adorno; la cerró la presión nazi
 * ¿Qué buscaba la Bauhaus? | unir arte e industria => Buen diseño que se pudiera fabricar. | volver a la Edad Media => Eso atraía a William Morris. | decorar palacios => Quería objetos para todos.
 ver: obra bauhaus~ ^0
@@ -785,6 +789,7 @@ pre: Un museo cuelga entero de dos grandes vigas rojas y deja la plaza libre deb
 ! Escribir solo el apellido cuando hay dos personas famosas. «Velázquez» puede ser el pintor o el arquitecto Velázquez Bosco.
 ! Atribuir los dos Guggenheim a la misma persona: el de Nueva York es de Wright; el de Bilbao, de Gehry.
 > Preguntas de una línea: quién hizo una obra, a qué movimiento pertenece o qué es un término (Madrid).
+nombra: Las partes de El Escorial | 3 | patio ; galerías ; iglesia
 clasifica: ¿Cuál es su oficio? | Arquitectura: Zaha Hadid, Norman Foster, Lina Bo Bardi ; Cine: Kurosawa, Garci ; Moda: McQueen, Galliano ; Música: Coltrane, Paco de Lucía
 escribe: Elige tres edificios del siglo XX, di quién los hizo y qué los distingue. | Nombre, autor o autora, ciudad y fecha aproximada ; *Villa Savoye*, Le Corbusier: pilotis ; *Casa de la cascada*, Wright: sobre el río ; Incluyes una arquitecta, como Zaha Hadid o Lina Bo Bardi
 * ¿Quién es arquitecta? | Lina Bo Bardi => Museo de Arte de São Paulo. | Tamara de Lempicka => Es pintora. | Dorothea Lange => Es fotógrafa.

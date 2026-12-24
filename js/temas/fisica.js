@@ -100,6 +100,7 @@ pre: Dos satélites van por la misma órbita y uno pesa el doble. ¿Cuál va má
 = Conservación del momento angular: $r_p\,v_p=r_a\,v_a$
 ! Poner el periodo en horas o días: siempre en segundos.
 > Calcular el periodo o el radio de una órbita, o comparar dos planetas con la tercera ley.
+nombra: Kepler en una órbita | 3 | Sol, en un foco ; rápido ; despacio
 clasifica: ¿Dónde ocurre? | Perihelio: más cerca del Sol, más velocidad ; Afelio: más lejos del Sol, menos velocidad
 escribe: Deduce la velocidad de un satélite en órbita circular y explica qué pasa con el periodo si la órbita es más grande. | La gravedad hace de fuerza centrípeta: $\frac{GMm}{r^2}=\frac{mv^2}{r}$ ; Sale $v=\sqrt{\frac{GM}{r}}$, y no depende de la masa del satélite ; Con $T=\frac{2\pi r}{v}$ se llega a $T^2=\frac{4\pi^2}{GM}r^3$ ; A más radio, va más despacio y tarda más
 * Un satélite sube a una órbita más alta. ¿Qué le pasa a su velocidad? | Disminuye => $v=\sqrt{GM/r}$: a mayor $r$, menor $v$. | Aumenta => Más arriba hay menos gravedad que compensar. | Sigue igual => Depende de la distancia al centro.
@@ -215,6 +216,7 @@ pre: Hay un resplandor muy frío que llega de todo el cielo. ¿Qué es? | El res
 - Además la expansión se acelera, y a lo que la empuja se le llama **energía oscura**. ^3
 ! Imaginar el Big Bang como una explosión en un lugar del espacio: se expande el propio espacio.
 > Cuestión corta: dar pruebas del Big Bang o usar la ley de Hubble.
+nombra: La curva que no cuadra | 4 | distancia al centro ; velocidad de giro ; lo esperado ; lo que se mide ; falta masa
 parejas: ¿Qué prueba qué? | Corrimiento al rojo = Las galaxias se alejan ; Radiación de fondo = El universo fue muy caliente ; Curvas de rotación = Hay materia que no vemos ; Supernovas lejanas = La expansión se acelera
 escribe: Explica las pruebas de que el universo se expande y empezó en un Big Bang. | La luz de las galaxias llega corrida hacia el rojo ; Ley de Hubble: cuanto más lejos están, más deprisa se alejan ; La radiación de fondo de microondas es el resto de aquel calor ; La proporción de hidrógeno y helio también encaja
 * La luz de una galaxia llega corrida al rojo. ¿Qué indica? | Que se aleja => Sus ondas llegan estiradas. | Que se acerca => Entonces se correría al azul. | Que está muy caliente => El color por temperatura es otra cosa.
@@ -754,6 +756,7 @@ pre: Un rayo rojo entra en el agua. ¿Qué le pasa a su color? | Sigue siendo ro
 = Ley de Snell: $n_1\,\text{sen}\,i=n_2\,\text{sen}\,r$
 ! Medir los ángulos desde la superficie: se miden desde la normal.
 > Aplicar la ley de Snell con un dibujo de la normal y los ángulos.
+nombra: El espectro, de punta a punta | 1 | Radio ; Microondas ; Infrarrojo ; Visible ; Ultravioleta ; Rayos X ; Gamma
 orden: De menor a mayor frecuencia | Radio > Microondas > Infrarrojo > Visible > Ultravioleta > Rayos X > Rayos gamma
 escribe: Un rayo pasa del aire al agua ($n=1{,}33$) con un ángulo de $30^\circ$. Explica qué le ocurre y halla el ángulo de refracción. | Ley de Snell: $n_1\operatorname{sen}\theta_1=n_2\operatorname{sen}\theta_2$ ; $\operatorname{sen}\theta_2=\frac{0{,}5}{1{,}33}=0{,}376$, y $\theta_2\approx22^\circ$ ; Se acerca a la normal porque en el agua la luz va más despacio ; La frecuencia no cambia
 * La luz pasa del aire al vidrio. ¿Qué no cambia? | La frecuencia => Y con ella, el color. | La velocidad => Baja a $c/n$. | La longitud de onda => Se acorta al frenar.
@@ -1075,6 +1078,7 @@ pre: Un neutrón de un núcleo se convierte en protón. ¿Qué sale del núcleo?
 - En la beta, $A$ no cambia porque solo se transforma un nucleón. ^2
 ! Restar uno al número atómico en la beta menos: un neutrón pasa a protón, así que sube.
 > Completar una reacción nuclear o calcular la energía de enlace por nucleón.
+nombra: Qué para a cada radiación | 3 | papel ; aluminio ; plomo
 orden: De la que menos penetra a la que más | Alfa > Beta > Gamma
 escribe: Explica qué es el defecto de masa y por qué son estables los núcleos como el hierro. | El núcleo pesa menos que sus partículas por separado ; Esa diferencia es la energía de enlace: $E=\Delta m\,c^2$ ; Para comparar núcleos se divide entre el número de nucleones ; El máximo está cerca del hierro: los ligeros se unen y los pesados se parten
 * ¿Por qué un núcleo pesa menos que sus piezas sueltas? | Parte de la masa se fue como energía => $E=\Delta m\,c^2$. | Ha perdido sus electrones => El defecto de masa es del núcleo. | Los protones pesan menos dentro => Lo que cambia es la energía del conjunto.

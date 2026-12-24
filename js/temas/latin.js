@@ -137,6 +137,7 @@ pre: Un abogado señala al acusado que está junto a su rival y dice *iste*. ¿Q
 - **-ior, -ius**: comparativo. *Altior turre*: más alto que una torre. ^1
 - **-issimus**: superlativo. ^2
 ! Buscar un adjetivo con el mismo final que el nombre: en *agricola bonus* concuerdan y acaban distinto.
+nombra: Cerca, a medias y lejos | 2 | hic, este ; iste, ese ; ille, aquel
 parejas: ¿Qué grado o qué señala? | altus = alto ; altior = más alto ; altissimus = altísimo ; hic = este ; ille = aquel
 escribe: Analiza y traduce: *Hic miles fortior est quam ille*. | *Hic* y *miles*: nominativo singular masculino, sujeto ; *Fortior*: comparativo, atributo ; *Quam ille*: segundo término de la comparación, en nominativo ; «Este soldado es más valiente que aquel»
 * ¿Qué forma de *magnus* acompaña a *consulem*? | magnum => Acusativo masculino singular, como *consulem*. | magnem => El adjetivo sigue su propia declinación. | magnus => Es nominativo y *consulem* es acusativo.
@@ -862,6 +863,7 @@ pre: Un romano se presenta a unas elecciones con una toga blanquísima. ¿Qué p
 - Dice que ha devuelto la República. En realidad, manda él. ^2
 - Une a Virgilio, las estatuas y los templos en un solo mensaje. ^4
 ! Llamar «emperador» a Julio César: fue dictador; el primero es Augusto.
+nombra: La carrera de un político | 3 | Cuestor ; Edil ; Pretor
 orden: Historia de Roma | Monarquía: desde 753 a. C. > República: desde 509 a. C. > Imperio: desde 27 a. C. > Caída de Occidente: 476
 escribe: Resume las etapas políticas de Roma y explica qué cambió con Augusto. | Monarquía, desde 753 a. C.; República, desde 509; Imperio, desde 27 a. C. ; En la República: magistrados por un año, senado y asambleas ; *Cursus honorum*: cuestor, edil, pretor, cónsul ; Augusto conserva las formas, pero reúne los poderes
 * ¿Por qué eligen los romanos dos cónsules, y no uno? | Para que se frenen entre ellos => Cada uno puede parar al otro. | Para repartirse el Imperio => El Imperio es muy posterior. | Para que uno sea el rey => Justo eso querían evitar.
@@ -928,6 +930,7 @@ pre: Conoces a dos hermanas romanas, hijas de un Cornelio. ¿Cómo se llaman? | 
 - La mayoría vivía en **insulae**: bloques de pisos de alquiler.
 ! Creer que plebeyo significa pobre: había plebeyos muy ricos, y llegaron a ser cónsules.
 > Pregunta breve de cultura, a menudo relacionada con el patrimonio de tu zona.
+nombra: Las habitaciones de una domus | 3 | entrada ; atrio ; dormitorios ; tablino ; peristilo ; triclinio ; cocina
 escribe: Describe las clases de la sociedad romana y las partes de una *domus*. | Patricios y plebeyos, libres; libertos y esclavos ; El *pater familias* manda en la casa ; Tres nombres: *praenomen, nomen, cognomen* ; *Atrium*, *tablinum*, *triclinium* y *peristylium*
 * En una domus llueve dentro de una sala, y está hecho a propósito. ¿Cuál es? | El atrio => Tiene un hueco en el techo y un estanque debajo. | El triclinio => Es el comedor. | El tablino => Es el despacho del dueño.
 ver: dib 100 56 | caja m 50 28 88 46 papel & caja e 12 28 10 9 claro & caja a 32 28 22 22 cian & caja i 32 28 8 5 azul & caja t 50 28 10 16 ambar & caja p 74 28 32 22 lima | t 32 20 atrio ^0
@@ -965,6 +968,7 @@ pre: Un acueducto va casi siempre por el suelo y solo a veces sobre arcos. ¿Cu�
 - *Julio* y *agosto* son dos nombres propios. ^3
 ! Llamar teatro al Coliseo: es un anfiteatro.
 > Una imagen de un monumento de España con dos preguntas: qué es y para qué servía.
+nombra: Tres edificios para mirar | 1 | teatro ; anfiteatro ; circo
 parejas: Huellas en España | Segovia = acueducto ; Mérida = teatro ; Itálica = anfiteatro ; Tarragona = circo ; Alcántara = puente
 clasifica: ¿Qué nos dejaron? | Lengua: castellano, catalán, gallego ; Derecho: presunción de inocencia, contratos ; Ingeniería: calzadas, acueductos, cloacas
 escribe: Explica la diferencia entre teatro, anfiteatro y circo y pon un ejemplo de Hispania. | Teatro: semicircular, comedias y tragedias; Mérida ; Anfiteatro: ovalado, gladiadores y fieras; Itálica o Tarragona ; Circo: alargado, carreras de carros; Mérida o Toledo ; El acueducto lleva agua con una pendiente muy suave; Segovia

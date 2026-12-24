@@ -153,6 +153,7 @@ pre: «Mi casa es más vieja que la tuya». ¿Cómo empieza? | *Mein Haus ist ä
 - Si empatan, ***so… wie***. ^1
 ! Decir *mehr schnell* o *mehr gut*: son *schneller* y *besser*.
 > Ejercicios de completar: terminaciones, comparativos, preposiciones de tiempo y negación.
+nombra: Bueno, mejor, el mejor | 2 | gut ; besser ; am besten
 clasifica: ¿Qué artículo llevan? | die: Zeitung, Freiheit, Nation ; das: Mädchen, Brötchen, Essen ; der: Lehrer, Montag, Sommer
 escribe: Compara dos ciudades en cuatro frases con comparativo y superlativo. | *Berlin ist größer als Bonn*: con *als* ; *Nicht so teuer wie*: con *wie* ; *Am schönsten* o *die schönste Stadt* ; Irregulares: *gut, besser, am besten*
 * *Mein Bruder ist so groß ___ ich.* ¿Qué falta? | wie => Con *so*, son iguales. | als => Necesita un comparativo. | wenn => Es «si» o «cuando».
@@ -475,6 +476,7 @@ pre: *Er ist süchtig nach Videospielen.* ¿Qué le pasa? | Está enganchado => 
 - ***Das Praktikum***: las prácticas. ^3
 ! Usar *studieren* para preparar un examen: es *lernen*. *Studieren* es ir a la universidad.
 > Sinónimos y contrarios de palabras del texto.
+nombra: Umwelt, en dibujos | 1 | die Umwelt ; der Klimawandel ; der Müll ; trennen ; verschmutzen ; schützen
 parejas: Vocabulario por temas | die Umwelt = el medio ambiente ; der Müll = la basura ; das Handy = el móvil ; die Prüfung = el examen ; der Beruf = la profesión
 escribe: *Sollte man weniger Fleisch essen?* Da tu opinión en 60 palabras. | *Meiner Meinung nach…* con el verbo en segundo lugar ; Una razón con *weil*, verbo al final ; Un ejemplo con *zum Beispiel* ; Léxico: *Umwelt, Klima, gesund*
 * *Der Chef ist nett.* ¿De quién hablan? | del jefe => *Der Chef*. | del cocinero => Es *der Koch*. | del chico => Es *der Junge*.

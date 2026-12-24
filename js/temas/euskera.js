@@ -156,6 +156,7 @@ pre: *Eskola* es escuela. ¿Cómo dices «desde la escuela»? | *eskolatik* => *
 ! Poner la preposición delante, como en castellano: en euskera el caso va al final de la palabra.
 > Completar o corregir frases con la terminación correcta.
 > Se completan frases con la terminación correcta: *non*, *nora*, *nondik*, *noren*.
+nombra: Etxe, con sus terminaciones | 2 | etxea: la casa ; etxean: en casa ; etxera: a casa ; etxetik: desde casa ; etxeko: de casa
 parejas: Traduce | etxetik = desde casa ; etxera = a casa ; etxean = en casa ; etxeko = de casa ; etxearekin = con la casa
 parejas: ¿Qué pregunta responde? | *etxean* = ¿dónde? ; *etxera* = ¿adónde? ; *etxetik* = ¿desde dónde? ; *lagunarekin* = ¿con quién?
 escribe: Declina *etxe* y *Miren* en cinco casos y tradúcelos. | *Etxean*, en casa; *etxera*, a casa ; *Etxetik*, de casa; *etxeko*, de la casa ; *Mirenekin*, con Miren; *Mirenentzat*, para Miren ; *Mireni*, a Miren; *Mirenen*, de Miren: con personas no valen las mismas que con lugares
@@ -515,6 +516,7 @@ pre: En una lápida romana lees *Nescato*, y *neskato* es «muchacha». ¿Qué p
 ! Decir que el euskera viene del latín: ha tomado palabras, pero su gramática es otra.
 > Pregunta de historia de la lengua o sociolingüística.
 > Se pide explicar el origen o el contacto con el latín, con ejemplos.
+nombra: Las familias de lenguas de Europa | 1 | románicas ; germánicas ; eslavas ; euskera
 clasifica: ¿De casa o del latín? | De casa: etxe, ur, mendi ; Del latín: liburu, eliza
 escribe: Explica qué se sabe del origen del euskera y cómo ha convivido con otras lenguas. | No es indoeuropea y no se le conoce familia ; Se hablaba antes de llegar los romanos ; Tomó muchas palabras del latín y de las lenguas romances ; Conservó su gramática: ergativo y declinación
 * *Liburu* viene del latín. ¿Qué demuestra? | que el euskera tomó palabras => Como todas las lenguas vecinas. | que el euskera viene del latín => La gramática es otra. | que el latín viene del euskera => El préstamo va al revés.
@@ -551,6 +553,7 @@ pre: ¿Qué pasó en 1968 en Arantzazu? | Se acordó una forma común => Son las
 - La escuela da **conocimiento**. ^1
 - La calle decide el **uso**. ^2
 ! Creer que el batua sustituye a los dialectos: es la forma común para escribir, y conviven.
+nombra: Los dialectos del euskera | 1 | occidental ; central ; navarro ; navarro-labortano ; suletino
 orden: Camino hacia el batua | Primer libro impreso: Etxepare, 1545 > Se crea Euskaltzaindia: 1919 > Dictadura: fuera de la vida pública > Congreso de Arantzazu: 1968 > Oficial junto al castellano: Estatuto de 1979 > Ley de normalización del uso: 1982
 clasifica: ¿Uso o conocimiento? | Conocimiento: aprobar un examen de nivel, entender un artículo ; Uso: hablarlo en el recreo, chatear con amigos
 parejas: Conceptos | Elebitasuna = bilingüismo ; Diglosia = una lengua para lo formal y otra para casa ; Normalizazioa = recuperar todos los usos ; Euskaltzaindia = academia de la lengua vasca

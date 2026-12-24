@@ -452,6 +452,7 @@ pre: En una empresa es parla català al pati, però tots els papers són en una 
 - **Pompeu Fabra** hi impulsa les ***Normes ortogràfiques***. ^1
 - Després, la gramàtica i el diccionari: el català modern ja té regles comunes. ^3
 ! Dir que un dialecte és «parlar malament»: tothom en parla algun.
+nombra: Els dialectes, al mapa | 1 | oriental ; occidental ; rossellonès
 clasifica: A quin bloc va? | Oriental: central, balear, rossellonès, alguerès ; Occidental: nord-occidental, valencià
 escribe: Explica els dos grans blocs dialectals del català i què és la substitució lingüística. | Oriental: central, rossellonès, balear i alguerès; neutralitza les vocals àtones ; Occidental: nord-occidental i valencià; no les redueix igual ; Substitució: una llengua deixa pas a una altra i es trenca la transmissió als fills ; Pompeu Fabra: normes de 1913, gramàtica de 1918 i diccionari de 1932
 * «Tothom sap català i castellà, però al jutjat només se'n sent un.» Quin concepte és? | diglòssia => Els usos estan repartits per prestigi. | derivació => És formar paraules noves. | dialecte => És una varietat del territori.

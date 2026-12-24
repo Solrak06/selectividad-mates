@@ -42,6 +42,7 @@ pre: En un cuadro todo es pardo menos un vestido rojo. ¿Para qué sirve ese col
 - Si el nombre se te olvida, todo lo anterior sigue dando puntos. ^2
 ! Contar solo la historia que representa el cuadro.
 > Dos o tres imágenes para comentar y un tema o términos por definir.
+nombra: Lo que hay en el cuadro | 2 | una mujer con una bandera ; gente armada ; muertos en primer plano ; una ciudad con humo
 clasifica: ¿De qué habla? | Forma: línea, color, composición ; Técnica: óleo, fresco, talla en madera ; Significado: tema, símbolos, encargo
 escribe: Elige una obra que tengas delante y coméntala en cinco pasos. | Identificas qué es y con qué está hecha, sin adivinar ; Describes la composición, la luz y el color ; Explicas el tema, la función y para quién se hizo ; Acabas con el estilo, la fecha aproximada y el autor, y lo justificas con lo descrito
 * En esta obra, ¿qué recurso se señala con las líneas? | La composición en pirámide => Las figuras forman un triángulo. | La perspectiva aérea => Trata de los contornos borrosos del fondo. | El contrapposto => Es una postura del cuerpo.
@@ -81,6 +82,7 @@ pre: Un brazo pintado parece salir del cuadro hacia ti, y se ve muy corto. ¿Qu�
 - La respuesta suele dar la **función**. ^3
 - Relacionar la forma con la función es lo que más sube la nota. ^5
 ! Decir solo «es muy realista»: explica cómo lo consigue, con luz, volumen o perspectiva.
+nombra: Las cuatro palabras de un edificio | 1 | soporte: muro ; cubierta: bóveda ; vano: hueco ; refuerzo
 parejas: Vocabulario que da puntos | Claroscuro = contraste fuerte de luz y sombra ; Escorzo = figura vista en profundidad, acortada ; Contrapposto = peso en una pierna, cadera y hombros en sentido contrario ; Sfumato = contornos difuminados
 escribe: Escribe seis palabras técnicas para un edificio, tres para una escultura y tres para una pintura, y úsalas. | Edificio: planta, alzado, soporte, cubierta, vano, muro ; Escultura: bulto redondo o relieve, material y técnica ; Pintura: soporte, técnica y perspectiva o claroscuro ; Las usas en frases sobre una obra concreta, no en una lista
 * ¿Qué recurso domina en este cuadro? | El claroscuro => Un foco de luz sobre un fondo oscuro. | El sfumato => Los contornos serían suaves y neblinosos. | La perspectiva lineal => No hay líneas que huyan hacia un punto.
@@ -135,6 +137,7 @@ pre: Encima de las columnas ves una franja con tres rayas, un cuadro con relieve
 - El arte **hispanomusulmán** va de la *Mezquita de Córdoba* a la *Alhambra*. ^2
 ! Definir solo con un sinónimo. Di qué es, dónde está y un ejemplo.
 > Definir términos en dos o tres líneas, con un ejemplo.
+nombra: Las partes de una portada | 1 | tímpano ; arquivoltas ; parteluz ; jambas
 clasifica: ¿Dónde lo buscas? | En la portada: tímpano, arquivolta, parteluz ; En el templo griego: triglifo, metopa, arquitrabe ; En al-Ándalus: alfiz, mocárabe ; Bajo una cúpula: pechina, trompa
 escribe: Define estos términos y di dónde los ves: arquivolta, pechina, entablamento, girola y sebka. | Arquivolta: cada arco de una portada abocinada ; Pechina: triángulo curvo que pasa del cuadrado a la cúpula ; Entablamento: arquitrabe, friso y cornisa sobre las columnas ; Girola: pasillo tras el altar; sebka: red de rombos del arte almohade
 * Un arco de la Alhambra está metido en un marco rectangular. ¿Cómo se llama el marco? | alfiz => Rodea el arco. | tímpano => Está dentro de una portada. | friso => Está sobre las columnas.
@@ -186,6 +189,7 @@ pre: De una habitación negra solo salen una cara y una mano iluminadas. ¿Qué 
 - **Grutesco**: adorno con plantas, animales y seres fantásticos, copiado de casas romanas enterradas. ^2
 - **Gárgola**: desagüe con forma de monstruo, típico del Gótico. ^2
 ! Llamar fresco a cualquier pintura en la pared: solo lo es si se pinta con el yeso húmedo.
+nombra: El tetramorfos | 1 | Cristo ; Mateo ; Juan ; Marcos ; Lucas
 parejas: Cada palabra, con lo que es | tesela = piececita de un mosaico ; talla = esculpir quitando ; fresco = pintar sobre yeso húmedo ; escorzo = cuerpo acortado por la perspectiva
 escribe: Explica qué son el tetramorfos, el escorzo y la veladura. | Tetramorfos: los símbolos de los cuatro evangelistas alrededor de Cristo ; Ángel, Mateo; león, Marcos; toro, Lucas; águila, Juan ; Escorzo: figura vista de punta, que parece salir o entrar en el cuadro ; Veladura: capa fina y transparente de pintura que matiza la de debajo
 * Un pie enorme en primer plano y la cabeza al fondo, muy pequeña. ¿Qué recurso es? | escorzo => El cuerpo viene hacia ti. | sfumato => Es de los contornos. | collage => No hay nada pegado.
@@ -310,6 +314,7 @@ pre: En una pintura egipcia, el faraón mide el triple que sus soldados. ¿Por q
 - El cuello y la corona hacen la figura muy esbelta. ^3
 - Dura poco. Su sucesor, **Tutankamón**, vuelve a las normas de siempre. ^3
 ! Decir que la pintura egipcia está «mal hecha»: sigue unas reglas distintas.
+nombra: El camino del templo egipcio | 1 | pilonos ; patio al sol ; sala hipóstila ; santuario
 escribe: Explica las características del templo egipcio y de la representación de la figura. | Avenida de esfinges, pilonos, patio, sala hipóstila y santuario ; Cada espacio es más bajo, oscuro y reservado ; Figura: rostro y piernas de perfil, ojo y torso de frente; tamaño según el rango ; Amarna rompe la norma con más naturalidad durante un tiempo breve
 * ¿Por qué las estatuas egipcias parecen inmóviles? | Porque están pensadas para la eternidad => De ahí el bloque cerrado, frontal y simétrico. | Porque nadie sabía tallar mejor => Las figuras de trabajadores son muy vivas. | Porque se quedaron sin terminar => Son obras acabadas y pulidas.
 * En esta pintura egipcia, ¿qué parte del cuerpo se ve de frente? | Los hombros => La cara y las piernas se ven de lado. | La cara => Está de perfil, aunque el ojo sea frontal. | Las piernas => Se ven de perfil, una delante de otra.
@@ -357,6 +362,7 @@ pre: El Partenón es dórico, pero esconde un elemento jónico. ¿Cuál? | Un fr
 - Así que la base del Partenón sube un poco en medio, y las columnas son algo abombadas. ^1
 - El resultado: lo ves perfecto. Son los **refinamientos ópticos**. ^2
 ! Buscar arcos en un templo griego: es arquitectura de columnas y dinteles.
+nombra: Los tres órdenes | 2^0 | Dórico ; Jónico ; Corintio
 clasifica: ¿Qué orden griego es? | Dórico: sin basa, capitel liso, triglifos y metopas ; Jónico: volutas, friso continuo ; Corintio: hojas de acanto
 escribe: Comenta el Partenón. | Templo dórico, períptero y octástilo, de mármol, del siglo V a. C., en la Acrópolis ; Ictino y Calícrates, con Fidias al frente, en tiempos de Pericles ; Refinamientos ópticos: columnas algo inclinadas y más gruesas en el centro ; Dedicado a Atenea; friso de las Panateneas
 * ¿A qué orden pertenece la columna B? | Jónico => Las dos volutas lo delatan. | Dórico => Tendría un capitel liso y no llevaría basa. | Corintio => Tendría hojas de acanto.
@@ -501,6 +507,7 @@ pre: En la estatua de Prima Porta, Augusto va descalzo y con un niño dios al la
 - Y a Roma le interesa quién eres, con tus arrugas. ^4
 ! Decir que el Partenón es romano o que el Panteón es griego.
 > Partenón, Doríforo, Panteón o Augusto de Prima Porta.
+nombra: Leer el Augusto | 3 | retrato: es él, idealizado ; brazo que da un discurso ; coraza con sus victorias ; Cupido: desciende de Venus
 escribe: Comenta el Panteón de Roma. | Reinado de Adriano, siglo II, sobre otro anterior de Agripa ; Pórtico con columnas y una gran sala circular con cúpula de hormigón de unos 43 m ; Altura y diámetro iguales: cabe una esfera; luz por el óculo ; Casetones que aligeran; templo de todos los dioses, y hoy iglesia
 * ¿Por dónde entra la luz en el Panteón? | por el óculo => Un agujero en la cúpula. | por vidrieras => Son del Gótico. | por la columnata => Está fuera.
 * ¿Qué busca el Augusto de Prima Porta? | mostrar su poder => Es propaganda. | contar una derrota => Celebra éxitos. | retratar su vejez => Sale joven.
@@ -579,6 +586,7 @@ pre: Entras en una mezquita y ves un hueco muy adornado en un muro. ¿Para qué 
 - El agua se ve, se oye y refresca. ^3
 - Techos con piezas que cuelgan como estalactitas: **mocárabes**. ^3
 ! Buscar figuras humanas en una mezquita: la decoración es geometría, plantas y escritura.
+nombra: Las partes de una mezquita | 3 | patio de abluciones ; sala de oración ; muro de la quibla ; mihrab
 orden: El recorrido de una mezquita | el alminar > el patio con agua > la sala de columnas > la quibla > el mihrab
 escribe: Comenta la mezquita de Córdoba. | Empieza en el siglo VIII con Abderramán I y se amplía hasta Almanzor ; Bosque de columnas con dobles arcos, de herradura abajo y de medio punto arriba ; Muro de la quibla y mihrab con mosaicos ; Dentro se construyó una catedral en el siglo XVI
 * ¿Hacia dónde se reza en una mezquita? | hacia la quibla => El muro donde está el mihrab. | hacia el patio => Es para lavarse. | hacia el alminar => Es la torre de la llamada.
@@ -621,6 +629,7 @@ pre: Una iglesia tiene muros muy gruesos y ventanas pequeñas. ¿Por qué no las
 - Donde se cruzan, el **crucero**. ^4
 - Por detrás del altar, un pasillo para los peregrinos: la **girola**. ^5
 ! Llamar cimborrio a cualquier torre: es solo la que se levanta sobre el crucero.
+nombra: La planta de una iglesia | 4 | nave central ; naves laterales ; transepto ; crucero ; girola
 clasifica: ¿Sostiene o cubre? | Sostiene: muro, pilar, contrafuerte ; Cubre: bóveda de cañón, bóveda de arista, cúpula
 escribe: Explica las características de la arquitectura románica con un ejemplo. | Siglos XI y XII, unida al Camino de Santiago y a los monasterios ; Bóveda de cañón y arco de medio punto, que pesan mucho ; Muros gruesos, contrafuertes y pocas ventanas ; San Martín de Frómista: tres naves, tres ábsides y cimborrio
 * ¿Qué arco es propio del Románico? | el de medio punto => Es un semicírculo. | el apuntado => Es gótico. | el de herradura => Es visigodo e islámico.
@@ -665,6 +674,7 @@ pre: En una catedral gótica los muros son casi todo vidrio. ¿Quién lleva el p
 - Y las líneas verticales llevan tu mirada al cielo. ^2
 ! Llamar arbotante al contrafuerte: el arbotante es el arco que lleva el empuje hasta él.
 > Pórtico de la Gloria, catedral de León o Mezquita de Córdoba.
+nombra: Lo que sostiene una catedral | 1 | bóveda de crucería ; arbotante ; contrafuerte
 parejas: Obra y lugar | Pórtico de la Gloria = Santiago de Compostela, maestro Mateo ; San Clemente de Tahull = pintura mural, hoy en el MNAC ; Catedral de León = vidrieras góticas ; San Vital = mosaicos bizantinos de Rávena
 escribe: Explica cómo consigue la catedral gótica su altura y su luz. | Arco apuntado y bóveda de crucería, que llevan el peso a los pilares ; Los arbotantes sacan el empuje fuera, hasta los contrafuertes ; El muro ya no sostiene: se abre con vidrieras ; Ejemplos: Chartres, Reims, León, Burgos
 * ¿Qué hace la pieza señalada? | Lleva el empuje de la bóveda afuera => Es un arbotante, y termina en un contrafuerte. | Recoge el agua de la lluvia => De eso se encargan las gárgolas. | Sirve solo para adornar => Decora, pero trabaja.
@@ -750,6 +760,7 @@ pre: Un cuadro del Bosco está lleno de bichos raros y placeres. ¿Qué quería 
 - **El Bosco**: fantasía con lección moral. *El jardín de las delicias*. ^2
 ! Decir que Van Eyck inventó el óleo: ya existía; él lo llevó a la perfección.
 > Caracterizar a un pintor en pocas líneas, o relacionar a dos.
+nombra: Leer La Lamentación | 1 | la roca baja hasta los rostros ; dos caras juntas ; figura de espaldas ; ángeles que también lloran
 parejas: Cada pintor, con su rasgo | Giotto = emoción y volumen ; Van Eyck = detalle al óleo ; Van der Weyden = dolor contenido ; El Bosco = fantasía moral
 escribe: Compara la pintura de Giotto con la de Van Eyck. | Giotto: siglo XIV, fresco, volumen y emoción en las figuras ; Van Eyck: siglo XV, óleo sobre tabla, detalle y brillo ; Giotto busca el espacio con el volumen; Van Eyck, con la luz y los objetos ; En *El matrimonio Arnolfini* los objetos tienen significado
 * ¿Dónde se pinta con óleo en capas finísimas hacia 1434? | en Flandes => Con Van Eyck. | en Castilla => Llegará por influencia. | en Bizancio => Allí domina el mosaico.
@@ -792,6 +803,7 @@ pre: Pintas una calle recta que se aleja. ¿Qué haces con las dos aceras? | Jun
 - Por eso el muro parece una capilla de verdad. ^2
 - Debajo, un aviso: también tú morirás. ^3
 ! Dar por hecho que Renacimiento es volver a Roma y ya: suma humanismo, perspectiva y mecenas.
+nombra: La cúpula de Florencia | 2 | la cúpula: 45 metros de ancho ; nervios de piedra ; linterna ; campanario de Giotto
 orden: El Renacimiento en cinco obras | Cúpula de Florencia (1436) > El nacimiento de Venus (hacia 1485) > La última cena (1498) > David, de Miguel Ángel (1504) > El entierro del señor de Orgaz (1588)
 escribe: Explica qué aporta Florencia en el siglo XV con Brunelleschi y Masaccio. | El ser humano es la medida y se vuelve a la Antigüedad ; Brunelleschi cierra la cúpula de Santa María del Fiore con doble capa y sin cimbra completa ; Descubre la perspectiva lineal, con un punto de fuga ; Masaccio la usa en *La Trinidad*: la pared parece un hueco
 * ¿Cómo se llama el punto donde se juntan las líneas? | Punto de fuga => Está sobre la línea del horizonte. | Punto de apoyo => Es de una palanca, no de un cuadro. | Punto de luz => Es el foco que ilumina.
@@ -1324,6 +1336,7 @@ pre: «El sueño de la razón produce monstruos». ¿Qué defiende Goya con esa 
 - Del quitasol a esto: una vida y medio siglo de España. ^2
 ! Hablar de Goya como si tuviera un solo estilo: cambia de los cartones a las pinturas negras.
 > Goya completo: evolución y una obra concreta.
+nombra: Leer Los fusilamientos | 4 | soldados sin rostro ; el farol ; los que ya han caído ; fusiles en fila
 escribe: Comenta *El 3 de mayo en Madrid*, de Goya. | Óleo, 1814, sobre los fusilamientos de 1808 ; El farol ilumina a la víctima de blanco, con los brazos en cruz ; Los soldados no tienen rostro: son una máquina ; Pincelada suelta y denuncia de la guerra: anuncia el Expresionismo
 * ¿Para qué se pintó *El quitasol*? | como modelo de un tapiz => Para un palacio. | como cartel de guerra => No lo es. | como retablo => No es religioso.
 * ¿A quién ilumina la luz en *El 3 de mayo*? | a un hombre corriente => Con los brazos en alto. | a un general => No hay ninguno. | a los soldados => Están de espaldas.
@@ -1728,7 +1741,7 @@ fin: Fecha, origen, rasgo, autor y obra: respuesta completa.
 # guernica | El Guernica | El siglo XX
 idea: Casi ocho metros de blanco, negro y gris. Y ni una sola bomba.
 ## Guernica: dónde está cada cosa
-% dib 100 56 | poli negro 2,3 98,3 98,51 2,51 & fig t 13 17 20 gris toro & t 12 31 toro | fig s 32 19 22 suave mujer & fig n 41 25 9 papel nino & t 35 35 madre con su hijo muerto | caja h 24 42 24 3.4 suave & linea 38 42 46 42 gris & t 26 47 soldado, espada rota | fig c 60 26 24 papel caballo< & t 60 42 caballo herido | ico l 55 9 3.8 papel lightbulb & t 79 9 bombilla: ¿ojo o bomba? | fig f 86 34 20 suave persona & linea 83 31 78 22 blanco & linea 89 31 94 22 blanco & fig g 76 41 9 naranja fuego & fig k 95 41 9 naranja fuego & t 85 47 casa en llamas
+% dib 100 56 | poli negro 2,3 98,3 98,51 2,51 & fig t 13 17 20 #8d8f99 toro & t 12 31 toro | fig s 32 19 22 #d6d1c6 mujer & fig n 41 25 9 #f2efe8 nino & t 35 35 madre con su hijo muerto | caja h 24 42 24 3.4 #d6d1c6 & linea 38 42 46 42 #8d8f99 & t 26 47 soldado, espada rota | fig c 60 26 24 #f2efe8 caballo< & t 60 42 caballo herido | ico l 55 9 3.8 #f2efe8 lightbulb & t 79 9 bombilla: ¿ojo o bomba? | fig f 86 34 20 #d6d1c6 persona & linea 83 31 78 22 blanco & linea 89 31 94 22 blanco & fig g 76 41 9 naranja fuego & fig k 95 41 9 naranja fuego & t 85 47 casa en llamas
 - Esquema, no copia: el cuadro mide casi ocho metros y está en el **Museo Reina Sofía**. ^0
 - A la izquierda, un toro. Debajo, una madre grita con su hijo en brazos. ^1
 - En el suelo, un soldado roto. ^2
@@ -1744,6 +1757,7 @@ idea: Casi ocho metros de blanco, negro y gris. Y ni una sola bomba.
 - No pinta aviones ni bombas. Pinta el dolor. Por eso sirve para cualquier guerra. ^3
 ! Describir el *Guernica* sin explicar el bombardeo de 1937 ni la Exposición de París.
 pre: El «Guernica» no enseña aviones ni bombas. ¿Qué gana con eso? | Que vale para cualquier guerra => Pinta el dolor, no un hecho concreto. | Que nadie sepa de qué va => El título lo dice. | Que sea más alegre => Es un cuadro de gritos.
+nombra: Las figuras del Guernica | 1 | toro ; madre con su hijo muerto ; soldado, espada rota ; caballo herido ; bombilla: ¿ojo o bomba? ; casa en llamas
 escribe: Comenta el *Guernica*. | Óleo de gran tamaño, 1937, para el pabellón español de la Exposición de París ; Denuncia el bombardeo de Guernica del 26 de abril ; Blanco, negro y grises; planos rotos del Cubismo y dolor expresionista ; Madre con el hijo, caballo, toro y lámpara: es símbolo contra toda guerra
 * ¿Por qué está en blanco, negro y gris? | recuerda a un periódico => Y al luto. | faltaba pintura de color => Fue una decisión. | se borró con el tiempo => Era así desde el principio.
 * ¿Quién encargó el mural a Picasso? | la República => Para la Exposición de París. | el ejército de Franco => Era el otro bando. | el museo del Prado => Estuvo allí después.
@@ -1795,6 +1809,7 @@ pre: Una casa es una caja de acero y vidrio, sin un solo adorno. ¿Quién la fir
 - **Ventana** alargada y **cubierta** con jardín. ^5
 - *Villa Savoye*, 1929-1931. *Unidad de Habitación* de Marsella, 1952. ^5
 ! Confundir racionalismo y organicismo: el primero parte de la función; el segundo, del lugar.
+nombra: Los cinco puntos de Le Corbusier | 5 | 1. pilares ; 2. planta libre ; 3. fachada libre ; 4. ventana corrida ; 5. jardín en la cubierta
 parejas: Arquitectura | Villa Saboya = Le Corbusier ; Casa de la Cascada = Frank Lloyd Wright ; Pabellón de Barcelona = Mies van der Rohe ; Guggenheim de Bilbao = Frank Gehry ; Heydar Aliyev (Bakú) = Zaha Hadid
 escribe: Compara la arquitectura de Le Corbusier con la de Wright. | Le Corbusier: la casa como máquina; *Villa Savoye* y sus cinco puntos ; Pilotis, planta libre, fachada libre, ventana corrida y terraza jardín ; Wright: arquitectura orgánica, unida al paisaje; *Casa de la cascada* ; Los dos usan materiales nuevos y espacio abierto
 * ¿Cómo se llaman las terrazas que sobresalen sin apoyo? | Voladizos => Los permite el hormigón armado. | Pilotis => Son los pilares que levantan la casa. | Arbotantes => Son arcos góticos que llevan el empuje fuera.
@@ -1836,6 +1851,7 @@ pre: Warhol repite cincuenta veces la misma lata de sopa. ¿Qué dice sobre el a
 - El edificio ya es una escultura. ^2
 - Y cambia la ciudad entera: se habla del «efecto Bilbao». ^3
 ! Decir que en el arte conceptual «no hay obra»: la obra es la idea y cómo se presenta.
+nombra: Cuatro maneras de pintar | 1 | Pollock: gotea ; Rothko: flota ; Warhol: repite ; Judd: menos
 orden: Después de 1945 | Expresionismo abstracto: Pollock > Arte pop: Warhol > Minimalismo > Arte conceptual e instalación > Arte digital
 escribe: Explica dos corrientes artísticas posteriores a 1945. | Expresionismo abstracto: gesto y goteo de Pollock ; Informalismo: materia, con Tàpies ; Pop Art: consumo y repetición, con Warhol ; Dices qué rompe cada una y citas una obra
 * ¿Qué mira el arte pop? | El consumo y los famosos => Latas, cómics y estrellas repetidos en serie. | La naturaleza salvaje => Le interesan la ciudad y la publicidad. | La vida de los santos => Son imágenes de supermercado, no de iglesia.
@@ -1877,6 +1893,7 @@ pre: Artemisia se retrata a sí misma como la Pintura. ¿Por qué ningún hombre
 - Y en la de Artemisia las dos mujeres trabajan **juntas**. ^3
 ! Explicar a Artemisia solo por su biografía: era una pintora de primera que conocía a Caravaggio.
 > El currículo actual lo pide expresamente: puede caer una obra de una artista o una pregunta sobre la representación de la mujer.
+nombra: Dos maneras de contar la misma escena | 4 | lejos, brazos estirados ; encima, con todo el peso ; la criada mira ; la criada sujeta
 escribe: ¿Por qué hay tan pocas pintoras en la historia del arte tradicional? Explícalo con Artemisia Gentileschi. | No podían estudiar el desnudo ni entrar en muchas academias ; Muchas aprendieron en el taller familiar y su obra se atribuyó a otros ; Artemisia: Barroco, luz de Caravaggio, *Judit decapitando a Holofernes* ; Sus mujeres actúan y tienen fuerza
 * ¿Por qué muchas pintoras hacían bodegones y retratos? | Porque se les prohibía estudiar desnudos => Sin anatomía no había grandes cuadros de historia. | Porque les interesaba menos lo difícil => Era una limitación impuesta. | Porque esos cuadros se pagaban mejor => Los de historia tenían más prestigio y precio.
 * ¿Qué quiere mostrar la artista en este autorretrato? | Que es una profesional => Se pinta con los pinceles y la obra a medias. | Que pertenece a la nobleza => No enseña joyas ni títulos. | Que busca marido => No hay nada que apunte a eso.

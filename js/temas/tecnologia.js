@@ -33,6 +33,7 @@ pre: Una barra de 1 m crece 2 mm y otra de 4 m crece 2 mm. ¿Cuál se ha deforma
 ej: Una barra de 10 mm de diámetro y 200 mm de largo soporta 15 kN. Si $E=200$ GPa, ¿cuánto se alarga? || $S=\dfrac{\pi\cdot10^2}{4}=78{,}5$ mm². $\sigma=\dfrac{15000}{78{,}5}=191$ MPa. $\varepsilon=\dfrac{191}{200000}=9{,}55\cdot10^{-4}$. $\Delta L=0{,}19$ mm.
 ! Mezclar mm² con m²: N/mm² equivale a MPa.
 > Ensayo de tracción con gráfica o cálculo de alargamiento y límite elástico.
+nombra: Las tres marcas del ensayo | 1 | límite elástico ; carga máxima ; rotura
 orden: Lo que pasa al estirar un acero | Zona elástica: si sueltas, vuelve > Límite elástico > Fluencia: se deforma sin apenas más carga > Zona plástica > Carga máxima y estricción > Rotura
 escribe: Una barra de 2 m y $100\ \text{mm}^2$ soporta 20 000 N y se alarga 2 mm. Halla el esfuerzo, la deformación y el módulo de Young. | $\sigma=\frac{F}{S}=\frac{20\,000}{100}=200$ MPa ; $\varepsilon=\frac{\Delta L}{L}=\frac{2}{2000}=0{,}001$ ; $E=\frac{\sigma}{\varepsilon}=200\,000$ MPa ; Solo vale en la zona elástica, la parte recta de la gráfica
 * Sueltas una probeta que ya ha pasado del límite elástico. ¿Cómo queda? | Más larga que al principio => La deformación plástica no se recupera. | Igual que al principio => Solo si no pasa del límite elástico. | Más corta que al principio => Al estirar nunca se acorta.
@@ -287,6 +288,7 @@ ej: Un motor trabaja entre 500 °C y 27 °C. ¿Cuál es su rendimiento máximo? 
 pre: Una máquina trabaja entre 127 °C y 27 °C. ¿Con qué temperaturas calculas su límite? | 400 y 300 => Siempre en kelvin: más 273. | 127 y 27 => En Celsius el resultado sale falso. | 100 y 0 => La resta sola no sirve.
 > Rendimiento real frente al de Carnot, consumo de combustible y potencia.
 > Comparar un rendimiento real con el de Carnot y decir si es posible.
+nombra: El motor entre dos focos | 1 | Foco caliente ; Foco frío ; motor
 parejas: Cada magnitud del motor, con su sentido | $Q_c$ = calor que entra ; $W$ = trabajo útil ; $Q_f$ = calor que se tira ; $\eta$ = lo útil entre lo que entra
 escribe: Un motor trabaja entre $527\ ^\circ\text{C}$ y $27\ ^\circ\text{C}$ y tiene un rendimiento del 30 %. Compáralo con el máximo posible. | Pasas a kelvin: 800 K y 300 K ; $\eta_{máx}=1-\frac{300}{800}=0{,}625$ ; El real, 30 %, es menor: es posible ; Ninguna máquina puede convertir todo el calor en trabajo
 * Un inventor dice tener un motor entre 800 K y 300 K con un 70 % de rendimiento. ¿Qué le dices? | Que supera el máximo posible => $1-300/800$: 62,5 %. | Que basta con quitar el rozamiento => Ni así se supera a Carnot. | Que depende del combustible => El límite solo depende de las temperaturas.
@@ -326,6 +328,7 @@ pre: Una bomba de calor gasta 1000 J y entrega 4000 J. ¿De dónde salen los otr
 - Un COP mayor que 1 no crea energía: la **traslada**. ^1
 ! Llamar rendimiento al COP: puede ser mayor que 1 porque traslada calor, no lo crea.
 > Calcular el COP de una nevera o de una bomba, casi siempre con temperaturas en kelvin.
+nombra: La nevera, por dentro | 1 | Foco caliente ; Foco frío ; nevera
 orden: El recorrido del fluido en una nevera | compresor: sube la presión > condensador: suelta calor > válvula: baja la presión > evaporador: absorbe calor
 escribe: Explica cómo funciona una nevera y por qué una bomba de calor puede dar más calor que la electricidad que gasta. | Un fluido se evapora dentro y roba calor ; El compresor lo comprime, se condensa fuera y suelta el calor; la válvula baja la presión ; La bomba no fabrica el calor: lo mueve, con ayuda de un trabajo ; Su eficiencia es $\frac{Q_c}{W}$ y pasa de 1
 * Un radiador eléctrico y una bomba de calor gastan lo mismo. ¿Cuál calienta más? | La bomba de calor => Además del trabajo, trae calor de fuera. | El radiador eléctrico => Da 1 J por cada julio. | Los dos calientan igual => La bomba suma el calor que traslada.
@@ -408,6 +411,7 @@ pre: Un autobús abre la puerta con un botón delante u otro detrás. ¿Qué vá
 flujo: compresor > depósito > filtro, regulador y lubricador > válvula > cilindro
 ! Confundir vías con posiciones: en una 5/2, cinco son los agujeros y dos los cuadrados.
 > Un esquema neumático: nombra los elementos y cuenta el ciclo.
+nombra: El circuito de aire | 3 | compresor: aprieta el aire ; depósito: lo guarda ; válvula: decide ; cilindro: empuja
 parejas: Válvulas | 3/2 = tres vías, dos posiciones: cilindro de simple efecto ; 5/2 = cilindro de doble efecto ; Selectora (O) = sale aire si llega por cualquiera de las dos ; Simultaneidad (Y) = solo si llega por las dos
 escribe: Explica qué significa una válvula 5/2 y qué hacen las válvulas selectora y de simultaneidad. | 5 vías y 2 posiciones ; Se usa para mandar un cilindro de doble efecto ; Selectora: basta una de las dos señales, función O ; Simultaneidad: hacen falta las dos, función Y
 * Quieres que una máquina solo arranque con las dos manos en los botones. ¿Qué válvula pones? | Simultaneidad (Y) => Solo deja pasar si llega aire por las dos. | Selectora (O) => Bastaría una mano. | Antirretorno => Solo impide que el aire vuelva.
@@ -439,6 +443,7 @@ pre: Un río ancho entra en un cañón estrecho. ¿Qué hace el agua? | Corre m�
 - Una excavadora, con **aceite**.
 ! Creer que la prensa regala energía: lo que gana en fuerza lo pierde en recorrido.
 > Interpretar un esquema neumático y explicar el ciclo paso a paso.
+nombra: La prensa hidráulica | 1 | baja 10 cm ; sube 1 cm ; superficie 1 ; superficie 10 ; la misma presión
 clasifica: ¿Neumática o hidráulica? | Neumática: puerta de autobús, taladro del dentista ; Hidráulica: excavadora, gato de un taller
 escribe: En una prensa, el émbolo pequeño tiene $5\ \text{cm}^2$ y el grande, $200\ \text{cm}^2$. Empujas con 100 N. ¿Qué levantas? Explícalo. | Pascal: la presión es la misma en todo el líquido ; $F_2=100\cdot\frac{200}{5}=4000$ N ; El émbolo pequeño tiene que recorrer 40 veces más ; El aceite no se comprime: es más preciso que el aire
 * Una prensa hidráulica multiplica la fuerza por 10. ¿Qué pierdes? | Recorrido => El émbolo grande se mueve 10 veces menos. | Presión => Es la misma en los dos lados. | Energía => Sin rozamiento se conserva.

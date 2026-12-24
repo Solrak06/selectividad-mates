@@ -1,5 +1,6 @@
-/* Los tres juegos de Practica. Se juegan tocando, arrastrando o con el teclado.
-   orden: una escalera por la que sube el personaje · parejas: piezas que encajan de dos en dos · clasifica: una carta que se lanza a su caja.
+/* Los cuatro juegos de Practica. Se juegan tocando, arrastrando o con el teclado.
+   orden: una escalera por la que sube el personaje · parejas: piezas que encajan de dos en dos · clasifica: una carta que se lanza a su caja ·
+   nombra: el dibujo de un apartado, ya entero, con los rótulos en blanco para devolverlos a su sitio.
    Cada uno: (el, juego, ok(frase al acabar), mal(ficha, por qué), id de la materia). Quien los llama, sesion.js. */
 (function () {
   'use strict';
@@ -73,6 +74,37 @@
         if (n === T.length) { pila.remove(); $$('.cubo', el).forEach(x => { x.disabled = true; }); ok('Cada una en su caja.'); } else { $('.ay', el).textContent = T.length - n > 1 ? `Quedan ${T.length - n}.` : 'La última.'; pon(); ok(); } return true;
       };
       $$('.cubo', el).forEach(b => { b.onclick = () => echa(b); }); arrastre(el, '.cual', '.cubo', (_, b, r) => echa(b, r));
+    },
+    nombra(el, J, ok, mal, id, m) {
+      const ya = new Set(), H = {}; let T = SESION.baraja(J.l, 5), n = 0, W = 0;
+      el.innerHTML = cabeza(J.n, 'Toca su sitio en el dibujo, o llévalo hasta allí.', id) + '<div class="pila nbr"><p class="cual"></p></div><div class="esc-d dibn"></div>';
+      const pila = $('.pila', el), q = $('.cual', el), D = $('.dibn', el), pj = $('.pj', el), pi = pista(() => H[T[n]] && H[T[n]].b), pon = () => { pila.dataset.q = Math.min(3, T.length - n); q.innerHTML = L(T[n]); anima(q, [{ scale: '.94', opacity: .3 }, { scale: '1', opacity: 1 }], { duration: 260 }); };
+      // el dibujo, en su último paso y quieto: cada rótulo pedido se esconde y deja un hueco en su sitio
+      const pinta = () => {
+        W = D.clientWidth; const S = ESC.monta(D, J.e, m); S.foto(J.k_ === undefined ? S.K - 1 : J.k_); S.quita(); const f = S.z.f, R = [...S.z.d.children].filter(x => x.classList.contains('lt') && +getComputedStyle(x).opacity > .1), t = x => N.norm(x.textContent).replace(/\s+/g, ' ').trim(), d = D.getBoundingClientRect();
+        J.l.forEach((x, i) => {
+          const e = R.find(r => t(r) === N.norm(x)) || R.find(r => t(r).startsWith(N.norm(x))); if (!e) { console.error('nombra: no está «' + x + '» en', J.e); return; }
+          const r = e.getBoundingClientRect(), b = document.createElement('button'); b.className = 'hn'; b.dataset.n = i; b.setAttribute('aria-label', `Hueco ${i + 1} de ${J.l.length}`); b.textContent = '?';
+          Object.assign(b.style, { left: (r.left + r.width / 2 - d.left) / f + 'px', top: (r.top + r.height / 2 - d.top) / f + 'px' }); H[x] = { e, b }; e.style.opacity = 1; e.style.visibility = ya.has(x) ? '' : 'hidden'; if (!ya.has(x)) S.z.d.append(b);
+        });
+        // más estrechos si están muy juntos
+        const Q = J.l.filter(x => H[x] && !ya.has(x)).map(x => H[x].b), P = Q.map(b => [parseFloat(b.style.left) * f, parseFloat(b.style.top) * f]);
+        Q.forEach((b, i) => {
+          let w = Math.max(38, Math.min(58, W * .11)), h = Math.max(28, w * .68); P.forEach((p, j) => { if (j === i) return; const dx = Math.abs(p[0] - P[i][0]), dy = Math.abs(p[1] - P[i][1]); if (dx < w + 4 && dy < h + 4) { if (dy / h > dx / w) h = Math.max(22, dy - 4); else w = Math.max(30, dx - 4); } });
+          Object.assign(b.style, { width: w / f + 'px', height: h / f + 'px', fontSize: Math.min(20, h * .56) / f + 'px' });
+        });
+      };
+      const echa = (b, de) => {
+        const x = J.l[b.dataset.n], r = de || q.getBoundingClientRect(); if (x !== T[n]) { mal(b, `«${plano(T[n])}» no va ahí.`); pi.falla(); return false; }
+        const { e } = H[x], foco = document.activeElement === b; ya.add(x); b.remove(); e.style.visibility = ''; $$('.aqui', el).forEach(z => z.classList.remove('aqui')); pi.bien(); n++; pj.style.setProperty('--p', n / T.length);
+        const c = e.getBoundingClientRect(), g = c.width / (e.offsetWidth || 1); anima(e, [{ transform: `translate(${(r.left + r.width / 2 - c.left - c.width / 2) / g}px,${(r.top + r.height / 2 - c.top - c.height / 2) / g}px) scale(1.3)` }, { transform: 'none' }], { duration: 420 });
+        if (n === T.length) { recoloca([D], () => pila.remove()); ok('Cada nombre en su sitio.'); } else { $('.ay', el).textContent = T.length - n > 1 ? `Quedan ${T.length - n}.` : 'El último.'; pon(); ok(); if (foco) $('.hn', D).focus({ preventScroll: true }); }
+        return true;
+      };
+      pinta(); T = T.filter(x => H[x]); pon(); const ro = new ResizeObserver(() => { if (!D.isConnected) return ro.disconnect(); if (Math.abs(D.clientWidth - W) > 6) pinta(); }); ro.observe(D); if (document.fonts && document.fonts.status === 'loading') document.fonts.ready.then(() => D.isConnected && pinta());
+      // un toque cerca de un hueco vale por el hueco
+      D.addEventListener('click', e => { const B = $$('.hn', D), d = b => { const r = b.getBoundingClientRect(); return Math.hypot(e.clientX - r.left - r.width / 2, e.clientY - r.top - r.height / 2); }, b = e.target.closest('.hn') || B.sort((x, y) => d(x) - d(y)).find(x => d(x) < 46); if (b) echa(b); });
+      arrastre(el, '.cual', '.hn', (_, b, r) => echa(b, r));
     },
   };
 })();

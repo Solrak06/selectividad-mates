@@ -25,6 +25,7 @@ pre: Aparece una moneda con letras íberas junto a cerámica griega. ¿Dónde es
 - Vienen a comerciar, sobre todo con metales. Traen la moneda, el torno y el alfabeto. ^2
 ! Tratar a íberos y celtas como dos países: eran muchos pueblos sin gobierno común.
 > Suele caer como pregunta corta: define romanización o explica las diferencias entre íberos y celtas.
+nombra: Los pueblos de antes de Roma | 2 | Tartessos ; Íberos ; Celtas ; Celtíberos
 clasifica: ¿De quién es cada cosa? | Íberos: Dama de Elche, escritura propia ; Romanos: acueducto de Segovia, calzadas, latín ; Visigodos: concilios de Toledo, Liber Iudiciorum
 escribe: Explica qué pueblos vivían en la Península antes de Roma y qué dejaron los colonizadores. | Íberos en el sur y el Mediterráneo; celtas y celtíberos en la Meseta, el norte y el oeste ; Los íberos tenían escritura, moneda y más comercio ; Fenicios, griegos y cartagineses llegaron por mar en busca de metales ; Trajeron el torno, la escritura, la moneda y nuevos cultivos
 * ¿Qué cambia en el Neolítico? | se empieza a cultivar => Y la gente se queda en un sitio. | se empieza a cazar => Ya se cazaba antes. | se empieza a escribir => Llega mucho después.
@@ -216,6 +217,7 @@ pre: Un rey quiere cambiar una ley sin consultar a nadie. ¿Dónde lo tiene más
 - **1512**: Fernando el Católico la conquista. Se une a Castilla, pero conserva sus **fueros**. ^3
 ! Creer que en el siglo XIII ya existe España: hay cinco reinos con leyes y Cortes propias.
 > Los modelos de repoblación y sus consecuencias en la propiedad de la tierra.
+nombra: Los reinos de la península | 2 | Castilla y León ; Corona de Aragón ; Navarra ; Portugal ; Granada
 orden: Ordena los hechos | reino de Pamplona > asaltos a las juderías > expulsión de los judíos > conquista de Navarra > primer Pacto de Familia
 parejas: ¿Qué pasó? | 1391 = asaltos a las juderías ; 1492 = expulsión de los judíos ; 1512 = conquista de Navarra ; 1761 = tercer Pacto de Familia
 escribe: Compara cómo se gobernaban Castilla y Aragón al final de la Edad Media. | Castilla: rey con más poder y unas solas Cortes, que votan impuestos ; Aragón: varios territorios, cada uno con sus Cortes y sus fueros ; En Aragón el rey tiene que pactar ; Los dos sufren la crisis de los siglos XIV y XV: peste, hambre y guerras civiles
@@ -314,6 +316,7 @@ pre: ¿Cuál de estos hechos le salió mal a Felipe II? | La flota contra Inglat
 - El Tratado de **Tordesillas** (1494) había repartido el Atlántico entre Castilla y Portugal. ^3
 ! Mezclar Comunidades y Germanías: las primeras son de Castilla; las segundas, de Valencia y Mallorca.
 > El imperio de Carlos I y Felipe II: herencia, conflictos y coste.
+nombra: El camino de la plata | 4 | Nueva España ; Perú ; Potosí, plata ; flota de Indias ; Sevilla ; banqueros ; ejércitos
 clasifica: ¿Con qué rey? | Carlos I: Comunidades, Germanías ; Felipe II: Lepanto, Armada Invencible, unión con Portugal ; Felipe IV: Unión de Armas, rebelión de Cataluña
 escribe: Explica los problemas del imperio de Carlos I y Felipe II y lo que supuso la conquista para América. | Carlos I hereda territorios muy dispersos y se enfrenta a Francia, los turcos y los protestantes ; En Castilla estalla la revuelta de las Comunidades, y en Valencia, las Germanías ; Felipe II suma Portugal, pero sufre la rebelión de Flandes y bancarrotas ; En América la población indígena se hunde por las enfermedades y el trabajo forzado
 * ¿Qué efecto tuvo la plata americana en Europa? | Subieron los precios => Más dinero para las mismas cosas. | Bajaron los precios => Pasaría con menos dinero. | Se acabaron las guerras => Las pagó.
@@ -517,6 +520,7 @@ pre: Un protestante inglés se instala en Cádiz en 1812. ¿Qué le prohíbe la 
 - Eliges a alguien que elige a alguien que elige al diputado. ^3
 ! Decir que la Constitución de 1812 daba libertad religiosa: era confesional católica.
 > Comentario de un artículo de la Constitución de 1812: soberanía nacional, división de poderes y contexto de la guerra.
+nombra: Quién hace cada cosa | 1 | Cortes con el rey ; el rey y sus ministros ; los tribunales
 escribe: Explica la obra de las Cortes de Cádiz y los principios de la Constitución de 1812. | Se reúnen en 1810 y asumen la soberanía nacional en ausencia del rey ; Eliminan los señoríos, la Inquisición y los gremios: acaban con el Antiguo Régimen ; La Constitución recoge la división de poderes y el sufragio masculino indirecto ; El Estado es católico y no permite otra religión
 * La Constitución de 1812 establece una religión oficial. ¿Cuál? | La católica, en exclusiva => No había libertad de cultos. | La católica, con otras toleradas => Es lo de 1876. | Ninguna, era laica => Es la de 1931.
 ver: marca «La religión de la Nación española es y será {perpetuamente:para siempre} la…» | Constitución de 1812, art. 12 ^0
@@ -818,6 +822,7 @@ pre: ¿Por qué el ferrocarril no levantó la siderurgia española? | Porque se 
 - El Estado gastaba en guerras y en intereses de la deuda. ^4
 ! Decir que España no tenía recursos: tenía hierro, y lo exportaba.
 > Las causas del retraso industrial, o el comentario de un mapa de la industria.
+nombra: El eje del hierro y el carbón | 2 | hierro ; Bilbao ; Gales ; carbón
 escribe: ¿Por qué la industrialización española fue lenta y desigual? | Se concentra en Cataluña, con el textil, y en el País Vasco, con el hierro ; Faltan capital, buen carbón y compradores con dinero ; El ferrocarril, con la ley de 1855, se hace con capital y material extranjeros ; El proteccionismo guarda el mercado, pero no obliga a competir
 * ¿Por qué se dice que la industrialización fue incompleta? | Se concentró en pocas zonas => Cataluña, Vizcaya y poco más, con un campo que apenas compraba. | Se quedó sin hierro => Tenía mucho, y lo exportaba. | Se prohibieron las fábricas => Se protegieron con aranceles.
 ver: atlas prov | i barcelona shirt azul textil & i bilbao flame rojo hierro ^0
@@ -1166,6 +1171,7 @@ pre: En verano de 1936, aviones alemanes traen a la Península las tropas de Áf
 - Las **Brigadas Internacionales** son voluntarios. ^2
 - El **Comité de No Intervención** perjudica a la República: las dictaduras no lo cumplen. ^3
 ! Limitarse a contar batallas y dejar fuera la dimensión internacional y la evolución de cada zona.
+nombra: El primer reparto del mapa | 1 | Madrid ; Barcelona ; Valencia ; Bilbao
 clasifica: ¿A qué bando ayudaron? | A los sublevados: Alemania, Italia, Legión Cóndor ; A la República: URSS, Brigadas Internacionales
 escribe: Explica por qué el golpe de julio de 1936 se convirtió en una guerra civil y qué ayudas recibió cada bando. | El golpe triunfa solo en parte del país y lo parte en dos ; La República conserva las grandes ciudades y la industria; los sublevados, el ejército de África ; Alemania, Italia y Portugal ayudan a Franco ; La URSS y las Brigadas Internacionales, a la República; Francia y el Reino Unido no intervienen
 * ¿Qué efecto tuvo la No Intervención? | Perjudicó a la República => Alemania e Italia siguieron ayudando a Franco. | Perjudicó a los sublevados => Siguieron recibiendo tropas y aviones. | Cortó toda la ayuda => Hubo tropas italianas y material soviético.
@@ -1240,6 +1246,7 @@ pre: Negrín sigue resistiendo en 1938 aunque va perdiendo. ¿Qué espera? | Que
 - El país tarda más de una década en recuperar su nivel de vida. ^4
 ! Hablar de represión en un solo lado: hubo en los dos, aunque la franquista fue mayor y siguió después.
 > Consecuencias de la guerra: humanas, económicas, políticas y culturales.
+nombra: Tres jefes de gobierno en guerra | 2 | Giral ; Largo Caballero ; Negrín
 clasifica: ¿En qué zona? | Republicana: colectivizaciones, enfrentamientos de mayo de 1937, gobierno de Negrín ; Sublevada: partido único, mando de Franco, apoyo de la Iglesia
 escribe: Compara la política y la represión en las dos zonas durante la guerra. | Zona republicana: revolución social al principio y gobiernos de Largo Caballero y Negrín ; Zona sublevada: Franco concentra todo el poder y unifica los partidos en 1937 ; Hubo represión en las dos; en la sublevada estuvo dirigida por las autoridades y siguió tras la guerra ; Consecuencias: cientos de miles de muertos, exilio y un país arruinado
 * ¿Qué defendía la CNT en la zona republicana? | Hacer la revolución durante la guerra => Con el POUM. | Dejar la revolución para después => Comunistas y Negrín. | Rendirse para acabar cuanto antes => Fue la postura de Casado, en 1939.
@@ -1431,6 +1438,7 @@ pre: Franco fue jefe del Estado y del Gobierno a la vez. ¿Cómo es desde 1978? 
 - En **1983** ya hay 17 comunidades. Ceuta y Melilla son ciudades autónomas desde 1995. ^2
 ! Decir que España es laica en 1978: es aconfesional, y coopera con las religiones.
 > Texto de la Constitución de 1978: naturaleza jurídica, contexto, ideas principales y consecuencias.
+nombra: Los tres poderes | 2 | Cortes ; Gobierno ; Jueces
 escribe: Explica los principios de la Constitución de 1978 y el Estado de las autonomías. | España es un Estado social y democrático de Derecho, y la soberanía es del pueblo ; La forma política es la monarquía parlamentaria ; División de poderes, y un Tribunal Constitucional que vigila las leyes ; Autonomía por dos vías, la rápida del artículo 151 y la lenta del 143
 * ¿Qué ventaja daba el artículo 151 a una comunidad? | Más competencias desde el principio => Era la vía rápida. | Menos impuestos para siempre => No trata de eso. | Independencia en diez años => La soberanía es de todo el pueblo español.
 ver: atlas es | z verde Cataluña, País Vasco, Galicia, Andalucía & T 37.5,-4.7 151 | z ambar resto & T 40,-4 143 ^0

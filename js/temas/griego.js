@@ -519,6 +519,7 @@ pre: A alguien le llaman *bibliófilo*. ¿Qué le pasa con los libros? | Los ama
 - **χρόνος** y **μέτρον**: *cronómetro*, lo que mide el tiempo. ^4
 - **ψυχή**: por eso *psicología* lleva una p muda. ^5
 ! Mezclar raíces latinas y griegas al explicar una palabra.
+nombra: El cuerpo, en griego | 1 | κεφαλή, cabeza: cefalea ; ὀφθαλμός, ojo: oftalmólogo ; καρδία, corazón: cardíaco ; γαστήρ, vientre: gastritis ; χείρ, mano: quirófano ; πούς, ποδός, pie: podólogo
 parejas: ¿Qué raíz es? | κεφαλή = cabeza ; χείρ = mano ; ὕδωρ = agua ; πῦρ = fuego ; δῆμος = pueblo ; χρόνος = tiempo
 escribe: Explica *hepatitis*, *hidrógeno* y *antropología* a partir de sus raíces. | *Hepar*, hígado, e *-itis*, inflamación ; *Hydor*, agua, y *gen-*, que produce ; *Anthropos*, ser humano, y *logos*, estudio ; Añades otra palabra de cada raíz: hepático, hidráulico, filántropo
 * ¿Qué estudia la *ornitología*, si ὄρνις es «pájaro»? | Las aves => ὀρνιθ- y λόγος, estudio. | Los huesos => Es la *osteología*. | Los sueños => Son cosa de la *onirología*.
@@ -560,6 +561,7 @@ pre: El médico escribe *gastralgia*. ¿Qué tienes? | Dolor de estómago => -al
 - Si una palabra mezcla las dos, es un **híbrido**: *hipermercado*, *televisión*.
 ! Confundir hiper- (exceso) con hipo- (defecto): cambia el diagnóstico.
 > Definir un término por sus componentes: di qué significa cada pieza y después el conjunto.
+nombra: Encima, debajo, alrededor y fuera | 1 | ὑπέρ, encima: hipertensión ; ὑπό, debajo: hipotermia ; περί: perímetro ; ἐξ, fuera: éxodo
 clasifica: ¿Griego o latín? | De origen griego: hidráulico, cefalea, hemisferio ; De origen latino: acuático, capital, semicírculo
 escribe: Explica los prefijos de *hipertensión*, *hipotermia*, *periferia* y *anestesia*. | *Hiper-*: por encima; *hipo-*: por debajo ; *Peri-*: alrededor ; *An-*: sin ; *Televisión* es híbrida: *tele* es griego y *visión*, latino
 * *Hipermercado* mezcla dos lenguas. ¿Cuáles? | Griego y latín => ὑπέρ y *mercatus*: es un híbrido. | Griego y árabe => *Mercado* no viene del árabe. | Latín e inglés => En latín «encima» es *super*.
@@ -652,6 +654,7 @@ pre: Un poema describe el temblor y la voz que falla al ver a alguien. ¿De qui�
 - **Píndaro** cobra por celebrar a los atletas. ^2
 - También se cantaba en coro: de ahí nace el teatro.
 ! Contar la *Odisea* en el orden de los hechos: el poema empieza con Telémaco, y Ulises narra sus viajes más tarde.
+nombra: Las paradas de Ulises | 1 | Troya ; el cíclope ; Circe ; sirenas ; Calipso ; Ítaca
 parejas: Ilíada y Odisea | Aquiles = la cólera ; Héctor = la defensa de su ciudad ; Ulises = la astucia ; Penélope = la espera ; Príamo = el padre que suplica
 parejas: ¿Quién es quién en la *Odisea*? | Penélope = la esposa que espera ; Telémaco = el hijo que busca ; Polifemo = el cíclope ; Circe = la maga ; Calipso = la ninfa que lo retiene
 escribe: Compara la *Ilíada* con la *Odisea* y caracteriza a Safo. | *Ilíada*: guerra y honor; *Odisea*: viaje y vuelta a casa ; Ulises destaca por su astucia; Aquiles, por su fuerza ; Safo, de Lesbos, escribe poesía para cantar con lira ; Habla en primera persona del amor y de lo que siente el cuerpo
@@ -737,6 +740,7 @@ pre: En una tragedia salen un rey, una reina y dos mensajeros. ¿Cómo lo hacen 
 - **Éxodo**: la salida. ^4
 ! Llamar orquesta a los músicos: era el círculo donde cantaba y bailaba el coro.
 > Tema de desarrollo, casi siempre con comparación entre autores.
+nombra: Las partes del teatro griego | 1 | koilon: las gradas ; orquestra ; escena ; actores ; párodos: la entrada
 parejas: Partes del teatro griego | Orquestra = donde canta el coro ; Escena = edificio detrás de los actores ; Koilon = las gradas, apoyadas en la ladera ; Párodos = pasillo de entrada, y también el primer canto del coro
 orden: Una tragedia | Prólogo > Párodos: entra el coro > Episodios y estásimos, alternando > Éxodo: salida
 escribe: Explica cómo era una representación de teatro en Atenas. | Fiestas de Dioniso, con concurso y jurado ; Teatro en la ladera: *theatron*, *orkhestra* y *skene* ; Tres actores con máscara, todos hombres, y un coro ; Partes: prólogo, párodo, episodios, estásimos y éxodo
@@ -886,6 +890,7 @@ pre: Atenas pierde a muchísima gente sin que la mate ningún soldado. ¿Qué oc
 - Sus generales se reparten las tierras.
 - El griego se convierte en la lengua común, de Egipto a Asia: época **helenística**. ^4
 ! Confundir las dos guerras: las médicas son contra Persia; la del Peloponeso, entre griegos.
+nombra: El viaje de Alejandro | 3 | Pella ; Alejandría ; Babilonia ; el Punyab
 orden: De Maratón a Alejandro | Batalla de Maratón > Batalla de Salamina > Pericles gobierna Atenas > Guerra del Peloponeso > Conquistas de Alejandro
 escribe: Resume las guerras médicas, la del Peloponeso y la obra de Alejandro. | Médicas: griegos contra persas; Maratón, 490, y Salamina, 480 a. C. ; Peloponeso, 431-404: Atenas contra Esparta, y gana Esparta ; Alejandro, desde 336: conquista hasta la India ; El griego y su cultura se extienden: helenismo
 * ¿Qué guerra cuenta Heródoto? | La de griegos contra persas => Maratón, Termópilas y Salamina. | La de Atenas contra Esparta => La cuenta Tucídides. | La de Alejandro en Asia => Es un siglo posterior a Heródoto.

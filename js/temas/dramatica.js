@@ -205,6 +205,7 @@ pre: En un corral, media sala empieza a silbar en mitad del acto. ¿Quiénes son
 - **Lope de Vega**, *Arte nuevo de hacer comedias* (1609): si el público se aburre, sobra la regla. ^4
 - Tres actos, versos variados, honor y amor.
 ! Decir que Lope respetaba las tres unidades: las rompe a propósito.
+nombra: Quién se ponía dónde | 2 | tablado ; mosqueteros: de pie y gritando ; cazuela: las mujeres
 parejas: Cada cual en su sitio | patio = mosqueteros de pie ; cazuela = mujeres ; aposentos = gente rica ; tablado = actores
 escribe: Explica qué cambia Lope de Vega en el teatro y cómo era un corral. | *Arte nuevo de hacer comedias*, 1609 ; Rompe las unidades de tiempo y lugar y mezcla lo trágico con lo cómico ; Tres actos y verso variado según la situación ; Corral: patio con mosqueteros, cazuela para las mujeres y aposentos
 * Una comedia pasa en tres ciudades y dura diez años. ¿Qué rompe? | las tres unidades => La de tiempo y la de lugar. | la cuarta pared => Nadie habla al público. | el verso clásico => No sabemos si está en verso.
@@ -311,6 +312,7 @@ pre: Un actor se para, señala el foco y pregunta al público qué haría. ¿Qu�
 - Los dos odian el teatro muerto. Eligen puertas distintas. ^4
 ! Creer que Brecht no quería emocionar: quería emoción **y** pensamiento.
 > Relacionar un montaje actual con una de estas corrientes.
+nombra: La cuarta pared | 1 | la escena ; el público ; cuarta pared
 clasifica: ¿Qué busca? | Identificación: decorado realista, cuarta pared ; Distancia: un actor habla al público, un cartel anuncia el final
 escribe: Compara a Stanislavski con Brecht. | Stanislavski: el actor vive el papel; cuarta pared ; Brecht: el actor muestra el papel; efecto de distanciamiento ; Uno busca emoción y verdad; el otro, que el público piense ; Canciones, carteles y narrador rompen la ilusión
 * Un cartel anuncia el final antes de que empiece la escena. ¿De quién es el truco? | de Brecht => Te quita el suspense para que pienses. | de Stanislavski => Quiere que olvides el teatro. | de Grotowski => Quitaría hasta el cartel.

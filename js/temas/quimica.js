@@ -338,6 +338,7 @@ pre: ¿Cuál necesita más temperatura para fundir: $NaCl$ o $MgO$? | El $MgO$ =
 ej: Ordena por punto de fusión: $NaCl$, $MgO$, $I_2$. || $I_2<NaCl<MgO$. El yodo es molecular: solo hay que vencer fuerzas de London. Los otros dos son iónicos, y el $MgO$ tiene iones con carga 2 y más pequeños, así que su energía reticular es mayor.
 ! Llamar «enlace» roto a lo que solo es una fuerza intermolecular.
 > Pregunta casi fija: comparar puntos de fusión o ebullición y justificar por el tipo de fuerza.
+nombra: Tres maneras de atraerse | 1 | London ; Dipolo-dipolo ; De hidrógeno
 orden: De más débil a más fuerte (en moléculas parecidas) | Dispersión (London) > Dipolo-dipolo > Enlace de hidrógeno
 escribe: ¿Por qué el agua hierve a $100\ ^\circ\text{C}$ y el $\text{H}_2\text{S}$ a unos $-60\ ^\circ\text{C}$? | Al hervir se rompen fuerzas entre moléculas, no enlaces ; El agua forma puentes de hidrógeno: H unido a O ; En el $\text{H}_2\text{S}$ hay dipolo-dipolo y London, más débiles ; El azufre no es bastante electronegativo ni pequeño para formar puentes
 * ¿Qué sal tiene mayor energía reticular? | $MgO$ => Iones pequeños y con carga 2. | $NaCl$ => Carga 1 en los dos iones. | $KBr$ => Carga 1 y además iones grandes.
@@ -379,6 +380,7 @@ pre: Una bolsa de frío se enfría al romperla. ¿Qué signo tiene $\Delta H$? |
 = Con energías de enlace: $\Delta H=\sum E(\text{rotos})-\sum E(\text{formados})$
 ! Restar los enlaces al revés: son rotos menos formados.
 > Calcular la entalpía con energías de enlace, dibujando antes las moléculas.
+nombra: El perfil de una reacción | 3 | energía ; reactivos ; productos
 clasifica: ¿Suelta o absorbe calor? | Exotérmica: quemar gas, neutralizar un ácido ; Endotérmica: descomponer la caliza, evaporar agua
 escribe: Explica qué es una reacción exotérmica y calcula la entalpía si se rompen enlaces por 1400 kJ y se forman por 1850 kJ. | Exotérmica: desprende calor y $\Delta H<0$ ; Romper enlaces cuesta energía y formarlos la da ; $\Delta H=1400-1850=-450$ kJ ; En el diagrama, los productos quedan más bajos que los reactivos
 * ¿Qué signo tiene $\Delta H$ en una combustión? | Negativo => Se desprende calor: es exotérmica. | Positivo => Sería endotérmica: habría que aportar calor. | Cero => Solo si no hubiera intercambio de calor.
@@ -895,6 +897,7 @@ pre: Unes cobre ($+0{,}34$ V) y plata ($+0{,}80$ V). ¿Cuál es el cátodo? | La
 ej: ¿Qué masa de cobre se deposita al pasar 2 A durante 1 hora por una disolución de Cu²⁺? ($M=63{,}5$) || $m=\dfrac{63{,}5\cdot2\cdot3600}{2\cdot96485}\approx2{,}37$ g
 ! Multiplicar $E^0$ por el número de electrones: el potencial no depende de la cantidad.
 > Ajustar una reacción con permanganato o dicromato y hacer un cálculo estequiométrico, o montar una pila con dos potenciales dados.
+nombra: Las partes de una pila | 1 | ánodo (−): oxidación ; cátodo (+): reducción ; puente salino
 clasifica: ¿Qué ocurre en cada electrodo de una pila? | Ánodo: oxidación, salen electrones, polo negativo ; Cátodo: reducción, llegan electrones, polo positivo
 escribe: Con $E^\circ(\text{Cu}^{2+}/\text{Cu})=0{,}34$ V y $E^\circ(\text{Zn}^{2+}/\text{Zn})=-0{,}76$ V, describe la pila. | Se reduce el de mayor potencial, el cobre: es el cátodo ; El cinc se oxida en el ánodo ; $E^\circ=0{,}34-(-0{,}76)=1{,}10$ V ; Los electrones van por el cable del cinc al cobre, y el puente salino cierra el circuito
 * En la pila de zinc y cobre ($E^0$: Cu 0,34 V; Zn −0,76 V), ¿qué metal se oxida? | El zinc => Tiene el potencial de reducción más bajo. | El cobre => Tiene el potencial mayor: se reduce. | Los dos => Si uno se oxida, el otro se reduce.
@@ -926,6 +929,7 @@ pre: En una electrólisis se deposita cobre en una placa. ¿Qué placa es? | El 
 = Ley de Faraday: $m=\dfrac{M\,I\,t}{n\,F}$ con $F=96\,485$ C/mol
 ! Olvidar que $n$ son los electrones por ion: 2 para el Cu²⁺.
 > Masa depositada en una electrólisis con la ley de Faraday.
+nombra: La cuba electrolítica | 1 | ánodo (+) ; cátodo (−) ; +  pila  −
 escribe: Pasa una corriente de 2 A durante 1 h por una disolución de $\text{Cu}^{2+}$. ¿Qué masa de cobre se deposita? ($M=63{,}5$) | $Q=I\,t=2\cdot3600=7200$ C ; Moles de electrones: $\frac{7200}{96500}=0{,}0746$ ; Cada $\text{Cu}^{2+}$ gana 2: 0,0373 mol de cobre ; $m\approx2{,}37$ g, en el cátodo
 * ¿Qué ocurre siempre en el ánodo? | Una oxidación => En una pila y en una electrólisis. | Una reducción => Esa es la del cátodo. | Un depósito de metal => Suele ocurrir en el cátodo, donde los iones ganan electrones.
 * En una electrólisis, ¿adónde van los cationes? | al cátodo => Allí ganan electrones. | al ánodo => Van los aniones. | al puente salino => Es una pieza de la pila.

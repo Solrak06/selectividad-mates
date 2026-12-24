@@ -61,6 +61,7 @@ pre: En una espiral de dos centros separados 10 mm, la primera media vuelta tien
 - La **perspectiva** convence; las **vistas** mandan en el taller. ^1
 ! Llamar elipse a un óvalo: el óvalo son arcos de circunferencia; la elipse no tiene ninguno.
 > Trazado geométrico de una pieza y su representación en perspectiva.
+nombra: Las tres vistas | 3 | alzado ; planta ; perfil izquierdo
 orden: Óvalo a partir del eje mayor | Divide el eje en tres partes iguales > Dos circunferencias de radio un tercio > Se cortan en dos puntos > Une esos puntos con los centros y prolonga > Arcos grandes entre los puntos de tangencia
 clasifica: ¿Cónica o no? | Cónica: elipse, parábola, hipérbola ; No cónica: óvalo, espiral, ovoide
 escribe: Dibuja un óvalo de eje mayor 90 mm y una espiral de dos centros, y explica la diferencia con la elipse. | Óvalo: arcos de circunferencia tangentes ; Divides el eje en tres partes y usas dos circunferencias que se cortan ; Espiral: arcos que cambian de centro y de radio ; La elipse no tiene arcos de circunferencia: cumple una suma de distancias
@@ -274,6 +275,7 @@ pre: ¿Por qué una cúpula geodésica aguanta tanto con barras tan finas? | Por
 - Donde se cortan, cae la sombra de la punta. ^3
 ! Poner cada sombra en una dirección.
 > Representar un objeto de diseño en perspectiva, con sombras si se piden.
+nombra: Poliedros regulares | 2 | tetraedro ; octaedro ; icosaedro ; plano
 parejas: Caras | Tetraedro = 4 triángulos ; Cubo = 6 cuadrados ; Octaedro = 8 triángulos ; Dodecaedro = 12 pentágonos ; Icosaedro = 20 triángulos
 clasifica: ¿Rayos paralelos o de un foco? | Paralelos: sol ; De un punto: vela, farola
 escribe: Explica por qué solo hay cinco poliedros regulares y cómo cambia la sombra con el sol y con una bombilla. | En un vértice se juntan al menos tres caras y sus ángulos suman menos de $360^\circ$ ; Tetraedro, cubo, octaedro, dodecaedro e icosaedro ; Sol: rayos paralelos ; Bombilla: rayos que salen de un punto y sombra que se agranda
@@ -324,6 +326,7 @@ pre: Una caja está de esquina y dibujas sus aristas verticales. ¿Cómo quedan?
 - Donde se cortan, la **punta de la sombra**. ^3
 ! Medir una altura en un punto que no toca el cuadro: solo la línea de tierra da medidas reales.
 > En Madrid, la figura en cónica con su sombra es el ejercicio que más vale: cuatro puntos.
+nombra: Las líneas de la perspectiva | 1 | línea de horizonte ; línea de tierra ; P, punto principal ; altura de los ojos
 orden: Un cubo en cónica con su sombra | horizonte y línea de tierra > puntos de fuga > planta en el suelo > alturas > sombra > línea final
 escribe: Explica los pasos para dibujar un cubo en cónica oblicua con su sombra. | Línea de tierra, horizonte y dos puntos de fuga ; La arista vertical en el cuadro mide de verdad ; Las demás alturas salen fugando desde ella ; Sombra: rayo de luz y su proyección en el suelo se cruzan
 * Una persona se sienta en el suelo a mirar la escena. ¿Qué cambia en el dibujo? | el horizonte baja => Va con sus ojos. | la línea de tierra sube => Es del cuadro, no del ojo. | las verticales se inclinan => Siguen verticales.
@@ -372,6 +375,7 @@ pre: Miras de frente un cubo con un taladro de lado a lado. ¿Cómo se ve el agu
 - Lo que se puede restar, **no** se pone. ^3
 ! Medir una línea inclinada sobre la isométrica: solo valen las paralelas a los ejes.
 > En Madrid, este ejercicio vale tres puntos: sacar las vistas de una pieza o acotarla.
+nombra: Las vistas, en su sitio | 2 | alzado ; planta ; perfil
 parejas: Vistas que comparten medida | alzado y planta = anchura ; alzado y perfil = altura ; planta y perfil = profundidad
 escribe: Explica cómo sacas alzado, planta y perfil de una pieza en isométrica. | Eliges el alzado: la cara que más información da ; Planta debajo y perfil izquierdo a la derecha, alineados ; Lo oculto, a trazos ; Cuentas cubos para no perder medidas y acotas sin repetir
 * Un agujero redondo atraviesa la pieza de arriba abajo. ¿En qué vista es un círculo? | en la planta => Se mira en su dirección. | en el alzado => Serían dos trazos. | en el perfil => También dos trazos.

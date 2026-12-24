@@ -245,6 +245,7 @@ pre: Hablas por teléfono y tu amiga tiene un libro en la mano. ¿Cómo lo seña
 ! Leer *no* como una negación: *no carro* es *en el coche*.
 > Comprensión de texto, gramática y composición.
 > Completar huecos con la contracción.
+nombra: Este, esse, aquele | 2 | este ; esse ; aquele
 clasifica: Contracciones | Con *em*: no, numa, nesse ; Con *de*: da, disto, dele ; Con *por*: pelo, pelas ; Con *a*: à, ao, àquele
 escribe: Junta e corrige: *em o carro, de a casa, por o jardim, a a praia*. Depois usa *este*, *esse* e *aquele*. | *No carro, da casa, pelo jardim, à praia* ; *Este*: cerca de quien habla ; *Esse*: cerca de quien escucha; *aquele*: lejos ; *O meu irmão*: posesivo con artículo
 * *Vou ___ praia.* (a + a) | à => Preposición y artículo juntos. | ao => Es con masculino: *ao cinema*. | a => Faltaría el artículo.
@@ -361,6 +362,7 @@ pre: Una brasileña dice *celular* y *tela*. ¿Qué diría un portugués? | *tel
 - ***O ordenado*** es el sueldo; *o computador*, el ordenador. ^4
 ! Traducir *lixo* por lujo: es basura. El lujo es *luxo*.
 > Un sinónimo o un contrario de una palabra del texto.
+nombra: As palavras do telemóvel | 2 | as redes ; descarregar ; a senha ; o vício ; a privacidade
 parejas: Vocabulario por temas | o telemóvel = el móvil ; o lixo = la basura ; o ordenado = el sueldo ; o computador = el ordenador ; o aquecimento = el calentamiento
 escribe: «Os telemóveis na escola: sim ou não?» Dá a tua opinião em 80 palavras. | *Na minha opinião…* y una postura clara ; Una razón y un ejemplo ; Léxico: *ecrã, telemóvel, redes sociais* ; Un matiz con *embora* y conjuntivo
 * *A Marta passou no exame.* ¿Qué le ha pasado? | que ha aprobado => *Passar* es aprobar. | que ha suspendido => Sería *chumbou*. | que no se presentó => Sería *faltou*.

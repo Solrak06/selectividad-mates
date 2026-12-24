@@ -134,6 +134,7 @@ pre: Un veneno se une a una enzima lejos del centro activo y la deforma. ¿Sirve
 ej: Una enzima deja de funcionar al calentarla a 80 °C. ¿Qué ha pasado y qué estructura conserva? || Se ha desnaturalizado: el calor rompe los enlaces débiles que mantienen las estructuras secundaria, terciaria y cuaternaria. Conserva la primaria, porque los enlaces peptídicos no se rompen.
 ! Decir que la enzima se gasta en la reacción: sale igual que entró.
 > Gráfica de velocidad de una enzima, con y sin inhibidor, para comentar.
+nombra: Quién es quién en la enzima | 3 | enzima ; inhibidor ; sustrato
 clasifica: ¿A qué familia pertenece? | Glúcidos: almidón, celulosa, lactosa ; Lípidos: colesterol, triglicérido, fosfolípido ; Proteínas: hemoglobina, colágeno, amilasa ; Ácidos nucleicos: ADN, ARN mensajero
 escribe: Explica cómo funciona una enzima y qué diferencia hay entre los dos tipos de inhibición. | Es un catalizador: baja la energía de activación y no se gasta ; El sustrato encaja en el centro activo; es específica ; Competitiva: ocupa el centro activo y se vence con más sustrato ; No competitiva: se une a otro sitio y cambia la forma
 * ¿Qué hace una enzima con la energía de activación? | La disminuye => Así la reacción va más rápida a la misma temperatura. | La aumenta => La reacción iría más lenta. | La elimina => Siempre queda una barrera.
@@ -243,6 +244,7 @@ pre: Una célula se queda sin ATP. ¿Qué transporte sigue funcionando? | La dif
 - **Endocitosis**: la membrana envuelve una partícula grande y la mete en una vesícula. **Exocitosis**: al revés, para sacarla. También gastan energía. ^1
 ! Decir que la difusión facilitada gasta ATP: usa una proteína, pero va a favor del gradiente.
 > Esquema de una membrana con flechas: decir qué tipo de transporte es cada una.
+nombra: Las piezas de la membrana | 1 | fuera ; dentro ; fosfolípidos ; proteína ; canal ; glúcido
 escribe: Compara el transporte pasivo y el activo a través de la membrana. | La membrana es una bicapa de fosfolípidos con proteínas, un mosaico fluido ; Pasivo: a favor de gradiente y sin gastar ATP; difusión simple o facilitada ; Activo: en contra de gradiente y con ATP, como la bomba de sodio y potasio ; Las partículas grandes entran por endocitosis y salen por exocitosis
 * ¿Qué transporte gasta ATP? | La bomba de sodio y potasio => Mueve iones contra gradiente. | La difusión de oxígeno => Pasa solo, a favor de gradiente. | La entrada de glucosa por un canal => Es difusión facilitada: a favor de gradiente.
 ver: membrana mosaico :: Tres formas de cruzar | activo :: Contra gradiente, hace falta energía ^0
@@ -290,6 +292,7 @@ pre: Un fármaco impide que se forme el huso. ¿Dónde se atasca la división? |
 ej: Una célula tiene 2n = 8. ¿Cuántos cromosomas y cromátidas hay en la metafase II de la meiosis? || En la metafase II cada célula tiene $n=4$ cromosomas, cada uno con 2 cromátidas: 8 cromátidas.
 ! Contar cromátidas como si fueran cromosomas: una X es un solo cromosoma.
 > Dibujo de una célula en división con 2n = 4 o 6: identifica la fase y justifícalo.
+nombra: Cómo se recoge el ADN | 2 | ADN suelto ; un cromosoma ; dos cromátidas
 orden: Las fases de la mitosis | Profase: se condensan los cromosomas > Metafase: se alinean en el centro > Anafase: se separan las cromátidas > Telofase: se forman dos núcleos > Citocinesis: se divide el citoplasma
 escribe: Describe las fases de la mitosis y di para qué sirve. | Antes, en la fase S, se copia el ADN ; Profase: se condensan los cromosomas; metafase: se colocan en el centro ; Anafase: se separan las cromátidas; telofase: se forman dos núcleos ; Da dos células iguales: crecer y reparar; si el control falla, aparece un tumor
 * ¿En qué fase está esta célula? | En metafase => Los cromosomas están alineados en el centro. | En anafase => Las cromátidas estarían separándose. | En profase => Estarían condensándose, sin orden.
@@ -408,6 +411,7 @@ pre: Una levadura pasa de respirar a fermentar. ¿Qué tiene que hacer para cons
 - **Alcohólica**: levaduras. El $CO_2$ hace subir el pan. ^2
 ! Creer que la fermentación da ATP extra: solo recupera el NAD⁺ para que siga la glucólisis.
 > Comparar cuánto ATP se obtiene con oxígeno y sin él, y explicar por qué.
+nombra: La cadena respiratoria | 1 | entre las dos membranas ; matriz ; ATP sintasa ; NADH ; H⁺ acumulados
 escribe: Explica la cadena respiratoria y compárala con la fermentación. | Está en la membrana interna de la mitocondria ; Los electrones bajan de energía y se bombean protones; al volver por la ATP sintasa se fabrica ATP ; El último en recibir electrones es el oxígeno, que forma agua ; La fermentación va sin oxígeno, da solo 2 ATP y produce lactato o etanol
 * ¿Qué papel tiene el oxígeno en la respiración celular? | Recoge los electrones al final => Con ellos y protones forma agua. | Rompe la glucosa al principio => De eso se encarga la glucólisis, sin oxígeno. | Se convierte en $CO_2$ => El $CO_2$ sale de los carbonos de la glucosa.
 ver: respira electrones :: Los electrones llegan al final de la cadena | agua ^0
@@ -449,6 +453,7 @@ ej: ¿Por qué un músculo produce ácido láctico en un esfuerzo muy intenso? |
 ! Decir que el oxígeno de la fotosíntesis viene del CO₂: viene del agua.
 ! Creer que las plantas no respiran. Respiran siempre, de día y de noche.
 > Comparar las dos fases: dónde ocurren, qué gastan y qué producen.
+nombra: Dentro del tilacoide | 1 | FSII ; FSI ; dentro del tilacoide ; estroma ; ATP sintasa ; NADPH ; H⁺ acumulados
 parejas: ¿Dónde ocurre? | Glucólisis = Citosol ; Ciclo de Krebs = Matriz mitocondrial ; Cadena respiratoria = Crestas mitocondriales ; Fase luminosa = Tilacoides ; Ciclo de Calvin = Estroma
 escribe: Explica las dos fases de la fotosíntesis y cómo se conectan. | Fase luminosa, en los tilacoides: la luz mueve electrones y se rompe agua ; Produce oxígeno, ATP y NADPH ; Ciclo de Calvin, en el estroma: fija el $\text{CO}_2$ con la enzima RuBisCO ; Gasta el ATP y el NADPH de la primera para fabricar azúcares
 * ¿De dónde sale el oxígeno que producen las plantas? | Del agua => La luz la rompe en la fase luminosa. | Del $CO_2$ => Su oxígeno acaba en los azúcares y en agua. | De la glucosa => La glucosa es el producto.
@@ -603,6 +608,7 @@ pre: Una persona tiene tres cromosomas 21. ¿Cuándo suele ocurrir el fallo? | E
 - Solo se transmiten las que están en los **gametos** o en las células que los forman. ^1
 ! Creer que toda mutación es mala: muchas no se notan y algunas ayudan.
 > Clasificar una mutación a partir de un dibujo de cromosomas o de una secuencia.
+nombra: Cada mutación, con su nombre | 2 | original ; deleción: falta C ; duplicación ; inversión ; translocación
 clasifica: ¿Qué tipo de mutación? | Génica: cambia una base, se pierde un nucleótido ; Cromosómica: se invierte un fragmento, un trozo pasa a otro cromosoma ; Genómica: trisomía 21, planta con cuatro juegos de cromosomas
 escribe: Clasifica las mutaciones y explica cuáles se heredan. | Génicas: cambian, sobran o faltan bases ; Cromosómicas: trozos perdidos, repetidos o cambiados de sitio ; Genómicas: cambia el número de cromosomas, como la trisomía 21 ; Solo se heredan las de las células que dan los gametos; las causan errores, radiación o sustancias químicas
 * ¿Qué mutación suele ser más grave en un gen? | Perder una base => Desplaza la lectura de todo lo que sigue. | Cambiar una base => A veces ni cambia el aminoácido. | Cambiar la última base de un codón => Suele ser silenciosa.
@@ -800,6 +806,7 @@ pre: Un virus del catarro no infecta la piel. ¿Qué le falta a la piel? | Su ce
 - Infecta a los linfocitos T colaboradores, los que dirigen las defensas. ^3
 ! Decir que los antibióticos sirven contra los virus.
 > Dibujo de un ciclo vírico: ordenar los pasos y decir si es lítico o lisogénico.
+nombra: Las partes de un virus | 2 | cápsida de proteína ; ADN o ARN ; patas para engancharse
 clasifica: ¿Ciclo lítico o lisogénico? | Lítico: la célula se rompe enseguida, salen muchos virus ; Lisogénico: el ADN viral se integra y espera, se copia con la célula
 escribe: Compara el ciclo lítico y el lisogénico de un virus y explica por qué un virus no es una célula. | Un virus es ácido nucleico y una cápside; no tiene metabolismo propio ; Lítico: se fija, inyecta su ADN, se copia y rompe la célula ; Lisogénico: su ADN se integra y se copia con el de la bacteria, hasta que se activa ; El VIH es un retrovirus: pasa de ARN a ADN con la transcriptasa inversa
 * ¿Por qué los antibióticos no curan la gripe? | Porque la causa un virus => Los antibióticos atacan partes de las bacterias. | Porque la causa un hongo => La gripe es vírica. | Porque la gripe es demasiado leve => La gravedad no importa: no tienen dónde actuar.
@@ -875,6 +882,7 @@ pre: Quieres que Cas9 corte otro gen distinto. ¿Qué cambias? | El ARN guía =>
 ej: ¿Por qué una bacteria puede fabricar insulina humana? || Porque el código genético es universal: los mismos codones significan los mismos aminoácidos en la bacteria y en la persona. Se usa el gen sin intrones, porque las bacterias no saben eliminarlos.
 ! Llamar transgénico a cualquier organismo modificado: tiene que llevar un gen de otra especie.
 > Pasos para que una bacteria produzca insulina humana.
+nombra: Las tijeras CRISPR | 3 | ADN ; ARN guía ; corte ; trozo nuevo
 orden: Un ciclo de PCR | Desnaturalizar: 95 °C, se separan las hebras > Hibridar: unos 55 °C, se unen los cebadores > Extender: 72 °C, la polimerasa Taq copia
 parejas: ¿Para qué sirve cada herramienta? | Enzima de restricción = Cortar ADN ; Ligasa = Pegar ADN ; PCR = Copiar un fragmento ; CRISPR-Cas9 = Editar un gen
 escribe: Explica cómo se consigue que una bacteria fabrique insulina humana. | Se corta el gen con una enzima de restricción ; Se une a un plásmido con la ligasa: ADN recombinante ; El plásmido entra en la bacteria, que se multiplica y fabrica la proteína ; Se eligen las que lo llevan con un gen marcador; la PCR sirve para copiar el gen
@@ -952,6 +960,7 @@ pre: Un virus ya está dentro de una célula. ¿Por qué no lo frenan los anticu
 - Son **inmunoglobulinas**: IgG es la más abundante en sangre, IgA está en la leche y las mucosas, e IgE participa en las alergias. ^2
 ! Confundir antígeno con anticuerpo: el antígeno provoca la respuesta y el anticuerpo es la respuesta.
 > Dibujar un anticuerpo y señalar cadenas, zona variable y zona constante.
+nombra: Las partes de un anticuerpo | 3 | antígeno ; parte constante ; parte variable
 parejas: ¿Qué hace cada célula? | Macrófago = Engulle y enseña el antígeno ; T colaborador = Da la alarma ; T citotóxico = Destruye células infectadas ; Célula plasmática = Fabrica anticuerpos
 escribe: Compara la inmunidad humoral y la celular. | Humoral: linfocitos B que se hacen células plasmáticas y sueltan anticuerpos ; El anticuerpo se une al antígeno y lo neutraliza o lo marca ; Celular: linfocitos T citotóxicos que matan células infectadas ; Los T colaboradores activan a los dos
 * ¿Qué defensa actúa contra una célula ya infectada? | Los linfocitos T citotóxicos => La destruyen con el virus dentro. | Los anticuerpos de la sangre => No pueden entrar en la célula. | Las lágrimas y la saliva => Solo protegen la entrada.

@@ -184,6 +184,7 @@ pre: Hay luna llena. ¿Qué eclipse podría verse esa noche? | El de Luna => La 
 - Entre una **pleamar** y la siguiente pasan unas **12 horas**.
 ! Explicar las fases con la sombra de la Tierra: esa sombra solo aparece en los eclipses de Luna.
 > Se pide relacionar un dibujo del Sol, la Tierra y la Luna con lo que se ve desde aquí.
+nombra: Un eclipse de Luna | 2 | Sol ; Tierra ; Luna, en la sombra
 clasifica: ¿En qué fase puede ocurrir? | Luna nueva: eclipse de Sol, no se ve la Luna ; Luna llena: eclipse de Luna, se ve entera
 escribe: Explica por qué vemos fases en la Luna y por qué no hay un eclipse cada mes. | El Sol ilumina siempre media Luna; cambia la parte que vemos ; Las fases no son la sombra de la Tierra ; Eclipse: los tres se alinean ; La órbita de la Luna está inclinada unos $5^\circ$; las mareas se deben sobre todo a ella
 * ¿Cuándo hay un eclipse de Sol? | Cuando la Luna tapa el Sol => Solo en luna nueva. | Cuando la Tierra tapa a la Luna => Eso es un eclipse de Luna. | Cada vez que hay luna nueva => La órbita lunar está inclinada: casi nunca coinciden.
@@ -324,6 +325,7 @@ pre: ¿Por qué hay muchos conejos y muy pocos águilas en un monte? | Porque se
 - En el ciclo del **nitrógeno**, unas bacterias del suelo capturan el gas del aire. ^3
 ! Dibujar la flecha de la red al revés: va de la comida a quien se la come.
 > Red trófica o gráfica de poblaciones: predecir qué ocurre si desaparece una especie.
+nombra: La pirámide de la comida | 3 | Productores ; Herbívoros ; Carnívoros
 escribe: Explica por qué hay más hierba que conejos y más conejos que linces. | Productores, consumidores y descomponedores ; En cada paso se aprovecha en torno al 10 % de la energía ; El resto se gasta en vivir y se pierde como calor ; La materia sí se recicla: ciclos del carbono y del nitrógeno
 * ¿Qué pasaría sin descomponedores? | Los nutrientes quedarían atrapados en los restos => El ciclo de la materia se cortaría. | Las plantas crecerían con más fuerza => Faltarían nutrientes. | Los animales vivirían más tiempo => No depende de ellos.
 ver: ciclo [sprout] La planta toma nutrientes > [rabbit] El animal come > [leaf] Quedan restos | ¿y ahora? ^2
@@ -546,6 +548,7 @@ pre: Te apoyas en una pared con patines y sales hacia atrás. ¿Quién te empuja
 - El **peso** y la **normal** son iguales y contrarias: la suma es cero. ^2
 ! Pensar que acción y reacción se anulan: actúan sobre cuerpos diferentes.
 > Un dibujo de un objeto: marca las fuerzas y di si se compensan.
+nombra: Las fuerzas de un libro quieto | 4 | libro ; peso ; normal
 parejas: Fuerzas del día a día | Rozamiento = frena y también permite caminar ; Peso = tira hacia el centro de la Tierra ; Normal = la superficie te sostiene ; Empuje = el agua te sube
 escribe: Explica las tres leyes de Newton con un viaje en coche. | Primera: al frenar sigues hacia delante; por eso el cinturón ; Segunda: $F=ma$; más masa, más fuerza para acelerar ; Tercera: la rueda empuja el suelo hacia atrás y el suelo empuja el coche hacia delante ; Las fuerzas de acción y reacción actúan en cuerpos distintos
 * Un libro está quieto en una mesa. ¿Qué pasa con las fuerzas? | Actúan dos y se compensan => Peso y normal son iguales y contrarias. | Ninguna actúa sobre él => Hay dos, compensadas. | Actúa solamente el peso => Entonces caería.

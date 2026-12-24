@@ -21,6 +21,7 @@
      orden: Título | a > b > c     ordenar
      parejas: Título | a = b ; c = d                 emparejar
      clasifica: Título | Grupo: a, b ; Otro: c, d    repartir en grupos
+     nombra: Título | 3 | a ; b ; c   poner nombres: el dibujo del apartado 3, en su último paso, con esos rótulos en blanco (basta con cómo empiezan). «3^0», en su paso 0
      % tipo argumentos             escena animada del apartado (tipos y argumentos: cabecera de js/escenas*.js). Sin ella, sale de su tabla o de su flujo
      - texto ^3                    al final de una frase: la escena avanza hasta el paso 3 (el primero es el 0)
      pre: preg | bien => … | mal => …                predicción: Míralo se para hasta que respondes
@@ -100,6 +101,7 @@
   };
   const JUEGO = {
     orden: s => ({ items: parte(s, ' > ') }), parejas: s => ({ pares: parte(s, ' ; ').map(x => parte(x, ' = ')) }),
+    nombra: s => { const [ap, l = ''] = parte(s, ' | '); const [n, k] = ap.split('^'); return { ap: +n, k_: k && +k, l: parte(l, ' ; ') }; },
     clasifica: s => ({ grupos: parte(s, ' ; ').map(x => { const i = x.indexOf(': '); return { n: x.slice(0, i), l: parte(x.slice(i + 2), ', ') }; }) }),
   };
 
@@ -127,7 +129,7 @@
       if ((m = l.match(/^paso(?: (num|hueco))?: (.+)$/))) { t.guias[t.guias.length - 1].pasos.push(ult = TIPO[m[1] || ''](m[2])); continue; }
       if ((m = l.match(/^ver: (.+)$/))) { ult.ver = conEsc(m[1]); continue; }
       if ((m = l.match(/^fin: (.+)$/))) { t.guias[t.guias.length - 1].fin = m[1]; continue; }
-      if ((m = l.match(/^(orden|parejas|clasifica): (.+)$/))) { const [n, ...x] = parte(m[2], ' | '); t.juegos.push({ k: m[1], n, ...JUEGO[m[1]](x.join(' | ')) }); continue; }
+      if ((m = l.match(/^(orden|parejas|clasifica|nombra): (.+)$/))) { const [n, ...x] = parte(m[2], ' | '); t.juegos.push({ k: m[1], n, ...JUEGO[m[1]](x.join(' | ')) }); continue; }
       if (!sec) nueva('');
       if ((m = l.match(/^% (.+)$/))) { sec.esc = m[1]; continue; }
       if ((m = l.match(/^pre: (.+)$/))) { cierra(); sec.html += `<div class="pre" data-pre="${sec.pre.length}"></div>`; sec.pre.push(pregunta(m[1])); continue; }
@@ -148,6 +150,7 @@
       cierra(); [k, m] = pasa(l); sec.html += `<p${m}>${linea(k)}</p>`;
     }
     if (t && sec) cierra();
+    temas.forEach(x => x.juegos.forEach(j => { if (j.ap) j.e = (x.secciones[j.ap - 1] || {}).esc; }));
     return temas;
   }
 
