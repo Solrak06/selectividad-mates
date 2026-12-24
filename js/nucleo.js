@@ -43,7 +43,8 @@
   const script = src => hechos[src] || (hechos[src] = new Promise((ok, mal) => { const s = document.createElement('script'); s.src = src; s.async = false; s.onload = ok; s.onerror = () => { delete hechos[src]; s.remove(); mal(new Error('No se pudo cargar ' + src)); }; document.head.appendChild(s); }));
   // 'lec:<materia>:<id>' trae una lección con los dibujos, mapas y fórmulas que usa (js/indice.js), y nada más
   const lec = x => { const [, m, id] = x.split(':'), U = esMates(m) ? LEC_MATES[id] : [((INDICE[m] || []).find(t => t[0] === id) || [])[3] || '']; if (!U) return []; return [...(esMates(m) ? U.slice(1).map(T) : [`js/temas/${m}.js`]), ...LEC_BASE, ...[...U[0]].map(c => LEC_EXTRA[parseInt(c, 36)])]; };
-  const cargar = (...g) => Promise.all(g.flatMap(x => x.startsWith('lec:') ? lec(x) : x.startsWith('ex-') ? [`data/examenes/${x.slice(3)}.js`] : x.startsWith('fondo-') ? [`js/fondo/${x.slice(6)}.js`] : x.startsWith('temas-') ? (INDICE[x.slice(6)] ? [`js/temas/${x.slice(6)}.js`] : []) : GRUPOS[x]).map(script));
+  const archivos = (...g) => g.flatMap(x => x.startsWith('lec:') ? lec(x) : x.startsWith('ex-') ? [`data/examenes/${x.slice(3)}.js`] : x.startsWith('fondo-') ? [`js/fondo/${x.slice(6)}.js`] : x.startsWith('temas-') ? (INDICE[x.slice(6)] ? [`js/temas/${x.slice(6)}.js`] : []) : GRUPOS[x]);
+  const cargar = (...g) => Promise.all(archivos(...g).map(script));
 
   /* ---------- temas ---------- */
   const esMates = id => id === 'mat' || id === 'cs';
@@ -85,5 +86,5 @@
 
   const TIC = '<svg class="tic" viewBox="0 0 20 16" aria-hidden="true"><path d="M2,9C5,11 6,13 7,14C9,9 13,4 18,1.5" pathLength="1"/></svg>';
 
-  window.N = { $, $$, esc, norm, store, aj, guardaAj, prog, guardaProg, hoy, cargar, esMates, temasDe, tema, ruta, visto, marca, siguiente, misMaterias, comunidad, tarjetasDe, montar, formulas, TIC };
+  window.N = { $, $$, esc, norm, store, aj, guardaAj, prog, guardaProg, hoy, cargar, archivos, esMates, temasDe, tema, ruta, visto, marca, siguiente, misMaterias, comunidad, tarjetasDe, montar, formulas, TIC };
 })();

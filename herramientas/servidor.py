@@ -10,7 +10,7 @@ with open(os.path.join(RAIZ, '_headers'), encoding='utf8') as f:
 
 class Pagina(http.server.SimpleHTTPRequestHandler):
     protocol_version = 'HTTP/1.1'
-    extensions_map = {**http.server.SimpleHTTPRequestHandler.extensions_map, '.js': 'text/javascript', '.mjs': 'text/javascript', '.woff2': 'font/woff2', '.webp': 'image/webp'}
+    extensions_map = {**http.server.SimpleHTTPRequestHandler.extensions_map, '.js': 'text/javascript', '.mjs': 'text/javascript', '.woff2': 'font/woff2', '.webp': 'image/webp', '.webmanifest': 'application/manifest+json'}
 
     def end_headers(self):
         self.send_header('Cache-Control', 'no-cache')
