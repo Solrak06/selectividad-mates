@@ -409,7 +409,7 @@ idea: ¿Que funcione, que encaje o que asombre? Y qué pasa con el barrio despu�
 - Bilbao pasa de ciudad industrial en crisis a destino de viaje.
 pre: Tu ciudad quiere un museo espectacular para llenarse de turistas. ¿Qué recuerdas de Bilbao? | Que también subieron los precios => El cambio tiene dos caras. | Que no vino nadie => Vino muchísima gente. | Que el museo era discreto => Es una escultura gigante.
 ## El efecto Bilbao, con sus dos caras
-% cadena [building] Un edificio famoso > [plane] Llegan visitantes > [store] Hoteles y tiendas > [trending-up] Suben los alquileres > [users] Se va quien vivía allí
+% dib 100 56 | linea 2 40 98 40 tinta & forma #b9c0d0 6,40 5,26 12,18 16,24 21,12 27,20 32,14 36,28 35,40 & +curva #8a93a8 9,36 14,28 20,32 26,24 33,30 & t 20 46 el edificio :: Un edificio que nadie había visto antes | fig v0 48 34 11 azul persona & mueve v0 42 34 & fig v1 53 34 11 verde persona & mueve v1 47 34 & fig v2 58 34 11 lila persona & mueve v2 52 34 & ico a 48 16 5 azul plane & t 47 46 visitantes :: Llega gente de todo el mundo | poli ambar 58,40 58,26 67,26 67,40 & poli naranja 68,40 68,22 77,22 77,40 & +ico s1 62.5 32 3 blanco store & +ico s2 72.5 30 3 blanco bed & t 68 51 tiendas y hoteles :: Se abren tiendas y hoteles | fig h 88 33 14 rojo casa & flecha 88 23 88 10 rojo & t 79 8 el alquiler :: Suben los alquileres | fig n 92 35.6 9 gris persona & mueve n 96 35.6 & t 86 46 quien vivía allí :: Y se marcha quien vivía allí: es la gentrificación
 - Los tres primeros pasos son los que se copian. ^2
 - Los dos últimos, los que se olvidan: es la **gentrificación**. ^4
 - Un buen comentario cuenta las dos caras.

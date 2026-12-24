@@ -131,10 +131,10 @@ idea: La misma vocal, el mismo ataque y una mano que avisa antes de que suene na
 - Primero cada una entra y corta cuando quiere: suena sucio. ^3
 - Después, **ataque** y **corte** a la vez. Pulsa y compara. ^3
 ## La misma vocal
-% compara filas: Boca ; Resultado | [frown] Cada cual su «a»: unas abiertas, otras cerradas ; suena desafinado | [smile] La misma «a»: todas con la misma forma ; suena una sola voz
+% dib 100 56 | bola k0 8 18 5.4 ambar & +bola 6.1 16.4 .7 #1b1b1f & +bola 9.9 16.4 .7 #1b1b1f & +forma #1b1b1f 10.6,20 9.8,20.4 8,20.5 6.2,20.4 5.4,20 6.2,19.6 8,19.5 9.8,19.6 & bola k1 20 18 5.4 ambar & +bola 18.1 16.4 .7 #1b1b1f & +bola 21.9 16.4 .7 #1b1b1f & +forma #1b1b1f 20.8,20 20.6,21.2 20,21.7 19.4,21.2 19.2,20 19.4,18.8 20,18.3 20.6,18.8 & bola k2 32 18 5.4 ambar & +bola 30.1 16.4 .7 #1b1b1f & +bola 33.9 16.4 .7 #1b1b1f & +forma #1b1b1f 34.2,20 33.6,21.1 32,21.5 30.4,21.1 29.8,20 30.4,18.9 32,18.5 33.6,18.9 & bola k3 44 18 5.4 ambar & +bola 42.1 16.4 .7 #1b1b1f & +bola 45.9 16.4 .7 #1b1b1f & +forma #1b1b1f 45,20 44.7,20.4 44,20.6 43.3,20.4 43,20 43.3,19.6 44,19.4 44.7,19.6 & curva rojo 4,34 11,30 18,36 25,30 32,37 39,31 47,35 & curva naranja 4,31 9,36 17,30 23,37 31,31 37,36 47,31 & t 26 45 cada cual su «a» & t 26 51 suena desafinado :: Las notas están bien, pero cada boca hace una forma | bola k4 58 18 5.4 verde & +bola 56.1 16.4 .7 #1b1b1f & +bola 59.9 16.4 .7 #1b1b1f & +forma #1b1b1f 59.7,20 59.2,21.3 58,21.9 56.8,21.3 56.3,20 56.8,18.7 58,18.1 59.2,18.7 & bola k5 70 18 5.4 verde & +bola 68.1 16.4 .7 #1b1b1f & +bola 71.9 16.4 .7 #1b1b1f & +forma #1b1b1f 71.7,20 71.2,21.3 70,21.9 68.8,21.3 68.3,20 68.8,18.7 70,18.1 71.2,18.7 & bola k6 82 18 5.4 verde & +bola 80.1 16.4 .7 #1b1b1f & +bola 83.9 16.4 .7 #1b1b1f & +forma #1b1b1f 83.7,20 83.2,21.3 82,21.9 80.8,21.3 80.3,20 80.8,18.7 82,18.1 83.2,18.7 & bola k7 94 18 5.4 verde & +bola 92.1 16.4 .7 #1b1b1f & +bola 95.9 16.4 .7 #1b1b1f & +forma #1b1b1f 95.7,20 95.2,21.3 94,21.9 92.8,21.3 92.3,20 92.8,18.7 94,18.1 95.2,18.7 & curva verde 54,33 62,29 70,37 78,29 86,37 97,31 & t 75 45 la misma «a» & t 75 51 una sola voz :: La misma boca en todas: eso es el empaste
 - El sonido dura en la **vocal**. La consonante es un instante.
-- Si cada boca hace una forma distinta, el acorde no encaja, aunque las notas estén bien. ^2
-- Eso es el **empaste**.
+- Si cada boca hace una forma distinta, el acorde no encaja, aunque las notas estén bien. ^0
+- Eso es el **empaste**. ^1
 ## Las manos de quien dirige
 % cadena [hand] Mano arriba y respira => preparar la entrada > [circle] Cerrar el círculo => cortar > [arrow-down] Palma hacia abajo => más suave > [arrow-up] Palma que sube => crecer
 - El gesto va **antes** que el sonido: avisa. ^0

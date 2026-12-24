@@ -655,7 +655,7 @@ idea: Elige cuatro de la lista y di qué cambia en el objeto por cada uno. Nombr
 - **Decide**, **concreta** y di **para qué**. ^4
 pre: «Tendré en cuenta la ecología». ¿Cómo lo mejoras en el examen? | «De un solo cartón, para reciclarlo entero» => Decide, concreta y dice para qué. | «Tendré muy en cuenta la ecología» => Sigue sin decir nada. | «La ecología es fundamental hoy» => Es una opinión, no un diseño.
 ## Las tres clases de función
-% compara col filas: Qué da ; En un reloj de estación | [hand] Práctica: sirve para algo ; ver la hora desde lejos | [eye] Estética: agrada ; encaja con el edificio | [gem] Simbólica: significa algo ; puntualidad
+% dib 100 56 | bola r 50 17 11 blanco & +arco 50 17 11 0 360 #1b1b1f & +linea 50 17 50 9.4 #1b1b1f & +linea 50 17 55 20 #1b1b1f & fig p 10 33 15 azul persona & punt 14 28 37 20 azul & t 79 14 práctica & t 79 19 ver la hora :: Primero, sirve: se lee desde lejos | poli #e0b98c 28,42 28,32 72,32 72,42 & poli #c98a5a 25,32 50,29 75,32 & +poli #7a4a26 34,42 34,35 40,35 40,42 & +poli #7a4a26 47,42 47,35 53,35 53,42 & +poli #7a4a26 60,42 60,35 66,35 66,42 & t 42 47 estética & t 42 52 encaja con la estación :: Además, gusta y va con el edificio | fig t 88 36 15 rojo tranvia & linea 76 43 99 43 tinta & t 86 47 simbólica & t 86 52 puntualidad :: Y significa algo: aquí se llega a la hora
 - Un objeto puede tener las tres a la vez. Una silla sienta, gusta y dice quién eres. ^2
 ! Escribir una lista de palabras sueltas: «ergonomía, estética, función, material». Falta aplicarlas al objeto que te piden.
 > «¿Qué factores deben tenerse en cuenta en el diseño de…? Indique al menos cuatro y explíquelos» y, después, bocetos y propuesta final.

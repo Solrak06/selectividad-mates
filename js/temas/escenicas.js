@@ -239,7 +239,7 @@ idea: Un viejo avaro, una tarde entera de teatro y cuatro reglas para gustar.
 - Va encorvado, y siempre lo engañan sus criados. ^2
 - No había texto escrito entero: improvisaban sobre un guion. ^3
 ## Una tarde en el corral
-% cadena [mic] Loa => saludo al público > [theater] Acto 1 > [laugh] Entremés => broma corta > [theater] Acto 2 > [music] Baile o jácara > [theater] Acto 3 > [party-popper] Mojiganga => fin de fiesta
+% dib 100 56 | poli ambar 3,38 3,27 10.2,27 10.2,38 & ico i0 7 21 4 ambar mic & t 7 43 loa :: Alguien saluda y pide silencio | poli rojo 11.7,38 11.7,14 28.9,14 28.9,38 & T 20.7 26 1 & t 20.7 43 acto 1 :: Empieza la comedia | poli ambar 30.4,38 30.4,27 38.6,27 38.6,38 & ico i2 34.9 21 4 ambar laugh & t 34.9 48 entremés :: Entre acto y acto, una escena cómica con gente corriente | poli rojo 40.1,38 40.1,14 57.3,14 57.3,38 & T 49.1 26 2 & t 49.1 43 acto 2 :: Sigue la historia | poli ambar 58.8,38 58.8,27 67,27 67,38 & ico i4 63.3 21 4 ambar music & t 63.3 48 baile :: Un baile, o una jácara sobre pícaros | poli rojo 68.5,38 68.5,14 85.7,14 85.7,38 & T 77.5 26 3 & t 77.5 43 acto 3 :: Se resuelve el enredo | poli ambar 87.2,38 87.2,27 96.4,27 96.4,38 & ico i6 92.2 21 4 ambar party-popper & t 92.2 48 mojiganga :: Todos salen disfrazados: fin de fiesta
 - Entre los actos se hacían piezas breves: nadie se aburría. ^2
 - **Entremés**: escena cómica con gente corriente. ^2
 - **Jácara**: romance cantado sobre pícaros y matones. ^4
@@ -384,10 +384,10 @@ idea: Pasa de verdad, delante de ti, y a veces sin una palabra.
 - **Danza-teatro**: bailarines que caminan, hablan o repiten un gesto de la vida. **Pina Bausch**, *Café Müller* (1978). ^1
 - **Teatro gestual**: toda la obra se cuenta con el cuerpo, con o sin alguna palabra. ^2
 ## Representar o hacer
-% compara filas: Quien actúa ; El tiempo ; La sangre | [theater] Teatro: hace de otra persona ; finge una hora ; es pintura | [timer] Performance: es ella misma ; pasa una hora ; sería de verdad
+% dib 100 56 | poli #b5342a 4,6 11,6 9,38 4,38 & poli #b5342a 43,6 36,6 38,38 43,38 & linea 4 38 43 38 tinta & fig r 23.5 26 23 ambar rey & t 23 44 teatro & t 23 50 hace de rey :: En el teatro, alguien finge ser otra persona | linea 56 38 96 38 tinta & fig p 76 26 23 azul persona & t 76 44 performance & t 76 50 es ella misma :: En la performance nadie hace de nadie | ico c 50 14 5 gris clock & t 23 55 una hora fingida & t 76 55 una hora de verdad :: Y el tiempo también es real
 - En la ***performance*** nadie hace de nadie. ^1
 - Si alguien corre una hora, **corre** una hora. ^2
-- Marina Abramović se sentó en silencio frente al público del MoMA durante casi tres meses, en 2010.
+- Marina Abramović se sentó en silencio frente al público del MoMA durante casi tres meses, en 2010. ^2
 pre: En escena alguien pela cien naranjas de verdad. ¿Qué personaje hace? | Ninguno => En una *performance* se hace, no se finge. | Un frutero => No representa a nadie. | Un rey => No hay disfraz ni historia.
 ## Decir es hacer
 % teatro Una boda | fondo salon & e Ana 26 rosa & e Juez 50 tinta & e Eva 74 azul | d Juez Os declaro casadas. | v Ana 38 & v Eva 62 :: Con decirlo, el mundo ha cambiado

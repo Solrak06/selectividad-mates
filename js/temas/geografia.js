@@ -354,7 +354,7 @@ idea: Bolas, cuevas y zanjas. Dime la forma y te digo la roca.
 - Gota a gota crecen las estalactitas. ^2
 - Si el techo se hunde, queda una **dolina**: un hoyo redondo. ^3
 ## La arcilla y el volcán
-% compara filas: Dónde ; Formas | [droplets] Arcillosa: Depresiones y centro de la Meseta ; Campiñas y cárcavas | [flame] Volcánica: Canarias, Olot, Campo de Calatrava ; Conos, malpaís, calderas
+% dib 100 56 | poli #d59a63 3,42 3,22 9,20 11,34 13,20 20,19 23,36 25,20 32,20 34,33 37,21 45,23 45,42 & linea 10 4 8 10 azul & linea 18 4 16 10 azul & linea 26 4 24 10 azul & linea 34 4 32 10 azul & linea 42 4 40 10 azul & t 24 47 arcilla & t 24 52 cárcavas :: La lluvia fuerte abre zanjas profundas | poli #5d5f6b 54,42 66,26 72,15 74,18 77,18 79,15 85,26 97,42 & +poli rojo 74,18 77,18 78,24 76,30 77.6,36 74,42 71.6,36 74,29 73,24 & bola h1 75.6 9 2.6 gris & bola h2 79 6 3.4 gris & t 75 47 volcán & t 75 52 cono y malpaís :: La lava sale, se enfría y deja un suelo negro y áspero
 - En la arcilla, la lluvia torrencial abre zanjas profundas: las **cárcavas**. ^0
 - En Canarias, la lava solidificada forma el **malpaís**; los barrancos cortan las islas. ^1
 pre: Un terreno negro y rugoso, en el que cuesta andar, rodea un volcán de Lanzarote. ¿Qué es? | Un malpaís => Es lava solidificada. | Un berrocal => Son bolas de granito. | Una zona de cárcavas => Las abre la lluvia en la arcilla.
@@ -1233,7 +1233,7 @@ idea: Antes la fábrica iba detrás del carbón. Ahora va detrás de la autopist
 - La **cornisa cantábrica** perdió peso con la reconversión. ^3
 - Sectores fuertes: automóvil, alimentación, química y farmacia. ^3
 ## Dónde se instala una fábrica
-% compara filas: Lo que importaba ; Ejemplo | [pickaxe] Antes: Cerca de la mina o del puerto ; Altos hornos junto al carbón | [graduation-cap] Ahora: Personal formado y buena conexión ; Parque tecnológico junto a la universidad
+% dib 100 56 | linea 2 40 98 40 tinta & poli #3a3b44 4,40 10,26 15,30 20,40 & +ico p 12 20 4 ambar pickaxe & poli gris 28,40 28,27 45,27 45,40 & poli gris 30,27 30,12 33,12 33,27 & poli gris 36,27 36,16 39,16 39,27 & bola h 33 8 2.4 gris & bola h2 37.6 6 3 gris & flecha 20 36 27 36 rojo & t 24 46 antes & t 24 51 junto al carbón :: El carbón pesaba mucho: la fábrica iba a buscarlo | poli #a9d4f5 56,40 56,22 68,22 68,40 & poli #a9d4f5 69.4,40 69.4,28 78,28 78,40 & ico u 89 32 6 lila graduation-cap & linea 79 38 84 36 lila & ico w 62 14 4 azul wifi & t 76 46 ahora & t 76 51 junto a la universidad :: Hoy busca personal formado, internet y autovías
 - El carbón pesaba mucho: salía más barato ir a buscarlo. ^0
 - Hoy pesan la **formación**, internet y las autovías. ^1
 - Un **parque tecnológico** junta empresas innovadoras y centros de investigación, como el de Málaga o el de La Cartuja. ^1
@@ -1242,7 +1242,7 @@ idea: Antes la fábrica iba detrás del carbón. Ahora va detrás de la autopist
 - **Deslocalizar**: llevar la fábrica a un país con costes menores. ^0
 - La respuesta es la **I+D+i** (investigar, desarrollar, innovar), la calidad y la formación. ^1
 ## De la vaca al yogur
-% cadena [milk] Leche => materia prima > [factory] Lechería => agroindustria > [warehouse] Polígono industrial => naves juntas, con carretera > [truck] Exportación => a otro país
+% dib 100 56 | linea 2 40 98 40 tinta & fig v 11 33.6 13 #8a6a55 toro & poli #c9cfdc 20,40 20,32 21.4,30 24.6,30 26,32 26,40 & t 13 46 leche & t 13 51 materia prima :: Lo que sale del campo, sin transformar | poli gris 32,40 32,28 38,24 38,28 44,24 44,28 50,24 50,40 & poli gris 33,24 33,14 36,14 36,24 & +poli blanco 39,40 39.8,33.4 45.2,33.4 46,40 & +poli azul 39,33.8 46,33.8 46,32.4 39,32.4 & t 41 46 lechería & t 41 51 agroindustria :: La fábrica la convierte en yogur | poli ambar 55,40 55,28 59,24 63,28 63,40 & poli naranja 64,40 64,28 68,24 72,28 72,40 & poli ambar 73,40 73,28 77,24 81,28 81,40 & linea 54 42 82 42 gris & t 68 46 polígono :: Naves juntas, con calles, luz y carretera | poli azul 85,38 99,38 99,42 85,42 & fig b 91 30 17 rojo barco & t 91 51 exportación :: Y una parte se vende en otro país
 - **Materia prima**: lo que se saca de la naturaleza y aún no se ha transformado. ^0
 - **Agroindustria**: la fábrica que convierte lo del campo en alimento o en otro producto. ^1
 - **Polígono industrial**: suelo preparado, con calles, luz y agua, para que se instalen empresas. ^2

@@ -169,7 +169,7 @@ idea: Ves entrar al Doctor y ya sabes que hablará demasiado. Con Hamlet no sabe
 - Con él van **Pantalone**, viejo y avaro, y **Colombina**, la criada lista.
 pre: Un médico suelta latines durante diez minutos y no cura a nadie. ¿Quién es? | El Doctor => Habla mucho y sabe poco. | Pantalone => Es el viejo avaro. | Colombina => Es la criada lista.
 ## Del tipo a la persona
-% cadena [drama] Tipo => un rasgo: Harpagón > [user] Persona => dudas: Hamlet > [user-x] En crisis => sin pasado ni nombre claro: Beckett
+% dib 100 56 | fig a 17 27 25 ambar persona & bola m0 6 37 2.2 #e0a21a & bola m1 10.4 37 2.2 #e0a21a & bola m2 8.2 33.4 2.2 #e0a21a & bola m3 25 37 2.2 #e0a21a & bola m4 29 37 2.2 #e0a21a & bola m5 27 33.4 2.2 #e0a21a & t 17 46 Harpagón & t 17 52 un tipo: el avaro :: Un solo rasgo, siempre el mismo | fig b 50 27 25 azul persona & ico q1 38 14 4 lila circle-help & ico q2 62 14 4 lila circle-help & t 50 46 Hamlet & t 50 52 una persona :: Duda, cambia y se contradice | fig c 83 27 25 claro persona & punt 72 40 94 40 gris & t 83 46 Beckett & t 83 52 en crisis :: Sin pasado ni nombre claro: el personaje se deshace
 - Un tipo hace siempre lo mismo. ^0
 - Una persona **duda**: «Ser o no ser». ^1
 - En el siglo XX, el personaje se deshace. ^2

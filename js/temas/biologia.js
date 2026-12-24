@@ -284,7 +284,7 @@ idea: Primero copiar, luego repartir. Dos células iguales a la primera.
 - **Citocinesis**: se divide el citoplasma. Dos células con los mismos cromosomas que la madre. ^5
 pre: Un fármaco impide que se forme el huso. ¿Dónde se atasca la división? | Antes de la anafase => Sin huso, nadie tira de las cromátidas. | Antes de copiar el ADN => Eso ocurre antes de la mitosis. | Al partirse el citoplasma => Es el último paso: no se llega.
 ## Cuando el control falla
-% cadena [dna] Mutaciones en los genes que regulan el ciclo > [octagon-alert] La célula ignora las señales de parada > [copy] Se divide sin control: tumor > [move-right] Si invade otros tejidos, cáncer
+% dib 100 56 | bola a 12 20 6 azul & +bola m 12 20 1.8 rojo & t 12 32 mutación :: Se estropea un gen que hacía de freno | ico s 32 20 5.4 rojo octagon-alert & flecha 20 20 25 20 tinta & flecha 39 20 45 20 tinta & t 32 32 alto, y sigue :: La señal de parada llega, pero la célula no hace caso | bola t0 56 20 3.6 rojo & bola t1 62 17 3.6 rojo & bola t2 62 23 3.6 rojo & bola t3 56 13 3.6 rojo & bola t4 68 20 3.6 rojo & bola t5 56 27 3.6 rojo & bola t6 68 13 3.6 rojo & bola t7 62 11 3.6 rojo & bola t8 68 27 3.6 rojo & t 62 35 tumor :: Se divide sin control | poli #f3a6a0 50,40 98,40 98,46 50,46 & bola v 68 29 3 rojo & mueve v 68 43 90 43 90 29 & bola w 85 18 5.4 azul & bola w2 95 18 5 azul & t 86 51 metástasis & t 64 51 la sangre :: Una célula viaja por la sangre y empieza otro tumor lejos
 - El ciclo tiene **puntos de control** en G1, G2 y metafase: son sus frenos. ^0
 - Si se estropean, la célula se divide cuando no debe. ^2
 - Cuando las células tumorales viajan a otros órganos hay **metástasis**. ^3
@@ -326,10 +326,10 @@ idea: Dos repartos seguidos y ningún gameto igual. Por eso te pareces, pero no 
 - Ahora sí se separan las cromátidas. ^1
 - Resultado: **cuatro** células **haploides**, y ninguna igual a otra. ^2
 ## Las dos, frente a frente
-% compara col filas: Divisiones ; Células hijas ; Cromosomas ; Entrecruzamiento ; Para qué | [copy] Mitosis: Una ; 2 iguales ; $2n\to2n$ ; No ; Crecer y reparar | [shuffle] Meiosis: Dos ; 4 distintas ; $2n\to n$ ; Sí ; Formar gametos
+% dib 100 56 | bola a 10 25 7 blanco & +linea 6.7 22 6.7 28 azul & +linea 8.9 22 8.9 28 rojo & +linea 11.1 23.2 11.1 26.8 azul & +linea 13.3 23.2 13.3 26.8 rojo & flecha 19 25 24 25 tinta & bola b 33 15 7 blanco & +linea 29.7 12 29.7 18 azul & +linea 31.9 12 31.9 18 rojo & +linea 34.1 13.2 34.1 16.8 azul & +linea 36.3 13.2 36.3 16.8 rojo & bola c 33 35 7 blanco & +linea 29.7 32 29.7 38 azul & +linea 31.9 32 31.9 38 rojo & +linea 34.1 33.2 34.1 36.8 azul & +linea 36.3 33.2 36.3 36.8 rojo & t 21 48 mitosis & t 21 53 dos iguales :: Una división. Las hijas llevan lo mismo que la madre | bola d 54 25 7 blanco & +linea 50.7 22 50.7 28 azul & +linea 52.9 22 52.9 28 rojo & +linea 55.1 23.2 55.1 26.8 azul & +linea 57.3 23.2 57.3 26.8 rojo & flecha 63 25 68 25 tinta & bola e 75 14 5 blanco & +linea 73.4 11 73.4 17 azul & +linea 76.6 12.2 76.6 15.8 rojo & bola f 88 14 5 blanco & +linea 86.4 11 86.4 14.6 azul & +linea 86.4 14.6 86.4 17 rojo & +linea 89.6 12.2 89.6 14.4 azul & +linea 89.6 14.4 89.6 15.8 rojo & bola g 75 36 5 blanco & +linea 73.4 33 73.4 36.6 rojo & +linea 73.4 36.6 73.4 39 azul & +linea 76.6 34.2 76.6 37.8 azul & bola h 88 36 5 blanco & +linea 86.4 33 86.4 39 rojo & +linea 89.6 34.2 89.6 36.4 rojo & +linea 89.6 36.4 89.6 37.8 azul & t 74 48 meiosis & t 74 53 cuatro distintas :: Dos divisiones y trozos cambiados: la mitad de cromosomas | ! bola i 18 25 8 blanco & +linea 16 22 16 25.6 azul & +linea 16 25.6 16 28 rojo & +linea 20 23.2 20 26.8 rojo & bola j 46 25 8 blanco & +linea 44 22 44 28 rojo & +linea 48 23.2 48 26.8 azul & t 32 25 + & flecha 57 25 67 25 tinta & bola k 80 25 9 blanco & +linea 76.7 22 76.7 28 azul & +linea 78.9 22 78.9 28 rojo & +linea 81.1 23.2 81.1 26.8 azul & +linea 83.3 23.2 83.3 26.8 rojo & t 18 40 óvulo: n & t 46 40 espermatozoide: n & t 80 40 hijo: 2n :: Al unirse dos gametos vuelve el número completo
 - La mitosis ocurre en las células del cuerpo. ^0
 - La meiosis, solo en las que dan **gametos**: óvulos y espermatozoides. ^1
-- Al unirse dos gametos se recupera el número completo: $n+n=2n$. ^1
+- Al unirse dos gametos se recupera el número completo: $n+n=2n$. ^2
 pre: Una especie tiene 20 cromosomas. ¿Cuántos lleva su óvulo? | 10 => La meiosis los deja en la mitad. | 20 => Al unirse con el espermatozoide saldrían 40. | 40 => La meiosis reduce, no duplica.
 ## Por qué te pareces, pero no eres igual
 % cadena [shuffle] Los homólogos intercambian trozos > [dices] Se reparten al azar entre los gametos > [heart] Se une uno de los muchos óvulos con uno de los muchos espermatozoides > [users] Cada hijo es distinto
@@ -603,7 +603,7 @@ pre: Una persona tiene tres cromosomas 21. ¿Cuándo suele ocurrir el fallo? | E
 - Otras las causa un **mutágeno**: radiación, sustancias o virus. ^3
 - La mayoría se repara o no se nota. ^4
 ## Cuáles se heredan
-% compara [hand] Célula del cuerpo: La mutación se queda en la persona ; Puede causar cáncer ; No pasa a los hijos | [egg] Gameto: Está en el óvulo o el espermatozoide ; La tendrá todo el hijo ; Se hereda
+% dib 100 56 | fig a 11 27 26 azul persona & bola m 13.6 29 1.7 rojo & flecha 20 30 28 30 tinta & fig b 35 33 14 azul nino & t 11 45 en la piel & t 35 45 no la tiene :: Una mutación en la piel se queda en esa persona | fig c 62 27 26 azul persona & bola n 62 37 1.7 rojo & flecha 71 30 79 30 tinta & fig d 87 33 14 rojo nino & t 62 45 en un gameto & t 87 45 en todo él :: Si está en el óvulo o el espermatozoide, la llevan todas las células del hijo
 - Una mutación en la piel no la heredan tus hijos. ^0
 - Solo se transmiten las que están en los **gametos** o en las células que los forman. ^1
 ! Creer que toda mutación es mala: muchas no se notan y algunas ayudan.
@@ -625,7 +625,7 @@ ver: compara [hand] Célula del cuerpo: Se queda en ti | [egg] Gameto: Forma al 
 # evolucion | Selección natural y genomas | Genética
 idea: La mutación es al azar; la selección, no. Las bacterias te lo enseñan en días.
 ## De la mutación a la evolución
-% cadena [dices] Una mutación al azar crea una diferencia > [leaf] El ambiente favorece a unos > [users] Dejan más descendientes > [trending-up] Ese gen se hace más frecuente
+% dib 100 56 | poli #c79a68 4,14 96,14 96,42 4,42 & bola g0 14 21 2.6 verde & bola g1 30 34 2.6 verde & bola g2 46 20 2.6 verde & bola g3 60 35 2.6 verde & bola g4 76 21 2.6 verde & bola g5 22 28 2.6 verde & bola g6 54 27 2.6 verde & bola g7 86 34 2.6 verde & bola m0 38 27 2.6 #6b4322 & t 50 48 insectos sobre tierra :: Nace uno distinto, por azar | fig p 84 9 12 gris aguila & quita g0 g2 g3 g4 & t 40 8 el pájaro ve a los verdes :: El ambiente elige: el marrón pasa desapercibido | bola n0 33 22 2.6 #6b4322 & bola n1 44 33 2.6 #6b4322 & bola n2 47 24 2.6 #6b4322 :: Vive más y deja más descendientes | quita g1 g6 g7 & bola q0 14 35 2.6 #6b4322 & bola q1 62 20 2.6 #6b4322 & bola q2 70 32 2.6 #6b4322 & bola q3 80 24 2.6 #6b4322 & bola q4 58 35 2.6 #6b4322 & bola q5 88 34 2.6 #6b4322 :: Con las generaciones, casi todos son marrones: la población ha evolucionado
 - La mutación es al azar; la selección, no. ^1
 - Quien está mejor adaptado deja más hijos. ^2
 - Con las generaciones cambia la frecuencia de los genes en la población: eso es **evolucionar**. ^3
@@ -921,7 +921,7 @@ idea: Primero la piel, después los que atacan a todos y, al final, los especial
 - Sin colaboradores no hay respuesta: por eso el VIH, que los destruye, es tan grave. ^1
 pre: El VIH destruye los linfocitos T colaboradores. ¿Por qué falla todo lo demás? | Porque nadie da la alarma => Son ellos quienes activan a los otros. | Porque son los que comen bacterias => Eso lo hacen los macrófagos. | Porque fabrican los anticuerpos => Los fabrican los linfocitos B.
 ## Las fases de una infección
-% cadena [hourglass] Incubación: sin síntomas > [thermometer] Prodrómica: malestar general > [activity] Periodo de estado: síntomas propios > [trending-down] Declive: vas mejorando > [smile] Convalecencia: te recuperas
+% dib 100 56 | linea 4 40 97 40 tinta & punt 4 34 97 34 gris & t 88 31 lo notas & curva azul 4,39 12,38 22,35 & t 13 45 incubación :: No notas nada, pero ya puedes contagiar | curva ambar 22,35 27,32 32,27 38,22 & t 30 50 malestar :: Prodrómica: cansancio y malestar general | curva rojo 38,22 43,13 50,10 56,13 60,18 & t 49 45 síntomas propios & t 49 5 lo peor :: Periodo de estado: aparecen los síntomas típicos | curva naranja 60,18 65,25 70,30 76,34 & t 68 50 declive :: Las defensas van ganando | curva verde 76,34 84,37 96,39 & t 86 45 convalecencia :: Te recuperas
 - En la **incubación** no notas nada, pero ya puedes contagiar. ^0
 - En el **periodo de estado** aparecen los síntomas típicos. ^2
 - Después las defensas ganan y te recuperas. ^4

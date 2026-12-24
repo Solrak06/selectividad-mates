@@ -722,9 +722,9 @@ idea: Una ladera, un círculo y un concurso. Todo lo que hoy llamamos teatro emp
 - No era una función suelta: era un **concurso**. ^1
 - La ciudad entera participaba, y opinaba. ^3
 ## Tres actores, muchas caras
-% compara filas: Cuántos ; Qué hacen ; Dónde | [venetian-mask] Actores: tres, siempre hombres ; todos los papeles, con máscaras ; delante de la escena | [music] Coro: doce o quince ciudadanos ; cantan, bailan y comentan ; en la orquestra
+% dib 100 56 | poli #d9c7a3 18,22 82,22 82,28 18,28 & fig a 34 14 15 azul persona & fig b 50 14 15 verde persona & fig c 66 14 15 lila persona & t 90 16 actores :: Solo tres, y siempre hombres | ico m1 26 8 3.6 ambar crown & ico m2 58 8 3.6 ambar venetian-mask & ico m3 42 8 3.6 ambar mail & t 10 8 máscaras :: Cambian de máscara y son rey, reina o mensajero | forma #ead9b5 83,39 78.6,43.8 66.5,47.2 50,48.5 33.5,47.2 21.4,43.8 17,39 21.4,34.2 33.5,30.8 50,29.5 66.5,30.8 78.6,34.2 & fig k0 75.8 37.2 8 naranja persona & fig k1 74 39.4 8 naranja persona & fig k2 70.6 41.5 8 naranja persona & fig k3 65.8 43.1 8 naranja persona & fig k4 59.9 44.3 8 naranja persona & fig k5 53.4 44.9 8 naranja persona & fig k6 46.6 44.9 8 naranja persona & fig k7 40.1 44.3 8 naranja persona & fig k8 34.2 43.1 8 naranja persona & fig k9 29.4 41.5 8 naranja persona & fig k10 26 39.4 8 naranja persona & fig k11 24.2 37.2 8 naranja persona & t 50 37 coro & t 91 37 orquestra :: El coro baila, canta y opina: es la voz de la gente
 - Con la **máscara**, un actor puede ser rey, reina y mensajero. ^1
-- La máscara se ve desde la última fila.
+- La máscara se ve desde la última fila. ^1
 - El **coro** es la voz de la gente: pregunta, teme, aconseja. ^2
 pre: En una tragedia salen un rey, una reina y dos mensajeros. ¿Cómo lo hacen con tres actores? | Cambiando de máscara => Un actor puede hacer varios papeles. | Pidiendo ayuda al coro => El coro es la voz de la gente. | Quitando personajes => Basta con que no coincidan los cuatro.
 ## Un dios colgado de una grúa
@@ -839,7 +839,7 @@ idea: Cientos de ciudades independientes, una lengua común y una idea nueva: de
 - Si faltaba tierra, un grupo se embarcaba y fundaba una **colonia**. ^1
 - Platón lo decía así: vivimos alrededor del mar como ranas en torno a una charca. ^2
 ## Atenas y Esparta
-% compara col filas: Quién manda ; Qué aprenden ; Dónde son fuertes | [landmark] Atenas: la asamblea ; hablar, leer, competir ; en el mar | [shield] Esparta: dos reyes y un consejo de ancianos ; resistir y obedecer ; en tierra
+% dib 100 56 | poli azul 2,38 46,38 46,43 2,43 & fig t 12 27 20 #d9c7a3 templo & fig v 36 27 24 ambar barco & t 24 48 Atenas & t 24 53 asamblea, teatro y barcos :: Atenas discute, comercia y manda en el mar | linea 54 40 97 40 tierra & fig s1 60 28 22 rojo soldado & fig s2 71 28 22 rojo soldado & fig s3 82 28 22 rojo soldado & fig n 93 34 12 gris nino & t 75 48 Esparta & t 75 53 cuartel desde los siete años :: Esparta obedece, resiste y manda en tierra
 - Comparten la lengua y los dioses. En lo demás, casi todo es distinto. ^0
 - **Atenas**: comercio, teatro y discusión. ^0
 - **Esparta**: a los siete años, los niños se van a vivir al cuartel. ^1

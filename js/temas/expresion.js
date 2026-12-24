@@ -7,7 +7,7 @@ idea: El mismo polvo azul da cinco pinturas. Lo que cambia es lo que lo pega.
 - **Aglutinante**: lo pega al papel o al lienzo. ^1
 - **Disolvente**: la hace más líquida y luego se evapora. ^3
 ## Un azul, cinco pinturas
-% cadena [droplet] Con goma y agua => acuarela > [egg] Con yema de huevo => temple > [flask-conical] Con resina => acrílico > [droplets] Con aceite => óleo > [flame] Con cera caliente => encáustica
+% dib 100 56 | forma #a9c0ff 3,24 7,18 14,19 18,25 16,33 9,36 3,32 & ico b0 10 11 4 ambar droplet & t 10 43 acuarela :: El polvo azul con goma y agua: transparente | poli #5d82ea 23,19 37,19 37,35 23,35 & ico b1 30 11 4 ambar egg & t 30 48 temple :: Con yema de huevo: mate y seca enseguida | poli #2f6bff 43,19 57,19 57,35 43,35 & ico b2 50 11 4 ambar flask-conical & t 50 43 acrílico :: Con resina: plano y resistente al agua | poli #1c43c4 63,19 77,19 77,35 63,35 & +curva #4f78f0 64,22 68,24 72,21 76,23 & +curva #4f78f0 64,28 69,26 73,29 76,27 & +curva #4f78f0 64,33 68,31 72,33 76,31 & ico b3 70 11 4 ambar droplets & t 70 48 óleo :: Con aceite: espeso, tarda días en secar | forma #4059b8 83,19 90,18 97,19 97,33 95,39 93,33 89,34 87,38 85,34 83,33 & ico b4 90 11 4 ambar flame & t 90 43 encáustica :: Con cera caliente: el mismo azul, otra pintura
 - El mismo polvo azul en todas. Cambia el **aglutinante**, y con él, el nombre. ^4
 - La **témpera** o **gouache** es goma con una carga que la vuelve opaca.
 ## Lo que pasa por dentro
@@ -358,7 +358,7 @@ idea: Un surco con tinta, un papel húmedo y una prensa. Con tu mano o con ácid
 - **Indirectas**: **aguafuerte** y **aguatinta**. El ácido entra donde rayaste el barniz. ^1
 - El aguafuerte da líneas; la aguatinta, manchas de tono.
 ## Un aguafuerte, paso a paso
-% cadena [shield] Barniz => cubre la plancha > [pen-tool] Punta => rayas el barniz > [flask-conical] Ácido => muerde el metal > [eraser] Limpiar => fuera el barniz > [droplet] Entintar => y limpiar la superficie > [printer] Tórculo => con papel húmedo
+% dib 100 56 | poli #c9793a 10,30 90,30 90,42 10,42 & b=poli #1b1b1f 10,27 90,27 90,30 10,30 & t 50 47 plancha de cobre :: Un barniz cubre el metal | quita b & v0=poli #1b1b1f 10,27 28.4,27 28.4,30 10,30 & v1=poli #1b1b1f 31.6,27 48.4,27 48.4,30 31.6,30 & v2=poli #1b1b1f 51.6,27 68.4,27 68.4,30 51.6,30 & v3=poli #1b1b1f 71.6,27 90,27 90,30 71.6,30 & l=+linea 70 26 78 10 gris & s=t 50 14 rayas el barniz :: La punta lo raya y deja el metal al aire | quita l s & a=poli #9fdcb4 10,20 90,20 90,27 10,27 & h0=+poli #8a4a1c 28.2,30 31.8,30 30,37 & h1=+poli #8a4a1c 48.2,30 51.8,30 50,37 & h2=+poli #8a4a1c 68.2,30 71.8,30 70,37 & r=t 50 16 ácido :: El ácido muerde solo donde no hay barniz. Más tiempo, línea más negra | quita a r v0 v1 v2 v3 :: Se limpia todo: quedan los surcos | n0=+poli #111114 28.2,30 31.8,30 30,37 & n1=+poli #111114 48.2,30 51.8,30 50,37 & n2=+poli #111114 68.2,30 71.8,30 70,37 & e=t 50 24 tinta en los surcos :: Se entinta y se limpia la superficie: la tinta se queda dentro | quita e & poli #fffdf3 10,26.6 90,26.6 90,30 10,30 & bola q 50 16 9 gris & flecha 74 8 74 22 rojo & t 86 14 presión & t 26 14 papel húmedo :: El tórculo aprieta el papel y la tinta sale
 - Dibujas sobre barniz blando, casi como con un lápiz. ^1
 - Más tiempo en el ácido, línea más negra. ^2
 pre: Quieres una línea gris y otra muy negra en la misma plancha. ¿Qué cambias? | El tiempo en el ácido => Más tiempo, surco más hondo y más negro. | El color de la tinta => La plancha se entinta entera. | El tamaño del papel => No toca la línea.

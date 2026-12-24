@@ -459,7 +459,7 @@ idea: Cosas normales en un sitio imposible y una pipa que no se puede fumar.
 - O contar el sueño con dibujo de academia. ^3
 pre: Un pintor cierra los ojos y deja correr el lápiz. Otro pinta un reloj blando con todo detalle. ¿Qué comparten? | Que buscan el sueño => Uno sin control, otro contándolo. | Que copian la realidad => Ninguno lo hace. | Que usan automatismo => Solo lo usa el primero.
 ## Esto no es una pipa
-% dib 100 56 | poli papel 14,4 86,4 86,50 14,50 & poli tierra 26,16 38,16 38,28 62,22 74,20 74,23 62,27 40,36 28,34 & t 50 44 Esto no es una pipa | quita s0 & flecha 82 16 72 20 rojo & T 50 10 es un dibujo de una pipa
+% dib 100 56 | poli papel 14,4 86,4 86,50 14,50 & poli tierra 26,16 38,16 38,28 62,22 74,20 74,23 62,27 40,36 28,34 & t 50 44 Esto no es una pipa | flecha 82 16 72 20 rojo & T 50 10 es un dibujo de una pipa
 - **Magritte** pinta una pipa y escribe que no lo es. ^0
 - Tiene razón: no se puede fumar. ^1
 - Imagen, palabra y cosa son tres cosas distintas. El surrealismo también piensa.
@@ -568,9 +568,9 @@ idea: Un tubo como el de una bicicleta y una escuela donde el arte y la fábrica
 - Es un esquema de una de sus sillas.
 pre: Una silla se sostiene solo por delante y tú pareces flotar. ¿Qué lo permite? | El tubo de acero => Aguanta doblado, sin patas detrás. | La madera maciza => Se partiría. | El asiento blando => El asiento no la sostiene.
 ## Curva contra recta
-% compara filas: Línea ; Adorno ; Se hace ; Para | [flower] Modernismo: curva ; mucho ; a mano ; quien puede pagarlo | [ruler] Bauhaus: recta ; fuera ; en serie ; todo el mundo
+% dib 100 56 | curva verde 8,40 10,28 18,22 24,12 34,9 38,17 31,22 27,16 & curva verde 12,40 20,32 32,33 40,26 & curva #0a5c3a 16,40 26,38 36,40 43,34 & bola f1 27 16 2.6 rojo & bola f2 40 26 3 lila & bola f3 43 34 2.4 rojo & bola f4 14 25 2 ambar & t 24 46 modernismo & t 24 52 a mano y con adorno :: Todo se curva y se llena de plantas | poli rojo 56,40 56,24 72,24 72,40 & poli azul 73,40 73,12 84,12 84,40 & bola c 91 33 6.6 ambar & linea 56 20 72 20 tinta & t 75 46 Bauhaus & t 75 52 en serie y sin adorno :: Rectas, círculos y nada que sobre
 - Los dos quieren unir arte y vida. ^1
-- Uno llena; el otro quita. ^4
+- Uno llena; el otro quita. ^1
 ! Llamar estilo Bauhaus a todo lo que es blanco y cuadrado: fue una escuela, de 1919 a 1933.
 nombra: La silla de tubo | 2 | tubo de acero, de una pieza ; rejilla o cuero ; sin patas atrás
 escribe: Explica qué fue la Bauhaus y comenta la silla Wassily. | Escuela alemana, 1919-1933, fundada por Gropius en Weimar; después, Dessau y Berlín ; Une arte, artesanía e industria ; Silla de Breuer, 1925-1926: tubo de acero, como el de una bicicleta ; Ligera, en serie y sin adorno; la cerró la presión nazi

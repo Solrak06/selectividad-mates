@@ -605,7 +605,7 @@ fin: Onda de 1 m y 2 Hz que va a 2 m/s, mientras cada punto llega como mucho a $
 # fase-onda | Puntos que vibran y cambios de medio | Vibraciones y ondas
 idea: Una cosa es lo rápido que va la ola y otra lo rápido que sube el corcho.
 ## Dos velocidades distintas
-% compara col [arrow-right] De la onda: $v=\lambda f$ ; Siempre la misma ; La fija el medio | [move-vertical] De un punto: Máxima, $A\omega$ ; Cambia todo el rato ; Depende de la amplitud
+% onda viaja :: La onda avanza siempre igual de rápido: $v=\lambda f$ | punto :: El punto solo sube y baja: rápido en el centro, parado arriba y abajo
 - La onda avanza siempre igual de rápido en el mismo medio. ^0
 - Un punto de la cuerda va rápido en el centro y se para arriba y abajo. ^1
 - La de un punto sale de derivar $y$ respecto al tiempo. ^1

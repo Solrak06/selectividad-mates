@@ -143,10 +143,10 @@ idea: Construir despacio o comprar deprisa. Y decidir si subes o bajas por la ca
 - **Crecimiento externo**: se une a otra empresa o la compra. Rápido, pero más arriesgado. ^2
 - Lidl abriendo supermercados crece por **dentro**. Un banco que absorbe a otro crece por **fuera**. ^2
 ## Arriba y abajo de la cadena
-% cadena [sprout] La viña > [factory] La bodega => tú estás aquí > [truck] La distribución > [store] La tienda
+% dib 100 56 | fig b 38 28 17 lila casa & t 38 42 tu bodega :: Tú haces vino. Puedes crecer en tres direcciones | bola u0 8 25 2 lila & bola u1 12 25 2 lila & bola u2 16 25 2 lila & bola u3 10 28.4 2 lila & bola u4 14 28.4 2 lila & bola u5 12 31.8 2 lila & linea 12 23 12 19 verde & flecha 28 28 18 28 rojo & t 12 42 la viña & t 13 48 hacia atrás :: Compras la viña: te aseguras la uva | fig c 38 9 13 azul casa & t 56 9 otra bodega & t 56 14.4 horizontal & linea 38 16 38 19 azul :: Te unes a otra que hace lo mismo que tú | ico t 62 28 5 naranja truck & ico s 86 28 6 ambar store & flecha 48 28 56 28 rojo & flecha 68 28 79 28 rojo & t 62 42 reparto & t 86 42 tu tienda & t 80 48 hacia delante :: Abres tu tienda y te quedas con su margen
 - **Integración vertical**: hacer tú lo que hacía otra empresa de la cadena. ^0
 - **Hacia atrás**: la bodega compra la viña. Se asegura la uva. ^1
-- **Integración horizontal**: unirse a otra bodega, que hace lo mismo. ^1
+- **Integración horizontal**: unirse a otra bodega, que hace lo mismo. ^2
 - **Hacia delante**: abre su propia tienda. Se queda con el margen. ^3
 ## Muchas banderas
 % atlas mundo | z azul España & p madrid la sede | z ambar México, Brasil, China, India, Marruecos :: Filiales que producen o venden allí
@@ -649,7 +649,7 @@ idea: Producto, precio, distribución y promoción. Las cuatro tienen que contar
 - Cada paso acerca el producto y añade coste. ^3
 pre: Una quesería pasa de vender a mayoristas a vender en su web. ¿Qué gana? | Margen y trato directo => Se quita a los intermediarios. | Más puntos de venta => Los pierde: ahora solo tiene la web. | Menos trabajo => Ahora prepara y envía ella.
 ## Del taller a tus manos
-% compara col filas: Camino ; A favor ; En contra | [mouse-pointer-click] Directo: fábrica y cliente ; margen entero ; hay que repartir | [store] Corto: fábrica, tienda y cliente ; lo puedes tocar ; la tienda cobra | [truck] Largo: además, un mayorista ; llega a todas partes ; precio más alto
+% dib 100 56 | ico fa 22 9 4.6 gris factory & fig pa 93 9 12 azul persona & linea 27 9 88 9 gris & bola ca 28 9 1.8 rojo & mueve ca 87 9 & t 8 9 directo :: Sin nadie en medio: todo el margen es tuyo, y el reparto también | ico fb 22 27 4.6 gris factory & fig pb 93 27 12 azul persona & ico sb0 58 27 4.6 ambar store & linea 27 27 88 27 gris & bola cb 28 27 1.8 rojo & mueve cb 87 27 & t 8 27 corto :: La tienda lo enseña y cobra su parte | ico fc 22 45 4.6 gris factory & fig pc 93 45 12 azul persona & ico sc0 45 45 4.6 naranja warehouse & ico sc1 68 45 4.6 ambar store & linea 27 45 88 45 gris & bola cc 28 45 1.8 rojo & mueve cc 87 45 & t 8 45 largo :: Con un mayorista llega a todas partes, a un precio más alto
 - **Canal de distribución**: el camino del producto hasta quien lo compra. ^0
 - **Vender por internet** es un canal directo: abierto a todas horas y sin alquiler de tienda. A cambio hay envíos, devoluciones y más competencia. ^0
 - Cada intermediario acerca el producto y suma su parte al precio. ^2
@@ -1089,7 +1089,7 @@ fin: VAN positivo: la máquina se paga sola y deja 1545 € de hoy.
 # maduracion | Cuánto tarda en volver el dinero | Financiación e inversión
 idea: Desde que pagas hasta que cobras, el dinero está fuera. Cuenta los días.
 ## Cuánto tarda en volver tu dinero
-% cadena [box] En el almacén => 20 días > [factory] Fabricando => 5 días > [store] Hasta venderse => 15 días > [hand-coins] Hasta cobrar => 30 días
+% dib 100 56 | poli azul 6,24 30.6,24 30.6,33 6,33 & ico i0 18.6 15 4.6 azul box & t 18.6 38 almacén & t 18.6 43 20 días & bola b 6 48 1.9 ambar & t 14 52 sale el dinero :: Compras materiales y esperan en el almacén | poli naranja 31.1,24 36.9,24 36.9,33 31.1,33 & ico i1 34.3 15 4 naranja factory & t 34.3 6 fabricar, 5 :: Se fabrica en 5 días | poli verde 37.4,24 55.8,24 55.8,33 37.4,33 & ico i2 46.9 15 4.6 verde store & t 46.9 38 vender & t 46.9 43 15 días :: Espera hasta que alguien lo compra | poli lila 56.3,24 93.5,24 93.5,33 56.3,33 & ico i3 75.1 15 4.6 lila hand-coins & t 75.1 38 cobrar & t 75.1 43 30 días & mueve b 94 48 & t 88 52 vuelve & t 50 52 70 días :: Y el cliente paga un mes después: en total, 70 días
 - **Periodo medio de maduración económico**: días desde que compras hasta que cobras. ^0
 - Suma las cuatro etapas: 20 + 5 + 15 + 30 = **70 días**. ^3
 - Cuanto más corto, menos dinero necesitas tener parado. ^3

@@ -154,10 +154,10 @@ idea: Una voz propone, otra la imita y, en el salón, se baila por parejas.
 - Ninguna acompaña a las demás: cada una es una melodía. ^2
 - Es el **contrapunto imitativo** de Josquin, Palestrina y **Tomás Luis de Victoria**.
 ## ¿Iglesia o salón?
-% compara filas: Dónde ; Idioma ; Géneros | [church] Religioso: en la iglesia ; latín ; misa y motete | [wine] Profano: en casa y en la corte ; la lengua de cada país ; madrigal y villancico
-- **Motete**: polifonía religiosa en latín. ^1
-- **Madrigal**: polifonía sobre un poema de amor. ^2
-- En España, **Juan del Encina** y la **vihuela**.
+% dib 100 56 | poli #cfd5e2 6,40 6,22 13,14 13,6 14.5,2 16,6 16,14 23,22 23,40 & +forma #6b7fc2 11.6,34 11.6,28 14.5,24 17.4,28 17.4,34 & fig c0 29 33 14 azul persona & fig c1 35 33 14 lila persona & fig c2 41 33 14 azul persona & linea 4 40 46 40 tinta & t 25 46 misa y motete & t 25 52 en latín :: En la iglesia, varias voces en latín | fig h 62 28 24 naranja casa & fig d1 78 32 16 rojo persona & fig d2 86 32 16 verde mujer & bola l 82 33 2.4 tierra & +linea 82 33 87 27 tierra & linea 53 40 97 40 tinta & t 75 46 madrigal y villancico & t 75 52 en su lengua :: En casa y en la corte, un poema de amor en la lengua de cada país
+- **Motete**: polifonía religiosa en latín. ^0
+- **Madrigal**: polifonía sobre un poema de amor. ^1
+- En España, **Juan del Encina** y la **vihuela**. ^1
 - Lutero quiere que cante todo el mundo: nace el **coral**.
 ## Bailar por parejas
 % pulso 2 3 | 0-2 2-1 3-1 4-2 azul pavana: lenta, a dos tiempos, casi un paseo | 0-.67 .67-.67 1.33-.67 2-.67 2.67-.67 3.33-.67 4-.67 4.67-.67 5.33-.67 rojo gallarda: rápida, a tres, con saltos
