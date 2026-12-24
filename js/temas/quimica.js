@@ -683,7 +683,7 @@ idea: Si te pasas del tope, aparece un sólido. Si quitas un ion, desaparece.
 - Aquí $Q=0{,}01\cdot0{,}01=10^{-4}$, mucho mayor que $K_{ps}$: precipita. ^1
 pre: Juntas 100 mL de una disolución 0,2 M con 100 mL de otra. ¿Qué concentración tiene ahora la primera sal? | 0,1 M => Los mismos moles en el doble de volumen. | 0,2 M => El volumen ha cambiado. | 0,4 M => Al diluir no puede subir.
 ## Cómo redisolver un precipitado
-% cadena [flask-conical] $Mg(OH)_2$ en el fondo > [plus] Añades un ácido > [minus] Los $H^+$ gastan los $OH^-$ > [arrow-down] $Q$ baja del tope > [droplets] Se disuelve más sólido
+% dib 100 56 | poli #cfe6ff 20,20 64,20 64,46 20,46 & linea 20 12 20 46 tinta & linea 20 46 64 46 tinta & linea 64 46 64 12 tinta & s=poli #f4f1ea 21,38 63,38 63,45.4 21,45.4 & t 42 52 Mg(OH)₂ sólido & bola m 28 28 4 verde Mg & bola o1 42 26 3.4 azul OH & bola o2 55 30 3.4 azul OH :: Hay sólido en el fondo y unos pocos iones sueltos | bola h1 38 7 2.8 ambar H⁺ & bola h2 50 7 2.8 ambar H⁺ & t 22 7 un ácido & mueve h1 38 14 & mueve h2 50 14 :: Se añade un ácido | mueve h1 42 21 & mueve h2 55 25 & tinte o1 cian & tinte o2 cian & t 82 26 H⁺ + OH⁻ & t 82 32 dan agua :: Cada H⁺ se lleva un OH⁻ y forma agua | t 82 42 faltan OH⁻ :: Con menos OH⁻, el producto Q baja del tope | quita s & poli #f4f1ea 34,42.4 50,42.4 50,45.4 34,45.4 & bola m2 26 36 4 verde Mg & bola m3 57 38 4 verde Mg :: El equilibrio repone lo que falta: se disuelve más sólido
 - Quita uno de los iones y el equilibrio repone lo que falta. ^2
 - Con los hidróxidos basta añadir un ácido. ^4
 ej: El $K_{ps}$ del AgCl es $1{,}8\cdot10^{-10}$. ¿Cuál es su solubilidad en agua? ¿Y en NaCl 0,1 M? || En agua: $s=\sqrt{1{,}8\cdot10^{-10}}=1{,}3\cdot10^{-5}$ M. En NaCl 0,1 M: $s\cdot0{,}1\approx1{,}8\cdot10^{-10}\Rightarrow s=1{,}8\cdot10^{-9}$ M.
@@ -812,7 +812,7 @@ idea: Gota a gota hasta el salto. Y una mezcla que aguanta los golpes sin cambia
 - Por eso se usa **fenolftaleína**, que cambia entre 8 y 10. ^3
 pre: El naranja de metilo cambia entre pH 3,1 y 4,4. ¿Por qué no sirve para valorar vinagre con sosa? | Cambia demasiado pronto => La equivalencia está por encima de 7. | Cambia demasiado tarde => La valoración empieza en pH ácido. | Reacciona con el vinagre => Se echan dos gotas: no altera nada.
 ## Disoluciones reguladoras
-% cadena [flask-conical] Ácido débil y su sal, en cantidades parecidas > [plus] Añades un poco de ácido > [shield] La base conjugada lo captura > [equal] El pH casi no cambia
+% dib 100 56 | poli #cfe6ff 20,20 64,20 64,46 20,46 & linea 20 12 20 46 tinta & linea 20 46 64 46 tinta & linea 64 46 64 12 tinta & bola a1 27 27 4 rojo HA & bola a2 39 38 4 rojo HA & bola a3 52 27 4 rojo HA & bola b1 28 39 4 azul A⁻ & bola b2 40 26 4 azul A⁻ & bola b3 56 39 4 azul A⁻ & t 42 52 ácido débil y su base :: Hay mucho de los dos: del ácido y de su base conjugada | bola h 42 6 2.6 ambar H⁺ & flecha 30 5 37 5 ambar & t 18 5 ácido :: Cae un poco de ácido | mueve h 42 14 43 24 & tinte b2 rojo :: Una base A⁻ lo atrapa y pasa a ser HA | t 84 22 pH antes & t 84 34 pH después & caja m1 84 28 24 3 verde & caja m2 83.4 40 23 3 verde :: El H⁺ no queda suelto: el pH casi no cambia
 - Una disolución **reguladora** resiste los cambios de pH. ^0
 - Si añades ácido, lo captura la base conjugada; si añades base, la neutraliza el ácido débil. ^2
 - Tu sangre lo hace con el par $H_2CO_3/HCO_3^-$. ^3
@@ -890,7 +890,7 @@ idea: Separa las dos mitades, une con un cable y los electrones trabajan para ti
 = Espontaneidad: $\Delta G^0=-nFE^0$: espontánea si $E^0>0$
 pre: Unes cobre ($+0{,}34$ V) y plata ($+0{,}80$ V). ¿Cuál es el cátodo? | La plata => Se reduce el de mayor potencial. | El cobre => Tiene menor potencial: se oxida. | Los dos => Uno cede electrones y el otro los gana.
 ## El óxido es una pila sin querer
-% cadena [droplets] Hierro con agua y aire > [zap] El hierro se oxida: hace de ánodo > [wind] El oxígeno se reduce > [layers] Aparece la herrumbre > [shield] Un trozo de zinc se oxida en su lugar
+% dib 100 56 | poli gris 6,32 94,32 94,46 6,46 & +forma azul 26,32 34,23 50,19 66,23 74,32 50,33 & t 18 39 hierro & t 50 24 agua :: Una gota de agua sobre el hierro | +bola f1 50 34 2.4 naranja & mueve f1 45 29 & +bola f2 53 34 2.4 naranja & mueve f2 55 29.4 & t 50 52 ánodo: se oxida :: En el centro, el hierro cede electrones y se disuelve | +flecha 53 38 71 35 ambar & t 64 42 e⁻ & flecha 90 12 75 28 cian & t 92 8 O₂ :: En el borde los recoge el oxígeno del aire: es el cátodo | +poli #b5551f 68,28.6 80,28.6 83,32 66,32 & t 88 24 herrumbre :: Donde se juntan aparece la herrumbre | +poli #c8ccd6 6,23 22,23 22,32 6,32 & t 14 18 zinc & +flecha 14 28 14 36 ambar :: Un trozo de zinc cede antes sus electrones y el hierro queda a salvo
 - El hierro cede electrones al oxígeno húmedo. ^2
 - Se evita con pintura, que lo aísla, o con un metal que se oxide antes: **protección catódica**. ^4
 - En una **pila de combustible**, el hidrógeno y el oxígeno dan electricidad y agua. ^4

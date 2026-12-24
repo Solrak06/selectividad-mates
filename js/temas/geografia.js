@@ -206,7 +206,7 @@ idea: Un mapa encoge el mundo sin mentir. Una definición hace lo mismo con una 
 - **Longitud**: cuánto te alejas de Greenwich. De 0° a 180°, este u oeste. ^4
 pre: Una ciudad está a 40° norte. ¿Qué dato es ese? | la latitud => Norte y sur se miden desde el ecuador. | la longitud => La longitud es este u oeste. | la altitud => La altitud son metros sobre el mar.
 ## Cuánto encoge el mapa
-% cadena [map] 1 cm en el papel > [calculator] por 50 000 > [ruler] 50 000 cm en el suelo > [footprints] 500 m andando
+% dib 100 56 | poli #f6efdb 3,8 39,8 39,40 3,40 & +curva azul 3,14 12,17 20,13 30,18 39,15 & +forma verde 26,24 34,23 36,32 28,35 23,30 & +linea 8 27 18 27 rojo & t 13 33 1 cm & t 21 46 el mapa :: Mide un centímetro en el papel | flecha 41 24 53 24 tinta & t 47 16 × 50 000 :: La escala 1:50 000 dice por cuánto hay que multiplicar | linea 58 38 97 38 rojo & linea 58 35 58 41 rojo & linea 97 35 97 41 rojo & t 78 46 50 000 cm :: En el suelo son 50 000 centímetros | fig p 60 27 18 azul persona & mueve p 95 27 & t 78 52 500 m :: Es decir, 500 metros: unos minutos andando
 - La **escala** es la proporción entre el mapa y la realidad. ^0
 - 1:50 000 quiere decir que cada centímetro son 50 000 centímetros. ^2
 - Es decir, 500 metros. Es la escala de las hojas del Mapa Topográfico Nacional. ^3
@@ -278,7 +278,7 @@ pre: Viajas de Madrid a Santander. ¿Qué montañas cruzas justo antes de ver el
 - La **Costero-Catalana** va paralela al mar. ^2
 - Entre ellas y la Meseta quedan dos zonas hundidas y rellenas de sedimentos: **Ebro** y **Guadalquivir**. ^4
 ## Las islas
-% compara col filas: Origen ; Rasgo | [mountain] Baleares: Prolongan las Béticas ; Calizas y calas | [flame] Canarias: Volcanes ; Teide, 3715 m
+% dib 100 56 | poli azul 2,20 98,20 98,48 2,48 & poli #d9b98a 2,48 2,9 7,5 13,12 19,26 25,33 30,22 35,11 40,14 45,24 52,42 58,48 & t 10 17 Béticas & t 37 7 Mallorca & t 26 53 Baleares :: La cordillera se hunde y vuelve a asomar: son sus cumbres | poli gris 58,48 70,36 79,8 81,5 83,8 91,34 98,42 98,48 & +linea 81 48 81 7 naranja & +linea 81 6 78 15 naranja & +linea 81 6 85 18 naranja & t 64 8 Teide, 3715 m & t 80 53 Canarias :: Un volcán que creció desde el fondo del Atlántico
 - **Baleares** continúa bajo el mar las Béticas, salvo Menorca. ^0
 - **Canarias** nace de volcanes en el fondo del Atlántico. ^1
 - El **Teide** es el pico más alto de España. ^1
@@ -700,7 +700,7 @@ pre: Subes una montaña y pasas de encinas a hayas y luego a pinos negros. ¿Qu�
 - El suelo depende de la **roca** y del **clima**. ^0
 - La *terra rossa* mediterránea es roja: lo que queda cuando la caliza se disuelve. ^1
 ## Las hojas te dicen dónde estás
-% compara col filas: La hoja ; Un árbol ; Dónde | [leaf] Caducifolio: cae en otoño ; haya, roble ; norte lluvioso | [tree-deciduous] Perennifolio: dura todo el año ; encina, alcornoque ; clima mediterráneo | [trees] Conífera: aguja, con piñas ; pino, abeto ; montaña y suelos pobres
+% dib 100 56 | forma verde 17,5 24,12 25,21 20,28 17,31 14,28 9,21 10,12 & +linea 17 8 17 36 #0a5c3a & +linea 17 16 22 12 #0a5c3a & +linea 17 16 12 12 #0a5c3a & +linea 17 23 22.6 18 #0a5c3a & +linea 17 23 11.4 18 #0a5c3a & forma naranja 24,37 30,35 34,38 30,41 25,40 & t 17 46 caducifolio & t 17 51 haya, roble :: Ancha y fina. Donde llueve, puede tirarla y hacer otra | poli #2c7a4b 50,11 53,14 57,14 56,18 59,21 56,24 57,28 53,28 50,32 47,28 43,28 44,24 41,21 44,18 43,14 47,14 & +linea 50 14 50 36 #cdeaa6 & t 50 46 perennifolio & t 50 51 encina :: Pequeña, dura y con pinchos: guarda el agua del verano | linea 83 36 70 16 #1d6b45 & linea 83 36 75 11 #1d6b45 & linea 83 36 80 8 #1d6b45 & linea 83 36 86 8 #1d6b45 & linea 83 36 91 11 #1d6b45 & linea 83 36 96 16 #1d6b45 & t 83 46 conífera & t 83 51 pino :: Una aguja: la nieve resbala y apenas pierde agua
 - Donde hay agua, el árbol se permite tirar la hoja y hacer otra. ^0
 - Donde el verano es seco, la guarda: pequeña y dura. ^1
 - La **conífera** la convierte en aguja. ^2
@@ -1119,7 +1119,7 @@ idea: Hierba con vacas, un mar de olivos, encinas con cerdos y plástico que se 
 - El precio: pozos agotados y residuos de plástico. ^2
 pre: Desde el espacio se ve una mancha blanca en la costa de Almería. ¿Qué es? | Los invernaderos => Es el mar de plástico del Campo de Dalías. | Las salinas => Las hay, pero son mucho más pequeñas. | La nieve de la sierra => La mancha está junto al mar, todo el año.
 ## Animales dentro y fuera
-% compara col filas: Cómo ; Ejemplo | [warehouse] Estabulación: en establo, con pienso ; granja de cerdos | [trees] Extensiva: sueltos en el campo ; dehesa | [footprints] Trashumancia: cambian de pasto con la estación ; por las cañadas
+% dib 100 56 | linea 2 38 98 38 tierra & poli #c9cede 3,38 3,20 17,10 31,20 31,38 & fig t1 10 32 9 tierra toro & fig t2 23 32 9 tierra toro & t 17 44 estabulación & t 17 50 con pienso :: En un establo y con pienso: más carne en menos sitio | fig a 43 27 22 verde arbol & fig t3 58 33 10 tierra toro & t 50 44 extensiva & t 50 50 dehesa :: Suelto en el campo: el animal busca la comida | poli #ead7ac 70,38 79,8 86,8 97,38 & bola o0 78 35 1.7 blanco & bola o1 83 34 1.7 blanco & bola o2 88 35 1.7 blanco & bola o3 80 30 1.7 blanco & bola o4 86 30 1.7 blanco & mueve o0 80 20 & mueve o1 83 18 & mueve o2 86 20 & mueve o3 81 14 & mueve o4 84.6 13 & t 83 44 trashumancia & t 83 50 por la cañada :: El rebaño cambia de pasto con la estación, por un camino público
 - **Estabulación**: más producción en menos sitio, con pienso comprado. ^0
 - **Ganadería extensiva**: el animal busca la comida. ^1
 - **Cañada**: el camino público, ancho, por el que pasan los rebaños trashumantes. ^2

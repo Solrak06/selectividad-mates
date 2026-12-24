@@ -249,10 +249,10 @@ idea: Una roca es un puñado de minerales. Para saber cuál es cada uno, ráyalo
 - Con una **composición** definida: la sal es siempre cloro y sodio.
 - Con **estructura cristalina**: sus átomos se repiten en orden, como baldosas.
 ## Mismo elemento, dos minerales
-% compara filas: Dónde es estable ; Dureza ; Estructura | [pencil] Grafito: Cerca de la superficie ; Muy blando ; Láminas que resbalan | [gem] Diamante: A gran profundidad ; El más duro ; Red en tres dimensiones
-- El grafito y el diamante son **carbono** puro.
-- Cambia el orden de los átomos: son **polimorfos**.
-- Un **diagrama de fases** dice qué forma es estable según la presión y la temperatura.
+% dib 100 56 | linea 8 12 40 12 gris & bola g120 8 12 1.9 tinta & bola g121 16 12 1.9 tinta & bola g122 24 12 1.9 tinta & bola g123 32 12 1.9 tinta & bola g124 40 12 1.9 tinta & linea 8 23 40 23 gris & bola g230 8 23 1.9 tinta & bola g231 16 23 1.9 tinta & bola g232 24 23 1.9 tinta & bola g233 32 23 1.9 tinta & bola g234 40 23 1.9 tinta & linea 8 34 40 34 gris & bola g340 8 34 1.9 tinta & bola g341 16 34 1.9 tinta & bola g342 24 34 1.9 tinta & bola g343 32 34 1.9 tinta & bola g344 40 34 1.9 tinta & flecha 26 17.5 42 17.5 rojo & flecha 22 28.5 6 28.5 rojo & t 24 43 grafito & t 24 49 muy blando :: Átomos de carbono en láminas, que resbalan unas sobre otras | linea 60 9.0 64.0 15.4 gris & linea 68 9.0 64.0 15.4 gris & linea 68 9.0 72.0 15.4 gris & linea 76 9.0 72.0 15.4 gris & linea 76 9.0 80.0 15.4 gris & linea 84 9.0 80.0 15.4 gris & linea 84 9.0 88.0 15.4 gris & linea 92 9.0 88.0 15.4 gris & linea 92 9.0 96.0 15.4 gris & linea 64.0 15.4 60 21.8 gris & linea 64.0 15.4 68 21.8 gris & linea 72.0 15.4 68 21.8 gris & linea 72.0 15.4 76 21.8 gris & linea 80.0 15.4 76 21.8 gris & linea 80.0 15.4 84 21.8 gris & linea 88.0 15.4 84 21.8 gris & linea 88.0 15.4 92 21.8 gris & linea 96.0 15.4 92 21.8 gris & linea 60 21.8 64.0 28.2 gris & linea 68 21.8 64.0 28.2 gris & linea 68 21.8 72.0 28.2 gris & linea 76 21.8 72.0 28.2 gris & linea 76 21.8 80.0 28.2 gris & linea 84 21.8 80.0 28.2 gris & linea 84 21.8 88.0 28.2 gris & linea 92 21.8 88.0 28.2 gris & linea 92 21.8 96.0 28.2 gris & linea 64.0 28.2 60 34.6 gris & linea 64.0 28.2 68 34.6 gris & linea 72.0 28.2 68 34.6 gris & linea 72.0 28.2 76 34.6 gris & linea 80.0 28.2 76 34.6 gris & linea 80.0 28.2 84 34.6 gris & linea 88.0 28.2 84 34.6 gris & linea 88.0 28.2 92 34.6 gris & linea 96.0 28.2 92 34.6 gris & bola z0 60 9.0 1.9 azul & bola z1 68 9.0 1.9 azul & bola z2 76 9.0 1.9 azul & bola z3 84 9.0 1.9 azul & bola z4 92 9.0 1.9 azul & bola z5 64.0 15.4 1.9 azul & bola z6 72.0 15.4 1.9 azul & bola z7 80.0 15.4 1.9 azul & bola z8 88.0 15.4 1.9 azul & bola z9 96.0 15.4 1.9 azul & bola z10 60 21.8 1.9 azul & bola z11 68 21.8 1.9 azul & bola z12 76 21.8 1.9 azul & bola z13 84 21.8 1.9 azul & bola z14 92 21.8 1.9 azul & bola z15 64.0 28.2 1.9 azul & bola z16 72.0 28.2 1.9 azul & bola z17 80.0 28.2 1.9 azul & bola z18 88.0 28.2 1.9 azul & bola z19 96.0 28.2 1.9 azul & bola z20 60 34.6 1.9 azul & bola z21 68 34.6 1.9 azul & bola z22 76 34.6 1.9 azul & bola z23 84 34.6 1.9 azul & bola z24 92 34.6 1.9 azul & t 78 43 diamante & t 78 49 el más duro :: Los mismos átomos, agarrados en todas direcciones | t 24 55 cerca de la superficie & t 78 55 a gran profundidad :: La presión y la temperatura deciden cuál de los dos sale
+- El grafito y el diamante son **carbono** puro. ^0
+- Cambia el orden de los átomos: son **polimorfos**. ^1
+- Un **diagrama de fases** dice qué forma es estable según la presión y la temperatura. ^2
 ## Reconocer un mineral
 % escala 1 10 Mohs | 1 Talco ; 3 Calcita ; 5,5 Navaja ; 7 Cuarzo ; 10 Diamante
 - La **dureza** es la resistencia a rayarse: de 1 (talco) a 10 (diamante) en la escala de **Mohs**. ^0
@@ -294,7 +294,7 @@ idea: Con tiempo, cristales grandes; con prisa, diminutos; de golpe, vidrio.
 - El **intermedio** da andesita y diorita, y suele formar estratovolcanes. ^1
 pre: Un volcán ancho y bajo suelta ríos de lava muy fluida. ¿Qué tiene poco su magma? | Sílice => Con poca sílice corre y deja salir los gases. | Hierro => Los magmas básicos llevan bastante. | Temperatura => Suele ser de los más calientes.
 ## Un magma cambia al enfriarse
-% cadena [thermometer] Muy caliente: olivino > [arrow-down] Piroxeno > [arrow-down] Anfíbol > [arrow-down] Mica negra > [snowflake] Menos caliente: cuarzo
+% dib 100 56 | poli gris 10,4 14,4 14,48 86,48 86,4 90,4 90,52 10,52 & poli naranja 14,8 86,8 86,48 14,48 & k=t 50 28 magma muy caliente :: Al principio está todo fundido | quita k & poli verde 14,40.6 86,40.6 86,48.0 14,48.0 & t 50 44.4 olivino & k1=t 50 22 líquido :: Primero cristaliza el olivino, pobre en sílice, y cae al fondo | poli #7d6a3c 14,33.2 86,33.2 86,40.6 14,40.6 & t 50 37.0 piroxeno :: Después, el piroxeno | quita k1 & poli #4d5a4a 14,25.8 86,25.8 86,33.2 14,33.2 & t 50 29.6 anfíbol y mica negra & poli #ffc27a 14,8 86,8 86,25.8 14,25.8 & k2=t 50 17 líquido con más sílice :: Lo que queda líquido tiene cada vez más sílice | quita k2 & poli #f1ece2 14,8 86,8 86,25.8 14,25.8 & t 50 17 cuarzo :: Y al final, ya menos caliente, sale el cuarzo
 - No todo cristaliza a la vez. ^0
 - Primero, minerales pobres en sílice, como el olivino. ^1
 - El líquido que queda se va enriqueciendo en sílice. ^3
@@ -407,7 +407,7 @@ idea: Arriba corta, en medio lleva y abajo suelta. Todo depende de la energía q
 - En una crecida, el río la corta y deja un lago en forma de media luna. ^3
 pre: Una casa está en la parte de fuera de un meandro. ¿Qué le puede pasar con los años? | Que el río se coma el terreno => Por fuera va rápido y erosiona. | Que se llene de arena => La arena se queda por dentro. | Que el río se aleje => Se acerca: la curva se exagera.
 ## Dónde acaba lo que lleva
-% cadena [mountain] Montaña: bloques y cantos > [move-down-right] Llanura: arena > [waves] Desembocadura: barro
+% dib 100 56 | poli tierra 2,48 2,8 12,12 26,27 44,34 70,38 98,46 98,48 & poli azul 70,36 98,36 98,45 70,37.6 & curva azul 4,7 12,10.6 26,25.6 44,32.6 70,36.4 & bola g1 17 13 3 gris & bola g2 23 19 2.6 gris & bola g3 28 24 2.2 gris & t 15 52 montaña :: Con mucha pendiente arrastra bloques. Al frenarse, los suelta | bola a1 38 29 1.1 ambar & bola a2 43 30.4 1.1 ambar & bola a3 48 31.4 1.1 ambar & bola a4 53 32 1.1 ambar & bola a5 58 33 1.1 ambar & t 47 52 llanura :: En la llanura ya solo puede con la arena, y la va dejando | poli #a87c4f 70,37 86,37 80,40.4 & linea 74 42 90 42.4 #a87c4f & t 84 52 desembocadura :: El barro llega al mar: si se acumula, forma un delta
 - Al perder pendiente pierde velocidad, y con ella energía. ^0
 - Suelta primero **lo más grueso**; lo fino sigue. ^1
 - Al salir a un valle ancho deja un **abanico aluvial**; en sus orillas, **terrazas**. ^1
@@ -475,9 +475,9 @@ idea: Una gota abre la cueva y otra la decora. La roca decide el paisaje.
 - Dentro ocurre al revés: la gota pierde $CO_2$ y deja calcita. Arriba, **estalactitas**; abajo, **estalagmitas**. ^2
 - Si el techo se hunde, aparece una **dolina**. ^3
 ## La roca también manda
-% compara filas: Qué le pasa ; Qué paisaje deja | [circle] Granito: Se redondea ; Bolos y berrocales | [droplets] Caliza: Se disuelve ; Cuevas y dolinas | [cloud-rain] Arcilla: Se la lleva la lluvia ; Cárcavas
-- El mismo clima deja paisajes distintos según la roca.
-- El granito acaba en bolas; la caliza, en cuevas; la arcilla, en surcos profundos llamados **cárcavas**.
+% dib 100 56 | linea 2 40 98 40 tierra & bola g1 9 34 6 gris & bola g2 20 33 7 gris & bola g3 29 36 4 gris & bola g4 15 22 5.4 gris & t 17 46 granito & t 17 51 bolos :: Se agrieta en bloques y las esquinas se redondean | poli #d9d2c2 36,40 36,14 47,14 50,19 53,14 65,14 65,40 & +forma #3b3a40 40,38 41,28 48,25 57,26 62,31 61,38 & +poli #d9d2c2 46,25 48,25 47,31 & +poli #d9d2c2 53,25 55,25 54,30 & +poli #d9d2c2 46,38 48,38 47,34 & t 50 46 caliza & t 50 51 cuevas y dolinas :: El agua con CO₂ la disuelve por dentro | poli #c9793f 70,40 70,20 74,14 77,26 80,12 84,28 87,13 90,25 94,15 97,22 97,40 & linea 77 27 76 39 #8a4a1e & linea 84 29 83.4 39 #8a4a1e & linea 90 26 90.6 39 #8a4a1e & t 83.5 46 arcilla & t 83.5 51 cárcavas :: La lluvia se la lleva y abre surcos
+- El mismo clima deja paisajes distintos según la roca. ^0
+- El granito acaba en bolas; la caliza, en cuevas; la arcilla, en surcos profundos llamados **cárcavas**. ^2
 ! Decir que el agua pura disuelve la caliza: hace falta el $CO_2$ que la vuelve ácida.
 pre: Dos montes tienen la misma lluvia. Uno tiene cuevas; el otro, bolas de piedra. ¿Qué cambia? | La roca => Caliza en uno, granito en el otro. | El clima => Es el mismo en los dos. | La edad => No explica formas tan distintas.
 > Bloque de un paisaje de caliza: nombrar lapiaz, dolina, cueva, estalactita.
@@ -713,7 +713,7 @@ pre: Dejar de usar CFC, ¿qué problema arregla? | El agujero de ozono => Por es
 - Los óxidos de **azufre** y **nitrógeno** se convierten en ácidos en las nubes. ^2
 - Puede caer lejos, incluso en otro país. ^3
 ## Un lago que se queda sin aire
-% cadena [sprout] Llegan nitratos y fosfatos > [waves] Crecen muchas algas > [moon] Tapan la luz y mueren > [bug] Las bacterias las descomponen y gastan oxígeno > [fish-off] Mueren los peces
+% dib 100 56 | poli azul 18,20 82,20 74,46 26,46 & w=poli azul 18,20 82,20 74,46 26,46 & poli tierra 2,18 18,18 27,46 73,46 82,18 98,18 98,52 2,52 & fig p1 42 34 7 ambar pez & fig p2 62 30 7 naranja pez & o=bola o1 34 40 1.4 blanco & o=bola o2 52 41 1.4 blanco & o=bola o3 66 40 1.4 blanco & o=bola o4 52 25 1.4 blanco & flecha 6 10 22 20 lima & t 14 6 abono :: El abono del campo llega al agua: nitratos y fosfatos | poli verde 18,19 82,19 80.8,24 19.2,24 & t 50 14 algas :: Con tanto alimento, las algas cubren la superficie | quita w & poli #1f3f86 19.2,24 80.8,24 74,46 26,46 & ico s 90 7 5 ambar sun & bola a1 38 38 1.6 verde & bola a2 48 42 1.6 verde & bola a3 58 40 1.6 verde & bola a4 68 41 1.6 verde :: Abajo no llega la luz. Las algas mueren y caen al fondo | quita o1 o2 o3 o4 & bola b1 34 43 1.8 lila & bola b2 43 44 1.8 lila & bola b3 53 44 1.8 lila & bola b4 63 44 1.8 lila & bola b5 70 43 1.8 lila & t 50 50 bacterias :: Las bacterias se las comen y, al hacerlo, gastan el oxígeno | tinte p1 claro & tinte p2 claro & mueve p1 42 27 & mueve p2 62 27 :: Los peces no mueren envenenados: mueren sin oxígeno
 - Se llama **eutrofización**: exceso de nutrientes. ^0
 - El abono no envenena a los peces. ^1
 - Lo que los mata es la **falta de oxígeno**. ^4
@@ -829,7 +829,7 @@ idea: Una esponja de piedra que se llena despacio y se estropea deprisa.
 - Si se saca más de lo que entra, hay **sobreexplotación** y el nivel baja. ^2
 - Cerca de la costa, el agua del mar ocupa el hueco: **intrusión salina**. El pozo se estropea. ^3
 ## Limpiar el agua usada
-% cadena [grid-3x3] Rejas y arena: pretratamiento > [arrow-down-to-line] Decantar: primario > [bug] Bacterias: secundario > [sparkles] Quitar nutrientes y desinfectar: terciario > [waves] Río o reutilización
+% dib 100 56 | poli #8a7a5c 2,16 19,16 19,38 2,38 & linea 12 13 12 38 tinta & linea 15 13 15 38 tinta & linea 18 13 18 38 tinta & bola d1 5 24 2.4 rojo & bola d2 8 31 1.8 ambar & bola d3 5 34 1.6 verde & t 10.5 44 rejas :: Primero se para lo grande | flecha 19 22 23 22 tinta & poli #93937a 24,16 40,16 40,30 32,38 24,30 & poli #5d4a2c 26,32 38,32 32,38 & t 32 44 posar :: Lo que pesa se queda en el fondo | flecha 40 22 44 22 tinta & poli #74a0a6 45,16 61,16 61,38 45,38 & bola b1 48 24 1.6 lila & bola b2 53 21 1.6 lila & bola b3 58 26 1.6 lila & bola b4 50 31 1.6 lila & bola b5 56 34 1.6 lila & t 53 44 bacterias :: Las bacterias se comen lo que va disuelto | flecha 61 22 65 22 tinta & poli #5bbce0 66,16 80,16 80,38 66,38 & ico l 73 27 4.6 ambar sparkles & t 73 44 desinfectar :: Fuera nitratos, fosfatos y microbios | flecha 80 24 85 27 tinta & forma azul 84,28 90,25 99,28 99,38 92,41 84,37 & fig z 92 33 5 ambar pez & t 92 44 río :: El agua vuelve al río, o se usa para regar
 - Primero se quita lo grande. ^0
 - Después se deja posar lo que pesa. ^1
 - Las **bacterias** se comen la materia orgánica disuelta. ^2

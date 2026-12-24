@@ -463,7 +463,7 @@ idea: Casi toda la electricidad que usas sale de algo que gira.
 = Transformador ideal: $\dfrac{V_1}{V_2}=\dfrac{N_1}{N_2}=\dfrac{I_2}{I_1}$
 pre: El cargador del móvil baja la tensión de 230 V a 5 V. ¿Qué bobina tiene menos vueltas? | La de salida => Menos vueltas, menos tensión. | La de entrada => Es la que recibe los 230 V. | Las dos tienen las mismas => La tensión no cambiaría.
 ## De la central a tu enchufe
-% cadena [factory] La central genera corriente alterna > [chart-no-axes-column-increasing] Un transformador sube la tensión > [utility-pole] Viaja con poca corriente > [plug] Otro la baja para tu casa
+% dib 100 56 | ico c 11 16 7 gris factory & poli azul 4,46 4,42 10,42 10,46 & poli rojo 12,46 12,32 18,32 18,46 & linea 18 16 26 16 tinta & bola la 28 52 1.5 azul & t 38 52 tensión & bola lb 55 52 1.5 rojo & t 67 52 corriente :: La central genera corriente alterna | caja t1 30 16 8 14 ambar & t 30 5 sube :: El transformador sube la tensión, y la corriente baja | linea 34 11 48 9 tinta & linea 48 9 67 11 tinta & linea 43 28 48 5 tinta & linea 53 28 48 5 tinta & linea 42 9 54 9 tinta & linea 45 20 51 20 tinta & poli azul 41,46 41,31 47,31 47,46 & poli rojo 49,46 49,43 55,43 55,46 :: Viaja con mucha tensión y poca corriente: los cables casi no se calientan | caja t2 71 16 8 14 ambar & t 71 5 baja & linea 75 16 83 16 tinta & fig h 91 17 15 ambar casa & poli azul 83,46 83,43 89,43 89,46 & poli rojo 91,46 91,33 97,33 97,46 :: Otro la baja antes de entrar en tu casa
 - Para la misma potencia, más tensión es menos corriente. ^1
 - Y menos corriente es menos calor perdido en los cables: las pérdidas van con $I^2$. ^2
 ej: Una bobina de 50 espiras y 20 cm² es perpendicular a un campo que pasa de 0,4 T a 0 en 0,1 s. ¿Qué fuerza electromotriz media se induce? || $\Delta\Phi=50\cdot(0-0{,}4)\cdot20\cdot10^{-4}=-0{,}04$ Wb. $\varepsilon=-\dfrac{\Delta\Phi}{\Delta t}=0{,}4$ V
@@ -653,7 +653,7 @@ idea: Aire que se aprieta y se separa. El oído cuenta multiplicaciones, no suma
 = Nivel de intensidad: $\beta=10\log\dfrac{I}{I_0}$ con $I_0=10^{-12}\ \text{W/m}^2$
 pre: Un ruido pasa de 60 a 80 dB. ¿Cuánto ha crecido la intensidad? | 100 veces => Dos saltos de 10 dB: 10 por 10. | 20 veces => Los decibelios cuentan multiplicaciones, no sumas. | 2 veces => Cada 10 dB ya son 10 veces más.
 ## Dos altavoces no son el doble de decibelios
-% compara [volume-1] Un altavoz: Intensidad $I$ ; 60 dB | [volume-2] Dos altavoces: Intensidad $2I$ ; 63 dB | [volume-2] Diez altavoces: Intensidad $10I$ ; 70 dB
+% dib 100 56 | linea 3 44 97 44 tinta & poli naranja 9,44 9,40.8 17,40.8 17,44 & poli azul 19,44 19,17 27,17 27,44 & t 18 12 60 dB & t 18 49 1 altavoz :: En naranja, la intensidad. En azul, los decibelios | poli naranja 41,44 41,37.6 49,37.6 49,44 & poli azul 51,44 51,15.6 59,15.6 59,44 & t 50 11 63 dB & t 50 49 2 altavoces :: La intensidad se dobla. Los decibelios suben solo 3 | poli naranja 73,44 73,12 81,12 81,44 & poli azul 83,44 83,12.5 91,12.5 91,44 & t 82 7 70 dB & t 82 49 10 altavoces :: Diez veces más intensidad son solo 10 decibelios más
 - Lo que se suma es la **intensidad**, no los decibelios. ^1
 - El doble de intensidad son solo unos 3 dB más. ^1
 - Diez veces más, 10 dB más. ^2

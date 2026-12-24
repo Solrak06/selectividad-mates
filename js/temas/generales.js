@@ -101,7 +101,7 @@ idea: El espacio se estira, una nube se encoge, un matraz fabrica aminoácidos y
 - En el centro se encendió el Sol; con los restos se formaron los planetas. ^1
 pre: Una patinadora encoge los brazos y gira más rápido. ¿Qué parte de la historia del sistema solar explica? | Cómo se aplanó la nube => Al encogerse giró más deprisa y formó un disco. | Cómo se encendió el Sol => Eso fue por presión y temperatura. | Cómo apareció el agua => No tiene que ver con el giro.
 ## De dónde salió la vida
-% cadena [cloud-lightning] Gases, rayos y sol > [flask-conical] Moléculas orgánicas > [droplets] Se juntan en el agua > [bug] Primeras células
+% dib 100 56 | poli azul 2,36 98,36 98,50 2,50 & bola n1 24 10 5 gris & bola n2 32 8 6.4 gris & bola n3 40 10 5 gris & ico z 32 21 4.4 ambar zap & ico s 88 9 6 ambar sun & t 60 10 gases :: Una Tierra joven: gases, rayos y mucho sol | bola a 52 22 1.8 rojo & bola b 58 26 1.8 verde & bola c 64 21 1.8 lila & bola d 70 27 1.8 rojo & bola e 76 22 1.8 verde & t 64 32 aminoácidos :: La energía junta átomos: Miller y Urey lo lograron en un matraz | mueve a 47 42 & mueve b 51 40 & mueve c 54 43 & mueve d 50 45 & mueve e 46 45.6 :: Caen al agua y se van reuniendo | +arco 50 43 7.4 0 360 blanco & t 70 43 una membrana :: Cuando algo las encierra, hay una primera célula. El camino entero aún no se conoce
 - **Oparin** y **Haldane** propusieron que las primeras moléculas de la vida salieron de gases con la energía de rayos y sol. ^1
 - **Miller y Urey** lo imitaron en un matraz en 1953 y obtuvieron **aminoácidos**. ^1
 - La **panspermia** dice que esas moléculas llegaron del espacio. ^2
@@ -306,7 +306,7 @@ idea: La energía pasa de largo y se va gastando; la materia da vueltas.
 - **Biocenosis**: todos los seres vivos del lugar. ^1
 - Las dos cosas y sus relaciones forman el **ecosistema**. ^2
 ## Quién come a quién
-% cadena [sprout] Hierba: productor > [rabbit] Conejo: consumidor primario > [cat] Lince: consumidor secundario > [bug] Bacterias y hongos: descomponedores
+% dib 100 56 | linea 2 37 98 37 tierra & linea 4 37 3 27 verde & linea 7 37 7 24 verde & linea 10 37 11 26 verde & linea 13 37 12 23 verde & linea 16 37 17 27 verde & ico s 10 8 5 ambar sun & t 10 43 productor :: La hierba fabrica su materia con luz | flecha 19 30 26 30 tinta & ico c 33 30 6 ambar rabbit & t 33 43 primario :: El conejo se la come: la flecha va hacia quien come | flecha 40 30 48 30 tinta & ico l 56 29 7 naranja cat & t 56 43 secundario :: Y el lince se come al conejo | flecha 64 30 77 30 tinta & ico d 85 30 6 lila bug & t 85 43 descomponedores & linea 85 46 85 51 lila & linea 85 51 10 51 lila & flecha 10 51 10 46 lila :: Bacterias y hongos deshacen los restos y devuelven los nutrientes al suelo
 - Los **productores** fabrican su materia con luz. ^0
 - Los **consumidores primarios** comen plantas. ^1
 - Los **secundarios** comen animales. ^2
@@ -667,7 +667,7 @@ ver: dib 100 56 | caja p 50 42 50 16 naranja sopa & linea 50 42 78 8 gris & bola
 # materia-reacciones | Átomos, tabla y enlaces | Materia y reacciones
 idea: Unas cien piezas, ordenadas por protones, que se dan, comparten o reparten electrones.
 ## De qué está hecho todo
-% cadena [circle] Átomo > [circle-dot] Elemento: átomos iguales > [link] Compuesto: átomos distintos unidos > [blend] Mezcla: varias sustancias juntas
+% dib 100 56 | bola a 13 24 5 azul & t 13 44 átomo :: Una sola pieza | bola e0 32 18 3 azul & bola e1 39 18 3 azul & bola e2 46 18 3 azul & bola e3 35.5 24 3 azul & bola e4 42.5 24 3 azul & bola e5 32 30 3 azul & bola e6 39 30 3 azul & bola e7 46 30 3 azul & t 39 44 elemento & t 39 50 todos iguales :: Muchos átomos del mismo tipo: hierro, oro, oxígeno | bola pa 61 16 2.6 rojo & bola pb 58.2 18.4 1.6 blanco & bola pc 63.8 18.4 1.6 blanco & bola qa 68 24 2.6 rojo & bola qb 65.2 26.4 1.6 blanco & bola qc 70.8 26.4 1.6 blanco & bola ra 60 32 2.6 rojo & bola rb 57.2 34.4 1.6 blanco & bola rc 62.8 34.4 1.6 blanco & t 64 44 compuesto & t 64 50 unidos :: Átomos distintos y unidos: agua, siempre dos hidrógenos y un oxígeno | bola sa 82 16 2.6 rojo & bola sb 79.2 18.4 1.6 blanco & bola sc 84.8 18.4 1.6 blanco & bola ua 93 30 2.6 rojo & bola ub 90.2 32.4 1.6 blanco & bola uc 95.8 32.4 1.6 blanco & bola n1 91 14 2.8 azul & bola n2 95 17 2.8 azul & bola n3 81 28 2.8 azul & bola n4 85 31 2.8 azul & t 88 44 mezcla & t 88 50 sin unirse :: Varias sustancias juntas, cada una por su lado: el aire
 - Hay algo más de cien tipos de **átomos**: los elementos. ^1
 - Unidos forman **compuestos**, como el agua. ^2
 - Juntos sin unirse, **mezclas**, como el aire. ^3
@@ -710,9 +710,9 @@ idea: Derretirse no cambia la sustancia; oxidarse, sí. Y los átomos de antes s
 - Al hervir pasa lo mismo: la temperatura se queda quieta. ^3
 - **Gas**: separadas y rápidas. ^4
 ## Cambio físico o cambio químico
-% compara filas: Qué cambia ; Ejemplo | [snowflake] Físico: La forma, no la sustancia ; Hielo que se derrite | [flame] Químico: Aparece otra sustancia ; Hierro que se oxida
-- El hielo derretido sigue siendo agua: cambio **físico**.
-- El óxido ya no es hierro: cambio **químico**, una reacción.
+% dib 100 56 | bola w0 14 14 2.8 cian & bola w1 22 14 2.8 cian & bola w2 30 14 2.8 cian & bola w3 14 22 2.8 cian & bola w4 22 22 2.8 cian & bola w5 30 22 2.8 cian & bola w6 14 30 2.8 cian & bola w7 22 30 2.8 cian & bola w8 30 30 2.8 cian & bola f0 62 32 3.4 gris & bola f1 71 32 3.4 gris & bola f2 80 32 3.4 gris & bola f3 89 32 3.4 gris & bola f4 66.5 24.6 3.4 gris & bola f5 75.5 24.6 3.4 gris & bola f6 84.5 24.6 3.4 gris & bola o1 62 9 2.4 rojo & bola o2 66 9 2.4 rojo & bola o3 82 8 2.4 rojo & bola o4 86 8 2.4 rojo & t 22 42 hielo & t 75.5 42 hierro y oxígeno :: Antes: un cubito de hielo y un clavo al aire | mueve w0 6 33 & mueve w1 13 35 & mueve w2 20 33.6 & mueve w3 9 28 & mueve w4 24 29 & mueve w5 30 35 & mueve w6 17 27.6 & mueve w7 37 33 & mueve w8 33 28.4 & t 22 48 físico: sigue siendo agua :: Se derrite: las mismas moléculas, en otro orden | mueve o1 66.5 29.4 & mueve o2 71 27 & mueve o3 80 27 & mueve o4 84.5 29.4 & tinte f0 tierra & tinte f1 tierra & tinte f2 tierra & tinte f3 tierra & tinte f4 tierra & tinte f5 tierra & tinte f6 tierra & t 75.5 48 químico: ya es óxido :: Se oxida: los átomos se unen de otra manera y sale otra sustancia
+- El hielo derretido sigue siendo agua: cambio **físico**. ^1
+- El óxido ya no es hierro: cambio **químico**, una reacción. ^2
 ## Una reacción: cambiar de pareja
 % dib 100 56 | bola c 18 28 6 gris C & bola h1 10 20 3 papel H & bola h2 26 20 3 papel H & bola h3 10 36 3 papel H & bola h4 26 36 3 papel H & bola o1 44 16 5 rojo O & bola o2 52 16 5 rojo O & bola o3 44 40 5 rojo O & bola o4 52 40 5 rojo O :: Un metano y dos oxígenos | mueve c 70 28 & mueve o1 61 28 & mueve o2 79 28 & mueve o3 32 14 & mueve h1 27 20 & mueve h2 37 20 & mueve o4 32 42 & mueve h3 27 48 & mueve h4 37 48 & t 70 40 $CO_2$ & t 48 14 $H_2O$ & t 48 43 $H_2O$ :: Los mismos átomos, con otras parejas
 - Antes: un metano y dos moléculas de oxígeno. ^0

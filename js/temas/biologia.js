@@ -591,7 +591,7 @@ idea: Una letra, un trozo o un cromosoma entero. Unos no se notan; otros lo camb
 - **Deleción**: se pierde. **Duplicación**: se repite. ^2
 - **Inversión**: se da la vuelta. **Translocación**: pasa a otro cromosoma. ^4
 ## Errores en el número de cromosomas
-% compara [circle] Normal: Dos cromosomas 21 ; 46 en total ; Reparto correcto | [circle-plus] Trisomía 21: Tres cromosomas 21 ; 47 en total ; Síndrome de Down | [layers] Poliploidía: Juegos enteros de más ; Frecuente en plantas ; Trigo: seis juegos
+% dib 100 56 | caja a1 14 22 4.4 20 azul & caja a2 21 22 4.4 20 rosa & t 17.5 40 par 21 normal & t 17.5 46 46 en total :: Uno de cada progenitor: el reparto ha ido bien | caja b1 43 22 4.4 20 azul & caja b2 50 22 4.4 20 rosa & caja b3 57 22 4.4 20 rosa & t 50 40 trisomía 21 & t 50 46 47 en total :: Dos no se separaron en la meiosis: síndrome de Down | caja c1 71 22 2.8 16 lima & caja c2 75.6 22 2.8 16 lima & caja c3 80.2 22 2.8 16 ambar & caja c4 84.8 22 2.8 16 ambar & caja c5 89.4 22 2.8 16 verde & caja c6 94 22 2.8 16 verde & t 82.5 40 trigo & t 82.5 46 seis juegos :: Poliploidía: juegos enteros de más, frecuente en plantas
 - Son mutaciones **genómicas**. ^0
 - Suelen venir de un fallo al separar cromosomas en la meiosis. ^1
 - En el síndrome de Down hay tres cromosomas 21. ^1
@@ -800,7 +800,7 @@ pre: Un virus del catarro no infecta la piel. ¿Qué le falta a la piel? | Su ce
 - Cada vez que ella se divide, lo copia sin saberlo. ^2
 - Un estrés, como la luz ultravioleta, puede despertarlo y pasar al ciclo lítico. ^2
 ## El VIH va al revés
-% cadena [scroll-text] El VIH lleva ARN > [refresh-ccw] La transcriptasa inversa lo pasa a ADN > [dna] Ese ADN se integra en el de la célula > [bug] La célula fabrica virus nuevos
+% dib 100 56 | forma #cfe0ff 97.0,28.0 87.3,45.0 64.0,52.0 40.7,45.0 31.0,28.0 40.7,11.0 64.0,4.0 87.3,11.0 & forma #9db8f5 90.0,31.0 85.9,39.5 76.0,43.0 66.1,39.5 62.0,31.0 66.1,22.5 76.0,19.0 85.9,22.5 & bola v 13 28 8 rojo & linea 20.8 29.6 23.2 30.1 rojo & linea 17.4 34.7 18.7 36.7 rojo & linea 11.4 35.8 10.9 38.2 rojo & linea 6.3 32.4 4.3 33.7 rojo & linea 5.2 26.4 2.8 25.9 rojo & linea 8.6 21.3 7.3 19.3 rojo & linea 14.6 20.2 15.1 17.8 rojo & linea 19.7 23.6 21.7 22.3 rojo & +curva blanco 9,29 11.4,26 14.4,30 17,27 & t 13 43 VIH & t 76 47 núcleo & t 45 12 célula :: Es un virus con ARN, no con ADN | flecha 23 27 34 25 gris & +curva naranja 38,22 42,19 46,22 50,19 54,22 & t 46 16.4 ARN & +curva azul 38,33 42,30 46,33 50,30 54,33 & +curva azul 38,35 42,38 46,35 50,38 54,35 & t 46 42 ADN & +flecha 46 24 46 29 tinta :: La transcriptasa inversa lo copia al revés: de ARN a ADN | +flecha 56 33 64 32 tinta & +linea 66 30 86 30 azul & +linea 66 33 86 33 azul & +linea 73 30 79 30 naranja & +linea 73 33 79 33 naranja :: Ese ADN se cose dentro del de la célula | bola n1 95 9 4 rojo & linea 98.9 9.8 101.3 10.3 rojo & linea 96.8 12.6 97.9 14.7 rojo & linea 93.4 12.6 92.4 14.8 rojo & linea 91.1 10.0 88.8 10.6 rojo & linea 91.8 6.6 89.9 5.1 rojo & linea 94.9 5.0 94.8 2.6 rojo & linea 98.1 6.4 99.9 4.9 rojo & bola n2 97 27 3.4 rojo & linea 100.3 27.7 102.7 28.2 rojo & linea 98.5 30.0 99.6 32.2 rojo & linea 95.6 30.1 94.6 32.3 rojo & linea 93.7 27.8 91.4 28.4 rojo & linea 94.3 24.9 92.4 23.5 rojo & linea 96.9 23.6 96.9 21.2 rojo & linea 99.6 24.8 101.4 23.3 rojo & bola n3 94 48 4 rojo & linea 97.9 48.8 100.3 49.3 rojo & linea 95.8 51.6 96.9 53.7 rojo & linea 92.4 51.6 91.4 53.8 rojo & linea 90.1 49.0 87.8 49.6 rojo & linea 90.8 45.6 88.9 44.1 rojo & linea 93.9 44.0 93.8 41.6 rojo & linea 97.1 45.4 98.9 43.9 rojo :: Y ahora es la propia célula la que fabrica virus
 - Es un **retrovirus**: su material genético es ARN. ^0
 - La **transcriptasa inversa** hace lo contrario de lo normal: de ARN a ADN. ^1
 - Infecta a los linfocitos T colaboradores, los que dirigen las defensas. ^3
@@ -829,7 +829,7 @@ idea: Se copian cada veinte minutos y se pasan genes. También hacen yogur y lim
 - En buenas condiciones, algunas lo hacen cada 20 minutos. ^0
 - Son copias iguales, así que la variedad la consiguen de otra forma. ^2
 ## Cómo se pasan genes
-% compara col filas: Cómo llega el ADN | [link] Conjugación: Por un puente entre dos bacterias | [droplets] Transformación: Lo recogen del medio | [bug] Transducción: Lo lleva un virus
+% dib 100 56 | forma verde 29.0,11.0 25.5,15.5 17.0,17.4 8.5,15.5 5.0,11.0 8.5,6.5 17.0,4.6 25.5,6.5 & forma lima 29.0,33.0 25.5,37.5 17.0,39.4 8.5,37.5 5.0,33.0 8.5,28.5 17.0,26.6 25.5,28.5 & linea 17 17 17 27 verde & bola p 12 11 2.4 ambar & bola q 22 11 2.4 ambar & mueve q 17 12 17 32 20 33 & t 17 46 conjugación & t 17 51 por un puente :: Una le pasa una copia de su plásmido a otra | forma lima 62.0,33.0 58.5,37.5 50.0,39.4 41.5,37.5 38.0,33.0 41.5,28.5 50.0,26.6 58.5,28.5 & +curva azul 42,9 46,6 50,10 54,6 58,9 & flecha 50 13 50 28 azul & t 50 46 transformación & t 50 51 del medio :: Recoge ADN suelto de bacterias muertas | forma lima 95.0,33.0 91.5,37.5 83.0,39.4 74.5,37.5 71.0,33.0 74.5,28.5 83.0,26.6 91.5,28.5 & bola v 83 9 4.6 rojo & linea 83 13 83 20 rojo & linea 83 20 78 26 rojo & linea 83 20 88 26 rojo & +curva blanco 80.6,9.6 82.4,7.6 84,10.4 85.6,8.4 & +curva azul 78,33 81,30.6 84,35 88,32 & t 83 46 transducción & t 83 51 un virus :: Un virus lleva por error ADN de la anterior
 - **Conjugación**: una le pasa un plásmido a otra. ^0
 - **Transformación**: absorben ADN suelto de bacterias muertas. ^1
 - **Transducción**: un bacteriófago lo transporta por error. ^2
@@ -905,7 +905,7 @@ fin: Cortar, pegar, introducir y dejar que se multipliquen.
 # inmunologia | Murallas, alarma y fases de una infección | Microbios y defensas
 idea: Primero la piel, después los que atacan a todos y, al final, los especialistas.
 ## Tres líneas de defensa
-% capas [hand] Primera: piel, mucosas, lágrimas => cierran el paso ; [flame] Segunda: innata => rápida, contra cualquiera ; [target] Tercera: adaptativa => lenta, precisa y con memoria
+% dib 100 56 | poli #f0b58f 30,4 37,4 37,47 30,47 & bola m1 10 12 4 verde & bola m2 18 27 4 verde & bola m3 9 40 4 verde & mueve m1 25 14 12 12 & mueve m3 25 38 11 40 & t 33 52 piel :: La muralla: la mayoría ni entra | mueve m2 44 27 53 25 & bola f 58 25 8.4 lila & +bola g 53.6 25 3.4 verde & t 58 41 célula que come & t 58 52 innata :: Lo que se cuela se lo traga la innata: rápida e igual contra todos | bola m4 86 14 4 rojo & linea 79 31 79 24 azul & linea 79 24 76 19.6 azul & linea 79 24 82.4 19 azul & linea 94 31 93 24 azul & linea 93 24 89.4 19 azul & linea 93 24 96.6 20 azul & t 86 37 anticuerpos & t 86 52 adaptativa :: La adaptativa tarda, pero acierta con ese enemigo y lo recuerda
 - La primera es una muralla: piel, mucosas, ácido del estómago y las bacterias buenas que ya viven ahí. ^0
 - Si algo entra, actúa la **innata**: igual contra todos. ^1
 - Si no basta, llega la **adaptativa**: aprende a reconocer a ese enemigo y lo recuerda. ^2

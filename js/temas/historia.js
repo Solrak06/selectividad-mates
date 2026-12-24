@@ -2,7 +2,7 @@ TEMARIO_DE('historia', String.raw`
 # raices | Antes de Roma | Hasta los Reyes Católicos
 idea: Cazadores, primeras aldeas y barcos que llegan a comprar metales.
 ## Cazar, sembrar, fundir
-% cadena [flame] Paleolítico => cazar y recolectar > [wheat] Neolítico => agricultura y poblados > [hammer] Edad de los Metales => cobre, bronce y hierro
+% dib 100 56 | linea 2 42 98 42 tierra & forma #8b7a6a 3,42 4,22 10,12 20,9 29,18 32,42 & +forma #3b332c 9,42 10,28 17,20 25,28 27,42 & +fig f 18 36 11 naranja fuego & +fig t 18 14.6 6 rojo toro & t 17 47 Paleolítico & t 17 52 cazar :: Grupos que siguen a la comida. Pintan en las cuevas | fig c 44 34 16 tierra casa & linea 55 42 55 32 ambar & bola tr55 55 31 1.3 ambar & linea 58 42 58 32 ambar & bola tr58 58 31 1.3 ambar & linea 61 42 61 32 ambar & bola tr61 61 31 1.3 ambar & linea 64 42 64 32 ambar & bola tr64 64 31 1.3 ambar & t 50 47 Neolítico & t 50 52 sembrar :: Siembran, crían animales y se quedan | poli #a9adb9 71,42 71,28 74,28 74,31 77,31 77,28 80,28 80,31 83,31 83,28 86,28 86,42 & fig e 93 30 24 ambar espada & t 82 47 Metales & t 82 52 fundir :: Cobre, bronce y hierro: aldeas con muralla y con jefes
 - **Paleolítico**: grupos que se mueven detrás de la comida. Restos de **Atapuerca** y pinturas de **Altamira**. ^0
 - **Neolítico**, desde el VI milenio a. C.: agricultura, ganadería y poblados fijos. ^1
 - **Edad de los Metales**: aldeas amuralladas y jefes, como en **Los Millares** y **El Argar**. ^2

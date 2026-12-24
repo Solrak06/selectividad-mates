@@ -91,7 +91,7 @@ ver: ensayo brinell :: La bola apenas deja huella ^0
 # aceros-fases | Aceros, tratamientos y fases | Materiales
 idea: Enfriar de golpe endurece, enfriar despacio ablanda, y un poco de carbono lo cambia todo.
 ## Endurecer el acero
-% cadena [flame] Se calienta al rojo > [droplets] Se enfría de golpe: temple > [thermometer] Se recalienta un poco: revenido > [wrench] Duro y sin romperse
+% dib 100 56 | caja b1 14 20 19 6 rojo & ico f 14 33 5 naranja flame & t 14 44 al rojo :: Se calienta hasta que brilla | poli azul 28,20 49,20 49,38 28,38 & +poli #6d6f7a 31,26 46,26 46,32 31,32 & curva gris 33,17 35,13 33,9 & curva gris 39,17 41,13 39,9 & curva gris 45,17 47,13 45,9 & t 38.5 44 temple & t 38.5 50 duro y frágil :: De golpe al agua: queda muy duro, pero se rompe como el vidrio | caja b3 63 20 19 6 ambar & ico t 63 33 5 ambar thermometer & t 63 44 revenido & t 63 50 menos frágil :: Se calienta otra vez, solo un poco | ico w 87 25 9 gris wrench & t 87 44 herramienta & t 87 50 duro :: Duro y sin romperse
 - El **temple** lo hace muy duro, pero frágil. ^1
 - El **revenido** le quita fragilidad. ^2
 - El **recocido** es lo contrario: enfriar despacio para ablandarlo. ^2
@@ -160,7 +160,7 @@ num: Empujas con 50 N a 0,4 m del punto de giro. ¿Qué momento haces? | 20 | N�
 # reacciones | Equilibrio y reacciones | Estructuras
 idea: Tres ecuaciones, unos apoyos que empujan y un punto bien elegido para sumar momentos.
 ## Tres condiciones para estar quieto
-% cadena [move-horizontal] Nada a los lados > [move-vertical] Nada arriba o abajo > [rotate-cw] Nada que gire
+% dib 100 56 | caja v 50 26 56 5 tierra & poli gris 26,29 22,37 30,37 & poli gris 74,29 70,37 78,37 & flecha 8 26 20 26 rojo & flecha 92 26 80 26 rojo & t 12 20 empuja & t 88 20 empuja :: A los lados: lo que empuja hacia la derecha, igual que lo que empuja hacia la izquierda | flecha 50 8 50 22 azul & flecha 26 48 26 39 verde & flecha 74 48 74 39 verde & t 58 9 peso & t 50 44 apoyos :: Arriba y abajo: los apoyos sostienen justo el peso | +arco 50 26 14 110 165 naranja & +arco 50 26 14 15 70 naranja & t 30 14 giro & t 71 14 giro :: Y nada gira: los momentos hacia un lado y hacia el otro se anulan
 - Las fuerzas horizontales se compensan. ^0
 - Las verticales también. ^1
 - Y los **momentos**: lo que gira hacia un lado, con lo que gira hacia el otro. ^2
@@ -251,9 +251,9 @@ idea: Cuatro tiempos, dos vueltas y una sola explosión. Con chispa o a presión
 = Ciclo Otto: $\eta=1-\dfrac{1}{r^{\gamma-1}}$, siendo $r$ la relación de compresión
 pre: El diésel comprime solo aire y mete el combustible al final. ¿Qué consigue? | Comprimir más => No hay nada que explote antes de tiempo. | Gastar menos aire => Suele usar más. | Trabajar en frío => El aire se calienta muchísimo al comprimirlo.
 ## Gasolina o diésel
-% compara filas: Cómo se enciende ; Compresión | [zap] Otto: Con una chispa ; Unas 10 veces | [flame] Diésel: Solo, al comprimir el aire ; Unas 18 veces
-- En el **Otto**, una **bujía** enciende la mezcla.
-- En el **diésel** se comprime solo aire. Se calienta tanto que, al inyectar el gasóleo, arde.
+% dib 100 56 | linea 16 8 16 48 tinta & linea 40 8 40 48 tinta & linea 16 8 40 8 tinta & linea 60 8 60 48 tinta & linea 84 8 84 48 tinta & linea 60 8 84 8 tinta & a=poli #ffe0b0 17,9 39,9 39,40 17,40 & b=poli #cfe6ff 61,9 83,9 83,40 61,40 & caja p1 28 43 21 6 gris & caja p2 72 43 21 6 gris & linea 28 4 28 11 tinta & linea 72 4 72 11 azul & t 28 53 Otto & t 72 53 diésel :: Un pistón y un cilindro. A la izquierda, mezcla; a la derecha, solo aire | quita a & mueve p1 28 16.4 & poli #ff9f43 17,9 39,9 39,13 17,13 & ico z 28 11 3.4 ambar zap & t 28 30 unas 10 veces & t 50 4 bujía :: Se aprieta la mezcla y una chispa la enciende | quita b & mueve p2 72 14.4 & poli #ff5a3c 61,9 83,9 83,11.2 61,11.2 & ico w 72 9 3 rojo flame & t 72 30 unas 18 veces & t 88 4 inyector :: Se aprieta solo aire. Se calienta tanto que el gasóleo arde al entrar
+- En el **Otto**, una **bujía** enciende la mezcla. ^1
+- En el **diésel** se comprime solo aire. Se calienta tanto que, al inyectar el gasóleo, arde. ^2
 ! Decir que en cada vuelta hay una explosión: hay una cada dos vueltas del cigüeñal.
 > Cálculo de cilindrada y relación de compresión, y comparar Otto con diésel.
 orden: El motor de cuatro tiempos | Admisión > Compresión > Explosión y expansión > Escape
@@ -310,7 +310,7 @@ idea: El calor al revés: con un poco de trabajo se saca de lo frío y se suelta
 - Eficiencia: $30/10=3$.
 = Eficiencia del frigorífico: $\text{COP}=\dfrac{Q_f}{W}$
 ## Por dentro de la nevera
-% ciclo [gauge] Compresor: aprieta y calienta el gas > [flame] Condensador: suelta el calor fuera > [arrow-down-to-line] Válvula: baja la presión > [snowflake] Evaporador: se lleva el calor de dentro | un gas que da vueltas
+% dib 100 56 | poli #cbd8ec 6,3 52,3 52,48 6,48 & t 15 8 dentro & t 93 5 fuera & linea 32 9 84 9 gris & linea 84 9 84 42 gris & linea 84 42 32 42 gris & linea 32 42 32 9 gris & ico p 16 28 6 rojo apple & ico c 64 42 5.4 rojo gauge & bola g 32 42 2.2 rojo & mueve g 57 42 & t 64 52 compresor :: El motor que oyes: aprieta el gas y lo calienta | +curva rojo 84,12 90,16 78,20 90,24 78,28 90,32 84,36 & flecha 91 18 98 14 rojo & flecha 91 30 98 34 rojo & mueve g 84 42 84 9 & t 86 52 condensador :: La rejilla de detrás: suelta el calor a la cocina | poli tinta 59,5.4 69,12.6 69,5.4 59,12.6 & mueve g 64 9 & tinte g cian & t 64 18 válvula :: La presión cae de golpe y el líquido se enfría mucho | +curva cian 32,12 38,16 26,20 38,24 26,28 38,32 32,36 & flecha 22 26 26 25 rojo & mueve g 32 9 32 42 & t 28 52 evaporador :: Al evaporarse roba el calor de la comida. Y vuelta a empezar
 - El **compresor** es lo que oyes. ^0
 - El **condensador** es la rejilla caliente de detrás. ^1
 - Al pasar la **válvula**, el líquido se enfría mucho. ^2
@@ -438,9 +438,9 @@ idea: El aceite reparte la presión por igual. Más superficie, más fuerza y me
 = Continuidad: $S_1v_1=S_2v_2$
 pre: Un río ancho entra en un cañón estrecho. ¿Qué hace el agua? | Corre más => Tiene que pasar la misma cantidad por menos sitio. | Corre menos => Se acumularía sin parar. | Corre igual => Con menos sección no cabría.
 ## Aire o aceite
-% compara filas: Fluido ; Presión habitual ; Punto fuerte | [wind] Neumática: Aire, se comprime ; 6-8 bar ; Rápida y limpia | [droplet] Hidráulica: Aceite, casi no se comprime ; Cientos de bares ; Mucha fuerza y precisión
-- Una puerta de autobús va con **aire**.
-- Una excavadora, con **aceite**.
+% dib 100 56 | linea 14 12 14 44 tinta & linea 14 44 42 44 tinta & linea 42 44 42 12 tinta & linea 58 12 58 44 tinta & linea 58 44 86 44 tinta & linea 86 44 86 12 tinta & poli #dff1ff 14.6,17 41.4,17 41.4,43.4 14.6,43.4 & poli #f0c25a 58.6,17 85.4,17 85.4,43.4 58.6,43.4 & caja p 28 14 26 5 gris & caja q 72 14 26 5 gris & bola a0 19 24 1.7 azul & bola a1 27 32 1.7 azul & bola a2 36 23 1.7 azul & bola a3 20 39 1.7 azul & bola a4 31 40 1.7 azul & bola a5 38 34 1.7 azul & bola o00 61.6 23 1.7 tierra & bola o01 61.6 28 1.7 tierra & bola o02 61.6 33 1.7 tierra & bola o03 61.6 38 1.7 tierra & bola o10 65.8 23 1.7 tierra & bola o11 65.8 28 1.7 tierra & bola o12 65.8 33 1.7 tierra & bola o13 65.8 38 1.7 tierra & bola o20 70.0 23 1.7 tierra & bola o21 70.0 28 1.7 tierra & bola o22 70.0 33 1.7 tierra & bola o23 70.0 38 1.7 tierra & bola o30 74.2 23 1.7 tierra & bola o31 74.2 28 1.7 tierra & bola o32 74.2 33 1.7 tierra & bola o33 74.2 38 1.7 tierra & bola o40 78.4 23 1.7 tierra & bola o41 78.4 28 1.7 tierra & bola o42 78.4 33 1.7 tierra & bola o43 78.4 38 1.7 tierra & bola o50 82.6 23 1.7 tierra & bola o51 82.6 28 1.7 tierra & bola o52 82.6 33 1.7 tierra & bola o53 82.6 38 1.7 tierra & t 28 50 aire & t 72 50 aceite :: Aire a la izquierda, con mucho hueco. Aceite a la derecha, bien apretado | flecha 28 2 28 10 rojo & mueve p 28 27 & mueve a0 19 33 & mueve a1 26 36 & mueve a2 35 33 & mueve a3 20 40 & mueve a4 30 41 & mueve a5 38 39 & t 28 55 puerta de autobús :: El aire se comprime: rápido, limpio y con poca fuerza | flecha 72 2 72 10 rojo & t 72 55 excavadora :: El aceite casi no cede: toda la fuerza pasa, y con precisión
+- Una puerta de autobús va con **aire**. ^1
+- Una excavadora, con **aceite**. ^2
 ! Creer que la prensa regala energía: lo que gana en fuerza lo pierde en recorrido.
 > Interpretar un esquema neumático y explicar el ciclo paso a paso.
 nombra: La prensa hidráulica | 1 | baja 10 cm ; sube 1 cm ; superficie 1 ; superficie 10 ; la misma presión
