@@ -289,7 +289,7 @@ TOPIC({
 <li>En cada punto de unión $x=a$: calcula $f(a)$ con el trozo que incluye el igual, el límite por la izquierda con el trozo de la izquierda y el de la derecha con el de la derecha.</li>
 <li>Impón que coincidan: cada punto de unión da <b>una ecuación</b>. Con dos parámetros y dos puntos de unión sale un sistema.</li>
 <li>Concluye: para qué valores es continua y, para los demás, qué tipo de discontinuidad hay.</li></ol>
-<div data-w="piecewise"></div>
+<div data-w="repara"></div>
 
 <div class="worked"><div class="wt">Ejemplo resuelto · un parámetro</div>
 <p>Estudia, según los valores de $a$, la continuidad de $f(x)=\begin{cases}x^2-a & \text{si } x\lt2\\ ax+1 & \text{si } x\ge2\end{cases}$</p>
@@ -603,7 +603,7 @@ TOPIC({
 <h3>Teorema del Valor Medio (Lagrange)</h3>
 <div class="box def"><b>Teorema del Valor Medio</b>Si $f$ es <b>continua en $[a,b]$</b> y <b>derivable en $(a,b)$</b>, existe al menos un $c\in(a,b)$ tal que $$f'(c)=\frac{f(b)-f(a)}{b-a}$$</div>
 <p><b>Interpretación geométrica:</b> hay un punto donde la <b>tangente es paralela a la secante</b> que une los extremos $(a,f(a))$ y $(b,f(b))$. Interpretación física: si recorres 120 km en 1 hora, en algún instante tu velocímetro marcó exactamente 120 km/h. Rolle es el caso particular $f(a)=f(b)$ (secante horizontal).</p>
-<div data-w="meanValue"></div>
+<div data-w="cuerda"></div>
 <div class="worked"><div class="wt">Ejemplo resuelto · valor medio</div>
 <p>Comprueba que $f(x)=x^3$ cumple las hipótesis del teorema del valor medio en $[0,3]$ y halla el punto $c$.</p>
 <details class="steps"><summary>Ver resolución paso a paso</summary>

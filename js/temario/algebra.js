@@ -323,7 +323,7 @@ $$3\cdot(-1)\begin{vmatrix}2&-1\\1&4\end{vmatrix}+0+2\cdot(-1)\begin{vmatrix}1&2
 
 <h3>Interpretación geométrica</h3>
 <p>Una matriz $2\times2$ transforma el plano: lleva el cuadrado unidad en un paralelogramo de lados las columnas de la matriz. El <b>valor absoluto del determinante es el área</b> de ese paralelogramo, es decir, el factor por el que se multiplican todas las áreas. El <b>signo</b> indica si se conserva la orientación (positivo) o se «da la vuelta» (negativo). Si $|A|=0$, el plano se aplasta sobre una recta o un punto: se pierde información y por eso <b>no hay inversa</b>. En 3D, $|\det|$ es el volumen del paralelepípedo formado por las tres columnas.</p>
-<div data-w="linearMap"></div>
+<div data-w="paralelogramo"></div>
 <div class="box tip"><b>Conexión</b> Esto explica la propiedad 12: aplicar $B$ y luego $A$ multiplica las áreas por $|B|$ y luego por $|A|$, así que $|AB|=|A||B|$. Y explica que $|A^{-1}|=1/|A|$: deshacer una ampliación de área ×2 reduce el área a la mitad.</div>
 
 <div class="box tip"><b>En la PAU de Madrid</b> Los determinantes aparecen en casi todos los ejercicios de Álgebra (inversa, rango, Cramer, discusión). Además cae con frecuencia un ejercicio entero de propiedades: «sabiendo que… calcula» o «calcula $|kA^{-1}B^t|$». Cita la propiedad en cada paso. En determinantes con parámetro, <b>factoriza</b> haciendo ceros en lugar de desarrollar a lo bruto.</div>
@@ -693,7 +693,7 @@ $$\begin{cases}x+y+z=6\\2x-y+z=3\\x+2y-z=2\end{cases}\iff\underbrace{\begin{pmat
 <li><b>Compruebo</b> en las tres ecuaciones originales: $1+2+3=6$ ✓, $2-2+3=3$ ✓, $1+4-3=2$ ✓.</li>
 </ol>
 <p class="result">Resultado: S.C.D., $(x,y,z)=(1,2,3)$.</p></details></div>
-<p>Practica con el widget: cambia los coeficientes y observa cómo los pivotes deciden el tipo de sistema.</p>
+<p>Cambia los coeficientes y observa cómo los pivotes deciden el tipo de sistema.</p>
 <div data-w="gauss"></div>
 
 <h3>Regla de Cramer</h3>
@@ -735,8 +735,8 @@ donde $A_x$ es la matriz $A$ con la columna de $x$ sustituida por la de término
 <div class="box ex"><b>Ejemplo</b> $\begin{cases}x+2y-z=0\\2x+y+z=0\\x-y+2z=0\end{cases}$: $|A|=1(2+1)-2(4-1)-1(-2-1)=3-6+3=0$ ⇒ S.C.I. Sumando las dos primeras, $3x+3y=0\Rightarrow y=-x$; de la primera, $z=x+2y=-x$. Soluciones: $(\lambda,-\lambda,-\lambda)$. Comprobación en la tercera: $\lambda+\lambda-2\lambda=0$ ✓.</div>
 
 <h3>Interpretación geométrica</h3>
-<p><b>En el plano</b> (2 incógnitas): cada ecuación es una recta. S.C.D. = rectas que se cortan en un punto; S.C.I. = rectas coincidentes; S.I. = rectas paralelas (o, con 3 rectas, que no pasan todas por un mismo punto). Mueve el parámetro y observa:</p>
-<div data-w="lines2"></div>
+<p><b>En el plano</b> (2 incógnitas): cada ecuación es una recta. S.C.D. = rectas que se cortan en un punto; S.C.I. = rectas coincidentes; S.I. = rectas paralelas (o, con 3 rectas, que no pasan todas por un mismo punto). Haz ceros en la segunda ecuación: la recta gira, pero el punto de corte no se mueve.</p>
+<div data-w="filas"></div>
 <p><b>En el espacio</b> (3 incógnitas): cada ecuación es un plano. Con tres planos:</p>
 <div class="tw"><table class="t">
 <tr><th>$\operatorname{rg}A$</th><th>$\operatorname{rg}A^*$</th><th>Tipo</th><th>Posición de los tres planos</th></tr>
@@ -994,7 +994,7 @@ TOPIC({
 <li><b>Solución óptima:</b> punto de la región factible donde $z$ alcanza el máximo (o mínimo).</li></ul></div>
 <div class="box def"><b>Teorema fundamental (de los vértices)</b> Si la región factible es <b>acotada</b>, la función objetivo alcanza su máximo y su mínimo, y lo hace en algún <b>vértice</b>. Si lo alcanza en dos vértices consecutivos, lo alcanza en <b>todos los puntos del lado</b> que los une (soluciones múltiples).</div>
 <p><b>Por qué:</b> las <b>rectas de nivel</b> $ax+by=k$ son todas paralelas. Al aumentar $k$, la recta se desplaza; el último punto de la región que toca es el máximo, y ese último contacto siempre ocurre en un vértice (o a lo largo de un lado si la recta es paralela a él). Mueve la recta de nivel en el widget:</p>
-<div data-w="linprog"></div>
+<div data-w="region"></div>
 
 <h3>Método: dos formas de encontrar el óptimo</h3>
 <ol>

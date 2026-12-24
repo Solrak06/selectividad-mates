@@ -148,7 +148,7 @@
   });
   function caza(s, i) {
     if (!s.B[i] || !s.B[i].v) return; s.B[i].v = false; s.c++; if (s.c < 8) return;
-    const V = s.B.filter(b => b.v), q = V.filter(b => b.o).length / V.length, n = Math.round(lim(q, .04, .96) * 24); s.G++; s.c = 0; s.B = nace(24, s.G).map((b, i, A) => ({ ...b, o: A.filter(c => c.k < b.k).length < n })); s.h = [...s.h, Math.round(n / 24 * 100)].slice(-12);
+    const V = s.B.filter(b => b.v), q = V.filter(b => b.o).length / V.length, n = Math.round(lim(q, .1, .9) * 24); s.G++; s.c = 0; s.B = nace(24, s.G).map((b, i, A) => ({ ...b, o: A.filter(c => c.k < b.k).length < n })); s.h = [...s.h, Math.round(n / 24 * 100)].slice(-12);
   }
 
   const ENZ = { pepsina: ['Pepsina, del estómago', 2], amilasa: ['Amilasa, de la saliva', 7], tripsina: ['Tripsina, del intestino', 8] }, act = s => s.rota ? 0 : Math.exp(-(((s.pH - ENZ[s.z][1]) / 1.5) ** 2)) * (s.T <= 37 ? Math.exp(-(((s.T - 37) / 17) ** 2)) : Math.exp(-(((s.T - 37) / 9) ** 2)));

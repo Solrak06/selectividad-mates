@@ -138,8 +138,8 @@ $$\bar X\sim N\!\left(\mu,\ \frac{\sigma}{\sqrt n}\right).$$</li>
 <li><b>Teorema Central del Límite (TCL)</b>: si la población <b>no es normal</b> (o no sabemos cómo es) pero tiene media $\mu$ y desviación $\sigma$, y la muestra es grande ($n\ge30$), entonces <b>aproximadamente</b>
 $$\bar X\approx N\!\left(\mu,\ \frac{\sigma}{\sqrt n}\right).$$</li>
 </ul></div>
-<p>El TCL es sorprendente: da igual que la población sea asimétrica, uniforme o rara; al promediar muchos datos, la media acaba teniendo forma de campana. Juega con la simulación: elige la forma de la población y el tamaño $n$ y observa cómo el histograma de las medias se vuelve normal y se estrecha.</p>
-<div data-w="sampling"></div>
+<p>El TCL es sorprendente: da igual que la población sea asimétrica, uniforme o rara; al promediar muchos datos, la media acaba teniendo forma de campana. Tira cada vez más dados y mira cómo la media, que con un dado es plana, se junta en una campana:</p>
+<div data-w="medias"></div>
 <div class="box warn"><b>Justifica siempre la normalidad</b>En el examen escribe por qué usas la normal: «como la población es normal…» o «como $n=64\ge30$, por el Teorema Central del Límite…». Si la población no es normal y $n\lt 30$, no se puede aplicar.</div>
 
 <h3>Método: probabilidades sobre la media muestral</h3>
@@ -347,7 +347,7 @@ $$\bar x=\frac{a+b}{2}\qquad\qquad E=\frac{b-a}{2}.$$
 </ul>
 Frase segura para el examen: «Con un nivel de confianza del $95\,\%$, la media poblacional está entre 40,04 y 43,96 minutos».</div>
 <p>En la simulación cada barra es un intervalo construido con una muestra distinta; las que no cortan la línea de $\mu$ son los «fallos». Cambia el nivel de confianza y $n$ y observa qué ocurre con la amplitud y con el porcentaje de aciertos.</p>
-<div data-w="confidence"></div>
+<div data-w="intervalos"></div>
 
 <h3>Efecto de n y de la confianza en la amplitud</h3>
 <div class="tw"><table class="t">

@@ -409,7 +409,7 @@ $$\mu=np\qquad \sigma^2=npq\qquad \sigma=\sqrt{npq}$$</div>
 <p><b>¿De dónde sale?</b> Una secuencia concreta con $k$ éxitos y $n-k$ fracasos tiene probabilidad $p^kq^{n-k}$ (independencia); hay $\binom nk$ formas de elegir en qué pruebas están los éxitos.</p>
 <p>Recuerda: $\binom nk=\dfrac{n!}{k!(n-k)!}$; por ejemplo $\binom{10}{2}=\dfrac{10\cdot9}{2}=45$, $\binom53=10$.</p>
 <p>Existen tablas de la binomial que dan $P(X=k)$ para valores de $n$ y $p$ habituales ($p\le0{,}5$). Si $p\gt0{,}5$, se cuentan los fracasos: si $X\sim B(n,p)$, entonces $Y=n-X\sim B(n,q)$. En la PAU suele bastar con la calculadora.</p>
-<div data-w="binomial"></div>
+<div data-w="aciertos"></div>
 
 <h3>Cálculos típicos: «al menos», «como mucho», «más de»</h3>
 <div class="tw"><table class="t">

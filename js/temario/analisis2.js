@@ -48,8 +48,8 @@ En $f(x)=\dfrac{1}{x^2}$, la derivada cambia de signo en $x=0$, pero ese punto <
 <li>Concluye: $+$ creciente ↗, $-$ decreciente ↘. Si pasa de ↗ a ↘ en un punto del dominio donde $f$ es continua: <b>máximo</b>; de ↘ a ↗: <b>mínimo</b>; si no cambia: no hay extremo.</li>
 <li>Calcula la ordenada $f(x_0)$ de cada extremo.</li>
 </ol></div>
-<p>La animación siguiente construye la tabla de signos de $f'$ y la traduce a flechas de crecimiento. Cambia la función para practicar:</p>
-<div data-w="signChart" data-o='{"f":"x^3-6x^2+9x+1"}'></div>
+<p>Arriba está $f'$ y debajo se va dibujando $f$. Fíjate en qué hace $f$ cada vez que $f'$ corta al eje:</p>
+<div data-w="leederivada"></div>
 <div class="box tip"><b>Factores que no cambian de signo</b>
 $e^{x}\gt 0$ siempre; $x^2+1\gt 0$ siempre; los cuadrados $(x-a)^2\ge 0$ y los denominadores al cuadrado $(x-1)^2$ son positivos fuera de su raíz. Esos factores <b>no influyen</b> en el signo: estudia solo el resto. Por eso conviene dejar $f'$ factorizada.</div>
 
@@ -429,8 +429,8 @@ Por un mismo lado ($+\infty$ o $-\infty$) no puede haber a la vez AH y AO.</div>
 </table></div>
 <div class="box tip"><b>Posición respecto a la asíntota</b>
 Estudia el signo de $f(x)-(mx+n)$ (o de $f(x)-L$) para $x$ muy grande y muy negativo: si es positivo, la curva va <b>por encima</b>. En una racional, es el signo del resto entre el divisor.</div>
-<p>Practica con distintas funciones racionales y exponenciales:</p>
-<div data-w="asymptotes"></div>
+<p>Cambia el grado de arriba y mira qué asíntotas aparecen:</p>
+<div data-w="asintotas"></div>
 <div class="box warn"><b>Errores frecuentes con asíntotas</b>
 <ul><li>Decir que todo cero del denominador es AV: en $f(x)=\frac{x^2-1}{x-1}$, $x=1$ es una discontinuidad <b>evitable</b> (la función es $x+1$ con un agujero en $(1,2)$).</li>
 <li>Olvidar estudiar $-\infty$ y $+\infty$ por separado con exponenciales, logaritmos o raíces.</li>
@@ -908,7 +908,7 @@ Usamos $t$ como variable de integración para no confundirla con el extremo $x$.
 Si $f$ es continua en $[a,b]$, la función $F(x)=\int_a^x f(t)\,dt$ es derivable en $(a,b)$ y
 $$F'(x)=f(x).$$
 Es decir, $F$ es una primitiva de $f$. (De aquí se deduce la regla de Barrow.)</div>
-<div data-w="accumulate"></div>
+<div data-w="acumula"></div>
 <div class="box def"><b>Límites variables (regla de la cadena)</b>
 Si $G(x)=\displaystyle\int_{h(x)}^{g(x)}f(t)\,dt$ con $f$ continua y $g$, $h$ derivables:
 $$G'(x)=f\big(g(x)\big)\,g'(x)-f\big(h(x)\big)\,h'(x).$$</div>
