@@ -32,7 +32,7 @@
   const re = (x, y, w, h, r, c, o = {}) => `<rect x="${f1(x)}" y="${f1(y)}" width="${f1(Math.max(0, w))}" height="${f1(Math.max(0, h))}" rx="${r}" fill="${c}"${o.c ? ` stroke="${o.c}" stroke-width="${o.g || 3}"` : ''}${o.op !== undefined ? ` opacity="${(+o.op).toFixed(2)}"` : ''}${o.x || ''}/>`;
   const fl = (x1, y1, x2, y2, c = C.ti, g = 4, o = {}) => { const a = Math.atan2(y2 - y1, x2 - x1), l = g * 2.8; return li(x1, y1, x2, y2, c, g, o) + via(`M${f1(x2 - l * Math.cos(a - .55))},${f1(y2 - l * Math.sin(a - .55))}L${f1(x2)},${f1(y2)}L${f1(x2 - l * Math.cos(a + .55))},${f1(y2 - l * Math.sin(a + .55))}`, { c, g, op: o.op }); };
   // rótulo con fondo; no se sale del cuadro si se le da W
-  const cha = (x, y, t, o = {}) => { const f = o.f || 16, w = ancho(t, f, o.b || 700) + 20, h = f + 14; if (o.W) x = lim(x, w / 2 + 4, o.W - w / 2 - 4); return re(x - w / 2, y - h / 2, w, h, h / 2.6, o.bg || C.ca, o.bo ? { c: o.bo, g: 2 } : {}) + tx(x, y, t, { f, b: o.b || 700, c: o.c || (o.bg ? '#1b1b1f' : C.ti) }); };
+  const cha = (x, y, t, o = {}) => { const f = o.f || 16, w = ancho(t, f, o.b || 700) + 20, h = f + 14; if (o.W) x = lim(x, w / 2 + 4, o.W - w / 2 - 4); return re(x - w / 2, y - h / 2, w, h, h / 2.6, o.bg || C.ca, o.bo ? { c: o.bo, g: 2 } : {}) + tx(x, y, t, { f, b: o.b || 700, c: o.c || (/^#/.test(o.bg || '') ? '#1b1b1f' : C.ti) }); };
   // el punto que se agarra
   const asa = (k, x, y, c = C.k) => `<g data-a="${k}" class="asa">${ci(x, y, 30, 'transparent')}${ci(x, y, 15, c, { c: C.ca, g: 5 })}${ci(x, y, 5, C.ca)}</g>`;
   const tac = (k, dentro, nombre, on) => `<g data-t="${esc(k)}" class="tac" tabindex="0" role="button" aria-label="${esc(nombre)}"${on === undefined ? '' : ` aria-pressed="${!!on}"`}>${dentro}</g>`;
@@ -41,7 +41,7 @@
   // ejes con escala distinta en x y en y; px y py, cada cuánto va una raya
   const ejes = (W, H, x0, x1, y0, y1, o = {}) => {
     const l = o.l ?? 10, r = o.r ?? 10, t = o.t ?? 12, b = o.b ?? 28, kx = (W - l - r) / (x1 - x0), ky = (H - t - b) / (y1 - y0), X = x => l + (x - x0) * kx, Y = y => H - b - (y - y0) * ky, e0 = lim(0, y0, y1), x00 = lim(0, x0, x1); let g = '';
-    for (let x = Math.ceil(x0 / (o.px || 1)) * (o.px || 1); x <= x1 + 1e-9; x += o.px || 1) { g += li(X(x), t, X(x), H - b, cas(x, 0) ? C.t2 : C.l1, cas(x, 0) ? 2.5 : 1); if (!o.mudo) g += tx(X(x), Math.min(Y(e0) + (o.baja || 16), H - 10), es(x), { f: 13, c: C.t2 }); }
+    for (let x = Math.ceil(x0 / (o.px || 1)) * (o.px || 1); x <= x1 + 1e-9; x += o.px || 1) { g += li(X(x), t, X(x), H - b, cas(x, 0) ? C.t2 : C.l1, cas(x, 0) ? 2.5 : 1); if (!o.mudo) { const c = cas(x, 0) && y0 < 0; g += tx(X(x) - (c ? 7 : 0), Math.min(Y(e0) + (o.baja || 16), H - 10), es(x), { f: 13, c: C.t2, a: c ? 'd' : '' }); } }
     if (o.py !== 0) for (let y = Math.ceil(y0 / (o.py || 1)) * (o.py || 1); y <= y1 + 1e-9; y += o.py || 1) { g += li(l, Y(y), W - r, Y(y), cas(y, 0) ? C.t2 : C.l1, cas(y, 0) ? 2.5 : 1); if (!cas(y, 0) && !o.muda) g += tx(X(x00) - 7, Y(y), es(y), { f: 13, c: C.t2, a: 'd' }); } else g += li(l, Y(e0), W - r, Y(e0), C.t2, 2.5);
     return { X, Y, g, x: p => x0 + (p - l) / kx, t, b: H - b };
   };
