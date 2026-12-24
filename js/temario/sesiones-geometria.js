@@ -63,7 +63,7 @@ idea: Tres productos, tres preguntas: qué ángulo forman, qué área encierran 
 - El producto escalar da **un número**. Si es positivo, los vectores apuntan hacia el mismo lado. ^1
 - Si es **0**, son perpendiculares. Es lo que más se usa. ^2
 - Si es negativo, se separan más de 90°. ^3
-## Cómo se calcula
+## Cómo se calcula el escalar
 % resuelve \vec u=(1,2,3),\;\vec v=(4,0,-1) => \vec u\cdot\vec v=1\cdot4+2\cdot0+3\cdot(-1) :: primero con primero, segundo con segundo… => \vec u\cdot\vec v=1 => \cos\alpha=\dfrac{\vec u\cdot\vec v}{|\vec u|\,|\vec v|} :: y con esto, el ángulo
 - Multiplica los números que ocupan el mismo sitio y suma. ^1
 - Para el ángulo, divide entre los dos módulos. ^3
@@ -73,7 +73,7 @@ idea: Tres productos, tres preguntas: qué ángulo forman, qué área encierran 
 - Es perpendicular a los dos: por eso sirve para hallar normales. ^2
 - Y su módulo es el área que encierran. ^3
 pre: $\vec u\times\vec v$ mide 10. ¿Cuánto mide el triángulo que forman los dos vectores? | $5$ => Es medio paralelogramo. | $10$ => Es el paralelogramo entero. | $20$ => El triángulo es la mitad, no el doble.
-## Cómo se calcula
+## Cómo se calcula el vectorial
 % matriz 1 0 2 ; 0 1 1 | todo $\vec u=(1,0,2)$ y $\vec v=(0,1,1)$, uno encima del otro | col 1 Tapa la primera: $0\cdot1-2\cdot1=-2$ | col 2 Tapa la segunda y cambia el signo: $-(1\cdot1-2\cdot0)=-1$ | col 3 Tapa la tercera: $1\cdot1-0\cdot0=1$
 - Escribe un vector debajo del otro. ^1
 - Para la primera coordenada, tapa la primera columna y haz el determinante de lo que queda. ^2
