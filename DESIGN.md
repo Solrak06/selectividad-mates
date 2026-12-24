@@ -70,6 +70,7 @@ El dibujo que acompaña a cada apartado (y a muchas preguntas). Se explica con e
 - Los gráficos leen `--ana`, `--geo`, `--ok`… Siempre en `#rrggbb`.
 - Textos en frase normal, sin exclamaciones, sin emojis y sin prometer nada que no esté.
 - La presentación de Universalis usa la interfaz real y las piezas, en la página y en el vídeo. El vídeo no arranca solo con sonido y la página se entiende sin verlo. **Nunca la imagen del profesor.**
+- La presentación de Laboratorio IA es el tapete verde del programa, a sangre y con su cuadrícula. Firma: lo que la rata aprende se extiende en amarillo desde la bandera hacia atrás, y su camino sale en naranja. Las dos demostraciones de debajo son claras también de noche.
 - La web entera se comprueba además en tableta (820 × 1180), en pantalla ancha (2560 × 1300) y en oscuro: son las que más se olvidan.
 - La portada de cada lección enseña al personaje en su mundo, sobre un suelo que llega al borde. El texto no pasa de 640 px y nunca pisa el dibujo.
 - En la línea de apartados de la sesión solo se lee el nombre de la parte en la que estás, o el de la que señalas.

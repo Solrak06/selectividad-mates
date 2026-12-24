@@ -1,0 +1,135 @@
+/* Presentación de Laboratorio IA. Arriba, una rata que aprende de verdad en el navegador (Q-learning, como la del programa): se dibujan paredes y se entrena.
+   Debajo, quitarle apuntes, adivinar cuál de los cuatro personajes aprende antes (con las medidas del programa), capturas y descarga.
+   Los personajes salen de js/lapiz.js. Solo cuenta lo que el programa hace de verdad. */
+(function () {
+  'use strict';
+  const { $, $$ } = N, { QUIETO } = PIEZAS, IMG = 'data/ialab/', WEB = 'https://github.com/Solrak06/laboratorio-ia', ZIP = WEB + '/releases/latest/download/Laboratorio-IA-Windows.zip';
+  const T = '#17211D', DX = [0, 1, 0, -1], DY = [-1, 0, 1, 0], mil = n => String(n).replace(/\B(?=(\d{3})+$)/g, '.');
+  let parar = [], cuaderno = null;   // cuaderno: el mapa y lo aprendido arriba, que se usa en la demostración de debajo
+
+  function vista(app) {
+    sale(); app.innerHTML = `<div class="lab-ia">
+      <section class="tapete" aria-label="Presentación"><canvas data-tap tabindex="0" role="application" aria-label="Circuito. Muévete con las flechas y pulsa espacio para poner o quitar una pared"></canvas>
+        <div class="tap-t"><h1 data-h>Mira cómo aprende una IA</h1><p data-p></p></div><div class="hueco" data-hueco></div>
+        <div class="tap-b"><div class="fila" data-ac><button class="btn" data-ent>Entrenar</button><a class="enlace" href="#descargar" data-baja>Descargar<span> el programa</span></a><button class="enlace" data-otra hidden>Empezar de cero</button></div>
+          <div class="marcha" data-mar hidden><p><b data-np></b><span data-nx></span></p><svg viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><path data-gr vector-effect="non-scaling-stroke"/></svg></div><p class="oculto" data-e role="status"></p></div></section>
+      <section class="demo" style="--d:#ffd9b8;--dt:#1b1b1f"><div><h2>Arráncale hojas del cuaderno</h2><p>La rata apunta en cada casilla hacia dónde le fue bien. Eso es todo lo que sabe. Toca una casilla para quitarle ese apunte y mira si sigue llegando.</p><div class="fila"><button class="btn" data-arr>Arrancar 8 al azar</button><button class="enlace" data-dev hidden>Devolverlas</button></div></div>
+        <div><canvas class="libreta" data-hoj role="img" aria-label="El cuaderno de la rata: una flecha en cada casilla que conoce"></canvas><p class="llega" data-lle role="status"></p></div></section>
+      <section class="demo vuelta" style="--d:#cfe9e2;--dt:#1b1b1f"><div><h2>¿Quién aprende antes?</h2><p>Cuatro personajes, cuatro maneras de aprender que se usan de verdad. Elige quién crees que necesitará menos prácticas.</p><div class="pest" role="group" aria-label="Lección" data-lec></div><p class="dice" data-dice role="status"></p></div><div class="corre" data-cor></div></section>
+      <section class="dentro-u"><h2>Por dentro</h2><div class="pest" role="group" aria-label="Pantallas">${PANT.map(([k, n], i) => `<button data-pa="${k}" aria-pressed="${!i}">${n}</button>`).join('')}<button data-osc aria-pressed="false">Modo oscuro</button></div><div class="pest-u"><img data-pant src="${IMG}lecciones.webp" width="1440" height="810" loading="lazy" alt="${PANT[0][2]}"></div>
+        <p class="pie-u" data-pie role="status">${PANT[0][3]}</p><p class="small muted">Capturas reales del programa. La teoría, para el examen, está en <a href="#/m/tecnologia/informatica-emergente">Cómo aprende una máquina</a>, de Tecnología.</p></section>
+      <section class="baja" id="descargar"><div><h2>Descargar</h2><p class="entra" style="margin-top:0">Laboratorio IA es gratis y su código está a la vista. Funciona sin conexión y lo que haces se queda en tu ordenador.</p><div class="fila"><a class="btn" href="${ZIP}">Descargar para Windows</a><a class="enlace" href="${WEB}" target="_blank" rel="noopener">Ver en GitHub</a></div><p class="small muted" style="margin-top:14px">Windows 10 u 11 de 64 bits. 46 MB.</p></div>
+        <ol><li>Descomprime el archivo en una carpeta.</li><li>Abre <b>Laboratorio IA.exe</b>. No hay que instalar nada.</li><li>Si Windows avisa de que no conoce el programa, pulsa <b>Más información</b> y <b>Ejecutar de todas formas</b>. Pasa porque no está firmado.</li></ol></section></div>`;
+    cuaderno = null; tapete($('.tapete', app)); hojas(app); carrera(app); pantallas(app);
+    $('[data-baja]', app).onclick = e => { e.preventDefault(); $('.baja', app).scrollIntoView({ behavior: QUIETO() ? 'auto' : 'smooth' }); };
+  }
+
+  /* ---------- aprender: una tabla con lo que vale cada movimiento en cada casilla ---------- */
+  const crea = (C, R, muro, ini, fin) => ({ C, R, muro, ini, fin, q: new Float32Array(C * R * 4), eps: .3 });
+  const pared = (m, x, y) => x < 0 || y < 0 || x >= m.C || y >= m.R || m.muro.has(y * m.C + x);
+  const vale = (q, s) => Math.max(q[s * 4], q[s * 4 + 1], q[s * 4 + 2], q[s * 4 + 3]);
+  function elige(q, s, eps) { if (Math.random() < eps) return Math.random() * 4 | 0; const v = vale(q, s), l = [0, 1, 2, 3].filter(a => q[s * 4 + a] === v); return l[Math.random() * l.length | 0]; }
+  function mueve(m, s, a) { const x = s % m.C + DX[a], y = (s / m.C | 0) + DY[a]; return pared(m, x, y) ? s : y * m.C + x; }
+  function apunta(m, s, a, n) { const fin = n === m.fin, r = fin ? 1 : n === s ? -.05 : -.01, i = s * 4 + a; m.q[i] += .5 * (r + (fin ? 0 : .97 * vale(m.q, n)) - m.q[i]); }
+  function corto(m) { const d = new Map([[m.ini, 0]]), c = [m.ini]; for (const s of c) { if (s === m.fin) return d.get(s); for (let a = 0; a < 4; a++) { const n = mueve(m, s, a); if (!d.has(n)) { d.set(n, d.get(s) + 1); c.push(n); } } } return 0; }
+  function intento(m, q, tope, eps) { let s = m.ini; const p = [s]; while (s !== m.fin && p.length <= tope) { s = mueve(m, s, elige(q, s, eps)); p.push(s); } return p; }
+  const examen = (m, q = m.q, tope = corto(m) * 2 + 10) => { return Array.from({ length: 10 }, () => intento(m, q, tope, .05)); }, llegan = (m, l) => l.filter(p => p.at(-1) === m.fin).length;
+  /* sin animación: lo que hace falta para que la segunda demostración tenga un cuaderno lleno aunque no se haya entrenado arriba */
+  function deGolpe(m) { let n = 0, bien = 0; const tope = m.C * m.R * 4; while (bien < 3 && n < 4000) { let s = m.ini; for (let k = 0; k < tope && s !== m.fin; k++) { const a = elige(m.q, s, m.eps), z = mueve(m, s, a); apunta(m, s, a, z); s = z; } m.eps = Math.max(.03, m.eps * .97); if (++n % 8 === 0) bien = llegan(m, examen(m)) >= 9 ? bien + 1 : 0; } return n; }
+
+  const mapa = (movil, R = movil ? 8 : 9) => { const C = movil ? 9 : 12, w = new Set(), x = movil ? 4 : 6; for (let y = 1; y < R - 1; y++) w.add(y * C + x); if (!movil) { w.add(3 * C + 3); w.add(3 * C + 4); w.add(6 * C + 8); w.add(6 * C + 9); } else { w.add(3 * C + 2); w.add((R - 3) * C + 6); } return crea(C, R, w, (R - 2) * C + 1, C + C - 2); };
+
+  /* ---------- dibujo del tablero, común a las dos demostraciones ---------- */
+  const flecha = (c, x, y, t, a, col) => { c.save(); c.translate(x, y); c.rotate(a * Math.PI / 2); c.beginPath(); c.moveTo(0, t * .2); c.lineTo(0, -t * .2); c.moveTo(-t * .13, -t * .06); c.lineTo(0, -t * .2); c.lineTo(t * .13, -t * .06); c.strokeStyle = col; c.lineWidth = Math.max(1.6, t * .055); c.lineCap = c.lineJoin = 'round'; c.stroke(); c.restore(); };
+  function muroEn(c, m, x, y, ox, oy, t) { // vista en tres cuartos: tapa blanca y canto; entre dos paredes seguidas no hay raya
+    const X = ox + x * t, Y = oy + y * t, h = t * .4, si = (a, b) => a >= 0 && b >= 0 && a < m.C && b < m.R && m.muro.has(b * m.C + a), ab = si(x, y + 1); c.fillStyle = '#fff'; c.fillRect(X, Y - h, t + .5, t + .5); if (!ab) { c.fillStyle = '#d9d4c4'; c.fillRect(X, Y + t - h, t + .5, h); }
+    c.beginPath(); const L = (a, b, d, e) => { c.moveTo(a, b); c.lineTo(d, e); }, base = ab ? Y + t - h : Y + t; if (!si(x, y - 1)) L(X, Y - h, X + t, Y - h); if (!si(x - 1, y)) L(X, Y - h, X, base); if (!si(x + 1, y)) L(X + t, Y - h, X + t, base); if (!ab) { L(X, Y + t - h, X + t, Y + t - h); L(X, Y + t, X + t, Y + t); } c.strokeStyle = T; c.lineWidth = Math.max(1.4, t * .045); c.lineCap = 'round'; c.stroke();
+  }
+  const lienzo = cv => { const d = Math.min(2, devicePixelRatio || 1), w = cv.clientWidth, h = cv.clientHeight; if (cv.width !== Math.round(w * d) || cv.height !== Math.round(h * d)) { cv.width = Math.round(w * d); cv.height = Math.round(h * d); } const c = cv.getContext('2d'); c.setTransform(d, 0, 0, d, 0, 0); c.clearRect(0, 0, w, h); return [c, w, h]; };
+  /* un reloj que solo corre con el lienzo a la vista; pinta(t) devuelve false cuando basta con ir despacio (parpadeo y cola) */
+  function reloj(el, pinta) { let raf = 0, ve = false, ult = 0, lento = false; const f = n => { raf = 0; if (!el.isConnected || !ve) return; if (!lento || n - ult > 90) { ult = n; lento = pinta(n / 1000) === false; } raf = requestAnimationFrame(f); }, va = () => { if (ve && !raf && !QUIETO()) raf = requestAnimationFrame(f); else if (QUIETO()) pinta(1); }; const io = new IntersectionObserver(l => { ve = l[0].isIntersecting; va(); }); io.observe(el); parar.push(() => { io.disconnect(); cancelAnimationFrame(raf); }); return { ya: () => { lento = false; if (QUIETO()) pinta(1); else va(); } }; }
+
+  /* ---------- el tapete ---------- */
+  function tapete(E) {
+    const cv = $('[data-tap]', E), H = $('[data-hueco]', E), P = $('[data-p]', E), h1 = $('[data-h]', E), ent = $('[data-ent]', E), otra = $('[data-otra]', E), baja = $('[data-baja]', E), mar = $('[data-mar]', E), dice = $('[data-e]', E);
+    const movil = () => E.clientWidth < 760, nuevo = () => mapa(movil(), movil() ? Math.max(7, Math.min(10, Math.floor(H.clientHeight / (H.clientWidth / 9) - .4))) : 9); let m = nuevo(), t, ox, oy, modo = 'quieta', sobre = -1, foco = false, s, n = 0, notas = [], cam = [], t0 = 0, ant = 0, sal = null, golpe = 0, dir = 1, cara = 'duda';
+    const INI = 'La rata no sabe llegar a la bandera y nadie se lo va a explicar. Toca el tapete para poner paredes y pulsa Entrenar.';
+    const mide = () => { const a = E.getBoundingClientRect(), b = H.getBoundingClientRect(); t = Math.floor(Math.min(b.width / m.C, b.height / (m.R + .4))); const x = Math.round(b.left - a.left + (b.width - t * m.C) / 2), y = Math.round(b.top - a.top + (b.height - t * (m.R + .4)) / 2 + t * .4); ox = oy = t;
+      /* el lienzo cubre solo el tablero y una casilla alrededor; la cuadrícula del resto es fondo fijo y no se repinta */
+      cv.style.cssText = `left:${x - t}px;top:${y - t}px;width:${t * (m.C + 2)}px;height:${t * (m.R + 2)}px`; for (const [k, v] of [['--t', t], ['--gx', x % t], ['--gy', y % t]]) E.style.setProperty(k, v + 'px'); };
+    const botones = k => { mar.hidden = k !== 'marcha'; $('[data-ac]', E).hidden = k === 'marcha'; ent.hidden = k === 'fin'; baja.hidden = k === 'sabe'; baja.className = k === 'fin' ? 'btn' : 'enlace'; otra.hidden = k === 'nueva'; };
+    const quieta = (txt, k) => { modo = 'quieta'; s = m.ini; sal = null; cam = []; cara = 'duda'; P.textContent = txt; botones(k); const hay = corto(m); ent.disabled = !hay; if (!hay) P.textContent = 'Así no hay camino. Quita alguna pared.'; R.ya(); };
+
+    function pon(i, si) { if (i === m.ini || i === m.fin) return; if (si) m.muro.add(i); else m.muro.delete(i); }
+    const cambia = () => { if (modo === 'entrena') return; const sabe = n > 0; cuaderno = null; dispatchEvent(new Event('lab-mapa')); quieta(sabe ? 'Has cambiado el circuito. ¿Le servirá lo que ya sabe? Entrena otra vez.' : INI, sabe ? 'sabe' : 'nueva'); };
+    /* con el dedo: un toque pone o quita y arrastrar de lado pinta; de arriba abajo sigue moviendo la página */
+    const casilla = e => { const r = cv.getBoundingClientRect(), x = Math.floor((e.clientX - r.left - ox) / t), y = Math.floor((e.clientY - r.top - oy) / t); return x < 0 || y < 0 || x >= m.C || y >= m.R ? -1 : y * m.C + x; };
+    let tr = null; cv.onpointerdown = e => { const i = casilla(e); if (i < 0 || modo === 'entrena' || e.button) return; foco = false; tr = { i, si: !m.muro.has(i), x: e.clientX, y: e.clientY, antes: new Set(m.muro), va: e.pointerType !== 'touch' }; try { cv.setPointerCapture(e.pointerId); } catch (x) { } if (tr.va) { pon(i, tr.si); R.ya(); } };
+    cv.onpointermove = e => { const i = casilla(e); if (i !== sobre) { sobre = e.pointerType === 'touch' ? -1 : i; cv.style.cursor = i >= 0 && modo !== 'entrena' ? 'pointer' : ''; R.ya(); } if (!tr) return; if (!tr.va && Math.abs(e.clientX - tr.x) > 8) { tr.va = true; pon(tr.i, tr.si); } if (tr.va && i >= 0) { pon(i, tr.si); R.ya(); } };
+    cv.onpointerup = () => { if (!tr) return; if (!tr.va) pon(tr.i, tr.si); tr = null; cambia(); }; cv.onpointercancel = () => { if (tr) { m.muro = tr.antes; tr = null; R.ya(); } }; cv.onpointerleave = () => { sobre = -1; R.ya(); };
+    cv.onkeydown = e => { const a = ['ArrowUp', 'ArrowRight', 'ArrowDown', 'ArrowLeft'].indexOf(e.key); if (a >= 0) { e.preventDefault(); if (!foco || sobre < 0) sobre = m.ini; else { const x = sobre % m.C + DX[a], y = (sobre / m.C | 0) + DY[a]; if (x >= 0 && y >= 0 && x < m.C && y < m.R) sobre = y * m.C + x; } foco = true; dice.textContent = `Fila ${(sobre / m.C | 0) + 1}, columna ${sobre % m.C + 1}, ${sobre === m.ini ? 'la rata' : sobre === m.fin ? 'la bandera' : m.muro.has(sobre) ? 'pared' : 'libre'}`; R.ya(); } else if ((e.key === ' ' || e.key === 'Enter') && sobre >= 0 && modo !== 'entrena') { e.preventDefault(); pon(sobre, !m.muro.has(sobre)); cambia(); dice.textContent = m.muro.has(sobre) ? 'Pared puesta' : 'Casilla libre'; } };
+
+    /* entrenar: la primera práctica se ve paso a paso y después cada vez van más deprisa */
+    let q0 = 0, enEsta = 0; const tope = () => m.C * m.R * 4;
+    ent.onclick = () => { if (modo === 'entrena') return; modo = 'entrena'; m.eps = .3; q0 = n; notas = [0]; s = m.ini; enEsta = 0; cam = []; sal = null; t0 = 0; botones('marcha'); P.textContent = 'Prueba al azar. Si llega, premio; si choca, un poco menos.'; dice.textContent = 'Entrenando'; pintaGr(); if (QUIETO()) while (modo === 'entrena') unPaso(); R.ya(); };
+    otra.onclick = () => { n = 0; const w = m.muro, C = m.C, F = m.R; m = nuevo(); if (C === m.C && F === m.R) m.muro = w; mide(); h1.textContent = 'Mira cómo aprende una IA'; cuaderno = null; dispatchEvent(new Event('lab-mapa')); quieta(INI, 'nueva'); ent.focus({ preventScroll: true }); };
+    const pintaGr = () => { const x = i => notas.length < 2 ? 0 : i / (notas.length - 1) * 100; $('[data-gr]', E).setAttribute('d', notas.map((v, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)} ${(28 - v * 2.6).toFixed(1)}`).join('')); $('[data-np]', E).textContent = `Práctica ${mil(Math.max(1, n - q0))}`; $('[data-nx]', E).textContent = `Llega ${notas.at(-1)} de cada 10 veces`; };
+    function unPaso() { // un movimiento; al acabar la práctica, cada ocho hay examen
+      const a = elige(m.q, s, m.eps), z = mueve(m, s, a); apunta(m, s, a, z); if (a % 2) dir = a === 1 ? 1 : -1; const r = { de: s, a, z }; s = z; enEsta++; if (s !== m.fin && enEsta < tope()) return r;
+      s = m.ini; enEsta = 0; n++; m.eps = Math.max(.03, m.eps * .97); if ((n - q0) % 8 === 0) { notas.push(llegan(m, examen(m))); if (notas.length > 3 && notas.slice(-3).every(v => v >= 9)) acaba(); else if (n - q0 > 4000) { P.textContent = 'Este circuito se le resiste. Prueba con menos paredes.'; botones('sabe'); modo = 'quieta'; } } return r;
+    }
+    function acaba() { modo = 'va'; cam = intento(m, m.q, 400, 0); sal = null; s = m.ini; t0 = 0; cuaderno = m; dispatchEvent(new Event('lab-mapa')); h1.textContent = 'Ha aprendido sola'; P.textContent = `En ${mil(n - q0)} prácticas, repitiendo lo que le daba premio. En amarillo, lo que sabe. Cambia una pared y verás.`; dice.textContent = P.textContent; botones('fin'); if (QUIETO()) { modo = 'llega'; s = m.fin; } }
+
+    const R = reloj(E, now => {
+      const dt = Math.min(.3, now - ant); ant = now; const [c] = lienzo(cv); let px = null, fase = 0, hop = 0; golpe = Math.max(0, golpe - dt);
+      if (modo === 'entrena') { t0 += dt; const len = .1; if (t0 < 2.6) { if (!sal) sal = { ...unPaso(), t: 0 }; sal.t += dt; while (sal.t >= len && modo === 'entrena') { if (sal.de === sal.z) golpe = .22; sal = { ...unPaso(), t: sal.t - len }; } } else { sal = null; let k = Math.min(900, 2 ** ((t0 - 2.6) * 2.4)) | 0; while (k-- >= 0 && modo === 'entrena') unPaso(); } pintaGr(); cara = golpe ? 'mareo' : 'fija'; fase = now * 14; }
+      else if (modo === 'va') { t0 += dt; const u = t0 / .13, i = Math.min(cam.length - 1, u | 0); if (i >= cam.length - 1) { modo = 'llega'; s = m.fin; } else { s = cam[i]; const z = cam[i + 1], d = z % m.C - s % m.C; if (d) dir = d; sal = { de: s, z, a: 0, t: (u - i) * .1 }; } cara = 'fija'; fase = now * 14; }
+      if (sal && modo !== 'llega') { const u = Math.min(1, sal.t / .1), A = [sal.de % m.C, sal.de / m.C | 0], B = sal.de === sal.z ? [A[0] + DX[sal.a] * .3 * Math.sin(u * Math.PI), A[1] + DY[sal.a] * .3 * Math.sin(u * Math.PI)] : [A[0] + (sal.z % m.C - A[0]) * u, A[1] + ((sal.z / m.C | 0) - A[1]) * u]; px = B; hop = Math.sin(u * Math.PI) * .12; } else px = [s % m.C, s / m.C | 0]; if (modo === 'llega') { cara = 'feliz'; fase = 0; }
+      c.fillStyle = 'rgba(255,255,255,.05)'; c.fillRect(ox, oy, t * m.C, t * m.R); c.strokeStyle = 'rgba(255,255,255,.5)'; c.lineWidth = 2; c.strokeRect(ox, oy, t * m.C, t * m.R);
+      for (let i = 0; i < m.C * m.R; i++) { const v = vale(m.q, i); if (v <= .015 || m.muro.has(i) || i === m.fin) continue; const x = ox + i % m.C * t, y = oy + (i / m.C | 0) * t, k = Math.min(1, v * 1.1) ** .75; c.fillStyle = `rgba(255,201,60,${(.1 + k * .84).toFixed(3)})`; c.fillRect(x + 1, y + 1, t - 2, t - 2); if (modo === 'quieta' || !cam.includes(i)) flecha(c, x + t / 2, y + t / 2, t, [0, 1, 2, 3].find(a => m.q[i * 4 + a] === v), k > .42 ? 'rgba(23,33,29,.85)' : 'rgba(255,255,255,.85)'); }
+      if (cam.length && modo !== 'quieta') { c.beginPath(); cam.forEach((p, i) => c[i ? 'lineTo' : 'moveTo'](ox + (p % m.C + .5) * t, oy + ((p / m.C | 0) + .5) * t)); c.strokeStyle = '#ff6a2b'; c.lineWidth = t * .12; c.lineJoin = c.lineCap = 'round'; c.stroke(); }
+      if (sobre >= 0 && modo !== 'entrena' && (foco ? document.activeElement === cv : true)) { c.strokeStyle = '#ffc93c'; c.lineWidth = 3; c.strokeRect(ox + sobre % m.C * t + 1.5, oy + (sobre / m.C | 0) * t + 1.5, t - 3, t - 3); }
+      const l = LAPIZ.nuevo(c), fy = m.fin / m.C | 0; for (let y = 0; y < m.R; y++) { if (y === fy) { l.empezar(ox + (m.fin % m.C + .42) * t, oy + (y + .8) * t, t * 1.15); LAPIZ.meta(l, .5, '', now); } for (let x = 0; x < m.C; x++) if (m.muro.has(y * m.C + x)) muroEn(c, m, x, y, ox, oy, t); if (Math.round(px[1]) === y) { const X = ox + (px[0] + (modo === 'llega' ? 0 : .5)) * t, Y = oy + (px[1] + .88) * t; l.empezar(X, Y - hop * t, t * 1.12); LAPIZ.rata(l, .5, cara, now, fase, dir, modo === 'llega' ? 'arriba' : modo === 'quieta' ? 'cuaderno' : ''); if (modo === 'quieta' && !n) { l.empezar(X + t * .5, Y - t * 1.02, t * .55); LAPIZ.pregunta(l, .5, '', now); } } }
+      return modo !== 'entrena' && modo !== 'va' ? false : true;
+    });
+    mide(); quieta(INI, 'nueva'); const ro = new ResizeObserver(() => { if (movil() !== (m.C === 9)) { n = 0; m = nuevo(); h1.textContent = 'Mira cómo aprende una IA'; cuaderno = null; dispatchEvent(new Event('lab-mapa')); mide(); quieta(INI, 'nueva'); } else mide(); R.ya(); }); ro.observe(E); ro.observe(H); parar.push(() => ro.disconnect());
+  }
+
+  /* ---------- el cuaderno: quitar apuntes y ver si sigue llegando ---------- */
+  function hojas(app) {
+    const cv = $('[data-hoj]', app), lle = $('[data-lle]', app), arr = $('[data-arr]', app), dev = $('[data-dev]', app); let m, q, faltan, prueba = [], t0 = 0, propio = null;
+    const mio = () => { propio = mapa(app.clientWidth < 760); deGolpe(propio); return propio; };
+    const cuenta = () => { prueba = examen(m, q, corto(m) + 8); t0 = 0; const k = llegan(m, prueba); lle.innerHTML = `<b>${k} de 10</b> ${faltan.size ? `veces llega con ${faltan.size === 1 ? 'una hoja' : faltan.size + ' hojas'} menos` : 'veces llega con el cuaderno entero'}`; };
+    const pon = () => { m = cuaderno || mio(); q = m.q.slice(); faltan = new Set(); dev.hidden = true; arr.disabled = false; cv.style.aspectRatio = `${m.C}/${m.R + .4}`; cuenta(); R.ya(); };
+    arr.onclick = () => { const l = []; for (let i = 0; i < m.C * m.R; i++) if (i !== m.fin && !m.muro.has(i) && !faltan.has(i) && vale(m.q, i) > .015) l.push(i); for (let k = 0; k < 8 && l.length; k++) { const i = l.splice(Math.random() * l.length | 0, 1)[0]; faltan.add(i); q.fill(0, i * 4, i * 4 + 4); } arr.disabled = !l.length; dev.hidden = false; cuenta(); R.ya(); };
+    cv.onclick = e => { const r = cv.getBoundingClientRect(), t = r.width / m.C, x = (e.clientX - r.left) / t | 0, y = Math.floor((e.clientY - r.top) / t - .4), i = y * m.C + x; if (y < 0 || y >= m.R || x >= m.C || i === m.fin || m.muro.has(i) || vale(m.q, i) <= .015) return; if (faltan.delete(i)) q.set(m.q.subarray(i * 4, i * 4 + 4), i * 4); else { faltan.add(i); q.fill(0, i * 4, i * 4 + 4); } dev.hidden = !faltan.size; cuenta(); R.ya(); };
+    dev.onclick = () => { pon(); arr.focus({ preventScroll: true }); };
+    let ant = 0; const R = reloj(cv, now => {
+      t0 = QUIETO() ? 9 : t0 + Math.min(.05, now - ant); ant = now; const [c, W] = lienzo(cv), t = W / m.C, oy = t * .4; c.fillStyle = '#fbfaf7'; c.fillRect(1, oy, W - 2, t * m.R - 1); c.beginPath(); for (let x = 1; x < m.C; x++) { c.moveTo(x * t, oy); c.lineTo(x * t, oy + t * m.R); } for (let y = 1; y < m.R; y++) { c.moveTo(0, oy + y * t); c.lineTo(W, oy + y * t); } c.strokeStyle = '#e4e0d4'; c.lineWidth = 1; c.stroke();
+      for (let i = 0; i < m.C * m.R; i++) { if (m.muro.has(i) || i === m.fin) continue; const x = i % m.C * t, y = oy + (i / m.C | 0) * t, v = vale(m.q, i); if (faltan.has(i)) { c.fillStyle = '#ffd9b8'; c.fillRect(x + 1, y + 1, t - 1, t - 1); continue; } if (v > .015) flecha(c, x + t / 2, y + t / 2, t, [0, 1, 2, 3].find(a => m.q[i * 4 + a] === v), T); }
+      const u = Math.min(1, t0 / 1.4); c.lineWidth = t * .1; c.lineJoin = c.lineCap = 'round'; c.strokeStyle = 'rgba(255,106,43,.34)'; prueba.forEach((p, k) => { const d = (k - 4.5) * t * .035, hasta = Math.max(2, Math.ceil(p.length * u)); c.beginPath(); p.slice(0, hasta).forEach((s, i) => c[i ? 'lineTo' : 'moveTo']((s % m.C + .5) * t + d, oy + ((s / m.C | 0) + .5) * t + d)); c.stroke(); });
+      const l = LAPIZ.nuevo(c); for (let y = 0; y < m.R; y++) { if (y === (m.fin / m.C | 0)) { l.empezar((m.fin % m.C + .42) * t, oy + (y + .8) * t, t * 1.15); LAPIZ.meta(l, .5, '', now); } for (let x = 0; x < m.C; x++) if (m.muro.has(y * m.C + x)) muroEn(c, m, x, y, 0, oy, t); if (y === (m.ini / m.C | 0)) { l.empezar((m.ini % m.C + .5) * t, oy + (y + .88) * t, t * 1.12); LAPIZ.rata(l, .5, faltan.size && llegan(m, prueba) < 9 ? 'triste' : 'normal', now, 0, 1, 'cuaderno'); } }
+      c.strokeStyle = T; c.lineWidth = 3; c.strokeRect(1.5, oy + 1.5, W - 3, t * m.R - 3); return u < 1;
+    });
+    pon(); addEventListener('lab-mapa', pon); parar.push(() => removeEventListener('lab-mapa', pon));
+  }
+
+  /* ---------- la carrera: medidas del programa (cuatro pruebas por casilla; el valor central) ---------- */
+  const QUIEN = [['cubo', 'El cubo', 'Una red de neuronas', 'el cubo'], ['rata', 'La rata', 'Un cuaderno con premios', 'la rata'], ['persona', 'La persona', 'Imitar a las mejores', 'la persona'], ['coche', 'El coche', 'Evolución: heredar y mutar', 'el coche']];
+  const LECC = [['El muro', [128, 276, 496, 1140]], ['Pasillos', [472, 72, 1056, 3780]], ['La ronda', [576, 376, -2, -3]], ['El laberinto', [312, 44, 1472, 2520]]];
+  function carrera(app) {
+    const L = $('[data-lec]', app), C = $('[data-cor]', app), D = $('[data-dice]', app); let k = 0, yo = -1, gana = -1;
+    C.innerHTML = QUIEN.map(([id, n, como], i) => `<button data-q="${i}" aria-pressed="false"><canvas width="1" height="1" aria-hidden="true" data-c="${id}"></canvas><span><b>${n}</b><small>${como}</small></span><i><u></u></i><output></output></button>`).join('');
+    const pon = nueva => { L.innerHTML = LECC.map(([n], i) => `<button data-l="${i}" aria-pressed="${i === k}">${n}</button>`).join(''); const v = LECC[k][1], max = Math.max(...v); gana = yo < 0 ? -1 : v.indexOf(Math.min(...v.filter(x => x > 0))); $$('button', C).forEach((b, i) => { b.setAttribute('aria-pressed', i === yo); b.classList.toggle('gana', i === gana); b.classList.toggle('falla', yo >= 0 && v[i] < 0); $('u', b).style.transform = `scaleX(${yo < 0 ? 0 : v[i] < 0 ? 1 : Math.max(.012, v[i] / max)})`; $('output', b).textContent = yo < 0 ? '' : v[i] < 0 ? `falla ${-v[i]} de 4` : mil(v[i]); });
+      D.textContent = yo < 0 ? '' : `${yo === gana ? 'Acertaste' : 'No'}: en ${LECC[k][0]} gana ${QUIEN[gana][3]}, con ${mil(v[gana])} prácticas. ${k === 2 ? 'Hay un zombi que patrulla, y a dos se les atraganta.' : 'Ninguno gana siempre: prueba otra lección.'}`; if (nueva) R.ya(); };
+    L.onclick = e => { const b = e.target.closest('[data-l]'); if (!b) return; k = +b.dataset.l; yo = -1; pon(true); $(`[data-l="${k}"]`, L).focus({ preventScroll: true }); }; C.onclick = e => { const b = e.target.closest('[data-q]'); if (b) { yo = +b.dataset.q; pon(true); } };
+    const cs = $$('canvas', C), R = reloj(C, now => { cs.forEach((cv, i) => { const [c, W, H] = lienzo(cv), l = LAPIZ.nuevo(c), id = QUIEN[i][0], falla = yo >= 0 && LECC[k][1][i] < 0; l.empezar(W * (id === 'coche' ? .48 : .5), H * .95, H * (id === 'coche' ? .74 : id === 'persona' ? .84 : .82)); LAPIZ[id](l, .5, i === gana ? 'feliz' : falla ? 'mareo' : yo >= 0 ? 'normal' : 'fija', now + i * .7, i === gana ? now * 9 : 0, 1, id === 'rata' && i === gana ? 'arriba' : undefined); }); return gana < 0 ? false : true; });
+    pon();
+  }
+
+  /* ---------- capturas ---------- */
+  const PANT = [['lecciones', 'Lecciones', 'Inicio de Laboratorio IA: ocho lecciones en historieta y los cuatro personajes', 'Ocho lecciones. Cada una plantea una pregunta y la respuesta la descubres probando.'], ['historieta', 'Historieta', 'Una lección contada en viñetas antes de probarla', 'La idea se cuenta en tres viñetas y se prueba al momento.'], ['cerebro', 'Su cerebro', 'La red de neuronas del cubo mientras practica, con botones para apagar neuronas', 'Ves las neuronas encenderse mientras decide. Tócalas para apagarlas y mira qué deja de saber.'], ['construir', 'Construir', 'El editor de circuitos, con paredes, lava, queso, semáforo y zombi', 'Pinta tu circuito con paredes, lava, queso, semáforos y zombis, y pon a los cuatro a aprenderlo.']];
+  function pantallas(app) { const im = $('[data-pant]', app), o = $('[data-osc]', app); let k = 0, os = false; const pon = () => { im.src = `${IMG}${PANT[k][0]}${os ? '-oscuro' : ''}.webp`; im.alt = PANT[k][2]; $('[data-pie]', app).textContent = PANT[k][3]; }; $$('[data-pa]', app).forEach((b, i) => { b.onclick = () => { k = i; $$('[data-pa]', app).forEach(x => x.setAttribute('aria-pressed', x === b)); pon(); }; }); o.onclick = () => { os = !os; o.setAttribute('aria-pressed', os); pon(); }; }
+  function sale() { parar.forEach(f => f()); parar = []; }
+  window.IALAB = { vista, sale };
+})();

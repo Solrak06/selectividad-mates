@@ -1,0 +1,27 @@
+/* Página de Laboratorio IA (js/ialab.js). Usa .demo, .dentro-u, .baja y .pest de styles.css; aquí solo lo suyo.
+   El tapete es el del programa: verde, con la cuadrícula hasta los bordes. Lo que la rata sabe sale en amarillo y su camino, en naranja. */
+.lab-ia{--k:#ff6a2b}.lab-ia .demo{--ink:#1b1b1f;--ink-2:#3d3d47;--mesa:#fff;--suave:rgba(255,255,255,.62)}  /* las dos demostraciones son claras también de noche */
+.tapete{position:relative;display:grid;grid-template:"t h" minmax(0,1fr) "b h" minmax(0,1fr)/minmax(0,5fr) minmax(0,7fr);gap:28px 56px;height:calc(100vh - var(--alto));height:calc(100dvh - var(--alto));min-height:600px;padding:32px var(--mar);background:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px) var(--gx,0) var(--gy,0)/var(--t,60px) var(--t,60px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px) var(--gx,0) var(--gy,0)/var(--t,60px) var(--t,60px),#1e5b4b;color:#fff;overflow:hidden}
+.tapete canvas{position:absolute;max-width:none;touch-action:pan-y;outline-offset:-8px}
+.tap-t,.tap-b{position:relative;pointer-events:none}.tap-t{grid-area:t;align-self:end}.tap-b{grid-area:b}.tap-b :is(a,button){pointer-events:auto}
+.tapete h1{font-size:clamp(44px,min(5.8vw,10.5vh),92px);line-height:.94;margin-bottom:22px}.tapete p{font-size:20px;line-height:1.42;max-width:36ch}
+.hueco{grid-area:h;pointer-events:none;min-height:0}
+.tapete .btn{background:#ff6a2b;color:#17211d}.tapete .btn:hover{background:#ff8450}.tapete .btn:disabled{background:rgba(255,255,255,.22);color:#fff}.tapete .enlace{color:#fff}.tapete :focus-visible{outline-color:#ffc93c}
+.marcha{max-width:420px}.marcha p{display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:17px;max-width:none;font-variant-numeric:tabular-nums}.marcha b{font:800 28px/1 var(--s)}
+.marcha svg{display:block;width:100%;height:64px;margin-top:10px;border-bottom:2px solid rgba(255,255,255,.35)}.marcha path{fill:none;stroke:#ff8450;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.libreta{display:block;width:100%;height:auto;cursor:pointer}.llega{margin-top:14px;font-size:19px!important;max-width:none!important}.llega b{font:800 30px/1 var(--s);font-variant-numeric:tabular-nums;margin-right:4px}
+.lab-ia .demo.vuelta{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.demo .btn:disabled{opacity:.5}.demo .pest{margin-top:24px}.dice{margin-top:20px;min-height:4.3em;font-weight:600}
+.pie-u{margin:18px 0 4px;font-size:21px;line-height:1.4;max-width:60ch}
+.corre{display:grid}.corre button{display:grid;grid-template-columns:104px minmax(0,1fr) 5.4em;grid-template-rows:auto auto;column-gap:20px;align-items:center;text-align:left;padding:10px 14px 12px;border-radius:20px;transition:background-color .15s}
+.corre button+button{border-top:2px solid rgba(27,27,31,.14);border-top-left-radius:0;border-top-right-radius:0}.corre canvas{grid-row:1/3;width:104px;height:96px}
+.corre span{align-self:end}.corre b{display:block;font:700 23px/1.15 var(--s)}.corre small{display:block;font-size:16px;line-height:1.3}
+.corre i{grid-column:2;display:block;height:14px;margin-top:8px;border-radius:7px;background:rgba(27,27,31,.12);overflow:hidden}.corre u{display:block;height:100%;background:#1b1b1f;transform:scaleX(0);transform-origin:0 0;transition:transform .7s var(--c)}
+.corre output{grid-area:1/3/3/4;font:800 26px/1.05 var(--s);text-align:right;font-variant-numeric:tabular-nums}.corre .gana u{background:#d9481a}.corre .falla u{background:repeating-linear-gradient(115deg,#1b1b1f 0 5px,transparent 5px 11px)}.corre .falla output{font-size:18px}
+.corre button[aria-pressed=true]{background:rgba(255,255,255,.6)}@media(hover:hover){.corre button:hover{background:rgba(255,255,255,.4)}.corre button[aria-pressed=true]:hover{background:rgba(255,255,255,.6)}}
+@media(max-width:1000px){.lab-ia .demo,.lab-ia .demo.vuelta{grid-template-columns:minmax(0,1fr);gap:32px;padding:64px var(--mar)}.lab-ia .demo.vuelta>div:first-child{order:0}.dice{min-height:0}}
+@media(max-width:1000px) and (orientation:portrait){.tapete{grid-template:"t" auto "h" minmax(0,1fr) "b" auto/minmax(0,1fr);gap:24px;max-height:980px}.tapete p{max-width:46ch}.marcha{max-width:none}}
+@media(max-width:760px){.tapete{grid-template:"t" auto "h" minmax(0,1fr) "b" auto/minmax(0,1fr);gap:14px;height:calc(100dvh - 124px);min-height:500px;padding:14px 20px 18px}.tapete h1{font-size:clamp(36px,10.4vw,46px);margin-bottom:10px}.tapete p{font-size:17px;line-height:1.38}.tap-t{align-self:start}.tap-b{min-height:66px;align-self:end}.tapete .fila{flex-wrap:nowrap;gap:0 18px}.tapete .btn span{display:none}.tapete .enlace{font-size:16px}
+  .marcha{max-width:none}.marcha p{font-size:16px}.marcha b{font-size:22px}.marcha svg{height:34px;margin-top:6px}.lab-ia .demo{padding:48px 20px}
+  .corre button{grid-template-columns:76px minmax(0,1fr) auto;column-gap:14px;padding:8px 6px 10px}.corre canvas{width:76px;height:72px}.corre b{font-size:20px}.corre small{font-size:15px}.corre output{font-size:21px}.corre .falla output{font-size:16px;max-width:4.4em}}
+@media(max-width:940px) and (max-height:480px) and (orientation:landscape){.tapete{grid-template:"t h" minmax(0,1fr) "b h" auto/minmax(0,1fr) minmax(0,1fr);gap:8px 20px;min-height:220px;padding:10px var(--mar)}.tapete h1{font-size:30px;margin-bottom:6px}.tapete p{font-size:15px;line-height:1.3}.tap-t{align-self:center}}
+[data-vista=ia-lab] #app{padding:0}
