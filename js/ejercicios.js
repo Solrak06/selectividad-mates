@@ -23,7 +23,7 @@
       const l = cr.trim(); let x; if (!l) return;
       if ((x = l.match(/^# (\S+)$/))) { T = M[x[1]] = M[x[1]] || []; return; }
       if ((x = l.match(/^caso: (.+)$/))) { T.push(u = { k: 'caso', e: x[1], P: null, s: [], clave: '' }); return; }
-      if ((x = l.match(/^r(?: (num|hueco))?: (.+)$/))) { u.P = TIPO[x[1] || ''](x[2]); return; }
+      if ((x = l.match(/^r(?: (num|hueco))?: (.+)$/))) { if (u.P) throw new Error(`Ejercicios de ${m}: dos preguntas en el mismo caso: «${l.slice(0, 80)}»`); u.P = TIPO[x[1] || ''](x[2]); return; }
       if ((x = l.match(/^s: (.+)$/))) { u.s.push(x[1]); return; }
       if ((x = l.match(/^clave: (.+)$/))) { u.clave = x[1]; return; }
       if ((x = l.match(/^caza: (.+?) \| (.+)$/))) { T.push(u = { k: 'caza', n: x[1], t: trozos(x[2]) }); return; }
