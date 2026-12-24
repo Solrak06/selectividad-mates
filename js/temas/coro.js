@@ -395,7 +395,7 @@ idea: El idioma, los instrumentos y el tema del texto casi siempre delatan el g�
 - **Kyrie**, **Gloria**, **Credo**, **Sanctus**, **Agnus Dei**. ^4
 - Es el **ordinario**: el texto no cambia nunca. ^4
 ## Motete y madrigal
-% compara col filas: Texto ; Idioma ; Rasgo | [church] Motete: religioso ; latín ; sereno, imitativo | [heart] Madrigal: amoroso o poético ; italiano ; pinta cada palabra
+% dib 100 56 | ico i 25 10 7 ambar church & fig a 9 31 22 azul persona & fig b 20 31 22 azul mujer & fig c 31 31 22 azul persona & fig d 42 31 22 azul mujer & t 25 50 motete, en latín :: Para rezar: las voces entran una detrás de otra, serenas | linea 51 6 51 52 gris & ico h 76 10 7 rojo heart & fig e 60 31 22 rosa mujer & fig f 71 31 22 rosa persona & fig g 82 31 22 rosa mujer & fig k 93 31 22 rosa persona & t 76 50 madrigal, en italiano :: Para el salón: habla de amor y pinta cada palabra
 - **Motete**: sacro, en latín, voces que se imitan. ^0
 - **Madrigal**: profano, en italiano, muy expresivo. ^1
 pre: Cinco voces cantan en italiano sobre un amor que duele. ¿Qué es? | Un madrigal => Profano y muy expresivo. | Un motete => Sería sacro y en latín. | Un oratorio => Tendría orquesta y contaría una historia.
@@ -438,10 +438,10 @@ idea: Una buena definición dice qué es, en qué se distingue y pone un ejemplo
 - El **rasgo** que la separa de las demás. ^1
 - Un **ejemplo**. ^2
 ## Mal, regular y bien
-% compara filas: Definición de *empaste* | [x] Mal: es cuando cantan bien | [minus] Regular: las voces suenan juntas | [check] Bien: fusión de las voces en un solo sonido, igualando vocales, volumen y vibrato
-- «Es cuando cantan bien» **no distingue** nada. ^1
+% dib 100 56 | fig p0 14 40 22 rojo persona & fig p1 32 40 22 ambar mujer & fig p2 50 40 22 verde persona & fig p3 68 40 22 azul mujer & fig p4 86 40 22 lila persona & bola b0 14 13 3.4 rojo & bola b1 32 22 5.4 ambar & bola b2 50 10 2.8 verde & bola b3 68 20 4.6 azul & bola b4 86 14 3.6 lila & vibra b0 1.1 0.7 & vibra b1 0.6 1.2 & vibra b2 1.1 1.2 & vibra b3 0.6 0.7 & vibra b4 1.1 1.2 :: Mal: «es cuando cantan bien». No dice qué hay que oír | ! fig p0 14 40 22 rojo persona & fig p1 32 40 22 ambar mujer & fig p2 50 40 22 verde persona & fig p3 68 40 22 azul mujer & fig p4 86 40 22 lila persona & bola b0 14 16 4.4 rojo & bola b1 32 16 4.4 ambar & bola b2 50 16 4.4 verde & bola b3 68 16 4.4 azul & bola b4 86 16 4.4 lila :: Regular: «las voces suenan juntas». Pero cada una con su color | ! fig p0 14 40 22 azul persona & fig p1 32 40 22 azul mujer & fig p2 50 40 22 azul persona & fig p3 68 40 22 azul mujer & fig p4 86 40 22 azul persona & caja s 50 16 80 9 azul un solo sonido :: Bien: fusión de las voces, con vocales, volumen y vibrato iguales
+- «Es cuando cantan bien» **no distingue** nada. ^0
 - «Suenan juntas» vale para cualquier coro. ^1
-- La buena dice **qué** y **cómo**. ^1
+- La buena dice **qué** y **cómo**. ^2
 ## Comentar lo que suena
 % cadena [users] Quién canta => voces, solista, coro > [layers] Cómo se juntan => textura > [type] Texto => idioma, silábico o melismático > [activity] Cómo se mueve => ritmo, matices > [calendar] De cuándo => época, género
 - De lo que **se oye** a lo que **se deduce**. ^4

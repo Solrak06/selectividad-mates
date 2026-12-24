@@ -667,11 +667,11 @@ idea: *Worked* and *wanted* don't end the same way. *Lose* and *miss* don't eith
 - Si preguntan por el sonido, **dilo en voz baja**. No mires las letras.
 pre: ¿Cuál rima con *blue*? | *through* => Se escribe distinto y suena igual. | *though* => Rima con *go*. | *tough* => Rima con *stuff*.
 ## Se parecen y no son lo mismo
-% tabla Palabra ; Se usa para ; Y para lo otro / sensible ; alguien sensato ; sensible: sensitive / forget ; olvidar un dato ; dejarse algo en casa: leave / lose ; perder las llaves ; perder el tren: miss / win ; ganar un partido ; ganar un sueldo: earn | fila 1 | fila 2 | fila 3 | fila 4
-- *Sensitive* llora con las películas; *sensible* lleva paraguas. ^1
-- *I **left** my keys at home*: con lugar, *leave*. ^2
-- El tren se te escapa: ***miss***. ^3
-- Un sueldo se gana trabajando: ***earn***. ^4
+% dib 100 56 | poli azul 15,15 17.5,9.5 24,7 30.5,9.5 33,15 & linea 24 14 24 32 tinta & fig a 16 33 27 verde persona & t 22 51 sensible & fig b 74 33 27 rosa mujer & +bola l1 71.7 27.5 1 azul & +bola l2 76.3 28.5 1 azul & ico c 91 16 5 gris clapperboard & t 76 51 sensitive :: Uno lleva paraguas por si acaso. Otra llora con las películas | ! fig c 26 25 36 ambar casa & ico k 26 35 4.4 azul key & flecha 44 34 58 34 gris & fig p 70 31 28 verde persona & t 50 51 I left my keys at home :: Con un lugar detrás, *leave*. *Forget* es olvidar un dato | ! fig t 62 27 26 rojo tranvia & flecha 80 36 95 36 gris & fig p 14 31 28 verde persona & t 50 51 I missed the train :: Un tren se pierde con *miss*. Las llaves, con *lose* | ! ico m 14 20 8 azul briefcase & flecha 24 20 34 20 gris & ico d 44 20 8 ambar coins & t 29 38 earn a salary & ico g 80 20 9 verde trophy & t 80 38 win a match :: Trabajando, *earn*. Compitiendo, *win*
+- *Sensitive* llora con las películas; *sensible* lleva paraguas. ^0
+- *I **left** my keys at home*: con lugar, *leave*. ^1
+- El tren se te escapa: ***miss***. ^2
+- Un sueldo se gana trabajando: ***earn***. ^3
 ! Pronunciar una sílaba de más en *worked* o *stopped*: solo se añade tras *t* o *d*.
 > A veces se pide una palabra con el mismo sonido o la terminación *-ed* que suena distinta.
 parejas: No las confundas | win = ganar un partido ; earn = ganar un sueldo ; borrow = pedir prestado ; lend = prestar ; remind = recordar algo a alguien

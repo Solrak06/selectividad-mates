@@ -608,7 +608,7 @@ pre: En un mapa de posicionamiento hay un hueco: «muy caro y de mala calidad».
 - Primero, el **problema**. «¿Pagaría alguien por esto?» ^0
 - Después, el plan, los datos, el análisis y el **informe**. ^4
 ## Datos de otros o datos tuyos
-% compara col filas: Quién los recogió ; Coste ; Ejemplos | [library] Secundarias: otra persona, antes ; bajo ; INE, informes, tus ventas | [mic] Primarias: tú, para esto ; alto ; encuesta, entrevista, observación
+% dib 100 56 | ico l 16 20 9 azul library & ico g 38 12 5 azul chart-column & ico h 38 28 5 azul file-text & flecha 48 20 64 24 azul & fig t 78 28 28 verde persona & t 24 41 INE, informes, tus ventas & t 78 48 tú :: Secundarias: otra persona ya las recogió. Baratas y rápidas | ! fig t 16 28 28 verde persona & ico m 31 21 5 rojo mic & fig a 58 17 18 gris persona & fig b 72 17 18 gris mujer & fig c 86 17 18 gris persona & fig d 65 39 18 gris mujer & fig e 79 39 18 gris persona & flecha 53 26 39 23 rojo & t 16 48 tú :: Primarias: las recoges tú para tu pregunta. Caras y a medida
 - Se empieza por las **secundarias**: ya existen y son baratas. ^0
 - Si no contestan tu pregunta, vas a las **primarias**. ^1
 - **Encuesta**: muchas personas, preguntas cerradas. **Entrevista**: pocas, y a fondo. **Observación**: mirar sin preguntar. ^1

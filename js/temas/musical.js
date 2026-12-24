@@ -511,7 +511,7 @@ fin: De lo grande a lo pequeño, y siempre con pruebas.
 # derechos-musica | Quién es dueño de una canción | De oído y por escrito
 idea: Hay dos cosas con dueño: la obra y la grabación.
 ## ¿Puedo usar esta canción?
-% cadena [music] La obra => derechos de quien compone y escribe la letra > [disc] La grabación => derechos de quien toca y de quien produce > [key] Permiso => o una licencia que lo dé por adelantado
+% dib 100 56 | ico o 24 14 8 azul file-text & t 24 27 la obra & fig a 17 41 18 azul mujer & fig b 31 41 18 azul persona & t 24 54 música y letra :: Primer dueño: quien compone y quien escribe la letra | linea 50 4 50 54 gris & ico g 76 14 8 naranja disc & t 76 27 la grabación & fig c 69 41 18 naranja persona & fig d 83 41 18 naranja mujer & t 76 54 toca y produce :: Segundo dueño: quien la toca y quien la produce | ico k1 38 14 5 verde key & ico k2 62 14 5 verde key :: Hacen falta los dos permisos, o una licencia que ya los dé
 - Hay dos cosas con dueño: la **obra** y la **grabación**. ^1
 - Una sinfonía de Beethoven es libre. El disco de una orquesta de hoy, no.
 - Para usarla: permiso, o licencia **Creative Commons**. ^2

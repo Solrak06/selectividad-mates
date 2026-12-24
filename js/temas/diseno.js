@@ -97,18 +97,18 @@ escribe: Escribe la memoria breve de una lámpara de mesa para estudiar. | Neces
 # campos-diseno | Las ramas del diseño | El proceso de diseño
 idea: La misma persona puede hacer un libro, una señal y una tienda. Cambia lo que tiene que resolver.
 ## ¿Arte, artesanía o industria?
-% compara col filas: Cuántas hay ; Quién la hace ; Para qué | [palette] Arte: una ; quien la firma ; expresar | [hand] Artesanía: pocas, y ninguna igual ; manos expertas ; usar y conservar una técnica | [factory] Industria: miles, todas iguales ; máquinas ; usar a buen precio
+% dib 100 56 | ico g 16 24 9 lila gem & t 16 50 arte: una :: Una sola pieza, firmada, para expresar algo | linea 30 6 30 53 gris & ico b1 42 17 6 naranja shopping-bag & ico b2 55 20 7 rosa shopping-bag & ico b3 46 33 6.5 ambar shopping-bag & t 49 50 artesanía: pocas :: Manos expertas: se parecen, y no hay dos iguales | linea 66 6 66 53 gris & poli azul 69,14.6 69,11.4 70.6,9 73,8.2 75.4,9 77,11.4 77,14.6 & poli azul 79,14.6 79,11.4 80.6,9 83,8.2 85.4,9 87,11.4 87,14.6 & poli azul 89,14.6 89,11.4 90.6,9 93,8.2 95.4,9 97,11.4 97,14.6 & poli azul 69,23.6 69,20.4 70.6,18 73,17.2 75.4,18 77,20.4 77,23.6 & poli azul 79,23.6 79,20.4 80.6,18 83,17.2 85.4,18 87,20.4 87,23.6 & poli azul 89,23.6 89,20.4 90.6,18 93,17.2 95.4,18 97,20.4 97,23.6 & poli azul 69,32.6 69,29.4 70.6,27 73,26.2 75.4,27 77,29.4 77,32.6 & poli azul 79,32.6 79,29.4 80.6,27 83,26.2 85.4,27 87,29.4 87,32.6 & poli azul 89,32.6 89,29.4 90.6,27 93,26.2 95.4,27 97,29.4 97,32.6 & poli azul 69,41.6 69,38.4 70.6,36 73,35.2 75.4,36 77,38.4 77,41.6 & poli azul 79,41.6 79,38.4 80.6,36 83,35.2 85.4,36 87,38.4 87,41.6 & poli azul 89,41.6 89,38.4 90.6,36 93,35.2 95.4,36 97,38.4 97,41.6 & t 83 50 industria: miles :: Máquinas: todas idénticas y con la misma norma
 - Una joya única para una exposición es **arte**. ^0
 - Un bolso tejido a mano con técnica del lugar es **artesanía**. ^1
 - Un casco que cumple una norma y se fabrica por miles es **diseño industrial**. ^2
 ## Las ramas del gráfico
-% red [pen-tool] Diseño gráfico | [book-open] editorial: libros y revistas ; [megaphone] publicitario: vender una idea ; [badge-check] identidad: la cara de una empresa ; [signpost] señalética: orientarse ; [type] tipográfico: crear letras ; [package] envase: proteger e informar
-- **Editorial**: maqueta páginas. Le importa que se lea durante horas. ^1
-- **Publicitario**: carteles y campañas. Le importa que se recuerde. ^2
-- **Identidad corporativa**: logotipo, colores y normas. ^3
-- **Señalética**: mapas, flechas y pictogramas de un edificio. ^4
-- **Tipográfico**: dibuja familias de letras. ^5
-- ***Packaging***: envases y embalajes. ^6
+% dib 100 56 | poli papel 9,6 17.5,7.5 17.5,20 9,18.5 & poli papel 27,6 18.5,7.5 18.5,20 27,18.5 & linea 11 10 16 10.8 gris & linea 11 13 16 13.8 gris & linea 20 10.8 25 10 gris & linea 20 13.8 25 13 gris & t 18 26 editorial :: Libros y revistas: que se lea durante horas | caja p 50 12.5 13 17 rojo & ico pi 50 12.5 4.2 blanco megaphone & t 50 26 publicitario :: Carteles y campañas: que se recuerde | caja c 82 13 21 13 azul & bola c1 76 13 3 blanco & +linea 82 11 89 11 blanco & +linea 82 15 87 15 blanco & t 82 26 identidad :: Logotipo, colores y normas: que se reconozca | caja s 18 36 22 9 verde & +flecha 11 36 24 36 blanco & linea 18 40 18 46 gris & t 18 52 señalética :: Flechas y pictogramas: que nadie se pierda | caja a 50 38 15 14 papel Aa & t 50 52 tipográfico :: Familias de letras: que todo tenga su voz | caja e 82 38 15 15 ambar & +linea 82 30.5 82 45.5 naranja & +linea 74.5 35 89.5 35 naranja & t 82 52 envase :: *Packaging*: proteger lo de dentro y venderlo desde fuera
+- **Editorial**: maqueta páginas. Le importa que se lea durante horas. ^0
+- **Publicitario**: carteles y campañas. Le importa que se recuerde. ^1
+- **Identidad corporativa**: logotipo, colores y normas. ^2
+- **Señalética**: mapas, flechas y pictogramas de un edificio. ^3
+- **Tipográfico**: dibuja familias de letras. ^4
+- ***Packaging***: envases y embalajes. ^5
 ## Tres maneras de diseñar un espacio
 % compara col filas: Dónde ; Cuánto dura ; Quién lo mira | [armchair] Interiorismo: una casa, un hotel ; años ; quien vive o trabaja allí | [store] Escaparatismo: una tienda ; semanas ; quien pasa por la calle | [theater] Escenografía: un escenario ; lo que dure la obra ; el público sentado
 - **Interiorismo**: distribuir, iluminar y amueblar para vivir. ^0

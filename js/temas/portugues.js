@@ -343,12 +343,13 @@ fin: *Desligar* es apagar; *ligar*, encender.
 # temas-de-hoje | Ambiente, ecrãs, escola e trabalho | Léxico e escrita
 idea: El planeta, el móvil y los exámenes, con el vocabulario de Portugal.
 ## O ambiente
-% red [leaf] O ambiente | [thermometer-sun] o aquecimento => el calentamiento ; [trash-2] o lixo => la basura ; [recycle] reciclar => reciclar ; [droplets] desperdiçar => malgastar ; [sprout] preservar => conservar
+% dib 100 56 | bola t 50 27 19 azul & +forma verde 40,17 49,13 55,20 48,28 39,25 & +forma verde 52,33 61,28 64,36 57,42 51,39 :: O ambiente: o ar, a água, a terra | tinte t naranja & ico h 83 20 9 rojo thermometer-sun & t 82 37 aquecimento :: O aquecimento global: el planeta se calienta | ! caja a 20 36 18 20 azul & caja b 50 36 18 20 ambar & caja c 80 36 18 20 verde & ico p 20 14 5.5 azul file-text & ico q 50 14 5.5 ambar package & ico r 80 14 5.5 verde wine & flecha 20 20 20 25 gris & flecha 50 20 50 25 gris & flecha 80 20 80 25 gris & t 20 51 o papel & t 50 51 o plástico & t 80 51 o vidro :: O lixo, separado: reciclar es poner cada cosa en su contentor | ! poli gris 22,12 58,12 58,25 50,25 50,20 22,20 & linea 36 6 48 6 gris & linea 42 6 42 13 gris & bola g1 54 31 2 azul & bola g2 54 38 2.4 azul & forma azul 36,49 54,46 72,49 54,52 & t 82 30 desperdiçar :: Desperdiçar água: dejarla correr | ! poli tierra 26,40 74,40 68,53 32,53 & fig b 50 27 28 verde brote & t 84 30 preservar :: Preservar a natureza: conservarla
 - ***O aquecimento global***: el calentamiento. ^1
 - ***O lixo*** es la basura, no el lujo, que es *o luxo*. ^2
-- ***Desperdiçar***: malgastar. ^4
+- ***Desperdiçar***: malgastar. ^3
+- ***Preservar***: conservar. ^4
 ## Os ecrãs
-% red [smartphone] O telemóvel | [users] as redes sociais => las redes ; [download] descarregar => descargar ; [lock] a palavra-passe => la contraseña ; [bell-off] viciado em => enganchado a ; [shield] a privacidade => la privacidad
+% dib 100 56 | caja m 50 28 28 50 negro & caja p 50 27 24 40 blanco :: O telemóvel: el móvil. La pantalla, o ecrã | ico i0 43 15 4 azul users & linea 34 15 28 15 azul & t 14 15 as redes :: As redes sociais: las redes | ico i1 57 15 4 verde download & linea 66 15 72 15 verde & t 86 15 descarregar :: Descarregar uma foto: descargarla | ico i2 43 27 4 naranja lock & linea 34 27 28 27 naranja & t 14 27 a senha :: A palavra-passe o a senha: la contraseña | ico i3 57 27 4 rojo bell-off & linea 66 27 72 27 rojo & t 86 27 o vício :: Viciado em: enganchado a | ico i4 43 39 4 lila shield & linea 34 39 28 39 lila & t 14 39 a privacidade :: A privacidade: la privacidad
 - El móvil es ***o telemóvel***; en Brasil, *o celular*. ^0
 - La pantalla es ***o ecrã***; en Brasil, *a tela*. ^0
 - ***Viciado em***: enganchado a. ^4
