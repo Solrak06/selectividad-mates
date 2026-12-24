@@ -544,7 +544,7 @@ escribe: Compara una serie con una película y da tu opinión sobre las exposici
 # instituciones-arte | París: salones, exposiciones y talleres | Quién decide qué es arte
 idea: Un jurado decía qué valía. Hasta que los rechazados tuvieron su propio salón.
 ## 1863: los rechazados
-% cadena [gavel] El Salón => un jurado elige > [ban] Miles de rechazos => entre ellos, Manet > [crown] Napoleón III => que se expongan aparte > [laugh] El público se ríe => y habla de ellos > [sun] 1874 => los impresionistas exponen por su cuenta
+% dib 100 56 | fig t 18 24 30 lila templo el Salón & ico j 18 6 4.4 tinta gavel :: Un jurado decide qué se expone | caja a 46 12 10 7 ambar & caja b 46 23 10 7 rosa & caja c 46 34 10 7 cian & q=flecha 34 24 39 24 rojo & q=t 46 43 fuera :: Miles de cuadros se quedan en la calle | quita q & poli papel 66,10 98,10 98,40 66,40 & ico k 57 9 4.4 ambar crown & flecha 53 24 63 24 & mueve a 74 18 & mueve b 90 18 & mueve c 82 31 & t 82 45 sala de rechazados :: Napoleón III manda enseñarlos aparte | ico l 57 38 4.8 rosa laugh :: El público va a reírse. Y habla de ellos | ico s 82 5 4.4 naranja sun & t 82 51 1874 :: Los impresionistas ya exponen por su cuenta
 - El **Salón** de París era la única puerta: sin él no vendías. ^0
 - En **1863**, el **Salón de los Rechazados** mostró lo que el jurado no quiso. Allí estaba *Almuerzo sobre la hierba*, de **Manet**. ^3
 - **A corto plazo**: burla. **A largo plazo**: el jurado perdió su poder. ^4

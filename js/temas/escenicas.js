@@ -346,7 +346,7 @@ idea: Denunciar, elegir sin instrucciones y que te sacuda.
 - **Teatro documento**: además, trabaja solo con materiales reales. ^1
 - *La indagación*, de **Peter Weiss** (1965), usa las actas del juicio a los guardianes de Auschwitz. ^3
 ## Una vida sin instrucciones
-% compara col filas: La pregunta ; Cómo se cuenta ; Una obra | [door-closed] Existencialista: ¿qué hago con mi libertad? ; historia ordenada ; *A puerta cerrada*, Sartre | [clock] Absurdo: ¿tiene sentido algo? ; diálogos que no llevan a nada ; *Esperando a Godot*, Beckett
+% dib 100 56 | poli papel 4,8 46,8 46,42 4,42 & fig p 38 29 25 tierra puerta & fig a 11 32 18 azul mujer & fig b 20 32 18 verde persona & fig c 29 32 18 lila mujer & ico k 38 13 3.6 ambar lock & t 25 48 *A puerta cerrada* & t 25 53 Sartre, 1944 :: Existencialista: encerrados con lo que han elegido | linea 54 42 98 42 tierra & linea 92 42 92 20 tierra & linea 92 30 86 22 tierra & linea 92 26 97 19 tierra & linea 92 20 89 14 tierra & fig d 63 32 19 gris persona & fig e 75 32 19 naranja persona & ico h 69 12 4.8 ambar clock & t 76 48 *Esperando a Godot* & t 76 53 Beckett, 1953 :: Absurdo: esperan a alguien que no llega. Y vuelta a empezar
 - El **existencialismo** pone a alguien al límite y lo obliga a elegir. **Sartre** y **Camus** (*Calígula*). ^0
 - El **absurdo** rompe también la forma: ni trama, ni lógica, ni final. **Beckett** e **Ionesco** (*La cantante calva*). ^1
 - **Jean Genet** suele ponerse cerca del absurdo, con un teatro de ceremonias y espejos: *Las criadas* y *El balcón*. ^1

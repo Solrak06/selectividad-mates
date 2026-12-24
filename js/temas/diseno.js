@@ -683,7 +683,7 @@ idea: El gel se abre con las manos mojadas, la marca cabe en un icono y el carte
 - Un bote de gel se usa con las manos **mojadas** y los ojos cerrados. Eso manda sobre la forma. ^3
 - Un solo material se recicla mejor que tres pegados. ^4
 ## Si es una marca
-% compara col filas: Pregunta ; En una tienda de motos | [eye] Reconocible: ¿se recuerda? ; un signo simple | [minimize-2] Reducible: ¿se ve en 1 cm? ; sin líneas finas | [palette] Versátil: ¿funciona en negro? ; probar en una tinta | [target] Adecuada: ¿encaja con el público? ; energía, no ternura
+% dib 100 56 | ico a 17 23 12 rojo zap & t 17 43 grande :: Se recuerda: un signo simple | ico b 42 23 2.8 rojo zap & t 42 43 1 cm :: Pequeña se sigue viendo: sin líneas finas | ico c 62 23 8 negro zap & t 62 43 una tinta :: En un sello o una factura no hay color | ico d 87 23 9 ambar bike & +ico e 94 14 3.4 rojo zap & t 87 43 en su sitio :: Y encaja con quien compra motos: energía
 - Una marca se ve en un cartel de tres metros y en el icono de un móvil. ^1
 - Tiene que aguantar a **un color**: un sello, un bordado, una factura. ^2
 - Y decir algo de quién es, sin explicarlo todo. ^3

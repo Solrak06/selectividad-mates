@@ -397,10 +397,10 @@ escribe: Explica a historia do galego da Idade Media ata o Rexurdimento. | Naceu
 # diglosia-normalizacion | Diglosia e normalización | A lingua na sociedade
 idea: Cantas linguas sabes, que lugar ocupa cada unha e quen lla ensina a quen.
 ## Catro palabras que se confunden
-% compara filas: Que é ; Exemplo | [users] Bilingüismo: usar dúas linguas ; falas as dúas con todos | [scale] Diglosia: unha ten máis prestixio ; unha no xulgado, outra na casa
-- O **bilingüismo** fala de cantas **sabes**. ^1
+% dib 100 56 | fig p 22 34 28 azul persona & caja a 10 10 18 9 ambar bos días & caja b 34 10 22 9 verde buenos días & t 22 53 bilingüe :: Bilingüismo: unha persoa usa as dúas | ico j 62 13 7 lila landmark & t 84 11 castelán & t 84 16 no xulgado :: Diglosia: unha queda para o importante | punt 52 27 98 27 gris & ico c 62 40 7 ambar house & t 84 38 galego & t 84 43 na casa :: E a outra, para o de andar pola casa | flecha 72 20 72 34 rojo :: Conflito: a de arriba vaille gañando terreo á de abaixo
+- O **bilingüismo** fala de cantas **sabes**. ^0
 - A **diglosia**, de que **lugar** ocupa cada unha. ^2
-- Cando unha lle gaña terreo á outra, hai **conflito lingüístico**.
+- Cando unha lle gaña terreo á outra, hai **conflito lingüístico**. ^3
 ## Normalizar ou normativizar
 % compara filas: Pregunta ; Exemplo | [tv] Normalizar: úsase en todo? ; series, médico, xogos | [spell-check] Normativizar: hai unha norma? ; dicionario, ortografía
 - **Normalizar** é dar **uso**. ^1

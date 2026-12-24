@@ -994,7 +994,7 @@ idea: El mismo David. Uno piensa; el otro ya está girando.
 - Resultado: escenas que parecen estar pasando delante de ti. ^2
 pre: ¿Por qué la Iglesia del siglo XVII pide cuadros tan emocionantes? | Para recuperar fieles => Es el arte de la Contrarreforma. | Para enseñar anatomía => El cuerpo es un medio para emocionar. | Para vender más cuadros => Los encargaba, no los vendía.
 ## Cuatro cambios
-% compara filas: Composición ; Líneas ; Luz ; Momento | [square] Renacimiento: equilibrio ; rectas ; repartida ; sereno | [tornado] Barroco: movimiento ; curvas ; claroscuro ; el más tenso
+% dib 100 56 | poli papel 4,6 46,6 46,42 4,42 & poli papel 54,6 96,6 96,42 54,42 & t 25 48 Renacimiento & t 75 48 Barroco :: El mismo cuadro, dos maneras de pintarlo | a=poli azul 25,11 40,38 10,38 & b=poli rojo 58,36 88,9 93,17 66,40 :: Composición: un triángulo quieto o una diagonal que se cae | quita a b & c=linea 12 12 12 38 azul & c=linea 25 12 25 38 azul & c=linea 38 12 38 38 azul & c=linea 12 12 38 12 azul & c=linea 12 38 38 38 azul & d=curva rojo 58,34 66,14 78,12 82,26 72,32 70,22 84,12 92,24 86,38 :: Líneas: rectas o curvas | quita c d & bola e1 14 24 5 ambar & bola e2 25 24 5 ambar & bola e3 36 24 5 ambar & f=poli negro 54,6 96,6 96,42 54,42 & g=poli #f3d27a 54,6 66,6 90,42 70,42 & bola g1 77 32 5 ambar :: Luz: se ve todo igual o un foco en lo oscuro | quita e1 e2 e3 g1 f g & fig p 25 25 26 azul persona & bola o 35 34 1.8 gris & fig q 66 26 26 rojo persona & bola r 90 13 1.8 gris & punt 74 23 88 14 gris :: Momento: antes de lanzar la piedra o justo durante
 - Si dudas entre los dos, usa esta lista. ^0
 - ¿Está quieto o se mueve? ^1
 - ¿Hay ángulos rectos o curvas? ^2

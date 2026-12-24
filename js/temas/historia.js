@@ -590,7 +590,7 @@ idea: Una reina de tres años, un tío que quiere el trono y muchos generales.
 - Votar dependía del dinero: **sufragio censitario**. ^2
 pre: ¿Qué le impide votar a un jornalero sin tierras en 1845? | Que paga pocos impuestos => El sufragio censitario deja fuera a casi todos. | Que no sabe leer => La ley miraba sobre todo el dinero. | Que no es moderado => El límite no era el partido.
 ## Cómo se cambiaba de gobierno
-% ciclo [crown] La reina llama siempre a los moderados > [ban] Los progresistas no llegan al poder > [megaphone] Un general se pronuncia > [vote] Gobierna y convoca elecciones | nadie llega votando
+% dib 100 56 | fig q 50 13 22 ambar mujer & t 63 7 la reina & fig m 16 32 25 azul persona moderados & ico g 33 26 5.4 azul landmark & flecha 45 17 38 22 :: La reina llama siempre a los mismos | fig p 84 32 25 rojo persona progresistas & punt 56 17 74 26 gris & ico x 66 21 4 gris ban :: Los otros no llegan al poder por las urnas | fig s 62 42 22 verde persona & ico u 50 38 4.6 verde megaphone :: Un general se pronuncia contra el gobierno | quita g & ico h 33 26 5.4 rojo landmark & ico v 33 41 5 lila vote :: Y cuando ya manda, convoca elecciones y las gana
 - Un **pronunciamiento** es un golpe de un militar con un programa político. ^2
 - Las elecciones las ganaba siempre quien las convocaba. ^3
 ! Pensar que el carlismo es solo un pleito de familia: defiende el absolutismo y los fueros.
@@ -683,7 +683,7 @@ idea: Primero se decide quién gana. Después se vota.
 - Muere el rey en 1885 y los partidos pactan seguir turnándose. ^2
 @ linea {"h":[["1874","Pronunciamiento de Martínez Campos"],["1876","Constitución"],["1885","Pacto de El Pardo"],["1890","Sufragio universal masculino"],["1898","Desastre"],["1902","Alfonso XIII"]]}
 ## El turno pacífico
-% ciclo [crown] El rey encarga gobierno al otro partido > [vote] Ese gobierno convoca elecciones > [check] Las gana siempre > [battery-low] Se desgasta | Cánovas y Sagasta se turnan
+% dib 100 56 | fig r 50 12 20 ambar rey & t 64 8 el rey & fig c 15 30 26 azul persona Cánovas & fig s 85 30 26 rojo persona Sagasta & ico g 50 37 7 azul landmark gobierno & f1=flecha 25 34 40 37 azul :: Gobiernan los conservadores de Cánovas | quita g f1 & ico h 50 37 7 rojo landmark gobierno & f2=flecha 75 34 60 37 rojo & f3=flecha 50 23 50 29 :: Se desgastan, y el rey llama al otro partido | ico v 69 48 5 lila vote :: Ya en el gobierno, convoca elecciones. Y las gana siempre | quita h f2 f3 v & ico i 50 37 7 azul landmark gobierno & flecha 25 34 40 37 azul :: Unos años después, vuelta a empezar
 - **Conservadores**, con Cánovas, y **liberales**, con Sagasta. ^0
 - Primero se elige el gobierno y después el resultado. ^2
 - Como nadie queda fuera mucho tiempo, los militares dejan de pronunciarse. ^3
@@ -693,7 +693,7 @@ idea: Primero se decide quién gana. Después se vota.
 - Aquí, el gobierno **fabricaba** los votos. ^2
 pre: En la Restauración, ¿qué va primero: el gobierno o las elecciones? | El gobierno => El rey lo nombra y luego se fabrica su mayoría. | Las elecciones => Así funciona una democracia, no el turno. | Los dos a la vez => Había un orden fijo, y ahí estaba el truco.
 ## Cómo se fabrica una elección
-% cadena [landmark] Ministro de Gobernación => reparte los escaños: el encasillado > [user-check] Gobernador civil => pasa la orden > [hat-glasses] Cacique => consigue los votos > [vote] Pucherazo => si hace falta
+% dib 100 56 | fig m 13 28 24 azul persona ministro & ico l 13 8 4.6 ambar clipboard-list :: En Madrid se escribe quién va a ganar | flecha 21 28 30 28 & fig g 38 28 24 lila persona gobernador & ico o 38 8 4.6 ambar mail :: La orden baja a cada provincia | flecha 46 28 55 28 & fig c 63 28 24 verde persona cacique & ico h 63 8 4.6 ambar handshake :: Trabajo o castigo, a cambio del voto | flecha 71 28 80 28 & caja u 89 32 15 14 tierra urna & ico d 89 8 4.6 gris ghost & flecha 89 14 89 23 & t 89 44 pucherazo :: Y si no salen las cuentas, votan hasta los muertos
 - El **encasillado** es la lista de quién ganará, antes de votar. ^0
 - El **cacique** controla su comarca: da trabajo, favores o castigos. ^2
 - El **pucherazo**: votos falsos, urnas cambiadas o muertos que votan. ^3
@@ -923,7 +923,7 @@ idea: Cae la muralla y, al otro lado, alguien traza calles con regla.
 - **Ciudad Lineal**: Arturo Soria, a finales de siglo, con un tranvía como eje. ^2
 pre: En el plano de una ciudad hay un barrio en cuadrícula pegado a un casco de calles torcidas. ¿Qué es? | Un ensanche del XIX => Se trazó fuera, al caer las murallas. | Una judería medieval => Sus calles son estrechas e irregulares. | Un campamento romano => Esas ciudades nacen en cuadrícula, no se les pega después.
 ## Dos ciudades en una
-% compara col filas: Quién vive ; Qué hay | [building] Ensanche: burguesía ; agua, luz de gas, aceras | [factory] Suburbio: obreros ; chabolas y barro | [landmark] Casco viejo: gente humilde ; casas partidas en cuartos
+% dib 100 56 | linea 2 42 98 42 tinta & poli tierra 4,42 4,26 11,23 11,42 & poli #c9a27a 11.6,42 11.6,18 18,20 18,42 & poli tierra 18.6,42 18.6,24 25,21 25,42 & t 15 47 casco viejo & t 15 52 gente humilde :: Casas viejas partidas en cuartos | poli #f0dcae 37,42 37,12 59,12 59,42 & +linea 37 22 59 22 tierra & +linea 37 32 59 32 tierra & +linea 44.3 12 44.3 42 tierra & +linea 51.6 12 51.6 42 tierra & fig a 32 36 12 verde arbol & linea 64 42 64 30 tinta & bola l 64 29 2 ambar & t 48 47 ensanche & t 48 52 burguesía :: Calles rectas, agua, luz de gas y aceras | poli gris 76,42 76,28 81,23 81,28 86,23 86,28 91,23 91,42 & poli gris 93,42 93,14 96,14 96,42 & bola h1 94 10 2 claro & bola h2 90 6 2.6 claro & bola h3 84 4 3 claro & poli tierra 69,42 69,37 72,34 75,37 75,42 & t 85 47 suburbio & t 85 52 obreros :: Chabolas y barro al lado de la fábrica
 - La calle también separa clases. ^0
 - Llegan el **alumbrado de gas**, el tranvía y el alcantarillado, pero no a todos los barrios. ^1
 ! Decir que con el liberalismo todos fueron iguales. Lo fueron ante la ley; no en el voto ni en la riqueza.
@@ -1557,7 +1557,7 @@ fin: Avance, retroceso y recuperación: esa forma en tres tramos es la idea del 
 # nacionalismos-memoria | La cuestión territorial | Miradas de conjunto
 idea: Un péndulo que lleva tres siglos yendo del centro a los bordes.
 ## Un péndulo de tres siglos
-% cadena [square] 1716 => Nueva Planta: leyes de Castilla > [square] 1876 => fin de los fueros vascos > [map] 1914 => Mancomunitat catalana > [map] 1932 => primer estatuto > [ban] 1939 => la dictadura los suprime > [map] 1978 => autonomías
+% dib 100 56 | curva gris 14,24 30,37 50,41 70,37 86,24 & t 15 49 todo se decide & t 15 54 en el centro & t 85 49 las regiones & t 85 54 deciden cosas & bola p 14 24 6 azul & a=T 50 14 1716 :: Nueva Planta: leyes de Castilla para todos | quita a & b=T 50 14 1876 :: Fin de los fueros vascos | quita b & c=T 50 14 1914 & mueve p 30 37 50 41 64 38.7 :: Mancomunitat: las cuatro diputaciones catalanas, juntas | quita c & d=T 50 14 1932 & mueve p 74 34.5 86 24 :: Cataluña aprueba su primer estatuto | quita d & e=T 50 14 1939 & mueve p 70 37 50 41 30 37 14 24 :: La dictadura los suprime | quita e & f=T 50 14 1978 & mueve p 30 37 50 41 70 37 86 24 :: La Constitución abre las autonomías
 - El Estado se **centraliza** y luego se **descentraliza**, más de una vez. ^3
 - La **Mancomunitat** une las cuatro diputaciones catalanas: es la primera institución común desde 1714. ^2
 - La dictadura borra los estatutos y persigue las lenguas. ^4

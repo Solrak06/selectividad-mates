@@ -774,7 +774,7 @@ idea: El débil solo suelta unos pocos. Y hay sales que, al disolverse, cambian 
 - Manda el que sea fuerte. ^1
 pre: Disuelves una sal de ácido débil y base fuerte. ¿Cómo queda el agua? | Básica => Manda la que es fuerte. | Ácida => Haría falta que el fuerte fuera el ácido. | Neutra => Eso pasa si los dos son fuertes.
 ## Lluvia ácida
-% cadena [factory] Se queman carbón y derivados del petróleo > [cloud] Salen óxidos de azufre y de nitrógeno > [cloud-rain] Con el agua forman ácido sulfúrico y nítrico > [trees] Daña bosques, lagos y edificios
+% dib 100 56 | poli #cfe8a9 2,44 98,44 98,53 2,53 & ico f 13 36 7 tierra factory :: Se queman carbón y derivados del petróleo | bola b1 18 26 2 gris & bola b2 23 21 2.6 gris & bola b3 29 16 3 gris & t 15 14 $SO_2$ y $NO_x$ :: Salen óxidos de azufre y de nitrógeno | bola n1 47 13 6 gris & bola n2 55 10 7.5 gris & bola n3 64 13 6 gris & poli gris 46,13 65,13 65,19 46,19 & t 83 12 $H_2SO_4$, $HNO_3$ :: Con el agua de la nube forman ácidos | linea 48 24 45 32 cian & linea 54 24 51 32 cian & linea 60 24 57 32 cian & linea 66 24 63 32 cian & forma azul 34,47 46,44.5 60,47 46,50 & fig a 74 35 18 tierra brote & fig e 90 34 20 gris estatua & t 46 54 lagos & t 74 50 bosques & t 91 50 edificios :: La lluvia cae con un pH más bajo y lo daña todo
 - Los óxidos de azufre y de nitrógeno reaccionan con el agua de las nubes. ^2
 - La lluvia cae con un pH más bajo de lo normal. ^3
 ej: ¿Qué pH tiene el ácido acético 0,1 M? ($K_a=1{,}8\cdot10^{-5}$) || $x\approx\sqrt{1{,}8\cdot10^{-5}\cdot0{,}1}=1{,}34\cdot10^{-3}$ M, así que $\text{pH}=2{,}87$.

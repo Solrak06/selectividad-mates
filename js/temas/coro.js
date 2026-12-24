@@ -209,7 +209,7 @@ fin: Aprender a oír al otro es la mitad del trabajo.
 # agrupaciones | Empaste, texturas y agrupaciones | Cantar juntos
 idea: Sonar como uno, moverse juntos o cruzarse, y con qué nombre se llama a cada grupo.
 ## Sonar como uno
-% compara col filas: Qué es ; Cómo se consigue | [blend] Empaste: que no destaque nadie ; escuchar y copiar la vocal | [music] Afinación: la misma altura ; oír el diapasón y a los demás | [volume-1] Matices: suave o fuerte ; seguir la mano de quien dirige
+% dib 100 56 | bola a 9 15 6 azul & bola b 25 15 6 rosa & bola c 17 29 6 ambar & t 17 46 empaste & mueve a 15.5 20 & mueve b 18.5 20 & mueve c 17 23 :: Que ninguna voz sobresalga: todas parecen una | linea 45 8 45 23 gris & linea 55 8 55 23 gris & curva gris 45,23 46.6,27.4 50,29 53.4,27.4 55,23 & linea 50 29 50 40 gris & curva verde 60,10 62.5,15.5 60,21 & curva verde 40,10 37.5,15.5 40,21 & t 50 46 la, 440 :: El diapasón da el «la» y todos parten de ahí | linea 72 22 94 12 rojo & linea 72 22 94 32 rojo & t 73 32 *pp* & t 94 38 *ff* & t 83 46 matices :: De muy suave a muy fuerte, sin pisar a nadie
 - **Empaste**: las voces se funden y parecen una. ^0
 - **Diapasón**: horquilla de metal que da el **la** (440 vibraciones por segundo) para afinar. ^1
 - **Matices**: cambios de intensidad, de *pianissimo* a *fortissimo*. ^2

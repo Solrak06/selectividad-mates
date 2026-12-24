@@ -768,7 +768,7 @@ escribe: Explica qué es la cámara oscura y caracteriza a dos fotógrafos. | Ca
 # edificios-nombres | Edificios y quién los hizo | Nombres para contestar en una línea
 idea: Una rampa en espiral, una cúpula de vidrio, un museo colgado y un claustro que cuenta historias.
 ## Quién dibujó el edificio
-% compara col filas: Obra ; Ciudad | [building-2] Wright: Museo Guggenheim ; Nueva York | [store] Alfonso Dubé: Mercado de San Miguel ; Madrid | [landmark] Foster: cúpula del Reichstag ; Berlín | [leaf] Velázquez Bosco: Palacio de Cristal ; Madrid
+% dib 100 56 | poli #e3d3b4 9,41 19,41 19.6,36 8.4,36 & poli #e3d3b4 7.6,34.6 20.4,34.6 21,29.6 7,29.6 & poli #e3d3b4 6.2,28.2 21.8,28.2 22.4,23 5.6,23 & poli #e3d3b4 4.8,21.6 23.2,21.6 24,15 4,15 & t 14 46 Wright & t 14 51 Nueva York :: El Guggenheim por dentro es una rampa en espiral | poli cielo 29,23 48,23 48,41 29,41 & poli tierra 26,23 38.5,14 51,23 & +linea 29 23 29 41 & +linea 35.3 23 35.3 41 & +linea 41.7 23 41.7 41 & +linea 48 23 48 41 & t 38.5 46 Dubé & t 38.5 51 Madrid :: El mercado de San Miguel: hierro y cristal | forma cian 57,28 57.5,20 63,15 68.5,20 69,28 & curva blanco 58,26 68,24 59,21 67,19 & poli #cbb58c 53,28 73,28 73,41 53,41 & poli #b39a6d 59,28 63,24.6 67,28 & t 63 46 Foster & t 63 51 Berlín :: En el Reichstag, la gente camina por encima de sus políticos | poli cielo 77,29 98,29 98,41 77,41 & forma cielo 82,30 82.5,21 87.5,16 92.5,21 93,30 & +linea 77 29 77 41 & +linea 82 26 82 41 & +linea 87.5 16 87.5 41 & +linea 93 26 93 41 & +linea 98 29 98 41 & +linea 77 29 98 29 & t 87 46 Velázquez Bosco & t 87 51 Madrid :: El Palacio de Cristal del Retiro
 - **Frank Lloyd Wright**: el Guggenheim es una rampa en espiral. ^0
 - **Norman Foster** puso una cúpula de vidrio para que la gente camine por encima de sus políticos. ^2
 - **Velázquez Bosco**: hierro y cristal en el Retiro, 1887. ^3
@@ -776,7 +776,7 @@ idea: Una rampa en espiral, una cúpula de vidrio, un museo colgado y un claustr
 - **Louis Sullivan**: «la forma sigue a la función». ^3
 - **Mies van der Rohe**: último director de la Bauhaus. «Menos es más». ^3
 ## Arquitectas
-% compara col filas: Quién es ; Una obra | [medal] Matilde Ucelay: primera arquitecta titulada en España ; casas en Madrid | [house] Lina Bo Bardi: italiana en Brasil ; Museo de Arte de São Paulo | [waves] Zaha Hadid: primera mujer con el Pritzker ; edificios que fluyen
+% dib 100 56 | fig u 15 27 28 lila mujer & ico m 28 12 4.6 ambar medal & t 17 46 Matilde Ucelay & t 17 51 1936 :: La primera arquitecta titulada en España | poli rojo 36,12 64,12 64,15.5 36,15.5 & poli rojo 36,12 39,12 39,41 36,41 & poli rojo 61,12 64,12 64,41 61,41 & caja b 50 24 22 12 cian museo & fig p 46 37 7 tinta persona & fig q 53 37 7 tinta persona & t 50 46 Lina Bo Bardi & t 50 51 São Paulo :: Un museo colgado de dos vigas: debajo queda una plaza | forma blanco 71,41 73,26 82,15 90,22 98,41 86,39 & curva gris 74,38 77,28 83,21 88,27 94,38 & curva gris 78,38 81,30 84,27 86,31 90,38 & t 85 46 Zaha Hadid & t 85 51 Pritzker 2004 :: Edificios que parecen moverse
 - **Matilde Ucelay** acabó la carrera en 1936. Tras la guerra la inhabilitaron. ^0
 - **Lina Bo Bardi** cuelga un museo entero de dos vigas rojas. ^1
 - **Zaha Hadid**, angloiraquí, premio Pritzker en 2004. ^2
@@ -850,10 +850,10 @@ idea: Una silla de tubos, un desfile que cuenta una historia y un saxofón que n
 - **Jorge Oteiza**: vacía cubos de acero, las «cajas metafísicas». ^1
 - **Cellini**: *Perseo con la cabeza de Medusa*, y un salero de oro. ^1
 ## Moda, joyas y objetos
-% compara col filas: Oficio ; Por qué se recuerda | [scissors] McQueen: moda ; desfiles como teatro | [shirt] Galliano: moda ; diseñó para Dior | [gem] Masriera: joyería ; Modernismo catalán | [clock] Cartier: relojería ; el *Santos*, de pulsera
-- **Alexander McQueen** y **John Galliano**: desfiles que cuentan una historia. ^1
-- **Lluís Masriera**: joyas con esmaltes, ninfas y libélulas. ^2
-- El reloj **Santos** (1904) se hizo para un aviador, Santos-Dumont: no podía soltar los mandos para mirar el de bolsillo. ^3
+% dib 100 56 | poli rosa 10,10 13,13 16,13 19,10 18,20 26,42 3,42 11,20 & t 14 48 vestido & t 14 53 McQueen :: Desfiles que cuentan una historia | forma cian 39,20 30,11 25,14 29,20 38,23 & forma cian 41,20 50,11 55,14 51,20 42,23 & forma verde 39,25 31,26 28,31 33,32 39,28 & forma verde 41,25 49,26 52,31 47,32 41,28 & linea 40 18 40 42 tierra & bola h 40 16 2.4 ambar & t 40 48 joya & t 40 53 Masriera :: Esmaltes, ninfas y libélulas | poli tierra 62,5 70,5 70,43 62,43 & caja w 66 24 14 14 gris & caja x 66 24 10.5 10.5 papel & +linea 66 24 66 20.5 & +linea 66 24 69 24 & t 66 48 reloj & t 66 53 Santos :: Cuadrado y de pulsera, para mirar la hora sin soltar los mandos | poli ambar 82,24 96,24 96,41 82,41 & poli rojo 80,24 89,13 98,24 & +linea 80 24 89 13 & +linea 89 13 98 24 & +linea 80 24 98 24 & +linea 82 24 82 41 & +linea 96 24 96 41 & +linea 82 41 96 41 & +linea 87 41 87 32 & +linea 91 41 91 32 & +linea 87 32 91 32 & t 89 48 línea clara & t 89 53 Hergé :: El mismo contorno en todo y colores planos
+- **Alexander McQueen** y **John Galliano**: desfiles que cuentan una historia. ^0
+- **Lluís Masriera**: joyas con esmaltes, ninfas y libélulas. ^1
+- El reloj **Santos** (1904) se hizo para un aviador, Santos-Dumont: no podía soltar los mandos para mirar el de bolsillo. ^2
 - **Escuela de Ulm** (1953): heredera de la Bauhaus, diseño con método. ^3
 - **Hergé**: *Tintín* y la **línea clara**, contornos iguales y colores planos. ^3
 ## Música y danza
@@ -863,7 +863,7 @@ idea: Una silla de tubos, un desfile que cuenta una historia y un saxofón que n
 - ***Contact improvisation***: Steve Paxton, 1972. Sin pasos fijos: el punto de contacto guía el baile. ^2
 pre: Dos bailarines se apoyan uno en otro y nadie sabe qué viene ahora. ¿Qué bailan? | *Contact improvisation* => El punto de contacto decide. | Ballet clásico => Los pasos están fijados. | Un vals => Tiene paso y compás fijos.
 ## Una silla de tubos y una caja para mirar
-% compara col filas: Qué es ; Por qué cuenta | [armchair] Silla Wassily: Marcel Breuer, Bauhaus, 1925 ; tubo de acero, como un manillar | [eye] Kinetoscopio: taller de Edison, 1891 ; mira una persona cada vez | [clapperboard] Cinematógrafo: hermanos Lumière, 1895 ; se proyecta y lo ve una sala entera
+% dib 100 56 | poli tierra 9,31 23,29 23,33 9,35 & poli tierra 19,12 23,12 26,28 21,29 & linea 6 42 26 42 gris & linea 6 42 6 22 gris & linea 6 22 27 22 gris & linea 26 42 27 14 gris & t 16 48 silla Wassily & t 16 53 1925 :: Tubo de acero doblado, como un manillar, y tiras de cuero | caja k 52 31 13 22 tierra & fig p 41 28 28 azul persona & ico e 52 16 3.8 tinta eye & t 47 48 kinetoscopio & t 47 53 1891 :: Mira una persona cada vez | poli papel 68,6 98,6 98,25 68,25 & fig v 83 16 11 rojo tranvia & bola u1 71 37 3 azul & bola u2 79 37 3 verde & bola u3 87 37 3 rosa & bola u4 95 37 3 naranja & t 83 48 cinematógrafo & t 83 53 1895 :: Se proyecta en grande: lo ve una sala entera
 - **Wassily**: ligera, barata de repetir y sin adornos. ^0
 - **Kinetoscopio** contra **cinematógrafo**: la diferencia es el **público**. ^2
 ! Mezclar *land art* y *arte povera*: uno trabaja con el paisaje; el otro, con materiales pobres.

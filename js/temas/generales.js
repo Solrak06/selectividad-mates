@@ -346,14 +346,14 @@ fin: De 20 000 a 200: por eso las cadenas son cortas.
 # relaciones-nicho | Relaciones, nicho y poblaciones | Los ecosistemas
 idea: Unos ganan, otros pierden y otros se reparten el trabajo. Y dos curvas que se persiguen.
 ## Vivir juntos
-% compara filas: Quién gana ; Ejemplo | [flower] Mutualismo: Los dos ; Abeja y flor | [bug] Parasitismo: Uno, a costa del otro ; Garrapata y perro | [swords] Competencia: Ninguno ; Dos árboles por la luz
-- **Mutualismo**: los dos salen ganando.
-- **Parasitismo** y **depredación**: uno gana y el otro pierde.
-- **Competencia**: los dos gastan energía peleando por lo mismo.
+% dib 100 56 | linea 15 46 15 26 verde & bola p1 11 19 4 rosa & bola p2 19 19 4 rosa & bola p3 12.5 24.5 4 rosa & bola p4 17.5 24.5 4 rosa & bola p5 15 15.5 4 rosa & +bola c 15 20.5 3 ambar & bola w1 25.5 8 2.2 cielo & bola w2 29 7.6 2.2 cielo & bola o 27.5 11 3 ambar & +linea 26.6 8.6 26.6 13.4 & +linea 28.8 8.6 28.8 13.4 & t 18 51 mutualismo :: Néctar a cambio de polen: ganan los dos | ico d 50 28 10 tierra dog & +bola g 57 18 1.6 rojo & crece g 3.4 & t 50 51 parasitismo :: La garrapata engorda y el perro pierde sangre | fig t1 77 33 24 verde arbol & fig t2 91 33 24 lima arbol & ico s 84 9 5.4 ambar sun & t 84 51 competencia :: Los dos gastan energía por la misma luz
+- **Mutualismo**: los dos salen ganando. ^0
+- **Parasitismo** y **depredación**: uno gana y el otro pierde. ^1
+- **Competencia**: los dos gastan energía peleando por lo mismo. ^2
 ## Dirección y oficio: hábitat y nicho
-% compara filas: Qué es ; En una lechuza | [house] Hábitat: Dónde vive ; Campos y campanarios | [briefcase] Nicho: Qué hace y cómo ; Caza ratones de noche
-- El **hábitat** es la dirección; el **nicho**, el oficio.
-- Dos especies con el mismo nicho compiten, y una acaba desplazando a la otra.
+% dib 100 56 | poli #cfe8a9 2,44 98,44 98,50 2,50 & poli tierra 9,45 9,14 16,6 23,14 23,45 & bola v 16 18 4.6 negro & fig l 16 18 8 ambar buho & t 16 54 campanario :: Hábitat: el sitio donde vive | ico n 88 8 5 lila moon & ico r 62 42 4 gris rat & mueve l 36 12 56 30 & t 62 54 ratones :: Nicho: qué hace. Caza de noche | fig m 86 28 14 rojo buho & flecha 79 33 68 39 rojo :: Si otra especie hace lo mismo en el mismo sitio, una acaba sobrando
+- El **hábitat** es la dirección; el **nicho**, el oficio. ^1
+- Dos especies con el mismo nicho compiten, y una acaba desplazando a la otra. ^2
 pre: Dos pájaros viven en el mismo árbol: uno come semillas y el otro insectos. ¿Por qué pueden convivir? | Porque su nicho es distinto => Comparten dirección, no oficio. | Porque su hábitat es distinto => Es el mismo: el árbol. | Porque son de la misma especie => Entonces competirían más.
 ## Depredador y presa
 % graf 0 20 0 100 | f 50+30*sin(x/1.6) en 0 20 & p 2.5 80 presas :: Muchos conejos | f 38+22*sin((x-3)/1.6) en 0 20 & p 5.5 60 linces :: Los linces aumentan después: tienen comida
@@ -378,7 +378,7 @@ ver: dib 100 56 | ico m 80 12 7 papel moon & ico b 34 24 9 papel bird & ico r 62
 # clima-riesgos | Clima, ozono y riesgos | Los ecosistemas
 idea: Un hielo que se derrite y calienta más, un acuerdo que funcionó y un pueblo en el cauce de una rambla.
 ## El calentamiento se alimenta a sí mismo
-% ciclo [flame] Se quema carbón, petróleo y gas > [cloud] Sube el $CO_2$ > [thermometer] Se retiene más calor > [snowflake] Se derrite el hielo > [sun] Menos blanco que refleje la luz | se calienta más
+% dib 100 56 | poli azul 2,42 98,42 98,54 2,54 & h=poli blanco 42,42 47,33 56,28 66,31 78,42 & bola s 90 9 5.4 ambar & ico f 14 35 6 tierra factory & bola b1 18 26 1.8 gris & bola b2 22 21 2.2 gris & bola b3 27 17 2.6 gris :: Quemamos carbón, petróleo y gas | curva gris 4,16 30,11 55,10 78,13 & t 48 5 CO₂ :: En el aire hay cada vez más | flecha 28 40 32 15 rojo & flecha 35 15 38 38 rojo & t 24 48 calor :: El calor que sube choca y vuelve | quita h & poli blanco 58,42 61,38 66,36 72,42 :: El hielo se derrite | flecha 85 14 52 41 ambar & t 52 48 mar oscuro :: Sin hielo que refleje la luz, el mar la absorbe. Y se calienta más
 - El $CO_2$ y el metano retienen calor. ^2
 - El hielo blanco refleja la luz. Al derretirse queda mar oscuro, que la absorbe. ^4
 - Un efecto que se refuerza solo es una **retroalimentación positiva**. ^4

@@ -718,7 +718,7 @@ idea: A veces se reparten dos cosas a la vez, y a veces ninguno de los dos alelo
 - Al cruzar dos AaBb salen cuatro aspectos en proporción **9 : 3 : 3 : 1**. ^1
 - Es la ley de la **independencia**. No se cumple si los genes están juntos en el mismo cromosoma. ^2
 ## Cuando ninguno manda
-% compara col filas: Qué se ve en Aa ; Ejemplo ; Aa × Aa | [blend] Intermedia: Una mezcla ; Flores rosas ; 1 : 2 : 1 | [copy] Codominancia: Los dos a la vez ; Grupo sanguíneo AB ; 1 : 2 : 1
+% dib 100 56 | bola r0 7.2 10.7 3.6 rojo & bola r1 14.8 10.7 3.6 rojo & bola r2 8.7 15.6 3.6 rojo & bola r3 13.3 15.6 3.6 rojo & bola r4 11.0 7.5 3.6 rojo & +bola rc 11 12 2.7 ambar & bola w0 33.2 10.7 3.6 blanco & bola w1 40.8 10.7 3.6 blanco & bola w2 34.7 15.6 3.6 blanco & bola w3 39.3 15.6 3.6 blanco & bola w4 37.0 7.5 3.6 blanco & +bola wc 37 12 2.7 ambar & t 24 13 × & flecha 24 20 24 27 & bola p0 20.2 34.7 3.6 rosa & bola p1 27.8 34.7 3.6 rosa & bola p2 21.7 39.6 3.6 rosa & bola p3 26.3 39.6 3.6 rosa & bola p4 24.0 31.5 3.6 rosa & +bola pc 24 36 2.7 ambar & t 24 48 intermedia :: Roja por blanca da rosa: a medio camino | bola g 76 24 13 rojo & poli azul 73,8 79,8 76,13 & poli azul 57,25 57,19 62.6,22 & poli azul 95,25 95,19 89.4,22 & bola b1 66 11.5 2.4 ambar & bola b2 86.5 12 2.4 ambar & bola b3 67 36 2.4 ambar & bola b4 85.5 36 2.4 ambar & poli azul 73,40 79,40 76,35.4 & t 76 48 codominancia & t 58 14 A & t 93 9 B :: Grupo AB: la célula lleva las dos marcas a la vez
 - **Herencia intermedia**: el heterocigoto queda a medio camino. ^0
 - **Codominancia**: se ven los dos alelos. ^1
 - En los dos casos, la proporción es 1 : 2 : 1. ^1
@@ -980,9 +980,9 @@ idea: La segunda vez ganas antes de enterarte. Una vacuna consigue eso sin la pr
 - Quedan **células de memoria**. ^0
 - La segunda vez la respuesta es más rápida y mucho mayor. A menudo ni te enteras. ^1
 ## Vacuna y suero
-% compara col filas: Qué lleva ; Cuándo actúa ; Memoria ; Para qué | [syringe] Vacuna: Un antígeno inofensivo ; En días o semanas ; Sí ; Prevenir | [droplet] Suero: Anticuerpos ya hechos ; Enseguida ; No ; Curar
-- La **vacuna** entrena: provoca el primer contacto sin la enfermedad. ^0
-- El **suero** presta anticuerpos: rápido, pero dura semanas. ^1
+% dib 100 56 | fig a 26 28 32 azul nino & t 26 49 vacuna & ico v 8 10 5 lila syringe & bola r1 16 14 1.5 rojo & bola r2 19 9 1.5 rojo & bola r3 21 13 1.5 rojo & t 23 4 antígeno :: Entra algo que se parece al microbio y no enferma | k=linea 43 16 43 20 verde & k=linea 43 16 40.6 13 verde & k=linea 43 16 45.4 13 verde & k=linea 46 28 46 32 verde & k=linea 46 28 43.6 25 verde & k=linea 46 28 48.4 25 verde & k=linea 42 39 42 43 verde & k=linea 42 39 39.6 36 verde & k=linea 42 39 44.4 36 verde & t 43 6 anticuerpos :: Días después los fabrica tu cuerpo, y guarda memoria | fig b 74 28 32 naranja nino & t 74 49 suero & ico s 58 10 5 cian droplet & q=linea 90 16 90 20 verde & q=linea 90 16 87.6 13 verde & q=linea 90 16 92.4 13 verde & q=linea 93 28 93 32 verde & q=linea 93 28 90.6 25 verde & q=linea 93 28 95.4 25 verde & q=linea 89 39 89 43 verde & q=linea 89 39 86.6 36 verde & q=linea 89 39 91.4 36 verde :: Aquí llegan ya hechos: actúan enseguida | quita q & t 90 28 nada :: Semanas después se han gastado, y no queda memoria
+- La **vacuna** entrena: provoca el primer contacto sin la enfermedad. ^1
+- El **suero** presta anticuerpos: rápido, pero dura semanas. ^3
 ## Activa o pasiva
 % tabla Inmunidad ; Natural ; Artificial / Activa ; Pasar la enfermedad ; Vacuna / Pasiva ; Anticuerpos de la madre ; Suero | fila 1 Tu cuerpo fabrica los anticuerpos: hay memoria | fila 2 Te los dan hechos: no hay memoria
 - **Activa**: los fabricas tú. Tarda, pero dura. ^0

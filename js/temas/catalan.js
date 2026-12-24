@@ -523,7 +523,7 @@ idea: El bosc salvatge i el jardí endreçat: dues maneres de voler un país mod
 - Al final baixa sola: ha decidit **qui vol ser**. ^3
 pre: La Mila arriba a l'ermita amb el marit. Com en marxa? | Sola i decidida => Ha triat qui vol ser. | Amb el marit => El deixa enrere. | Amb un fill => No en té.
 ## Noucentisme: ordre
-% compara filas: Paisatge ; Actitud ; Lloc | [mountain] Modernisme: natura salvatge ; rebel·lia ; la muntanya | [trees] Noucentisme: un jardí ; mesura ; la ciutat
+% dib 100 56 | fig m 25 26 34 gris montana & fig a 8 35 15 verde arbol & fig b 40 37 11 lima arbol & ico r 42 10 4.8 ambar cloud-lightning & t 25 49 Modernisme :: Natura salvatge i rebel·lia | poli #cfe8a9 54,42 98,42 98,45 54,45 & fig c 60 33 18 verde arbol & fig d 76 33 18 verde arbol & fig e 92 33 18 verde arbol & t 76 49 Noucentisme :: El bosc es torna jardí: tot, a mida | ico l 71 11 5 azul library & t 88 11 institucions :: Escoles, biblioteques i feina ben feta | ico p 58 11 5 rojo apple :: *Els fruits saborosos*: cada fruita, un poema
 - El bosc es torna **jardí**. ^1
 - El geni rebel, **feina ben feta** i institucions. ^2
 - **Eugeni d'Ors** en fa la teoria; **Josep Carner**, els versos: *Els fruits saborosos* (1906). ^3

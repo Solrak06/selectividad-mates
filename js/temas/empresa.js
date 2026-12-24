@@ -717,7 +717,7 @@ idea: Pensar adónde vas, repartir, animar y comprobar. Y vuelta a empezar.
 - Se **evalúan** en coste y riesgo, se **elige** y se hace un **seguimiento**. ^5
 pre: «Queremos vender más». ¿Qué le falta a ese objetivo? | Una cifra y una fecha => «Un 20 % más en un año». | Un responsable simpático => Hace falta que sea claro, no simpático. | Un local nuevo => Eso es una alternativa, no un objetivo.
 ## Mandar o preguntar
-% compara col filas: Quién decide ; La información ; Va bien si | [megaphone] Autoritario: solo quien manda ; baja en forma de órdenes ; hay una urgencia | [messages-square] Participativo: se escucha al equipo ; sube y baja ; hacen falta ideas | [bird] Liberal: cada cual ; casi sin control ; el equipo es muy experto
+% dib 100 56 | fig j 17 13 20 rojo persona & fig a 8 37 15 gris persona & fig b 26 37 15 gris persona & flecha 13 24 9 29 rojo & flecha 21 24 25 29 rojo & t 17 51 autoritario :: La información solo baja: órdenes | fig k 50 13 20 verde persona & fig c 41 37 15 verde persona & fig d 59 37 15 verde persona & cota 46 24 42 29 verde & cota 54 24 58 29 verde & t 50 51 participativo :: Sube y baja: se escucha al equipo | fig l 83 13 20 gris persona & fig e 74 37 15 azul persona & fig f 92 37 15 azul persona & punt 79 24 75 29 gris & punt 87 24 91 29 gris & t 83 51 liberal :: Cada cual decide: casi sin control
 - **Autoritario**: rápido, pero desmotiva. ^0
 - **Participativo** o democrático: más lento, y la gente se implica. ^1
 - **Liberal** o *laissez-faire*: mucha libertad y riesgo de descontrol. ^2
@@ -791,13 +791,13 @@ idea: Quitar el malestar no es dar ganas. Y según lo que creas de tu gente, as�
 - …y arriba, llegar a ser lo que quieres ser. ^4
 - En la empresa: el sueldo cubre lo de abajo, un reto cubre lo de arriba. ^4
 ## Quitar el malestar no es motivar
-% compara filas: Qué incluye ; Si falta ; Si está | [thermometer] Higiene: sueldo, horario, ambiente ; hay enfado ; nadie se queja, y ya | [rocket] Motivación: logros, aprender, responsabilidad ; no pasa nada ; hay ganas
+% dib 100 56 | linea 8 27 92 27 & t 50 23 ni mal ni bien & t 26 52 sueldo, horario & t 75 52 logros, aprender :: A la izquierda, la higiene; a la derecha, la motivación | caja h 26 37 16 19 rojo enfado :: Si el sueldo o el horario fallan, hay enfado | quita h & caja k 26 27 16 3 gris :: Arreglarlo quita el enfado, y ahí se queda | caja m 75 16 16 21 verde ganas :: Lo que da ganas es aprender y decidir
 - **Herzberg** separó dos cosas. ^0
 - Un buen horario evita el enfado… ^2
 - …pero lo que da ganas es sentir que avanzas. ^3
 pre: Una oficina arregla la calefacción y nadie trabaja con más ganas. ¿Qué diría Herzberg? | Que solo ha quitado un malestar => Para motivar hace falta avanzar y que te reconozcan. | Que la calefacción motiva poco a poco => Es un factor de higiene: no motiva nunca. | Que la plantilla es vaga => Eso se parece a la teoría X.
 ## Vigilar o confiar
-% compara filas: Qué cree de la gente ; Cómo dirige ; Qué consigue | [eye] Teoría X: que evita el trabajo ; órdenes y control ; lo justo | [handshake] Teoría Y: que quiere hacerlo bien ; objetivos y confianza ; ideas
+% dib 100 56 | fig a 15 26 32 rojo persona & fig b 36 33 18 gris persona & ico e 27 7 4.6 rojo eye & t 25 47 teoría X :: Quien manda piensa que la gente evita el trabajo | fig c 65 27 28 verde persona & fig d 87 27 28 azul persona & ico h 76 7 4.6 verde handshake & t 76 47 teoría Y :: O piensa que quiere hacerlo bien | t 25 52 órdenes y control & t 76 52 objetivos y confianza :: Según lo que cree, así dirige | ico f 45 14 4.2 gris clock & ico g 95 7 4.2 ambar lightbulb :: Y así le responden: lo justo o ideas
 - **McGregor** no hablaba de quien trabaja, sino de quien manda. ^0
 - Según lo que creas, así dirigirás. ^2
 - Y así te responderán. ^3

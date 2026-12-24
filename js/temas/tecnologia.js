@@ -934,8 +934,8 @@ fin: Primero reparar, después reutilizar y, al final, reciclar.
 # circular | Energía y economía circular | Proyectos y sostenibilidad
 idea: Primero no gastar, después reparar y, solo al final, reciclar.
 ## De la línea al círculo
-% ciclo [pencil-ruler] Diseñar para que dure > [smartphone] Usar > [wrench] Reparar > [recycle] Reciclar | economía circular
-- **Economía lineal**: extraer, fabricar, tirar.
+% dib 100 56 | ico a 12 27 6.5 tierra pickaxe extraer & ico b 37 27 6.5 azul factory fabricar & ico c 62 27 6.5 lila smartphone usar & ico d 87 27 6.5 gris trash-2 tirar & flecha 20 27 29 27 & flecha 45 27 54 27 & flecha 70 27 79 27 :: En línea recta: de la mina al vertedero | curva verde 57,20 53,12 62,7 71,12 67,20 & ico w 62 7 4.4 verde wrench & t 77 7 reparar :: El círculo más corto: arreglarlo y seguir usándolo | curva ambar 87,39 82,46 62,48 42,46 37,39 & ico r 62 47 4.4 ambar recycle & t 77 51 reciclar :: El más largo, y el último: gasta energía en fundir y volver a fabricar | t 12 14 menos mina & t 90 14 menos basura :: Lo que sobraba vuelve a ser material
+- **Economía lineal**: extraer, fabricar, tirar. ^0
 - **Economía circular**: reducir, reparar, reutilizar y reciclar. El residuo vuelve a ser material. ^3
 - Reciclar es lo **último**: antes está no gastar y reparar. ^2
 ## De dónde sale la energía
@@ -944,7 +944,7 @@ idea: Primero no gastar, después reparar y, solo al final, reciclar.
 - La nuclear casi no emite $CO_2$, pero **no** es renovable: el uranio se acaba.
 pre: ¿Cuál de estas fuentes contamina poco el aire, pero se agota? | La nuclear => El uranio no se repone. | La solar => El Sol sale cada día. | El gas => Se agota, y además emite $CO_2$.
 ## Hecho para durar poco
-% cadena [smartphone] Funciona > [battery-low] La batería falla a los dos años > [lock] No se puede cambiar > [trash-2] Compras otro
+% dib 100 56 | caja m 28 26 23 42 negro & caja p 28 26 19 35 cielo & ico b 28 24 6.5 verde battery :: Nuevo, funciona bien | quita b & ico c 28 24 6.5 rojo battery-low & t 28 37 dos años :: A los dos años la batería no aguanta | ico d 28 11 4 ambar lock & t 28 51 va pegada: no se cambia :: Programada: se diseñó para que durase poco | caja n 73 26 23 42 rosa & caja q 73 26 19 35 cielo & ico e 73 22 6.5 rosa megaphone & t 73 34 el nuevo :: Percibida: el tuyo funciona, pero te convencen de que ya es viejo
 - **Obsolescencia programada**: diseñar algo para que dure poco. ^2
 - **Obsolescencia percibida**: funciona, pero te convencen de que está anticuado. ^3
 ! Creer que reciclar lo arregla todo: gasta energía, y antes están reducir, reparar y reutilizar.
