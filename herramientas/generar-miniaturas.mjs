@@ -21,6 +21,6 @@ async function saca(tema) {
     const R = await J(`(async()=>{const L=${JSON.stringify(T.slice(i, i + TANDA))};document.body.innerHTML='<div id="mini" style="display:grid;grid-template-columns:repeat(${COL},${AN}px);gap:30px;align-items:start">'+L.map(k=>'<div style="--k:'+PIEZAS.color(LABS[k][2])+'"><div class="widget lab" style="margin:0;border:0;border-radius:0;width:${AN}px" data-w="'+k+'"></div></div>').join('')+'</div><style>#mini .lab-c,#mini .ctrl{position:absolute;visibility:hidden}</style>';scrollTo(0,0);await N.montar(document.querySelector('#mini'));await new Promise(r=>setTimeout(r,900));return L.map(k=>{const r=document.querySelector('#mini [data-w="'+k+'"] .lab-d').getBoundingClientRect();return [k,r.left,r.top,r.width,r.height]})})()`);
     for (const [k, x, y, w, h] of R) { if (w < 300 || h < 100) { console.log('sin dibujo', k, w, h); continue; } const a = Math.min(h, AL + 60), { data } = await cdp('Page.captureScreenshot', { format: 'webp', quality: 80, clip: { x, y, width: w, height: a, scale: 1 } }, s), B = Buffer.from(data, 'base64'); peso += B.length; fs.writeFileSync(path.join(sale, `${k}${tema === 'oscuro' ? '-oscuro' : ''}.webp`), B); }
   }
-  await cdp('Target.closeTarget', { targetId }); return `${tema}: ${T.length} laboratorios, ${Math.round(peso / 1024)} KB`;
+  await cdp('Target.disposeBrowserContext', { browserContextId }); return `${tema}: ${T.length} laboratorios, ${Math.round(peso / 1024)} KB`;
 }
 console.log((await Promise.all(['claro', 'oscuro'].map(saca))).join('\n')); process.exit(0);

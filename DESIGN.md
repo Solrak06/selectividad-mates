@@ -30,6 +30,8 @@ La portada de una materia es un índice numerado por bloques, no tarjetas: títu
 
 ## Los laboratorios
 
+La lista de laboratorios enseña el dibujo de cada uno, no el personaje repetido: se elige mirando.
+
 Un dibujo que se maneja: se arrastra la propia pieza, se gira una rueda o se mueve un mando, y el resultado se ve en el acto. Cada uno trae tres retos que se comprueban solos, sin botón de «corregir». El reto se escribe con lo que hay que conseguir, no con lo que hay que tocar. Todo se puede hacer también con el teclado.
 
 ## La sala de examen
@@ -38,7 +40,7 @@ Todo examen se lee sin salir de la web: el PDF llega de su sitio oficial y lo di
 
 ## Encontrar las cosas
 
-Cuatro sitios en el menú y un buscador que se abre con la lupa, con `/` o con Ctrl+K desde cualquier pantalla: entiende «lengua madrid 2025» o «derivada de un cociente». La portada abre siempre por donde lo dejaste. En Repaso, las tarjetas son un mazo: a la derecha si te la sabías, a la izquierda si no, y también con botones y teclado.
+Cuatro sitios en el menú y un buscador que se abre con la lupa, con `/` o con Ctrl+K desde cualquier pantalla: entiende «lengua madrid 2025» o «derivada de un cociente». Si nada lo tiene todo, enseña «Lo más parecido». La portada abre siempre por donde lo dejaste. En Repaso, las tarjetas son un mazo: a la derecha si te la sabías, a la izquierda si no, y también con botones y teclado.
 
 ## Como aplicación
 
@@ -64,10 +66,13 @@ El dibujo que acompaña a cada apartado (y a muchas preguntas). Se explica con e
 - Una acción principal por pantalla. El resto son enlaces subrayados.
 - El color grande es de la materia. Botones y texto, siempre en tinta.
 - Las listas son un índice (título y dato), no tarjetas.
-- Las soluciones de examen se destapan renglón a renglón; el original se respeta. En el móvil cada renglón ancho sigue en la línea de abajo, nunca se encoge hasta no leerse.
+- Las soluciones de examen se destapan renglón a renglón; el original se respeta. En el móvil cada renglón ancho sigue en la línea de abajo, nunca se encoge hasta no leerse. El que no se puede partir (una integral grande) se arrastra de lado.
 - Los gráficos leen `--ana`, `--geo`, `--ok`… Siempre en `#rrggbb`.
 - Textos en frase normal, sin exclamaciones, sin emojis y sin prometer nada que no esté.
 - La presentación de Universalis usa la interfaz real y las piezas, en la página y en el vídeo. El vídeo no arranca solo con sonido y la página se entiende sin verlo. **Nunca la imagen del profesor.**
+- La web entera se comprueba además en tableta (820 × 1180), en pantalla ancha (2560 × 1300) y en oscuro: son las que más se olvidan.
+- La portada de cada lección enseña al personaje en su mundo, sobre un suelo que llega al borde. El texto no pasa de 640 px y nunca pisa el dibujo.
+- En la línea de apartados de la sesión solo se lee el nombre de la parte en la que estás, o el de la que señalas.
 - La sesión se comprueba en cinco ventanas: móvil de 390 y de 360 px, móvil tumbado (844 × 390), portátil bajo (1366 × 650) y escritorio. En las cinco, el botón de seguir está a la vista.
 - El texto sobre el color de una materia sale de `PIEZAS.sobre(color)`, que en la sesión es `--kt`: nunca se elige a mano.
 - Los símbolos de los elementos químicos van en redonda (`\mathrm{Na^+}`); las magnitudes, en cursiva.

@@ -82,7 +82,9 @@
     if (io) io.disconnect(); io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; io.unobserve(e.target); const el = e.target; if (el.dataset.mounted) return; el.dataset.mounted = 1; try { de(el.dataset.w)(el, el.dataset.o ? JSON.parse(el.dataset.o) : {}); } catch (x) { console.error(x); el.remove(); } }), { rootMargin: '300px 0px' });
     w.forEach(el => de(el.dataset.w) ? io.observe(el) : el.remove());
   }
-  const formulas = root => renderMathInElement(root, { delimiters: [{ left: '$$', right: '$$', display: true }, { left: '\\(', right: '\\)', display: false }, { left: '$', right: '$', display: false }], throwOnError: false });
+  // un botón con una fórmula dentro se queda sin nombre para el lector de pantalla: se le pone leído con palabras
+  const nombra = root => { if (!window.SESION || !SESION.hablado) return; new Set($$('button .katex', root).map(k => k.closest('button'))).forEach(b => { const c = b.cloneNode(true); $$('.katex', c).forEach(k => { k.replaceWith(` ${SESION.hablado(`$${($('annotation', k) || k).textContent}$`)} `); }); b.setAttribute('aria-label', c.textContent.replace(/\s+/g, ' ').trim()); }); };
+  const formulas = root => { renderMathInElement(root, { delimiters: [{ left: '$$', right: '$$', display: true }, { left: '\\(', right: '\\)', display: false }, { left: '$', right: '$', display: false }], throwOnError: false }); nombra(root); };
 
   const TIC = '<svg class="tic" viewBox="0 0 20 16" aria-hidden="true"><path d="M2,9C5,11 6,13 7,14C9,9 13,4 18,1.5" pathLength="1"/></svg>';
 

@@ -13,7 +13,8 @@
   function abre() { caja.hidden = false; fab.hidden = true; if (movil()) resto.forEach(x => { x.inert = true; }); if (!log.children.length) saluda(); if (matchMedia('(pointer:fine)').matches) q.focus(); else $('[data-ac]', caja).focus(); prepara().then(() => { if (!hist.length && !log.dataset.dicho) saluda(); }).catch(() => { }); }
   function cierra(foco = true) { if (caja.hidden) return; caja.hidden = true; fab.hidden = false; resto.forEach(x => { x.inert = false; }); if (foco) fab.focus(); }
   fab.onclick = abre; $('[data-ac]', caja).onclick = () => cierra(); document.addEventListener('keydown', e => { if (e.key === 'Escape' && !caja.hidden) cierra(); }); // en el documento: al borrar un botón pulsado, el foco se va del panel
-  const sugiere = l => `<div class="sigue">${l.map(x => `<button data-q="${esc(x)}">${esc(x)}</button>`).join('')}</div>`;
+  const quimica = t => t.replace(/\b(?:[A-Z][a-z]?\d*){2,}\b/g, f => f.replace(/\d/g, d => '₀₁₂₃₄₅₆₇₈₉'[d]));   // CH3COOH se lee CH₃COOH
+  const sugiere = l => `<div class="sigue">${l.map(x => `<button data-q="${esc(x)}">${esc(quimica(x))}</button>`).join('')}</div>`;
   function saluda() { log.innerHTML = `<div class="el"><p>${m ? `Pregunta lo que quieras de ${esc(materia(m).corto)}.` : 'Pregunta una duda, pide un cálculo o busca un examen.'}</p></div>${window.CEREBRO ? sugiere(CEREBRO.ejemplos(m).slice(0, 4)) : ''}`; }
   log.addEventListener('click', e => { const b = e.target.closest('[data-q]'); if (b) pregunta(b.dataset.q); });
   const baja = el => { const r = el.offsetTop - log.offsetTop - 12; log.scrollTo({ top: Math.min(r, log.scrollHeight), behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); };

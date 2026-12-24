@@ -204,5 +204,5 @@
   document.addEventListener('keydown', e => { const R = viva && viva.R; if (!R || !R.el || !R.el.isConnected || e.target.closest && e.target.closest('input,textarea,select,button,a') || !$('#asis').hidden) return; if (e.key === ' ') { e.preventDefault(); R.alterna(); } else if (e.key === 'ArrowRight') R.paso(1); else if (e.key === 'ArrowLeft') R.paso(-1); });
   document.addEventListener('visibilitychange', () => { if (document.hidden && viva && viva.R) viva.R.para(); });
   document.addEventListener('suena', () => { if (viva && viva.R && viva.R.on) viva.R.para(); }); // una escena de música ha empezado a sonar: la explicación espera
-  window.SESION = { abre, abreBloque, bloques, cierra, contenido, escenas, escenaDe, Repro, ICO, tiempo, baraja, ETAPAS };
+  window.SESION = { hablado, abre, abreBloque, bloques, cierra, contenido, escenas, escenaDe, Repro, ICO, tiempo, baraja, ETAPAS };
 })();
