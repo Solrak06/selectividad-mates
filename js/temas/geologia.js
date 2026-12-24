@@ -673,7 +673,7 @@ idea: El aire que baja despeja; el que sube, moja. Y el mar reparte calor como u
 - Ríos y lagos son una parte pequeñísima.
 pre: De cada 100 litros de agua del planeta, ¿cuántos hay en ríos y lagos? | Mucho menos de uno => Casi toda la dulce es hielo o está bajo tierra. | Unos tres => Eso es toda el agua dulce junta. | Unos cincuenta => Unos 97 son salados.
 ## El mar también reparte calor
-% cadena [sun] El mar tropical se calienta > [move-up-right] La corriente del Golfo lo lleva al norte > [thermometer] Europa occidental tiene inviernos más suaves
+% dib 100 56 | poli #7fb2f0 2,4 98,4 98,48 2,48 & +forma #d9b98a 2,4 26,4 24,14 18,20 14,28 17,33 24,39 21,48 2,48 & +forma #d9b98a 98,4 76,4 80,10 72,16 74,22 70,27 66,36 72,48 98,48 & +bola c 34 38 5 rojo & t 36 52 mar tropical & t 9 24 América & t 88 24 Europa :: Cerca del ecuador, el agua se calienta | +flecha 38 33 47 22 rojo & +flecha 48 21 60 14 naranja & +flecha 61 13 72 9 ambar & t 46 13 corriente del Golfo :: Esa agua cruza el Atlántico hacia el norte | ico t 88 12 5 ambar thermometer & +flecha 64 7 50 7 azul & t 55 44 agua fría, al fondo & +flecha 64 30 47 38 azul :: Europa tiene inviernos más suaves. El agua fría se hunde y vuelve por el fondo
 - Las **corrientes oceánicas** son ríos dentro del mar. ^1
 - La del **Golfo** templa el oeste de Europa. ^2
 - Las aguas frías y saladas se hunden cerca de los polos y mantienen el circuito en marcha. ^2
@@ -704,9 +704,9 @@ idea: Demasiada manta, un agujero, una tapadera y un lago sin aire.
 - En algunas noches de invierno ocurre al revés: el aire frío queda pegado al suelo. ^1
 - Encima, una capa más caliente hace de tapadera: **inversión térmica**. El humo se acumula: **smog**. ^1
 ## Dos problemas que se confunden
-% compara filas: Quién lo causa ; Dónde ocurre ; Qué provoca | [thermometer] Calentamiento global: $CO_2$ y metano ; Troposfera ; Suben la temperatura y el mar | [shield-off] Agujero de ozono: CFC ; Estratosfera ; Llega más radiación ultravioleta
+% dib 100 56 | poli verde 3,38 45,38 45,42 3,42 & poli #ffd9a8 3,24 45,24 45,38 3,38 & +bola g0 9 28 1.7 gris & +bola g1 18 26.6 1.7 gris & +bola g2 27 28 1.7 gris & +bola g3 36 26.6 1.7 gris & +bola g4 42 28 1.7 gris & +flecha 14 36 14 30 rojo & +flecha 24 30 24 36 rojo & +flecha 34 36 34 30 rojo & t 24 12 calentamiento & t 24 18 CO₂ y metano & t 24 47 abajo: troposfera :: Los gases de abajo no dejan salir el calor | poli verde 55,38 97,38 97,42 55,42 & poli #8fb6ff 55,20 71,20 71,24 55,24 & poli #8fb6ff 81,20 97,20 97,24 81,24 & +flecha 76 8 76 36 lila & +flecha 62 8 62 18 lila & +flecha 90 8 90 18 lila & t 63 29 ozono & t 76 4 radiación ultravioleta & t 76 47 arriba: estratosfera :: Los CFC rompen la capa de arriba y entra más radiación
 - Son problemas distintos con causas distintas.
-- Los CFC se usaban en aerosoles y neveras. Se prohibieron con el **protocolo de Montreal** y la capa se está recuperando.
+- Los CFC se usaban en aerosoles y neveras. Se prohibieron con el **protocolo de Montreal** y la capa se está recuperando. ^1
 pre: Dejar de usar CFC, ¿qué problema arregla? | El agujero de ozono => Por eso la capa se está recuperando. | El cambio climático => Su causa principal es el $CO_2$. | La lluvia ácida => Viene de óxidos de azufre y nitrógeno.
 ## Lluvia ácida
 % cadena [factory] Se quema carbón y gasolina > [cloud] Suben óxidos de azufre y nitrógeno > [cloud-rain] Con el agua forman ácidos > [trees] Dañan bosques, lagos y piedra
@@ -758,10 +758,10 @@ idea: No todo lo que hay se puede sacar, y no todo lo que se saca vuelve.
 - **Ganga**: lo que lo acompaña y se desecha. ^2
 pre: De una roca se saca cinabrio para obtener mercurio y se tira el cuarzo. ¿Qué es el cinabrio? | La mena => Es el mineral que interesa. | La ganga => Es lo que se tira: el cuarzo. | El yacimiento => Es el lugar, no el mineral.
 ## De dónde sale la energía
-% compara filas: Se repone ; Problema | [flame] Carbón, petróleo, gas: No ; Emiten $CO_2$ | [atom] Nuclear: No ; Residuos radiactivos | [wind] Sol, viento y agua: Sí ; Dependen del tiempo
-- Las fósiles son restos de seres vivos enterrados hace millones de años.
-- La nuclear no emite $CO_2$ al funcionar, pero deja residuos peligrosos durante muchísimo tiempo.
-- La **geotérmica** aprovecha el calor interno de la Tierra.
+% dib 100 56 | poli #6b5a4a 3,22 31,22 31,42 3,42 & +poli #1b1b1f 6,33 28,31 28,37 6,39 & linea 17 32 17 12 tinta & poli gris 13,22 17,12 21,22 & bola h1 24 9 2.6 gris & bola h2 28 6 3.4 gris & t 17 47 fósiles & t 17 53 emiten CO₂ :: Restos de seres vivos de hace millones de años. No se reponen | poli #b5bccc 38,42 41,30 40,16 54,16 53,30 56,42 & bola v1 47 11 3 claro & bola v2 52 7 4 claro & ico r 47 32 4.4 ambar radiation & t 48 47 nuclear & t 48 53 deja residuos :: No emite CO₂ al funcionar, pero sus residuos duran muchísimo | linea 78 42 78 18 gris & linea 78 18 78 6 tinta & linea 78 18 68 24 tinta & linea 78 18 88 24 tinta & +bola b 78 18 1.8 gris & ico s 92 9 5 ambar sun & poli #2c57b8 86,42 89,33 98,33 95,42 & t 80 47 renovables & t 82 53 dependen del tiempo :: Sol, viento y agua se reponen solos, pero no siempre hay
+- Las fósiles son restos de seres vivos enterrados hace millones de años. ^0
+- La nuclear no emite $CO_2$ al funcionar, pero deja residuos peligrosos durante muchísimo tiempo. ^1
+- La **geotérmica** aprovecha el calor interno de la Tierra. ^2
 ! Usar «recurso» y «reserva» como si fueran lo mismo.
 > Clasificar recursos y comparar dos fuentes de energía.
 parejas: No es lo mismo | Recurso = todo lo que hay y podría aprovecharse ; Reserva = la parte que se puede extraer con beneficio hoy ; Yacimiento = lugar donde un mineral está concentrado ; Mena = el mineral que interesa ; Ganga = lo que lo acompaña y se desecha

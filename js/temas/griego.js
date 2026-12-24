@@ -598,7 +598,7 @@ idea: Quince mil versos que nacieron cantados, y una guerra contada a través de
 - El tema no es la guerra entera: es su **cólera**. ^5
 pre: Aquiles deja de luchar en mitad de la guerra. ¿Por qué? | Por orgullo herido => Agamenón le ha quitado su premio. | Por miedo => Es el mejor guerrero. | Por una herida => Está sano: es su cólera la que manda.
 ## Ilíada: termina con un abrazo
-% cadena [flame] Aquiles se retira => los griegos pierden > [shield] Patroclo pelea con sus armas => y Héctor lo mata > [swords] Aquiles vuelve => mata a Héctor > [hand-heart] Príamo pide a su hijo => y los dos lloran
+% dib 100 56 | linea 2 40 98 40 tierra & poli #cbb48a 3,40 12,20 21,40 & fig a 12 32 15 azul persona & t 12 46 Aquiles & fig t1 34 34 11 gris persona & fig t2 39 34 11 gris persona & t 37 46 los griegos :: Aquiles se enfada y se queda en su tienda: los griegos pierden | fig p 52 32 15 verde soldado & fig h 66 32 15 rojo soldado & t 51 51 Patroclo & t 67 51 Héctor :: Patroclo sale con las armas de Aquiles, y Héctor lo mata | tinte p gris & mueve a 58 32 & flecha 60 22 65 22 azul :: Aquiles vuelve al combate y mata a Héctor | tinte h gris & mueve a 84 32 & fig r 93 32 17 ambar rey & t 89 46 Príamo & t 88 13 lloran juntos :: El padre de Héctor le pide el cuerpo de su hijo, y los dos lloran
 - Muere **Patroclo**, su mejor amigo. ^1
 - Aquiles vuelve y mata a **Héctor**. ^2
 - El viejo **Príamo** entra de noche a pedirle el cadáver de su hijo. ^3
@@ -717,7 +717,7 @@ idea: Una ladera, un círculo y un concurso. Todo lo que hoy llamamos teatro emp
 - Detrás, un edificio: la **escena**. De ahí salen los actores. ^6
 - El coro entra por los pasillos, los **párodos**. ^7
 ## Una fiesta con jurado
-% cadena [wine] Fiestas de Dioniso => en primavera, en Atenas > [scroll-text] Tres autores => cada uno trae tres tragedias > [users] Un rico paga el coro => es un honor y un impuesto > [vote] El jurado vota => gana uno
+% dib 100 56 | fig a 11 28 16 lila anfora & bola u0 21 32 1.8 lila & bola u1 24 32 1.8 lila & bola u2 22.5 35 1.8 lila & t 14 43 Dioniso & t 14 49 en primavera :: Son las fiestas del dios del vino | fig p0 34 30 15 azul persona & fig p1 41 30 15 verde persona & fig p2 48 30 15 naranja persona & t 41 43 tres autores & t 43 49 con tres obras :: Compiten tres, durante varios días | fig r 63 29 17 ambar persona & bola m1 68 34 1.8 #e0a21a & bola m2 71 34 1.8 #e0a21a & bola m3 69.5 31 1.8 #e0a21a & t 66 43 un rico paga & t 67 49 el coro :: Pagar el coro es un honor, y también un impuesto | fig j0 82 32 10 gris persona & fig j1 87 32 10 gris persona & fig j2 92 32 10 gris persona & flecha 80 22 50 14 rojo & ico g 41 14 5 rojo trophy & t 88 43 el jurado :: El jurado vota y solo gana uno
 - El teatro nace en las fiestas de **Dioniso**, dios del vino.
 - No era una función suelta: era un **concurso**. ^1
 - La ciudad entera participaba, y opinaba. ^3
@@ -761,7 +761,7 @@ idea: Tres autores, tres miradas y una misma pregunta: por qué cae alguien que 
 - **Sófocles** añadió el tercero. ^1
 - **Eurípides** dudaba de los dioses y daba voz a las mujeres y a los vencidos. ^3
 ## Edipo busca al culpable
-% cadena [eye] Un oráculo => «matará a su padre y se casará con su madre» > [baby] Lo abandonan => y otros lo crían > [swords] En un cruce mata a un viejo => no sabe quién es > [crown] Se casa con la reina => y es rey de Tebas > [search] Investiga un crimen => y el culpable es él
+% dib 100 56 | fig t 10 31 16 #d9c7a3 templo & t 11 44 el oráculo & t 11 12 matará al padre :: Un oráculo anuncia lo peor | fig b 29 34 10 azul nino & t 30 49 lo abandonan :: Sus padres lo alejan para evitarlo, y otros lo crían | linea 40 40 56 26 tierra & linea 40 26 56 40 tierra & fig e 44 27 13 azul persona & fig v 53 27 13 gris rey & t 48 44 un cruce :: De mayor, mata a un viejo en un camino. No sabe quién es | fig e2 66 31 17 azul rey & fig q 75 32 15 lila mujer & t 70 49 rey de Tebas :: Se casa con la reina y es rey | fig e3 91 31 17 azul rey & ico l 91 12 5 rojo search & t 90 44 el culpable :: Investiga aquel crimen, y el culpable es él
 - **Edipo rey**, de **Sófocles**: casi una novela policíaca.
 - Todos intentan huir del oráculo, y así lo cumplen. ^3
 - Quien investiga es el asesino. ^4

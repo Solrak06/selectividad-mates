@@ -166,7 +166,7 @@ idea: Oír la distancia antes de cantarla y respirar sin que nadie lo note.
 - Cuarta, quinta, octava: cada una tiene su color. ^3
 - Escúchala por dentro **antes** de abrir la boca.
 ## Por qué el coro se cae
-% cadena [wind] Falta aire > [trending-down] La vocal pierde energía > [arrow-down] La nota baja un poco > [users] Todo el coro la sigue
+% dib 100 56 | punt 4 12 96 12 verde & t 88 7 la nota buena & curva azul 4,12 12,12 20,12.4 28,13 & ico i1 16 24 4.6 cian wind & t 16 34 falta aire :: Al final de la frase queda poco aire | curva azul 28,13 36,14.4 44,16.4 52,18 & ico i2 40 28 4.6 lila mic & t 40 38 vocal sin energía :: La vocal pierde fuerza | curva naranja 52,18 60,21 68,24.4 76,27 & t 66 44 baja un poco :: La nota baja un poquito, y nadie se da cuenta | curva rojo 76,27 84,31 90,34 96,36 & fig p0 82 46 10 azul persona & fig p1 87 46 10 verde persona & fig p2 92 46 10 lila persona & cota 96 13 96 35 rojo :: Todo el coro la sigue: al acabar, estáis más abajo
 - Nadie desafina de golpe: se baja **un poquito cada frase**. ^2
 - Peligro especial en las notas repetidas.
 - Remedio: aire abajo y vocales vivas.

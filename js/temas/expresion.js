@@ -204,7 +204,7 @@ idea: Cada recurso, con su nombre: rayar, cruzar, frotar, rascar y tapar.
 - **Aguada**: tinta o acuarela con mucha agua. ^2
 pre: Necesitas cien líneas de 0,3 mm idénticas. ¿Qué coges? | Un estilógrafo => Da siempre el mismo grosor. | Una plumilla => Cambia según aprietas. | Un pincel => Cambia todavía más.
 ## Con agua
-% compara col filas: Cómo es ; Cómo se hace el blanco | [droplets] Acuarela: transparente ; dejando el papel sin pintar | [paintbrush] Gouache: opaco y mate ; con pintura blanca | [pencil] Lápices acuarelables: dibujo que se vuelve mancha ; dejando papel
+% dib 100 56 | forma #b4c8ff 5,16 12,12 22,13 27,20 25,32 14,35 6,30 & +linea 3 24 29 24 #1b1b1f & t 16 43 acuarela & t 16 49 se ve lo de abajo :: Transparente: el blanco es el papel sin pintar | linea 36 24 62 24 tinta & +forma #5d82ea 40,16 47,12 56,13 59,21 57,32 47,35 41,29 & +bola b 50 20 2.6 #ffffff & t 49 43 gouache & t 49 49 lo tapa :: Opaco: el blanco se pinta encima | +linea 70.0 34 74.0 14 #2f6bff & +linea 72.6 34 76.6 14 #2f6bff & +linea 75.2 34 79.2 14 #2f6bff & +linea 77.8 34 81.8 14 #2f6bff & +linea 80.4 34 84.4 14 #2f6bff & +linea 83.0 34 87.0 14 #2f6bff & +linea 85.6 34 89.6 14 #2f6bff & +linea 88.2 34 92.2 14 #2f6bff & t 83 43 lápiz acuarelable & t 83 49 rayas :: Primero se dibuja en seco | +forma #7ea0ff 81,14 88,12 95,16 96,28 90,35 82,33 & linea 97 8 91 20 tierra :: Y al pasar el pincel mojado, la raya se vuelve mancha
 - **Goma de enmascarar**: líquido que tapa una zona; pintas encima, la quitas y queda blanca. ^0
 - **Gouache** o témpera: tapa lo de abajo. ^1
 - **Lápices acuarelables**: dibujas en seco y pasas un pincel mojado. ^2

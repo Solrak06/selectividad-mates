@@ -361,7 +361,7 @@ fin: Material, proceso y mensaje van juntos.
 # arte-urbano | Muros que hablan | Naturaleza y ciudad
 idea: Un muro puede contar una revolución, abrir una ventana falsa o acabar en una galería.
 ## La pared que habla
-% cadena [church] Frescos => iglesias y palacios > [flag] Muralismo mexicano => Rivera, Orozco, Siqueiros > [train-front] Grafiti => metro de Nueva York > [frame] Haring y Basquiat => de la calle a la galería > [spray-can] Banksy y los festivales
+% dib 100 56 | poli #e6d3ac 3,40 3,18 7,11 11,9 15,11 19,18 19,40 & +bola f1 11 21 3 ambar & +poli azul 7,38 9,25 13,25 15,38 & t 11 46 frescos :: En las iglesias, para enseñar | poli #b5532a 23,40 23,12 41,12 41,40 & +fig m1 27.6 30 14 #f0c25a persona & +fig m2 33 30 14 #2f6b4f persona & +fig m3 38 30 14 #f0c25a persona & t 32 51 murales, México :: La revolución, contada a quien no sabe leer | fig t 53 33 14 gris tranvia & +curva rojo 46,34 48,31 50.6,35 53,31 56,35 59,32 & t 53 46 grafiti :: Un nombre en un vagón cruza toda Nueva York | poli tinta 65,14 80,14 80,32 65,32 & +poli #ffe14d 66.4,15.4 78.6,15.4 78.6,30.6 66.4,30.6 & +fig h 72.5 23 12 #e23d2b persona & t 73 51 a la galería :: Haring y Basquiat pasan de la calle a la galería | poli #d6d9e2 84,40 84,10 99,10 99,40 & +fig b 89 31 13 #23243a nino & +bola g 95 17 2.4 rojo & +linea 95 19.4 90.6 27 #23243a & t 91 46 plantillas :: Banksy y los festivales: la calle vuelve a llamar
 - Pintar muros es antiquísimo: ya lo hacía **Altamira**.
 - En México, los murales cuentan la revolución a quien no sabe leer. ^1
 - En Nueva York, un nombre pintado en un vagón cruza toda la ciudad. ^2
@@ -436,7 +436,7 @@ ver: obra cascada~ | m 0 40 84 15 ambar ^1
 # nuevos-lenguajes | Performance y happening | Lenguajes de hoy
 idea: La obra ya no es una cosa: es lo que alguien hace delante de ti.
 ## De la cosa a la acción
-% cadena [image] Un cuadro => lo miras > [user] Una acción => ocurre delante de ti > [box] Un espacio => entras en él > [gamepad-2] Una partida => decides tú
+% dib 100 56 | poli tierra 4,12 20,12 20,28 4,28 & +poli #a9d4f5 5.4,13.4 18.6,13.4 18.6,26.6 5.4,26.6 & +poli verde 5.4,26.6 11,18 15,23 18.6,20 18.6,26.6 & fig a 12 38 13 azul persona & t 12 51 lo miras :: Un cuadro: tú estás enfrente | fig p 37 22 18 rojo persona & vibra p 1.6 0 & fig b 37 39 11 azul persona & t 37 51 ocurre :: Una acción: pasa delante de ti | poli #ffe3a3 52,8 74,8 74,44 52,44 & bola l1 57 14 2.4 naranja & bola l2 63 12 2.4 rojo & bola l3 69 14 2.4 lila & fig c 63 34 16 azul persona & t 63 51 entras :: Un espacio: la obra te rodea | poli #23243a 80,8 98,8 98,26 80,26 & +poli verde 80,26 80,22 85,22 85,18 90,18 90,22 98,22 98,26 & +bola j 87.5 15 1.8 ambar & fig d 86 38 13 azul persona & ico m 94 38 3.6 lila gamepad-2 & t 88 51 decides :: Una partida: sin ti no pasa nada
 - Cada paso te mete más dentro. ^3
 - Pregunta siempre: ¿qué hago yo aquí, como público?
 ## Performance: una mesa y dos sillas

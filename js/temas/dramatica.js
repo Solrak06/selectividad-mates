@@ -84,7 +84,7 @@ idea: Alguien cae por un error suyo y tú sales de la grada distinto de como ent
 - En Grecia los actores llevaban **máscara**: una para llorar, otra para reír. ^1
 - Desde entonces son el símbolo del teatro.
 ## La misma caída
-% compara filas: Quién cae ; Por qué ; Qué sientes | [crown] Tragedia: alguien noble ; por su destino ; miedo y compasión | [laugh] Comedia: alguien vanidoso ; por su defecto ; risa | [user] Drama: alguien como tú ; por su sociedad ; preguntas
+% dib 100 56 | poli gris 3,44 3,24 10,24 10,31 17,31 17,38 24,38 24,44 & fig a 7 16 14 ambar rey & mueve a 14 23 25 36 & t 14 49 tragedia & t 14 54 miedo y compasión :: Cae alguien noble, empujado por su destino | poli gris 36,44 36,24 43,24 43,31 50,31 50,38 57,38 57,44 & fig b 40 16 14 lila persona & mueve b 47 23 58 36 & t 48 49 comedia & t 48 54 risa :: Cae alguien vanidoso, por su propio defecto | poli gris 69,44 69,24 76,24 76,31 83,31 83,38 90,38 90,44 & fig c 73 16 14 azul persona & mueve c 80 23 91 36 & t 82 49 drama & t 82 54 preguntas :: Cae alguien como tú, y la culpa es de la sociedad
 - No importa la caída: importa **quién** cae y **por qué**. ^2
 - En el drama puedes quedarte sin respuesta. ^3
 ## Tragedia: quien busca al culpable
@@ -233,9 +233,9 @@ idea: Un pueblo que no delata, un príncipe que sueña, unas dramaturgas olvidad
 - **María de Zayas** defendía que las mujeres no eran menos, sino menos enseñadas. ^1
 pre: ¿Por qué sorprende que Ana Caro cobrara por sus comedias en el siglo XVII? | Porque era una profesión de hombres => Vivía de escribir. | Porque nadie pagaba el teatro => Los corrales cobraban entrada. | Porque escribía en secreto => Firmaba y estrenaba.
 ## De la razón al fantasma
-% compara filas: Obra ; Reglas ; Final | [scale] Moratín, 1806: El sí de las niñas ; las tres unidades ; razonable | [ghost] Zorrilla, 1844: Don Juan Tenorio ; ninguna ; lo salva un amor muerto
-- **Moratín**: una chica no debe casarse por obligación. Teatro para educar. ^3
-- **Zorrilla**: cementerio, estatua que cena y un alma salvada en el último segundo. ^3
+% dib 100 56 | poli #f0e2c4 4,8 46,8 46,40 4,40 & +poli #a9d4f5 9,13 18,13 18,25 9,25 & +poli #a9d4f5 32,13 41,13 41,25 32,25 & linea 4 40 46 40 tinta & fig a 20 32 16 verde mujer & fig b 30 32 16 azul persona & t 25 46 Moratín, 1806 & t 25 52 un salón y la razón :: Casa, día y conversación: nadie debe casarse por obligación | poli #23243a 54,8 96,8 96,40 54,40 & +bola l 88 14 3.4 #f4f1ea & fig e 63 31 19 #8d90a6 estatua & fig j 77 32 16 rojo persona & fig f 89 30 14 #f4f1ea mujer & vibra f 0 .8 & t 75 46 Zorrilla, 1844 & t 75 52 un cementerio y un alma :: De noche, una estatua viva y un amor muerto que lo salva
+- **Moratín**: una chica no debe casarse por obligación. Teatro para educar. ^0
+- **Zorrilla**: cementerio, estatua que cena y un alma salvada en el último segundo. ^1
 ! Decir que Moratín era romántico: escribe para educar, con las reglas clásicas.
 orden: Del Barroco al Romanticismo | Fuenteovejuna: Lope > La vida es sueño: Calderón > El sí de las niñas: Moratín > Don Juan Tenorio: Zorrilla
 escribe: Compara *Fuenteovejuna*, *La vida es sueño* y *Don Juan Tenorio*. | Fuenteovejuna: el honor también es del pueblo, que responde unido ; La vida es sueño: libertad y destino; Segismundo duda de lo real ; Don Juan: rebelde, fantasmas y salvación por amor ; Barroco frente a Romanticismo; y autoras como Ana Caro o María de Zayas

@@ -626,9 +626,9 @@ fin: Con los otros dos grupos: $S=AB+AC+BC$. Tres puertas AND y una OR.
 # biestables | Circuitos con memoria | Electricidad y electrónica digital
 idea: El timbre olvida; el botón del ascensor se acuerda.
 ## Con memoria o sin memoria
-% compara filas: La salida depende de ; Ejemplos | [calculator] Combinacional: Las entradas de ahora ; Sumador, decodificador, multiplexor | [history] Secuencial: También de lo que pasó antes ; Biestables, contadores, registros
-- Un timbre es **combinacional**: pulsas y suena.
-- El botón del ascensor es **secuencial**: sueltas y se acuerda.
+% dib 100 56 | poli #c3cad8 14,10 32,10 32,38 14,38 & +bola b 23 27 4 rojo & +ico c 23 16 3.6 gris bell & fig d 40 30 13 azul persona & t 24 44 un timbre & m1=+linea 36 28 28 27 azul & s=t 24 4 suena :: Pulsas, y suena | quita s m1 & mueve d 46 30 & t 24 50 no recuerda nada :: Sueltas, y se calla: solo cuenta lo que pasa ahora | poli #c3cad8 60,10 78,10 78,38 60,38 & +bola e 69 27 4 gris & T 69 16 3 & fig f 86 30 13 azul persona & m2=+linea 82 28 74 27 azul & tinte e ambar & t 70 44 un ascensor & t 69 4 se enciende :: Pulsas el botón, y se enciende | quita m2 & mueve f 93 30 & t 72 50 se acuerda :: Sueltas, y sigue encendido: tiene memoria
+- Un timbre es **combinacional**: pulsas y suena. ^0
+- El botón del ascensor es **secuencial**: sueltas y se acuerda. ^3
 ## Un bit de memoria: el biestable D
 % dib 100 56 | t 6 12 reloj & linea 14 16 26 16 tinta & linea 26 16 26 8 tinta & linea 26 8 38 8 tinta & linea 38 8 38 16 tinta & linea 38 16 56 16 tinta & linea 56 16 56 8 tinta & linea 56 8 68 8 tinta & linea 68 8 68 16 tinta & linea 68 16 94 16 tinta :: El reloj marca el ritmo | t 6 28 D & linea 14 32 20 32 azul & linea 20 32 20 24 azul & linea 20 24 46 24 azul & linea 46 24 46 32 azul & linea 46 32 94 32 azul :: La entrada cambia cuando quiere | t 6 44 Q & punt 26 8 26 48 gris & punt 56 8 56 48 gris & linea 14 48 26 48 rojo & linea 26 48 26 40 rojo & linea 26 40 56 40 rojo & linea 56 40 56 48 rojo & linea 56 48 94 48 rojo :: La salida solo la copia en el pulso, y la guarda
 - La salida $Q$ copia la entrada $D$ **solo** cuando llega el pulso del reloj. ^2
@@ -900,7 +900,7 @@ ver: dib 100 56 | caja d 14 28 18 14 verde v1 & caja e 38 28 18 14 verde v2 & ca
 # ciclo-vida | La vida entera de un producto | Proyectos y sostenibilidad
 idea: Un móvil contamina antes de encenderlo. Para comparar, se mira desde la mina hasta el contenedor.
 ## La vida entera de un producto
-% cadena [pickaxe] Extraer materiales > [factory] Fabricar > [truck] Transportar > [smartphone] Usar > [recycle] Reciclar o tirar
+% dib 100 56 | ico i0 30 7 5 gris pickaxe & bola c00 66 40 2.2 gris & bola c01 71 40 2.2 gris & t 77 47 CO₂ que lleva encima & n0=t 77 14 extraer :: Se sacan metales de las minas | ico i1 48.1 20.1 5 naranja factory & flecha 36.5 8.1 45 14.3 tinta & bola c10 76 40 2.2 gris & bola c11 81 40 2.2 gris & bola c12 86 40 2.2 gris & bola c13 68.5 35 2.2 gris & bola c14 73.5 35 2.2 gris & bola c15 78.5 35 2.2 gris & n1=t 77 14 fabricar & quita n0 :: Fabricarlo es lo que más contamina | ico i2 41.2 41.4 5 ambar truck & flecha 49 26.7 45.8 36.6 tinta & bola c20 83.5 35 2.2 gris & n2=t 77 14 transportar & quita n1 :: Viaja de una punta a otra del mundo | ico i3 18.8 41.4 5 azul smartphone & flecha 35.2 44.3 24.8 44.3 tinta & bola c30 71 30 2.2 gris & bola c31 76 30 2.2 gris & n3=t 77 14 usar & quita n2 :: Se carga cada noche: suma poco a poco | ico i4 11.9 20.1 5 verde recycle & flecha 14.2 36.6 11 26.7 tinta & flecha 15 14.3 23.5 8.1 verde & bola c40 81 30 2.2 gris & n4=t 77 14 reciclar & quita n3 :: Reciclarlo devuelve parte de los metales
 - Un móvil contamina antes de que lo enciendas por primera vez. ^1
 - El **análisis de ciclo de vida** suma el impacto de todas las fases. ^4
 ## Las preguntas que hay que hacerle a un móvil

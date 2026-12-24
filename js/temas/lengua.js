@@ -715,7 +715,7 @@ idea: Escuálida, delgada, esbelta. El cuerpo es el mismo; la palabra ya ha opin
 - Dos hijas de la misma palabra forman un **doblete**. ^3
 - Otras llegan de fuera (**préstamos**: *hotel*, *almohada*, *wifi*) o se inventan (**neologismos**). ^3
 ## Por qué cambian de significado
-% cadena [rat] Ratón => un animal > [eye] Se parece => pequeño, gris, con cola > [repeat] Se repite > [book-open] El diccionario lo recoge => ratón de ordenador
+% dib 100 56 | forma gris 6,30 9,22 18,19 27,23 30,30 24,33 12,33 & +bola o 10.4 22 3 gris & +bola j 9 27 .9 #1b1b1f & curva gris 29,30 36,31 40,26 45,28 & t 20 42 ratón & t 20 48 un animal :: Pequeño, gris y con cola | forma #b5bccc 62,30 64,21 72,18 80,21 82,30 78,34 66,34 & +linea 72 18 72 25 gris & curva gris 82,28 88,29 92,24 97,25 & flecha 48 24 58 24 rojo & t 53 18 se parece & t 74 42 ratón :: Alguien ve el parecido: es una metáfora | ico b0 60 9 3.6 ambar message-circle & ico b1 70 9 3.6 ambar message-circle & ico b2 80 9 3.6 ambar message-circle & ico b3 90 9 3.6 ambar message-circle :: La gente lo repite y olvida la comparación | ico l 50 50 4.6 azul book-open & t 78 48 y de ordenador :: El diccionario lo recoge: la palabra tiene un sentido más
 - Alguien llama «ratón» a un aparato, por parecido. Es una **metáfora**. ^1
 - La gente lo repite y olvida la comparación. ^2
 - El diccionario añade el nuevo sentido. ^3
