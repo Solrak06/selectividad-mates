@@ -31,7 +31,7 @@ function mapaEscenas() {
 const textos = o => { const t = []; const va = x => { if (typeof x === 'string') t.push(x); else if (x && typeof x === 'object') Object.values(x).forEach(va); }; va(o); return t; };
 
 export function indice() {
-  const { w, run } = contexto(), E = mapaEscenas(), LABS = laboratorios(); run('js/materias.js'); for (const f of [...carpeta('js/temas'), ...carpeta('js/fondo')]) run(f);
+  const { w, run } = contexto(), E = mapaEscenas(), LABS = laboratorios(); run('js/materias.js'); for (const f of [...carpeta('js/temas'), ...carpeta('js/fondo'), 'js/ejercicios.js', ...carpeta('js/ejercicios')]) run(f); const ejer = (m, id) => { const d = (w.EJER.datos[m] || {})[id]; return [d, d && d.some(x => x.k === 'gen') ? '$' : '']; };
   run('js/temario.js'); const DE = {}; for (const f of carpeta('js/temario').filter(f => !/titulos/.test(f))) { const a = new Set([...Object.keys(w.TOPICS || {}).map(x => 'T' + x), ...Object.keys(w.SESIONES || {}).map(x => 'S' + x)]); run(f); for (const x of [...Object.keys(w.TOPICS || {}).map(x => 'T' + x), ...Object.keys(w.SESIONES || {}).map(x => 'S' + x)]) if (!a.has(x)) DE[x] = f; }
   const usa = (X, fondo) => {
     const S = new Set(), pon = f => E.nec(f).forEach(g => S.add(g)), ver = [...X.secciones.map(s => s.esc), ...[...X.guias, ...X.guias.flatMap(g => g.pasos), ...X.guiadas].map(q => q.ver && q.ver.e)].filter(Boolean), todo = textos([X, fondo]).join('\n');
@@ -39,11 +39,11 @@ export function indice() {
     if (/\$/.test(todo) || ver.some(e => E.escribe.has(e.match(/^\w+/)[0]) || /^(formula|resuelve|cambia|grafica|graf)\b/.test(e))) pon('vendor/katex/katex.min.js'); for (const [, n] of todo.matchAll(/data-w="(\w+)"/g)) pon(LABS[n] ? `js/lab-${LABS[n][0]}.js` : n === 'linea' ? 'js/linea.js' : 'js/plot.js');
     return EXTRA.map((f, i) => S.has(f) ? letra(i) : '').join('');
   };
-  const M = w.MATERIAS.filter(m => w.TEMAS[m.id]).map(m => `${m.id}: ${JSON.stringify(w.TEMAS[m.id].map(t => [t.id, t.titulo, t.bloque, usa(t, (w.FONDOS[m.id] || {})[t.id])]))}`).join(',\n');
+  const M = w.MATERIAS.filter(m => w.TEMAS[m.id]).map(m => `${m.id}: ${JSON.stringify(w.TEMAS[m.id].map(t => [t.id, t.titulo, t.bloque, usa(t, [(w.FONDOS[m.id] || {})[t.id], ejer(m.id, t.id)])]))}`).join(',\n');
   for (const m of w.MATERIAS) for (const t of w.TEMAS[m.id] || []) for (const [n] of t.widgets) if (LABS[n]) LABS[n].push(m.id, t.id);
   for (const m of ['mat', 'cs']) for (const id of w.TEMARIO[m].blocks.flatMap(b => b.groups.flatMap(g => g.topics))) for (const [, n] of ((w.TOPICS[id] || {}).html || '').matchAll(/data-w="(\w+)"/g)) if (LABS[n]) LABS[n].push(m, id);
   const V = { secciones: [], guias: [], guiadas: [] }, MT = {}; for (const id in w.TOPICS) MT[id] = [usa({ ...V, ...((w.SESIONES || {})[id] || {}), html: w.TOPICS[id].html }), ...[DE['T' + id], DE['S' + id]].filter(Boolean).map(f => f.replace(/^js\/temario\/|\.js$/g, ''))];
-  return `/* Índice de lecciones: id, título, bloque y archivos de dibujos que usa. La frase que la resume está en js/ideas.js. Se genera con herramientas/generar-indice.mjs. */\nwindow.INDICE = {\n${M}\n};\nwindow.LEC_MATES = ${JSON.stringify(MT)};\nwindow.LEC_BASE = ${JSON.stringify(BASE)};\nwindow.LEC_EXTRA = ${JSON.stringify(EXTRA)};\n// laboratorio: archivo, título y las lecciones que lo llevan (materia, lección, …)\nwindow.LABS = {\n${Object.entries(LABS).map(([n, x]) => `${n}: ${JSON.stringify(x)}`).join(',\n')}\n};\n`;
+  return `/* Índice de lecciones: id, título, bloque y archivos de dibujos que usa. La frase que la resume está en js/ideas.js. Se genera con herramientas/generar-indice.mjs. */\nwindow.INDICE = {\n${M}\n};\nwindow.LEC_MATES = ${JSON.stringify(MT)};\nwindow.LEC_BASE = ${JSON.stringify(BASE)};\nwindow.LEC_EXTRA = ${JSON.stringify(EXTRA)};\n// materias con ejercicios al final de cada lección; 1 si además los hay con números nuevos cada vez\nwindow.CON_EJER = ${JSON.stringify(Object.fromEntries(carpeta('js/ejercicios').filter(f => !/gen\.js$/.test(f)).map(f => [path.basename(f, '.js'), +/^gen: /m.test(lee(f))])))};\n// laboratorio: archivo, título y las lecciones que lo llevan (materia, lección, …)\nwindow.LABS = {\n${Object.entries(LABS).map(([n, x]) => `${n}: ${JSON.stringify(x)}`).join(',\n')}\n};\n`;
 }
 /* La frase que resume cada lección: solo hace falta en la portada de cada materia y en el buscador, y así la página de entrada pesa la mitad. */
 export function ideas() {

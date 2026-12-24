@@ -1,72 +1,84 @@
 /* Los personajes: una pieza por materia, dibujada en código. pieza(id) devuelve el SVG; los ojos siguen al puntero.
-   Cada una es [color, altura de los ojos, silueta, desplazamiento de la cara, detalle por detrás, detalle por delante]. */
+   Cada una es [color, altura de los ojos, silueta, desplazamiento de la cara, detalle por detrás, detalle por delante, hombros [xi, yi, xd, yd], lo que se sale de la silueta].
+   El cuerpo va en dos tonos planos: la misma silueta corrida hacia la luz sobre su color de sombra. Los brazos giran desde el hombro y las
+   posturas (saluda, celebra, piensa, enseña, cae) son ángulos en css/styles.css, no dibujos distintos. */
 (function () {
   'use strict';
-  const AZ = '#2f6bff', RO = '#ff5436', AM = '#ffc629', VE = '#12a66a', RS = '#ff8fc0', NA = '#ff8a1f', LI = '#a78bfa', CE = '#4cc3f0', LM = '#a3d13a', TE = '#d98a5b', T = '#1b1b1f';
+  const AZ = '#2f6bff', RO = '#ff5436', AM = '#ffc629', VE = '#12a66a', RS = '#ff8fc0', NA = '#ff8a1f', LI = '#a78bfa', CE = '#4cc3f0', LM = '#a3d13a', TE = '#d98a5b', T = '#1b1b1f', INK = 'var(--ink)';
+  // de cada color: su sombra, su luz y las botas que le van
+  const TONO = { [AZ]: ['#1d50d8', '#7ea4ff', AM], [RO]: ['#dc3a1e', '#ff8f7a', AM], [AM]: ['#efa500', '#ffe08c', RO], [VE]: ['#0a8453', '#55cb9a', AM], [RS]: ['#ee69a6', '#ffc4de', AZ], [NA]: ['#e26900', '#ffb875', AZ], [LI]: ['#8463e6', '#cdbcff', AM], [CE]: ['#1f9fd3', '#a4e2f9', RO], [LM]: ['#82b01b', '#cdeb8b', RO], [TE]: ['#ba693a', '#eeb996', CE] };
+  const s = k => TONO[k][0], l = k => TONO[k][1];
   const pol = (n, f) => { let d = ''; for (let i = 0; i < n; i++) { const [r, a] = f(i, n); d += `${i ? 'L' : 'M'}${(100 + r * Math.cos(a)).toFixed(1)},${(96 + r * Math.sin(a)).toFixed(1)}`; } return d + 'Z'; };
   const rueda = pol(32, i => [i % 4 < 2 ? 78 : 60, i * Math.PI / 16 + .1]), chispa = pol(18, i => [i % 2 ? 54 : 80, i * Math.PI / 9 - Math.PI / 2]);
   const flor = (() => { let d = ''; for (let i = 0; i < 6; i++) { const a = i * Math.PI / 3 - Math.PI / 6, x = 100 + 42 * Math.cos(a), y = 96 + 42 * Math.sin(a); d += `M${x - 36},${y}a36,36 0 1 0 72,0a36,36 0 1 0 -72,0`; } return d; })();
   const L = (d, w = 9, c = T) => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const R = (d, c) => `<path d="${d}" fill="${c}"/>`, O = (x, y, r, c) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`, disco = (r, c, y = 96) => O(100, y, r, c);
   const P = {
-    lengua: [RO, 84, 'M46,28H154A30,30 0 0 1 184,58V122A30,30 0 0 1 154,152H104L70,182V152H46A30,30 0 0 1 16,122V58A30,30 0 0 1 46,28Z'],
-    historia: [AM, 104, 'M28,172V34H60V58H84V34H116V58H140V34H172V172Z'],
-    filosofia: [LI, 96, 'M24,172V92A76,76 0 0 1 176,92V172Z', 0, '', `<path d="M66,172V150a34,34 0 0 1 68,0V172Z" fill="#6d4fd0"/>`],
-    ingles: [NA, 92, 'M24,48H150V116A56,56 0 0 1 94,172H80A56,56 0 0 1 24,116Z', -13, L('M150,70h16a22,22 0 0 1 0,44h-18', 16, NA)],
-    mat: [AZ, 78, 'M8,172C52,172 54,18 100,18S148,172 192,172Z'],
-    fisica: [VE, 92, 'M100,20A76,76 0 1 1 99,20Z', 0, '', `<ellipse cx="100" cy="128" rx="98" ry="20" fill="none" stroke="#0b6b45" stroke-width="8" transform="rotate(-10 100 128)"/>`],
-    quimica: [RS, 122, 'M78,20H122V72L182,154Q190,172 170,172H30Q10,172 18,154L78,72Z'],
-    biologia: [LM, 96, 'M100,14C172,46 188,120 150,172H50C12,120 28,46 100,14Z', 0, '', L('M100,172V136M100,154L122,138', 6, '#5f8512')],
-    geologia: [TE, 122, 'M8,172L66,58L100,102L132,40L192,172Z', 6, '', '<path d="M132,40L112,79L128,88L142,76L152,84Z" fill="#fff"/>'],
-    dibujo: [CE, 126, 'M26,172V22L188,172Z', -22],
-    tecnologia: [NA, 88, rueda],
-    cs: [CE, 124, 'M16,172V126H70V84H124V36H184V172Z', 10],
-    geografia: [VE, 78, 'M100,16A68,68 0 0 1 168,84C168,130 124,150 100,178C76,150 32,130 32,84A68,68 0 0 1 100,16Z'],
-    arte: [RO, 82, 'M100,24C160,24 190,62 188,104C186,140 150,126 138,142C126,158 140,172 104,172C50,172 14,144 14,98C14,54 52,24 100,24Z', -8, '', '<circle cx="152" cy="86" r="10" fill="#ffc629"/><circle cx="52" cy="132" r="10" fill="#2f6bff"/><circle cx="132" cy="52" r="9" fill="#fff"/>'],
-    empresa: [AZ, 104, 'M20,60H180V172H20Z', 0, L('M70,60V34H130V60', 12)],
-    latin: [LI, 116, 'M12,74L100,20L188,74V88H170V172H30V88H12Z'],
-    griego: [NA, 96, 'M76,20H124V44C170,70 168,130 128,172H72C32,130 30,70 76,44Z', 0, L('M78,34C30,30 22,76 42,92M122,34C170,30 178,76 158,92', 10)],
-    generales: [AM, 78, 'M100,16A66,66 0 0 1 138,136V172H62V136A66,66 0 0 1 100,16Z', 0, '', L('M70,152H130', 6)],
-    movimientos: [RS, 108, 'M18,172V62Q45,18 72,62T128,62T182,62V172Z'],
-    fundamentos: [AZ, 116, 'M100,14C130,60 168,88 168,122A68,50 0 0 1 32,122C32,88 70,60 100,14Z'],
-    dibujoartistico: [AM, 106, 'M54,172V74L100,14L146,74V172Z', 0, '', '<path d="M88,30L100,14L112,30Z" fill="#1b1b1f"/>'],
-    diseno: [VE, 92, 'M100,12L184,94L100,174L16,94Z'],
-    expresion: [RO, 92, chispa],
-    dibujoaplicado: [LI, 86, 'M100,16L176,58V132L100,172L24,132V58Z', 0, '', L('M100,172V136M100,136L30,100M100,136L170,100', 5, '#6d4fd0')],
-    escenicas: [CE, 88, 'M22,34Q100,60 178,34V104C178,146 136,172 100,172S22,146 22,104Z'],
-    dramatica: [RO, 98, 'M10,44Q58,26 100,48Q142,26 190,44V160Q142,144 100,168Q58,144 10,160Z'],
-    musical: [TE, 124, 'M70,20H130L166,172H34Z', 0, L('M100,96L142,14', 7)],
-    musica: [NA, 120, 'M100,16C140,16 148,52 136,74C172,96 176,172 100,172S28,96 64,74C52,52 60,16 100,16Z'],
-    coro: [LM, 84, 'M34,172V88A66,66 0 0 1 166,88V172Z'],
-    frances: [AZ, 112, 'M84,16H116L126,84L182,172H138Q100,126 62,172H18L74,84Z'],
-    aleman: [VE, 128, 'M100,12L150,74H130L178,132H148L162,172H38L52,132H22L70,74H50Z'],
-    italiano: [RS, 78, 'M100,18A58,58 0 0 1 154,92L112,176H88L46,92A58,58 0 0 1 100,18Z', 0, '', L('M50,98H150', 6, '#d8558f')],
-    portugues: [CE, 100, 'M26,30H174V172H26Z', 0, '', '<path d="M26,30h34a34,34 0 0 1 -34,34ZM174,30v34a34,34 0 0 1 -34,-34ZM26,172v-34a34,34 0 0 1 34,34ZM174,172h-34a34,34 0 0 1 34,-34Z" fill="#fff"/>'],
-    catalan: [RO, 92, flor],
-    valenciano: [NA, 98, 'M100,30A71,71 0 1 1 99,30Z', 0, '', '<path d="M100,32C104,8 132,4 146,12C140,32 120,38 100,32Z" fill="#12a66a"/>'],
-    gallego: [AM, 100, 'M100,172L64,160C20,130 6,84 22,56Q40,60 46,34Q66,44 78,22Q92,38 100,18Q108,38 122,22Q134,44 154,34Q160,60 178,56C194,84 180,130 136,160Z'],
-    euskera: [VE, 126, 'M18,92C18,40 182,40 182,92C182,106 164,108 158,108V172H42V108C36,108 18,106 18,92Z', 0, L('M100,50V34', 9)],
+    lengua: [RO, 86, 'M46,28H154A30,30 0 0 1 184,58V122A30,30 0 0 1 154,152H104L70,182V152H46A30,30 0 0 1 16,122V58A30,30 0 0 1 46,28Z', 0, '', L('M78,50q11,-13 22,-3t22,-3', 8, s(RO)), [20, 112, 180, 112]],
+    historia: [AM, 104, 'M28,172V34H60V58H84V34H116V58H140V34H172V172Z', 0, L('M100,34V4', 6, INK) + R('M102,2L132,11L102,21Z', RO), L('M40,82h14M146,82h14M40,150h16M64,160h14M144,156h16', 6, s(AM)), [30, 122, 170, 122]],
+    filosofia: [LI, 78, 'M24,172V92A76,76 0 0 1 176,92V172Z', 0, '', R('M66,177V152a34,34 0 0 1 68,0V177Z', '#4a2fa3') + R('M100,138c10,12 15,17 15,26a15,14 0 0 1 -30,0c0,-9 5,-14 15,-26Z', AM) + R('M100,155c5,6 7,8 7,12a7,7 0 0 1 -14,0c0,-4 2,-6 7,-12Z', '#fff'), [27, 122, 173, 122]],
+    ingles: [NA, 92, 'M24,48H150V116A56,56 0 0 1 94,172H80A56,56 0 0 1 24,116Z', -13, L('M150,70h16a22,22 0 0 1 0,44h-18', 16, s(NA)) + L('M68,34q-9,-9 0,-17t0,-15M104,34q-9,-9 0,-17t0,-15', 6, l(NA)), L('M32,62H142', 6, s(NA)) + L('M40,62V108', 3) + R('M31,106h18v19l-9,7l-9,-7Z', '#fff') + O(40, 113, 2.5, s(NA)), [36, 142, 146, 128]],
+    mat: [AZ, 78, 'M8,172C52,172 54,18 100,18S148,172 192,172Z', 0, '', L('M100,172v-14M72,172v-9M128,172v-9M44,172v-9M156,172v-9', 5, l(AZ)), [50, 118, 150, 118]],
+    fisica: [VE, 88, 'M100,20A76,76 0 1 1 99,20Z', 0, L('M198,128A98,20 0 0 0 2,128', 9, '#0b6b45').replace('<path', '<path transform="rotate(-10 100 128)"'), O(56, 62, 8, s(VE)) + O(141, 50, 6, s(VE)) + O(74, 40, 5, s(VE)), [34, 116, 167, 110], L('M2,128A98,20 0 0 0 198,128', 9, '#0b6b45').replace('<path', '<path transform="rotate(-10 100 128)"') + O(150, 135, 9, AM)],
+    quimica: [RS, 126, 'M78,20H122V72L182,154Q190,172 170,172H30Q10,172 18,154L78,72Z', 0, '', R('M76,20H124V72L145,101Q122,93 100,101T55,101L76,72Z', l(RS)) + L('M72,18H128', 11, s(RS)) + O(92, 82, 6, '#fff') + O(110, 62, 5, '#fff') + O(98, 44, 3.5, '#fff'), [42, 126, 158, 126]],
+    biologia: [LM, 92, 'M100,14C172,46 188,120 150,172H50C12,120 28,46 100,14Z', 0, '', L('M100,172V136M100,158L72,142M100,158L128,142M100,28V58M100,50L78,40M100,50L122,40', 6, s(LM)) + O(150, 76, 11, RO) + L('M150,66V87', 3) + O(145, 74, 2.4, T) + O(155, 80, 2.4, T), [36, 122, 164, 122]],
+    geologia: [TE, 122, 'M8,172L66,58L100,102L132,40L192,172Z', 6, '', R('M132,36L111,78L127,87L141,75L155,85Z', '#fff') + R('M66,54L52,82L63,76L70,85L80,74Z', '#fff'), [30, 138, 172, 138]],
+    dibujo: [CE, 126, 'M26,172V22L188,172Z', -22, '', L('M26,52h12M26,72h8M26,92h12M26,148h8M48,172v-9M72,172v-6M96,172v-9M120,172v-6M144,172v-9', 5, s(CE)), [30, 130, 140, 130]],
+    tecnologia: [NA, 86, rueda, 0, '', disco(50, l(NA)), [40, 122, 160, 122]],
+    cs: [CE, 124, 'M16,172V126H70V84H124V36H184V172Z', 10, '', L('M27,142H58M81,100H112M137,52H171', 7, s(CE)), [22, 152, 180, 122]],
+    geografia: [VE, 78, 'M100,16A68,68 0 0 1 168,84C168,130 124,150 100,178C76,150 32,130 32,84A68,68 0 0 1 100,16Z', 0, '', disco(50, l(VE), 82), [44, 118, 156, 118]],
+    arte: [RO, 82, 'M100,24C160,24 190,62 188,104C186,140 150,126 138,142C126,158 140,172 104,172C50,172 14,144 14,98C14,54 52,24 100,24Z', -8, '', O(154, 88, 11, AM) + O(50, 134, 11, AZ) + O(132, 50, 10, '#fff') + O(88, 148, 9, VE) + O(62, 48, 7, CE), [20, 112, 182, 118]],
+    empresa: [AZ, 108, 'M20,60H180V172H20Z', 0, L('M70,60V34H130V60', 12, INK), L('M20,78H180', 6, s(AZ)) + `<rect x="42" y="68" width="16" height="22" rx="5" fill="${AM}"/><rect x="142" y="68" width="16" height="22" rx="5" fill="${AM}"/>`, [22, 128, 178, 128]],
+    latin: [LI, 118, 'M12,74L100,20L188,74V88H170V172H30V88H12Z', 0, '', R('M100,34L148,66H52Z', l(LI)) + L('M34,88H166', 6, s(LI)) + L('M44,106V166M156,106V166', 6, s(LI)), [32, 132, 168, 132]],
+    griego: [NA, 94, 'M76,20H124V44C170,70 168,130 128,172H72C32,130 30,70 76,44Z', 0, L('M78,34C30,30 22,76 42,92M122,34C170,30 178,76 158,92', 10, INK), L('M78,42H122', 6) + L('M58,146l9,-9l9,9l8,-9l8,9l8,-9l8,9l8,-9l8,9l9,-9l9,9', 5) + L('M66,158H134', 5), [48, 120, 152, 120]],
+    generales: [AM, 78, 'M100,16A66,66 0 0 1 138,136V172H62V136A66,66 0 0 1 100,16Z', 0, '', R('M57,136H143V177H57Z', '#c9cbd6') + L('M64,148H136M64,162H136', 6, '#8b8f9f') + L('M54,58a48,48 0 0 1 16,-20', 8, '#fff'), [44, 112, 156, 112]],
+    movimientos: [RS, 110, 'M18,172V62Q45,18 72,62T128,62T182,62V172Z', 0, '', L('M22,84Q46,48 72,82T128,82T178,82', 7, l(RS)) + L('M30,160q12,-9 24,0t24,0t24,0t24,0t24,0t20,0', 6, s(RS)), [22, 130, 178, 130]],
+    fundamentos: [AZ, 116, 'M100,14C130,60 168,88 168,122A68,50 0 0 1 32,122C32,88 70,60 100,14Z', 0, '', L('M80,64Q92,50 98,38', 8, l(AZ)), [38, 136, 162, 136]],
+    dibujoartistico: [AM, 112, 'M54,172V74L100,14L146,74V172Z', 0, '', R('M50,76L100,10L150,76q-9,11 -17,0t-17,0t-16,0t-16,0t-17,0t-17,0Z', '#ffe9c9') + R('M84,31L100,8L116,31Q100,38 84,31Z', T) + L('M58,164H142', 9, RS), [56, 130, 144, 130]],
+    diseno: [VE, 92, 'M100,12L184,94L100,174L16,94Z', 0, '', L('M100,34L162,94L100,153L38,94Z', 5, l(VE)), [40, 116, 160, 116]],
+    expresion: [RO, 92, chispa, 0, '', disco(48, l(RO), 95), [44, 122, 156, 122]],
+    dibujoaplicado: [LI, 84, 'M100,16L176,58V132L100,172L24,132V58Z', 0, '', R('M100,12L180,57L100,101L20,57Z', l(LI)) + R('M181,57L100,101V177L181,134Z', s(LI)), [28, 118, 172, 118]],
+    escenicas: [CE, 88, 'M22,34Q100,60 178,34V104C178,146 136,172 100,172S22,146 22,104Z', 0, L('M22,56q-16,12 -10,36t-6,30M178,56q16,12 10,36t6,30', 7, RO), L('M34,52Q100,72 166,52', 6, s(CE)) + L('M66,146q34,16 68,0', 6, s(CE)), [30, 126, 170, 126]],
+    dramatica: [RO, 98, 'M10,44Q58,26 100,48Q142,26 190,44V160Q142,144 100,168Q58,144 10,160Z', 0, '', L('M100,50V70M100,140V166', 5, s(RO)) + L('M26,62q28,-9 50,0M124,62q22,-9 50,0M26,142q26,-7 48,3M126,145q22,-10 48,-3', 5, l(RO)), [14, 118, 186, 118]],
+    musical: [TE, 126, 'M70,20H130L166,172H34Z', 0, '', R('M84,28H116L124,92H76Z', l(TE)) + L('M100,96L128,12', 6) + O(115, 50, 10, AM), [44, 136, 156, 136]],
+    musica: [NA, 120, 'M100,16C140,16 148,52 136,74C172,96 176,172 100,172S28,96 64,74C52,52 60,16 100,16Z', 0, '', L('M91,18V88M100,18V88M109,18V88', 3, s(NA)) + L('M84,92H116', 7) + L('M52,140q-8,8 0,14t-2,12M148,140q8,8 0,14t2,12', 5), [46, 128, 154, 128]],
+    coro: [LM, 84, 'M34,172V88A66,66 0 0 1 166,88V172Z', 0, '', R('M100,146L74,131V161ZM100,146L126,131V161Z', RO) + O(100, 146, 7, '#dc3a1e') + L('M62,44q14,-16 34,-18', 7, l(LM)), [37, 128, 163, 128]],
+    frances: [AZ, 118, 'M84,16H116L126,84L182,172H138Q100,126 62,172H18L74,84Z', 0, '', L('M88,28L112,46M112,28L88,46M86,54L116,74M114,54L84,74', 5, l(AZ)) + L('M72,86H128', 7, s(AZ)), [48, 132, 152, 132]],
+    aleman: [VE, 128, 'M100,12L150,74H130L178,132H148L162,172H38L52,132H22L70,74H50Z', 0, '', L('M70,75H130M52,133H60M140,133H148', 6, s(VE)) + O(84, 58, 6, AM) + O(114, 90, 6, RO) + O(56, 118, 6, CE) + O(148, 116, 6, AM), [42, 142, 158, 142]],
+    italiano: [RS, 64, 'M100,18A58,58 0 0 1 154,92L112,176H88L46,92A58,58 0 0 1 100,18Z', 0, O(102, 6, 9, RO), R('M42,97q10,12 19,2t19,2t20,0t20,-1t19,-1t19,-3L113,181H87Z', '#efb06c') + L('M66,116L116,168M90,112L126,146M134,116L86,168M110,112L76,146', 4, '#cd8743'), [56, 116, 144, 116]],
+    portugues: [CE, 100, 'M26,30H174V172H26Z', 0, '', '<path d="M26,30h34a34,34 0 0 1 -34,34ZM174,30v34a34,34 0 0 1 -34,-34ZM26,172v-34a34,34 0 0 1 34,34ZM174,172h-34a34,34 0 0 1 34,-34Z" fill="#fff"/>' + R('M100,32l11,14l-11,14l-11,-14ZM100,142l11,14l-11,14l-11,-14Z', AZ), [28, 122, 172, 122]],
+    catalan: [RO, 92, flor, 0, '', disco(46, l(RO), 95), [36, 124, 164, 124]],
+    valenciano: [NA, 98, 'M100,30A71,71 0 1 1 99,30Z', 0, '', O(52, 118, 3.5, s(NA)) + O(62, 134, 3.5, s(NA)) + O(78, 146, 3.5, s(NA)) + O(146, 72, 3.5, s(NA)) + O(134, 58, 3.5, s(NA)), [36, 126, 164, 126], '<path d="M98,31C102,6 130,1 146,9C140,31 118,38 98,31Z" fill="#12a66a"/>' + L('M108,26Q122,20 134,14', 3, '#0a8453')],
+    gallego: [AM, 100, 'M100,172L64,160C20,130 6,84 22,56Q40,60 46,34Q66,44 78,22Q92,38 100,18Q108,38 122,22Q134,44 154,34Q160,60 178,56C194,84 180,130 136,160Z', 0, '', L('M100,164V34M88,160L58,52M112,160L142,52M76,156L30,76M124,156L170,76', 5, s(AM)), [26, 118, 174, 118]],
+    euskera: [VE, 128, 'M18,92C18,40 182,40 182,92C182,106 164,108 158,108V172H42V108C36,108 18,106 18,92Z', 0, L('M100,50V34', 9, INK), R('M37,104H163V177H37Z', '#ffd9b8') + L('M30,102Q100,114 170,102', 8, s(VE)), [44, 144, 156, 144]],
   };
-  // Las bocas se cambian con gesto(): contenta, sorpresa, triste, dormida
-  const BOCA = { contenta: ['M-10,0q10,9 20,0', 'none'], abierta: ['M-12,-2q12,20 24,0Z', T], sorpresa: ['M-6,2a6,7 0 1 0 12,0a6,7 0 1 0 -12,0', T], triste: ['M-10,6q10,-9 20,0', 'none'], dormida: ['M-6,2h12', 'none'] };
+  // Las caras se cambian con gesto(): [boca, relleno, clase]. Con «rie» los ojos se cierran en arco; con «piensa» y «triste» salen las cejas
+  const BOCA = { contenta: ['M-10,0q10,9 20,0', 'none'], abierta: ['M-12,-2q12,20 24,0Z', T], rie: ['M-13,-3q13,22 26,0Z', T, 'c-rie'], sorpresa: ['M-6,2a6,7 0 1 0 12,0a6,7 0 1 0 -12,0', T, 'c-alza'], triste: ['M-10,6q10,-9 20,0', 'none', 'c-pena'], piensa: ['M-7,4q8,-3 14,-1', 'none', 'c-duda'], dormida: ['M-6,2h12', 'none', 'c-duerme'] }, CARAS = ['c-rie', 'c-alza', 'c-pena', 'c-duda', 'c-duerme'];
+  const BRAZO = (x, y, d, k) => `<g transform="translate(${x},${y})"><path class="bz ${k}" d="M0,0q${d * 15},9 ${d * 13},35"/></g>`;
   let n = 0;
   function pieza(id, c = '') {
-    const p = P[id] || P.mat, [k, e, d, dx = 0, atras = '', delante = ''] = p, x = 100 + dx;
-    return `<svg class="pz ${c}" viewBox="0 0 200 214" aria-hidden="true"><path class="pies" d="M78,165v40h-12M122,165v40h12"/>${atras}<path d="${d}" fill="${k}" stroke="${k}" stroke-width="10" stroke-linejoin="round"/>${delante}<g class="cara"><g class="par" style="animation-delay:${-(n++ * 1.3 % 5)}s"><circle cx="${x - 20}" cy="${e}" r="16" fill="#fff"/><circle cx="${x + 20}" cy="${e}" r="16" fill="#fff"/><g class="ojos"><circle cx="${x - 20}" cy="${e}" r="8" fill="${T}"/><circle cx="${x + 20}" cy="${e}" r="8" fill="${T}"/></g></g><path class="boca" transform="translate(${x},${e + 27})" d="${BOCA.contenta[0]}" fill="none" stroke="${T}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></svg>`;
+    const p = P[id] || P.mat, [k, e, d, dx = 0, atras = '', delante = '', H = [32, 120, 168, 120], fuera = ''] = p, x = 100 + dx, u = 'pz' + ++n, [som, luz_, bota] = TONO[k], luz = id === 'euskera' ? '#ffab94' : luz_;
+    const cuerpo = `<mask id="${u}" maskUnits="userSpaceOnUse" x="-10" y="-10" width="220" height="200"><path d="${d}" fill="#fff" stroke="#fff" stroke-width="10" stroke-linejoin="round"/></mask><path d="${d}" fill="${som}" stroke="${som}" stroke-width="10" stroke-linejoin="round"/><g mask="url(#${u})"><path d="${d}" fill="${k}" stroke="${k}" stroke-width="10" stroke-linejoin="round" transform="translate(-9,-6)"/>${delante}</g>${fuera}`;
+    return `<svg class="pz ${c}" viewBox="0 0 200 214" aria-hidden="true"><g class="pies"><path d="M80,160q-5,18 -3,34M120,160q5,18 3,34"/></g><path d="M70,190h14v12a6,6 0 0 1 -6,6h-19a5,5 0 0 1 -5,-6c1,-6 12,-6 16,-12Z" fill="${bota}"/><path d="M130,190h-14v12a6,6 0 0 0 6,6h19a5,5 0 0 0 5,-6c-1,-6 -12,-6 -16,-12Z" fill="${bota}"/>${atras}${cuerpo}<g class="cara"><ellipse cx="${x - 38}" cy="${e + 20}" rx="8" ry="5.5" fill="${luz}"/><ellipse cx="${x + 38}" cy="${e + 20}" rx="8" ry="5.5" fill="${luz}"/><g class="par" style="animation-delay:${-(n * 1.3 % 5)}s"><circle cx="${x - 20}" cy="${e}" r="16" fill="#fff"/><circle cx="${x + 20}" cy="${e}" r="16" fill="#fff"/><g class="ojos"><circle cx="${x - 20}" cy="${e}" r="9" fill="${T}"/><circle cx="${x + 20}" cy="${e}" r="9" fill="${T}"/><circle cx="${x - 23}" cy="${e - 3.5}" r="3" fill="#fff"/><circle cx="${x + 17}" cy="${e - 3.5}" r="3" fill="#fff"/></g></g><path class="arcos" d="M${x - 31},${e + 4}q11,-15 22,0M${x + 9},${e + 4}q11,-15 22,0"/><path class="cejas" d="M${x - 31},${e - 21}l20,-5M${x + 31},${e - 21}l-20,-5"/><path class="boca" transform="translate(${x},${e + 27})" d="${BOCA.contenta[0]}" fill="none" stroke="${T}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g><g class="brazos">${BRAZO(H[0], H[1], -1, 'bi')}${BRAZO(H[2], H[3], 1, 'bd')}</g></svg>`;
   }
   const QUIETO = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function mira(z, x, y) { const r = z.getBoundingClientRect(); if (!r.width) return; const a = Math.atan2(y - r.top - r.height * .42, x - r.left - r.width / 2), o = z.querySelector('.ojos'); if (o) o.style.transform = `translate(${(Math.cos(a) * 6).toFixed(1)}px,${(Math.sin(a) * 6).toFixed(1)}px)`; }
-  function cara(z, b) { const m = z && z.querySelector('.boca'); if (!m) return; m.setAttribute('d', BOCA[b][0]); m.setAttribute('fill', BOCA[b][1]); z.classList.toggle('duerme', b === 'dormida'); }
+  function mira(z, x, y) { const r = z.getBoundingClientRect(); if (!r.width || r.bottom < 0 || r.top > innerHeight) return; const a = Math.atan2(y - r.top - r.height * .42, x - r.left - r.width / 2), o = z.querySelector('.ojos'); if (o) o.style.transform = `translate(${(Math.cos(a) * 5.5).toFixed(1)}px,${(Math.sin(a) * 5.5).toFixed(1)}px)`; }
+  function cara(z, b) { const m = z && z.querySelector('.boca'); if (!m) return; m.setAttribute('d', BOCA[b][0]); m.setAttribute('fill', BOCA[b][1]); CARAS.forEach(k => z.classList.toggle(k, BOCA[b][2] === k)); }
+  // La postura de los brazos: saluda, celebra, piensa, ensena o cae. Vuelve sola a los ms que se digan (0: se queda)
+  const POSE = ['saluda', 'celebra', 'piensa', 'ensena', 'cae'], vuelve = new WeakMap();
+  function pose(z, p, ms = 1200) { if (!z) return; clearTimeout(vuelve.get(z)); POSE.forEach(k => z.classList.toggle('b-' + k, k === p)); if (p && ms) vuelve.set(z, setTimeout(() => z.classList.remove('b-' + p), ms)); }
   const MOV = {
     salta: [[{ transform: 'none' }, { transform: 'scale(1.06,.92)', offset: .15 }, { transform: 'translateY(-22%) scale(.95,1.06)', offset: .48, easing: 'ease-in' }, { transform: 'translateY(0) scale(1.07,.92)', offset: .82 }, { transform: 'none' }], 520],
     no: [[{ transform: 'none' }, { transform: 'translateX(-5%) rotate(-3deg)' }, { transform: 'translateX(5%) rotate(3deg)' }, { transform: 'none' }], 300],
     asiente: [[{ transform: 'none' }, { transform: 'scale(1.03,.95)' }, { transform: 'none' }], 260],
     fiesta: [[{ transform: 'none' }, { transform: 'translateY(-34%) rotate(-10deg)', offset: .22 }, { transform: 'none', offset: .42 }, { transform: 'translateY(-34%) rotate(10deg)', offset: .64 }, { transform: 'scale(1.07,.92)', offset: .88 }, { transform: 'none' }], 1100],
   };
-  function gesto(z, g, b) { if (!z) return; if (b) cara(z, b); if (g && MOV[g] && !QUIETO()) { z.style.transformOrigin = '50% 96%'; z.animate(MOV[g][0], { duration: MOV[g][1], easing: 'ease-out' }); } }
+  const BRAZOS = { salta: ['celebra', 700], fiesta: ['celebra', 1500], no: ['cae', 1100], piensa: ['piensa', 0], saluda: ['saluda', 1500], ensena: ['ensena', 1600] };
+  function gesto(z, g, b) { if (!z) return; if (b) cara(z, b === 'abierta' && g === 'fiesta' ? 'rie' : b); if (BRAZOS[g]) pose(z, ...BRAZOS[g]); if (g && MOV[g] && !QUIETO()) { z.style.transformOrigin = '50% 96%'; z.animate(MOV[g][0], { duration: MOV[g][1], easing: 'ease-out' }); } }
   let raf = 0, ex, ey; addEventListener('pointermove', e => { ex = e.clientX; ey = e.clientY; if (raf) return; raf = requestAnimationFrame(() => { raf = 0; document.querySelectorAll('.pz:not(.fija)').forEach(z => mira(z, ex, ey)); }); }, { passive: true });
   // La bola de las gráficas: sube con esfuerzo, se para y baja contenta
   const BOLA = k => `<g class="bola"><circle r="33" fill="${k}"/><path class="gira" d="M-30,-9A31,31 0 0 1 -9,-30" stroke="#fff" stroke-opacity=".5" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="-11" cy="-7" r="9" fill="#fff"/><circle cx="11" cy="-7" r="9" fill="#fff"/><g class="ob"><circle cx="-11" cy="-7" r="4.5" fill="${T}"/><circle cx="11" cy="-7" r="4.5" fill="${T}"/></g><path class="bb" d="M-10,12q10,9 20,0" stroke="${T}" stroke-width="4" stroke-linecap="round" fill="none"/></g>`;
   // el color de letra que se lee encima de otro
   const sobre = h => { const [r, g, b] = [1, 3, 5].map(i => { const c = parseInt(h.trim().slice(i, i + 2), 16) / 255; return c <= .03928 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4; }), l = .2126 * r + .7152 * g + .0722 * b; return 1.05 / (l + .05) > (l + .05) / .0605 ? '#fff' : '#1b1b1f'; };
-  window.PIEZAS = { pieza, sobre, color: id => (P[id] || P.mat)[0], gesto, cara, mira, BOLA, QUIETO, ids: Object.keys(P) };
+  window.PIEZAS = { pieza, sobre, color: id => (P[id] || P.mat)[0], gesto, cara, pose, mira, BOLA, QUIETO, ids: Object.keys(P) };
 })();

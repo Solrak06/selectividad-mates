@@ -160,7 +160,7 @@
   window.TEMAS = {};
   window.TEMARIO_DE = (id, texto) => { (window.TEMAS[id] = window.TEMAS[id] || []).push(...leer(texto)); };
   window.lineaTema = linea;
-  window.leerTemas = leer;
+  window.leerTemas = leer; leer.partes = { parte, TIPO };
   // explicaciones a fondo: FONDOS[materia][tema][título] = { t, p: [líneas] }
   const FO = window.FONDOS = {}, clave = s => String(s || '').replace(/[$*\\]/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
   window.FONDO = (m, txt) => {
