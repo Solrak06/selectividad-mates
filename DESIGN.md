@@ -68,6 +68,9 @@ El dibujo que acompaña a cada apartado (y a muchas preguntas). Se explica con e
 - Los gráficos leen `--ana`, `--geo`, `--ok`… Siempre en `#rrggbb`.
 - Textos en frase normal, sin exclamaciones, sin emojis y sin prometer nada que no esté.
 - La presentación de Universalis usa la interfaz real y las piezas, en la página y en el vídeo. El vídeo no arranca solo con sonido y la página se entiende sin verlo. **Nunca la imagen del profesor.**
+- La sesión se comprueba en cinco ventanas: móvil de 390 y de 360 px, móvil tumbado (844 × 390), portátil bajo (1366 × 650) y escritorio. En las cinco, el botón de seguir está a la vista.
+- El texto sobre el color de una materia sale de `PIEZAS.sobre(color)`, que en la sesión es `--kt`: nunca se elige a mano.
+- Los símbolos de los elementos químicos van en redonda (`\mathrm{Na^+}`); las magnitudes, en cursiva.
 
 ## Lo que no se hace
 
