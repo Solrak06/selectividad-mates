@@ -17,14 +17,9 @@
    region    x0 x1 y0 y1 | x+y<=8 | … | z 3 2       urna      roja 3 ; azul 2 | saca roja | … */
 (function () {
   'use strict';
-  const { T, C, E, H, parte, nums, lim, mez, es, OSC } = ESC, NOTA = 58;
+  const { T, C, E, H, parte, nums, lim, mez, es, OSC, con, limpia, notas, NOTA } = ESC;
   const mat = s => parte(s, ' ; ').map(f => f.trim().split(/\s+/)), fr = v => { if (Math.abs(v - Math.round(v)) < 1e-9) return String(Math.round(v)).replace('-', '−'); for (let d = 2; d < 30; d++) if (Math.abs(v * d - Math.round(v * d)) < 1e-9) { const n = Math.round(v * d); return `$${n < 0 ? '-' : ''}\\frac{${Math.abs(n)}}{${d}}$`; } return es(v); };
-  const N1 = s => nums(s)[0], con = o => { const i = o.indexOf('::'); return i < 0 ? [o.trim(), ''] : [o.slice(0, i).trim(), o.slice(i + 2).trim()]; };
-  // «! » al principio de un paso: lo dibujado antes se va. d: desplazamiento entre la posición del paso y su número
-  const limpia = (z, op, d) => { const B = op.map((o, i) => /^! /.test(o) ? i + d : 0).filter(Boolean), ha = p => B.find(b => b > p), en = z.en; op.forEach((o, i) => { op[i] = o.replace(/^! /, ''); }); if (B.length) z.en = function (e, p, r, m, u, h) { return en.call(z, e, p, r, m, u, h === undefined ? ha(p) : h); }; return ha; };
-  // nota al pie que cambia con el paso
-  const notas = (z, l) => { const e = z.t(z.W / 2, z.H - NOTA / 2 + 2, '', { f: 21, b: 600, w: z.W - 16, cl: 'nota' }); z.al(k => { let i = k; while (i > 0 && l[i] === undefined) i--; e.innerHTML = l[i] ? H(l[i]) : ''; e.classList.toggle('vacia', !l[i]); }); };
-  Object.assign(ESC, { con, limpia, notas, NOTA }); // las usan también las de ciencias
+  const N1 = s => nums(s)[0];
   const cel = (z, x, y, v, o = {}) => z.t(x, y, /[$]/.test(v) ? v : /^[-−]?[\d.,/]+$/.test(v) ? v.replace('-', '−').replace('.', ',') : `$${v}$`, { f: o.f || 34, b: 600, w: 400, ...o });
   const corch = (x0, y0, x1, y1) => `M${x0 + 11},${y0}H${x0}V${y1}H${x0 + 11}M${x1 - 11},${y0}H${x1}V${y1}H${x1 - 11}`;
 

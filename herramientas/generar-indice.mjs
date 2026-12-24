@@ -4,8 +4,8 @@
 import fs from 'fs'; import vm from 'vm'; import path from 'path'; import { fileURLToPath } from 'url';
 const raiz = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), lee = f => fs.readFileSync(path.join(raiz, f), 'utf8'), carpeta = d => fs.readdirSync(path.join(raiz, d)).map(f => `${d}/${f}`);
 // Lo que lleva cualquier lección con dibujos, y lo que se trae solo si hace falta, en el orden en que tiene que cargarse
-const BASE = ['js/iconos.js', 'data/climas.js', 'js/escenas.js', 'js/escenas-mates.js', 'js/escenas-ciencias.js'];
-const EXTRA = ['data/mapas.js', 'js/escenas-quimica.js', 'js/escenas-bio.js', 'js/escenas-geo.js', 'js/escenas-mundo.js', 'js/escenas-tecno.js', 'js/escenas-dibujo.js', 'js/escenas-mapas.js', 'js/escenas-geografia.js', 'js/escenas-lengua.js', 'js/escenas-figuras.js', 'js/escenas-filosofia.js', 'data/arte.js', 'js/escenas-arte.js', 'js/escenas-empresa.js', 'js/escenas-clasicas.js', 'js/escenas-idiomas.js', 'js/escenas-musica.js', 'js/escenas-taller.js', 'vendor/katex/katex.min.js', 'vendor/katex/contrib/auto-render.min.js', 'js/plot.js', 'js/widgets.js', 'js/widgets2.js', 'js/lab.js', 'js/lab-ciencias.js', 'js/lab-letras.js', 'js/lab-artes.js', 'js/lab-mates.js'];
+const BASE = ['js/iconos.js', 'data/climas.js', 'js/escenas.js', 'js/escenas-ciencias.js'];
+const EXTRA = ['data/mapas.js', 'js/escenas-quimica.js', 'js/escenas-bio.js', 'js/escenas-geo.js', 'js/escenas-mundo.js', 'js/escenas-tecno.js', 'js/escenas-dibujo.js', 'js/escenas-mapas.js', 'js/escenas-geografia.js', 'js/escenas-lengua.js', 'js/escenas-figuras.js', 'js/escenas-filosofia.js', 'data/arte.js', 'js/escenas-arte.js', 'js/escenas-empresa.js', 'js/escenas-clasicas.js', 'js/escenas-idiomas.js', 'js/escenas-musica.js', 'js/escenas-taller.js', 'vendor/katex/katex.min.js', 'vendor/katex/contrib/auto-render.min.js', 'js/plot.js', 'js/widgets.js', 'js/widgets2.js', 'js/lab.js', 'js/lab-ciencias.js', 'js/lab-letras.js', 'js/lab-artes.js', 'js/lab-mates.js', 'js/escenas-mates.js'];
 const SUELTO = { 'js/escenas-arte.js': ['data/arte.js'], 'vendor/katex/katex.min.js': ['vendor/katex/contrib/auto-render.min.js'], 'js/plot.js': ['js/widgets.js', 'js/widgets2.js'], 'js/lab-ciencias.js': ['js/lab.js'], 'js/lab-letras.js': ['js/lab.js'], 'js/lab-artes.js': ['js/lab.js', 'js/escenas-musica.js'], 'js/lab-mates.js': ['js/lab.js'] };
 // Los laboratorios: nombre → archivo, título y, cuando se sabe, la materia y la lección que lo llevan
 const laboratorios = () => { const L = {}; for (const f of ['mates', 'ciencias', 'letras', 'artes']) if (fs.existsSync(path.join(raiz, `js/lab-${f}.js`))) for (const m of lee(`js/lab-${f}.js`).matchAll(/^ {2}L\.(\w+) = el => (?:\{.*? )?\w+\(el, \{\s*t: '((?:[^'\\]|\\.)*)'/gm)) L[m[1]] = [f, m[2].replace(/\\'/g, "'")]; return L; };
@@ -39,11 +39,16 @@ export function indice() {
     if (/\$/.test(todo) || ver.some(e => E.escribe.has(e.match(/^\w+/)[0]) || /^(formula|resuelve|cambia|grafica|graf)\b/.test(e))) pon('vendor/katex/katex.min.js'); for (const [, n] of todo.matchAll(/data-w="(\w+)"/g)) pon(LABS[n] ? `js/lab-${LABS[n][0]}.js` : 'js/plot.js');
     return EXTRA.map((f, i) => S.has(f) ? letra(i) : '').join('');
   };
-  const M = w.MATERIAS.filter(m => w.TEMAS[m.id]).map(m => `${m.id}: ${JSON.stringify(w.TEMAS[m.id].map(t => [t.id, t.titulo, t.bloque, t.idea, usa(t, (w.FONDOS[m.id] || {})[t.id])]))}`).join(',\n');
+  const M = w.MATERIAS.filter(m => w.TEMAS[m.id]).map(m => `${m.id}: ${JSON.stringify(w.TEMAS[m.id].map(t => [t.id, t.titulo, t.bloque, usa(t, (w.FONDOS[m.id] || {})[t.id])]))}`).join(',\n');
   for (const m of w.MATERIAS) for (const t of w.TEMAS[m.id] || []) for (const [n] of t.widgets) if (LABS[n]) LABS[n].push(m.id, t.id);
   for (const m of ['mat', 'cs']) for (const id of w.TEMARIO[m].blocks.flatMap(b => b.groups.flatMap(g => g.topics))) for (const [, n] of ((w.TOPICS[id] || {}).html || '').matchAll(/data-w="(\w+)"/g)) if (LABS[n]) LABS[n].push(m, id);
   const V = { secciones: [], guias: [], guiadas: [] }, MT = {}; for (const id in w.TOPICS) MT[id] = [usa({ ...V, ...((w.SESIONES || {})[id] || {}), html: w.TOPICS[id].html }), ...[DE['T' + id], DE['S' + id]].filter(Boolean).map(f => f.replace(/^js\/temario\/|\.js$/g, ''))];
-  return `/* Índice de lecciones: id, título, bloque, idea y archivos de dibujos que usa. Se genera con herramientas/generar-indice.mjs. */\nwindow.INDICE = {\n${M}\n};\nwindow.LEC_MATES = ${JSON.stringify(MT)};\nwindow.LEC_BASE = ${JSON.stringify(BASE)};\nwindow.LEC_EXTRA = ${JSON.stringify(EXTRA)};\n// laboratorio: archivo, título y las lecciones que lo llevan (materia, lección, …)\nwindow.LABS = {\n${Object.entries(LABS).map(([n, x]) => `${n}: ${JSON.stringify(x)}`).join(',\n')}\n};\n`;
+  return `/* Índice de lecciones: id, título, bloque y archivos de dibujos que usa. La frase que la resume está en js/ideas.js. Se genera con herramientas/generar-indice.mjs. */\nwindow.INDICE = {\n${M}\n};\nwindow.LEC_MATES = ${JSON.stringify(MT)};\nwindow.LEC_BASE = ${JSON.stringify(BASE)};\nwindow.LEC_EXTRA = ${JSON.stringify(EXTRA)};\n// laboratorio: archivo, título y las lecciones que lo llevan (materia, lección, …)\nwindow.LABS = {\n${Object.entries(LABS).map(([n, x]) => `${n}: ${JSON.stringify(x)}`).join(',\n')}\n};\n`;
+}
+/* La frase que resume cada lección: solo hace falta en la portada de cada materia y en el buscador, y así la página de entrada pesa la mitad. */
+export function ideas() {
+  const { w, run } = contexto(); run('js/materias.js'); for (const f of carpeta('js/temas')) run(f);
+  return `/* La frase que resume cada lección. Se genera con herramientas/generar-indice.mjs. */\nwindow.IDEAS = {\n${w.MATERIAS.filter(m => w.TEMAS[m.id]).map(m => `${m.id}: ${JSON.stringify(Object.fromEntries(w.TEMAS[m.id].map(t => [t.id, t.idea])))}`).join(',\n')}\n};\n`;
 }
 /* Para buscar: los apartados de cada lección y las palabras que lleva en negrita. Se carga al abrir el buscador (js/buscar.js). */
 export function buscable() {
@@ -54,4 +59,4 @@ export function buscable() {
   for (const m of ['mat', 'cs']) o[m] = de(w.TEMARIO[m].blocks.flatMap(b => b.groups.flatMap(g => g.topics)).filter(id => (w.SESIONES || {})[id]).map(id => ({ ...w.SESIONES[id], id })));
   return `/* Apartados y palabras clave de cada lección, para el buscador. Se genera con herramientas/generar-indice.mjs. */\nwindow.BUSCAR = ${JSON.stringify(o)};\n`;
 }
-if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) { fs.writeFileSync(path.join(raiz, 'js/indice.js'), indice()); fs.writeFileSync(path.join(raiz, 'data/buscar.js'), buscable()); console.log('js/indice.js y data/buscar.js al día'); }
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) { fs.writeFileSync(path.join(raiz, 'js/indice.js'), indice()); fs.writeFileSync(path.join(raiz, 'js/ideas.js'), ideas()); fs.writeFileSync(path.join(raiz, 'data/buscar.js'), buscable()); console.log('js/indice.js, js/ideas.js y data/buscar.js al día'); }

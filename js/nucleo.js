@@ -33,14 +33,16 @@
     figuras: ['data/figuras.js'],
     renglones: ['data/renglones.js'], 'movil-mat': ['data/movil-mat.js'], 'movil-cs': ['data/movil-cs.js'],
     pdfs: ['js/examenes.js', 'data/modelos-madrid.js', 'js/sala.js'], visor: ['vendor/pdfjs/pdf.min.js'], // y 'ex-<materia>': los enlaces de esa materia
-    calculo: ['js/calculo.js'], buscar: ['data/buscar.js'],
+    calculo: ['js/calculo.js'], ideas: ['js/ideas.js'], buscar: ['js/ideas.js', 'data/buscar.js'],
+    // lo que solo usa parte de la web: se pide al entrar en ella o, si no, cuando el navegador está libre
+    estudio: ['js/sesion.js', 'js/apuntes.js'], resueltos: ['js/sesion.js', 'js/solucion.js', 'js/mates.js'], universalis: ['js/universalis.js'], asistente: ['js/asistente.js'],
     cerebro: ['js/cerebro.js'], arte: ['data/arte.js'],
     escenas: ['js/iconos.js', 'data/climas.js', 'js/escenas.js', 'js/escenas-mates.js', 'js/escenas-ciencias.js', 'js/escenas-quimica.js', 'js/escenas-bio.js', 'js/escenas-geo.js', 'js/escenas-mundo.js', 'js/escenas-tecno.js', 'js/escenas-dibujo.js', 'js/escenas-mapas.js', 'js/escenas-geografia.js', 'js/escenas-lengua.js', 'js/escenas-figuras.js', 'js/escenas-filosofia.js', 'data/arte.js', 'js/escenas-arte.js', 'js/escenas-empresa.js', 'js/escenas-clasicas.js', 'js/escenas-idiomas.js', 'js/escenas-musica.js', 'js/escenas-taller.js'], mapas: ['data/mapas.js'],
   };
   const hechos = {};
   const script = src => hechos[src] || (hechos[src] = new Promise((ok, mal) => { const s = document.createElement('script'); s.src = src; s.async = false; s.onload = ok; s.onerror = () => { delete hechos[src]; s.remove(); mal(new Error('No se pudo cargar ' + src)); }; document.head.appendChild(s); }));
   // 'lec:<materia>:<id>' trae una lección con los dibujos, mapas y fórmulas que usa (js/indice.js), y nada más
-  const lec = x => { const [, m, id] = x.split(':'), U = esMates(m) ? LEC_MATES[id] : [((INDICE[m] || []).find(t => t[0] === id) || [])[4] || '']; if (!U) return []; return [...(esMates(m) ? U.slice(1).map(T) : [`js/temas/${m}.js`]), ...LEC_BASE, ...[...U[0]].map(c => LEC_EXTRA[parseInt(c, 36)])]; };
+  const lec = x => { const [, m, id] = x.split(':'), U = esMates(m) ? LEC_MATES[id] : [((INDICE[m] || []).find(t => t[0] === id) || [])[3] || '']; if (!U) return []; return [...(esMates(m) ? U.slice(1).map(T) : [`js/temas/${m}.js`]), ...LEC_BASE, ...[...U[0]].map(c => LEC_EXTRA[parseInt(c, 36)])]; };
   const cargar = (...g) => Promise.all(g.flatMap(x => x.startsWith('lec:') ? lec(x) : x.startsWith('ex-') ? [`data/examenes/${x.slice(3)}.js`] : x.startsWith('fondo-') ? [`js/fondo/${x.slice(6)}.js`] : x.startsWith('temas-') ? (INDICE[x.slice(6)] ? [`js/temas/${x.slice(6)}.js`] : []) : GRUPOS[x]).map(script));
 
   /* ---------- temas ---------- */
@@ -49,7 +51,7 @@
   function temasDe(id) {
     if (cache[id]) return cache[id];
     if (esMates(id)) return cache[id] = TEMARIO[id].blocks.flatMap(b => b.groups.flatMap(g => g.topics.filter(t => TITULOS[t]).map(t => ({ id: t, titulo: TITULOS[t][0], sub: TITULOS[t][1], bloque: b.name, b: b.key }))));
-    return cache[id] = (INDICE[id] || []).map(([id, titulo, bloque, sub]) => ({ id, titulo, sub, bloque }));
+    return cache[id] = (INDICE[id] || []).map(([t, titulo, bloque]) => ({ id: t, titulo, bloque, get sub() { return ((window.IDEAS || {})[id] || {})[t] || ''; } }));
   }
   const tema = (m, t) => temasDe(m).find(x => x.id === t);
   const ruta = (m, t) => `#/m/${m}${t ? '/' + t : ''}`;

@@ -980,7 +980,7 @@ idea: El rey acepta un golpe. Siete años después, la factura es suya.
 - **1925**: desembarco en **Alhucemas** con ayuda francesa. ^2
 - En **1927** termina la guerra de Marruecos. Es el gran éxito de la dictadura. ^3
 ## Por qué se queda solo
-% red [user-x] Primo de Rivera | [graduation-cap] estudiantes e intelectuales, como Unamuno ; [shield] parte del ejército ; [trending-down] crisis económica ; [flag] republicanos
+% dib 100 56 | fig a 12 24 20 lila sabio & t 12 41 intelectuales & ico b 31 24 8 verde shield & t 31 41 ejército & fig p 50 20 28 azul persona & t 50 41 Primo & ico e 69 24 8 ambar coins & t 69 41 economía & fig k 88 24 20 ambar rey & t 88 41 el rey :: En 1923 casi nadie se le opone | quita a & ico x1 12 24 6 rojo ban :: Unamuno, desterrado; los estudiantes, en huelga | quita b & ico x2 31 24 6 rojo ban :: Se enfrenta a los artilleros y una parte del ejército conspira | quita e & ico x3 69 24 6 rojo ban :: En 1929 cae la peseta y crece la deuda | quita k & ico x4 88 24 6 rojo ban :: Sin el rey ni los generales detrás, dimite
 - Cada vez le apoyan menos. En enero de **1930** dimite. ^4
 - El rey nombra a **Berenguer**. A su gobierno lo llaman la «**dictablanda**». ^4
 ## Cómo unas elecciones de pueblo traen la República

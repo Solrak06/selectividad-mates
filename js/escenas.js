@@ -292,5 +292,11 @@
     L.forEach((l, i) => { if (!l[1]) return; const y = y0 + al * (i || z.est ? i : .5), X = z.est ? z.W * .5 : x + Math.min(mx, z.W * .74) / 2 + 26; if (!z.est && i) z.enf(z.flecha(X - 8, y - 14, X - 8, y + 16, { cu: -.7, c: C.na }), i, 0, 300); z.en(z.t(z.est ? X : X + 14, y, l[1], { al: z.est ? '' : 'i', f: z.est ? 16 : 19, w: z.est ? z.W : z.W - X - 16, c: C.t2, b: 600 }), i, 120); }); z.al(k => O.forEach((o, i) => o.classList.toggle('ult', i === k && i === n - 1))); return n;
   };
 
-  window.ESC = { T, monta, C, PAL, E, H, ico, parte, cosa, nums, lim, mez, es, texo, OSC, LUG };
+  /* ---------- lo que comparten las escenas de las materias ---------- */
+  const NOTA = 58, con = o => { const i = o.indexOf('::'); return i < 0 ? [o.trim(), ''] : [o.slice(0, i).trim(), o.slice(i + 2).trim()]; };
+  // «! » al principio de un paso: lo dibujado antes se va. d: desplazamiento entre la posición del paso y su número
+  const limpia = (z, op, d) => { const B = op.map((o, i) => /^! /.test(o) ? i + d : 0).filter(Boolean), ha = p => B.find(b => b > p), en = z.en; op.forEach((o, i) => { op[i] = o.replace(/^! /, ''); }); if (B.length) z.en = function (e, p, r, m, u, h) { return en.call(z, e, p, r, m, u, h === undefined ? ha(p) : h); }; return ha; };
+  // nota al pie que cambia con el paso
+  const notas = (z, l) => { const e = z.t(z.W / 2, z.H - NOTA / 2 + 2, '', { f: 21, b: 600, w: z.W - 16, cl: 'nota' }); z.al(k => { let i = k; while (i > 0 && l[i] === undefined) i--; e.innerHTML = l[i] ? H(l[i]) : ''; e.classList.toggle('vacia', !l[i]); }); };
+  window.ESC = { T, monta, C, PAL, E, H, ico, parte, cosa, nums, lim, mez, es, texo, OSC, LUG, con, limpia, notas, NOTA };
 })();

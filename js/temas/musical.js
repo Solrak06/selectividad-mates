@@ -504,10 +504,10 @@ idea: Hay dos cosas con dueño: la obra y la grabación.
 - Una sinfonía de Beethoven es libre. El disco de una orquesta de hoy, no.
 - Para usarla: permiso, o licencia **Creative Commons**. ^2
 ## Cuándo queda libre
-% cadena [feather] Muere el autor > [hourglass] Setenta años después => plazo general en España > [unlock] Dominio público => se puede usar sin pedir permiso
+% dib 100 56 | ico a 12 16 6 azul feather & t 12 27 murió en 1990 :: Se cuenta desde la muerte de quien la compuso | flecha 21 16 76 16 ambar & t 48 11 70 años & ico c 85 16 6 verde unlock & t 85 27 libre en 2061 :: Setenta años enteros, y queda libre el 1 de enero siguiente | ico b 12 40 6 lila feather & t 12 51 Falla, 1946 & flecha 21 40 76 40 naranja & t 48 35 80 años & ico d 85 40 6 verde unlock & t 85 51 libre en 2027 :: Si murió antes de diciembre de 1987, son ochenta
 - El plazo general es de **setenta años** desde la muerte. ^1
-- Para quien murió antes del 7 de diciembre de 1987, son **ochenta**.
-- Todas las músicas que suenan en estos temas están ya libres. ^2
+- Para quien murió antes del 7 de diciembre de 1987, son **ochenta**. ^2
+- Todas las músicas que suenan en estos temas están ya libres.
 ! Creer que si la obra es libre también lo es el disco: la grabación tiene sus propios derechos.
 > Puede salir una pregunta corta sobre derechos de autor y uso de música.
 clasifica: ¿Puedes usarlo sin pedir permiso? | Sin permiso: una partitura de Bach, tu propia composición ; Con permiso: un éxito actual, un disco reciente de Mozart

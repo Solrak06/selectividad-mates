@@ -43,7 +43,7 @@
     const filas = H.map(f => f.k === 'm' ? li(ruta(f.m), f.m, marca(materia(f.m).nombre, P), `${temasDe(f.m).length ? `${temasDe(f.m).length} lecciones` : 'Exámenes de otros años'}`) : f.k === 't' ? li(ruta(f.m, f.t), f.m, marca(tema(f.m, f.t).titulo, P), esc(materia(f.m).corto)) : f.k === 'l' ? li(`#/laboratorio/${f.n}`, f.m, marca(LABS[f.n][1], P), `Laboratorio de ${esc(materia(f.m).corto)}`) : li(`${ruta(f.m, f.t)}/apuntes/${f.i + 1}`, f.m, marca(f.tx, P), `${esc(materia(f.m).corto)}, en «${esc(tema(f.m, f.t).titulo)}»${clave(f, P)}`));
     const ex = E.map(e => li(`#/examenes/${e.m}/${e.c.id}${e.y ? `/${e.y}` : ''}`, e.m, `Exámenes de ${esc(materia(e.m).corto)}${e.y ? ` de ${e.y}` : ''}`, esc(e.c.nombre)));
     lista.innerHTML = grupo('Exámenes', ex) + grupo(ex.length || G.length ? 'Lecciones' : 'Resultados', filas) + grupo('Otras pantallas', G.map(p => li(p[1], '', p[0], ''))) + (H.length + ex.length + G.length > 3 && !/\?|^(que|como|por que|cual|cuando|quien) /.test(nq) ? '' : `<p class="fila"><button class="btn hueco" data-preg>Preguntar «${esc(v.length > 42 ? v.slice(0, 40) + '…' : v)}»</button></p>`);
-    const b = $('[data-preg]', lista); if (b) b.onclick = () => { cierra(false); ASIS.preguntar(v); };
+    const b = $('[data-preg]', lista); if (b) b.onclick = () => { cierra(false); APP.asiste().then(A => A.preguntar(v)); };
   }
   const clave = (f, P) => { const k = P.find(w => !casa(f.a, w) && casa(f.b, w)); if (!k) return ''; const t = f.cl.split('|').find(x => casa(limpio(x), k)); return t ? `: ${marca(t, [k])}` : ''; };
 

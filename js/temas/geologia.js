@@ -843,7 +843,7 @@ idea: Un volcán en una isla vacía no es un riesgo. Hace falta alguien en su ca
 - No podemos frenar un terremoto, pero sí construir mejor o en otro sitio.
 = Riesgo: $\text{Riesgo}=\text{peligrosidad}\times\text{exposición}\times\text{vulnerabilidad}$
 ## Tres formas de protegerse
-% cadena [search] Predicción: saber cuándo y dónde > [map] Prevención: mapas de riesgo y ordenar el territorio > [shield] Protección: muros, avisos, simulacros
+% dib 100 56 | poli #c9a277 4,34 18,34 24,46 36,46 42,34 96,34 96,54 4,54 & poli #6cc3ee 21,40 39,40 36,46 24,46 & fig c 51 28 12 rojo casa & fig d 64 28 12 ambar casa & ico n 30 14 8 azul cloud-rain & ico b 58 12 6 rojo bell & f=flecha 39 13 50 12 azul :: Un radar ve venir la lluvia y avisa horas antes | quita n b f & mueve c 77 28 & mueve d 89 28 & punt 67 12 67 34 rojo & t 54 14 zona inundable :: Un mapa dice hasta dónde llega el río: ahí no se construye | caja m 44 29 3.4 12 gris & poli #6cc3ee 13,29 42,29 42,34 36,46 24,46 18,34 13,34 & t 28 22 crecida :: Y si llega, un muro la contiene
 - **Predecir**: anunciar qué va a pasar. Se puede con muchas inundaciones; con los terremotos, hoy no. ^0
 - **Prevenir**: decidir dónde no se construye. ^1
 - **Proteger**: reducir el daño cuando llegue. ^2
