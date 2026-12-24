@@ -709,7 +709,7 @@ idea: Demasiada manta, un agujero, una tapadera y un lago sin aire.
 - Los CFC se usaban en aerosoles y neveras. Se prohibieron con el **protocolo de Montreal** y la capa se está recuperando. ^1
 pre: Dejar de usar CFC, ¿qué problema arregla? | El agujero de ozono => Por eso la capa se está recuperando. | El cambio climático => Su causa principal es el $CO_2$. | La lluvia ácida => Viene de óxidos de azufre y nitrógeno.
 ## Lluvia ácida
-% cadena [factory] Se quema carbón y gasolina > [cloud] Suben óxidos de azufre y nitrógeno > [cloud-rain] Con el agua forman ácidos > [trees] Dañan bosques, lagos y piedra
+% dib 100 56 | linea 2 42 98 42 tierra & poli gris 5,42 5,30 20,30 20,42 & poli gris 8,30 8,18 11,18 11,30 & poli gris 14,30 14,21 17,21 17,30 & t 13 47 se quema carbón :: Centrales, fábricas y coches | bola h1 10 14 2.6 gris & bola h2 16 17 2.6 gris & mueve h1 28 9 & mueve h2 33 12 & flecha 18 12 25 10 gris & t 28 3.4 óxidos :: Suben óxidos de azufre y de nitrógeno | bola n1 50 12 5 #8f94a6 & bola n2 58 9 6.6 #8f94a6 & bola n3 66 12 5 #8f94a6 & mueve h1 46 11 & mueve h2 48 14 & linea 50 19 48 26 lila & linea 56 19 54 26 lila & linea 62 19 60 26 lila & linea 68 19 66 26 lila & t 58 4 con agua, ácido :: En la nube se mezclan con el agua | poli #7fb2f0 46,42 62,42 60,46 48,46 & fig a1 70 34 15 #b58a4a arbol & fig a2 79 34 15 #b58a4a arbol & fig e 91 33 17 #b9bfcc estatua & t 54 51 lagos & t 74 47 bosques & t 91 47 piedra :: Cae, a veces en otro país, y daña lo que toca
 - Los óxidos de **azufre** y **nitrógeno** se convierten en ácidos en las nubes. ^2
 - Puede caer lejos, incluso en otro país. ^3
 ## Un lago que se queda sin aire

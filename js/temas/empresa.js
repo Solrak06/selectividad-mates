@@ -2,7 +2,7 @@ TEMARIO_DE('empresa', String.raw`
 # empresa-entorno | Qué es una empresa y quién la pone en marcha | La empresa y cómo crece
 idea: Compra algo, lo mejora y lo vende por más. Alguien se arriesga para que eso ocurra.
 ## Qué hace una empresa
-% cadena [wheat] Compra harina => 0,30 € > [flame] Amasa y hornea > [croissant] Vende pan => 1,20 € > [coins] Valor añadido => 0,90 €
+% dib 100 56 | forma #ead9b5 8,40 7,26 11,19 19,19 23,26 22,40 & +poli blanco 10,27 20,27 20,35 10,35 & poli gris 28,40 28,37 34,37 34,40 & t 15 46 harina & t 31 33 0,30 € :: Compra algo barato | poli #8b5a3a 42,40 42,18 60,18 60,40 & +fig f 51 33 9 naranja fuego & t 51 46 el horno :: Lo transforma con trabajo y máquinas | forma #d8a05a 66,40 67,32 74,29 81,32 82,40 & +linea 71 31 73 37 #8a5a24 & +linea 75 30 77 36 #8a5a24 & poli verde 88,40 88,28 94,28 94,40 & t 74 46 pan & t 91 24 1,20 € :: Lo vende por más, porque ahora sirve para más | +poli gris 88,40 88,37 94,37 94,40 & +cota 97 28 97 37 rojo & t 80 14 valor añadido & t 80 19 0,90 € :: La diferencia paga sueldos, luz e impuestos. Lo que sobra es beneficio
 - Mira una panadería. Compra algo barato. ^0
 - Lo **transforma** con trabajo y máquinas. ^1
 - Lo vende por más, porque ahora sirve para más. ^2
@@ -266,7 +266,7 @@ idea: Una idea es una hipótesis hasta que alguien paga por ella.
 - Mide lo que la gente **hace**, no lo que dice. ^2
 - Aprende. Y sigue o **pivota**: cambia una parte del plan sin empezar de cero. ^3
 ## Un prototipo puede ser un papel
-% cadena [pencil] Un dibujo => una tarde > [box] Una maqueta => un día > [mouse-pointer-click] Una página con un botón => ¿alguien pulsa? > [smartphone] Una app sencilla => unas semanas
+% dib 100 56 | poli papel 5,14 19,14 19,34 5,34 & +linea 7 18 17 18 gris & +linea 7 22 14 22 gris & +poli azul 8,27 16,27 16,31 8,31 & t 12 40 un dibujo & bola a 12 47 1.8 ambar :: Una tarde y un lápiz | poli #d6a56c 28,20 44,20 44,34 28,34 & poli #e6bd8b 28,20 32,14 48,14 44,20 & poli #b8854e 44,20 48,14 48,28 44,34 & t 37 40 una maqueta & bola b1 35 47 1.8 ambar & bola b2 39 47 1.8 ambar :: Un día con cartón | poli tinta 54,12 74,12 74,34 54,34 & +poli papel 55,16 73,16 73,33 55,33 & +poli verde 58,24 70,24 70,30 58,30 & ico m 70 31 3 rojo mouse-pointer-click & t 64 40 un botón & bola c0 59.0 47 1.8 ambar & bola c1 62.4 47 1.8 ambar & bola c2 65.8 47 1.8 ambar & bola c3 69.2 47 1.8 ambar :: Si nadie pulsa «Comprar», ya sabes algo, y no has fabricado nada | poli tinta 82,10 95,10 95,34 82,34 & +poli #a9d4f5 83.4,12.6 93.6,12.6 93.6,31 83.4,31 & +poli rojo 85,15 92,15 92,20 85,20 & +poli ambar 85,22 92,22 92,27 85,27 & t 88 40 una app & bola d0 80.0 47 1.8 ambar & bola d1 83.2 47 1.8 ambar & bola d2 86.4 47 1.8 ambar & bola d3 89.6 47 1.8 ambar & bola d4 92.8 47 1.8 ambar & bola d5 96.0 47 1.8 ambar & t 50 53 cada moneda, más tiempo y dinero :: Solo cuando las respuestas anteriores son buenas
 - De lo más barato a lo más caro. ^0
 - Cada paso contesta una duda. ^1
 - Una página con un botón «Comprar» te dice si hay interés antes de fabricar nada. ^2

@@ -1020,7 +1020,7 @@ idea: Lo que corre se acorta, y un gramo de cualquier cosa guarda una energía e
 - Dentro todo sigue igual: son los demás quienes la miden más corta. ^2
 = Contracción de longitud: $L=\dfrac{L_0}{\gamma}$
 ## Quién mide lo «propio»
-% compara col [clock] Tiempo propio: Quien va con el suceso ; Es el más corto | [ruler] Longitud propia: Quien ve quieto el objeto ; Es la más larga
+% dib 100 56 | forma #c9cfdc 6,24 12,16 34,16 44,24 34,32 12,32 & +ico r 20 24 5 azul clock & +fig a 31 25 11 azul persona & +flecha 46 24 56 24 rojo & t 24 40 va con el reloj & t 24 46 tiempo propio: 1 h :: Quien viaja con el suceso mide el tiempo más corto | fig b 80 34 15 verde persona & linea 60 42 98 42 tinta & linea 62 16 96 16 verde & linea 62 14 62 18 verde & linea 96 14 96 18 verde & t 79 10 una vía quieta & t 79 47 no se mueve de aquí & t 79 53 longitud propia :: Quien ve quieta la vía mide su longitud más larga
 - **Tiempo propio**: lo mide el reloj que está donde pasan las cosas. ^0
 - **Longitud propia**: la mide quien está quieto respecto al objeto. ^1
 - Los demás miden más tiempo y menos longitud. ^1

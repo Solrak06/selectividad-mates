@@ -177,10 +177,10 @@ idea: Tres ecuaciones, unos apoyos que empujan y un punto bien elegido para suma
 - El resto lo aguanta A: **9 kN**. El apoyo más cercano se lleva más. ^2
 pre: Dos personas llevan una tabla con una mochila encima, cerca de la primera. ¿Quién carga más? | La primera => El apoyo más cercano se lleva más. | La segunda => Está más lejos del peso. | Las dos igual => Eso pasa con el peso en el centro.
 ## ¿Se puede resolver con tres ecuaciones?
-% compara filas: Ejemplo ; Reacciones | [check] Isostática: Un apoyo fijo y uno móvil ; 2 + 1 = 3 | [circle-help] Hiperestática: Dos empotramientos ; 3 + 3 = 6
+% dib 100 56 | caja v 25 20 40 3 tierra & poli gris 7,22 3,29 11,29 & bola r 43 25 2.8 gris & linea 38 29 48 29 tinta & +flecha 7 41 7 31 rojo & +flecha 5 13 14 13 rojo & +flecha 43 41 43 31 rojo & t 25 28 dos apoyos & t 25 46 isostática & t 25 52 3 reacciones :: Un apoyo fijo da dos; el móvil, una. Tres incógnitas y tres ecuaciones | caja w 76 20 38 3 tierra & poli gris 54,11 57,11 57,29 54,29 & poli gris 95,11 98,11 98,29 95,29 & +flecha 59.6 41 59.6 24 rojo & +flecha 92.4 41 92.4 24 rojo & +flecha 63 12 70 12 rojo & +flecha 89 12 82 12 rojo & +arco 57 20 6 -60 60 azul & +arco 95 20 6 120 240 azul & t 76 28 dos empotrados & t 76 46 hiperestática & t 76 52 6 reacciones :: Cada empotramiento da tres, con su giro. Faltan ecuaciones
 - Tienes tres ecuaciones de equilibrio.
-- Con tres reacciones se resuelve: **isostática**.
-- Con más, hace falta saber también cómo se deforma: **hiperestática**.
+- Con tres reacciones se resuelve: **isostática**. ^0
+- Con más, hace falta saber también cómo se deforma: **hiperestática**. ^1
 ! Calcular la segunda reacción sin comprobar la suma vertical: las dos juntas tienen que igualar la carga.
 parejas: ¿Cuántas reacciones? | Apoyo móvil = una ; Apoyo fijo = dos ; Empotramiento = tres
 escribe: Una viga de 4 m apoyada en los extremos lleva 800 N a 1 m del apoyo A. Halla las reacciones. | $\sum F=0$: $R_A+R_B=800$ ; Momentos en A: $R_B\cdot4=800\cdot1$ ; $R_B=200$ N y $R_A=600$ N ; Carga más el apoyo más cercano, como es lógico
@@ -792,10 +792,10 @@ ver: neurona memoria :: Acierta todos sus ejemplos ^0
 # datos-sesgos | Tipos de aprendizaje, sesgos y datos masivos | Datos, IA y ciberseguridad
 idea: Con respuestas, sin ellas o a base de premios. Y unos datos que nunca son inocentes.
 ## Tres maneras de aprender
-% compara filas: Con qué aprende ; Ejemplo | [tag] Supervisado: Ejemplos con respuesta ; Detectar correo basura | [shapes] No supervisado: Datos sin etiquetar ; Agrupar clientes parecidos | [trophy] Por refuerzo: Premios y castigos ; Aprender a jugar
-- **Supervisado**: alguien ha puesto la respuesta a cada ejemplo.
-- **No supervisado**: busca parecidos por su cuenta.
-- **Por refuerzo**: prueba, y le dicen si va bien o mal.
+% dib 100 56 | bola a0 6 12 2.6 rojo & bola a1 14 10 2.6 rojo & bola a2 10 19 2.6 rojo & bola a3 20 28 2.6 verde & bola a4 26 23 2.6 verde & bola a5 27 32 2.6 verde & punt 2 32 30 10 gris & t 15 42 supervisado & t 15 48 con respuesta :: Cada ejemplo trae su respuesta: basura o no | bola b0 39 12 2.6 gris & bola b1 45 10 2.6 gris & bola b2 43 17 2.6 gris & bola b3 55 14 2.6 gris & bola b4 60 18 2.6 gris & bola b5 46 31 2.6 gris & bola b6 52 29 2.6 gris & bola b7 50 35 2.6 gris & arco 42.4 13 7.4 0 360 azul & arco 57.6 16 6 0 360 azul & arco 49.4 31.6 7 0 360 azul & t 49 42 no supervisado & t 49 48 busca grupos :: Nadie le dice nada: junta lo que se parece | poli #c3cad8 70,8 98,8 98,36 70,36 & +poli #23243a 77,8 79,8 79,26 77,26 & +poli #23243a 88,18 90,18 90,36 88,36 & bola r 73.6 13 2.4 rojo & mueve r 73.6 31 84 31 84 13 94 13 94 23 & +ico p 94 31 3 ambar trophy & t 84 42 por refuerzo & t 84 48 prueba y premio :: Prueba caminos y aprende de los aciertos
+- **Supervisado**: alguien ha puesto la respuesta a cada ejemplo. ^0
+- **No supervisado**: busca parecidos por su cuenta. ^1
+- **Por refuerzo**: prueba, y le dicen si va bien o mal. ^2
 ## El sesgo entra por los ejemplos
 % dib 100 56 | bola a 12 16 5 azul & bola b 24 16 5 azul & bola c 36 16 5 azul & bola d 12 30 5 azul & bola e 24 30 5 azul & bola f 36 30 5 naranja & t 24 44 ejemplos :: Casi todos los ejemplos son iguales | flecha 46 23 60 23 tinta & ico m 72 23 9 lila brain :: Con eso aprende | bola g 90 14 5 naranja & T 90 27 ¿? & t 76 44 falla con los demás :: Y se equivoca con quien casi no ha visto
 - Si los ejemplos no representan a todo el mundo, sus decisiones tampoco. ^2

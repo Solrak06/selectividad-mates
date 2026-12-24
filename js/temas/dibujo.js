@@ -255,9 +255,9 @@ idea: Si el centro se aleja sin fin, las rectas que salían de él se vuelven pa
 - Es como la sombra del sol en vez de la de una lámpara. ^1
 - La segunda regla no cambia: rectas afines se cortan en el eje. ^2
 ## Las dos, frente a frente
-% compara filas: Centro ; Conserva paralelas ; Se usa en | [lamp-desk] Homología: Un punto ; No ; Pirámides, conos y abatimientos en cónica | [sun] Afinidad: En el infinito: una dirección ; Sí ; Prismas, cilindros y abatimientos en diédrico
-- Pirámide y cono: las aristas van a un vértice. **Homología**.
-- Prisma y cilindro: las aristas son paralelas. **Afinidad**.
+% dib 100 56 | bola v 24 6 3.2 rojo V & linea 24 6 8 38 gris & linea 24 6 20 42 gris & linea 24 6 40 38 gris & linea 24 6 30 34 gris & +poli #ffb8a8 8,38 20,42 40,38 30,34 & +poli #ff5533 15.4,23 21.9,24.9 32.5,22 27.2,20 & t 24 47 homología & t 24 53 todo va a un punto :: En pirámides y conos, las aristas se juntan en el vértice | linea 60 38 60 8 gris & linea 72 42 72 12 gris & linea 92 38 92 8 gris & linea 82 34 82 4 gris & +poli #b8ccff 60,38 72,42 92,38 82,34 & +poli #2f6bff 60,20 72,22 92,14 82,12 & flecha 97 34 97 12 rojo & t 76 47 afinidad & t 76 53 siempre en paralelo :: En prismas y cilindros, el centro está en el infinito: es una dirección
+- Pirámide y cono: las aristas van a un vértice. **Homología**. ^0
+- Prisma y cilindro: las aristas son paralelas. **Afinidad**. ^1
 pre: Cortas una columna redonda con un plano inclinado. ¿Qué une la base con el corte? | Una afinidad => Las líneas del cilindro son paralelas. | Una homología con centro => Necesitaría un vértice, como el cono. | Una simetría => El corte es una elipse, no otro círculo.
 ## Donde aparece sin avisar: abatir
 % abate triangulo | planta | gira | arriba
@@ -891,10 +891,10 @@ idea: Cuando hay demasiadas líneas ocultas, se corta la pieza en el papel y se 
 - Se hace como si se cortara la pieza y se quita la parte de delante: es un **corte**. ^2
 - El material cortado se **raya a 45°**. El hueco queda en blanco. ^2
 ## Corte, sección, medio corte y rotura
-% compara filas: Qué enseña ; Cuándo | [scissors] Corte: Lo cortado y lo que queda detrás ; Huecos interiores | [square] Sección: Solo lo que toca el plano ; Perfiles y brazos | [flip-horizontal] Medio corte: Mitad fuera, mitad dentro ; Piezas simétricas | [unlink] Rotura: Un trozo ; Piezas largas o un detalle
-- **Sección**: solo la superficie que toca el plano.
-- **Medio corte**: en piezas simétricas se ve a la vez lo de fuera y lo de dentro.
-- **Rotura**: acorta piezas largas o descubre un detalle.
+% dib 100 56 | poli #b9c0d0 3,10 21,10 21,34 3,34 & +poli papel 9,10 15,10 15,34 9,34 & +linea 3 12.5 5.5 10 #3a3b44 & +linea 3 17.5 9 11.5 #3a3b44 & +linea 3 22.5 9 16.5 #3a3b44 & +linea 3 27.5 9 21.5 #3a3b44 & +linea 3 32.5 9 26.5 #3a3b44 & +linea 6.5 34 9 31.5 #3a3b44 & +linea 15 12.5 17.5 10 #3a3b44 & +linea 15 17.5 21 11.5 #3a3b44 & +linea 15 22.5 21 16.5 #3a3b44 & +linea 15 27.5 21 21.5 #3a3b44 & +linea 15 32.5 21 26.5 #3a3b44 & +linea 18.5 34 21 31.5 #3a3b44 & +linea 9 14 15 14 gris & t 12 41 corte & t 12 47 y lo de detrás :: Lo cortado se raya, y se ve lo que queda detrás | poli #b9c0d0 28,16 46,16 46,20 39,20 39,30 46,30 46,34 28,34 28,30 35,30 35,20 28,20 & +linea 28 18.5 30.5 16 #3a3b44 & +linea 31.5 20 35.5 16 #3a3b44 & +linea 36.5 20 40.5 16 #3a3b44 & +linea 41.5 20 45.5 16 #3a3b44 & +linea 35 22.5 37.5 20 #3a3b44 & +linea 35 27.5 39 23.5 #3a3b44 & +linea 37.5 30 39 28.5 #3a3b44 & +linea 28 32.5 30.5 30 #3a3b44 & +linea 31.5 34 35.5 30 #3a3b44 & +linea 36.5 34 40.5 30 #3a3b44 & +linea 41.5 34 45.5 30 #3a3b44 & t 37 41 sección & t 37 47 solo el plano :: Solo la superficie que toca el plano | poli #b9c0d0 53,10 71,10 71,34 53,34 & +poli papel 59,10 62,10 62,34 59,34 & +linea 53 12.5 55.5 10 #3a3b44 & +linea 53 17.5 59 11.5 #3a3b44 & +linea 53 22.5 59 16.5 #3a3b44 & +linea 53 27.5 59 21.5 #3a3b44 & +linea 53 32.5 59 26.5 #3a3b44 & +linea 56.5 34 59 31.5 #3a3b44 & +linea 62 7 62 37 rojo & t 62 41 medio corte & t 62 47 mitad y mitad :: En piezas simétricas: por un lado dentro, por el otro fuera | poli #b9c0d0 78,16 86,16 84,22 87,27 85,32 78,32 & poli #b9c0d0 98,16 90,16 88,22 91,27 89,32 98,32 & +curva #1b1b1f 86,16 84,22 87,27 85,32 & +curva #1b1b1f 90,16 88,22 91,27 89,32 & t 88 41 rotura & t 88 47 se acorta :: Quita un trozo que no aporta nada y la pieza cabe
+- **Sección**: solo la superficie que toca el plano. ^1
+- **Medio corte**: en piezas simétricas se ve a la vez lo de fuera y lo de dentro. ^2
+- **Rotura**: acorta piezas largas o descubre un detalle. ^3
 pre: Una lanza de tres metros es igual en casi toda su longitud. ¿Cómo la metes en la lámina? | Con una rotura => Quitas el tramo que se repite. | Con un medio corte => Sirve para ver el interior. | Con una sección => Enseña solo la superficie cortada.
 ## Lo que no se raya
 % dib 100 56 | poli suave 16,11 84,11 84,25 16,25 & poli suave 16,27 84,27 84,41 16,41 & linea 18 25 28 11 gris & linea 28 25 38 11 gris & linea 60 25 70 11 gris & linea 70 25 80 11 gris & linea 18 41 28 27 gris & linea 28 41 38 27 gris & linea 60 41 70 27 gris & linea 70 41 80 27 gris :: Dos chapas cortadas, rayadas | caja c 50 8 20 7 ambar & caja d 50 28 10 34 ambar & caja t 50 46 16 5 ambar & t 76 50 tornillo sin rayar :: El tornillo, entero
@@ -915,9 +915,9 @@ escribe: Explica la diferencia entre corte, sección y medio corte. | El corte e
 # cad | Modelar en tres dimensiones | CAD y proyecto
 idea: El ordenador no piensa la geometría por ti: hace exacto lo que tú sabes construir.
 ## Dos maneras de trabajar
-% compara filas: Trabajas con ; Las vistas ; Va bien para | [ruler] CAD en 2D: Líneas, arcos y capas ; Las dibujas tú ; Planos y esquemas | [box] Modelado en 3D: Sólidos con volumen ; Salen del modelo ; Piezas y prototipos
-- El **2D** sustituye al tablero de dibujo.
-- El **3D** construye el objeto y luego saca las vistas.
+% dib 100 56 | poli papel 4,8 44,8 44,40 4,40 & +linea 10 14 24 14 azul & +linea 24 14 24 24 azul & +linea 24 24 10 24 azul & +linea 10 24 10 14 azul & +linea 10 29 24 29 azul & +linea 24 29 24 36 azul & +linea 24 36 10 36 azul & +linea 10 36 10 29 azul & +arco 35 19 5 0 360 rojo & t 24 45 CAD en 2D & t 24 51 dibujas cada vista :: Líneas, arcos y capas: el tablero de siempre, en pantalla | poli #2f6bff 60,20 72,24 72,38 60,34 & poli #5d8bff 72,24 84,20 84,34 72,38 & poli #a9c4ff 60,20 72,16 84,20 72,24 & flecha 86 26 91 26 rojo & flecha 72 14 72 8 rojo & +poli papel 92,20 99,20 99,32 92,32 & +poli papel 66,2 78,2 78,7 66,7 & t 74 45 modelado en 3D & t 74 51 las vistas salen solas :: Construyes el objeto y el programa saca los planos
+- El **2D** sustituye al tablero de dibujo. ^0
+- El **3D** construye el objeto y luego saca las vistas. ^1
 ## Estirar un dibujo
 % cad extruye :: Extruir: un círculo que se estira
 - **Extruir**: una figura plana se estira y se hace volumen. ^0

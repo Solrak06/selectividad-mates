@@ -236,9 +236,9 @@ fin: Época, qué es, quién lo toca y para qué: definición completa.
 # opera-ballet | Ópera, oratorio y el rey que baila | Barroco y Clasicismo
 idea: Cantar una historia con decorados, cantarla sin ellos y un rey vestido de sol.
 ## Cantar una historia
-% compara filas: ¿Se actúa? ; Tema ; Ejemplo | [drama] Ópera: sí, con decorados y vestuario ; mitos, amor, política ; L'Orfeo, de Monteverdi | [church] Oratorio: no, de pie ; casi siempre religioso ; El Mesías, de Händel
-- La **ópera** nace hacia 1600. *L'Orfeo* es de 1607. ^3
-- El **oratorio** tiene solistas, coro y orquesta, pero no se representa. ^3
+% dib 100 56 | poli #1f2033 4,8 46,8 46,40 4,40 & +poli #b5342a 4,8 11,8 9,40 4,40 & +poli #b5342a 46,8 39,8 41,40 46,40 & +fig a 20 29 18 ambar rey & +fig b 32 29 18 rojo mujer & +bola l 38 14 2.4 #f4f1ea & t 25 46 ópera & t 25 52 se canta y se actúa :: Con decorado, vestuario y acción. Mitos, amor y política | fig c0 58 21 12 gris persona & fig c1 63 21 12 gris persona & fig c2 68 21 12 gris persona & fig c3 73 21 12 gris persona & fig c4 78 21 12 gris persona & fig c5 83 21 12 gris persona & fig c6 88 21 12 gris persona & fig c7 93 21 12 gris persona & fig d0 63 33 15 azul persona & fig d1 71 33 15 azul persona & fig d2 79 33 15 azul persona & fig d3 87 33 15 azul persona & linea 54 41 97 41 tinta & t 76 46 oratorio & t 76 52 se canta de pie :: Solistas, coro y orquesta, sin representar. Casi siempre religioso
+- La **ópera** nace hacia 1600. *L'Orfeo* es de 1607. ^0
+- El **oratorio** tiene solistas, coro y orquesta, pero no se representa. ^1
 - En España aparece la **zarzuela**: se canta y se habla.
 - Barbara Strozzi publicó más música vocal que casi todos sus colegas de Venecia.
 ## El rey baila

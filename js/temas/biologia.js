@@ -332,7 +332,7 @@ idea: Dos repartos seguidos y ningún gameto igual. Por eso te pareces, pero no 
 - Al unirse dos gametos se recupera el número completo: $n+n=2n$. ^2
 pre: Una especie tiene 20 cromosomas. ¿Cuántos lleva su óvulo? | 10 => La meiosis los deja en la mitad. | 20 => Al unirse con el espermatozoide saldrían 40. | 40 => La meiosis reduce, no duplica.
 ## Por qué te pareces, pero no eres igual
-% cadena [shuffle] Los homólogos intercambian trozos > [dices] Se reparten al azar entre los gametos > [heart] Se une uno de los muchos óvulos con uno de los muchos espermatozoides > [users] Cada hijo es distinto
+% dib 100 56 | +linea 8 12 8 22 azul & +linea 8 22 8 32 rojo & +linea 14 12 14 22 rojo & +linea 14 22 14 32 azul & t 11 40 cambian trozos & flecha 4 6 18 6 gris :: En la profase I, los homólogos se intercambian trozos | bola g1 33 13 5.4 blanco & +linea 33 9.6 33 16.4 azul & bola g2 45 13 5.4 blanco & +linea 45 9.6 45 13 azul & +linea 45 13 45 16.4 rojo & bola g3 33 28 5.4 blanco & +linea 33 24.6 33 28 rojo & +linea 33 28 33 31.4 azul & bola g4 45 28 5.4 blanco & +linea 45 24.6 45 31.4 rojo & t 39 40 reparto al azar :: Cada gameto se lleva una combinación distinta | bola o 62 21 7 blanco & +linea 60 17 60 25 azul & +linea 64 17 64 25 verde & bola s 72 11 1.8 gris & linea 73 10 78 6 gris & flecha 71 12 67 16 gris & t 62 46 uno entre millones :: Se une un óvulo cualquiera con un espermatozoide cualquiera | fig h1 81 28 14 azul nino & fig h2 88 28 14 verde nino & fig h3 95 28 14 naranja nino & t 88 40 hijos distintos :: Por eso dos hermanos se parecen, pero no son iguales
 - La meiosis crea variedad dos veces: en la **profase I**, al intercambiar trozos, y en la **anafase I**, al repartir al azar. ^1
 - La fecundación añade otra vuelta de azar. ^2
 - Esa variedad es la materia prima de la evolución. ^3
@@ -361,7 +361,7 @@ idea: Una pila que se recarga sin parar y un azúcar que se desmonta en dos etap
 - Al soltar un fosfato, el ATP da energía y se convierte en **ADP**. ^1
 - Al volver a unirlo, se recarga. Cada célula lo hace millones de veces por segundo. ^2
 ## Dos direcciones
-% compara col [trending-down] Catabolismo: Rompe moléculas grandes ; Libera energía ; Produce ATP ; Respiración celular | [trending-up] Anabolismo: Construye moléculas grandes ; Gasta energía ; Consume ATP ; Fotosíntesis
+% dib 100 56 | bola a0 10 14 2.6 azul & bola a1 15 14 2.6 azul & bola a2 20 14 2.6 azul & bola a3 25 14 2.6 azul & bola a4 30 14 2.6 azul & flecha 20 19 20 27 tinta & bola b0 9 33 2.6 azul & bola b1 16 36 2.6 azul & bola b2 23 32.6 2.6 azul & bola b3 30 36 2.6 azul & bola b4 36 32 2.6 azul & ico e 41 20 5 ambar zap & flecha 28 23 35 21 ambar & t 22 44 catabolismo & t 22 50 romper y ganar ATP :: Una molécula grande se rompe y suelta energía | bola c0 63 33 2.6 verde & bola c1 70 36 2.6 verde & bola c2 77 32.6 2.6 verde & bola c3 84 36 2.6 verde & bola c4 91 32 2.6 verde & flecha 77 27 77 19 tinta & bola d0 67 14 2.6 verde & bola d1 72 14 2.6 verde & bola d2 77 14 2.6 verde & bola d3 82 14 2.6 verde & bola d4 87 14 2.6 verde & flecha 47 21 70 24 ambar & t 77 44 anabolismo & t 77 50 gastar ATP y construir :: Esa energía sirve para unir piezas y construir
 - **Catabolismo**: romper para obtener energía. ^0
 - **Anabolismo**: gastarla para construir. ^1
 - La energía de uno paga las obras del otro. ^1
@@ -476,7 +476,7 @@ idea: Si conoces una hebra, conoces la otra. Por eso se puede copiar.
 - Las hebras van en sentidos contrarios: una de 5′ a 3′ y la otra de 3′ a 5′. Son **antiparalelas**. ^1
 - Si conoces una hebra, conoces la otra. Ese es el truco de la vida. ^1
 ## ADN y ARN
-% compara filas: Azúcar ; Hebras ; Bases ; Para qué | [dna] ADN: Desoxirribosa ; Dos ; A, T, C, G ; Guardar | [scroll-text] ARN: Ribosa ; Una ; A, U, C, G ; Usar
+% dib 100 56 | linea 6 7 40 7 gris & linea 6 29 40 29 gris & bola a0 8 12 3 azul A & bola a1 15.4 12 3 naranja T & bola a2 22.8 12 3 verde C & bola a3 30.2 12 3 lila G & bola a4 37.6 12 3 azul A & bola b0 8 24 3 naranja T & bola b1 15.4 24 3 azul A & bola b2 22.8 24 3 lila G & bola b3 30.2 24 3 verde C & bola b4 37.6 24 3 naranja T & linea 8 15 8 21 gris & linea 15.4 15 15.4 21 gris & linea 22.8 15 22.8 21 gris & linea 30.2 15 30.2 21 gris & linea 37.6 15 37.6 21 gris & t 23 38 ADN: dos hebras & t 23 44 se guarda en el núcleo :: Azúcar desoxirribosa, dos hebras y las bases A, T, C y G | linea 60 7 94 7 naranja & bola c0 62 12 3 azul A & bola c1 69.4 12 3 rojo U & bola c2 76.8 12 3 verde C & bola c3 84.2 12 3 lila G & bola c4 91.6 12 3 azul A & t 77 38 ARN: una hebra & t 77 44 sale y se usa :: Azúcar ribosa y una sola hebra | flecha 69.4 26 69.4 17 rojo & t 71 29 U en lugar de T :: Donde el ADN lleva timina, el ARN lleva uracilo
 - El ARN lleva **uracilo** donde el ADN lleva timina. ^2
 - El **mensajero** (ARNm) lleva la copia del gen; el **transferente** (ARNt) trae aminoácidos; el **ribosómico** (ARNr) forma los ribosomas. ^2
 ## Copiar el ADN
@@ -637,7 +637,7 @@ idea: La mutación es al azar; la selección, no. Las bacterias te lo enseñan e
 - Las resistentes se quedan solas y se multiplican. ^2
 - Por eso no hay que tomar antibióticos sin necesidad ni dejarlos a medias por tu cuenta. ^2
 ## El genoma de procariotas y eucariotas
-% compara filas: ADN ; Intrones ; Dónde está ; Copiar y traducir | [bug] Procariota: Circular, casi todo útil ; Casi nunca ; Nucleoide y plásmidos ; A la vez | [dna] Eucariota: Lineal, con histonas ; Sí ; Núcleo, mitocondrias, cloroplastos ; En sitios distintos
+% dib 100 56 | forma #cdeac6 4,24 8,13 22,10 38,13 43,24 38,35 22,38 8,35 & +curva azul 13,24 16,17 25,16 32,20 31,28 24,31 16,29 13,24 & +arco 36 28 2.6 0 360 naranja & t 23 44 procariota & t 23 50 un ADN circular :: Suelto en la célula, con algún plásmido aparte | +bola r 27 32 1.6 rojo & +bola r2 31 25 1.6 rojo & +curva naranja 27,30 29,34 34,34 :: Se lee mientras aún se está copiando | bola e 76 24 17 #ffe3c2 & bola n 76 22 9.4 blanco & +curva azul 71,18 72.4,20.6 70.6,23 72,25.6 & +curva rojo 75.4,16.6 76.80000000000001,19.200000000000003 75.0,21.6 76.4,24.200000000000003 & +curva verde 79.6,18 81.0,20.6 79.19999999999999,23 80.6,25.6 & +forma naranja 84,33 87,31 90,32 90,34.6 86,35.6 & t 76 44 eucariota & t 76 50 varios, en el núcleo :: Lineal y enrollado en histonas. También hay algo en las mitocondrias
 - El ADN eucariota se enrolla en proteínas: las **histonas**. ^2
 - Gran parte de nuestro ADN no codifica proteínas. ^2
 - En una bacteria, el ARN se traduce mientras aún se está copiando. ^1
