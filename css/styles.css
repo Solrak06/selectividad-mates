@@ -398,5 +398,6 @@ input[type=range]::-webkit-slider-thumb{appearance:none;width:28px;height:28px;m
 .ej-a{padding-left:1.3em;display:grid;gap:22px}.ej-a>li::marker{font-weight:700}.ej-a p+p{margin-top:8px}.ej-a details{margin-top:10px}.ej-a summary{cursor:pointer;font-weight:600;text-decoration:underline;text-underline-offset:3px;width:fit-content}.ej-a details>*+*{margin-top:8px}.ej-a :is(ul,details ol){padding-left:1.2em;display:grid;gap:6px;margin-top:8px}
 @media (max-width:1000px){.sol.con{grid-template-columns:minmax(0,1fr);gap:24px}.sol-d .esc-d{height:min(46dvh,400px);min-height:300px}}
 @media (max-width:760px){.hoja-c{font-size:18px;line-height:2;padding:16px 18px;border-radius:20px}.sol{padding:24px 20px 26px;border-radius:24px;margin:20px 0 12px}.sol li{font-size:17.5px;gap:12px;grid-template-columns:30px minmax(0,1fr)}.sol li::before{width:30px;height:30px;line-height:30px;border-radius:10px;font-size:16px}.sol .clave{font-size:17.5px;gap:12px}.sol .clave>.pz{width:58px}.sol .clave>span{padding:12px 16px}.dos .fic{padding:15px 8px;font-size:19px}.vf .frase{min-height:3.4em}.ses-p:has(.enlace) .muted{display:none}}
-/* seis entradas en el menú de abajo: con 390 px o menos, letra algo menor para que no se toquen */
+/* seis entradas en el menú: en móvil estrecho, letra algo menor para que no se toquen; en tableta y móvil tumbado, en una línea */
 @media (max-width:400px){.barra nav a{font-size:12px;letter-spacing:-.01em}}
+@media (min-width:761px) and (max-width:1000px){.barra nav a{padding:8px;font-size:16px;white-space:nowrap}}
