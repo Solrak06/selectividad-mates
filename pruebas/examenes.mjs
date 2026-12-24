@@ -20,6 +20,13 @@ for (const M of MATERIAS) {
   const A = E.de(M.id, 'madrid').años; for (let y = NUEVAS.includes(M.id) ? 2025 : 2018; y <= 2026; y++) for (const n of ['Modelo', 'Ordinaria', 'Extraordinaria']) if (!(M.id === 'tecnologia' && y < 2024) && !A.some(a => a.y === y && a.convs.some(g => g.n === n))) huecos.push(`${M.id} ${n.toLowerCase()} ${y}`);
 }
 console.log(Object.keys(EXA).length, 'materias,', grupos, 'exámenes y', docs, 'enlaces;', porCc); console.log('huecos de Madrid desde 2018:', huecos.length, huecos.join(', '));
+// La sala (js/sala.js): cada documento tiene una forma de verse dentro de la web, los marcos están en la política de seguridad y cada convocatoria tiene su propia dirección.
+const vias = {}, csp = fs.readFileSync(path.join(dir, '../_headers'), 'utf8'), marcos = csp.match(/frame-src ([^;]+)/)[1].split(' '); let soloFicha = 0, claves = 0;
+for (const M of MATERIAS) for (const cc of E.hay(M.id)) for (const a of E.de(M.id, cc).años) {
+  const K = a.convs.map(E.clave); if (new Set(K).size !== K.length || K.some(k => !/^[a-z0-9-]+$/.test(k))) no('dos convocatorias con la misma dirección', M.id, cc, a.y, K.join()); claves += K.length;
+  for (const g of a.convs) { const V = g.l.map(x => E.como(x.u)); if (V.every(v => v.v === 'ficha')) soloFicha++; g.l.forEach((x, i) => { const v = V[i], o = new URL(v.u).origin; vias[v.v] = (vias[v.v] || 0) + 1; if (/marco|google|drive|ficha/.test(v.v) && !marcos.includes(o)) no('marco sin permiso en _headers', o); if (v.v === 'marco' && E.como(x.u, false).v !== 'google') no('sin salida para el móvil', x.u); }); }
+}
+console.log('cómo se ven los documentos:', vias, '; convocatorias que solo tienen ficha:', soloFicha, 'de', claves); if ((vias.archivo || 0) > 600) no('demasiados exámenes solo para bajar');
 if (Object.keys(EXA).length !== MATERIAS.length || Object.keys(porCc).length !== COMUNIDADES.length) no('faltan materias o comunidades'); if (huecos.length > 8) no('demasiados huecos en Madrid');
 // La forma del examen de Madrid: una ficha por materia, diez puntos y un enlace al modelo.
 vm.runInThisContext(fs.readFileSync(path.join(dir, '../data/modelos-madrid.js'), 'utf8').replace(/\bwindow\b/g, 'globalThis'));

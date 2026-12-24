@@ -54,5 +54,21 @@
     let total = 0; for (const a of años) for (const g of a.convs) { g.l.sort((x, z) => pos(x.t) - pos(z.t)); total++; }
     return { años, fuentes: [...F], total };
   }
-  const API = { lee, lista, web, de, hay, BASE }; if (typeof module !== 'undefined' && module.exports) module.exports = API; else raiz.EXAM = API;
+  /* Cómo se enseña cada documento dentro de la web, sin copiarlo: { v, u }.
+     'visor': su servidor deja leerlo y lo dibujamos aquí (js/sala.js). 'marco': se enmarca y lo dibuja el navegador. 'google': no se deja ninguna de las dos cosas y lo dibuja el visor de Google.
+     'drive' y 'ficha': páginas que se enmarcan enteras. 'archivo': solo se puede bajar, y la sala lo abre desde el disco. pdfDentro: si el navegador sabe pintar un PDF enmarcado (en el móvil, casi nunca). */
+  const google = u => ({ v: 'google', u: 'https://docs.google.com/gview?embedded=true&hl=es&url=' + encodeURIComponent(u) });
+  function como(u, pdfDentro = true) {
+    let h; try { h = new URL(u).host; } catch (e) { return { v: 'archivo', u }; }
+    if (h === 'gitlab.com') return { v: 'visor', u: 'https://gitlab.com/api/v4/projects/fiquipedia%2Fdrive.fiquipedia/repository/files/' + encodeURIComponent(decodeURIComponent(u.split('/raw/main/')[1])) + '/raw?ref=main&lfs=true' };
+    if (h === 'drive.google.com') { const d = u.match(/\/d\/([\w-]+)|[?&]id=([\w-]+)/), c = u.match(/folders\/([\w-]+)/); return c ? { v: 'drive', u: `https://drive.google.com/embeddedfolderview?id=${c[1]}#list` } : d ? { v: 'drive', u: `https://drive.google.com/file/d/${d[1] || d[2]}/preview` } : { v: 'archivo', u }; }
+    if (h === 'www.examenesdepau.com') return { v: 'ficha', u };
+    if (/^(www\.ehu\.eus|www\.um\.es|universitats\.gencat\.cat|www\.educa\.jcyl\.es)$/.test(h)) return { v: 'visor', u };
+    if (h === 'unirioja.sharepoint.com' || /\.zip(\W|$)/i.test(u) || /[?&]folderId=/.test(u)) return { v: 'archivo', u };
+    if (/^(academico\.unizar\.es|www\.gobiernodecanarias\.org|www\.comunidad\.madrid|www2?\.unavarra\.es|vrestudiantes\.unex\.es|(www|precomunicacion)\.uah\.es)$/.test(h) && pdfDentro) return { v: 'marco', u: u + '#navpanes=0&view=FitH' };
+    return google(u);
+  }
+  // el trozo de dirección de una convocatoria: 'ordinaria', 'ordinaria-martes', 'extraordinaria-tecnologia-industrial'
+  const clave = k => sin([k.n, k.v, k.m].filter(Boolean).join(' ')).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const API = { lee, lista, web, de, hay, BASE, como, google, clave }; if (typeof module !== 'undefined' && module.exports) module.exports = API; else raiz.EXAM = API;
 })(typeof window !== 'undefined' ? window : globalThis);

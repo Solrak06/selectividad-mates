@@ -38,6 +38,7 @@
     const V = SESION.escenaDe(s), f = fondo(m, id, s.titulo);
     return `<section class="bloq${V.e ? '' : ' solo'}"${V.e ? ` data-esc="${esc(V.e)}"` : ''}><div class="cuerpo">${s.titulo ? `<h2>${L(s.titulo)}</h2>` : ''}<div class="resumen">${s.html}</div>${f ? `<div class="fondo">${f}</div>` : ''}${errores.map(x => `<p class="fallo"><b>Error típico</b> ${L(x)}</p>`).join('')}</div>${V.e ? '<div class="lamina"></div>' : ''}</section>`;
   }
+  function salta(k, suave = true) { const d = $$('.tema .bloq')[k], h = d && $('h2', d); if (!d) return; d.scrollIntoView({ behavior: QUIETO() || !suave ? 'auto' : 'smooth', block: 'start' }); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } }
   function vista(app, m, id) {
     limpia(); const M_ = materia(m), t = tema(m, id), T = temasDe(m), i = T.findIndex(x => x.id === id), sig = T[i + 1], mt = esMates(m), X = SESION.contenido(m, id), E = X.errores.slice(), S = X.secciones, n = S.length;
     const cuerpo = S.map((s, k) => bloque(X, m, id, s, k >= n - E.length || n <= E.length ? E.splice(0, k === n - 1 ? E.length : 1) : [])).join('');
@@ -51,7 +52,7 @@
     const B = $$('.bloq', app); $$('.pre', app).forEach(x => x.remove()); // las predicciones son de la sesión
     const E_ = B.filter(b => b.dataset.esc).map(b => escenario($('.lamina', b), b.dataset.esc, m, $$('.resumen :is(li,p):not(.flujo li)', b).filter(x => !x.closest('.worked,.tw,.flujo,[data-w]')))), yo = $('.tema', app);
     if (E_.length) cargar(`lec:${m}:${id}`).then(() => { if (yo.isConnected) E_.forEach(f => f()); }).catch(() => { }); // los dibujos, detrás del texto
-    $$('[data-ir]', app).forEach(b => { b.onclick = () => { const d = B[+b.dataset.ir], h = $('h2', d); d.scrollIntoView({ behavior: QUIETO() ? 'auto' : 'smooth', block: 'start' }); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } }; });
+    $$('[data-ir]', app).forEach(b => { b.onclick = () => salta(+b.dataset.ir); });
     const b = $('[data-visto]', app), pinta = () => { const v = visto(m, id); b.innerHTML = v ? `Estudiado${TIC}` : 'Marcar como estudiado'; b.setAttribute('aria-pressed', v); }; pinta(); b.onclick = () => { marca(m, id, !visto(m, id)); pinta(); }; $('[data-imp]', app).onclick = () => print(); montar(app);
   }
 
@@ -64,5 +65,5 @@
     $$('.camino a', app).forEach(a => { a.onpointerenter = ev => { if (ev.pointerType === 'touch') return; clearTimeout(tm); tm = setTimeout(() => pon(a.dataset.t), 140); }; a.onpointerleave = () => clearTimeout(tm); a.onfocus = () => pon(a.dataset.t); });
     pon(primero); ios.push(() => { clearTimeout(tm); if (S) S.quita(); S = null; });
   }
-  window.APUNTES = { vista, fondo, escaparate, muestra, limpia };
+  window.APUNTES = { vista, salta, fondo, escaparate, muestra, limpia };
 })();

@@ -31,8 +31,8 @@
     problemas: ['js/guias.js', 'data/mat.js', 'data/cs.js', 'data/explicaciones.js'],
     figuras: ['data/figuras.js'],
     renglones: ['data/renglones.js'], 'movil-mat': ['data/movil-mat.js'], 'movil-cs': ['data/movil-cs.js'],
-    pdfs: ['js/examenes.js', 'data/modelos-madrid.js'], // y 'ex-<materia>': los enlaces de esa materia
-    calculo: ['js/calculo.js'],
+    pdfs: ['js/examenes.js', 'data/modelos-madrid.js', 'js/sala.js'], visor: ['vendor/pdfjs/pdf.min.js'], // y 'ex-<materia>': los enlaces de esa materia
+    calculo: ['js/calculo.js'], buscar: ['data/buscar.js'],
     cerebro: ['js/cerebro.js'], arte: ['data/arte.js'],
     escenas: ['js/iconos.js', 'data/climas.js', 'js/escenas.js', 'js/escenas-mates.js', 'js/escenas-ciencias.js', 'js/escenas-quimica.js', 'js/escenas-bio.js', 'js/escenas-geo.js', 'js/escenas-mundo.js', 'js/escenas-tecno.js', 'js/escenas-dibujo.js', 'js/escenas-mapas.js', 'js/escenas-geografia.js', 'js/escenas-lengua.js', 'js/escenas-figuras.js', 'js/escenas-filosofia.js', 'data/arte.js', 'js/escenas-arte.js', 'js/escenas-empresa.js', 'js/escenas-clasicas.js', 'js/escenas-idiomas.js', 'js/escenas-musica.js', 'js/escenas-taller.js'], mapas: ['data/mapas.js'],
   };

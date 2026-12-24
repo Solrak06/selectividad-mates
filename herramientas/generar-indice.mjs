@@ -39,4 +39,13 @@ export function indice() {
   const V = { secciones: [], guias: [], guiadas: [] }, MT = {}; for (const id in w.TOPICS) MT[id] = [usa({ ...V, ...((w.SESIONES || {})[id] || {}), html: w.TOPICS[id].html }), ...[DE['T' + id], DE['S' + id]].filter(Boolean).map(f => f.replace(/^js\/temario\/|\.js$/g, ''))];
   return `/* Índice de lecciones: id, título, bloque, idea y archivos de dibujos que usa. Se genera con herramientas/generar-indice.mjs. */\nwindow.INDICE = {\n${M}\n};\nwindow.LEC_MATES = ${JSON.stringify(MT)};\nwindow.LEC_BASE = ${JSON.stringify(BASE)};\nwindow.LEC_EXTRA = ${JSON.stringify(EXTRA)};\n`;
 }
-if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) { fs.writeFileSync(path.join(raiz, 'js/indice.js'), indice()); console.log('js/indice.js al día'); }
+/* Para buscar: los apartados de cada lección y las palabras que lleva en negrita. Se carga al abrir el buscador (js/buscar.js). */
+export function buscable() {
+  const { w, run } = contexto(); run('js/materias.js'); for (const f of carpeta('js/temas')) run(f); run('js/temario.js'); for (const f of carpeta('js/temario')) run(f);
+  const pl = s => String(s).replace(/<[^>]+>/g, '').replace(/\*+/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+  const de = L => Object.fromEntries(L.map(t => [t.id, t.secciones.filter(s => s.titulo).map(s => [pl(s.titulo), [...new Set([...s.html.matchAll(/<(b|strong)>([\s\S]*?)<\/\1>/g)].map(m => pl(m[2])).filter(x => x.length > 2 && x.length < 40 && !/[$\\]/.test(x)))].join('|')])]));
+  const o = {}; for (const m of w.MATERIAS) if (w.TEMAS[m.id]) o[m.id] = de(w.TEMAS[m.id]);
+  for (const m of ['mat', 'cs']) o[m] = de(w.TEMARIO[m].blocks.flatMap(b => b.groups.flatMap(g => g.topics)).filter(id => (w.SESIONES || {})[id]).map(id => ({ ...w.SESIONES[id], id })));
+  return `/* Apartados y palabras clave de cada lección, para el buscador. Se genera con herramientas/generar-indice.mjs. */\nwindow.BUSCAR = ${JSON.stringify(o)};\n`;
+}
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) { fs.writeFileSync(path.join(raiz, 'js/indice.js'), indice()); fs.writeFileSync(path.join(raiz, 'data/buscar.js'), buscable()); console.log('js/indice.js y data/buscar.js al día'); }
