@@ -7,6 +7,7 @@ run('js/indice.js'); run('js/lab.js'); let cap = null; w.LABU.banco = (el, o) =>
 let bien = 0; const mal = [];
 // los que al azar no salen: los pasos exactos, siempre con mandos o piezas de la pantalla
 const PASOS = {
+  'cisnes 3': (o, s) => { s.f = 'v'; o.al(s, 'f'); for (let i = 0; i < 8; i++) o.toca(s, i); },
   'seleccion 2': (o, s) => { for (let i = 0; i < 80 && !o.retos[1].ok(s); i++) o.m.find(m => m.b).f(s); },
   'atomo 1': (o, s) => { s.z = 6; s.n = 6; s.e = 6; }, 'atomo 3': (o, s) => { s.z = 17; s.n = 18; s.e = 18; }, 'seleccion 3': (o, s) => { s.bg = 'claro'; for (let i = 0; i < 80 && !o.retos[2].ok(s); i++) o.m.find(m => m.b).f(s); },
   'modulo 2': (o, s) => { o.m[2].f(s); for (let i = 0; i < 16; i++) if ((i % 4 + Math.floor(i / 4)) % 2) o.toca(s, String(i)); if (s.b0 % 180) for (let i = 0; i < 16; i++) o.toca(s, String(i)); },

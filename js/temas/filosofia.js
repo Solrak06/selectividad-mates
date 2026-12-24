@@ -280,6 +280,7 @@ idea: ¿Para qué? ¿Y eso para qué? La cadena se para en la felicidad.
 - La **virtud** está en medio. ^2
 - No es un punto fijo: depende de la persona y de la situación, y lo decide alguien **prudente**. ^2
 - No naces con ella: es un **hábito**. Te haces valiente actuando con valor. ^2
+@ justo
 pre: Alguien se tira a un río muy peligroso solo para demostrar que puede. ¿Es valiente para Aristóteles? | No: es un exceso => La valentía está entre la cobardía y la temeridad. | Sí: no ha sentido miedo => No sentir ningún miedo ya es pasarse. | Sí: ha hecho algo difícil => Lo difícil no siempre es prudente.
 ## Vivir en ciudad
 % compara filas: Buena, para todos ; Desviada, para sí | [crown] Manda uno: monarquía ; tiranía | [users] Unos pocos: aristocracia ; oligarquía | [landmark] Muchos: república ; democracia
@@ -1493,6 +1494,7 @@ idea: Una frase dibuja un hecho. Y una teoría vale si se atreve a poder fallar.
 - El **Círculo de Viena**: solo tiene sentido lo que se puede **verificar**. ^3
 - **Popper** le da la vuelta. ^4
 - Y el segundo Wittgenstein vuelve al lenguaje de la calle. ^5
+@ cisnes
 pre: «Todo está escrito en las estrellas, pase lo que pase». ¿Por qué no es ciencia para Popper? | Porque no se puede refutar => Ningún hecho la pondría en peligro. | Porque es falsa => Ni siquiera se puede demostrar que lo sea. | Porque es muy antigua => La edad de una teoría no importa.
 ## Popper y los cisnes
 % dib 100 56 | ico a 12 20 6 blanco bird & ico b 28 20 6 blanco bird & ico c 44 20 6 blanco bird & ico d 60 20 6 blanco bird & t 36 36 «todos los cisnes son blancos» | ico e 84 20 6 negro bird & t 84 36 uno negro | linea 8 36 64 36 rojo & t 50 52 basta uno para tirarla

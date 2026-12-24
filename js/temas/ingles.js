@@ -316,6 +316,7 @@ idea: What matters goes first. *Be* carries the tense and the participle never m
 - Quien cambia es ***be***: copia el tiempo de la activa. ^3
 - *Is building* da *is **being** built*. ^2
 - *Has built* da *has **been** built*. ^4
+@ pasiva
 ! Olvidar el participio: *The house was build* tiene que ser *was built*.
 pre: *They are painting the wall.* ¿Qué forma de *be* necesita la pasiva? | *is being* => Copia el presente continuo. | *is* => Eso sale de *they paint*. | *has been* => Eso sale de *they have painted*.
 > Transformar una frase activa en pasiva sin cambiar el tiempo.
@@ -347,6 +348,7 @@ idea: Someone said it, you tell it later: everything takes one step back.
 - Presente a pasado. Pasado a past perfect. ^2
 - *Will* a *would*. ^3
 - También se mueven el día y el lugar. ^5
+@ estiloIndirecto
 ej: «I will call you tomorrow», Ann said to me. → Ann told me… || Ann told me (that) **she would call me the next day**.
 pre: *«I'm leaving tomorrow», she said.* Lo cuentas una semana después. ¿Qué pones por *tomorrow*? | *the next day* => El día también da un paso atrás. | *tomorrow* => Sería el día de mañana de verdad. | *yesterday* => Se iba al día siguiente, no al anterior.
 ## Las preguntas dejan de serlo

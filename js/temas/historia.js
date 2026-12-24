@@ -612,6 +612,7 @@ idea: ¿De quién es el poder? ¿Y de quién será la tierra?
 % dib 100 56 | linea 3 34 97 34 gris & ico a 14 20 8 ambar crown & t 14 40 1834 & t 14 46 del rey :: Estatuto Real: la Corona lo concede. Es una carta otorgada | ico b 38 20 8 azul users & t 38 40 1837 & t 38 46 nacional :: Progresista: la votan unas Cortes, con dos cámaras | ico c 58 22 5.6 ambar crown & ico d 67 22 5.6 azul users & t 62.5 40 1845 & t 62.5 46 compartida :: Moderada: el poder se reparte entre la Corona y las Cortes | ico e 87 20 9 verde users & ico v 95 9 4 rojo vote & t 87 40 1869 & t 87 46 nacional :: Democrática: votan todos los hombres
 - Pregunta clave ante cualquier constitución: **¿de quién es la soberanía?** ^0
 - La de **1869** es la primera democrática: voto de todos los hombres y libertad de cultos. ^3
+@ constituciones
 ## Desamortizar, paso a paso
 % dib 100 56 | poli #cfe8d5 4,30 96,30 96,50 4,50 & fig i 16 20 20 lila templo & fig a 78 21 18 tierra persona & fig b 88 21 18 verde persona & t 50 40 huerta, monte y pastos & t 16 6 convento & t 83 8 vecinos :: Tierras de la Iglesia o del pueblo: no se pueden vender | ! poli #cfe8d5 4,30 96,30 96,50 4,50 & fig i 16 20 20 gris templo & ico e 50 14 8 azul landmark & flecha 27 18 40 15 azul & t 78 14 el Estado se las queda :: No las compra: las toma por ley | ! poli #cfe8d5 4,30 96,30 96,50 4,50 & linea 27 30 27 50 blanco & linea 50 30 50 50 blanco & linea 73 30 73 50 blanco & ico m 50 14 8 ambar gavel & t 68 14 subasta & t 15 40 lote 1 & t 38 40 lote 2 & t 61 40 lote 3 & t 84 40 lote 4 :: Lotes grandes, al que más pague | ! poli #cfe8d5 4,30 96,30 96,50 4,50 & linea 27 30 27 50 blanco & linea 50 30 50 50 blanco & linea 73 30 73 50 blanco & ico d 15 40 6 ambar coins & ico f 38 40 6 ambar coins & ico g 61 40 6 ambar coins & ico h 84 40 6 ambar coins & fig r 38 19 22 azul persona & fig q 60 19 22 rosa mujer & t 49 4 burgueses y nobles & fig a 91 22 16 tierra persona :: Compra quien tiene dinero, no quien la trabaja
 - **Desamortizar** es poner en venta tierras que estaban fuera del mercado. ^1
@@ -1404,6 +1405,7 @@ pre: ¿Quién aprueba la ley que acaba con las Cortes franquistas? | Las propias
 - Primeras elecciones libres desde **1936**. ^2
 - **Pactos de la Moncloa**: contener salarios y precios a cambio de reformas sociales. ^3
 - **Ley de Amnistía**: salen los presos políticos y no se juzgan los crímenes de la dictadura. ^3
+@ escanos
 ! Presentar la Transición como un proceso sin violencia ni tensiones: hubo atentados, muertos y un golpe.
 orden: De Franco a la Constitución | Juan Carlos I, rey > Suárez, presidente > Ley para la Reforma Política > Legalización del PCE > Elecciones de junio > Constitución
 escribe: Explica cómo se pasó de la dictadura a la democracia entre 1975 y 1978. | Había tres caminos: seguir igual, romper o reformar desde dentro ; Suárez y la Ley para la Reforma Política, aprobada en referéndum en 1976 ; Se legalizan los partidos, incluido el PCE en 1977 ; Elecciones de junio de 1977 y Constitución por consenso

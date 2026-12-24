@@ -56,7 +56,7 @@
     const s = { ...o.s }, v = { ...s }, nom = el.dataset.w, q = x => el.querySelector(x), qa = x => [...el.querySelectorAll(x)], seco = new Set(o.seco || []), M = o.m || [], G = window.N && N.prog ? (N.prog.lab = N.prog.lab || {}) : {};
     let W = 0, H = 0, raf = 0, ult = 0, i = 0, hecho = false, espera = 0, vista = true, agarra = null;
     el.classList.add('widget', 'lab'); el.style.setProperty('--kt', sobre(getComputedStyle(el).getPropertyValue('--k'))); el.innerHTML = `<div class="lab-c"><h3>${o.t}</h3><ol aria-hidden="true">${o.retos.map(() => '<li></li>').join('')}</ol><div class="lab-q" role="status"><p></p></div><div class="lab-b"><button type="button" class="btn peq" data-sg hidden></button><button type="button" class="enlace" data-pi hidden>Pista</button></div></div>
-      <div class="wb"><div class="lab-d">${o.html ? '' : '<svg role="img"></svg>'}</div><div class="ctrl">${M.map(mando).join('')}${o.dice ? '<div class="readout" data-out></div>' : ''}${o.pie ? `<p class="small muted">${o.pie}</p>` : ''}</div></div>`;
+      <div class="wb"><div class="lab-d">${o.html ? '' : '<svg role="img"></svg>'}</div><div class="ctrl">${M.map(mando).join('').replace(/(?:<div data-m><button[^>]*data-b>[^<]*<\/button><\/div>){2,}/g, x => `<div class="bts">${x}</div>`)}${o.dice ? '<div class="readout" data-out></div>' : ''}${o.pie ? `<p class="small muted">${o.pie}</p>` : ''}</div></div>`;
     const d = q('.lab-d'), svg = q('svg'), sal = q('[data-out]'), P = qa('.lab-c li'); if (svg) svg.setAttribute('aria-label', o.t);
 
     const refleja = () => {

@@ -586,6 +586,7 @@ idea: Las parejas de consonantes dejan una marca: *ch*, *ll*, *j* o una hache mu
 - **-ct-** da **-ch-**. ^2
 - *Lactem*, leche. *Octo*, ocho. *Factum*, hecho.
 - En catalán es *nit*; en francés, *nuit*; en italiano, *notte*. Misma palabra, otras reglas.
+@ fonetica
 pre: *Pectus* dio «pecho». ¿Qué dará *lectum*, la cama? | lecho => *-ct-* da *-ch-*. | leito => Es la forma gallega y portuguesa. | lleto => La *l* inicial no se dobla.
 ## La jota de oreja
 % muda auriculam > auricula :: cae la -m final > oricula :: au pasa a o > oricla :: cae la u que va tras la tónica > orecla :: la i breve tónica pasa a e > oreja :: -c'l- da j

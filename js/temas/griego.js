@@ -467,6 +467,7 @@ idea: Una palabra técnica son dos o tres piezas griegas. Si reconoces una, ya t
 - *Fotografía*: φωτ- y γράφω, escribir. ^1
 - *Fotosíntesis*: juntar piezas con luz. ^2
 - Si sabes una raíz, abres toda la familia. ^4
+@ raicesGriegas
 pre: *Fósforo* quiere decir «que lleva…». ¿Qué lleva? | Luz => φῶς, φωτός. | Fuego => «Fuego» es πῦρ. | Sonido => «Sonido» es φωνή.
 ## Cómo llegan las letras
 % muda οἰκονομία > economía :: οι da e, κ da c

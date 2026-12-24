@@ -146,6 +146,7 @@ idea: Unas palabras giran, otras señalan y otras se mojan.
 - «Sin embargo», «no obstante»: cambian de dirección. ^2
 - «Por tanto», «así que»: sacan la consecuencia. ^3
 - «En conclusión», «en suma»: avisan del final. ^4
+@ giro
 ## Yo, aquí, ahora
 % dib 100 56 | ico y 50 28 9 azul user yo & arco 50 28 15 0 360 ambar | ico t 82 28 7 verde user tú & flecha 62 28 73 28 tinta | t 50 6 aquí & t 24 14 allí & t 12 5 allá | t 28 46 ayer & t 50 52 ahora & t 74 46 mañana
 - Hay palabras que no significan nada si no sabes **quién habla**. ^0
@@ -629,6 +630,7 @@ idea: Pegar un trozo, juntar dos raíces o cortar por la mitad.
 - Quita el prefijo a las dos. ^1
 - *Rojecer* no existe; *igualdad*, sí. ^2
 - *Enrojecer* nació de golpe: **parasintética**. *Desigualdad* se hizo por pasos: **derivada**. ^3
+@ fabrica
 pre: ¿Cuál es parasintética: «entristecer» o «deshacer»? | Entristecer => Ni «tristecer» ni «entriste» existen: nació de golpe. | Deshacer => «Hacer» existe: solo se le añade un prefijo. | Las dos => Una nació de golpe y la otra por pasos.
 ## Palabras recortadas
 % palabra bici-cleta / O-N-U / motel | quita 1.2 & f 1 acortamiento | 2.1 azul & 2.2 azul & 2.3 azul & f 2 sigla: iniciales | f 3 acrónimo: motor + hotel
