@@ -1654,7 +1654,7 @@ idea: Cinco pasos, siempre en el mismo orden. Los dos primeros se hacen con el b
 - Siempre en ese orden, y cada paso en su párrafo. ^4
 - Los pasos 3 y 4 son los que más pesan: ahí demuestras lo que sabes. ^3
 ## Paso 1: clasifica
-% marca «Quedan declarados en venta desde ahora todos los {bienes raíces:casas y tierras} / … que hubiesen pertenecido a las {comunidades y corporaciones religiosas extinguidas:conventos suprimidos}» / {Real decreto:ordena algo, luego es jurídico} de {19 de febrero de 1836:escrito en el momento, luego es fuente primaria} | Gobierno de Mendizábal, regencia de María Cristina
+% marca «Quedan declarados en venta […] todos los {bienes raíces:casas y tierras} / […] {religiosas extinguidas:conventos suprimidos}» / {Real decreto:ordena, es jurídico} / {19 de febrero de 1836:del momento, fuente primaria} | Gobierno de Mendizábal, regencia de María Cristina
 - **Tipo**: ordena algo, así que es **jurídico**. ^2
 - **Fuente**: se escribe en el momento, así que es **primaria**. ^3
 - **Autor y destinatario**: el gobierno de Mendizábal, para toda la nación. ^3
@@ -1663,7 +1663,7 @@ idea: Cinco pasos, siempre en el mismo orden. Los dos primeros se hacen con el b
 - La pregunta es una sola: **¿se hizo entonces o después?** ^0
 - Una foto de 1936 es primaria. Un libro actual sobre 1936 es secundaria. ^2
 ## Pasos 2 y 3: ideas y conceptos
-% marca Quedan declarados {en venta:primera idea, las tierras pasan al mercado} / … los bienes de las {comunidades religiosas:segunda idea, paga la Iglesia} / Concepto que explicas aparte, {desamortización:poner en venta bienes que no se podían vender}
+% marca Quedan declarados {en venta:primera idea, las tierras pasan al mercado} / … los bienes de las {comunidades religiosas:segunda idea, paga la Iglesia} / Aparte, {desamortización:vender lo que no se podía vender}
 - Dos o tres ideas, con **tus palabras**. ^1
 - Después explica el concepto clave aunque el texto no lo nombre. ^2
 ! Copiar frases del texto y llamarlo resumen: hay que decirlo con tus palabras.

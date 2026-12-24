@@ -315,7 +315,7 @@ paso: ¿Desde dónde mides el área? | Desde 59,5 => La barra del 60 empieza ah�
 ver: campana 50 5 | mas 59,5 :: Desde 59,5: así entra toda la barra del 60 | tip 59,5 ^0
 paso num: $z=1{,}9$ y $P(Z\leq1{,}9)=0{,}9713$. ¿Cuánto vale la probabilidad? | 0,0287 | => $1-0{,}9713$.
 fin: Comprobar, media y desviación, medio punto, tipificar.
-escribe: Lanzas una moneda 100 veces. Halla la probabilidad de sacar 60 caras o más. ($P(Z\leq1{,}9)=0{,}9713$) | $B(100;\,0{,}5)$: $np$ y $nq$ valen 50, así que se puede aproximar ; $\mu=50$ y $\sigma=\sqrt{25}=5$ ; Corrección: $P(X'\geq59{,}5)$, $z=1{,}9$ ; $1-0{,}9713=0{,}0287$
+escribe: Lanzas un dado 180 veces. Halla la probabilidad de sacar 36 seises o más. ($P(Z\leq1{,}1)=0{,}8643$) | $B\left(180;\,\frac16\right)$: $np=30$ y $nq=150$ pasan de 5, así que se puede aproximar ; $\mu=30$ y $\sigma=\sqrt{25}=5$ ; Corrección: $P(X'\geq35{,}5)$, $z=1{,}1$ ; $1-0{,}8643=0{,}1357$
 * ¿En qué se convierte $P(X>20)$ al pasar a la normal? | $P(X'\geq20{,}5)$ => El 20 no entra: empiezas donde acaba su barra. | $P(X'\geq19{,}5)$ => Así entraría el 20. | $P(X'\geq21{,}5)$ => Perderías el 21.
 * ¿Por qué no se puede aproximar $B(50;\,0{,}04)$ por una normal? | Porque $np=2$ => Tiene que llegar a 5. | Porque $n$ es menor que 100 => No hay un mínimo de 100. | Porque $n(1-p)=48$ => Esa sí pasa de 5.
 num: Una binomial $B(400;\,0{,}5)$ se cambia por una normal. ¿Qué desviación típica tiene? | 10 | => $\sqrt{400\cdot0{,}25}$.

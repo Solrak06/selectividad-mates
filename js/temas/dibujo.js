@@ -86,7 +86,7 @@ guia: Desde un punto $P$ salen dos rectas que cortan una circunferencia. La prim
 ver: traza p O 62 27 s & c O 17 azul :: La circunferencia | p P 12 27 o & r P O trazos :: El punto P, fuera | p _a 80 8 & r P _a :: La primera recta corta en dos puntos | p _c 80 44 & r P _c verde :: La segunda, en otros dos: el producto no cambia ^0
 paso: ¿Cuánto vale la potencia de $P$? | 100 => El producto de las dos distancias: 5 · 20. | 25 => Has sumado, y la potencia es un producto. | 15 => Eso es la longitud del segmento AB.
 paso: ¿Qué cumple la segunda recta? | $PC\cdot PD=100$ => La potencia de P es la misma para todas las rectas. | $PC+PD=25$ => Lo que se conserva es el producto. | $PC=PD$ => Solo si fuera tangente.
-paso num: ¿Cuánto mide $PD$? | 12.5 | => Despejas: 100 entre 8.
+paso num: ¿Cuánto mide $PD$? | 12,5 | => Despejas: 100 entre 8.
 fin: Con tres distancias has sacado la cuarta sin medir nada.
 
 # conicas | La elipse | Curvas y tangencias

@@ -267,7 +267,7 @@ paso num: ¿Cuál es la media de la muestra? | 25 | => El centro del intervalo.
 paso num: ¿Cuánto vale el error? | 0,98 | => La mitad de la anchura, que es 1,96.
 paso num: $\sqrt n=\frac{1{,}96\cdot5}{0{,}98}=10$. ¿Cuánto vale $n$? | 100 | => Falta elevar al cuadrado.
 fin: Centro, mitad de la anchura y despejar.
-escribe: Un intervalo del 95 % para la media es $(38;\,42)$ con $\sigma=10$. Halla la media de la muestra y su tamaño. | Media: el centro, 40 ; Error: la mitad de la anchura, 2 ; $2=1{,}96\cdot\frac{10}{\sqrt n}$, y $\sqrt n=9{,}8$ ; $n=96{,}04$: 96 o 97 personas
+escribe: Un intervalo del 95 % para la media es $(38;\,42)$ con $\sigma=10$. Halla la media de la muestra y su tamaño. | Media: el centro, 40 ; Error: la mitad de la anchura, 2 ; $2=1{,}96\cdot\frac{10}{\sqrt n}$, y $\sqrt n=9{,}8$ ; $n=96{,}04$: unas 96 personas
 * ¿Qué frase cierra bien un intervalo? | «Con un 95 % de confianza, la media está entre 24 y 26 minutos» => Confianza, parámetro y unidades. | «El 95 % de las personas tarda entre 24 y 26 minutos en llegar» => El intervalo no habla de las personas, sino de la media. | «La media de la muestra está entre 24 y 26 minutos con seguridad» => La de la muestra ya la sabes, y no hay seguridad.
 * El enunciado dice «con varianza 36». ¿Qué valor pones en la fórmula? | $\sigma=6$ => La raíz de la varianza. | $\sigma=36$ => Esa es la varianza. | $\sigma=18$ => Se hace la raíz, no la mitad.
 * «Halla a cuántas personas hay que encuestar para que el error sea menor que 2». ¿Qué te piden? | El tamaño de la muestra => Te dan el error y buscas $n$. | Un intervalo de confianza => No te dan ninguna media. | Una probabilidad => No preguntan qué opción hay de nada.

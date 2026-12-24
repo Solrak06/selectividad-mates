@@ -1034,7 +1034,7 @@ idea: Dos brazos de piedra que abrazan una plaza y una pared que respira.
 - **Borromini**: paredes curvas, espacios pequeños, geometría complicada. ^1
 ## Churriguera: el altar que arde
 % dib 100 56 | poli papel 14,4 86,4 86,49 14,49 & caja 50 30 20 32 cielo | curva ambar 26,48 22,40 30,32 22,24 30,16 26,8 & curva ambar 74,48 78,40 70,32 78,24 70,16 74,8 & t 26 53 columna salomónica | caja 50 33 12 14 ambar & t 50 53 sagrario | poli ambar 30,8 50,2 70,8 :
-- **José Benito de Churriguera** (hacia 1700): retablo mayor de **San Esteban**, en Salamanca. ^0
+- **José Benito de Churriguera** (1692-1694): retablo mayor de **San Esteban**, en Salamanca. ^0
 - **Columnas salomónicas**, que giran como una cuerda, y oro por todas partes. ^3
 - Su apellido dio nombre a un estilo: **churrigueresco**. ^3
 ! Llamar salomónica a cualquier columna decorada: es la que gira en espiral.
