@@ -71,7 +71,7 @@
 
     /* entrenar: la primera práctica se ve paso a paso y después cada vez van más deprisa */
     let q0 = 0, enEsta = 0; const tope = () => m.C * m.R * 4;
-    ent.onclick = () => { if (modo === 'entrena') return; modo = 'entrena'; m.eps = .3; q0 = n; notas = [0]; s = m.ini; enEsta = 0; cam = []; sal = null; t0 = 0; botones('marcha'); P.textContent = 'Prueba al azar. Si llega, premio; si choca, un poco menos.'; dice.textContent = 'Entrenando'; pintaGr(); if (QUIETO()) { while (modo === 'entrena') unPaso(); } else R.ya(); };
+    ent.onclick = () => { if (modo === 'entrena') return; modo = 'entrena'; m.eps = .3; q0 = n; notas = [0]; s = m.ini; enEsta = 0; cam = []; sal = null; t0 = 0; botones('marcha'); P.textContent = 'Prueba al azar. Si llega, premio; si choca, un poco menos.'; dice.textContent = 'Entrenando'; pintaGr(); if (QUIETO()) while (modo === 'entrena') unPaso(); R.ya(); };
     otra.onclick = () => { n = 0; const w = m.muro, C = m.C, F = m.R; m = nuevo(); if (C === m.C && F === m.R) m.muro = w; mide(); h1.textContent = 'Mira cómo aprende una IA'; cuaderno = null; dispatchEvent(new Event('lab-mapa')); quieta(INI, 'nueva'); ent.focus({ preventScroll: true }); };
     const pintaGr = () => { const x = i => notas.length < 2 ? 0 : i / (notas.length - 1) * 100; $('[data-gr]', E).setAttribute('d', notas.map((v, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)} ${(28 - v * 2.6).toFixed(1)}`).join('')); $('[data-np]', E).textContent = `Práctica ${mil(Math.max(1, n - q0))}`; $('[data-nx]', E).textContent = `Llega ${notas.at(-1)} de cada 10 veces`; };
     function unPaso() { // un movimiento; al acabar la práctica, cada ocho hay examen
