@@ -3,10 +3,12 @@
 (function () {
   'use strict';
   const { $, $$, esc, esMates, temasDe, tema, ruta, visto, marca, montar, cargar, TIC } = N, L = lineaTema, { QUIETO } = PIEZAS, ICO = SESION.ICO;
-  // HTML de la explicación de un apartado, o '' si no la tiene
-  function fondo(m, id, titulo) {
-    const a = ((FONDOS[m] || {})[id] || {})[FONDO.clave(titulo)]; if (!a) return '';
-    return a.p.map(l => { const x = l.match(/^ej: (.+)$/); return x ? `<div class="ejem"><b>Ejemplo</b><p>${L(x[1])}</p></div>` : `<p>${L(l)}</p>`; }).join('');
+  const trozos = (m, id, titulo) => (((FONDOS[esMates(m) ? 'mates' : m] || {})[id] || {})[FONDO.clave(titulo)] || { p: [] }).p;
+  // El ejemplo de un apartado, tal como está escrito: en la sesión lo da el personaje
+  const ejemplo = (m, id, titulo) => (trozos(m, id, titulo).find(l => l.startsWith('ej: ')) || '').slice(4);
+  // HTML de la explicación de un apartado, o '' si no la tiene; sinEj: sin su ejemplo
+  function fondo(m, id, titulo, sinEj) {
+    return trozos(m, id, titulo).filter(l => !sinEj || !l.startsWith('ej: ')).map(l => { const x = l.match(/^ej: (.+)$/); return x ? `<div class="ejem"><b>Ejemplo</b><p>${L(x[1])}</p></div>` : `<p>${L(l)}</p>`; }).join('');
   }
 
   /* ---------- escenario: una escena con sus pasos. Se monta al acercarse, se cuenta sola la primera vez y después la lleva quien lee ---------- */
@@ -75,5 +77,5 @@
     $$('.camino a', app).forEach(a => { a.onpointerenter = ev => { if (ev.pointerType === 'touch') return; clearTimeout(tm); tm = setTimeout(() => pon(a.dataset.t), 140); }; a.onpointerleave = () => clearTimeout(tm); a.onfocus = () => pon(a.dataset.t); });
     pon(primero); ios.push(() => { clearTimeout(tm); if (S) S.quita(); S = null; });
   }
-  window.APUNTES = { vista, salta, fondo, escaparate, muestra, limpia };
+  window.APUNTES = { vista, salta, fondo, ejemplo, escaparate, muestra, limpia };
 })();
