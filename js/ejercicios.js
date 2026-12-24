@@ -69,9 +69,11 @@
   /* ---------- cada tipo en su pantalla. o: { pie, boton, sigue(), hecho() } ---------- */
   const barra = (C, o, medio = '') => { C.p.innerHTML = `<span class="muted">${o.pie}</span>${medio}<button class="btn hueco" data-sig style="margin-left:auto">Saltar</button>`; const b = N.$('[data-sig]', C.p); b.onclick = () => { if (C.fin) { C.fin(); C.fin = null; } o.sigue(); }; return () => { b.classList.remove('hueco'); b.textContent = o.boton; o.hecho(); }; };
 
+  // si la frase con el hueco ya está en la pregunta, arriba solo queda lo que añade el enunciado: la palabra que hay que usar y la pista
+  const enunciado = E => { if (!E.P.h) return E.e; let usa = ''; const r = E.e.replace(/\*[^*]*___[^*]*\*/, m => { const p = m.match(/\(([^)]+)\)/); if (p) usa = `**${p[1]}**`; return ''; }).trim(); return r === E.e.trim() ? E.e : [usa, r].filter(Boolean).join(' · '); };
   function caso(C, X, E, o) {
     const { $, montar } = N; const q = SESION.pregunta(C, { ...E.P }, {
-      semilla: E.e.length + 3, base: 0, final: 0, boton: o.boton, pie: `<span class="muted">${o.pie}</span><button class="enlace" data-rinde>Ver la solución</button>`, enun: E.e,
+      semilla: E.e.length + 3, base: 0, final: 0, boton: o.boton, pie: `<span class="muted">${o.pie}</span><button class="enlace" data-rinde>Ver la solución</button>`, enun: enunciado(E),
       alFin(ok) { const r = $('[data-rinde]', C.p); if (r) { if (E.g) { r.textContent = innerWidth < 760 ? 'Con otros números' : 'Otro con números nuevos'; r.onclick = () => { if (C.fin) { C.fin(); C.fin = null; } pon(C, X, { k: 'gen', g: E.g }, o); }; } else r.remove(); } o.hecho(ok); solucion(C, X, E, 'Solución', E.s, E.clave); },
       sigue: o.sigue,
     }); $('[data-rinde]', C.p).onclick = () => q.rinde(); montar(C.p);
