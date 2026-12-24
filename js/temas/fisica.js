@@ -9,10 +9,11 @@ idea: Todo lo que tiene masa tira de lo demás. Con el doble de distancia, cuatr
 - Si la distancia se duplica, la fuerza se divide entre **cuatro**: va con $r^2$. ^3
 = Ley de gravitación: $F=G\dfrac{Mm}{r^2}$
 ## Desde el centro, no desde el suelo
-% dib 100 56 | bola T 24 24 16 azul & ico s 80 24 5 ambar satellite :: ¿A qué distancia está el satélite? | cota 24 24 40 24 papel $R$ | cota 40 24 75 24 rojo $h$ | punt 24 24 24 50 gris & punt 80 30 80 50 gris & cota 24 50 80 50 tinta $r=R+h$ :: La que va en las fórmulas
+% dib 100 56 | bola T 24 24 16 azul & ico s 80 24 5 ambar satellite :: ¿A qué distancia está el satélite? | +cota 24 24 40 24 papel $R$ | cota 40 24 75 24 rojo $h$ | punt 24 24 24 50 gris & punt 80 30 80 50 gris & cota 24 50 80 50 tinta $r=R+h$ :: La que va en las fórmulas
 - $R$ es el radio del planeta: del centro al suelo. ^1
 - $h$ es la altura: del suelo al satélite. ^2
 - En las fórmulas entra $r=R+h$, desde el centro. ^3
+pre: Un satélite vuela a una altura igual al radio del planeta. ¿Qué distancia pones en la fórmula? | $2R$ => Del centro al suelo, $R$, y otro tanto de altura. | $R$ => Esa es la distancia de quien está en el suelo. | $h$ => La altura sola olvida el tramo hasta el centro.
 ## El campo: la fuerza que notaría 1 kg
 % lineas m4 50 | equi :: Cada círculo naranja une puntos con el mismo potencial
 - La masa llena de campo el espacio que la rodea, aunque no haya nada cerca. ^0
@@ -47,6 +48,7 @@ idea: Un pozo del que cuesta salir. Los campos se suman como flechas; los potenc
 - Se suman como vectores: aquí las partes horizontales se anulan. ^2
 - El potencial no tiene dirección: se suman los números, con su signo menos. ^3
 = Superposición: $\vec g=\vec g_1+\vec g_2,\quad V=V_1+V_2$
+pre: Dos masas iguales. En el punto medio, ¿qué signo tiene el potencial? | Negativo => Se suman dos números, y los dos son negativos. | Cero => Eso le pasa al campo: las flechas sí se anulan. | Positivo => El potencial de una masa nunca es positivo.
 ## El trabajo solo mira la salida y la llegada
 % dib 100 56 | bola A 14 42 4.5 azul A & bola B 86 14 4.5 rojo B | curva verde 18,39 36,14 58,8 81.5,13 : corto | curva naranja 19,43 40,54 68,46 84,19 & t 58 40 largo | T 48 27 $W$ es el mismo :: El campo gravitatorio es conservativo
 - Lleva una masa de A a B por el camino que quieras. ^2
@@ -88,6 +90,7 @@ idea: Caer sin llegar nunca al suelo. Y cuanto más lejos, más despacio.
 - Más arriba hay menos gravedad, así que hace falta menos velocidad. ^1
 - Va más despacio y el camino es más largo: el periodo crece mucho. ^1
 = Tercera ley de Kepler: $T^2=\dfrac{4\pi^2}{GM}r^3$
+pre: Dos satélites van por la misma órbita y uno pesa el doble. ¿Cuál va más rápido? | Ninguno: van igual => La masa del satélite no aparece en la velocidad. | El que pesa más => Su masa se va al igualar las fuerzas. | El que pesa menos => La velocidad solo depende del planeta y de $r$.
 ## Las tres leyes de Kepler
 % orbita kepler
 - **Primera**: la órbita es una elipse, con el Sol en un foco. ^0
@@ -122,6 +125,7 @@ idea: Subir de órbita cuesta energía. Con la justa, no vuelve nunca.
 - Para subir hay que aportar la **diferencia** entre las dos. ^2
 - Desde el suelo, el satélite parado solo tiene energía potencial. ^2
 = Cambio de órbita: $\Delta E=\dfrac{GMm}{2}\left(\dfrac1{r_1}-\dfrac1{r_2}\right)$
+pre: ¿Qué energía tiene un satélite parado en el suelo, antes del lanzamiento? | Solo potencial => Aún no se mueve: la cinética es cero. | Solo cinética => Está quieto. | Ninguna => Está dentro del campo del planeta: la potencial no es cero.
 ## Escapar del todo
 % dib 100 56 | bola T 18 40 12 azul Tierra | curva gris 26,31 36,14 50,14 58,30 : poca velocidad | curva naranja 26,31 40,10 66,4 96,3 & t 74 12 velocidad de escape :: Llega al infinito sin nada de velocidad
 - Si lanzas algo flojo, sube y vuelve. ^1
@@ -164,6 +168,7 @@ idea: Una pelea entre la gravedad y la presión que dura millones de años.
 - Ese tamaño es el **radio de Schwarzschild**: unos 3 km para el Sol y 9 mm para la Tierra. ^2
 = Radio de Schwarzschild: $R_s=\dfrac{2GM}{c^2}$
 ! Decir que un agujero negro lo aspira todo: de lejos atrae igual que una estrella de su misma masa.
+pre: ¿Qué tendría que pasarle a la Tierra para ser un agujero negro? | Encogerse hasta 9 mm => Es su radio de Schwarzschild, con toda su masa dentro. | Crecer hasta 3 km más => Al crecer baja la velocidad de escape. | Girar mucho más rápido => Lo que cuenta es lo apretada que esté la masa.
 > Aparece como cuestión corta: calcular un radio de Schwarzschild o una velocidad de escape, o explicar una prueba del Big Bang.
 orden: La vida de una estrella como el Sol | Nube de gas > Se enciende la fusión > Equilibrio > Gigante roja > Enana blanca
 escribe: Explica cómo termina la vida de una estrella según su masa. | En equilibrio, la presión de la fusión compensa la gravedad ; Cuando se acaba el hidrógeno del núcleo, se hincha: gigante roja ; Una como el Sol acaba en enana blanca ; Una muy masiva estalla en supernova y deja una estrella de neutrones o un agujero negro
@@ -201,6 +206,7 @@ idea: La luz llega estirada y el cielo guarda un resto de calor. Con eso se cuen
 - Queda un resplandor de aquel calor por todo el cielo. ^2
 - Y las cantidades de hidrógeno y helio cuadran. ^3
 - Edad aproximada del universo: **13 800 millones de años**. ^3
+pre: Hay un resplandor muy frío que llega de todo el cielo. ¿Qué es? | El resto del calor inicial => El universo se ha enfriado al crecer. | La luz de la Vía Láctea => Vendría de una sola banda del cielo. | El reflejo del Sol en el polvo => Llegaría de unas zonas, no de todas.
 ## Lo que no se ve
 % dib 100 56 | linea 10 50 95 50 gris & linea 10 50 10 6 gris & t 78 54 distancia al centro & t 24 3 velocidad de giro | curva naranja 10,50 20,21 32,17 48,27 66,34 84,38 : lo esperado | curva azul 10,50 20,20 32,15 48,14 66,14 84,14 : lo que se mide | T 60 24 falta masa :: Materia oscura
 - Lejos del centro de una galaxia las estrellas deberían ir despacio. ^1
@@ -241,6 +247,7 @@ idea: Las líneas salen del más y entran en el menos. Una carga suelta busca si
 - Fuerza y campo son flechas: calcula el módulo y decide el sentido en el dibujo. ^1
 - Potencial y energía son números: el signo de la carga **sí** se pone. ^2
 = Energía potencial: $E_p=K\dfrac{q_1q_2}{r}$
+pre: Calculas la fuerza entre dos cargas negativas. ¿Qué haces con los signos? | Usarlos para dibujar el sentido => Se repelen; el módulo sale sin signos. | Meterlos en la fórmula del módulo => Un módulo no puede ser negativo. | Ignorarlos del todo => Dicen si se atraen o se repelen.
 ## Hacia dónde se mueve sola una carga
 % placas + | -
 - Entre dos placas el campo es uniforme: igual en todas partes. ^0
@@ -287,6 +294,7 @@ idea: Cuenta las líneas que salen y sabrás cuánta carga hay dentro.
 - Con simetría, Gauss da el campo del plano y del hilo en una línea. ^3
 = Plano infinito cargado: $E=\dfrac{\sigma}{2\varepsilon_0}$
 = Hilo infinito cargado: $E=\dfrac{\lambda}{2\pi\varepsilon_0r}$
+pre: Un rayo cae sobre un coche. ¿Por qué no hay campo dentro? | Porque la carga queda en la chapa => Dentro de un conductor el campo es cero. | Porque las ruedas son de goma => No es la goma lo que protege. | Porque el aire no deja pasar carga => El rayo acaba de atravesarlo.
 ## En qué se parece al gravitatorio
 % tabla Campo ; Gravitatorio ; Eléctrico / Lo crea ; La masa ; La carga / Signo ; Siempre atrae ; Atrae o repele / Constante ; $G$, universal ; $K$, según el medio / Conservativo ; Sí ; Sí | fila 1 | fila 2 La gran diferencia | fila 4 En los dos hay potencial
 - La fórmula es la misma: solo cambia quién crea el campo. ^1
@@ -321,6 +329,7 @@ idea: Sin velocidad no hay fuerza. Con velocidad, la carga gira y no acelera.
 - Pero tarda **lo mismo** en dar la vuelta: el periodo no depende de $v$. ^1
 = Radio de la trayectoria: $R=\dfrac{mv}{|q|B}$
 = Periodo: $T=\dfrac{2\pi m}{|q|B}$
+pre: Un protón entra en un campo magnético al doble de velocidad. ¿Cuánto tarda en dar la vuelta? | Lo mismo => El círculo es el doble de grande y lo recorre el doble de rápido. | La mitad => El camino también crece. | El doble => Va más rápido, y lo compensa.
 ## Selector de velocidades
 % dib 100 56 | caja u 50 7 64 4 rojo + + + + + + & caja d 50 49 64 4 azul − − − − − − | bola q 14 28 3 naranja + & fe=flecha 50 31 50 42 azul $qE$ & fb=flecha 50 25 50 14 verde $qvB$ :: La eléctrica tira hacia abajo; la magnética, hacia arriba | punt 18 28 96 28 gris & mueve q 50 28 90 28 :: Si son iguales, pasa recto
 - Un campo eléctrico empuja la carga hacia abajo. ^1
@@ -363,6 +372,7 @@ idea: Todo cable con corriente es un imán. Si lo enrollas, uno muy bueno.
 = Centro de una espira: $B=\dfrac{\mu_0I}{2R}$
 = Interior de un solenoide: $B=\mu_0\dfrac{N}{L}I$
 = Interior de un toro: $B=\dfrac{\mu_0NI}{2\pi r}$
+pre: Quieres un imán que se pueda apagar. ¿Qué montas? | Un solenoide con corriente => Sin corriente deja de haber campo. | Una espira sin corriente => Sin corriente no crea ningún campo. | Una carga en reposo => Quieta solo crea campo eléctrico.
 ## Dos cables se notan
 % hilos igual | contrario
 - Cada cable está dentro del campo del otro, así que nota una fuerza. ^0
@@ -405,6 +415,7 @@ idea: No importa cuánto campo haya, sino que cambie. Y la corriente siempre lle
 - El signo menos dice que la corriente inducida se **opone al cambio**. ^0
 - Si el flujo crece, crea un campo contrario. ^0
 - Si el flujo baja, crea un campo a favor para mantenerlo. ^1
+pre: Acercas el polo norte de un imán a una espira. ¿Qué cara le pone la espira? | Un polo norte => Lo repele: se opone a que el flujo crezca. | Un polo sur => Lo atraería, y ayudaría al cambio. | Ninguno => El flujo está cambiando: hay corriente.
 ## Una varilla sobre raíles
 % dib 100 56 | linea 12 10 92 10 tierra & linea 12 46 92 46 tierra & linea 12 10 12 46 tierra & caja v 38 28 3 40 naranja & T 24 20 × & T 24 36 × & T 60 20 × & T 60 36 × & T 80 20 × & T 80 36 × :: El campo entra en el papel | mueve v 72 28 & flecha 74 28 88 28 verde $v$ :: El circuito encierra cada vez más campo | corre azul 9 14 70,10 12,10 12,46 70,46 70,10 & T 40 28 $\varepsilon=BLv$
 - La varilla cierra un circuito con los raíles. ^0
@@ -448,6 +459,7 @@ idea: Casi toda la electricidad que usas sale de algo que gira.
 - Ese flujo atraviesa la segunda y le induce una tensión. ^2
 - Más vueltas, más tensión. Con corriente **continua** no funciona. ^3
 = Transformador ideal: $\dfrac{V_1}{V_2}=\dfrac{N_1}{N_2}=\dfrac{I_2}{I_1}$
+pre: El cargador del móvil baja la tensión de 230 V a 5 V. ¿Qué bobina tiene menos vueltas? | La de salida => Menos vueltas, menos tensión. | La de entrada => Es la que recibe los 230 V. | Las dos tienen las mismas => La tensión no cambiaría.
 ## De la central a tu enchufe
 % cadena [factory] La central genera corriente alterna > [chart-no-axes-column-increasing] Un transformador sube la tensión > [utility-pole] Viaja con poca corriente > [plug] Otro la baja para tu casa
 - Para la misma potencia, más tensión es menos corriente. ^1
@@ -481,6 +493,7 @@ idea: Estira un muelle y suelta. La posición dibuja un seno.
 - La aceleración también apunta al centro: por eso lleva el signo menos. ^1
 = Fuerza recuperadora: $F=-kx$
 = Aceleración: $a=-\omega^2x$
+pre: Un bloque en un muelle pasa por el centro. ¿Cuánto vale su aceleración? | Cero => En el centro el muelle no tira. | La máxima => Eso es en los extremos. | Lo mismo que siempre => Cambia con la distancia al centro.
 ## La posición es un seno
 % graf -0.4 13.2 -1.7 1.7 | f sin(x) :: $x(t)$: dónde está en cada momento | p 1.571 amplitud :: Lo más que se aparta | p 7.854 un periodo después :: De una cresta a la siguiente pasa $T$ | tan 3.1416 aquí va más rápido :: La velocidad es la pendiente
 - Dibuja dónde está la masa en cada momento y sale una onda. ^0
@@ -520,6 +533,7 @@ idea: La energía va de la velocidad al muelle y vuelve, sin perderse.
 - En el centro toda es cinética. ^1
 - La suma no cambia y depende del **cuadrado** de la amplitud. ^1
 = Energía: $E=\dfrac12kA^2=\dfrac12kx^2+\dfrac12mv^2$
+pre: En cierto punto, un tercio de la energía del muelle es potencial. ¿Cuánta es cinética? | Dos tercios => La suma no cambia nunca. | Un tercio => Faltaría un tercio de la energía. | Nada => Solo es cero en los extremos.
 ## Muelle y péndulo
 % pendulo 1 4
 - En un muelle, más masa es más lento, y más rigidez es más rápido. ^0
@@ -558,6 +572,7 @@ idea: Avanza la forma, no la cuerda. Una sola ecuación lo cuenta todo.
 - **Periodo** $T$: lo que tarda un punto en subir, bajar y volver. **Frecuencia**: las veces por segundo. ^3
 - En un periodo, la onda avanza justo una longitud de onda. ^3
 = Velocidad de propagación: $v=\lambda f=\dfrac{\lambda}{T}$
+pre: Una onda tiene un periodo de 2 s. ¿Cuánto avanza en ese tiempo? | Una longitud de onda => Un periodo, una longitud de onda: siempre. | Dos longitudes de onda => Los 2 s son un solo periodo. | Una amplitud => La amplitud mide hacia los lados.
 ## Leer la ecuación
 % formula y=\p1{A}\,\operatorname{sen}(\p2{\omega}\,t\p3{-}\p4{k}\,x) | amplitud ; pulsación: $2\pi f$ ; signo contrario: va hacia la derecha ; número de onda: $2\pi/\lambda$
 - Lo que multiplica al seno es la amplitud. ^1
@@ -597,6 +612,7 @@ idea: Una cosa es lo rápido que va la ola y otra lo rápido que sube el corcho.
 - Dos puntos separados una longitud de onda hacen lo mismo a la vez: están **en fase**. ^1
 - Si los separa media longitud de onda, hacen lo contrario: **oposición de fase**. ^2
 = Diferencia de fase: $\Delta\varphi=k\,\Delta x$
+pre: Dos boyas están separadas media longitud de onda. Una está arriba del todo. ¿Y la otra? | Abajo del todo => Están en oposición de fase. | Arriba del todo => Haría falta una longitud de onda entera. | En el centro => Eso es con un cuarto de longitud de onda.
 ## Al cambiar de medio
 % dib 100 56 | poli suave 50,4 96,4 96,46 50,46 :: Una onda pasa a un medio más lento | curva azul 6,25 10,17 14,25 18,33 22,25 26,17 30,25 34,33 38,25 42,17 46,25 50,33 | curva azul 50,33 52,25 54,17 56,25 58,33 60,25 62,17 64,25 66,33 68,25 70,17 72,25 74,33 76,25 78,17 80,25 82,33 84,25 86,17 88,25 90,33 :: Las crestas se juntan | T 50 52 $f$ es la misma a los dos lados
 - La **frecuencia** no cambia: la decide quien agita la cuerda. ^3
@@ -633,6 +649,7 @@ idea: Aire que se aprieta y se separa. El oído cuenta multiplicaciones, no suma
 - La escala en decibelios cuenta multiplicaciones: cada **10 dB** es 10 veces más intensidad. ^2
 - Entre un susurro y el dolor hay 90 dB: mil millones de veces más. ^4
 = Nivel de intensidad: $\beta=10\log\dfrac{I}{I_0}$ con $I_0=10^{-12}\ \text{W/m}^2$
+pre: Un ruido pasa de 60 a 80 dB. ¿Cuánto ha crecido la intensidad? | 100 veces => Dos saltos de 10 dB: 10 por 10. | 20 veces => Los decibelios cuentan multiplicaciones, no sumas. | 2 veces => Cada 10 dB ya son 10 veces más.
 ## Dos altavoces no son el doble de decibelios
 % compara [volume-1] Un altavoz: Intensidad $I$ ; 60 dB | [volume-2] Dos altavoces: Intensidad $2I$ ; 63 dB | [volume-2] Diez altavoces: Intensidad $10I$ ; 70 dB
 - Lo que se suma es la **intensidad**, no los decibelios. ^1
@@ -678,6 +695,7 @@ idea: Dos ondas pueden sumar silencio. Y una ambulancia canta otra nota cuando s
 - Al pasar por un hueco del tamaño de su longitud de onda, la onda se abre: **difracción**. ^2
 - El sonido rodea una puerta porque sus ondas miden decímetros o metros. ^2
 - La luz casi no, porque sus ondas son diminutas. ^2
+pre: Oyes a alguien detrás de una puerta abierta, pero no lo ves. ¿Por qué? | Porque el sonido tiene ondas largas => Miden como el hueco y doblan la esquina. | Porque la luz va más rápido => La velocidad no hace que una onda se abra. | Porque el sonido atraviesa todo => Entra por el hueco, no por la pared.
 ## Si se mueve quien suena
 % doppler 0 | 0,5
 - Con la ambulancia parada, el sonido llega igual a todos lados. ^0
@@ -727,6 +745,7 @@ idea: Onda y partícula. Al entrar en el agua frena, y al frenar se dobla.
 - Al frenar, su longitud de onda se acorta. La frecuencia, y el color, no cambian. ^3
 = Índice de refracción: $n=\dfrac cv$
 = Longitud de onda en un medio: $\lambda=\dfrac{\lambda_0}{n}$
+pre: Un rayo rojo entra en el agua. ¿Qué le pasa a su color? | Sigue siendo rojo => La frecuencia no cambia. | Se vuelve azul => Se acorta la longitud de onda, pero no la frecuencia. | Desaparece => Solo va más despacio.
 ## Se dobla al entrar
 % snell 1 1,5 | 0 :: Si entra recto, no se desvía | 30 | 60
 - La línea a rayas es la **normal**: perpendicular a la superficie. Los ángulos se miden desde ella. ^0
@@ -766,6 +785,7 @@ idea: Hay un ángulo a partir del cual la luz no puede salir. De eso vive intern
 - La luz blanca es una mezcla de colores. ^1
 - El índice del vidrio es un poco distinto para cada uno. ^2
 - El violeta se dobla más que el rojo y salen separados: **dispersión**. ^3
+pre: ¿Por qué unas gotas de lluvia pueden formar un arcoíris? | Doblan distinto cada color => Hacen lo mismo que un prisma. | Tienen colores dentro => Los colores vienen en la luz blanca. | Filtran la luz del Sol => Salen todos los colores, solo que separados.
 ## La lámina devuelve el rayo paralelo
 % dib 100 56 | poli suave 10,18 90,18 90,38 10,38 & t 80 28 vidrio | flecha 22 2 40 18 rojo | flecha 40 18 49 38 rojo :: Se acerca a la normal | flecha 49 38 67 54 rojo & punt 40 18 80 53.6 gris :: Sale paralelo, pero desplazado
 - Al entrar en el vidrio, el rayo se acerca a la normal. ^2
@@ -807,6 +827,7 @@ idea: Dos rayos bastan para saber dónde, cómo y de qué tamaño saldrá la ima
 - Pon el objeto **entre el foco y la lente**. ^0
 - Los rayos salen abriéndose: a la derecha no se cruzan. ^2
 - El ojo los prolonga hacia atrás y ve la imagen ahí: **virtual**, derecha y mayor. ^3
+pre: Miras un sello con una lupa. ¿Dónde está la imagen que ves? | Al mismo lado que el sello => Es virtual: el ojo prolonga los rayos hacia atrás. | Al otro lado de la lente => Allí los rayos se abren y no se cruzan. | Dentro de la lente => La lente dobla los rayos; la imagen se forma fuera.
 ## La lente divergente
 % lente -20 -30 12
 - Es más fina por el centro y separa los rayos. ^0
@@ -848,6 +869,7 @@ idea: Un ojo que enfoca antes de tiempo se arregla con un vidrio. Un espejo tamb
 % tabla Defecto ; Qué pasa ; Lente / Miopía ; Enfoca antes ; Divergente / Hipermetropía ; Enfoca detrás ; Convergente / Astigmatismo ; Córnea desigual ; Cilíndrica / Presbicia ; Cristalino rígido ; Convergente, para cerca | fila 3 Líneas borrosas según su dirección | fila 4 La vista cansada
 - **Astigmatismo**: la córnea no es igual en todas direcciones. ^1
 - **Presbicia**: con la edad, el cristalino pierde flexibilidad. ^2
+pre: A los 50 años una persona aleja el móvil para leer. ¿Qué le ocurre? | Tiene presbicia => El cristalino ya no se abomba bien para ver de cerca. | Tiene miopía => Vería mal de lejos. | Tiene astigmatismo => Vería borroso a cualquier distancia.
 ## Espejos
 % espejo -20 -50 12
 - El rayo paralelo al eje se refleja hacia el foco. ^1
@@ -892,6 +914,7 @@ idea: Mucha luz roja no arranca nada; un poco de violeta, sí. Lo que cuenta es 
 - Lo que sobra es su energía cinética. ^2
 = Trabajo de extracción: $W_0=hf_0$
 = Potencial de frenado: $E_{c,max}=eV_f$
+pre: Un fotón trae 5 eV y escapar del metal cuesta 3 eV. ¿Con qué energía sale el electrón? | Con 2 eV => Lo que sobra es energía cinética. | Con 5 eV => Ha gastado una parte en salir. | Con 8 eV => Salir gasta energía, no la da.
 ## La gráfica del examen
 % graf -1 11 -4.5 6 | f x-4 en 4 11 :: Energía cinética según la frecuencia | p 4 0 $f_0$ :: Frecuencia umbral: por debajo no sale nada | tan 7 pendiente $h$ :: La misma para todos los metales | f x-4 en 0 4 & p 0 -4 $-W_0$ :: El corte, prolongando la recta
 - En horizontal, la frecuencia de la luz. En vertical, la energía con que salen. ^0
@@ -936,6 +959,7 @@ idea: Electrones de uno en uno que dibujan franjas. Y un límite a lo que se pue
 = Energía y tiempo: $\Delta E\,\Delta t\ge\dfrac{h}{4\pi}$
 ej: Un metal tiene un trabajo de extracción de 2 eV y se ilumina con luz de 400 nm. ¿Se emiten electrones? ¿Con qué energía? || $E=\dfrac{6{,}63\cdot10^{-34}\cdot3\cdot10^8}{400\cdot10^{-9}}=4{,}97\cdot10^{-19}$ J $=3{,}11$ eV. Como supera los 2 eV, sí: $E_c=3{,}11-2=1{,}11$ eV.
 ! Achacar la indeterminación a unos aparatos malos: es una propiedad de la naturaleza.
+pre: Con un aparato perfecto, ¿sabrías a la vez dónde está un electrón y a qué velocidad va? | No, lo impide la naturaleza => Cuanto más fijas una, más se borra la otra. | Sí, si no hay errores => No es un problema de los aparatos. | Sí, si va despacio => El límite vale a cualquier velocidad.
 > Calcular una longitud de onda de De Broglie o explicar el principio de indeterminación.
 parejas: Quién propuso qué | Planck = la energía va en paquetes ; Einstein = explicación del efecto fotoeléctrico ; De Broglie = ondas de materia ; Heisenberg = indeterminación
 escribe: Explica la hipótesis de De Broglie y por qué no notas la onda de una pelota. | Toda partícula en movimiento tiene una onda: $\lambda=\frac{h}{mv}$ ; Se comprobó con la difracción de electrones ; Con una masa grande, $\lambda$ es demasiado pequeña para notarse ; Heisenberg: no se pueden saber a la vez la posición y el momento con toda la precisión
@@ -961,6 +985,7 @@ idea: La luz va igual de rápido para todo el mundo. Entonces, algo tiene que ce
 - Como va igual de rápido, tarda más. Su tiempo pasa más despacio para ti. ^2
 = Dilatación del tiempo: $\Delta t=\gamma\,\Delta t_0$
 = Factor de Lorentz: $\gamma=\dfrac{1}{\sqrt{1-v^2/c^2}}$
+pre: Una nave pasa muy rápido delante de ti. ¿Cómo ves su reloj? | Va más despacio que el tuyo => Su luz hace más camino en cada tictac. | Va más deprisa que el tuyo => Es justo al revés. | Va igual que el tuyo => Solo sería así si estuviera quieta.
 ## Cuánto se nota
 % graf -0.05 1.05 -0.5 8 | f 1/sqrt(1-x^2) en 0 0.991 :: El factor $\gamma$ según la velocidad | p 0.1 a $0{,}1c$, casi 1 | p 0.8 a $0{,}8c$, 1,67 | vert 1 $c$ :: Nunca se alcanza
 - A velocidades de la vida diaria, $\gamma$ es 1: no se nota nada. ^1
@@ -996,6 +1021,7 @@ idea: Lo que corre se acorta, y un gramo de cualquier cosa guarda una energía e
 - **Tiempo propio**: lo mide el reloj que está donde pasan las cosas. ^0
 - **Longitud propia**: la mide quien está quieto respecto al objeto. ^1
 - Los demás miden más tiempo y menos longitud. ^1
+pre: Un astronauta mide su propia nave y tú la mides al pasar. ¿Quién obtiene más longitud? | El astronauta => Está quieto respecto a la nave: mide la propia. | Tú, desde fuera => La ves contraída. | Los dos lo mismo => Solo si la nave no se moviera.
 ## La masa es energía
 % dib 100 56 | T 50 10 $E=mc^2$ | caja m 20 34 16 16 tierra 1 g & t 20 50 de cualquier cosa | flecha 34 34 60 34 rojo & bola e 78 34 14 ambar 90 billones de J :: Como 25 millones de kWh
 - Un cuerpo quieto ya tiene energía, solo por tener masa. ^0
@@ -1042,6 +1068,7 @@ idea: Un núcleo pesa menos que sus piezas. Lo que falta es lo que lo mantiene u
 - **Beta**: un neutrón se convierte en protón y sale un electrón (y un antineutrino). ^1
 - **Gamma**: el núcleo suelta energía en forma de luz. No cambia de elemento. ^2
 - La que menos penetra es la que más ioniza: la alfa. ^2
+pre: Un neutrón de un núcleo se convierte en protón. ¿Qué sale del núcleo? | Un electrón => Y un antineutrino: es la desintegración beta. | Un núcleo de helio => Eso es la alfa. | Solo luz => Eso es la gamma, y no cambia el número de protones.
 ## Escribir la reacción
 % tabla Emisión ; Qué sale ; $Z$ ; $A$ / Alfa ; Núcleo de helio ; Baja 2 ; Baja 4 / Beta − ; Electrón ; Sube 1 ; Igual / Beta + ; Positrón ; Baja 1 ; Igual / Gamma ; Fotón ; Igual ; Igual | fila 1 | fila 2 Un neutrón pasa a protón | fila 3 Un protón pasa a neutrón | fila 4 Solo pierde energía
 - Arriba y abajo tienen que cuadrar: se conservan $A$ y $Z$. ^1
@@ -1079,6 +1106,7 @@ idea: Cada cierto tiempo, la mitad. Con esa regla se fecha un hueso o se trata u
 - El núcleo se parte en dos más ligeros y libera mucha energía. ^2
 - Salen también dos o tres neutrones, que pueden partir otros núcleos: **reacción en cadena**. ^3
 - En una central se controla absorbiendo parte de esos neutrones. ^3
+pre: Una fisión suelta tres neutrones y cada uno parte otro núcleo, que suelta tres más. ¿Cuántos hay ya? | 9 => Tres núcleos por tres neutrones. | 6 => Se multiplica en cada vuelta, no se suma. | 3 => Esos son los de la primera fisión.
 ## Para qué sirve
 % red [atom] Radiactividad | [hospital] Radioterapia y diagnóstico ; [bone] Datar con carbono-14 ; [syringe] Esterilizar material ; [zap] Generar electricidad
 - En medicina destruye tumores y permite ver dentro del cuerpo. ^1
@@ -1123,6 +1151,7 @@ idea: Dentro del átomo, el núcleo; dentro del protón, tres quarks. El electr�
 - Las otras dos son copias más pesadas que duran poquísimo. ^2
 - Los **quarks** se agrupan en **hadrones**. ^3
 - Los **leptones** van por libre. ^4
+pre: ¿De qué familia salen las piezas de tu mano? | De la primera => Quarks arriba y abajo, y electrones. | De la segunda => Sus partículas duran poquísimo. | De la tercera => Es la más pesada y la más inestable.
 ## Hadrones: de tres o de dos
 % arbol Hadrones > Bariones, 3 quarks: protón, neutrón ; Mesones, quark y antiquark: pion, kaón
 - Tres quarks juntos son un **barión**. ^1
@@ -1159,6 +1188,7 @@ idea: Cuatro fuerzas para todo lo que ocurre. Y choques que fabrican materia con
 - Si se encuentran, se **aniquilan**. ^1
 - Su masa se convierte en fotones: $E=mc^2$. ^2
 - También ocurre al revés: de la energía de un choque salen partículas nuevas. ^2
+pre: Un choque muy energético crea un electrón que antes no existía. ¿Qué aparece con él? | Un positrón => La carga total tiene que seguir siendo la misma. | Un protón => Su antipartícula pesa lo mismo que él. | Un neutrón => No tiene carga: no compensaría la del electrón.
 ## Cómo se buscan
 % dib 100 56 | arco 50 28 22 0 360 gris & bola a 72 28 2 rojo & bola b 28 28 2 azul :: Un anillo de kilómetros bajo tierra | gira a 50 28 0,5 & gira b 50 28 -0,5 :: Campos eléctricos aceleran; campos magnéticos curvan | t 50 26 chocan y salen & t 50 32 partículas nuevas :: En 2012, el CERN detectó el bosón de Higgs
 - Un **acelerador** lanza partículas casi a la velocidad de la luz. ^0

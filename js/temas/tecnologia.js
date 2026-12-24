@@ -832,7 +832,7 @@ ver: dib 100 56 | ico k 26 24 10 ambar key-round & t 26 42 clave robada & ico s 
 ? ¿Qué tres cosas protege la ciberseguridad? :: Confidencialidad, integridad y disponibilidad.
 ? ¿Qué es el phishing? :: Un mensaje que se hace pasar por alguien de confianza para robar datos.
 guia: Una persona recibe un correo «de su banco»: su cuenta se bloqueará hoy si no entra en un enlace.
-ver: dib 100 56 | caja m 50 28 84 48 papel & caja m1 50 11 80 7 papel De: avisos@tu-banco-clientes.example & caja m2 50 26 80 7 papel Su cuenta se bloqueará HOY & caja b 50 42 34 9 azul Entrar :: Prisa, miedo y un enlace | flecha 24 21 24 15.5 rojo & caja m3 50 18.5 50 6 papel ¿es esta la dirección de tu banco? :: Mira quién lo envía | tinte b gris :: No pulses ^0
+ver: dib 100 56 | caja m 50 28 84 48 papel & caja m1 50 11 80 7 papel De: avisos@tu-banco-clientes.example & caja m2 50 26 80 7 papel Su cuenta se bloqueará HOY & caja b 50 42 34 9 azul Entrar :: Prisa, miedo y un enlace | tinte m1 ambar & caja m3 50 18.5 50 6 papel ¿es esta la dirección de tu banco? :: Mira quién lo envía | tinte b gris :: No pulses ^0
 paso: ¿Qué ataque parece? | Phishing => Alguien se hace pasar por el banco. | Fuerza bruta => Eso prueba claves sin engañar a nadie. | Denegación de servicio => Eso satura un servidor.
 paso: ¿Qué hace primero? | Entrar en la web escribiéndola a mano => Así llega al banco de verdad. | Pulsar el enlace para comprobarlo => Es justo lo que buscan. | Contestar pidiendo explicaciones => Confirma que la cuenta existe.
 paso: Ya había puesto la clave. ¿Qué la salva? | La verificación en dos pasos => Falta algo que el ladrón no tiene. | Apagar el ordenador => La clave ya está enviada. | Borrar el correo => La clave ya está enviada.

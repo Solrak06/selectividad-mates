@@ -19,6 +19,7 @@ idea: Compra algo, lo mejora y lo vende por más. Alguien se arriesga para que e
 - La Unión Europea las ordena por el número de personas (y también por lo que facturan). ^0
 - **Pyme**: micro, pequeña o mediana. Casi todas las empresas españolas lo son. ^3
 - La grande compra más barato; la pequeña cambia más deprisa. ^3
+pre: Un cliente pide un cambio y la empresa lo hace esa misma tarde. ¿Qué tamaño tendrá? | Pequeño => Cambia más deprisa: decide poca gente. | Grande => Su ventaja es comprar más barato. | Da igual el tamaño => Más niveles suelen ser más tiempo.
 ## Dónde instalarse
 % compara filas: Qué necesita cerca ; Qué suelo busca ; Qué le cuesta más | [factory] Fábrica de cemento: la cantera ; barato y amplio ; el transporte | [smartphone] Empresa de apps: gente formada ; una oficina bien conectada ; los sueldos
 - No hay un sitio bueno para todas. ^0
@@ -52,6 +53,7 @@ idea: Entre la deuda y tu casa puede haber un escudo, o no haberlo.
 - **S. A.**: el capital se divide en **acciones**. Hay que poner al menos el 25 % al empezar. ^3
 - **Cooperativa**: un socio, un voto. ^4
 ! Creer que una S. L. protege siempre: el banco puede pedir un aval personal.
+pre: Dos amigas montan una tienda con 1000 € y quieren proteger sus casas de las deudas. ¿Qué eligen? | Una S. L. => Responden con lo que han puesto en la sociedad. | Ser autónomas => Responderían con sus bienes personales. | Una S. A. => Exige un capital mucho mayor.
 > Caso breve de una empresa real para identificar su forma jurídica, su entorno o su estrategia de crecimiento.
 clasifica: ¿Quién responde con su patrimonio? | Responsabilidad ilimitada: empresario individual, sociedad colectiva ; Responsabilidad limitada: sociedad limitada, sociedad anónima
 escribe: Dos amigas montan un taller con 5000 € y no quieren responder con su casa. ¿Qué forma jurídica les conviene? Razónalo. | Una sociedad limitada: responde solo con lo aportado ; Desde 2022 se puede crear con un capital de 1 €, con algunas obligaciones hasta llegar a 3000 € ; Autónomas o sociedad colectiva: responderían con sus bienes ; La anónima pide 60 000 €
@@ -83,6 +85,7 @@ idea: Lo de fuera no lo eliges. Lo que haces con ello, sí.
 - O **de qué cobras**. ^3
 - **Incremental**: mejora poco a poco. **Disruptiva**: cambia las reglas, como el *streaming* con el videoclub. ^3
 - **I+D+i**: investigación, desarrollo e innovación. ^3
+pre: Una marca de maquinillas saca cada año una hoja un poco mejor. ¿Qué innovación es? | Incremental => Mejora poco a poco lo que ya había. | Disruptiva => Cambiaría las reglas del sector. | De modelo de negocio => Sigue cobrando por lo mismo.
 ## Responsabilidad de verdad
 % compara filas: Qué dice ; Qué hace ; Cómo se comprueba | [leaf] Empresa responsable: usamos menos plástico ; cambia los envases ; publica los datos cada año | [megaphone] Lavado de imagen: somos verdes ; dibuja una hoja en el logo ; no hay datos
 - La **responsabilidad social** es lo que una empresa hace de más por su gente, su entorno y su comunidad, sin que lo mande la ley. ^0
@@ -119,6 +122,7 @@ idea: Dos preguntas: ¿producto nuevo?, ¿mercado nuevo? Con eso ya sabes el rie
 - **Relacionada**: tiene algo que ver. Una marca de zapatos que hace bolsos. ^4
 - **No relacionada** o heterogénea: nada que ver. Una marca de zapatos que abre hoteles. ^4
 ! Llamar diversificación a lanzar un producto nuevo al mismo público: eso es desarrollo de producto.
+pre: Un fabricante de esquís empieza a vender botas de montaña a senderistas. ¿Qué camino toma? | Diversificación relacionada => Producto y público nuevos, pero cercanos. | Diversificación no relacionada => Sería, por ejemplo, abrir un banco. | Penetración de mercado => Eso sería vender más esquís a los mismos.
 > Decir qué estrategia de Ansoff sigue la empresa del texto y justificarlo.
 parejas: ¿Qué estrategia es? | descuento en la misma tienda = penetración ; nuevo sabor en la misma tienda = desarrollo de producto ; la misma tienda en otro país = desarrollo de mercado ; una heladería que abre gimnasios = diversificación
 escribe: Una cafetería quiere crecer. Pon un ejemplo de cada estrategia de Ansoff. | Penetración: vender más a los mismos, con una tarjeta de cliente ; Desarrollo de mercado: abrir en otro barrio ; Desarrollo de producto: vender comidas ; Diversificación: producto nuevo y mercado nuevo, como catering para empresas; es la de más riesgo
@@ -150,6 +154,7 @@ idea: Construir despacio o comprar deprisa. Y decidir si subes o bajas por la ca
 - **Ventajas**: tamaño, costes más bajos y más clientes. ^2
 - **Críticas**: impuestos, condiciones de trabajo y daño ambiental. De ahí sale la **responsabilidad social corporativa**. ^2
 - **Franquicia**: otra persona paga por abrir un local con tu marca y tu método. Creces sin poner tú el dinero. ^2
+pre: Alguien abre una hamburguesería con el nombre y las recetas de una cadena, y le paga por ello. ¿Qué es? | Una franquicia => Usa la marca a cambio de una cuota. | Una filial => Sería propiedad de la cadena. | Una fusión => No se unen dos empresas.
 ## Crecer con otras empresas
 % dib 100 56 | bola a 9 22 6.5 azul A & bola b 25 22 6.5 rojo B | quita a b & bola c 17 22 9.5 lila C & t 17 42 fusión | bola d 44 22 9 azul A & bola e 62 22 5 rojo B | mueve e 44 22 & crece d 12 & quita e & t 50 42 absorción | bola f 78 22 8 azul A & bola g 94 22 5 rojo B & linea 86 22 89 22 tinta & t 84 42 participación
 - Dos empresas se juntan. ^0
@@ -196,6 +201,7 @@ idea: Primero lo que no decides y después quien te aprieta.
 - ¿Hay otra cosa que quite las mismas ganas? Eso es un **sustitutivo**. ^2
 - ¿Tu **clientela** puede irse sin esfuerzo? ^3
 - ¿Dependes de un solo **proveedor**? ^4
+pre: Para competir con el tren, una aerolínea baja precios. ¿Qué es el tren para ella? | Un sustitutivo => Quita las mismas ganas: llegar. | Un proveedor => No le vende nada. | Un entrante nuevo => Sería otra aerolínea que empieza.
 ## Barreras de entrada
 % dib 100 56 | linea 3 46 97 46 tierra & fig a 10 38 16 azul persona & caja m 24 43 5 6 gris & ico c 40 36 7 ambar coffee & t 25 53 abrir una cafetería | fig b 60 38 16 azul persona & caja n 74 26 6 40 gris & ico d 90 36 7 cian plane & t 75 53 abrir una aerolínea
 - Una **barrera de entrada** es lo que frena a quien quiere llegar. ^0
@@ -230,6 +236,7 @@ idea: Dentro o fuera, ayuda o perjudica. Y luego, un verbo para cada casilla.
 - Las debilidades se **corrigen**. ^2
 - Las oportunidades se **explotan**. ^3
 - Las amenazas se **afrontan**. ^4
+pre: Un hotel tiene la mejor playa de la zona. ¿Qué se hace con eso según CAME? | Mantenerlo => Es una fortaleza. | Corregirlo => Eso va con las debilidades. | Afrontarlo => Eso va con las amenazas.
 ## Tres maneras de ganar
 % compara filas: Qué ofrece ; Cómo lo consigue ; Su riesgo | [tags] Líder en costes: lo más barato ; quita extras y produce mucho ; que otra baje más | [gem] Diferenciación: algo único ; diseño, marca, servicio ; que la copien | [target] Enfoque: lo justo para unos pocos ; conoce muy bien un nicho ; que el nicho sea pequeño
 - Según Porter solo hay tres. ^0
@@ -270,6 +277,7 @@ idea: Una idea es una hipótesis hasta que alguien paga por ella.
 - Pero menos de la mitad se registra. ^1
 - Y al día siguiente vuelven 300. Ese es el dato. ^2
 - Traer más gente sería llenar un cubo agujereado. ^2
+pre: Una app tiene muchas descargas, pero casi nadie vuelve al día siguiente. ¿Qué arreglas primero? | El uso diario => Traer más gente sería llenar un cubo roto. | La publicidad => Entrarían más, y también se irían. | El logotipo => No explica por qué no vuelven.
 ## Proteger lo que creas
 % red [shield] ¿Qué has creado? | [cog] Un invento => patente: 20 años ; [tag] Un nombre o un logo => marca: 10 años, renovable ; [music] Una canción o un programa => derechos de autor ; [armchair] Una forma => diseño industrial: hasta 25 años
 - Cada cosa se protege de una manera. ^0
@@ -315,6 +323,7 @@ idea: Toda una empresa en una hoja, con lo que gana la persona en el centro.
 - A la derecha, el mundo de tu clientela. ^1
 - A la izquierda, tu taller. ^2
 - Debajo, las cuentas. Si los ingresos no cubren los costes, el modelo no funciona. ^3
+pre: Una panadería reparte el pan en bici. ¿En qué lado del lienzo va el reparto? | A la derecha => Es un canal: cómo llega a la clientela. | A la izquierda => Allí está el taller: recursos y socios. | En el centro => Allí solo va la propuesta de valor.
 ## Nadie compra un taladro
 % compara filas: Un taladro ; Lentejas caseras ; Un seguro | [package] El producto: motor y broca ; un táper ; un contrato | [gift] El valor: un cuadro colgado ; comer bien sin cocinar ; dormir tranquilo
 - Nadie quiere un taladro: quiere el agujero. ^1
@@ -354,6 +363,7 @@ idea: Escuchar, abrir el abanico y después cerrarlo. En ese orden.
 - **Divergir**: cuantas más ideas, mejor. Sin juzgar. ^1
 - **Convergir**: ahora sí, comparar y descartar. ^2
 - Quien critica mientras se inventa, mata la idea buena. ^3
+pre: En plena lluvia de ideas alguien dice «eso es carísimo». ¿Qué ha hecho mal? | Juzgar demasiado pronto => En ese momento toca divergir. | Hablar sin pedir turno => El problema es la crítica, no el turno. | Pensar en el dinero => Hay que hacerlo, pero después, al converger.
 ## Pensar como quien diseña
 % cadena [heart] Empatizar => observar, preguntar > [crosshair] Definir => el problema en una frase > [lightbulb] Idear => muchas opciones > [box] Prototipar => rápido y barato > [flask-conical] Probar => con gente real
 - El ***design thinking*** empieza por la persona, no por el producto. ^0
@@ -388,6 +398,7 @@ idea: Pregunta siempre lo mismo: quién paga, cuándo y por qué.
 - La plataforma los junta: cuantos más hay a un lado, más vienen al otro. ^2
 - Pagas 100 €. ^3
 - Quien alquila recibe 90. La diferencia es la **comisión**. ^4
+pre: En una plataforma de alquiler, los anfitriones se van. ¿Qué pasará con los huéspedes? | Que también se irán => Cada lado atrae al otro. | Que vendrán más => Tendrían menos donde elegir. | Que no cambiará nada => La plataforma vive de juntarlos.
 ## Contarlo en un minuto
 % cadena [circle-alert] Problema => «En tu piso se come fatal» > [lightbulb] Solución => «Comida casera por 4 €» > [users] Para quién => «3000 estudiantes en el barrio» > [hand-coins] Qué pides => «10 000 € para una cocina»
 - El ***elevator pitch*** es lo que dirías en un ascensor. ^0
@@ -424,6 +435,7 @@ idea: Abrir ya cuesta. Hay una venta concreta a partir de la cual empiezas a gan
 - Después, ganas. ^5
 = Ingresos: $IT=P\cdot Q$
 = Beneficio: $B=IT-CT$
+pre: Un puesto alcanza el umbral en 80 bocadillos. Hoy ha vendido 100. ¿De cuántos sale el beneficio? | De 20 => Son los que pasan del umbral. | De 100 => Los 80 primeros solo cubren los costes. | De 80 => Con esos se queda a cero.
 @ umbral
 ## Cómo se calcula
 % resuelve 20Q=12\,000+12Q :: Ingresos igual a costes => 8Q=12\,000 :: Cada mochila deja 8 € => Q=\dfrac{12\,000}{8} :: ¿Cuántas veces 8 hacen falta para cubrir 12 000? => Q=1500 :: Desde la 1501, gana
@@ -468,6 +480,7 @@ idea: Con pocas unidades, que lo haga otro. Con muchas, hazlo tú.
 - Con **pocas** cajas sale mejor encargarlas: te ahorras el coste fijo. ^1
 - Fabricar cuesta 6 000 € fijos y 5 € por caja. En 2 000 da igual. Se calcula igualando: 8q = 6 000 + 5q. ^2
 - Con **muchas**, conviene fabricar. Mira también la calidad y el plazo. ^3
+pre: Fabricar tiene un coste fijo de 6000 €; comprar, ninguno. Vas a necesitar muy pocas piezas. ¿Qué haces? | Comprarlas => El coste fijo se repartiría entre muy pocas. | Fabricarlas => Solo compensa cuando son muchas. | Es lo mismo => Solo coincide en un punto concreto.
 ## Maneras de producir
 % tabla Manera ; Ejemplo ; Ventaja / Por encargo ; un traje a medida ; justo lo que pides / Por lotes ; pan de cada tipo por tandas ; variedad / En cadena ; coches ; barato por unidad / *Just in time* ; piezas que llegan al montar ; casi sin almacén | fila 1 | fila 2 | fila 3 | fila 4
 - De una en una. ^1
@@ -502,6 +515,7 @@ idea: Hacer más no es lo mismo que hacerlo mejor.
 - Lo producido vale 1500 €. ^3
 - Cada euro gastado da 1,5. ^4
 = Productividad: $\dfrac{\text{producción}}{\text{factor usado}}$
+pre: La productividad global de una fábrica es 0,9. ¿Qué significa? | Que pierde dinero al producir => Cada euro gastado da 90 céntimos. | Que gana un 90 % => Tendría que pasar de 1. | Que trabaja al 90 % de su capacidad => Compara valor producido y gastado.
 ## Mejorar sin parar
 % ciclo Planificar > Hacer > Comprobar > Corregir | mejora continua
 - La **calidad** no se revisa al final: se busca en cada vuelta. ^0
@@ -544,6 +558,7 @@ idea: Pedir mucho llena el almacén; pedir poco gasta en portes. Y lo que queda 
 - Las 50 que faltan salen del segundo. ^2
 - Lo vendido te ha costado **350 €**. ^3
 - En el almacén quedan 50 unidades a 3 €: **150 €**. ^4
+pre: Los precios suben y usas FIFO. ¿Qué queda en el almacén al final? | Lo más caro => Lo barato, que entró antes, ya ha salido. | Lo más barato => Es lo primero que sale. | Una mezcla => Eso sería con el precio medio.
 ## PMP: todo al precio medio
 % cascada € | Primer lote 200 | Segundo lote 300 | =Total de 200 unidades
 - **Precio medio ponderado**: coste total entre unidades. ^0
@@ -586,6 +601,7 @@ idea: Antes de anunciar nada, pregunta. Después elige a quién y qué hueco ocu
 - Coloca a tus rivales según dos cosas que importen. ^0
 - Aquí nadie ofrece algo moderno y barato. ^1
 - Antes de lanzarte, pregunta: ¿está vacío porque nadie lo ha visto o porque nadie lo quiere? ^1
+pre: En un mapa de posicionamiento hay un hueco: «muy caro y de mala calidad». ¿Lo ocupas? | No: nadie lo quiere => Un hueco vacío no siempre es una oportunidad. | Sí: no hay rivales => Tampoco hay clientela. | Sí: es original => Ser distinto no basta.
 ## Investigar antes de gastar
 % cadena [help-circle] Qué quiero saber > [map] Plan => cómo y a quién > [search] Recoger datos > [chart-column] Analizarlos > [file-text] Conclusiones => y decidir
 - **Investigación de mercados**: recoger y analizar datos sobre clientes, competencia y entorno. ^0
@@ -630,6 +646,7 @@ idea: Producto, precio, distribución y promoción. Las cuatro tienen que contar
 - Canal **corto**: solo una tienda en medio. ^2
 - Canal **directo**: de la fábrica a tu casa, por su web. ^3
 - Cada paso acerca el producto y añade coste. ^3
+pre: Una quesería pasa de vender a mayoristas a vender en su web. ¿Qué gana? | Margen y trato directo => Se quita a los intermediarios. | Más puntos de venta => Los pierde: ahora solo tiene la web. | Menos trabajo => Ahora prepara y envía ella.
 ## Del taller a tus manos
 % compara col filas: Camino ; A favor ; En contra | [mouse-pointer-click] Directo: fábrica y cliente ; margen entero ; hay que repartir | [store] Corto: fábrica, tienda y cliente ; lo puedes tocar ; la tienda cobra | [truck] Largo: además, un mayorista ; llega a todas partes ; precio más alto
 - **Canal de distribución**: el camino del producto hasta quien lo compra. ^0
@@ -663,6 +680,7 @@ idea: Todo producto nace, crece, se estanca y cae. Mira también si el mercado c
 - Bajas al 13 %. Crecer no siempre es ganar terreno. ^1
 = Cuota de mercado: $\dfrac{\text{ventas de la empresa}}{\text{ventas del sector}}\cdot100$
 ! Alegrarse solo porque suben las ventas: si el mercado crece más, pierdes cuota.
+pre: Vendes un 5 % más que el año pasado y el mercado crece un 20 %. ¿Qué pasa con tu cuota? | Baja => Creces menos que los demás. | Sube => Suben tus ventas, no tu trozo. | Sigue igual => Para eso tendrías que crecer también un 20 %.
 > Decir en qué fase está un producto y proponer qué hacer.
 orden: La vida de un producto | Lanzamiento: gasta más de lo que gana > Crecimiento > Madurez: el máximo > Declive: renovar o retirar
 escribe: Explica el ciclo de vida de un producto. Una empresa vende 40 000 € en un mercado de 500 000 €. Halla su cuota. | Introducción, crecimiento, madurez y declive ; En cada fase cambian las ventas, el beneficio y la publicidad ; Cuota: $\frac{40\,000}{500\,000}=8\,\%$ ; La relativa se compara con la del líder
@@ -695,6 +713,7 @@ idea: Pensar adónde vas, repartir, animar y comprobar. Y vuelta a empezar.
 - **Objetivo**: concreto y con fecha. «Vender un 20 % más en un año.» ^1
 - **Alternativas**: local en el centro, reparto o franquicia. ^2
 - Se **evalúan** en coste y riesgo, se **elige** y se hace un **seguimiento**. ^5
+pre: «Queremos vender más». ¿Qué le falta a ese objetivo? | Una cifra y una fecha => «Un 20 % más en un año». | Un responsable simpático => Hace falta que sea claro, no simpático. | Un local nuevo => Eso es una alternativa, no un objetivo.
 ## Mandar o preguntar
 % compara col filas: Quién decide ; La información ; Va bien si | [megaphone] Autoritario: solo quien manda ; baja en forma de órdenes ; hay una urgencia | [messages-square] Participativo: se escucha al equipo ; sube y baja ; hacen falta ideas | [bird] Liberal: cada cual ; casi sin control ; el equipo es muy experto
 - **Autoritario**: rápido, pero desmotiva. ^0
@@ -738,6 +757,7 @@ idea: Una cosa es quién manda en el dibujo y otra por dónde corren las noticia
 - **Organigrama**: el dibujo de la organización **formal**. Enseña departamentos, niveles y quién depende de quién. ^0
 - Si no se actualiza, nadie sabe a quién acudir. ^0
 - **Organización informal**: amistades y grupos que nadie ha planeado. Puede animar mucho o extender un rumor. ^1
+pre: Tres personas de departamentos distintos comen juntas y se cuentan todo. ¿Sale eso en el organigrama? | No: es organización informal => Nadie la ha planeado, y también funciona. | Sí: es una línea de mando => Ninguna manda sobre las otras. | Sí: es un departamento => Es un grupo de amistad.
 ## Quién manda sobre quién
 % arbol Dirección > Producción: Taller, Calidad ; Marketing: Ventas, Redes ; Finanzas: Cuentas ; Personas: Formación
 - El **organigrama** dibuja la organización **formal**. ^0
@@ -772,6 +792,7 @@ idea: Quitar el malestar no es dar ganas. Y según lo que creas de tu gente, as�
 - **Herzberg** separó dos cosas. ^0
 - Un buen horario evita el enfado… ^2
 - …pero lo que da ganas es sentir que avanzas. ^3
+pre: Una oficina arregla la calefacción y nadie trabaja con más ganas. ¿Qué diría Herzberg? | Que solo ha quitado un malestar => Para motivar hace falta avanzar y que te reconozcan. | Que la calefacción motiva poco a poco => Es un factor de higiene: no motiva nunca. | Que la plantilla es vaga => Eso se parece a la teoría X.
 ## Vigilar o confiar
 % compara filas: Qué cree de la gente ; Cómo dirige ; Qué consigue | [eye] Teoría X: que evita el trabajo ; órdenes y control ; lo justo | [handshake] Teoría Y: que quiere hacerlo bien ; objetivos y confianza ; ideas
 - **McGregor** no hablaba de quien trabaja, sino de quien manda. ^0
@@ -804,6 +825,7 @@ idea: Primero atraer, después elegir. Y al firmar, lo normal es que sea para qu
 - **Convenio colectivo**: el acuerdo entre representantes de la empresa y de quienes trabajan. ^2
 - **Plan de igualdad**: obligatorio desde 50 personas. ^2
 ! Decir que el contrato normal es el temporal: desde 2021 lo es el indefinido.
+pre: Una tienda quiere a alguien fijo para siempre, pero le ofrece un contrato temporal «para probar». ¿Es legal? | No: falta una causa temporal => Para probar está el periodo de prueba del indefinido. | Sí: dura menos de un año => La duración no basta. | Sí: lo aceptan los dos => El acuerdo no salva un contrato sin causa.
 > Ordenar un proceso de selección o decir qué contrato corresponde a un caso.
 orden: Del puesto a la persona | definir el puesto > reclutar > seleccionar > contratar > formar > evaluar
 escribe: Explica el proceso de selección y los tipos de contrato principales. | Definir el puesto, reclutar, preseleccionar, entrevistar y elegir ; Reclutamiento interno, desde dentro, o externo ; Desde la reforma de 2021 lo normal es el contrato indefinido ; Temporales por causa concreta y contratos formativos
@@ -836,6 +858,7 @@ idea: Dos columnas que miden siempre lo mismo. Todo lo que hay lo ha pagado algu
 - Lo que pusieron los socios y lo que han ido guardando. ^2
 - La deuda larga. ^3
 - Y la que vence pronto. ^4
+pre: Una panadería tiene un horno y tres sacos de harina. ¿Qué es la harina en el balance? | Activo corriente => Se gastará en días. | Activo no corriente => Ahí va el horno, que dura años. | Patrimonio neto => Eso es lo que pusieron los socios.
 ## Las cuentas de cada año
 % red [folder-open] Cuentas anuales | [scale] Balance => la foto ; [clapperboard] Pérdidas y ganancias => la película ; [users] Cambios en el patrimonio => qué pasa con lo de los socios ; [banknote] Flujos de efectivo => qué dinero entra y sale ; [file-text] Memoria => lo explica todo
 - Toda sociedad las presenta cada año. ^0
@@ -879,6 +902,7 @@ idea: Se puede tener un local estupendo y no llegar a fin de mes.
 - Son valores orientativos: un supermercado cobra al momento y vive con menos. ^2
 @ fondo
 = Liquidez: $\dfrac{\text{activo corriente}}{\text{pasivo corriente}}$
+pre: Una empresa tiene una liquidez de 0,6. ¿Qué le puede ocurrir? | Que no pueda pagar a tiempo => Por cada euro que debe pronto tiene 60 céntimos. | Que le sobre dinero => Eso sería muy por encima de 2. | Que gane un 60 % => La liquidez no mide el beneficio.
 ## ¿Cuánto es prestado?
 % balance nc Local 60 ; nc Furgoneta 20 ; c Mercancía 12 ; c Clientes 8 ; c Banco 10 / pn Capital 50 ; pn Reservas 10 ; pnc Préstamo 30 ; pc Proveedores 20 | m pnc+pc :: Dinero ajeno: 50 | m pn+pnc+pc :: De un total de 110: el 45 %
 - Mira solo las deudas. ^0
@@ -915,6 +939,7 @@ idea: Entran 100 y van bajando escalones. Lo que llega al suelo es el beneficio.
 - Se reparte: 4000 € cada año. Es la **amortización**. ^1
 - El dinero salió el primer día. Desde entonces es un gasto **sin salida de dinero**: baja el beneficio, no la caja. ^5
 ! Meter los intereses en el BAII.
+pre: El año 3 amortizas 4000 € de la furgoneta. ¿Cuánto dinero sale de la caja ese año por eso? | Nada => Se pagó el primer día. | 4000 € => Es un gasto, pero no un pago. | 20 000 € => Eso salió al comprarla.
 > Calcular BAII, BAI y beneficio neto con los datos de un año.
 orden: De las ventas al beneficio neto | Ventas > Restar compras, sueldos y amortización: BAII > Restar intereses: BAI > Restar el impuesto > Beneficio neto
 escribe: Ingresos 90 000 €, gastos de explotación 60 000 €, amortización 5000 €, intereses 3000 € e impuesto del 25 %. Halla el resultado del ejercicio. | Resultado de explotación (BAII): $90\,000-60\,000-5000=25\,000$ € ; Antes de impuestos: 22 000 € ; Impuesto: 5500 € ; Resultado del ejercicio: 16 500 €; amortizar es repartir el coste de un bien en sus años
@@ -946,6 +971,7 @@ idea: Ganar 25 000 € no dice nada hasta que sabes cuánto hizo falta.
 - **BAII**: lo que gana el negocio, sin contar cómo se financia. ^3
 - **BAI**: después de pagar los **intereses**. ^5
 - **Resultado del ejercicio** o beneficio neto: después del **impuesto de sociedades** (aquí, el 25 %). ^7
+pre: Dos negocios ganan lo mismo antes de intereses, pero uno debe mucho al banco. ¿En qué se diferencian? | En el BAI => Sale después de pagar los intereses. | En el BAII => Es el mismo: no mira cómo se financian. | En las ventas => El dato no dice nada de ellas.
 ## ¿Y si suben los intereses?
 % compara col filas: Fórmula ; ¿Cuentan los intereses? ; Si suben | [building-2] Rentabilidad económica: BAII entre activo ; no ; igual | [user] Rentabilidad financiera: beneficio neto entre patrimonio neto ; sí ; baja
 - La **económica** usa el BAII, que es de **antes** de los intereses: no cambia. ^0
@@ -977,6 +1003,7 @@ idea: ¿Es tuyo o hay que devolverlo? ¿Viene de dentro o de fuera?
 - Una máquina tarda años en pagarse sola. ^2
 - Si la compras con una deuda a tres meses, te ahogas. ^3
 - La mercancía se vende pronto: la paga una deuda corta. ^3
+pre: Compras un camión con un préstamo que vence en tres meses. ¿Qué problema tendrás? | Pagar antes de que rinda => Lo que dura se paga con dinero que dura. | Que el camión no sea tuyo => Lo es: debes el préstamo. | Que el interés sea negativo => No es lo que falla.
 ## Otras formas de conseguirlo
 % tabla Fuente ; Qué es / *Leasing* ; alquilas y al final puedes comprar / *Renting* ; alquilas con el mantenimiento incluido / *Factoring* ; vendes tus facturas por cobrar / *Crowdfunding* ; mucha gente pone un poco / *Business angel* ; alguien invierte y aconseja | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
 - Usar sin comprar: ***leasing***… ^1
@@ -1020,6 +1047,7 @@ idea: Cien euros de hoy valen más que cien de mañana. Trae todo a hoy y compar
 - Al 10 %, 413. ^2
 - Al 13,1 %, nada: esa es la **TIR**, la tasa que deja el VAN en cero. ^3
 - Más caro, pierdes. Conviene si la TIR **supera** lo que te cuesta el dinero. ^4
+pre: La TIR de un proyecto es del 8 % y el banco te cobra el 10 %. ¿Qué pasa si inviertes? | Que pierdes dinero => Te cuesta más de lo que rinde. | Que ganas un 8 % => Falta restar lo que cobra el banco. | Que te quedas igual => Eso sería si los dos fueran el 8 %.
 ## Cuándo recuperas lo puesto
 % cascada € | -Inversión 10000 | Año 1 6000 | Año 2 6000
 - El primer día estás en −10 000. ^0
@@ -1066,6 +1094,7 @@ idea: Desde que pagas hasta que cobras, el dinero está fuera. Cuenta los días.
 - **Periodo financiero** = económico − días que tardas en pagar: 70 − 40 = **30 días**. ^2
 - Esos 30 días los tienes que financiar tú, con dinero propio o un préstamo. ^2
 ! Sumar los días de pago a proveedores: se restan, porque son días que te prestan.
+pre: Tu periodo económico es de 70 días y logras pagar a los 60 en vez de a los 40. ¿Cuántos días financias? | 10 => 70 menos 60. | 30 => Eso era pagando a los 40. | 130 => Los días de pago se restan, no se suman.
 > Calcular los dos periodos de maduración y proponer cómo acortarlos.
 parejas: ¿Qué mide? | FIFO = coste según el orden de entrada ; PMP = coste medio de las compras ; periodo económico = días hasta cobrar ; periodo financiero = días que financias tú
 escribe: Una empresa tarda 20 días en vender y 40 en cobrar, y paga a los 30. Halla los periodos medios de maduración. | Económico: $20+40=60$ días ; Financiero: $60-30=30$ días ; Son los días que la empresa adelanta el dinero ; Se acorta vendiendo o cobrando antes, o pagando más tarde

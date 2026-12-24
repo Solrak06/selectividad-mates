@@ -13,6 +13,7 @@ idea: Un tercio de las letras ya lo lees sin saberlo. Las demás se aprenden en 
 - Leer griego es, muchas veces, reconocer una palabra que ya usas.
 - **φ** f, **λ** l, **σ** s. ^1
 - Prueba con δημοκρατία, θέατρον, κόσμος.
+pre: Lees χάος en un texto. ¿Qué palabra española reconoces? | caos => χ suena como una *j* y pasó a *c*. | casa => No hay ninguna σ en medio. | taos => χ no es una *t*.
 ## Las marcas de encima
 % tabla Marca ; Nombre ; Se lee / ὁ, ὕδωρ ; espíritu áspero ; con h aspirada: ho, hýdor / ἀ, ἄνθρωπος ; espíritu suave ; no suena: a, ánzropos / λόγῳ, ἡμέρᾳ ; iota suscrita ; no suena, pero avisa del dativo | fila 1 | fila 2 | fila 3
 - Toda palabra que empieza por vocal lleva un **espíritu**.
@@ -47,6 +48,7 @@ idea: El griego lleva el artículo delante del nombre, y el artículo te dice el
 - **οἱ, αἱ**: los, las que hacen la acción. ^1
 - **τούς, τάς**: quienes la reciben. Acaban en -s, como en español. ^2
 - **τῶν**: el genitivo plural, igual para los tres. ^3
+pre: Dos palabras empiezan por τούς y οἱ. ¿Cuál hace la acción? | La de οἱ => Nominativo plural: el sujeto. | La de τούς => Acusativo plural: recibe la acción. | Ninguna => οἱ siempre marca nominativo.
 ## Cuatro trabajos y medio
 % tabla Caso ; Trabajo ; Además / Nominativo ; sujeto y atributo ; nada más / Acusativo ; directo ; adónde, cuánto tiempo / Genitivo ; del nombre ; de dónde, desde cuándo / Dativo ; indirecto ; con qué, dónde, cuándo | fila 1 | fila 2 | fila 3 | fila 4
 - El griego **no tiene ablativo**.
@@ -86,6 +88,7 @@ idea: La raíz se queda quieta y la terminación cambia. Con dos modelos lees la
 - **-αν**, acusativo. **-ας**, genitivo. ^2
 - Muchas llevan **-η** en vez de -α: κεφαλή, κεφαλῆς, cabeza.
 - El plural: ἡμέραι, ἡμέρας, ἡμερῶν, ἡμέραις.
+pre: Un insecto es *efímero*. ¿Qué te dice ἡμέρα? | Que vive un día => ἡμέρα es «día». | Que vuela de noche => «Noche» es νύξ. | Que es muy pequeño => «Pequeño» es μικρός.
 ## Neutros: los animales corre
 % version τὰ ζῷα τρέχει | 1-2 azul neutro plural: los animales | 3 rojo verbo en singular: corren | = 1 3
 - Los neutros: nominativo y acusativo iguales, y plural en **-α**. δῶρον, δῶρα. ^1
@@ -119,6 +122,7 @@ idea: El nominativo despista. La raíz de verdad está en el genitivo, y por eso
 - Dativo en **-ι**. ^3
 - El plural: φύλακες, φύλακας, φυλάκων, φύλαξι(ν).
 ! Buscar la raíz en el nominativo: hay que mirar el genitivo.
+pre: Conoces φύλακος y quieres «al guardia» como complemento directo. ¿Qué dices? | φύλακα => El acusativo acaba en -α. | φύλακι => Es el dativo. | φύλαξ => Es el nominativo.
 > Análisis morfológico de sustantivos del texto: caso, número, género y enunciado.
 orden: Encontrar la raíz de un nombre de la tercera | Busca el nominativo en el diccionario > Lee el genitivo que lo acompaña > Quita la terminación -ος > Ya puedes declinarlo
 escribe: Explica por qué *φύλαξ* tiene el genitivo *φύλακος*. | El genitivo muestra la raíz: *φυλακ-* ; En nominativo se añade una sigma: *κ + σ = ξ* ; Dativo plural: *φύλαξι*, con el mismo choque ; Por eso el diccionario da nominativo y genitivo
@@ -150,6 +154,7 @@ idea: Mira el principio, el medio y el final del verbo: cada letra añadida camb
 - Sigma sin aumento: **futuro**. λύσω, desataré. ^3
 - Aumento y sigma: **aoristo**. ἔλυσα, desaté. ^4
 - El aoristo es el pasado con el que se cuentan las historias.
+pre: Ves ἔπαυσε, de παύω. ¿Qué te dicen la ε de delante y la σ? | Que es aoristo => Aumento y sigma juntos: pasado. | Que es futuro => El futuro lleva sigma sin aumento. | Que es presente => El presente no lleva ni una ni otra.
 ## Las pistas, juntas
 % tabla Tiempo ; Forma ; Pista / Presente ; λύω ; ninguna / Imperfecto ; ἔλυον ; aumento / Futuro ; λύσω ; sigma / Aoristo ; ἔλυσα ; aumento y sigma / Perfecto ; λέλυκα ; reduplicación y kappa | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
 - Mira primero el principio de la palabra. Luego, el medio. Luego, el final.
@@ -192,6 +197,7 @@ idea: Repetir la primera letra, esconder la sigma o cambiar la raíz: tres maner
 - **κ, γ, χ** con σ dan **ξ**. ^1
 - **π, β, φ** con σ dan **ψ**: βλέπω, βλέψω.
 - **τ, δ, θ** desaparecen: πείθω, πείσω.
+pre: ¿Cuál es el futuro de γράφω? | γράψω => φ y σ se juntan en ψ. | γράξω => La ξ sale de κ, γ, χ. | γράσω => Se come la letra una dental, no la φ.
 ## Los que cambian de cara
 % tabla Presente ; Aoristo ; Significa / λαμβάνω ; ἔλαβον ; coger / λείπω ; ἔλιπον ; dejar / λέγω ; εἶπον ; decir / ὁράω ; εἶδον ; ver / ἔρχομαι ; ἦλθον ; ir, venir | col 2 | col 3
 - Unos verbos hacen el aoristo **sin sigma**: cambian la raíz. ^1
@@ -222,6 +228,7 @@ idea: Quién recibe la acción, un verbo irregular y las formas que más abundan
 - Sale en todos los textos: apréndelo de memoria.
 - ἐστί(ν) se parece al latín *est*. ^2
 - El infinitivo es εἶναι; el imperfecto, ἦν: era.
+pre: En un texto lees ἦν varias veces. ¿A qué verbo latino y español equivale? | *erat*, «era» => Es el imperfecto de *ser*. | *est*, «es» => Eso es ἐστί(ν). | *esse*, «ser» => Eso es εἶναι.
 ## Participios por todas partes
 % tabla Participio ; Formas ; En español / Presente activo ; λύων, λύουσα, λῦον ; que desata, desatando / Aoristo activo ; λύσας, λύσασα, λῦσαν ; tras desatar / Presente medio ; λυόμενος, -η, -ον ; que se desata | fila 1 | fila 2 | fila 3
 - El griego encadena participios donde nosotros ponemos frases enteras.
@@ -254,6 +261,7 @@ idea: Cada palabra se contesta con un molde fijo; cada oración, con su verbo y 
 - **Persona y número**: tercera del plural. ^1
 - **Tiempo, modo y voz**: aoristo, indicativo, activa. ^1
 - **De qué verbo**: λύω, *desatar*. ^1
+pre: Analizas ἔλυσαν y dices: «aoristo, indicativo, activa, de λύω». ¿Qué falta? | La persona => Tercera del plural: persona y número van siempre. | El género => Los verbos conjugados no lo tienen. | El caso => Lo llevan los nombres y los participios.
 ## Una frase: verbo, sujeto y lo demás
 % version ὁ στρατηγὸς τοὺς στρατιώτας κελεύει μάχεσθαι | 5 rojo verbo: ordena | 1-2 azul sujeto: el general | 3-4 verde CD: a los soldados | 6 lila infinitivo: luchar | = 1 5 3 6
 - El **verbo** personal es el centro: κελεύει. ^1
@@ -292,6 +300,7 @@ idea: Las partículas te dicen cómo sigue la frase y los participios, qué pasa
 - ἦν: era, existía. ^1
 - ὁ λόγος lleva artículo en nominativo: es el **sujeto**, aunque vaya al final. ^2
 - ἐν con dativo: *en*. ^3
+pre: En θεὸς ἦν ὁ λόγος hay dos nominativos. ¿Cómo sabes cuál es el sujeto? | Por el artículo => ὁ λόγος lo lleva. | Por el orden => El sujeto va aquí al final. | Por la longitud => No significa nada.
 ## El artículo abraza
 % version ὁ τοῦ βασιλέως υἱός | 1,4 azul nominativo: el hijo | 2-3 naranja genitivo, en medio: del rey | = 1 2
 - ὁ espera a su nombre. No es βασιλέως, que está en genitivo.
@@ -325,6 +334,7 @@ idea: Un participio puede hablar del sujeto o montar una frase aparte, en geniti
 - Con participio de presente, *mientras*; con aoristo, *después de*. ^4
 - Es el ablativo absoluto latino, en otro caso.
 ! Traducir todos los participios con gerundio: a menudo piden *cuando*, *como* o *aunque*.
+pre: τοῦ ἡλίου ἀνατέλλοντος, ἐξέρχονται. Si ἀνατέλλοντος es presente, ¿cómo empiezas a traducir? | Mientras sale el sol => Presente: las dos cosas a la vez. | Después de salir el sol => Eso lo diría un aoristo. | Del sol que sale => No depende de otro nombre: va suelto.
 escribe: Compara un participio concertado con un genitivo absoluto. | El concertado va en el mismo caso que un nombre de la oración ; El genitivo absoluto lleva su propio sujeto, también en genitivo ; Ese sujeto no aparece en la oración principal ; Se traduce por gerundio o por «cuando», «como», «aunque»
 * ὁ γράφων lleva artículo y participio. ¿Qué significa? | el que escribe => El artículo lo convierte en nombre. | escribiendo al que => El participio no lleva complementos aquí. | el que fue escrito => γράφων es activo.
 ver: palabra ὁ -γράφ-ων | parte | 2 ambar escribir | 3 verde participio & 1 azul artículo ^2
@@ -355,6 +365,7 @@ idea: Un infinitivo con su sujeto en acusativo, un subjuntivo con ἵνα y dos 
 - **ἵνα** con subjuntivo: finalidad. ^2
 - ὦμεν es el subjuntivo de *ser*: que seamos. ^3
 - Aprendemos para ser sabios. ^5
+pre: Una frase acaba con ἵνα y un verbo en subjuntivo. ¿Qué te va a contar? | El objetivo => ἵνα con subjuntivo es «para que». | La causa => Eso lo diría ὅτι. | El momento => Eso lo diría ὅτε o ἐπεί.
 ## Dos maneras de decir no
 % compara filas: Niega ; Ejemplo ; En español | [ban] οὐ, οὐκ, οὐχ: hechos ; οὐ λέγει ; no habla | [hand] μή: deseos y órdenes ; μὴ λέγε ; no hables
 - **οὐ** niega lo que pasa. ^1
@@ -385,6 +396,7 @@ idea: Palabras muy cortas que organizan la frase. El caso que las acompaña camb
 - **εἰς** con acusativo: entra. ^2
 - **ἐκ** o **ἐξ** con genitivo: sale. ^3
 - **διά** con genitivo: atraviesa. Con acusativo significa *a causa de*. ^4
+pre: Un médico habla de una prueba *endoscópica*. ¿Qué preposición griega oyes? | ἐν, dentro => *Endo-* mira por dentro. | ἐκ, fuera => Está en *éxodo*. | διά, a través => Está en *diámetro*.
 ## La misma preposición, dos sentidos
 % compara filas: Ejemplo ; Quiere decir | [users] μετά con genitivo: μετὰ τῶν φίλων ; con los amigos | [clock] μετά con acusativo: μετὰ τὴν μάχην ; después de la batalla
 - El **caso** cambia el significado.
@@ -422,6 +434,7 @@ idea: Dos frases de Jenofonte, del griego al castellano: verbo, sujeto, lo demá
 - πρεσβύτερος y νεώτερος son **comparativos**: *mayor*, *menor*. ^1
 - Falta el verbo *ser*: se sobrentiende. ^2
 - μέν y δέ no se traducen: bastan la coma y el punto y coma. ^2
+pre: πρεσβύτερος μὲν Ἀρταξέρξης, νεώτερος δὲ Κῦρος. ¿Cómo pasas al español μέν y δέ? | Con una coma => Basta el contraste: «el mayor, Artajerjes; el menor, Ciro». | Con «sí» y «no» => Ordenan, no afirman ni niegan. | Con dos nombres => Son partículas.
 ## Lo que quería el padre
 % version ἐπεὶ δὲ ἠσθένει Δαρεῖος, ἐβούλετο τὼ παῖδε παρεῖναι | 1 lila nexo: cuando | 3 rojo verbo: estaba enfermo | 4 azul sujeto: Darío | 5 rojo principal: quería | 6-7 verde acusativo: que sus dos hijos | 8 naranja infinitivo: estuvieran presentes | = 1 4 3 5 6 8
 - ἠσθένει, imperfecto de ἀσθενέω: *estaba enfermo*. ^2
@@ -454,6 +467,7 @@ idea: Una palabra técnica son dos o tres piezas griegas. Si reconoces una, ya t
 - *Fotografía*: φωτ- y γράφω, escribir. ^1
 - *Fotosíntesis*: juntar piezas con luz. ^2
 - Si sabes una raíz, abres toda la familia. ^4
+pre: *Fósforo* quiere decir «que lleva…». ¿Qué lleva? | Luz => φῶς, φωτός. | Fuego => «Fuego» es πῦρ. | Sonido => «Sonido» es φωνή.
 ## Cómo llegan las letras
 % muda οἰκονομία > economía :: οι da e, κ da c
 - Las palabras griegas pasaron por el latín, y allí cambiaron de ropa.
@@ -498,6 +512,7 @@ idea: Cuatro familias de raíces que abren cientos de palabras.
 - **δῆμος** y **κράτος**: *democracia*, el poder del pueblo. ^5
 - **παῖς**: *pediatra*, quien cura niños. ^2
 - **φίλος**: *filosofía*, amor por el saber. ^6
+pre: A alguien le llaman *bibliófilo*. ¿Qué le pasa con los libros? | Los ama => φίλος. | Los teme => Eso es φόβος. | Los escribe => Eso es γράφω.
 ## Palabra, tiempo, alma
 % tabla Raíz ; Significa ; Aparece en / λόγος ; palabra, estudio ; diálogo, biología / γράφω ; escribir ; ortografía, gráfico / χρόνος ; tiempo ; cronómetro, crónico / μέτρον ; medida ; termómetro, perímetro / ψυχή ; alma ; psicología / μῦθος ; relato ; mitología | fila 1 | fila 2 | fila 3 | fila 4 | fila 5 | fila 6
 - **λόγος**: palabra y, de ahí, estudio de algo. ^1
@@ -536,6 +551,7 @@ idea: Las piezas del principio dicen dónde o cuánto; las del final, qué pasa.
 - **-itis**: *otitis*, inflamación del oído. ^1
 - **-algia**: *neuralgia*, dolor de un nervio. ^2
 - αἷμα es *sangre*: *hematoma*, *hemorragia*, *anemia* (sin sangre). ^3
+pre: El médico escribe *gastralgia*. ¿Qué tienes? | Dolor de estómago => -algia es dolor. | Inflamación de estómago => Sería *gastritis*. | Sangre en el estómago => Llevaría *hemo-*.
 ## Lo mismo, en griego y en latín
 % tabla Idea ; Desde el griego ; Desde el latín / agua ; hidráulico ; acuático / medio ; hemisferio ; semicírculo / cabeza ; cefalea ; capital / muchos ; polígono ; multicolor / alrededor ; perímetro ; circunferencia | col 2 | col 3
 - Muchas ideas tienen dos raíces, una por idioma.
@@ -578,6 +594,7 @@ idea: Quince mil versos que nacieron cantados, y una guerra contada a través de
 - **Agamenón** humilla al mejor guerrero. ^2
 - **Aquiles** se retira. Sin él, los griegos pierden. ^3
 - El tema no es la guerra entera: es su **cólera**. ^5
+pre: Aquiles deja de luchar en mitad de la guerra. ¿Por qué? | Por orgullo herido => Agamenón le ha quitado su premio. | Por miedo => Es el mejor guerrero. | Por una herida => Está sano: es su cólera la que manda.
 ## Ilíada: termina con un abrazo
 % cadena [flame] Aquiles se retira => los griegos pierden > [shield] Patroclo pelea con sus armas => y Héctor lo mata > [swords] Aquiles vuelve => mata a Héctor > [hand-heart] Príamo pide a su hijo => y los dos lloran
 - Muere **Patroclo**, su mejor amigo. ^1
@@ -627,6 +644,7 @@ idea: Un viaje de vuelta, un campesino que ordena a los dioses y poetas que dice
 - Ni héroes ni batallas: lo que siente al mirar a alguien. ^1
 - Cuenta el amor por sus síntomas. ^3
 - Casi todo se ha perdido: nos quedan fragmentos.
+pre: Un poema describe el temblor y la voz que falla al ver a alguien. ¿De quién es? | De Safo => Cuenta el amor por sus síntomas. | De Homero => Habla de héroes y batallas. | De Hesíodo => Habla de dioses y del trabajo del campo.
 ## Tres liras distintas
 % compara filas: Canta ; Tono | [heart] Safo: el amor ; íntimo | [shield] Arquíloco: su propia vida de soldado ; burlón | [trophy] Píndaro: a los ganadores de los Juegos ; solemne
 - **Safo**, para unas pocas amigas. ^1
@@ -667,6 +685,7 @@ idea: La prosa llega después del verso: para investigar, enseñar y convencer.
 - La tortuga no para, y gana. ^3
 - Al final, la **moraleja**. ^4
 - Le copiaron Fedro, La Fontaine y Samaniego.
+pre: Una zorra dice que las uvas están verdes porque no las alcanza. ¿Qué género es? | Fábula => Animales que se portan como personas. | Oratoria => Busca convencer a un público. | Historia => Cuenta hechos reales.
 ## Convencer es un oficio
 % compara col filas: Dónde habla ; Su truco ; Ejemplo | [landmark] Demóstenes: en la asamblea ; frases como golpes ; *Filípicas*, contra Filipo de Macedonia | [scale] Lisias: escribe para juicios ; habla como habla su cliente ; *Defensa de un inválido*
 - Sin abogados, cada uno se defendía solo. Pero podía comprar el discurso. ^0
@@ -704,6 +723,7 @@ idea: Una ladera, un círculo y un concurso. Todo lo que hoy llamamos teatro emp
 - Con la **máscara**, un actor puede ser rey, reina y mensajero. ^1
 - La máscara se ve desde la última fila.
 - El **coro** es la voz de la gente: pregunta, teme, aconseja. ^2
+pre: En una tragedia salen un rey, una reina y dos mensajeros. ¿Cómo lo hacen con tres actores? | Cambiando de máscara => Un actor puede hacer varios papeles. | Pidiendo ayuda al coro => El coro es la voz de la gente. | Quitando personajes => Basta con que no coincidan los cuatro.
 ## Un dios colgado de una grúa
 % dib 100 56 | linea 6 50 94 50 tierra & linea 78 50 78 10 tinta & linea 78 10 46 10 tinta & t 86 30 grúa & fig p 26 40 18 azul persona & t 26 53 problema sin salida | linea 46 10 46 18 gris & ico d 46 21 4 ambar zap un dios | quita d & linea 46 10 46 32 gris & ico e 46 35 4 ambar zap | t 50 4 deus ex machina: baja y lo arregla
 - Había una **grúa** de madera para hacer volar a los dioses. ^1
@@ -747,6 +767,7 @@ idea: Tres autores, tres miradas y una misma pregunta: por qué cae alguien que 
 - Dos hermanos se matan. **Creonte** prohíbe enterrar a Polinices, el que atacó Tebas. ^2
 - **Antígona** lo entierra, y sabe que morirá. ^3
 - Los dos tienen parte de razón: por eso es una **tragedia**. ^5
+pre: Antígona entierra a su hermano aunque está prohibido. ¿Por qué no es solo una rebelde? | Porque obedece a otra ley => La de los dioses, por encima de la del rey. | Porque no sabía la norma => La conoce, y sabe el castigo. | Porque odia a su hermano => Lo hace por él.
 ## Subir para caer
 % dib 100 56 | curva azul 6,44 24,30 42,14 56,10 & bola b 6 44 3 ambar & t 14 50 éxito | mueve b 56 10 & t 62 5 hybris: se cree intocable | curva rojo 56,10 70,16 80,32 88,46 & mueve b 88 46 & t 84 52 caída | t 34 40 catarsis: & t 34 45 temor y compasión
 - El héroe está arriba.
@@ -785,6 +806,7 @@ idea: Primero se ríe del poder con nombres y apellidos. Después, de los líos 
 - **Menandro** cuenta líos de familia. ^2
 - De él salen las comedias de enredo que conoces. ^3
 ! Decir que toda la comedia griega es política: la de Menandro ya no lo es.
+pre: En una comedia, un joven enamorado engaña a un padre gruñón. No se habla de política. ¿De quién es? | De Menandro => Hace líos de familia, no de gobierno. | De Aristófanes => Se burla de los políticos de su ciudad. | De Eurípides => Escribe tragedias.
 > Es habitual comparar la comedia antigua con la nueva, o la comedia con la tragedia.
 clasifica: ¿Tragedia o comedia? | Tragedia: Edipo rey, Medea, Los persas ; Comedia: Lisístrata, Las nubes, Las ranas
 escribe: Compara la comedia antigua con la nueva. | Antigua, Aristófanes, siglo V: crítica política y personas reales ; *Lisístrata* o *Las nubes*, con mucho coro ; Nueva, Menandro, finales del siglo IV: asuntos de familia y amor ; Personajes tipo que después toma Plauto
@@ -817,6 +839,7 @@ idea: Cientos de ciudades independientes, una lengua común y una idea nueva: de
 - Comparten la lengua y los dioses. En lo demás, casi todo es distinto. ^0
 - **Atenas**: comercio, teatro y discusión. ^0
 - **Esparta**: a los siete años, los niños se van a vivir al cuartel. ^1
+pre: Un niño de siete años deja su casa para vivir en un cuartel. ¿Dónde nació? | En Esparta => Lo primero era formar soldados. | En Atenas => Allí estudiaba con maestros. | En Tebas => No tenía esa costumbre.
 ## ¿Quién votaba?
 % puntos 100 | 15 pueden votar: ciudadanos varones y adultos ; 85 quedan fuera: mujeres, menores, esclavos y extranjeros
 - **Clístenes** pone las bases en 508 a. C.; **Pericles** la lleva a su mejor momento.
@@ -856,6 +879,7 @@ idea: Primero, juntos contra Persia. Luego, entre ellos. Al final, un macedonio 
 - Dentro de las murallas estalla la peste. ^2
 - Gana Esparta. Pierden todos. ^3
 - Lo contó **Tucídides**.
+pre: Atenas pierde a muchísima gente sin que la mate ningún soldado. ¿Qué ocurrió? | Una peste => Estalló con la ciudad encerrada tras sus murallas. | Un terremoto => No es lo que cuenta Tucídides. | Un incendio => Las murallas no ardieron.
 ## Alejandro llega a la India
 % atlas mundo@46,16,20,80 | p pella Pella :: 336 a. C.: rey de Macedonia con veinte años | f pella > 40.2,27.3 azul & f 40.2,27.3 > alejandria azul & p alejandria Alejandría :: Vence a los persas y funda ciudades con su nombre | f alejandria > 32.54,44.42 azul & p 32.54,44.42 Babilonia | f 32.54,44.42 > 34.5,69.2 rojo & f 34.5,69.2 > 31.5,74 rojo & p 31.5,74 el Punyab :: Sus soldados se niegan a seguir | f 31.5,74 > 32.54,44.42 lila :: Muere en Babilonia en 323 a. C., con treinta y dos años
 - En trece años conquista el imperio persa. ^2
@@ -886,6 +910,7 @@ idea: Un mito cuenta algo y, de paso, explica por qué el mundo es como es.
 - **Crono** teme que un hijo lo destrone. ^1
 - **Aracne** teje mejor que la diosa, y acaba convertida en araña. ^2
 - Los pintores europeos los contaron durante siglos. ^3
+pre: El laurel es el árbol de Apolo. ¿Qué mito lo explica? | El de Dafne => Se convierte en laurel para huir de él. | El de Aracne => Explica por qué teje la araña. | El de Perséfone => Explica el invierno.
 ## Héroes con un problema
 % tabla Héroe ; Qué hace ; Lo decimos así / Heracles ; doce trabajos imposibles ; un esfuerzo *hercúleo* / Teseo ; mata al Minotauro con un hilo ; el *hilo de Ariadna* / Prometeo ; roba el fuego para nosotros ; un avance *prometeico* / Pandora ; abre lo que no debía ; la *caja de Pandora* / Orfeo ; baja a buscar a Eurídice y se gira ; no mires atrás | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
 - **Heracles** paga una culpa con doce trabajos. ^1
@@ -921,6 +946,7 @@ idea: Votar, competir, ir al teatro y construir con columnas: seguimos usando su
 - Los **Juegos** detenían las guerras por unos días. ^4
 - Su alfabeto fue el primero con **vocales**. ^5
 ! Decir que el alfabeto lo inventaron los griegos: lo tomaron de los fenicios y le añadieron las vocales.
+pre: El alfabeto fenicio solo escribía consonantes. ¿Qué problema arregló el griego? | Leer sin adivinar => Con vocales, cada palabra se lee de una manera. | Escribir más rápido => Hay más letras, no menos. | Dibujar las ideas => Eso son los jeroglíficos.
 > Pregunta breve de cultura o pervivencia, a veces con una imagen.
 clasifica: ¿Qué orden es? | Dórico: capitel liso, sin basa ; Jónico: dos volutas ; Corintio: hojas de acanto
 escribe: Explica qué nos queda de Grecia en el arte, la política y la ciencia. | Arte: órdenes, templos y canon del cuerpo ; Política: palabras e ideas como democracia y ley igual para todos ; Pensamiento: filosofía, medicina, geometría ; Teatro, juegos olímpicos y miles de palabras

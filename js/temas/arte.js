@@ -27,6 +27,7 @@ idea: Primero lo que ves. El nombre, al final.
 - Todo es marrón y gris, menos ella. ^1
 - Los tres colores de la bandera francesa destacan. ^2
 - Y se repiten abajo, en la ropa de quien la mira. ^3
+pre: En un cuadro todo es pardo menos un vestido rojo. ¿Para qué sirve ese color? | Para llevar allí la mirada => El contraste señala a quien importa. | Para que parezca más grande => El tamaño no cambia por el color. | Para decir de qué época es => El rojo se usa en todas.
 ## Paso 4: qué significa
 % obra libertad | m 52 8 17 24 ambar gorro rojo: símbolo de la libertad | m 70 30 11 28 azul un chico del pueblo | m 22 26 13 34 verde un burgués :: Todas las clases, juntas
 - Nadie iba así vestida a una barricada. Es una **alegoría**: una idea con forma de persona. ^0
@@ -72,6 +73,7 @@ idea: Tres palabras para un edificio, dos para una estatua y cuatro para un cuad
 - **Sfumato**: los bordes se deshacen, como el humo. ^1
 - **Escorzo**: un brazo o un cuerpo que viene hacia ti y se ve acortado. ^2
 - **Perspectiva**: líneas que hacen parecer hondo un muro plano. ^3
+pre: Un brazo pintado parece salir del cuadro hacia ti, y se ve muy corto. ¿Qué es? | Un escorzo => El cuerpo viene hacia ti y se acorta. | Un sfumato => Eso son bordes deshechos, como humo. | Un claroscuro => Eso es un juego de luz y sombra.
 ## ¿Para qué se hacía?
 % galeria altamira Mágica o ritual ; augusto Propaganda del poder ; tahull Enseñar religión ; carlosiv Prestigio de quien paga ; tresmayo Denuncia ; grito Expresar emociones
 - Casi ninguna obra se hizo «para que fuera bonita». ^0
@@ -118,6 +120,7 @@ idea: Si sabes dibujarla, ya la sabes definir.
 - **Friso**: la franja de encima. En el dórico alterna **triglifos**, con tres rayas verticales, y **metopas**, cuadros con relieve. ^2
 - **Frontón**: el triángulo del tejado. ^3
 - **Orden jónico**: capitel con **volutas**, columna con basa y friso seguido. ^3
+pre: Encima de las columnas ves una franja con tres rayas, un cuadro con relieve, tres rayas… ¿Qué es? | Un friso dórico => Alterna triglifos y metopas. | Un friso jónico => Es corrido: no se parte en cuadros. | Un frontón => Es el triángulo del tejado.
 ## Entrar en una iglesia, bajar a una tumba
 % dib 100 56 | poli ambar 16,12 28,12 28,36 16,36 & poli papel 28,12 72,12 72,36 28,36 & poli papel 72,18 78,18 80,24 78,30 72,30 & t 22 42 nártex & t 50 24 iglesia & flecha 6 24 14 24 tinta | ! linea 4 22 96 22 tierra & poli ambar 14,22 19,10 45,10 50,22 & linea 32 22 32 36 tierra & caja 32 41 18 9 tierra & t 32 5 mastaba | linea 62 22 82 36 tierra & caja 84 41 18 9 tierra & t 82 50 hipogeo | ! forma tierra 10,27 22,12 50,5 78,12 90,27 78,42 50,49 22,42 & forma papel 28,27 36,19 50,16 64,19 72,27 64,35 50,38 36,35 & t 50 27 arena & t 50 54 anfiteatro
 - **Nártex**: el pórtico de entrada, donde esperaban quienes aún no estaban bautizados. ^0
@@ -174,6 +177,7 @@ idea: Una tabla, dos tablas, tres tablas. Cada cosa tiene su nombre.
 - ***Sfumato***: pasar de la luz a la sombra sin contornos. ^0
 - **Claroscuro**: modelar con luces y sombras. Llevado al extremo es el **tenebrismo**. ^1
 - **Escorzo**: dibujar un cuerpo que viene hacia ti o se aleja, acortándolo. ^2
+pre: De una habitación negra solo salen una cara y una mano iluminadas. ¿Qué recurso es? | Tenebrismo => Es el claroscuro llevado al extremo. | Sfumato => Pasa de la luz a la sombra poco a poco. | Escorzo => Tiene que ver con la postura, no con la luz.
 ## Muebles que cuentan historias
 % dib 100 56 | caja 50 26 24 36 azul & t 50 26 centro | caja 30.5 26 13 36 rojo & caja 69.5 26 13 36 rojo :: Tres tablas: un tríptico | caja 16.5 26 13 36 ambar & caja 83.5 26 13 36 ambar :: Más de tres: un políptico
 - **Tríptico**: tres tablas; las de los lados se cierran. *El jardín de las delicias*. ^1
@@ -213,6 +217,7 @@ idea: Un dedo con ocre rojo en una cueva sin luz. Nadie sabe para qué.
 - En el **arte levantino**, en abrigos de la costa mediterránea, aparece algo nuevo: **personas**. ^0
 - Cazan con arco, corren, bailan. ^1
 - Son siluetas de un solo color, pero cuentan una **escena**. ^2
+pre: En una pared de roca, unas siluetas rojas persiguen ciervos con arcos. ¿Dónde estás? | En un abrigo levantino => Son personas en acción, de un solo color. | En la cueva de Altamira => Allí mandan los animales grandes, sin escenas. | En el interior de un dolmen => Es una tumba de grandes piedras.
 ## Mover piedras enormes
 % dib 100 56 | linea 4 48 96 48 tierra | poli gris 14,48 13,18 17,12 22,16 23,48 & t 18 53 menhir | poli gris 40,48 40,28 45,28 46,48 & poli gris 56,48 56,27 61,28 62,48 & poli tierra 36,28 38,21 64,20 67,27 & t 51 53 dolmen: una tumba | bola a 76 40 3 gris & bola b 82 34 3 gris & bola c 90 34 3 gris & bola d 95 40 3 gris & bola e 90 45 3 gris & bola f 81 45 3 gris & t 86 53 crómlech: un círculo
 - **Megalito** quiere decir «piedra grande». Hay tres formas básicas. ^0
@@ -240,7 +245,7 @@ escribe: Compara la pintura de Altamira con la del arco levantino. | Altamira: P
 # zigurats-piramides | Mesopotamia y las pirámides | Arte antiguo
 idea: Una montaña de barro para subir al dios y una de piedra para no morir del todo.
 ## Una escalera hacia el dios
-% dib 100 56 | linea 4 50 96 50 tierra | caja a 50 44 84 12 naranja | caja b 50 32.5 60 11 naranja | caja c 50 22 38 10 naranja | fig t 50 15 11 azul templo & linea 8 50 50 27 ambar & fig p 24 40.5 8 tinta persona & t 82 14 el templo, arriba del todo
+% dib 100 56 | linea 4 50 96 50 tierra | caja a 50 44 84 12 naranja | caja b 50 32.5 60 11 naranja | caja c 50 22 38 10 naranja | fig t 50 15 11 azul templo & +linea 8 50 50 27 ambar & fig p 24 40.5 8 tinta persona & t 82 14 el templo, arriba del todo
 - En **Mesopotamia** casi no hay piedra. Se construye con **ladrillo** de barro. ^0
 - Primero, una plataforma. ^1
 - Encima, otra más pequeña. ^2
@@ -253,10 +258,11 @@ idea: Una montaña de barro para subir al dios y una de piedra para no morir del
 - El rey **Hammurabi** recibe la autoridad de **Shamash**, dios de la justicia. ^3
 - Debajo, casi 300 leyes. El mensaje es político: *esta ley no es mía, es de un dios*. ^4
 ## De la mesa a la pirámide
-% dib 100 56 | linea 4 48 96 48 tierra & caja a 50 43 76 10 ambar & linea 50 48 50 54 rojo & caja t 50 54 8 4 rojo & t 84 53 la tumba, abajo | caja b 50 34 60 8 ambar & caja c 50 26 45 8 ambar & caja d 50 18 30 8 ambar | poli ambar 6,48 50,6 94,48 & linea 50 48 50 54 rojo
+% dib 100 56 | linea 4 48 96 48 tierra & caja a 50 43 76 10 ambar & linea 50 48 50 54 rojo & caja t 50 54 8 4 rojo & t 84 53 la tumba, abajo | caja b 50 34 60 8 ambar & caja c 50 26 45 8 ambar & caja d 50 18 30 8 ambar | quita a b c d & poli ambar 6,48 50,6 94,48
 - Una tumba egipcia empieza siendo un bloque bajo: la **mastaba**. ^0
 - **Imhotep** apila varias para el faraón Zoser. Ha nacido la pirámide **escalonada**. ^1
 - Después se rellenan los escalones: la pirámide **lisa**. ^2
+pre: ¿Qué fue antes: la mastaba o la pirámide lisa? | La mastaba => Primero un bloque, luego varios apilados y al final la lisa. | La pirámide lisa => Es el último paso. | Nacieron a la vez => Hay siglos de pruebas entre una y otra.
 ## Las tres de Guiza
 % obra guiza | f 57 32 28 38 Keops, la más grande :: Parece pequeña porque es la que está más lejos | f 38 11 34 58 Kefrén, con restos de su cubierta lisa | f 21 22 30 56 Micerino, la más baja :: Engaña: es la que está más cerca
 - Son tumbas de tres faraones de la misma familia. ^0
@@ -296,6 +302,7 @@ idea: La cara de lado, el ojo de frente y un santuario donde casi nadie entra.
 - Los hombros, de frente. ^2
 - Las piernas, otra vez de lado. Es la **ley de frontalidad**: cada parte se enseña por donde mejor se reconoce. ^3
 - Y el tamaño no es distancia: es importancia. Se llama **perspectiva jerárquica**. ^4
+pre: En una pintura egipcia, el faraón mide el triple que sus soldados. ¿Por qué? | Porque importa más => El tamaño es rango, no distancia. | Porque está más cerca => Eso sería con perspectiva. | Porque era un gigante => Es una regla del dibujo.
 ## Un cambio breve: Amarna
 % obra nefertiti | m 22 38 32 26 ambar rasgos personales | l 46 62 41 80 azul cuello largo | l 30 64 87 18 rojo la corona alarga la figura
 - Con el faraón **Akenatón** el arte se vuelve más natural. Es la época de **Amarna**. ^0
@@ -343,6 +350,7 @@ idea: Todo recto, todo exacto y todo un poquito curvado para que lo parezca.
 - **Fidias** dirige las esculturas. ^1
 - Es dórico, aunque dentro tenía un friso corrido, propio del jónico. ^2
 - Era la casa de la diosa Atenea, no un lugar para reunirse: se admira **por fuera**. ^3
+pre: El Partenón es dórico, pero esconde un elemento jónico. ¿Cuál? | Un friso corrido => Recorre el interior sin cortarse. | Un frontón triangular => Lo tienen los templos de todos los órdenes. | Unas columnas sin basa => Eso es justo lo dórico.
 ## Un truco para el ojo
 % templo dorico | curvo :: Ninguna línea larga del Partenón es del todo recta | recto :: Y por eso tu ojo lo ve recto
 - Una línea recta muy larga parece hundirse por el centro. ^0
@@ -381,6 +389,7 @@ idea: Un pie adelantado, una cadera que baja y, al final, un grito.
 - El brazo hacia atrás, el disco arriba. ^1
 - El cuerpo dibuja un zigzag. ^2
 - Pero el rostro no se altera. En lo clásico manda el **equilibrio**. ^3
+pre: El Discóbolo está a punto de lanzar y su cara no hace ningún gesto. ¿Qué le importa al arte clásico? | El equilibrio => El cuerpo se tensa, el rostro no. | El dolor => Eso llega con lo helenístico. | El retrato => No es una persona concreta: es un ideal.
 ## Helenismo: puro teatro
 % obra laocoonte | l 14 88 52 5 rojo diagonal | p 32 9 ambar grito de dolor | m 52 38 42 28 verde la serpiente los ata
 - Unas serpientes atacan al sacerdote **Laocoonte** y a sus hijos. ^0
@@ -414,6 +423,7 @@ idea: Época, dos rasgos y una obra. Con eso ya tienes la nota.
 - Hizo también la *Afrodita de Cnido*, uno de los primeros grandes desnudos femeninos. ^1
 - **Lisipo** (finales del IV a. C.): cuerpo más esbelto, cabeza pequeña y brazos que salen hacia ti. Hay que rodearlo. *Apoxiómeno*. ^2
 - Fue el retratista de **Alejandro Magno**. ^2
+pre: Una estatua apoya el peso en una cadera y dibuja una curva muy suave. ¿A quién te recuerda? | A Praxíteles => Es la curva praxiteliana. | A Policleto => Buscaba la medida exacta, más firme. | A Fidias => Lo suyo son los dioses serenos del Partenón.
 ## El arte helenístico: todo se agita
 % galeria laocoonte Dolor y músculos en tensión ; samotracia Viento en la ropa
 - Va de la muerte de Alejandro (**323 a. C.**) a la conquista romana. ^0
@@ -443,6 +453,7 @@ idea: Una piedra en el centro lo sujeta todo. Se llama clave.
 - Repite el arco muchas veces y tienes un **acueducto**. ^0
 - El de **Segovia** lleva el agua por arriba, cuesta abajo. ^2
 - Los sillares no están pegados: aguantan por su peso. ^3
+pre: Si quitas la argamasa de un muro se cae. ¿Por qué el acueducto de Segovia no la necesita? | Porque el peso aprieta las piedras => En un arco, cada una empuja a la siguiente. | Porque lleva hierros dentro => Es solo piedra. | Porque está apoyado en la roca => Los arcos se sostienen solos.
 ## Arcos en círculo
 % obra coliseo | m 8 68 84 14 azul planta baja | m 8 52 84 14 ambar segunda | m 8 38 40 13 rojo tercera :: Cada planta, con columnas de un orden distinto
 - El **Coliseo** es un anillo de arcos sobre arcos. ^0
@@ -480,6 +491,7 @@ idea: Una esfera de aire con un agujero en el techo. Y un emperador que nunca en
 - En la coraza se cuentan sus éxitos. ^3
 - A sus pies, un niño dios. El mensaje: *mi familia viene de los dioses*. ^4
 - Roma inventa el **retrato** realista y el **relieve histórico**, como el de la columna de Trajano. ^4
+pre: En la estatua de Prima Porta, Augusto va descalzo y con un niño dios al lado. ¿Qué quiere decir? | Que desciende de los dioses => Es propaganda: legitima su poder. | Que es pobre => Lleva una coraza llena de relieves. | Que está de vacaciones => Está hablando a sus tropas.
 ## Grecia y Roma, frente a frente
 % compara filas: Construye con ; Edificio estrella ; Se disfruta ; Escultura | [columns-3] Grecia: columna y dintel ; templo ; por fuera ; belleza ideal | [landmark] Roma: arco y hormigón ; termas, anfiteatro ; por dentro ; retrato real
 - Los mismos órdenes, dos maneras de pensar. ^0
@@ -522,6 +534,7 @@ idea: Una cúpula que parece colgada del cielo y un palacio en un monte de Astur
 - **San Pedro de la Nave** es visigoda, del siglo VII. ^0
 - Piedra bien cortada y muy poca luz. ^2
 - Los visigodos ya usan el arco de **herradura**, antes que Al-Ándalus. ^3
+pre: Ves un arco de herradura en una iglesia del siglo VII, antes de la llegada del islam. ¿Quién la hizo? | Los visigodos => Ya usaban ese arco antes que al-Ándalus. | Los musulmanes => Llegan en 711. | Los romanos => Ellos usaban el de medio punto.
 ## Asturias: antes del románico
 % obra naranco | m 59 38 18 42 ambar arcos altos y estrechos | m 14 42 41 42 azul contrafuertes que aguantan la bóveda
 - **Arte asturiano**, siglo IX: el pequeño reino cristiano del norte. ^0
@@ -557,6 +570,7 @@ idea: Un bosque de columnas y un palacio hecho de agua, yeso y poemas.
 - Después, una sala llena de columnas. ^2
 - Se reza mirando a un muro, la **quibla**. ^3
 - En ese muro hay un hueco muy adornado: el **mihrab**. ^4
+pre: Entras en una mezquita y ves un hueco muy adornado en un muro. ¿Para qué está? | Para saber hacia dónde rezar => Es el mihrab, y está en la quibla. | Para guardar una estatua => En una mezquita no hay imágenes para rezar. | Para lavarse antes de entrar => Eso se hace en el patio.
 ## La Alhambra
 % obra leones | m 12 60 76 20 azul fuente de los leones | m 30 28 45 22 ambar yeserías: encaje de yeso | l 50 100 50 62 rojo canal de agua
 - Por fuera, una fortaleza. Por dentro, un palacio de agua y yeso. ^0
@@ -597,6 +611,7 @@ idea: El techo pesa tanto que manda en todo lo demás.
 - Arcos de **medio punto**. ^2
 - Sobre el cruce de las naves, una torre: el **cimborrio**. ^3
 - Muros macizos. ^4
+pre: Una iglesia tiene muros muy gruesos y ventanas pequeñas. ¿Por qué no las hicieron grandes? | Porque el muro sujeta la bóveda => Si lo agujereas, se cae. | Porque no conocían el vidrio => Lo conocían, pero el muro mandaba. | Porque hacía demasiado sol => También es así en lugares fríos.
 ## Leer la planta de una iglesia
 % planta latina | m nave nave central | m laterales naves laterales | m transepto transepto | m crucero crucero | m girola girola
 - Desde el cielo, muchas iglesias son una **cruz latina**. ^0
@@ -635,6 +650,7 @@ idea: Sacaron los huesos del edificio fuera, y las paredes se volvieron luz.
 - Parte de la de arista. ^0
 - Usa arcos apuntados y añade **nervios** de piedra en los cruces. ^1
 - Los nervios llevan el peso a los cuatro pilares. ^2
+pre: En una catedral gótica los muros son casi todo vidrio. ¿Quién lleva el peso? | Los nervios y los pilares => Por eso el muro ya no hace falta. | Las propias vidrieras => El vidrio no aguanta nada. | El suelo de la nave => El peso tiene que bajar por algún sitio.
 ## Mira los arbotantes
 % obra notredame | m 60 47 24 28 rojo arbotantes | p 52 56 ambar rosetón | m 13 34 22 40 azul las dos torres
 - **Notre-Dame de París** por detrás y de lado, antes del incendio de 2019. ^0
@@ -678,6 +694,7 @@ idea: Un Cristo que no pestañea y, un siglo después, un profeta que sonríe.
 - **Maestro Mateo**: siglo XII, Santiago de Compostela. ^0
 - *Pórtico de la Gloria*: las figuras se miran, hablan y hasta sonríen. ^1
 - Es románico que ya anuncia el **gótico**. ^2
+pre: En un pórtico de piedra, dos profetas se sonríen y parecen charlar. ¿Qué está cambiando? | Que las figuras se relacionan => Así anuncia el Gótico el maestro Mateo. | Que la piedra se pinta => Ya se pintaba antes. | Que desaparecen los santos => Siguen ahí, solo que más humanos.
 ## Románico y Gótico, frente a frente
 % compara filas: Arco ; Techo ; Muro ; Figuras | [church] Románico: medio punto ; cañón y arista ; grueso, poca luz ; rígidas, simbólicas | [sparkles] Gótico: apuntado ; crucería ; vidrieras y arbotantes ; naturales, con emoción
 - Siglos XI y XII, y siglos XIII a XV. ^0
@@ -724,6 +741,7 @@ idea: En Italia aprenden a llorar. En Flandes, a contar los pelos del perro.
 - En el centro, el mundo entregado al placer. ^2
 - A la derecha, el castigo. ^3
 - Monstruos, instrumentos de música que torturan… Un aviso contra el pecado con una imaginación sin igual. ^4
+pre: Un cuadro del Bosco está lleno de bichos raros y placeres. ¿Qué quería conseguir? | Avisar contra el pecado => El final de la lectura es el infierno. | Animar a disfrutar => La tabla derecha dice lo contrario. | Retratar animales reales => Muchos son inventados.
 ## Flandes: el detalle
 % galeria arnolfini Van Eyck: el óleo lo ve todo ; descendimiento Van der Weyden: el dolor ocupa el cuadro ; delicias El Bosco: un sueño lleno de monstruos
 - En el siglo XV, en **Flandes**, el **óleo** permite capas finas y detalles de lupa. ^0
@@ -766,6 +784,7 @@ idea: Alguien traza unas líneas en una pared y la pared se abre.
 - Todas las líneas que se alejan van al mismo sitio: el **punto de fuga**. ^1
 - Las baldosas se van estrechando. ^2
 - Y las personas encogen con la distancia. Es la **perspectiva lineal**. ^3
+pre: Pintas una calle recta que se aleja. ¿Qué haces con las dos aceras? | Juntarlas en un punto => Es el punto de fuga. | Dibujarlas paralelas => Parecería un plano visto desde arriba. | Separarlas cada vez más => La calle se vería al revés.
 ## La primera pared que parece un hueco
 % obra trinidad | l 24 16 50 68 rojo & l 36 8 50 68 rojo & l 64 8 50 68 rojo & l 76 16 50 68 rojo punto de fuga :: A la altura de los ojos de quien mira | f 16 2 68 26 bóveda de cañón pintada | m 10 72 80 24 azul un esqueleto: «yo fui lo que tú eres»
 - **Masaccio**, hacia 1427. Es una pared lisa. ^0
@@ -805,6 +824,7 @@ idea: Una diosa sobre una concha, una sonrisa que no se deja atrapar y una sala 
 - El techo y las paredes señalan a la figura central. ^1
 - Los doce apóstoles reaccionan en cuatro grupos de tres. ^2
 - El centro es el único que no se altera. ^3
+pre: En «La última cena», todos se agitan menos uno. ¿Para qué sirve? | Para señalar a Cristo => Las líneas del techo también acaban en él. | Para señalar a Judas => Está entre los que se mueven. | Para llenar el espacio => Es la figura central: no rellena nada.
 ## La escuela de Atenas
 % obra atenas | l 8 14 50 48 rojo & l 92 14 50 48 rojo & l 26 80 50 48 rojo & l 74 80 50 48 rojo punto de fuga | z 40 36 20 26 :: Platón señala arriba, a las Ideas; Aristóteles, hacia el suelo, a lo real | p 44 64 ambar Heráclito, con los rasgos de Miguel Ángel | p 74 68 azul Euclides enseña geometría
 - **Rafael** reúne a todo el saber antiguo en una sala. ^0
@@ -851,6 +871,7 @@ idea: Dentro del bloque hay un gigante. Solo hay que quitar lo que sobra.
 - **Donatello**: el gran escultor del **Quattrocento**. Su *David* de bronce fue el primer desnudo grande y exento desde la Antigüedad. ^1
 - También suyo, el *Gattamelata*: un militar a caballo, como los emperadores romanos. ^1
 ! Decir que el *David* de Miguel Ángel ya ha vencido: está justo antes del combate.
+pre: Brunelleschi pierde el concurso de las puertas en 1401. ¿Qué gana Florencia con eso? | Un gran arquitecto => Se dedica a construir y levanta la cúpula. | Un gran pintor => No fue lo que le hizo famoso. | Unas puertas peores => Las de Ghiberti son una obra maestra.
 > Comparar una obra renacentista con otra barroca del mismo tema, como los David de Miguel Ángel y Bernini.
 parejas: Cada obra, con su autor | *Puertas del Paraíso* = Ghiberti ; *Gattamelata* = Donatello ; *Moisés* = Miguel Ángel ; cúpula de Florencia = Brunelleschi
 escribe: Compara el *David* de Donatello con el de Miguel Ángel. | Donatello: bronce, siglo XV, un muchacho tras la victoria, con la cabeza de Goliat ; Miguel Ángel: mármol, 1501-1504, antes del combate, en tensión ; Los dos son desnudos con contraposto, vuelta a lo clásico ; El de Miguel Ángel mide más de 5 m y fue símbolo de Florencia
@@ -881,6 +902,7 @@ idea: Del círculo perfecto de Bramante a la línea recta de El Escorial.
 - Lo empieza **Juan Bautista de Toledo** y lo termina **Juan de Herrera**. ^1
 - Todo gira alrededor de la iglesia. ^2
 - Tan sobrio que da nombre a un estilo: el **herreriano**. ^3
+pre: Un edificio enorme de granito casi no tiene adornos y sus torres acaban en pizarra. ¿Qué estilo es? | Herreriano => Viene de Juan de Herrera y El Escorial. | Plateresco => Llenaría la fachada de adornos finos. | Gótico => Buscaría altura y vidrieras.
 ## España, siglo XVI: de más a menos
 % galeria sanesteban Plateresco: la piedra como joya ; escorial Herrera: ni un adorno
 - **Plateresco**: primera mitad del XVI. Fachadas talladas como si fueran de **plata**. ^0
@@ -918,6 +940,7 @@ idea: Dibujo en Florencia, color en Venecia y una llama en Toledo.
 - Hacia 1500, Roma: se llega a la perfección. ^2
 - En Venecia, **Tiziano** construye con el **color**. ^3
 - Y cuando todo es perfecto, toca romperlo. ^4
+pre: En un cuadro no hay dibujo marcado: las formas salen de manchas de color. ¿De qué ciudad parece? | De Venecia => Tiziano construye con el color. | De Florencia => Allí manda el dibujo. | De Toledo => Allí trabaja El Greco, con cuerpos alargados.
 ## Manierismo: romper la medida
 % obra orgaz | m 8 3 84 42 lila cuerpos muy largos y espacio irreal | m 3 54 94 43 ambar abajo, retratos tranquilos
 - Hacia 1520, los artistas ya dominan la regla y la **fuerzan**. ^0
@@ -957,6 +980,7 @@ idea: El mismo David. Uno piensa; el otro ya está girando.
 - Media Europa se ha hecho protestante. La **Contrarreforma** quiere recuperar al creyente por el **sentimiento**. ^0
 - Los reyes absolutos usan el arte para impresionar. ^1
 - Resultado: escenas que parecen estar pasando delante de ti. ^2
+pre: ¿Por qué la Iglesia del siglo XVII pide cuadros tan emocionantes? | Para recuperar fieles => Es el arte de la Contrarreforma. | Para enseñar anatomía => El cuerpo es un medio para emocionar. | Para vender más cuadros => Los encargaba, no los vendía.
 ## Cuatro cambios
 % compara filas: Composición ; Líneas ; Luz ; Momento | [square] Renacimiento: equilibrio ; rectas ; repartida ; sereno | [tornado] Barroco: movimiento ; curvas ; claroscuro ; el más tenso
 - Si dudas entre los dos, usa esta lista. ^0
@@ -993,6 +1017,7 @@ idea: Los dedos se hacen hojas y el mármol parece temblar.
 - Ella pierde el sentido. ^3
 - La tela no describe el cuerpo: describe la **emoción**. ^4
 - Arquitectura, escultura y luz juntas: arte total. ^4
+pre: En el «Éxtasis de santa Teresa» la tela se arruga sin ninguna lógica. ¿Qué cuenta? | Lo que siente la santa => La tela describe la emoción, no el cuerpo. | El viento de la capilla => No sopla nada: es mármol. | La pobreza de la monja => No es ropa vieja, es movimiento.
 ## Miguel Ángel y Bernini: antes y durante
 % obra david-ma + david-b | m 34 12 24 18 ambar mira al enemigo: aún no se mueve | 2m 28 8 32 24 rojo aprieta los labios: ahora mismo
 - **Miguel Ángel** (Cinquecento): cuerpos enormes, fuerza contenida. A eso lo llamaron ***terribilità***. ^1
@@ -1033,6 +1058,7 @@ idea: Dos brazos de piedra que abrazan una plaza y una pared que respira.
 - Los dos son del **Barroco** romano, y rivales. ^0
 - **Bernini**: grande, claro, para multitudes. Columnata de San Pedro. ^0
 - **Borromini**: paredes curvas, espacios pequeños, geometría complicada. ^1
+pre: Una plaza enorme, con dos filas de columnas que se abren como brazos. ¿De quién es la idea? | De Bernini => Piensa en grande y para multitudes. | De Borromini => Prefiere los espacios pequeños y complicados. | De Palladio => Es del Renacimiento y construye villas.
 ## Churriguera: el altar que arde
 % dib 100 56 | poli papel 14,4 86,4 86,49 14,49 & caja 50 30 20 32 cielo | curva ambar 26,48 22,40 30,32 22,24 30,16 26,8 & curva ambar 74,48 78,40 70,32 78,24 70,16 74,8 & t 26 53 columna salomónica | caja 50 33 12 14 ambar & t 50 53 sagrario | poli ambar 30,8 50,2 70,8 :
 - **José Benito de Churriguera** (1692-1694): retablo mayor de **San Esteban**, en Salamanca. ^0
@@ -1073,6 +1099,7 @@ idea: Un rayo entra en una taberna. En Delft, una mujer echa leche en un cuenco.
 - Quiere ver su propia vida. Una cocina, una mañana. ^1
 - **Vermeer** convierte un gesto corriente en algo solemne. ^2
 - La luz es suave y todo está en calma. También esto es Barroco. ^3
+pre: En la Holanda del XVII casi no se pintan santos, y sí cocinas y cartas. ¿Por qué? | Porque paga la burguesía => Quiere ver su propia vida. | Porque lo ordena el rey => No había un rey que encargara arte. | Porque no sabían pintar figuras => Rembrandt y Vermeer lo hacían de sobra.
 ## Barroco: tres maneras de emocionar
 % galeria mateo Caravaggio: un rayo en la oscuridad ; magos Rubens: movimiento y riqueza ; noche-r Rembrandt: luz que sale de dentro
 - **Caravaggio**: **tenebrismo** y gente de la calle como santos. ^0
@@ -1120,6 +1147,7 @@ idea: De unos huevos friéndose a un cuarto lleno de aire.
 - La luz entra por dos sitios. ^4
 - Entre las figuras hay **aire**: lo lejano pierde color y contorno. ^5
 - Y Velázquez se pinta junto a la familia real: pintar es un oficio noble. ^5
+pre: En «Las meninas», el espejo refleja a los reyes. ¿Dónde tendrían que estar? | Donde estás tú => Delante del cuadro, posando o entrando. | Detrás del lienzo => Entonces no se reflejarían. | En la puerta del fondo => Allí está el aposentador.
 ## Las hilanderas
 % obra hilanderas | f 2 26 98 72 delante, un taller de tapices | f 30 14 38 40 detrás, un mito: Aracne reta a la diosa Atenea | p 25 55 rojo la rueca gira tan deprisa que no se ven los radios
 - Parece una escena de trabajo. ^1
@@ -1164,6 +1192,7 @@ idea: Lágrimas de cristal, monjes de blanco y un limón que casi se huele.
 - **Alonso Cano** (siglo XVII): Granada. Pintor, escultor y arquitecto; belleza delicada. *Inmaculada* del facistol. ^1
 - **Luisa Roldán**, «la Roldana»: primera escultora de cámara del rey en España. ^2
 - **Francisco Salzillo** (siglo XVIII): Murcia. Pasos de Semana Santa, entre el Barroco y el Rococó. *La oración en el huerto*. ^2
+pre: Una talla de Cristo tiene ojos de cristal y heridas muy realistas. ¿Qué busca? | Que quien reza se conmueva => Es el realismo de Gregorio Fernández. | Que se vea bien la madera => La cubren de pintura. | Que recuerde a Grecia => Allí el rostro no sufre.
 ## España: verdad y dulzura
 % galeria meninas Velázquez: pinta el aire ; murillo Murillo: la Inmaculada que sube ; murillo-n Murillo: niños de la calle
 - **Velázquez**: de sombras duras en Sevilla a manchas sueltas en la corte. **Perspectiva aérea**: lo lejano se ve borroso. ^0
@@ -1201,6 +1230,7 @@ idea: Un zapato que vuela en un columpio. Veinte años después, tres espadas en
 - **Neoclasicismo**, siglo XVIII: razón, columnas griegas y edificios públicos. ^0
 - **Juan de Villanueva**: *Museo del Prado*, pensado para las ciencias, y el Observatorio de Madrid. ^0
 - El **Rococó**, justo antes, era lo contrario: salones con espejos, curvas y conchas. ^0
+pre: Después de tanta concha y tanto espejo, vuelven las columnas griegas. ¿Qué idea hay detrás? | La razón => El siglo ilustrado quiere orden y utilidad. | La fe => Eso movía al Barroco. | El sentimiento => Eso llega con el Romanticismo.
 ## Neoclasicismo: el deber
 % obra horacios | m 4 30 36 64 azul tres hermanos juran | m 38 24 24 68 ambar el padre, con las espadas | m 62 52 36 42 rojo las mujeres, hundidas | l 4 42 48 38 blanco líneas rectas y duras & l 96 56 62 84 rojo líneas curvas y caídas
 - Juran vencer o morir por Roma. ^1
@@ -1240,6 +1270,7 @@ idea: Una balsa a la deriva, un hombre ante la niebla y nadie que pida calma.
 % obra caminante | m 38 33 23 36 ambar de espaldas: miras con él | m 0 28 98 40 azul naturaleza sin límites
 - **Friedrich** no enseña la cara. Te pone en su lugar. ^1
 - La naturaleza es inmensa y él, diminuto: eso es lo **sublime**. ^2
+pre: Un hombre de espaldas mira un mar de niebla. ¿Qué te hace sentir Friedrich? | Lo pequeño que eres => Es lo sublime: la naturaleza te supera. | Lo rico que es él => No importa quién sea: por eso no se le ve la cara. | Lo fácil que es subir => El cuadro no va de deporte.
 ## Romanticismo: la emoción manda
 % galeria libertad Delacroix: color y revolución ; caminante Friedrich: tú ante lo inmenso ; turner Turner: la luz se come el tren ; heno Constable: el campo de verdad
 - Primera mitad del XIX: libertad, pasión, naturaleza y lugares lejanos. ^0
@@ -1277,6 +1308,7 @@ idea: Empieza con una sombrilla al sol y acaba con un dios que se come a su hijo
 - En los grabados de *Los caprichos* critica la superstición y el abuso. ^1
 - Cuando la razón duerme, llegan los monstruos. ^3
 - Es una idea ilustrada, pero la imagen ya es otra cosa: el mundo interior. ^3
+pre: «El sueño de la razón produce monstruos». ¿Qué defiende Goya con esa frase? | Que hay que razonar => Es una idea ilustrada: la superstición crece si la razón duerme. | Que hay monstruos => Los monstruos son la superstición y el abuso. | Que dormir es malo => El sueño es una metáfora.
 ## El 3 de mayo
 % obra tresmayo | f 20 34 30 46 una camisa blanca, los brazos en cruz | m 46 40 52 48 azul soldados sin rostro | m 56 66 10 14 ambar el farol | m 2 72 40 22 rojo los que ya han caído | l 46 47 34 45 blanco fusiles en fila
 - **1808**: los franceses fusilan a gente de Madrid. ^0
@@ -1320,6 +1352,7 @@ idea: Dos hombres pican piedra en un cuadro del tamaño de un rey.
 - Recogen las espigas que han quedado. ^1
 - La abundancia está detrás, y es de otros. ^2
 - Les da el peso de una estatua. ^2
+pre: En «Las espigadoras» hay un montón de trigo, pero muy al fondo. ¿Qué denuncia? | Que la riqueza es de otros => Ellas recogen lo que ha sobrado. | Que la cosecha ha sido mala => Al fondo hay abundancia. | Que trabajan despacio => Tienen el peso de una estatua, no la culpa.
 ## Manet: el puente
 % obra olympia | f 18 16 22 26 te mira sin vergüenza | m 14 34 68 32 ambar casi sin sombras: pintura plana | m 60 10 28 50 azul su criada le trae flores de un cliente
 - Un desnudo más… salvo que no es una diosa. ^0
@@ -1352,6 +1385,7 @@ idea: Un tubo de pintura en el bolsillo, un tren y el sol sobre el agua.
 - No pinta el agua: pinta el **reflejo**. ^2
 - Un crítico se burló del título. De ahí sale el nombre **impresionismo**. ^3
 - En el grupo están también **Renoir**, **Degas** y **Berthe Morisot**. ^3
+pre: Te acercas a un Monet y solo ves manchas. ¿Qué tienes que hacer? | Alejarte => El ojo junta las manchas y aparece el sol. | Buscar el dibujo => No hay contornos: hay luz. | Leer el título => «Impresión» confirma que no cuenta detalles.
 ## Un instante de luz
 % galeria olympia Manet: escándalo y manchas planas ; impresion Monet: la luz de un minuto ; galette Renoir: sol entre las hojas ; cuna Morisot: la vida en casa
 - **Manet** no es del todo impresionista: es quien les abre camino. ^0
@@ -1398,6 +1432,7 @@ idea: Puntos, remolinos, cilindros y suelos rojos. Cada cual por su camino.
 - No busca la luz del momento. Busca la **estructura**. ^1
 - «Trata la naturaleza por el cilindro, la esfera y el cono», aconsejó en una carta. ^2
 - **Picasso** lo mirará muy bien: de aquí sale el cubismo. ^2
+pre: Cézanne pinta una montaña como si fuera de bloques. ¿Quién aprenderá de él? | Picasso => De ahí sale el cubismo. | Monet => Es anterior, y busca la luz. | Dalí => Le interesan los sueños.
 ## Gauguin: color plano
 % obra gauguin | f 72 30 27 66 un bebé: ¿de dónde venimos? | f 48 0 18 98 en el centro, la vida: ¿quiénes somos? | f 0 44 22 54 una anciana: ¿adónde vamos?
 - Se va a **Tahití** buscando un mundo que no exista ya en Europa. ^0
@@ -1436,6 +1471,7 @@ idea: Uno pule hasta que no queda huella. El otro deja todas las suyas.
 - La postura está forzada para crear tensión. ^1
 - Piensa hasta con los músculos. ^3
 - Con él trabaja **Camille Claudel**, escultora con obra propia. ^3
+pre: Pasas la mano por un bronce de Rodin y notas bultos y huellas. ¿Es que está sin acabar? | No: la luz tropieza ahí => Así la figura parece viva. | No: es muy antiguo => Es del siglo XIX. | Sí: murió antes => La dejaba así a propósito.
 ## Mármol frío, bronce vivo
 % galeria psique Canova: piel lisa y equilibrio ; burgueses Rodin: cada uno con su miedo ; pensador Rodin: la fuerza está en las marcas ; madura Camille Claudel: la vida se va
 - **Antonio Canova**: **Neoclasicismo**. Mármol pulido, calma, mitología. ^0
@@ -1471,6 +1507,7 @@ idea: Trescientos metros de hierro a la vista y un esqueleto que aguanta doce pi
 - El **Reliance Building**, terminado en 1895. ^0
 - Mira cuánta ventana y qué poco muro. ^1
 - **Louis Sullivan** lo resume: «la forma sigue a la función». ^1
+pre: «La forma sigue a la función». ¿Qué quitaría Sullivan de un edificio? | Lo que no sirve para nada => La forma sale del uso. | Las ventanas grandes => Dan luz a las oficinas: cumplen una función. | El esqueleto de acero => Es lo que lo sostiene.
 ## Hierro y vidrio
 % galeria cristal Paxton: piezas de fábrica ; eiffel Eiffel: 300 metros de aire ; reliance Chicago: el rascacielos
 - **Arquitectura del hierro**, siglo XIX: estaciones, mercados y pabellones. Rápida, barata y llena de luz. ^0
@@ -1502,6 +1539,7 @@ idea: Columnas como árboles y un tejado que parece un dragón.
 - **Antoni Gaudí**: Barcelona. Arcos parabólicos y ***trencadís***, mosaico de trozos. ^1
 - *Casa Batlló*, *La Pedrera*, *Park Güell*, *Sagrada Familia*. ^2
 ! Decir que la fachada de la Casa Milà sostiene el edificio: detrás hay pilares.
+pre: Las columnas de un edificio se abren arriba como ramas. ¿Qué estilo es? | Modernismo => Copia las formas de la naturaleza. | Neoclasicismo => Copia las columnas griegas. | Funcionalismo => Quitaría las curvas que no hacen falta.
 clasifica: ¿Gaudí o torre Eiffel? | Gaudí: curvas, cerámica, formas de plantas ; Torre Eiffel: piezas en serie, hierro a la vista, remaches
 escribe: Comenta la Sagrada Familia, de Gaudí. | Barcelona, desde 1882; Gaudí la dirige desde 1883 ; Columnas inclinadas que se ramifican como árboles, sin arbotantes ; Formas de la naturaleza y simbolismo cristiano en las fachadas ; Modernismo: une estructura, luz y artes decorativas
 * ¿Qué es el *trencadís*? | mosaico de trozos => De cerámica rota. | un arco apuntado => Es gótico. | una bóveda de hierro => No es eso.
@@ -1536,13 +1574,14 @@ idea: Una cámara copia mejor. ¿Entonces? Un cielo que grita y una cara verde.
 - Alemania. Deforma y usa colores ácidos para contar lo que se **siente**. ^1
 - ***Die Brücke***, «El puente»: Dresde, 1905. **Kirchner**. ^1
 - ***Der Blaue Reiter***, «El jinete azul»: Múnich, 1911. **Kandinsky** y **Franz Marc**. ^2
+pre: Una calle de Berlín pintada con caras verdes y picudas. ¿Qué quiere contar Kirchner? | Su malestar en la ciudad => El color y la forma dicen lo que siente. | El color real de las caras => Nadie las tiene verdes. | La moda de aquel año => Los trajes son lo de menos.
 ## Fauvismo: el color se suelta
 % dib 100 56 | fig a 24 26 38 papel cabeza & t 24 51 color de la piel | caja m 74 26 40 42 naranja & caja n 74 41 40 12 rosa & fig b 74 27 36 verde cabeza & t 74 51 color que yo elijo
 - Una cara se pinta del color de la cara. ¿Por qué? ^0
 - **Matisse** usa verde, naranja o rosa si el cuadro lo pide. El color deja de describir. ^1
 - Un crítico los llamó *fauves*, **fieras**. Les encantó. ^1
 ## Fauvismo: el color no obedece
-% dib 100 56 | bola 30 26 15 tierra & bola 25 23 1.6 tinta & bola 35 23 1.6 tinta & linea 25 32 35 32 tinta & t 30 50 color real | bola 72 26 15 verde & forma rosa 72,11 84,18 87,28 82,38 72,41 & bola 67 23 1.6 azul & bola 77 23 1.6 azul & linea 67 32 77 32 rojo & t 72 50 color que se siente
+% dib 100 56 | bola 30 26 15 tierra & bola 25 23 1.6 tinta & bola 35 23 1.6 tinta & +linea 25 32 35 32 tinta & t 30 50 color real | bola 72 26 15 verde & +forma rosa 72,11 84,18 87,28 82,38 72,41 & bola 67 23 1.6 azul & +bola 77 23 1.6 azul & +linea 67 32 77 32 rojo & t 72 50 color que se siente
 - París, **1905**. Un crítico los llamó *fauves*, «fieras». ^1
 - Color puro, plano y **arbitrario**: una cara puede ser verde. ^1
 - **Henri Matisse**: *La danza*, *La alegría de vivir*. También Derain y Vlaminck. ^1
@@ -1581,6 +1620,7 @@ idea: Una taza vista por todos sus lados y un perro con veinte patas.
 - Dos rostros recuerdan a la **escultura ibérica**. ^1
 - Dos parecen **máscaras** africanas. ^2
 - No hay fondo ni profundidad. Es la puerta del cubismo. ^2
+pre: En «Las señoritas de Avignon», dos rostros parecen máscaras. ¿De dónde las toma Picasso? | Del arte africano => Le interesaba su fuerza, no copiar la realidad. | Del arte egipcio => Las caras no siguen la ley de frontalidad. | Del teatro griego => No son máscaras de tragedia.
 ## Futurismo: pintar la prisa
 % dib 100 56 | linea 4 44 96 44 tierra & fig a 24 32 24 gris caballo | fig b 38 32 24 lila caballo | fig c 52 32 24 rosa caballo | fig d 66 32 24 rojo caballo & corre rojo 9 40 10,12 90,8 & corre ambar 9 40 10,17 90,15 & t 50 51 una figura, muchos instantes
 - Italia, 1909. Los **futuristas** adoran las máquinas y la velocidad. ^0
@@ -1619,6 +1659,7 @@ idea: Un color que suena y una regla que lo ordena todo.
 - Rojo, azul, amarillo. ^3
 - Horizontal y vertical. ^4
 - Los tamaños no son iguales, y aun así está en equilibrio. ^4
+pre: Un cuadro de Mondrian tiene un gran cuadro rojo y uno azul muy pequeño. ¿Cómo logra el equilibrio? | Compensando tamaño, color y lugar => No necesita simetría. | Poniendo todo en el centro => El peso suele estar en los lados. | Usando los mismos tamaños => Son distintos a propósito.
 ## Abstracción: sin parecido
 % galeria arbol-r Todavía es un árbol ; arbol-g Ya son curvas ; arbol-f Casi no queda árbol ; mondrian Solo líneas y color
 - **Kandinsky**: hacia 1910 pinta con colores y formas, como si fuera música. ^0
@@ -1656,6 +1697,7 @@ idea: Un urinario en una exposición y unos relojes que se derriten.
 - Los surrealistas pintan objetos normales… ^1
 - …en lugares imposibles. **Dalí** ablanda los relojes en *La persistencia de la memoria*. ^2
 - **Miró** inventa un alfabeto de estrellas, lunas y pájaros. ^2
+pre: Un reloj blando cuelga de una rama. ¿Por qué inquieta tanto? | Porque es un objeto normal => Lo raro es verlo donde no debe, como en un sueño. | Porque está mal pintado => Está pintado con todo detalle. | Porque es abstracto => Se reconoce perfectamente.
 ## Surrealismo: lo que sueñas
 % dib 100 56 | poli papel 0,40 100,40 100,56 0,56 & linea 0 40 100 40 gris | caja 51 25 18 30 azul & ico 51 22 7 papel cloud & t 80 24 una puerta al cielo | fig 20 39 22 rojo persona & ico 20 32 6 ambar moon & t 80 34 ¿y su cabeza?
 - París, **1924**: manifiesto de **André Breton**. Se apoya en **Freud** y el inconsciente. ^0
@@ -1701,6 +1743,7 @@ idea: Casi ocho metros de blanco, negro y gris. Y ni una sola bomba.
 - La República le había encargado un mural para la **Exposición Internacional de París**. ^2
 - No pinta aviones ni bombas. Pinta el dolor. Por eso sirve para cualquier guerra. ^3
 ! Describir el *Guernica* sin explicar el bombardeo de 1937 ni la Exposición de París.
+pre: El «Guernica» no enseña aviones ni bombas. ¿Qué gana con eso? | Que vale para cualquier guerra => Pinta el dolor, no un hecho concreto. | Que nadie sepa de qué va => El título lo dice. | Que sea más alegre => Es un cuadro de gritos.
 escribe: Comenta el *Guernica*. | Óleo de gran tamaño, 1937, para el pabellón español de la Exposición de París ; Denuncia el bombardeo de Guernica del 26 de abril ; Blanco, negro y grises; planos rotos del Cubismo y dolor expresionista ; Madre con el hijo, caballo, toro y lámpara: es símbolo contra toda guerra
 * ¿Por qué está en blanco, negro y gris? | recuerda a un periódico => Y al luto. | faltaba pintura de color => Fue una decisión. | se borró con el tiempo => Era así desde el principio.
 * ¿Quién encargó el mural a Picasso? | la República => Para la Exposición de París. | el ejército de Franco => Era el otro bando. | el museo del Prado => Estuvo allí después.
@@ -1738,6 +1781,7 @@ idea: Una casa sobre pilares y otra encima de una cascada.
 - Terrazas que salen al aire, los **voladizos**. ^2
 - Eso es arquitectura **orgánica**: edificio y naturaleza, juntos. ^3
 - **Mies van der Rohe** va a lo contrario: acero, vidrio y nada más. «Menos es más». Su Pabellón de Barcelona es de 1929. ^3
+pre: Una casa es una caja de acero y vidrio, sin un solo adorno. ¿Quién la firma? | Mies van der Rohe => «Menos es más». | Frank Lloyd Wright => Buscaría unirla con la roca y el agua. | Antoni Gaudí => Llenaría la casa de curvas.
 ## Siglo XX: máquina o paisaje
 % galeria bauhaus Gropius: vidrio y función ; cascada Wright: la casa y el río ; gugg Gehry: titanio que se mueve
 - **Gropius**: funda la **Bauhaus**. Planta libre y muros de vidrio. ^0
@@ -1772,7 +1816,7 @@ fin: Racionalismo del siglo XX, cinco puntos y una obra.
 # arte-actual | El arte después de 1945 | El siglo XX
 idea: Pintura que gotea, latas de sopa repetidas y un museo con escamas.
 ## Después de 1945
-% dib 100 56 | caja a 14 24 20 30 papel & curva tinta 6,14 12,20 8,28 16,30 20,18 14,12 8,24 18,34 22,26 10,36 & curva rojo 6,30 14,16 20,24 9,20 20,35 & t 14 45 Pollock: gotea | caja b 38 24 20 30 naranja & caja c 38 17 16 11 rojo & caja d 38 31 16 9 ambar & t 38 45 Rothko: flota | caja e 57.5 17 9 14 rosa & caja f 68 17 9 14 cian & caja g 57.5 32 9 14 lima & caja h 68 32 9 14 ambar & ico i 57.5 17 3.5 papel soup & ico j 68 17 3.5 papel soup & ico k 57.5 32 3.5 papel soup & ico l 68 32 3.5 papel soup & t 63 45 Warhol: repite | caja o 88 12 14 5 gris & caja p 88 21 14 5 gris & caja q 88 30 14 5 gris & caja r 88 39 14 5 gris & t 88 45 Judd: menos
+% dib 100 56 | caja a 14 24 20 30 papel & +curva tinta 6,14 12,20 8,28 16,30 20,18 14,12 8,24 18,34 22,26 10,36 & +curva rojo 6,30 14,16 20,24 9,20 20,35 & t 14 45 Pollock: gotea | caja b 38 24 20 30 naranja & caja c 38 17 16 11 rojo & caja d 38 31 16 9 ambar & t 38 45 Rothko: flota | caja e 57.5 17 9 14 rosa & caja f 68 17 9 14 cian & caja g 57.5 32 9 14 lima & caja h 68 32 9 14 ambar & ico i 57.5 17 3.5 papel soup & ico j 68 17 3.5 papel soup & ico k 57.5 32 3.5 papel soup & ico l 68 32 3.5 papel soup & t 63 45 Warhol: repite | caja o 88 12 14 5 gris & caja p 88 21 14 5 gris & caja q 88 30 14 5 gris & caja r 88 39 14 5 gris & t 88 45 Judd: menos
 - El centro del arte pasa de París a **Nueva York**. ^0
 - **Expresionismo abstracto**: Pollock pinta caminando sobre el lienzo. ^0
 - Rothko, con manchas inmensas que invitan al silencio. ^1
@@ -1784,6 +1828,7 @@ idea: Pintura que gotea, latas de sopa repetidas y un museo con escamas.
 - El centro del arte pasa de París a **Nueva York**. ^0
 - **Pollock** pinta en el suelo, dejando caer la pintura: ***dripping***. ^0
 - **Andy Warhol** repite latas de sopa y retratos con **serigrafía**: el arte como producto. ^1
+pre: Warhol repite cincuenta veces la misma lata de sopa. ¿Qué dice sobre el arte? | Que también es un producto => Se fabrica en serie, como la sopa. | Que tiene que ser único => Lo repite a propósito. | Que ya no sabe pintar => Venía del dibujo publicitario.
 ## Bilbao, 1997
 % obra gugg | m 4 46 46 28 ambar titanio que cambia con la luz | m 32 28 34 24 azul volúmenes que chocan, dibujados con ordenador | p 45 84 rojo «Maman», de Louise Bourgeois
 - **Frank Gehry** levanta el **Guggenheim** junto a la ría. ^0
@@ -1823,6 +1868,7 @@ idea: Se pinta pintando. No hay mejor respuesta.
 - Un pintor solo podía imaginarla. **Artemisia Gentileschi** puede hacer algo que ninguno puede. ^1
 - Pintarse a sí misma como la Pintura. ^3
 - Fue la primera mujer admitida en la Academia de Florencia. ^3
+pre: Artemisia se retrata a sí misma como la Pintura. ¿Por qué ningún hombre podía hacerlo? | Porque la Pintura era una mujer => Ellos la imaginaban; ella podía serlo. | Porque estaba prohibido => Los autorretratos eran habituales. | Porque no sabían pintar mujeres => Las pintaban a todas horas.
 ## La misma historia, dos miradas
 % obra judit-c + judit-a | l 38 50 72 60 azul lejos, brazos estirados & 2l 30 40 82 24 rojo encima, con todo el peso | f 68 10 14 28 & 2f 70 8 22 26 | m 82 18 18 58 azul la criada mira & 2m 18 2 30 46 rojo la criada sujeta
 - **Judit** mata al general **Holofernes** para salvar a su pueblo. A la izquierda, Caravaggio; a la derecha, Artemisia. ^0
@@ -1868,6 +1914,7 @@ idea: Barro, reinas, cunas y un hueco entre dos manos.
 - **Berthe Morisot** estuvo en casi todas las exposiciones del grupo. ^0
 - **Mary Cassatt** mira desde arriba, como en las estampas japonesas. ^1
 - La vida íntima también es un gran tema. ^1
+pre: Berthe Morisot casi no pinta cafés ni bulevares. ¿Por qué? | Porque no podía ir sola => Pinta el mundo que sí tenía permitido. | Porque no le gustaba París => Vivía y exponía allí. | Porque no era impresionista => Estuvo en casi todas las exposiciones del grupo.
 ## Camille Claudel
 % obra madura | m 16 2 48 72 azul la vejez se lleva al hombre | m 60 42 32 38 ambar la juventud suplica | z 52 36 22 22 :: Entre las manos, un hueco: ya no se tocan
 - *La edad madura*. ^0
@@ -1907,6 +1954,7 @@ idea: Una araña enorme que cuida y un grupo de gorilas que cuenta cuadros.
 - Diosa, Virgen, musa… casi siempre por hombres y para hombres. ^1
 - Pregúntate qué hace en el cuadro: ¿actúa o solo se deja mirar? ^2
 - Con *Olympia*, de Manet, algo cambia. Quien mira, se siente mirado. ^3
+pre: En un cuadro, una mujer desnuda te mira fijamente a los ojos. ¿Qué cambia? | Que quien mira se siente mirado => Es lo que hizo «Olympia». | Que deja de ser un desnudo => Lo sigue siendo, pero ya no es pasivo. | Que la ha pintado una mujer => La pintó Manet.
 ## Contar cuántas hay
 % barras % | Desnudos que son de mujeres 85 ; Artistas que son mujeres 5
 - **Guerrilla Girls**, un grupo con máscaras de gorila, contó en 1989 lo que había en las salas de arte moderno del museo Metropolitano de Nueva York. ^0
@@ -1941,6 +1989,7 @@ idea: Horas de sol para una mancha. Un siglo después, una foto que mueve a un p
 - 1878. Una pregunta: ¿hay un momento en que el caballo no toca el suelo? ^0
 - **Muybridge** pone doce cámaras en fila. ^1
 - Mira la cuarta: **vuela**. Y al pasar las fotos deprisa… el caballo se mueve. Está a punto de nacer el cine. ^2
+pre: Muybridge coloca doce cámaras en fila junto a un caballo. ¿Qué inventa sin querer? | El principio del cine => Fotos seguidas que, pasadas deprisa, se mueven. | La fotografía en color => Son en blanco y negro. | El retrato => Se hacía desde mucho antes.
 ## Una foto que cambió algo
 % obra lange | f 26 8 42 44 la preocupación, en un gesto | m 2 20 22 40 azul & m 66 10 32 40 azul los niños esconden la cara
 - Estados Unidos, 1936. **Dorothea Lange** retrata a una madre sin trabajo. ^0
@@ -1972,6 +2021,7 @@ idea: Una cara que no cambia y tú, que ves en ella hambre o pena.
 - **Primer plano**: qué siente. ^1
 - **Picado**, desde arriba: alguien pequeño y débil. ^2
 - **Contrapicado**, desde abajo: alguien que manda. ^3
+pre: La cámara mira a un niño desde muy arriba. ¿Qué te hace pensar de él? | Que está indefenso => El picado hace pequeño. | Que tiene mucho poder => Eso lo da el contrapicado. | Que está muy lejos => Eso lo da un plano general.
 ## El montaje: 1 + 1 = 3
 % dib 100 56 | fig a 17 14 23 azul cabeza & t 33 14 + & ico b 47 14 9 ambar soup & t 61 14 = & t 80 14 tiene hambre | fig c 17 41 23 azul cabeza & t 33 41 + & ico d 47 41 9 rojo flower-2 & t 61 41 = & t 80 41 está triste
 - Una cara sin expresión y un plato de sopa. ¿Qué piensas? ^0
@@ -2009,6 +2059,7 @@ idea: Alguien dibujó también las calles. Y alguien tiene que cuidarlas.
 - Londres, 1851. **Joseph Paxton** construía invernaderos. ^0
 - Fabrica las piezas y las monta en unos meses. ^1
 - Un edificio que se arma y se desarma: de hecho, lo trasladaron. ^2
+pre: El Crystal Palace se levanta en unos meses. ¿Qué truco usa Paxton? | Piezas iguales hechas en fábrica => Solo hay que montarlas. | Muchísima piedra tallada => Es de hierro y vidrio. | Un edificio que ya existía => Lo hizo nuevo, como un gran invernadero.
 ## Conservar y restaurar
 % dib 100 56 | fig a 18 26 40 tierra anfora & bola h 22 33 5 claro & t 18 51 rota | fig b 50 26 40 tierra anfora & bola i 54 33 5 papel & t 50 51 se nota: bien | fig c 82 26 40 tierra anfora & t 82 51 parece nueva: mal
 - Ha aparecido una pieza rota. **Conservar** es que no se dañe más. ^0

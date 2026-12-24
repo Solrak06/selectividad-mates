@@ -18,6 +18,7 @@ idea: Dos mares, un estrecho y una puerta a África. El sitio explica media hist
 - **Globalización**: productos, dinero, personas e ideas circulan por todo el mundo. ^0
 - **A favor**: más clientes para lo que se produce aquí. ^1
 - **En contra**: se depende de fuera para la energía o los chips. ^2
+pre: Una fábrica de coches española para porque no llegan chips de Asia. ¿Qué cara de la globalización es? | La dependencia => Lo que falla lejos se nota aquí. | El mercado más grande => Eso es lo bueno: más clientes. | La deslocalización => La fábrica no se ha ido a otro país.
 ## Medir si se vive bien
 % capas [heart] Vivir muchos años => esperanza de vida ; [graduation-cap] Aprender => años de estudio ; [coins] Tener ingresos => renta por habitante ; [trending-up] IDH => un número entre 0 y 1
 - El **PIB por habitante** solo mide dinero. ^2
@@ -62,6 +63,7 @@ idea: Seis países que no querían otra guerra. Hoy son veintisiete y comparten 
 - El **Parlamento** lo vota la ciudadanía. El **Consejo de la UE** reúne a los ministros. ^1
 - El **Tribunal de Justicia** interpreta las leyes europeas. ^3
 - Por encima, el **Consejo Europeo**: los presidentes marcan el rumbo. ^3
+pre: Los ministros de Agricultura de los 27 se reúnen para votar una norma. ¿Dónde están? | En el Consejo de la UE => Reúne a los ministros de cada asunto. | En el Consejo Europeo => Ahí van los presidentes a marcar el rumbo. | En la Comisión => La Comisión propone la norma.
 ## El dinero que iguala
 % dib 100 56 | caja a 26 18 30 14 azul regiones ricas & caja b 26 40 30 9 naranja regiones pobres | caja f 74 28 26 18 ambar fondos europeos & flecha 42 20 59 25 azul | quita b & flecha 60 33 43 40 verde & caja b2 26 40 30 14 verde carreteras, empresas, cursos :: La distancia se acorta
 - Hay regiones muy ricas y regiones con pocas oportunidades. ^0
@@ -106,6 +108,7 @@ idea: Cajas dentro de cajas. Cada una con su gobierno y sus tareas.
 - El Estado se reserva las relaciones internacionales, la defensa y las aduanas. ^0
 - Las comunidades gestionan **sanidad** y **educación**. ^1
 - El ayuntamiento, el agua, la basura y el transporte urbano. ^2
+pre: Quieres quejarte porque hay lista de espera en el hospital. ¿A quién le toca? | A la comunidad autónoma => Gestiona la sanidad y la educación. | Al ayuntamiento => Se ocupa del agua, la basura y los autobuses. | A la Unión Europea => No lleva los hospitales.
 ## De dónde sale el dinero
 % atlas es | z ambar España & ley ambar régimen común | z rojo País Vasco, Navarra & ley ambar régimen común ; rojo régimen foral
 - **Régimen común**: el Estado recauda la mayoría de los impuestos y cede una parte. ^0
@@ -161,6 +164,7 @@ idea: Un mapa oscuro por los bordes, un punto en el centro y mucho blanco alrede
 - **Valle del Ebro**: une Cataluña con el País Vasco. ^1
 - **Madrid**: capital política y financiera. ^2
 - Pierden peso el interior y el oeste. ^2
+pre: Una empresa busca sede entre Barcelona y Bilbao, bien comunicada con las dos. ¿Qué eje le conviene? | El valle del Ebro => Une Cataluña con el País Vasco. | El eje mediterráneo => Sigue la costa y se aleja de Bilbao. | El interior del oeste => Es la zona que pierde peso.
 ## Cómo medir la desigualdad
 % compara filas: Qué dice ; Ejemplos | [coins] Económicos: Cuánta riqueza hay ; PIB por habitante, paro | [heart] Sociales: Cómo se vive ; Esperanza de vida, médicos
 - Un **indicador** es un número que permite comparar territorios. ^0
@@ -193,7 +197,7 @@ idea: Un mapa encoge el mundo sin mentir. Una definición hace lo mismo con una 
 - La segunda evita la confusión: «…que une puntos con la misma **altitud**». ^1
 - La tercera demuestra que lo entiendes. Con dos o tres líneas basta. ^2
 ## Situar un punto en la Tierra
-% dib 100 56 | bola 34 29 22 cielo | linea 12 29 56 29 rojo & t 70 29 ecuador | linea 34 7 34 51 azul & t 34 3.5 Greenwich | bola 46 17 1.8 ambar & cota 46 18.5 46 28.5 rojo & t 68 21 latitud | cota 35 17 44.5 17 azul & t 66 12 longitud
+% dib 100 56 | bola 34 29 22 cielo | +linea 12 29 56 29 rojo & t 70 29 ecuador | +linea 34 7 34 51 azul & t 34 3.5 Greenwich | bola 46 17 1.8 ambar & +cota 46 18.5 46 28.5 rojo & t 68 21 latitud | +cota 35 17 44.5 17 azul & t 66 12 longitud
 - El **ecuador** parte la Tierra en norte y sur. ^1
 - El **meridiano de Greenwich** la parte en este y oeste. En España pasa por Castellón. ^2
 - **Latitud**: cuánto te alejas del ecuador. De 0° a 90°, norte o sur. ^3
@@ -264,6 +268,7 @@ idea: Una llanura alta, montañas alrededor, dos valles hundidos y dos archipié
 - Al noroeste, el **Macizo Galaico-Leonés**. ^1
 - Al norte, la **Cordillera Cantábrica**; al este, el **Sistema Ibérico**. ^3
 - Al sur, **Sierra Morena**: más un escalón que una sierra. ^4
+pre: Viajas de Madrid a Santander. ¿Qué montañas cruzas justo antes de ver el mar? | La Cordillera Cantábrica => Cierra la Meseta por el norte. | El Sistema Ibérico => La cierra por el este. | Sierra Morena => La cierra por el sur.
 ## Lo que queda fuera
 % atlas fis | m lila Pirineos | M lila Cordilleras Béticas & T 37.95,-1.6 Béticas | m lila Cordillera Costero-Catalana = Costero-Catalana | a cian depebro : Depresión del Ebro | a cian depguadalquivir & e 37.55,-8.1 Depresión del Guadalquivir
 - **Pirineos** y **Béticas** son las cordilleras más altas de la Península. ^1
@@ -311,6 +316,7 @@ idea: Una montaña vieja y gastada recibe un empujón. Lo blando se dobla y lo d
 - **Silícea**: el oeste, con granito y pizarra. Es la más antigua. ^1
 - **Caliza**: dibuja una **Z al revés**, de los Pirineos al Ibérico y a las Béticas. ^2
 - El mapa es aproximado: sirve para recordar la forma. ^2
+pre: Una casa de pueblo está hecha con bloques de granito del lugar. ¿Dónde es más probable que esté? | En Galicia => El oeste es la zona silícea. | En la costa de Alicante => Allí manda la caliza. | En el centro del valle del Ebro => Allí manda la arcilla.
 ## Se dobla o se rompe
 % dib 100 56 | curva azul 4,20 14,12 24,20 34,28 44,20 & curva naranja 4,26 14,18 24,26 34,34 44,26 & t 14 6 anticlinal & t 34 41 sinclinal | poli tierra 54,18 73,18 69,40 54,40 & poli tierra 75,26 96,26 96,48 71,48 & t 75 52 falla | flecha 62 14 62 6 verde & flecha 88 14 88 22 rojo
 - La roca blanda se **pliega**. Hacia arriba, **anticlinal**; hacia abajo, **sinclinal**. ^0
@@ -346,6 +352,7 @@ idea: Bolas, cuevas y zanjas. Dime la forma y te digo la roca.
 % compara filas: Dónde ; Formas | [droplets] Arcillosa: Depresiones y centro de la Meseta ; Campiñas y cárcavas | [flame] Volcánica: Canarias, Olot, Campo de Calatrava ; Conos, malpaís, calderas
 - En la arcilla, la lluvia torrencial abre zanjas profundas: las **cárcavas**. ^0
 - En Canarias, la lava solidificada forma el **malpaís**; los barrancos cortan las islas. ^1
+pre: Un terreno negro y rugoso, en el que cuesta andar, rodea un volcán de Lanzarote. ¿Qué es? | Un malpaís => Es lava solidificada. | Un berrocal => Son bolas de granito. | Una zona de cárcavas => Las abre la lluvia en la arcilla.
 ## Palabras del paisaje
 % compara col filas: Cómo es ; Dónde | [mountain] Berrocal: bolas de granito ; La Pedriza, Madrid | [minus] Páramo: caliza alta y llana ; La Alcarria | [spline] Penillanura: casi llana, ondulada ; Extremadura | [chart-bar] Apalachense: crestas en paralelo ; Montes de Toledo
 - **Berrocal**: el granito se agrieta y se redondea. ^0
@@ -397,6 +404,7 @@ idea: Barras de lluvia, una línea de temperatura y tres cuentas. El nombre va a
 - **Altitud**: cada 100 m que subes, unos 0,6 °C menos. ^0
 - **Distancia al mar**: el agua se calienta y se enfría despacio, así que suaviza el clima. ^1
 - **Latitud**: cuanto más al sur, más alto está el Sol y más calor hace. ^1
+pre: Ávila está a más de 1100 m y tiene inviernos muy fríos. ¿Qué factor pesa más? | La altitud => Unos 0,6 °C menos por cada 100 m. | La latitud => Está casi a la misma que Madrid. | La cercanía al mar => Está lejos: el mar no la suaviza.
 ## Cómo comentar un climograma
 % cadena [cloud-rain] Lluvia => total, reparto, meses secos > [thermometer] Temperatura => media, amplitud, extremos > [map-pin] Clima y lugar => con los datos en la mano > [mountain] Causas => latitud, mar, relieve > [trees] Vegetación
 - Empieza por los datos, nunca por el nombre. ^0
@@ -436,6 +444,7 @@ idea: Al norte llueve siempre. En el resto, el verano se queda sin agua.
 - Entre 300 y 800 mm, con el máximo en **otoño**. ^0
 - Inviernos suaves y veranos calurosos. ^1
 - **Sequía en verano**: es la marca de todos los climas mediterráneos. ^2
+pre: Un climograma tiene julio casi sin lluvia y octubre muy lluvioso, con inviernos suaves. ¿Qué costa es? | La mediterránea => Sequía en verano y máximo en otoño. | La cantábrica => Allí también llueve en verano. | La gallega => Su máximo está en invierno.
 ## Mediterráneo de interior: Madrid
 % climo Madrid | lluvia | temp | secos | amplitud
 - Llueve algo menos, sobre todo en primavera y otoño. ^0
@@ -465,6 +474,7 @@ idea: Un rincón sin lluvia, unas islas sin invierno y unas cumbres sin verano.
 - Ningún mes baja de **17 °C**. ^1
 - En la costa llueve poco, y casi todo en invierno. ^2
 - La amplitud es mínima: las estaciones apenas se notan. ^3
+pre: En el climograma de Santa Cruz de Tenerife la línea de temperatura es casi plana. ¿Qué indica? | Que apenas hay estaciones => La amplitud es mínima. | Que hace frío todo el año => Ningún mes baja de 17 °C. | Que llueve lo mismo cada mes => La lluvia va en las barras, no en la línea.
 ## De montaña: Navacerrada
 % climo Puerto de Navacerrada | lluvia | temp | mes 1 enero, bajo cero | total
 - Más de **1000 mm** al año, parte en forma de nieve. ^0
@@ -496,10 +506,11 @@ idea: Una A grande sobre las Azores decide si este mes llevas paraguas.
 - **Umbría**: la que mira al norte. Más sombra, más humedad y otro bosque. ^2
 - **Solana**: la ladera que mira al sur. Más calor y menos agua. ^3
 ## El sol y las cuatro líneas
-% dib 100 56 | bola 50 28 24 cielo & linea 26 28 74 28 rojo & t 86 28 ecuador | linea 28 18.5 72 18.5 ambar & t 86 18.5 trópico & linea 28 37.5 72 37.5 ambar & t 86 37.5 trópico | linea 40 6.2 60 6.2 azul & t 80 6.2 círculo polar & linea 40 49.8 60 49.8 azul & t 80 49.8 círculo polar
+% dib 100 56 | bola 50 28 24 cielo & +linea 26 28 74 28 rojo & t 86 28 ecuador | +linea 28 18.5 72 18.5 ambar & t 86 18.5 trópico & +linea 28 37.5 72 37.5 ambar & t 86 37.5 trópico | +linea 40 6.2 60 6.2 azul & t 80 6.2 círculo polar & +linea 40 49.8 60 49.8 azul & t 80 49.8 círculo polar
 - **Trópico**: hasta ahí llega el sol a ponerse en vertical, un día al año. Está a unos 23,4°. ^1
 - **Círculo polar**: a partir de ahí hay al menos un día sin noche al año. Está a unos 66,6°. ^2
 - **Solsticio**: el día más largo o el más corto del año. **Equinoccio**: día y noche duran casi lo mismo. ^2
+pre: ¿Qué días del año cae el sol en vertical sobre Madrid? | Ninguno => Madrid está al norte del trópico. | El del solsticio de verano => Ese día llega a la vertical del trópico, no más arriba. | Los dos equinoccios => Entonces está en la vertical del ecuador.
 ## El efecto foehn
 % dib 100 56 | poli tierra 26,46 52,14 78,46 & corre cian 7 14 4,40 24,38 38,24 52,9 & t 13 47 aire húmedo | ico n 36 11 7 papel cloud-rain & t 19 22 sube, se enfría y llueve | corre naranja 7 14 52,9 66,24 80,38 97,40 & t 87 47 aire seco y cálido & ico s 84 14 7 ambar sun
 - El viento húmedo choca con la montaña y **sube**. ^0
@@ -541,6 +552,7 @@ idea: Aire frío arriba, mar caliente abajo. Y un clima que se mueve.
 % compara filas: Qué busca ; Ejemplos | [factory] Mitigar: Emitir menos gases ; Renovables, transporte público | [shield] Adaptarse: Prepararse para lo que ya pasa ; Árboles, avisos, ahorro de agua
 - Suben las temperaturas y hay más olas de calor y **noches tropicales**: las que no bajan de 20 °C. ^0
 - Las sequías se alargan y las lluvias fuertes hacen más daño. ^1
+pre: El termómetro marca 23 °C a las cinco de la mañana. ¿Cómo se llama esa noche? | Noche tropical => No ha bajado de 20 °C. | Ola de calor => Necesita varios días seguidos muy calurosos. | DANA => Es una bolsa de aire frío en altura.
 ## La lluvia que quema
 % cadena [factory] Humo => azufre y nitrógeno > [cloud] Se mezclan con el agua de la nube > [cloud-rain] Lluvia ácida => cae lejos > [tree-deciduous] Daña bosques, lagos y piedra
 - La **lluvia ácida** nace en chimeneas y tubos de escape. ^0
@@ -578,6 +590,7 @@ idea: La Meseta está inclinada y casi todos los ríos grandes se van a Portugal
 - **Régimen**: cómo cambia el caudal a lo largo del año. ^0
 - En el norte llueve todo el año, así que el régimen es **regular**. ^0
 - Son ríos cortos: las montañas están pegadas al mar. ^0
+pre: Un río lleva casi la misma agua en enero que en julio. ¿Dónde estará? | En la costa cantábrica => Llueve todo el año: régimen regular. | En la costa de Almería => Allí muchos cauces están secos. | En el centro de Castilla => En verano baja mucho.
 ## El río del sur: casi se seca
 % caudal atlantico :: Estiaje: el mínimo del verano | mediterraneo :: Casi seco en verano, crecido en otoño | nival :: El máximo llega con el deshielo
 - **Estiaje**: el periodo de caudal mínimo. En la vertiente atlántica llega en verano. ^0
@@ -629,6 +642,7 @@ idea: Bajo tus pies hay agua. Se puede sacar, mover y también agotar.
 - Otra se filtra y se guarda entre las rocas: **acuífero**. ^2
 - De ahí sale el agua de los pozos. Si se saca más de la que entra, se agota. ^3
 - El **caudal** es el agua que pasa cada segundo por un punto del río, en m³/s. ^3
+pre: Se asfalta todo un valle. ¿Qué crece cuando llueve? | La escorrentía => El agua ya no se filtra: corre por encima. | El acuífero => Recibe menos agua que antes. | La evaporación de los pozos => El agua de los pozos está bajo tierra.
 ## Humedales: ni tierra ni mar
 % atlas es | p 37,-6.45 Doñana :: Marismas del Guadalquivir | p 39.15,-3.7 Tablas de Daimiel :: El Guadiana, en llano | p 39.33,-.35 Albufera | p 40.72,.75 Delta del Ebro :: En la costa: lagunas y arrozales
 - **Humedal**: terreno llano cubierto de agua poco profunda, todo el año o en parte. ^0
@@ -671,6 +685,7 @@ idea: Mira la hoja. Fina, llueve. Dura y con pinchos, falta agua.
 - Primero, encinas. Más arriba, robles y hayas. ^1
 - Luego, coníferas como el pino negro. ^2
 - Cerca de la cumbre ya no crecen árboles: **pradera alpina**. ^3
+pre: Subes una montaña y pasas de encinas a hayas y luego a pinos negros. ¿Qué viene después? | Pradera alpina => Hace demasiado frío para los árboles. | Laurisilva => Crece en Canarias, con niebla y sin heladas. | Más encinas => Son las del piso más bajo.
 ## Los suelos
 % compara filas: Roca ; Suelo | [trees] Norte y oeste: Sílice ; Pardo ácido | [sun] Este y sur: Caliza ; Pardo calizo y rojo mediterráneo
 - El suelo depende de la **roca** y del **clima**. ^0
@@ -707,6 +722,7 @@ idea: Bosque, matorral, hierba, roca. El camino de ida es rápido y el de vuelta
 - Los problemas: **desertificación**, incendios, acuíferos agotados y costa llena de cemento. ^0
 - Los espacios más valiosos son **parques nacionales**; hay 16. ^1
 - La red europea **Natura 2000** protege hábitats y especies en todos los países de la Unión. ^1
+pre: Un humedal andaluz entra en la lista europea de hábitats protegidos. ¿Qué red es? | Natura 2000 => Protege hábitats y especies en toda la Unión. | Los parques nacionales => Son de cada país: España tiene 16. | El protocolo de Montreal => Se ocupa de la capa de ozono.
 ## Perder el suelo
 % cadena [trees] Deforestación => sin árboles, por talas o fuego > [cloud-rain-wind] Erosión => el agua se lleva la tierra > [sprout] Nada agarra => suelo pobre > [sun] Desertificación => tierra que ya no produce
 - **Deforestación**: perder el bosque. ^0
@@ -746,6 +762,7 @@ idea: Cada barra es una generación. Las muescas son guerras y los bultos, buena
 - **Progresiva**: base ancha y cima estrecha. Países jóvenes que crecen. ^0
 - **Estacionaria** o de campana: base y centro parecidos. ^1
 - **Regresiva** o de urna: la base es más estrecha que el centro. Es la de España. ^2
+pre: Una pirámide tiene la base más estrecha que el centro. ¿Qué pasará en treinta años? | Habrá más jubilados que relevo => El centro ancho sube hacia la cima. | Habrá muchos más niños => Hay menos madres y padres jóvenes. | Será una pirámide progresiva => Para eso tendrían que nacer muchos más.
 @ piramide
 ## Las muescas cuentan historia
 % piramide espana70 :: España, hacia 1975 | marca 35 40 rojo nacidos en la guerra | marca 0 15 ambar baby boom | espana :: España, hoy | marca 45 65 ambar los del baby boom, ya mayores
@@ -793,6 +810,7 @@ idea: Nacen, mueren, llegan y se van. Con cuatro números sabes si un pueblo cre
 - El **padrón** se actualiza cada vez que alguien se muda. ^1
 - La **EPA** pregunta a una muestra de hogares. ^2
 - Ojo con las siglas: **INE** es el Instituto Nacional de Estadística. **INI** fue el Instituto Nacional de Industria, el grupo de empresas públicas creado en 1941. ^2
+pre: Quieres saber cuántas personas están en paro este trimestre. ¿Qué miras? | La EPA => Pregunta a una muestra de hogares cada tres meses. | El censo => Es una foto de todo el país, muy de vez en cuando. | El padrón => Dice dónde vive la gente, no si trabaja.
 ## Contar nacimientos
 % formula \text{natalidad}=\dfrac{\p1{\text{nacimientos}}}{\p2{\text{población}}}\cdot\p3{1000} | los nacidos en un año ; toda la gente del lugar ; por cada mil personas
 - Comparar nacimientos sueltos engaña: un país grande siempre tiene más. ^0
@@ -846,6 +864,7 @@ idea: Primero dejaron de morir niños. Después, nacieron menos. El resto es la 
 - En España la cifra ronda el **1,1**, de las más bajas de Europa. ^1
 - Pesa el precio de la vivienda, el empleo inestable y tener hijos más tarde. ^1
 - Una de cada cinco personas tiene más de 65 años. ^1
+pre: Un país tiene 1,1 hijos por mujer y su población sube. ¿Cómo puede ser? | Porque llega gente de fuera => La inmigración compensa los nacimientos que faltan. | Porque 1,1 basta para crecer => Harían falta unos 2,1. | Porque la gente vive menos => Entonces bajaría.
 ## Reto demográfico
 % cadena [house] Pueblo sin servicios > [log-out] Se van los jóvenes > [wifi] Red, escuela y médico cerca => la respuesta > [user-check] Alguien se queda
 - **Despoblación rural** y **envejecimiento** van juntos. ^1
@@ -877,6 +896,7 @@ idea: Primero, un barco a Buenos Aires. Luego, un tren a Fráncfort. Hoy, un avi
 - Más de un millón de personas se va a trabajar a **Francia, Alemania y Suiza**. ^2
 - El dinero que envían ayuda a modernizar el país. ^2
 - La crisis de 1973 hace que muchas **vuelvan**. ^2
+pre: En 1966 una familia de Jaén hace las maletas. ¿Qué destino es más probable? | Barcelona o Alemania => Son los años del éxodo rural y de la emigración a Europa. | Argentina o Cuba => Ese era el destino medio siglo antes. | Otro pueblo de Jaén => Se iban del campo a la industria.
 ## Desde los años noventa: país de llegada
 % atlas mundo@56,-85,-6,34 | p 32,-6 Marruecos & f 32,-6 > sevilla verde | p bucarest Rumanía & f bucarest > madrid azul | p bogota Colombia, Ecuador, Venezuela & f bogota > madrid rojo
 - España pasa de enviar gente a **recibirla**. ^0
@@ -919,6 +939,7 @@ idea: Una ciudad crece como un árbol, por anillos. Las calles torcidas suelen s
 - El siglo XIX quería **higiene, luz y orden**. ^0
 - **Ildefonso Cerdá** diseña el de Barcelona con esquinas cortadas, los **chaflanes**, y patios interiores. ^1
 - **Carlos María de Castro** hace el de Madrid. ^2
+pre: ¿Para qué cortó Cerdá las esquinas de las manzanas? | Para dar luz y espacio al cruce => Son los chaflanes de Barcelona. | Para defender la ciudad => Las murallas acababan de caer. | Para ahorrar piedra => Buscaba higiene y orden, no ahorro.
 ## Morfología, edificios y usos
 % compara filas: Pregunta ; Ejemplo | [grid-3x3] Plano: ¿Cómo son las calles? ; Cuadrícula | [building-2] Construcción: ¿Cómo son los edificios? ; Bloques altos | [shapes] Usos: ¿Para qué se usa? ; Comercio
 - Tres preguntas para describir cualquier barrio. ^0
@@ -966,6 +987,7 @@ idea: El pan, en tu pueblo. El hospital, en la capital. El trasplante, en la met
 - **Ciudad dormitorio**: se vive en ella, pero se trabaja en otra. ^0
 - Por la mañana salen miles de personas. ^1
 - Por la tarde vuelven. Ese ir y venir se llama **movimiento pendular**. ^2
+pre: A las ocho de la mañana, los trenes de un pueblo salen llenos hacia Madrid y vuelven vacíos. ¿Qué es ese pueblo? | Una ciudad dormitorio => Se vive allí y se trabaja en otra. | Una metrópoli nacional => Atraería gente, no la enviaría. | Un polígono industrial => Los trenes llegarían llenos.
 ## Unas ciudades mandan sobre otras
 % capas Metrópolis nacionales: Madrid y Barcelona ; Metrópolis regionales: Valencia, Sevilla, Bilbao ; Ciudades medias: Valladolid, Murcia ; Ciudades pequeñas y villas
 - **Jerarquía urbana**: el orden de las ciudades según su tamaño, sus servicios y el territorio que depende de ellas. ^0
@@ -1002,6 +1024,7 @@ idea: Arreglar un barrio sin echar a quien ya vivía en él.
 % dib 100 56 | poli lima 4,6 46,6 46,46 4,46 & ico 20 22 4 rojo house & ico 28 22 4 rojo house & ico 24 29 4 rojo house & ico 32 29 4 rojo house & ico 17 30 4 rojo house & t 25 52 concentrado | poli lima 54,6 96,6 96,46 54,46 & ico 60 13 4 rojo house & ico 88 12 4 rojo house & ico 74 26 4 rojo house & ico 60 39 4 rojo house & ico 90 38 4 rojo house & t 75 52 disperso
 - **Hábitat concentrado**: todas las casas juntas y el campo alrededor. Es lo normal en Castilla. ^0
 - **Hábitat disperso**: cada casa en su tierra. Se ve en Galicia y en el Cantábrico, donde hay agua en todas partes. ^1
+pre: ¿Por qué en Galicia hay casas sueltas por todo el campo? | Porque hay agua en todas partes => No hace falta juntarse alrededor de un pozo. | Porque las fincas son enormes => Son pequeñas: es tierra de minifundio. | Porque no hay carreteras => Las casas ya estaban antes.
 ## Arreglar sin echar
 % cadena [house] Barrio viejo => pisos sin ascensor ni aislamiento > [hammer] Rehabilitación => se mejora sin derribar > [trending-up] Suben los alquileres > [user-x] Gentrificación => se van los vecinos de siempre
 - **Rehabilitación urbana**: mejorar edificios y calles que ya existen. ^1
@@ -1038,6 +1061,7 @@ idea: Cuánta tierra tienes y cómo la trabajas son dos preguntas distintas.
 - **Extensivo**: mucho terreno y poca producción por hectárea. Cereal de secano, dehesa. ^0
 - **Intensivo**: mucha producción en poco sitio, con riego y abono. Invernaderos. ^1
 - No es lo mismo que el tamaño: un latifundio puede ser intensivo. ^1
+pre: Un olivar de 300 hectáreas lleva riego por goteo y muchísimos árboles. ¿Cómo se cultiva? | De forma intensiva => El tamaño no decide: decide cuánto se saca por hectárea. | De forma extensiva => Sería con pocos árboles y sin riego. | En minifundio => 300 hectáreas son un latifundio.
 ## Con agua o sin ella
 % dib 100 56 | poli ambar 4,10 46,10 46,42 4,42 & ico 14 26 5 tierra wheat & ico 25 26 5 tierra wheat & ico 36 26 5 tierra wheat & t 25 49 secano: trigo | poli verde 54,10 96,10 96,42 54,42 & linea 54 18 96 18 cielo & linea 54 26 96 26 cielo & linea 54 34 96 34 cielo & t 75 49 regadío: arroz
 - **Secano**: solo la lluvia. ^0
@@ -1078,6 +1102,7 @@ idea: Hierba con vacas, un mar de olivos, encinas con cerdos y plástico que se 
 - En el **Campo de Dalías** casi no llueve, pero sobra sol. ^0
 - El agua sale de los **acuíferos**, y muchas personas que trabajan allí son inmigrantes. ^1
 - El precio: pozos agotados y residuos de plástico. ^2
+pre: Desde el espacio se ve una mancha blanca en la costa de Almería. ¿Qué es? | Los invernaderos => Es el mar de plástico del Campo de Dalías. | Las salinas => Las hay, pero son mucho más pequeñas. | La nieve de la sierra => La mancha está junto al mar, todo el año.
 ## Animales dentro y fuera
 % compara col filas: Cómo ; Ejemplo | [warehouse] Estabulación: en establo, con pienso ; granja de cerdos | [trees] Extensiva: sueltos en el campo ; dehesa | [footprints] Trashumancia: cambian de pasto con la estación ; por las cañadas
 - **Estabulación**: más producción en menos sitio, con pienso comprado. ^0
@@ -1122,6 +1147,7 @@ idea: Europa paga por cuidar la tierra y reparte cuántos peces se pueden sacar 
 % red [house] Pueblo | [bed] turismo rural ; [wind] parques eólicos ; [sun] placas solares ; [key-round] segundas casas
 - El campo ya no vive solo de cultivar. ^0
 - Problemas: despoblación, falta de relevo, precios bajos y agua. ^3
+pre: Un pueblo abre casas rurales y vende queso por internet. ¿Qué problema del campo intenta frenar? | La despoblación => Da trabajo a quien quiere quedarse. | El exceso de lluvia => El problema suele ser la falta de agua. | La falta de turistas en la costa => Eso no es un problema del campo.
 ## Pescar o criar
 % dib 100 56 | poli cielo 4,20 96,20 96,50 4,50 | fig 26 14 14 rojo barco & ico 20 32 4 naranja fish & ico 32 38 4 naranja fish & ico 24 44 4 naranja fish & t 26 5 caladero | caja 75 33 28 20 papel & ico 69 30 3.4 rosa fish & ico 80 31 3.4 rosa fish & ico 74 37 3.4 rosa fish & t 75 14 acuicultura
 - **Caladero**: zona del mar con mucha pesca, donde se faena. Gran Sol, por ejemplo. ^1
@@ -1160,6 +1186,7 @@ idea: Un telar de vapor, un alto horno, un Seiscientos y una fábrica que cierra
 - **1959-1975**: coches, electrodomésticos y **polos de desarrollo**. ^1
 - **1975-1985**: sube el petróleo y cierran astilleros y altos hornos. ^2
 - **Desde 1986**: se compite con toda Europa y, después, con el mundo. ^3
+pre: Un astillero de Cádiz despide a la mitad de su plantilla en 1983. ¿En qué etapa está? | En la reconversión => El petróleo había subido y sobraban barcos. | En los polos de desarrollo => Son de los años sesenta: se abrían fábricas. | En la primera industria => Es del siglo XIX, con el textil y el hierro.
 ## La reconversión industrial
 % dib 100 56 | caja a 26 26 34 22 gris altos hornos & caja b 26 46 34 8 claro miles de empleos | ! caja a 26 26 34 22 claro cerrados & t 26 44 mucho paro | caja n 74 26 34 22 verde fábrica moderna & t 74 44 menos gente, más máquinas & flecha 45 26 55 26 tinta
 - Muchas fábricas ya no eran rentables: eran viejas y gastaban demasiado. ^0
@@ -1202,6 +1229,7 @@ idea: Antes la fábrica iba detrás del carbón. Ahora va detrás de la autopist
 - **Agroindustria**: la fábrica que convierte lo del campo en alimento o en otro producto. ^1
 - **Polígono industrial**: suelo preparado, con calles, luz y agua, para que se instalen empresas. ^2
 - **Exportación**: vender fuera del país. Comprar fuera es **importación**. ^3
+pre: El algodón entra en una fábrica y salen camisetas. ¿Qué es el algodón? | La materia prima => Viene de la naturaleza, sin transformar. | El producto elaborado => Es la camiseta. | La fuente de energía => La energía mueve las máquinas.
 ## Un puerto sin mar
 % dib 100 56 | poli cielo 70,8 98,8 98,48 70,48 & ico 78 26 6 azul ship & t 82 40 puerto | ico 22 26 6 ambar warehouse & t 22 40 puerto seco | linea 29 26 71 26 tinta & ico 48 26 5 rojo train-front & t 48 16 en tren
 - **Puerto seco**: una terminal de tierra adentro, unida por tren a un puerto de mar. ^2
@@ -1240,6 +1268,7 @@ idea: Más de la mitad de la luz es renovable, pero los coches siguen bebiendo p
 - España **importa** casi todo el gas y el petróleo que gasta. ^2
 - El petróleo mueve coches, barcos y aviones: por eso la electricidad renovable no basta. ^2
 - Producir energía propia también es ser **independiente**. ^2
+pre: España produce cada vez más electricidad con sol y viento. ¿Por qué sigue comprando tanto petróleo? | Porque mueve el transporte => Casi todos los coches, barcos y aviones lo queman. | Porque hace falta para las placas => Las placas funcionan con luz. | Porque es más barato que el viento => El viento no se compra.
 ## Energía que vuelve o que se acaba
 % compara col filas: Fuente ; Problema | [recycle] Renovable: sol, viento, agua ; no siempre hay | [flame] No renovable: petróleo, gas, carbón, uranio ; se agota y contamina
 - **Renovable**: la naturaleza la repone tan rápido como la gastas. ^0
@@ -1277,6 +1306,7 @@ idea: De la lana al jersey, cada mano suma un poco. Esa suma es la riqueza de un
 - De cada 100 personas que trabajan, unas **76** están en los servicios. ^0
 - **Sector terciario**: comercio, transporte, turismo, sanidad, educación, banca y administración. ^0
 - El **primario** saca productos de la naturaleza; el **secundario** los transforma. ^2
+pre: Un barco pesca atún, una fábrica lo enlata y una tienda lo vende. ¿En qué sector está la fábrica? | En el secundario => Transforma lo que sacó el barco. | En el primario => Ahí está el barco. | En el terciario => Ahí está la tienda.
 ## Comprar y vender fuera
 % balanza [ship] Exporta: coches (2) ; alimentos (2) | [zap] Importa: energía (3) ; máquinas y ropa (3)
 - **Exportar** es vender fuera. ^1
@@ -1323,6 +1353,7 @@ idea: Sol barato y un avión. Casi noventa y cuatro millones de visitas después
 - En verano falta sitio y agua. En invierno falta trabajo. ^2
 - Canarias la nota menos: tiene buen tiempo todo el año. ^2
 - El dibujo es un esquema, no datos de un hotel real. ^2
+pre: Un pueblo de costa tiene 5000 vecinos en enero y 60 000 en agosto. ¿Qué problema crea en invierno? | Falta trabajo => Muchos negocios cierran hasta el verano. | Falta agua => Eso pasa cuando está lleno. | Falta sitio => En invierno sobra.
 ## Lo bueno y lo malo
 % balanza [coins] A favor: empleo ; divisas ; patrimonio cuidado | [house] En contra: alquileres altos ; falta de agua ; empleo temporal
 - El turismo aporta algo más de una décima parte de la economía. ^1
@@ -1369,6 +1400,7 @@ idea: Todos los caminos salen de Madrid. Para ir de costa a costa hay que dar un
 - El primer **AVE** une Madrid y Sevilla en **1992**. ^0
 - Barcelona llega en 2008. ^1
 - El **corredor mediterráneo** quiere unir por tren las ciudades y puertos de la costa. ^2
+pre: Una empresa de Murcia quiere enviar naranjas en tren a Francia sin pasar por Madrid. ¿Qué necesita? | El corredor mediterráneo => Une por la costa puertos y ciudades. | El primer AVE => Va de Madrid a Sevilla. | Una autopista radial => Sale de Madrid, justo lo que evita.
 ## Puertas al mundo
 % atlas es | i algeciras ship azul Algeciras & i valencia ship azul Valencia & i barcelona ship azul Barcelona | i madrid plane rojo Madrid & i palma plane rojo Palma & i malaga plane rojo
 - Por los puertos entran y salen **contenedores** de todo el mundo. ^0

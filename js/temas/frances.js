@@ -12,6 +12,7 @@ idea: Primero las preguntas, después el texto. La respuesta está siempre en un
 - Lee título y preguntas **antes** que el texto. ^0
 - En *vrai ou faux*, ***justifiez***: la frase exacta. ^2
 - En las abiertas, con tus palabras. ^3
+pre: Te piden *Expliquez avec vos propres mots*. ¿Qué no debes hacer? | Copiar la frase del texto => Tiene que ser tuya. | Escribir en francés => Siempre se contesta en francés. | Usar sinónimos => Es justo lo que buscan.
 ## Las palabras que giran
 % red [signpost] Le texte tourne | [undo-2] Opposition => mais, cependant, pourtant ; [arrow-left] Cause => car, parce que, à cause de ; [arrow-right] Conséquence => donc, c'est pourquoi, par conséquent
 - ***Pourtant***: el texto se da la vuelta. ^1
@@ -49,6 +50,7 @@ idea: Palabras que suenan a español y dicen otra cosa, y un *no* partido en dos
 - En francés el *no* abraza al verbo: ***ne… rien***. ^1
 - *Je ne regrette rien*: no me arrepiento de nada. ^1
 - Si solo ves el *ne*, sigue leyendo: el sentido está detrás.
+pre: *Je n'ai plus faim.* ¿Quiere más comida? | No: ya no tiene hambre => *Ne… plus* es «ya no». | Sí: tiene más hambre => Es la trampa de *plus*. | Sí: nunca ha comido => «Nunca» es *jamais*.
 ## Dilo de otra manera
 % cambia a Les habitants / b ont refusé / c le projet => a Les gens du quartier / b n'ont pas accepté / c cette idée
 - Sinónimo para el nombre. Lo contrario en negativo para el verbo. ^1
@@ -83,6 +85,7 @@ idea: El imparfait pinta la escena y el passé composé cuenta el golpe. Y el pa
 - Un chico: nada. Una chica: **-e**. ^1
 - Varios: **-s**. Varias: **-es**. ^3
 - Casi no se oye. Pero se escribe, y se puntúa.
+pre: *Ils sont parties* tiene un fallo. ¿Cuál? | La terminación => *Ils* es masculino: *partis*. | El auxiliar => *Partir* va con *être*. | El sujeto => *Ils* está bien escrito.
 ## Con avoir, mira hacia delante
 % oracion Les lettres que j'ai écrites | v 5 | b 1-2 azul complemento directo | l 5 > 2 rojo va delante: concuerda
 - Con *avoir*, el participio no cambia: *j'ai écrit les lettres*.
@@ -122,6 +125,7 @@ idea: Lo que pasará, lo que pasaría y lo que quiero que pase.
 - *Si* con presente: futuro. ^1
 - *Si* con imperfecto: condicional. ^2
 - *Si* con pluscuamperfecto: condicional pasado. ^3
+pre: *Si j'aurais le temps, je viendrais.* ¿Qué corriges? | *Si j'avais le temps* => Detrás de *si* nunca va condicional. | *je viendrai* => El condicional está bien ahí. | *Si je aurais* => Sigue llevando condicional.
 @ siFrances
 ## Subjonctif: lo que quiero, dudo o temo
 % balanza [heart] Subjonctif: il faut que ; je veux que ; bien que ; pour que | [check] Indicatif: je pense que ; parce que ; après que ; pendant que
@@ -161,6 +165,7 @@ idea: Palabras muy cortas que evitan repetir. Cada una esconde una preposición 
 - ***Y*** se come un *à*. ^3
 - ***En*** se come un *de* o un *des*. ^3
 - El número se queda: *j'en veux **deux***. ^3
+pre: *Tu veux des pommes ?* Quieres dos. ¿Cómo contestas? | *J'en veux deux* => *En* se come *des pommes* y el número se queda. | *J'en veux* => No dices cuántas. | *J'y veux deux* => *Y* sirve para un *à*.
 ## Dos pronombres, en su orden
 % cambia a Je / b donne / c le livre / d à Marie => a Je / c le / d lui / b donne
 - En español: *se lo doy*. En francés, al revés: ***le lui***. ^1
@@ -207,6 +212,7 @@ idea: Lo que importa va delante. Y si no sabes quién lo hizo, *on*.
 % compara filas: Cómo suena ; Ejemplo | [file-text] Pasiva: escrita, formal ; Mon vélo a été volé | [message-circle] On: natural, de cada día ; On a volé mon vélo
 - *On* es alguien, la gente, y a veces *nosotros*. ^1
 - Es la pasiva de quien habla: *on m'a dit que…* ^2
+pre: *On parle français ici.* ¿Quién lo habla? | La gente en general => *On* no señala a nadie. | Una sola persona => *On* no es «uno» concreto. | Vosotros => Eso sería *vous*.
 ## No, nadie, nada, nunca, ya no
 % red [ban] ne… | [circle-off] pas => no ; [user-x] personne => nadie ; [package-x] rien => nada ; [clock] jamais => nunca ; [history] plus => ya no
 - La segunda mitad dice **qué** niegas. ^5
@@ -237,6 +243,7 @@ idea: Él lo dijo, tú lo cuentas después: cada verbo da un paso atrás.
 - Passé composé a **plus-que-parfait**. ^2
 - Futuro a **condicional**. ^3
 - *Demain* se vuelve *le lendemain*. ^5
+pre: Dijo *« Je viendrai demain »*. Lo cuentas un mes después. ¿Cómo queda el verbo? | *viendrait* => El futuro pasa a condicional. | *viendra* => No ha dado el paso atrás. | *venait* => Eso sale de un presente.
 ## Las preguntas pierden la inversión
 % cambia a Est-ce que / b tu viens ? => a Il demande si / b je viens => a Qu'est-ce que / b tu fais ? => a Il demande ce que / b je fais
 - *Est-ce que* se convierte en ***si***. ^1
@@ -272,6 +279,7 @@ idea: Por qué pasa algo y qué viene después. Cada conector pide una cosa detr
 - Si el resultado es bueno, ***grâce à***. ^1
 - Si es malo, ***à cause de***. ^2
 - Detrás va un **nombre**, no una frase.
+pre: Llegaste tarde por un atasco. ¿Qué escribes? | *à cause des embouteillages* => Es algo malo. | *grâce aux embouteillages* => Le estarías dando las gracias al atasco. | *parce que les embouteillages* => Detrás de *parce que* va una frase entera.
 ## El resultado
 % cadena [cloud-rain] Il pleut => la causa > [bus] donc => por eso > [house] je prends le bus => el resultado
 - ***Donc***, ***alors***, ***c'est pourquoi***: por eso. ^1
@@ -300,6 +308,7 @@ idea: Para qué, a pesar de qué y mientras qué: tres maneras de alargar una fr
 - ***Bien que*** pide subjuntivo. ^1
 - ***Même si***, indicativo. ^2
 - ***Malgré***, un nombre. ^3
+pre: *Malgré ___, il est sorti.* ¿Qué encaja? | *la pluie* => *Malgré* pide un nombre. | *il pleut* => Es una frase: iría con *même si*. | *il pleuve* => Es subjuntivo: iría con *bien que*.
 ## Dos cosas a la vez: en parlant
 % palabra nous parl-ons / en parl-ant | parte | 1.1 azul la forma de «nous» | 1.2 rojo se quita & 2.2 verde se pone -ant
 - Toma la forma de *nous* y quita *-ons*. ^2
@@ -341,6 +350,7 @@ idea: Un trozo de algo, un femenino que no es una *e* y un *mon* delante de *ami
 % cambia a une / b voiture / c petite / d rouge => a une / c petite / b voiture / d rouge
 - Los **colores**, las formas y las nacionalidades, detrás. ^0
 - Unos pocos muy usados van **delante**: *petit, grand, beau, bon, jeune, vieux*. ^1
+pre: ¿Dónde va *rouge* en «un coche rojo»? | *une voiture rouge* => Los colores van detrás. | *une rouge voiture* => Suena a inglés. | *une voiture rougee* => *Rouge* ya acaba en *-e*.
 ## C'est o il est
 % compara col filas: Detrás va ; Ejemplo | [quote] c'est: un nombre con artículo ; c'est un médecin | [user] il est: un adjetivo o un oficio solo ; il est médecin
 - Con artículo, ***c'est***: *c'est une amie*. ^0
@@ -376,6 +386,7 @@ idea: Más que, en qué país y desde cuándo.
 - Una ciudad: ***à***. ^1
 - País en *-e*, casi siempre femenino: ***en***. ^2
 - Masculino: ***au***. Plural: ***aux***. ^4
+pre: Vas a Portugal, que en francés es masculino. ¿Qué dices? | *Je vais au Portugal* => País masculino: *au*. | *Je vais en Portugal* => *En* es para los femeninos. | *Je vais à Portugal* => *À* es para las ciudades.
 ## Depuis, pendant, il y a, dans
 % verbal Passé ; Maintenant ; Futur | d -80 azul depuis trois ans | ! b -85 -40 naranja pendant trois ans | ! h -70 rojo il y a trois ans | f 60 verde dans trois ans
 - ***Depuis***: empezó y **sigue**. *J'habite ici depuis trois ans*. ^1
@@ -412,6 +423,7 @@ idea: De una raíz salen cinco palabras. Y hay frases que no se traducen palabra
 - *In-* cambia de forma según la letra: *im-*, *il-*, *ir-*. ^3
 - *Dé-* deshace una acción. ^4
 - *Mé-* y *mal-*, con lo que es malo. ^5
+pre: ¿Cuál es el contrario de *possible*? | *impossible* => Delante de *p*, *in-* se vuelve *im-*. | *inpossible* => Falta el cambio de letra. | *dépossible* => *Dé-* deshace acciones.
 ## Frases que no se traducen
 % tabla Expression ; Mot à mot ; Sens / tomber dans les pommes ; caer en las manzanas ; desmayarse / poser un lapin ; poner un conejo ; dar plantón / avoir le cafard ; tener la cucaracha ; estar triste / coûter les yeux de la tête ; costar los ojos ; ser carísimo | fila 1 | fila 2 | fila 3 | fila 4
 - Palabra por palabra no significan nada. ^1
@@ -453,6 +465,7 @@ idea: El planeta, las pantallas, el instituto y la salud: de eso hablan casi tod
 - ***Passer** un examen* es **hacerlo**, no aprobarlo. ^1
 - Aprobar es ***réussir***; suspender, ***rater***. ^1
 - ***Un stage***: unas prácticas. ***Embaucher***: contratar. ^4
+pre: Una amiga dice *J'ai passé mon examen hier*. ¿Qué sabes? | Que lo hizo => *Passer* es presentarse, no aprobar. | Que lo aprobó => Eso es *réussir*. | Que lo suspendió => Eso es *rater*.
 ## La salud y el cuerpo
 % dialogo frances Médecin: Où avez-vous mal ? / ingles Patient: J'ai mal à la tête. / frances Médecin: Voici une ordonnance.
 - ***Avoir mal à***: me duele. *J'ai mal **au** ventre*. ^1
@@ -485,6 +498,7 @@ idea: Presenta, da dos razones con su ejemplo y cierra. Entre 120 y 150 palabras
 - Primero, la **idea**. ^0
 - Luego, la **razón**: *car*, *parce que*. ^1
 - Y un **ejemplo**: *par exemple*, *c'est le cas de*. ^2
+pre: *Le portable est utile, car il permet d'étudier.* ¿Qué escribes ahora? | *Par exemple, …* => Falta un caso concreto. | *En conclusion, …* => Es pronto para cerrar. | *Car il est utile, …* => Repetirías la razón.
 ## Un texto de opinión
 % hoja # Faut-il interdire les voitures en ville ? / {a:Beaucoup de villes sont polluées.} {b:À mon avis, il faut réduire les voitures.} / {c:D'une part,} l'air serait plus propre. {d:Par exemple,} à Paris… / {e:D'autre part,} les rues seraient plus calmes. / {f:En conclusion,} il faut plus de bus et moins de voitures. | p 2 azul tema y opinión & m b ambar tu postura | p 3 verde primera razón & m d ambar con ejemplo | p 4 naranja segunda razón | p 5 lila cierre
 - Presenta el tema y di qué piensas. ^1
@@ -528,6 +542,7 @@ idea: El tono que pide cada carta y los errores que se cazan en tres minutos.
 - Da un argumento con su razón. ^3
 - ***Certes… mais***: reconoces algo y contestas. ^4
 - Cierra con una propuesta. ^5
+pre: *Certes, c'est cher, ___ c'est nécessaire.* ¿Qué falta? | *mais* => *Certes… mais*: reconoces y contestas. | *car* => Daría una razón, no un contraste. | *donc* => Ser caro no hace que sea necesario.
 ## Tres minutos para repasar
 % red [check] Antes de entregar | [spell-check] Les verbes => ¿con su sujeto? ; [users] Les accords => ¿plurales y femeninos? ; [quote] Les accents => à, où, été ; [hash] Le nombre => entre 120 y 150
 - Verbo por verbo: ¿quién lo hace? ^1

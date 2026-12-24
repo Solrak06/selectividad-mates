@@ -18,6 +18,7 @@ idea: El mismo terreno visto de lado, desde arriba y puesto en orden.
 - Es una pila dibujada con las capas en orden, de la más antigua (abajo) a la más joven (arriba).
 - La altura de cada tramo es el **espesor** del estrato.
 - Sirve para comparar la historia de dos lugares.
+pre: En una columna, un tramo de arcilla es tres veces más alto que el de arena. ¿Qué significa? | Que la capa es más gruesa => La altura del tramo es el espesor. | Que la capa es más antigua => Eso lo dice la posición, no la altura. | Que la capa es más dura => La dureza se nota en el relieve.
 ## Las herramientas
 % red [search] Un geólogo | [map-pin] GPS: situar un punto ; [satellite] Satélite: ver cambios en grandes zonas ; [activity] Sismógrafo: registrar terremotos ; [microscope] Microscopio petrográfico: ver minerales en una lámina muy fina
 - En el campo: martillo, lupa, brújula y **GPS**.
@@ -56,6 +57,7 @@ idea: Una canica diría hacia dónde cae la capa. Las bandas repetidas delatan u
 - Si una banda sigue la misma altura que las curvas de nivel, la capa es horizontal. ^1
 - Si las bandas se repiten como en un espejo, hay un pliegue. ^2
 - Si una línea las corta y las desplaza, es una falla. ^3
+pre: En un mapa, el límite entre dos rocas sigue siempre la misma curva de nivel. ¿Cómo están las capas? | Horizontales => Cortan el terreno siempre a la misma altura. | Verticales => Cruzarían el mapa en línea recta. | Plegadas => Las bandas se repetirían como en un espejo.
 ## ¿Anticlinal o sinclinal?
 % corte A B C | pliega | erosiona | mapa | marca A :: En el centro, la más antigua: anticlinal
 - Este pliegue sube por el centro. ^1
@@ -101,6 +103,7 @@ idea: Nadie ha bajado, pero los terremotos la han recorrido entera y nos lo han 
 - La corteza sola no es una placa. ^0
 - La corteza más la parte rígida del manto forman la **litosfera**, de unos 100 km. ^1
 - La litosfera está rota en piezas: las **placas**. Debajo, el manto es más plástico y les deja moverse. ^1
+pre: Una placa se desplaza. ¿Qué capa entera se mueve con ella? | La litosfera => Es la corteza más la parte rígida del manto. | La corteza sola => Va pegada a la parte rígida del manto. | El manto entero => Por debajo es más plástico y no va con la placa.
 ## Qué las mueve
 % tectonica conveccion | subduce
 - El manto se comporta como una sopa al fuego: lo caliente sube, se enfría y baja. Es la **convección**. ^0
@@ -139,6 +142,7 @@ idea: Se separan, chocan o se rozan. Cada borde deja su firma: dorsal, fosa, cor
 - Ninguno se hunde: los dos son ligeros.
 - La corteza se arruga y engorda: una gran cordillera, como el **Himalaya**.
 - Hay terremotos fuertes, pero casi no hay volcanes: no se forma magma que suba.
+pre: En el Himalaya hay terremotos, pero casi no hay volcanes. ¿Por qué? | Porque ninguna placa se hunde => Sin subducción no sube magma. | Porque hace demasiado frío => El frío de la superficie no apaga un volcán. | Porque las placas se separan => Allí chocan.
 ## Placas que se rozan: borde transformante
 % tectonica transforma
 - Se deslizan de lado, sin crear ni destruir corteza.
@@ -178,6 +182,7 @@ idea: Una fila de islas, un mar a rayas y un puzle de continentes.
 - Wegener vio que África y Sudamérica **encajan** y comparten fósiles y rocas. Propuso la deriva continental en 1912. ^0
 - En el fondo del mar, las rocas guardan la orientación del campo magnético de su época: salen **bandas simétricas** a los dos lados de la dorsal. ^1
 - Y cuanto más lejos de la dorsal, **más vieja** es la corteza. ^1
+pre: Sacas una roca pegada a la dorsal y otra a 2000 km. ¿Cuál es más vieja? | La que está lejos => Nació en la dorsal y se ha ido apartando. | La de la dorsal => Allí se está formando ahora. | Las dos igual => El fondo del mar crece poco a poco.
 ## El ciclo de Wilson
 % cadena [split] Un continente se rompe: rift africano > [waves] Entra el mar: mar Rojo > [ship] Océano maduro: Atlántico > [arrow-down-right] La corteza vieja se hunde: Pacífico > [minimize-2] El océano se cierra: Mediterráneo > [mountain] Chocan los continentes: Himalaya
 - Los océanos nacen, crecen y se cierran. ^2
@@ -209,6 +214,7 @@ idea: Caliente y despacio, se dobla. Frío y de golpe, se rompe.
 - En frío, cerca de la superficie o si la empujan de golpe, la roca es **frágil** y se rompe. ^0
 - Si los dos trozos se mueven, es una **falla**. Si no se mueven, una **diaclasa**. ^1
 - **Falla normal**: el terreno se estira y el bloque de encima del plano baja. ^1
+pre: Una roca está agrietada, pero los dos lados siguen a la misma altura. ¿Qué es? | Una diaclasa => Se ha roto sin moverse. | Una falla normal => Un bloque habría bajado. | Un pliegue => Se habría doblado, no roto.
 ## La falla inversa y la de desgarre
 % corte A B C D | falla inversa
 - **Falla inversa**: el terreno se comprime y el bloque de encima del plano sube. ^1
@@ -251,6 +257,7 @@ idea: Una roca es un puñado de minerales. Para saber cuál es cada uno, ráyalo
 - La uña raya hasta 2,5 y una navaja hasta 5,5: la calcita se raya, el cuarzo no. ^3
 - También ayudan el **brillo**, el color del polvo (**raya**), la **exfoliación** (si se rompe en láminas) y el color, que engaña mucho. ^4
 - La **calcita** hace burbujas con ácido clorhídrico. ^4
+pre: La navaja raya un cristal transparente. ¿Por qué no puede ser cuarzo? | Porque el cuarzo es más duro => Su dureza es 7; la navaja llega a 5,5. | Porque el cuarzo es opaco => Hay cuarzo transparente: el cristal de roca. | Porque el cuarzo hace burbujas => Eso lo hace la calcita con el ácido.
 ## Las familias de minerales
 % tabla Clase ; Ejemplos / Silicatos ; Cuarzo, feldespato, mica, olivino / Carbonatos ; Calcita, dolomita / Sulfuros ; Pirita, galena / Sulfatos ; Yeso / Haluros ; Halita: la sal / Óxidos ; Hematites, magnetita / Elementos nativos ; Oro, azufre, diamante | fila 1 Casi toda la corteza | fila 2 Hacen burbujas con ácido | fila 3 De la galena se saca plomo | fila 4 Con él se hace la escayola | fila 5 La que echas a la comida | fila 6 Menas de hierro | fila 7 Un solo elemento
 - Se ordenan por su química. ^0
@@ -283,6 +290,7 @@ idea: Con tiempo, cristales grandes; con prisa, diminutos; de golpe, vidrio.
 - **Básico** (poca sílice): erupción tranquila, volcán en escudo. Da basalto y gabro. ^0
 - **Ácido** (mucha sílice): atrapa los gases y explota. Da riolita y granito. ^1
 - El **intermedio** da andesita y diorita, y suele formar estratovolcanes. ^1
+pre: Un volcán ancho y bajo suelta ríos de lava muy fluida. ¿Qué tiene poco su magma? | Sílice => Con poca sílice corre y deja salir los gases. | Hierro => Los magmas básicos llevan bastante. | Temperatura => Suele ser de los más calientes.
 ## Un magma cambia al enfriarse
 % cadena [thermometer] Muy caliente: olivino > [arrow-down] Piroxeno > [arrow-down] Anfíbol > [arrow-down] Mica negra > [snowflake] Menos caliente: cuarzo
 - No todo cristaliza a la vez. ^0
@@ -327,6 +335,7 @@ idea: Arena que se hace piedra. Y piedra que, sin fundirse, se convierte en otra
 - Si la roca es de un solo mineral de granos redondeados, no se forman láminas. ^0
 - La **caliza** se convierte en **mármol**. ^1
 - La **arenisca** de cuarzo, en **cuarcita**. ^1
+pre: Una caliza queda enterrada a mucha presión y temperatura. ¿En qué se convierte? | En mármol => Sus granos crecen, pero no se forman láminas. | En cuarcita => Eso sale de una arenisca. | En pizarra => Eso sale de una arcilla.
 ## El ciclo de las rocas
 % ciclo [flame] Magma > [gem] Roca ígnea > [cloud-rain] Sedimento > [layers] Roca sedimentaria > [gauge] Roca metamórfica | ciclo de las rocas
 - El magma se enfría: roca ígnea. ^1
@@ -357,11 +366,12 @@ idea: El viaje de una piedra empieza por deshacerse sin moverse.
 - **Transporte**: los llevan lejos. ^2
 - **Sedimentación**: los sueltan donde se quedan sin energía. ^3
 ## Romper la roca a golpes: meteorización física
-% dib 100 56 | caja r 50 32 60 36 gris & linea 50 14 47 26 tinta & forma cian 48,14 52,14 48.5,25 & t 62 9 agua :: Entra agua en una grieta | ! caja r 50 32 60 36 gris & linea 50 14 47 38 tinta & forma papel 45,12 55,12 48,34 & t 62 9 hielo & flecha 44 22 36 22 rojo & flecha 54 22 62 22 rojo :: Al helarse ocupa más y empuja | ! caja a 32 33 26 36 gris & caja b 68 33 26 36 gris & bola c 50 46 5 gris & bola d 46 38 3 gris & bola e 54 37 3.5 gris :: La roca se parte
+% dib 100 56 | caja r 50 32 60 36 gris & +linea 50 14 47 26 tinta & +forma cian 48,14 52,14 48.5,25 & t 62 9 agua :: Entra agua en una grieta | ! caja r 50 32 60 36 gris & +linea 50 14 47 38 tinta & +forma papel 45,12 55,12 48,34 & t 62 9 hielo & +flecha 44 22 36 22 rojo & +flecha 54 22 62 22 rojo :: Al helarse ocupa más y empuja | ! caja a 32 33 26 36 gris & caja b 68 33 26 36 gris & bola c 50 46 5 gris & bola d 46 38 3 gris & bola e 54 37 3.5 gris :: La roca se parte
 - El agua entra en una grieta. ^0
 - Al congelarse aumenta de volumen y hace de cuña: **gelifracción**. ^1
 - Tras muchas heladas, la roca se rompe. ^2
 - Manda en la **alta montaña**. En los desiertos hacen lo mismo los cambios bruscos de temperatura. ^2
+pre: ¿Por qué la gelifracción casi no actúa en la Antártida interior? | Porque el agua no llega a fundirse => Hace falta que hiele y deshiele muchas veces. | Porque no hay rocas => Las hay, bajo el hielo y al aire. | Porque hace demasiado calor => Es el lugar más frío del planeta.
 ## Cambiar la roca por dentro: química y biológica
 % tabla Tipo ; Cómo ; Dónde manda / Química ; Disolución, oxidación, hidrólisis ; Climas cálidos y húmedos / Biológica ; Raíces y líquenes ; Donde hay vegetación / Física ; Hielo y cambios de temperatura ; Alta montaña y desierto | fila 1 El agua transforma los minerales | fila 2 Los seres vivos abren y disuelven | fila 3 Solo rompe, no cambia los minerales
 - **Química**: el agua disuelve la caliza, el oxígeno «oxida» el hierro y el feldespato se convierte en arcilla. ^0
@@ -393,6 +403,7 @@ idea: Arriba corta, en medio lleva y abajo suelta. Todo depende de la energía q
 - Por **fuera** de la curva el agua va rápida y **erosiona**. Por **dentro** va lenta y **deposita**. ^1
 - La curva se exagera sola. ^2
 - En una crecida, el río la corta y deja un lago en forma de media luna. ^3
+pre: Una casa está en la parte de fuera de un meandro. ¿Qué le puede pasar con los años? | Que el río se coma el terreno => Por fuera va rápido y erosiona. | Que se llene de arena => La arena se queda por dentro. | Que el río se aleje => Se acerca: la curva se exagera.
 ## Dónde acaba lo que lleva
 % cadena [mountain] Montaña: bloques y cantos > [move-down-right] Llanura: arena > [waves] Desembocadura: barro
 - Al perder pendiente pierde velocidad, y con ella energía. ^0
@@ -406,7 +417,7 @@ escribe: Explica cómo cambia el trabajo del río desde la montaña hasta el mar
 * ¿Por qué un río deposita primero lo más grueso? | Porque al frenarse pierde energía => Lo fino sigue viajando. | Porque lo grueso flota mejor => Rueda por el fondo. | Porque el mar empuja hacia arriba => También ocurre lejos del mar.
 ver: dib 100 56 | curva azul 4,10 24,22 44,38 70,44 96,46 & bola a 40 30 5 gris & bola b 60 38 3 gris & bola c 82 43 1.6 gris :: Los cantos, según el sitio ^0
 * ¿En qué lado de un meandro se deposita la arena? | En el de dentro => Allí el agua va más lenta. | En el de fuera => Ahí va deprisa y arranca. | En los dos por igual => La velocidad no es la misma.
-ver: dib 100 56 | caja f 50 29 96 50 lima & curva azul 2,46 24,46 36,34 34,18 50,10 66,18 64,34 76,46 98,46 & t 50 18 dentro & t 82 12 fuera :: La curva de un río, desde arriba | t 50 26 lento & t 82 19 rápido :: Donde va lento no puede con la arena ^0
+ver: dib 100 56 | caja f 50 29 96 50 lima & +curva azul 2,46 24,46 36,34 34,18 50,10 66,18 64,34 76,46 98,46 & t 50 18 dentro & t 82 12 fuera :: La curva de un río, desde arriba | t 50 26 lento & t 82 19 rápido :: Donde va lento no puede con la arena ^0
 * ¿Qué forma tiene un valle excavado por un río de montaña? | de V => Corta hacia abajo. | de U => Es la del hielo. | de caja plana => Aparece en el curso bajo.
 * ¿Qué queda cuando el río corta un meandro? | un lago en media luna => Es el meandro abandonado. | un abanico aluvial => Aparece al salir de la montaña. | un circo => Lo hace un glaciar.
 ? ¿Qué es el nivel de base de un río? :: La altura por debajo de la cual no puede excavar, normalmente el nivel del mar.
@@ -427,6 +438,7 @@ idea: Tres escultores muy distintos. Cada uno deja su firma en el paisaje.
 - La arena sube por la cara suave y cae por la empinada: la **duna** avanza.
 - Los granos golpean la base de las rocas y las afina: rocas en **seta** y **alvéolos**.
 - El polvo más fino viaja lejos y forma depósitos de **loess**.
+pre: Ves una duna con una cara suave al oeste y una empinada al este. ¿De dónde sopla el viento? | Del oeste => La arena sube por la cara suave. | Del este => Por la cara empinada la arena cae. | Del norte => La duna estaría girada.
 ## El mar
 % costa acantilado | arco | pilar | playa
 - Las olas golpean la base del **acantilado** y lo hacen caer. ^0
@@ -464,6 +476,7 @@ idea: Una gota abre la cueva y otra la decora. La roca decide el paisaje.
 - El mismo clima deja paisajes distintos según la roca.
 - El granito acaba en bolas; la caliza, en cuevas; la arcilla, en surcos profundos llamados **cárcavas**.
 ! Decir que el agua pura disuelve la caliza: hace falta el $CO_2$ que la vuelve ácida.
+pre: Dos montes tienen la misma lluvia. Uno tiene cuevas; el otro, bolas de piedra. ¿Qué cambia? | La roca => Caliza en uno, granito en el otro. | El clima => Es el mismo en los dos. | La edad => No explica formas tan distintas.
 > Bloque de un paisaje de caliza: nombrar lapiaz, dolina, cueva, estalactita.
 parejas: Cada roca, con su paisaje | granito = bolas ; caliza = cuevas ; arcilla = cárcavas ; yeso = hundimientos
 escribe: Explica cómo se forma una cueva en la caliza. | El agua de lluvia toma $\text{CO}_2$ y se vuelve un poco ácida ; Disuelve la caliza por las grietas: es la carbonatación ; Se forman galerías y simas; en la superficie, dolinas y lapiaz ; El goteo deposita calcita: estalactitas y estalagmitas
@@ -494,6 +507,7 @@ idea: Lo de abajo es más viejo, lo que corta es más joven y a veces falta una 
 - Este **dique** de magma atraviesa las tres capas: es más joven que ellas. ^1
 - Esta **falla** corta las capas y también el dique: es la última. ^2
 - Es el principio de las **relaciones de corte**. ^2
+pre: Un dique corta tres capas y una falla corta el dique. ¿Cuál es el orden? | Capas, dique, falla => Lo que corta es más joven que lo cortado. | Falla, dique, capas => Es el orden al revés. | Dique, capas, falla => El dique no puede cortar lo que aún no existe.
 ## La página que falta: la discordancia
 % corte A B C | pliega | erosiona | D
 - Tres capas se pliegan. ^1
@@ -539,6 +553,7 @@ idea: Unos fósiles dicen de qué época es la capa. Unos átomos dicen de qué 
 - **Relativa**: ordena los sucesos, sin números.
 - **Absoluta**: da una edad en años.
 - La Tierra tiene unos **4550 millones de años**.
+pre: «Esta lava tiene 12 millones de años». ¿Qué clase de edad es? | Absoluta => Da un número de años. | Relativa => Diría solo si es más vieja que otra. | Aproximada => Lo es, pero no es así como se llama.
 ## El reloj dentro de la roca
 % dib 100 56 | caja a 16 26 14 32 rojo padre & t 16 50 al principio :: Al formarse, todo es isótopo padre | caja b 42 34 14 16 rojo padre & caja c 42 18 14 16 azul hijo & t 42 50 1 periodo :: Tras un periodo queda la mitad | caja d 68 38 14 8 rojo & caja e 68 22 14 24 azul hijo & t 68 50 2 periodos :: Tras otro, la mitad de la mitad: 1/4 | caja f 90 40 10 4 rojo & caja g 90 24 10 28 azul & t 90 50 3 :: Tras tres, 1/8
 - Algunos átomos se transforman en otros a un ritmo fijo. ^0
@@ -576,6 +591,7 @@ idea: Si la Tierra tuviera un día, los dinosaurios llegarían casi a las once d
 - El **Paleozoico** empieza con una gran variedad de animales con caparazón. Al final ya existe Pangea. ^1
 - El **Mesozoico** acaba con la extinción de los dinosaurios, hace 66 millones de años. ^2
 - En el **Cenozoico** se levantan los Pirineos y las Béticas: **orogenia alpina**. ^3
+pre: Un fósil de dinosaurio aparece en una roca. ¿De qué era es? | Del Mesozoico => Se extinguieron al acabar, hace 66 millones de años. | Del Paleozoico => Aún no había dinosaurios. | Del Cenozoico => Ya habían desaparecido.
 ## España en tres piezas
 % atlas fis | a lila siliceo & T 39.15,-6 Macizo Ibérico & ley lila orogenia varisca :: Lo más antiguo: rocas plegadas del oeste | m rojo Pirineos, Cordilleras Béticas, Sistema Ibérico & ley lila orogenia varisca ; rojo orogenia alpina :: Se levantaron al acercarse África y Europa | a ambar depebro & a ambar depguadalquivir & a ambar 42.5,-5.2 42.4,-4 41.75,-3.4 41.3,-4.2 41.2,-5.3 41.8,-5.7 : Duero & a ambar 40.6,-3.7 40.4,-2.7 39.8,-2.8 39.75,-4.3 40.15,-4.5 : Tajo & ley lila orogenia varisca ; rojo orogenia alpina ; ambar cuencas :: Se rellenaron después de sedimentos | z naranja Canarias & ley lila orogenia varisca ; rojo orogenia alpina ; ambar cuencas ; naranja volcánica :: Aparte de la península, y sigue activa
 - El **Macizo Ibérico** se plegó en la **orogenia varisca**, también llamada hercínica. ^0
@@ -614,6 +630,7 @@ idea: El Sol calienta el ecuador, el aire sube, llueve y baja seco sobre el desi
 - Al subir se enfría y descarga la lluvia: ahí están las **selvas**.
 - Ya seco, viaja y **baja** hacia los 30° de latitud: ahí están los grandes **desiertos**.
 - Vuelve al ecuador pegado al suelo: son los **alisios**.
+pre: ¿Por qué llueve tanto en la selva del ecuador? | Porque el aire sube y se enfría => Al enfriarse suelta el agua. | Porque el aire baja y se seca => Eso pasa a los 30°, en los desiertos. | Porque los alisios se alejan => Los alisios llegan hasta el ecuador.
 ## Por qué el viento se tuerce
 % aire coriolis
 - La Tierra gira mientras el aire viaja.
@@ -649,6 +666,7 @@ idea: El aire que baja despeja; el que sube, moja. Y el mar reparte calor como u
 - De cada 100 litros de agua de la Tierra, unos 97 son salados.
 - De los 3 dulces, la mayor parte es **hielo** de los glaciares, y casi todo el resto está **bajo tierra**.
 - Ríos y lagos son una parte pequeñísima.
+pre: De cada 100 litros de agua del planeta, ¿cuántos hay en ríos y lagos? | Mucho menos de uno => Casi toda la dulce es hielo o está bajo tierra. | Unos tres => Eso es toda el agua dulce junta. | Unos cincuenta => Unos 97 son salados.
 ## El mar también reparte calor
 % cadena [sun] El mar tropical se calienta > [move-up-right] La corriente del Golfo lo lleva al norte > [thermometer] Europa occidental tiene inviernos más suaves
 - Las **corrientes oceánicas** son ríos dentro del mar. ^1
@@ -684,6 +702,7 @@ idea: Demasiada manta, un agujero, una tapadera y un lago sin aire.
 % compara filas: Quién lo causa ; Dónde ocurre ; Qué provoca | [thermometer] Calentamiento global: $CO_2$ y metano ; Troposfera ; Suben la temperatura y el mar | [shield-off] Agujero de ozono: CFC ; Estratosfera ; Llega más radiación ultravioleta
 - Son problemas distintos con causas distintas.
 - Los CFC se usaban en aerosoles y neveras. Se prohibieron con el **protocolo de Montreal** y la capa se está recuperando.
+pre: Dejar de usar CFC, ¿qué problema arregla? | El agujero de ozono => Por eso la capa se está recuperando. | El cambio climático => Su causa principal es el $CO_2$. | La lluvia ácida => Viene de óxidos de azufre y nitrógeno.
 ## Lluvia ácida
 % cadena [factory] Se quema carbón y gasolina > [cloud] Suben óxidos de azufre y nitrógeno > [cloud-rain] Con el agua forman ácidos > [trees] Dañan bosques, lagos y piedra
 - Los óxidos de **azufre** y **nitrógeno** se convierten en ácidos en las nubes. ^2
@@ -722,7 +741,7 @@ idea: No todo lo que hay se puede sacar, y no todo lo que se saca vuelve.
 - El sol y el viento no se gastan. El carbón y el petróleo tardan millones de años en formarse: **no renovables**.
 - El agua, los bosques y los peces están en medio: son renovables **si sacas menos de lo que entra**.
 ## Recurso y reserva
-% dib 100 56 | caja r 50 30 90 40 tierra & t 50 6 todo el cobre: recurso :: Todo el cobre que hay es el recurso | caja s 28 30 40 32 naranja reserva :: Solo una parte se puede sacar con beneficio: la reserva | quita s & caja s2 40 30 64 32 naranja reserva & flecha 50 30 70 30 tinta & t 84 52 sube el precio :: Si sube el precio, la reserva crece
+% dib 100 56 | caja r 50 30 90 40 tierra & t 50 6 todo el cobre: recurso :: Todo el cobre que hay es el recurso | caja s 28 30 40 32 naranja reserva :: Solo una parte se puede sacar con beneficio: la reserva | quita s & caja s2 40 30 64 32 naranja reserva & +flecha 50 30 70 30 tinta & t 84 52 sube el precio :: Si sube el precio, la reserva crece
 - **Recurso**: todo lo que hay y podría aprovecharse. ^0
 - **Reserva**: la parte que hoy compensa extraer. ^1
 - Si sube el precio del cobre, la reserva crece aunque el recurso sea el mismo. ^2
@@ -731,6 +750,7 @@ idea: No todo lo que hay se puede sacar, y no todo lo que se saca vuelve.
 - Un **yacimiento** es un lugar donde un mineral está concentrado. ^0
 - **Mena**: el mineral que interesa. ^1
 - **Ganga**: lo que lo acompaña y se desecha. ^2
+pre: De una roca se saca cinabrio para obtener mercurio y se tira el cuarzo. ¿Qué es el cinabrio? | La mena => Es el mineral que interesa. | La ganga => Es lo que se tira: el cuarzo. | El yacimiento => Es el lugar, no el mineral.
 ## De dónde sale la energía
 % compara filas: Se repone ; Problema | [flame] Carbón, petróleo, gas: No ; Emiten $CO_2$ | [atom] Nuclear: No ; Residuos radiactivos | [wind] Sol, viento y agua: Sí ; Dependen del tiempo
 - Las fósiles son restos de seres vivos enterrados hace millones de años.
@@ -769,6 +789,7 @@ idea: Un centímetro de suelo tarda siglos. El mejor residuo es el que no existe
 % capas [ban] Prevenir => lo mejor: no generarla ; [repeat] Reutilizar => usar otra vez ; [recycle] Reciclar => fabricar algo nuevo ; [zap] Valorizar => sacar energía ; [trash-2] Verter => lo último
 - El mejor residuo es el que no se produce.
 - Reciclar está bien, pero gasta energía: va detrás de reutilizar.
+pre: Tienes un móvil que va lento. ¿Qué opción genera menos residuos? | Cambiarle la batería => Alargas su vida y no fabricas otro. | Llevarlo a reciclar => Se aprovecha una parte, con gasto de energía. | Venderlo por piezas => Es útil, pero necesitas otro móvil.
 ## Medidas frente a un impacto
 % cadena [clipboard-check] Antes: preventiva > [wrench] Después: correctora > [trees] En otro sitio: compensatoria
 - **Preventiva**: estudiar el impacto antes de abrir la mina. ^0
@@ -807,6 +828,7 @@ idea: Una esponja de piedra que se llena despacio y se estropea deprisa.
 - Después se deja posar lo que pesa. ^1
 - Las **bacterias** se comen la materia orgánica disuelta. ^2
 - Por último se quitan nitratos y fosfatos y se desinfecta. ^3
+pre: En una depuradora, ¿qué se hace antes de que entren las bacterias? | Dejar posar lo que pesa => Primero se quita lo que se ve. | Desinfectar el agua => Mataría a las bacterias que trabajan después. | Quitar los nitratos => Es de los últimos pasos.
 ## El acuífero confinado
 % acuifero confinado
 - El agua está atrapada entre dos capas que no la dejan pasar, y a presión.
@@ -847,6 +869,7 @@ idea: Un volcán en una isla vacía no es un riesgo. Hace falta alguien en su ca
 - **Predecir**: anunciar qué va a pasar. Se puede con muchas inundaciones; con los terremotos, hoy no. ^0
 - **Prevenir**: decidir dónde no se construye. ^1
 - **Proteger**: reducir el daño cuando llegue. ^2
+pre: Un pueblo monta sirenas para avisar de una crecida. ¿Qué está haciendo? | Predecir => Anuncia lo que va a llegar. | Prevenir => Sería no construir en la zona. | Proteger => Sería levantar un muro.
 ## El mapa de los riesgos
 % tabla Riesgo ; Origen ; Cómo se reduce / Terremoto ; Interno ; Edificios sismorresistentes / Volcán ; Interno ; Vigilar gases y temblores / Inundación ; Externo ; Dejar libre la llanura / Deslizamiento ; Externo ; Drenar y plantar / Hundimiento ; Externo ; Estudiar el subsuelo | fila 1 Hoy no se puede predecir | fila 2 Suele avisar | fila 3 El que más daño hace en España | fila 4 El agua lo dispara | fila 5 Donde hay caliza o yeso
 - **Internos**: los mueve el calor de la Tierra. ^0
@@ -887,6 +910,7 @@ idea: Unos avisan y otros no. La energía es una; los daños dependen de dónde 
 - **Magnitud**: la energía liberada. Hay un solo valor por terremoto. ^0
 - **Intensidad**: los daños en un lugar. Cambia con la distancia, el suelo y los edificios. ^1
 - Subir un punto de magnitud supone liberar unas 32 veces más energía. ^1
+pre: Un terremoto de magnitud 7 frente a uno de 5. ¿Cuánta más energía libera? | Unas mil veces más => 32 por 32: dos saltos de magnitud. | El doble => Cada punto ya multiplica por 32. | Unas 64 veces más => Los saltos se multiplican, no se suman.
 ## Volcanes: no todos matan igual
 % volcan escudo | estrato
 - Las erupciones **efusivas**, como las de Hawái, destruyen casas pero dan tiempo a irse. ^0
@@ -918,6 +942,7 @@ idea: El río no se sale: vuelve a su sitio. Y a veces el suelo se va hacia abaj
 % dib 100 56 | poli tierra 4,54 4,14 24,14 90,54 & linea 30 14 84 48 gris & bola a 44 22 3 verde & bola b 60 32 3 verde :: Una ladera con árboles | quita a b & flecha 40 6 44 16 azul & flecha 54 12 58 22 azul lluvia :: Sin árboles y con lluvia, el suelo pesa más y resbala | bola c 80 46 6 tierra & bola d 90 48 5 tierra & bola e 72 42 5 tierra :: Se desliza hacia abajo
 - Un **deslizamiento** aparece con mucha pendiente, agua y suelo sin raíces. ^1
 - Se reduce **drenando** el agua, plantando y con muros. ^2
+pre: Se quema el bosque de una ladera. ¿Por qué crece el riesgo de deslizamiento? | Porque faltan las raíces => Eran las que sujetaban el suelo. | Porque la roca se funde => Un incendio no la funde. | Porque baja la pendiente => La pendiente es la misma.
 ## Hundimientos
 % karst cueva | dolina
 - En zonas de caliza o de yeso, el agua abre huecos bajo tierra. ^0

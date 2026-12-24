@@ -11,6 +11,7 @@ idea: Parece fácil porque suena a español. Ahí está la trampa.
 - Suenan a algo que ya sabes. ^1
 - *Pane e burro*: pan con **mantequilla**. ^2
 - *Salire le scale*: **subir** las escaleras. ^2
+pre: En un menú de Roma lees *salmone al burro*. ¿Qué lleva el salmón? | Mantequilla => *Burro* es mantequilla. | Carne de burro => El animal es *asino*. | Un poco de miel => Eso es *miele*.
 ## Cómo contestar
 % cadena [help-circle] Le domande => primero las preguntas > [search] La riga => la línea que responde > [quote] La prova => cópiala si es vero o falso > [pencil] Con parole tue => frase completa
 - Busca la línea antes de escribir. ^1
@@ -49,6 +50,7 @@ idea: *Tuttavia*, *siccome*, *anzi*: tres palabras que cambian el rumbo de la fr
 - ***Anzi*** corrige y va más lejos: *al contrario*, *es más*. ^1
 - No es feo. Es más: es precioso. ^1
 - «Antes» es *prima*.
+pre: *Non sono stanco, anzi…* ¿Cómo está? | Lleno de energía => *Anzi* dice justo lo contrario. | Un poco cansado => *Anzi* no rebaja: da la vuelta. | Cansado desde antes => «Antes» es *prima*.
 ## Dilo con otras palabras
 % cambia a I ragazzi / b hanno rifiutato / c l'invito => a I giovani / b non hanno accettato / c la proposta
 - Sinónimo para el nombre. Lo contrario en negativo para el verbo. ^1
@@ -77,6 +79,7 @@ idea: L'imperfetto pinta la escena; il passato prossimo cuenta el golpe.
 - *Mangiare, vedere, dormire*: ***avere***. ^2
 - *Andare, nascere, piacere, alzarsi*: ***essere***. ^2
 - *Camminare* y *ballare* son movimiento, pero llevan *avere*: *ho camminato*.
+pre: *Ho camminato* y *sono andato* son de moverse. ¿Qué hay que aprender de *camminare*? | Que lleva *avere* => No todos los verbos de movimiento van con *essere*. | Que no tiene pasado => Lo tiene: *camminato*. | Que cambia con el sujeto => Con *avere* el participio no cambia.
 ## Con essere, el participio mira al sujeto
 % declina andat | o azul Un chico => Marco è andato al cinema | a rosa Una chica => Anna è andata al cinema | i verde Varios => Marco e Anna sono andati al cinema | e naranja Varias => Anna e Lucia sono andate al cinema
 - Chico, *-o*. Chica, *-a*. ^1
@@ -111,6 +114,7 @@ idea: Lo que sé, en indicativo. Lo que pienso, dudo o imagino, en congiuntivo.
 % tabla Se… ; …la otra mitad ; ¿Es real? / ho tempo ; vengo ; puede ser / avessi tempo ; verrei ; imaginado / avessi avuto tempo ; sarei venuto ; ya no | fila 1 | fila 2 | fila 3
 - *Se* con **congiuntivo imperfetto**; la otra mitad, con condicional. ^2
 - Nunca condicional detrás de *se*. ^3
+pre: *Se avrei fame, mangerei.* ¿Qué corriges? | *Se avessi fame* => Detrás de *se* nunca va condicional. | *mangiassi* => El condicional está bien en la otra mitad. | *Se avrò fame* => Eso sería otra frase, sobre el futuro.
 ## Congiuntivo o indicativo
 % balanza [help-circle] Congiuntivo: sebbene ; prima che ; affinché ; penso che | [check] Indicativo: anche se ; dopo che ; mentre ; so che
 - *Sebbene **sia** tardi* y *anche se **è** tardi* dicen lo mismo. ^2
@@ -143,6 +147,7 @@ idea: Qué está pasando ahora, qué está a punto de pasar y cómo contar lo qu
 - Luca habla: *verrò*. ^1
 - Aquel «mañana» también ha pasado ya. ^2
 - Por eso el italiano usa el condicional **compuesto**: *sarebbe venuto*. ^3
+pre: *Anna: «Arriverò presto».* Lo cuentas días después. ¿Qué pones? | *sarebbe arrivata* => El futuro pasa a condicional compuesto. | *arriverà* => Aún estaría por llegar. | *arrivava* => Eso sale de un presente.
 ## El paso atrás
 % tabla Diretto ; Indiretto / presente ; imperfetto / passato prossimo ; trapassato prossimo / futuro ; condizionale passato / domani ; il giorno dopo / ieri ; il giorno prima / qui ; lì | fila 1 | fila 2 | fila 3 | fila 4 | fila 5 | fila 6
 - Todo baja un escalón. ^2
@@ -184,6 +189,7 @@ idea: El artículo mira la primera letra, y el plural cambia la última.
 - Con vocal: ***l'***, y en plural ***gli***. ^2
 - Con *s* y otra consonante: ***lo***, y ***gli***. ^3
 - También con *z*, *gn*, *ps*. ^4
+pre: ¿Qué artículo lleva *studente*? | *lo* => *S* y otra consonante: *lo studente*. | *il* => Vale para la mayoría, no con *st-*. | *l'* => Solo delante de vocal.
 @ articulosItaliano
 ## Mia madre, la mia casa
 % compara col filas: Artículo ; Ejemplo | [house] Casi todo: con artículo ; la mia casa, il mio cane | [users] Un familiar: sin artículo ; mia madre, tuo fratello
@@ -222,6 +228,7 @@ idea: Cuatro palabras mínimas que evitan repetir.
 % cambia a Il ragazzo / b parla / c con me => a Il ragazzo / d che / b parla / c con me => a Il ragazzo / d con cui / b parlo
 - ***Che*** sirve de sujeto y de complemento, sin cambiar. ^1
 - Con preposición, ***cui***: *con cui, di cui, a cui, in cui*. ^2
+pre: «La chica con la que salgo». ¿Cómo se dice? | *la ragazza con cui esco* => Con preposición, *cui*. | *la ragazza con che esco* => *Che* no admite preposición. | *la ragazza che esco* => Falta el «con».
 ## Qualche, alcuni, ogni
 % tabla Palabra ; Detrás ; Ejemplo / qualche ; singular ; qualche libro / alcuni ; plural ; alcuni libri / ogni ; singular ; ogni giorno / tutti ; plural y artículo ; tutti i giorni | fila 1 | fila 2 | fila 3 | fila 4
 - ***Qualche*** dice «algunos», pero va en **singular**. ^1
@@ -254,6 +261,7 @@ idea: Primero la persona, luego la cosa. Y la *i* se vuelve *e*.
 - *Gli* o *le* con *lo* se funden en una sola palabra: ***glielo***. ^1
 - Vale para él, para ella y para ellos. ^1
 - También *gliela, glieli, gliele, gliene*.
+pre: *Regali i fiori a tua madre?* Contesta que sí. | *Sì, glieli regalo* => *I fiori* es plural: *glieli*. | *Sì, le li regalo* => Se funden en una sola palabra. | *Sì, glielo regalo* => Sería una sola cosa.
 ## Tabla de las parejas
 % tabla Con… ; lo ; la ; li ; ne / mi ; me lo ; me la ; me li ; me ne / ti ; te lo ; te la ; te li ; te ne / gli, le ; glielo ; gliela ; glieli ; gliene / ci ; ce lo ; ce la ; ce li ; ce ne | fila 1 | fila 2 | fila 3 | fila 4
 - Primero la persona, luego la cosa: igual que en español. ^2
@@ -288,6 +296,7 @@ idea: Más que, hecho por, me gusta y hay: cuatro construcciones que delatan al 
 - Lo que gusta es el **sujeto**. ^0
 - Si es plural, ***piacciono***. ^1
 - Como en español: *me gusta*, *me gustan*.
+pre: *Mi piacciono i tuoi amici.* ¿Quién manda en el verbo? | Los amigos => Lo que gusta es el sujeto, y es plural. | La persona que habla => *Mi* es a quien le gusta. | La ciudad => No aparece en la frase.
 ## C'è y ci sono
 % compara filas: Cuántos ; Ejemplo | [circle] c'è: uno solo ; c'è un problema | [circle-ellipsis] ci sono: varios ; ci sono due problemi
 - El español dice *hay* para todo. El italiano **cuenta**. ^1
@@ -333,6 +342,7 @@ idea: Por qué, aunque y para qué. Cada conector elige su modo.
 - ***Anche se***, indicativo: el fácil. ^1
 - ***Sebbene*** y ***benché***, congiuntivo: el que sube nota. ^2
 - ***Nonostante*** vale con un **nombre**. ^3
+pre: *Sebbene ___ freddo, usciamo.* ¿Qué falta? | *faccia* => *Sebbene* pide congiuntivo. | *fa* => Iría con *anche se*. | *farebbe* => Es condicional.
 ## Para que y para
 % oracion Ti scrivo perché tu sappia la verità | n 3 | b 1-2 azul yo escribo | b 4 naranja tú | v 5 | b 5 verde congiuntivo
 - Dos personas: ***perché*** o ***affinché***, con **congiuntivo**. ^4
@@ -367,6 +377,7 @@ idea: Antes de que, con tal de que, mientras: tres matices que suben la nota.
 - ***Purché***: con esa condición, vale. ^2
 - ***A meno che non***: a no ser que. Lleva un *non* que no niega. ^3
 - ***Altrimenti***: de lo contrario. ^4
+pre: *Usciamo, a meno che non piova.* ¿Cuándo se quedan en casa? | Si llueve => *A meno che non*: «a no ser que». | Si no llueve => Ese *non* no niega. | Pase lo que pase => Hay una condición.
 ## Mientras: el gerundio
 % palabra parl-are / parl-ando / legg-endo | parte | 1.2 rojo se quita & 2.2 verde se pone -ando | 3.2 azul los de -ere y -ire
 - *-are* da ***-ando***. *-ere* e *-ire* dan ***-endo***. ^3
@@ -400,6 +411,7 @@ idea: Una raíz da muchas palabras, una letra doble cambia otra y un lobo te des
 - ***Acqua in bocca***: guarda el secreto. ^2
 - ***Avere le mani bucate***: gastar sin parar. ^3
 - ***Non vedo l'ora di***: estoy deseando. ^4
+pre: Vas a un examen y te dicen *In bocca al lupo*. ¿Qué contestas? | *Crepi* => Es la respuesta de siempre. | *Prego* => Se contesta a *grazie*. | *Salute* => Se dice a quien estornuda.
 ## Una letra doble, otra palabra
 % muda nono > nonno :: una n más
 - *Nono*: noveno. ***Nonno***: abuelo. ^1
@@ -439,6 +451,7 @@ idea: El planeta, las pantallas, el instituto y el trabajo: los temas de los tex
 - El móvil es ***il cellulare*** o ***il telefonino***. ^0
 - ***Scaricare***: descargar. ^2
 - ***La dipendenza***: la adicción. ^4
+pre: *Ha una dipendenza dal cellulare.* ¿Qué le pasa? | Está enganchado al móvil => *Dipendenza* es adicción. | Trabaja con móviles => No habla de un empleo. | Ha perdido el móvil => Eso sería *ha perso il cellulare*.
 ## Scuola e lavoro
 % cadena [school] il liceo => el instituto > [graduation-cap] la maturità => el examen final > [book-open] l'università => la universidad > [briefcase] il tirocinio => las prácticas > [handshake] il lavoro => el trabajo
 - ***La maturità***: la Selectividad italiana. ^1
@@ -468,6 +481,7 @@ idea: De un párrafo a una línea: sustituir en vez de recortar.
 % balanza [check] Entra: la idea principal ; la razón ; la conclusión | [x] Fuera: ejemplos ; cifras ; tu opinión
 - Dentro: qué defiende y por qué. ^1
 - Fuera: ejemplos, cifras y lo que piensas tú. ^2
+pre: El texto dice: «Sube un 12 % el uso de la bici, por ejemplo en Bolonia». ¿Qué pasa a tu resumen? | Que se usa más la bici => Es la idea. | Que sube un 12 % => La cifra se queda fuera. | Que pasa en Bolonia => El ejemplo se queda fuera.
 ## Sustituye, no recortes
 % cambia a Internet, la televisione e i giornali / b influenzano / c ragazzi e ragazze => a I mezzi di comunicazione / b influenzano / c i giovani
 - Una lista se convierte en **una palabra**. ^1
@@ -503,6 +517,7 @@ idea: Unas 160 palabras: presenta, da dos razones con ejemplo y cierra.
 - *In primo luogo*, una razón con ejemplo. ^3
 - *Inoltre*, otra. ^4
 - *In conclusione*, el final. ^5
+pre: Has dado dos razones y te quedan dos líneas. ¿Con qué empiezas? | *In conclusione* => Toca cerrar. | *In primo luogo* => Abre la primera razón. | *Inoltre* => Añadiría una tercera.
 ## Los conectores son bisagras
 % red [link] I connettivi | [plus] Añadir => inoltre, anche, oltre a ciò ; [undo-2] Contrastar => tuttavia, invece ; [lightbulb] Ejemplificar => ad esempio, per esempio ; [flag] Acabar => insomma, in conclusione
 - ***Inoltre*** suma. ***Tuttavia*** gira. ^2

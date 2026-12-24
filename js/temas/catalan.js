@@ -14,6 +14,7 @@ idea: Què passa, per què importa i què en pensa qui escriu. El tema és una e
 % compara filas: Respon ; Exemple | [tag] Tema: de què tracta? ; la vida de barri | [flag] Tesi: què en defensa? ; comprar de pressa ens aïlla
 - El **tema** és un assumpte. Dos textos contraris poden tenir el mateix. ^1
 - La **tesi** és la postura de qui escriu davant d'aquell tema. ^2
+pre: Dos articles parlen dels cotxes al centre: un els vol fora i l'altre no. Què comparteixen? | El tema => És el mateix assumpte. | La tesi => Defensen postures contràries. | El resum => Cadascun en tindria un de diferent.
 ## El resum, a escala
 % barras línies | Text 20 ; *Resum 6
 - Si no et diuen res més, entre **un quart i un terç** del text. ^1
@@ -45,6 +46,7 @@ idea: Cada connector avisa del que ve. I de vegades les paraules diuen el contra
 % hoja {a:La llei es va aprovar el 1983.} / {b:És una llei massa tímida.} | m a azul es pot comprovar | m b ambar és un judici
 - Un **fet** es pot comprovar en un arxiu. ^1
 - *Massa tímida* no es pot mesurar: és una **opinió**. ^2
+pre: «El pont fa dos-cents metres.» Com ho demostres? | Mesurant-lo => Per això és un fet. | Votant-ho => Un fet no depèn de quanta gent hi cregui. | Discutint-ho => Es discuteixen les opinions.
 ## Quan diu el contrari del que pensa
 % dib 100 56 | ico 26 13 10 gris cloud-rain-wind & fig 26 38 24 azul persona & t 26 54 plou a bots i barrals | t 66 20 «Quin dia per anar a la platja!» | t 66 34 què diu: fa bon temps | t 66 44 què vol dir: fa mal temps
 - Plou, i algú contempla el cel. ^0
@@ -96,6 +98,7 @@ idea: Vuit sons per a cinc lletres. I l'accent mira cap a un costat o cap a l'al
 - La força cau a l'**antepenúltima**: esdrúixola. ^2
 - A la **penúltima**: plana. ^3
 - A l'**última**: aguda. ^4
+pre: Parteix *música* en síl·labes. Quina mena de paraula és? | Esdrúixola => La força cau a l'antepenúltima: MÚ-si-ca. | Plana => La força cauria a *si*. | Aguda => La força cauria a *ca*.
 ## Quan porta accent
 % tabla Paraula ; Porta accent si acaba… ; Exemples / Aguda ; en vocal, vocal + s, -en, -in ; cafè, francès, entén / Plana ; d'una altra manera ; fàcil, telèfon, exàmens / Esdrúixola ; sempre en porta ; música, història | fila 1 | fila 2 | fila 3
 - Les **agudes** miren aquesta llista de finals. ^1
@@ -142,6 +145,7 @@ idea: Un accent separa el sol del sòl, la *la* s'apostrofa gairebé sempre i do
 - *Raïm* són **dues** síl·labes. Sense la dièresi, *ai* aniria en una de sola. ^2
 - A *llengües*, els punts fan **sonar la u**. Com *pingüí*. ^3
 - També *veïna*.
+pre: Treu la dièresi de *països*. Què passaria en llegir-la? | La *i* s'enganxaria a la *a* => Faria una síl·laba en lloc de dues. | La *i* deixaria de sonar => Sonaria, però dins d'una altra síl·laba. | La *o* s'obriria més => La dièresi no toca la *o*.
 ## Escrius una cosa i en sona una altra
 % cambia a els / b nens => a els / c amics => a elz / c amics :: La s toca una vocal i vibra
 - *Els nens*, *els amics*: s'escriu igual. ^1
@@ -174,6 +178,7 @@ idea: *Vaig cantar* és passat. *He cantat* és avui. I a casa s'hi és.
 % verbal Passat ; Ara ; Futur | v -30 gris avui comença aquí | h -12 azul avui he esmorzat | h -65 rojo ahir vaig esmorzar
 - Dins del dia d'avui: ***he esmorzat***. ^2
 - D'ahir cap enrere: ***vaig esmorzar***. ^3
+pre: Són les vuit del vespre i expliques el dinar d'avui. Com ho dius? | He dinat a casa => Encara és el mateix dia. | Vaig dinar a casa => Això val d'ahir cap enrere. | Dino a casa => És present: parla d'un costum.
 ## Ser o estar
 % compara col filas: Quan ; Exemple | [map-pin] ser: qualitat i lloc ; La Maria és a casa | [clock] estar: estat o temps de permanència ; Està cansada, s'hi està dos dies
 - Per dir on és algú: ***és** a casa*. ^0
@@ -210,6 +215,7 @@ idea: Desigs amb *g*, participis que concorden i un gerundi que no mira endavant
 % cambia a He vist / b les noies => b Les / a he vistes => a N'he vista / b una
 - Si el complement va darrere, el participi no es mou. ^0
 - Amb *el, la, els, les, en* al davant, **pot concordar**: *les he vistes*. ^1
+pre: «He comprat les pomes.» Ara digues-ho amb *les* al davant. | Les he comprades => Amb el pronom al davant, pot concordar. | Les he comprats => *Pomes* és femení. | Les he comprant => És un gerundi.
 ## El gerundi no explica el que passa després
 % tabla Frase ; És bona? / Va sortir cridant ; sí: alhora / Aprèn llegint ; sí: manera / Va caure, morint l'endemà ; no: és posterior | fila 1 | fila 2 | fila 3
 - Alhora o de quina manera: correcte. ^2
@@ -241,6 +247,7 @@ idea: Fes la pregunta al verb: què, quants o a qui. La resposta et diu quin mot
 % compara filas: Frase ; Pronom | [target] Aquell concret: Compro **el pa** ; **El** compro | [layers] Una quantitat: Compro **pa** ; **En** compro
 - Si el nom porta *el, la, els, les*, el pronom és el mateix. ^2
 - Si no porta article, o porta un número, el pronom és ***en***: *en compro tres*. ^2
+pre: «Vols pa?» «Vols el pa?» Quina pregunta es contesta amb *en vull*? | La primera => Sense article, *en*. | La segona => Amb article: *el vull*. | Totes dues => L'article fa canviar el pronom.
 ## HO: tota una idea
 % cambia a Sé / b que vindrà => b Ho / a sé => a És / b alta => b Ho / a és
 - *Que vindrà* no és ni masculí ni femení: és una **idea**. Per això, ***ho***. ^1
@@ -276,6 +283,7 @@ idea: Cap a un lloc, *hi*. D'un lloc, *en*. I quan se n'ajunten dos, es fonen.
 - *El llibre*, ***el***. *A la Maria*, ***li***. ^1
 - Junts, en català central, fan ***l'hi***. ^2
 - En valencià l'ordre és un altre: *li'l done*.
+pre: «Dono el llibre a la Maria.» Canvia-ho tot per pronoms, en català central. | L'hi dono => *El* i *li* es fonen. | Li el dono => No es diuen per separat. | Li'n dono => *En* serviria per a *llibres*, sense article.
 ## Davant o darrere
 % tabla Verb ; On va ; Exemple / conjugat ; davant ; el compro / infinitiu ; darrere ; comprar-lo / gerundi ; darrere ; comprant-lo / imperatiu ; darrere ; compra'l | fila 1 | fila 2 | fila 3 | fila 4
 - Verb **conjugat**: davant i separat. ^1
@@ -312,6 +320,7 @@ idea: Quatre paranys que resten punts en qualsevol redacció.
 % cambia a Confio / b en / c tu => a Confio / d que vindràs
 - *Confio **en** tu*. ^0
 - Davant de ***que***, la preposició desapareix: *confio que vindràs*. ^1
+pre: «Estic content de que vinguis.» Què hi sobra? | La preposició *de* => Davant de *que*, cau. | La conjunció *que* => És la que uneix les frases. | El verb *estic* => La frase quedaria coixa.
 ## Qui, què, on
 % tabla Parles de… ; Relatiu ; Exemple / una persona ; qui ; la noia amb qui parlo / una cosa ; què ; el llibre de què parlava / un lloc ; on ; la casa on visc | fila 1 | fila 2 | fila 3
 - Amb preposició, ***qui*** per a persones. ^1
@@ -346,6 +355,7 @@ idea: Compta verbs, troba el nexe i sabràs quantes oracions hi ha i qui mana.
 - Si hi va bé ***això***, és **substantiva**. ^1
 - Si explica un nom, **adjectiva** o de relatiu. ^2
 - Si diu quan, per què o com, **adverbial**. ^3
+pre: «El llibre que em vas deixar és bo.» Per què serveix *que em vas deixar*? | Per dir quin llibre => Explica un nom: és de relatiu. | Per dir quan passa => Seria adverbial. | Per fer de subjecte => El subjecte és tot *el llibre que em vas deixar*.
 ## La funció surt fent preguntes
 % oracion La professora explicà la lliçó als alumnes a classe | v 3 | b 1-2 azul Subjecte | b 4-5 naranja CD | b 6-7 verde CI | b 8-9 lila CC de lloc
 - Qui? ***La professora***: subjecte. ^2
@@ -391,6 +401,7 @@ idea: Una arrel i un afix, dues arrels juntes, una que n'abraça moltes i un ves
 % anida vehicle > cotxe > descapotable
 - *Vehicle* és l'**hiperònim**: les abraça totes. ^0
 - *Cotxe* és un **hipònim** de *vehicle*. ^1
+pre: «Va comprar roses, margarides i lliris.» Amb quina paraula les abraces totes? | Flors => És l'hiperònim. | Pètals => Són una part de cada flor. | Clavells => És un altre hipònim.
 ## La mateixa idea, un altre vestit
 % cambia a Ei, / b passa'm / c això => a Bon dia, / b em podria donar / c el document?
 - Amb una amiga: registre **col·loquial**. ^0
@@ -429,6 +440,7 @@ idea: Un mapa de parlars, dues llengües que no pesen igual i una cadena que es 
 % compara filas: Què és ; Exemple | [users] Bilingüisme: saber dues llengües ; les fas servir amb tothom | [scale] Diglòssia: una té més prestigi ; una al jutjat, l'altra a casa
 - El **bilingüisme** parla de què **saps**. ^1
 - La **diglòssia**, de quin **lloc** ocupa cada llengua. ^2
+pre: En una empresa es parla català al pati, però tots els papers són en una altra llengua. Què hi ha? | Diglòssia => Cada llengua té un lloc, i un pesa més. | Bilingüisme => Diu què sap la gent, no on ho fa servir. | Substitució => Encara no s'ha deixat de parlar.
 ## La cadena que es trenca
 % cadena [user] Àvia => parla català > [user] Mare => català i castellà > [baby] Filla => només castellà
 - L'àvia el parla amb tothom. ^0
@@ -478,6 +490,7 @@ idea: Llull pensa en català al segle XIII, Aribau el torna a escriure al XIX i 
 - **Marta** depèn de l'amo des de petita. ^2
 - **Sebastià** és el poder: tot és seu, també la gent. ^3
 - El **llop** era ell. La terra alta és la puresa; la baixa, l'abús. ^4
+pre: A *Terra baixa*, Manelic crida que ha mort el llop. Qui era? | En Sebastià => L'amo que ho tenia tot, també la gent. | La Marta => També era víctima de l'amo. | Un animal => El llop de veritat va quedar a la muntanya.
 ## Abans i després
 % libros [heart] Poesies / Ausiàs March / s. XV => l'amor per dins ; [sword] Tirant lo Blanc / Joanot Martorell / 1490 => un cavaller de carn i ossos ; [clock] L'hora violeta / Montserrat Roig / 1980 => les dones i la història ; [smile] El perquè de tot plegat / Quim Monzó / 1993 => contes d'humor sec
 - Abans de tot, **Ramon Llull**, que ja escriu filosofia en català al segle XIII.
@@ -507,6 +520,7 @@ idea: El bosc salvatge i el jardí endreçat: dues maneres de voler un país mod
 - La **Mila** puja a viure a una ermita. ^0
 - La muntanya és el mirall del que **sent**. ^1
 - Al final baixa sola: ha decidit **qui vol ser**. ^3
+pre: La Mila arriba a l'ermita amb el marit. Com en marxa? | Sola i decidida => Ha triat qui vol ser. | Amb el marit => El deixa enrere. | Amb un fill => No en té.
 ## Noucentisme: ordre
 % compara filas: Paisatge ; Actitud ; Lloc | [mountain] Modernisme: natura salvatge ; rebel·lia ; la muntanya | [trees] Noucentisme: un jardí ; mesura ; la ciutat
 - El bosc es torna **jardí**. ^1
@@ -540,6 +554,7 @@ idea: Un poema que es mira, una casa plena de coloms i una pell de brau estesa.
 - Cada cop n'hi ha més. Ella hi treballa i s'**ofega**. ^2
 - Passa la guerra. Molts anys després, crida: ho treu tot. ^3
 - Ho explica ella mateixa, amb la llengua de cada dia. És *La plaça del Diamant* (1962), de **Mercè Rodoreda**.
+pre: A la casa de la Natàlia cada cop hi ha més coloms. Què ens fa sentir la novel·la? | Que s'ofega => Els coloms ocupen el lloc de la seva vida. | Que s'enriqueix => Li donen feina, no diners. | Que s'estima els animals => Acaba traient-los tots.
 ## La pell de brau
 % atlas es | T madrid Sepharad :: La península, com una pell de brau estesa
 - Mira la península: sembla la pell d'un brau estesa a terra. ^0

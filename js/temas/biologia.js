@@ -17,6 +17,7 @@ idea: Una molécula con dos lados que se agarra a sus vecinas. De ahí sale casi
 - Absorbe mucho calor antes de calentarse: tu temperatura no da saltos. ^1
 - En las plantas, la columna de agua sube sin romperse. ^2
 - El hielo flota: un lago se congela por arriba y debajo sigue habiendo vida. ^3
+pre: Sudas mucho en agosto y tu temperatura apenas sube. ¿Qué propiedad del agua te ayuda? | Que absorbe mucho calor => Calentarla cuesta, y evaporarla todavía más. | Que disuelve las sales => Eso sirve para transportar, no para enfriar. | Que flota al helarse => Eso protege a los peces de un lago.
 ## Sales y ósmosis
 % osmosis iso | hipo | hiper
 - Las **sales** forman esqueletos (carbonatos, fosfatos) o van disueltas en forma de iones. Disueltas, regulan el pH y la ósmosis. ^0
@@ -54,6 +55,7 @@ idea: Energía rápida en cadenas de azúcar, energía guardada en grasa y una b
 - Se unen por enlaces **éster**, y cada unión suelta una molécula de agua. ^1
 - Sin dobles enlaces, el ácido graso es **saturado**: recto y sólido, como la mantequilla. Con ellos es **insaturado**: doblado y líquido, como el aceite. ^2
 - Los que llevan ácidos grasos son **saponificables**: con sosa dan jabón. El colesterol y las hormonas esteroideas no los llevan. ^2
+pre: El aceite de oliva es líquido y la mantequilla, sólida. ¿Qué tiene más el aceite? | Dobles enlaces => Doblan la cadena y no se empaqueta. | Moléculas de glicerina => Las dos grasas llevan una por cada tres ácidos grasos. | Aminoácidos en la cadena => Son de las proteínas, no de los lípidos.
 ## Los fosfolípidos hacen membranas
 % dib 100 56 | bola c 18 13 6 azul & curva ambar 15,19 14,28 15,36 14,46 & curva ambar 21,19 22,28 21,36 22,46 :: Un fosfolípido: una cabeza y dos colas | t 36 13 ama el agua & t 38 34 huye del agua :: Es anfipático: una parte de cada tipo | bola d 62 14 4 azul & bola e 72 14 4 azul & bola f 82 14 4 azul & bola g 92 14 4 azul & linea 62 18 62 27 ambar & linea 72 18 72 27 ambar & linea 82 18 82 27 ambar & linea 92 18 92 27 ambar & bola h 62 46 4 azul & bola i 72 46 4 azul & bola j 82 46 4 azul & bola k 92 46 4 azul & linea 62 42 62 32 ambar & linea 72 42 72 32 ambar & linea 82 42 82 32 ambar & linea 92 42 92 32 ambar :: En agua se ordenan solos en dos capas
 - La cabeza lleva un grupo fosfato y se lleva bien con el agua. ^1
@@ -86,6 +88,7 @@ idea: Veinte piezas y una cadena que se pliega. Si pierde la forma, pierde el tr
 - **Secundaria**: la cadena se enrolla en hélice α o se pliega en lámina β, con enlaces de hidrógeno. ^1
 - **Terciaria**: se dobla sobre sí misma en el espacio. Con ella ya funciona. ^2
 - **Cuaternaria**: se juntan varias cadenas. No todas las proteínas la tienen. ^3
+pre: Cambias un solo aminoácido de la cadena. ¿Qué nivel cambia seguro? | El primario => Es justo el orden de los aminoácidos. | El cuaternario => Muchas proteínas ni siquiera lo tienen. | El secundario => Puede que siga plegándose igual.
 ## Desnaturalizar: perder la forma
 % proteina terciaria :: Una proteína plegada: funciona | desnatura :: Con calor o un pH extremo se despliega: deja de funcionar
 - El calor o un pH extremo rompen los enlaces débiles que sujetan la forma. ^1
@@ -122,6 +125,7 @@ idea: Unas moléculas guardan la receta y otras cocinan. Las enzimas lo hacen to
 % enzima encaja | competitivo | nocompetitivo
 - Un inhibidor **competitivo** se parece al sustrato y ocupa su sitio. Con mucho sustrato, se vence. ^1
 - Uno **no competitivo** se une en otro lugar y cambia la forma del centro activo. Añadir sustrato no ayuda. ^2
+pre: Un veneno se une a una enzima lejos del centro activo y la deforma. ¿Sirve de algo añadir sustrato? | No: no compiten por el sitio => Es un inhibidor no competitivo. | Sí: el sustrato lo expulsa => Eso vale si ocupan el mismo lugar. | Sí: la enzima se repara => El sustrato no le devuelve la forma.
 @ enzima
 ## Vitaminas
 % arbol Vitaminas > Se disuelven en agua: grupo B, C ; Se disuelven en grasa: A, D, E, K
@@ -160,6 +164,7 @@ idea: Una fábrica en una centésima de milímetro: planos, máquinas, almacén 
 - Los **ribosomas** (puntos rojos) fabrican proteínas. Pegados al **retículo rugoso**, le dan ese aspecto. ^0
 - El **aparato de Golgi** las modifica, las empaqueta y les pone destino. ^1
 - Viajan en vesículas hasta la membrana, un lisosoma o el exterior. ^2
+pre: Un fármaco estropea el aparato de Golgi. ¿Qué deja de llegar bien a su sitio? | Las proteínas => Se fabrican, pero nadie les pone destino. | El oxígeno => Entra por difusión, sin pasar por el Golgi. | El ADN => No sale del núcleo.
 ## Los demás departamentos
 % celula animal | liso | lisosoma | centriolo
 - **Retículo liso**: sin ribosomas. Fabrica lípidos y elimina tóxicos. ^0
@@ -198,6 +203,7 @@ idea: Tres maneras de estar vivo. Y una vieja historia: la bacteria que se qued�
 - La **teoría endosimbiótica**, defendida por **Lynn Margulis**, dice que mitocondrias y cloroplastos fueron bacterias. ^0
 - Una célula mayor las engulló y las dos salieron ganando. ^1
 - Las pruebas: tienen ADN circular propio, ribosomas 70S, doble membrana y se dividen solas. ^2
+pre: Encuentras en una célula un orgánulo con ADN circular y doble membrana. ¿De dónde vino, según Margulis? | De una bacteria => Fue engullida y se quedó a vivir. | Del núcleo => El ADN del núcleo es lineal. | De un virus => Un virus no tiene ribosomas propios.
 ## Con qué se ve cada cosa
 % tabla Qué ; Tamaño ; Con qué se ve / Óvulo humano ; 100 µm ; A simple vista, apenas / Célula vegetal ; 50 µm ; Microscopio óptico / Bacteria ; 2 µm ; Microscopio óptico / Ribosoma ; 0,025 µm ; Microscopio electrónico | fila 1 Una décima de milímetro | fila 2 Se ven la pared y el núcleo | fila 3 Pequeña, pero se ve | fila 4 Cien veces menor que una bacteria
 - El ojo distingue cosas de unas 100 µm: un óvulo está en el límite. ^0
@@ -230,6 +236,7 @@ idea: Dos capas que se mueven y puertas con vigilancia. Cuesta abajo es gratis; 
 - Transporte **pasivo**: de donde hay más a donde hay menos. No gasta ATP. ^0
 - **Difusión simple**: gases y moléculas pequeñas sin carga pasan entre los fosfolípidos. ^0
 - **Difusión facilitada**: la glucosa y los iones necesitan una proteína que les abra paso. ^1
+pre: Una célula se queda sin ATP. ¿Qué transporte sigue funcionando? | La difusión => Va de donde hay más a donde hay menos, gratis. | La bomba de sodio y potasio => Es la que más ATP gasta. | La endocitosis => Deformar la membrana cuesta energía.
 ## Pasar gastando energía
 % membrana activo :: Bomba: lleva sodio de donde hay poco a donde hay mucho | endo
 - Transporte **activo**: va contra gradiente, de donde hay menos a donde hay más, y gasta **ATP**. La bomba de sodio y potasio es el ejemplo clásico. ^0
@@ -273,6 +280,7 @@ idea: Primero copiar, luego repartir. Dos células iguales a la primera.
 - **Anafase**: las cromátidas hermanas se separan, una a cada polo. ^3
 - **Telofase**: se forman dos núcleos. ^4
 - **Citocinesis**: se divide el citoplasma. Dos células con los mismos cromosomas que la madre. ^5
+pre: Un fármaco impide que se forme el huso. ¿Dónde se atasca la división? | Antes de la anafase => Sin huso, nadie tira de las cromátidas. | Antes de copiar el ADN => Eso ocurre antes de la mitosis. | Al partirse el citoplasma => Es el último paso: no se llega.
 ## Cuando el control falla
 % cadena [dna] Mutaciones en los genes que regulan el ciclo > [octagon-alert] La célula ignora las señales de parada > [copy] Se divide sin control: tumor > [move-right] Si invade otros tejidos, cáncer
 - El ciclo tiene **puntos de control** en G1, G2 y metafase: son sus frenos. ^0
@@ -319,6 +327,7 @@ idea: Dos repartos seguidos y ningún gameto igual. Por eso te pareces, pero no 
 - La mitosis ocurre en las células del cuerpo. ^0
 - La meiosis, solo en las que dan **gametos**: óvulos y espermatozoides. ^1
 - Al unirse dos gametos se recupera el número completo: $n+n=2n$. ^1
+pre: Una especie tiene 20 cromosomas. ¿Cuántos lleva su óvulo? | 10 => La meiosis los deja en la mitad. | 20 => Al unirse con el espermatozoide saldrían 40. | 40 => La meiosis reduce, no duplica.
 ## Por qué te pareces, pero no eres igual
 % cadena [shuffle] Los homólogos intercambian trozos > [dices] Se reparten al azar entre los gametos > [heart] Se une uno de los muchos óvulos con uno de los muchos espermatozoides > [users] Cada hijo es distinto
 - La meiosis crea variedad dos veces: en la **profase I**, al intercambiar trozos, y en la **anafase I**, al repartir al azar. ^1
@@ -358,6 +367,7 @@ idea: Una pila que se recarga sin parar y un azúcar que se desmonta en dos etap
 - Ocurre en el **citosol** y no necesita oxígeno. ^0
 - La glucosa, de 6 carbonos, se parte en dos **piruvatos** de 3. ^1
 - Se ganan 2 ATP y 2 **NADH**, que lleva electrones cargados de energía. ^2
+pre: Un corredor se queda sin oxígeno en los músculos. ¿Qué parte sigue dando ATP? | La glucólisis => No necesita oxígeno. | El ciclo de Krebs => Se para si no se recogen los electrones. | La cadena respiratoria => Es la que necesita el oxígeno.
 ## Dentro de la mitocondria: el ciclo de Krebs
 % ciclo [log-in] Entra acetil-CoA: 2 carbonos > [cloud] Salen 2 $CO_2$ > [battery-charging] Se cargan NADH y FADH₂ > [zap] Se forma un ATP o GTP | ciclo de Krebs
 - Ocurre en la **matriz mitocondrial**. Antes, cada piruvato pierde un $CO_2$ y pasa a **acetil-CoA**. ^0
@@ -389,6 +399,7 @@ idea: Una presa de protones y una turbina diminuta. Sin oxígeno, un plan de eme
 % barras ATP por glucosa | Sin oxígeno 2 ; *Con oxígeno 32
 - Con oxígeno se obtienen unos **30-32 ATP** por glucosa. Muchos libros dan 36-38: usa el dato de tu temario. ^1
 - Sin oxígeno, solo los 2 de la glucólisis. ^0
+pre: Una levadura pasa de respirar a fermentar. ¿Qué tiene que hacer para conseguir la misma energía? | Gastar mucha más glucosa => Saca 2 ATP de cada una, en vez de unos 30. | Respirar más despacio => Sin oxígeno no respira. | Fabricar más oxígeno => Las levaduras no lo producen.
 ## Sin oxígeno: fermentar
 % arbol [flask-conical] Piruvato sin oxígeno > [dumbbell] Láctica: ácido láctico, yogur, músculo ; [beer] Alcohólica: etanol y $CO_2$, pan, vino
 - Sin oxígeno la cadena se atasca y el NADH se acumula. ^0
@@ -428,6 +439,7 @@ idea: La luz carga las pilas y el ciclo de Calvin las gasta en hacer azúcar.
 - La enzima **RuBisCO** pega el $CO_2$ a una molécula de 5 carbonos. ^0
 - Con el ATP y el NADPH de la fase luminosa se convierte en azúcar. ^2
 = Fotosíntesis: $6\,CO_2+6\,H_2O+\text{luz}\to C_6H_{12}O_6+6\,O_2$
+pre: El ciclo de Calvin no usa la luz. ¿Por qué no funciona toda la noche? | Porque se le acaba el ATP => El ATP y el NADPH los hace la fase luminosa. | Porque se le acaba el $CO_2$ => De noche hay el mismo en el aire. | Porque se le acaba el agua => El agua se gasta en la fase luminosa.
 ## Las dos fases, juntas
 % cadena [sun] Luz y agua entran al tilacoide > [wind] Sale oxígeno > [battery-charging] ATP y NADPH pasan al estroma > [candy] Con $CO_2$ se fabrica azúcar
 - La fase luminosa carga las pilas; el ciclo de Calvin las gasta. ^2
@@ -468,6 +480,7 @@ idea: Si conoces una hebra, conoces la otra. Por eso se puede copiar.
 - La **helicasa** separa las dos hebras. ^1
 - Frente a cada base se coloca su pareja. Lo hace la **ADN polimerasa**, que necesita un **cebador** para empezar. ^2
 - Es **semiconservativa**: cada molécula nueva lleva una hebra vieja y otra nueva. ^3
+pre: Copias una molécula de ADN una vez. ¿Cuántas hebras viejas tiene cada copia? | Una => La otra es nueva: es semiconservativa. | Dos => Habría una copia vieja entera y otra nueva entera. | Ninguna => Las viejas sirven de molde y se quedan.
 ## Por qué una hebra se copia a trozos
 % adn copia :: La de arriba sigue a la helicasa sin parar | okazaki | hijas :: La ligasa une los trozos
 - La polimerasa solo sabe añadir en sentido **5′ → 3′**, y las hebras van en sentidos contrarios. ^0
@@ -503,6 +516,7 @@ idea: Una copia sale del núcleo y un ribosoma la lee de tres en tres.
 - En eucariotas, los genes están partidos: los **exones** codifican y los **intrones** no. ^0
 - En la **maduración** se quitan los intrones y se empalman los exones. ^2
 - Ocurre en el núcleo, antes de salir al citoplasma. ^2
+pre: Un gen mide 3000 bases y su ARN mensajero final, 900. ¿Dónde está el resto? | En los intrones => Se cortan antes de salir del núcleo. | En los exones => Son los que se conservan. | En los ribosomas => El ribosoma lee, no recorta.
 ## Traducir: del ARN a la proteína
 % traduce TACGGACTTATC | codones | lee 1 | lee 2 | lee 3 | fin
 - El ARN se lee de tres en tres bases. Cada trío es un **codón**. ^0
@@ -535,6 +549,7 @@ idea: Un diccionario de 64 palabras para 20 significados. Y genes que solo se en
 - Cambiar una base puede no notarse: mutación **silenciosa**. ^1
 - O puede cambiar un aminoácido. ^2
 - Perder o ganar una base desplaza la lectura: suele ser mucho peor. ^3
+pre: Un gen pierde una base al principio. ¿Por qué es tan grave? | Porque desplaza la lectura => Todos los tripletes que siguen cambian. | Porque borra un aminoácido => Para eso harían falta tres bases. | Porque rompe el ribosoma => El ribosoma sigue leyendo, pero mal.
 ## Encender y apagar genes
 % cadena [milk] Hay lactosa y falta glucosa > [key-round] El represor se suelta > [scroll-text] Se transcriben los genes > [scissors] Se fabrican enzimas que rompen la lactosa
 - Una célula no usa todos sus genes a la vez. ^0
@@ -576,6 +591,7 @@ idea: Una letra, un trozo o un cromosoma entero. Unos no se notan; otros lo camb
 - Suelen venir de un fallo al separar cromosomas en la meiosis. ^1
 - En el síndrome de Down hay tres cromosomas 21. ^1
 - En las plantas es habitual tener juegos completos de más. ^2
+pre: Una persona tiene tres cromosomas 21. ¿Cuándo suele ocurrir el fallo? | En la meiosis => Un gameto se lleva dos copias en vez de una. | Al traducir el ARN => Eso cambiaría una proteína suelta. | Al curar una herida => No afectaría a todas sus células.
 ## Qué las provoca
 % red [dna] Mutaciones | [dices] Errores al copiar, sin causa externa ; [sun] Rayos UV y rayos X ; [cigarette] Tabaco y sustancias químicas ; [bug] Algunos virus
 - Muchas son **espontáneas**: errores de copia. ^1
@@ -619,6 +635,7 @@ idea: La mutación es al azar; la selección, no. Las bacterias te lo enseñan e
 - El ADN eucariota se enrolla en proteínas: las **histonas**. ^2
 - Gran parte de nuestro ADN no codifica proteínas. ^2
 - En una bacteria, el ARN se traduce mientras aún se está copiando. ^1
+pre: Una bacteria fabrica una proteína mientras aún copia el gen. ¿Por qué tu célula no puede? | Porque tiene núcleo => El ARN tiene que salir antes de traducirse. | Porque no tiene ribosomas => Los tiene, en el citoplasma. | Porque su ADN es circular => El tuyo es lineal; el de la bacteria, circular.
 ## Un genoma, muchas células
 % dib 100 56 | caja a 50 12 26 10 lila mismo ADN & flecha 42 18 24 30 gris & flecha 58 18 76 30 gris :: Todas tus células llevan los mismos genes | bola n 22 38 8 azul neurona & t 22 51 unos genes encendidos :: Una neurona usa unos | bola p 78 38 8 naranja piel & t 78 51 otros genes encendidos :: Una célula de la piel usa otros
 - Una neurona y una célula de la piel tienen el mismo ADN. ^0
@@ -664,6 +681,7 @@ idea: El verde no se había ido: estaba escondido.
 - Salen cuatro casillas igual de probables. ^1
 - Una es aa: el verde reaparece en 1 de cada 4. ^2
 - La proporción es **3 : 1**. Es la ley de la **segregación**. ^3
+pre: Dos plantas de guisante amarillo tienen una hija verde. ¿Qué sabes de sus padres? | Que los dos son Aa => Cada uno escondía el alelo verde. | Que uno es AA => Entonces ninguna saldría verde. | Que los dos son aa => Serían verdes los dos.
 @ punnett
 ## Averiguar si es AA o Aa
 % cruce A a ; a a | padres :: Se cruza con un recesivo, aa | hijos :: Si salen verdes, era Aa | marca aa :: La mitad
@@ -698,6 +716,7 @@ idea: A veces se reparten dos cosas a la vez, y a veces ninguno de los dos alelo
 - **Herencia intermedia**: el heterocigoto queda a medio camino. ^0
 - **Codominancia**: se ven los dos alelos. ^1
 - En los dos casos, la proporción es 1 : 2 : 1. ^1
+pre: Cruzas dos flores rosas, hijas de roja y blanca. ¿Qué proporción de rosas esperas? | La mitad => La proporción es 1 : 2 : 1. | Todas => También salen rojas y blancas. | Una cuarta parte => Esa es la de las rojas, y la de las blancas.
 ## Los grupos sanguíneos
 % tabla Grupo ; Genotipos posibles / A ; $I^AI^A$ o $I^Ai$ / B ; $I^BI^B$ o $I^Bi$ / AB ; $I^AI^B$ / 0 ; $ii$ | fila 1 Puede llevar un 0 escondido | fila 2 También | fila 3 Se ven los dos: codominancia | fila 4 Solo con dos recesivos
 - Hay tres alelos: $I^A$, $I^B$ e $i$. Cada persona lleva dos. ^0
@@ -731,6 +750,7 @@ idea: Un hombre tiene un solo X y no puede esconder nada. El árbol lo cuenta.
 - Y es **autosómico**: si estuviera en el X, el padre también estaría enfermo. ^2
 ej: Una mujer portadora de daltonismo y un hombre que ve bien tienen un hijo varón. ¿Qué probabilidad hay de que sea daltónico? || $X^DX^d\times X^DY$. De los varones, la mitad reciben $X^d$: probabilidad 1/2. Sobre el total de descendientes sería 1/4.
 ! Confundir «probabilidad de un hijo varón daltónico» con «probabilidad de que un varón sea daltónico».
+pre: Un padre sano y una madre sana tienen una hija enferma. ¿Por qué no puede estar el gen en el X? | El padre también enfermaría => Le daría a su hija su único X, y sería el malo. | Las hijas no llevan cromosoma X => Llevan dos. | La madre no puede ser portadora => Sí puede: tiene dos X.
 > Árbol genealógico: decide si es dominante o recesivo, autosómico o ligado al X, y da genotipos.
 escribe: Una mujer portadora de daltonismo tiene hijos con un hombre que ve bien los colores. Explica la descendencia. | El gen está en el cromosoma X y el alelo es recesivo ; Madre $X^DX^d$ y padre $X^DY$ ; Todas las hijas ven bien, y la mitad son portadoras ; La mitad de los hijos varones son daltónicos, porque solo tienen un X
 * Dos personas sanas tienen una hija enferma. ¿Cómo es la herencia? | Autosómica recesiva => El padre sano no podría dar un X enfermo. | Dominante => Alguno de los dos estaría enfermo. | Ligada al cromosoma Y => Las hijas no lo reciben.
@@ -767,6 +787,7 @@ idea: Una cápsula con instrucciones que no hace nada hasta que encuentra una c�
 - Mete su material genético. ^1
 - La célula deja lo suyo y fabrica virus. ^2
 - Se rompe y salen cientos, listos para infectar a otras. ^3
+pre: Un virus del catarro no infecta la piel. ¿Qué le falta a la piel? | Su cerradura => El virus solo se engancha a ciertas proteínas de la célula. | Su material genético => Lo trae el virus. | Su defensa => La piel sí defiende: es la primera barrera.
 ## Ciclo lisogénico: esconderse
 % virus inyecta | integra | divide
 - A veces el ADN del virus se mete dentro del de la bacteria y espera. ^1
@@ -806,6 +827,7 @@ idea: Se copian cada veinte minutos y se pasan genes. También hacen yogur y lim
 - **Transformación**: absorben ADN suelto de bacterias muertas. ^1
 - **Transducción**: un bacteriófago lo transporta por error. ^2
 - Así se extiende la resistencia a los antibióticos. ^2
+pre: Una bacteria resistente le pasa un plásmido a su vecina. ¿Qué le ocurre a la vecina? | Que se vuelve resistente => Así se extiende la resistencia: por conjugación. | Que muere al recibirlo => El plásmido no la daña. | Que se convierte en virus => El plásmido es ADN de bacteria.
 ## Trabajan para nosotros
 % red [bug] Microorganismos | [wheat] *Saccharomyces*: pan, vino, cerveza ; [milk] *Lactobacillus*: yogur y queso ; [pill] *Penicillium*: antibióticos ; [droplets] Bacterias de depuradora: limpian el agua
 - Las levaduras fermentan azúcar: dan alcohol y $CO_2$. ^1
@@ -839,11 +861,12 @@ idea: Tijeras, pegamento y una bacteria que copia. Desde hace poco, también un 
 - Cada ciclo duplica. Tras 30 ciclos hay unos mil millones. ^3
 = Copias tras $n$ ciclos: $2^n$
 ## Editar genes con CRISPR
-% dib 100 56 | linea 6 24 94 24 azul & linea 6 30 94 30 azul & t 80 17 ADN :: El gen que se quiere cambiar | bola c 50 27 11 ambar Cas9 & curva rojo 40,14 46,18 52,16 58,20 & t 38 8 ARN guía :: Un ARN guía lleva la proteína Cas9 al punto exacto | quita c & punt 50 16 50 38 rojo & T 50 46 corte :: Cas9 corta | caja n 50 27 12 12 verde & t 76 40 trozo nuevo :: La célula repara, y se puede meter un trozo nuevo
+% dib 100 56 | linea 6 24 94 24 azul & linea 6 30 94 30 azul & t 80 17 ADN :: El gen que se quiere cambiar | bola c 50 27 11 ambar Cas9 & +curva rojo 40,14 46,18 52,16 58,20 & t 38 8 ARN guía :: Un ARN guía lleva la proteína Cas9 al punto exacto | quita c & punt 50 16 50 38 rojo & T 50 46 corte :: Cas9 corta | caja n 50 27 12 12 verde & t 76 40 trozo nuevo :: La célula repara, y se puede meter un trozo nuevo
 - **CRISPR-Cas9** es una defensa de las bacterias que aprendimos a usar. ^0
 - Un ARN guía busca la secuencia y **Cas9** corta justo ahí. ^2
 - Al reparar, se puede apagar un gen o corregirlo. ^3
 - Jennifer Doudna y Emmanuelle Charpentier recibieron el Nobel de Química en 2020 por este método. ^3
+pre: Quieres que Cas9 corte otro gen distinto. ¿Qué cambias? | El ARN guía => Él es quien busca la secuencia. | La proteína Cas9 => Corta donde le dicen: sirve la misma. | La célula entera => El método vale para muchas células.
 ## Tres palabras que se confunden
 % tabla Técnica ; Qué hace / Transgénico ; Lleva un gen de otra especie / Clonación ; Copia idéntica de un gen o de un ser vivo / Terapia génica ; Corrige un gen en una persona | fila 1 Un maíz con un gen de bacteria | fila 2 La oveja Dolly, en 1996 | fila 3 Se usa en algunas enfermedades raras
 - Un **transgénico** lleva un gen de otra especie. ^0
@@ -888,6 +911,7 @@ idea: Primero la piel, después los que atacan a todos y, al final, los especial
 - Un **macrófago** se come al invasor y enseña un trozo en su superficie: el **antígeno**. ^0
 - Un **linfocito T colaborador** lo reconoce y activa a los demás. ^1
 - Sin colaboradores no hay respuesta: por eso el VIH, que los destruye, es tan grave. ^1
+pre: El VIH destruye los linfocitos T colaboradores. ¿Por qué falla todo lo demás? | Porque nadie da la alarma => Son ellos quienes activan a los otros. | Porque son los que comen bacterias => Eso lo hacen los macrófagos. | Porque fabrican los anticuerpos => Los fabrican los linfocitos B.
 ## Las fases de una infección
 % cadena [hourglass] Incubación: sin síntomas > [thermometer] Prodrómica: malestar general > [activity] Periodo de estado: síntomas propios > [trending-down] Declive: vas mejorando > [smile] Convalecencia: te recuperas
 - En la **incubación** no notas nada, pero ya puedes contagiar. ^0
@@ -920,6 +944,7 @@ idea: Una llave para cada cerradura. Y para lo que se esconde dentro, otro equip
 - Los anticuerpos no entran en las células. ^0
 - De las infectadas se encargan los **linfocitos T citotóxicos**: las destruyen. ^2
 - Es la respuesta **celular**. Los B se forman en la médula ósea; los T maduran en el timo. ^2
+pre: Un virus ya está dentro de una célula. ¿Por qué no lo frenan los anticuerpos? | Porque no entran en las células => Solo actúan fuera; dentro hacen falta los T citotóxicos. | Porque solo atacan bacterias => También se unen a virus que están fuera. | Porque tardan años en formarse => Tardan días.
 ## Un anticuerpo de cerca
 % dib 100 56 | linea 50 50 50 30 ambar & linea 50 30 34 12 ambar & linea 50 30 66 12 ambar & linea 43 28 28 12 naranja & linea 57 28 72 12 naranja :: Forma de Y: cuatro cadenas | bola a 29 7 4 rojo & bola b 71 7 4 rojo & t 50 6 antígeno :: Las puntas encajan con el antígeno | t 70 44 parte constante & t 82 20 parte variable :: Las puntas cambian; el tallo, no
 - Es una proteína con forma de Y: dos cadenas pesadas y dos ligeras. ^0
@@ -953,6 +978,7 @@ idea: La segunda vez ganas antes de enterarte. Una vacuna consigue eso sin la pr
 % tabla Inmunidad ; Natural ; Artificial / Activa ; Pasar la enfermedad ; Vacuna / Pasiva ; Anticuerpos de la madre ; Suero | fila 1 Tu cuerpo fabrica los anticuerpos: hay memoria | fila 2 Te los dan hechos: no hay memoria
 - **Activa**: los fabricas tú. Tarda, pero dura. ^0
 - **Pasiva**: te los dan. Es inmediata, pero breve. Los recibe un bebé por la placenta y la leche. ^1
+pre: Te muerde un perro y te ponen anticuerpos ya hechos contra la rabia. ¿Qué inmunidad es? | Pasiva => Actúa al momento, pero dura poco. | Activa => Tendrías que fabricarlos tú. | Innata => Es la que traes de nacimiento.
 ## Cuando la defensa falla
 % tabla Fallo ; Qué pasa ; Ejemplo / Alergia ; Reacciona a algo inofensivo ; Polen, IgE, histamina / Autoinmune ; Ataca lo propio ; Diabetes tipo 1 / Inmunodeficiencia ; Faltan defensas ; Sida / Rechazo ; Ataca un órgano ajeno ; Trasplantes | fila 1 Por exceso | fila 2 Por error | fila 3 Por defecto | fila 4 Por hacer bien su trabajo
 - **Alergia**: respuesta exagerada. La **histamina** causa el picor y los estornudos. ^0

@@ -14,6 +14,7 @@ idea: Què diu, com ho diu i què en penses. El tema és curt i general; el resu
 % barras línies | Text 24 ; *Resum 7
 - Un quart o un terç del text, no la mitat. ^1
 - Amb les teues paraules i sense opinar.
+pre: Un text té quaranta línies i el teu resum en té trenta. Què ha fallat? | Que no has triat => N'hi hauria d'haver entre deu i tretze. | Que has fet poc => És massa llarg, no massa curt. | Que has opinat => El problema ací és la mida.
 ## On està la tesi?
 % dib 100 56 | caja 20 14 24 6 rojo & caja 20 24 24 6 gris & caja 20 34 24 6 gris & t 20 46 al principi | caja 50 14 24 6 gris & caja 50 24 24 6 gris & caja 50 34 24 6 rojo & t 50 46 al final | caja 80 14 24 6 rojo & caja 80 24 24 6 gris & caja 80 34 24 6 rojo & t 80 46 als dos llocs
 - De vegades la idea ve primer i després s'explica. ^0
@@ -56,6 +57,7 @@ idea: Un *malauradament* et diu què sent qui escriu. I un «quina sort» pot vo
 - ***No obstant això***: ara ve una idea que **xoca**. ^1
 - ***Com que***, ***ja que***: ara ve la **causa**. ^2
 - ***Per consegüent***: ara ve el **resultat**. ^3
+pre: Lliges *Ja que no plou…* Què vindrà després? | Una conseqüència => *Ja que* ha donat la causa. | Un contrast => L'anunciaria *no obstant això*. | Un resum => L'anunciaria *en definitiva*.
 ## El registre depén de qui escolta
 % cambia a Xe, / b em deixes / c els apunts? => a Bon dia, / b em podria deixar / c els apunts?
 - Amb una amiga, **col·loquial**. ^0
@@ -90,6 +92,7 @@ idea: Una frase que algú puga discutir, dos raons bones i una resposta abans qu
 - Una veu **experta**. ^2
 - Un **exemple** proper. ^3
 - Una relació de **causa i conseqüència**. ^4
+pre: Vols defendre el carril bici i no recordes cap xifra. Què fas? | Contar un cas del teu poble => Un exemple proper també és una raó. | Inventar un percentatge => Una dada falsa tomba el text. | Deixar-ho sense raons => Seria només una opinió.
 ## Contestar abans que t'ho diguen
 % cadena [message-circle] És cert que… => reconeixes > [repeat] ara bé => gires > [check] la teua resposta => i guanyes
 - Pensa què diria algú que no hi està d'acord. ^0
@@ -127,6 +130,7 @@ idea: Tesi, dos raons, un exemple i una objecció contestada. Després, l'últim
 - *Coses* pot ser ***aspectes*** o ***problemes***. ^1
 - *Fer* es pot concretar quasi sempre. ^2
 - *Molt important*: ***decisiu***. ^3
+pre: «La sequera és una cosa molt important.» Quina versió pesa més? | La sequera és un problema decisiu => Concreta *cosa* i *molt important*. | La sequera és una cosa importantíssima => *Cosa* continua buida. | La sequera és molt i molt important => Només repetix.
 ## L'última lectura
 % red [check] Abans d'entregar | [spell-check] Accents => els oberts i els tancats ; [repeat] Model => este o aquest, no els dos ; [link] Pronoms => hi, en, ho ; [languages] Calcs => tindre que, lo que
 - Accents. ^1
@@ -157,6 +161,7 @@ idea: Set vocals amb força, cinc sense, i moltes *e* tancades que porten l'acce
 - El valencià separa la ***a*** de la *e* i la ***o*** de la *u*, encara que no tinguen força. ^1
 - I en la major part del territori se sent la ***-r*** final. ^1
 - En català central no passa cap d'estes tres coses. ^2
+pre: Una amiga de València diu *cantar*. Què sentiràs al final? | La *-r* => En la major part del territori sona. | Una *a* neta => Això passa en català central. | Una *-t* => No hi ha cap *t* al final.
 ## L'accent que canvia de costat
 % tabla En general ; En valencià / cafè ; café / francès ; francés / comprèn ; comprén / conèixer ; conéixer | col 2
 - Les regles són les mateixes. El que canvia és que ací moltes ***e*** són **tancades**. ^1
@@ -185,6 +190,7 @@ idea: *Jo cante*, *si jo cantara*, *este* ací i *eixe* allà: totes són normat
 - El que tinc **jo** a prop: ***este***. ^0
 - El que tens **tu** a prop: ***eixe***. ^1
 - El que està lluny de tots dos: ***aquell***. ^2
+pre: Assenyales una muntanya molt lluny dels dos. Com la nomenes? | *aquella muntanya* => Lluny de qui parla i de qui escolta. | *eixa muntanya* => Estaria prop de qui escolta. | *esta muntanya* => Estaria prop de qui parla.
 ## Les formes pròpies
 % tabla Valencià ; Altres varietats / meua, teua, seua ; meva, teva, seva / huit ; vuit / eixir ; sortir / xiquet ; nen | col 1
 - Totes són **normatives**: cap és més correcta que una altra. ^1
@@ -218,6 +224,7 @@ idea: Les formes del verb són el que més identifica un text valencià, i el qu
 % compara col filas: Quan ; Exemple | [message-circle] Present: desig, ordre, necessitat ; Vull que vinga | [help-circle] Imperfet: condició imaginada ; Si vinguera, soparíem
 - Acaba en *-e* o *-a*: *que cant**e**, que ving**a***. ^0
 - L'imperfet, en *-ra*: *si cant**ara***. ^1
+pre: «Volia que tu ___.» Quina forma de *cantar* hi va? | *cantares* => El passat demana l'imperfet en *-ra*. | *cantes* => Aniria amb *vull que*. | *cantaràs* => És futur.
 ## Haver-hi, tindre, estar
 % tabla En castellà ; En valencià / hay tres sillas ; hi ha tres cadires / hay que ir ; cal anar / tengo hambre ; tinc fam / está en casa ; està a casa, és a casa | fila 1 | fila 2 | fila 3 | fila 4
 - *Haver-hi*: ***hi ha***, i no «hi han» en la llengua formal. ^1
@@ -266,6 +273,7 @@ idea: Què, quants, a qui, on: quatre preguntes i un mot petit per a cada respos
 % dib 100 56 | fig p 22 30 22 azul persona & ico 78 28 10 ambar house & t 78 45 Alcoi & flecha 34 30 64 30 verde & t 49 22 vaig a Alcoi: hi vaig | ! fig p 62 30 22 azul persona & ico 78 28 10 ambar house & t 78 45 Alcoi & mueve p 22 30 & flecha 64 30 36 30 rojo & t 49 22 vinc d'Alcoi: en vinc
 - Cap a un lloc: ***hi***. ^0
 - Des d'un lloc: ***en***. ^1
+pre: «Vas a Alcoi? No, ara ___ torne.» Quin pronom hi va? | *en* => Es torna des d'un lloc. | *hi* => Serviria per a anar cap allà. | *ho* => No substituïx llocs.
 ## Dos pronoms: primer a qui
 % cambia a Compre / b els llibres / c a ma mare => b Els / a compre / c a ma mare => c Li / b 'ls / a compre :: primer a qui, després què
 - *Els llibres*, ***els***. ^1
@@ -308,6 +316,7 @@ idea: Una fulla de paper, un got que et beus i una paraula que amortix el colp.
 % cambia a Va / b morir => a Va / b traspassar
 - Hi ha paraules que fan mal. ^0
 - Un **eufemisme** les suavitza. ^1
+pre: Una empresa no diu «acomiadaments», diu «reajustament de plantilla». Què fa? | Un eufemisme => Suavitza una paraula que fa mal. | Una metàfora => No compara dues coses que s'assemblen. | Un sinònim geogràfic => No és d'un altre lloc.
 ## La mateixa cosa, un altre nom
 % tabla València ; Catalunya / fraula ; maduixa / espill ; mirall / xiquet ; nen / eixir ; sortir | col 1 | col 2
 - Són **sinònims geogràfics**. ^1
@@ -341,6 +350,7 @@ idea: Quatre maneres de parlar valencià, un nom per a cada lloc i una norma com
 % cambia a j / b ove => a tx / b ove :: Així sona, no així s'escriu
 - S'escriu *jove* a tot arreu. ^0
 - En apitxat, la *j* perd la vibració i sona *tx*. ^1
+pre: Un xiquet de València diu *jove* amb *tx*. Com ho ha d'escriure? | *jove* => S'escriu igual a tot arreu. | *txove* => L'ortografia no seguix cada parlar. | *xove* => És com sona, no com s'escriu.
 ## Tres dates que fan norma
 % tiempo 1932 [handshake] Normes de Castelló ; 1983 [school] Llei d'ús ; 1998 [landmark] naix l'AVL
 - Les **Normes de Castelló** adopten l'ortografia de Fabra. ^0
@@ -369,6 +379,7 @@ idea: Una llengua per a casa i una altra per al banc. Normalitzar és que servis
 % cadena [school] Escola > [tv] Televisió > [stethoscope] Metge > [briefcase] Faena
 - **Normalitzar** és omplir els buits: també el metge i la faena. ^2
 - Una llengua es normalitza quan servix per a **tot**. ^3
+pre: Un hospital comença a donar els informes també en valencià. Què està fent? | Normalitzar => Ompli un buit: ara servix també ací. | Normativitzar => Això és fixar les regles. | Substituir => Seria deixar de parlar-lo.
 ## Un prejuí es desmunta amb una pregunta
 % dialogo valenciano Toni: El valencià és una llengua aspra. / lengua Neus: Quina regla ho diu? / valenciano Toni: Cap. És el que he sentit sempre.
 - Un **prejuí lingüístic** jutja sense base. ^0
@@ -404,6 +415,7 @@ idea: March, Martorell i sor Isabel de Villena; i cinc segles després, Beneyto 
 - **March** deixa el provençal i escriu en la llengua del carrer. ^0
 - **Martorell** fa un cavaller que menja, dubta i s'enamora. ^1
 - **Villena**, abadessa, conta els Evangelis des de les dones. ^2
+pre: El cavaller Tirant menja, dorm i cau malalt. Què té de nou? | Que és humà => Els altres herois no es cansen mai. | Que és un déu => És just el contrari. | Que és un covard => Lluita, però també dubta.
 ## Veus de la postguerra i la democràcia
 % libros [user] La dona forta / Maria Beneyto / 1967 => dones que volen decidir ; [factory] Júlia / Isabel-Clara Simó / 1983 => una treballadora d'Alcoi
 - **Maria Beneyto**: poesia i novel·la en plena dictadura. ^0
@@ -433,6 +445,7 @@ idea: Un que pregunta amb ironia i un altre que fa cabre l'amor en una ciutat tr
 - Una ciutat fosca: **fam**, por i silenci. ^0
 - Enmig, dos persones que s'estimen. ^1
 - **Vicent Andrés Estellés** canta l'amor de cada dia contra tot allò: *Llibre de meravelles* (1971). ^2
+pre: Uns enamorats es besen en una ciutat en ruïnes. Què vol dir Estellés? | Que l'amor resistix => Canta la vida contra la por. | Que l'amor destruïx => La que destruïx és la postguerra. | Que la ciutat és bonica => La pinta fosca i trista.
 ## Paraules de cada dia dins del vers
 % poema {a:No hi havia a València} / {b:dos amants} {c:com nosaltres} | m a azul un lloc de veres | m b rojo un amor | m c ambar i una mica de fanfarronada
 - Comença com si contara una **notícia**. ^1
@@ -472,6 +485,7 @@ idea: Un conte vora el foc, una infantesa vora la mar, una casa plena de coloms 
 - La **Natàlia** viu una vida que ha triat un altre. ^0
 - Els coloms omplin la casa: l'**ofeguen**. ^1
 - La novel·la de **Mercè Rodoreda** (1962) també sol entrar en les lectures. Comprova la llista d'enguany.
+pre: A la Natàlia, el marit li canvia el nom. Què li està llevant? | La seua vida => Viu el que ha triat un altre. | Els diners => No parla d'una herència. | La casa => La casa s'ompli de coloms.
 ## El verí del teatre
 % teatro El verí del teatre | fondo salon & e Marqués 72 gris | e Actor 30 azul & d Marqués Beva, beva | d Marqués Ara voldria una mort de veres
 - Un **marqués** convida un **actor** a sa casa. ^1

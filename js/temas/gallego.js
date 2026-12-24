@@ -14,6 +14,7 @@ idea: Que pasou, por que importa e que pensa quen escribe. O tema é unha etique
 % compara filas: Responde ; Exemplo | [tag] Tema: de que trata? ; a vida na aldea | [flag] Tese: que defende? ; pechar escolas baleira a aldea
 - Dous textos contrarios poden ter o mesmo **tema**. ^1
 - A **tese** é a postura de quen escribe. ^2
+pre: Dous artigos falan dos eucaliptos: un pide máis e outro pide menos. Que teñen distinto? | A tese => Cada un defende unha postura. | O tema => É o mesmo: os eucaliptos. | A lingua => Iso non o di o enunciado.
 ## O resumo, a escala
 % barras liñas | Texto 20 ; *Resumo 6
 - Se non che din outra cousa, entre un cuarto e un terzo do texto. ^1
@@ -47,6 +48,7 @@ idea: Primeiro, que quere de ti quen escribe. Despois, o sinal que o demostra.
 - Leva chovendo un mes. ^0
 - E di: «Outro día de praia!» ^1
 - As palabras van por un lado e a situación por outro: é **ironía**. ^3
+pre: Rompes un vaso e alguén di: «Que mans tan coidadosas». Como sabes que é ironía? | Pola situación => As palabras din o contrario do que pasou. | Polo verbo => Non hai ningún verbo raro. | Pola lonxitude => Unha frase curta pode ser seria.
 ## O teu texto, en cinco pasos
 % cadena [flag] Tese => que defendes > [circle-check] Razón 1 => a máis clara > [circle-check] Razón 2 => con exemplo > [undo-2] Obxección => que che dirían > [door-closed] Peche => volve á tese
 - Empeza pola **tese**, nunha soa frase. ^0
@@ -90,6 +92,7 @@ idea: Unha tese que se poida discutir, dúas razóns que a sosteñan e unha resp
 - Pensa que diría quen non está de acordo. ^0
 - Xira con ***agora ben***, ***porén*** ou ***con todo***. ^1
 - E responde. ^2
+pre: «Dirán que é caro.» Que tes que escribir despois? | Unha resposta => Xiras con *agora ben* e contestas. | Outra obxección => Deixarías o texto contra ti. | A despedida => Falta contestar antes de pechar.
 ## Un texto enteiro, desmontado
 % hoja # Internet en todas as aldeas / {a:Ter internet debería ser un dereito, tamén no rural.} / {b:En primeiro lugar,} permite traballar desde a casa. {c:Ademais,} achega servizos: {d:a miña avoa pide cita co médico sen baixar á vila.} / {e:É certo que} levar a fibra é caro; {f:agora ben,} máis caro é que as aldeas baleiren. / {g:En definitiva, conectar o rural é darlle futuro.} | m a azul a tese | m b naranja primeira razón & m c naranja segunda razón | m d verde un exemplo | m e lila a obxección & m f lila a resposta | m g rojo o peche
 - A tese abre. ^1
@@ -140,6 +143,7 @@ idea: O castelán entra na lingua sen facer ruído; saber recoñecelo é medio e
 % compara col filas: Exemplos ; En castelán | [circle] Masculinos: o leite, o sal, o sangue, o mel ; la leche, la sal… | [square] Femininos: a calor, a cor, a dor, a árbore ; el calor, el color…
 - ***O** leite, **o** sal, **o** sangue, **o** mel*. ^0
 - ***A** calor, **a** cor, **a** dor, **a** árbore*. ^1
+pre: Queres pedir o mel e a árbore de Nadal. Que artigos levan en galego? | *o mel*, *a árbore* => Cambian de xénero fronte ao castelán. | *a mel*, *o árbore* => É o calco do castelán. | *o mel*, *o árbore* => *Árbore* é feminina.
 ## Plurais que non son só un s
 % tabla Remata en ; Singular ; Plural / -n ; camión ; camións / -l, aguda ; animal ; animais / -l, grave ; difícil ; difíciles / -s, aguda ; mes ; meses / -z ; luz ; luces | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
 - As en *-n* só suman ***-s***: *camións*. ^1
@@ -189,6 +193,7 @@ idea: Parte a palabra, busca a forza e mira o final. E lembra: *cantei* non leva
 - En *cantei* a forza vai ao final, coma en *avó*. ^1
 - Pero remata en **ditongo decrecente**: *ei*. Por iso, **sen til**. ^2
 - O mesmo en *azuis*. ^3
+pre: Por que *café* leva til e *falei* non? | *Falei* remata en ditongo => As agudas en ditongo decrecente van sen til. | *Falei* é unha palabra grave => A forza vai ao final nas dúas. | *Falei* é un verbo => O til non depende diso.
 ## A til que separa dúas palabras
 % dib 100 56 | ico 24 18 9 ambar bone & T 24 38 óso & t 24 48 o do can | fig 74 20 24 tierra leon & T 74 38 oso & t 74 48 o do monte
 - *Óso*, con til: o do **esqueleto**. ^0
@@ -227,6 +232,7 @@ idea: Dúas palabras que se funden e un pronome que non abre nunca a frase.
 - Sen nada diante, detrás. ^0
 - Unha **negación** tira del cara a diante. ^1
 - Tamén o fan *xa, tamén, sempre, só*, as preguntas e as subordinadas: *quero que **mo** digas*. ^2
+pre: «Díxome a verdade.» Agora nega a frase. | Non me dixo a verdade => A negación tira do pronome cara a diante. | Non díxome a verdade => O pronome quedou detrás. | Non dixo me a verdade => Nunca vai solto.
 ## TE ou CHE
 % compara filas: Responde ; Exemplo | [eye] te: a quen vin? ; Vin**te** onte | [gift] che: a quen lle dei algo? ; Dei**che** un libro
 - ***Te***, complemento **directo**: ti es o que se ve. ^2
@@ -271,6 +277,7 @@ idea: *Hoxe cantei* e *onte cantei*: o mesmo tempo. E *marchara* é o pasado do 
 % verbal Pasado ; Agora ; Futuro | r -85 -15 5 verde téñoa visto moito
 - *Teño* + participio existe, pero quere dicir outra cousa. ^0
 - Unha vez e outra vez: **repetición**. ^1
+pre: «Teño chamado á porta.» Cantas veces chamou? | Varias => *Teño* e participio é repetición. | Unha => Sería *chamei*. | Ningunha => A frase di que si o fixo.
 ## Tres formas que se confunden
 % declina canta | ra azul antepretérito => *Xa **cantara** cando cheguei*: había cantado | se verde subxuntivo => *Se **cantase** mellor*: se cantase | ría naranja condicional => ***Cantaría** contigo*: se puidese
 - ***-ra***: pasado do pasado. ^1
@@ -305,6 +312,7 @@ idea: O infinitivo galego pode dicir quen: *irmos*, *chegares*. Pero dentro dunh
 % cambia a Queremos / b irmos => a Queremos / b ir
 - *Queremos* xa di quen: **nós**. ^0
 - O infinitivo queda quieto: *queremos ir*. ^1
+pre: «Traio pan para ___ todos.» Que encaixa? | *comermos* => A frase non dicía quen: a marca aclárao. | *queremos comermos* => Nunha perífrase, o infinitivo non se conxuga. | *comendo* => É un xerundio.
 ## Dous verbos, unha idea
 % tabla Perífrase ; Que engade / Hei ir ; intención / Teño que ir ; obriga / Vou ir ; futuro próximo / Acabo de ir ; hai un momento / Dei feito ; conseguilo con esforzo | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
 - *Hei ir* é unha promesa. ^1
@@ -340,6 +348,7 @@ idea: Se cabe *isto*, substantiva. Se explica un nome, adxectiva. Se di cando ou
 - *Que lin* di **cal** libro: adxectiva. ^2
 - *Cando chegues* di o **momento**: adverbial. ^3
 ! Clasificar pola palabra *que* sen mirar a función: *quero que veñas* e *o libro que lin* non son iguais.
+pre: «A casa onde nacín xa non existe.» Que fai *onde nacín*? | Di que casa é => Explica un nome: adxectiva. | Di cando pasou => Sería adverbial de tempo. | Di que quero => Sería substantiva.
 > Análise sintáctica e valores do *que* e do *se*.
 clasifica: Subordinadas | Substantiva: quero que veñas, di que chove ; Adxectiva: o libro que lin, a casa que mercaron ; Adverbial: cando chegues, porque chove
 escribe: Analiza: «Cando chegou, dixo que o libro que mercara era bo». | *Cando chegou*: adverbial de tempo ; *Que o libro… era bo*: substantiva, complemento directo ; *Que mercara*: adxectiva, con antecedente *libro* ; Conta os verbos: catro
@@ -367,6 +376,7 @@ idea: Naceu a unha beira e á outra do Miño, calou tres séculos no papel e vol
 % dib 100 56 | caja 22 28 26 40 blanco & t 22 28 castelán & t 22 53 no papel | fig 56 36 20 azul mujer & fig 72 36 20 verde persona & fig 86 40 14 ambar nino & t 71 14 galego & t 71 53 na casa
 - Do XVI ao XVIII, o **papel** queda en castelán: son os **Séculos Escuros**. ^0
 - Pero a xente **séguea falando**. Por iso non morreu. ^1
+pre: Nos Séculos Escuros case non hai libros en galego. Quen o mantivo vivo? | A xente do pobo => Seguiu falándoo na casa e no campo. | Os escribáns => Escribían en castelán. | Os impresores => Case non imprimiron nada en galego.
 ## O regreso
 % tiempo 1863 [feather] Rosalía ; 1906 [landmark] RAG ; 1916 [users] Irmandades ; 1936 [volume-x] silencio ; 1981 [scroll-text] Estatuto ; 1983 [school] lei
 - ***Cantares gallegos*** abre o **Rexurdimento**. ^0
@@ -395,6 +405,7 @@ idea: Cantas linguas sabes, que lugar ocupa cada unha e quen lla ensina a quen.
 % compara filas: Pregunta ; Exemplo | [tv] Normalizar: úsase en todo? ; series, médico, xogos | [spell-check] Normativizar: hai unha norma? ; dicionario, ortografía
 - **Normalizar** é dar **uso**. ^1
 - **Normativizar** é dar **regras**. ^2
+pre: A Academia publica un dicionario e unha tenda rotula en galego. Quen normaliza? | A tenda => Dálle uso á lingua. | A Academia => Dálle regras: normativiza. | As dúas => Fan cousas distintas, aínda que se axudan.
 ## A cadea que se rompe
 % dib 100 56 | linea 6 46 94 46 tinta & fig a 18 32 28 lila mujer & t 18 51 avoa & caja g 18 10 20 9 verde galego :: Fala galego con todo o mundo | fig n 50 32 28 azul mujer & t 50 51 nai & caja h 41 10 15 9 verde galego & caja i 60 10 19 9 ambar castelán & flecha 28 30 39 30 verde :: Sabe as dúas | fig f 82 36 20 naranja nino & t 82 51 filla & caja j 84 10 19 9 ambar castelán & flecha 61 32 73 34 ambar :: O galego xa non lle chega: rompeuse a cadea
 - A avoa fálao con todos. ^0
@@ -429,6 +440,7 @@ idea: Tres bloques, dous trazos e unha cortesía que non axuda.
 % dialogo gallego Uxía: O galego non serve para a ciencia. / lengua Brais: Hai teses e revistas científicas en galego. / gallego Uxía: Pois diso non sabía nada.
 - Un **prexuízo** xulga sen datos. ^0
 - Respóndelle cun **dato**. ^1
+pre: «En galego non se pode falar de física.» Como respondes? | Cun exemplo => Hai clases, libros e teses de física en galego. | Cun insulto => Non demostra nada. | Con silencio => O prexuízo quedaría en pé.
 ## Cambiar de lingua por cortesía
 % dialogo gallego Uxía: Bo día. A que hora abren? / lengua Señor: A las diez. / gallego Uxía: Ah, gracias. Hasta luego.
 - Empeza en galego. ^0
@@ -465,6 +477,7 @@ idea: A intimidade, a denuncia e a épica. E unha sombra que non marcha.
 - ***Cantares gallegos*** parte de cantigas populares. ^1
 - ***Follas novas*** mira cara a dentro. ^2
 - As dúas falan de quen **marcha** e de quen **queda**. ^3
+pre: Un poema de Rosalía parte dunha cantiga do pobo. De que libro é? | De *Cantares gallegos* => Está feito sobre cantigas populares. | De *Follas novas* => Mira cara a dentro. | De *En las orillas del Sar* => Está en castelán.
 ## A negra sombra
 % dib 100 56 | fig p 42 36 26 azul mujer | fig 70 28 42 negro persona & t 70 53 sempre volve | ico 16 12 7 ambar sun | ico 16 34 6 cielo moon
 - Unha persoa. ^0
@@ -502,6 +515,7 @@ idea: Un debuxo de Castelao, un barco de catro a catro e unha cela de pedra.
 - Escribe coma nun **diario de a bordo**: sen rima, con ocos na páxina. ^1
 - O mar é a **soidade**. Imaxes novas: é **vangarda**. ^2
 - **Amado Carballo**, en *Proel* (1927), anima a paisaxe: as cousas teñen vida.
+pre: O título *De catro a catro* é unha quenda de garda. Onde se fai? | Nun barco => Manuel Antonio era mariñeiro. | Nun cárcere => Iso lembra *Longa noite de pedra*. | Nunha fábrica => O mar está en todo o libro.
 ## Longa noite de pedra
 % dib 100 56 | fig 50 34 22 azul persona | caja 50 6 92 8 gris o teito & caja 50 50 92 8 gris o chan | caja 8 28 8 36 gris & caja 92 28 8 36 gris | T 50 18 de pedra
 - Un home só. ^0
@@ -534,6 +548,7 @@ idea: Merlín en Galicia, tres homes de taberna en taberna e unha Penélope que 
 - A **Nova Narrativa** trae técnicas europeas: monólogo, tempo roto. ^1
 - **Xohana Torres** cambia o mito: Penélope non agarda, **tamén navega**. ^2
 - **Rivas** chega ao cinema: *A lingua das bolboretas*. ^3
+pre: Na *Odisea*, Penélope agarda na casa. Que cambia Xohana Torres? | Que tamén navega => Dálle a ela a viaxe. | Que esquece a Ulises => O importante é o que fai ela. | Que morre de pena => É todo o contrario.
 ## O 17 de maio
 % cadena [feather] 1863 => Cantares gallegos > [hourglass] Cen anos > [calendar] 1963 => primeiro Día das Letras
 - *Cantares gallegos* leva a data do **17 de maio**. ^0

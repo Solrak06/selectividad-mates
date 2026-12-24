@@ -15,6 +15,7 @@ idea: Una respuesta provisional que se puede comprobar, un experimento que cambi
 - Lo que mides es la **variable dependiente**: la altura. ^2
 - Lo que mantienes igual son las variables **controladas**. ^3
 - La maceta con riego normal es el **grupo de control**: sin ella no podrías comparar. ^3
+pre: Pruebas dos abonos, pero uno al sol y otro a la sombra. ¿Qué falla? | Que cambian dos cosas => No sabrás si fue el abono o la luz. | Que faltan más abonos => Con dos basta si lo demás es igual. | Que las plantas son pequeñas => El tamaño inicial solo tiene que ser el mismo.
 ## Cuántos y quiénes: la muestra
 % puntos 100 | 6 Los que mides ; 94 El resto
 - No puedes medir a todo el mundo: eliges una **muestra**. ^0
@@ -59,6 +60,7 @@ idea: Una teoría no es una ocurrencia, ir juntos no es ser la causa y no todas 
 - Una **noticia** que cita el estudio: contrástala. ^1
 - La **web de una universidad** u organismo público: bastante. ^2
 - Un **artículo revisado** por especialistas: mucho. ^3
+pre: Un vídeo dice «lo afirma un estudio» y no lo enlaza. ¿Qué haces? | Buscar el estudio => Sin fuente no se puede comprobar. | Creerlo si tiene visitas => Las visitas no miden la verdad. | Descartar la ciencia => El problema es el vídeo, no los estudios.
 ## Personas detrás de los descubrimientos
 % red [microscope] Ciencia | [radiation] Marie Curie: radio y polonio ; [dna] Rosalind Franklin: imagen del ADN ; [bug] Lynn Margulis: origen de la mitocondria ; [flask-conical] Severo Ochoa: ARN en el laboratorio
 - **Marie Curie** descubrió el radio y el polonio y ganó dos premios Nobel.
@@ -97,6 +99,7 @@ idea: El espacio se estira, una nube se encoge, un matraz fabrica aminoácidos y
 - Hace unos **4600 millones de años**, una nube de gas y polvo (**nebulosa**) empezó a encogerse por su gravedad. ^0
 - Al encogerse giró más rápido y se aplanó en un disco. ^0
 - En el centro se encendió el Sol; con los restos se formaron los planetas. ^1
+pre: Una patinadora encoge los brazos y gira más rápido. ¿Qué parte de la historia del sistema solar explica? | Cómo se aplanó la nube => Al encogerse giró más deprisa y formó un disco. | Cómo se encendió el Sol => Eso fue por presión y temperatura. | Cómo apareció el agua => No tiene que ver con el giro.
 ## De dónde salió la vida
 % cadena [cloud-lightning] Gases, rayos y sol > [flask-conical] Moléculas orgánicas > [droplets] Se juntan en el agua > [bug] Primeras células
 - **Oparin** y **Haldane** propusieron que las primeras moléculas de la vida salieron de gases con la energía de rayos y sol. ^1
@@ -137,6 +140,7 @@ idea: Una vuelta sobre sí misma, una vuelta al Sol y un eje inclinado. La dista
 - En junio, el norte mira hacia el Sol: los rayos caen **de frente** y calientan más. ^1
 - En diciembre, el norte mira hacia fuera: los mismos rayos se reparten en **más suelo** y calientan menos. ^2
 - La distancia no manda: la Tierra está más cerca del Sol a **comienzos de enero**. ^2
+pre: En diciembre es verano en Argentina. ¿Por qué? | El sur mira hacia el Sol => El eje inclinado reparte las estaciones al revés. | La Tierra está más cerca => Eso pasa en todo el planeta a la vez. | El sur gira más despacio => Toda la Tierra tarda un día en girar.
 @ orbita
 ## El cielo en movimiento, en una tabla
 % tabla Movimiento ; Dura ; Qué produce / Rotación ; Casi 24 horas ; Día y noche / Traslación ; Un año ; Estaciones / Luna alrededor de la Tierra ; Unos 27 días ; Fases y eclipses / Atracción de la Luna y el Sol ; Unas 12 horas ; Mareas | fila 1 La Tierra gira sobre sí misma | fila 2 Con el eje inclinado | fila 3 Vemos distinta parte iluminada | fila 4 Entre pleamar y pleamar
@@ -153,7 +157,7 @@ escribe: «En verano hace calor porque la Tierra está más cerca del Sol». Cor
 ? ¿Cuánto tarda la Tierra en dar una vuelta al Sol? :: Un año: es la traslación.
 ? ¿Por qué es verano en Argentina cuando es invierno en España? :: Porque el eje está inclinado: cuando un hemisferio mira hacia el Sol, el otro mira hacia fuera.
 guia: En Madrid es verano y en Buenos Aires, invierno.
-ver: dib 100 56 | ico s 12 28 9 ambar sun & bola T 68 28 18 azul & linea 60 8 76 48 tinta & bola m 51.5 23 1.8 rojo & t 40 19 Madrid & bola b 59 43.5 1.8 naranja & t 40 48 Buenos Aires :: El eje de la Tierra está inclinado | flecha 22 23 48 23 rojo & flecha 22 43.5 55 43.5 naranja :: A Madrid le llegan de frente; a Buenos Aires, tumbados | t 34 5 a comienzos de enero: 147 millones de km & t 34 54 a comienzos de julio: 152 millones de km :: La distancia va al revés ^0
+ver: dib 100 56 | ico s 12 28 9 ambar sun & bola T 68 28 18 azul & +linea 60 8 76 48 tinta & bola m 51.5 23 1.8 rojo & t 40 19 Madrid & bola b 59 43.5 1.8 naranja & t 40 48 Buenos Aires :: El eje de la Tierra está inclinado | flecha 22 23 48 23 rojo & flecha 22 43.5 55 43.5 naranja :: A Madrid le llegan de frente; a Buenos Aires, tumbados | t 34 5 a comienzos de enero: 147 millones de km & t 34 54 a comienzos de julio: 152 millones de km :: La distancia va al revés ^0
 paso: ¿Por qué hace más calor en Madrid? | Los rayos le llegan más de frente => Más directos, más calor en cada metro de suelo. | Está más cerca del Sol que Buenos Aires => La diferencia es insignificante. | La Tierra gira más despacio en verano => El giro no cambia así.
 paso: ¿Cuándo está la Tierra más cerca del Sol? | A comienzos de enero => En pleno invierno del hemisferio norte: la distancia no manda. | A comienzos de julio => Ahí está más lejos. | A finales de marzo => Es un punto intermedio.
 paso: ¿Qué pasaría sin la inclinación del eje? | Desaparecerían las estaciones => Los rayos llegarían igual todo el año. | Sería siempre verano => Tampoco: ni verano ni invierno. | Desaparecerían las noches => Eso depende de la rotación.
@@ -171,6 +175,7 @@ idea: Siempre hay media Luna iluminada. Lo que cambia es cuánto ves, quién se 
 - **Eclipse de Sol**: la Luna se pone delante del Sol. Solo puede ocurrir en luna nueva. ^0
 - **Eclipse de Luna**: la Tierra le hace sombra. Solo en luna llena. ^1
 - No hay eclipse todos los meses porque la órbita de la Luna está un poco inclinada. ^1
+pre: Hay luna llena. ¿Qué eclipse podría verse esa noche? | El de Luna => La Tierra puede taparle la luz. | El de Sol => Necesita luna nueva. | Los dos seguidos => Entre uno y otro pasan unas dos semanas.
 @ luna
 ## Las mareas
 % cielo marea
@@ -208,6 +213,7 @@ idea: Una cáscara rota sobre un manto que fluye despacio. Y unos continentes qu
 - El manto caliente sube, se enfría y vuelve a bajar.
 - Ese movimiento, junto con el tirón de las placas que se hunden, las arrastra unos centímetros al año.
 - El manto es **sólido**, pero fluye muy despacio, como un glaciar.
+pre: Pones una olla de sopa al fuego y el líquido sube, se enfría y baja. ¿A qué se parece? | Al manto => Se mueve igual, aunque es sólido y muy lento. | A la corteza => Es la que va encima, arrastrada. | Al núcleo interno => Es una bola sólida de hierro.
 ## Wegener y el puzle
 % tectonica deriva
 - En **1912**, Alfred Wegener propuso que los continentes habían estado juntos.
@@ -236,6 +242,7 @@ idea: Donde se separan nace suelo, donde chocan se destruye o se arruga, y donde
 - Si una placa oceánica se hunde bajo otra, hay **subducción**: fosa, volcanes y terremotos. ^0
 - Ahí se **destruye** suelo oceánico. ^0
 - Si chocan dos continentes, se arrugan y se levanta una **cordillera**. ^1
+pre: Los Andes tienen volcanes y, frente a la costa, una fosa muy profunda. ¿Qué ocurre debajo? | Una placa se hunde => Es una zona de subducción. | Dos placas se separan => Ahí se vería una dorsal. | Dos placas se rozan => Daría terremotos, pero no fosa ni volcanes.
 ## Donde se rozan
 % tectonica transforma
 - Se atascan y saltan de golpe: **terremotos**.
@@ -272,6 +279,7 @@ idea: El interior levanta y el agua rebaja. En medio, unos centímetros de suelo
 - Llegan las plantas, y sus restos forman **humus**. ^2
 - El agua arrastra sales y arcilla hacia abajo. ^3
 - Este proceso se llama **edafogénesis**. Tarda siglos, y se pierde en horas con una mala tormenta. ^4
+pre: Una tormenta arrastra el suelo de un campo sin plantas. ¿Cuánto tardará en volver a formarse? | Siglos => Romper roca y juntar humus es lentísimo. | Unas semanas => Eso tarda en salir la hierba, no el suelo. | Un par de años => Es mucho más lento.
 ## Las capas fluidas
 % ciclo [sun] El sol evapora el mar > [cloud] El vapor se condensa en nubes > [cloud-rain] Llueve o nieva > [waves] Los ríos vuelven al mar | ciclo del agua
 - La **atmósfera** filtra los rayos ultravioleta y guarda calor. ^1
@@ -308,6 +316,7 @@ idea: La energía pasa de largo y se va gastando; la materia da vueltas.
 - El conejo no se come todo, y casi todo lo que come lo gasta en vivir y en dar calor. ^1
 - Al siguiente nivel pasa, de media, un **10 %**. ^2
 - Por eso hay pocos niveles y muy pocos grandes depredadores. ^3
+pre: ¿Por qué hay muchos conejos y muy pocos águilas en un monte? | Porque se pierde energía en cada paso => Al siguiente nivel llega cerca de un 10 %. | Porque los conejos corren más => No depende de la velocidad. | Porque las águilas emigran => Aunque se queden, son pocas.
 ## La materia sí da vueltas
 % ciclo [sprout] La planta toma nutrientes > [rabbit] El animal come la planta > [leaf] Quedan restos > [bug] Los descomponen bacterias y hongos | ciclo de la materia
 - Un mismo átomo de carbono ha estado en muchísimos seres vivos. ^1
@@ -343,6 +352,7 @@ idea: Unos ganan, otros pierden y otros se reparten el trabajo. Y dos curvas que
 % compara filas: Qué es ; En una lechuza | [house] Hábitat: Dónde vive ; Campos y campanarios | [briefcase] Nicho: Qué hace y cómo ; Caza ratones de noche
 - El **hábitat** es la dirección; el **nicho**, el oficio.
 - Dos especies con el mismo nicho compiten, y una acaba desplazando a la otra.
+pre: Dos pájaros viven en el mismo árbol: uno come semillas y el otro insectos. ¿Por qué pueden convivir? | Porque su nicho es distinto => Comparten dirección, no oficio. | Porque su hábitat es distinto => Es el mismo: el árbol. | Porque son de la misma especie => Entonces competirían más.
 ## Depredador y presa
 % graf 0 20 0 100 | f 50+30*sin(x/1.6) en 0 20 & p 2.5 80 presas :: Muchos conejos | f 38+22*sin((x-3)/1.6) en 0 20 & p 5.5 60 linces :: Los linces aumentan después: tienen comida
 - Si hay muchos conejos, los linces crían más. ^0
@@ -376,6 +386,7 @@ idea: Un hielo que se derrite y calienta más, un acuerdo que funcionó y un pue
 - El **ozono** demuestra que un acuerdo mundial funciona. ^1
 - La **biodiversidad** cae al destruir hábitats y con especies invasoras. ^2
 - La **huella ecológica** mide la superficie que hace falta para mantener una forma de vida. ^3
+pre: ¿Qué demuestra que un acuerdo entre países puede arreglar un problema del aire? | La capa de ozono => Se prohibieron los gases que la rompían y se recupera. | El calentamiento => Sigue subiendo. | La pérdida de especies => Sigue avanzando.
 ## Cuándo un fenómeno es un riesgo
 % dib 100 56 | poli lima 2,54 2,26 30,30 42,46 58,46 70,30 98,26 98,54 & t 50 52 rambla :: Una rambla seca: puede traer una riada | caja c1 46 42 7 7 naranja & caja c2 55 42 7 7 naranja :: Con casas dentro hay exposición | poli azul 32,32 68,32 58,46 42,46 & caja d1 46 42 7 7 rojo & caja d2 55 42 7 7 rojo :: Y si son frágiles, el daño es mayor
 - **Peligrosidad**: lo fuerte y frecuente que es el fenómeno. ^0
@@ -411,6 +422,7 @@ idea: Una fábrica con núcleo o sin él, y tres grandes ramas que se descubren 
 % celula bacteria | todo :: Una bacteria | nucleoide :: El ADN está suelto, sin núcleo
 - Las bacterias son **procariotas**: más pequeñas y sin núcleo. ^1
 - Las células de animales, plantas y hongos son **eucariotas**: con núcleo.
+pre: En el microscopio ves una célula pequeña y sin núcleo. ¿De qué puede ser? | De una bacteria => Es procariota. | De una hoja => Las células vegetales tienen núcleo. | De una seta => Los hongos son eucariotas.
 ## Ordenar a los seres vivos
 % arbol Seres vivos > Bacterias: sin núcleo ; Arqueas: sin núcleo, otro linaje ; Eucariotas: animales, plantas, hongos, protistas
 - Los **tres dominios** se basan en comparar el ADN: bacterias, arqueas y eucariotas.
@@ -446,6 +458,7 @@ idea: Cuatro letras que se copian, se leen de tres en tres y se pueden cortar y 
 - La **PCR** hace copias para poder analizar una muestra mínima. ^0
 - **CRISPR** corta el ADN en un punto elegido. ^1
 - La insulina que usa mucha gente con diabetes la hacen microbios modificados. ^2
+pre: Un laboratorio quiere cambiar una sola letra de un gen. ¿Qué usa? | CRISPR => Corta el ADN en un punto elegido. | La PCR => Copia ADN, no lo cambia. | Un antibiótico => Mata bacterias.
 ## Así se fabrica insulina
 % plasmido corta | pega | entra | fabrica
 - Se corta el gen humano de la insulina y un anillo de ADN de bacteria. ^0
@@ -484,6 +497,7 @@ idea: La variedad sale por azar, el ambiente elige, y un antibiótico mal tomado
 - La resistencia no aparece **para** defenderse: ya estaba, por azar. ^0
 - El antibiótico la **selecciona**. ^1
 - Por eso solo se toman con receta y hasta el final. ^2
+pre: Dejas el antibiótico a medias porque ya te encuentras bien. ¿Qué bacterias quedan? | Las más resistentes => Eran las que mejor lo aguantaban, y ahora se multiplican. | Las más débiles => Esas fueron las primeras en morir. | Las que han aprendido => No aprenden: ya eran así por azar.
 ## Cuidarse
 % red [heart] Salud | [cigarette-off] No fumar ; [dumbbell] Moverse ; [salad] Verdura y legumbres ; [wine-off] Sin alcohol ; [sun] Protegerse del sol ; [syringe] Vacunas
 - Estos hábitos bajan el riesgo de **cáncer** y de enfermedad **cardiovascular**.
@@ -525,8 +539,9 @@ idea: Lo que se mueve sigue, más fuerza es más aceleración y, si empujas, te 
 % dib 100 56 | bola a 34 28 9 azul tú & caja p 64 26 6 38 gris & t 64 50 pared & flecha 44 24 60 24 rojo :: Empujas la pared | flecha 60 34 44 34 verde :: La pared te empuja a ti igual | mueve a 14 28 :: Y con patines, sales hacia atrás
 - Toda **acción** tiene una **reacción** igual y contraria. ^1
 - No se anulan porque actúan sobre **cuerpos distintos**: una sobre la pared, otra sobre ti. ^2
+pre: Te apoyas en una pared con patines y sales hacia atrás. ¿Quién te empuja? | La pared => Te devuelve la misma fuerza. | Tus propias manos => Ellas empujan la pared, no a ti. | El suelo => Con patines casi no te frena ni te empuja.
 ## Fuerzas en un libro quieto
-% dib 100 56 | caja m 50 46 80 8 tierra & caja l 50 34 26 14 azul libro :: Un libro en la mesa | flecha 50 34 50 54 rojo peso :: El peso tira hacia abajo | flecha 50 28 50 6 verde normal :: La mesa lo sostiene: la normal
+% dib 100 56 | caja m 50 46 80 8 tierra & caja l 50 34 26 14 azul & t 72 34 libro :: Un libro en la mesa | +flecha 50 34 50 54 rojo peso :: El peso tira hacia abajo | flecha 50 28 50 6 verde normal :: La mesa lo sostiene: la normal
 - Que esté quieto no significa que no haya fuerzas. ^0
 - El **peso** y la **normal** son iguales y contrarias: la suma es cero. ^2
 ! Pensar que acción y reacción se anulan: actúan sobre cuerpos diferentes.
@@ -534,7 +549,7 @@ idea: Lo que se mueve sigue, más fuerza es más aceleración y, si empujas, te 
 parejas: Fuerzas del día a día | Rozamiento = frena y también permite caminar ; Peso = tira hacia el centro de la Tierra ; Normal = la superficie te sostiene ; Empuje = el agua te sube
 escribe: Explica las tres leyes de Newton con un viaje en coche. | Primera: al frenar sigues hacia delante; por eso el cinturón ; Segunda: $F=ma$; más masa, más fuerza para acelerar ; Tercera: la rueda empuja el suelo hacia atrás y el suelo empuja el coche hacia delante ; Las fuerzas de acción y reacción actúan en cuerpos distintos
 * Un libro está quieto en una mesa. ¿Qué pasa con las fuerzas? | Actúan dos y se compensan => Peso y normal son iguales y contrarias. | Ninguna actúa sobre él => Hay dos, compensadas. | Actúa solamente el peso => Entonces caería.
-ver: dib 100 56 | caja m 50 46 80 8 tierra & caja l 50 34 26 14 azul libro :: Está quieto | flecha 50 34 50 54 rojo & flecha 50 28 50 6 verde :: Iguales y contrarias ^0
+ver: dib 100 56 | caja m 50 46 80 8 tierra & caja l 50 34 26 14 azul & t 72 34 libro :: Está quieto | +flecha 50 34 50 54 rojo & flecha 50 28 50 6 verde :: Iguales y contrarias ^0
 * El autobús frena y te vas hacia delante. ¿Por qué? | por la inercia => Tu cuerpo sigue como iba. | porque te empujan => Nadie te empuja hacia delante. | por tu peso => Tira hacia abajo.
 * Empujas igual un carro vacío y uno lleno. ¿Cuál acelera menos? | el lleno => Tiene más masa. | el vacío => Es el que más acelera. | los dos igual => La masa influye.
 num: Una fuerza de 20 N empuja un objeto de 4 kg. ¿Qué aceleración le da? | 5 | m/s² => $a=F/m=20/4$.
@@ -558,6 +573,7 @@ ej: ¿Con qué velocidad llega al suelo un objeto que cae desde 20 m? || $mgh=\t
 - La **potencia** dice lo rápido que la das. Se mide en **vatios**: un julio por segundo. ^2
 = Trabajo: $W=F\,d\cos\alpha$
 = Potencia: $P=\dfrac Wt$
+pre: Dos grúas suben la misma viga a la misma altura; una tarda la mitad. ¿En qué se diferencian? | En la potencia => Hacen el mismo trabajo en distinto tiempo. | En el trabajo => Es el mismo: igual peso, igual altura. | En la energía de la viga => Al final es idéntica.
 ## Por qué correr el doble es cuatro veces peor
 % frena 20 40 :: A 20 m/s, unos 40 m para parar | 40 160 :: Al doble de velocidad, cuatro veces más
 - La energía cinética va con el **cuadrado** de la velocidad. ^0
@@ -596,6 +612,7 @@ idea: Lo que empuja, lo que pasa y lo que estorba. Y una factura que cobra poten
 % circuito serie | paralelo
 - En **serie** comparten el voltaje: lucen menos y, si una se funde, se apagan todas. ^0
 - En **paralelo** cada aparato recibe todo el voltaje y funciona por su cuenta. ^1
+pre: Apagas la tele y la nevera sigue funcionando. ¿Cómo están conectadas? | En paralelo => Cada una tiene su propio camino. | En serie => Se apagarían las dos. | Sin conexión => Las dos dependen de la red de la casa.
 @ circuito
 ## La factura de la luz
 % formula E=\p1{P}\cdot\p2{t} | la potencia, en kilovatios ; las horas encendido
@@ -631,6 +648,7 @@ idea: Por contacto, subiendo o sin nada en medio. Siempre del caliente al frío.
 - **Segundo principio**: ninguna máquina aprovecha todo el calor; una parte siempre se pierde.
 = Calor para calentar: $Q=mc\,\Delta T$
 ! Decir que el frío entra por la ventana: es el calor el que sale.
+pre: Metes un hielo en un refresco. ¿Hacia dónde va el calor? | Del refresco al hielo => Siempre va de lo caliente a lo frío. | Del hielo al refresco => El frío no se pasa: el calor se va. | A ningún lado => Se mueve hasta que se igualan.
 > Te preguntan por qué algo aísla: di qué forma de transmisión corta.
 clasifica: ¿Cómo viaja el calor? | Conducción: cuchara en la sopa ; Convección: agua que hierve, radiador ; Radiación: el Sol, una hoguera de lado
 escribe: Explica las tres formas de transmitir calor en una cocina y la diferencia entre calor y temperatura. | Conducción: la cuchara que se calienta en la olla ; Convección: el agua que sube y baja ; Radiación: el calor del horno o del fuego a distancia ; Calor es energía que pasa del cuerpo caliente al frío; temperatura mide la agitación de las partículas
@@ -661,6 +679,7 @@ idea: Unas cien piezas, ordenadas por protones, que se dan, comparten o reparten
 - Ordena los elementos por su **número de protones**. ^0
 - Los de una misma columna se parecen porque acaban igual por fuera. ^1
 - La publicó **Mendeléiev** en 1869 y dejó huecos para elementos sin descubrir. Acertó. ^1
+pre: El sodio y el potasio reaccionan igual de mal con el agua. ¿Qué te dice eso de la tabla? | Que están en la misma columna => Acaban igual por fuera. | Que están en la misma fila => En una fila las propiedades cambian. | Que tienen los mismos protones => Entonces serían el mismo elemento.
 ## Tres maneras de unirse
 % solido ionico :: Iónico: metal con no metal. La sal | molecular :: Covalente: no metales. El hielo | metal :: Metálico: metales. El hierro
 - **Iónico**: un átomo da electrones a otro. Duro, frágil y funde a temperatura alta. ^0
@@ -697,6 +716,7 @@ idea: Derretirse no cambia la sustancia; oxidarse, sí. Y los átomos de antes s
 - Después: un $CO_2$ y dos aguas. ^1
 - Cuenta: hay un carbono, cuatro hidrógenos y cuatro oxígenos antes y después. ^1
 - Por eso la **masa se conserva**: es la ley de **Lavoisier**. ^1
+pre: Quemas papel y la ceniza pesa menos. ¿Dónde está lo que falta? | En los gases => Se han ido al aire: la masa total no cambia. | En la luz de la llama => La luz no se lleva los átomos. | En ningún sitio => Los átomos no desaparecen.
 ## Ajustar: que salgan las cuentas
 % resuelve CH_4+O_2\rightarrow CO_2+H_2O :: un carbono a cada lado: bien => CH_4+O_2\rightarrow CO_2+2\,H_2O :: 4 hidrógenos: hacen falta 2 aguas => CH_4+2\,O_2\rightarrow CO_2+2\,H_2O :: 4 oxígenos a la derecha: 2 moléculas a la izquierda
 - Se cambian los **números de delante**, nunca los pequeños de la fórmula. ^1
@@ -730,6 +750,7 @@ idea: Un paquete con un número enorme de partículas. Gramos, moles, moles, gra
 - Las proporciones de una reacción están en **moles**, no en gramos. ^2
 - Por eso se pasa a moles, se compara y se vuelve a gramos. ^4
 - Si faltan de uno, ese manda: es el **reactivo limitante**. ^2
+pre: Una receta pide 2 panes por 1 loncha. Tienes 10 panes y 3 lonchas. ¿Qué limita los bocadillos? | Las lonchas => Con 3 haces 3 y sobra pan. Así funciona el reactivo limitante. | Los panes => Hay para 5 bocadillos. | El plato => No entra en la receta.
 ej: ¿Cuántos gramos de CO₂ salen al quemar 16 g de metano? || CH₄ + 2 O₂ → CO₂ + 2 H₂O. $16/16=1$ mol de CH₄ da 1 mol de CO₂: 44 g.
 ## Los nombres que caen siempre
 % tabla Fórmula ; Nombre ; Dónde está / $CO_2$ ; Dióxido de carbono ; En lo que espiras / $H_2SO_4$ ; Ácido sulfúrico ; Baterías de coche / $NaOH$ ; Hidróxido de sodio ; Desatascadores / $NH_3$ ; Amoniaco ; Limpieza y abonos | fila 1 «Di» son dos oxígenos | fila 2 Un ácido muy fuerte | fila 3 También llamado sosa | fila 4 Olor inconfundible

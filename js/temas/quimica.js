@@ -20,6 +20,7 @@ idea: Un electrón no puede estar en cualquier sitio. Los colores de su luz lo d
 - El conjunto de rayas es distinto en cada elemento y sirve para reconocerlo. ^2
 - Si la energía pudiera valer cualquier cosa, veríamos un arcoíris continuo. ^2
 = Fórmula de Rydberg: $\dfrac1\lambda=R_H\left(\dfrac1{n_1^2}-\dfrac1{n_2^2}\right)$
+pre: Analizas la luz de una estrella y ves las mismas rayas que en un tubo de helio. ¿Qué sabes? | Que en la estrella hay helio => Cada elemento tiene su juego de rayas. | Que la estrella está cerca => Las rayas no miden distancias. | Que es de color violeta => El color depende de cada salto, no del elemento entero.
 ## De la órbita a la nube
 % nube s | p | d
 - El electrón se comporta también como una **onda** (De Broglie), y no se pueden conocer a la vez su posición y su velocidad exactas (Heisenberg). ^0
@@ -68,6 +69,7 @@ idea: Cada electrón tiene una dirección de cuatro números. No hay dos iguales
 - Cuando ya hay uno en cada caja, se empieza a emparejar. ^3
 - Orden de llenado: 1s 2s 2p 3s 3p 4s 3d 4p 5s 4d 5p 6s 4f 5d 6p. ^3
 - Dos excepciones que caen: Cr, [Ar] 3d⁵ 4s¹, y Cu, [Ar] 3d¹⁰ 4s¹. ^3
+pre: Tienes tres electrones para tres orbitales 2p. ¿Cómo los colocas? | Uno en cada orbital => Es la regla de Hund. | Dos en uno y uno en otro => Antes de emparejar hay que ocuparlos todos. | Los tres en el mismo => En un orbital solo caben dos.
 ## Al quitar electrones, salen primero los 4s
 % capas_e Fe 2 8 14 2 | carga :: 26 protones y 26 electrones | pierde 2 :: Se van los dos de la capa exterior
 - El hierro neutro es [Ar] 3d⁶ 4s². ^1
@@ -109,6 +111,7 @@ idea: Las mismas capas y un núcleo que tira más. Con esa idea se explica casi 
 % tp radio
 - Hacia **abajo** aumenta: hay una capa más. ^0
 - Hacia la **derecha** disminuye: las mismas capas, con un núcleo que tira más. ^0
+pre: El litio y el sodio están en la misma columna. ¿Cuál es más grande? | El sodio => Tiene una capa más. | El litio => Está más arriba: menos capas. | Miden lo mismo => Hacia abajo el radio aumenta.
 ## Energía de ionización
 % dib 100 56 | bola a 32 28 15 suave & bola b 32 28 4 rojo + & bola e 47 28 2.6 azul − :: Átomo en estado gaseoso | flecha 52 28 66 28 ambar energía & mueve e 82 28 :: Hay que aportar energía para arrancarle un electrón | T 32 50 catión :: Queda un ion positivo
 - Es la energía mínima para arrancar un electrón a un átomo gaseoso en su estado fundamental. ^1
@@ -156,6 +159,7 @@ idea: Al perder electrones encoge; al ganarlos, se hincha. Y el oxígeno rompe l
 - La **electronegatividad** es la fuerza con que un átomo atrae los electrones de un enlace. El máximo es el flúor. ^0
 - La **afinidad electrónica** es la energía que se intercambia cuando un átomo gaseoso capta un electrón. ^1
 - Las dos aumentan hacia la derecha y hacia arriba. Los gases nobles quedan fuera. ^1
+pre: ¿Qué átomo se lleva hacia sí los electrones en un enlace entre hidrógeno y flúor? | El flúor => Es el más electronegativo de todos. | El hidrógeno => Atrae bastante menos. | Ninguno de los dos => Así sería entre dos átomos iguales.
 ## Una excepción que cae
 % config 7 :: Nitrógeno: los tres 2p con un electrón cada uno | 8 :: Oxígeno: hay una pareja en el mismo orbital
 - El nitrógeno tiene la subcapa 2p a medio llenar, que es muy estable. ^0
@@ -187,6 +191,7 @@ idea: Todos buscan la última capa llena. Unos la consiguen dando, otros compart
 - Dos **no metales** comparten electrones. ^0
 - La pareja compartida atrae a los dos núcleos y los mantiene unidos. ^1
 - Pueden compartir una, dos o tres parejas: enlace sencillo, doble o triple. ^1
+pre: A cada oxígeno le faltan dos electrones para llenar su capa. ¿Qué enlace forma el $O_2$? | Doble => Comparten dos parejas. | Sencillo => Aún les faltaría un electrón a cada uno. | Triple => Es el del $N_2$, donde faltan tres.
 ## Estructura de Lewis, paso a paso
 % dib 100 56 | T 50 24 N & T 22 24 H & T 78 24 H & T 50 50 H :: El N pone 5 electrones y cada H, 1: son 8, cuatro pares | linea 27 24 44 24 azul & linea 56 24 73 24 azul & linea 50 31 50 43 azul :: Un par para cada enlace: se gastan 3 | bola p 47 13 1.5 rosa & bola q 53 13 1.5 rosa & t 72 11 par libre :: Sobra un par: se queda en el nitrógeno
 - Cuenta los electrones de valencia de todos los átomos. ^0
@@ -225,6 +230,7 @@ idea: Los pares se empujan y se colocan lo más lejos posible. De ahí salen la 
 - El oxígeno tiene 2 enlaces y 2 pares libres. ^1
 - Los átomos forman un ángulo de 104,5°: molécula **angular**. ^2
 - El oxígeno tira más de los electrones, y los dos tirones suman hacia el mismo lado: el agua es **polar**. ^3
+pre: Si el agua fuera recta, como el $CO_2$, ¿qué perdería? | La polaridad => Los dos tirones se anularían. | Los enlaces covalentes => Seguiría compartiendo electrones. | Los pares libres => Son del oxígeno, pero dejarían de doblarla.
 @ molecula
 ## Enlaces polares, molécula apolar
 % mol CO2 | ang | dip
@@ -282,6 +288,7 @@ idea: Sal, cobre, diamante y hielo. Dime qué los une y te digo cómo se portan.
 - Funde a temperaturas altísimas y es durísimo. El cuarzo, $SiO_2$, es parecido. ^0
 - El **grafito** es el mismo carbono en capas, unidas entre sí por fuerzas débiles: por eso el lápiz pinta. ^1
 - Entre capa y capa hay electrones libres: el grafito **conduce**. ^1
+pre: El grafito y el diamante son carbono puro. ¿Por qué el lápiz pinta y el diamante no? | Porque el grafito va en capas => Se deslizan y se quedan en el papel. | Porque el grafito lleva tinta => Es carbono, igual que el diamante. | Porque el diamante es iónico => Es una red covalente.
 ## Sustancias moleculares
 % solido molecular | calor
 - Aquí las piezas son moléculas enteras, sujetas por fuerzas débiles. ^0
@@ -321,6 +328,7 @@ idea: El agua debería ser un gas. La salva un hidrógeno pegado a un oxígeno.
 - No se mide directamente: se calcula con un ciclo que lleva al mismo sitio por dos caminos. ^4
 - Es mayor con iones **pequeños y muy cargados**: el $MgO$ funde a mucha más temperatura que el $NaCl$. ^4
 = Ciclo de Born-Haber: $\Delta H_f=\Delta H_{sub}+EI+\frac12\Delta H_{dis}+AE+U$
+pre: ¿Cuál necesita más temperatura para fundir: $NaCl$ o $MgO$? | El $MgO$ => Sus iones tienen carga 2 y se atraen más. | El $NaCl$ => Sus iones solo tienen carga 1. | Funden igual => La carga de los iones cambia mucho la red.
 ## Conductores, semiconductores y aislantes
 % dib 100 56 | caja a 18 38 20 14 k llena & caja b 18 24.5 20 13 papel vacía & t 18 51 metal :: Las bandas se tocan: los electrones pasan sin esfuerzo | caja c 50 40 20 12 k llena & caja d 50 20 20 12 papel vacía & t 50 51 semiconductor & flecha 50 33 50 27 naranja :: Un salto pequeño: con un poco de energía, pasan | caja e 82 40 20 12 k llena & caja f 82 9 20 12 papel vacía & t 82 51 aislante & cota 82 33 82 16 gris :: Un salto demasiado grande
 - En un sólido, los niveles de energía se juntan en **bandas**. ^0
@@ -362,6 +370,7 @@ idea: Romper cuesta y formar suelta. La diferencia es el calor que notas.
 % perfil 40 90 | dh
 - Los productos tienen más energía que los reactivos. ^0
 - Hay que aportar calor: $\Delta H>0$. Así ocurre al descomponer la caliza en un horno. ^1
+pre: Una bolsa de frío se enfría al romperla. ¿Qué signo tiene $\Delta H$? | Positivo => Toma calor de lo que la rodea. | Negativo => Se calentaría. | Cero => Está intercambiando calor.
 ## De dónde sale ese calor
 % barras kJ | Romper los enlaces de $CH_4+2O_2$ 2648 ; *Formar los de $CO_2+2H_2O$ 3450
 - **Romper** enlaces cuesta energía. ^0
@@ -396,6 +405,7 @@ idea: Da igual el camino: la altura ganada es la misma. Por eso se pueden sumar 
 - $\Delta H$ es la distancia entre productos y reactivos. ^3
 = Entalpía de reacción: $\Delta H=\sum n\,\Delta H_f(\text{productos})-\sum n\,\Delta H_f(\text{reactivos})$
 ! Olvidar los coeficientes: cada entalpía de formación se multiplica por los moles.
+pre: ¿Qué reacción define la entalpía de formación del agua? | $H_2+\tfrac12O_2\to H_2O$ => Un mol, a partir de sus elementos. | $2H_2+O_2\to 2H_2O$ => Forma dos moles, no uno. | $H^++OH^-\to H_2O$ => No parte de los elementos.
 > Problema típico: Hess o entalpías de formación, y cuestión de espontaneidad según la temperatura.
 escribe: Halla la entalpía de combustión del metano con $\Delta H_f$: $\text{CH}_4$, $-75$; $\text{CO}_2$, $-394$; $\text{H}_2\text{O(l)}$, $-286$ kJ/mol. | Ajustas $\text{CH}_4+2\text{O}_2\to\text{CO}_2+2\text{H}_2\text{O}$ ; Productos menos reactivos, con sus coeficientes; el $\text{O}_2$ vale 0 ; $\Delta H=-394+2(-286)-(-75)=-891$ kJ/mol ; El signo menos indica que desprende calor
 * Das la vuelta a una reacción con $\Delta H=-50$ kJ. ¿Cuánto vale ahora? | +50 kJ => Cambia el signo. | −50 kJ => El sentido cuenta. | 0 kJ => Solo se anularía al sumar las dos.
@@ -426,6 +436,7 @@ idea: Soltar calor ayuda y desordenar también. Cuando no se ponen de acuerdo, d
 - Aumentar el desorden también, y pesa más cuanto más caliente está. ^3
 - **Espontánea** quiere decir que puede ocurrir sin aportar energía de forma continua, no que sea rápida. ^3
 = Energía de Gibbs: $\Delta G=\Delta H-T\Delta S$
+pre: El diamante se convierte en grafito de forma espontánea. ¿Por qué no se te estropea el anillo? | Porque es lentísimo => Espontáneo no quiere decir rápido. | Porque necesita aire => El cambio no gasta oxígeno. | Porque la gema es pequeña => El tamaño no lo impide.
 ## Los cuatro casos
 % tabla $\Delta H$ ; $\Delta S$ ; ¿Espontánea? / − ; + ; Siempre / + ; − ; Nunca / − ; − ; A temperatura baja / + ; + ; A temperatura alta | fila 1 Todo a favor | fila 2 Todo en contra | fila 3 El calor ayuda; el desorden estorba, y más al calentar | fila 4 Hay que calentar para que gane el desorden
 - Si los dos ayudan, ocurre a cualquier temperatura. ^0
@@ -465,6 +476,7 @@ idea: No basta con encontrarse: hay que chocar con ganas. Un catalizador rebaja 
 - Solo reaccionan las que llegan a $E_a$. ^1
 - Al calentar, la curva se desplaza y muchas más superan la barrera. ^2
 = Ecuación de Arrhenius: $k=A\,e^{-E_a/RT}$
+pre: La leche se agria antes fuera de la nevera. ¿Qué cambia con el calor? | Cuántas moléculas superan la barrera => Muchas más llegan a $E_a$. | Lo alta que es la barrera => Eso lo cambia un catalizador. | El calor que da la reacción => El balance es casi el mismo.
 ## Qué hace un catalizador
 % perfil -90 60 | ea | dh | cat
 - Un catalizador ofrece otro camino con una barrera más baja. ^3
@@ -505,6 +517,7 @@ idea: Dobla un reactivo y mira qué pasa. El laboratorio decide los órdenes, no
 - El orden total es la suma: $\alpha+\beta$. ^2
 = Ecuación de velocidad: $v=k[A]^\alpha[B]^\beta$
 = Unidades de k: $\text{mol}^{1-n}\,\text{L}^{n-1}\,\text{s}^{-1}$, siendo $n$ el orden total
+pre: Echas más reactivo a una reacción. ¿Qué le pasa a $k$? | Se queda igual => Cambia la velocidad, no la constante. | Aumenta => Haría falta calentar o un catalizador. | Disminuye => La cantidad de reactivo no la toca.
 ## La etapa lenta manda
 % dib 100 56 | linea 8 4 8 52 gris & linea 8 52 96 52 gris & curva k 10,36 20,36 30,12 40,30 46,32 56,24 66,42 78,44 92,44 & t 15 31 A + B & t 85 39 productos :: Dos etapas: dos barreras | flecha 30 36 30 13 naranja lenta & punt 18 36 34 36 gris :: La primera es la más alta: por ahí se atasca | flecha 56 32 56 25 verde rápida :: La segunda pasa enseguida
 - Muchas reacciones van por etapas: es el **mecanismo**. ^0
@@ -549,6 +562,7 @@ idea: Parece parado, pero nadie ha dejado de moverse. Una constante dice en qué
 - Si $Q<K$, la reacción avanza hacia los productos. ^1
 - Si $Q>K$, retrocede hacia los reactivos. ^3
 - Si $Q=K$, ya está en equilibrio. ^3
+pre: Una mezcla tiene $Q=0{,}2$ y $K=5$. ¿Hacia dónde va? | Hacia los productos => $Q<K$: faltan productos. | Hacia los reactivos => Eso sería con $Q>K$. | Hacia ningún lado => Solo está en equilibrio si $Q=K$.
 ## La tabla que resuelve el problema
 % tabla mol/L ; $N_2O_4$ ; $2\,NO_2$ / Inicio ; 0,10 ; 0 / Cambio ; −0,02 ; +0,04 / Equilibrio ; 0,08 ; 0,04 | fila 1 Lo que metes | fila 2 Se disocia el 20 %. Por cada $N_2O_4$ salen dos $NO_2$ | fila 3 Suma las dos filas y sustituye en $K_c$
 - Escribe la reacción ajustada y lo que hay al principio. ^0
@@ -596,6 +610,7 @@ idea: Empujas y el sistema empuja al revés. Añadir, apretar y calentar.
 - Trata el calor como si fuera una sustancia más. ^0
 - Al calentar, el equilibrio va en el sentido **endotérmico**, el que gasta ese calor. ^1
 - La temperatura es lo único que **cambia el valor de $K$**. ^1
+pre: Una reacción desprende calor y la calientas. ¿Hacia dónde se mueve? | Hacia los reactivos => El sentido que gasta calor es el de vuelta. | Hacia los productos => Soltaría aún más calor. | Hacia ningún lado => La temperatura cambia hasta el valor de $K$.
 ## Resumen de cambios
 % tabla Cambio ; Se mueve hacia ; ¿Cambia $K$? / Añadir reactivo ; Productos ; No / Aumentar presión ; Menos moles de gas ; No / Subir temperatura ; El lado endotérmico ; Sí / Catalizador ; Ninguno ; No / Gas inerte, mismo volumen ; Ninguno ; No | fila 3 El único que cambia la constante | fila 4 Solo hace que se llegue antes
 - Antes de contestar, pregúntate qué intentará compensar el sistema. ^0
@@ -627,6 +642,7 @@ idea: Echas sal y llega un momento en que se disuelve tanta como vuelve. Ese top
 - Al multiplicar las concentraciones de los iones sale siempre lo mismo a cada temperatura. ^1
 - El sólido no aparece en la constante. ^1
 = Producto de solubilidad: $A_mB_n\rightleftharpoons mA^{n+}+nB^{m-},\quad K_{ps}=[A^{n+}]^m[B^{m-}]^n$
+pre: En un vaso con sal sin disolver añades más sal. ¿Qué pasa con la concentración de los iones? | Se mantiene => Ya había llegado al tope. | Aumenta => La sal nueva se queda en el fondo. | Disminuye => No se ha quitado nada.
 ## De la solubilidad a la constante
 % tabla Sal ; Iones que da ; $K_{ps}$ / $AgCl$ ; $s$ y $s$ ; $s\cdot s=s^2$ / $PbI_2$ ; $s$ y $2s$ ; $s\,(2s)^2=4s^3$ / $Al(OH)_3$ ; $s$ y $3s$ ; $s\,(3s)^3=27s^4$ | fila 1 Un ion de cada | fila 2 Dos yoduros por cada plomo: $2s$, y al cuadrado | fila 3 Tres hidróxidos por cada aluminio
 - Mira cuántos iones suelta cada unidad de sal. ^0
@@ -663,6 +679,7 @@ idea: Si te pasas del tope, aparece un sólido. Si quitas un ion, desaparece.
 - Antes de calcular $Q$, halla las concentraciones **después** de mezclar. ^0
 - Mismo número de moles en el doble de volumen: la mitad de concentración. ^1
 - Aquí $Q=0{,}01\cdot0{,}01=10^{-4}$, mucho mayor que $K_{ps}$: precipita. ^1
+pre: Juntas 100 mL de una disolución 0,2 M con 100 mL de otra. ¿Qué concentración tiene ahora la primera sal? | 0,1 M => Los mismos moles en el doble de volumen. | 0,2 M => El volumen ha cambiado. | 0,4 M => Al diluir no puede subir.
 ## Cómo redisolver un precipitado
 % cadena [flask-conical] $Mg(OH)_2$ en el fondo > [plus] Añades un ácido > [minus] Los $H^+$ gastan los $OH^-$ > [arrow-down] $Q$ baja del tope > [droplets] Se disuelve más sólido
 - Quita uno de los iones y el equilibrio repone lo que falta. ^2
@@ -712,6 +729,7 @@ idea: Uno da, otro recibe. El pH cuenta cuántos hay sueltos, y va al revés.
 = pH: $\text{pH}=-\log[\text{H}_3\text{O}^+]$
 = Producto iónico del agua: $[\text{H}_3\text{O}^+][\text{OH}^-]=10^{-14}$ a 25 °C
 = pH y pOH: $\text{pH}+\text{pOH}=14$
+pre: Echas unas gotas de vinagre en agua pura. ¿Qué le pasa al pH? | Baja de 7 => Hay más $H_3O^+$ sueltos. | Sube de 7 => Eso pasa al echar una base. | Sigue en 7 => Ya no hay los mismos $H_3O^+$ que $OH^-$.
 ## Fuerte no es lo mismo que concentrado
 % acido fuerte | debil
 - Un ácido **fuerte** suelta todos sus protones: HCl, HBr, HI, HNO₃, HClO₄ y la primera disociación del H₂SO₄. ^0
@@ -752,6 +770,7 @@ idea: El débil solo suelta unos pocos. Y hay sales que, al disolverse, cambian 
 % tabla Sal de ; Ejemplo ; Disolución / Ácido fuerte y base fuerte ; $NaCl$ ; Neutra / Ácido débil y base fuerte ; $CH_3COONa$ ; Básica / Ácido fuerte y base débil ; $NH_4Cl$ ; Ácida | fila 1 Ninguno reacciona con el agua | fila 2 Manda la base, que es la fuerte | fila 3 Manda el ácido
 - Pregúntate de qué ácido y de qué base viene la sal. ^0
 - Manda el que sea fuerte. ^1
+pre: Disuelves una sal de ácido débil y base fuerte. ¿Cómo queda el agua? | Básica => Manda la que es fuerte. | Ácida => Haría falta que el fuerte fuera el ácido. | Neutra => Eso pasa si los dos son fuertes.
 ## Lluvia ácida
 % cadena [factory] Se queman carbón y derivados del petróleo > [cloud] Salen óxidos de azufre y de nitrógeno > [cloud-rain] Con el agua forman ácido sulfúrico y nítrico > [trees] Daña bosques, lagos y edificios
 - Los óxidos de azufre y de nitrógeno reaccionan con el agua de las nubes. ^2
@@ -789,6 +808,7 @@ idea: Gota a gota hasta el salto. Y una mezcla que aguanta los golpes sin cambia
 - Empieza en un pH más alto. ^0
 - En el punto de equivalencia solo queda su base conjugada, que es básica: el pH es **mayor que 7**. ^2
 - Por eso se usa **fenolftaleína**, que cambia entre 8 y 10. ^3
+pre: El naranja de metilo cambia entre pH 3,1 y 4,4. ¿Por qué no sirve para valorar vinagre con sosa? | Cambia demasiado pronto => La equivalencia está por encima de 7. | Cambia demasiado tarde => La valoración empieza en pH ácido. | Reacciona con el vinagre => Se echan dos gotas: no altera nada.
 ## Disoluciones reguladoras
 % cadena [flask-conical] Ácido débil y su sal, en cantidades parecidas > [plus] Añades un poco de ácido > [shield] La base conjugada lo captura > [equal] El pH casi no cambia
 - Una disolución **reguladora** resiste los cambios de pH. ^0
@@ -821,6 +841,7 @@ idea: Lo que uno pierde lo gana el otro. Ajustar es llevar bien esa cuenta.
 - El oxígeno suele valer −2, el hidrógeno +1 y los elementos solos, 0. ^1
 - La suma tiene que dar la carga total. ^1
 - Si **sube** en una reacción, se ha oxidado; si **baja**, se ha reducido. ^3
+pre: El hierro pasa de 0 a +3. ¿Qué le ha ocurrido? | Se ha oxidado => Su número sube: ha perdido electrones. | Se ha reducido => Su número tendría que bajar. | Ha ganado protones => El núcleo no cambia en una reacción química.
 ## Ajustar una semirreacción en medio ácido
 % resuelve MnO_4^-\rightarrow Mn^{2+} :: el manganeso ya está ajustado => MnO_4^-\rightarrow Mn^{2+}+4H_2O :: 4 oxígenos: 4 aguas => MnO_4^-+8H^+\rightarrow Mn^{2+}+4H_2O :: 8 hidrógenos: 8 protones => MnO_4^-+8H^++5e^-\rightarrow Mn^{2+}+4H_2O :: +7 a la izquierda, +2 a la derecha: 5 electrones
 - Primero ajusta los átomos que no son O ni H. ^0
@@ -865,6 +886,7 @@ idea: Separa las dos mitades, une con un cable y los electrones trabajan para ti
 - La pila da la distancia entre los dos: $0{,}34-(-0{,}76)=1{,}10$ V. ^2
 = Potencial de la pila: $E^0=E^0_{\text{cátodo}}-E^0_{\text{ánodo}}$
 = Espontaneidad: $\Delta G^0=-nFE^0$: espontánea si $E^0>0$
+pre: Unes cobre ($+0{,}34$ V) y plata ($+0{,}80$ V). ¿Cuál es el cátodo? | La plata => Se reduce el de mayor potencial. | El cobre => Tiene menor potencial: se oxida. | Los dos => Uno cede electrones y el otro los gana.
 ## El óxido es una pila sin querer
 % cadena [droplets] Hierro con agua y aire > [zap] El hierro se oxida: hace de ánodo > [wind] El oxígeno se reduce > [layers] Aparece la herrumbre > [shield] Un trozo de zinc se oxida en su lugar
 - El hierro cede electrones al oxígeno húmedo. ^2
@@ -895,6 +917,7 @@ idea: La pila al revés: pagas electricidad y consigues un metal.
 % tabla Comparación ; Pila ; Electrólisis / Energía ; Química a eléctrica ; Eléctrica a química / ¿Espontánea? ; Sí, $E^0>0$ ; No, hay que forzarla / Ánodo ; Oxidación, polo − ; Oxidación, polo + / Cátodo ; Reducción, polo + ; Reducción, polo − | fila 1 Una hace lo contrario que la otra | fila 3 En el ánodo siempre hay oxidación: solo cambia el signo | fila 4 En el cátodo siempre hay reducción
 - En las dos, **ánodo es oxidación y cátodo es reducción**. ^1
 - Lo que cambia es el signo de los polos. ^2
+pre: En una electrólisis se deposita cobre en una placa. ¿Qué placa es? | El cátodo => Allí siempre hay reducción. | El ánodo => Allí siempre hay oxidación. | Cualquiera de las dos => El cobre necesita ganar electrones.
 ## De la corriente a los gramos
 % cadena [zap] Corriente por tiempo: culombios, $Q=It$ > [divide] Entre 96 500: moles de electrones > [atom] Entre 2: moles de $Cu^{2+}$ > [weight] Por su masa molar: gramos
 - Cada mol de electrones lleva unos 96 500 culombios: es la constante de **Faraday**. ^1
@@ -935,6 +958,7 @@ idea: Cuatro brazos por carbono y un grupo que manda. El nombre lo cuenta todo.
 % tabla Función ; Grupo ; Terminación / Ácido carboxílico ; $-COOH$ ; ácido -oico / Éster ; $-COO-$ ; -oato de -ilo / Amida ; $-CONH_2$ ; -amida / Aldehído ; $-CHO$ ; -al / Cetona ; $-CO-$ ; -ona / Alcohol ; $-OH$ ; -ol / Amina ; $-NH_2$ ; -amina | fila 1 El primero de la lista manda | fila 5 Igual que el aldehído, pero en medio de la cadena | fila 7 El último: si hay otro, la amina pasa a ser un prefijo
 - Van en orden de **prioridad**: si hay dos, el de más arriba da el nombre. ^0
 - Aldehído y cetona llevan el mismo $C=O$: el aldehído, en un extremo; la cetona, en medio. ^1
+pre: Una cadena lleva un $C=O$ en un carbono de en medio. ¿Qué es? | Una cetona => El aldehído lo lleva en un extremo. | Un aldehído => Tendría que estar en la punta. | Un alcohol => Llevaría un grupo $OH$.
 ## Poner nombre, paso a paso
 % org CH3-CH(CH3)-CH2-CH2-OH | marca 5 el grupo manda :: Es un alcohol: terminará en -ol | marca 4 1 :: Numera desde su lado | marca 3 2 | marca 2 3 y rama :: En el 3 hay un metilo: **3-metilbutan-1-ol**
 - Busca el grupo principal: da la terminación. ^1
@@ -969,6 +993,7 @@ idea: La misma fórmula y sustancias distintas. A veces, la única diferencia es
 - Un enlace doble no puede girar. ^0
 - Por eso el mismo but-2-eno existe en dos formas. ^1
 - Solo ocurre si **cada** carbono del doble enlace lleva dos grupos distintos. ^1
+pre: El propeno tiene un doble enlace, pero no tiene formas cis y trans. ¿Por qué? | Un carbono lleva dos hidrógenos => Hacen falta dos grupos distintos en cada uno. | Su doble enlace puede girar => Un doble enlace no gira. | Su cadena es muy larga => Solo tiene tres carbonos.
 ## Isomería óptica: imagen en el espejo
 % dib 100 56 | linea 26 28 26 14 tinta & linea 26 28 13 36 tinta & linea 26 28 39 36 tinta & linea 26 28 27 44 tinta & bola c 26 28 5.5 gris C & bola a 26 11 4.5 azul & bola b 11 37 4.5 rojo & bola d 41 37 4.5 ambar & bola e 27 47 4.5 verde :: Un carbono con cuatro grupos distintos | punt 50 4 50 54 gris & t 50 54 espejo & linea 74 28 74 14 tinta & linea 74 28 87 36 tinta & linea 74 28 61 36 tinta & linea 74 28 73 44 tinta & bola c2 74 28 5.5 gris C & bola a2 74 11 4.5 azul & bola b2 89 37 4.5 rojo & bola d2 59 37 4.5 ambar & bola e2 73 47 4.5 verde :: Su reflejo: por mucho que lo gires, no coincide
 - Un carbono con **cuatro grupos distintos** es **quiral**. ^0
@@ -999,6 +1024,7 @@ idea: Enganchar, soltar o cambiar una pieza por otra. Casi todas las reacciones 
 - Es lo contrario de la adición: sale una molécula pequeña. ^1
 - Entre los dos carbonos queda un doble enlace. ^1
 - Regla de **Saytzeff**: si hay varias opciones, se forma sobre todo el alqueno más sustituido. ^1
+pre: A un alcohol le quitas una molécula de agua. ¿Qué aparece entre dos carbonos? | Un enlace doble => Es una eliminación: da un alqueno. | Un grupo ácido => Eso sale de una oxidación. | Un átomo de oxígeno => El oxígeno se va con el agua.
 ## Sustitución: uno por otro
 % org CH3-Cl + NaOH :: Clorometano con sosa | -> CH3-OH + NaCl :: El OH ocupa el sitio del cloro: metanol
 - Un grupo sale y otro ocupa su lugar. ^1
@@ -1033,6 +1059,7 @@ idea: El vino se vuelve vinagre, y un ácido con un alcohol acaba oliendo a frut
 - En una **combustión**, cualquier compuesto orgánico da $CO_2$ y agua. ^1
 ej: ¿Qué producto mayoritario se obtiene de propeno más HBr? || 2-bromopropano: por Markovnikov, el H va al CH₂ y el Br al carbono central.
 ! Oxidar un alcohol secundario hasta ácido: se queda en cetona.
+pre: Mezclas un ácido orgánico con un alcohol y huele a plátano. ¿Qué se ha formado? | Un éster => Y se ha soltado agua. | Un aldehído => Saldría de oxidar un alcohol. | Un alcano => No sale de unir un ácido y un alcohol.
 > Seguir una cadena de reacciones desde un alcohol hasta un éster.
 parejas: ¿Qué se obtiene? | Alcohol primario, oxidado del todo = Ácido ; Alcohol secundario, oxidado = Cetona ; Ácido y alcohol = Éster y agua ; Alcohol con $H_2SO_4$ y calor = Alqueno y agua
 escribe: Explica qué sale al oxidar un alcohol primario y uno secundario, y escribe la formación de etanoato de etilo. | Primario: aldehído y después ácido carboxílico ; Secundario: cetona; el terciario no se oxida con facilidad ; $\text{CH}_3\text{COOH}+\text{CH}_3\text{CH}_2\text{OH}\rightleftharpoons\text{CH}_3\text{COOCH}_2\text{CH}_3+\text{H}_2\text{O}$ ; Es un equilibrio y se cataliza con ácido
@@ -1058,6 +1085,7 @@ idea: Miles de piezas iguales, enganchadas. A veces no sobra nada; a veces, agua
 - Los monómeros tienen un grupo que reacciona en cada extremo. ^0
 - Cada unión suelta una molécula pequeña, casi siempre **agua**. ^1
 - Así se hacen el nailon, el PET y la baquelita, y también tus proteínas. ^2
+pre: Al fabricar nailon sale también agua. ¿Qué tipo de polimerización es? | Condensación => Cada unión suelta una molécula pequeña. | Adición => Ahí no sobra nada. | Combustión => Daría $CO_2$, no una cadena.
 ## Del monómero al plástico
 % org CH2=CHCl :: Cloroeteno, el monómero | -> CH2-CHCl :: Se abre el doble enlace: esta unidad se repite en el PVC
 - Para encontrar el monómero, mira la unidad entre corchetes. ^1
@@ -1095,6 +1123,7 @@ idea: Lo que decide es si las cadenas están sueltas, atadas o a medio atar.
 - Los dos son polietileno. ^0
 - Con cadenas **ramificadas** queda blando y ligero. ^0
 - Con cadenas **rectas** queda rígido y denso. ^1
+pre: Quieres hacer una bolsa flexible con polietileno. ¿Qué cadenas eliges? | Ramificadas => No encajan bien entre ellas y queda blando. | Rectas => Se empaquetan y queda rígido. | Unidas en red => Sería un plástico que no se funde.
 ## También los fabrica la naturaleza
 % red [link] Polímeros naturales | [leaf] Celulosa y almidón: glucosas en cadena ; [dna] ADN: nucleótidos ; [dumbbell] Proteínas: aminoácidos ; [trees] Caucho: isopreno
 - La celulosa de la madera y el almidón del pan son cadenas de glucosa. ^0

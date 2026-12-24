@@ -18,6 +18,7 @@ idea: *Gaia*, *laburpena*, *egitura*, *iritzia*: cuatro palabras para empezar cu
 - *Labur* es **corto**. Con *-pen*, lo que resulta de acortar: el **resumen**. ^2
 - *Azaldu* es explicar. ***Azalpena***, la **explicación**. ^3
 - La *-a* final es el artículo: *el*, *la*.
+pre: *Itzuli* es traducir. ¿Qué será *itzulpena*? | La traducción => *-pen* es el resultado y *-a*, el artículo. | El traductor => Eso sería *itzultzailea*. | Traducir => Es el verbo: *itzuli*.
 ## Testu motak: qué busca cada texto
 % tabla Testu mota ; Qué busca ; Pista / Narrazioa ; contar ; verbos en pasado / Deskribapena ; mostrar cómo es ; adjetivos / Azalpena ; informar ; datos / Argudiatzailea ; convencer ; opinión y razones | fila 1 | fila 2 | fila 3 | fila 4
 - Mira primero qué quiere **de ti** quien escribe. ^1
@@ -54,6 +55,7 @@ idea: *Hala ere*, *beraz*, *gainera*: cada uno avisa de lo que viene. Y el verbo
 - ***Sarrera***: presentas el tema. ^0
 - ***Garapena***: *por un lado… por otro…* ^1
 - ***Ondorioa***: *resumiendo…* ^2
+pre: Un párrafo empieza con *Laburbilduz*, «resumiendo». ¿En qué parte estás? | *Ondorioa* => El cierre. | *Sarrera* => La entrada, donde presentas el tema. | *Garapena* => El desarrollo, donde das razones.
 ## El orden no es el del castellano
 % cambia a He leído / b el libro => b Liburua / a irakurri dut
 - En castellano, primero el verbo. ^0
@@ -100,6 +102,7 @@ idea: Tres párrafos, seis fórmulas aprendidas y el verbo al final.
 - Dos razones, una por frase. ^3
 - Un pero, con ***hala ere***. ^4
 - Y el cierre con una condición: ***badugu***. ^5
+pre: Has escrito dos razones a favor. ¿Qué te falta antes del cierre? | Un «pero» => *Hala ere…*: reconoces una pega. | Otro tema => El texto se abriría sin necesidad. | Un saludo => No es una carta.
 ## Correo formal y mensaje
 % compara filas: Saludo ; Para pedir ; Despedida | [smile] Lagun bati: Kaixo, Ane ; Lagunduko didazu? ; Muxu bat | [briefcase] Formala: Agur t'erdi ; Mesedez, jakin nahi nuke… ; Adeitasunez
 - A un amigo: ***Kaixo***. ^1
@@ -144,6 +147,7 @@ idea: *En casa* son dos palabras; *etxean*, una. La terminación va pegada detr�
 - **Hacia** ella: *etxe**ra***. ^2
 - **Saliendo**: *etxe**tik***. ^3
 - La llave **de** casa: *etxe**ko** giltza*. ^4
+pre: *Eskola* es escuela. ¿Cómo dices «desde la escuela»? | *eskolatik* => *-tik* es salir de un sitio. | *eskolara* => *-ra* es ir hacia él. | *eskolan* => *-n* es estar dentro.
 ## Una persona, cinco terminaciones
 % declina lagun | a gris nor: quién => *Laguna etorri da*: ha venido | ak rojo nork: quién hace algo => *Lagunak ogia erosi du*: ha comprado pan | ari verde nori: a quién => *Lagunari eman diot*: se lo he dado | aren lila noren: de quién => *Lagunaren etxea*: la casa de mi amiga | arekin naranja norekin: con quién => *Lagunarekin noa*: voy con mi amiga
 - *Lagun* es amigo o amiga. La raíz no se mueve. ^1
@@ -182,6 +186,7 @@ idea: Si alguien hace algo a algo, lleva *-k*. Y *lagunak* puede ser uno o vario
 - En singular manda la **a**. ^1
 - En plural, la **e**. ^2
 - Ojo a la primera y la segunda fila: ***lagunak*** sale dos veces.
+pre: *Neskek ogia erosi dute.* ¿Quién ha comprado el pan? | Las chicas => En plural manda la *e*: *neskek*. | La chica => En singular sería *neskak*. | El pan => Es lo comprado: *ogia*, sin *-k*.
 @ ergatiboa
 ## Lagunak: ¿uno o varios?
 % tabla Frase ; Mira el verbo ; Quién / Lagunak ogia erosi du ; du ; una persona / Lagunak etorri dira ; dira ; varias / Lagunek ogia erosi dute ; dute ; varias, con -ek | fila 1 | fila 2 | fila 3
@@ -224,6 +229,7 @@ idea: Un auxiliar lleva dentro a quien lo hace, a quien lo recibe y cuántas cos
 - Ir, venir, ser: *joan **naiz***. ^1
 - Ver **una** cosa: *ikusi **dut***. ^2
 - Ver **varias**: *ikusi **ditut***. ^3
+pre: *Liburua erosi dut.* Ahora compras tres. ¿Qué cambia? | El auxiliar: *ditut* => El auxiliar cuenta cuántas cosas. | El sujeto: *nik* => Sigues siendo tú. | El verbo: *erosi* => Se queda igual.
 ## Una película, dos películas
 % cambia a Film bat / b ikusi / c dut => a Bi film / b ikusi / c ditut
 - *Bat* es uno: ***dut***. ^0
@@ -254,6 +260,7 @@ idea: El auxiliar se queda quieto; cambia la terminación del verbo.
 - *Ikusiko dut*: aún **no**. ^3
 - *Ikusi **nuen***: «vi», y queda lejos. Aquí sí cambia el auxiliar. ^4
 ! Usar *ikusi dut* para algo de hace años: para lo que queda lejos, *ikusi nuen*.
+pre: *Egunero futbolean jokatzen dut.* ¿Cuándo juega? | Todos los días => *-tzen* es costumbre. | Una sola vez => Sería *jokatu dut*. | Mañana => Sería *jokatuko dut*.
 > Se pide pasar una frase a otro tiempo.
 clasifica: ¿Qué tiempo es? | Costumbre: ikusten dut, joaten naiz ; Futuro: ikusiko dut, joango naiz ; Pasado: ikusi nuen, joan nintzen
 escribe: Escribe tres frases con *ikasi* en costumbre, futuro y pasado. | *Egunero ikasten dut* ; *Bihar ikasiko dut* ; *Atzo ikasi nuen* ; Cambian la terminación del verbo y el auxiliar
@@ -277,6 +284,7 @@ idea: *Gustatzen zait*: el «me» va dentro del verbo. Y si son varios, aparece 
 % tabla A quién ; Una cosa ; Varias / niri ; zait ; zaizkit / zuri ; zaizu ; zaizkizu / hari ; zaio ; zaizkio / guri ; zaigu ; zaizkigu / zuei ; zaizue ; zaizkizue / haiei ; zaie ; zaizkie | col 2 | col 3
 - *Niri*, a mí. *Zuri*, a ti. *Hari*, a él o a ella. ^1
 - La marca de plural es siempre la misma: *-**zki**-*. ^2
+pre: *Zuri kafea gustatzen zaizu.* ¿A quién le gusta el café? | A ti => *Zuri*, y la *-zu* del auxiliar lo repite. | A mí => Sería *niri* y *zait*. | A ella => Sería *hari* y *zaio*.
 ## Te lo doy, me lo das
 % dib 100 56 | fig 20 30 24 azul persona & t 20 50 ni & fig 80 30 24 verde persona & t 80 50 zu & ico g 34 26 6 ambar gift & mueve g 64 26 & t 50 9 eman dizut: te lo he dado | mueve g 36 26 & t 50 16 eman didazu: me lo has dado
 - De mí a ti: *eman **dizut***. ^0
@@ -311,6 +319,7 @@ idea: La respuesta va pegada al verbo, *ez* se lleva el auxiliar y cada idea tie
 % cambia a Filma / b ikusi / c dut => d Ez / c dut / a filma / b ikusi
 - *Filma ikusi dut*: he visto la película. ^0
 - Con ***ez***, el auxiliar se va con él al principio: ***ez dut** filma ikusi*. ^1
+pre: *Ogia erosi dut.* Ponlo en negativo. | *Ez dut ogia erosi* => El auxiliar salta detrás de *ez*. | *Ez ogia erosi dut* => El auxiliar no se ha movido. | *Ogia erosi ez dut* => *Ez* y el auxiliar van delante.
 ## Una cola para cada idea
 % declina de | la azul que => *Etorriko **dela** esan du*: ha dicho que vendrá | n verde si, en una duda => *Ez dakit etorriko **den***: no sé si vendrá | lako naranja porque => *Berandu **delako** noa*: me voy porque es tarde | nean lila cuando => *Gaua **denean***: cuando es de noche
 - El verbo es *da*. Al subordinarlo, le pegas una **cola**. ^0
@@ -348,6 +357,7 @@ idea: *Ba-* delante para el «si», *-teko* detrás para el «para» y la oraci�
 % cambia a la película / b que he visto => b ikusi dudan / a filma
 - En castellano, el «que» va **detrás** del nombre. ^0
 - En euskera, toda la oración va **delante**: *ikusi duda**n** filma*. ^1
+pre: En euskera, «el chico que ha venido» es *etorri den mutila*. ¿Qué va primero? | «Que ha venido» => La oración entera va delante del nombre. | «El chico» => *Mutila* va al final. | «El» => El artículo es la *-a* última.
 ## Aunque llueva
 % cambia a Aunque / b ha llovido, / c salimos => b Euria egin / a arren, / c irten gara
 - *Aunque* abre la frase en castellano. ^0
@@ -394,6 +404,7 @@ idea: *-ago* es más, *-en* es el que más, *-egi* es demasiado; y *ahal* es pod
 - ***Ahal*** y el auxiliar de siempre. ^0
 - «No poder» tiene palabra propia: ***ezin***. ^1
 - En textos escritos: ***daiteke***, se puede. ^2
+pre: *Hemen ezin da erre.* Si *erre* es fumar, ¿qué dice el cartel? | Que no se puede => *Ezin* es «no poder». | Que se puede => Sería *erre daiteke*. | Que hay que hacerlo => Sería *erre behar da*.
 ## Behar y nahi: deber y querer
 % cambia a Ikasi / b behar / c dut => a Ikasi / b nahi / c dut => a Joan / b behar / c dugu
 - ***Behar dut***: tengo que. ^0
@@ -450,6 +461,7 @@ idea: Con diez terminaciones y cuatro temas se descifra casi cualquier texto de 
 - ***Sare*** es red: *sare sozialak*. ^1
 - ***Pasahitza***: *hitz* es palabra. ^3
 - ***Mendekotasuna***: la dependencia, la adicción. ^5
+pre: *Hitz* es palabra y *hitzegi* se parece. ¿Qué es *hiztegia*? | El diccionario => *-tegi* es el lugar donde se guarda algo. | La frase => Es *esaldia*. | El alfabeto => Es *alfabetoa*.
 ## Ikasketak eta lana: estudios y trabajo
 % cadena [school] institutua => el instituto > [graduation-cap] azterketa => el examen > [book-open] unibertsitatea => la universidad > [briefcase] praktikak => las prácticas > [handshake] lana => el trabajo
 - ***Azterketa***: el examen. ***Gainditu***: aprobar. ^1
@@ -495,6 +507,7 @@ idea: Una isla entre familias. Ya estaba antes de Roma y tomó palabras, no la g
 - Estaba antes de que llegaran los **romanos**. ^0
 - En lápidas de época romana hay nombres **aquitanos** que se le parecen mucho. ^1
 - El primer libro impreso es de **Bernat Etxepare**. ^2
+pre: En una lápida romana lees *Nescato*, y *neskato* es «muchacha». ¿Qué prueba? | Que ya se hablaba algo parecido => El aquitano era pariente del euskera. | Que el euskera viene del latín => Estaba antes que los romanos. | Que la lápida es falsa => Hay muchas con nombres así.
 ## Tomó palabras, no la gramática
 % tabla Latín ; Euskera ; Castellano / librum ; liburu ; libro / pacem ; bake ; paz / ecclesiam ; eliza ; iglesia | col 1 | col 2
 - Con los romanos llegaron **palabras** nuevas. ^1
@@ -532,6 +545,7 @@ idea: Cinco dialectos, una forma común desde 1968 y una diferencia clave: saber
 - La dictadura la echa de la vida pública. ^2
 - En **Arantzazu** se acuerdan las bases del batua, con la propuesta de **Koldo Mitxelena**. ^3
 - Con el **Estatuto** es oficial; con la **ley** de 1982, entra en la escuela. ^5
+pre: ¿Qué pasó en 1968 en Arantzazu? | Se acordó una forma común => Son las bases del batua, para escribir todos igual. | Se prohibió hablar euskera => Lo había apartado antes la dictadura. | Se aprobó el Estatuto vasco => Es de 1979.
 ## Saber no es usar
 % compara filas: Qué haces ; Lengua | [school] En clase: un examen ; euskera | [volleyball] En el recreo: un partido ; castellano
 - La escuela da **conocimiento**. ^1
@@ -574,6 +588,7 @@ idea: Sal a la calle, ya lo haré luego, en el corazón y en los ojos, la casa d
 - ***Gero*** significa **después**. ^0
 - El libro habla de quien lo deja todo **para luego**. ^2
 - Es la prosa más cuidada de los clásicos vascos.
+pre: «Mañana empiezo a estudiar.» ¿Qué libro vasco habla justo de eso? | *Gero* => Significa «después»: dejarlo todo para luego. | *Biotz-begietan* => Son poemas de Lizardi. | *Nire aitaren etxea* => Habla de defender la casa.
 ## Lizardi: en el corazón y en los ojos
 % dib 100 56 | ico 24 22 11 verde eye & t 24 42 lo que ve | ico 76 22 11 rosa heart & t 76 42 lo que siente | flecha 38 22 62 22 k & t 50 14 y | t 50 52 biotz-begietan
 - Mira un paisaje. ^0
@@ -623,6 +638,7 @@ idea: Un pueblo que no está en ningún mapa y alguien que inventa versos cantad
 - Con rima y con una melodía fija. ^1
 - El truco: piensa primero el **final**. ^2
 - Y canta hasta llegar a él. ^3
+pre: A un *bertsolari* le dan un tema y empieza a cantar. ¿Qué tenía ya pensado? | El final => Construye el camino hasta llegar a él. | Todos los versos => Entonces no sería improvisar. | El primer verso => Empieza por el último.
 ## Hoy
 % libros [plane] Bilbao-New York-Bilbao / Kirmen Uribe / 2008 => una familia en un vuelo ; [baby] Amek ez dute / Katixa Agirre / 2018 => maternidad y crimen
 - **Kirmen Uribe** cuenta tres generaciones durante un viaje en avión. ^0

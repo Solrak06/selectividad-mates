@@ -16,6 +16,7 @@ idea: Cazadores, primeras aldeas y barcos que llegan a comprar metales.
 % compara col filas: Vivían en ; Se dedicaban a ; Escritura | [building-2] Íberos: Ciudades amuralladas ; Agricultura y comercio ; Propia | [tent-tree] Celtas: Castros, aldeas pequeñas ; Ganadería ; Casi no usaban
 - Los íberos comerciaban con griegos y fenicios: de ahí la **Dama de Elche** y su escritura. ^0
 - Los celtas eran más rurales, con sociedad tribal. ^1
+pre: Aparece una moneda con letras íberas junto a cerámica griega. ¿Dónde es más probable el hallazgo? | En la costa mediterránea => Allí los íberos trataban con griegos y fenicios. | En la Meseta norte => Era tierra de pueblos celtas, más rurales. | En la costa cantábrica => Quedaba lejos de las rutas griegas.
 ## Los que llegaron por mar
 % atlas prov | f 35.9,4.3 > gadir naranja & p gadir Gadir, fenicia :: Fenicios, en Cádiz | f 41.6,4.4 > emporion azul & p emporion Emporion, griega :: Griegos, en Ampurias | f 36.4,2.5 > cartagonova rojo & p cartagonova Cartago Nova, cartaginesa :: Cartagineses, en Cartagena
 - **Fenicios**: fundan **Gadir**, la actual Cádiz. ^0
@@ -52,6 +53,7 @@ idea: Doscientos años de conquista y una lengua que todavía hablas.
 - En **409** entran suevos, vándalos y alanos. ^0
 - Los **visigodos** llegan como aliados de Roma y acaban con reino propio, con capital en **Toledo**. ^1
 - Leovigildo conquista el reino suevo en 585. ^3
+pre: ¿Qué fueron los visigodos para Roma antes de tener reino propio? | Aliados contra otros pueblos => Roma los llamó para frenar a suevos, vándalos y alanos. | Enemigos venidos de África => Venían del norte de Europa, no de África. | Esclavos de las villas => Eran un pueblo armado, con sus propios jefes.
 ## Tres unificaciones
 % tiempo 585 [map] Territorio: Leovigildo ; 589 [church] Religión: Recaredo ; 654 [scale] Leyes: Recesvinto
 - **Territorial**: Leovigildo. ^0
@@ -107,6 +109,7 @@ idea: De provincia de Damasco a Califato, y de Califato a veinte reinos pequeño
 - **Almanzor** mandaba de hecho en nombre del califa. ^0
 - Sin él, cada grupo quiere el poder. ^1
 - En **1031** el Califato se parte en **taifas**: reinos pequeños y ricos. ^3
+pre: ¿Qué le pasa a un reino cristiano vecino cuando el Califato se parte en taifas? | Puede cobrarles por no atacar => Son ricas, pero pequeñas y débiles. | Tiene que enfrentarse a un ejército mayor => Es al revés: las fuerzas quedan repartidas. | Pierde el comercio con el sur => El comercio sigue; lo que cambia es quién manda.
 ## Parias: oro a cambio de paz
 % dib 100 56 | ico t 18 26 9 verde castle taifa & ico r 82 26 9 ambar crown reino cristiano :: Rica pero débil, frente a pobre pero armado | corre ambar 7 9 28,20 72,20 & t 50 13 oro: parias :: La taifa paga | flecha 72 34 28 34 azul & t 50 41 no te ataco, o te protejo :: Y a cambio compra paz
 - Las taifas son ricas, pero débiles. ^0
@@ -142,6 +145,7 @@ idea: Vecinos en la misma ciudad, con leyes distintas según la fe de cada cual.
 - En al-Ándalus y en los reinos cristianos fueron médicos, traductores, artesanos y prestamistas. ^1
 - La peste y la crisis buscaron culpables. En **1391**, miles de muertos y de conversiones forzadas. ^2
 - En **1492**, los Reyes Católicos ordenaron: bautismo o exilio. ^3
+pre: Una familia judía de Toledo no quiere bautizarse en 1492. ¿Qué le queda? | Marcharse del reino => El decreto solo dejaba bautismo o exilio. | Pagar un impuesto especial => Eso valía antes; en 1492 ya no. | Trasladarse a un barrio aparte => Las juderías ya existían: el decreto acaba con ellas.
 ## Lo que dejaron
 % red [star] Legado judío | [book-open] traducciones en Toledo ; [brain] Maimónides ; [map-pin] juderías y sinagogas ; [languages] el ladino
 - **Escuela de Traductores de Toledo**: del árabe al latín y al castellano, con sabios judíos, musulmanes y cristianos. ^1
@@ -197,6 +201,7 @@ idea: El mapa se encoge por el sur y cada reino se organiza a su manera.
 % compara col filas: El rey ; Las Cortes ; Se llama | [crown] Castilla: Manda más ; Sobre todo votan impuestos ; Monarquía autoritaria | [handshake] Corona de Aragón: Tiene que pactar ; Una en cada reino, con poder sobre las leyes ; Pactismo
 - En Castilla, las Cortes discuten sobre todo **impuestos**. ^0
 - En Aragón, el rey jura las leyes y las **pacta**. ^1
+pre: Un rey quiere cambiar una ley sin consultar a nadie. ¿Dónde lo tiene más difícil? | En Aragón => Allí el rey ha jurado las leyes y tiene que pactarlas. | En Castilla => Allí las Cortes pesan menos y se ocupan sobre todo de impuestos. | En los dos por igual => El poder del rey no era el mismo en cada corona.
 ## Crisis de los siglos XIV y XV
 % red [cloud-lightning] Crisis bajomedieval | [bug] peste negra, 1348 ; [flame] revueltas sociales ; [house] ataques a juderías, 1391 ; [swords] guerras civiles
 - La **peste negra** mata a una parte enorme de la población. ^1
@@ -257,6 +262,7 @@ idea: Una boda une a dos reyes. Los países tardarán mucho más.
 - Los **corregidores** representan al rey en cada ciudad. ^2
 - El **Consejo Real** se llena de juristas en lugar de grandes nobles. ^3
 - La **Inquisición** actúa en los dos reinos. ^4
+pre: ¿Qué tienen en común los corregidores y el Consejo Real lleno de juristas? | Quitan peso a la gran nobleza => El rey gobierna con gente que depende de él. | Dan voz a los campesinos => Ninguno de los dos los representaba. | Sirven para perseguir herejes => De eso se ocupaba la Inquisición.
 ## 1492, el año que lo cambia todo
 % cadena [castle] Enero => se rinde Granada > [door-open] Marzo => decreto de expulsión de los judíos > [ship] Octubre => Colón llega a América
 - Enero: termina la guerra de **Granada**. ^0
@@ -294,6 +300,7 @@ idea: Un chico de dieciséis años hereda media Europa. Pagarla será otra histo
 - **Lepanto**: victoria naval contra los turcos. ^2
 - **1580**: hereda Portugal y une la Península. ^3
 - **1588**: la flota enviada contra Inglaterra fracasa. ^4
+pre: ¿Cuál de estos hechos le salió mal a Felipe II? | La flota contra Inglaterra => En 1588 fracasa y vuelve deshecha. | La batalla de Lepanto => Fue una victoria sobre los turcos. | La herencia de Portugal => En 1580 la consigue y une la Península.
 ## La plata va y vuelve
 % atlas mundo@58,-120,-45,20 | z ambar América española & T mexico Nueva España & T lima Perú & p potosi Potosí, plata :: Se gobierna con virreinatos | l azul panamac habana 32,-60 36,-25 sevilla : flota de Indias & p sevilla Sevilla :: La plata cruza el Atlántico | f sevilla > genova rojo banqueros & f sevilla > bruselas rojo ejércitos :: Y sale enseguida: guerras y deudas
 - Los **virreinatos** gobiernan allí. En la Corte decide el **Consejo de Indias**. ^0
@@ -330,6 +337,7 @@ idea: Olivares pide que todos paguen la guerra. Dos reinos contestan a la vez.
 - La **Unión de Armas** (1625) pide soldados y dinero a todos los reinos. ^0
 - Cataluña y Portugal lo ven como un ataque a sus leyes. ^1
 - Cataluña vuelve en 1652. **Portugal se va para siempre**. ^2
+pre: La Unión de Armas repartía soldados y dinero entre todos los reinos. ¿A quién aliviaba? | A Castilla => Cargaba con casi todo el gasto de las guerras. | A Cataluña => Le pedían más de lo que aportaba. | A Portugal => También le tocaba poner más.
 ## El final de la hegemonía
 % tiempo 1609 [door-open] Expulsión de los moriscos ; 1640 [flame] Cataluña y Portugal ; 1648 [scroll-text] Paz de Westfalia ; 1659 [scroll-text] Paz de los Pirineos ; 1700 [skull] Muere Carlos II
 - **Westfalia**: se reconoce la independencia de Holanda. ^2
@@ -373,6 +381,7 @@ idea: Un rey sin hijos, dos primos lejanos y toda Europa echando cuentas.
 - Felipe V se queda la corona española y América. ^0
 - Pierde los **Países Bajos** y las posesiones de **Italia**. ^1
 - **Gibraltar** y **Menorca** pasan a Gran Bretaña. ^2
+pre: Felipe V gana la guerra. ¿Qué paga a cambio de quedarse en el trono? | Territorios en Europa => Pierde los Países Bajos y las posesiones de Italia. | Las colonias de América => América sigue siendo suya. | El derecho a tener ejército => Nadie se lo quitó en Utrecht.
 ## Nueva Planta: las mismas leyes
 % compara filas: Leyes ; Cortes ; Manda en el territorio | [split] Antes: Una por reino ; En cada reino ; Un virrey | [square] Después: Las de Castilla ; Unas comunes ; Un capitán general
 - Los **Decretos de Nueva Planta** (1707-1716) suprimen las leyes e instituciones de Valencia, Aragón, Mallorca y Cataluña. ^2
@@ -423,6 +432,7 @@ idea: Un rey que quiere calles limpias, puertos abiertos y nadie que le discuta.
 % atlas mundo@55,-110,-45,15 | z ambar América española & f cadiz > veracruz rojo & f cadiz > buenosaires rojo & p cadiz Cádiz, el único puerto :: Antes: todo salía de un puerto | ! f barcelona > habana azul & f santander > veracruz azul & f coruna > buenosaires azul & f malaga > caracas azul :: 1778: varios puertos
 - Hasta 1778 un solo puerto controlaba el comercio con América. ^0
 - Después, muchos más. Crecen Barcelona, Málaga o Santander. ^1
+pre: Un comerciante de Santander quiere vender en América en 1780. ¿Puede hacerlo desde su puerto? | Sí, desde 1778 => El comercio libre abre muchos puertos, y Santander crece. | No, solo desde Cádiz => Ese monopolio acaba en 1778. | No, solo desde Barcelona => Barcelona fue uno más de los que se abrieron.
 ## El límite de las reformas
 % balanza [lightbulb] Reformar: más escuelas ; caminos | [crown] Privilegios: nobleza ; clero ; no pagan impuestos
 - Se quería modernizar **sin tocar los privilegios** de la nobleza y el clero. ^1
@@ -469,6 +479,7 @@ idea: Los aliados entran por la frontera y ya no se van.
 - En **Bayona**, Napoleón consigue que padre e hijo renuncien. ^2
 - **José I** concede el **Estatuto de Bayona**: una carta otorgada, regalada por el rey y no votada por la nación. ^3
 - Quienes lo apoyan para modernizar el país son los **afrancesados**. ^3
+pre: ¿Por qué el Estatuto de Bayona no se considera una constitución? | Porque lo concede el rey => Es una carta otorgada: la nación no la vota. | Porque está escrito en francés => La lengua no decide qué clase de ley es. | Porque dura pocos años => También hay constituciones muy breves.
 ## La guerra en tres fases
 % atlas prov | i bailen swords rojo Bailén, julio de 1808 :: 1. Levantamiento: primera derrota francesa en campo abierto | ! z azul España & z ambar Cádiz & p cadiz Cádiz resiste & i 41.3,-3 swords rojo guerrillas :: 2. Ocupación, con guerrillas | ! f oporto > arapiles rojo & p arapiles Arapiles, 1812 & f arapiles > vitoria rojo & p vitoria Vitoria, 1813 :: 3. Wellington avanza desde Portugal
 - **Bailén**: José I tiene que salir de Madrid. ^0
@@ -499,6 +510,7 @@ idea: Una ciudad sitiada, un rey preso y una frase: el poder es de la nación.
 - Monarquía **limitada** y Cortes de una sola cámara. ^2
 - Las Cortes abolen también los **señoríos**, la **Inquisición** y los **gremios**. ^4
 - No hay libertad religiosa: es **confesional católica**. ^5
+pre: Un protestante inglés se instala en Cádiz en 1812. ¿Qué le prohíbe la Constitución? | Practicar su religión => Es liberal, pero solo admite la católica. | Tener propiedades => La propiedad es uno de los derechos que protege. | Publicar ideas políticas => Reconoce la libertad de imprenta en política.
 ## Qué es votar de forma indirecta
 % cadena [users] Vecinos varones => votan en la parroquia > [user-check] Electores => votan en el partido > [user-check] Menos electores => votan en la provincia > [landmark] Diputados
 - El sufragio era **universal masculino**, pero **indirecto**. ^0
@@ -534,6 +546,7 @@ idea: Jura la Constitución, la borra, la vuelve a jurar y la vuelve a borrar.
 - La **Ley Sálica** apartaba a las mujeres del trono. ^0
 - Fernando la deroga con la **Pragmática Sanción** (1830), para que reine su hija. ^1
 - Su hermano **Carlos** no lo acepta. En 1833 empieza la guerra carlista. ^2
+pre: ¿Qué habría pasado sin la Pragmática Sanción de 1830? | Habría reinado Carlos => Con la Ley Sálica, Isabel no podía heredar. | Habría reinado Isabel sin guerra => Sin esa norma ni siquiera tenía derecho al trono. | Habría vuelto José Bonaparte => Se había ido de España en 1813.
 flujo: Fernando VII solo tiene una hija > deroga la Ley Sálica (Pragmática Sanción, 1830) > su hermano Carlos no lo acepta > muere el rey en 1833 > primera guerra carlista
 ## América se independiza
 % atlas mundo@34,-120,-56,-30 | z ambar América española :: 1808: con el rey preso, se forman juntas | f caracas > quito rojo Bolívar & f buenosaires > lima azul San Martín :: Dos avances: desde el norte y desde el sur | z verde América española & z ambar Cuba, Puerto Rico & p ayacucho Ayacucho, 1824 :: Solo quedan Cuba y Puerto Rico, además de Filipinas
@@ -571,6 +584,7 @@ idea: Una reina de tres años, un tío que quiere el trono y muchos generales.
 - Los dos quieren constitución y propiedad privada. ^0
 - Se separan en **cuánto poder** tiene la reina y **quién vota**. ^2
 - Votar dependía del dinero: **sufragio censitario**. ^2
+pre: ¿Qué le impide votar a un jornalero sin tierras en 1845? | Que paga pocos impuestos => El sufragio censitario deja fuera a casi todos. | Que no sabe leer => La ley miraba sobre todo el dinero. | Que no es moderado => El límite no era el partido.
 ## Cómo se cambiaba de gobierno
 % ciclo [crown] La reina llama siempre a los moderados > [ban] Los progresistas no llegan al poder > [megaphone] Un general se pronuncia > [vote] Gobierna y convoca elecciones | nadie llega votando
 - Un **pronunciamiento** es un golpe de un militar con un programa político. ^2
@@ -599,6 +613,7 @@ idea: ¿De quién es el poder? ¿Y de quién será la tierra?
 - **Desamortizar** es poner en venta tierras que estaban fuera del mercado. ^1
 - Se venden en **subasta** y en lotes grandes. ^2
 - El dinero va al Estado. No hay reparto a campesinos. ^3
+pre: Las tierras salen a subasta en lotes grandes. ¿Quién acaba comprándolas? | Quien ya tenía dinero => Burgueses y nobles: el campesino no podía pujar. | Quien las estaba cultivando => Muchos perdieron el uso de esas tierras. | Quien las había donado a la Iglesia => Los donantes no tenían ningún derecho sobre ellas.
 ## Mendizábal y Madoz
 % compara col filas: Año ; De quién eran ; Para qué ; Quién pierde | [church] Mendizábal: 1836 ; Clero regular: conventos ; Pagar la guerra carlista y la deuda ; Las órdenes religiosas | [trees] Madoz: 1855 ; También de los pueblos ; Deuda y ferrocarril ; Vecinos que usaban los comunales
 - **Mendizábal** vende los bienes de conventos y monasterios. ^0
@@ -636,6 +651,7 @@ idea: En seis años caben una revolución, un rey italiano, una república y cua
 % atlas prov~ | z rojo Navarra, País Vasco & i 42.8,-2 swords rojo carlistas :: Tercera guerra carlista | i cartagena flag naranja Cartagena & i valencia flag naranja & i cadiz flag naranja & T 38.2,-4 cantones :: Revuelta cantonal | e 38.6,-9 y Cuba, desde 1868 :: Más la guerra de Cuba
 - **Cantonalismo**: ciudades que se declaran independientes para hacer la federación desde abajo. ^1
 - La República quería ser **federal** y no tuvo tiempo. ^2
+pre: Cartagena se declara cantón en 1873. ¿Qué pretende? | Formar la federación desde abajo => Primero cada ciudad; después, la unión. | Unirse a otro país => Seguían queriendo una España federal. | Traer de vuelta a la reina => Eran republicanos, y de los más radicales.
 ## Cuatro presidentes en once meses
 % cadena [user] Figueras > [user] Pi y Margall => federal > [user] Salmerón => dimite por no firmar penas de muerte > [user] Castelar => más orden
 - El cambio constante enseña la **debilidad** del régimen. ^3
@@ -671,6 +687,7 @@ idea: Primero se decide quién gana. Después se vota.
 % compara filas: Primero ; Después ; Quién decide | [vote] Hoy: Se vota ; Se forma gobierno ; Los votantes | [crown] Restauración: Se forma gobierno ; Se vota ; El rey y los partidos
 - En una democracia, los votos hacen gobiernos. ^1
 - Aquí, el gobierno **fabricaba** los votos. ^2
+pre: En la Restauración, ¿qué va primero: el gobierno o las elecciones? | El gobierno => El rey lo nombra y luego se fabrica su mayoría. | Las elecciones => Así funciona una democracia, no el turno. | Los dos a la vez => Había un orden fijo, y ahí estaba el truco.
 ## Cómo se fabrica una elección
 % cadena [landmark] Ministro de Gobernación => reparte los escaños: el encasillado > [user-check] Gobernador civil => pasa la orden > [hat-glasses] Cacique => consigue los votos > [vote] Pucherazo => si hace falta
 - El **encasillado** es la lista de quién ganará, antes de votar. ^0
@@ -721,6 +738,7 @@ idea: Los que no caben en el sistema crecen, y un barco estalla en La Habana.
 - El general **Weyler** concentra a los campesinos en poblados vigilados. Mueren miles. ^0
 - Estalla el acorazado **Maine**. Estados Unidos culpa a España y declara la guerra. ^1
 - **Tratado de París**: se pierden **Cuba, Puerto Rico y Filipinas**. ^2
+pre: ¿Qué usa Estados Unidos como motivo para entrar en la guerra de Cuba? | La explosión del Maine => Culpa a España y le declara la guerra. | El asesinato de Martí => Murió combatiendo en 1895. | El Tratado de París => Ese tratado pone fin a la guerra.
 ## Regenerar España
 % red [pencil] Regeneracionismo | [graduation-cap] escuela ; [wheat] despensa: que nadie pase hambre ; [ban] contra oligarquía y caciquismo ; [book-open] escritores del 98
 - El golpe fue sobre todo **moral**. ^0
@@ -756,6 +774,7 @@ idea: La tierra cambia de dueño. Sigue sin ser de quien la trabaja.
 % tabla Pregunta ; Mendizábal, 1836 ; Madoz, 1855 / De quién ; clero regular ; pueblos, Estado y clero / Para qué ; guerra y apoyos ; deuda y ferrocarril / Quién pierde ; órdenes religiosas ; vecinos de los comunales | col 2 Mendizábal: la Iglesia | col 3 Madoz: también los pueblos
 - Un **bien comunal** es tierra del pueblo que usan todos: leña, pastos, cultivo. ^2
 - Al venderlos, los más pobres pierden parte de lo que comían. ^2
+pre: Un pueblo vende el monte donde todos cogían leña. ¿Quién sale perdiendo más? | Los vecinos sin tierras => Vivían en parte de ese uso gratuito. | Los grandes propietarios => Muchos aprovecharon para comprar. | Los comerciantes de la ciudad => No dependían del monte comunal.
 ## Por qué el campo acaba en conflicto
 % dib 100 56 | poli #cfe8d5 4,16 62,16 62,50 4,50 & linea 23 16 23 50 blanco & linea 43 16 43 50 blanco & ico m 33 8 7 ambar gavel & t 82 34 lotes grandes :: Se vende en trozos que pocos pueden pagar | fig d 13 33 24 azul persona & fig e 33 33 24 rosa mujer & fig f 53 33 24 azul persona & t 82 41 tres dueños :: Compran burgueses y nobles | fig n 82 15 18 verde arbol & linea 73 6 91 25 rojo & linea 91 6 73 25 rojo :: El pueblo pierde el monte y los pastos comunes | quita d e f m & fig j 10 37 20 tierra persona & fig k 21 37 20 tierra mujer & fig l 33 37 20 tierra persona & fig o 45 37 20 tierra mujer & fig p 56 37 20 tierra persona & t 82 48 muchos jornaleros :: Trabajan una tierra que no es suya | fig u 33 14 18 rojo fuego :: Un siglo después sigue sin resolverse
 - La tierra cambia de dueño, pero sigue en **pocas manos**. ^1
@@ -791,6 +810,7 @@ idea: Un barco lleva hierro a Gales y vuelve cargado de carbón.
 - La **ley de 1855** lo dispara, con capital y material **extranjeros**. ^2
 - La red sale de Madrid como una estrella. ^2
 - Se compró fuera casi todo: ayudó poco a la industria propia. ^2
+pre: ¿Por qué el ferrocarril no levantó la siderurgia española? | Porque se compraba fuera => Raíles y locomotoras venían del extranjero. | Porque se construyó muy despacio => Al contrario: fue a toda prisa desde 1855. | Porque usaba raíles de madera => Eran de hierro, solo que de fuera.
 ## Por qué se retrasa todo
 % red [snail] Industria tardía | [wheat] campo pobre que no compra ; [mountain] transporte difícil ; [flame] poco carbón bueno ; [landmark] Estado endeudado
 - Sin **mercado interior** no hay a quién vender. ^1
@@ -826,6 +846,7 @@ idea: Primero rompen las máquinas. Luego aprenden a organizarse.
 - Primero destruyen máquinas: creen que quitan el trabajo. ^0
 - Luego se organizan: ayuda mutua, sindicatos y partidos. ^2
 - **Pablo Iglesias** funda el PSOE en 1879; la UGT nace en 1888. ^3
+pre: Un obrero de 1890 quiere mejorar su sueldo. ¿Qué hace que no haría uno de 1820? | Afiliarse a un sindicato => La UGT nace en 1888. | Romper las máquinas => Eso es lo que se hacía al principio. | Pedir ayuda al gremio => Los gremios ya estaban abolidos.
 ## Anarquistas y socialistas
 % compara filas: Pensador ; El Estado ; Elecciones ; Fuertes en | [flame] Anarquistas: Bakunin ; Hay que abolirlo ; No participan ; Cataluña y Andalucía | [flag] Socialistas: Marx ; Hay que conquistarlo ; Se presentan ; Madrid, Asturias y Vizcaya
 - Los dos quieren acabar con el capitalismo. ^0
@@ -857,6 +878,7 @@ idea: Nacen muchos niños. Mueren casi tantos.
 - **Cólera**, tifus, tuberculosis. Las grandes epidemias de cólera, en 1834, 1855, 1865 y 1885. ^1
 - Malas cosechas y pan caro: **crisis de subsistencias**. ^2
 - **Cataluña** se adelanta: baja antes la mortalidad y se moderniza primero. ^2
+pre: Nacen muchos niños, pero la población crece poco. ¿Qué lo explica? | Que también muere mucha gente => Sobre todo niños, por hambre y epidemias. | Que casi nadie se casa => La natalidad era alta. | Que las ciudades se vacían => Crecían con gente llegada del campo.
 ## Hacer la maleta
 % atlas mundo@55,-105,-45,25 | f madrid > barcelona verde & f madrid > bilbao verde :: Del campo a la ciudad | ! f madrid > buenosaires azul Argentina & f madrid > habana rojo Cuba & f madrid > 36.75,3.06 ambar Argelia :: Y al otro lado del mar
 - **Éxodo rural**: del campo a Madrid, Barcelona o Bilbao. ^1
@@ -894,6 +916,7 @@ idea: Cae la muralla y, al otro lado, alguien traza calles con regla.
 - **Barcelona**: **Ildefonso Cerdá**, 1859-1860. Manzanas con esquinas cortadas. ^2
 - **Madrid**: **Carlos María de Castro**, 1860. Barrio de Salamanca. ^2
 - **Ciudad Lineal**: Arturo Soria, a finales de siglo, con un tranvía como eje. ^2
+pre: En el plano de una ciudad hay un barrio en cuadrícula pegado a un casco de calles torcidas. ¿Qué es? | Un ensanche del XIX => Se trazó fuera, al caer las murallas. | Una judería medieval => Sus calles son estrechas e irregulares. | Un campamento romano => Esas ciudades nacen en cuadrícula, no se les pega después.
 ## Dos ciudades en una
 % compara col filas: Quién vive ; Qué hay | [building] Ensanche: burguesía ; agua, luz de gas, aceras | [factory] Suburbio: obreros ; chabolas y barro | [landmark] Casco viejo: gente humilde ; casas partidas en cuartos
 - La calle también separa clases. ^0
@@ -938,6 +961,7 @@ idea: Barcelona arde, el ejército protesta y en el Rif mueren miles de soldados
 - **Política**: la **Asamblea de Parlamentarios** pide reformar la Constitución. ^2
 - **Social**: **huelga general** en agosto. ^3
 - No se unen. El ejército, además, reprime la huelga. ^4
+pre: ¿Por qué las tres protestas de 1917 no tumban el sistema? | Porque cada una va por su lado => El ejército, además, reprime la huelga. | Porque ocurren en años distintos => Las tres son de 1917. | Porque piden todas lo mismo => Querían cosas distintas, y por eso no se unen.
 ## El campo y la fábrica
 % atlas prov | z naranja Andalucía & T 37.4,-4.8 1918-1920 :: Trienio bolchevique: jornaleros sin tierra | i barcelona flame rojo 1919-1923 :: Pistolerismo: tiros entre patronos y sindicatos
 - **Trienio bolchevique**: huelgas y ocupaciones de tierras en Andalucía, con el eco de la Revolución rusa. ^0
@@ -979,6 +1003,7 @@ idea: El rey acepta un golpe. Siete años después, la factura es suya.
 % atlas prov@37.1,-6.2,34.68,-1.6 | T 35.02,-4.5 Rif, rebelde :: El Rif, en manos de Abd el-Krim | f 34.72,-3.4 > 34.98,-3.75 azul Francia, por el sur :: 1925: España y Francia se ponen de acuerdo | f ceuta > 35.32,-4 rojo & f melilla > 35.3,-3.8 rojo & p alhucemas Alhucemas :: España desembarca en el centro del Rif | ! p alhucemas Alhucemas & T 34.95,-4.5 1927: fin de la guerra :: El Rif queda cercado
 - **1925**: desembarco en **Alhucemas** con ayuda francesa. ^2
 - En **1927** termina la guerra de Marruecos. Es el gran éxito de la dictadura. ^3
+pre: ¿Qué hizo posible ganar en Alhucemas en 1925? | La ayuda de Francia => Fue una operación conjunta contra Abd el-Krim. | La llegada de tropas alemanas => Alemania no participó. | La rendición previa del enemigo => Se rindió después, en 1926.
 ## Por qué se queda solo
 % dib 100 56 | fig a 12 24 20 lila sabio & t 12 41 intelectuales & ico b 31 24 8 verde shield & t 31 41 ejército & fig p 50 20 28 azul persona & t 50 41 Primo & ico e 69 24 8 ambar coins & t 69 41 economía & fig k 88 24 20 ambar rey & t 88 41 el rey :: En 1923 casi nadie se le opone | quita a & ico x1 12 24 6 rojo ban :: Unamuno, desterrado; los estudiantes, en huelga | quita b & ico x2 31 24 6 rojo ban :: Se enfrenta a los artilleros y una parte del ejército conspira | quita e & ico x3 69 24 6 rojo ban :: En 1929 cae la peseta y crece la deuda | quita k & ico x4 88 24 6 rojo ban :: Sin el rey ni los generales detrás, dimite
 - Cada vez le apoyan menos. En enero de **1930** dimite. ^4
@@ -1022,6 +1047,7 @@ idea: Clara Campoamor sube a la tribuna. Su propio partido no la aplaude.
 - Es la más avanzada de su tiempo en España. ^0
 - Separa Iglesia y Estado: ahí nace el mayor choque. ^3
 - Permite **autonomías** sin ser un Estado federal: se llama «Estado integral». ^5
+pre: Cataluña tiene estatuto desde 1932. ¿Era España un Estado federal? | No, era un Estado integral => Permitía autonomías sin repartir la soberanía. | Sí, como la república de 1873 => Aquella quiso serlo y no tuvo tiempo. | No, estaba prohibida la autonomía => La Constitución de 1931 la permitía.
 ## Comparada con la de 1876
 % tabla Tema ; 1876 ; 1931 / Soberanía ; rey y Cortes ; el pueblo / Religión ; católica ; ninguna oficial / Votan ; lo decide una ley ; hombres y mujeres / Cámaras ; dos ; una | col 2 Un rey con mucho poder | col 3 Una república democrática
 - En los dos textos, pregunta lo mismo: soberanía, religión y voto. ^0
@@ -1067,6 +1093,7 @@ idea: Tierra, escuela, ejército, Iglesia. Cada reforma, un enemigo nuevo.
 - La ley va lenta: los jornaleros se cansan de esperar. ^1
 - En **Casas Viejas**, en Cádiz, la Guardia de Asalto mata a campesinos anarquistas. ^2
 - El escándalo desgasta al gobierno. ^3
+pre: Las muertes de Casas Viejas, en 1933, desgastan a alguien. ¿A quién? | Al gobierno de Azaña => Pierde apoyo entre los obreros y en la prensa. | A la CEDA => Estaba en la oposición. | Al rey Alfonso XIII => Se había ido en 1931.
 ## 1932: el primer golpe falla
 % cadena [shield] General Sanjurjo => contra las reformas > [swords] Sevilla, agosto de 1932 > [ban] Fracasa en horas > [check] Se aprueban la reforma agraria y el Estatuto
 - La **Sanjurjada** es un aviso: parte del ejército no acepta la República. ^2
@@ -1098,6 +1125,7 @@ idea: Gira a la derecha, estalla Asturias, gira a la izquierda. Y los generales 
 - En **Asturias** los mineros toman las cuencas. ^1
 - En **Cataluña** Companys proclama el Estado catalán. Se suspende la autonomía. ^2
 - La represión es dura: más de mil muertos y miles de presos. ^3
+pre: En octubre de 1934, ¿dónde se convierte la huelga en una revolución armada? | En Asturias => Los mineros toman las cuencas durante dos semanas. | En Madrid => Hubo huelga, pero no se tomó la ciudad. | En Andalucía => El campo venía agotado de la huelga de junio.
 ## 1936: el Frente Popular y la conspiración
 % cadena [users] Frente Popular => gana en febrero > [door-open] Amnistía y vuelta a las reformas > [flame] Violencia en la calle > [mail] El general Mola prepara un golpe > [swords] 17 y 18 de julio
 - La izquierda va **unida** y gana. **Azaña** pasa a ser presidente de la República. ^0
@@ -1130,6 +1158,7 @@ idea: Un golpe pensado para tres días que se queda a medias.
 - La República tiene más **dinero e industria**. ^0
 - Los sublevados, un ejército entrenado y **comida**. ^1
 - Desde octubre de 1936 **Franco** concentra todo el poder en su zona. ^1
+pre: En verano de 1936, aviones alemanes traen a la Península las tropas de África. ¿A quién favorece? | A los sublevados => Era el ejército mejor entrenado. | A la República => Se queda enfrente de esas tropas. | A los dos bandos => Todas esas tropas estaban con Franco.
 ## Quién ayuda a quién
 % atlas eu@62,-12,34,45 | f berlin > burgos rojo Legión Cóndor & f roma > palma rojo tropas y aviones :: Alemania e Italia, con Franco | f kiev > cartagena azul tanques y aviones soviéticos :: La URSS, con la República | f paris > barcelona azul Brigadas Internacionales :: Voluntarios de muchos países | T londres No Intervención & z claro Reino Unido, Francia :: Francia y Reino Unido no venden armas
 - **Hitler y Mussolini** envían hombres, aviones y armas a Franco. ^0
@@ -1166,6 +1195,7 @@ idea: Madrid aguanta, el norte cae, el Ebro se lo traga todo.
 % cadena [map-pin] Villa vasca, lunes de mercado => 26 de abril de 1937 > [plane] Legión Cóndor y aviación italiana > [flame] Bombas sobre civiles > [palette] Picasso lo pinta => símbolo contra la guerra
 - Se bombardea a **población civil** para aterrorizar. ^2
 - El cuadro de **Picasso** lo da a conocer en todo el mundo. ^3
+pre: ¿Cómo llega el cuadro de Picasso a todo el mundo en 1937? | Se expone en París => En el pabellón español de la Exposición Internacional. | Se expone en Madrid => A España no llega hasta 1981. | Se expone en Berlín => Alemania era quien había bombardeado.
 ## El Ebro lo decide
 % atlas prov~@42.2,-1.4,40,2.7 | z rojo Aragón, Castellón, Lérida & z azul Barcelona, Gerona, Tarragona & l cian zaragoza 41.35,-.3 41.25,.15 41.36,.35 41.18,.5 41.08,.63 40.81,.52 40.72,.87 : Ebro & ley rojo Franco ; azul República :: Julio de 1938: el Ebro separa los dos ejércitos | f 41.25,1.1 > 41.07,.42 ambar cruza por sorpresa :: La República cruza el río y avanza | f 41.5,-.7 > 41.1,.2 rosa & f 40.4,-.5 > 40.95,.3 rosa artillería y aviación :: Cuatro meses de desgaste | ! z rojo Tarragona & f 41.15,.7 > barcelona rosa Cataluña, abierta :: En noviembre se retira
 - Es la batalla **más larga**: de julio a noviembre de 1938. ^2
@@ -1202,6 +1232,7 @@ idea: ¿Ganar la guerra o hacer la revolución? Mientras lo discuten, la pierden
 - **Largo Caballero** intenta reunir a todos y crear un ejército regular. ^1
 - **Negrín** quiere resistir hasta que estalle la guerra en Europa. ^2
 - Azaña sigue de presidente de la República, sin mando real. ^2
+pre: Negrín sigue resistiendo en 1938 aunque va perdiendo. ¿Qué espera? | Que empiece la guerra en Europa => Así Francia y Gran Bretaña serían sus aliadas. | Que Franco abandone el poder => No había ninguna señal de eso. | Que Alemania cambie de bando => Alemania ayudaba a Franco.
 ## Consecuencias
 % red [skull] Consecuencias | [heart-crack] cientos de miles de muertos ; [door-open] unas 450.000 personas al exilio ; [gavel] represión ; [house] ciudades y campos destruidos ; [shield] dictadura hasta 1975
 - Hubo represión en las dos zonas. La de los sublevados fue más numerosa y siguió tras la guerra. ^3
@@ -1237,6 +1268,7 @@ idea: Sin elecciones, sin partidos y con todos los hilos en una mano.
 - **Nacionalcatolicismo**: la Iglesia da legitimidad y controla la enseñanza y la moral. ^2
 - Las «**familias**» son los grupos del régimen: militares, católicos, falangistas y monárquicos. ^3
 - Desde 1957 pesan los **tecnócratas** del Opus Dei. ^4
+pre: ¿Qué obtenía el régimen de la Iglesia? | Una justificación para su poder => A cambio le dejaba la enseñanza y la moral. | Un ejército propio => El ejército era otro de sus apoyos. | El dinero del extranjero => Ese apoyo vino sobre todo de Estados Unidos.
 ## Leyes Fundamentales en vez de constitución
 % capas [hammer] 1938 => Fuero del Trabajo ; [landmark] 1942 => Ley de Cortes ; [users] 1945 => Fuero de los Españoles y Referéndum ; [crown] 1947 => Ley de Sucesión ; [flag] 1958 => Principios del Movimiento ; [scroll-text] 1967 => Ley Orgánica del Estado
 - Parecen una constitución, pero **nadie las vota en libertad**. ^0
@@ -1278,6 +1310,7 @@ idea: De la cartilla de racionamiento al Seiscientos, con la maleta en medio.
 - En 1959 España casi no tenía divisas: no podía pagar lo que compraba fuera. ^1
 - Los **tecnócratas** preparan el plan, con apoyo del FMI. ^2
 - **Devaluar** abarata lo español para los extranjeros: llegan turistas. ^2
+pre: La peseta baja de valor en 1959. ¿A quién le sale España más barata? | A los turistas extranjeros => Con su moneda compran más pesetas. | A los españoles que viajan fuera => A ellos les sale más caro. | A las fábricas que importan máquinas => Pagan más por lo que viene de fuera.
 ## Qué paga el desarrollo
 % atlas eu@58,-12,34,24 | f sevilla > munich rojo emigrantes & f 42.5,-7.8 > ginebra rojo :: Salen trabajadores hacia Europa | ! f londres > malaga ambar turistas & f paris > palma ambar :: Llegan turistas | ! f frankfurt > barcelona azul inversión :: Y dinero para montar fábricas
 - **Emigrantes**: mandan sus ahorros a casa. ^0
@@ -1322,6 +1355,7 @@ idea: Una firma del marido, una huelga en la mina y un coche que vuela por los a
 - También protestan estudiantes y parte de la Iglesia. ^3
 - El régimen responde con el **TOP** y estados de excepción. ^4
 - **Carrero Blanco** iba a asegurar que todo siguiera igual sin Franco. ^5
+pre: ¿Qué distingue a Comisiones Obreras de los guerrilleros de los cuarenta? | Que actúan dentro de las fábricas => La oposición pasa del monte al trabajo. | Que apoyan al sindicato oficial => Se metieron en él para cambiarlo, no para apoyarlo. | Que luchan con armas => Eso hacían los guerrilleros.
 ## El final
 % cadena [trending-down] Crisis del petróleo => 1973 > [skull] Muere Carrero Blanco > [map] Marcha Verde => Marruecos entra en el Sáhara > [skull] 20 de noviembre de 1975
 - La crisis de 1973 corta el crecimiento. ^0
@@ -1356,6 +1390,7 @@ idea: Unas Cortes votan su propia desaparición.
 - **Suárez** sustituye a Arias Navarro en julio de 1976. ^0
 - La ley la votan las **propias Cortes de Franco**: aceptan desaparecer. ^1
 - El régimen se desmonta con sus reglas. ^3
+pre: ¿Quién aprueba la ley que acaba con las Cortes franquistas? | Las propias Cortes franquistas => Por eso se dice «de la ley a la ley». | El gobierno de Arias Navarro => Ya había sido sustituido por Suárez. | Las Cortes elegidas en 1977 => Esas elecciones son consecuencia de la ley.
 ## 1977: se juega en un solo año
 % cadena [skull] Enero => asesinato de los abogados de Atocha > [flag] Abril => se legaliza el PCE > [vote] 15 de junio => elecciones, gana UCD > [handshake] Octubre => Pactos de la Moncloa y Amnistía
 - La respuesta serena del PCE tras **Atocha** ayuda a su legalización. ^1
@@ -1388,6 +1423,7 @@ idea: Siete personas que no se ponen de acuerdo escriben una ley para todos.
 % dib 100 56 | caja c 18 14 28 10 azul Cortes & t 18 24 hacen las leyes :: Legislativo | caja g 82 14 28 10 ambar Gobierno & t 82 24 dirige el país :: Ejecutivo | caja j 50 46 28 10 verde Jueces & t 50 55 aplican la ley :: Judicial | flecha 34 10 66 10 azul & t 50 5 lo eligen y lo controlan & flecha 40 40 24 28 verde & flecha 60 40 76 28 verde :: Nadie lo tiene todo
 - Las Cortes eligen al presidente y pueden echarlo con una **moción de censura**. ^3
 - Compáralo con el franquismo: allí todo salía de una persona. ^3
+pre: Franco fue jefe del Estado y del Gobierno a la vez. ¿Cómo es desde 1978? | Son dos personas distintas => El rey y el presidente, y solo el segundo gobierna. | Sigue siendo una sola persona => El rey no gobierna. | Se turnan cada cuatro años => No existe ningún turno entre ellos.
 ## Dos velocidades para la autonomía
 % atlas es | z verde Cataluña, País Vasco, Galicia & T 42,1.4 1979 & T 43.4,-2.6 1979 & T 42.8,-8 1981 :: Vía rápida: habían tenido o votado estatuto en la República | z verde Andalucía & T 37.5,-4.7 1981 :: Andalucía la gana en referéndum | z ambar resto & ley verde artículo 151 ; ambar vía lenta y casos propios :: El resto, por la vía lenta o con normas propias
 - **Artículo 151**: más competencias desde el principio. ^1
@@ -1422,6 +1458,7 @@ idea: Un guardia civil con pistola en la tribuna. Y, al año siguiente, un cambi
 % tabla Presidente ; Años ; Se recuerda por / Suárez, UCD ; 1976-1981 ; Transición y Constitución / Calvo-Sotelo, UCD ; 1981-1982 ; OTAN / González, PSOE ; 1982-1996 ; CEE, sanidad, reconversión / Aznar, PP ; 1996-2004 ; euro, guerra de Irak / Zapatero, PSOE ; 2004-2011 ; matrimonio igualitario, crisis / Rajoy, PP ; 2011-2018 ; recortes, Cataluña / Sánchez, PSOE ; desde 2018 ; coalición, pandemia | fila 1 Hace el cambio | fila 3 La primera alternancia: 1982 | fila 7 La primera coalición desde la República
 - **1982** es clave: por primera vez pierde quien gobierna y no pasa nada. ^2
 - Después se alternan PSOE y PP. ^3
+pre: ¿Por qué se dice que en 1982 la democracia ya está asentada? | Porque quien pierde lo acepta => El gobierno cambia de partido con normalidad. | Porque se vota la Constitución => Es de 1978. | Porque España entra en Europa => Es de 1986.
 ## Lo que vino después
 % tiempo 1982 [shield] OTAN ; 1986 [globe] CEE ; 2002 [coins] Billetes de euro ; 2004 [skull] Atentados del 11-M ; 2011 [check] ETA deja la violencia
 - La entrada en la **CEE** cierra el aislamiento de España. ^1
@@ -1452,6 +1489,7 @@ idea: Una línea que sube despacio, da un salto y, de pronto, se rompe.
 - Lo normal era depender por ley del padre o del marido. ^0
 - Ellas son **excepciones** con poder o voz. ^2
 - El **Código Civil** de 1889 mantiene la obediencia al marido. ^4
+pre: Una mujer casada quiere vender una finca en 1890. ¿Qué necesita? | El permiso de su marido => El Código Civil de 1889 le exige obediencia. | El permiso de un juez => La ley la hacía depender del marido. | Solo su propia firma => Esa igualdad tardaría casi un siglo.
 ## El salto de los años treinta
 % tiempo 1910 [graduation-cap] Universidad sin permiso ; 1915 [house] Residencia de Señoritas ; 1926 [users] Lyceum Club ; 1931 [vote] Derecho a votar ; 1932 [heart-crack] Divorcio ; 1936 [landmark] Montseny, ministra
 - Primero, la **educación**. Luego, las asociaciones. Al final, los derechos. ^3
@@ -1481,6 +1519,7 @@ idea: Lo que tardó cuarenta años en llegar se borró en uno. Hubo que empezar 
 - Se borran las leyes de la República. ^0
 - **Permiso marital**: sin la firma del marido, una casada no podía trabajar ni abrir una cuenta. ^2
 - La **Sección Femenina** la dirige Pilar Primo de Rivera. ^3
+pre: ¿Cuál de estas cosas podía hacer una casada en 1950 sin permiso del marido? | Ocuparse de la casa => Es justo lo que el régimen esperaba de ella. | Abrir una cuenta en el banco => Necesitaba su firma. | Aceptar un trabajo => También necesitaba el permiso marital.
 ## La vuelta de los derechos
 % tiempo 1975 [door-open] Fin del permiso marital ; 1978 [scale] Igualdad en la Constitución ; 1981 [heart-crack] Divorcio ; 1985 [scroll-text] Aborto en supuestos ; 2004 [shield] Ley contra la violencia de género ; 2007 [handshake] Ley de igualdad
 - En los setenta resurge el **feminismo**. ^0
@@ -1524,6 +1563,7 @@ idea: Un péndulo que lleva tres siglos yendo del centro a los bordes.
 - El camino es el mismo en los tres: **cultura, partido, estatuto**. ^3
 - El estatuto gallego se votó días antes de la guerra: **no llegó a aplicarse**. ^3
 - **ERC**, republicana, nace en 1931 y gobierna Cataluña con Macià y Companys. ^2
+pre: El estatuto gallego se vota en junio de 1936. ¿Por qué no se aplica? | Porque estalla la guerra => El golpe llega unas semanas después. | Porque pierde la votación => Fue aprobado en referéndum. | Porque lo rechaza la República => La Constitución permitía los estatutos.
 ## Ni centralista ni federal
 % compara col filas: Quién tiene la soberanía ; Las regiones | [square] Centralista: Un solo poder ; Obedecen | [map] Autonómico, España: El pueblo español entero ; Tienen gobierno y parlamento | [blocks] Federal: Suele repartirse en la Constitución ; Son estados
 - España es un Estado **autonómico**. ^1
@@ -1560,6 +1600,7 @@ idea: Hay pasados que se cierran con una ley y otros que siguen en una cuneta.
 - **1977**: se pasa página para poder pactar. ^0
 - **2007**: se reconoce a quien sufrió la guerra y la dictadura. ^1
 - **2022**: el Estado se hace cargo de las **fosas** y anula las sentencias franquistas. ^2
+pre: ¿Qué ley se ocupa de que el Estado busque las fosas? | La de 2022 => También anula las sentencias franquistas. | La de 1977 => Es la amnistía: pasa página para pactar. | La de 1939 => Era una ley de represión del franquismo.
 ## Qué es un lugar de memoria
 % dib 100 56 | caja s 50 48 90 10 tierra & ico l 50 30 10 ambar map-pin un lugar real :: Una fosa, una cárcel, un campo de batalla | ico h 18 24 7 rojo skull aquí pasó algo & flecha 25 26 40 29 rojo :: Está ligado a víctimas o hechos | ico p 82 24 7 verde shield se protege & flecha 60 29 75 26 verde & t 50 10 y se explica a quien viene :: Se conserva y se explica
 - Un lugar de memoria **enseña**: no es solo un monumento. ^2
@@ -1589,6 +1630,7 @@ idea: Una carta enviada en 1962. La respuesta tardó veinticuatro años.
 - Empieza con **seis** países, en 1957. ^0
 - España y Portugal entran el **1 de enero de 1986**. ^2
 - Hoy son **27**. ^4
+pre: La Comunidad Europea nace en 1957. ¿Por qué España no entra hasta 1986? | Porque era una dictadura => Solo se admiten democracias. | Porque no lo había pedido => Lo pidió ya en 1962. | Porque Portugal lo impedía => Portugal tampoco estaba dentro.
 ## La puerta estaba cerrada
 % cadena [mail] 1962 => la dictadura pide entrar > [ban] No es una democracia > [vote] 1977 => elecciones y nueva petición > [pencil] 1985 => se firma el tratado > [door-open] 1986 => dentro
 - La Comunidad exigía **instituciones democráticas**. ^1
@@ -1624,6 +1666,7 @@ idea: Autovías nuevas, altos hornos apagados y un país que construyó demasiad
 % red [search] Retos de la economía | [user-x] paro alto ; [map] desigualdad entre territorios ; [house] España despoblada ; [sun] mucha dependencia del turismo
 - Cuando falla el turismo, falla casi todo: se vio en **2020**. ^4
 - La **España despoblada** viene del éxodo rural de los sesenta. ^3
+pre: ¿Por qué la crisis de 2020 golpea a España más que a otros países? | Porque depende mucho del turismo => Sin viajeros se paran hoteles, bares y transporte. | Porque vive de la agricultura => El campo siguió trabajando. | Porque está muy despoblada => Es otro problema, y viene de los años sesenta.
 ## Compromisos fuera
 % red [globe] España en el mundo | [shield] misiones de paz de la ONU, desde 1989 ; [handshake] cooperación al desarrollo ; [users] cumbres iberoamericanas, desde 1991 ; [target] Agenda 2030
 - Los cascos azules ayudan a mantener la paz tras un conflicto. ^1
@@ -1663,6 +1706,7 @@ idea: Cinco pasos, siempre en el mismo orden. Los dos primeros se hacen con el b
 % compara filas: Cuándo se escribe ; Quién ; Ejemplos | [scroll-text] Primaria: En la época ; Alguien que la vive ; Decreto, carta, foto, cartel | [book-open] Secundaria: Después ; Un historiador ; Libro de historia, documental
 - La pregunta es una sola: **¿se hizo entonces o después?** ^0
 - Una foto de 1936 es primaria. Un libro actual sobre 1936 es secundaria. ^2
+pre: Lees las memorias que un ministro de 1936 escribió en 1965. ¿Qué tienes que tener en cuenta? | Que las escribió años después => Vivió los hechos, pero ya sabe cómo acabaron. | Que no conoció los hechos => Los conoció de primera mano. | Que las escribió un historiador => El autor es un protagonista.
 ## Pasos 2 y 3: ideas y conceptos
 % marca Quedan declarados {en venta:primera idea, las tierras pasan al mercado} / … los bienes de las {comunidades religiosas:segunda idea, paga la Iglesia} / Aparte, {desamortización:vender lo que no se podía vender}
 - Dos o tres ideas, con **tus palabras**. ^1
@@ -1707,6 +1751,7 @@ idea: ¿Qué pasaba antes? ¿Qué cambió después? Y mira el reloj.
 % barras minutos de 90 | Elegir y esquema 10 ; *Escribir 70 ; Repasar 10
 - Es un reparto **orientativo** para un examen de 90 minutos. ^0
 - El esquema te ahorra tachones. El repaso caza fechas y nombres mal puestos. ^2
+pre: Quedan cinco minutos de examen y has terminado. ¿Qué es lo más rentable? | Repasar fechas y nombres => Es donde se cuelan los fallos más tontos. | Pasar a limpio la primera hoja => No da tiempo y no suma puntos. | Añadir un tema que sabes bien => Si no te lo preguntan, no cuenta.
 ## Dos fechas distintas
 % dib 100 56 | flecha 6 34 94 34 tinta & bola h 28 34 3 rojo & t 28 42 los hechos & bola d 72 34 3 azul & t 72 42 el documento :: No siempre coinciden | t 28 25 1936: empieza la guerra & t 72 25 1977: alguien escribe sus memorias :: Unas memorias cuentan hechos de años antes
 - La fecha del **documento** es cuándo se escribe. La de los **hechos**, cuándo pasaron. ^1
@@ -1741,6 +1786,7 @@ idea: Tres preguntas, diez líneas y ni una sola de relleno.
 - Primero, **lo que ves**: dos políticos en un balancín. Cuando uno sube, el otro baja. ^2
 - Después, **lo que significa**: el **turno de partidos** de la Restauración. ^2
 - Por último, **lo que critica**: se reparten el poder; las elecciones dan igual. ^2
+pre: Una caricatura enseña una urna de la que un cacique saca papeletas. ¿Qué critica? | El fraude electoral => El cacique decide el resultado. | El voto de las mujeres => No hay nada en la imagen que apunte a eso. | El precio del papel => Eso sería quedarse en lo que se ve.
 ## Leer una gráfica
 % barras millones | 1960 6 ; 1965 14 ; *1973 34
 - **Título y unidades**: qué cuenta y en qué. Aquí, visitantes que llegan a España, con cifras redondeadas. ^0

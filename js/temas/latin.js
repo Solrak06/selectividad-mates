@@ -23,6 +23,7 @@ idea: En latín el orden no manda: el final de cada palabra dice qué hace en la
 - **-am**: veo *la rosa*. ^1
 - **-ae** sirve para dos casos: decide la frase. ^3
 - La **-ā** del ablativo es larga. En los textos no se marca. ^4
+pre: *Magistra puellae rosam dat.* ¿Cómo se entiende *puellae*? | A la niña => Dativo: *dat* pide a quién se da. | La niña => El sujeto es *magistra*. | Las niñas => Si fuera sujeto, el verbo sería *dant*.
 ## Y en plural
 % declina ros | ae azul Nominativo: sujeto => *Rosae rubrae sunt*: las rosas son rojas | as verde Acusativo: directo => *Rosas video*: veo las rosas | arum naranja Genitivo: del nombre => *Folia rosarum*: las hojas de las rosas | is lila Dativo: indirecto => *Rosis aquam do*: doy agua a las rosas | is rojo Ablativo: circunstancial => *Rosis ornata*: adornada con rosas
 - **-ae** otra vez: ahora es el sujeto plural.
@@ -59,6 +60,7 @@ idea: Casi todos los masculinos en *-us*, los neutros y unas pocas palabras muy 
 - *Templum* no es ni masculino ni femenino: es **neutro**.
 - Nominativo y acusativo, siempre iguales. ^1
 - En plural, los dos acaban en **-a**. ^3
+pre: *Bella Romani timent.* ¿Qué es *bella*? | Las guerras, complemento => *Bellum* es neutro: el plural acaba en *-a*. | La mujer guapa, sujeto => El verbo está en plural y ya tiene a *Romani*. | La guerra, sujeto => En singular sería *bellum*.
 ## Cuarta y quinta
 % tabla Caso ; 4.ª manus, mano ; 5.ª res, cosa / Nominativo ; manus ; res / Acusativo ; manum ; rem / Genitivo ; manus ; rei / Dativo ; manui ; rei / Ablativo ; manu ; re | col 2 | col 3
 - Son pocas palabras, pero muy usadas.
@@ -91,6 +93,7 @@ idea: La declinación con más palabras. El genitivo descubre la raíz y dice a 
 - Quita *-is* al genitivo: ahí está la raíz. ^2
 - Con esa raíz haces los demás casos. ^3
 - Por eso decimos *militar* y *nocturno*, no *milar*.
+pre: El diccionario da *nox, noctis*. ¿Cómo dices «a la noche» en acusativo? | *noctem* => La raíz está en el genitivo: *noct-*. | *noxem* => El nominativo esconde la raíz. | *noctam* => *-am* es de la primera.
 ## ¿De qué declinación es?
 % tabla Genitivo ; Declinación ; Ejemplo / -ae ; primera ; rosa, rosae / -i ; segunda ; dominus, domini / -is ; tercera ; consul, consulis / -us ; cuarta ; manus, manus / -ei ; quinta ; res, rei | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
 - El nominativo engaña: *dominus*, *corpus* y *manus* acaban igual.
@@ -127,6 +130,7 @@ idea: El adjetivo copia el caso del nombre, no su terminación. Y con *-ior* o *
 - **Iste, ista, istud**: cerca de ti. ^2
 - **Ille, illa, illud**: lejos. De aquí salen *él* y *la*. ^3
 - Otros que salen siempre: *is, ea, id* (él, ese), *qui, quae, quod* (que) e *ipse* (él mismo).
+pre: Un abogado señala al acusado que está junto a su rival y dice *iste*. ¿Qué tono tiene? | Desprecio => *Iste*, «ese de ahí», suele sonar mal. | Cercanía => Para lo cercano usaría *hic*. | Respeto => *Ille* se usa para lo famoso y lejano.
 ## Alto, más alto, altísimo
 % dib 100 56 | linea 6 48 94 48 tierra & caja a 20 41 12 14 azul & t 20 52 altus: alto | caja b 50 35 12 26 naranja & t 50 52 altior: más alto | caja c 80 28 12 40 rojo & t 80 52 altissimus: altísimo
 - Tres grados con la misma raíz.
@@ -165,6 +169,7 @@ idea: El final dice quién. Un trozo en medio dice cuándo.
 - **Perfecto**: ocurre y se acaba. ^2
 - **Pluscuamperfecto**: antes de otro pasado. ^3
 - **Futuro**: por llegar. ^4
+pre: *Cenabam cum hostis venit.* ¿Qué acción duraba? | Cenar => El imperfecto es una línea. | Llegar => El perfecto es un punto. | Las dos => Una estaba en marcha y la otra la corta.
 ## Cinco grupos de verbos
 % tabla Conjugación ; Infinitivo ; Ellos / 1.ª ; am**a**re, amar ; amant / 2.ª ; mon**e**re, avisar ; monent / 3.ª ; reg**e**re, regir ; regunt / 4.ª ; aud**i**re, oír ; audiunt / Mixta ; cap**e**re, coger ; capiunt | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
 - El infinitivo dice el grupo.
@@ -197,6 +202,7 @@ idea: El diccionario da tres raíces. Si reconoces la de perfecto, la acción ya
 - **-era-**: *amaverat*, había amado. ^4
 - **-eri-**: *amaverit*, habrá amado. ^5
 - Una sola vocal separa *amaverunt* (amaron) de *amaverant* (habían amado).
+pre: Buscas *dixerat* en el diccionario. ¿Por qué tema empiezas? | El de perfecto => *Dix-* sale de *dixi*. | El de presente => Sería *dic-*. | El de supino => Sería *dict-*.
 ## Sum, el imprescindible
 % declina s | su·m azul Yo => *Civis sum*: soy ciudadano | e·s cian Tú => *Civis es*: eres ciudadano | es·t verde Él o ella => *Civis est*: es ciudadano | su·mus naranja Nosotros => *Cives sumus*: somos ciudadanos | es·tis lila Vosotros => *Cives estis*: sois ciudadanos | su·nt rojo Ellos o ellas => *Cives sunt*: son ciudadanos
 - *Sum, esse, fui*: ser, estar, haber.
@@ -229,6 +235,7 @@ idea: Las desinencias en *-r* cambian la dirección de la acción. Y hay verbos 
 - El soldado no elogia: lo elogian. ^2
 - **A** o **ab** con ablativo: el **complemento agente**. ^3
 - Si no es una persona, basta el ablativo solo: *gladio necatur*, muere por la espada.
+pre: *Puer a matre amatur.* ¿Quién quiere a quién? | La madre al niño => *A matre* es quien hace la acción. | El niño a la madre => Está en pasiva: él la recibe. | El niño a sí mismo => Hay un complemento agente.
 ## Disfrazados de pasiva
 % compara filas: La forma ; El sentido ; Se traduce | [user] Pasivo de verdad: laudatur ; lo elogian a él ; es elogiado | [venetian-mask] Deponente: sequitur ; él mismo sigue ; sigue
 - *Laudatur* y *sequitur* acaban igual. ^1
@@ -269,6 +276,7 @@ idea: Un cambio de vocal para lo que se desea, y tres participios de los que sal
 - **-ns, -ntis**: el que ama. De ahí, *amante*. ^2
 - **-tus**: amado. ^3
 - **-turus**: el que va a hacerlo. De ahí, *futuro*. ^4
+pre: De *scribere* salen tres palabras. ¿Cuál es «el que va a escribir»? | *scripturus* => *-turus* mira al futuro. | *scribens* => Es el que está escribiendo. | *scriptus* => Es lo ya escrito.
 ## Lo que hay que hacer
 % version Carthago del·enda est | 2-3 rojo gerundivo y sum: debe ser destruida | 1 azul sujeto: Cartago | = 1 2
 - **-ndus, -nda, -ndum** con *sum*: obligación. ^1
@@ -305,6 +313,7 @@ idea: Verbos, sujeto, complementos y, al final, buen español. Siempre en ese or
 - *Gallia* y *omnis* concuerdan: femenino, singular, nominativo. ^2
 - *In partes tres*: en tres partes. ^3
 - Toda la Galia está dividida en tres partes. ^4
+pre: *Magnam videt miles urbem.* ¿Con qué va *magnam*? | Con *urbem* => Las dos en acusativo femenino, aunque estén lejos. | Con *miles* => Es nominativo. | Con *videt* => Es el verbo.
 ## Leer el diccionario
 % hoja {a:miles}, {b:militis} {c:m.}: soldado / {d:video}, {e:videre}, {f:vidi}, {g:visum}: ver | m a azul nominativo | m b rojo genitivo: raíz milit- | m c verde masculino | ! m d azul veo & m e naranja ver | m f lila vi & m g rojo supino: visto
 - Un nombre trae dos formas y el género. ^1
@@ -335,6 +344,7 @@ idea: Tres construcciones que el español no tiene igual, y que caen en casi tod
 - Tres palabras en **ablativo**, separadas por una coma. ^4
 - No son sujeto ni complemento de *movit*: van sueltas. **Ablativo absoluto**.
 - Nombre y participio en ablativo. Se traduce «tras saber esto», «una vez sabido esto». ^5
+pre: *Urbe capta, milites discesserunt.* ¿Qué pasó primero? | La toma de la ciudad => Ablativo absoluto: «una vez tomada la ciudad». | La marcha de los soldados => Es lo que viene después. | Las dos cosas a la vez => *Capta* es un participio ya acabado.
 ## El participio que acompaña
 % version Milites hostes fugientes viderunt | 4 rojo verbo: vieron | 1 azul sujeto: los soldados | 2-3 verde directo: a los enemigos que huían | = 1 4 2
 - *Fugientes* es un participio: huyendo, que huyen.
@@ -386,6 +396,7 @@ idea: *Qui*, *cum*, *ut* y tres preguntas: dónde, adónde y desde dónde.
 - Con indicativo compara o sitúa en el tiempo. ^1
 - Con subjuntivo dice la finalidad o la consecuencia. ^2
 - En negativo, **ne**: *ne pereat*, para que no muera. ^3
+pre: *Ut supra dixi…* ¿Cómo se traduce ese *ut*? | Como => *Dixi* está en indicativo. | Para que => Pediría subjuntivo. | Que no => Eso es *ne*.
 ## Dónde, adónde, de dónde
 % dib 100 56 | poli papel 33,15 67,15 67,41 33,41 & linea 33 15 33 41 tinta & linea 67 15 67 41 tinta & linea 33 15 67 15 tinta & linea 33 41 67 41 tinta & t 50 9 urbs, la ciudad | bola a 50 28 3.4 azul & t 50 35 in urbe: en | ! poli papel 33,15 67,15 67,41 33,41 & t 50 9 urbs, la ciudad & bola b 12 28 3.4 verde & flecha 17 28 44 28 verde & t 18 36 in urbem: a | ! poli papel 33,15 67,15 67,41 33,41 & t 50 9 urbs, la ciudad & bola c 50 28 3.4 rojo & flecha 55 28 86 28 rojo & t 82 36 ex urbe: desde | ! poli papel 33,15 67,15 67,41 33,41 & t 50 9 urbs, la ciudad & bola d 8 28 3.4 lila & flecha 13 28 90 28 lila & t 50 36 per urbem: por
 - *In urbe*, **ablativo**: está dentro. ^1
@@ -429,6 +440,7 @@ idea: Tres frases de Eutropio, del latín al castellano: verbo, sujeto, lo demá
 - *Cum* con *haberent*, subjuntivo: **como**, ya que. ^4
 - Dos sujetos: *ipse* **y** *populus suus*. ^2
 - *Uxores* acaba en *-es*: podría ser sujeto. El **sentido** decide. ^3
+pre: *Cum hostes viderent…* Si *viderent* es subjuntivo, ¿qué matiz pruebas primero? | «Como vieran» o «al ver» => *Cum* con subjuntivo da causa o circunstancia. | «Con los enemigos» => *Hostes* no está en ablativo. | «Para que vieran» => Eso sería *ut*.
 ## Invitavit… atque… rapuit
 % version invitavit ad spectaculum ludorum vicinas urbi Romae nationes atque earum virgines rapuit. | 1 rojo verbo: invitó | 5-8 verde CD: a los pueblos vecinos de Roma | 2-4 azul adónde: a un espectáculo de juegos | 9 lila nexo: y | 12 rojo verbo: raptó | 10-11 naranja CD: a sus doncellas | = 1 5 2 9 12 10
 - *Vicinas* y *nationes* concuerdan aunque estén **lejos**. ^2
@@ -479,6 +491,7 @@ idea: Cada palabra se contesta con un molde fijo; cada oración, con su verbo, s
 - Una terminación **sola** no basta. ^1
 - Mira el **resto** de la oración. ^3
 - Un mismo dibujo puede ser **nombre o verbo**. ^4
+pre: *Regis* puede venir de *rex* o de *rego*. ¿Cómo decides? | Mirando si ya hay otro verbo => Si lo hay, *regis* será «del rey». | Eligiendo la más corta => La longitud no dice nada. | Mirando la primera letra => Es la misma en las dos.
 ## Sintaxis: de grande a pequeño
 % oracion Cum hostes venissent Caesar milites in castra duxit | v 8 & v 3 | n 1 | b 1-3 lila Subordinada temporal | b 4 azul Sujeto | b 5 verde CD | b 6-7 ambar CC de lugar
 - Primero, **cuántos verbos**: dos. ^0
@@ -530,6 +543,7 @@ idea: Los finales caen, las vocales se parten y las consonantes se ablandan. Sie
 - **O** da **ue**: puerta, fuego, bueno. ^2
 - **E** da **ie**: *terram*, tierra; *petram*, piedra.
 - Si no lleva el acento, no pasa: *portero*, *terreno*.
+pre: *Novum* dio «nuevo», pero *novellum* dio «novillo». ¿Por qué ahí la o no cambia? | Porque no lleva el acento => Solo se rompe la vocal tónica. | Porque es más larga => Lo que cuenta es el acento. | Porque acaba en *-um* => Las dos acaban así.
 ## Entre vocales se ablandan
 % muda amicum > amicu :: cae la -m final > amico :: la -u final pasa a -o > amigo :: la -c- entre vocales suena g
 - Una consonante sorda entre vocales se hace **sonora**.
@@ -571,6 +585,7 @@ idea: Las parejas de consonantes dejan una marca: *ch*, *ll*, *j* o una hache mu
 - **-ct-** da **-ch-**. ^2
 - *Lactem*, leche. *Octo*, ocho. *Factum*, hecho.
 - En catalán es *nit*; en francés, *nuit*; en italiano, *notte*. Misma palabra, otras reglas.
+pre: *Pectus* dio «pecho». ¿Qué dará *lectum*, la cama? | lecho => *-ct-* da *-ch-*. | leito => Es la forma gallega y portuguesa. | lleto => La *l* inicial no se dobla.
 ## La jota de oreja
 % muda auriculam > auricula :: cae la -m final > oricula :: au pasa a o > oricla :: cae la u que va tras la tónica > orecla :: la i breve tónica pasa a e > oreja :: -c'l- da j
 - En medio hay una vocal débil, tras la tónica: cae. ^3
@@ -608,6 +623,7 @@ idea: Muchas palabras latinas entraron dos veces: por la calle y por los libros.
 - **Sub-**, debajo. **Inter-**, entre. **Ex-**, fuera. ^2
 - **-cida**, que mata: *homicida*. ^3
 - **-fero**, que lleva: *acuífero*, que lleva agua. ^4
+pre: Un producto es *plaguicida*. ¿Qué hace con la plaga? | La mata => *-cida* viene de *caedere*, matar. | La lleva => Eso es *-fero*. | La rodea => Eso lo da *circun-*.
 ## Latín sin traducir
 % red [quote] Se dicen en latín | [user-round-plus] alter ego => otro yo ; [alarm-clock] in extremis => en el último momento ; [key] sine qua non => condición imprescindible ; [equal] ex aequo => en empate ; [hand] motu proprio => por iniciativa propia
 - Van en cursiva y sin preposición delante.
@@ -647,6 +663,7 @@ idea: Roma aprende de Grecia y le pone su sello. Virgilio cuenta de dónde viene
 - Deja a Dido: los dioses le mandan seguir. Es el héroe del **deber**. ^4
 - Los seis últimos son una guerra, como la *Ilíada*. ^6
 - Al fondo, un elogio de **Augusto**, que decía descender de Eneas.
+pre: Dido suplica a Eneas que se quede. ¿Qué elige él? | Su misión => Es el héroe del deber. | El amor => La abandona, y ella se mata. | La venganza => No es eso lo que le mueve a irse.
 ## Un caballo y dos serpientes
 % obra laocoonte | p 32 9 ambar Laocoonte, sacerdote de Troya | m 52 38 42 28 verde las serpientes salen del mar | m 2 34 30 60 azul sus dos hijos & m 70 30 28 62 azul
 - *Eneida*, libro II. Los griegos dejan un caballo de madera.
@@ -689,6 +706,7 @@ idea: Catulo odia y ama, Horacio pide que no aplaces la vida y Ovidio transforma
 % red [quote] Tópicos | [sun] carpe diem => aprovecha el día ; [trees] beatus ille => feliz quien vive en el campo ; [hourglass] tempus fugit => el tiempo huye ; [flower] locus amoenus => el lugar ideal ; [scale] aurea mediocritas => ni mucho ni poco
 - Se llaman **tópicos**: temas que se repiten durante siglos.
 - Garcilaso, fray Luis, Góngora y muchas canciones los usan. ^5
+pre: Un poeta de ciudad sueña con una casa en el campo, sin prisas. ¿Qué tópico es? | *Beatus ille* => Elogia la vida retirada. | *Tempus fugit* => Habla del tiempo que se escapa. | *Locus amoenus* => Describe el lugar, no el deseo de vivir allí.
 ## Cuerpos que cambian
 % obra dafne | m 8 6 44 78 azul Apolo la persigue | z 52 2 36 24 :: Los dedos de Dafne ya son hojas | m 56 55 22 34 verde la corteza le cubre las piernas
 - **Ovidio**, *Metamorfosis*: unos doscientos cincuenta mitos en los que alguien se transforma.
@@ -723,6 +741,7 @@ idea: César cuenta la guerra que ganó, Cicerón acusa en el Senado y Séneca a
 - Lo señala por su nombre. ^2
 - *Nostra*: pone a todo el Senado de su parte. ^3
 - **Quintiliano** enseñará después cómo se forma un orador.
+pre: Cicerón empieza un discurso así: «¿Hasta cuándo abusarás de nuestra paciencia?». Di qué respuesta espera. | Ninguna => Es una pregunta retórica: acusa. | Una fecha => No pregunta de verdad. | Una disculpa => Quiere que el Senado le apoye.
 ## Romanos nacidos en Hispania
 % atlas prov | p cordoba Séneca y Lucano, Córdoba | p 41.38,-1.6 Marcial, Bílbilis | p 42.3,-1.96 Quintiliano, Calahorra
 - **Séneca**: filosofía, cartas y tragedias. Su sobrino **Lucano** escribió la *Farsalia*. ^1
@@ -755,6 +774,7 @@ idea: Reírse del viejo tacaño, del soldado fanfarrón y del vecino, con el gol
 - **Juvenal**, en la sátira, es más duro: *panem et circenses*, pan y circo.
 - **Fedro** escribe fábulas en verso: la zorra y las uvas, el lobo y el cordero.
 ! Mezclar el epigrama con la sátira: el primero son unos pocos versos; la segunda, un poema largo.
+pre: Un poema de dos versos alaba a un médico y acaba diciendo que ahora es enterrador. ¿De quién es el estilo? | De Marcial => Breve y con el golpe al final. | De Virgilio => Escribe obras largas y solemnes. | De Fedro => Sus personajes suelen ser animales.
 > Tema de desarrollo sobre un género: define, nombra dos autores y cuenta una obra.
 clasifica: ¿Verso o prosa? | Verso: épica, lírica, sátira, fábula de Fedro ; Prosa: historia, oratoria, epistolario
 escribe: Explica la comedia de Plauto y qué ha dejado en el teatro posterior. | Adapta comedias griegas para el público romano ; Personajes tipo: el esclavo astuto, el viejo avaro, el soldado fanfarrón ; *Aulularia* y *Miles gloriosus* ; Influye en Molière y en Shakespeare; Marcial y Juvenal hacen epigrama y sátira
@@ -784,6 +804,7 @@ idea: Género, autor, obra y huella: cuatro piezas y un ejemplo concreto en cada
 - **César** se justifica; **Salustio** culpa a la ambición. ^1
 - **Livio** da ejemplos para imitar. ^2
 - **Tácito**: frases cortas y oscuras. ^2
+pre: Una frase corta y oscura retrata a un emperador cruel. ¿A quién citas? | A Tácito => Escribe así y cuenta el Imperio. | A Livio => Es amplio y da ejemplos para imitar. | A César => Habla de sus propias guerras.
 ## Teatro, sátira y lírica
 % tabla Género ; Nombre ; Una obra o una idea / Comedia ; Plauto ; *Aulularia*: el avaro y su olla / Tragedia ; Séneca ; *Medea* / Sátira ; Juvenal ; pan y circo / Lírica ; Horacio ; *carpe diem* / Epigrama ; Marcial ; el golpe al final | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
 - Con una **obra** o una **idea** por autor, basta para empezar. ^1
@@ -833,6 +854,7 @@ idea: Roma prueba tres maneras de mandar. En la segunda nadie manda solo; en la 
 - Cada cargo dura un año y pide una edad mínima.
 - Arriba, el **consulado**. ^3
 - *Candidato* viene de *candida*, la toga blanqueada con la que pedían el voto.
+pre: Un romano se presenta a unas elecciones con una toga blanquísima. ¿Qué palabra nos ha dejado? | Candidato => De *candida*, blanqueada. | Senador => Viene de *senex*, anciano. | Cónsul => Es el cargo que busca, no la toga.
 ## Augusto, el primer emperador
 % obra augusto | m 57 4 17 15 ambar joven para siempre | l 60 14 14 6 rojo habla a sus tropas | m 47 18 40 22 azul la coraza cuenta su victoria diplomática | m 38 70 17 22 verde Cupido: su familia desciende de Venus
 - **César** fue dictador. Lo mataron en 44 a. C.
@@ -867,6 +889,7 @@ idea: De una ciudad del Lacio a un imperio alrededor del mar. Hispania tarda dos
 - Eso es la **romanización**: lengua, ciudades, calzadas y derecho. ^5
 - Las fronteras del mapa son aproximadas.
 ! Decir que Hispania se conquistó en una campaña: hicieron falta casi doscientos años.
+pre: En un pueblo de Extremadura hay un teatro romano y se habla una lengua que viene del latín. ¿Cómo se llama ese proceso? | Romanización => Lengua, ciudades, calzadas y derecho. | Reconquista => Es de la Edad Media. | Colonización griega => Se quedó en la costa.
 orden: Roma crece | Domina Italia > Vence a Cartago > Conquista Grecia > Augusto somete el norte de Hispania
 escribe: Explica la conquista y la romanización de Hispania. | Empieza en 218 a. C., en la guerra contra Cartago, y acaba con Augusto, en 19 a. C. ; Resistencia de Viriato y de Numancia ; Provincias: primero dos, Citerior y Ulterior; con Augusto, tres ; Latín, ciudades, calzadas y derecho; emperadores como Trajano y Adriano
 * ¿Qué hizo Augusto con la República? | La vació por dentro => Dejó los cargos, pero decidía él. | La abolió por ley => Presumía de haberla restaurado. | La extendió a Hispania => Hispania se gobernaba como provincia.
@@ -893,6 +916,7 @@ idea: Quién mandaba en casa, cómo se llamaba la gente y por qué llovía en el
 - El ***cognomen***: *Cicero* viene de garbanzo. ^4
 - A las hijas les bastaba el de la familia: Julia, Cornelia.
 - En casa mandaba el *pater familias*, también sobre los hijos adultos.
+pre: Conoces a dos hermanas romanas, hijas de un Cornelio. ¿Cómo se llaman? | Cornelia las dos => Les bastaba el nombre de la familia. | Julia y Cornelia => Julia sería hija de un Julio. | Cicero y Cornelia => *Cicero* es un apodo de varón de los Tulios.
 ## Dentro de una domus
 % dib 100 56 | caja m 50 28 88 46 papel & t 50 53 la calle, a la izquierda | caja e 12 28 10 9 claro & t 12 35 entrada | caja a 32 28 22 22 cian atrio & caja i 32 34 8 5 azul | caja c1 32 11 22 9 rosa dormitorios & caja c2 32 45 22 9 rosa | caja t 50.5 28 13 16 ambar tablino | caja p 74 28 32 22 lima peristilo & ico f 74 34 2.6 verde flower | caja tr 74 11 32 9 naranja triclinio & caja k 74 45 32 9 gris cocina
 - La **domus** es la casa de una familia rica. Hacia la calle, casi sin ventanas.
@@ -933,6 +957,7 @@ idea: Un óvalo para las luchas, medio círculo para el teatro, un canal con arc
 - Un acueducto es un **canal** con un poco de pendiente. ^1
 - Los arcos aparecen solo donde hay que salvar un valle. ^2
 - Las piedras se aguantan por su propio peso. ^3
+pre: Un acueducto va casi siempre por el suelo y solo a veces sobre arcos. ¿Cuándo los necesita? | Al cruzar un valle => Así no pierde la pendiente. | Al llegar al mar => El agua va a la ciudad. | Al subir una montaña => El agua no puede subir sola.
 ## Lo que seguimos usando
 % red [landmark] Herencia | [languages] La lengua => castellano, catalán, gallego ; [scale] El derecho => inocente hasta que se pruebe lo contrario ; [calendar-days] El calendario => julio y agosto, por César y Augusto ; [route] Los caminos => muchas carreteras van sobre calzadas ; [droplets] La ingeniería => puentes, cloacas, hormigón
 - Hablas un latín muy cambiado. ^1

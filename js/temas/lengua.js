@@ -18,6 +18,7 @@ idea: Léelo dos veces. Después dilo en una línea y, luego, en cinco.
 - Empieza por un **sustantivo abstracto**: influencia, crítica, defensa, soledad, pérdida… ^2
 - Añade de qué o de quién. ^3
 - Y termina con el aspecto concreto. Sin verbo conjugado. ^4
+pre: ¿Cuál de estos sirve como tema de un texto? | Crítica del uso del móvil en clase => Sustantivo abstracto, de qué y qué aspecto. | El móvil molesta en clase => Lleva un verbo conjugado: es una frase. | Los móviles => No dice qué pasa con ellos.
 ## Hacer el resumen
 % hoja ~ El texto / {a:Nos quejamos de que los jóvenes no leen.} Pero ¿quién lee en casa? {b:El 35 % de los adultos no abre un libro.} {c:Un niño imita lo que ve.} Empecemos por apagar nuestro móvil. / ~ Tu resumen / {z:Los jóvenes leen poco porque imitan a unos adultos que tampoco leen; el cambio debe empezar en casa.} | foco a,c :: Las ideas que no se pueden quitar | x b :: Datos y ejemplos, fuera | m z verde con tus palabras
 - Quédate con las ideas sin las que el texto se cae. ^1
@@ -68,6 +69,7 @@ idea: Busca dónde está la tesis. Lo demás son columnas que la sujetan.
 - Contar un caso es un argumento **de ejemplo**. ^3
 - Decir por qué pasa algo es **causa y efecto**. ^4
 - Comparar con otra cosa es **analogía**. ^5
+pre: «Mi vecino dejó el coche y ahora duerme mejor». ¿Qué argumento es? | De ejemplo => Cuenta un caso concreto. | De autoridad => El vecino no es un experto. | De analogía => No compara dos cosas parecidas.
 ## El orden de trabajo
 % cadena [eye] Lee dos veces > [pencil] Idea de cada párrafo > [target] Tesis => qué quiere que piense > [link] Argumentos => con qué me convence > [list-ordered] Tema, resumen y estructura
 - Primero, leer. Nadie comenta bien lo que no ha entendido. ^0
@@ -110,6 +112,7 @@ idea: Puede estar bien cosido y no decir nada. Hacen falta las dos cosas.
 - **Hipónimo** es la concreta: rosa, dentro de flor. ^2
 - **Campo semántico**: palabras del mismo asunto mantienen el tema. ^3
 - También sirven los **sinónimos** (coche, automóvil) y los antónimos. ^3
+pre: «Compró una guitarra. El instrumento era de segunda mano». ¿Qué une las dos frases? | Un hiperónimo => «Instrumento» recoge a «guitarra» con una palabra más general. | Un antónimo => No significan lo contrario. | Un conector => No hay ninguna palabra que las enlace.
 ## Señalar hacia atrás y hacia delante
 % hoja {a:Ana} llegó tarde. {b:Ella} no lo sabía, pero {c:esto} iba a cambiar su vida: {d:la habían despedido}. | m a azul & m b azul & l b > a azul anáfora | m c rojo & m d rojo & l c > d rojo catáfora
 - «Ella» señala a algo **ya dicho**: es una **anáfora**. ^1
@@ -149,6 +152,7 @@ idea: Unas palabras giran, otras señalan y otras se mojan.
 - «Yo» y «tú» cambian de persona en cada turno. ^1
 - «Aquí» y «allí» dependen de dónde estás. ^2
 - «Ayer» y «mañana», de cuándo hablas. Señalar así se llama **deixis**. ^3
+pre: Encuentras una nota sin fecha: «Vuelvo mañana». ¿Por qué no sabes qué día es? | Porque «mañana» es un deíctico => Depende de cuándo se escribió. | Porque «vuelvo» está en pasado => Está en presente con valor de futuro. | Porque faltan los signos => La puntuación no diría el día.
 ## Se le nota la opinión
 % hoja El pleno aprobó la ley por 180 votos. / {a:Lamentablemente}, {b:creo que} han aprobado una ley {c:indignante}. {d:¿Hasta cuándo?} | p 1 azul objetivo | m a rojo adverbio de opinión | m b naranja primera persona | m c rosa adjetivo que valora | m d lila pregunta retórica
 - **Objetivo**: tercera persona, datos y nada que valore. ^1
@@ -197,6 +201,7 @@ idea: Presenta, prueba, prueba otra vez, concede y cierra. Cinco movimientos.
 - No inventes cifras. Se nota y resta. ^1
 - Si citas a alguien, que tenga que ver con el tema. ^2
 - El de causa y efecto no necesita que recuerdes nada: solo razonar. ^4
+pre: Quieres un argumento y no recuerdas ningún dato ni ninguna cita. ¿Cuál te sirve? | Uno de causa y efecto => Solo hay que razonar. | Uno de autoridad => Necesitas saber quién lo dijo. | Uno con estadísticas => Inventarse las cifras se nota y resta.
 ## Dar la razón para ganar
 % hoja {a:Es cierto que} el móvil es una herramienta útil, {b:pero} {c:precisamente por eso conviene enseñar cuándo usarlo}. | m a azul concedes | m b rojo giras | m c verde vuelves a tu tesis
 - Empieza admitiendo lo que sea verdad. ^1
@@ -240,6 +245,7 @@ idea: Un buen conector guía. Una falacia engaña. Y cinco minutos de repaso sal
 - De un solo caso no sale una regla. ^2
 - Que lo haga mucha gente no lo hace bueno. ^3
 - Casi siempre hay más de dos opciones. ^4
+pre: «No le hagas caso, que ni siquiera terminó el instituto». ¿Qué trampa hay? | Ataca a la persona => Lo que dice puede ser cierto igual. | Generaliza un solo caso => No saca ninguna regla. | Ofrece solo dos opciones => No plantea ninguna elección.
 ## Los últimos cinco minutos
 % cadena [eye] Lee en voz baja > [scissors] Parte frases largas > [repeat] Cambia palabras repetidas > [check] Tildes y comas > [target] ¿Se ve tu tesis?
 - Lee como si lo hubiera escrito otra persona. ^0
@@ -279,6 +285,7 @@ idea: Una coma puede salvar a dos soldados o comerse a unos niños.
 - Lo que se puede quitar va **entre dos comas**, nunca con una sola. ^2
 - Si la subordinada va delante, se separa. ^3
 - Delante de *pero*, *aunque* y *sino*, coma. ^4
+pre: ¿Cuál está bien puntuada? | Mi tía, que vive en Soria, llega hoy => Lo que se puede quitar va entre dos comas. | Mi tía, que vive en Soria llega hoy => Falta cerrar con la segunda coma. | Mi tía que vive en Soria, llega hoy => Esa coma separa el sujeto del verbo.
 ## Los otros signos
 % hoja Unos rieron{a:;} otros, no. / Traje tres {b:cosas:} pan, queso y agua. / El tren {c:—por fin—} llegó. | m a azul dos ideas muy próximas | m b rojo anuncia lo que viene | m c verde un comentario aparte
 - El **punto y coma** separa más que la coma y menos que el punto. ^1
@@ -313,6 +320,7 @@ idea: Cambia por «eso» y oirás si falta o sobra el «de».
 - **Por qué** pregunta. Separado y con tilde, también sin signos: «dime por qué». ^2
 - **Porqué** es un nombre: lleva artículo. ^3
 - **Por que** vale por «por el cual». Es poco frecuente. ^4
+pre: «Dime ___ te ríes». ¿Qué falta? | por qué => Es una pregunta, aunque no lleve signos. | porque => Daría la razón, no la preguntaría. | porqué => Es un nombre: necesitaría «el».
 ## Parejas que suenan igual
 % hoja No es rojo, {a:sino} azul. / {b:Si no} vienes, me voy. / Va a {c:haber} fiesta. / Vamos {d:a ver} la fiesta. / {e:Debes} estudiar. / {f:Debe de} ser tarde. | m a azul corrige | m b rojo condición | m c azul existir | m d rojo mirar | m e azul obligación | m f rojo suposición
 - **Sino** cambia una cosa por otra. ^1
@@ -354,6 +362,7 @@ idea: Di la palabra en voz alta, busca la fuerza y mira cómo acaba.
 - *I* y *u* son vocales **cerradas**. ^0
 - Si la fuerza cae en ellas y hay al lado una abierta (*a, e, o*), se separan en dos sílabas: es un **hiato**. ^1
 - Entonces llevan tilde siempre. La *h* no cuenta. ^3
+pre: ¿Cuál de estas palabras rompe el diptongo y lleva tilde por eso? | raíz => La «i» fuerte se separa de la «a». | reina => La fuerza cae en la «e»: es diptongo. | aula => La fuerza cae en la «a»: es diptongo.
 ## La tilde que distingue
 % hoja {a:Él} tiene {b:el} libro. / {c:Tú} pierdes {d:tu} llave. / {e:Sí}, vendré {f:si} puedo. / {g:Sé} que {h:se} fue. | m a rojo persona & m b azul artículo | m c rojo persona & m d azul de ti | m e rojo afirmación & m f azul condición | m g rojo saber & m h azul pronombre
 - Las palabras de una sílaba no llevan tilde… salvo si hay dos iguales con distinto papel. ^1
@@ -396,6 +405,7 @@ idea: Decir «hace frío» puede ser informar o pedir que cierres la ventana.
 - Por eso se repite y se corta. No es peor: es otra cosa. ^2
 - Lo **escrito** no tiene gestos: los sustituyen los signos. ^3
 - El mensaje de móvil es escritura con hábitos de habla. ^3
+pre: «Bueno, pues… eso, que mañana vamos». ¿En qué se nota que es oral? | En que duda y se repite => Lo oral se hace sobre la marcha. | En que tiene errores graves => Cortarse al hablar no es un error. | En que habla de mañana => El tiempo no distingue lo oral de lo escrito.
 ## Discutir sin pelear
 % dialogo lengua Vera: El examen debería ser oral. / filosofia Leo: Entiendo por qué lo dices, pero quizá perjudique a quien se bloquea hablando. / lengua Vera: Tienes razón en eso. ¿Y si se pudiera elegir?
 - Vera propone algo. ^0
@@ -441,6 +451,7 @@ idea: El mismo hecho puede ser una noticia, una columna o una mentira muy compar
 - El **artículo científico** muestra sus pruebas y sus fuentes. ^2
 - En **redes**, la frase es corta y se escribe casi como se habla. ^3
 - En los textos **administrativos** todo está fijado. ^4
+pre: Un texto da vueltas a la amistad con una mirada muy personal y sin aportar pruebas. ¿Qué es? | Un ensayo => Una idea vista desde quien escribe. | Un artículo científico => Tendría que enseñar pruebas y fuentes. | Una noticia => Contaría un hecho reciente.
 ## Leer con sospecha
 % cadena [megaphone] Titular llamativo > [user-check] ¿Quién lo firma? > [newspaper] ¿Lo dan otros medios? > [eye] ¿La foto es de ese hecho? => búsqueda inversa > [target] ¿Qué gana quien lo difunde?
 - Cuanto más te enfada un titular, más despacio hay que leerlo. ^0
@@ -487,6 +498,7 @@ idea: Cuatro hermanas hijas del latín y una lengua sin familia conocida.
 - El castellano es oficial en todo el Estado. ^1
 - Las otras lo son **también**, en su comunidad y según su Estatuto. ^2
 - Y todas las variedades merecen respeto y protección. ^3
+pre: ¿Dónde es oficial el gallego? | En Galicia => Junto al castellano, según su Estatuto. | En toda España => Solo el castellano lo es en todo el Estado. | En ningún sitio => La Constitución permite que lo sea en su comunidad.
 ## Dos lenguas, ¿mismo trato?
 % balanza [languages] Lengua A: casa ; calle ; oficina (2) ; juzgado (2) | [languages] Lengua B: casa ; calle
 - **Bilingüismo**: dos lenguas conviven en una persona o en un territorio. ^3
@@ -529,6 +541,7 @@ idea: De Sevilla a Canarias y de Canarias a América. El acento también se emba
 - **Sociolecto**: según el grupo social, la edad o el oficio. ^1
 - **Registro**: lo eliges tú según con quién hablas. ^1
 - La misma persona tiene un dialecto y muchos registros. ^2
+pre: Una persona de Cádiz y otra de Burgos pronuncian distinto «casas». ¿A qué se debe? | Al dialecto => Cada una creció en un lugar. | Al registro => No depende de con quién hablen. | Al sociolecto => No hace falta que tengan otra edad u otro oficio.
 ## No hay una capital de la lengua
 % atlas mundo@52,-120,-50,20 | p madrid Madrid & p mexico Ciudad de México & p bogota Bogotá & p lima Lima & p buenosaires Buenos Aires | ley rojo cada una con su norma culta
 - El español tiene cerca de **500 millones** de hablantes nativos. ^0
@@ -574,6 +587,7 @@ idea: Una raíz y lo que se le pega. Con pocas piezas salen miles de palabras.
 - Si va delante de la raíz, es un **prefijo**. ^1
 - Si va detrás, un **sufijo**. ^2
 - El **interfijo** solo une: no significa nada. ^3
+pre: En «cafecito», ¿qué es la «c» que va en medio? | Un interfijo => Solo une: no significa nada. | Un prefijo => Iría delante de la raíz. | Un sufijo => El sufijo es «-ito», que da el tamaño.
 ## Tres sillas, pero no tres arenas
 % dib 100 56 | caja 13 33 10 14 azul & caja 27 33 10 14 azul & caja 41 33 10 14 azul & t 27 50 una, dos, tres | poli ambar 58,42 74,18 92,42 & t 75 50 mucha
 - **Contable**: se puede contar. «Tres sillas», «pocas sillas». ^0
@@ -612,6 +626,7 @@ idea: Pegar un trozo, juntar dos raíces o cortar por la mitad.
 - Quita el prefijo a las dos. ^1
 - *Rojecer* no existe; *igualdad*, sí. ^2
 - *Enrojecer* nació de golpe: **parasintética**. *Desigualdad* se hizo por pasos: **derivada**. ^3
+pre: ¿Cuál es parasintética: «entristecer» o «deshacer»? | Entristecer => Ni «tristecer» ni «entriste» existen: nació de golpe. | Deshacer => «Hacer» existe: solo se le añade un prefijo. | Las dos => Una nació de golpe y la otra por pasos.
 ## Palabras recortadas
 % palabra bici-cleta / O-N-U / motel | quita 1.2 & f 1 acortamiento | 2.1 azul & 2.2 azul & 2.3 azul & f 2 sigla: iniciales | f 3 acrónimo: motor + hotel
 - Se corta la palabra y se queda el principio: *bici*, *profe*, *boli*. ^1
@@ -655,6 +670,7 @@ idea: Contrarias, una dentro de otra, con varias caras o con la misma cara.
 % red [leaf] hoja | [trees] de un árbol ; [newspaper] de papel ; [scissors] de afeitar ; [door-open] de una puerta
 - Todos los sentidos comparten algo: una cosa **plana y fina**. ^2
 - Una sola palabra con varios sentidos relacionados: **polisemia**. ^4
+pre: «El vino está frío» y «ella vino tarde». ¿Qué relación tienen los dos «vino»? | Son dos palabras distintas => Coinciden por azar: homonimia. | Son una palabra con dos sentidos => No comparten ninguna idea. | Son dos palabras sinónimas => No significan lo mismo.
 ## Dos palabras con la misma cara
 % dib 100 56 | caja a 24 12 30 10 azul vinum & caja b 76 12 30 10 naranja venit & t 50 12 latín | flecha 28 18 44 34 azul & flecha 72 18 56 34 naranja | caja c 50 41 30 12 ambar vino | t 20 44 la bebida & t 80 44 «ella vino»
 - Dos palabras latinas distintas. ^0
@@ -701,6 +717,7 @@ idea: Escuálida, delgada, esbelta. El cuerpo es el mismo; la palabra ya ha opin
 - La gente lo repite y olvida la comparación. ^2
 - El diccionario añade el nuevo sentido. ^3
 - También se cambia por contacto (**metonimia**): «beber un vaso» es beber lo que hay dentro. ^3
+pre: «Me comí dos platos». ¿Por qué «platos» significa aquí comida? | Por contacto: uno contiene a la otra => Es una metonimia. | Por parecido entre las dos cosas => Sería una metáfora, como «ratón». | Por venir de otra lengua => No es un préstamo.
 ## Palabras que se evitan
 % hoja El hospital comunicó el {a:éxitus} del paciente. / Hubo {b:daños colaterales}. / La empresa anuncia un {c:ajuste de plantilla}. | m a azul la muerte | m b rojo civiles muertos | m c naranja despidos
 - Cuando una palabra incomoda, es **tabú**. ^1
@@ -747,6 +764,7 @@ idea: Busca el verbo y haz pruebas. Las funciones no se adivinan.
 - «Dos entradas» es el **complemento directo**. ^2
 - La prueba: se cambia por *lo, la, los, las*. ^3
 - Otra prueba: pasa a sujeto en pasiva. «Dos entradas fueron compradas por Ana». ^3
+pre: «Marta abrió la ventana». ¿Cuál es el complemento directo? | la ventana => «Marta la abrió». | Marta => Es el sujeto: concuerda con «abrió». | abrió => Es el verbo.
 ## Complemento indirecto: le, les
 % oracion Ana dio las entradas a su hermano | v 2 | b 3-4 verde Directo | b 5-7 naranja Indirecto | s 5-7 le :: «Ana le dio las entradas»
 - ¿Qué dio? «Las entradas»: directo. ^2
@@ -783,6 +801,7 @@ idea: Unos los exige el verbo y otros se pueden quitar.
 - El directo lo pide el verbo. ^1
 - El **circunstancial** añade cuándo, dónde, cómo o por qué. ^2
 - Se puede quitar y suele cambiarse por un adverbio: «allí». ^3
+pre: «Cenamos en la terraza». ¿Qué pasa si quitas «en la terraza»? | Que sigue bien: es circunstancial => Añade dónde, pero el verbo no lo exige. | Que queda coja: es directo => «Cenamos» se entiende sin él. | Que cambia el sujeto: es sujeto => El sujeto es «nosotros».
 ## Todas las pruebas juntas
 % tabla Función ; La prueba / Sujeto ; cambia de número y el verbo cambia / Directo ; lo, la, los, las / Indirecto ; le, les / Régimen ; preposición + ello / Atributo ; lo, con ser, estar o parecer / Circunstancial ; se quita o se cambia por un adverbio | fila 1 «Me gustan los libros» | fila 2 «Las compró» | fila 3 «Le dio las entradas» | fila 4 «Confío en ello» | fila 5 «Lo es» | fila 6 «Allí»
 - Una función no se adivina: se **demuestra**. ^0
@@ -817,6 +836,7 @@ idea: Dos oraciones de la mano, o una metida dentro de la otra.
 - «Que vengas» no se sostiene sola: es **subordinada**. ^2
 - Cámbiala por **eso**. Si funciona, es **sustantiva**. ^3
 - Y hace la función que haría «eso»: aquí, complemento directo. ^4
+pre: «Quiero que ganes». ¿Qué función hace «que ganes»? | Complemento directo => «Quiero eso»: «lo quiero». | Sujeto => Quien quiere soy yo. | Circunstancial => No dice ni cuándo ni dónde.
 ## El método, siempre igual
 % cadena [search] Verbos => tantos como oraciones > [link] Nexos > [help-circle] ¿Se separan? => sí: coordinadas > [refresh-cw] Sustituye => eso, adjetivo o adverbio > [layers] Analiza por dentro
 - Subraya los verbos conjugados. ^0
@@ -864,6 +884,7 @@ idea: Si señala a un nombre, es de relativo. Si dice cuándo o por qué, adverb
 - Busca el verbo y el nexo. ^2
 - Prueba a cambiar «que» por «el cual». Encaja: «el libro, el cual leí». ^3
 - Señala a «libro», su **antecedente**: es un **pronombre relativo**. ^4
+pre: ¿En cuál «que» equivale a «el cual»? | El tren que perdimos => «El cual perdimos»: señala a «tren». | Creo que perdimos => «Creo eso»: es una conjunción. | Más que nunca => Es el segundo término de una comparación.
 ## El «que» que solo une
 % oracion Dijo que vendría | v 1,3 | n 2 | s 2-3 eso :: «Dijo eso»
 - Aquí también hay un verbo a cada lado. ^2
@@ -904,6 +925,7 @@ idea: «Suena mal» no puntúa. La regla, sí.
 - Te dan dos oraciones casi iguales: una está mal. ^0
 - Di **qué falla** y **qué regla** es, no solo cuál es la buena. ^1
 - «Haber», cuando significa que algo existe, no tiene sujeto: va en **singular**. ^2
+pre: ¿Cuál es correcta? | Había muchos problemas => «Haber» de existencia va en singular. | Habían muchos problemas => «Problemas» no es el sujeto. | Habíamos muchos problemas => No hay sujeto con el que concuerde.
 ## Seis valores de «se»
 % hoja Ana {a:se} peina. / Ana y Luis {b:se} escriben. / El libro {c:se} lo di a Ana. / {d:Se} venden pisos. / {e:Se} vive bien aquí. / Ana {f:se} arrepintió. | m a azul reflexivo: a sí misma | m b verde recíproco: el uno al otro | m c naranja complemento indirecto: vale por «le» | m d rojo pasiva refleja: «pisos» es el sujeto | m e lila impersonal: no hay sujeto | m f rosa parte del verbo: arrepentirse
 - **Reflexivo**: la acción vuelve sobre quien la hace. ^1
@@ -957,6 +979,7 @@ idea: Se acabaron los castillos. Ahora hay mercados, deudas y vecinas que miran.
 - **Galdós**: Madrid entero cabe en sus novelas. ^3
 - También escribió los *Episodios nacionales*: 46 novelas que cuentan el siglo XIX. ^4
 - Fuera de este estante: **Pereda** (*Peñas arriba*) y **Blasco Ibáñez** (*Cañas y barro*). ^4
+pre: Una novela retrata las hipocresías de una ciudad de provincias. ¿En quién piensas primero? | En Clarín => «La Regenta» radiografía Vetusta. | En Galdós => Su terreno es sobre todo Madrid. | En Pereda => Lo suyo es el paisaje de la montaña.
 ## Bécquer: decirlo en voz baja
 % poema {a:Volverán} las oscuras golondrinas / en tu balcón sus nidos a colgar, / y otra vez con el ala a sus cristales / {b:jugando} llamarán. / ~ Gustavo Adolfo Bécquer, *Rimas* | m a rojo la naturaleza se repite | m b azul palabras sencillas | p 5 ambar publicadas en 1871
 - Mientras triunfa la novela, dos poetas hacen algo nuevo: el **posromanticismo**. ^0
@@ -992,6 +1015,7 @@ idea: Una ciudad que duerme la siesta y no deja vivir a nadie.
 - …y resulta que duerme la siesta. El choque es **ironía**: Clarín se burla de Vetusta desde la primera línea. ^2
 - El viento «perezoso» contagia a la ciudad entera. ^3
 - El narrador **omnisciente** lo sabe todo y opina. ^3
+pre: Quien cuenta «La Regenta» sabe lo que piensa cada vecino y opina sobre todos. ¿Qué narrador es? | Omnisciente => Lo ve todo, también por dentro. | Testigo => Solo contaría lo que ha visto. | Protagonista => Hablaría de su propia vida en primera persona.
 ## Ana Ozores, rodeada
 % red [user] Ana Ozores | [briefcase] Víctor, su marido ; [church] Fermín de Pas, el Magistral ; [heart] Álvaro Mesía, el seductor ; [eye] Vetusta, que vigila
 - Ana está casada con un hombre mayor que no la entiende. ^1
@@ -1040,6 +1064,7 @@ idea: Un cisne en un estanque y un pueblo seco de Castilla. La misma época.
 - **Azorín**: detener el tiempo en frases cortas. ^3
 - **Valle-Inclán**: del lujo modernista al **esperpento**. ^4
 - **Machado**: el paisaje como espejo del alma. ^5
+pre: Un cura ha perdido la fe y lo oculta para no quitársela a su pueblo. ¿De quién es esa novela? | De Unamuno => «San Manuel Bueno, mártir». | De Baroja => Sus personajes van perdidos por el mundo. | De Azorín => Le interesa detener el tiempo.
 ## Dos respuestas a la misma época
 % compara filas: Quiere ; Habla de ; Escribe | [gem] Modernismo: belleza ; lo lejano y lo exótico ; con música y lujo | [search] Noventa y ocho: entender ; Castilla, la vida, la muerte ; con palabras sencillas
 - El **Modernismo** se marcha a un mundo mejor. ^1
@@ -1080,6 +1105,7 @@ idea: Uno camina y deja huella. El otro nos pone delante de un espejo torcido.
 - Encuentran taberna, cárcel, ministerio y muertos en la calle: un Madrid «absurdo, brillante y hambriento». ^2
 - En la escena doce, Max explica el **esperpento**. ^3
 - Muere al amanecer. **Valle-Inclán** la publicó entre 1920 y 1924 y no la vio estrenada. ^4
+pre: En «Luces de bohemia» un poeta ciego recorre Madrid una noche. ¿Qué enseña ese paseo? | Una sociedad injusta => Taberna, cárcel, ministerio y muertos en la calle. | Un Madrid elegante => Es «absurdo, brillante y hambriento». | Un pueblo castellano => Eso es más propio de Machado.
 ## El espejo del callejón del Gato
 % callejon plano :: Como nos gusta vernos | concavo :: Como nos ve Valle-Inclán
 - En una calle de Madrid había espejos deformantes. ^0
@@ -1118,6 +1144,7 @@ idea: Primero, la cabeza fría. Después, romper el juguete para ver qué hay de
 - Llegan de Europa y duran poco, pero cambian las reglas. ^0
 - Lo nuevo vale por ser nuevo. ^2
 - El **surrealismo** abre la puerta al sueño y a lo irracional. ^5
+pre: Un poema de 1920 canta a un automóvil y a la velocidad. ¿Qué vanguardia es? | El futurismo => Admira las máquinas. | El surrealismo => Busca el sueño y lo irracional. | El dadaísmo => Se burla de todo, también de la lógica.
 ## La greguería
 % hoja «{a:El polvo} está lleno de {b:viejos y olvidados estornudos}.» / ~ Ramón Gómez de la Serna | m a azul una cosa cualquiera | m b rojo vista de una forma inesperada | p 1 ambar metáfora + humor
 - Coge algo corriente: el polvo. ^1
@@ -1157,6 +1184,7 @@ idea: Un romance muy viejo y un viento verde. Lo de siempre, dicho como nunca.
 - Una crisis personal y el surrealismo los devuelven a lo humano: **rehumanización**. ^1
 - La República y la guerra los empujan a tomar partido. ^2
 - Lorca es asesinado en agosto de 1936. Casi todos los demás se exilian. ^3
+pre: Lorca pasa del juego de formas a «Poeta en Nueva York». ¿Qué le ha ocurrido a su poesía? | Se ha rehumanizado => Una crisis y el surrealismo la llenan de dolor humano. | Se ha hecho más fría => Es lo contrario. | Se ha vuelto un juego => Eso era antes.
 ## Los símbolos de Lorca
 % tabla Símbolo ; Suele decir / La luna ; muerte / El caballo ; pasión sin freno / El agua que corre ; vida y deseo / El agua estancada ; muerte / El metal ; navajas, tragedia | fila 1 Aparece antes de una desgracia | fila 2 Lleva al jinete a su final | fila 3 Un río, una fuente | fila 4 Un pozo, un aljibe | fila 5 Cuchillos, monedas, yunques
 - Un símbolo es una cosa que quiere decir otra. ^0
@@ -1198,6 +1226,7 @@ idea: Una casa blanca, un calor de agosto y una puerta que no se abre.
 - Cree muerto a Pepe el Romano y se quita la vida. ^4
 - La última palabra de Bernarda es la misma que la primera: estructura **circular**. ^5
 - Lorca la terminó en 1936. Se estrenó en Buenos Aires en 1945. ^5
+pre: Bernarda empieza y termina con la misma palabra: «Silencio». ¿Qué transmite? | Que nada ha cambiado => La estructura circular cierra la casa del todo. | Que ha aprendido la lección => Sigue mandando callar. | Que la obra es una comedia => Acaba con la muerte de Adela.
 ## Deseo contra autoridad
 % libros [flower] Bodas de sangre / Federico García Lorca / 1933 => una novia huye el día de su boda ; [sprout] Yerma / Federico García Lorca / 1934 => una mujer no puede tener hijos ; [lock] La casa de Bernarda Alba / Federico García Lorca / 1936 => cinco hermanas encerradas
 - El mismo conflicto en las tres: lo que se **desea** contra lo que se **debe**. ^0
@@ -1240,6 +1269,7 @@ idea: Primero, una persona sola que no puede más. Diez años después, una ciud
 - El protagonista ya no es uno: es **colectivo**. ^0
 - El narrador se esconde y deja hablar, como una cámara: **objetivismo**. ^1
 - La denuncia va por debajo, para esquivar la censura. ^2
+pre: «La colmena» tiene cientos de personajes y ninguno manda. ¿Qué clase de protagonista es? | Colectivo => La protagonista es la ciudad entera. | Omnisciente => Eso se dice de un narrador. | Autobiográfico => No es la vida del autor.
 ## Y a la vez, en América y en escena
 % compara filas: Qué pasa ; Nombres | [ticket] Teatro: vuelve la realidad en 1949 ; Buero Vallejo, Sastre, Mihura | [globe] Hispanoamérica: el *boom* de los sesenta ; García Márquez, Cortázar, Vargas Llosa, Rulfo
 - En teatro, *Historia de una escalera* abre el camino social. ^1
@@ -1275,6 +1305,7 @@ idea: Primero desordenan las piezas. Después vuelve el placer de saber qué pas
 - Un narrador ordena lo que pasa. ^1
 - El **monólogo interior** te mete en el pensamiento tal como viene. ^2
 - Las ideas saltan de una a otra. Así está hecha *Cinco horas con Mario*. ^3
+pre: Un párrafo sin puntos salta de un recuerdo a un reproche y a la compra. ¿Qué técnica es? | Monólogo interior => Entra en el pensamiento tal como viene. | Narrador omnisciente => Ordenaría lo que pasa. | Diálogo teatral => Solo hay una voz.
 ## Desde 1975: contar otra vez
 % libros [search] La verdad sobre el caso Savolta / Eduardo Mendoza / 1975 => intriga en la Barcelona de los pistoleros ; [compass] El invierno en Lisboa / Antonio Muñoz Molina / 1987 => jazz, amor y crimen ; [eye] Corazón tan blanco / Javier Marías / 1992 => un secreto de familia ; [heart] Malena es un nombre de tango / Almudena Grandes / 1994 => crecer siendo mujer
 - **Mendoza** vuelve a la trama y al placer de leer. ^0
@@ -1311,6 +1342,7 @@ idea: Unos escriben desde lejos. Otros, desde dentro, gritan, consuelan o cuenta
 - **Generación del 50**: la vida propia, con ironía. **Gil de Biedma**, **Ángel González**, **Valente**, Claudio Rodríguez. ^3
 - **Novísimos** (1970): cine, cultura, juego. ^4
 - **De la experiencia** (años 80): contar lo cotidiano. **García Montero**, **Ana Rossetti**. ^5
+pre: Un poema de 1944 grita a Dios por un mundo sin sentido. ¿Qué poesía es? | Desarraigada => Como «Hijos de la ira», de Dámaso Alonso. | Arraigada => Encuentra orden y consuelo. | Novísima => Llega hacia 1970 y juega con el cine.
 ## Miguel Hernández: entre dos épocas
 % poema En la cuna del {a:hambre} / mi niño estaba. / Con sangre de {b:cebolla} / se amamantaba. / ~ Miguel Hernández, «Nanas de la cebolla» | m a rojo una cuna hecha de hambre | m b naranja lo único que había para comer | p 5 ambar lo escribió en la cárcel, para su hijo
 - Pastor de Orihuela, aprendió leyendo a los clásicos. ^0
@@ -1351,6 +1383,7 @@ idea: Una escalera por la que suben y bajan tres generaciones sin llegar a ning�
 - En *La fundación*, de Buero, el escenario muestra una residencia agradable. ^0
 - Poco a poco los muebles cambian: es una **cárcel**. El protagonista deliraba. ^1
 - El público ha visto lo que veía él. Es un **efecto de inmersión**. ^2
+pre: En «La fundación», los muebles bonitos se vuelven los de una celda. ¿Qué ha cambiado en realidad? | Lo que ve el protagonista => Deliraba, y el público veía con sus ojos. | El lugar de la acción => Siempre fue la misma cárcel. | La época de la obra => El tiempo no salta.
 ## Desde la democracia
 % libros [cigarette] Bajarse al moro / José Luis Alonso de Santos / 1985 => jóvenes, barrio y droga ; [music] ¡Ay, Carmela! / José Sanchis Sinisterra / 1987 => dos cómicos en la guerra ; [key-round] La llamada de Lauren / Paloma Pedrero / 1985 => identidad y pareja ; [pencil] El chico de la última fila / Juan Mayorga / 2006 => un alumno que escribe demasiado bien
 - Comedia de costumbres con problemas de hoy. ^0
@@ -1389,6 +1422,7 @@ idea: Una mujer sube al cielo tendiendo sábanas y la familia se queja por las s
 - Desde ahí recuerda. ^2
 - Y acaba en el pasado, ante algo corriente que parece **mágico**: el hielo. ^3
 - El **realismo mágico** hace las dos cosas: lo normal asombra, y lo imposible se cuenta sin sorpresa. ^3
+pre: Un personaje sube al cielo entre sábanas y nadie se asombra. ¿Qué es? | Realismo mágico => Lo imposible se cuenta con naturalidad. | Ciencia ficción => No hay ciencia que lo explique. | Novela histórica => No importa si ocurrió de verdad.
 ## Mágico no es fantástico
 % compara filas: Pasa algo imposible ; Los personajes ; Quien lee | [flower] Realismo mágico: una mujer sube al cielo ; siguen con sus cosas ; sonríe | [ghost] Fantástico: algo ocupa la casa ; tienen miedo ; duda
 - En los dos ocurre algo que no puede ser. ^1
@@ -1427,6 +1461,7 @@ idea: Una biblioteca infinita, un dictador y una novela que se lee a saltos.
 - Barcelona fue su centro editorial, con la agente **Carmen Balcells**. ^1
 - **Vargas Llosa** (Nobel en 2010) mezcla tiempos y voces. ^1
 - **García Márquez** recibió el Nobel en 1982. ^2
+pre: ¿Por qué se llama «boom» a lo que pasa en los sesenta? | Porque se lee en todo el mundo => La novela hispanoamericana estalla en ventas y fama. | Porque sus temas son bélicos => Hablan de todo, no solo de guerra. | Porque todos eran del mismo país => Son de Perú, Colombia, Argentina, México…
 ## Rayuela: saltar de capítulo
 % dib 100 56 | caja a 14 14 14 11 azul 73 & caja b 38 14 14 11 verde 1 & caja c 62 14 14 11 verde 2 & caja d 86 14 14 11 azul 116 & caja e 26 42 14 11 verde 3 & caja f 50 42 14 11 azul 84 & caja g 74 42 14 11 verde 4 & t 50 28 capítulos | flecha 22 14 30 14 rojo & flecha 46 14 54 14 rojo & flecha 70 14 78 14 rojo | flecha 82 21 34 38 rojo & flecha 34 44 42 44 rojo & flecha 58 44 66 44 rojo
 - Puedes leerla seguida, del capítulo 1 al 56. ^0
@@ -1473,6 +1508,7 @@ idea: Cinco voces que cruzaron el mar y una narrativa donde ya cabe todo.
 - **Novela gráfica**: *Arrugas*, de Paco Roca. ^5
 - También **Rosa Montero**, **Sara Mesa** y el ensayo de **Irene Vallejo**, *El infinito en un junco*. En poesía, **Elena Medel**. ^5
 ! Decir que después de 1975 hay una sola tendencia: conviven memoria, intriga, autoficción y cómic.
+pre: Un detective investiga un crimen y la novela enseña, de paso, la ciudad. ¿Qué corriente es? | La policíaca => El caso es una manera de mirar la sociedad. | La intimista => Miraría dentro de una persona. | La autoficción => El protagonista sería quien escribe.
 > Situar una novela actual en una tendencia y justificarlo con dos rasgos.
 parejas: Cada novela, con su tendencia | *Soldados de Salamina* = memoria ; una de Carvalho = policíaca ; *Arrugas* = novela gráfica ; *Corazón tan blanco* = intimista
 escribe: Explica las tendencias de la novela española desde 1975, con autores. | Conviven muchas líneas: policiaca, histórica, íntima y de la memoria ; Montalbán y Mendoza en la intriga; Marías en la reflexión ; La guerra y la memoria: Almudena Grandes, Cercas ; Más voces de mujeres: Carmen Martín Gaite, Rosa Montero

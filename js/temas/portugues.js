@@ -11,6 +11,7 @@ idea: Lees *polvo* y es un pulpo. Antes de contestar, busca la línea.
 - *Um sabor esquisito* no es un piropo: es un sabor **raro**. ^2
 - *Polvo grelhado*: **pulpo** a la plancha. ^2
 - *Oficina*: donde arreglan el coche. «Oficina» es *escritório*. ^2
+pre: Un amigo de Lisboa dice que tu comida está *esquisita*. ¿Qué piensa? | Que sabe rara => *Esquisito* es extraño. | Que está buenísima => Es la trampa del español. | Que está fría => Eso es *fria*.
 ## Cómo contestar
 % cadena [help-circle] As perguntas => primero las preguntas > [search] A linha => la línea que responde > [quote] A prova => cópiala si es verdadeiro ou falso > [pencil] Por palavras tuas => frase completa
 - Busca la línea antes de escribir. ^1
@@ -48,6 +49,7 @@ idea: Palabras que giran la frase y cambios de letra que se repiten.
 - *Noche*, *noite*. *Leche*, *leite*. *Ocho*, *oito*. ^1
 - La **ue** española es una **o**: *puerta*, *porta*; *nueve*, *nove*.
 - La **h** de muchas palabras es **f**: *hacer*, *fazer*; *hijo*, *filho*.
+pre: Conoces *fuego* y *hoja*. ¿Cómo será «hoja» en portugués? | *folha* => La *h* española es *f*. | *holha* => Falta el cambio de *h* a *f*. | *fueja* => El portugués no parte la *o*.
 ## Dilo con otras palabras
 % cambia a Os alunos / b recusaram / c o convite => a Os estudantes / b não aceitaram / c a proposta
 - Sinónimo para el nombre. Lo contrario en negativo para el verbo. ^1
@@ -79,6 +81,7 @@ idea: Un pasado que engaña, un verbo para quedarse y ponerse, y contar lo que o
 - ***Gostar de***: y el sujeto soy yo. ^1
 - ***Precisar de***: necesitar. ^2
 - ***Assistir a***: ver un espectáculo. ^3
+pre: *Gosto de ti.* ¿Quién siente algo? | Yo => En portugués el sujeto es quien quiere. | Tú => *De ti* es la persona que me gusta. | Los dos => Solo habla de mí.
 ## Contar lo que otro dijo
 % tabla Directo ; Indirecto / « Estou cansado » ; Disse que estava cansado / « Vou amanhã » ; Disse que ia no dia seguinte / « Comprei pão » ; Disse que tinha comprado pão / « Fecha a porta » ; Pediu que fechasse a porta | fila 1 | fila 2 | fila 3 | fila 4
 - Presente a **imperfeito**. ^1
@@ -117,6 +120,7 @@ idea: Un tiempo que el español perdió. Sale del pasado de *eles*.
 - Quítale el **-am**. ^1
 - Ya está: *quando eu **tiver***. ^2
 - En los regulares coincide con el infinitivo: *chegar*, *falar*.
+pre: El pasado de *eles* de *fazer* es *fizeram*. ¿Cómo dices «cuando yo haga»? | *quando eu fizer* => Quitas *-am* y ya está. | *quando eu faça* => Es el calco del español. | *quando eu fazer* => Es el infinitivo: aquí no coincide.
 ## Tres conjuntivos, tres momentos
 % verbal Passado ; Agora ; Futuro | h 0 azul que eu fale | h -60 naranja se eu falasse | f 60 verde quando eu falar
 - **Presente**: *quero que tu **fales***. ^1
@@ -166,6 +170,7 @@ idea: Quizá, aunque, ojalá y no hables: lo que no es un hecho.
 - Parte del pasado de *eles*: *tiveram*. ^1
 - Quita *-ram* y añade ***-sse***. ^2
 - *Fizeram, fizesse. Foram, fosse.* ^3
+pre: Sabes *eles disseram*. ¿Cómo dices «si yo dijera»? | *se eu dissesse* => Quitas *-ram* y añades *-sse*. | *se eu dissera* => Es la forma del español. | *se eu dizer* => Es el infinitivo.
 ## Pedir y mandar
 % compara col filas: Forma ; Ejemplo | [smile] tu, afirmativo: igual que «ele fala» ; Fala mais alto | [ban] tu, negativo: conjuntivo ; Não fales tão alto | [briefcase] formal: conjuntivo ; Fale mais alto
 - A un amigo, afirmativo: ***fala***. ^0
@@ -198,6 +203,7 @@ idea: Un infinitivo que dice quién. En español no existe.
 - Detrás de *é melhor, é importante, é preciso*. ^1
 - Detrás de preposición: *para eles **perceberem***, para que entiendan.
 - Si el sujeto es el mismo, infinitivo normal: *quero ir*.
+pre: «Traigo pan para que comamos». ¿Cómo queda? | *para comermos* => Infinitivo con la marca de *nós*. | *para comer* => No dice quiénes. | *para que comer* => Mezcla dos construcciones.
 ## Pasiva
 % cambia a A Ana / b escreveu / c a carta => c A carta / b foi escrita / a pela Ana
 - ***Ser*** y participio, que concuerda: *escrit**a***. ^1
@@ -230,6 +236,7 @@ idea: Todo se suelda, los de cerca son *este* y *esse*, y mi hermano lleva artí
 - ***Este***: cerca de quien habla. ^3
 - ***Esse***: cerca de quien escucha. ^3
 - ***Aquele***: lejos de los dos. ^4
+pre: Hablas por teléfono y tu amiga tiene un libro en la mano. ¿Cómo lo señalas? | *esse livro* => Está cerca de quien escucha. | *este livro* => Está cerca de quien habla. | *aquele livro* => Está lejos de los dos.
 ## O meu irmão: con artículo
 % cambia a mi / b hermano => c o / a meu / b irmão => c a / a minha / b irmã
 - En Portugal el posesivo lleva **artículo**: *o meu irmão*. ^1
@@ -267,6 +274,7 @@ idea: En Portugal, detrás y con guion. Salvo que haya un imán delante.
 - Detrás de **-m** o **-ão**, el pronombre es ***no, na, nos, nas***. ^1
 - *Dão-no*, lo dan.
 - Tras una vocal, sin cambios: *vi-o*.
+pre: *Eles compram o pão.* Cambia *o pão* por un pronombre. | *Eles compram-no* => Detrás de *-m*, *no*. | *Eles compram-o* => Vale detrás de una vocal. | *Eles compram-lo* => *Lo* sale tras *-r*, *-s* o *-z*.
 ## Los que atraen al pronombre
 % red [magnet] Lo llevan delante | [ban] não, nunca => não o vi ; [help-circle] quem, onde => quem o viu? ; [link] que, quando => disse que o viu ; [clock] já, também, sempre => já o sei
 - Sin imán, va detrás: *vi-o ontem*.
@@ -305,6 +313,7 @@ idea: Reglas para traducir sin diccionario, y tres expresiones que no se traduce
 - ***In-*** y ***des-*** dan el contrario: *infeliz, desligar*. ^3
 - ***-mente*** dice cómo. ^4
 - ***-dade*** hace nombres femeninos. ^5
+pre: ¿Cuál es el nombre que sale de *feliz*? | *felicidade* => *-dade* hace nombres. | *felizmente* => Dice cómo. | *infeliz* => Es el contrario.
 ## Expressões do dia a dia
 % tabla Expressão ; Palabra por palabra ; Sentido / ter saudades ; tener «saudades» ; echar de menos / meter água ; meter agua ; equivocarse / estar-se nas tintas ; estar en las tintas ; pasar de todo / fazer um bicho de sete cabeças ; hacer un bicho de siete cabezas ; exagerar un problema | fila 1 | fila 2 | fila 3 | fila 4
 - ***Ter saudades de***: echar de menos. ^1
@@ -343,6 +352,7 @@ idea: El planeta, el móvil y los exámenes, con el vocabulario de Portugal.
 - El móvil es ***o telemóvel***; en Brasil, *o celular*. ^0
 - La pantalla es ***o ecrã***; en Brasil, *a tela*. ^0
 - ***Viciado em***: enganchado a. ^4
+pre: Una brasileña dice *celular* y *tela*. ¿Qué diría un portugués? | *telemóvel* e *ecrã* => Son las mismas cosas a un lado y otro del mar. | *telefone* e *rede* => *Rede* es la red. | *computador* e *página* => Son otras cosas.
 ## A escola e o trabalho
 % cadena [school] a escola secundária => el instituto > [graduation-cap] o exame nacional => la Selectividad > [book-open] a universidade => la universidad > [briefcase] o estágio => las prácticas > [handshake] o emprego => el trabajo
 - ***O estágio***: las prácticas. ^3
@@ -378,6 +388,7 @@ idea: *Mas* no es *mais*, la nariz también habla y tres plurales para *-ão*.
 - Piensa en el plural **español**. ^1
 - *Leccio**nes***, *liçõ**es***. *Herma**nos***, *irmã**os***. *Pa**nes***, *pã**es***. ^3
 - Los que acaban en *-al*, en ***-ais***. ^4
+pre: «Naciones» acaba en *-ones*. ¿Cómo es en portugués? | *nações* => Como *lições*. | *naçãos* => Así acaban los de *-anos*, como *irmãos*. | *naçães* => Así acaban los de *-anes*, como *pães*.
 ## Mais… do que
 % compara col filas: Fórmula ; Ejemplo | [trending-up] Mais: mais … do que ; mais alto do que eu | [trending-down] Menos: menos … do que ; menos caro do que esse | [equal] Igual: tão … como ; tão rápido como tu
 - Diferencia: ***do que***. ^1
@@ -417,6 +428,7 @@ idea: Unas 200 palabras repartidas antes de escribir la primera.
 - La introducción, dos frases. ^1
 - Dos argumentos con su ejemplo. ^3
 - El cierre, dos frases más: total, 195. ^4
+pre: Te piden 200 palabras y la introducción ya lleva 90. ¿Qué haces? | Recortarla => Con dos frases basta. | Quitar un argumento => Es lo que más puntúa. | Quitar el cierre => El texto quedaría cojo.
 ## La primera frase abre la puerta
 % cambia a Eu vou falar / b dos telemóveis => c Hoje em dia, / a quase ninguém sai de casa / b sem o telemóvel
 - *Vou falar de…* no dice nada. ^0
@@ -456,6 +468,7 @@ idea: Una carta formal, un texto entero desmontado y lo que delata al español.
 - Contracciones: nada de *em o*. ^2
 - Pronombres en su sitio. ^3
 - Y palabras españolas disfrazadas. ^4
+pre: Repasas y lees *Estou em o jardim*. ¿Qué corriges? | *no jardim* => *Em* y *o* se funden. | *em jardim* => Falta el artículo. | *ao jardim* => Sería ir, no estar.
 ## Lo que delata al español
 % hoja Eu gosto {a:a} praia. / É {b:muy} bonita. / Há {c:muitos} pessoas. / Vou {d:à} pé. | c a da | c b muito | c c muitas | c d a
 - *Gostar* lleva ***de***: *gosto **da** praia*. ^1

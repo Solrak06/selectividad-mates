@@ -5,7 +5,7 @@
      movimiento:  mueve n x y [x y …] · crece n r · tinte n color · gira n cx cy vueltas/s · vibra n dx dy · quita n m …
      trazos:  flecha x1 y1 x2 y2 color t · cota (con dos puntas) · linea · punt (a rayas) · arco cx cy r a1 a2 color t (grados, antihorario)
               curva color x,y x,y … : t · forma color … : t (cerrada y suave) · poli color … : t (cerrada y recta; el color puede ser #a1b2c3 si hace falta un tono exacto) · corre color n vel x,y x,y … (bolitas que circulan)
-     texto:  t x y texto · T x y texto (grande).   Delante de un trazo, «n=» le pone nombre para poder quitarlo.
+     texto:  t x y texto · T x y texto (grande).   Delante de un trazo, «n=» le pone nombre para poder quitarlo. Un «+» delante (+linea, +bola…) lo pone por encima de bolas y cajas, que si no tapan los trazos.
      colores: azul rojo ambar verde rosa naranja lila cian lima tierra tinta gris claro papel suave blanco negro cielo k (el de la materia) nada
    onda      viaja | lambda | amplitud | punto | long       esta  1 | 2 | 3 (estacionarias)      fase  0 | 180 | 90 (dos ondas y su suma)
    doppler   0 | 0,5                orbita  kepler | circular | dos          muelle  v | f | e       pendulo  1 4
@@ -31,9 +31,9 @@
   /* ---------- dibujo libre ---------- */
   T.dib = (z, s) => {
     const [r, ...op] = parte(s, ' | '), [vw = 100, vh = 56] = nums(r), Hh = z.H - NOTA, u = Math.min(z.W / vw, Hh / vh), ox = (z.W - vw * u) / 2, oy = (Hh - vh * u) / 2, X = x => ox + x * u, Y = y => oy + y * u; limpia(z, op, 0);
-    const fo = z.g(), me = z.g(), al = z.g(), Ob = {}, fin = {}, no = [], fs = lim(u * 2.9, z.est ? 17.5 : 15, 25), P2 = l => l.trim().split(/\s+/).map(p => p.split(',').map(Number)).map(([x, y]) => [X(x), Y(y)]); let sg = null;
-    const L = op.map((o, i) => { const [a, n] = con(o); no[i] = n; return parte(a, ' & ').map(q => { const m = q.match(/^(?:(\w+)=)?(\w+)\s*(.*)$/s); if (m[2] === 'quita') m[3].split(/\s+/).forEach(x => { fin[x] = i; }); return m; }); });
-    L.forEach((qs, i) => qs.forEach(([, nom, k, a], qi) => {
+    const c0 = z.g(), c1 = z.g(), c2 = z.g(), c3 = z.g(), Ob = {}, fin = {}, no = [], fs = lim(u * 2.9, z.est ? 17.5 : 15, 25), P2 = l => l.trim().split(/\s+/).map(p => p.split(',').map(Number)).map(([x, y]) => [X(x), Y(y)]); let sg = null;
+    const L = op.map((o, i) => { const [a, n] = con(o); no[i] = n; return parte(a, ' & ').map(q => { const m = q.match(/^(?:(\w+)=)?(\+?)(\w+)\s*(.*)$/s); if (m[3] === 'quita') m[4].split(/\s+/).forEach(x => { fin[x] = i; }); return m; }); });
+    L.forEach((qs, i) => qs.forEach(([, nom, mas, k, a], qi) => { const [fo, me, al] = mas ? [c3, c3, c3] : [c0, c1, c2];
       const w = a.split(/\s+/), jn = { bola: 3, ico: 3, fig: 3, caja: 4 }[k], dl = Math.min(qi * 170, 1100), en = (o, d = 0, modo, dur, n = nom) => z.en(o, i, dl + d, modo, dur, n && fin[n] !== undefined ? fin[n] : undefined), num = (n, j = 0) => w.slice(j, j + n).map(x => +x.replace(',', '.')), resto = j => w.slice(j).join(' '); if (jn && !isNaN(w[0].replace(',', '.')) && isNaN((w[jn] || 'x').replace(',', '.'))) w.unshift('_' + i + '_' + qi); // sin nombre
       if (k === 'bola' || k === 'caja' || k === 'ico') {
         const n = w[0], [x, y] = num(2, 1), G = z.g(al), g = z.g(G), o = { x: X(x), y: Y(y), i, tr: [], e: g }; Ob[n] = o; let tx = '', c;

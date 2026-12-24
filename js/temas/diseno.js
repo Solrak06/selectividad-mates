@@ -60,7 +60,7 @@ ver: dib 100 56 | bola 10 28 4 azul & flecha 16 26 40 8 azul & flecha 16 27 44 1
 ? ¿Qué es la fase divergente de un proyecto de diseño? :: La que abre posibilidades: investigar y proponer muchas ideas sin descartar.
 ? ¿Qué es la fase convergente de un proyecto de diseño? :: La que cierra: definir el problema o elegir una solución.
 guia: Encargo: que la gente mayor encuentre su puerta en un centro de salud.
-ver: dib 100 56 | poli tierra 40,14 54,14 54,44 40,44 & poli tierra 60,14 74,14 74,44 60,44 & T 47 29 6 & T 67 29 8 & fig 16 33 24 lila persona | t 16 8 los confunde | caja 47 29 14 30 verde & caja 67 29 14 30 ambar | ico 88 20 5 verde check & t 88 32 a la primera ^0
+ver: dib 100 56 | a=poli tierra 40,14 54,14 54,44 40,44 & b=poli tierra 60,14 74,14 74,44 60,44 & T 47 29 6 & T 67 29 8 & fig 16 33 24 lila persona | t 16 8 los confunde | quita a b & caja 47 29 14 30 verde & caja 67 29 14 30 ambar | ico 88 20 5 verde check & t 88 32 a la primera ^0
 paso: ¿Qué haces primero? | ir allí, observar y preguntar => El problema se define con las personas. | dibujar flechas muy bonitas => Aún no sabes qué falla. | elegir la tipografía => Es muy pronto.
 paso: Descubres que confunden el 6 y el 8. ¿Qué diseñas? | números grandes y un color por zona => Dos pistas, por si una falla. | letras más finas y elegantes => Empeora: se ven menos. | un folleto con el plano => Nadie lo leerá de pie.
 paso: ¿Cómo sabes si funciona? | lo pruebo en papel con diez pacientes => Barato y rápido. | se lo enseño a otro diseñador => No es quien lo usa. | espero a que lleguen las quejas => Tarde.
