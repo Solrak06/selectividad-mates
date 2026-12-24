@@ -1,6 +1,6 @@
 # Diseño: «Piezas»
 
-Cada materia es un personaje de color plano, dibujado en código (`js/piezas.js`), que se pone de pie sobre una línea, mira al puntero y reacciona a lo que haces. El estudio va por sesiones de cuatro pasos. Dirección elegida el 22 de diciembre de 2026 entre tres; todo sale de variables CSS en `css/styles.css`.
+Cada materia es un personaje de color plano, dibujado en código (`js/piezas.js`), que se pone de pie sobre una línea, mira al puntero y reacciona a lo que haces. El estudio va por sesiones de tres etapas. Dirección elegida el 22 de diciembre de 2026 entre tres; todo sale de variables CSS en `css/styles.css`.
 
 ## Sistema
 
@@ -10,20 +10,39 @@ Cada materia es un personaje de color plano, dibujado en código (`js/piezas.js`
 | Tinta, secundaria | `#1b1b1f`, `#5c5c66` | `#f4f2ec`, `#b9bbd6` |
 | Botón | `#1b1b1f` con texto blanco | `#f4f2ec` con texto `#171a36` |
 | Materia | `--k`: su color plano. `--t`: su tinte de fondo | `--k` igual, `--t` `#20244a` |
+| Papeles de la materia | `--kt`: letra sobre `--k`. `--via`: la parte de una línea o barra que falta. `--d1` y `--d2`: los dos tintes del decorado | igual, medidos para el fondo oscuro |
+| Fallo | fondo `--mal` con letra `--mal-t` | igual |
 
 - **Letras** (OFL, en `fuentes/`): Gabarito 800 en titulares y botones; Instrument Sans en texto; Inter para el griego. Se cargan en `css/letras.css`.
 - **Tamaños**: titular 40 a 76 px, sección 30, lectura 17 a 21, dato 15.
 - **Espacios** en múltiplos de 4. **Radios**: 14 en controles, 20 y 32 en superficies.
 - **Movimiento** de la interfaz: una curva, `cubic-bezier(.2,.7,.2,1)`, de 0,15 a 0,7 s. Al pulsar, las fichas se hunden 4 px. Con «reducir movimiento» no se anima nada.
-- **Gesto de firma**: el personaje de la materia. Aparece uno grande por pantalla y nunca de relleno.
+- **Gesto de firma**: el personaje de la materia. Aparece uno grande por pantalla y nunca de relleno. Cada uno tiene nombre, y detrás lleva el mundo de su materia en dos tintes planos (`js/decorado.js`), que sube del suelo a su turno.
+- **La línea del suelo** es la barra de progreso: el personaje está de pie sobre ella y se llena a medida que avanzas. Lo mismo hace el índice de una materia y la guarda de una lección.
 
 ## La sesión
 
-Tres etapas. **Míralo**: láminas animadas que avanzan solas, con voz si se pide; «Más a fondo» cambia el resumen por la explicación larga con su ejemplo (en móvil, junto al título, para que se vea siempre). **Practica**: un juego de ordenar, emparejar o clasificar, un gráfico para mover o un ejercicio guiado; cada opción explica su fallo. **Prueba**: las preguntas de la lección seguidas, con nota «N de M», «Repetir las falladas» y lo que hay que repasar. Fondo del tinte de la materia, sin menú y con una sola acción a la derecha.
+Tres etapas. **Míralo**: láminas animadas que avanzan solas, con voz si se pide; «Más a fondo» cambia el resumen por la explicación larga con su ejemplo (en móvil, junto al título, para que se vea siempre). A mitad de la explicación, una pregunta en pantalla propia pide aplicar lo que se acaba de ver. **Practica**: un juego, un laboratorio o un ejercicio guiado; cada opción explica su fallo. Los juegos son cuatro y ninguno es una lista de botones: una escalera por la que sube el personaje, piezas que encajan de dos en dos, una carta que se lanza a su caja y el dibujo de la lección con los nombres en blanco. **Prueba**: las preguntas de la lección seguidas, una de ellas para contestar por escrito y comparar con las claves, con nota «N de M», «Repetir las falladas» y lo que hay que repasar. Fondo del tinte de la materia, sin menú y con una sola acción a la derecha.
 
 ## El temario
 
 La portada de una materia es un índice numerado por bloques, no tarjetas: título y una línea que da ganas de entrar. Ningún bloque se come a los demás (de 2 a 8 lecciones) y ninguna lección pasa de 6 apartados. Cada bloque tiene su prueba, con la mejor nota a la vista. Los apuntes llevan resumen, explicación, ejemplo y error típico a la izquierda y la escena a la derecha; impresos, las respuestas salen abiertas.
+
+## Los laboratorios
+
+Un dibujo que se maneja: se arrastra la propia pieza, se gira una rueda o se mueve un mando, y el resultado se ve en el acto. Cada uno trae tres retos que se comprueban solos, sin botón de «corregir». El reto se escribe con lo que hay que conseguir, no con lo que hay que tocar. Todo se puede hacer también con el teclado.
+
+## La sala de examen
+
+Todo examen se lee sin salir de la web: el PDF llega de su sitio oficial y lo dibuja nuestro visor. A un lado el examen y al otro el reloj, los criterios de corrección y tu nota. En el móvil, el papel ocupa la pantalla y lo demás espera en una barra abajo. Si un sitio no deja leer su PDF, se enmarca su ficha y se dice; el bloqueo no se rodea. Siempre se ve de dónde viene.
+
+## Encontrar las cosas
+
+Cuatro sitios en el menú y un buscador que se abre con la lupa, con `/` o con Ctrl+K desde cualquier pantalla: entiende «lengua madrid 2025» o «derivada de un cociente». La portada abre siempre por donde lo dejaste. En Repaso, las tarjetas son un mazo: a la derecha si te la sabías, a la izquierda si no, y también con botones y teclado.
+
+## Como aplicación
+
+El icono es la campana de la portada, azul sobre amarillo. Instalada, abre sin barra del navegador y funciona sin conexión con lo que se haya guardado. Lo que necesita red (los PDF oficiales, el vídeo) lo dice con una frase, sin pantallas rotas.
 
 ## Las escenas
 
@@ -33,6 +52,7 @@ El dibujo que acompaña a cada apartado (y a muchas preguntas). Se explica con e
 - **De la base hacia arriba.** Primero el objeto limpio, después sus partes y al final la regla.
 - **Nada adelanta la respuesta.** En una pregunta el dibujo enseña lo que hace falta para pensarla y se completa al acertar.
 - **Cada cosa con su color.** Dentro de una escena, un color significa lo mismo de principio a fin. Rojo no quiere decir «mal».
+- **Dibujo propio antes que esquema.** Una tabla o una cadena de fichas solo vale cuando el contenido es de verdad una tabla o una cadena. Si hay un objeto, un sitio o un gesto, se dibuja.
 - **Rótulos cortos** junto a la pieza, sin leyendas aparte. Tienen que leerse a 366 × 330 px: si no caben, sobra texto.
 - **Obras de arte reales**, solo de dominio público o con licencia libre, siempre con su autoría a la vista. Si una obra tiene derechos, se hace un esquema propio y se dice.
 - **Mapas y datos aproximados** lo avisan en la propia escena.
@@ -47,7 +67,7 @@ El dibujo que acompaña a cada apartado (y a muchas preguntas). Se explica con e
 - Las soluciones de examen se destapan renglón a renglón; el original se respeta. En el móvil cada renglón ancho sigue en la línea de abajo, nunca se encoge hasta no leerse.
 - Los gráficos leen `--ana`, `--geo`, `--ok`… Siempre en `#rrggbb`.
 - Textos en frase normal, sin exclamaciones, sin emojis y sin prometer nada que no esté.
-- La presentación de Universalis usa la interfaz real y las piezas. **Nunca la imagen del profesor.**
+- La presentación de Universalis usa la interfaz real y las piezas, en la página y en el vídeo. El vídeo no arranca solo con sonido y la página se entiende sin verlo. **Nunca la imagen del profesor.**
 
 ## Lo que no se hace
 
