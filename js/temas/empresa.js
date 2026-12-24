@@ -325,7 +325,7 @@ idea: Toda una empresa en una hoja, con lo que gana la persona en el centro.
 - Debajo, las cuentas. Si los ingresos no cubren los costes, el modelo no funciona. ^3
 pre: Una panadería reparte el pan en bici. ¿En qué lado del lienzo va el reparto? | A la derecha => Es un canal: cómo llega a la clientela. | A la izquierda => Allí está el taller: recursos y socios. | En el centro => Allí solo va la propuesta de valor.
 ## Nadie compra un taladro
-% compara filas: Un taladro ; Lentejas caseras ; Un seguro | [package] El producto: motor y broca ; un táper ; un contrato | [gift] El valor: un cuadro colgado ; comer bien sin cocinar ; dormir tranquilo
+% dib 100 56 | poli azul 6,8 23,8 23,15 6,15 & poli azul 8,15 14,15 13,25 7,25 & linea 23 11.5 32 11.5 tinta & ico b 50 15 7.4 naranja soup & ico c 82 15 7.4 verde file-text & t 18 29 un taladro & t 50 29 unas lentejas & t 82 29 un seguro :: Esto es lo que se fabrica | ico d 18 41 6.4 ambar frame & t 18 52 cuadro colgado :: Nadie quiere un taladro: quiere el cuadro en la pared | ico e 50 41 6.4 ambar clock & t 50 52 tiempo :: Quien estudia fuera compra una tarde sin cocinar | ico f 82 41 6.4 ambar moon & t 82 52 dormir tranquilo :: Lo de abajo, lo que gana la persona, es la propuesta de valor
 - Nadie quiere un taladro: quiere el agujero. ^1
 - Quien estudia fuera no compra lentejas, compra **tiempo**. ^2
 - En «propuesta de valor» va lo que **gana** la persona, no lo que fabricas. ^3
@@ -386,12 +386,12 @@ escribe: Explica las fases del pensamiento de diseño con un ejemplo. | Empatiza
 # ingresos-modelos | De qué viven las empresas | Modelos de negocio
 idea: Pregunta siempre lo mismo: quién paga, cuándo y por qué.
 ## De qué viven
-% tabla Modelo ; Cómo cobra ; Ejemplo / Suscripción ; una cuota cada mes ; series en línea / *Freemium* ; gratis lo básico, de pago lo extra ; música con anuncios / Plataforma ; comisión por unir a dos partes ; alquiler de pisos / Cebo y anzuelo ; barato el aparato, caro el recambio ; impresora y tinta / Franquicia ; otros pagan por usar tu marca ; hamburgueserías | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
-- **Suscripción**: ingresos previsibles. ^1
-- ***Freemium***: pocos pagan por muchos. ^2
-- **Plataforma**: no vende nada suyo, junta a quien busca con quien ofrece. ^3
-- **Cebo y anzuelo**: gana en lo que se gasta. ^4
-- **Franquicia**: crece con dinero de otros. ^5
+% dib 100 56 | T 50 9 suscripción & bola a 14 27 6 ambar € & bola b 32 27 6 ambar € & bola c 50 27 6 ambar € & bola d 68 27 6 ambar € & bola e 86 27 6 ambar € & t 14 39 enero & t 32 39 febrero & t 50 39 marzo & t 68 39 abril & t 86 39 mayo :: Una cuota cada mes: sabes lo que va a entrar | ! T 50 9 *freemium* & bola a1 18 24 4 gris & bola a2 31 24 4 gris & bola a3 44 24 4 gris & bola a4 57 24 4 gris & bola a5 70 24 4 gris & bola a6 83 24 4 gris & bola b1 18 36 4 gris & bola b2 31 36 4 gris & bola b3 44 36 4 gris & bola b4 57 36 5.4 ambar € & bola b5 70 36 4 gris & bola b6 83 36 4 gris & t 50 47 casi todos, gratis :: Unos pocos pagan lo extra y mantienen a los demás | ! T 50 9 plataforma & fig p 14 28 22 azul persona & fig q 86 28 22 verde persona & caja m 50 28 26 12 ambar la web & flecha 22 28 35 28 azul & flecha 78 28 65 28 verde & t 14 45 busca piso & t 86 45 lo alquila & t 50 40 comisión :: No tiene pisos: junta a dos y cobra por ello | ! T 50 9 cebo y anzuelo & ico i 20 28 9 azul printer & t 20 43 barata & caja c1 48 28 7 12 rojo € & caja c2 58 28 7 12 rojo € & caja c3 68 28 7 12 rojo € & caja c4 78 28 7 12 rojo € & caja c5 88 28 7 12 rojo € & t 68 43 cartuchos caros :: Gana poco con el aparato y mucho con el recambio | ! T 50 9 franquicia & linea 50 22 14 40 gris & linea 50 22 38 40 gris & linea 50 22 62 40 gris & linea 50 22 86 40 gris & ico o 50 21 6 rojo store & ico s1 14 40 5 rojo store & ico s2 38 40 5 rojo store & ico s3 62 40 5 rojo store & ico s4 86 40 5 rojo store & t 75 21 la marca :: Cada local nuevo lo paga otra persona
+- **Suscripción**: ingresos previsibles. ^0
+- ***Freemium***: pocos pagan por muchos. ^1
+- **Plataforma**: no vende nada suyo, junta a quien busca con quien ofrece. ^2
+- **Cebo y anzuelo**: gana en lo que se gasta. ^3
+- **Franquicia**: crece con dinero de otros. ^4
 ## Una plataforma por dentro
 % dib 100 56 | ico a 14 24 8 azul user busca piso | ico b 86 24 8 verde house alquila | ico c 50 24 11 lila smartphone plataforma & linea 22 24 39 24 tinta & linea 61 24 78 24 tinta | bola d 14 24 3 ambar & mueve d 50 24 & t 32 14 100 € | bola e 50 24 3 ambar & mueve e 86 24 & t 68 14 90 € & t 50 46 se queda 10 €
 - Alguien busca. ^0

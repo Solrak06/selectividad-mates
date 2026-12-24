@@ -1316,7 +1316,7 @@ fin: Dato, nombre, riesgo y solución: así se comenta un gráfico de energía.
 # conceptos-economia | Medir la riqueza y lo que se compra fuera | Servicios y economía
 idea: De la lana al jersey, cada mano suma un poco. Esa suma es la riqueza de un país.
 ## Medir lo que se produce
-% cadena [wheat] Trigo: 1 € > [cookie] Harina: 3 € => añade 2 € > [store] Pan: 7 € => añade 4 € > [calculator] Suma de lo añadido: 7 €
+% dib 100 56 | linea 4 44 98 44 tinta & poli ambar 9,44 9,39 23,39 23,44 & t 16 49 trigo & t 16 35 1 € :: Quien cultiva vende el trigo a 1 euro | poli claro 31,44 31,39 45,39 45,44 & poli naranja 31,39 31,29 45,29 45,39 & t 38 49 harina & t 38 25 3 € & t 38 34 +2 :: Quien muele lo compra a 1 y vende a 3: añade 2 | poli claro 53,44 53,29 67,29 67,44 & poli rojo 53,29 53,9 67,9 67,29 & t 60 49 pan & t 60 5 7 € & t 60 19 +4 :: Quien hornea compra a 3 y vende a 7: añade 4 | poli ambar 80,44 80,39 94,39 94,44 & poli naranja 80,39 80,29 94,29 94,39 & poli rojo 80,29 80,9 94,9 94,29 & t 87 49 1 + 2 + 4 & t 87 5 7 € :: Se suma solo lo que añade cada empresa: el trigo no se cuenta tres veces
 - **Valor añadido**: lo que cada empresa suma al producto que compró. ^1
 - Si sumas el valor añadido de todas, tienes el **VAB** de un país o de un sector. ^3
 - El **PIB** es ese valor más los impuestos sobre los productos. ^3

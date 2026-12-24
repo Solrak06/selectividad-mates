@@ -917,11 +917,11 @@ idea: Un mito cuenta algo y, de paso, explica por qué el mundo es como es.
 - Los pintores europeos los contaron durante siglos. ^3
 pre: El laurel es el árbol de Apolo. ¿Qué mito lo explica? | El de Dafne => Se convierte en laurel para huir de él. | El de Aracne => Explica por qué teje la araña. | El de Perséfone => Explica el invierno.
 ## Héroes con un problema
-% tabla Héroe ; Qué hace ; Lo decimos así / Heracles ; doce trabajos imposibles ; un esfuerzo *hercúleo* / Teseo ; mata al Minotauro con un hilo ; el *hilo de Ariadna* / Prometeo ; roba el fuego para nosotros ; un avance *prometeico* / Pandora ; abre lo que no debía ; la *caja de Pandora* / Orfeo ; baja a buscar a Eurídice y se gira ; no mires atrás | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
-- **Heracles** paga una culpa con doce trabajos. ^1
-- **Teseo** sale del laberinto gracias al hilo de Ariadna. ^2
-- **Prometeo** nos da el fuego, y Zeus lo encadena. ^3
-- **Pandora** suelta todos los males. Dentro queda la esperanza. ^4
+% dib 100 56 | fig l 11.6 26 19 ambar leon & t 13 43 Heracles & t 13 48 hercúleo :: Doce trabajos imposibles; el primero, un león | linea 28 13 48 13 tinta & linea 48 13 48 36 tinta & linea 48 36 28 36 tinta & linea 28 36 28 18 tinta & linea 28 18 43 18 tinta & linea 43 18 43 31 tinta & linea 43 31 33 31 tinta & linea 33 31 33 23.4 tinta & linea 33 23.4 38 23.4 tinta & linea 25 15.5 45.5 15.5 rojo & linea 45.5 15.5 45.5 33.5 rojo & linea 45.5 33.5 30.5 33.5 rojo & linea 30.5 33.5 30.5 20.7 rojo & linea 30.5 20.7 40.5 20.7 rojo & linea 40.5 20.7 40.5 27 rojo & linea 40.5 27 37 27 rojo & t 38 43 Teseo & t 38 53 hilo de Ariadna :: Suelta hilo al entrar y lo sigue para salir | fig f 63 25 22 naranja fuego & t 63 43 Prometeo & t 63 48 prometeico :: Roba el fuego para nosotros, y Zeus lo encadena | poli tierra 80,25 96,25 95,36 81,36 & poli ambar 79.6,22 95,13.6 96.6,16.6 81.2,25 & bola m1 91 9 2 gris & bola m2 85 8 1.6 gris & bola m3 97 20 1.8 gris & +bola e 88 31 2.6 verde & t 88 43 Pandora & t 88 48 la caja :: Salen todos los males. Dentro queda la esperanza
+- **Heracles** paga una culpa con doce trabajos. ^0
+- **Teseo** sale del laberinto gracias al hilo de Ariadna. ^1
+- **Prometeo** nos da el fuego, y Zeus lo encadena. ^2
+- **Pandora** suelta todos los males. Dentro queda la esperanza. ^3
 ! Contar el mito sin decir qué explica o dónde sigue vivo.
 parejas: Griego y romano | Zeus = Júpiter ; Hera = Juno ; Atenea = Minerva ; Afrodita = Venus ; Ares = Marte ; Hermes = Mercurio ; Poseidón = Neptuno
 escribe: Cuenta el mito de Teseo y el Minotauro y explica qué es un mito. | Atenas paga a Creta un tributo de jóvenes para el Minotauro ; Teseo entra en el laberinto con el hilo de Ariadna y lo mata ; Olvida cambiar las velas y su padre Egeo se tira al mar ; Mito: relato de dioses y héroes que explica el mundo y transmite valores

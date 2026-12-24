@@ -471,8 +471,8 @@ idea: Guarda las pruebas, di de dónde copias y firma: los derechos morales no s
 - Cuenta también lo que salió mal y cómo lo arreglaste.
 pre: La acuarela se te corrió y acabó siendo niebla. ¿Lo cuentas en la memoria? | Sí, y qué hiciste con ello => El proceso también puntúa. | No, es un fallo => Contar cómo se arregló demuestra oficio. | No, a nadie le importa => Es de lo que más enseña.
 ## Copiar no siempre es robar
-% compara filas: Qué hace ; ¿Lo dice? | [copy] Copia: repite para aprender ; sí | [venetian-mask] Falsificación: se hace pasar por otro ; no, engaña | [file-x] Plagio: firma lo ajeno ; no, lo oculta | [quote] Apropiación: cita y transforma ; sí
-- La diferencia está en **decirlo**. ^2
+% dib 100 56 | caja qa 10 18 15 21 blanco & bola wa 7.6 14.4 3.4 rojo & +poli azul 6.6,25 14.6,25 10.6,16.6 & t 10 35 Ana & t 10 44 original & caja qb 30 18 15 21 blanco & bola wb 27.6 14.4 3.4 rojo & +poli azul 26.6,25 34.6,25 30.6,16.6 & t 30 35 según Ana & t 30 44 copia :: La copia lo dice: se hace para aprender | caja qc 50 18 15 21 blanco & bola wc 47.6 14.4 3.4 rojo & +poli azul 46.6,25 54.6,25 50.6,16.6 & t 50 35 «Ana» & t 50 44 falsificación & ico x1 57 8 3.6 rojo venetian-mask :: La falsificación firma como Ana: engaña | caja qd 70 18 15 21 blanco & bola wd 67.6 14.4 3.4 rojo & +poli azul 66.6,25 74.6,25 70.6,16.6 & t 70 35 «yo» & t 70 44 plagio & ico x2 77 8 3.6 rojo file-x :: El plagio firma como propio lo que hizo Ana | caja qe 89 18 15 21 blanco & bola we 86.6 14.4 3.4 verde & +poli ambar 85.6,25 93.6,25 89.6,16.6 & t 89 35 yo, con Ana & t 88 44 apropiación :: La apropiación la cita y hace otra cosa
+- La diferencia está en **decirlo**. ^3
 ## Lo tuyo es tuyo
 % balanza [signature] Morales: que pongan tu nombre ; que no la destrocen ; decidir si se enseña | [coins] De explotación: reproducir ; vender ; difundir
 - Los **morales** no se venden: siempre serás quien la hizo.

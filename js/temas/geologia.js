@@ -375,7 +375,7 @@ idea: El viaje de una piedra empieza por deshacerse sin moverse.
 - Manda en la **alta montaña**. En los desiertos hacen lo mismo los cambios bruscos de temperatura. ^2
 pre: ¿Por qué la gelifracción casi no actúa en la Antártida interior? | Porque el agua no llega a fundirse => Hace falta que hiele y deshiele muchas veces. | Porque no hay rocas => Las hay, bajo el hielo y al aire. | Porque hace demasiado calor => Es el lugar más frío del planeta.
 ## Cambiar la roca por dentro: química y biológica
-% tabla Tipo ; Cómo ; Dónde manda / Química ; Disolución, oxidación, hidrólisis ; Climas cálidos y húmedos / Biológica ; Raíces y líquenes ; Donde hay vegetación / Física ; Hielo y cambios de temperatura ; Alta montaña y desierto | fila 1 El agua transforma los minerales | fila 2 Los seres vivos abren y disuelven | fila 3 Solo rompe, no cambia los minerales
+% dib 100 56 | forma gris 5,40 6,25 18,18 30,25 31,40 18,41.4 & +bola h1 13 30 2.6 #e8d8b8 & +bola h2 22 27 2 #e8d8b8 & +bola h3 20 35.4 1.7 #e8d8b8 & linea 11 7 9.4 13 cian & linea 19 6 17.4 12 cian & linea 27 8 25.4 14 cian & t 18 47 química & t 18 52 otro mineral :: El agua disuelve y transforma: ya no es la misma roca | forma gris 37,40 38,25 50,18 62,25 63,40 50,41.4 & fig b 50 11 15 verde brote & +curva tierra 50,18 48.4,25 51.4,31 49.4,38 & +curva tierra 49,24 44.6,27 43,32 & +curva tierra 51,29 55.6,31 57,36 & t 50 47 biológica & t 50 52 raíces :: Las raíces abren grietas; los líquenes sueltan ácidos | poli gris 69,40 70,25 80,19 79.4,40 & poli gris 85,40 84,19 94,25 95,40 & poli cian 80.6,17 83.6,17 82.2,37 & ico n 82 9 4.4 cian snowflake & t 82 47 física & t 82 52 solo trozos :: El hielo la parte en dos, pero sigue siendo la misma roca
 - **Química**: el agua disuelve la caliza, el oxígeno «oxida» el hierro y el feldespato se convierte en arcilla. ^0
 - **Biológica**: las raíces abren grietas y los líquenes sueltan ácidos. ^1
 - La física solo hace trozos más pequeños de lo mismo. ^2
@@ -552,10 +552,10 @@ idea: Unos fósiles dicen de qué época es la capa. Unos átomos dicen de qué 
 - Si dos capas lejanas tienen el mismo fósil guía, son de la misma época: **sucesión faunística**. ^1
 - Los **ammonites** señalan el Mesozoico; los **trilobites**, el Paleozoico. ^2
 ## Edad relativa y edad absoluta
-% compara filas: Qué dice ; Con qué | [list-ordered] Relativa: Qué fue antes y qué después ; Capas, cortes y fósiles | [clock] Absoluta: Cuántos años tiene ; Isótopos radiactivos
-- **Relativa**: ordena los sucesos, sin números.
-- **Absoluta**: da una edad en años.
-- La Tierra tiene unos **4550 millones de años**.
+% dib 100 56 | poli #cfa377 5,34 43,34 43,44 5,44 & poli #ecd29b 5,23 43,23 43,34 5,34 & poli #cfe0b0 5,12 43,12 43,23 5,23 & +poli rojo 26,10 30,10 24,44 20,44 & t 11 39 1 & t 11 28.5 2 & t 11 17.5 3 & t 32 7 4 & t 24 49 relativa :: Primero la 1, luego la 2 y la 3. La roja corta a todas: es la última | bola a1 62 12 3 rojo & bola a2 70.6 12 3 rojo & bola a3 79.2 12 3 rojo & bola a4 87.8 12 3 rojo & bola b1 62 21 3 rojo & bola b2 70.6 21 3 rojo & bola b3 79.2 21 3 rojo & bola b4 87.8 21 3 rojo & bola c1 62 30 3 rojo & bola c2 70.6 30 3 rojo & bola c3 79.2 30 3 rojo & bola c4 87.8 30 3 rojo & bola d1 62 39 3 rojo & bola d2 70.6 39 3 rojo & bola d3 79.2 39 3 rojo & bola d4 87.8 39 3 rojo & t 75 49 absoluta :: Una roca recién nacida: átomos radiactivos sin cambiar | tinte a2 azul & tinte a4 azul & tinte b1 azul & tinte b3 azul & tinte c1 azul & tinte c4 azul & tinte d2 azul & tinte d3 azul & t 75 54 la mitad ha cambiado :: Se sabe cuánto tarda en cambiar la mitad: se cuentan y salen los años
+- **Relativa**: ordena los sucesos, sin números. ^0
+- **Absoluta**: da una edad en años. ^1
+- La Tierra tiene unos **4550 millones de años**. ^2
 pre: «Esta lava tiene 12 millones de años». ¿Qué clase de edad es? | Absoluta => Da un número de años. | Relativa => Diría solo si es más vieja que otra. | Aproximada => Lo es, pero no es así como se llama.
 ## El reloj dentro de la roca
 % dib 100 56 | caja a 16 26 14 32 rojo padre & t 16 50 al principio :: Al formarse, todo es isótopo padre | caja b 42 34 14 16 rojo padre & caja c 42 18 14 16 azul hijo & t 42 50 1 periodo :: Tras un periodo queda la mitad | caja d 68 38 14 8 rojo & caja e 68 22 14 24 azul hijo & t 68 50 2 periodos :: Tras otro, la mitad de la mitad: 1/4 | caja f 90 40 10 4 rojo & caja g 90 24 10 28 azul & t 90 50 3 :: Tras tres, 1/8

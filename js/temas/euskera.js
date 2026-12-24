@@ -504,7 +504,7 @@ idea: Una isla entre familias. Ya estaba antes de Roma y tomó palabras, no la g
 - Casi todas las lenguas de Europa son de la familia **indoeuropea**. ^3
 - El **euskera** no. Y no se le conoce familia segura. ^4
 ## Ya estaba aquí
-% cadena [mountain] Antes de Roma => ya se habla > [landmark] Época romana => nombres en piedra > [book-open] 1545 => primer libro impreso
+% dib 100 56 | linea 3 42 97 42 tinta & fig m 17 30 24 gris montana & t 17 47 antes de Roma & t 17 52 ya se habla :: Más antiguo que el latín en estas tierras | poli #b9b3a6 40,42 40,18 45,12 55,12 60,18 60,42 & linea 44 32 56 32 #6b665c & linea 44 36 56 36 #6b665c & t 50 23 Nescato & t 50 47 época romana & t 50 52 en lápidas :: En las piedras hay nombres como Nescato: hoy, neskato es «chica» | fig l 83 31 22 rojo libro & t 83 47 1545 & t 83 52 Etxepare :: Y mucho después, el primer libro impreso
 - Estaba antes de que llegaran los **romanos**. ^0
 - En lápidas de época romana hay nombres **aquitanos** que se le parecen mucho. ^1
 - El primer libro impreso es de **Bernat Etxepare**. ^2

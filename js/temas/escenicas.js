@@ -122,9 +122,9 @@ pre: Queréis poner una canción famosa en la función. ¿Qué hay que apuntar e
 - Se empieza por la pregunta, no por el decorado. ^0
 - Evaluar también es parte del trabajo. ^5
 ## El equipo de un montaje
-% compara col filas: Qué deciden ; Quiénes son | [palette] Equipo artístico: cómo es la obra ; dirección, escenografía, vestuario, luz, sonido | [wrench] Equipo técnico: que funcione cada noche ; regiduría, maquinaria, sastrería, utilería
+% dib 100 56 | poli tierra 16,42 94,42 98,47 12,47 & poli rojo 16,4 22,4 19.6,42 16,42 & poli rojo 94,4 88,4 90.4,42 94,42 & linea 14 4 96 4 tinta & fig c 66 30 23 ambar casa & fig a 81 31 20 verde arbol & t 74 52 escenografía :: Equipo artístico: alguien diseña el espacio | poli #fbe6a0 37,5 43,5 53,42 29,42 & fig p 41 32 19 lila mujer & t 43 52 luz y vestuario :: También la luz, el vestuario y el sonido | fig r 6 36 15 azul persona & ico h 6 22 4 azul headphones & flecha 11 32 30 32 azul & t 9 52 regiduría :: Equipo técnico: quien da la entrada, cada noche, desde un lado
 - **Escenógrafo**: diseña el espacio. Lee el texto, habla con la dirección, dibuja bocetos, hace una maqueta y sigue la construcción. ^0
-- **Regidor**: da las entradas a actores y técnicos durante la función. ^1
+- **Regidor**: da las entradas a actores y técnicos durante la función. ^2
 ! Pensar que producción es solo poner dinero.
 orden: Una producción | Idea y dramaturgia > Equipo y presupuesto > Diseños: escenografía, luz, sonido y vestuario > Ensayos > Ensayo general > Estreno > Gira y evaluación
 clasifica: ¿Cuándo ocurre? | Preproducción: buscar sala, cerrar presupuesto ; Ensayos: marcar movimientos, probar vestuario ; Exhibición: vender entradas, hacer funciones
@@ -247,7 +247,7 @@ idea: Un viejo avaro, una tarde entera de teatro y cuatro reglas para gustar.
 - En el siglo XVIII el entremés deja paso al **sainete**. ^6
 pre: Tarde de 1630: acaba el primer acto y sale un alcalde tonto a hacer reír. ¿Qué es? | Un entremés => Pieza cómica entre acto y acto. | Una mojiganga => Cierra la tarde. | El segundo acto => El alcalde no es de la comedia.
 ## Lope, en cuatro reglas
-% compara filas: El tono ; Los actos ; El tiempo y el lugar ; El verso | [scroll] La norma clásica: tragedia o comedia ; cinco ; un día y un sitio ; uno elevado | [feather] El *Arte nuevo*, 1609: mezcladas ; tres ; los que hagan falta ; uno para cada situación
+% dib 100 56 | linea 50 4 50 46 gris & t 25 52 la norma clásica & t 75 52 *Arte nuevo*, 1609 :: Dos maneras de escribir una comedia | ico a 16 9 5 azul frown & ico b 34 9 5 ambar laugh & ico c 71 9 5 azul frown & ico d 78.5 9 5 ambar laugh :: El tono: o se llora o se ríe. Lope lo mezcla | caja a1 9 21 6 5 gris & caja a2 17 21 6 5 gris & caja a3 25 21 6 5 gris & caja a4 33 21 6 5 gris & caja a5 41 21 6 5 gris & caja b1 63 21 10 5 rojo & caja b2 75 21 10 5 rojo & caja b3 87 21 10 5 rojo :: Los actos: de cinco a tres | ico e 20 32 4.2 naranja sun & ico f 30 32 4.2 tierra house & ico g 60 32 4.2 naranja sun & ico h 69 32 4.2 lila moon & ico i 81 32 4.2 tierra house & ico j 90 32 4.2 tierra landmark :: Tiempo y lugar: un día y un sitio, o los que hagan falta | caja v1 25 43 32 6 gris un solo verso & caja v2 75 43 40 6 rojo uno para cada escena :: El verso cambia con la situación. Y el público, que paga, manda
 - Mezcla lo trágico y lo cómico, porque la vida también lo hace. ^1
 - Tres actos: planteamiento, nudo y desenlace. ^2
 - Rompe las unidades de **tiempo** y **lugar**; mantiene la de **acción**. ^3

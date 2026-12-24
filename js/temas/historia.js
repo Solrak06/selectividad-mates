@@ -609,9 +609,9 @@ ver: ciclo [crown] La reina llama a los moderados > [ban] Los progresistas, fuer
 # constituciones-desamortizacion | Constituciones y desamortizaciones | El siglo XIX: política
 idea: ¿De quién es el poder? ¿Y de quién será la tierra?
 ## Cuatro textos, cuatro repartos de poder
-% tabla Texto ; Soberanía ; Rasgo / Estatuto Real, 1834 ; del rey ; carta otorgada / 1837 ; nacional ; progresista, dos cámaras / 1845 ; compartida ; moderada / 1869 ; nacional ; democrática | fila 1 La concede la Corona | fila 2 La votan unas Cortes | fila 3 El poder se reparte entre rey y Cortes | fila 4 Votan todos los hombres
+% dib 100 56 | linea 3 34 97 34 gris & ico a 14 20 8 ambar crown & t 14 40 1834 & t 14 46 del rey :: Estatuto Real: la Corona lo concede. Es una carta otorgada | ico b 38 20 8 azul users & t 38 40 1837 & t 38 46 nacional :: Progresista: la votan unas Cortes, con dos cámaras | ico c 58 22 5.6 ambar crown & ico d 67 22 5.6 azul users & t 62.5 40 1845 & t 62.5 46 compartida :: Moderada: el poder se reparte entre la Corona y las Cortes | ico e 87 20 9 verde users & ico v 95 9 4 rojo vote & t 87 40 1869 & t 87 46 nacional :: Democrática: votan todos los hombres
 - Pregunta clave ante cualquier constitución: **¿de quién es la soberanía?** ^0
-- La de **1869** es la primera democrática: voto de todos los hombres y libertad de cultos. ^4
+- La de **1869** es la primera democrática: voto de todos los hombres y libertad de cultos. ^3
 ## Desamortizar, paso a paso
 % dib 100 56 | poli #cfe8d5 4,30 96,30 96,50 4,50 & fig i 16 20 20 lila templo & fig a 78 21 18 tierra persona & fig b 88 21 18 verde persona & t 50 40 huerta, monte y pastos & t 16 6 convento & t 83 8 vecinos :: Tierras de la Iglesia o del pueblo: no se pueden vender | ! poli #cfe8d5 4,30 96,30 96,50 4,50 & fig i 16 20 20 gris templo & ico e 50 14 8 azul landmark & flecha 27 18 40 15 azul & t 78 14 el Estado se las queda :: No las compra: las toma por ley | ! poli #cfe8d5 4,30 96,30 96,50 4,50 & linea 27 30 27 50 blanco & linea 50 30 50 50 blanco & linea 73 30 73 50 blanco & ico m 50 14 8 ambar gavel & t 68 14 subasta & t 15 40 lote 1 & t 38 40 lote 2 & t 61 40 lote 3 & t 84 40 lote 4 :: Lotes grandes, al que más pague | ! poli #cfe8d5 4,30 96,30 96,50 4,50 & linea 27 30 27 50 blanco & linea 50 30 50 50 blanco & linea 73 30 73 50 blanco & ico d 15 40 6 ambar coins & ico f 38 40 6 ambar coins & ico g 61 40 6 ambar coins & ico h 84 40 6 ambar coins & fig r 38 19 22 azul persona & fig q 60 19 22 rosa mujer & t 49 4 burgueses y nobles & fig a 91 22 16 tierra persona :: Compra quien tiene dinero, no quien la trabaja
 - **Desamortizar** es poner en venta tierras que estaban fuera del mercado. ^1
@@ -1523,7 +1523,7 @@ idea: Lo que tardó cuarenta años en llegar se borró en uno. Hubo que empezar 
 - Las tres entran en las Cortes sin poder votar: podían **ser elegidas**, pero no elegir. ^0
 - **Campoamor** y **Kent** discuten en público sobre el voto. ^2
 ## El retroceso de la dictadura
-% cadena [ban] Se anula el divorcio > [scroll-text] Vuelve la obediencia al marido > [user-check] Permiso marital => para trabajar o tener una cuenta > [flag] Sección Femenina => formar esposas y madres
+% dib 100 56 | fig a 50 30 27 lila mujer & caja d 17 9 26 9 papel divorcio & ico x 31 9 4 rojo ban :: Se anula el divorcio de la República | caja o 17 23 26 9 rosa obediencia :: La ley vuelve a mandar que obedezca al marido | ico b 90 12 5.4 azul briefcase & t 90 21 empleo & ico c 90 31 5.4 verde landmark & t 90 40 cuenta & punt 57 26 67 25 gris & punt 77 22 84 14 gris & punt 77 27 84 31 gris & ico p 72 24.6 5 ambar signature & t 72 46 firma del marido :: Permiso marital: sin su firma, ni empleo ni cuenta | flecha 42 36 25 39 rosa & ico h 17 40 5.4 rosa house & t 17 50 casa e hijos :: La Sección Femenina enseña que su sitio es este
 - Se borran las leyes de la República. ^0
 - **Permiso marital**: sin la firma del marido, una casada no podía trabajar ni abrir una cuenta. ^2
 - La **Sección Femenina** la dirige Pilar Primo de Rivera. ^3

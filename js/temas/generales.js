@@ -749,9 +749,9 @@ idea: Un paquete con un número enorme de partículas. Gramos, moles, moles, gra
 = Molaridad: $M=\dfrac nV$
 = Gas ideal: $pV=nRT$
 ## Calcular con una reacción
-% cadena [scale] Gramos > [package] Moles > [arrow-left-right] Proporción de la reacción > [package] Moles del otro > [scale] Gramos
+% dib 100 56 | t 50 42 2 H₂ + O₂ → 2 H₂O & caja a 16 42 26 10 azul 4 g de H₂ & t 16 51 lo que pesas :: Te dan gramos, porque la balanza no cuenta átomos | flecha 16 35 16 22 gris & t 24 29 ÷ 2 & caja b 16 15 26 10 lima 2 mol :: Entre la masa molar: cada mol de hidrógeno pesa 2 g | flecha 31 15 69 15 rojo & t 50 9 2 de H₂ dan 2 de H₂O & caja c 84 15 26 10 lima 2 mol :: La reacción compara moles, nunca gramos | flecha 84 22 84 35 gris & t 74 29 × 18 & caja d 84 42 26 10 cian 36 g de H₂O & t 84 51 lo que sale :: Y se vuelve a gramos: cada mol de agua pesa 18 g
 - Las proporciones de una reacción están en **moles**, no en gramos. ^2
-- Por eso se pasa a moles, se compara y se vuelve a gramos. ^4
+- Por eso se pasa a moles, se compara y se vuelve a gramos. ^3
 - Si faltan de uno, ese manda: es el **reactivo limitante**. ^2
 ej: ¿Cuántos gramos de CO₂ salen al quemar 16 g de metano? || CH₄ + 2 O₂ → CO₂ + 2 H₂O. $16/16=1$ mol de CH₄ da 1 mol de CO₂: 44 g.
 pre: Una receta pide 2 panes por 1 loncha. Tienes 10 panes y 3 lonchas. ¿Qué limita los bocadillos? | Las lonchas => Con 3 haces 3 y sobra pan. Así funciona el reactivo limitante. | Los panes => Hay para 5 bocadillos. | El plato => No entra en la receta.

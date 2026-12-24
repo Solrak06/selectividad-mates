@@ -63,7 +63,7 @@ idea: Seis minutos de lo suave a lo exigente, agua y nada de gritar.
 - Si hay ronquera más de dos semanas, consulta médica. ^6
 pre: Llevas tres semanas ronco. ¿Qué haces? | Ir a consulta => Más de dos semanas no es normal. | Calentar más tiempo => Forzarías unas cuerdas cansadas. | Hablar en susurros => También las cansa.
 ## Cuando algo va mal
-% cadena [volume-2] Gritar o forzar > [flame] Las cuerdas se inflaman > [volume-x] Disfonía => voz ronca o que se corta > [glass-water] Reposo y agua => y médico si dura más de dos semanas
+% dib 100 56 | forma #e59a86 50,3 67,9 72,28 67,47 50,53 33,47 28,28 33,9 & f=forma blanco 49.4,9 43,14 40.6,28 43,42 49.4,47 & f=forma blanco 50.6,9 57,14 59.4,28 57,42 50.6,47 & t 12 48 dos pliegues & punt 23 46 41 38 gris :: Las cuerdas, vistas desde arriba: al cantar se cierran del todo | ico g 12 18 6 rojo megaphone & g=t 12 28 gritar & g=flecha 19 20 38 26 rojo & g=flecha 81 20 62 26 rojo :: Al gritar chocan con demasiada fuerza | quita f g & h=forma #4a2320 50,7 40,16 42,28 40,40 50,49 60,40 58,28 60,16 & h=forma #ff6f61 46,9 39,14 38,22 45,28 38,34 39,42 46,47 & h=forma #ff6f61 54,9 61,14 62,22 55,28 62,34 61,42 54,47 & h=t 87 28 se escapa aire :: Se hinchan y ya no cierran bien: la voz sale ronca | quita h & k=forma blanco 49.4,9 43,14 40.6,28 43,42 49.4,47 & k=forma blanco 50.6,9 57,14 59.4,28 57,42 50.6,47 & ico w 87 18 6 azul glass-water & t 86 28 reposo y agua :: Descansadas y húmedas, vuelven a cerrar
 - **Disfonía**: alteración de la voz. **Afonía**: perderla del todo. ^2
 - Evítala calentando, bebiendo agua y no gritando. ^3
 ! Empezar a calentar por las notas agudas: se empieza por las cómodas.

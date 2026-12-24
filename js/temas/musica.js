@@ -448,7 +448,7 @@ escribe: Compara a Debussy, Stravinsky y Schönberg. | Debussy: acordes por su c
 # ruido-repeticion | Ruido, azar y repetición | Del siglo XX a hoy
 idea: Una estación de tren grabada, un pianista que no toca y dos pianos que se desajustan.
 ## Cualquier sonido vale
-% cadena [disc] Música concreta => Schaeffer graba trenes y los corta > [cpu] Electrónica => el sonido se fabrica con máquinas > [dices] Aleatoria => el azar decide el orden > [timer] 4′33″ => Cage no toca: escuchas la sala
+% dib 100 56 | poli tierra 3,15 11,15 9.4,22 3,22 & poli ambar 12.4,15 17,15 15.4,22 10.8,22 & poli azul 18.4,15 23,15 23,22 16.8,22 & ico s 13 33 5 rojo scissors & t 13 44 concreta & t 13 49 Schaeffer :: Graba trenes en cinta, los corta y los pega | curva azul 28,18 31.2,10 34.6,18 38,26 41.4,18 44.8,10 48,18 & ico m 38 34 5 azul cpu & t 38 44 electrónica & t 38 49 máquinas :: Aquí nadie graba nada: el sonido se fabrica | ico d 63 16 6.4 lila dices & caja c1 56 34 5.4 5.4 rojo & caja c2 63 34 5.4 5.4 verde & caja c3 70 34 5.4 5.4 ambar & mueve c1 63 34 & mueve c2 70 34 & mueve c3 56 34 & t 63 44 aleatoria & t 63 49 azar :: El orden sale por sorteo: cada vez suena distinta | linea 78 11 98 11 gris & linea 78 14 98 14 gris & linea 78 17 98 17 gris & linea 78 20 98 20 gris & linea 78 23 98 23 gris & ico o 88 34 5 ambar ear & t 88 44 4′33″ & t 88 49 Cage :: Ni una nota: lo que suena es la sala
 - Primero se graba la realidad. ^0
 - Luego se fabrica el sonido. ^1
 - Y al final se pregunta qué es la música. ^3
