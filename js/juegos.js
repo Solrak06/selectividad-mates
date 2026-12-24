@@ -87,11 +87,13 @@
           const r = e.getBoundingClientRect(), b = document.createElement('button'); b.className = 'hn'; b.dataset.n = i; b.setAttribute('aria-label', `Hueco ${i + 1} de ${J.l.length}`); b.textContent = '?';
           Object.assign(b.style, { left: (r.left + r.width / 2 - d.left) / f + 'px', top: (r.top + r.height / 2 - d.top) / f + 'px' }); H[x] = { e, b }; e.style.opacity = 1; e.style.visibility = ya.has(x) ? '' : 'hidden'; if (!ya.has(x)) S.z.d.append(b);
         });
-        // más estrechos si están muy juntos
+        // más estrechos si están muy juntos; y si pisan un rótulo que no se pregunta, se encogen o se apartan
+        const V = R.filter(r => !J.l.some(x => H[x] && H[x].e === r)).map(r => { const z = r.getBoundingClientRect(); return { x: z.left + z.width / 2 - d.left, y: z.top + z.height / 2 - d.top, w: z.width, h: z.height }; });
         const Q = J.l.filter(x => H[x] && !ya.has(x)).map(x => H[x].b), P = Q.map(b => [parseFloat(b.style.left) * f, parseFloat(b.style.top) * f]);
         Q.forEach((b, i) => {
           let w = Math.max(38, Math.min(58, W * .11)), h = Math.max(28, w * .68); P.forEach((p, j) => { if (j === i) return; const dx = Math.abs(p[0] - P[i][0]), dy = Math.abs(p[1] - P[i][1]); if (dx < w + 4 && dy < h + 4) { if (dy / h > dx / w) h = Math.max(22, dy - 4); else w = Math.max(30, dx - 4); } });
-          Object.assign(b.style, { width: w / f + 'px', height: h / f + 'px', fontSize: Math.min(20, h * .56) / f + 'px' });
+          V.forEach(v => { const [x, y] = P[i], ax = Math.abs(v.x - x) - v.w / 2, ay = Math.abs(v.y - y) - v.h / 2; if (ax > w / 2 - 2 || ay > h / 2 - 2) return; if (ay >= ax) { h = Math.max(20, Math.min(h, ay * 2)); P[i][1] -= Math.sign(v.y - y) * Math.max(0, h / 2 - ay); } else { w = Math.max(28, Math.min(w, ax * 2)); P[i][0] -= Math.sign(v.x - x) * Math.max(0, w / 2 - ax); } });
+          Object.assign(b.style, { left: P[i][0] / f + 'px', top: P[i][1] / f + 'px', width: w / f + 'px', height: h / f + 'px', fontSize: Math.min(20, h * .56) / f + 'px' });
         });
       };
       const echa = (b, de) => {

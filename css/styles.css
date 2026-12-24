@@ -317,7 +317,7 @@ input[type=range]::-webkit-slider-thumb{appearance:none;width:28px;height:28px;m
 @media(max-width:620px){.labs .tramos{flex-wrap:wrap;gap:12px 8px}.labs .tramos button{flex:1 1 30%!important;min-height:52px}.labs .tramos button span:not(.oculto){position:static;width:auto;height:auto;clip-path:none;clip:auto;overflow:visible;display:block}.labs section{margin-top:36px;scroll-margin-top:24px}.labs h3{font-size:24px}}
 .opc .fic .katex,.escalera li .katex,.pza .katex{font-size:1.28em}
 /* portátil con la ventana baja: los juegos caben sin desplazar */
-@media (min-width:901px) and (max-height:720px){.ju-c{margin-bottom:14px}.ju-c h2{font-size:30px;margin-bottom:6px}.ju-c .pj{width:80px}.escalera{margin:-52px 0 20px}.escalera~.opc,.opc{gap:8px 10px}.opc .fic{padding:9px 15px;font-size:17px}.dibn.esc-d{min-height:270px;height:calc(100dvh - 366px)}}
+@media (min-width:901px) and (max-height:800px){.ju-c{margin-bottom:14px}.ju-c h2{font-size:30px;margin-bottom:6px}.ju-c .pj{width:80px}.escalera{margin:-52px 0 20px}.escalera~.opc,.opc{gap:8px 10px}.opc .fic{padding:9px 15px;font-size:17px}.dibn.esc-d{min-height:270px;height:calc(100dvh - 432px)}}
 /* móvil tumbado: la escena entera, su texto al lado y los mandos, sin mover la página */
 @media (max-height:500px) and (min-width:621px){
   .ses-c{padding:8px var(--mar) 4px}.ses-c>a{padding:4px 0}.etapas i{height:8px;margin-bottom:3px}.etapas button{line-height:1.2}.ses-m{padding:4px var(--mar)}
