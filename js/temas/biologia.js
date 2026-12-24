@@ -445,7 +445,7 @@ idea: La luz carga las pilas y el ciclo de Calvin las gasta en hacer azúcar.
 = Fotosíntesis: $6\,CO_2+6\,H_2O+\text{luz}\to C_6H_{12}O_6+6\,O_2$
 pre: El ciclo de Calvin no usa la luz. ¿Por qué no funciona toda la noche? | Porque se le acaba el ATP => El ATP y el NADPH los hace la fase luminosa. | Porque se le acaba el $CO_2$ => De noche hay el mismo en el aire. | Porque se le acaba el agua => El agua se gasta en la fase luminosa.
 ## Las dos fases, juntas
-% cadena [sun] Luz y agua entran al tilacoide > [wind] Sale oxígeno > [battery-charging] ATP y NADPH pasan al estroma > [candy] Con $CO_2$ se fabrica azúcar
+% dib 100 56 | forma #cdeaa6 14,28 26,8 52,5 80,9 90,28 80,47 52,51 26,48 & caja g1 32 20 16 4.6 verde & caja g2 32 26 16 4.6 verde & caja g3 32 32 16 4.6 verde & t 32 39 tilacoides & ico s 7 7 5 ambar sun & flecha 11 11 24 19 ambar & flecha 3 33 23 30 azul & t 7 38 $H_2O$ :: La luz rompe el agua | flecha 30 16 26 3 cian & t 34 3 $O_2$ :: El oxígeno sobra y se va: viene del agua | flecha 41 21 56 21 ambar & flecha 41 31 56 31 ambar & t 49 17 ATP & t 49 35 NADPH :: Las pilas cargadas pasan al estroma | arco 67 26 9 60 380 rojo & t 67 26 Calvin & flecha 96 12 77 20 gris & t 95 7 $CO_2$ & flecha 74 34 92 43 rojo & t 92 48 azúcar :: El ciclo de Calvin las gasta para fabricar azúcar
 - La fase luminosa carga las pilas; el ciclo de Calvin las gasta. ^2
 - Si apagas la luz, el ciclo de Calvin se para poco después: se queda sin ATP ni NADPH. ^3
 - Algunas bacterias fabrican materia orgánica sin luz, con la energía de reacciones químicas: es la **quimiosíntesis**. ^3
@@ -556,7 +556,7 @@ idea: Un diccionario de 64 palabras para 20 significados. Y genes que solo se en
 - Perder o ganar una base desplaza la lectura: suele ser mucho peor. ^3
 pre: Un gen pierde una base al principio. ¿Por qué es tan grave? | Porque desplaza la lectura => Todos los tripletes que siguen cambian. | Porque borra un aminoácido => Para eso harían falta tres bases. | Porque rompe el ribosoma => El ribosoma sigue leyendo, pero mal.
 ## Encender y apagar genes
-% cadena [milk] Hay lactosa y falta glucosa > [key-round] El represor se suelta > [scroll-text] Se transcriben los genes > [scissors] Se fabrican enzimas que rompen la lactosa
+% dib 100 56 | linea 4 34 96 34 tinta & poli gris 14,31 28,31 28,37 14,37 & poli ambar 32,31 42,31 42,37 32,37 & poli verde 46,31 92,31 92,37 46,37 & t 21 42 promotor & t 37 47 operador & t 69 42 genes para la lactosa & bola r 37 25 6.4 rojo & e1=t 37 14 represor & bola p 14 25 6 azul & e2=t 13 14 polimerasa :: Sin lactosa: el represor tapa el paso | quita e1 & bola l 50 6 2.8 ambar & mueve l 40 16 44 10 58 9 & mueve r 37 25 44 17 58 17 & t 72 9 lactosa & t 73 17 represor :: La lactosa se pega al represor y lo suelta | quita e2 & mueve p 37 25 62 25 84 25 & curva rosa 46,28.5 54,26.5 62,28.5 70,26.5 76,28 & t 95 17 copia :: Camino libre: la polimerasa copia los genes | ico e 90 49 4.6 verde scissors & t 77 50 enzimas :: Salen las enzimas que cortan la lactosa. Cuando se acaba, el represor vuelve
 - Una célula no usa todos sus genes a la vez. ^0
 - En las bacterias, el **operón *lac*** es un interruptor: solo se enciende cuando hay lactosa y falta glucosa. ^2
 ej: La hebra molde es 3′-TAC GGA ATT-5′. ¿Cuál es el ARN mensajero? || 5′-AUG CCU UAA-3′: metionina, prolina y codón de parada.

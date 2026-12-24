@@ -362,7 +362,7 @@ ver: roca pizarra :: Láminas en la misma dirección ^0
 # procesos-externos | Romper, arrancar, llevar y soltar | Procesos externos
 idea: El viaje de una piedra empieza por deshacerse sin moverse.
 ## El viaje de una piedra
-% cadena [hammer] Meteorización: la roca se rompe en el sitio > [pickaxe] Erosión: algo la arranca > [waves] Transporte: viaja > [arrow-down-to-line] Sedimentación: se deposita
+% dib 100 56 | poli gris 2,50 2,12 10,6 20,12 28,24 44,34 66,40 98,46 98,50 & poli azul 68,38 98,38 98,46 82,43.5 68,40.4 & bola p 12 9.5 3 tierra & bola q 17 11.5 2.4 tierra & bola r 7.6 10.6 2.2 tierra & linea 9.6 5 12 13 tinta & linea 14.4 8 16 14.5 tinta & t 16 54 montaña & t 84 54 mar :: Meteorización: el hielo la rompe, pero nadie se mueve | mueve p 24 17 & mueve q 21.6 14.4 28.6 23 :: Erosión: el agua o el hielo la arrancan | mueve p 32 24.5 46 32.4 56 35.4 & mueve q 44 31.6 64 38 :: Transporte: cuesta abajo, cada vez más redonda | mueve p 72 38 80 41 & mueve q 74 39 87 42.6 & crece p 2.2 & crece q 1.8 :: Sedimentación: en el mar se queda sin fuerza y cae al fondo
 - **Meteorización**: la roca se deshace sin moverse. ^0
 - **Erosión**: el agua, el hielo o el viento arrancan los trozos. ^1
 - **Transporte**: los llevan lejos. ^2
@@ -547,10 +547,10 @@ fin: A, B, C → plegamiento → dique → erosión → D.
 # datacion | Fósiles y relojes en las rocas | Historia de la Tierra
 idea: Unos fósiles dicen de qué época es la capa. Unos átomos dicen de qué año.
 ## Los fósiles fechan la capa
-% compara filas: Dónde vivió ; Cuánto duró ; Sirve para datar | [shell] Ammonites: Por todos los mares ; Cada especie, poco tiempo ; Sí: fósil guía | [fish] Tiburón: Por todos los mares ; Cientos de millones de años ; No
-- Un **fósil guía** es de una especie que vivió **poco tiempo** y en **muchos sitios**.
-- Si dos capas lejanas tienen el mismo fósil guía, son de la misma época: **sucesión faunística**.
-- Los **ammonites** señalan el Mesozoico; los **trilobites**, el Paleozoico.
+% dib 100 56 | poli #cfe0b0 6,8 40,8 40,21 6,21 & poli #ecd29b 6,21 40,21 40,35 6,35 & poli #cfa377 6,35 40,35 40,49 6,49 & ico f1 14 14.5 3.6 papel fish & ico f2 14 28 3.6 papel fish & ico f3 14 42 3.6 papel fish & ico a 31 28 4.8 ambar shell & ico t 31 42 4.8 lila bug & t 23 53 un sitio :: El tiburón sale en todas las capas. El ammonites y el trilobites, en una | poli #cfe0b0 60,4 94,4 94,13 60,13 & poli #ecd29b 60,13 94,13 94,27 60,27 & poli #cfa377 60,27 94,27 94,49 60,49 & ico b 69 20 4.8 ambar shell & ico u 69 38 4.8 lila bug & t 77 53 otro, muy lejos & punt 41 28 59 20 rojo & punt 41 42 59 38 rojo :: Mismo fósil guía, misma época | t 84 20 Mesozoico & t 84 38 Paleozoico :: El ammonites dice una era; el trilobites, otra
+- Un **fósil guía** es de una especie que vivió **poco tiempo** y en **muchos sitios**. ^0
+- Si dos capas lejanas tienen el mismo fósil guía, son de la misma época: **sucesión faunística**. ^1
+- Los **ammonites** señalan el Mesozoico; los **trilobites**, el Paleozoico. ^2
 ## Edad relativa y edad absoluta
 % compara filas: Qué dice ; Con qué | [list-ordered] Relativa: Qué fue antes y qué después ; Capas, cortes y fósiles | [clock] Absoluta: Cuántos años tiene ; Isótopos radiactivos
 - **Relativa**: ordena los sucesos, sin números.

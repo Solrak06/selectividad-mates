@@ -561,7 +561,7 @@ idea: Aire frío arriba, mar caliente abajo. Y un clima que se mueve.
 - Las sequías se alargan y las lluvias fuertes hacen más daño. ^1
 pre: El termómetro marca 23 °C a las cinco de la mañana. ¿Cómo se llama esa noche? | Noche tropical => No ha bajado de 20 °C. | Ola de calor => Necesita varios días seguidos muy calurosos. | DANA => Es una bolsa de aire frío en altura.
 ## La lluvia que quema
-% cadena [factory] Humo => azufre y nitrógeno > [cloud] Se mezclan con el agua de la nube > [cloud-rain] Lluvia ácida => cae lejos > [tree-deciduous] Daña bosques, lagos y piedra
+% dib 100 56 | linea 2 45 98 45 tinta & ico f 11 37 6.4 tierra factory & bola h1 16 27 1.8 gris & bola h2 19 22 2.4 gris & punt 48 6 48 45 gris & t 13 50 una provincia & t 74 50 otra :: Azufre y nitrógeno salen por la chimenea | bola n1 23 14 5 gris & bola n2 30 11 6.4 gris & bola n3 37 14 5 gris & w=t 34 25 con agua :: En la nube forman ácidos | quita w & mueve n1 66 14 & mueve n2 73 11 & mueve n3 80 14 & flecha 50 14 58 14 azul & linea 66 22 63 29 cian & linea 73 22 70 29 cian & linea 80 22 77 29 cian & t 51 9 viento :: El viento se la lleva lejos de quien contaminó | fig a 63 38 14 tierra brote & fig e 90 35 19 gris estatua & forma azul 70,45 76,43.4 83,45 76,46.6 :: Paga el que no tenía chimeneas: hojas, peces y monumentos
 - La **lluvia ácida** nace en chimeneas y tubos de escape. ^0
 - El viento la lleva a otra provincia o a otro país. ^2
 - Estropea hojas, peces y monumentos. ^3
@@ -723,7 +723,7 @@ ver: dib 100 56 | poli tierra 4,40 96,40 96,54 4,54 & ico s 82 12 8 ambar sun & 
 # proteger-medio | Perder el bosque y protegerlo | El agua y los paisajes
 idea: Bosque, matorral, hierba, roca. El camino de ida es rápido y el de vuelta, muy largo.
 ## Cuando el bosque se pierde
-% cadena [trees] Bosque => encinas > [leaf] Maquia => arbustos altos y densos > [sprout] Garriga => matas bajas y claros > [flower] Estepa => hierbas y suelo desnudo
+% dib 100 56 | linea 2 42 98 42 tierra & fig a 8 28 28 verde arbol & fig b 19 29 26 verde arbol & t 13 47 bosque & t 13 52 encinas :: Talas, fuego o demasiado ganado | bola m1 33 37 5 lima & bola m2 40 35.5 6.4 verde & bola m3 47 37.4 4.6 lima & t 40 47 maquia & t 40 52 arbustos altos :: Vuelven arbustos espesos, no los árboles | bola g1 59 40 2.2 verde & bola g2 65 39.4 2.8 lima & bola g3 71 40.2 2 verde & t 65 47 garriga & t 65 52 matas bajas :: Si se repite, solo matas sueltas | linea 82 42 81 38 lima & linea 83 42 84 37.6 lima & linea 91 42 90 38.4 lima & linea 95 42 96 39 lima & t 89 47 estepa & t 89 52 suelo desnudo :: Y al final nada protege la tierra de la lluvia
 - Si se tala, se quema o se pasta demasiado, el bosque **retrocede**. ^0
 - Primero queda la **maquia**; después, la **garriga**. ^2
 - Al final, la **estepa**: el suelo queda sin protección y la lluvia se lo lleva. ^3
@@ -734,7 +734,7 @@ idea: Bosque, matorral, hierba, roca. El camino de ida es rápido y el de vuelta
 - La red europea **Natura 2000** protege hábitats y especies en todos los países de la Unión. ^1
 pre: Un humedal andaluz entra en la lista europea de hábitats protegidos. ¿Qué red es? | Natura 2000 => Protege hábitats y especies en toda la Unión. | Los parques nacionales => Son de cada país: España tiene 16. | El protocolo de Montreal => Se ocupa de la capa de ozono.
 ## Perder el suelo
-% cadena [trees] Deforestación => sin árboles, por talas o fuego > [cloud-rain-wind] Erosión => el agua se lleva la tierra > [sprout] Nada agarra => suelo pobre > [sun] Desertificación => tierra que ya no produce
+% dib 100 56 | poli gris 2,54 2,34 60,44 98,48 98,54 & s=poli tierra 2,34 2,27 60,38 98,44 98,48 60,44 & fig a 14 17 22 verde arbol & fig b 32 21 22 verde arbol & fig c 50 25 22 verde arbol :: Las raíces agarran el suelo | quita a b c & s=linea 14 26 14 29 tierra & s=linea 32 29.6 32 32.4 tierra & s=linea 50 33 50 36 tierra & l=linea 20 6 17 14 cian & l=linea 36 8 33 16 cian & l=linea 52 10 49 18 cian & l=linea 68 14 65 22 cian & g=flecha 40 27 62 32 tierra :: Sin árboles, la lluvia arrastra la tierra | quita s l g & poli tierra 2,34.4 2,31.6 60,42 98,46.6 98,48.4 60,44.4 & fig d 24 30 9 lima brote :: Queda una capa fina: apenas crece nada | quita d & ico o 82 12 7 ambar sun & linea 12 36 15 41 negro & linea 15 41 13 46 negro & linea 34 40 38 45 negro & linea 38 45 35 50 negro & linea 58 44 62 49 negro :: Desertificación: la tierra ya no produce
 - **Deforestación**: perder el bosque. ^0
 - **Desertificación**: la tierra seca se degrada, por el clima y sobre todo por lo que hacemos. ^3
 - **Desertización** se usa para el avance natural del desierto, sin culpa nuestra. ^3
@@ -1278,7 +1278,7 @@ ver: dib 100 56 | ico m 24 30 10 tierra pickaxe mina & ico f 74 30 10 gris facto
 # energia-espana | De dónde sale la energía | La industria y la energía
 idea: Más de la mitad de la luz es renovable, pero los coches siguen bebiendo petróleo.
 ## De dónde sale la electricidad
-% compara filas: A favor ; En contra | [wind] Viento y sol: No se agotan ; Dependen del tiempo | [droplets] Agua: Se guarda en embalses ; Depende de la lluvia | [atom] Nuclear: Constante ; Residuos
+% dib 100 56 | linea 12 41 12 16 gris & linea 12 16 12 5 azul & linea 12 16 21.5 21.5 azul & linea 12 16 2.5 21.5 azul & bola c 12 16 1.6 tinta & poli azul 18,41 22,31 31,31 27,41 & ico s 27 12 4.6 ambar sun & t 16 47 viento y sol & t 16 52 más, si hay tiempo :: No se agotan, pero dependen del día que haga | poli azul 38,18 55,18 55,41 38,41 & poli gris 55,14 58,14 63,41 55,41 & flecha 60 36 69 39 azul & t 51 47 embalse & t 51 52 se guarda :: Como una batería: se abre la presa cuando hace falta | poli gris 76,41 79,26 78,15 92,15 91,26 94,41 & bola v1 82 10 2.8 claro & bola v2 87 7 3.6 claro & ico r 85 32 4.8 ambar radiation & t 85 47 nuclear & t 85 52 siempre igual :: Constante y sin CO₂ al producir, pero con residuos
 - En 2023 y 2024, más de la mitad de la electricidad española fue **renovable**, según Red Eléctrica. ^0
 - El agua funciona como una batería: se abre la presa cuando hace falta. ^1
 - La nuclear no emite $CO_2$ al producir, pero deja residuos peligrosos. ^2

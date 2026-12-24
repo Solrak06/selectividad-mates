@@ -1003,9 +1003,9 @@ idea: ¿Es tuyo o hay que devolverlo? ¿Viene de dentro o de fuera?
 - Los socios ponen más, o entran nuevos. ^2
 - **Ajena**: hay que devolverla, casi siempre con intereses. ^3
 ## Lo que dura, con dinero que dura
-% compara filas: Para qué ; Cuánto tarda en dar dinero ; Con qué se paga | [factory] A largo plazo: una máquina ; años ; préstamo o capital | [package] A corto plazo: mercancía ; semanas ; proveedores o línea de crédito
-- Una máquina tarda años en pagarse sola. ^2
-- Si la compras con una deuda a tres meses, te ahogas. ^3
+% dib 100 56 | linea 18 47 96 47 tinta & t 20 52 hoy & t 92 52 5 años & ico f 9 13 6 azul factory & poli azul 18,9 92,9 92,17 18,17 & t 55 13 lo que tarda en pagarse sola :: Una máquina devuelve lo que costó en años | d=poli rojo 18,20 24,20 24,28 18,28 & d=t 47 24 deuda a tres meses :: Si la deuda vence antes, te ahogas | quita d & poli verde 18,20 92,20 92,28 18,28 & t 55 24 préstamo a cinco años :: Lo que dura mucho, con dinero que dura mucho | ico p 9 38 6 ambar package & poli ambar 18,33 26,33 26,38 18,38 & poli verde 18,39.4 26,39.4 26,44 18,44 & t 53 38 se vende en semanas: deuda corta :: Y la mercancía, con una deuda corta
+- Una máquina tarda años en pagarse sola. ^0
+- Si la compras con una deuda a tres meses, te ahogas. ^1
 - La mercancía se vende pronto: la paga una deuda corta. ^3
 pre: Compras un camión con un préstamo que vence en tres meses. ¿Qué problema tendrás? | Pagar antes de que rinda => Lo que dura se paga con dinero que dura. | Que el camión no sea tuyo => Lo es: debes el préstamo. | Que el interés sea negativo => No es lo que falla.
 ## Otras formas de conseguirlo

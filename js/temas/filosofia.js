@@ -510,7 +510,7 @@ ver: dib 100 56 | caja a 14 18 16 9 naranja & caja b 34 18 16 9 naranja & caja c
 # renacimiento-ciencia | Humanismo, política y prejuicios | Edad Media y Renacimiento
 idea: Se mueve el suelo. Ni la Iglesia ni los antiguos son ya un lugar seguro.
 ## Se mueve el suelo
-% cadena [user] Humanismo => el ser humano en el centro > [book-open] Imprenta => leer sin pedir permiso > [church] Reforma => Lutero, 1517 > [swords] Guerras de religión > [circle-help] ¿Qué es seguro?
+% dib 100 56 | caja a 50 47 52 8 tierra los antiguos & caja b 50 38 44 8 lila la Iglesia & fig p 50 23 21 azul persona & t 66 17 humanismo :: Una persona, en pie sobre dos seguridades | ico l 32 17 5.4 ambar book-open & t 32 26 imprenta :: Cada cual puede leer por su cuenta | quita b & caja c 36 38 24 8 lila católicos & caja d 64 38 24 8 rosa protestantes :: Lutero, 1517: la Iglesia se parte en dos | ico e 50 38 4.2 rojo swords & vibra c .3 .3 & vibra d .3 .3 :: Y llegan las guerras de religión | vibra a .4 .3 & vibra p .5 .2 & ico q 82 14 5.4 rojo circle-help & t 82 23 ¿qué es seguro? :: Todo se mueve: la filosofía busca un suelo nuevo
 - El Renacimiento vuelve a los clásicos y confía en las personas. ^0
 - La imprenta lleva los libros a mucha más gente. ^1
 - **Lutero** dice que basta la fe y que cada cual puede leer la Biblia. ^2
