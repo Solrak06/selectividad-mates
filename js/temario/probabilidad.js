@@ -38,7 +38,7 @@ TOPIC({
 $$\overline{A\cup B}=\bar A\cap\bar B\qquad\qquad \overline{A\cap B}=\bar A\cup\bar B$$
 En palabras: «no ocurre ninguno» es lo contrario de «ocurre al menos uno»; y «no ocurren ambos» equivale a «falla al menos uno».</div>
 <p>Las operaciones se visualizan muy bien con diagramas de Venn. Prueba a mover las probabilidades en la animación y observa cómo cambia cada región:</p>
-<div data-w="venn"></div>
+<div data-w="sucesos"></div>
 
 <h3>Definición axiomática y propiedades de la probabilidad</h3>
 <div class="box def"><b>Axiomas de Kolmogórov</b> Una probabilidad es una función $P$ que asigna a cada suceso un número real de modo que:
@@ -290,7 +290,7 @@ $$P(B)=P(A_1)P(B|A_1)+P(A_2)P(B|A_2)+\dots+P(A_n)P(B|A_n)$$</div>
 $$P(A_i|B)=\frac{P(A_i)\,P(B|A_i)}{P(B)}=\frac{P(A_i)\,P(B|A_i)}{\sum_j P(A_j)P(B|A_j)}$$</div>
 <p><b>Interpretación:</b> $P(A_i)$ son las probabilidades <b>a priori</b> (antes de saber nada), $P(B|A_i)$ las <b>verosimilitudes</b> y $P(A_i|B)$ las probabilidades <b>a posteriori</b>: cómo cambia nuestra creencia sobre la causa $A_i$ después de observar el efecto $B$. En el árbol: <b>camino que nos interesa dividido entre la suma de todos los caminos que llevan a $B$</b>.</p>
 <p>Juega con la animación: cambia las probabilidades a priori y las condicionadas y observa cómo varía la probabilidad a posteriori.</p>
-<div data-w="bayes"></div>
+<div data-w="prueba"></div>
 
 <h3>Cómo reconocer cada tipo de pregunta</h3>
 <div class="tw"><table class="t">
@@ -490,7 +490,7 @@ $$P(a\le X\le b)=\text{área bajo }f\text{ entre }a\text{ y }b$$</div>
 </ul>
 <div class="box def"><b>Regla 68–95–99,7</b> Aproximadamente:
 $P(\mu-\sigma\le X\le\mu+\sigma)\approx0{,}68$; $P(\mu-2\sigma\le X\le\mu+2\sigma)\approx0{,}95$; $P(\mu-3\sigma\le X\le\mu+3\sigma)\approx0{,}997$. Sirve para estimar y para comprobar que un resultado es razonable.</div>
-<div data-w="normal"></div>
+<div data-w="estaturas"></div>
 
 <h3>La normal estándar N(0,1) y su tabla</h3>
 <p>La $N(0,1)$ se denota $Z$. Su tabla da $\Phi(z)=P(Z\le z)$ para $z\ge0$ (área a la izquierda de $z$), con dos decimales: la fila da la unidad y la primera cifra decimal, la columna la segunda cifra. Por ejemplo, $P(Z\le1{,}25)$: fila 1,2 y columna 0,05: $0{,}8944$.</p>

@@ -88,7 +88,7 @@
   // Negrita y cursiva, sin tocar lo que va entre $...$
   // los millares y la unidad no se separan al final de un renglón
   // las fórmulas se apartan antes de buscar negritas y cursivas: así una negrita puede llevar una fórmula dentro
-  const linea = s => { const F = []; return esc(s.replace(/\$\$?[^$]+\$\$?/g, x => `\u0002${F.push(x) - 1}\u0002`)).replace(/(\d) (?=\d{3}(?!\d)|[€%])/g, '$1\u00a0').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>').replace(/([(«¿]?)\u0002(\d+)\u0002([.,;:?!)»%]*)/g, (_, a, i, z) => (a || z) && F[i][1] !== '$' && F[i].replace(/\\[a-z]+|[{}$^_\\ ]/gi, '').length < 18 ? `<span class="nb">${a}${esc(F[i])}${z}</span>` : a + esc(F[i]) + z); }; // el punto y la coma no se separan de su fórmula, si es corta
+  const linea = s => { const F = []; return esc(s.replace(/\$\$?[^$]+\$\$?/g, x => `\u0002${F.push(x) - 1}\u0002`)).replace(/(\d) (?=\d{3}(?!\d)|[€%])/g, '$1\u00a0').replace(/(\S) (?=[?!;:»](?:[\s*.,)]|$))/g, '$1\u00a0').replace(/« /g, '«\u00a0').replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>').replace(/([(«¿]?)\u0002(\d+)\u0002([.,;:?!)»%]*)/g, (_, a, i, z) => (a || z) && F[i][1] !== '$' && F[i].replace(/\\(?:begin|end)\{[a-z]+\}|\\[a-z]+|[{}$^_\\ ]/gi, '').length < 18 ? `<span class="nb">${a}${esc(F[i])}${z}</span>` : a + esc(F[i]) + z); }; // el punto y la coma no se separan de su fórmula, si es corta; ni el «?» del francés, de su palabra
 
   // Parte por un separador con espacios, sin mirar dentro de $...$
   const parte = (s, sep) => { const o = ['']; s.split(/(\$\$?[^$]+\$\$?)/).forEach((x, i) => { if (i % 2) { o[o.length - 1] += x; return; } const p = x.split(sep); o[o.length - 1] += p[0]; o.push(...p.slice(1)); }); return o.map(x => x.trim()); };

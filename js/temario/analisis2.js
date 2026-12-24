@@ -305,7 +305,7 @@ Si en el dominio $(a,b)$ solo hay <b>un</b> punto crítico y $f'$ pasa de $+$ a 
 <li><b>Valor:</b> $V(2)=2\cdot 8^2=128$ dm³.</li>
 </ol>
 <p class="result">Resultado: hay que cortar cuadrados de 2 dm de lado; la caja mide $8\times 8\times 2$ dm y su volumen máximo es 128 dm³ (128 litros).</p></details></div>
-<div data-w="optimization"></div>
+<div data-w="caja"></div>
 
 <h3>Ejemplo 2: la lata cilíndrica</h3>
 <div class="worked"><div class="wt">Ejemplo resuelto 2 · geometría (tipo PAU)</div>
@@ -853,7 +853,7 @@ TOPIC({
 $$S_n=\sum_{i=1}^{n}f(x_i)\,\Delta x.$$
 Cuando $n\to\infty$ las sumas se acercan a un mismo número, que es la integral definida:</p>
 $$\int_a^b f(x)\,dx=\lim_{n\to\infty}\sum_{i=1}^{n}f(x_i)\,\Delta x.$$
-<div data-w="riemann"></div>
+<div data-w="rectangulos"></div>
 <div class="box def"><b>Interpretación geométrica</b>
 Si $f\ge0$ en $[a,b]$, $\int_a^b f(x)\,dx$ es el <b>área</b> del recinto limitado por la gráfica, el eje $OX$ y las rectas $x=a$, $x=b$.<br>
 Si $f$ toma valores negativos, las zonas bajo el eje <b>cuentan en negativo</b>: la integral es un «área con signo». (Por eso para calcular áreas hay que partir la integral, ver el tema de áreas.)</div>
@@ -1008,7 +1008,7 @@ No importa que estén por encima o por debajo del eje $OX$: solo cuenta cuál es
 <li>En cada intervalo entre cortes, decide cuál va encima (evalúa en un punto intermedio).</li>
 <li>Integra «arriba − abajo» en cada intervalo (o integra $f-g$ y toma valor absoluto en cada trozo).</li>
 <li>Suma.</li></ol></div>
-<div data-w="areaBetween" data-o='{"f":"4-x^2","g":"x+2"}'></div>
+<div data-w="entre"></div>
 <div class="worked"><div class="wt">Ejemplo resuelto 2 · parábola y recta (CCSS y Mat II)</div>
 <p>Calcula el área del recinto limitado por la parábola $y=4-x^2$ y la recta $y=x+2$.</p>
 <details class="steps"><summary>Ver resolución paso a paso</summary>

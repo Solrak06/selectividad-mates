@@ -109,9 +109,11 @@
   }
 
   /* ---------- una pregunta en pantalla: se elige, se escribe un número o se completa una frase ---------- */
-  const solu = p => p.o ? p.o[0].t : p.h ? `**${p.h[0]}**` : `$${p.nt.replace(',', '{,}')}$ ${p.u}`;
+  const solu = p => p.o ? p.o[0].t : p.h ? `**${p.h[0]}**` : `$${p.nt.replace(',', '{,}')}$${p.u ? ' ' + p.u : ''}`;
   const numero = s => { const m = s.trim().replace(/\s/g, '').replace('−', '-').replace(',', '.').match(/^(-?[\d.]+)(?:\/(-?[\d.]+))?(?:%|€|º|°)?$/); return m ? (m[2] ? m[1] / m[2] : +m[1]) : NaN; };
   const cerca = (a, b) => Math.abs(a - b) <= Math.max(1e-9, Math.abs(b) * (Number.isInteger(b) && Math.abs(b) < 100 ? .001 : .02));
+  // el dibujo es el propio texto del enunciado: no se escribe dos veces (queda para quien usa lector de pantalla)
+  const yaEsta = (e, d) => { const p = t => N.norm(t).match(/[a-z0-9ñ]+/g) || [], D = new Set(p(d)), E = p(e); return E.length > 5 && E.filter(w => D.has(w)).length / E.length > .85; };
   // o: { uno: un solo intento, pie: qué va abajo a la izquierda, semilla, base/final: pasos de la escena, S: la escena que sigue de la pregunta anterior, boton, alFin(ok, dicho), sigue() }
   function pregunta(C, P, o) {
     const g = P.g, V = P.ver || (g && g.ver), txt = P.q.replace(/\$[^$]+\$/g, 'xxxx').length;
@@ -120,7 +122,7 @@
     C.m.innerHTML = `<div class="haz${V ? ' con' : ''}"><div>${g ? `<p class="enun">${L(g.e)}</p>${P.k && !P.rep ? `<ul class="hechos">${g.pasos.slice(0, P.k).map(p => `<li>${N.TIC}<span><i>${L(p.q)}</i> ${L(solu(p))}</span></li>`).join('')}</ul>` : ''}` : ''}<h2 class="${txt > 90 ? 'larga' : ''}">${q}</h2>${resp}<p class="dice" role="status"></p></div>${V ? '<div class="esc-d" aria-hidden="true"></div>' : `<div class="pj">${pieza(C.id)}</div>`}</div>`;
     C.p.innerHTML = `${o.pie}<button class="btn" data-sig style="margin-left:auto" disabled>${o.boton || 'Siguiente'}</button>`; if (/\$/.test(C.m.textContent)) montar(C.m);
     const di = $('.dice', C.m), pz = $('.pj .pz', C.m), sig = $('[data-sig]', C.p); let S = null, limpio = true, tiros = 0, hecho = false;
-    if (V) { S = ESC.monta($('.esc-d', C.m), V.e, C.m_); if (P.ver || !P.k) S.empieza(o.base); else S.fijo(o.base); } C.fin = () => S && S.quita();
+    if (V) { S = ESC.monta($('.esc-d', C.m), V.e, C.m_); if (g && yaEsta(g.e, $('.esc-d', C.m).textContent)) $('.enun', C.m).classList.add('oculto'); if (P.ver || !P.k) S.empieza(o.base); else S.fijo(o.base); } C.fin = () => S && S.quita();
     const dice = (t, si) => { di.innerHTML = L(t); di.className = 'dice ' + (si ? 'si' : 'no'); if (/\$/.test(di.textContent)) montar(di); if (di.getBoundingClientRect().bottom > innerHeight - 90) di.scrollIntoView({ block: 'nearest', behavior: QUIETO() ? 'auto' : 'smooth' }); };
     // se acabó la pregunta: se enseña la escena entera y se puede seguir
     const acaba = (f, ok, dicho) => { if (hecho) return; hecho = true; if (pz) gesto(pz, ok ? 'salta' : 'no', ok ? 'abierta' : 'triste'); if (S) S.ir(o.final); dice(f, ok); sig.disabled = false; sig.focus({ preventScroll: true }); o.alFin(limpio, dicho); };
@@ -135,7 +137,7 @@
     const Q = X.guias.flatMap(g => g.pasos.map((p, k) => ({ ...p, g, k }))), fin_ = X.escribe ? .8 : 1; let i = 0;
     const pon = () => {
       const P = Q[i], g = P.g, V = P.ver || g.ver, ult = P.k === g.pasos.length - 1, k0 = V ? V.k + (P.ver ? 0 : P.k) : 0; C.avance(1, base + (fin_ - base) * i / Q.length);
-      pregunta(C, P, { semilla: i * 5 + P.q.length + 2, base: k0, final: P.ver || ult ? 99 : k0 + 1, pie: `<span class="muted">Ejercicio, paso ${P.k + 1} de ${g.pasos.length}</span>`, boton: i < Q.length - 1 ? 'Siguiente' : X.escribe ? 'Ahora, por escrito' : 'Ir a la prueba', cola: ult ? ` ${g.fin}` : '', alFin() { C.avance(1, base + (fin_ - base) * (i + 1) / Q.length); }, sigue() { i++; if (i < Q.length) pon(); else if (X.escribe) verEscribe(C, X); else C.ir(2); } });
+      pregunta(C, P, { semilla: i * 5 + P.q.length + 2, base: k0, final: P.ver || ult ? 99 : k0 + 1, pie: `<span class="muted">Paso ${P.k + 1} de ${g.pasos.length}</span>`, boton: i < Q.length - 1 ? 'Siguiente' : X.escribe ? 'Ahora, por escrito' : 'Ir a la prueba', cola: ult ? ` ${g.fin}` : '', alFin() { C.avance(1, base + (fin_ - base) * (i + 1) / Q.length); }, sigue() { i++; if (i < Q.length) pon(); else if (X.escribe) verEscribe(C, X); else C.ir(2); } });
     }; pon();
   }
 

@@ -142,7 +142,7 @@ TOPIC({
 <div class="box def"><b>Existencia del límite</b>$$\lim_{x\to a}f(x)=L\iff\lim_{x\to a^-}f(x)=\lim_{x\to a^+}f(x)=L$$ Si los laterales son distintos (o alguno no existe), el límite <b>no existe</b>.</div>
 <div class="box ex"><b>Ejemplo</b>$f(x)=\frac{|x|}{x}$ vale $-1$ si $x\lt0$ y $1$ si $x\gt0$. Así, $\lim_{x\to0^-}f=-1$ y $\lim_{x\to0^+}f=1$: no existe $\lim_{x\to0}f(x)$.</div>
 <p>Los laterales son imprescindibles en: funciones a trozos (en los puntos de unión), funciones con valor absoluto, cocientes del tipo $\frac{k}{0}$ y extremos del dominio (por ejemplo $\sqrt{x}$ en $0$ solo admite límite por la derecha).</p>
-<div data-w="limits"></div>
+<div data-w="limite"></div>
 
 <h3>Límites en el infinito y álgebra de límites</h3>
 <p>$\lim_{x\to+\infty}f(x)=L$ significa que $f(x)$ se acerca a $L$ cuando $x$ crece sin parar (asíntota horizontal $y=L$). $\lim_{x\to a}f(x)=+\infty$ significa que $f(x)$ crece sin límite cerca de $a$ (asíntota vertical $x=a$).</p>
@@ -563,7 +563,7 @@ TOPIC({
 <h3>Teorema de Bolzano</h3>
 <div class="box def"><b>Teorema de Bolzano</b>Si $f$ es <b>continua en $[a,b]$</b> y $f(a)$ y $f(b)$ tienen <b>signos opuestos</b> ($f(a)\cdot f(b)\lt0$), entonces existe al menos un $c\in(a,b)$ tal que $f(c)=0$.</div>
 <p><b>Interpretación:</b> si una curva continua empieza por debajo del eje $OX$ y termina por encima (o al revés), tiene que cruzar el eje al menos una vez. El teorema garantiza la <b>existencia</b>, pero no dice cuántas raíces hay ni dónde están exactamente. Mueve los extremos del intervalo para ver cuándo se cumple:</p>
-<div data-w="bolzano"></div>
+<div data-w="raiz"></div>
 <div class="box warn"><b>Hipótesis imprescindibles</b>Sin continuidad falla: $f(x)=\frac1x$ cumple $f(-1)\lt0\lt f(1)$ y nunca vale $0$. Y el teorema no es un «si y solo si»: $x^2-1$ en $[-2,2]$ tiene dos raíces aunque $f(-2)$ y $f(2)$ tengan el mismo signo.</div>
 
 <div class="worked"><div class="wt">Ejemplo resuelto · existencia de una raíz</div>

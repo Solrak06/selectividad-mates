@@ -44,7 +44,7 @@ El elemento $a_{ij}$ está en la <b>fila $i$</b> y la <b>columna $j$</b> (primer
 $$c_{ij}=a_{i1}b_{1j}+a_{i2}b_{2j}+\dots+a_{in}b_{nj}=(\text{fila } i \text{ de } A)\cdot(\text{columna } j \text{ de } B).$$
 Solo existe si el <b>nº de columnas de $A$ = nº de filas de $B$</b>: $\;(m\times \boxed{n})\cdot(\boxed{n}\times p)=m\times p$.</div>
 <p>La idea es «<b>fila por columna</b>»: recorres la fila $i$ de $A$ y la columna $j$ de $B$ a la vez, multiplicas parejas y sumas. Mira la animación: cada casilla del resultado nace de una fila y una columna.</p>
-<div data-w="matmul"></div>
+<div data-w="producto"></div>
 <div class="worked"><div class="wt">Ejemplo resuelto · producto en los dos órdenes</div>
 <p>Sean $A=\begin{pmatrix}1&2&0\\-1&3&1\end{pmatrix}$ y $B=\begin{pmatrix}2&1\\0&-1\\3&4\end{pmatrix}$. Calcula, si es posible, $AB$ y $BA$.</p>
 <details class="steps"><summary>Ver resolución paso a paso</summary>
@@ -241,7 +241,7 @@ TOPIC({
 $$\begin{vmatrix}a&b\\c&d\end{vmatrix}=ad-bc$$
 <p>Para orden 3 se usa la <b>regla de Sarrus</b>: tres productos «en la dirección de la diagonal principal» con signo $+$ y tres «en la dirección de la secundaria» con signo $-$:</p>
 $$\begin{vmatrix}a_{11}&a_{12}&a_{13}\\a_{21}&a_{22}&a_{23}\\a_{31}&a_{32}&a_{33}\end{vmatrix}=a_{11}a_{22}a_{33}+a_{12}a_{23}a_{31}+a_{13}a_{21}a_{32}-a_{13}a_{22}a_{31}-a_{11}a_{23}a_{32}-a_{12}a_{21}a_{33}$$
-<div data-w="sarrus"></div>
+<div data-w="diagonales"></div>
 <div class="box ex"><b>Ejemplo</b> $\begin{vmatrix}1&2&-1\\3&0&2\\1&1&4\end{vmatrix}=(0+4-3)-(0+2+24)=1-26=-25.$<br>Positivos: $1\cdot0\cdot4=0$, $2\cdot2\cdot1=4$, $(-1)\cdot3\cdot1=-3$. Negativos: $(-1)\cdot0\cdot1=0$, $1\cdot2\cdot1=2$, $2\cdot3\cdot4=24$.</div>
 <div class="box tip"><b>Truco</b> Escribe primero los tres términos positivos, súmalos; luego los tres negativos entre paréntesis, súmalos, y resta. Así cometes muchos menos fallos de signo.</div>
 
