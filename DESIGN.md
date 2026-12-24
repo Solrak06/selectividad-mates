@@ -1,6 +1,6 @@
 # Diseño: «Piezas»
 
-Cada materia es un personaje de color plano, dibujado en código (`js/piezas.js`), que se pone de pie sobre una línea, mira al puntero y reacciona a lo que haces. El estudio va por sesiones de tres etapas. Dirección elegida el 22 de diciembre de 2026 entre tres; todo sale de variables CSS en `css/styles.css`.
+Cada materia es un personaje de color plano, dibujado en código (`js/piezas.js`), que se pone de pie sobre una línea, mira al puntero y reacciona a lo que haces. El estudio va por sesiones de cuatro etapas. Dirección elegida el 22 de diciembre de 2026 entre tres; todo sale de variables CSS en `css/styles.css`.
 
 ## Sistema
 
@@ -18,15 +18,22 @@ Cada materia es un personaje de color plano, dibujado en código (`js/piezas.js`
 - **Espacios** en múltiplos de 4. **Radios**: 14 en controles, 20 y 32 en superficies.
 - **Movimiento** de la interfaz: una curva, `cubic-bezier(.2,.7,.2,1)`, de 0,15 a 0,7 s. Al pulsar, las fichas se hunden 4 px. Con «reducir movimiento» no se anima nada.
 - **Gesto de firma**: el personaje de la materia. Aparece uno grande por pantalla y nunca de relleno. Cada uno tiene nombre, y detrás lleva el mundo de su materia en dos tintes planos (`js/decorado.js`), que sube del suelo a su turno.
+- **Cómo es un personaje**: cuerpo en dos tonos planos (la misma silueta corrida hacia la luz sobre su sombra), un detalle de su materia, mejillas, botas y dos brazos. Los gestos son ángulos de los brazos y una cara, no dibujos nuevos: saluda al empezar, enseña el dibujo de un apartado nuevo, piensa en la pregunta, celebra al terminar y deja caer los brazos si fallas. El vídeo de Universalis usa los mismos (`herramientas/video-universalis/assets/piezas.js` es una copia).
 - **La línea del suelo** es la barra de progreso: el personaje está de pie sobre ella y se llena a medida que avanzas. Lo mismo hace el índice de una materia y la guarda de una lección.
 
 ## La sesión
 
-Tres etapas. **Míralo**: láminas animadas que avanzan solas, con voz si se pide; «Más a fondo» cambia el resumen por la explicación larga con su ejemplo (en móvil, junto al título, para que se vea siempre). A mitad de la explicación, una pregunta en pantalla propia pide aplicar lo que se acaba de ver. **Practica**: un juego, un laboratorio o un ejercicio guiado; cada opción explica su fallo. Los juegos son cuatro y ninguno es una lista de botones: una escalera por la que sube el personaje, piezas que encajan de dos en dos, una carta que se lanza a su caja y el dibujo de la lección con los nombres en blanco. **Prueba**: las preguntas de la lección seguidas, una de ellas para contestar por escrito y comparar con las claves, con nota «N de M», «Repetir las falladas» y lo que hay que repasar. Fondo del tinte de la materia, sin menú y con una sola acción a la derecha.
+Cuatro etapas. **Míralo**: láminas animadas que avanzan solas, con voz si se pide. La letra crece hasta llenar su hueco (de 19 a 30 px). Cada apartado acaba con un ejemplo, que dice el personaje en su bocadillo; las fracciones van ahí a tamaño normal. La última lámina, «Lo que te llevas», junta los dibujos de la lección en pequeño, y cada uno lleva a su apartado; debajo, dónde más se falla. Mientras la lección carga ya se ven su título y su personaje, en el mismo sitio.
+
+En Míralo, «Más a fondo» cambia el resumen por la explicación larga con su ejemplo (en móvil, junto al título, para que se vea siempre). A mitad de la explicación, una pregunta en pantalla propia pide aplicar lo que se acaba de ver. **Practica**: un juego, un laboratorio o un ejercicio guiado; cada opción explica su fallo. Los juegos son cuatro y ninguno es una lista de botones: una escalera por la que sube el personaje, piezas que encajan de dos en dos, una carta que se lanza a su caja y el dibujo de la lección con los nombres en blanco. **Ejercicios**: de los que caen, con la solución explicada paso a paso se acierte o no. Hay casos con datos, textos con errores que hay que cazar, frases verdaderas o falsas y, en ciencias, problemas con números nuevos cada vez. Al fallar se enseña el dibujo del apartado que más se le parece. **Prueba**: las preguntas de la lección seguidas, una de ellas para contestar por escrito y comparar con las claves, con nota «N de M», «Repetir las falladas» y lo que hay que repasar. Fondo del tinte de la materia, sin menú y con una sola acción a la derecha.
 
 ## El temario
 
 La portada de una materia es un índice numerado por bloques, no tarjetas: título y una línea que da ganas de entrar. Ningún bloque se come a los demás (de 2 a 8 lecciones) y ninguna lección pasa de 6 apartados. Cada bloque tiene su prueba, con la mejor nota a la vista. Los apuntes llevan resumen, explicación, ejemplo y error típico a la izquierda y la escena a la derecha; impresos, las respuestas salen abiertas.
+
+## Preguntar
+
+El panel lo abre el personaje de la materia en la que estás, con los apartados de la lección que tienes delante como primeras preguntas. Al empezar a hablar sube a la cabecera, piensa mientras busca y, si no lo sabe, lo dice. Un apartado se contesta con su resumen, su explicación a fondo y su ejemplo.
 
 ## Los laboratorios
 
@@ -69,7 +76,7 @@ El dibujo que acompaña a cada apartado (y a muchas preguntas). Se explica con e
 - Las soluciones de examen se destapan renglón a renglón; el original se respeta. En el móvil cada renglón ancho sigue en la línea de abajo, nunca se encoge hasta no leerse. El que no se puede partir (una integral grande) se arrastra de lado.
 - Los gráficos leen `--ana`, `--geo`, `--ok`… Siempre en `#rrggbb`.
 - Textos en frase normal, sin exclamaciones, sin emojis y sin prometer nada que no esté.
-- La presentación de Universalis usa la interfaz real y las piezas, en la página y en el vídeo. El vídeo no arranca solo con sonido y la página se entiende sin verlo. **Nunca la imagen del profesor.**
+- La presentación de Universalis usa la interfaz real y las piezas, en la página y en el vídeo. La primera pantalla dice qué es desde el principio: las piezas y los papeles sueltos («Ondas, jueves», «¿Qué nota me falta?») caen, y al poner orden los papeles entran en la ventana. El vídeo no arranca solo con sonido y la página se entiende sin verlo. **Nunca la imagen del profesor.**
 - La presentación de Laboratorio IA es el tapete verde del programa, a sangre y con su cuadrícula. Firma: lo que la rata aprende se extiende en amarillo desde la bandera hacia atrás, y su camino sale en naranja. Las dos demostraciones de debajo son claras también de noche.
 - La web entera se comprueba además en tableta (820 × 1180), en pantalla ancha (2560 × 1300) y en oscuro: son las que más se olvidan.
 - La portada de cada lección enseña al personaje en su mundo, sobre un suelo que llega al borde. El texto no pasa de 640 px y nunca pisa el dibujo.

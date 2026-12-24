@@ -49,11 +49,12 @@
   const genera = (g, sem) => { const o = GEN[g](azar(sem), es, ll); return { k: 'caso', g, e: o.e, P: o.o ? { q: o.q, o: o.o.map((x, i) => ({ t: x[0], f: x[1] || '', ok: !i })) } : { q: o.q, n: o.n, nt: es(o.n, o.c).replace(/\{,\}/g, ','), u: o.u || '', f: '' }, s: o.s, clave: o.clave }; };
   EJER.genera = genera;
 
-  /* ---------- el apartado de la lección que más se parece a un ejercicio: su dibujo acompaña a la solución ---------- */
+  /* ---------- el apartado de la lección que más se parece a un ejercicio, por sus palabras (y, con menos peso, las de su explicación a fondo): su dibujo acompaña a la solución ---------- */
   const palabras = s => new Set((N.norm(s.replace(/\$[^$]+\$/g, ' ').replace(/<[^>]+>/g, ' ')).match(/[a-zñ]{4,}/g) || []).map(w => w.slice(0, 7)));
+  const afondo = (id, t) => { for (const m in window.FONDOS || {}) { const a = (FONDOS[m][id] || {})[FONDO.clave(t)]; if (a) return a.p.join(' '); } return ''; };
   function apartado(X, txt) {
-    const T = palabras(txt); let mejor = -1, top = 0; const S = X.secciones || [], frec = {}; const P = S.map(s => { const c = palabras(s.html), t = palabras(s.titulo || ''); new Set([...c, ...t]).forEach(w => { frec[w] = (frec[w] || 0) + 1; }); return [c, t]; });
-    S.forEach((s, i) => { if (!SESION.escenaDe(s).e) return; let n = 0; T.forEach(w => { if (P[i][0].has(w)) n += 1 / frec[w]; if (P[i][1].has(w)) n += 1.5 / frec[w]; }); if (n > top) { top = n; mejor = i; } }); return mejor;
+    const T = palabras(txt); let mejor = -1, top = 0; const S = X.secciones || [], frec = {}; const P = S.map(s => { const c = palabras(s.html), t = palabras(s.titulo || ''), h = palabras(afondo(X.id, s.titulo)); new Set([...c, ...t, ...h]).forEach(w => { frec[w] = (frec[w] || 0) + 1; }); return [c, t, h]; });
+    S.forEach((s, i) => { if (!SESION.escenaDe(s).e) return; let n = 0; T.forEach(w => { if (P[i][0].has(w)) n += 1 / frec[w]; if (P[i][1].has(w)) n += 1.5 / frec[w]; if (P[i][2].has(w)) n += .6 / frec[w]; }); if (n > top) { top = n; mejor = i; } }); return mejor;
   }
   EJER.apartado = apartado;
   const texto = E => E.k === 'caso' ? [E.e, E.P.q, ...E.s, E.clave].join(' ') : E.k === 'caza' ? E.t.map(x => typeof x === 'string' ? x : x.ok || x.b + ' ' + x.p).join(' ') : E.f.map(f => f.t + ' ' + f.p).join(' ');
