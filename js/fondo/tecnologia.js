@@ -19,6 +19,7 @@ Juntando las tres fórmulas sale la que más se usa en los problemas: $\Delta L=
 ## Dureza: dejar huella
 En la norma, una dureza Brinell se escribe con todos sus datos, por ejemplo 180 HB 10/3000/30: valor 180, bola de 10 mm, 3000 kp de carga durante 30 segundos.
 Vickers sirve para piezas finas y materiales muy duros, porque la pirámide de diamante deja una huella pequeñísima. Rockwell es el más rápido: la máquina da el número directamente.
+ej: Bola de 10 mm, 3000 kp y huella de 4 mm de diámetro: $S=13{,}1$ mm² y $HB=3000/13{,}1\approx229$.
 ## Resiliencia: aguantar un golpe
 La energía que falta entre la altura de salida $H$ y la de llegada $h$ es la que se ha tragado la probeta. Un material frágil absorbe poca: el péndulo sube casi hasta donde estaba.
 El frío vuelve frágiles a muchos aceros. Se vio con barcos que se partían en aguas heladas.
@@ -30,6 +31,7 @@ ej: Dobla un clip varias veces por el mismo sitio. No hace falta fuerza: se part
 ## Los cuatro ensayos, juntos
 Relaciona siempre ensayo, propiedad y aparato. Tracción: resistencia y elasticidad. Dureza: resistencia a la huella. Charpy: tenacidad. Fatiga: aguante a cargas repetidas.
 Los ensayos no destructivos, como las radiografías o los ultrasonidos, buscan grietas sin romper la pieza.
+ej: A la biela de un motor le importa la fatiga: se mueve millones de veces. A un casco, el choque. A una broca, la dureza.
 
 # aceros-fases
 ## Endurecer el acero
@@ -37,7 +39,7 @@ Lo que cambia es la estructura interna. Al calentar, el acero se transforma en a
 ej: Un cuchillo se templa y luego se reviene. Un engranaje se cementa: superficie dura para no desgastarse y corazón tenaz para no partirse.
 ## Diagrama de fases: ¿sólido o líquido?
 En la zona de dos fases dibuja una horizontal a la temperatura que te dan. El corte con cada línea dice la composición de cada fase; los trozos de la horizontal, cuánta hay de cada una.
-ej: Aleación al 40 %, sólido al 60 % y líquido al 30 %. Fracción de líquido: $(60-40)/(60-30)=0{,}67$. Hay un 67 % de líquido.
+ej: Aleación con un 40 % de níquel, sólido con un 60 % y líquido con un 30 %. Fracción de líquido: $(60-40)/(60-30)=0{,}67$. Hay un 67 % de líquido.
 ## Acero o fundición: el carbono
 El acero más blando, con menos de 0,2 % de carbono, se dobla y se suelda bien: chapas y perfiles. Con un 0,8 % ya sirve para muelles y herramientas. La fundición es frágil, pero funde a menor temperatura y rellena bien los moldes.
 Añadir cromo y níquel da acero inoxidable.
@@ -47,6 +49,7 @@ ej: Un radiador antiguo o una tapa de alcantarilla: fundición. Una viga: acero.
 ## Cinco maneras de sufrir
 Primero mira hacia dónde van las fuerzas. Las dos tiran hacia fuera, tracción; empujan hacia dentro, compresión. Una barra larga y fina comprimida se dobla de lado antes de aplastarse: es el pandeo.
 En una viga que se flexiona, la parte de arriba se comprime y la de abajo se estira. Por eso el acero del hormigón armado va abajo.
+ej: Escurrir una bayeta es torsión; cortar papel con tijeras, cortante; colgarte de una barra, tracción en los brazos.
 ## Por qué se ven tantos triángulos
 Es la única figura de barras que es rígida por sí misma. Una estructura de triángulos se llama celosía, y sus barras trabajan solo a tracción o a compresión.
 ej: Mueve una estantería sin fondo: se tumba hacia un lado. Atornilla una diagonal y se acaba el problema.
@@ -67,6 +70,7 @@ ej: Momentos en A: $12\cdot1=R_B\cdot4$, así que $R_B=3$ kN. Vertical: $R_A=12-
 ## ¿Se puede resolver con tres ecuaciones?
 Contar reacciones basta en las vigas. Viga con apoyo fijo y móvil, tres: isostática. Empotrada en los dos extremos, seis: hiperestática. Con menos de tres se mueve: es un mecanismo.
 Las hiperestáticas aguantan mejor si algo falla, pero sufren más con los cambios de temperatura.
+ej: Una viga con apoyo fijo y móvil es isostática. Ponle otro apoyo en el centro: cuatro reacciones, hiperestática.
 
 # cortante-flector
 ## Lo que sufre por dentro
@@ -115,6 +119,7 @@ ej: Con COP 4, para dar 8 kWh de calor paga 2 kWh de electricidad. El radiador p
 ## Las tres máquinas ideales
 Antes de escribir una fórmula, decide qué quieres y qué pagas. Motor: quieres $W$ y pagas $Q_c$. Nevera: quieres $Q_f$ y pagas $W$. Bomba: quieres $Q_c$ y pagas $W$.
 Con las temperaturas en kelvin, los tres límites salen de la misma idea de Carnot.
+ej: Entre 300 K y 250 K: el motor rinde como mucho un 16,7 %, la nevera llega a COP 5 y la bomba, a COP 6.
 
 # neumatica
 ## Presión: fuerza en cada centímetro
@@ -127,6 +132,7 @@ ej: Se usa para sujetar piezas, expulsarlas o cortar: trabajos en un solo sentid
 ## Un cilindro de doble efecto
 Mientras una cámara se llena, la otra tiene que vaciarse. Por eso hace falta una válvula con dos salidas al cilindro, una 4/2 o una 5/2.
 Regulando el aire que sale, no el que entra, el movimiento es más suave.
+ej: La puerta de un autobús: el aire la abre y el aire la cierra. Con simple efecto, la cerraría un muelle.
 ## Empuja más de lo que tira
 La diferencia es el área del vástago. El rendimiento $\eta$ descuenta los rozamientos: suele estar entre 0,8 y 0,95. Cuida las unidades: pascales con metros cuadrados, o N/mm² con milímetros cuadrados.
 ej: $D=50$ mm, $d=20$ mm y 6 bar, sin pérdidas. Avance: $0{,}6\cdot1963=1178$ N. Retroceso: $0{,}6\cdot1649=990$ N.
@@ -141,6 +147,7 @@ ej: Abrir una puerta desde dentro o desde fuera: válvula selectora, basta con u
 ## El camino del aire
 Cada elemento lleva número. Los cilindros, 1.0 y 2.0; la válvula que los gobierna, 1.1; las que dan la orden, 1.2 y 1.3. Las líneas continuas llevan el aire de trabajo; las de trazos, el de mando.
 En el examen describe el ciclo en frases cortas: qué se pulsa, qué válvula cambia, qué cilindro se mueve.
+ej: «Pulso 1.2, la válvula 1.1 cambia, entra aire por detrás del pistón y el cilindro 1.0 avanza.» Un ciclo, una frase.
 
 # hidraulica
 ## La prensa: multiplicar la fuerza
@@ -179,6 +186,7 @@ ej: $V=230$ V, $I=10$ A, $\cos\varphi=0{,}8$. $S=2300$ VA, $P=1840$ W y $Q=1380$
 ## El factor de potencia
 Con un factor bajo, para la misma potencia útil circula más corriente: los cables se calientan más y la compañía cobra un recargo.
 El condensador que hace falta se calcula con $C=\dfrac{P(\tan\varphi_1-\tan\varphi_2)}{2\pi f\,V^2}$, y se pone en paralelo con el motor.
+ej: 2300 W a 230 V: con $\cos\varphi=1$ pasan 10 A; con 0,5, pasan 20 A. El mismo trabajo con el doble de corriente.
 
 # control-digital
 ## Tres preguntas básicas
@@ -201,8 +209,10 @@ ej: La fila $A=1$, $B=0$, $C=1$ da el producto $A\,\overline B\,C$.
 ## Karnaugh: juntar los unos
 Cada grupo tiene que ser rectangular y lo más grande posible. Los valores de las casillas van en el orden 00, 01, 11, 10, para que entre vecinas cambie una sola variable.
 Un grupo de 2 quita una variable; uno de 4, dos; uno de 8, tres.
+ej: Unos en las casillas $AB\overline{C}$ y $ABC$: la $C$ cambia de una a otra y desaparece. Queda $AB$.
 ## Los bordes también se tocan
 Antes de cerrar un grupo pequeño, comprueba si puede crecer por el otro lado del mapa. Si en el enunciado hay combinaciones que nunca ocurren, se marcan con una X y puedes usarlas como 1 si te conviene.
+ej: Con cuatro variables, las esquinas se juntan en $\overline{B}\,\overline{D}$: cuatro términos largos quedan en uno de dos letras.
 ## De la función a las puertas
 Coloca las variables en vertical a la izquierda, saca las negadas con una NOT y dibuja un producto por fila. Al terminar, prueba una fila de la tabla siguiendo los cables.
 ej: $S=AC+AB$ necesita dos AND y una OR. Sacando factor común, $S=A(B+C)$: una OR y una AND.
@@ -243,6 +253,7 @@ ej: Al aparcar: P, frenas según lo que falta; D, frenas más si te acercas muy 
 # estabilidad
 ## Estable: vuelve a la calma
 Lo contrario es un micrófono delante de su propio altavoz: el sonido entra, se amplifica, vuelve a entrar y acaba en un pitido. Estable no quiere decir rápido: puede tardar mucho en calmarse.
+ej: Un columpio, tras un empujón, acaba quieto abajo: estable. Un lápiz de pie sobre su punta se cae al menor roce: inestable.
 ## Los polos lo dicen
 Con $M=G/(1+GH)$, la ecuación característica es $1+GH=0$, y sus soluciones son los polos. En el dibujo, el eje vertical es la frontera. Justo encima, el sistema oscila sin parar.
 ej: $s^2+3s+2=0$ da $s=-1$ y $s=-2$: los dos a la izquierda, estable.
@@ -254,12 +265,14 @@ ej: La fila de $s^1$ es $\dfrac{2\cdot3-K}{2}$. Para que sea positiva, $K<6$; y 
 ## Reglas escritas o reglas aprendidas
 La diferencia es quién escribe la regla. Conviene el programa clásico cuando la regla se conoce, como calcular un impuesto, y el aprendizaje cuando nadie sabe escribirla, como distinguir un gato de un perro.
 La IA generativa va un paso más allá: produce textos o imágenes nuevos a partir de los patrones que ha aprendido. Puede inventarse datos con mucha seguridad.
+ej: «Si el correo dice PREMIO, a la basura» es una regla escrita. Un filtro que aprende de lo que tú marcas saca las suyas.
 ## Aprender es fallar menos
 Lo que mide los fallos se llama función de error, y mover la línea «un poco» en la buena dirección es ajustar los parámetros. Cuantos más ejemplos y más variados, mejor queda la línea.
 ej: Un filtro de correo basura se entrena con miles de mensajes marcados como basura o no.
 ## Una red neuronal
 Las capas de en medio se llaman ocultas; si hay muchas, se habla de aprendizaje profundo. Las primeras capas detectan bordes, las siguientes formas y las últimas, cosas enteras.
 La respuesta «gato, 92 %» no es una certeza: es la opción que mejor encaja con lo que ha visto.
+ej: Entran 1 y 3, con pesos 0,5 y 0,2: $1\cdot0{,}5+3\cdot0{,}2=1{,}1$. Esa suma decide cuánto se activa la neurona.
 ## Aprender de memoria no es aprender
 Para detectarlo se separan los datos: unos para entrenar y otros para probar. Si acierta mucho en los primeros y poco en los segundos, hay sobreajuste. Se arregla con más datos o con un modelo más sencillo.
 ej: Es quien se aprende las respuestas del examen del año pasado y suspende el de este.
@@ -271,6 +284,7 @@ ej: Diagnosticar con radiografías ya etiquetadas; agrupar clientes parecidos; a
 ## El sesgo entra por los ejemplos
 No hace falta mala intención. Si en el pasado se contrató sobre todo a hombres, un programa que aprenda de esos datos repetirá la costumbre. Se combate revisando los datos, probando con grupos distintos y dejando la decisión final a una persona.
 La Unión Europea aprobó en 2024 una ley que clasifica los sistemas de IA según su riesgo.
+ej: Un detector de manchas de la piel entrenado casi solo con pieles claras falla más en las oscuras: le faltaban ejemplos.
 ## Datos masivos: las cinco V
 No basta con tener muchos datos. Si no son fiables o no contestan una pregunta, solo ocupan sitio. En el examen, acompaña cada V con un ejemplo.
 ej: Una ciudad mide el tráfico: millones de datos, cada segundo, de cámaras y móviles, con errores que filtrar y con un fin, regular los semáforos.
@@ -285,9 +299,11 @@ ej: Te leen los mensajes, falla la primera. Te cambian una nota, la segunda. La 
 ## Cuatro ataques
 Phishing: engaño para que des tus datos. Ransomware: cifra tus archivos y pide rescate. Denegación de servicio: miles de equipos saturan una web. Malware: cualquier programa dañino.
 Defensas básicas: contraseñas distintas, verificación en dos pasos, actualizar y tener copias de seguridad.
+ej: «Su paquete está retenido, pague 1,99 €», desde un número desconocido: prisa, un enlace y tu tarjeta. Es phishing.
 ## Cifrar un mensaje
 En el simétrico, la misma clave cierra y abre: rápido, pero hay que pasársela a la otra persona. En el asimétrico hay dos: la pública cierra y solo la privada abre. Las webs usan el segundo para acordar la clave del primero.
 Que haya candado no dice que la web sea honrada, solo que nadie lee por el camino.
+ej: Si cada letra avanza tres puestos, SOL se convierte en VRÑ. Solo hay 26 claves que probar: se rompe en un minuto.
 ## Objetos conectados
 Suele tener cuatro piezas: sensor, conexión, un lugar donde se guardan y analizan los datos y una aplicación. Conviene cambiar la contraseña de fábrica: es lo primero que prueba quien ataca.
 ej: Contenedores que avisan cuando están llenos: el camión solo va donde hace falta.
@@ -299,6 +315,7 @@ ej: «Los alumnos dejan luces encendidas». Investigar cuánto se gasta, propone
 ## Entregar poco a poco
 Se trabaja en ciclos de una a cuatro semanas. Hay una lista de tareas ordenada por importancia, una reunión corta cada día y, al final, se enseña lo hecho y se decide qué cambiar.
 Conviene cuando no se sabe bien qué quiere el usuario. Para construir un puente, el método clásico sigue siendo mejor.
+ej: Una app para pedir cita médica: primer *sprint*, pedirla; segundo, cancelarla; tercero, el recordatorio. Cada uno se prueba.
 ## El tablero Kanban
 Lo importante es limitar cuántas tareas puede haber a la vez en la columna de en medio. Si se llena, no se empieza otra: se ayuda a terminar.
 ej: Por hacer, haciendo, hecho. Con pósits en una pared ya funciona.
@@ -310,9 +327,11 @@ ej: En una bombilla pesa más el uso. En un móvil, la fabricación.
 ## Las preguntas que hay que hacerle a un móvil
 Preguntas que puedes copiar para cualquier objeto: de dónde salen sus materiales, quién lo ha hecho y en qué condiciones, cuánta energía gasta, si se puede abrir y arreglar, y dónde acaba.
 En Europa crece el «derecho a reparar»: obligar a vender piezas de recambio durante años.
+ej: Unos auriculares sin cable: litio de una mina, batería pegada, dos o tres años de uso y al cajón. Falla el poder abrirlos.
 ## Un ejemplo: eléctrico o gasolina
 El punto en que empieza a compensar depende de cómo se genere la electricidad: con renovables llega antes. Por eso dos estudios serios pueden dar números distintos.
 Es buen modelo de respuesta: ventajas, inconvenientes, de qué depende y conclusión.
+ej: Con números inventados: si fabricarlo emite 5 toneladas más y ahorra 1,2 cada 10 000 km, compensa hacia los 42 000 km.
 
 # circular
 ## De la línea al círculo
@@ -321,6 +340,7 @@ ej: Botella de vidrio que se rellena: reutilizar. La misma botella fundida para 
 ## De dónde sale la energía
 Ninguna es perfecta. El sol y el viento no siempre están, y piden almacenamiento. La hidráulica se regula bien, pero inunda valles. La nuclear es constante, pero deja residuos durante miles de años. El gas emite, aunque menos que el carbón.
 Por eso se habla de mezcla de fuentes, no de una sola.
+ej: Una noche de invierno sin viento no hay sol ni aerogeneradores: cubren el gasto el agua embalsada, la nuclear y el gas.
 ## Hecho para durar poco
 Hay una tercera, la obsolescencia técnica: aparece algo mejor de verdad. No todo lo que dura poco es un engaño.
 ej: Una impresora con un contador que la bloquea: programada. Cambiar de móvil por el color: percibida.

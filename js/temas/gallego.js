@@ -557,8 +557,8 @@ pre: Na *Odisea*, Penélope agarda na casa. Que cambia Xohana Torres? | Que tam�
 - Cada ano dedícase a unha persoa.
 ! Dar títulos sen dicir que achegan: unha liña de cada obra vale máis ca cinco nomes.
 > O temario concreto cambia cada curso: consulta as lecturas da túa convocatoria.
-clasifica: Que corrente? | Vangarda: Manuel Antonio, Amado Carballo ; Grupo Nós: Otero Pedrayo, Risco, Castelao ; Poesía social: Celso Emilio Ferreiro
-parejas: De quen é? | Follas novas = Rosalía de Castro ; Sempre en Galiza = Castelao ; A esmorga = Eduardo Blanco Amor ; Merlín e familia = Álvaro Cunqueiro ; De catro a catro = Manuel Antonio
+clasifica: De que época? | Posguerra: Cunqueiro, Blanco Amor, Celso Emilio Ferreiro ; Desde os sesenta: Nova Narrativa, Xohana Torres, Manuel Rivas
+parejas: De quen é? | A esmorga = Eduardo Blanco Amor ; Merlín e familia = Álvaro Cunqueiro ; Longa noite de pedra = Celso Emilio Ferreiro ; A lingua das bolboretas = Manuel Rivas ; Cantares gallegos = Rosalía de Castro
 escribe: Explica a narrativa galega desde a posguerra ata hoxe. | Fole, Cunqueiro e Blanco Amor: popular, fantástica e realista ; Nova Narrativa Galega, desde os sesenta: técnicas novas; Méndez Ferrín ; Hoxe: Rivas, *O lapis do carpinteiro*, e moitas autoras ; O 17 de maio, Día das Letras Galegas, por *Cantares gallegos*
 * Que fai Penélope no poema de Xohana Torres? | navega ela tamén => Dálle a volta ao mito. | tece e agarda => É a versión antiga. | morre no mar => O poema é unha saída.
 * Quen escribiu *A esmorga*? | Eduardo Blanco Amor => Vinte e catro horas de tres homes. | Álvaro Cunqueiro => Escribiu *Merlín e familia*. | Xohana Torres => Cambiou o mito de Penélope.

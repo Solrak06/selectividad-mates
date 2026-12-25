@@ -70,7 +70,7 @@ Para distinguirlas en un dibujo busca, por este orden: pared gruesa, cloroplasto
 ej: Una lechuga mustia recupera la firmeza en agua: las vacuolas se llenan y empujan la pared.
 ## La célula procariota
 Partes que se nombran: pared de peptidoglucano, membrana, citoplasma, ribosomas, nucleoide y, en algunas, cápsula, flagelo y pili. Según la pared son grampositivas, moradas al teñirlas, o gramnegativas, rosas.
-ej: Muchos antibióticos atacan la pared o los ribosomas 70S: nuestras células no los tienen y no sufren daño.
+ej: Muchos antibióticos atacan la pared o los ribosomas 70S: el citoplasma de nuestras células no tiene ni una cosa ni otra.
 ## Una bacteria que se quedó a vivir
 La membrana de dentro sería la de la bacteria, y la de fuera, la de la célula que la engulló. Por eso son dos. En el examen, con tres pruebas bien explicadas basta.
 ej: Las mitocondrias las heredas casi solo de tu madre, porque vienen en el óvulo. Con su ADN se siguen linajes familiares.
@@ -166,6 +166,7 @@ ej: Tras dos copias, de cuatro moléculas, dos conservan una hebra original y do
 ## Por qué una hebra se copia a trozos
 Imagina que solo sabes pintar una carretera hacia delante y te toca ir abriendo camino hacia atrás: pintas un trozo, retrocedes, pintas otro. Cada trozo necesita su propio cebador.
 En el dibujo, fíjate en los extremos 5′ y 3′ antes de decidir cuál es la adelantada.
+ej: En una bacteria, cada trozo tiene entre 1000 y 2000 nucleótidos; en tus células, entre 100 y 200.
 
 # expresion
 ## Transcribir: copiar un gen a ARN
@@ -204,7 +205,7 @@ Tipos: físicos, como la luz ultravioleta y los rayos X; químicos, como el humo
 ej: Una quemadura solar es ADN dañado en la piel. La crema de protección evita justo eso.
 ## Cuáles se heredan
 Dos palabras: somáticas, en el cuerpo; germinales, en la línea de los gametos. Las primeras pueden provocar un cáncer, pero desaparecen con la persona.
-ej: Un mechón blanco de nacimiento puede ser una mutación somática: solo la llevan las células de esa zona.
+ej: La naranja *navel*, sin pepitas, nació de una mutación en una sola rama. Se multiplica con injertos, no con semillas.
 
 # evolucion
 ## De la mutación a la evolución
@@ -269,6 +270,7 @@ ej: El herpes labial hace algo parecido: se queda dormido en una neurona y reapa
 ## El VIH va al revés
 Ciclo: se une al linfocito, entra, pasa su ARN a ADN, se mete en el genoma y desde allí fabrica copias. Los tratamientos frenan justo sus enzimas. No lo eliminan, pero lo dejan en niveles tan bajos que no se transmite.
 Tener VIH no es tener sida: el sida es la fase final, sin tratamiento.
+ej: El AZT, primer fármaco contra el VIH (1987), se cuela en el ADN que fabrica la transcriptasa inversa y le impide seguir.
 
 # bacterias
 ## Cómo se reproducen las bacterias
@@ -321,6 +323,7 @@ ej: Truco: B, de médula ósea (*bone*); T, de timo. Contra una bacteria en la s
 ## Un anticuerpo de cerca
 La parte variable cambia de un anticuerpo a otro; la constante dice de qué clase es. Cada Y agarra dos antígenos a la vez, uno con cada brazo.
 IgM es la primera que aparece en una infección; IgG, la que queda después. Por eso un análisis puede decir si la infección es reciente.
+ej: Análisis de toxoplasmosis: con IgG y sin IgM, la pasaste hace tiempo. Con IgM, puede ser reciente.
 
 # vacunas
 ## La memoria

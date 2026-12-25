@@ -92,7 +92,7 @@ pre: *Ils sont parties* tiene un fallo. ¿Cuál? | La terminación => *Ils* es m
 - Salvo si el **complemento directo va delante**. ^2
 - *Les lettres que j'ai écrit**es***: femenino plural. ^3
 ! Escribir *j'ai allé*: los verbos de ir y venir llevan *être*.
-> Compréhension écrite, transformaciones y production écrite.
+> Completar con el tiempo que toca, o pasar una frase del presente al pasado.
 clasifica: ¿Être o avoir en passé composé? | Être: aller, venir, naître, se lever ; Avoir: manger, voir, finir, parler
 escribe: Racontez votre dernier week-end en 60 mots. | *Passé composé* para lo que pasó: *je suis allé(e), j'ai vu* ; *Imparfait* para la escena: *il faisait beau* ; Con *être*, el participio concuerda: *elles sont parties* ; Usas *d'abord, ensuite, enfin*
 * *Hier, il ___ quand je suis sorti.* | pleuvait => El imperfecto describe la escena. | a plu => Contaría un hecho terminado. | pleut => Es presente.
@@ -441,6 +441,7 @@ escribe: Donnez la famille de *protéger* et le contraire de *possible*, *heureu
 ? ¿Qué significa *poser un lapin à quelqu'un*? :: Darle plantón: no ir a la cita.
 ? ¿Qué significa *avoir le cafard* en francés? :: Estar triste, desanimado.
 ? ¿Qué prefijo francés hace el contrario de *possible*? :: *Im-*: *impossible*.
+? ¿Qué género tienen los nombres franceses en *-tion*? :: Femenino: *la pollution, la solution*.
 guia: Te piden el contrario de *« Les prix **ont augmenté** »*.
 ver: barras prix | Avant 40 ; *Après 70 ^0
 paso: ¿Qué significa *augmenter*? | subir => El precio es más alto. | aguantar => No se parece en sentido. | bajar => Es lo contrario.
@@ -483,7 +484,7 @@ escribe: « Faut-il interdire les écrans avant 12 ans ? » Donnez votre avis en
 ? ¿Qué significa *une ordonnance* en francés? :: Una receta médica.
 ? ¿Cómo se dice «separar la basura» en francés? :: *Trier les déchets*.
 ? ¿Cómo se dice «me duele la cabeza» en francés? :: *J'ai mal à la tête*.
-? ¿Qué género tienen los nombres franceses en *-tion*? :: Femenino: *la pollution, la solution*.
+? ¿Qué significa *un stage* en francés? :: Unas prácticas en una empresa.
 ? ¿Qué significa *gaspiller* en francés? :: Malgastar: *gaspiller l'eau, l'énergie*.
 
 # rediger | Un texte d'opinion | Vocabulaire et rédaction

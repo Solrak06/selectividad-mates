@@ -1,0 +1,12 @@
+c_, d_ = symbols('c d'); A = Matrix([[a, b], [0, a + b]]); B = Matrix([[c_, d_], [0, c_ + d_]]); AB = A * B
+ok('1.27.5', cero(AB[0, 0] + AB[0, 1] - AB[1, 1]), cero(A.inv()[0, 0] + A.inv()[0, 1] - A.inv()[1, 1]), {(s[a], s[b]) for s in solve(list(A**2 - A), [a, b], dict=True)} == {(0, 0), (0, 1), (1, 0), (1, -1)})
+n1 = V(1, 0, 1).cross(V(0, -1, 1)); n2 = V(1, 0, 1).cross(n1)
+ok('2.27.5', list(n1) == [1, -1, -1], list(n2) == [1, 2, -1], n1.dot(V(0, 1, 0)) + 1 == 0, n1.dot(V(0, 0, 1)) + 1 == 0, n2.dot(V(0, 1, 0)) - 2 == 0, set(solve(Abs(3 + 3*t) - 3, t)) == {0, -2})
+p_ = 3 + 3*sin(pi/8*(t - 12)); ok('3.27.9', cero(integrate(p_, (t, 8, 20)) - 36 - 24/pi), p_.subs(t, 16) == 6, diff(p_, t).subs(t, 12) > 0, diff(p_, t).subs(t, 18) < 0, cerca(36 + 24/pi, 43.64, 1e-3))
+f = (x**2 - 1)/(3*x - 6); ok('3.27.10', limit(f/x, x, oo) == q(1, 3), limit(f - x/3, x, oo) == q(2, 3), cero(integrate(sin(pi*u), (u, 0, 1))/2 + integrate(sin(pi*u), (u, 0, 3))/2 - 2/pi))
+s_ = q(4, 100)*q(95, 100) + q(96, 100)*q(5, 1000); v = q(38, 1000)/s_; ok('4.10.4', cerca(s_, .0428), cerca(v, .8879), cerca(1 - (1 - v)**2, .9874))
+ok('2.27.3', D([1, 2, -6], [3, 3, 1], [-4, -5, 5]) == 0, V(4, 3, 0).cross(V(3, 3, 1)).norm() == sqrt(34), V(1, 2, -6).dot(V(3, 3, 1)) == 3, cerca(sqrt(q(34, 19)), 1.34, 3e-3), cerca(3/sqrt(779), .107, 6e-4), [0 - 0 + 3, 0] == [3, 0])
+ok('1.27.3', solve([6*x + 3*y + z - 63, 2*y - x, x + y - 4*z], [x, y, z]) == {x: 8, y: 4, z: 3})
+g = x**2 - 6*x + 5; ok('3.27.5', integrate(-g, (x, 3, 5)) == q(16, 3), integrate(g, (x, 5, 6)) == q(7, 3), -g.subs(x, 3) == 4)
+ok('3.27.6', set(solve((b - 1)**2 - 4, b)) == {3, -1}, limit(sqrt(x**2 + 3*x) - x, x, oo) == q(3, 2), limit((exp(3*x) - 1)/log(1 + 2*x), x, 0) == q(3, 2))
+p_ = q(175, 1000); ok('4.10.2', q(75, 100) - q(4, 10) + q(15, 100) == q(1, 2), cerca(bi(10, p_, 0), .1461), cerca(bi(10, p_, 1), .3098), cerca(bi(10, p_, 0) + bi(10, p_, 1), .4559, 1.1e-4), cerca(Fi((19.5 - 35)/float(sqrt(200*p_*(1 - p_)))), .0019, 2e-4))

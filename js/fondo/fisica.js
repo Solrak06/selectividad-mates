@@ -45,7 +45,7 @@ ej: Para ponerlo en órbita: $\Delta E=GMm\left(\dfrac1R-\dfrac1{2r}\right)$.
 ## Escapar del todo
 No depende de la masa ni de la dirección en que lo lances. En la Tierra son unos 11,2 km/s; en la Luna, 2,4. Por eso la Luna no retiene atmósfera.
 Es justo $\sqrt2$ veces la velocidad de una órbita rasante.
-ej: Un satélite geoestacionario está a unos 35 800 km de altura, sobre el ecuador, y tarda un día. Desde el suelo parece quieto: por eso las antenas no se mueven.
+ej: De Júpiter habría que salir a unos 60 km/s. De un asteroide de un kilómetro podrías irte de un salto.
 
 # cosmologia
 ## La vida de una estrella
@@ -59,11 +59,13 @@ ej: $R_s=\dfrac{2\cdot6{,}67\cdot10^{-11}\cdot2\cdot10^{30}}{(3\cdot10^8)^2}\app
 ## Un universo que se expande
 Imagina un bizcocho con pasas que sube en el horno: cada pasa ve alejarse a las demás, y más deprisa a las que están más lejos. $H_0$ ronda los 70 km/s por cada megapársec.
 Al revés, $1/H_0$ da una idea de la edad del universo: unos 14 000 millones de años.
+ej: Una galaxia a 100 megapársecs se aleja a $v=70\cdot100=7000$ km/s. Otra a 200, al doble.
 ## Cómo lo sabemos: el corrimiento al rojo
 Cada elemento absorbe unos colores concretos, como un código de barras. Si el código aparece entero, pero desplazado hacia el rojo, la fuente se aleja; si se desplaza hacia el azul, se acerca.
 ej: Andrómeda está corrida al azul: es de las pocas que vienen hacia nosotros.
 ## Las pruebas del Big Bang
 Tres pruebas, tres frases: las galaxias se alejan, hay un fondo de microondas a unos 2,7 K y el universo tiene un 75 % de hidrógeno y un 25 % de helio, justo lo que se calcula para sus primeros minutos.
+ej: Penzias y Wilson encontraron el fondo de microondas en 1965 sin buscarlo: creían que era un ruido de su antena.
 ## Lo que no se ve
 Con la ley de órbitas, $v=\sqrt{GM/r}$: lejos del centro, la velocidad tendría que bajar. Vera Rubin midió en los años setenta que no baja, y eso delata masa que no vemos.
 ej: Se estima que lo que vemos es un 5 % del total; la materia oscura, un 27 %, y la energía oscura, un 68 %.
@@ -89,14 +91,16 @@ ej: Carga puntual, esfera de radio $r$: $E\cdot4\pi r^2=Q/\varepsilon_0$. Sale o
 ## Lo que da Gauss
 En un conductor las cargas pueden moverse; si hubiera campo dentro, se moverían hasta anularlo. Es la jaula de Faraday: dentro de un coche estás a salvo de un rayo.
 Que el campo sea cero no significa que el potencial lo sea: dentro es constante e igual al de la superficie.
+ej: Esfera metálica de 10 cm de radio con 1 nC: a 30 cm del centro, $E=\dfrac{9\cdot10^9\cdot10^{-9}}{0{,}3^2}=100$ N/C. Dentro, cero.
 ## En qué se parece al gravitatorio
 Cambia $G$ por $K$ y masas por cargas, y tienes las mismas fórmulas. Diferencias que se piden: la eléctrica atrae y repele, depende del medio y es mucho más intensa; la gravitatoria solo atrae y es la misma en cualquier medio.
-ej: El electrón acelerado con 200 V sale a unos $8{,}4\cdot10^6$ m/s, casi un 3 % de la velocidad de la luz.
+ej: Un electrón entre dos placas cae como una piedra en el suelo: campo uniforme y aceleración constante.
 
 # campo-magnetico
 ## Empuja de lado
 Para la dirección usa la mano derecha: los dedos van de $\vec v$ hacia $\vec B$ y el pulgar marca la fuerza sobre una carga positiva. Si es negativa, al revés. Si $\vec v$ y $\vec B$ son paralelos, la fuerza es cero.
 En los dibujos, un punto es un campo que sale del papel, y una cruz, uno que entra.
+ej: Un electrón a $10^6$ m/s, perpendicular a un campo de 0,1 T: $F=1{,}6\cdot10^{-19}\cdot10^6\cdot0{,}1=1{,}6\cdot10^{-14}$ N.
 ## El radio y el tiempo de una vuelta
 Si entra perpendicular, gira en círculo. Si entra inclinada, hace una hélice: la parte paralela sigue recta y la perpendicular gira.
 ej: Por $R=mv/(|q|B)$ se separan isótopos: a la misma velocidad y carga, el más pesado hace un círculo más grande. Es el espectrómetro de masas.
@@ -166,6 +170,7 @@ ej: Para que un péndulo tarde el doble hay que alargarlo cuatro veces.
 ## Avanza la forma, no la cuerda
 Una onda transporta energía, no materia. Según si necesitan medio: mecánicas (sonido, olas, cuerda, terremotos) y electromagnéticas (luz, radio), que viajan también por el vacío.
 Las transversales se pueden polarizar, hacer que vibren en un solo plano; las longitudinales, no. Así se sabe que la luz es transversal.
+ej: En la ola de un estadio, cada persona se levanta y se sienta en su sitio; lo que da la vuelta es la forma.
 ## Las medidas de una onda
 Se distinguen porque unas se miden mirando una foto de la cuerda ($\lambda$, $A$) y otras mirando un punto en el tiempo ($T$, $f$).
 ej: Olas que llegan cada 5 s y con 20 m entre crestas: $v=20/5=4$ m/s.
@@ -221,6 +226,7 @@ De menos a más frecuencia: radio, microondas, infrarrojo, visible, ultravioleta
 ej: Luz verde de 550 nm: $f=3\cdot10^8/5{,}5\cdot10^{-7}\approx5{,}5\cdot10^{14}$ Hz.
 ## ¿Onda o partícula?
 Cada modelo explica unas cosas. Como onda: interferencia, difracción, polarización. Como partícula: efecto fotoeléctrico. No es que sea las dos a la vez en un mismo experimento: se comporta de una forma u otra según lo que midas.
+ej: Un láser que pasa por dos rendijas da franjas: onda. Luz ultravioleta que arranca electrones de un metal: partícula.
 ## Más lenta dentro de las cosas
 El índice no tiene unidades y nunca es menor que 1 en estos problemas. Vacío y aire, 1; agua, 1,33; vidrio, alrededor de 1,5; diamante, 2,42.
 ej: En el agua, la luz va a $3\cdot10^8/1{,}33\approx2{,}26\cdot10^8$ m/s. La luz roja de 700 nm pasa a medir 526 nm, pero sigue viéndose roja.
@@ -235,6 +241,7 @@ ej: Vidrio de índice 1,5 al aire: $\text{sen}\,L=1/1{,}5$ y $L\approx41{,}8°$.
 ## El prisma separa los colores
 Cuanto menor es la longitud de onda, mayor es el índice del vidrio y más se desvía. El arcoíris es lo mismo con gotas de agua: refracción al entrar, reflexión dentro y otra refracción al salir.
 En los problemas de prisma, el ángulo interior cumple $r_1+r_2=A$, siendo $A$ el del vértice.
+ej: Un vidrio con $n=1{,}51$ para el rojo y $1{,}53$ para el violeta. Si la luz entra a $45^\circ$, siguen a $27{,}9^\circ$ y a $27{,}5^\circ$.
 ## La lámina devuelve el rayo paralelo
 Se demuestra aplicando Snell dos veces: el ángulo de dentro es el mismo en las dos caras, porque son paralelas. Lo que se desplaza el rayo depende del grosor.
 ej: Desplazamiento lateral: $d=\dfrac{e\,\text{sen}(i-r)}{\cos r}$, con $e$ el grosor de la lámina.
@@ -260,6 +267,7 @@ ej: Una persona miope que ve bien solo hasta 50 cm necesita que lo lejano parezc
 ## Otros defectos
 El astigmatismo se corrige con lentes cilíndricas: ve borroso en una dirección y nítido en otra. La presbicia es la vista cansada: a partir de los cuarenta y tantos hay que alejar el libro. Se corrige con convergentes para leer.
 Una persona puede tener miopía y presbicia a la vez: de ahí las gafas progresivas.
+ej: Mira con un solo ojo un dibujo con radios como los de una rueda: si unos se ven negros y otros grises, puede haber astigmatismo.
 ## Espejos
 En el cóncavo pasa lo mismo que en la convergente: según dónde pongas el objeto cambia la imagen. En el convexo, siempre es virtual, derecha y menor: se usa en los cruces de calles, porque abarca mucho.
 ej: Un espejo de maquillaje es cóncavo, con tu cara entre el foco y el espejo: virtual y aumentada.
@@ -284,7 +292,7 @@ De Broglie lo propuso en 1924 y se comprobó tres años después con electrones 
 ej: Un electrón a $10^6$ m/s: $\lambda\approx0{,}73$ nm, del tamaño de unos átomos. Una pelota de 0,1 kg a 10 m/s: unos $7\cdot10^{-34}$ m.
 ## No se puede saber todo
 Heisenberg lo formuló en 1927. Por eso un electrón no tiene órbita, sino un orbital: una zona donde es probable encontrarlo. En objetos grandes la indeterminación existe, pero es ridícula.
-ej: Luz de 400 nm sobre un metal de 2 eV: cada fotón trae unos 3,1 eV, así que sí hay emisión, con 1,1 eV.
+ej: Si sabes dónde está un electrón con un margen de 0,1 nm, su velocidad queda borrosa en unos 580 km/s.
 
 # relatividad
 ## La luz no se suma
@@ -295,7 +303,7 @@ No es que el reloj se estropee: todo en la nave va más lento visto desde fuera,
 ej: A $0{,}6c$, $\gamma=1{,}25$: 8 años en la nave son 10 en la Tierra. Los GPS corrigen sus relojes por esto.
 ## Cuánto se nota
 Valores que ayudan a comprobar: $0{,}6c\rightarrow1{,}25$; $0{,}8c\rightarrow1{,}67$; $0{,}99c\rightarrow7{,}1$. Si te sale menor que 1, hay un error.
-ej: En un avión a 900 km/h, $\gamma$ es 1,0000000000003: tras un vuelo has envejecido unas milmillonésimas de segundo menos.
+ej: En un avión a 900 km/h, $\gamma$ es 1,0000000000003: en diez horas de vuelo, la velocidad atrasa tu reloj unas 12 milmillonésimas de segundo.
 
 # masa-energia
 ## El espacio se encoge
@@ -329,6 +337,7 @@ ej: 80 mg con periodo de 8 días: a los 24 días han pasado 3, y quedan 10 mg.
 ## Partir un núcleo
 Si cada fisión provoca más de una, la reacción se dispara: es la bomba. Si provoca justo una, se mantiene: es la central. Las barras de control absorben los neutrones que sobran, y el agua los frena para que acierten más.
 El calor calienta agua, el vapor mueve una turbina y ahí ya es como cualquier otra central.
+ej: $^{235}\mathrm{U}+n\rightarrow{}^{141}\mathrm{Ba}+{}^{92}\mathrm{Kr}+3n$. Cuenta protones y neutrones: 236 a cada lado.
 ## Para qué sirve
 Junto a cada uso, su precio: residuos que duran miles de años, dosis que hay que vigilar y riesgo de accidentes. Los residuos se guardan aislados según su actividad.
 ej: Si en un hueso queda la cuarta parte del carbono-14, han pasado dos periodos: unos 11 460 años.
@@ -343,13 +352,14 @@ ej: *uud*: $\frac23+\frac23-\frac13=1$. *udd*: $\frac23-\frac13-\frac13=0$.
 ## La familia completa
 Hay seis quarks (*u, d, c, s, t, b*) y seis leptones (electrón, muon, tau y sus tres neutrinos). Los neutrinos casi no interactúan: miles de millones te atraviesan cada segundo.
 Falta un tercer grupo, los bosones, que transmiten las fuerzas.
+ej: El muon pesa unas 200 veces más que el electrón y dura dos millonésimas de segundo. Llueven del cielo sin parar.
 ## Hadrones: de tres o de dos
 Todos los hadrones tienen carga entera, nunca con decimales. Los mesones viven poquísimo. De los bariones, solo el protón es estable por su cuenta; el neutrón suelto dura unos quince minutos.
 ej: Pion positivo: *u* con anti-*d*. Carga, $\frac23+\frac13=+1$.
 
 # interacciones
 ## Las cuatro fuerzas
-Cada fuerza tiene su mensajero: gluones, la fuerte; fotón, la electromagnética; W y Z, la débil. El de la gravedad, el gravitón, no se ha detectado. Fuerte y débil solo actúan dentro del núcleo.
+Cada fuerza tiene su mensajero: gluones, la fuerte; fotón, la electromagnética; W y Z, la débil. El de la gravedad, el gravitón, no se ha detectado. La fuerte y la débil solo se notan a distancias del tamaño de un núcleo o menores.
 ej: Un imán pequeño levanta un clip contra toda la gravedad de la Tierra: así de floja es la gravedad.
 ## Materia y antimateria
 Dirac predijo el positrón en 1928 y se encontró cuatro años después. Se fabrica y se usa: en una tomografía PET, el paciente recibe una sustancia que emite positrones, y los fotones de la aniquilación dibujan la imagen.

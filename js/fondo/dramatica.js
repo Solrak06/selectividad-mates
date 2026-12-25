@@ -50,7 +50,7 @@ La *hamartia* no es un pecado, sino un error de juicio. Suele ir unida a la *hyb
 ej: Edipo maldice al asesino del rey sin saber que se está maldiciendo a sí mismo.
 ## Las cuatro piezas de la caída
 *Hybris* (exceso), *hamartia* (error), *anagnórisis* (descubrimiento) y *catarsis* (purificación). A veces se añade la *peripecia*, el giro de la fortuna.
-Son términos de Aristóteles y siguen sirviendo para analizar películas. Lo importante es saber quién vive cada uno: los tres primeros, el héroe; la catarsis, el público.
+Casi todos son términos de Aristóteles, y siguen sirviendo para analizar películas. Lo importante es saber quién vive cada uno: los tres primeros, el héroe; la catarsis, el público.
 ej: Cuando Edipo comprende quién es, anagnórisis. Cuando tú sales del teatro temblando, catarsis.
 ## Dos mil quinientos años en siete personajes
 La historia del teatro va cambiando de motor: el destino en Grecia, la ambición en Shakespeare, el honor en Calderón, la sociedad en Ibsen, el vacío en Beckett.

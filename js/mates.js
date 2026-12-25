@@ -1,4 +1,4 @@
-/* Matemáticas: exámenes de Madrid resueltos (Musat), práctica por bloques, problema suelto y tablas.
+/* Matemáticas: exámenes de Madrid resueltos, práctica por bloques, problema suelto y tablas. El enunciado y la solución salen de data/pau (ENUN y EXPL, que lee js/pau.js).
    Conserva las claves de guardado de la primera versión: exam:*, pf:*, progress. */
 (function () {
   'use strict';
@@ -13,35 +13,16 @@
     const l = [...m.values()]; l.forEach(e => { e.probs.sort((a, b) => (a.o || 'Z').localeCompare(b.o || 'Z') || (s === 'mat' ? ORD[a.b] - ORD[b.b] : 0) || a.id.localeCompare(b.id, undefined, { numeric: true })); e.opts = [...new Set(e.probs.map(p => p.o).filter(Boolean))].sort(); });
     return l.sort((a, b) => b.y - a.y || conv(a.c) - conv(b.c) || a.c.localeCompare(b.c));
   }
-  async function datos() { await cargar('problemas'); if (byId) return; byId = {}; for (const s of ['mat', 'cs']) for (const p of DATA[s]) { p.sd = p.s; p.s = s; byId[s + ':' + p.id] = p; } EX = { mat: agrupa('mat'), cs: agrupa('cs') }; }
+  async function datos() { await cargar('problemas'); if (byId) return; byId = {}; for (const s of ['mat', 'cs']) for (const p of DATA[s]) { const k = s + ':' + p.id; p.s = s; p.t = PAU.llano(k); byId[k] = p; } EX = { mat: agrupa('mat'), cs: agrupa('cs') }; }
 
   const gk = p => p.s + ':' + p.id, pts = p => p.p || 2.5, rotulo = e => `${e.c} ${e.y}`;
-  const src = (p, k) => `data/img/${p.s}/${p.id.replace(/\./g, '_')}${k}.webp`;
-  // En pantallas estrechas la hoja se recoloca: cada renglón ancho sigue en la línea de abajo (data/movil-*.js dice por dónde partir). 480 px de la hoja llenan la pantalla
-  function hoja(p, k, alt) {
-    const m = innerWidth < 620 && window.MOVIL && MOVIL[p.s] && MOVIL[p.s][p.id + k], d = k === 's' ? p.sd : p[k]; if (!m || !d) return ''; const izq = Math.min(...m.split(/[ _]/).map(l => parseInt(l.slice(2, 4), 36))); let y = 0;
-    const linea = l => {
-      const [h, x0, x1, ...c] = l.match(/../g).map(x => parseInt(x, 36)), X = [x0, ...c, x1], w = X.slice(1).map((x, i) => x - X[i] + 2), larga = h < 175 && Math.max(...w) > 530, pad = Math.min(x0 - izq, Math.max(0, 480 - Math.max(...w))), y0 = y; y += h;
-      return `<div${larga ? ' class="larga" tabindex="0" role="img" aria-label="Renglón ancho: se desplaza de lado"' : ''} style="padding-left:${(pad / 4.8).toFixed(2)}%">${w.map((a, i) => `<i style="width:${Math.min(larga ? 200 : 100, a / (480 - pad) * 100).toFixed(2)}%;aspect-ratio:${a}/${h};background-size:${(d[0] / a * 100).toFixed(2)}% ${(d[1] / h * 100).toFixed(2)}%;background-position:${(Math.max(0, X[i] - 1) / Math.max(1, d[0] - a) * 100).toFixed(2)}% ${(y0 / Math.max(1, d[1] - h) * 100).toFixed(2)}%"></i>`).join('')}</div>`;
-    };
-    return `<div class="hoja" role="group" aria-label="${esc(alt)}" style="--hoja:url(${new URL(src(p, k), document.baseURI)})">${m.split(' ').map(r => `<div class="ren">${r.split('_').map(linea).join('')}</div>`).join('')}</div>`;
-  }
-  const img = (p, k, alt) => { const d = k === 's' ? p.sd : p[k]; return hoja(p, k, alt) || (d ? `<div class="lam"><img class="st" loading="lazy" src="${src(p, k)}" width="${d[0]}" height="${d[1]}" style="width:${Math.round(d[0] * .82)}px" alt="${esc(alt)}"></div>` : '<p class="muted">Este problema no tiene imagen.</p>'); };
-  const dim = p => p.sd || null; // medidas de la solución; p.s pasa a ser la materia
+  const enun = p => `<div class="enu-p">${ENUN[gk(p)]}</div>`;
   const enlaceTema = (s, id) => { const t = tema(s, id); return t ? `<a href="${ruta(s, id)}">${esc(t.titulo)}</a>` : ''; };
   // Problemas de examen que tocan un tema, los más nuevos primero
   // Título de un problema en una lista: sin la coletilla común ni «a) (2 puntos)»
-  // Resumen legible: el texto sale del PDF y las fórmulas llegan rotas, así que se corta antes de la primera y se añade lo que pide el primer apartado que se lea bien
-  const hasta = (s, r) => { const i = s.search(r); if (i < 0) return s.trim(); const m = s.slice(0, i).match(/^[^]*[a-záéíóúñü]{3,}(?=[^a-záéíóúñü]|$)/i); return m ? m[0].trim() : ''; };
-  const resumen = p => {
-    if (p.r_) return p.r_; const t = p.t.replace(/^Responda (únicamente )?a (la|un[ao] de l[ao]s dos) (pregunta|preguntas|apartados) siguientes?:?\s*(a\)? o b\)?)?[\s:.]*(ne )?/i, '').replace(/^a\)\s*(\([\d.,]+ puntos?\)\.?\s*)?/, '') || p.t;
-    const [e, ...A] = t.split(/\s[a-e]\)\s*(?:\([\d.,+]+\s*puntos?\)\.?\s*)?/), ini = hasta(e, /[=≡Å∫]|\sZ\s|\(\s?[−\d]*[xyz]\s?[+−]/), rota = ini.length < e.trim().length - 3; if (!rota && ini.length > 60) return (p.r_ = t);
-    const q = [...A, (e.slice(ini.length).match(/\b(?:hall|háll|calc|cálc|encontr|obten|averigu|escrib|determin|resolv|represent)[a-zé]+ [^]*/i) || [''])[0]].map(a => hasta(a, /[=≡Å∫∩∪|]|\s?l[ií]m\s|\b[A-Za-z]\d|\sZ\s|\s[−+]\s?\d/)).find(a => a.split(' ').length > 3) || ''; if (ini.length < 12 && !q) { const c = tema(p.s, GUIAS.classify(p)[0]); return (p.r_ = c ? `${c.titulo}: el enunciado es casi todo fórmulas` : 'Enunciado con fórmulas'); } return (p.r_ = `${ini.replace(/(\s+(se pide|definida por|definida|tal(es)? que|tal(es)?|donde|y|de|es|por|con|que|la|el|si))*[\s:,;.]*$/i, '')}${q || rota ? '…' : '.'}${q ? ` ${q[0].toUpperCase()}${q.slice(1).replace(/[\s,;:.]+$/, '')}` : ''}`);
-  };
-  const relacionados = (s, id) => { const t = tema(s, id); return t ? DATA[s].filter(p => p.b === t.b && ((EXPL[gk(p)]?.teoria || []).includes(id) || GUIAS.classify(p).includes(id))).sort((a, b) => b.y - a.y) : []; };
+  const resumen = p => p.r_ || (p.r_ = PAU.titulo(gk(p)));
+  const relacionados = (s, id) => { const t = tema(s, id); return t ? DATA[s].filter(p => p.b === t.b && EXPL[gk(p)].teoria.includes(id)).sort((a, b) => b.y - a.y) : []; };
 
-  // La hoja escaneada queda a mano cuando la solución animada es la explicación escrita
-  const escaneada = (p, alt) => EXPL[gk(p)] && p.sd ? `<details class="sol"><summary>La resolución de Isaac Musat</summary>${img(p, 's', alt)}</details>` : '';
   const botones = (attr, g) => `<div class="grade" ${attr} role="group" aria-label="Cómo te ha salido"><span class="muted">¿Cómo te ha salido?</span>${NOTA.map((t, i) => `<button class="g${i}" aria-pressed="${g === i}" data-g="${i}">${t}</button>`).join('')}</div>`;
   const pon = (box, b) => $$('button', box).forEach(x => x.setAttribute('aria-pressed', x === b));
   const nada = () => { app.innerHTML = '<h1>Eso no está aquí</h1><p><a href="#/">Volver al inicio</a></p>'; };
@@ -67,10 +48,10 @@
       app.innerHTML = `${migas}<div class="barra-ex"><h1>${esc(rotulo(e))}</h1>${cor ? `<span class="reloj" data-reloj role="timer">${T(MIN * 60 - van())}</span><button class="enlace" data-pausa>${st.t0 ? 'Pausar' : 'Seguir'}</button><button class="btn peq" data-fin>Entregar</button>` : `<button class="enlace" data-otra>Repetir</button>`}</div>${opts()}
         ${cor ? '' : `<div class="resultado">${resumenNota()}</div>`}
         ${ps.map((p, i) => `<article class="prob" id="p-${p.id.replace(/\./g, '_')}"><header class="hcab"><span>${i + 1}. ${NOMB[p.b]}${p.o ? `, opción ${p.o}` : ''}</span><label class="hecho"><input type="checkbox" data-att="${p.id}" ${st.att[p.id] !== false ? 'checked' : ''}> Lo hago</label><span>${String(pts(p)).replace('.', ',')} puntos</span></header>
-          ${img(p, 'e', `Enunciado del problema ${i + 1}: ${p.t.slice(0, 300)}`)}
-          ${cor ? `<label class="nota-txt">Tu resultado<textarea data-nt="${p.id}" rows="2">${esc(st.notes[p.id] || '')}</textarea></label>` : `${st.notes[p.id] ? `<p class="mi-nota">Escribiste: ${esc(st.notes[p.id])}</p>` : ''}<div class="fila"><button class="btn peq" data-sol="${p.id}">Ver la solución paso a paso</button></div>${escaneada(p, 'Solución del problema ' + (i + 1))}${botones(`data-eg="${p.id}"`, st.grades[p.id])}`}</article>`).join('')}
+          ${enun(p)}
+          ${cor ? `<label class="nota-txt">Tu resultado<textarea data-nt="${p.id}" rows="2">${esc(st.notes[p.id] || '')}</textarea></label>` : `${st.notes[p.id] ? `<p class="mi-nota">Escribiste: ${esc(st.notes[p.id])}</p>` : ''}<div class="fila"><button class="btn peq" data-sol="${p.id}">Ver la solución paso a paso</button></div>${botones(`data-eg="${p.id}"`, st.grades[p.id])}`}</article>`).join('')}
         ${cor ? '<div class="fila"><button class="btn" data-fin>Entregar y corregir</button></div>' : ''}`;
-      ata(); if (!cor) N.montar(app);
+      ata(); N.montar(app);
       $$('[data-sol]').forEach(b => { b.onclick = () => { const d = document.createElement('div'); b.parentElement.replaceWith(d); SOL.para(); SOL.monta(d, byId[s + ':' + b.dataset.sol]); }; });
       $$('[data-att]').forEach(c => c.onchange = () => { st.att[c.dataset.att] = c.checked; guarda(); if (!cor) { const y = scrollY; pinta(); scrollTo(0, y); } }); $$('[data-nt]').forEach(t => t.oninput = () => { st.notes[t.dataset.nt] = t.value; guarda(); });
       $$('[data-eg]').forEach(b => b.onclick = ev => { const x = ev.target.closest('[data-g]'); if (!x) return; const id = b.dataset.eg, g = +x.dataset.g; st.grades[id] = g; prog.grades[s + ':' + id] = g; guardaProg(); guarda(); pon(b, x); en('.resultado').innerHTML = resumenNota(); ataNota(); });
@@ -85,14 +66,14 @@
 
   /* ---------- práctica ---------- */
   function practica(s, bk) { if (bk && !TEMARIO[s].blocks.some(b => b.key === bk)) bk = '';
-    const f = Object.assign({ b: '', y: '', st: '', q: '', page: 0 }, bk ? { b: bk } : store.get('pf:' + s, {})), años = [...new Set(DATA[s].map(p => p.y))].sort((a, b) => b - a), PER = 30; let L = [];
+    const f = Object.assign({ b: '', y: '', st: '', q: '', page: 0 }, bk ? { b: bk } : store.get('pf:' + s, {})); if (f.st === 'expl') f.st = ''; const años = [...new Set(DATA[s].map(p => p.y))].sort((a, b) => b - a), PER = 30; let L = [];
     const o = (v, t) => `<option value="${v}">${t}</option>`;
     app.innerHTML = `<div class="cabm practica"><div><p class="migas"><a href="${ruta(s)}">${esc(materia(s).corto)}</a></p><h1>Problemas</h1>
-      <div class="filtros"><label>Bloque<select data-f="b">${o('', 'Todos')}${TEMARIO[s].blocks.map(b => o(b.key, b.name)).join('')}</select></label><label>Año<select data-f="y">${o('', 'Todos')}${años.map(y => o(y, y)).join('')}</select></label><label>Estado<select data-f="st">${o('', 'Todos')}${o('new', 'Sin hacer')}${o('bad', 'Mal o a medias')}${o('ok', 'Bien')}${o('expl', 'Con explicación paso a paso')}</select></label><label class="crece">Buscar<input data-f="q" type="search" placeholder="asíntota, plano, Bayes"></label></div></div><div class="mundo">${DECO(s)}${PIEZAS.pieza(s)}</div><i class="raya"></i></div>
+      <div class="filtros"><label>Bloque<select data-f="b">${o('', 'Todos')}${TEMARIO[s].blocks.map(b => o(b.key, b.name)).join('')}</select></label><label>Año<select data-f="y">${o('', 'Todos')}${años.map(y => o(y, y)).join('')}</select></label><label>Estado<select data-f="st">${o('', 'Todos')}${o('new', 'Sin hacer')}${o('bad', 'Mal o a medias')}${o('ok', 'Bien')}</select></label><label class="crece">Buscar<input data-f="q" type="search" placeholder="asíntota, plano, Bayes"></label></div></div><div class="mundo">${DECO(s)}${PIEZAS.pieza(s)}</div><i class="raya"></i></div>
       <p class="fila"><span class="muted" data-n role="status"></span><button class="enlace" data-azar>Uno al azar</button></p><ul class="indice doble" data-l></ul><p class="fila" data-pg></p>`;
     $$('[data-f]').forEach(i => { i.value = f[i.dataset.f]; i.addEventListener(i.tagName === 'INPUT' ? 'input' : 'change', () => { f[i.dataset.f] = i.value; f.page = 0; pinta(); }); });
     function pinta() {
-      store.set('pf:' + s, f); const q = norm(f.q); L = DATA[s].filter(p => { const g = prog.grades[gk(p)]; return (!f.b || p.b === f.b) && (!f.y || +f.y === p.y) && (!f.st || (f.st === 'expl' ? EXPL[gk(p)] : f.st === 'new' ? g === undefined : f.st === 'ok' ? g === 2 : g === 0 || g === 1)) && (!q || norm(`${p.t} ${p.c} ${p.y}`).includes(q)); }).sort((a, b) => b.y - a.y || a.id.localeCompare(b.id, undefined, { numeric: true }));
+      store.set('pf:' + s, f); const q = norm(f.q); L = DATA[s].filter(p => { const g = prog.grades[gk(p)]; return (!f.b || p.b === f.b) && (!f.y || +f.y === p.y) && (!f.st || (f.st === 'new' ? g === undefined : f.st === 'ok' ? g === 2 : g === 0 || g === 1)) && (!q || norm(`${p.t} ${p.c} ${p.y}`).includes(q)); }).sort((a, b) => b.y - a.y || a.id.localeCompare(b.id, undefined, { numeric: true }));
       const n = Math.ceil(L.length / PER); f.page = Math.min(f.page, Math.max(0, n - 1)); en('[data-n]').textContent = L.length === 1 ? '1 problema' : `${L.length} problemas`;
       en('[data-l]').innerHTML = L.slice(f.page * PER, (f.page + 1) * PER).map(p => { const g = prog.grades[gk(p)]; return `<li><a href="#/${s}/problema/${p.id}"><span class="corta">${esc(resumen(p))}</span><i></i><em>${g === undefined ? '' : `<b class="g${g}">${NOTA[g]}</b> `}${esc(p.c)} ${p.y}</em></a></li>`; }).join('') || '<li class="muted">Ningún problema coincide. Quita algún filtro.</li>';
       en('[data-pg]').innerHTML = n > 1 ? `<button class="enlace" data-p="-1" ${f.page ? '' : 'disabled'}>Anteriores</button><span class="muted">${f.page + 1} de ${n}</span><button class="enlace" data-p="1" ${f.page < n - 1 ? '' : 'disabled'}>Siguientes</button>` : ''; $$('[data-p]').forEach(b => b.onclick = () => { f.page += +b.dataset.p; pinta(); scrollTo(0, 0); });
@@ -103,10 +84,10 @@
   function problema(s, id) {
     const p = byId[s + ':' + id]; if (!p) return nada(); const pf = store.get('pf:' + s, {}), L = DATA[s].filter(x => !pf.b || x.b === pf.b).sort((a, b) => b.y - a.y || a.id.localeCompare(b.id, undefined, { numeric: true })), i = L.findIndex(x => x.id === id);
     app.innerHTML = `<p class="migas"><a href="#/${s}/practica">Practicar ${esc(materia(s).corto)}</a></p><h1>${esc(p.c)} ${p.y}</h1>
-      <article class="prob"><header class="hcab"><span>${NOMB[p.b]}${p.o ? `, opción ${p.o}` : ''}</span><span>${String(pts(p)).replace('.', ',')} puntos</span></header>${img(p, 'e', 'Enunciado: ' + p.t.slice(0, 300))}
-      <div class="fila"><button class="btn" data-ver>Ver la solución paso a paso</button><span class="muted">Inténtalo antes en papel.</span></div><div data-sol hidden></div><div data-esc hidden>${escaneada(p, 'Solución')}</div>${botones('data-gr', prog.grades[gk(p)])}</article>
+      <article class="prob"><header class="hcab"><span>${NOMB[p.b]}${p.o ? `, opción ${p.o}` : ''}</span><span>${String(pts(p)).replace('.', ',')} puntos</span></header>${enun(p)}
+      <div class="fila"><button class="btn" data-ver>Ver la solución paso a paso</button><span class="muted">Inténtalo antes en papel.</span></div><div data-sol hidden></div>${botones('data-gr', prog.grades[gk(p)])}</article>
       <p class="fila entre">${L[i - 1] ? `<a href="#/${s}/problema/${L[i - 1].id}">Anterior</a>` : '<span></span>'}<a href="#/${s}/examen/${encodeURIComponent(p.x)}">Examen completo</a>${L[i + 1] ? `<a href="#/${s}/problema/${L[i + 1].id}">Siguiente</a>` : '<span></span>'}</p>`;
-    en('[data-ver]').onclick = ev => { const d = en('[data-sol]'); d.hidden = en('[data-esc]').hidden = false; ev.target.parentElement.remove(); SOL.monta(d, p); d.scrollIntoView({ block: 'start', behavior: PIEZAS.QUIETO() ? 'auto' : 'smooth' }); };
+    N.montar(app); en('[data-ver]').onclick = ev => { const d = en('[data-sol]'); d.hidden = false; ev.target.parentElement.remove(); SOL.monta(d, p); d.scrollIntoView({ block: 'start', behavior: PIEZAS.QUIETO() ? 'auto' : 'smooth' }); };
     en('[data-gr]').onclick = ev => { const b = ev.target.closest('[data-g]'); if (!b) return; prog.grades[gk(p)] = +b.dataset.g; guardaProg(); pon(en('[data-gr]'), b); };
   }
 
@@ -133,5 +114,5 @@
   }
 
   // Quien llama espera antes a datos() (o a cargar('graficos') en tablas)
-  window.MATES = { dim, hoja, resumen, datos, examen, practica, problema, tablas, relacionados, img, gk, rotulo, NOTA, get EX() { return EX; }, para: () => clearInterval(reloj) };
+  window.MATES = { resumen, datos, examen, practica, problema, tablas, relacionados, enun, gk, rotulo, NOTA, get EX() { return EX; }, para: () => clearInterval(reloj) };
 })();

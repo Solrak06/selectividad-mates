@@ -61,7 +61,7 @@ s: Eso es un sustitutivo: distinto producto, misma función.
 s: Limita el precio: si la entrada sube mucho, la gente se queda en el sofá.
 s: Defensa: dar algo que en casa no hay, como pantalla grande, estrenos o coloquios.
 clave: El competidor hace lo mismo que tú. El sustitutivo resuelve lo mismo de otra manera.
-caza: Mirar alrededor | PESTEL estudia el entorno ((general)). La T es de [[trabajo => tecnología => Político, económico, social, tecnológico, ecológico y legal.]]. Si hay un solo proveedor, su poder es ((alto)). Una licencia que cuesta un millón de euros es ((una barrera de entrada)), y protege [[a quien quiere entrar => a quien ya está dentro => Dificulta la llegada de otros.]]. Cuanto más fáciles de cambiar son los clientes, [[menos => más => Si se van sin coste, pueden exigir.]] poder tienen.
+caza: Mirar alrededor | PESTEL estudia el entorno ((general)). La T es de [[trabajo => tecnología => Político, económico, social, tecnológico, ecológico y legal.]]. Si hay un solo proveedor, su poder es ((alto)). Una licencia que cuesta un millón de euros es ((una barrera de entrada)), y protege [[a quien quiere entrar => a quien ya está dentro => Dificulta la llegada de otros.]]. Cuanto más fácil les resulta a los clientes irse a otra marca, [[menos => más => Si se van sin coste, pueden exigir.]] poder tienen.
 
 # dafo
 caso: Una librería tiene un equipo que sabe recomendar, no vende por internet, está en un barrio con cada vez más familias y compite con una web que entrega en un día.
@@ -207,7 +207,7 @@ s: El trabajo es de temporada, pero se repite siempre en las mismas fechas.
 s: No es un imprevisto: es una necesidad fija que va y viene.
 s: Con el fijo discontinuo se llama a las mismas personas cada verano y conservan su antigüedad.
 clave: No mires cuántos meses dura, sino si vuelve cada año.
-caza: Encontrar a la persona | Reclutar es ((atraer candidatos)) y seleccionar, ((elegir entre ellos)). Subir de puesto a alguien de la casa es reclutamiento [[externo => interno => Es más rápido y motiva, aunque no trae ideas nuevas.]]. El contrato normal en España es [[el temporal => el indefinido => El temporal necesita una causa.]]. El convenio colectivo lo acuerdan ((empresas y sindicatos)). El plan de igualdad es obligatorio desde [[500 => 50 => Bajó de 250 a 50 trabajadores en 2022.]] trabajadores.
+caza: Encontrar a la persona | Reclutar es ((atraer candidatos)) y seleccionar, ((elegir entre ellos)). Subir de puesto a alguien de la casa es reclutamiento [[externo => interno => Es más rápido y motiva, aunque no trae ideas nuevas.]]. El contrato normal en España es [[el temporal => el indefinido => El temporal necesita una causa.]]. El convenio colectivo lo acuerdan ((empresas y sindicatos)). El plan de igualdad es obligatorio desde [[500 => 50 => Bajó por fases desde 250, y es de 50 desde 2022.]] trabajadores.
 
 # contabilidad
 caso: Una papelería tiene un local de 60 mil euros, mercancía por 8 mil y 2 mil en el banco. Debe 30 mil de hipoteca y 5 mil a proveedores.

@@ -42,13 +42,13 @@ caza: Xénero e plural | *O* leite. [[A sangue => O sangue => En galego é mascu
 
 # gramatica-gal
 caso: Queres escribir *cantei* e dubidas se leva til.
-r: Leva til? | Non: remata en ditongo decrecente | Si: é aguda e remata en vocal => O i é semivocal: o final é un ditongo decrecente. | Si: é un verbo en pasado => O tempo do verbo non decide a til.
+r: Leva til? | Non: remata en ditongo decrecente | Si: é aguda e remata en vogal => O i é semivogal: o final é un ditongo decrecente. | Si: é un verbo en pasado => O tempo do verbo non decide a til.
 s: A forza cae na última: *-tei*. É aguda.
-s: As agudas levan til se rematan en vocal, vocal e n, ou vocal e s.
+s: As agudas levan til se rematan en vogal, vogal e n, ou vogal e s.
 s: Pero *-ei* é un ditongo decrecente: non conta.
 s: Igual: *animais*, *falou*, *papeis*.
 clave: Ditongo decrecente ao final, sen til.
-caza: A forza | *Música* é ((esdrúxula)). As esdrúxulas levan til [[ás veces => sempre => Sen excepción.]]. *Avó* leva til porque é aguda e remata ((en vocal)). *Casas* é [[aguda => grave => A forza está na penúltima.]]. *Óso* é parte do esqueleto e *oso* é ((o animal)).
+caza: A forza | *Música* é ((esdrúxula)). As esdrúxulas levan til [[ás veces => sempre => Sen excepción.]]. *Avó* leva til porque é aguda e remata ((en vogal)). *Casas* é [[aguda => grave => A forza está na penúltima.]]. *Óso* é parte do esqueleto e *oso* é ((o animal)).
 
 # contraccions-pronomes
 caso: *Uxía díxoche a verdade.*

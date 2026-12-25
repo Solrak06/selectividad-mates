@@ -115,7 +115,7 @@ $$n_i=n\cdot\frac{N_i}{N}\qquad\Longleftrightarrow\qquad \frac{n_1}{N_1}=\frac{n
 TOPIC({
   id: 'media-muestral',
   title: 'Distribución de la media y de la proporción muestral',
-  sub: 'Cómo se comporta X̄ al variar la muestra, el Teorema Central del Límite y cómo calcular probabilidades sobre medias y proporciones',
+  sub: 'Cómo se comporta X̄ al variar la muestra, el teorema central del límite y cómo calcular probabilidades sobre medias y proporciones',
   html: R`
 <p>Si tomamos muchas muestras distintas de la misma población, cada una dará una media $\bar x$ diferente. Esas medias no salen «de cualquier manera»: se agrupan alrededor de la media verdadera $\mu$, y cuanto mayor es la muestra, más apretadas están. Entender esta distribución es la clave de todo el bloque: con ella calcularemos probabilidades sobre medias y, después, construiremos los intervalos de confianza.</p>
 
@@ -130,17 +130,17 @@ $$E(\bar X)=\mu\qquad\qquad \sigma(\bar X)=\frac{\sigma}{\sqrt n}.$$</div>
 <li>$\sigma/\sqrt n$, llamado <b>error típico</b> o <b>error estándar</b>, mide cuánto varían las medias de una muestra a otra. Es <b>menor</b> que $\sigma$: las medias varían menos que los datos individuales. Para reducirlo a la mitad hay que <b>cuadruplicar</b> $n$.</li>
 </ul>
 
-<h3>Población normal y Teorema Central del Límite</h3>
+<h3>Población normal y teorema central del límite</h3>
 <div class="box def"><b>Distribución de $\bar X$</b>
 <ul>
 <li>Si la población es <b>normal</b>, $X\sim N(\mu,\sigma)$, entonces para <b>cualquier</b> $n$:
 $$\bar X\sim N\!\left(\mu,\ \frac{\sigma}{\sqrt n}\right).$$</li>
-<li><b>Teorema Central del Límite (TCL)</b>: si la población <b>no es normal</b> (o no sabemos cómo es) pero tiene media $\mu$ y desviación $\sigma$, y la muestra es grande ($n\ge30$), entonces <b>aproximadamente</b>
+<li><b>Teorema central del límite (TCL)</b>: si la población <b>no es normal</b> (o no sabemos cómo es) pero tiene media $\mu$ y desviación $\sigma$, y la muestra es grande ($n\ge30$), entonces <b>aproximadamente</b>
 $$\bar X\approx N\!\left(\mu,\ \frac{\sigma}{\sqrt n}\right).$$</li>
 </ul></div>
 <p>El TCL es sorprendente: da igual que la población sea asimétrica, uniforme o rara; al promediar muchos datos, la media acaba teniendo forma de campana. Tira cada vez más dados y mira cómo la media, que con un dado es plana, se junta en una campana:</p>
 <div data-w="medias"></div>
-<div class="box warn"><b>Justifica siempre la normalidad</b>En el examen escribe por qué usas la normal: «como la población es normal…» o «como $n=64\ge30$, por el Teorema Central del Límite…». Si la población no es normal y $n\lt 30$, no se puede aplicar.</div>
+<div class="box warn"><b>Justifica siempre la normalidad</b>En el examen escribe por qué usas la normal: «como la población es normal…» o «como $n=64\ge30$, por el teorema central del límite…». Si la población no es normal y $n\lt 30$, no se puede aplicar.</div>
 
 <h3>Método: probabilidades sobre la media muestral</h3>
 <ol>

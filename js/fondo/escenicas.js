@@ -147,7 +147,7 @@ ej: Bausch preguntaba «¿qué haces cuando quieres que te quieran?», y de las 
 ## Una pregunta y muchas respuestas
 Aprender las corrientes como respuestas a una misma pregunta (qué tiene que pasarle al público) evita confundirlas. Cada nombre es una posición en un debate, no una lista de datos.
 En las preguntas cortas, una línea con autor, idea y obra es suficiente. En las largas, compara dos.
-ej: «Brecht: que el público juzgue. Distanciamiento. *Madre Coraje*.» Nueve palabras y está casi todo.
+ej: «Brecht: que el público juzgue. Distanciamiento. *Madre Coraje*.» Ocho palabras y está casi todo.
 ## Dramático, épico y posdramático
 El teatro dramático cuenta en presente, como si pasara ahora; el épico narra en pasado, con saltos; el posdramático deja de contar. La diferencia se nota en el tiempo y en el papel del texto.
 Lehmann no dice que el drama haya muerto, sino que ya no es la única forma. Muchos montajes combinan las tres.

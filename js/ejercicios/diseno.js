@@ -49,7 +49,7 @@ r: ¿Quién es? | William Morris | Marcel Breuer => Hizo muebles de tubo de acer
 s: Movimiento: Arts and Crafts.
 s: Quería objetos bellos y trabajo digno.
 s: Su contradicción: a mano salía caro, y solo podían comprarlo los ricos.
-s: La Bauhaus lo resolverá al aceptar la máquina.
+s: La Bauhaus lo resuelve después: acepta la máquina.
 clave: La pregunta de todo el diseño: ¿bueno y para todos?
 caza: Curvas por Europa | El Art Nouveau se da hacia ((1900)). Se inspira en [[las máquinas => las plantas => Tallos, flores, alas de insecto.]]. En España se llama ((modernismo)). Los carteles de Sarah Bernhardt son de [[Toulouse-Lautrec => Mucha => Toulouse-Lautrec hizo los del Moulin Rouge.]].
 
@@ -194,7 +194,7 @@ caza: Marca y cartel | Una marca se dibuja primero en ((un solo color)). Un cart
 # analizar-mejorar
 caso: Miras el cartel de una farmacia y escribes: «No me gusta, es feo».
 r: ¿Cómo lo conviertes en análisis? | Decir a quién le falla y en qué | Decir que es muy feo => Sigue siendo una opinión. | Proponer otro color sin más => Falta el problema que resuelve.
-s: Compruébalo: la letra mide 1 cm y se lee desde la acera de enfrente.
+s: Compruébalo: la letra mide 1 cm y hay que leerla desde la acera de enfrente.
 s: A quién: a quien pasa en coche o ve mal.
 s: Solución: letra cuatro veces mayor y menos texto.
 s: Ahora se puede discutir y medir.

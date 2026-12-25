@@ -9,7 +9,7 @@ idea: Una molécula con dos lados que se agarra a sus vecinas. De ahí sale casi
 ## Las moléculas de agua se agarran entre sí
 % dib 100 56 | bola a 28 28 9 rojo O & bola b 38 20 5 papel H & bola c 38 36 5 papel H & bola d 68 20 9 rojo O & bola e 78 13 5 papel H & bola f 79 26 5 papel H :: Dos moléculas de agua | punt 43 20 59 20 azul & t 51 14 puente :: Un hidrógeno de una mira al oxígeno de la otra | bola g 66 44 9 rojo O & bola h 76 50 5 papel H & bola i 57 49 5 papel H & punt 43 37 57 43 azul :: Cada molécula puede unirse a varias a la vez
 - Los contrarios se atraen: el hidrógeno de una molécula se acerca al oxígeno de otra. ^1
-- Esa unión se llama **enlace de hidrógeno**. Es débil, pero hay muchísimos. ^1
+- Esa unión se llama **enlace de hidrógeno** (o puente de hidrógeno). Es débil, pero hay muchísimos. ^1
 - Por eso cuesta separarlas: de ahí salen casi todas las propiedades del agua. ^2
 ## Para qué sirve que se agarren
 % tabla Propiedad ; Por qué ; Para qué sirve / Disolvente ; Es polar ; Transporte y reacciones / Calor específico alto ; Enlaces de hidrógeno ; Regula la temperatura / Cohesión ; Enlaces de hidrógeno ; Sube la savia / Hielo menos denso ; Estructura abierta ; Vida bajo el hielo | fila 1 Rodea y separa a los iones | fila 2 Cuesta calentarla y cuesta enfriarla | fila 3 Una molécula tira de la siguiente | fila 4 El hielo flota y abriga lo de abajo
@@ -135,7 +135,7 @@ ej: Una enzima deja de funcionar al calentarla a 80 °C. ¿Qué ha pasado y qué
 ! Decir que la enzima se gasta en la reacción: sale igual que entró.
 > Gráfica de velocidad de una enzima, con y sin inhibidor, para comentar.
 nombra: Quién es quién en la enzima | 3 | enzima ; inhibidor ; sustrato
-clasifica: ¿A qué familia pertenece? | Glúcidos: almidón, celulosa, lactosa ; Lípidos: colesterol, triglicérido, fosfolípido ; Proteínas: hemoglobina, colágeno, amilasa ; Ácidos nucleicos: ADN, ARN mensajero
+clasifica: ¿Qué inhibidor es? | Competitivo: se parece al sustrato, ocupa el centro activo, se vence con más sustrato ; No competitivo: se une en otro lugar, cambia la forma de la enzima
 escribe: Explica cómo funciona una enzima y qué diferencia hay entre los dos tipos de inhibición. | Es un catalizador: baja la energía de activación y no se gasta ; El sustrato encaja en el centro activo; es específica ; Competitiva: ocupa el centro activo y se vence con más sustrato ; No competitiva: se une a otro sitio y cambia la forma
 * ¿Qué hace una enzima con la energía de activación? | La disminuye => Así la reacción va más rápida a la misma temperatura. | La aumenta => La reacción iría más lenta. | La elimina => Siempre queda una barrera.
 ver: perfil -40 70 | ea | cat ^1
@@ -289,7 +289,7 @@ pre: Un fármaco impide que se forme el huso. ¿Dónde se atasca la división? |
 - Si se estropean, la célula se divide cuando no debe. ^2
 - Cuando las células tumorales viajan a otros órganos hay **metástasis**. ^3
 - Aumentan el riesgo el tabaco, el alcohol, la radiación ultravioleta y algunos virus. ^3
-ej: Una célula tiene 2n = 8. ¿Cuántos cromosomas y cromátidas hay en la metafase II de la meiosis? || En la metafase II cada célula tiene $n=4$ cromosomas, cada uno con 2 cromátidas: 8 cromátidas.
+ej: Una célula tiene 2n = 8. ¿Cuántos cromosomas y cromátidas hay en la metafase de la mitosis? || Hay 8 cromosomas, los mismos que al empezar, porque el centrómero aún no se ha separado. Cada uno tiene 2 cromátidas: en total, 16.
 ! Contar cromátidas como si fueran cromosomas: una X es un solo cromosoma.
 > Dibujo de una célula en división con 2n = 4 o 6: identifica la fase y justifícalo.
 nombra: Cómo se recoge el ADN | 2 | ADN suelto ; un cromosoma ; dos cromátidas
@@ -309,8 +309,8 @@ ver: mitosis interfase :: Cuatro cromosomas, ya copiados | metafase :: Cuatro cr
 paso num: ¿Cuántas cromátidas hay en la metafase de la mitosis? | 8 | => 4 cromosomas con 2 cromátidas cada uno.
 paso: ¿Qué se separa en la anafase? | Las cromátidas hermanas => Una de cada cromosoma va a cada polo. | Los cromosomas homólogos => Eso ocurre en la anafase I de la meiosis. | Las dos hebras del ADN => Se separan antes, al copiarse.
 paso num: ¿Cuántos cromosomas tiene cada célula hija? | 4 | => La mitosis conserva el número.
-paso num: Si esa célula hiciera la meiosis, ¿cuántos cromosomas tendría cada gameto? | 2 | => La meiosis reduce a la mitad: $n=2$.
-fin: 4 tras la mitosis, 2 en los gametos, y la fecundación devuelve los 4.
+paso num: ¿Cuántas cromátidas tenía la célula en G1, antes de copiar su ADN? | 4 | => Cada cromosoma tenía una sola: la segunda aparece en la fase S.
+fin: 4 cromosomas al empezar y 4 en cada hija: se copian una vez y se reparten una vez.
 
 # meiosis | La meiosis: la mitad y mezclada | La célula por dentro
 idea: Dos repartos seguidos y ningún gameto igual. Por eso te pareces, pero no eres una copia.
@@ -379,8 +379,8 @@ pre: Un corredor se queda sin oxígeno en los músculos. ¿Qué parte sigue dand
 - Da una vuelta por cada piruvato: dos por glucosa. ^3
 ! Decir que el ciclo de Krebs da casi todo el ATP: lo da la cadena respiratoria.
 > Esquema de una ruta con huecos: nombra moléculas, localiza y compara el rendimiento.
-clasifica: ¿Mitocondria o cloroplasto? | Mitocondria: ciclo de Krebs, consume oxígeno, beta-oxidación ; Cloroplasto: ciclo de Calvin, libera oxígeno, fotólisis del agua
-orden: De la glucosa al ATP | Glucólisis en el citosol > Piruvato a acetil-CoA > Ciclo de Krebs > Cadena respiratoria > ATP sintasa
+clasifica: ¿Catabolismo o anabolismo? | Catabolismo: partir la glucosa, obtener ATP, quemar grasas ; Anabolismo: fabricar proteínas, gastar ATP, guardar glucógeno
+orden: De la glucosa al dióxido de carbono | La glucosa entra en la célula > Se parte en dos piruvatos > El piruvato entra en la mitocondria > Se convierte en acetil-CoA > Da una vuelta al ciclo de Krebs
 escribe: Explica qué es el ATP y qué ocurre en la glucólisis y en el ciclo de Krebs. | El ATP guarda y entrega energía al ganar o perder un fosfato ; Catabolismo: romper y obtener energía; anabolismo: construir y gastarla ; Glucólisis, en el citosol: de glucosa a dos piruvatos, con 2 ATP netos ; Krebs, en la matriz mitocondrial: suelta $\text{CO}_2$ y carga NADH y $\text{FADH}_2$
 * ¿Dónde ocurre la glucólisis? | en el citosol => Fuera de la mitocondria. | en la matriz => Allí está el ciclo de Krebs. | en el núcleo => No interviene.
 * ¿Qué gas sale del ciclo de Krebs? | dióxido de carbono => Es el que espiras. | oxígeno => Se gasta al final de la cadena. | nitrógeno => No participa.
@@ -660,7 +660,7 @@ ver: dib 100 56 | bola n 28 28 10 azul neurona & bola p 72 28 10 naranja piel ::
 ? ¿Qué es un plásmido? :: Un ADN circular pequeño de las bacterias, aparte del cromosoma, que puede llevar genes de resistencia.
 ? ¿Qué es la epigenética? :: Los cambios en qué genes se usan, por marcas químicas, sin cambiar la secuencia del ADN.
 ? ¿Por qué se dice que evoluciona la población y no el individuo? :: Porque lo que cambia es la frecuencia de los genes en el grupo, generación tras generación.
-? ¿Qué es la selección natural? :: Los individuos mejor adaptados dejan más descendientes, y sus genes se hacen más frecuentes.
+? ¿Qué es la selección natural? :: El proceso por el que los individuos mejor adaptados dejan más descendientes, y sus genes se hacen más frecuentes.
 guia: Un antibiótico que funcionaba deja de curar una infección en un hospital.
 ver: dib 100 56 | bola a 16 14 5 azul & bola b 34 22 5 azul & bola c 20 34 5 azul & bola d 40 42 5 azul & bola r 52 16 5 rojo & bola e 58 34 5 azul :: Hay una bacteria distinta | t 84 16 ya resistía | quita a b c d e :: Solo sobrevive ella | bola f 16 14 5 rojo & bola g 34 22 5 rojo & bola h 20 34 5 rojo & bola i 40 42 5 rojo & bola j 58 34 5 rojo :: Y se multiplica ^0
 paso: ¿Cuándo apareció la mutación de resistencia? | Antes de usar el antibiótico => Las mutaciones son al azar. | Al notar el antibiótico => El antibiótico no crea la mutación que conviene. | Al curarse la infección => Entonces ya no habría bacterias.
@@ -991,7 +991,7 @@ pre: Te muerde un perro y te ponen anticuerpos ya hechos contra la rabia. ¿Qué
 ## Cuando la defensa falla
 % tabla Fallo ; Qué pasa ; Ejemplo / Alergia ; Reacciona a algo inofensivo ; Polen, IgE, histamina / Autoinmune ; Ataca lo propio ; Diabetes tipo 1 / Inmunodeficiencia ; Faltan defensas ; Sida / Rechazo ; Ataca un órgano ajeno ; Trasplantes | fila 1 Por exceso | fila 2 Por error | fila 3 Por defecto | fila 4 Por hacer bien su trabajo
 - **Alergia**: respuesta exagerada. La **histamina** causa el picor y los estornudos. ^0
-- **Autoinmunidad**: también la esclerosis múltiple. ^1
+- **Autoinmunidad**: atacan lo propio, como en la esclerosis múltiple. ^1
 - **Sida**: el VIH destruye linfocitos T colaboradores (CD4) y cualquier infección se vuelve peligrosa. ^2
 - En los **trasplantes** se frena la defensa con fármacos. ^3
 ! Decir que un suero deja memoria: los anticuerpos son prestados y duran semanas.

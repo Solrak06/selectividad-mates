@@ -86,14 +86,14 @@ clave: En un vértice hacen falta tres caras y menos de 360°.
 caza: Cúpulas y sombras | Las cúpulas geodésicas son de ((Buckminster Fuller)). Salen de dividir ((un icosaedro)). Los rayos del sol se dibujan [[abiertos en abanico => paralelos => Está tan lejos que llegan así.]]. Los de una bombilla salen ((de un punto)). La sombra llega hasta donde el rayo toca [[el objeto => el suelo o la pared => Ahí acaba.]].
 
 # conica-sombra
-caso: Un poste de 3 m está en el fondo del dibujo. Mide menos que otro igual que está delante.
+caso: Un poste de 3 m está en el fondo del dibujo. En el papel mide menos que otro igual que está delante.
 r: ¿Dónde se mide su altura real? | En la línea de tierra, y se lleva hacia el punto de fuga | Directamente en el sitio donde está el poste => Ahí ya está reducida: no se puede medir con la regla. | En la línea del horizonte, contando hacia abajo => El horizonte marca la altura de los ojos, no la de las cosas.
 s: Las alturas solo están en verdadera magnitud en el plano del cuadro.
 s: Marca ahí los 3 m.
 s: Une ese punto con la fuga.
 s: Sube desde la base del poste hasta esa línea.
 clave: Se mide delante y se lleva hacia el fondo.
-caza: Líneas de partida | La línea de horizonte marca ((la altura de los ojos)). En la cónica frontal hay [[dos => uno => Dos son en la oblicua.]] puntos de fuga principales. En la oblicua los dos están sobre ((el horizonte)). La sombra necesita dos rectas: la dirección en el suelo y [[el borde del papel => el rayo de luz => Donde se cortan está la punta.]].
+caza: Líneas de partida | La línea de horizonte marca ((la altura de los ojos)). La cónica frontal tiene [[dos puntos de fuga => un punto de fuga => Dos son en la oblicua.]]. En la oblicua los dos están sobre ((el horizonte)). La sombra necesita dos rectas: la dirección en el suelo y [[el borde del papel => el rayo de luz => Donde se cortan está la punta.]].
 
 # iso-vistas
 caso: Una pieza cabe en una caja de 3 × 3 × 3 cubos. Le faltan los tres cubos de la arista superior de delante.

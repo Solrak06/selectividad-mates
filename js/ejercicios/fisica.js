@@ -246,7 +246,7 @@ vf: Ondas y partículas
 
 # relatividad
 gen: tiempo-relativo
-caza: Una nave muy rápida | La velocidad de la luz es ((la misma para todos)). Si una nave va a la mitad de la velocidad de la luz y enciende un faro, desde la Tierra esa luz va a [[1,5c => c => Las velocidades no se suman así cuando hay luz por medio.]]. El reloj de la nave, visto desde la Tierra, va [[más rápido => más lento => El tiempo que mides en movimiento se estira.]]. Quien va en la nave nota ((su tiempo normal)). A la velocidad de un coche el efecto es [[apreciable => despreciable => γ vale prácticamente 1.]].
+caza: Una nave muy rápida | La velocidad de la luz es ((la misma para todos)). Si una nave va a la mitad de la velocidad de la luz y enciende un faro, desde la Tierra esa luz va a [[1,5c => c => Las velocidades no se suman así cuando hay luz por medio.]]. El reloj de la nave, visto desde la Tierra, va [[más rápido => más lento => A un reloj que se mueve lo ves ir despacio.]]. Quien va en la nave nota ((su tiempo normal)). A la velocidad de un coche el efecto es [[apreciable => despreciable => γ vale prácticamente 1.]].
 
 # masa-energia
 gen: longitud-relativa

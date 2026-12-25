@@ -536,7 +536,7 @@ escribe: Compara el Modernisme i el Noucentisme. | Modernisme: individu contra l
 ver: cadena [mountain] Puja => a l'ermita > [user-x] Es veu sola > [footprints] Baixa => i ha triat ^0
 * Què representa la muntanya a *Solitud*? | el que sent la Mila => És el seu mirall. | la riquesa del poble => No hi ha riquesa. | el progrés tècnic => És natura salvatge.
 * Qui fa la teoria del Noucentisme? | Eugeni d'Ors => Defensa la feina ben feta. | Víctor Català => És modernista. | Joan Salvat-Papasseit => És avantguardista.
-? Qui escriu *Mirall trencat*? :: Mercè Rodoreda, el 1974.
+? Qui és l'autora de *Solitud*? :: Caterina Albert, que signava com a Víctor Català.
 ? Què diferencia el Noucentisme del Modernisme català? :: El Noucentisme vol ordre, ciutat i mesura; el Modernisme, natura, llibertat i rebel·lia.
 ? Com acaba *Solitud*, de Víctor Català? :: La Mila baixa sola de la muntanya: ha decidit qui vol ser.
 ? Qui és el teòric del Noucentisme català? :: Eugeni d'Ors.
@@ -571,6 +571,7 @@ escribe: Explica *La plaça del Diamant* i relaciona-la amb el seu temps. | Merc
 ? Què és un cal·ligrama? :: Un poema en què les paraules dibuixen el que diuen.
 ? Què simbolitzen els coloms a *La plaça del Diamant*? :: L'ofec d'una vida que la Natàlia no ha triat.
 ? A què es refereix Espriu amb el nom de *Sepharad*? :: A la península Ibèrica, a Espanya: és el nom que li donaven els jueus.
+? Qui escriu *Mirall trencat*? :: Mercè Rodoreda, el 1974.
 guia: A *La plaça del Diamant*, la casa de la Natàlia s'omple de coloms.
 ver: dib 100 56 | fig c 50 26 44 tierra casa & fig n 50 44 16 rojo mujer | ico 22 14 5 gris bird & ico 80 16 5 gris bird & ico 30 30 5 gris bird & ico 72 32 5 gris bird | ico 16 38 5 gris bird & ico 86 42 5 gris bird & ico 38 10 5 gris bird & ico 64 8 5 gris bird ^1
 paso: Què simbolitzen? | l'ofec d'una vida no triada => Ho diu tot sense dir-ho. | la pau després de la guerra => Aquí el símbol es capgira. | la riquesa de la família => No porten diners.

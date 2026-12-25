@@ -620,7 +620,7 @@ El primer piso es lo que reparte el grupo: la máquina, la urna, el tipo de pers
 ej: «El 70 % son adultos, y de ellos fuma el 20 %»: el camino vale $0{,}7\cdot0{,}2=0{,}14$.
 ## Probabilidad total: suma los caminos
 Es una media con pesos: el resultado siempre queda entre la rama que más y la que menos. Si te sale fuera de ahí, hay un error.
-ej: Fuma el 20 % del 70 % adulto y el 10 % del 30 % joven: $0{,}14+0{,}03=0{,}17$. Está entre 0,1 y 0,2.
+ej: El 70 % son adultos y fuma el 20 %; del 30 % joven, el 10 %. Total: $0{,}14+0{,}03=0{,}17$, entre 0,1 y 0,2.
 ## Bayes: ¿por qué camino ha venido?
 Sabes el final y preguntan por el principio: un camino dividido entre la suma de todos los que acaban igual. Si en el apartado a) te pidieron la total, el denominador ya está hecho.
 ej: A «fuma» llegan 0,14 por los adultos y 0,03 por los jóvenes. Si fuma, es adulto con probabilidad $\frac{0{,}14}{0{,}17}\approx0{,}82$.

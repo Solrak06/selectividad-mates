@@ -14,31 +14,32 @@ for (const M of MATERIAS) {
   for (const cc of E.hay(M.id)) {
     const R = E.de(M.id, cc), vistos = new Set(); if (!COMUNIDADES.some(c => c.id === cc)) no('comunidad desconocida', M.id, cc); porCc[cc] = (porCc[cc] || 0) + R.total; grupos += R.total;
     if (!R.total || !R.fuentes.length || R.fuentes.some(f => !/^https:\/\//.test(f[1]))) no('sin exámenes o sin fuente', M.id, cc);
-    for (const a of R.años) { if (a.y && (a.y < 1990 || a.y > 2027)) no('año imposible', M.id, cc, a.y); for (const g of a.convs) { if (!g.l.length) no('fila vacía', M.id, cc, a.y, g.n); for (const x of g.l) { docs++; if (!/^https?:\/\/[^\s"<>]+$/.test(x.u) || !x.t || !x.f) no('enlace mal formado', M.id, cc, a.y, x.t, x.u); const k = `${a.y}|${g.n}|${x.u}`; if (vistos.has(k)) no('enlace repetido', M.id, cc, a.y, g.n, x.u); vistos.add(k); } } }
+    for (const a of R.años) { if (a.y && (a.y < 1990 || a.y > 2027)) no('año imposible', M.id, cc, a.y); for (const g of a.convs) { if (!g.l.length) no('fila vacía', M.id, cc, a.y, g.n); for (const x of g.l) { docs++; if (/^http/.test(x.u) && !/^https?:\/\/[\w-]+(\.[\w-]+)+(:\d+)?\//.test(x.u)) no('dirección imposible', M.id, cc, x.u); if (!/^(https?:\/\/|data\/pdf\/)[^\s"<>]+$/.test(x.u) || !x.t || !x.f) no('enlace mal formado', M.id, cc, a.y, x.t, x.u); const k = `${a.y}|${g.n}|${x.u}`; if (vistos.has(k)) no('enlace repetido', M.id, cc, a.y, g.n, x.u); vistos.add(k); } } }
   }
   if (LOCAL[M.id]) { if (E.de(M.id, LOCAL[M.id]).total < 10) no('pocos exámenes de su comunidad', M.id); continue; }
   const A = E.de(M.id, 'madrid').años; for (let y = NUEVAS.includes(M.id) ? 2025 : 2018; y <= 2026; y++) for (const n of ['Modelo', 'Ordinaria', 'Extraordinaria']) if (!(M.id === 'tecnologia' && y < 2024) && !A.some(a => a.y === y && a.convs.some(g => g.n === n))) huecos.push(`${M.id} ${n.toLowerCase()} ${y}`);
 }
 console.log(Object.keys(EXA).length, 'materias,', grupos, 'exámenes y', docs, 'enlaces;', porCc); console.log('huecos de Madrid desde 2018:', huecos.length, huecos.join(', '));
 // La sala (js/sala.js): cada documento tiene una forma de verse dentro de la web, los marcos están en la política de seguridad y cada convocatoria tiene su propia dirección.
-const vias = {}, csp = fs.readFileSync(path.join(dir, '../_headers'), 'utf8'), marcos = csp.match(/frame-src ([^;]+)/)[1].split(' '); let soloFicha = 0, claves = 0;
+const vias = {}, csp = fs.readFileSync(path.join(dir, '../_headers'), 'utf8'), marcos = csp.match(/frame-src ([^;]+)/)[1].split(' '); let soloFicha = 0, claves = 0; const copias = new Set();
 for (const M of MATERIAS) for (const cc of E.hay(M.id)) for (const a of E.de(M.id, cc).años) {
   const K = a.convs.map(E.clave); if (new Set(K).size !== K.length || K.some(k => !/^[a-z0-9-]+$/.test(k))) no('dos convocatorias con la misma dirección', M.id, cc, a.y, K.join()); claves += K.length;
-  for (const g of a.convs) { const V = g.l.map(x => E.como(x.u)); if (V.every(v => v.v === 'ficha')) soloFicha++; g.l.forEach((x, i) => { const v = V[i], o = new URL(v.u).origin; vias[v.v] = (vias[v.v] || 0) + 1; if (/marco|google|drive|ficha/.test(v.v) && !marcos.includes(o)) no('marco sin permiso en _headers', o); if (v.v === 'marco' && E.como(x.u, false).v !== 'google') no('sin salida para el móvil', x.u); }); }
+  for (const g of a.convs) { const V = g.l.map(x => E.como(x.u)); if (V.every(v => v.v === 'ficha')) soloFicha++; g.l.forEach((x, i) => { const v = V[i], o = v.copia ? '' : new URL(v.u).origin; if (v.copia) { copias.add(x.u); const f = path.join(dir, '..', x.u); if (!fs.existsSync(f) || fs.readFileSync(f).subarray(0, 1024).indexOf('%PDF') < 0) no('la copia no está o no es un PDF', x.u); } vias[v.fuera ? 'fuera' : v.v] = (vias[v.fuera ? 'fuera' : v.v] || 0) + 1; if (/marco|google|drive|ficha/.test(v.v) && !marcos.includes(o)) no('marco sin permiso en _headers', o); if (v.v === 'marco' && E.como(x.u, false).v !== 'google') no('sin salida para el móvil', x.u); }); }
 }
 console.log('cómo se ven los documentos:', vias, '; convocatorias que solo tienen ficha:', soloFicha, 'de', claves); if ((vias.archivo || 0) > 600) no('demasiados exámenes solo para bajar');
+const enDisco = fs.readdirSync(path.join(dir, '../data/pdf'), { recursive: true }).filter(f => /\.pdf$/.test(f)); console.log('copias propias:', copias.size, 'de', enDisco.length); for (const f of enDisco) if (!copias.has('data/pdf/' + f.replace(/\\/g, '/'))) no('copia que nadie enlaza', f);
 if (Object.keys(EXA).length !== MATERIAS.length || Object.keys(porCc).length !== COMUNIDADES.length) no('faltan materias o comunidades'); if (huecos.length > 8) no('demasiados huecos en Madrid');
 // La forma del examen de Madrid: una ficha por materia, diez puntos y un enlace al modelo.
 vm.runInThisContext(fs.readFileSync(path.join(dir, '../data/modelos-madrid.js'), 'utf8').replace(/\bwindow\b/g, 'globalThis'));
 for (const M of MATERIAS) if (!LOCAL[M.id]) { const P = PRUEBA_MADRID[M.id]; if (!P) { no('sin forma del examen', M.id); continue; } if (Math.abs(P.p.reduce((a, x) => a + x[1], 0) - 10) > 1e-9 || !/^https:/.test(P.u) || P.p.some(x => x.length !== 3 || !x[0] || /[!¡]/.test(x[0]))) no('forma del examen mal escrita', M.id); }
 // Las explicaciones de los exámenes resueltos y sus figuras: cada punto está en su curva, cada área cabe en la ventana y los números se leen de una sola forma.
-const x = {}; x.window = x; vm.createContext(x); for (const f of ['explicaciones', 'figuras']) vm.runInContext(fs.readFileSync(path.join(dir, `../data/${f}.js`), 'utf8'), x);
+const x = {}; x.window = x; vm.createContext(x); for (const f of ['data/explicaciones.js', 'data/figuras.js', 'js/pau.js', ...fs.readdirSync(path.join(dir, '../data/pau')).map(f => 'data/pau/' + f)]) vm.runInContext(fs.readFileSync(path.join(dir, '..', f), 'utf8'), x);
 const falla = (k, q, d = '') => { mal++; console.log('✗', k, q, d); }, FUN = { exp: Math.exp, sin: Math.sin, cos: Math.cos, ln: Math.log, sqrt: Math.sqrt, cbrt: Math.cbrt, abs: Math.abs, pi: Math.PI, e: Math.E };
 const fn = s => { const f = Function(...Object.keys(FUN), 'x', `return ${s.replace(/\^/g, '**').replace(/(^|[(+*/])-(\w+|\([^()]*\))\*\*/g, '$1-1*$2**')}`); return z => f(...Object.values(FUN), z); };
 let nt = 0, nf = 0; for (const k in x.EXPL) {
-  const e = x.EXPL[k], L = [e.tema, e.idea, ...e.errores]; for (const a of e.apartados) { L.push(...a.pasos, a.resultado); if (!a.pasos.length || !a.resultado) falla(k, 'apartado sin pasos o sin resultado', a.label); }
+  const e = x.EXPL[k]; if (!e) { falla(k, 'explicación vacía'); continue; } const L = [e.tema, e.idea, ...e.errores]; for (const a of e.apartados) { L.push(...a.pasos, a.resultado); if (!a.pasos.length || !a.resultado) falla(k, 'apartado sin pasos o sin resultado', a.label); }
   for (const s of L) {
-    nt++; if (/soluci[óo]n oficial/i.test(s)) falla(k, 'llama oficial a la resolución de Isaac Musat', s.slice(0, 80)); if ((s.match(/\$/g) || []).length % 2) falla(k, 'fórmula sin cerrar', s.slice(0, 80));
+    nt++; if (/soluci[óo]n oficial/i.test(s)) falla(k, 'llama oficial a una solución nuestra', s.slice(0, 80)); if ((s.match(/\$/g) || []).length % 2) falla(k, 'fórmula sin cerrar', s.slice(0, 80));
     for (const [, m] of s.matchAll(/\$([^$]*)\$/g)) { const q = m.replace(/\\(?:left|right)/g, '').replace(/\{,\}/g, '.').replace(/\\\{[^{}]*\\\}|\[[^\[\]()]*[\])]|\([^()]*\)/g, ''); if (/(?:=|\\ne(?:q)?|\\approx|\\cdot|[<>+])\s*-?\d+,\d/.test(q)) falla(k, 'coma que se puede leer como decimal o como lista', m.slice(0, 80)); }
   }
 }

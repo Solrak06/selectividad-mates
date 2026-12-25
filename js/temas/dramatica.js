@@ -94,7 +94,7 @@ idea: Alguien cae por un error suyo y tú sales de la grada distinto de como ent
 pre: El público sabe quién es el asesino y Edipo promete castigarlo. ¿Qué sientes? | Miedo por él => Sabes que se está condenando. | Curiosidad por el final => Ya lo conoces. | Alegría por la justicia => El castigo caerá sobre él.
 ## Las cuatro piezas de la caída
 % cadena [target] Hamartia => el error > [refresh-cw] Peripecia => la suerte cambia > [eye] Anagnórisis => descubre la verdad > [heart] Catarsis => el público se libera
-- Las nombró **Aristóteles** en la *Poética*. ^3
+- Casi todas las nombró **Aristóteles** en la *Poética*. ^3
 - La **catarsis** ocurre en la grada, no en el escenario.
 ## Dos mil quinientos años en siete personajes
 % tiempo 429 a. C. [landmark] Edipo rey ; 1600 [skull] Hamlet ; 1635 [moon] Segismundo ; 1668 [coins] Harpagón ; 1879 [door-open] Nora ; 1936 [house] Bernarda ; 1953 [tree-deciduous] Godot
@@ -185,6 +185,7 @@ ver: obra arlequin~ ^0
 ? ¿Qué es un auto sacramental? :: Una obra religiosa en un acto, con personajes alegóricos como la Fe o la Muerte.
 ? ¿Qué caracteriza a la *Commedia dell'arte*? :: Personajes fijos con máscara que improvisan sobre un guion.
 ? ¿Qué diferencia un tipo de un personaje complejo? :: El tipo tiene un solo rasgo y no cambia; el complejo duda y evoluciona.
+? ¿Quién escribió *El criado de dos amos*? :: Carlo Goldoni, en el siglo XVIII. Parte de los tipos de la *commedia dell'arte*.
 
 # teatro-espanol | El corral y las reglas de Lope | El teatro español
 idea: Un patio, un público que silba y un autor que rompe las reglas para gustarle.
@@ -237,6 +238,7 @@ pre: ¿Por qué sorprende que Ana Caro cobrara por sus comedias en el siglo XVII
 - **Moratín**: una chica no debe casarse por obligación. Teatro para educar. ^0
 - **Zorrilla**: cementerio, estatua que cena y un alma salvada en el último segundo. ^1
 ! Decir que Moratín era romántico: escribe para educar, con las reglas clásicas.
+clasifica: ¿De quién es? | Lope: Fuenteovejuna, El perro del hortelano ; Calderón: La vida es sueño, El alcalde de Zalamea ; Ana Caro: Valor, agravio y mujer
 orden: Del Barroco al Romanticismo | Fuenteovejuna: Lope > La vida es sueño: Calderón > El sí de las niñas: Moratín > Don Juan Tenorio: Zorrilla
 escribe: Compara *Fuenteovejuna*, *La vida es sueño* y *Don Juan Tenorio*. | Fuenteovejuna: el honor también es del pueblo, que responde unido ; La vida es sueño: libertad y destino; Segismundo duda de lo real ; Don Juan: rebelde, fantasmas y salvación por amor ; Barroco frente a Romanticismo; y autoras como Ana Caro o María de Zayas
 * ¿Quién es el protagonista de *Fuenteovejuna*? | el pueblo entero => Responden todos a una. | el Comendador => Es a quien matan. | el juez que pregunta => Llega al final.
@@ -271,7 +273,7 @@ pre: Un autor cambia una escena para que la censura la deje pasar, pero el públ
 - No hay una sola manera. ^3
 ! Decir que el esperpento es solo burla: deforma para que se vea la verdad.
 > Comentario de un fragmento y su contexto histórico.
-clasifica: ¿De quién es? | Lope: Fuenteovejuna, El perro del hortelano ; Calderón: La vida es sueño, El alcalde de Zalamea ; Lorca: Yerma, Bodas de sangre
+parejas: ¿Quién escribe así? | Valle-Inclán = héroes en un espejo cóncavo ; Lorca = la tragedia en una casa de pueblo ; Buero Vallejo = decir todo lo que la censura deja ; Alfonso Sastre = escribir aunque lo prohíban ; Mihura = un humor que nadie espera
 orden: Obras que marcan época | El sí de las niñas: Moratín, 1806 > Don Juan Tenorio: Zorrilla, 1844 > Luces de bohemia: Valle-Inclán, 1920 > La casa de Bernarda Alba: Lorca, 1936 > Historia de una escalera: Buero Vallejo, 1949
 escribe: Resume el teatro español del siglo XX. | Valle-Inclán: esperpento, *Luces de bohemia* ; Lorca: *Bodas de sangre*, *Yerma*, *La casa de Bernarda Alba* ; Con la dictadura: Buero, Sastre y Mihura, con la censura ; Hoy: Mayorga, Angélica Liddell y otras voces
 * ¿Qué hace Valle-Inclán con los héroes clásicos? | los refleja en un espejo cóncavo => Deforma para enseñar la verdad. | los copia con respeto => Es justo lo contrario. | los lleva a un final feliz => Max muere en su portal.
@@ -372,7 +374,7 @@ pre: En la escena, un jefe humilla a una camarera. ¿Qué te pide Boal? | Que su
 - **Teatro documento**: un juicio de verdad, palabra por palabra. ^0
 - **Posdramático**: puede no haber historia ni personajes. ^3
 ! Llamar metateatro a cualquier obra con actores: tiene que hablar del propio teatro.
-parejas: ¿Quién lo propuso? | Teatro de la crueldad = Artaud ; Teatro pobre = Grotowski ; Teatro del absurdo = Beckett e Ionesco ; Teatro del oprimido = Augusto Boal
+parejas: Cada teatro, con lo suyo | Metateatro = Pirandello ; Teatro del oprimido = Augusto Boal ; Teatro documento = un juicio de verdad, palabra por palabra ; Posdramático = sin historia ni personajes
 escribe: Explica qué es el metateatro y el teatro del oprimido. | Metateatro: la obra habla de que es teatro ; Pirandello, *Seis personajes en busca de autor* ; Boal: teatro foro, el público sube y cambia la escena ; El espectador deja de ser pasivo
 * ¿Qué piden los personajes de Pirandello? | que alguien los represente => Buscan un autor. | que los dejen en paz => Llegan ellos al ensayo. | que les paguen => No son actores.
 * En el teatro de Boal, ¿qué hace el público? | sube y cambia la escena => Ensaya soluciones. | aplaude y se va => Eso es el teatro de siempre. | vota al mejor actor => No es un concurso.
@@ -401,7 +403,7 @@ pre: El amo sale a batirse y el criado se esconde bajo la mesa. ¿Qué enseña e
 - Se hacía en la calle, el día del **Corpus**, en un solo acto. ^1
 - Trata de la Eucaristía. *El gran teatro del mundo*, de **Calderón**. ^1
 ! Decir que el coro es un grupo musical: en la tragedia comenta la acción como si fuera la ciudad.
-clasifica: ¿De qué época es? | Grecia: coro, *deus ex machina*, máscara ; Siglo de Oro: gracioso, auto sacramental, entremés ; Siglos XX y XXI: teatro pánico, teatro documento, autoficción
+clasifica: ¿De qué término se habla? | Coro: comenta y avisa, representa a la ciudad ; Gracioso: criado cómico, Clarín, Catalinón ; Auto sacramental: alegorías, día del Corpus
 escribe: Define coro, gracioso y auto sacramental. | Coro: grupo que comenta y representa a la comunidad ; Gracioso: criado cómico que contrasta con el galán ; Auto sacramental: un acto, alegórico, para el Corpus; Calderón ; Un ejemplo de cada uno
 * La Muerte, el Mundo y el Pobre hablan sobre un carro, en la calle. ¿Qué obra es? | un auto sacramental => Las ideas son personajes. | un esperpento => Deforma personas, no ideas. | un sainete => Pinta costumbres.
 * ¿Qué hace el coro cuando el héroe va a equivocarse? | avisa y lamenta => No decide nada. | lo detiene => No interviene en la acción. | se marcha => Sigue en escena.
@@ -409,8 +411,8 @@ escribe: Define coro, gracioso y auto sacramental. | Coro: grupo que comenta y r
 * ¿Qué son los personajes de un auto sacramental? | alegorías => La Hermosura, el Mundo, la Muerte. | tipos cómicos => Eso es la *Commedia dell'arte*. | personas reales => Representan ideas.
 ? ¿Qué función tiene el coro en la tragedia griega? :: Comenta la acción, aconseja y expresa lo que siente la ciudad. Habla o canta como una sola voz.
 ? ¿Quién es el gracioso en la comedia del Siglo de Oro? :: El criado cómico: cobarde, práctico y sincero. Contrasta con el galán, como Clarín en *La vida es sueño*.
-? ¿Qué rasgos tiene un auto sacramental? :: Un acto, personajes alegóricos, tema religioso sobre la Eucaristía y representación en la calle por el Corpus.
-? ¿Quién escribió *El criado de dos amos*? :: Carlo Goldoni, en el siglo XVIII. Parte de los tipos de la *commedia dell'arte*.
+? ¿Dónde y cuándo se representaba un auto sacramental? :: En la calle, el día del Corpus.
+? ¿Qué es una alegoría en el teatro? :: Una idea convertida en personaje, como la Hermosura o el Mundo en los autos sacramentales.
 
 # cuarta-pared | Cuarta pared, distanciamiento y autoficción | Términos que caen
 idea: Una pared de aire, un truco para que pienses y un autor que se pone su propio nombre.
@@ -525,7 +527,6 @@ pre: Un personaje repite «no» cinco veces seguidas. ¿Cómo lo comentas? | «I
 % cadena [book-open] Fábula => qué ocurre > [swords] Conflicto => quién quiere qué > [users] Personajes => relaciones y cambio > [map-pin] Espacio y tiempo => dónde y cuándo > [message-circle] Lenguaje => qué se dice y qué no > [lightbulb] Montaje => cómo lo harías
 - Las cinco primeras analizan. La sexta propone. ^5
 ! Contar el argumento de la obra entera: se comenta el fragmento.
-> Comentario de un fragmento con propuesta de puesta en escena.
 > Comentario de un fragmento con preguntas sobre personajes, conflicto y puesta en escena.
 orden: Un comentario teatral | situar > tema > estructura > personajes > lenguaje > propuesta escénica
 escribe: Explica el orden para comentar una escena y qué va en cada párrafo. | Sitúas: autor, obra, época y momento ; Tema, conflicto y personajes ; Lenguaje y acotaciones, con su efecto ; Propuesta de puesta en escena y valoración

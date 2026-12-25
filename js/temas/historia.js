@@ -24,9 +24,9 @@ pre: Aparece una moneda con letras íberas junto a cerámica griega. ¿Dónde es
 - **Cartagineses**: **Cartago Nova**, en Cartagena. ^2
 - Vienen a comerciar, sobre todo con metales. Traen la moneda, el torno y el alfabeto. ^2
 ! Tratar a íberos y celtas como dos países: eran muchos pueblos sin gobierno común.
-> Suele caer como pregunta corta: define romanización o explica las diferencias entre íberos y celtas.
+> Suele caer como pregunta corta: diferencias entre íberos y celtas, o qué trajeron fenicios, griegos y cartagineses.
 nombra: Los pueblos de antes de Roma | 2 | Tartessos ; Íberos ; Celtas ; Celtíberos
-clasifica: ¿De quién es cada cosa? | Íberos: Dama de Elche, escritura propia ; Romanos: acueducto de Segovia, calzadas, latín ; Visigodos: concilios de Toledo, Liber Iudiciorum
+clasifica: ¿De quién es cada cosa? | Íberos: Dama de Elche, escritura propia ; Celtas: aldeas rurales, sociedad tribal ; Llegados por mar: Gadir, Emporion, Cartago Nova
 escribe: Explica qué pueblos vivían en la Península antes de Roma y qué dejaron los colonizadores. | Íberos en el sur y el Mediterráneo; celtas y celtíberos en la Meseta, el norte y el oeste ; Los íberos tenían escritura, moneda y más comercio ; Fenicios, griegos y cartagineses llegaron por mar en busca de metales ; Trajeron el torno, la escritura, la moneda y nuevos cultivos
 * ¿Qué cambia en el Neolítico? | se empieza a cultivar => Y la gente se queda en un sitio. | se empieza a cazar => Ya se cazaba antes. | se empieza a escribir => Llega mucho después.
 * ¿Quién funda la actual Cádiz? | los fenicios => La llamaron Gadir. | los griegos => Fundaron Emporion. | los romanos => Llegan siglos más tarde.
@@ -159,7 +159,7 @@ pre: Una familia judía de Toledo no quiere bautizarse en 1492. ¿Qué le queda?
 - La **Inquisición** (1478) buscaba a quien seguía practicando su fe en secreto. ^1
 - Los estatutos de **limpieza de sangre** cerraban puertas a sus descendientes. ^1
 ! Decir que en 1492 se expulsó a los musulmanes. Ese año fue a los judíos; los moriscos salieron entre 1609 y 1614.
-> Pregunta típica: evolución política de Al-Ándalus o los modelos de repoblación.
+> Pregunta típica: la sociedad de al-Ándalus, o la situación de la población judía en la Edad Media.
 parejas: Quién era quién | Muladí = cristiano convertido al islam ; Mozárabe = cristiano que vive en al-Ándalus ; Mudéjar = musulmán que vive en reino cristiano ; Morisco = musulmán bautizado a la fuerza
 escribe: Explica cómo convivían musulmanes, cristianos y judíos en la Península medieval. | La sociedad andalusí era desigual: árabes, bereberes, muladíes, mozárabes y judíos ; Las minorías conservaban su religión a cambio de impuestos ; Mudéjares son los musulmanes que siguen viviendo en tierra cristiana ; Hubo intercambio cultural, y también violencia, como los asaltos a juderías de 1391
 * Un musulmán vive en Toledo en 1200, bajo un rey cristiano. ¿Cómo se le llama? | Mudéjar => Musulmán en reino cristiano. | Mozárabe => Es el caso contrario: cristiano en al-Ándalus. | Muladí => Es un cristiano convertido al islam.
@@ -215,11 +215,11 @@ pre: Un rey quiere cambiar una ley sin consultar a nadie. ¿Dónde lo tiene más
 - **Sancho III el Mayor** (1004-1035) domina casi todo el norte cristiano. Al morir reparte sus tierras: de ahí salen Castilla y Aragón como reinos. ^2
 - Después se queda sin frontera con el islam: no puede crecer. ^3
 - **1512**: Fernando el Católico la conquista. Se une a Castilla, pero conserva sus **fueros**. ^3
-! Creer que en el siglo XIII ya existe España: hay cinco reinos con leyes y Cortes propias.
+! Creer que en el siglo XIII ya existe España: hay cinco reinos, cada uno con sus leyes.
 > Los modelos de repoblación y sus consecuencias en la propiedad de la tierra.
 nombra: Los reinos de la península | 2 | Castilla y León ; Corona de Aragón ; Navarra ; Portugal ; Granada
-orden: Ordena los hechos | reino de Pamplona > asaltos a las juderías > expulsión de los judíos > conquista de Navarra > primer Pacto de Familia
-parejas: ¿Qué pasó? | 1391 = asaltos a las juderías ; 1492 = expulsión de los judíos ; 1512 = conquista de Navarra ; 1761 = tercer Pacto de Familia
+orden: Ordena los hechos | reino de Pamplona > toma de Toledo > Las Navas de Tolosa > asaltos a las juderías > conquista de Navarra
+parejas: ¿Qué pasó? | 1085 = toma de Toledo ; 1212 = Las Navas de Tolosa ; 1391 = asaltos a las juderías ; 1512 = conquista de Navarra
 escribe: Compara cómo se gobernaban Castilla y Aragón al final de la Edad Media. | Castilla: rey con más poder y unas solas Cortes, que votan impuestos ; Aragón: varios territorios, cada uno con sus Cortes y sus fueros ; En Aragón el rey tiene que pactar ; Los dos sufren la crisis de los siglos XIV y XV: peste, hambre y guerras civiles
 * ¿Por qué hay latifundios sobre todo en el sur? | Se repobló con grandes donaciones => A nobles y órdenes militares: mucha tierra tomada muy rápido. | Los musulmanes solo tenían grandes fincas => Predominaban las huertas y explotaciones medianas. | Los campesinos preferían fincas grandes => No pudieron elegir.
 ver: atlas prov~ | z lima Alto Duero & T 42,-5 fincas pequeñas & z ambar Duero-Tajo | z naranja Guadiana & z rojo Guadalquivir & T 38.3,-5.3 fincas grandes ^0
@@ -281,7 +281,7 @@ ver: atlas prov~ | z ambar España & z rojo Corona de Aragón & T 40.6,-4.2 leye
 * ¿Qué decreto se firma en marzo de 1492? | el de los judíos => Bautismo o exilio. | el de los moriscos => Es de 1609. | el de los jesuitas => Es de 1767.
 ? ¿Qué tipo de unión fue la de Castilla y Aragón con los Reyes Católicos? :: Dinástica: mismos reyes, pero cada corona con sus leyes, Cortes y moneda.
 ? ¿Qué era la Santa Hermandad? :: El cuerpo armado de los Reyes Católicos para perseguir a los bandidos en los caminos.
-? ¿Quién incorporó Navarra a Castilla? :: Fernando el Católico, que la ocupó en 1512.
+? ¿Qué era un corregidor con los Reyes Católicos? :: El representante del rey en una ciudad, que controlaba su gobierno.
 
 # austrias-mayores | Carlos I, Felipe II y América | La monarquía hispánica y el siglo XVIII
 idea: Un chico de dieciséis años hereda media Europa. Pagarla será otra historia.
@@ -393,6 +393,7 @@ pre: Felipe V gana la guerra. ¿Qué paga a cambio de quedarse en el trono? | Te
 % atlas prov~ | z rojo Corona de Aragón & T 41.2,-.3 sin fueros | z verde Navarra, País Vasco & T 42.8,-1.9 con fueros :: Habían apoyado a Felipe V
 - La Corona de Aragón los pierde. ^0
 - **Navarra** y las **provincias vascas** los mantienen: apoyaron a Felipe V. ^1
+flujo: Carlos II muere sin hijos (1700) > dos candidatos: Felipe de Borbón y el archiduque Carlos > guerra dentro y fuera de España > Paz de Utrecht (1713) > Felipe V reina, pero pierde los territorios europeos, Gibraltar y Menorca
 ! Olvidar que Navarra y las provincias vascas conservaron sus fueros por apoyar a Felipe V.
 > Decretos de Nueva Planta: qué son, por qué se aplican y qué consecuencias tienen.
 escribe: Explica las causas y las consecuencias de la Guerra de Sucesión. | Carlos II muere sin hijos y compiten Felipe de Anjou y el archiduque Carlos ; Es una guerra europea y también civil: la Corona de Aragón apoya sobre todo al archiduque ; En Utrecht, 1713, España pierde sus territorios europeos, Gibraltar y Menorca ; Los Decretos de Nueva Planta eliminan los fueros de la Corona de Aragón
@@ -441,7 +442,7 @@ pre: Un comerciante de Santander quiere vender en América en 1780. ¿Puede hace
 - Se quería modernizar **sin tocar los privilegios** de la nobleza y el clero. ^1
 - Por eso el Catastro no llegó a aplicarse. ^1
 - El problema queda para el siglo XIX. ^1
-flujo: Carlos II muere sin hijos (1700) > dos candidatos: Felipe de Borbón y el archiduque Carlos > guerra dentro y fuera de España > Paz de Utrecht (1713) > Felipe V reina, pero pierde los territorios europeos, Gibraltar y Menorca
+flujo: Los Borbones quieren un Estado más fuerte > secretarios e intendentes que obedecen al rey > Catastro de Ensenada (1749), para que paguen todos > la nobleza y el clero lo frenan > comercio con América desde muchos puertos (1778) > los privilegios siguen hasta el siglo XIX
 ## Pactos de Familia: primos que se ayudan
 % cadena [handshake] 1733 => Nápoles y Sicilia, para el infante Carlos > [handshake] 1743 => Parma, para el infante Felipe > [swords] 1761 => guerra contra Gran Bretaña, y se pierde Florida
 - Los reyes de España y Francia eran **Borbones**. Firmaron tres alianzas en el siglo **XVIII**. ^0
@@ -449,8 +450,8 @@ flujo: Carlos II muere sin hijos (1700) > dos candidatos: Felipe de Borbón y el
 - El tercero, con **Carlos III**: entra tarde en la **guerra de los Siete Años** y pierde. ^2
 - En 1783, tras apoyar la independencia de Estados Unidos, España recupera **Menorca** y **Florida**. ^2
 ! Confundir el motín de Esquilache con una protesta por las capas: el pan caro pesaba más.
-> Preguntas breves de los bloques anteriores a 1700 y del siglo XVIII.
-parejas: Cada medida con su efecto | Nueva Planta = fin de los fueros de la Corona de Aragón ; Libre comercio de 1778 = acaba el monopolio de Cádiz ; Catastro de Ensenada = intento de que paguen todos ; Utrecht = Gibraltar pasa a Gran Bretaña
+> Pregunta típica: las reformas borbónicas y el despotismo ilustrado de Carlos III.
+parejas: Cada medida con su efecto | Intendentes = el rey manda en cada provincia ; Libre comercio de 1778 = acaba el monopolio de Cádiz ; Catastro de Ensenada = intento de que paguen todos ; Pactos de Familia = alianza con Francia
 escribe: Explica las reformas de los Borbones del siglo XVIII y sus límites. | Centralizan el Estado con secretarios e intendentes, al modo francés ; Carlos III representa el despotismo ilustrado: «todo para el pueblo, pero sin el pueblo» ; Se liberaliza el comercio con América y se crean Sociedades Económicas de Amigos del País ; Los privilegios de la nobleza y el clero no se tocan
 * ¿Cuál fue el límite del reformismo ilustrado? | No tocó los privilegios => Por eso el catastro de Ensenada no llegó a aplicarse. | No tuvo apoyo de Carlos III => Fue su gran impulsor. | No quiso mejorar la economía => Era uno de sus objetivos.
 ver: red [lightbulb] Despotismo ilustrado | [graduation-cap] educación ; [road] caminos ; [building-2] ciudades ^3
@@ -560,7 +561,7 @@ pre: ¿Qué habría pasado sin la Pragmática Sanción de 1830? | Habría reinad
 - En **Ayacucho** (1824) termina el dominio en el continente. ^2
 ! Colocar el Trienio Liberal al principio del reinado: va de 1820 a 1823, entre dos etapas absolutistas.
 > Las tres etapas del reinado de Fernando VII y el problema de la sucesión.
-orden: De la invasión al absolutismo | Motín de Aranjuez > Dos de mayo > Se reúnen las Cortes de Cádiz > Constitución de 1812 > Vuelve Fernando VII > Pronunciamiento de Riego
+orden: De la invasión al Trienio Liberal | Motín de Aranjuez > Dos de mayo > Se reúnen las Cortes de Cádiz > Constitución de 1812 > Vuelve Fernando VII > Pronunciamiento de Riego
 escribe: Resume el reinado de Fernando VII y sus conflictos. | Sexenio Absolutista: anula la obra de Cádiz en 1814 ; Trienio Liberal, tras el pronunciamiento de Riego en 1820 ; Década Ominosa: vuelve el absolutismo con los Cien Mil Hijos de San Luis ; Se pierde casi toda América y queda abierto el pleito por el trono entre Isabel y Carlos
 * ¿Qué conflicto de ideas había detrás de la primera guerra carlista? | Absolutismo contra liberalismo => El pleito por el trono tapaba un choque de modelos. | República contra monarquía => Los dos bandos eran monárquicos. | Catolicismo contra protestantismo => Los dos eran católicos.
 ver: arbol Carlos IV > [crown] Fernando VII: Isabel II ; [swords] Carlos María Isidro ^2
@@ -713,7 +714,7 @@ ver: ciclo [crown] El rey encarga gobierno > [vote] Convoca elecciones > [check]
 * Desde 1890 votan todos los hombres. ¿Por qué no cambian los resultados? | Los caciques siguen controlando el voto => El pucherazo valía igual con más votantes. | Los hombres no fueron a votar => Votaban, o alguien votaba por ellos. | Las mujeres votaban lo contrario => No podían votar.
 ver: cadena [landmark] Encasillado > [user-check] Gobernador > [hat-glasses] Cacique > [vote] Urna ^3
 * ¿Quién diseña el sistema de la Restauración? | Cánovas => Líder conservador. | Sagasta => Es el liberal que se turna. | Castelar => Fue presidente de la República.
-* ¿Por qué fue tan larga la Constitución de 1876? | era flexible => Servía a los dos partidos. | era muy democrática => No lo era. | era un texto carlista => Era de Cánovas.
+* ¿Por qué duró tanto la Constitución de 1876? | era flexible => Servía a los dos partidos. | era muy democrática => No lo era. | era un texto carlista => Era de Cánovas.
 ? En la Restauración, ¿qué era el encasillado? :: El reparto de escaños pactado antes de votar.
 ? ¿Quién era un cacique en la Restauración? :: La persona con poder económico en una comarca que controlaba el voto a cambio de favores.
 ? ¿Qué partidos se alternaban en el turno pacífico? :: El Conservador, de Cánovas, y el Liberal, de Sagasta.
@@ -1816,8 +1817,8 @@ escribe: En una caricatura de la Restauración, un cacique lleva a los votantes 
 * Una gráfica sube de 2 a 9. ¿Qué te falta para comentarla? | la unidad y los años => Sin ellos no dice nada. | el color de las barras => No aporta información. | el nombre del dibujante => Ayuda poco.
 * Ves un cartel con un fusil y un lema. ¿Qué dices primero? | qué tipo de fuente es => Y si es primaria. | qué opinas de la guerra => No lo piden. | cómo acabó todo => Va al final, si cabe.
 ? ¿Qué tres datos se piden al comentar una fuente en Madrid? :: Tipo de fuente, localización cronológica y contenido.
-? ¿Qué es una fuente histórica primaria? :: La que se hizo en la época de los hechos, como una carta, una foto o una ley.
-? ¿Qué es una fuente histórica secundaria? :: La que se hizo después, a partir de otras, como un manual o un mapa histórico actual.
+? ¿Es primaria o secundaria una fuente como un documental actual sobre la Guerra Civil? :: Secundaria: se hizo después de los hechos, a partir de otras fuentes.
+? ¿En qué tres pasos se comenta una caricatura política? :: Lo que se ve, lo que significa y lo que critica.
 ? ¿Por qué un cartel de guerra no es neutral? :: Porque lo encargó un bando para convencer, animar o asustar.
 ? ¿Qué se comenta de una gráfica histórica? :: Qué mide, en qué unidades y años, la tendencia con datos, y la causa.
 guia: Te dan un cartel de la Guerra Civil que dice «¡No pasarán!».

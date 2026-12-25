@@ -1,6 +1,7 @@
 /* Exámenes de todas las comunidades. data/examenes/<materia>.js trae, por comunidad, los enlaces oficiales (c), los nombres de archivo de
    FiQuiPedia (q) y las fichas de examenesdepau.com (e); aquí se juntan por año y convocatoria, sin repetir el mismo documento.
-   Los PDF no están en esta web: cada enlace lleva al original. Prueba: node pruebas/examenes.mjs */
+   Casi todos se leen del sitio que los publica. Los que ya no tienen sitio propio, o solo están dentro de un paquete enorme, van copiados en
+   data/pdf/<comunidad>/ y su dirección empieza por «data/». Prueba: node pruebas/examenes.mjs */
 (function (raiz) {
   'use strict';
   const BASE = 'https://gitlab.com/fiquipedia/drive.fiquipedia/-/raw/main/PAUxComunidades/', WEB = 'https://www.examenesdepau.com/examenes/';
@@ -46,7 +47,9 @@
       if (!g.l.length) delete A[a.y][`${c}|${k.n}|${k.v}|${m}`];
     }
     for (const s in R.e[cc] || {}) for (const [, y2, c, i] of R.e[cc][s].matchAll(/(\d\d)([oe])(\w{6})/g)) {
-      const y = año(+y2), n = c === 'o' ? 1 : 2, m = VIEJA[s] && !(id === 'geologia' && s === 'geologia') ? VIEJA[s] : id === 'geologia' && y < 2024 ? 'Geología' : '', g = caja(y, n, NOMBRE[n], '', m); g.l.push({ t: oficial.has(`${y}|${n}`) || g.l.length ? 'Otra copia' : 'Ver el examen', u: ficha(cc, s, y, c, i), f: FICHA }); F.set(FICHA, WEB.replace('examenes/', ''));
+      const y = año(+y2), n = c === 'o' ? 1 : 2, m = VIEJA[s] && !(id === 'geologia' && s === 'geologia') ? VIEJA[s] : id === 'geologia' && y < 2024 ? 'Geología' : '';
+      if (Object.values(A[y] || {}).some(g => g.c === n && g.m === m && /^(fase|mejora|LOGSE)/.test(g.v) && g.l.some(x => /^Examen/.test(x.t)))) continue; // ya está el oficial, separado por fases
+      const g = caja(y, n, NOMBRE[n], '', m); g.l.push({ t: oficial.has(`${y}|${n}`) || g.l.length ? 'Otra copia' : 'Ver el examen', u: ficha(cc, s, y, c, i), f: FICHA }); F.set(FICHA, WEB.replace('examenes/', ''));
     }
     const pos = t => { const i = ORDEN.indexOf(t.replace(/ \d+$/, '')); return t === 'Otra copia' ? 99 : i < 0 ? 50 : i; };
     // primero la carpeta con todas las convocatorias (año 0), luego de más nuevo a más viejo
@@ -59,13 +62,15 @@
      'drive' y 'ficha': páginas que se enmarcan enteras. 'archivo': solo se puede bajar, y la sala lo abre desde el disco. pdfDentro: si el navegador sabe pintar un PDF enmarcado (en el móvil, casi nunca). */
   const google = u => ({ v: 'google', u: 'https://docs.google.com/gview?embedded=true&hl=es&url=' + encodeURIComponent(u) });
   function como(u, pdfDentro = true) {
+    if (/^data\//.test(u)) return { v: (raiz.location || {}).protocol === 'file:' ? 'marco' : 'visor', u, copia: true }; // con doble clic no se puede leer un archivo propio: lo pinta el navegador
     let h; try { h = new URL(u).host; } catch (e) { return { v: 'archivo', u }; }
     if (h === 'gitlab.com') return { v: 'visor', u: 'https://gitlab.com/api/v4/projects/fiquipedia%2Fdrive.fiquipedia/repository/files/' + encodeURIComponent(decodeURIComponent(u.split('/raw/main/')[1])) + '/raw?ref=main&lfs=true' };
     if (h === 'drive.google.com') { const d = u.match(/\/d\/([\w-]+)|[?&]id=([\w-]+)/), c = u.match(/folders\/([\w-]+)/); return c ? { v: 'drive', u: `https://drive.google.com/embeddedfolderview?id=${c[1]}#list` } : d ? { v: 'drive', u: `https://drive.google.com/file/d/${d[1] || d[2]}/preview` } : { v: 'archivo', u }; }
     if (h === 'www.examenesdepau.com') return { v: 'ficha', u };
     if (/^(www\.ehu\.eus|www\.um\.es|universitats\.gencat\.cat|www\.educa\.jcyl\.es)$/.test(h)) return { v: 'visor', u };
+    if (h === 'www.uclm.es') return { v: 'archivo', u, fuera: true }; // su servidor solo atiende a quien entra en persona
     if (h === 'unirioja.sharepoint.com' || /\.zip(\W|$)/i.test(u) || /[?&]folderId=/.test(u)) return { v: 'archivo', u };
-    if (/^(academico\.unizar\.es|www\.gobiernodecanarias\.org|www\.comunidad\.madrid|www2?\.unavarra\.es|vrestudiantes\.unex\.es|(www|precomunicacion)\.uah\.es)$/.test(h) && pdfDentro) return { v: 'marco', u: u + '#navpanes=0&view=FitH' };
+    if (/^(academico\.unizar\.es|www\.gobiernodecanarias\.org|www\.comunidad\.madrid|www\.selecat\.cat|www\.upm\.es|www2?\.unavarra\.es|vrestudiantes\.unex\.es|(www|precomunicacion)\.uah\.es)$/.test(h) && pdfDentro) return { v: 'marco', u: u + '#navpanes=0&view=FitH' };
     return google(u);
   }
   // el trozo de dirección de una convocatoria: 'ordinaria', 'ordinaria-martes', 'extraordinaria-tecnologia-industrial'

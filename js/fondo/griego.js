@@ -26,7 +26,7 @@ ej: ἐκ τῆς οἰκίας, *desde la casa* (genitivo). τῷ λίθῳ, *c
 La segunda se parece mucho a la latina: basta con cambiar la vocal. Vale para casi todos los masculinos en -ος, y los neutros en -ον solo cambian en nominativo y acusativo.
 ej: τοῖς λόγοις, *con las palabras*. De la misma raíz: *prólogo*, *diálogo*, *monólogo*.
 ## Primera: ἡμέρα
-Si la raíz acaba en ε, ι o ρ, la alfa se mantiene en todo el singular; si acaba en otra letra, cambia a η. En el plural no hay diferencias, y por eso conviene empezar aprendiendo el plural.
+Si la raíz acaba en ε, ι o ρ, la alfa se mantiene en todo el singular; si acaba en otra letra, lo normal es que cambie a η. En el plural no hay diferencias, y por eso conviene empezar aprendiendo el plural.
 ej: ἡ χώρα, τῆς χώρας. ἡ τιμή, τῆς τιμῆς. En plural, las dos en -αι.
 ## Neutros: los animales corre
 Es la misma regla de los neutros del latín, con un añadido raro: el plural neutro se siente como un conjunto, y el verbo va en singular. Es una de las pistas que más se pasan por alto en el examen.
@@ -94,7 +94,7 @@ ej: [ὁ στρατηγός sujeto] [κελεύει verbo principal] [τοὺς 
 ## El orden de trabajo
 Con el diccionario delante, la tentación es buscar todas las palabras. Sale mejor al revés: primero el análisis con lápiz y luego el diccionario, solo para lo que no reconozcas. Así llegas a cada palabra sabiendo qué buscas, nombre o verbo.
 ej: Si ya sabes que es un verbo en aoristo, quitas el aumento y la sigma, y buscas el presente.
-## Tres palabras en Delfos
+## Dos palabras en Delfos
 Es una frase perfecta para empezar: un verbo y su complemento, sin sujeto, porque en el imperativo se sobrentiende. El pronombre reflexivo σεαυτόν se reconoce por el *auto* que lleva dentro.
 ej: Sócrates la tomó como lema: antes de saber de los astros, conviene saber qué ignoras de ti.
 ## Una frase que ya has oído
@@ -126,6 +126,7 @@ ej: μὴ φοβοῦ, *no tengas miedo*: es una orden, y por eso lleva μή.
 # particulas-griegas
 ## Uno ríe, el otro llora
 Que nunca vayan primeras tiene una consecuencia práctica: la palabra que las lleva detrás es la que se compara. Al ver μέν, busca el δέ más adelante: te dice dónde se parte la frase.
+Otras palabras pequeñas que salen en casi todos los textos: καί, *y, también*; ἀλλά, *pero*; γάρ, *pues, porque*; οὖν, *así pues*; εἰ, *si*; ὅτι, *que*.
 ej: πρεσβύτερος μὲν Ἀρταξέρξης, νεώτερος δὲ Κῦρος: *el mayor, Artajerjes; el menor, Ciro*.
 ## Dentro, hacia, desde, a través
 Sirve pensar en un dibujo: un punto dentro de una caja, una flecha que entra, otra que sale y otra que la atraviesa. Las mismas preposiciones, pegadas a un verbo, conservan ese sentido.
@@ -167,7 +168,7 @@ ej: *Gastroenteritis*: inflamación (-itis) del estómago (gastro-) y del intest
 Los griegos explicaban el mundo con cuatro elementos, y sus nombres han pasado a la ciencia. No todas las palabras son técnicas: *higiene*, *planeta* o *aire* también vienen de allí.
 ej: *Geometría*, medir la tierra. *Hidrofobia*, miedo al agua. *Pirómano*, quien siente impulso de quemar.
 ## Personas y ciudades
-παῖς da dos familias muy parecidas: *ped-* de niño y *pod-* de pie, que viene de πούς. Se confunden mucho, y en español *pedal* o *pedestre* vienen del latín, no del griego.
+Hay dos familias casi iguales: *ped-*, de παῖς, niño, y *pod-*, de πούς, pie. Se confunden mucho, y en español *pedal* o *pedestre* vienen del latín, no del griego.
 ej: *Pedagogo*, quien conduce al niño. *Podólogo*, quien cuida los pies.
 ## Palabra, tiempo, alma
 λόγος es la palabra griega con más hijas en español. Según el contexto es estudio, palabra, discurso o razón, y al definir hay que elegir bien.
@@ -207,7 +208,7 @@ Está montada como una novela moderna: empieza con el hijo que busca al padre, s
 ej: Las aventuras del cíclope, Circe y las sirenas ocupan solo cuatro de los veinticuatro cantos.
 ## Hesíodo ordena a los dioses
 Es el primer poeta griego que da su nombre y habla de su vida: un campesino de Beocia que pleitea con su hermano. Frente a los héroes de Homero, él defiende el trabajo y la justicia.
-ej: De *Trabajos y días* viene el mito de las edades: oro, plata, bronce, héroes e hierro, que es la suya.
+ej: De *Trabajos y días* viene el mito de las edades: oro, plata, bronce, héroes y hierro, que es la suya.
 ## Safo dice «yo»
 Escribe en dialecto eolio y en una estrofa que lleva su nombre, la sáfica. Su círculo era un grupo de muchachas que se preparaban con música y poesía. Los alejandrinos la pusieron entre los nueve grandes líricos.
 ej: El fragmento 31 enumera lo que siente: la lengua se le traba, le zumban los oídos, le corre un fuego bajo la piel.

@@ -199,7 +199,7 @@ ej: *Un superviviente de Varsovia* (1947) usa una serie para contar el horror de
 ## Siglo XX: adiós a la escala
 A comienzos del siglo XX la tonalidad está agotada para muchos compositores. Unos la abandonan (Schönberg), otros la vuelven ambigua (Debussy) y otros regresan a formas antiguas con armonías nuevas (Stravinsky, Falla).
 Atonal y dodecafónico no son sinónimos: lo segundo es un método para ordenar lo primero.
-ej: *El concierto para clave* de Falla (1926) es neoclásico.
+ej: El *Concierto para clave* de Falla (1926) es neoclásico: Barroco por el timbre, siglo XX por la armonía.
 
 # ruido-repeticion
 ## Cualquier sonido vale

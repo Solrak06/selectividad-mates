@@ -423,7 +423,7 @@ ver: palabra a-zul | 2 ambar ^0
 * «Cierra la puerta, por favor.» ¿Qué función domina? | apelativa => Busca que hagas algo. | expresiva => No habla de sentimientos. | poética => No juega con la forma.
 * «Me parece bien, aunque quizá sea caro.» ¿Qué recurso de cortesía hay? | atenuar => «Quizá» suaviza la objeción. | ordenar => No manda nada. | insultar => No ataca a nadie.
 * ¿Qué rasgo es propio de lo oral? | las frases cortadas => Se hace sobre la marcha. | las notas a pie => Son de lo escrito. | los párrafos => También son de lo escrito.
-? ¿Qué diferencia un registro de un nivel de lengua? :: El nivel depende de la formación del hablante; el registro lo elige según la situación.
+? ¿Qué es el canal de un mensaje? :: El medio por el que viaja: el aire, el papel o una pantalla.
 ? ¿Qué función del lenguaje domina en un anuncio? :: La apelativa: quiere influir en quien lo recibe.
 ? ¿Qué es la función fática del lenguaje? :: La que abre, mantiene o comprueba el contacto: «¿sí?», «¿me oyes?».
 ? ¿Qué es la función metalingüística? :: La que usa la lengua para hablar de la propia lengua, como un diccionario.
@@ -565,6 +565,7 @@ ver: compara filas: Con quién | [smile] Un sábado: amigos | [briefcase] Un lun
 ? ¿Qué diferencia el seseo del ceceo? :: En el seseo todo suena *s* («caza» como «casa»); en el ceceo, todo suena *z*.
 ? ¿Qué diferencia un dialecto de un sociolecto? :: El dialecto depende del lugar; el sociolecto, del grupo social, la edad o el oficio.
 ? ¿Por qué comparten rasgos el andaluz, el canario y el español de América? :: Porque los barcos salían de Andalucía, paraban en Canarias y llevaron esa forma de hablar.
+? ¿Qué diferencia un registro de un nivel de lengua? :: El nivel depende de la formación del hablante; el registro lo elige según la situación.
 guia: «Ustedes cogen la guagua en la plasa.» Una persona habla así. Analiza sus rasgos.
 ver: hoja «{a:Ustedes} cogen la {b:guagua} en la {c:plasa}.» | m c rojo z suena como s | m b verde léxico propio | m a azul en lugar de «vosotros» ^0
 paso: ¿Cómo se llama pronunciar «plasa» por «plaza»? | Seseo => La z suena como s. | Ceceo => Sería al revés: la s sonaría como z. | Yeísmo => Afecta a la ll y la y.
@@ -591,6 +592,7 @@ idea: Una raíz y lo que se le pega. Con pocas piezas salen miles de palabras.
 - Si va delante de la raíz, es un **prefijo**. ^1
 - Si va detrás, un **sufijo**. ^2
 - El **interfijo** solo une: no significa nada. ^3
+ej: Analiza *deshumanización*. || *Des-* (prefijo) + *human* (raíz) + *-iza-* (sufijo que forma verbos) + *-ción* (sufijo que forma nombres). Es un sustantivo derivado de *deshumanizar*.
 pre: En «cafecito», ¿qué es la «c» que va en medio? | Un interfijo => Solo une: no significa nada. | Un prefijo => Iría delante de la raíz. | Un sufijo => El sufijo es «-ito», que da el tamaño.
 ## Tres sillas, pero no tres arenas
 % dib 100 56 | caja 13 33 10 14 azul & caja 27 33 10 14 azul & caja 41 33 10 14 azul & t 27 50 una, dos, tres | poli ambar 58,42 74,18 92,42 & t 75 50 mucha
@@ -939,9 +941,9 @@ pre: ¿Cuál es correcta? | Había muchos problemas => «Haber» de existencia v
 - **Pasiva refleja**: el verbo concuerda con lo que se vende. ^4
 - **Impersonal**: siempre en singular y sin sujeto. ^5
 - Hay verbos que no existen sin él: *arrepentirse*, *quejarse*. ^6
-ej: Analiza *deshumanización*. || Des- (prefijo) + human (raíz) + -iza- (sufijo que forma verbos) + -ción (sufijo que forma nombres). Sustantivo derivado de *deshumanizar*.
+ej: ¿Qué valor tiene «se» en «Se alquilan bicicletas»? || **Pasiva refleja**: el verbo va en plural porque concuerda con *bicicletas*, que es el sujeto.
 ! Contestar «porque suena mal». Hace falta la regla: concordancia, régimen, impersonalidad o tiempo.
-> Decidir cuál de dos oraciones es gramatical y explicarlo, o distinguir nombres contables y no contables.
+> Decidir cuál de dos oraciones es gramatical y explicarlo, o decir qué valor tiene un «se».
 clasifica: ¿Qué falla? | Concordancia: *la gente vinieron, *me gusta los gatos ; Régimen o queísmo: *me alegro que vengas, *confío de ti ; Impersonal: *habían dudas, *hubieron problemas
 escribe: ¿Por qué no es correcta «Me gusta los domingos»? ¿Y qué valor tiene *se* en «Se venden pisos»? | «Los domingos» es el sujeto y está en plural ; El verbo tiene que concordar: «Me gustan los domingos» ; En «Se venden pisos» el *se* es marca de pasiva refleja ; Lo demuestra que *pisos* concuerda con el verbo: es su sujeto
 * «Se busca a los culpables.» ¿Qué «se» es? | Impersonal => El verbo va en singular y no hay sujeto. | Pasiva refleja => Sería «se buscan culpables». | Reflexivo => Nadie se busca a sí mismo.
@@ -952,7 +954,7 @@ ver: oracion Se busca a los culpables | n 1 | v 2 | b 3-5 azul Complemento direc
 ? ¿Qué «se» hay en «Se venden pisos»? :: De pasiva refleja: el verbo concuerda con «pisos», que es el sujeto.
 ? ¿Qué «se» hay en «Se vive bien aquí»? :: Impersonal: el verbo va en singular y no hay sujeto.
 ? ¿Qué es una oración agramatical? :: La que rompe una regla de la lengua, como «*me gusta los helados». Se marca con un asterisco.
-? ¿Por qué es incorrecto «habían muchas personas»? :: Porque «haber» es impersonal cuando indica existencia y va siempre en singular: «había».
+? ¿Qué «se» hay en «Ana y Leo se escriben»? :: Recíproco: cada uno escribe al otro.
 ? ¿Qué es el queísmo? :: Quitar una preposición necesaria delante de «que»: «*me alegro que vengas» en lugar de «me alegro de que vengas».
 ? ¿Qué es el dequeísmo? :: Poner un «de» que sobra delante de «que»: «*pienso de que tienes razón».
 guia: «*Pienso de que tienes razón» / «Pienso que tienes razón».
@@ -1044,7 +1046,7 @@ ver: hoja La {a:heroica} ciudad {b:dormía la siesta}. | foco a,b | m a rojo gra
 paso: ¿Qué recurso hay en la frase? | Ironía => «Heroica» y «siesta» chocan. | Hipérbole => No exagera: rebaja. | Aliteración => No se apoya en el sonido.
 paso: ¿Qué piensa el narrador de Vetusta? | Que presume de un pasado que ya no tiene => La mira con burla. | Que es una ciudad valiente y admirable => Eso dice la palabra; el conjunto dice lo contrario. | Que es un lugar tranquilo para vivir => La siesta es aquí parálisis, no descanso.
 paso: ¿Qué rasgo realista muestra? | Un narrador que lo sabe todo y opina => Es el narrador omnisciente. | Un narrador que habla en primera persona => La novela está en tercera. | Un narrador que no valora nada => Aquí juzga desde la primera palabra.
-fin: Ironía, narrador omnisciente y crítica a la ciudad de provincias: en siete palabras está la novela.
+fin: Ironía, narrador omnisciente y crítica a la ciudad de provincias: en seis palabras está la novela.
 
 # lit-98-27 | Modernismo y Generación del 98 | Literatura hasta la guerra
 idea: Un cisne en un estanque y un pueblo seco de Castilla. La misma época.
@@ -1077,7 +1079,7 @@ pre: Un cura ha perdido la fe y lo oculta para no quitársela a su pueblo. ¿De 
 - No son bandos cerrados: Machado y Valle-Inclán pasaron por los dos. ^3
 ! Separar 98 y Modernismo como dos bandos: Machado y Valle-Inclán pasaron por los dos.
 > Tema para desarrollar o relación de un texto con su época y su autor.
-parejas: Obra y autoría | Luces de bohemia = Valle-Inclán ; Niebla = Unamuno ; Campos de Castilla = Antonio Machado ; Poeta en Nueva York = García Lorca ; La realidad y el deseo = Cernuda ; El árbol de la ciencia = Baroja
+parejas: Obra y autoría | Luces de bohemia = Valle-Inclán ; Niebla = Unamuno ; Campos de Castilla = Antonio Machado ; El árbol de la ciencia = Baroja ; Azul… = Rubén Darío
 escribe: Compara el Modernismo y la Generación del 98. | Nacen a la vez, a finales del siglo XIX, del mismo malestar ; El Modernismo busca la belleza, la musicalidad y lo exótico: Rubén Darío ; El 98 se preocupa por España y por el sentido de la vida, con un estilo más sobrio: Unamuno, Baroja, Azorín ; Hay autores que pasan por los dos, como Machado y Valle-Inclán
 * Princesas, cisnes y versos muy musicales. ¿De qué movimiento hablamos? | Del Modernismo => Busca belleza y evasión. | Del 98 => Prefiere la sobriedad y Castilla. | Del Novecentismo => Prefiere las ideas y el rigor.
 ver: poema La princesa está triste… ¿Qué tendrá la princesa? / Los suspiros se escapan de su boca de fresa ^0
@@ -1205,7 +1207,7 @@ pre: Lorca pasa del juego de formas a «Poeta en Nueva York». ¿Qué le ha ocur
 ! Hacer una lista de autores y obras sin explicar rasgos ni evolución.
 > Desarrollar la Generación del 27: nombre, rasgos, etapas y autores con una obra.
 orden: Las etapas del 27 | juego y poesía pura > rehumanización y surrealismo > guerra y compromiso > exilio
-escribe: Explica las características y la evolución de la Generación del 27, con autores. | Une la tradición, como Góngora o el Romancero, con la vanguardia ; Pasa de la poesía pura al surrealismo y después al compromiso social y político ; Lorca, Alberti, Cernuda, Salinas, Guillén y Aleixandre, entre otros ; Con ellos, las Sinsombrero: Concha Méndez, Ernestina de Champourcín, Maruja Mallo o María Teresa León
+escribe: Explica las características y la evolución de la Generación del 27, con autores. | Une la tradición, como Góngora o el Romancero, con la vanguardia ; Pasa de la poesía pura al surrealismo y después al compromiso social y político ; Lorca, Alberti, Cernuda, Salinas, Guillén y Aleixandre, entre otros ; Con ellos, las Sinsombrero: Concha Méndez, Ernestina de Champourcin, Maruja Mallo o María Teresa León
 * ¿Qué une a la generación del 27? | Mezclar tradición y vanguardia => De ahí romances con imágenes surrealistas. | Rechazar a los clásicos => Admiraban a Góngora y el romancero. | Escribir solo novela => Fue sobre todo un grupo de poetas.
 ver: poema {a:Verde que te quiero verde.} / Verde viento. Verdes ramas. / ~ Lorca | m a ambar ^0
 * ¿Quién escribió *Marinero en tierra*? | Alberti => Echa de menos el mar. | Salinas => Escribió *La voz a ti debida*. | Guillén => Escribió *Cántico*.
@@ -1475,7 +1477,7 @@ pre: ¿Por qué se llama «boom» a lo que pasa en los sesenta? | Porque se lee 
 - Vas saltando, como en el juego de la rayuela. Quien lee **participa** en la novela. ^2
 ! Meter a Borges en el realismo mágico: lo suyo es la literatura fantástica e intelectual.
 > Explicar qué fue el *boom* con tres autores y una obra de cada uno.
-parejas: ¿De quién es? | Rayuela = Cortázar ; Ficciones = Borges ; Pedro Páramo = Rulfo ; Canto general = Neruda ; Soldados de Salamina = Javier Cercas
+parejas: ¿De quién es? | Rayuela = Cortázar ; Ficciones = Borges ; Pedro Páramo = Rulfo ; El reino de este mundo = Carpentier ; La ciudad y los perros = Vargas Llosa
 escribe: ¿Qué fue el boom de la novela hispanoamericana? Explica sus rasgos y cita autores. | Es el éxito internacional de esa novela en los años sesenta ; Rompen el orden del tiempo, cambian de narrador y piden un lector activo ; García Márquez, Vargas Llosa, Cortázar y Carlos Fuentes ; Antes habían abierto el camino Borges, Rulfo o Carpentier
 * ¿Qué distingue a *Rayuela*? | Se puede leer en varios órdenes => Cortázar propone un tablero de lectura. | Se cuenta en un solo capítulo => Tiene 155. | Se escribió entera en verso => Está en prosa.
 ver: libros [shuffle] Rayuela / Julio Cortázar / 1963 ^0
@@ -1517,7 +1519,7 @@ idea: Cinco voces que cruzaron el mar y una narrativa donde ya cabe todo.
 pre: Un detective investiga un crimen y la novela enseña, de paso, la ciudad. ¿Qué corriente es? | La policíaca => El caso es una manera de mirar la sociedad. | La intimista => Miraría dentro de una persona. | La autoficción => El protagonista sería quien escribe.
 > Situar una novela actual en una tendencia y justificarlo con dos rasgos.
 parejas: Cada novela, con su tendencia | *Soldados de Salamina* = memoria ; una de Carvalho = policíaca ; *Arrugas* = novela gráfica ; *Corazón tan blanco* = intimista
-escribe: Explica las tendencias de la novela española desde 1975, con autores. | Conviven muchas líneas: policiaca, histórica, íntima y de la memoria ; Montalbán y Mendoza en la intriga; Marías en la reflexión ; La guerra y la memoria: Almudena Grandes, Cercas ; Más voces de mujeres: Carmen Martín Gaite, Rosa Montero
+escribe: Explica las tendencias de la novela española desde 1975, con autores. | Conviven muchas líneas: policíaca, histórica, íntima y de la memoria ; Montalbán y Mendoza en la intriga; Marías en la reflexión ; La guerra y la memoria: Almudena Grandes, Cercas ; Más voces de mujeres: Carmen Martín Gaite, Rosa Montero
 * ¿Quién escribió *Canto general*? | Pablo Neruda => Nobel en 1971. | Octavio Paz => Escribió *Piedra de sol*. | César Vallejo => Escribió *Trilce*.
 * ¿Quién escribió *La casa de los espíritus*? | Isabel Allende => Memoria familiar y política. | Gabriela Mistral => Es poeta. | Rosa Montero => Es española.
 * Un escritor se hace protagonista de su propia novela inventada. ¿Qué es? | autoficción => Mezcla vida e invención. | autobiografía => Contaría solo lo vivido. | crónica => Informaría de un hecho.

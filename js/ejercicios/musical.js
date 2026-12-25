@@ -1,7 +1,7 @@
 /* Ejercicios de Análisis Musical. El formato, en js/ejercicios.js. */
 EJER('musical', String.raw`
 # analisis
-caso: Escuchas una pieza. Vuelve cuatro veces la misma melodía, y entre una vuelta y otra hay algo distinto cada vez.
+caso: Escuchas una pieza. Suena cuatro veces la misma melodía, y entre una vuelta y otra hay algo distinto cada vez.
 r: ¿Qué forma es? | Rondó | Ternaria ABA => Solo vuelve una vez. | Tema con variaciones => El tema no volvería igual: cambiaría de traje.
 s: Pon una letra a cada parte: A, B, A, C, A, D, A.
 s: La A vuelve igual: es el estribillo.
@@ -97,7 +97,7 @@ clave: Lo que queda cuando todo lo demás es igual es el timbre.
 caza: Familias y fechas | La flauta travesera es de viento ((madera)), aunque sea metálica. El saxofón es de viento [[metal => madera => Suena por una lengüeta de caña.]]. Lo inventa Adolphe Sax ((hacia 1840)). Si suena un saxofón, la obra [[puede ser del Barroco => no es del Barroco => Aún no existía.]]. El timbal es de ((percusión)).
 
 # urbana-jazz
-caso: Una canción repite un verso dos veces y lo remata con otro distinto. Dura doce compases y usa tres acordes.
+caso: Una canción canta un verso, lo repite y remata con otro distinto. Dura doce compases y usa tres acordes.
 r: ¿Qué es? | Blues | Flamenco por bulerías => Cuenta a doce tiempos, no doce compases. | Jazz modal => Se queda mucho tiempo en un solo acorde.
 s: Tres versos de cuatro compases: AAB.
 s: Doce compases en total.

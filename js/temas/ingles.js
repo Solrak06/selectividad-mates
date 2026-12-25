@@ -174,6 +174,7 @@ ver: verbal Past ; Now ; Future | h -60 rojo in 2019 ^1
 ? ¿Qué diferencia hay entre *since* y *for* en inglés? :: *Since* lleva el punto de inicio (*since Monday*); *for*, la duración (*for two days*).
 ? ¿Qué tiempo inglés acompaña a *ago*? :: Past simple: *I saw her two days ago*.
 ? ¿Qué tiempo inglés se usa para algo que empezó antes y sigue ahora? :: Present perfect: *I have lived here for ten years*.
+? ¿Se puede decir *I am knowing her*? :: No: *know*, *like*, *want* y otros verbos de estado no se usan en continuo.
 
 # past-stories | Telling a story in the past | Verb tenses
 idea: One action is the background, another breaks in, and something happened before both.
@@ -204,7 +205,7 @@ ver: verbal Past ; Now ; Future | h -50 rojo the lights went out | b -85 -20 azu
 * ¿Qué tiempo pide *two weeks ago*? | Past simple => *Ago* cierra la puerta. | Present perfect => Va con *since* o *for*. | Past perfect => Necesita otro pasado de referencia.
 * *After she ___ the letter, she cried.* | had read => Primero leyó, luego lloró. | has read => No combina con *cried*. | reads => El relato es pasado.
 ? ¿Cómo se forma el past perfect inglés? :: *Had* y participio: *the film had started*.
-? ¿Se puede decir *I am knowing her*? :: No: *know*, *like*, *want* y otros verbos de estado no se usan en continuo.
+? ¿Qué tiempo inglés acompaña a *by the time* en pasado? :: El past perfect en la otra mitad: *By the time we arrived, the film had started*.
 ? ¿Para qué sirve el past continuous inglés en una historia? :: Para el fondo de la escena: *It was raining when we left*.
 guia: *She ___ (work) here for ten years before she ___ (move) to London.*
 ver: verbal Past ; Now ; Future | b -85 -40 azul work here | h -32 rojo move to London ^0
@@ -278,6 +279,7 @@ ver: verbal Past ; Now ; Future | p 0 lila If I ¿? time | p 55 azul I would hel
 ? ¿Qué forma verbal nunca va en la parte del *if*? :: *Would*. Se dice *If I had time*, no *If I would have time*.
 ? ¿Cómo se forma en inglés la segunda condicional? :: *If* con pasado y *would* en la otra mitad: *If I had time, I would go*.
 ? ¿Cómo se forma en inglés la tercera condicional? :: *If* con past perfect y *would have* con participio: *If I had known, I would have come*.
+? Complete: «If I ___ (know), I would have told you». :: *had known*: tercera condicional.
 
 # unless-wish | Unless and I wish | Sentences that change
 idea: One word that hides a *not*, and two words to complain about how things are.
@@ -365,7 +367,7 @@ ver: verbal Past ; Now ; Future | h 0 azul «I can swim» | a 0 -55 rojo Leo sai
 * *«I will help you», he said.* ¿Cómo se cuenta? | He said he would help me => *Will* da *would*, y *you* da *me*. | He said he will helped me => *Will* va con infinitivo. | He said I would help him => Cambia quién ayuda.
 * *«Where do you live?», she asked.* ¿Cómo sigue *She asked me…*? | where I lived => Sujeto y verbo, sin auxiliar. | where did I live => Ya no es una pregunta. | where do I live => Hay que dar un paso atrás.
 * *She ___ me that she was tired.* | told => *Tell* necesita a quién. | said => *Say* no lleva la persona detrás. | spoke => No introduce una frase con *that*.
-? Complete: «If I ___ (know), I would have told you». :: *had known*: tercera condicional.
+? ¿Cómo se cuenta en inglés la pregunta «Did you buy it?»? :: *She asked me if I had bought it*: sin *did* y sin signo de interrogación.
 ? ¿Cómo se pasa *will* al estilo indirecto en inglés? :: A *would*: «I will go» → *She said she would go*.
 ? ¿Qué diferencia hay entre *say* y *tell*? :: *Tell* necesita a la persona: *she told me*. *Say*, no: *she said that…*
 ? ¿En qué se convierte *tomorrow* en el estilo indirecto inglés? :: En *the next day* o *the following day*.
@@ -651,7 +653,7 @@ escribe: Write a short paragraph (50 words) about yesterday using *get up*, *loo
 * *Can you ___ my dog this weekend?* | look after => Cuidar. | look for => Buscar. | look up => Buscar en un diccionario.
 * *I need to ___ a decision.* | make => Es algo que creas. | do => Va con tareas: *do homework*. | give => No forma esta pareja.
 * *We've run out of bread.* ¿Qué significa? | Se ha acabado el pan => *Run out of*, quedarse sin algo. | Hemos ido a comprar pan => No hay ningún sitio al que ir. | Ha sobrado pan => Es lo contrario.
-? What is the opposite of «increase»? :: *Decrease* (also *reduce* or *drop*).
+? ¿Qué significa *give up* en inglés? :: Rendirse o dejar de hacer algo: *She gave up smoking*.
 ? ¿Qué significa *run out of*? :: Quedarse sin algo: *We've run out of milk*.
 ? ¿Qué significa *put off*? :: Aplazar: *They put off the meeting*.
 ? ¿Se dice *make homework* o *do homework*? :: *Do homework*: es una tarea.
@@ -834,7 +836,7 @@ pre: *Sales fell to 30.* Antes eran 100. ¿Cuánto han bajado? | 70 => *To* dice
 - También *Unfortunately…* y *You might want to…* ^2
 ! Confundir *by* y *to*: *rose by 10* es la diferencia; *rose to 10*, donde acaba.
 > Describir un gráfico sencillo o responder con tono formal puede aparecer en la tarea de mediación.
-clasifica: ¿Formal o informal? | Formal: I would like to enquire, Yours faithfully, I look forward to hearing from you ; Informal: Hi there, Can't wait to see you, Let me know
+clasifica: ¿Para qué te sirve? | Contar un gráfico: Almost half of, It rose to, More than ; Decir que no con tacto: I'm afraid, Unfortunately, You might want to
 escribe: A chart says: phone use rose from 2 to 4 hours between 2015 and 2025. Describe it in two sentences and then politely refuse an invitation. | *Phone use rose from two to four hours between 2015 and 2025* ; *It rose by two hours* o *it doubled* ; *By* dice cuánto cambia y *to*, hasta dónde llega ; *I'm afraid I can't, but thank you for asking*
 * *Profits rose ___ £5,000: from £15,000 to £20,000.* | by => Es la diferencia. | to => Sería el valor final, £20,000. | at => No indica cambio.
 ver: dib 100 56 | linea 14 6 14 46 tinta & linea 14 46 92 46 tinta & linea 14 38 40 38 azul & t 27 33 15,000 & linea 40 38 60 14 verde & linea 60 14 90 14 azul & t 75 9 20,000 | flecha 66 38 66 15 verde & punt 40 38 70 38 & t 80 27 5,000 ^0
@@ -845,4 +847,5 @@ ver: dib 100 56 | linea 14 6 14 46 tinta & linea 14 46 92 46 tinta & linea 14 38
 ? ¿Cómo se suaviza una negativa en inglés? :: Con *I'm afraid…* o *Unfortunately…*
 ? ¿Cómo se dice en inglés «casi la mitad de los alumnos»? :: *Almost half of the students.*
 ? ¿Con qué frase se empieza a describir un gráfico en inglés? :: Con lo que más destaca: *Almost half of the students…*
+? What is the opposite of «increase»? :: *Decrease* (also *reduce* or *drop*).
 `);

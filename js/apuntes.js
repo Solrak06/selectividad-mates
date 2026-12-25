@@ -78,5 +78,7 @@
     $$('.camino a', app).forEach(a => { a.onpointerenter = ev => { if (ev.pointerType === 'touch') return; clearTimeout(tm); tm = setTimeout(() => pon(a.dataset.t), 140); }; a.onpointerleave = () => clearTimeout(tm); a.onfocus = () => pon(a.dataset.t); });
     pon(primero); ios.push(() => { clearTimeout(tm); if (S) S.quita(); S = null; });
   }
-  window.APUNTES = { vista, salta, fondo, ejemplo, grande, escaparate, muestra, limpia };
+  // los ejemplos de una lección, cada uno con el título de su apartado
+  const ejemplos = (m, id) => Object.values((FONDOS[esMates(m) ? 'mates' : m] || {})[id] || {}).map(a => [a.t, (a.p.find(l => l.startsWith('ej: ')) || '').slice(4)]).filter(x => x[1]).map(([t, e]) => [L(t), `<div class="ejem"><b>Ejemplo</b><p>${L(grande(e))}</p></div>`]);
+  window.APUNTES = { vista, salta, fondo, ejemplo, ejemplos, grande, escaparate, muestra, limpia };
 })();

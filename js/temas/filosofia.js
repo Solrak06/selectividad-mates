@@ -31,7 +31,7 @@ pre: Una vela se consume. ¿Qué diría Parménides de ese cambio? | Que solo es
 - Platón heredará el problema. ^2
 ! Decir que Heráclito niega el orden: todo cambia, pero siguiendo una ley, el logos.
 > Explicar el problema del cambio en Heráclito y Parménides y cómo lo hereda Platón.
-parejas: Cada idea con su autor | Todo fluye = Heráclito ; El ser es y el no ser no es = Parménides ; El hombre es la medida = Protágoras ; Solo sé que no sé nada = Sócrates
+parejas: Cada idea con su autor | Todo cambia, según una ley = Heráclito ; El ser es uno e inmóvil = Parménides ; Todo sale del agua = Tales ; El número está en todo = Pitágoras ; Todo son átomos = Demócrito
 escribe: Compara lo que dicen Heráclito y Parménides sobre el cambio. | Heráclito: todo cambia y hay una ley que lo ordena, el *logos* ; Parménides: lo que es no puede dejar de ser, así que el cambio es una apariencia ; Uno se apoya en lo que ven los sentidos; el otro, en la razón ; Los pluralistas buscan unir las dos cosas con varios elementos que se mezclan
 * ¿En qué se diferencia el logos del mito? | Da razones que se pueden discutir => Lo decisivo es que se puede criticar y corregir. | Cuenta historias más antiguas => El mito es anterior. | Deja de hablar de la naturaleza => Los primeros filósofos hablan sobre todo de ella.
 ver: dib 100 56 | ico n 50 14 9 gris cloud-lightning & fig z 22 38 20 ambar rey & fig p 78 38 20 azul persona ^0
@@ -1313,7 +1313,7 @@ idea: Trenes puntuales, listas en orden, y nadie que preguntara adónde iban.
 - La **industria cultural** lo fabrica en serie, todo parecido. ^1
 - Te distrae y te deja como estabas: **conformista**. ^2
 - **Marcuse** lo llama «el hombre unidimensional». ^2
-pre: Diez series casi iguales, una detrás de otra. ¿Qué efecto ve ahí la Escuela de Frankfurt? | Que te conforman => Distraen y te dejan como estabas. | Que te hacen crítico => Eso lo hace el arte que incomoda. | Que te hacen más culto => Es entretenimiento fabricado en serie.
+pre: Diez series casi iguales, una detrás de otra. ¿Qué efecto ve ahí la Escuela de Fráncfort? | Que te conforman => Distraen y te dejan como estabas. | Que te hacen crítico => Eso lo hace el arte que incomoda. | Que te hacen más culto => Es entretenimiento fabricado en serie.
 ## Habermas: salvar la razón hablando
 % dib 100 56 | fig a 22 34 24 azul persona & fig b 78 34 24 naranja persona & cota 34 30 66 30 verde diálogo | t 50 8 todos pueden hablar | t 50 14 nadie manda sobre nadie | t 50 50 gana el mejor argumento
 - La razón no solo calcula: también **se entiende con otra persona**. ^0

@@ -22,7 +22,7 @@ vf: Números cuánticos
 caso: Las energías de ionización sucesivas de un elemento son 738, 1451, 7733 y 10 540 kJ/mol.
 r: ¿En qué grupo está? | En el 2 | En el 3 => Haría falta que el salto grande viniera después del tercer electrón. | En el 1 => En ese caso el segundo electrón ya costaría muchísimo más que el primero.
 s: Cada electrón cuesta más que el anterior, porque el ion es más positivo.
-s: Busca el salto que no encaja: de 1451 a 7733, más de cinco veces más.
+s: Busca el salto que no encaja: de 1451 a 7733, más de zinco veces más.
 s: Eso pasa al sacar el tercero: ya es de una capa interior, más cerca del núcleo.
 s: Por tanto en la última capa había dos electrones: grupo 2. Es el magnesio.
 clave: El salto grande está justo después del último electrón de valencia.
@@ -212,7 +212,7 @@ vf: Quién gana y quién pierde
 
 # pilas
 gen: pila
-caza: Dentro de una pila | En el ánodo ocurre ((la oxidación)). Los electrones van por el cable [[del cátodo al ánodo => del ánodo al cátodo => Salen de donde se sueltan, en la oxidación.]]. El puente salino deja pasar [[electrones => iones => Compensa las cargas para que la pila siga funcionando.]]. Se reduce el que tiene el potencial de reducción ((mayor)). Para proteger un barco de hierro se le pone un bloque de cinc, que [[se reduce => se oxida en su lugar => El cinc pierde electrones con más facilidad que el hierro. Se llama protección catódica.]].
+caza: Dentro de una pila | En el ánodo ocurre ((la oxidación)). Los electrones van por el cable [[del cátodo al ánodo => del ánodo al cátodo => Salen de donde se sueltan, en la oxidación.]]. El puente salino deja pasar [[electrones => iones => Compensa las cargas para que la pila siga funcionando.]]. Se reduce el que tiene el potencial de reducción ((mayor)). Para proteger un barco de hierro se le pone un bloque de zinc, que [[se reduce => se oxida en su lugar => El zinc pierde electrones con más facilidad que el hierro. Se llama protección catódica.]].
 
 # electrolisis
 gen: faraday
@@ -251,7 +251,7 @@ r: ¿Cuál es el producto principal? | 2-bromopropano | 1-bromopropano => Se for
 s: Es una adición: se abre el enlace doble y cada carbono recibe un trozo del $\mathrm{HBr}$.
 s: Regla de Markovnikov: el hidrógeno va al carbono que ya tiene más hidrógenos, el $\mathrm{CH_2}$ del extremo.
 s: El bromo va al otro, el del centro: $\mathrm{CH_3-CHBr-CH_3}$, 2-bromopropano.
-clave: En la adición, el que tiene hidrógenos recibe más. En la eliminación (Saytzeff), el que tiene menos los pierde.
+clave: En la adición, el hidrógeno va al carbono que más tiene. En la eliminación (Saytzeff), sale del que menos tiene.
 caza: Tres reacciones | En una adición ((desaparece el enlace doble)). En una eliminación [[se abre un enlace doble => aparece un enlace doble => Salen dos trozos de carbonos vecinos y entre ellos se forma el doble.]]. Al calentar un alcohol con ácido sulfúrico sale ((agua)) y queda [[un alcano => un alqueno => Es una deshidratación: se forma un enlace doble.]]. Cambiar un H del benceno por un $\mathrm{NO_2}$ es [[una adición => una sustitución => Entra uno y sale otro. El anillo conserva sus enlaces.]].
 
 # oxidacion-esteres

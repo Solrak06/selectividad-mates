@@ -115,7 +115,7 @@ escribe: Explica qué cambia al templar y revenir un acero y la diferencia entre
 ver: cadena [flame] Al rojo > [droplets] Agua fría > [hammer] Duro, pero frágil ^2
 * Quieres un engranaje duro por fuera y tenaz por dentro. ¿Qué le haces? | cementarlo => Añade carbono solo a la superficie. | recocerlo => Lo ablandaría entero. | templarlo sin más => Quedaría frágil.
 * Una aleación con un 3 % de carbono, ¿qué es? | una fundición => Pasa del 2,1 %. | un acero => Tendría menos carbono. | un bronce => Es cobre con estaño.
-num: Sólido al 60 %, líquido al 30 % y aleación al 45 %. ¿Qué porcentaje de líquido hay? | 50 | % => $(60-45)/(60-30)=0{,}5$.
+num: En una aleación de cobre y níquel hay, a cierta temperatura, sólido con un 60 % de níquel y líquido con un 30 %. La aleación tiene un 45 %. ¿Qué porcentaje de líquido hay? | 50 | % => $(60-45)/(60-30)=0{,}5$.
 ? ¿Para qué sirve el revenido? :: Para quitar fragilidad a un acero que se ha templado.
 ? ¿Cuánto carbono tiene como máximo un acero? :: Un 2,1 % aproximadamente. Por encima es una fundición.
 ? ¿Qué es el temple del acero? :: Calentarlo y enfriarlo muy deprisa: gana dureza y se vuelve frágil.
@@ -148,12 +148,10 @@ escribe: Explica los cinco esfuerzos con un ejemplo y por qué se usan triángul
 ver: marco cuadro :: Sin triángulos ^0
 * Una balda se comba por el peso de los libros. ¿Qué esfuerzo sufre? | Flexión => Se dobla. | Torsión => Tendría que retorcerse. | Cortante => Ahí una parte resbala sobre otra.
 ver: dib 100 56 | curva tierra 10,28 30,33 50,35 70,33 90,28 & caja a 40 24 8 18 azul & caja b 49 25 7 17 rojo & caja c 58 24 8 18 verde ^0
-* Una viga está empotrada en la pared por un extremo. ¿Cuántas reacciones hay? | Tres => Dos fuerzas y un momento. | Dos => Serían las de un apoyo fijo. | Una => Sería la de un apoyo móvil.
-ver: dib 100 56 | caja p 12 28 10 44 gris & caja v 52 28 70 8 azul & flecha 80 8 80 23 rojo ^0
 * Una llave larga afloja una tuerca con menos fuerza. ¿Por qué? | aumenta el momento => La distancia al giro es mayor. | aumenta el peso => Apenas influye. | baja la fricción => La tuerca es la misma.
 num: Empujas con 50 N a 0,4 m del punto de giro. ¿Qué momento haces? | 20 | N·m => $50\cdot0{,}4$.
 ? ¿Qué es el momento de una fuerza? :: La fuerza por la distancia al punto de giro. Mide su capacidad de hacer girar.
-? ¿Cuántas reacciones da un empotramiento? :: Tres: dos fuerzas y un momento.
+? ¿Por qué las grúas llevan barras en diagonal? :: Porque forman triángulos, que no cambian de forma si no cambia la longitud de un lado.
 ? ¿Qué diferencia la tracción de la compresión? :: La tracción estira y la compresión aplasta.
 ? ¿Qué cinco esfuerzos puede sufrir una pieza? :: Tracción, compresión, flexión, torsión y cortante.
 
@@ -186,11 +184,14 @@ parejas: ¿Cuántas reacciones? | Apoyo móvil = una ; Apoyo fijo = dos ; Empotr
 escribe: Una viga de 4 m apoyada en los extremos lleva 800 N a 1 m del apoyo A. Halla las reacciones. | $\sum F=0$: $R_A+R_B=800$ ; Momentos en A: $R_B\cdot4=800\cdot1$ ; $R_B=200$ N y $R_A=600$ N ; Carga más el apoyo más cercano, como es lógico
 * Una viga apoyada en A y B lleva la carga cerca de A. ¿Qué apoyo aguanta más? | el A => El más cercano se lleva más. | el B => Es el que menos soporta. | los dos igual => Solo con la carga en el centro.
 * Una viga está empotrada por los dos extremos. ¿Qué es? | hiperestática => Seis reacciones y tres ecuaciones. | isostática => Tendría tres reacciones. | un mecanismo => No se puede mover.
+* Una viga está empotrada en la pared por un extremo. ¿Cuántas reacciones hay? | Tres => Dos fuerzas y un momento. | Dos => Serían las de un apoyo fijo. | Una => Sería la de un apoyo móvil.
+ver: dib 100 56 | caja p 12 28 10 44 gris & caja v 52 28 70 8 azul & flecha 80 8 80 23 rojo ^0
 num: Una viga de 6 m lleva 12 kN a 2 m de A. ¿Cuánto vale la reacción en B? | 4 | kN => $12\cdot2=R_B\cdot6$.
 * Para hallar la reacción en B, ¿en qué punto conviene tomar momentos? | en A => La reacción de A no tiene brazo y desaparece. | en B => Desaparecería justo la que buscas. | bajo la carga => Quedarían las dos incógnitas.
 ? ¿Cuándo es isostática una estructura? :: Cuando bastan las ecuaciones de equilibrio para hallar todas las reacciones.
 ? ¿Qué tres condiciones cumple una estructura en equilibrio? :: Suma cero de fuerzas horizontales, de fuerzas verticales y de momentos.
 ? ¿Qué reacciones da un apoyo fijo? :: Dos: impide moverse en horizontal y en vertical.
+? ¿Cuántas reacciones da un empotramiento? :: Tres: dos fuerzas y un momento.
 guia: Una viga de 5 m apoyada en los extremos lleva 20 kN a 2 m del apoyo A.
 ver: viga 5 ; P 2 20 | carga | rb | ra | flector ^0
 paso num: Toma momentos en A. ¿Cuánto vale la reacción en B? | 8 | kN => $20\cdot2=R_B\cdot5$.
@@ -286,7 +287,7 @@ idea: Una parte del calor se tira siempre. Y las dos temperaturas ponen el techo
 ej: Un motor trabaja entre 500 °C y 27 °C. ¿Cuál es su rendimiento máximo? || $\eta=1-\dfrac{300}{773}=0{,}61$, un 61 %.
 ! Usar grados Celsius en la fórmula de Carnot.
 pre: Una máquina trabaja entre 127 °C y 27 °C. ¿Con qué temperaturas calculas su límite? | 400 y 300 => Siempre en kelvin: más 273. | 127 y 27 => En Celsius el resultado sale falso. | 100 y 0 => La resta sola no sirve.
-> Rendimiento real frente al de Carnot, consumo de combustible y potencia.
+> Calcular el consumo de combustible y la potencia a partir del rendimiento.
 > Comparar un rendimiento real con el de Carnot y decir si es posible.
 nombra: El motor entre dos focos | 1 | Foco caliente ; Foco frío ; motor
 parejas: Cada magnitud del motor, con su sentido | $Q_c$ = calor que entra ; $W$ = trabajo útil ; $Q_f$ = calor que se tira ; $\eta$ = lo útil entre lo que entra
@@ -442,7 +443,7 @@ pre: Un río ancho entra en un cañón estrecho. ¿Qué hace el agua? | Corre m�
 - Una puerta de autobús va con **aire**. ^1
 - Una excavadora, con **aceite**. ^2
 ! Creer que la prensa regala energía: lo que gana en fuerza lo pierde en recorrido.
-> Interpretar un esquema neumático y explicar el ciclo paso a paso.
+> Una prensa hidráulica: calcula la fuerza o la superficie que falta y compara el aceite con el aire.
 nombra: La prensa hidráulica | 1 | baja 10 cm ; sube 1 cm ; superficie 1 ; superficie 10 ; la misma presión
 clasifica: ¿Neumática o hidráulica? | Neumática: puerta de autobús, taladro del dentista ; Hidráulica: excavadora, gato de un taller
 escribe: En una prensa, el émbolo pequeño tiene $5\ \text{cm}^2$ y el grande, $200\ \text{cm}^2$. Empujas con 100 N. ¿Qué levantas? Explícalo. | Pascal: la presión es la misma en todo el líquido ; $F_2=100\cdot\frac{200}{5}=4000$ N ; El émbolo pequeño tiene que recorrer 40 veces más ; El aceite no se comprime: es más preciso que el aire
@@ -673,9 +674,13 @@ pre: En una nevera, ¿qué es la rueda con números del 1 al 5? | La consigna =>
 > Te dan un sistema real y nombras consigna, sensor, controlador y actuador.
 clasifica: ¿Lazo abierto o cerrado? | Abierto: tostador con temporizador, semáforo de tiempo fijo ; Cerrado: termostato, control de crucero, cisterna con boya
 escribe: Compara un sistema de lazo abierto con uno de lazo cerrado y di sus elementos con un ejemplo. | Abierto: no mira el resultado, como una tostadora con tiempo ; Cerrado: mide la salida y corrige, como un termostato ; Elementos: consigna, comparador, controlador, actuador, proceso y sensor ; El error es la consigna menos lo medido
+* Un riego se enciende cada día a las ocho, llueva o no. ¿Qué tipo de sistema es? | De lazo abierto => No mide la humedad. | De lazo cerrado => Tendría que tener un sensor. | Con realimentación => La salida no vuelve.
+ver: cadena [clock] Las ocho > [droplets] Riega > [cloud-rain] Aunque llueva ^2
 * En un termostato, ¿qué es el error? | lo que falta => La diferencia entre lo pedido y lo medido. | una avería => Es una resta, no un fallo. | el calor perdido => Es la causa de que aparezca.
 * En una calefacción, ¿qué pieza es la caldera? | el actuador => Es quien hace el trabajo. | el sensor => Mide la temperatura. | el comparador => Hace la resta.
 * Un invernadero abre las ventanas si dentro pasan de 30 °C. ¿Qué lazo es? | cerrado => Mide la temperatura y actúa. | abierto => No miraría lo que ocurre dentro. | manual => No lo hace una persona.
+* En una cisterna, la boya cierra el agua cuando está llena. ¿Qué pieza es la boya? | El sensor => Mide el nivel del agua. | La consigna => Es el nivel que quieres. | La perturbación => Sería una fuga.
+ver: dib 100 56 | poli cian 18,24 82,24 82,52 18,52 & bola b 34 22 6 rojo & t 34 9 boya & linea 40 20 74 12 tinta & flecha 78 3 78 20 azul & t 88 9 agua ^0
 * Vas en coche con control de velocidad y empieza una cuesta. ¿Qué es la cuesta? | una perturbación => Viene de fuera y nadie la había previsto. | la consigna => Es la velocidad que has pedido. | el actuador => Es el acelerador.
 ? ¿Qué diferencia un sensor de un actuador? :: El sensor mide y manda información; el actuador recibe una orden y actúa.
 ? ¿Por qué se usa el lazo cerrado? :: Porque corrige perturbaciones que nadie había previsto, como una ventana abierta.
@@ -702,13 +707,11 @@ pre: Por el camino de vuelta, $H$ vale 1. ¿Qué se resta de la entrada? | La sa
 - **I**: suma el error pasado y elimina lo que queda. ^1
 - **D**: mira hacia dónde va y frena antes de pasarse. ^2
 ! Olvidar el signo: en realimentación negativa el denominador es $1+GH$.
-> Ejercicio típico: simplificar un diagrama de bloques o aplicar Routh.
+> Ejercicio típico: simplificar un diagrama de bloques paso a paso.
 parejas: Las tres letras | Proporcional = responde al error de ahora ; Integral = suma el error pasado ; Derivativa = se adelanta al que viene
 escribe: Halla la función de transferencia de un bloque $G$ con realimentación negativa $H$ y explica qué aporta cada parte de un PID. | $\frac{Y}{X}=\frac{G}{1+GH}$ ; Bloques en serie se multiplican y en paralelo se suman ; Proporcional: corrige según el error; integral: quita el error que se queda ; Derivativo: se adelanta y frena los vaivenes
 * Un horno se queda siempre 5 °C por debajo de lo que pides. ¿Qué parte del PID falta? | La integral => Suma ese error hasta eliminarlo. | La derivativa => Evita pasarse, no elimina el error final. | La proporcional => Es la que ya lo ha acercado.
 ver: graf 0 20 0 1.6 | f 1 & f 0.75*(1-exp(-x/2)*cos(x)) :: Se queda corto ^0
-* Un riego se enciende cada día a las ocho, llueva o no. ¿Qué tipo de sistema es? | De lazo abierto => No mide la humedad. | De lazo cerrado => Tendría que tener un sensor. | Con realimentación => La salida no vuelve.
-ver: cadena [clock] Las ocho > [droplets] Riega > [cloud-rain] Aunque llueva ^2
 num: Dos bloques en serie valen 3 y 5. ¿Cuánto vale el conjunto? | 15 | => $3\cdot5$.
 num: Un bloque $G=4$ tiene realimentación negativa con $H=1$. ¿Cuánto vale el conjunto? | 0,8 | => $4/(1+4)$.
 * ¿Qué parte del PID se adelanta a lo que va a pasar? | la derivativa => Mira hacia dónde va el error. | la integral => Suma el error pasado. | la proporcional => Mira el error de ahora.
@@ -745,8 +748,6 @@ clasifica: ¿Estable o inestable? | Estable: polos en −1 y −2, un péndulo q
 escribe: Estudia con Routh la estabilidad de $s^3+4s^2+5s+K$. | Todos los coeficientes tienen que ser positivos: $K>0$ ; Fila de $s^1$: $\frac{4\cdot5-K}{4}>0$ ; Es estable si $0<K<20$ ; Estable significa que todos los polos tienen parte real negativa
 * Para $s^3+2s^2+3s+K=0$, ¿cuándo es estable el sistema? | $0<K<6$ => La primera columna de Routh queda positiva. | $K>6$ => Aparece un término negativo. | $K<0$ => El último término sería negativo.
 ver: tabla Fila ; Columna 1 ; Columna 2 / $s^3$ ; 1 ; 3 / $s^2$ ; 2 ; $K$ / $s^1$ ; $\frac{6-K}{2}$ ; 0 / $s^0$ ; $K$ ; 0 ^0
-* En una cisterna, la boya cierra el agua cuando está llena. ¿Qué pieza es la boya? | El sensor => Mide el nivel del agua. | La consigna => Es el nivel que quieres. | La perturbación => Sería una fuga.
-ver: dib 100 56 | poli cian 18,24 82,24 82,52 18,52 & bola b 34 22 6 rojo & t 34 9 boya & linea 40 20 74 12 tinta & flecha 78 3 78 20 azul & t 88 9 agua ^0
 * Los polos de un sistema son −1, −3 y 2. ¿Cómo es? | inestable => Hay uno a la derecha. | estable => Tendrían que ser todos negativos. | oscilante puro => Estarían en el eje vertical.
 * El micrófono pita delante del altavoz. ¿Qué le pasa al sistema? | es inestable => La señal crece sin parar. | es muy preciso => No corrige nada. | está en lazo abierto => La salida vuelve a entrar.
 * En la ecuación $s^3-2s^2+s+4=0$, ¿qué ves sin hacer cuentas? | que es inestable => Hay un coeficiente negativo. | que es estable => Haría falta que todos fueran positivos. | que falta un dato => No falta ninguno.
@@ -778,6 +779,7 @@ pre: Una red confunde lobos con perros. ¿Qué se cambia al seguir entrenándola
 - Y falla con los nuevos: es el **sobreajuste**. ^2
 - Por eso se prueba siempre con datos que no ha visto. ^2
 ! Decir que una IA «entiende» como una persona: calcula patrones a partir de datos.
+> Suele caer como pregunta de concepto: definir, poner un ejemplo y valorar un riesgo.
 orden: Entrenar un modelo | reunir ejemplos > probar > contar los fallos > ajustar los pesos > repetir
 escribe: Explica cómo aprende una red neuronal y qué es el sobreajuste. | Aprende de ejemplos, no de reglas escritas ; Cada neurona suma entradas con pesos y aplica una función ; Compara su respuesta con la correcta y ajusta los pesos para fallar menos ; Sobreajuste: se sabe los ejemplos de memoria y falla con datos nuevos
 * Un modelo acierta el 99 % con sus ejemplos y falla con los nuevos. ¿Qué le ocurre? | Tiene sobreajuste => Se ha aprendido los ejemplos de memoria. | Le faltan neuronas => Suele ser al revés. | Está bien entrenado => Lo que importa es acertar con lo nuevo.
@@ -813,12 +815,9 @@ pre: Tienes millones de opiniones, pero la mitad las escribieron robots. ¿Qué 
 - Una **base de datos distribuida** reparte copias entre varios equipos. ^0
 - Si cae uno, los demás responden. ^2
 ! Pensar que una máquina es imparcial: aprende lo que hay en sus ejemplos, también los prejuicios.
-> Suele caer como pregunta de concepto: definir, poner un ejemplo y valorar un riesgo.
 > Pregunta de concepto con ejemplo: una V, un tipo de aprendizaje o un caso de sesgo.
 parejas: ¿Cómo aprende? | Supervisado = fotos con la etiqueta «perro» o «gato» ; No supervisado = agrupa clientes parecidos ; Por refuerzo = gana puntos al jugar bien
 escribe: Explica los tipos de aprendizaje automático y cómo entra un sesgo. | Supervisado: ejemplos con respuesta; no supervisado: busca grupos ; Por refuerzo: prueba y recibe premios ; Si los ejemplos no representan a todos, el sistema repite esa injusticia ; Datos masivos: volumen, velocidad, variedad, veracidad y valor
-* La web de un hospital deja de responder por un ataque. ¿Qué se ha roto? | La disponibilidad => No está cuando hace falta. | La confidencialidad => Nadie ha leído datos. | La integridad => Nadie los ha cambiado.
-ver: dib 100 56 | ico h 74 26 11 papel hospital & corre rojo 12 40 6,10 62,24 & corre rojo 12 34 6,28 62,27 & corre rojo 12 38 6,46 62,30 :: Miles de peticiones a la vez ^0
 * Le das a un programa mil fotos con la etiqueta «perro» o «gato». ¿Cómo aprende? | De forma supervisada => Cada ejemplo lleva su respuesta. | De forma no supervisada => No habría etiquetas. | Por refuerzo => Aprendería con premios.
 ver: dib 100 56 | ico a 24 22 11 ambar dog & t 24 40 perro & ico b 50 22 11 ambar cat & t 50 40 gato & ico c 76 22 11 ambar dog & t 76 40 perro ^0
 * Un programa agrupa clientes parecidos sin que nadie le dé etiquetas. ¿Cómo aprende? | sin supervisión => Busca parecidos por su cuenta. | con supervisión => Tendría las respuestas. | por refuerzo => Recibiría premios.
@@ -853,6 +852,8 @@ escribe: Explica qué protege la ciberseguridad y describe tres ataques con una 
 * ¿Qué protege mejor una cuenta si roban la contraseña? | La verificación en dos pasos => Hace falta algo más que la clave. | Un nombre de usuario raro => No aporta secreto. | La misma clave en todas partes => Si cae una, caen todas.
 ver: dib 100 56 | ico k 26 24 10 ambar key-round & t 26 42 clave robada & ico s 74 24 10 papel lock & t 74 42 tu cuenta & flecha 38 24 62 24 rojo ^0
 * Alguien cambia una nota en la base de datos. ¿Qué se rompe? | la integridad => El dato ya no es el de verdad. | la disponibilidad => La web sigue abierta. | la confidencialidad => El problema es el cambio, no la lectura.
+* La web de un hospital deja de responder por un ataque. ¿Qué se ha roto? | La disponibilidad => No está cuando hace falta. | La confidencialidad => Nadie ha leído datos. | La integridad => Nadie los ha cambiado.
+ver: dib 100 56 | ico h 74 26 11 papel hospital & corre rojo 12 40 6,10 62,24 & corre rojo 12 34 6,28 62,27 & corre rojo 12 38 6,46 62,30 :: Miles de peticiones a la vez ^0
 * Un correo te mete prisa para que pulses un enlace. ¿Qué haces primero? | entrar por la web oficial => Sin usar el enlace. | pulsar para comprobar => Es lo que buscan. | responder pidiendo datos => Confirmas que existes.
 * Un riego conectado conserva la contraseña de fábrica. ¿Qué riesgo hay? | que entre cualquiera => Es la primera que se prueba. | que gaste más agua => No depende de la clave. | que no riegue => Funciona igual.
 ? ¿Qué es el internet de las cosas? :: Objetos con sensores y conexión que envían datos y reciben órdenes.
@@ -884,7 +885,7 @@ pre: Un cliente ve la app por primera vez al cabo de un año y no es lo que quer
 % dib 100 56 | caja x 18 28 28 50 claro & caja y 50 28 28 50 claro & caja z 82 28 28 50 claro & caja h1 18 7 26 6 claro por hacer & caja h2 50 7 26 6 claro en curso & caja h3 82 7 26 6 claro hecho & caja a 18 18 22 9 ambar motor & caja b 18 30 22 9 cian caja & caja c 18 42 22 9 rosa manual :: Cada tarea, una tarjeta | mueve a 50 18 :: Se mueve al empezarla | mueve a 82 18 & mueve b 50 18 :: Y al acabarla
 - Las tareas avanzan por **columnas**. ^0
 - De un vistazo se ve qué está haciendo cada persona y dónde hay atasco. ^2
-! Llamar «sostenible» a algo sin decir en qué fase mejora.
+! Enseñar el prototipo solo al final: cuanto antes se prueba, más barato es corregir.
 clasifica: ¿Método clásico o ágil? | Clásico: un puente, todo planificado al principio ; Ágil: una aplicación, entregas cada dos semanas
 escribe: Explica las fases de un proyecto tecnológico y qué aporta trabajar con un tablero Kanban. | Detectar el problema, buscar ideas y elegir una ; Diseñar, construir el prototipo, probarlo y mejorarlo ; Los métodos ágiles entregan en ciclos cortos ; Kanban: columnas de pendiente, en curso y hecho, con un límite de tareas en curso
 * Un equipo entrega una versión que funciona cada dos semanas. ¿Cómo trabaja? | Con una metodología ágil => Ciclos cortos con entrega. | Con un plan en cascada => Se entregaría al final. | Con una economía circular => Trata de materiales.
@@ -914,6 +915,7 @@ pre: Preguntas si a un móvil se le puede cambiar la batería. ¿De qué fase de
 - Al usarlo emite menos, y a partir de cierto kilometraje compensa. ^2
 - Para comparar hay que mirar **todo** el ciclo de vida. ^2
 ! Comparar dos productos solo por lo que gastan al usarlos: faltan la fabricación y el final.
+! Llamar «sostenible» a algo sin decir en qué fase de su vida mejora.
 orden: Del origen al final | Extracción de materias primas > Fabricación > Transporte > Uso > Reciclaje o residuo
 escribe: Explica el análisis de ciclo de vida de un móvil. | Va de la extracción de materiales al residuo ; Fases: materias primas, fabricación, transporte, uso y final ; Mide energía, agua, emisiones y residuos en cada una ; Sirve para comparar: un coche eléctrico contamina más al fabricarse y menos al usarse
 * Vas a comparar un coche eléctrico y uno de gasolina. ¿Qué cuentas? | Todo el ciclo de vida => Fabricar, usar y desechar. | Lo que sale por el tubo de escape => Se olvida la fabricación. | Lo que cuesta en la tienda => El precio no mide el impacto.
@@ -923,7 +925,7 @@ ver: dib 100 56 | ico a 28 24 11 verde car & t 28 42 eléctrico & ico b 72 24 11
 * Una batería va pegada y no se puede cambiar. ¿Qué provoca? | un residuo electrónico => Una avería barata acaba con el aparato. | una reparación fácil => Hace falta despegarla. | un menor consumo => No influye.
 ? ¿Qué mide la huella de carbono? :: Las emisiones de gases de efecto invernadero de un producto o actividad, en CO₂ equivalente.
 ? ¿Qué es un análisis de ciclo de vida? :: Sumar el impacto de un producto en todas sus fases: extraer, fabricar, transportar, usar y desechar.
-? ¿Qué fases cuenta un análisis de ciclo de vida? :: Extraer materiales, fabricar, transportar, usar y desechar.
+? ¿Contamina menos un coche eléctrico desde el primer día? :: No: fabricar la batería emite mucho. Compensa a partir de cierto kilometraje, porque al usarlo emite menos.
 guia: Un instituto quiere cambiar sus 200 ordenadores porque van lentos.
 ver: cadena [monitor] 200 ordenadores lentos > [hard-drive] Cambiar una pieza > [heart-handshake] Dárselos a otro centro > [recycle] Reciclar lo que quede ^0
 paso: ¿Qué se mira primero? | Si se pueden mejorar => Un disco nuevo puede alargarles la vida. | Cuál es el modelo más moderno => Eso da por hecho que hay que cambiarlos. | Dónde está el vertedero => Es la última opción.

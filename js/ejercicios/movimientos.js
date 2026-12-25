@@ -71,7 +71,7 @@ s: Aquí, tres veces no.
 s: Van Gogh copió a Hiroshige y lo decía con admiración.
 s: La frontera es discutible: lo que se valora es el argumento.
 clave: Tomar no es el problema. El problema es callar de quién.
-caza: Japón y Benín | *Ciruelo en flor* es una copia de Van Gogh de ((Hiroshige)). El gusto por lo japonés se llama ((japonismo)). Toulouse-Lautrec tomó de las estampas [[la perspectiva => el color plano y la silueta => La perspectiva europea no estaba en ellas.]]. Los bronces de Benín salieron de África en [[1492 => 1897 => En un ataque británico.]]. Benín está hoy en [[Egipto => Nigeria => El reino histórico, no el país que se llama Benín.]].
+caza: Japón y Benín | *Ciruelo en flor*, de Van Gogh, copia una estampa de ((Hiroshige)). El gusto por lo japonés se llama ((japonismo)). Toulouse-Lautrec tomó de las estampas [[la perspectiva => el color plano y la silueta => La perspectiva europea no estaba en ellas.]]. Los bronces de Benín salieron de África en [[1492 => 1897 => En un ataque británico.]]. Benín está hoy en [[Egipto => Nigeria => El reino histórico, no el país que se llama Benín.]].
 
 # citar-clasicos
 caso: Picasso pinta en 1957 más de cuarenta versiones de *Las meninas*.

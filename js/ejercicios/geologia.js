@@ -40,7 +40,7 @@ caso: A 200 km de una dorsal, la roca del fondo del mar tiene 10 millones de añ
 r num: ¿A qué velocidad se ha alejado de ella, en cm al año? | 2 | cm/año
 s: Esa roca se formó en la dorsal y desde entonces ha viajado 200 km.
 s: En centímetros: $200\ \text{km}=2\cdot10^{7}$ cm.
-s: $\dfrac{2\cdot10^{7}}{10^{7}\ \text{años}}=2$ cm al año. Es lo que crecen tus uñas en un par de meses.
+s: $\dfrac{2\cdot10^{7}}{10^{7}\ \text{años}}=2$ cm al año. Es lo que crecen tus uñas en medio año.
 s: El otro lado se aleja igual: el océano se abre 4 cm al año.
 clave: Distancia a la dorsal entre edad: así se mide la velocidad de una placa.
 vf: Pruebas y puntos calientes

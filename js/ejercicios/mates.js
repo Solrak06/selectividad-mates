@@ -526,7 +526,7 @@ s: «Mayor o igual» incluye esa barra.
 s: Para que entre entera, empieza en 59,5.
 s: «Mayor que 60», en cambio, empezaría en 60,5.
 clave: Dibuja la barra y decide si entra o no.
-caza: Cuándo se puede | Se cambia si $np$ y $nq$ ((pasan de 5)). Con $n=20$ y $p=0{,}1$ [[se puede => no se puede => $np=2$.]]. La normal tiene media ((igual a $np$)). $P(X=40)$ se escribe [[$P(X'=40)$ => $P(39{,}5\leq X'\leq40{,}5)$ => Un punto suelto valdría cero.]].
+caza: Cuándo se puede | Se cambia si $np$ y $nq$ ((llegan a 5)). Con $n=20$ y $p=0{,}1$ [[se puede => no se puede => $np=2$.]]. La normal tiene media ((igual a $np$)). $P(X=40)$ se escribe [[$P(X'=40)$ => $P(39{,}5\leq X'\leq40{,}5)$ => Un punto suelto valdría cero.]].
 
 # estrategia-prob
 gen: m-bayes

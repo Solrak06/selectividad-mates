@@ -23,10 +23,10 @@ pre: Un satélite vuela a una altura igual al radio del planeta. ¿Qué distanci
 = Potencial: $V=-\dfrac{GM}{r}$
 ! Usar la altura $h$ en lugar de $r=R+h$.
 > Suele caer el punto donde se anula el campo entre dos masas, o el campo y el potencial creados por masas en los vértices de un cuadrado o triángulo.
-clasifica: ¿Vector o número? | Vector: campo, fuerza, momento angular ; Número: potencial, energía potencial, trabajo
+clasifica: ¿Vector o número? | Vector: campo, fuerza, velocidad ; Número: potencial, energía potencial, trabajo
 escribe: Un planeta tiene el doble de radio que la Tierra y la misma masa. ¿Cuánto vale allí la gravedad en la superficie? Razónalo. | Partes de $g=\frac{GM}{R^2}$ ; La masa no cambia y el radio está al cuadrado ; $g'=\frac{g}{4}\approx2{,}45\ \text{m/s}^2$ ; Dices que la distancia se mide desde el centro
 num: En un planeta con la masa de la Tierra y el doble de radio, ¿cuánto vale $g$? En la Tierra, 9,8 m/s². | 2,45 | m/s² => El radio va al cuadrado: $9{,}8/4$.
-* ¿Qué se conserva siempre cuando la fuerza apunta a un centro fijo? | El momento angular => Una fuerza central no da momento: $\vec r\times\vec F=0$. | La velocidad => En una elipse cambia todo el rato. | La energía cinética => Se intercambia con la potencial.
+* Te alejas al triple de distancia del centro de un planeta. ¿Cómo queda el campo? | nueve veces menor => Baja con el cuadrado de la distancia. | tres veces menor => Falta elevar al cuadrado. | igual que antes => Se debilita al alejarse.
 * La Tierra tira de una manzana. ¿Con qué fuerza tira la manzana de la Tierra? | con la misma => Son iguales y contrarias. | con mucha menos => Lo que cambia es la aceleración. | con ninguna => La atracción es mutua.
 num: Un satélite está a 630 km de altura y el radio de la Tierra es 6370 km. ¿Cuánto vale $r$, en km? | 7000 | km => $6370+630$.
 ? ¿Qué unidades tiene la intensidad del campo gravitatorio? :: N/kg, que equivale a m/s².
@@ -55,7 +55,7 @@ pre: Dos masas iguales. En el punto medio, ¿qué signo tiene el potencial? | Ne
 - El trabajo del campo es **el mismo** por todos: es un campo conservativo. ^3
 - Si vuelves al punto de partida, el trabajo total es cero. ^3
 = Trabajo del campo: $W_{A\to B}=-\Delta E_p=m(V_A-V_B)$
-ej: Un planeta tiene el doble de masa y el doble de radio que la Tierra. ¿Cuánto vale la gravedad en su superficie si en la Tierra es 9,8 m/s²? || $g'=\dfrac{G\cdot 2M}{(2R)^2}=\dfrac{2}{4}\dfrac{GM}{R^2}=\dfrac{g}{2}=4{,}9\ \text{m/s}^2$
+ej: ¿Qué trabajo hace el campo al llevar 2 kg de un punto con $V=-40$ MJ/kg a otro con $V=-60$ MJ/kg? || $W=m(V_A-V_B)=2\,(-40+60)=40$ MJ. Sale positivo: la masa cae sola.
 ! Sumar los módulos de los campos sin descomponerlos: el campo es un vector.
 > Trabajo para llevar una masa de un punto a otro: potencial en cada punto y resta.
 escribe: Dos masas iguales están en dos vértices de un triángulo equilátero. Explica cómo hallas el campo y el potencial en el tercer vértice. | El campo es un vector: dibujas dos flechas hacia las masas ; Por simetría se anulan las componentes paralelas al lado que une las masas y se suman las otras ; El potencial es un número: $V=-\frac{2GM}{d}$ ; Con el potencial hallas el trabajo: $W=-m\,\Delta V$
@@ -90,6 +90,7 @@ idea: Caer sin llegar nunca al suelo. Y cuanto más lejos, más despacio.
 - Más arriba hay menos gravedad, así que hace falta menos velocidad. ^1
 - Va más despacio y el camino es más largo: el periodo crece mucho. ^1
 = Tercera ley de Kepler: $T^2=\dfrac{4\pi^2}{GM}r^3$
+ej: ¿A qué altura orbita un satélite geoestacionario? ($M_T=5{,}97\cdot10^{24}$ kg, $R_T=6{,}37\cdot10^6$ m) || $T=86400$ s. $r=\sqrt[3]{\dfrac{GMT^2}{4\pi^2}}=\sqrt[3]{\dfrac{6{,}67\cdot10^{-11}\cdot5{,}97\cdot10^{24}\cdot86400^2}{4\pi^2}}\approx4{,}22\cdot10^7$ m, luego $h=r-R_T\approx3{,}59\cdot10^7$ m, unos 35 900 km.
 pre: Dos satélites van por la misma órbita y uno pesa el doble. ¿Cuál va más rápido? | Ninguno: van igual => La masa del satélite no aparece en la velocidad. | El que pesa más => Su masa se va al igualar las fuerzas. | El que pesa menos => La velocidad solo depende del planeta y de $r$.
 ## Las tres leyes de Kepler
 % orbita kepler
@@ -106,6 +107,7 @@ escribe: Deduce la velocidad de un satélite en órbita circular y explica qué 
 * Un satélite sube a una órbita más alta. ¿Qué le pasa a su velocidad? | Disminuye => $v=\sqrt{GM/r}$: a mayor $r$, menor $v$. | Aumenta => Más arriba hay menos gravedad que compensar. | Sigue igual => Depende de la distancia al centro.
 ver: orbita dos ^0
 * ¿Dónde va más rápido un planeta en su elipse? | En el perihelio => Es el punto más cercano: $r_pv_p=r_av_a$. | En el afelio => Es donde va más lento. | Igual en toda la órbita => Solo si fuera una circunferencia.
+* ¿Qué se conserva siempre cuando la fuerza apunta a un centro fijo? | El momento angular => Una fuerza central no da momento: $\vec r\times\vec F=0$. | La velocidad => En una elipse cambia todo el rato. | La energía cinética => Se intercambia con la potencial.
 num: El radio de una órbita se multiplica por 4. ¿Por cuánto se multiplica el periodo? | 8 | => $T^2$ crece con $r^3$: $\sqrt{4^3}=8$.
 * Dos satélites, uno de 100 kg y otro de 1000 kg, están en la misma órbita. ¿Cuál va más deprisa? | Van igual => La masa del satélite no aparece en $v=\sqrt{GM/r}$. | El de 100 kg => Pesa menos, pero también necesita menos fuerza. | El de 1000 kg => La fuerza es mayor, pero su masa también.
 ? ¿Qué le pasa al periodo si el radio de la órbita se multiplica por 4? :: Se multiplica por 8, porque $T\propto r^{3/2}$.
@@ -133,7 +135,7 @@ pre: ¿Qué energía tiene un satélite parado en el suelo, antes del lanzamient
 - Con la **velocidad de escape** llega al infinito justo, sin que le sobre energía. ^2
 - Energía total cero: $\frac12mv^2-\frac{GMm}{R}=0$. ^2
 = Velocidad de escape: $v_e=\sqrt{\dfrac{2GM}{R}}$
-ej: ¿A qué altura orbita un satélite geoestacionario? ($M_T=5{,}97\cdot10^{24}$ kg, $R_T=6{,}37\cdot10^6$ m) || $T=86400$ s. $r=\sqrt[3]{\dfrac{GMT^2}{4\pi^2}}=\sqrt[3]{\dfrac{6{,}67\cdot10^{-11}\cdot5{,}97\cdot10^{24}\cdot86400^2}{4\pi^2}}\approx4{,}22\cdot10^7$ m, luego $h=r-R_T\approx3{,}59\cdot10^7$ m, unos 35 900 km.
+ej: ¿A qué velocidad se escapa de la Tierra? ($M_T=5{,}97\cdot10^{24}$ kg, $R_T=6{,}37\cdot10^6$ m) || $v_e=\sqrt{\dfrac{2\cdot6{,}67\cdot10^{-11}\cdot5{,}97\cdot10^{24}}{6{,}37\cdot10^6}}\approx1{,}12\cdot10^4$ m/s, unos 11,2 km/s.
 flujo: das energía al satélite > sube a una órbita mayor > allí la energía mecánica es mayor > pero la velocidad es menor
 ! Confundir la velocidad de escape con la orbital: la de escape es $\sqrt2$ veces mayor a la misma distancia.
 > Pregunta fija: energía para lanzar un satélite desde la superficie hasta su órbita, o para pasar de una órbita a otra.
@@ -143,7 +145,7 @@ num: Un satélite en órbita circular tiene 3 GJ de energía cinética. ¿Cuánt
 * ¿Cuál es la velocidad de escape comparada con la de una órbita rasante? | $\sqrt2$ veces mayor => Sale de comparar las dos fórmulas. | el doble => Es la energía la que se dobla. | la misma => Con esa solo giras.
 * Lanzas dos sondas, una de 100 kg y otra de 500 kg. ¿Cuál necesita más velocidad para escapar? | las dos igual => La masa se va de la ecuación. | la de 500 kg => Necesita más energía, no más velocidad. | la de 100 kg => La velocidad no depende de la masa.
 ? ¿Por qué la energía mecánica de un satélite es negativa? :: Porque está ligado al planeta: hay que aportarle energía para llevarlo al infinito.
-? ¿Qué es un satélite geoestacionario? :: El que gira con periodo de 24 horas sobre el ecuador, así que parece quieto desde el suelo. Está a unos 35 900 km de altura.
+? ¿Qué es un satélite geoestacionario? :: El que gira con periodo de 24 horas sobre el ecuador, así que parece quieto desde el suelo. Está a unos 35 800 km de altura.
 ? ¿Qué relación hay entre la velocidad de escape y la orbital a la misma distancia? :: La de escape es $\sqrt2$ veces mayor.
 guia: Un satélite de 500 kg gira a 600 km de altura sobre la Tierra. $GM_T=3{,}98\cdot10^{14}$ y $R_T=6{,}37\cdot10^6$ m.
 ver: dib 100 56 | bola T 30 28 15 azul Tierra & ico s 76 28 4.5 ambar satellite | punt 30 28 72 28 gris & t 56 23 $r=6{,}97\cdot10^6$ m | flecha 76 23 76 6 verde $v$ :: $7{,}56$ km/s | arco 30 28 46 -28 28 naranja & t 89 46 97 min | T 50 52 $E_m\lt0$ :: Ligado a la Tierra ^0
@@ -302,7 +304,7 @@ pre: Un rayo cae sobre un coche. ¿Por qué no hay campo dentro? | Porque la car
 - La fórmula es la misma: solo cambia quién crea el campo. ^1
 - La gravedad nunca repele. ^2
 - Los dos son conservativos y por eso tienen potencial. ^3
-ej: Un electrón parte del reposo y se acelera con 200 V. ¿Qué velocidad alcanza? ($m=9{,}1\cdot10^{-31}$ kg, $e=1{,}6\cdot10^{-19}$ C) || $\tfrac12mv^2=e\Delta V\Rightarrow v=\sqrt{\dfrac{2\cdot1{,}6\cdot10^{-19}\cdot200}{9{,}1\cdot10^{-31}}}\approx8{,}4\cdot10^6$ m/s
+ej: ¿Cuántas veces es mayor la repulsión eléctrica entre dos protones que su atracción gravitatoria? ($m=1{,}67\cdot10^{-27}$ kg, $e=1{,}6\cdot10^{-19}$ C) || $\dfrac{F_e}{F_g}=\dfrac{Ke^2}{Gm^2}=\dfrac{9\cdot10^9\cdot(1{,}6\cdot10^{-19})^2}{6{,}67\cdot10^{-11}\cdot(1{,}67\cdot10^{-27})^2}\approx1{,}2\cdot10^{36}$. La distancia se va: ocurre a cualquier separación.
 ! Contar las cargas de fuera en el flujo: solo cuentan las encerradas.
 > Demostrar con Gauss el campo de una esfera, un hilo o un plano.
 clasifica: ¿De quién es cada rasgo? | Campo gravitatorio: siempre atrae, lo crea la masa ; Campo eléctrico: puede repeler, depende del medio
@@ -382,7 +384,7 @@ pre: Quieres un imán que se pueda apagar. ¿Qué montas? | Un solenoide con cor
 - En sentidos contrarios, se repelen. ^1
 = Fuerza sobre un conductor: $F=ILB\,\text{sen}\,\alpha$
 = Fuerza entre dos hilos: $\dfrac FL=\dfrac{\mu_0I_1I_2}{2\pi d}$
-ej: Un protón entra a $2\cdot10^5$ m/s perpendicular a un campo de 0,1 T. ¿Qué radio describe? ($m=1{,}67\cdot10^{-27}$ kg) || $R=\dfrac{1{,}67\cdot10^{-27}\cdot2\cdot10^5}{1{,}6\cdot10^{-19}\cdot0{,}1}\approx2{,}1\cdot10^{-2}$ m, unos 2,1 cm.
+ej: Un cable de 50 cm lleva 4 A dentro de un campo de 0,2 T perpendicular a él. ¿Qué fuerza nota? || $F=ILB=4\cdot0{,}5\cdot0{,}2=0{,}4$ N, perpendicular al cable y al campo.
 ! Confundir la distancia al hilo con el radio de la espira: son fórmulas distintas, una lleva $\pi$ y la otra no.
 > Campo creado por dos hilos en un punto: calcula cada uno, dibuja su flecha y suma.
 parejas: Quién crea cada campo | hilo recto = círculos a su alrededor ; espira = fuerte en el centro ; solenoide = uniforme dentro ; toro = encerrado en el anillo
@@ -619,7 +621,7 @@ pre: Dos boyas están separadas media longitud de onda. Una está arriba del tod
 % dib 100 56 | poli suave 50,4 96,4 96,46 50,46 :: Una onda pasa a un medio más lento | curva azul 6,25 10,17 14,25 18,33 22,25 26,17 30,25 34,33 38,25 42,17 46,25 50,33 | curva azul 50,33 52,25 54,17 56,25 58,33 60,25 62,17 64,25 66,33 68,25 70,17 72,25 74,33 76,25 78,17 80,25 82,33 84,25 86,17 88,25 90,33 :: Las crestas se juntan | T 50 52 $f$ es la misma a los dos lados
 - La **frecuencia** no cambia: la decide quien agita la cuerda. ^3
 - Si la velocidad baja, la longitud de onda se acorta. ^2
-ej: Una onda es $y=0{,}05\,\text{sen}(20\pi t-4\pi x)$ en unidades del SI. Halla la amplitud, la frecuencia, la longitud de onda y la velocidad. || $A=0{,}05$ m; $f=\dfrac{20\pi}{2\pi}=10$ Hz; $\lambda=\dfrac{2\pi}{4\pi}=0{,}5$ m; $v=\lambda f=5$ m/s hacia +x.
+ej: Una onda de 10 Hz va a 5 m/s y pasa a un medio donde va a 3 m/s. ¿Cuánto mide antes y después? || Antes, $\lambda=\dfrac{5}{10}=0{,}5$ m. Después, $\lambda=\dfrac{3}{10}=0{,}3$ m. La frecuencia sigue siendo 10 Hz.
 ! Dejar la calculadora en grados: las fases van en radianes.
 > Te darán la gráfica o la ecuación y habrá que sacar todo lo demás, incluida la diferencia de fase entre dos puntos: $\Delta\varphi=k\,\Delta x$.
 clasifica: Al cambiar de medio | Cambia: velocidad, longitud de onda ; No cambia: frecuencia, periodo
@@ -657,6 +659,7 @@ pre: Un ruido pasa de 60 a 80 dB. ¿Cuánto ha crecido la intensidad? | 100 vece
 - Lo que se suma es la **intensidad**, no los decibelios. ^1
 - El doble de intensidad son solo unos 3 dB más. ^1
 - Diez veces más, 10 dB más. ^2
+ej: A 2 m de un altavoz se miden 80 dB. ¿Cuántos se miden a 20 m? || La distancia se multiplica por 10, así que la intensidad se divide entre 100. $\Delta\beta=10\log\dfrac1{100}=-20$ dB, luego quedan 60 dB.
 ## Fuerte, agudo, distinto
 % tabla Cualidad ; De qué depende ; Ejemplo / Intensidad ; Amplitud ; Fuerte o flojo / Tono ; Frecuencia ; Agudo o grave / Timbre ; Forma de la onda ; Violín o flauta | fila 1 Subir el volumen | fila 2 Cambiar de nota | fila 3 La misma nota, otro instrumento
 - Más amplitud, más fuerte. ^1
@@ -686,6 +689,7 @@ idea: Dos ondas pueden sumar silencio. Y una ambulancia canta otra nota cuando s
 - Si llega cresta con valle, se anulan: interferencia **destructiva**. ^1
 - Así funcionan los auriculares con cancelación de ruido. ^1
 = Interferencia: constructiva si $\Delta r=n\lambda$; destructiva si $\Delta r=(2n+1)\dfrac{\lambda}{2}$
+ej: Dos altavoces acompasados emiten a 680 Hz. Estás a 3 m de uno y a 3,25 m del otro. ¿Qué oyes? ($v=340$ m/s) || $\lambda=\dfrac{340}{680}=0{,}5$ m. La diferencia de caminos es $0{,}25$ m, media longitud de onda: se anulan y apenas oyes nada.
 ## Ondas que no avanzan
 % esta 1 | 2 | 3
 - En una cuerda de guitarra la onda rebota y se suma consigo misma. ^0
@@ -705,7 +709,6 @@ pre: Oyes a alguien detrás de una puerta abierta, pero no lo ves. ¿Por qué? |
 - Detrás se separan: se oye más grave. ^1
 - Lo usan el radar, la ecografía y quien mide la velocidad de las galaxias. ^1
 = Efecto Doppler: $f'=f\,\dfrac{v\pm v_{obs}}{v\mp v_{foco}}$, con los signos de arriba si se acercan
-ej: A 2 m de un altavoz se miden 80 dB. ¿Cuántos se miden a 20 m? || La distancia se multiplica por 10, así que la intensidad se divide entre 100. $\Delta\beta=10\log\dfrac1{100}=-20$ dB, luego quedan 60 dB.
 ! Decir que con el efecto Doppler cambia el sonido que emite la ambulancia: cambia el que te llega.
 > Diferencia de caminos entre dos altavoces: decidir si se refuerzan o se anulan.
 parejas: Une cada situación con su fenómeno | Oyes a alguien tras la puerta = Difracción ; La sirena cambia de tono al pasar = Doppler ; Auriculares que quitan ruido = Interferencia ; Eco en una montaña = Reflexión
@@ -880,7 +883,7 @@ pre: A los 50 años una persona aleja el móvil para leer. ¿Qué le ocurre? | T
 - En un espejo la imagen real está **delante**, en el lado del objeto. ^3
 - El foco está a mitad de camino entre el espejo y su centro de curvatura. ^3
 = Espejo esférico: $\dfrac1{s'}+\dfrac1s=\dfrac1f,\quad f=\dfrac R2$
-ej: Un objeto está a 30 cm de una lente convergente de 20 cm de focal. ¿Dónde se forma la imagen? || $\dfrac1{s'}=\dfrac1{20}+\dfrac1{-30}=\dfrac1{60}\Rightarrow s'=60$ cm. $\beta=\dfrac{60}{-30}=-2$: real, invertida y del doble de tamaño.
+ej: Un objeto está a 30 cm de un espejo cóncavo de 20 cm de focal. ¿Dónde se forma la imagen? || Con las normas DIN, $s=-30$ y $f=-20$ cm. $\dfrac1{s'}=-\dfrac1{20}+\dfrac1{30}=-\dfrac1{60}\Rightarrow s'=-60$ cm, delante del espejo. $\beta=-\dfrac{s'}{s}=-2$: real, invertida y del doble de tamaño.
 ! Poner una lente convergente a la miopía: necesita una divergente, que separe los rayos.
 > Defecto del ojo: di qué ocurre, qué lente lo corrige y dibújalo.
 parejas: ¿Qué imagen forma? | Convergente, objeto lejos = Real e invertida ; Convergente, objeto muy cerca = Virtual y mayor ; Divergente = Virtual y menor ; Objeto justo en el foco = No hay imagen
@@ -960,7 +963,7 @@ idea: Electrones de uno en uno que dibujan franjas. Y un límite a lo que se pue
 - No es culpa de los aparatos: la naturaleza es así. Se calculan **probabilidades**. ^1
 = Principio de indeterminación: $\Delta x\,\Delta p\ge\dfrac{h}{4\pi}$
 = Energía y tiempo: $\Delta E\,\Delta t\ge\dfrac{h}{4\pi}$
-ej: Un metal tiene un trabajo de extracción de 2 eV y se ilumina con luz de 400 nm. ¿Se emiten electrones? ¿Con qué energía? || $E=\dfrac{6{,}63\cdot10^{-34}\cdot3\cdot10^8}{400\cdot10^{-9}}=4{,}97\cdot10^{-19}$ J $=3{,}11$ eV. Como supera los 2 eV, sí: $E_c=3{,}11-2=1{,}11$ eV.
+ej: ¿Qué longitud de onda tiene un electrón que va a $2\cdot10^6$ m/s? ($m=9{,}1\cdot10^{-31}$ kg) || $\lambda=\dfrac{h}{mv}=\dfrac{6{,}63\cdot10^{-34}}{9{,}1\cdot10^{-31}\cdot2\cdot10^6}\approx3{,}6\cdot10^{-10}$ m, como la distancia entre los átomos de un cristal.
 ! Achacar la indeterminación a unos aparatos malos: es una propiedad de la naturaleza.
 pre: Con un aparato perfecto, ¿sabrías a la vez dónde está un electrón y a qué velocidad va? | No, lo impide la naturaleza => Cuanto más fijas una, más se borra la otra. | Sí, si no hay errores => No es un problema de los aparatos. | Sí, si va despacio => El límite vale a cualquier velocidad.
 > Calcular una longitud de onda de De Broglie o explicar el principio de indeterminación.
@@ -971,7 +974,7 @@ escribe: Explica la hipótesis de De Broglie y por qué no notas la onda de una 
 * Conoces muy bien la posición de un electrón. ¿Qué queda borroso? | su velocidad => Las dos a la vez no se pueden. | su carga => Es siempre la misma. | su masa => No entra en esta relación.
 * Lanzas electrones de uno en uno por dos rendijas. ¿Qué aparece al final? | franjas => Se comportan como ondas. | dos manchas => Es lo que harían unas bolitas. | un solo punto => Es lo que deja cada uno.
 ? ¿Por qué no vemos el comportamiento ondulatorio de una pelota? :: Porque su masa es tan grande que su longitud de onda de De Broglie es despreciable.
-? ¿Qué dice el principio de indeterminación? :: Que no se pueden conocer a la vez con total precisión la posición y la velocidad de una partícula.
+? ¿Qué dice el principio de indeterminación? :: Que no se pueden conocer a la vez con total precisión la posición y el momento lineal (masa por velocidad) de una partícula.
 ? ¿Qué propuso De Broglie? :: Que toda partícula en movimiento tiene una onda asociada, de longitud $h/(mv)$.
 
 # relatividad | El tiempo que se estira | Física del siglo XX
@@ -1032,7 +1035,7 @@ pre: Un astronauta mide su propia nave y tú la mides al pasar. ¿Quién obtiene
 - Al acelerar, la energía total crece con $\gamma$. Para llegar a $c$ haría falta energía infinita. ^2
 = Energía en reposo y total: $E_0=mc^2,\quad E=\gamma mc^2$
 = Energía cinética relativista: $E_c=(\gamma-1)mc^2$
-ej: Una nave viaja a $0{,}6c$ durante 8 años según quien va dentro. ¿Cuánto tiempo pasa en la Tierra? || $\gamma=\dfrac1{\sqrt{1-0{,}36}}=1{,}25$, luego $\Delta t=1{,}25\cdot8=10$ años.
+ej: Un electrón va a $0{,}8c$. ¿Cuánta energía cinética tiene? ($mc^2=0{,}511$ MeV) || $\gamma=\dfrac1{\sqrt{1-0{,}64}}=1{,}67$, luego $E_c=(\gamma-1)mc^2=0{,}67\cdot0{,}511\approx0{,}34$ MeV. Con $\frac12mv^2$ saldría 0,16, menos de la mitad.
 flujo: Michelson y Morley buscan el éter y no lo encuentran (1887) > Einstein acepta que $c$ es constante (1905) > el tiempo deja de ser absoluto > masa y energía son lo mismo
 ! Aplicar $E_c=\frac12mv^2$ a velocidades cercanas a $c$.
 ! Confundir quién mide el tiempo propio.

@@ -1,7 +1,7 @@
 /* Guarda lo que se va abriendo para que la web siga funcionando sin conexión.
    Con red pide siempre la versión nueva; sin red, o si tarda más de cuatro segundos, usa la guardada.
    Letras, imágenes y bibliotecas no cambian de contenido: esas salen directamente de lo guardado. */
-const CAJA = 'selectividad-1', FIJO = /\/(fuentes|vendor|data\/img|data\/arte|data\/labs|iconos)\//;
+const CAJA = 'selectividad-2', FIJO = /\/(fuentes|vendor|data\/arte|data\/labs|iconos)\//;
 const BASE = ['./', 'css/letras.css', 'css/styles.css', 'vendor/katex/katex.min.css', 'fuentes/gabarito-latin.woff2', 'fuentes/instrument-sans-latin.woff2',
   'js/inicio.js', 'js/materias.js', 'js/indice.js', 'js/temario.js', 'js/temario/titulos.js', 'js/repaso.js', 'js/partido.js', 'js/nucleo.js', 'js/piezas.js', 'js/decorado.js', 'js/buscar.js', 'js/app.js'];
 

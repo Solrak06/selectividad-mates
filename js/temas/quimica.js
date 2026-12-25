@@ -30,7 +30,7 @@ pre: Analizas la luz de una estrella y ves las mismas rayas que en un tubo de he
 ! Llamar órbita a un orbital: la órbita es un camino exacto; el orbital, una zona probable.
 > Calcular la energía o la longitud de onda del fotón de un salto entre niveles.
 parejas: Une cada idea con quien la propuso | Órbitas con energía fija = Bohr ; El electrón también es onda = De Broglie ; Posición y velocidad no se conocen a la vez = Heisenberg ; Núcleo pequeño y positivo = Rutherford
-escribe: Explica el espectro del hidrógeno con el modelo de Bohr y qué cambia en el modelo actual. | El electrón solo puede estar en ciertos niveles de energía ; Al bajar de nivel emite un fotón: $\Delta E=hf$ ; Por eso salen rayas sueltas y cada elemento tiene las suyas ; Hoy no hay órbitas: el orbital es la zona donde es más probable encontrar el electrón
+escribe: Explica el espectro del hidrógeno con el modelo de Bohr y qué cambia en el modelo actual. | El electrón solo puede estar en ciertos niveles de energía ; Al bajar de nivel emite un fotón: $\Delta E=h\nu$ ; Por eso salen rayas sueltas y cada elemento tiene las suyas ; Hoy no hay órbitas: el orbital es la zona donde es más probable encontrar el electrón
 * ¿Por qué el espectro de un átomo son rayas sueltas? | Porque solo hay ciertos niveles de energía => Cada raya es un salto entre dos niveles. | Porque sus electrones giran muy rápido => La rapidez no explica que falten colores. | Porque emite muy poca luz => Con más luz seguirían siendo rayas.
 ver: bohr baja 3 2 | baja 4 2 | baja 5 2 ^0
 * Un electrón baja de $n=4$ a $n=2$. ¿Qué hace el átomo? | emite un fotón => Suelta la energía que sobra. | absorbe un fotón => Lo haría para subir. | pierde el electrón => Sigue dentro del átomo.
@@ -451,7 +451,7 @@ clasifica: ¿Qué pasa con la entropía? | Aumenta: evaporar agua, disolver sal,
 escribe: Una reacción tiene $\Delta H>0$ y $\Delta S>0$. ¿Cuándo es espontánea? | Es espontánea si $\Delta G<0$, con $\Delta G=\Delta H-T\Delta S$ ; $\Delta H$ va en contra y $T\Delta S$, a favor ; Solo lo es a temperatura alta: $T>\frac{\Delta H}{\Delta S}$ ; Espontánea no quiere decir rápida
 num: Para $\mathrm{N_2}+3\mathrm{H_2}\rightarrow2\mathrm{NH_3}$, $\Delta H=-92{,}2$ kJ y $\Delta S=-198{,}7$ J/K. ¿Hasta qué temperatura es espontánea? | 464 | K => $T=\dfrac{92\,200}{198{,}7}$, con las dos en julios.
 ver: graf 0 800 -100 80 | f -92.2+0.1987*x :: $\Delta G$ sube con la temperatura | p 464 aquí $\Delta G=0$ ^0
-* ¿Qué significa que una reacción sea espontánea? | Que puede ocurrir sin aporte continuo de energía => No dice nada de la velocidad. | Que ocurre en muy poco tiempo una vez empieza => El diamante pasa a grafito de forma espontánea, pero en millones de años. | Que siempre desprende calor => Las hay endotérmicas, como disolver algunas sales.
+* ¿Qué significa que una reacción sea espontánea? | Que puede ocurrir sin aporte continuo de energía => No dice nada de la velocidad. | Que ocurre en muy poco tiempo una vez empieza => El diamante pasa a grafito de forma espontánea, pero en miles de millones de años. | Que siempre desprende calor => Las hay endotérmicas, como disolver algunas sales.
 * ¿Cuándo es espontánea una reacción con $\Delta H>0$ y $\Delta S>0$? | A temperatura alta => El término $T\Delta S$ crece hasta superar a $\Delta H$. | A temperatura baja => Entonces gana $\Delta H$, que está en contra. | A cualquier temperatura => Haría falta que los dos ayudaran.
 * ¿Dónde hay más desorden? | en el vapor de agua => Las moléculas van sueltas. | en el agua líquida => Está entre las otras dos. | en el hielo => Están ordenadas en una red.
 ? ¿Cuándo aumenta la entropía? :: Al pasar a gas, al disolver un sólido o al aumentar los moles de gas.
@@ -717,7 +717,7 @@ idea: Uno da, otro recibe. El pH cuenta cuántos hay sueltos, y va al revés.
 - Lo que puede hacer las dos cosas, como el agua o el $\mathrm{HCO_3^-}$, se llama **anfótero**. ^2
 - Para **Arrhenius**, más antiguo, un ácido da $\mathrm{H^+}$ en agua y una base da $\mathrm{OH^-}$. No explicaba por qué el $\mathrm{NH_3}$ es una base. ^2
 ## Parejas conjugadas
-% tabla Ácido ; Su base conjugada / $\mathrm{HCl}$, muy fuerte ; $\mathrm{Cl^-}$, débilísima / $\mathrm{CH_3COOH}$, débil ; $\mathrm{CH_3COO^-}$, débil / $\mathrm{NH_4^+}$, débil ; $\mathrm{NH_3}$, débil / $\mathrm{H_2O}$, muy débil ; $\mathrm{OH^-}$, fuerte | fila 1 Suelta el protón y no lo quiere recuperar | fila 2 La diferencia entre los dos es un solo protón | fila 4 Cuanto más débil el ácido, más fuerte su base
+% tabla Ácido ; Su base conjugada / $\mathrm{HCl}$, muy fuerte ; $\mathrm{Cl^-}$, debilísima / $\mathrm{CH_3COOH}$, débil ; $\mathrm{CH_3COO^-}$, débil / $\mathrm{NH_4^+}$, débil ; $\mathrm{NH_3}$, débil / $\mathrm{H_2O}$, muy débil ; $\mathrm{OH^-}$, fuerte | fila 1 Suelta el protón y no lo quiere recuperar | fila 2 La diferencia entre los dos es un solo protón | fila 4 Cuanto más débil el ácido, más fuerte su base
 - Al ceder su protón, el ácido se convierte en su **base conjugada**. ^0
 - Entre los dos solo hay un $\mathrm{H^+}$ de diferencia. ^1
 - Cuanto más fuerte es uno, más débil es el otro. ^2
@@ -896,10 +896,10 @@ pre: Unes cobre ($+0{,}34$ V) y plata ($+0{,}80$ V). ¿Cuál es el cátodo? | La
 - En una **pila de combustible**, el hidrógeno y el oxígeno dan electricidad y agua. ^4
 ej: ¿Qué masa de cobre se deposita al pasar 2 A durante 1 hora por una disolución de Cu²⁺? ($M=63{,}5$) || $m=\dfrac{63{,}5\cdot2\cdot3600}{2\cdot96485}\approx2{,}37$ g
 ! Multiplicar $E^0$ por el número de electrones: el potencial no depende de la cantidad.
-> Ajustar una reacción con permanganato o dicromato y hacer un cálculo estequiométrico, o montar una pila con dos potenciales dados.
+> Montar una pila con dos potenciales dados: di cuál es el ánodo y cuál el cátodo, escribe las dos semirreacciones y calcula el potencial.
 nombra: Las partes de una pila | 1 | ánodo (−): oxidación ; cátodo (+): reducción ; puente salino
 clasifica: ¿Qué ocurre en cada electrodo de una pila? | Ánodo: oxidación, salen electrones, polo negativo ; Cátodo: reducción, llegan electrones, polo positivo
-escribe: Con $E^\circ(\text{Cu}^{2+}/\text{Cu})=0{,}34$ V y $E^\circ(\text{Zn}^{2+}/\text{Zn})=-0{,}76$ V, describe la pila. | Se reduce el de mayor potencial, el cobre: es el cátodo ; El cinc se oxida en el ánodo ; $E^\circ=0{,}34-(-0{,}76)=1{,}10$ V ; Los electrones van por el cable del cinc al cobre, y el puente salino cierra el circuito
+escribe: Con $E^\circ(\text{Cu}^{2+}/\text{Cu})=0{,}34$ V y $E^\circ(\text{Zn}^{2+}/\text{Zn})=-0{,}76$ V, describe la pila. | Se reduce el de mayor potencial, el cobre: es el cátodo ; El zinc se oxida en el ánodo ; $E^\circ=0{,}34-(-0{,}76)=1{,}10$ V ; Los electrones van por el cable del zinc al cobre, y el puente salino cierra el circuito
 * En la pila de zinc y cobre ($E^0$: Cu 0,34 V; Zn −0,76 V), ¿qué metal se oxida? | El zinc => Tiene el potencial de reducción más bajo. | El cobre => Tiene el potencial mayor: se reduce. | Los dos => Si uno se oxida, el otro se reduce.
 ver: pila Zn Cu 1,10 ^0
 num: Una pila une $\mathrm{Ag^+}/\mathrm{Ag}$ (0,80 V) y $\mathrm{Zn^{2+}}/\mathrm{Zn}$ (−0,76 V). ¿Qué potencial da? | 1,56 | V => $0{,}80-(-0{,}76)$: cátodo menos ánodo.
@@ -1027,7 +1027,7 @@ idea: Enganchar, soltar o cambiar una pieza por otra. Casi todas las reacciones 
 % org CH3-CH2-OH :: Etanol | -> CH2=CH2 + H2O :: Con ácido sulfúrico y calor: eteno y agua
 - Es lo contrario de la adición: sale una molécula pequeña. ^1
 - Entre los dos carbonos queda un doble enlace. ^1
-- Regla de **Saytzeff**: si hay varias opciones, se forma sobre todo el alqueno más sustituido. ^1
+- Regla de **Saytzeff** (o Zaitsev): si hay varias opciones, se forma sobre todo el alqueno más sustituido. ^1
 pre: A un alcohol le quitas una molécula de agua. ¿Qué aparece entre dos carbonos? | Un enlace doble => Es una eliminación: da un alqueno. | Un grupo ácido => Eso sale de una oxidación. | Un átomo de oxígeno => El oxígeno se va con el agua.
 ## Sustitución: uno por otro
 % org CH3-Cl + NaOH :: Clorometano con sosa | -> CH3-OH + NaCl :: El OH ocupa el sitio del cloro: metanol
@@ -1035,7 +1035,7 @@ pre: A un alcohol le quitas una molécula de agua. ¿Qué aparece entre dos carb
 - El esqueleto no cambia. ^1
 ! Poner el halógeno en el extremo en la adición: por Markovnikov, el H va al carbono con más H.
 > Completar una reacción y decir su tipo y el producto mayoritario.
-escribe: Completa y clasifica: propeno + $\text{HBr}$, y butan-2-ol con $\text{H}_2\text{SO}_4$ y calor. | Propeno: adición, se abre el doble enlace ; Markovnikov: el H va al carbono con más H y sale 2-bromopropano ; Butan-2-ol: eliminación de agua ; Zaitsev: el producto mayoritario es el but-2-eno
+escribe: Completa y clasifica: propeno + $\text{HBr}$, y butan-2-ol con $\text{H}_2\text{SO}_4$ y calor. | Propeno: adición, se abre el doble enlace ; Markovnikov: el H va al carbono con más H y sale 2-bromopropano ; Butan-2-ol: eliminación de agua ; Saytzeff: el producto mayoritario es el but-2-eno
 * ¿Qué tipo de reacción es $\mathrm{CH_2}=\mathrm{CH_2}+\mathrm{Br_2}\rightarrow \mathrm{CH_2Br}-\mathrm{CH_2Br}$? | adición => Se abre el doble enlace. | sustitución => Nada ha salido. | eliminación => Aparecería un doble enlace.
 * Un cloroalcano reacciona con $\mathrm{KOH}$ en agua. ¿Qué se forma? | un alcohol => El OH ocupa el sitio del Cl. | un alqueno => Se forma con $\mathrm{KOH}$ en etanol. | un ácido => Haría falta oxidar.
 * Calientas butan-2-ol con ácido sulfúrico. ¿Qué sale sobre todo? | but-2-eno => Es el más sustituido, por Saytzeff. | but-1-eno => Sale en menor cantidad. | butano => Haría falta añadir hidrógeno.
@@ -1061,7 +1061,7 @@ idea: El vino se vuelve vinagre, y un ácido con un alcohol acaba oliendo a frut
 - Un ácido y un alcohol se unen y sueltan agua: es una **condensación**. ^1
 - El producto es un **éster**. Muchos huelen a fruta. ^1
 - En una **combustión**, cualquier compuesto orgánico da $\mathrm{CO_2}$ y agua. ^1
-ej: ¿Qué producto mayoritario se obtiene de propeno más HBr? || 2-bromopropano: por Markovnikov, el H va al CH₂ y el Br al carbono central.
+ej: ¿Qué sale de unir ácido propanoico y etanol? || Propanoato de etilo y agua. El ácido da la primera parte del nombre; el alcohol, el final en -ilo.
 ! Oxidar un alcohol secundario hasta ácido: se queda en cetona.
 pre: Mezclas un ácido orgánico con un alcohol y huele a plátano. ¿Qué se ha formado? | Un éster => Y se ha soltado agua. | Un aldehído => Saldría de oxidar un alcohol. | Un alcano => No sale de unir un ácido y un alcohol.
 > Seguir una cadena de reacciones desde un alcohol hasta un éster.

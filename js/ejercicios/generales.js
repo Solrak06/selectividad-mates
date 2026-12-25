@@ -113,7 +113,7 @@ s: El mar es oscuro: la guarda como calor.
 s: Cada paso empuja el siguiente en el mismo sentido.
 s: Positiva no quiere decir buena: quiere decir que se refuerza.
 clave: Si el efecto alimenta su causa, es positiva.
-caza: Cuándo hay riesgo | El riesgo depende de peligrosidad, exposición y ((vulnerabilidad)). Un terremoto fuerte en un desierto vacío tiene un riesgo [[muy alto => muy bajo => No hay nadie expuesto.]]. Construir casas resistentes reduce [[la peligrosidad => la vulnerabilidad => El terremoto será igual de fuerte.]]. El gas que más contribuye al calentamiento causado por las personas es ((el dióxido de carbono)). El agujero de ozono lo causaron [[los volcanes => los gases CFC => De aerosoles y neveras. Se prohibieron en 1987 y la capa se recupera.]].
+caza: Cuándo hay riesgo | El riesgo depende de peligrosidad, exposición y ((vulnerabilidad)). Un terremoto fuerte en un desierto vacío tiene un riesgo [[muy alto => muy bajo => No hay nadie expuesto.]]. Construir casas resistentes reduce [[la peligrosidad => la vulnerabilidad => El terremoto será igual de fuerte.]]. El gas que más contribuye al calentamiento causado por las personas es ((el dióxido de carbono)). El agujero de ozono lo causaron [[los volcanes => los gases CFC => De aerosoles y neveras. Se acordó retirarlos en 1987, y la capa se recupera.]].
 
 # biologia-general
 caso: Al microscopio ves una célula muy pequeña, sin núcleo, con pared y un ADN en círculo.

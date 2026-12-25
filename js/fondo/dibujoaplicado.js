@@ -18,7 +18,7 @@ Si las curvas van hacia el mismo lado, los centros quedan en el mismo lado; si f
 ej: En una pista de atletismo, la recta y la curva se enlazan en el punto donde el radio es perpendicular a la recta.
 
 # ovalo-espiral
-## Un óvalo con tres compases
+## Un óvalo con cuatro arcos
 Se confunden mucho, y es una pregunta frecuente. El óvalo es una construcción de compás: cuatro arcos con cuatro centros. La elipse es una cónica: la suma de distancias a los focos es constante, y su curvatura cambia en cada punto.
 En dibujo aplicado se usa el óvalo como aproximación de la elipse en la perspectiva isométrica de un círculo.
 ej: Una bandeja dibujada con compás es un óvalo. La sombra de un plato, una elipse.
@@ -66,7 +66,7 @@ Combinando polígonos distintos aparecen más soluciones, las redes semirregular
 ej: Octógono (135°) + octógono (135°) + cuadrado (90°) = 360°.
 ## Cuatro maneras de repetir
 Son los cuatro movimientos que no deforman, y con ellos se clasifican todos los estampados del plano: solo hay diecisiete maneras distintas de repetir un motivo en dos direcciones.
-La simetría es la única que cambia la mano: una figura reflejada es como el guante izquierdo frente al derecho, y no se puede llevar a la original girándola.
+La simetría y el deslizamiento son los que cambian la mano: una figura reflejada es como el guante izquierdo frente al derecho, y no se puede llevar a la original girándola.
 ej: Las letras de una palabra vista en el retrovisor están reflejadas. Las del cartel que gira, giradas.
 ## Lo que quitas, lo pones
 La compensación de áreas es el secreto: lo que sale por un lado entra por el otro, así que la pieza sigue ocupando lo mismo y encaja con sus vecinas.
@@ -93,7 +93,7 @@ ej: Pon una regla sobre las líneas: son paralelas al milímetro.
 
 # espacio-luces
 ## Un mueble, para medirlo
-Las axonométricas conservan el paralelismo y las medidas sobre los ejes, y por eso sirven para montar cosas. En la isométrica, los tres ejes se reducen por igual y se dibujan sin reducir; en la caballera, el frente está en verdadera forma y la profundidad se reduce, normalmente a la mitad.
+Las axonométricas conservan el paralelismo y las medidas sobre los ejes, y por eso sirven para montar cosas. En la isométrica, los tres ejes se reducen por igual y, por comodidad, se suelen dibujar sin reducir; en la caballera, el frente está en verdadera forma y la profundidad se reduce, normalmente a la mitad.
 Cuándo cada una: isométrica si hay detalles en las tres caras; caballera si lo importante está en el frente.
 ej: Un cubo de 40 en caballera con reducción ½: frente de 40 × 40 y profundidad de 20.
 ## Una habitación, para creérsela
@@ -138,7 +138,7 @@ Lo que está detrás del cuadro se ve más pequeño; lo que está delante, más 
 ej: Si los ojos están a 1,60 m y la escala es 1:20, el horizonte va 8 cm por encima de la línea de tierra.
 ## Frontal: un punto de fuga
 Las líneas paralelas al cuadro no fugan: las horizontales siguen horizontales y las verticales, verticales. Solo se juntan las que se alejan.
-El punto de distancia está en el horizonte, separado de P lo mismo que el ojo del cuadro. Las rectas a 45° del suelo van hacia él, y por eso la diagonal de un cuadrado mide su fondo.
+El punto de distancia está en el horizonte, separado de P lo mismo que el ojo del cuadro. Las rectas del suelo que forman 45° con el cuadro van hacia él, y por eso la diagonal de un cuadrado mide su fondo.
 ej: Un suelo de baldosas se dibuja entero con las fugas a P y una sola diagonal a D.
 ## Oblicua: dos puntos de fuga
 Cada dirección horizontal tiene su punto de fuga. Se encuentra trazando desde el punto de vista una paralela a esa dirección hasta el cuadro. Si el objeto tiene ángulos rectos, las dos paralelas forman 90° en el punto de vista.

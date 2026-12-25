@@ -433,7 +433,7 @@ idea: Haz un dibujo feo. Te dirá qué fórmula usar.
 ## Traduce la frase a un vector
 % tabla Si dice… ; Usa… / Recta perpendicular a un plano ; Su normal como vector / Plano perpendicular a una recta ; El vector de la recta como normal / Recta paralela a otra ; El mismo vector / Plano que contiene dos direcciones ; Su producto vectorial
 - Casi todos los ejercicios se resuelven encontrando **un punto y un vector**. ^0
-- «Perpendicular» entre recta y plano: se cambian los papeles. ^2
+- «Perpendicular» entre recta y plano: el vector de la recta es la normal del plano. ^2
 - «Paralelo»: se copia el vector. ^3
 - Dos direcciones: producto vectorial. ^4
 ## Qué ecuación de la recta te conviene

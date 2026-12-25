@@ -42,7 +42,7 @@
     dice: s => { const b = OBJ[s.o][0], x = s.h ? `x ${s.h > 0 ? '−' : '+'} ${es(Math.abs(s.h))}` : 'x', A = s.a === 1 ? '' : s.a === -1 ? '−' : s.a === 0 ? '0·' : es(s.a) + '·'; return `y = ${A}${b === 'par' ? (s.h ? `(${x})²` : 'x²') : `|${x}|`}${s.k ? ` ${s.k > 0 ? '+' : '−'} ${es(Math.abs(s.k))}` : ''}`; },
     retos: [
       { q: 'Pon la parábola encima de la de puntos.', pon: s => { s.o = 1; s.a = 1; s.h = 0; s.k = 0; }, ok: s => s.o === 1 && s.a === 1 && s.h === 3 && s.k === -2, si: '(x − 3)² − 2. Ir a la derecha se escribe restando: para que valga lo mismo que antes, la x tiene que ser 3 más grande.', p: 'Fíjate en dónde está el vértice.' },
-      { q: 'Esta está boca abajo.', pon: s => { s.o = 2; s.a = 1; s.h = 0; s.k = 0; }, ok: s => s.o === 2 && s.a === -1 && s.h === -2 && s.k === 3, si: '−(x + 2)² + 3. El signo menos de delante refleja la curva en horizontal, y el + 3 la sube después.', p: 'Una a negativa le da la vuelta.' },
+      { q: 'Esta está boca abajo.', pon: s => { s.o = 2; s.a = 1; s.h = 0; s.k = 0; }, ok: s => s.o === 2 && s.a === -1 && s.h === -2 && s.k === 3, si: '−(x + 2)² + 3. El signo menos de delante le da la vuelta de arriba abajo, y el + 3 la sube después.', p: 'Una a negativa le da la vuelta.' },
       { q: 'Y con un valor absoluto, más cerrado.', pon: s => { s.o = 3; s.a = 1; s.h = 0; s.k = 0; }, ok: s => s.o === 3 && s.a === 2 && s.h === 1 && s.k === -1, si: '2·|x − 1| − 1. Las reglas son las mismas para cualquier función: aprende las curvas básicas y muévelas.', p: 'Mira cuánto sube al avanzar una casilla.' }],
   });
 
@@ -110,7 +110,7 @@
     retos: [
       { q: 'Con 100 personas y un 95 %, el error es 1,96. Déjalo en la mitad.', ok: s => s.c === '95' && s.r === 20, si: '400 personas: para la mitad de error hace falta cuatro veces más gente. La n está dentro de una raíz.', p: 'No basta con 200.' },
       { q: 'Sube la confianza al 99 % sin pasar de 1 de error.', ok: s => s.c === '99' && eT(s) <= 1, si: s => `Con ${s.r * s.r} personas. Al calcularlo sale n ≥ 663,6: siempre se redondea hacia arriba, a 664.`, p: 'Más confianza pide un intervalo más ancho. Compénsalo con más gente.' },
-      { q: 'Solo puedes preguntar a 100. ¿Cómo bajas el error de 1,7?', ok: s => s.r === 10 && s.c === '90', si: 'Bajando la confianza: aciertas menos veces, pero el intervalo es más estrecho. No se puede tener todo.', p: 'Con n = 100 fijo, solo queda un mando.' }],
+      { q: 'Solo puedes preguntar a 100. Deja el error por debajo de 1,7.', ok: s => s.r === 10 && s.c === '90', si: 'Bajando la confianza: aciertas menos veces, pero el intervalo es más estrecho. No se puede tener todo.', p: 'Con n = 100 fijo, solo queda un mando.' }],
   });
 
   L.condicion = el => banco(el, {

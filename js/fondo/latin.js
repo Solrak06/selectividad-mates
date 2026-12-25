@@ -159,6 +159,7 @@ ej: *Cum Caesar venisset, hostes fugerunt*: al llegar César, los enemigos huyer
 ## Ut: el modo lo cambia todo
 La final responde a «para qué» y la consecutiva a «hasta qué punto»; esta última suele llevar una palabra de aviso antes: *tam, ita, tantus, sic*.
 Detrás de verbos de pedir, mandar o rogar, *ut* introduce una completiva: «que».
+Los demás nexos cambian menos: *quod* y *quia* dan la causa, *postquam* y *ubi* sitúan en el tiempo y *si* pone la condición.
 ej: *Tam fortis est ut nemo eum vincat*: es tan fuerte que nadie lo vence.
 ## Dónde, adónde, de dónde
 Con nombres de ciudades no se usa preposición: *Romam*, a Roma; *Roma*, desde Roma; *Romae*, en Roma. Ese último es un resto de un caso antiguo, el locativo.
@@ -269,7 +270,7 @@ ej: *Ex aequo*: el premio se concedió *ex aequo* a dos finalistas, es decir, a 
 
 # literatura-latina
 ## Griegos en latín
-Una de las primeras obras literarias en latín es una traducción: Livio Andronico adaptó la *Odisea*. Los romanos hablaban de *imitatio* y *aemulatio*: imitar para igualar y superar.
+Una de las primeras obras literarias en latín es una traducción: Livio Andrónico adaptó la *Odisea*. Los romanos hablaban de *imitatio* y *aemulatio*: imitar para igualar y superar.
 En una respuesta de examen, menciona el modelo griego y qué añade Roma: propaganda, moral práctica, humor propio.
 ej: Virgilio toma la *Ilíada* y la *Odisea*, y las convierte en el pasado de Augusto.
 ## Tres siglos de libros
@@ -300,7 +301,7 @@ Si te piden rastrear uno, da el autor latino y un heredero español.
 ej: «Coged de vuestra alegre primavera / el dulce fruto», de Garcilaso, es *collige, virgo, rosas*.
 ## Cuerpos que cambian
 Ovidio lee los mitos con humor y psicología. Las *Metamorfosis* reúnen unas doscientas cincuenta historias unidas por el cambio, y son la fuente principal de pintores como Velázquez o Tiziano.
-También escribió *Ars amandi*, y Augusto lo desterró al mar Negro, donde murió.
+También escribió *Ars amatoria*, el arte de amar, y Augusto lo desterró al mar Negro, donde murió.
 ej: *Las hilanderas* de Velázquez cuentan la fábula de Aracne tal como la escribió Ovidio.
 
 # prosa-latina
@@ -315,7 +316,7 @@ ej: *Quousque tandem abutere, Catilina, patientia nostra?*: ¿hasta cuándo, Cat
 ## Romanos nacidos en Hispania
 Que tantos autores de la edad de plata sean hispanos muestra lo romanizada que estaba la península. Escriben en Roma y para Roma, pero algunos no olvidan su tierra.
 Quintiliano, de Calahorra, dedica su *Institutio oratoria* a la educación desde la infancia y se opone a pegar a los alumnos.
-ej: Séneca: «No nos atrevemos a muchas cosas porque sean difíciles; son difíciles porque no nos atrevemos».
+ej: Séneca, en una carta a Lucilio: «No es que no nos atrevamos porque las cosas son difíciles: son difíciles porque no nos atrevemos».
 
 # comedia-latina
 ## Comedia: el esclavo es más listo
@@ -373,7 +374,7 @@ Roma crece por alianzas y por guerras, y concede la ciudadanía poco a poco. En 
 Las tres guerras púnicas contra Cartago son el momento decisivo: tras ellas domina el Mediterráneo.
 ej: Aníbal cruzó los Alpes con elefantes y venció en Cannas, pero no llegó a tomar Roma.
 ## Hispania se hace romana
-Romanizar no fue solo imponer: las élites locales adoptaron la lengua y las costumbres porque les daban ventajas. Hispania dio dos emperadores, Trajano y Adriano, y autores como Séneca.
+Romanizar no fue solo imponer: las élites locales adoptaron la lengua y las costumbres porque les daban ventajas. Hispania dio emperadores, como Trajano, Adriano y, más tarde, Teodosio, y autores como Séneca.
 Muchas ciudades nacen de colonias de veteranos o de campamentos.
 ej: *Legio* dio León; *Caesaraugusta*, Zaragoza; *Emerita Augusta*, Mérida, por los soldados eméritos.
 

@@ -91,7 +91,7 @@ escribe: Escribe la memoria breve de una lámpara de mesa para estudiar. | Neces
 * Durante la prueba, ¿qué hace quien diseña? | callar y mirar => Las dudas son la información. | explicar cómo se usa => Taparía el fallo. | terminar la tarea => La hace la persona.
 * Una lámpara, ¿a qué ámbito pertenece? | producto => Es un objeto. | gráfico => Sería un cartel. | interiores => Sería la habitación entera.
 * ¿Qué frase es propia de una memoria? | Asa ancha, para manos con artrosis => Decisión y motivo. | Me gusta mucho el azul => Es gusto, sin motivo. | El dibujo ha quedado muy bien => No explica nada.
-? ¿Qué es la ergonomía? :: La adaptación de objetos y espacios a las medidas y capacidades de las personas.
+? Si alguien duda al usar un prototipo, ¿qué falla? :: El diseño, no la persona: se apunta dónde duda y se corrige.
 ? ¿Cuáles son los tres grandes ámbitos del diseño? :: Gráfico, de producto y de espacios.
 ? ¿Qué tiene que explicar una memoria de diseño? :: Qué problema resuelve cada decisión: material, medida, color.
 
@@ -179,9 +179,11 @@ parejas: El mismo estilo, según el país | España = Modernismo ; Alemania = *J
 escribe: Compara Arts and Crafts con Art Nouveau. | Los dos reaccionan a los productos industriales feos ; Arts and Crafts, William Morris: volver a la artesanía ; Problema: hecho a mano sale caro ; Art Nouveau: línea curva de planta en toda Europa, y acepta materiales nuevos
 * Tallos, flores y una melena que se enrosca. ¿Qué estilo es? | Art Nouveau => La línea imita a las plantas. | estilo suizo => Es retícula y orden. | Bauhaus => No llevaría adornos.
 ver: obra mucha~ ^0
+* ¿Qué criticaba William Morris? | los productos feos de la fábrica => Defendía la artesanía. | los muebles hechos a mano => Era justo lo que hacía. | el arte de la Edad Media => Lo admiraba.
+ver: obra morris~ ^0
 * ¿Qué ganó la gente con la fábrica? | objetos más baratos => Aunque muchos, mal pensados. | objetos hechos a mano => Eso se perdió. | objetos únicos => Salían miles iguales.
 * ¿Cómo se llama el Art Nouveau en España? | Modernismo => Gaudí es su nombre más conocido. | *Jugendstil* => Es el nombre alemán. | Secesión => Es el grupo de Viena.
-* Un cartel con tallos que se enroscan y letras onduladas. ¿De hacia qué año es? | 1900 => Es la época del Art Nouveau. | 1960 => Mandaba la retícula suiza. | 1985 => Sonaría a Memphis.
+* Un cartel con tallos que se enroscan y letras onduladas. ¿De qué año será, más o menos? | 1900 => Es la época del Art Nouveau. | 1960 => Mandaba la retícula suiza. | 1985 => Sonaría a Memphis.
 ? ¿Qué defendía el movimiento *Arts and Crafts*? :: Volver al trabajo artesano y bien hecho, contra los productos feos de la fábrica.
 ? ¿Quién proyectó la Casa Tassel? :: Victor Horta, en Bruselas, en 1893. Es una de las primeras obras del Art Nouveau.
 ? ¿Quién llevó el Art Nouveau a la joyería? :: René Lalique, con esmaltes, vidrio e insectos.
@@ -219,8 +221,6 @@ pre: Una tetera tiene un pico precioso que gotea. ¿Qué diría Sullivan? | Que 
 nombra: Una taza, pieza a pieza | 3 | asa: no te quemas ; borde fino: bebes ; base ancha: no cae
 parejas: ¿Qué hizo? | Marianne Brandt = tetera y lámparas de la Bauhaus ; Anni Albers = tejidos ; Eileen Gray = mesa ajustable de acero y vidrio ; Ray Eames = muebles, con Charles Eames ; Charlotte Perriand = mobiliario moderno
 escribe: Explica las ideas de la Bauhaus con un objeto y nombra a dos diseñadoras. | 1919-1933; une arte e industria ; La forma sigue a la función y no hay adorno ; Lámpara de Wagenfeld, tetera de Marianne Brandt o silla de Breuer ; Mujeres: Marianne Brandt, Gunta Stölzl, Anni Albers
-* ¿Qué criticaba William Morris? | los productos feos de la fábrica => Defendía la artesanía. | los muebles hechos a mano => Era justo lo que hacía. | el arte de la Edad Media => Lo admiraba.
-ver: obra morris~ ^0
 * ¿Quién fundó la Bauhaus? | Walter Gropius => En Weimar, en 1919. | William Morris => Había muerto en 1896. | Dieter Rams => Es de otra generación.
 * ¿Qué intentaba la Bauhaus? | unir arte e industria => Diseñar bien para fabricar en serie. | volver a la artesanía => Eso pedía Morris. | burlarse del buen gusto => Eso hará Memphis.
 * ¿A qué taller mandaban a casi todas las alumnas? | tejidos => Aunque Brandt acabó dirigiendo el de metal. | metal => Marianne Brandt fue la excepción. | arquitectura => Apenas entraron.
@@ -327,7 +327,7 @@ pre: Una lámpara con forma de pato y colores chillones. ¿Qué frase contesta? 
 - **Philippe Starck**, francés, llevó el objeto de autor al supermercado: su exprimidor *Juicy Salif* es de 1990. ^3
 ! Confundir obsolescencia programada con percibida: en la percibida el objeto funciona, pero parece viejo.
 clasifica: ¿Qué defiende? | Volver a lo hecho a mano: Arts and Crafts ; Unir arte e industria: Bauhaus, Werkbund ; Romper el buen gusto: Memphis
-orden: Del posmodernismo a hoy, y lo de antes | Arts and Crafts > Bauhaus > Escuela de Ulm > Memphis
+orden: De más antiguo a más reciente | Arts and Crafts > Bauhaus > Escuela de Ulm > Memphis
 escribe: Compara el grupo Memphis con el funcionalismo y explica qué es la obsolescencia. | Memphis, Milán, 1981, Sottsass: color, humor y formas absurdas ; Contesta al «menos es más» ; Obsolescencia: el objeto dura poco por diseño o por moda ; Hoy: sostenibilidad, accesibilidad y diseño digital
 * Una estantería rosa, verde y con patas torcidas. ¿A qué grupo recuerda? | Memphis => Color, humor y formas absurdas. | Bauhaus => Sería geometría sobria. | Escuela de Ulm => Quitaría todo lo que sobra.
 * Cambias de móvil porque el tuyo «parece viejo». ¿Cómo se llama eso? | obsolescencia percibida => El aparato funciona. | diseño inclusivo => Habla de que sirva a todo el mundo. | ecodiseño => Haría que durase más.
@@ -557,7 +557,7 @@ pre: Una puerta mide lo justo para la altura media. ¿Quién se da con la cabeza
 % dib 100 56 | caja 50 32 24 3 tierra & caja 40 40 2.5 14 tierra & caja 60 40 2.5 14 tierra & caja 61 20 2.5 24 tierra & t 50 53 una silla | cota 34 33 34 47 & t 16 40 pies en el suelo | flecha 78 22 64 22 azul & t 88 22 espalda | flecha 50 14 50 29 verde & t 46 10 fondo: rodilla libre
 - Cada medida viene de una parte del cuerpo. ^3
 - Si los pies cuelgan, la silla está mal, no tú. ^1
-! Olvidar qué pasa con el objeto cuando se rompe.
+! Diseñar para la persona media: casi nadie es medio en todo. Piensa en quien lo tiene más difícil.
 clasifica: ¿Para qué medida diseñas? | Para la persona más alta: puerta, cama ; Para la más baja: estante alto, botón del ascensor ; Ajustable: silla de oficina, volante
 escribe: Explica qué es un percentil y cuál usarías para una puerta y para un estante. | Percentil 95: el 95 % mide igual o menos ; La puerta, para los altos: percentil alto ; El estante, para que llegue la gente baja: percentil bajo ; La silla, regulable; nadie es la persona media
 * ¿Por qué diseñar para la persona media es un error? | casi nadie es medio en todo => Se usan percentiles y piezas ajustables. | la media no se puede calcular => Se calcula, pero engaña. | la media sale muy cara => No es la razón.
@@ -567,6 +567,7 @@ escribe: Explica qué es un percentil y cuál usarías para una puerta y para un
 ? ¿Qué es un percentil? :: El valor por debajo del cual queda un porcentaje de la población: en el 95, el 95 % mide eso o menos.
 ? ¿Qué es la antropometría? :: El estudio de las medidas del cuerpo humano.
 ? ¿Para qué persona se calcula la altura de una puerta? :: Para la más alta: tiene que caber.
+? ¿Qué es la ergonomía? :: La adaptación de objetos y espacios a las medidas y capacidades de las personas.
 
 # envase | Naturaleza, inclusión y envase | Producto y espacio
 idea: Copiar una semilla, hacer una rampa que usa todo el mundo y doblar un papel.
@@ -663,6 +664,7 @@ orden: Del encargo al objeto | entender quién lo usa > fijar los requisitos > h
 escribe: Analiza una mochila escolar con los cuatro factores del diseño. | Funcional: qué hace y cómo se usa ; Formal: forma, color y material ; Económico y técnico: fabricación y precio ; Social y ambiental: a quién llega y qué pasa al tirarla
 * «Pensaría en el usuario.» ¿Qué le falta a esa respuesta? | decir qué cambia en el objeto => Hay que aplicarlo. | una palabra en inglés => No añade nada. | más factores iguales => Repetir no suma.
 * Unas tijeras solo sirven a diestros. ¿Qué factor falla? | la ergonomía => El hueco no se adapta a la otra mano. | la estética => Pueden ser bonitas igual. | el transporte => No tiene que ver.
+* Un guante de cocina se resbala al coger una fuente. ¿Qué factor falló primero? | la seguridad => El riesgo de quemarse manda. | la estética => Puede ser precioso y peligroso. | la marca => No influye en el agarre.
 * Una silla de oro en un palacio dice quién manda. ¿Qué función cumple? | simbólica => Habla de quien la tiene. | práctica => Sería sentarse. | estética => Sería gustar.
 * «Mango de goma, para que no resbale.» ¿Qué hace esa frase con el factor seguridad? | lo aplica => Dice qué cambia y para qué. | lo nombra => Solo diría «seguridad». | lo descarta => Lo está usando.
 ? ¿Qué factores se tienen en cuenta al diseñar un producto? :: Usuario y ergonomía, función, seguridad, materiales y fabricación, sostenibilidad, coste y estética.
@@ -697,7 +699,6 @@ pre: Tu logotipo solo se entiende en verde y naranja. ¿Qué prueba no pasa? | L
 > Los tres encargos que más salen: un envase, una marca y un cartel.
 clasifica: ¿Qué cuidas antes? | Envase: abrirlo con una mano, reciclarlo ; Marca: que valga a un color, que sea reconocible ; Cartel: que se lea de lejos, un solo mensaje
 escribe: Elige un envase de tu casa y analízalo. | Forma, material y cómo se abre ; Etiqueta: jerarquía, color y letra ; Marca: tipo y cómo se reconoce ; Impacto y una mejora concreta
-* Un guante de cocina se resbala al coger una fuente. ¿Qué factor falló primero? | la seguridad => El riesgo de quemarse manda. | la estética => Puede ser precioso y peligroso. | la marca => No influye en el agarre.
 * Una marca lleva un degradado de siete colores. ¿Dónde dará problemas? | en un sello de goma => Solo tiene una tinta. | en una pantalla => Ahí se ve bien. | en un vídeo => También funciona.
 * Un bote de gel se abre en la ducha. ¿Qué cuidas? | que no resbale => Las manos están mojadas. | que pese mucho => Se caería más. | que sea de cristal => Rompe y corta.
 * ¿Cuántos mensajes caben en un cartel visto desde lejos? | uno => Tienes unos tres segundos. | cinco => Nadie los lee andando. | los que quepan => Se taparían entre sí.

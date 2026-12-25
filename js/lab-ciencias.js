@@ -105,7 +105,7 @@
     retos: [
       { q: 'Haz la molécula de agua.', ok: s => s.b === 2 && s.l === 2, si: 'Cuatro zonas de electrones, pero solo dos llevan átomo. Los pares libres empujan y la doblan.', p: 'El oxígeno tiene seis electrones de valencia y gasta dos en enlaces.' },
       { q: 'Quítale los pares libres. ¿Sigue doblada?', ok: s => s.b === 2 && !s.l, si: 'No: queda recta, como el CO₂. Lo que dobla el agua son sus pares libres.', p: 'Deja los dos átomos y pon los pares a cero.' },
-      { q: 'Consigue una molécula polar con tres átomos alrededor.', ok: s => s.b === 3 && s.l === 1, si: 'El amoníaco: el par libre rompe la simetría y los dipolos ya no se anulan.', p: 'Sin pares libres, los tres dipolos se anulan.' }],
+      { q: 'Consigue una molécula polar con tres átomos alrededor.', ok: s => s.b === 3 && s.l === 1, si: 'El amoniaco: el par libre rompe la simetría y los dipolos ya no se anulan.', p: 'Sin pares libres, los tres dipolos se anulan.' }],
   });
 
   const fmb = (E, T) => { const k = E / (.0083145 * T); return Math.sqrt(k) * Math.exp(-k); }, pasan = (T, Ea) => { let a = 0, b = 0; for (let E = .1; E < 60; E += .1) { const f = fmb(E, T); a += f; if (E >= Ea) b += f; } return b / a; };

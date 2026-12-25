@@ -30,13 +30,13 @@ ver: traza p O 50 24 n & c O 15 azul & e=hz 39 rojo & pie T O e s | r O T verde 
 * Al unir dos arcos se ve un pico. ¿Qué ha fallado? | no comparten tangente => El cambio de dirección se nota. | no tienen el mismo radio => Pueden tener radios distintos. | no tienen el mismo color => Eso no hace un pico.
 * Para redondear una esquina recta con radio 10, ¿a cuánto está el centro de cada lado? | a 10 => Por eso se trazan paralelas a 10. | a 5 => El arco no llegaría a tocar. | a 20 => El arco sería mayor.
 * ¿Qué se marca antes de trazar el arco? | dónde empieza y acaba => Son los puntos de tangencia. | cuánto mide de largo => La cota va al final. | hacia dónde da sombra => No hace falta.
-? ¿Qué transformaciones se usan en un mosaico? :: Traslación, giro y simetría.
+? ¿Qué es una recta tangente a una circunferencia? :: La que la toca en un solo punto.
 ? ¿Qué condición tiene un enlace entre dos líneas? :: Que en el punto de unión las dos compartan tangente.
 ? ¿Qué ángulo forman una tangente y el radio en el punto de contacto? :: 90°.
 ? ¿Qué es un ovoide? :: Una curva cerrada con forma de huevo, con un solo eje de simetría.
 ? ¿Dónde está el centro de un arco que redondea una esquina recta? :: Donde se cortan dos paralelas a los lados, a una distancia igual al radio.
 ? ¿Qué curva tiene una antena parabólica? :: Una parábola: refleja la señal hacia su foco.
-? ¿Qué se traza primero al redondear una esquina con un arco? :: El centro: donde se cortan dos paralelas a los lados, a la distancia del radio.
+? ¿En qué orden se redondea una esquina con un arco? :: Primero el centro, luego los puntos de tangencia y al final el arco.
 guia: Quieres redondear la esquina recta de un icono con un arco de radio 10.
 ver: traza p V 26 46 so & p _h 88 46 & p _v 26 5 & h=r V _h azul & v=r V _v azul | p _a 46 46 & p _b 26 26 & l=perp _a h fina & j=perp _b v fina & x O j l ne & cota V _a 10 | pie T1 O h s & pie T2 O v o & r O T1 trazos & r O T2 trazos | a O T2 T1 rojo ^0
 paso: ¿Dónde está el centro del arco? | a 10 de cada lado => Donde se cortan dos paralelas a los lados. | en la misma esquina => El arco no sería tangente. | en el centro del icono => Quedaría lejos de la esquina.
@@ -45,8 +45,8 @@ paso: ¿Qué trazas ahora? | el arco entre esos dos puntos => Con centro en O y 
 fin: Paralelas, centro, perpendiculares y arco: el ejercicio más útil del curso.
 
 # ovalo-espiral | Óvalo, espiral y pieza | Curvas que se tocan
-idea: Tres compases hacen un óvalo y dos centros, una espiral. Después, se cuenta la pieza con vistas.
-## Un óvalo con tres compases
+idea: Cuatro arcos hacen un óvalo y dos centros, una espiral. Después, se cuenta la pieza con vistas.
+## Un óvalo con cuatro arcos
 % traza p A 20 27.5 o & p B 80 27.5 e & r A B :: El eje mayor | en O1 A B 0.3333 so & en O2 A B 0.6667 se & c1=c O1 A azul fina & c2=c O2 B azul fina :: Se parte en tres y se trazan dos circunferencias | x C c1 c2 1 n & x D c1 c2 2 s :: Se cortan en dos puntos | en T1 C O1 2 s & en T2 C O2 2 s & en T3 D O1 2 n & en T4 D O2 2 n & r C T1 trazos fina & r C T2 trazos fina & r D T3 trazos fina & r D T4 trazos fina :: Desde ellos, líneas por los centros | a C T1 T2 rojo & a D T3 T4 rojo & a O1 T1 T3 rojo & a O2 T2 T4 rojo :: Cuatro arcos que enlazan
 - El **óvalo** son arcos de circunferencia enlazados. ^4
 - La **elipse** no tiene ni un arco: nace de dos focos.
@@ -71,7 +71,7 @@ escribe: Dibuja un óvalo de eje mayor 90 mm y una espiral de dos centros, y exp
 * ¿Qué dibujo entiende mejor quien va a fabricar un mueble? | las vistas acotadas => Llevan todas las medidas. | la perspectiva => Convence, pero no se mide bien. | la foto => No lleva medidas.
 ? ¿Qué diferencia un óvalo de una elipse? :: El óvalo se hace con arcos de circunferencia; la elipse, con dos focos y sin arcos.
 ? ¿Cómo se traza una espiral de dos centros? :: Con semicircunferencias, cambiando de centro en cada una y aumentando el radio.
-? ¿Qué curva describe el radio que crece un poco en cada media vuelta? :: Una espiral: se traza con semicircunferencias de centros alternos.
+? En una espiral de dos centros, ¿cuánto crece el radio en cada media vuelta? :: Lo que separa los dos centros.
 
 # trazado-examen | El trazado del examen, paso a paso | Curvas que se tocan
 idea: Primero los ejes, luego lo que te dan y al final los enlaces.
@@ -128,7 +128,6 @@ pre: Quieres pasar un dibujo a escala 3:5 sin calculadora. ¿Qué pones en el la
 - El resultado, más **grueso**. ^2
 - Puntos de tangencia, con una marca. ^3
 ! Borrar las líneas auxiliares: demuestran cómo lo has hecho.
-> En Madrid, el trazado geométrico vale tres puntos.
 > Se valora la limpieza: construcción fina, resultado grueso y puntos marcados.
 orden: Un trazado con enlaces | ejes > circunferencias conocidas > centros de enlace > puntos de tangencia > arcos > repaso con línea gruesa
 orden: Un triángulo equilátero con compás | trazar la circunferencia > llevar el radio seis veces > unir uno sí y uno no

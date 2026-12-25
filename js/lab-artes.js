@@ -144,7 +144,7 @@
     },
     dice: s => { const n = circ(s).length; return n ? `${n} ${n === 1 ? 'círculo cerrado' : 'círculos cerrados'}` : 'Ningún círculo cerrado'; }, pie: 'Toca una baldosa para girarla un cuarto de vuelta.',
     retos: [
-      { q: 'Gira baldosas hasta cerrar un círculo.', ok: s => circ(s).length >= 1, si: 'Cuatro baldosas iguales, cada una con su giro, hacen una figura que no estaba en ninguna: es la supermódula.', p: 'Elige cuatro que se toquen en una esquina: cada una tiene que rodear ese punto con su arco.' },
+      { q: 'Gira baldosas hasta cerrar un círculo.', ok: s => circ(s).length >= 1, si: 'Cuatro baldosas iguales, cada una con su giro, hacen una figura que no estaba en ninguna: es el supermódulo.', p: 'Elige cuatro que se toquen en una esquina: cada una tiene que rodear ese punto con su arco.' },
       { q: '¿Cuántos caben? Llega a cinco.', ok: s => circ(s).length >= 5, si: 'Salen cuando las baldosas van giradas una sí y una no, como en un ajedrez.', p: 'Gira solo las baldosas de un color del tablero de ajedrez.' },
       { q: 'Llena la pared. ¿Casan las líneas de un bloque con las del siguiente?', ok: s => s.r, si: 'Siempre. Todas las líneas salen por el centro de cada lado, así que da igual cómo la gires. Ese es el truco de un buen módulo.', p: 'Hay un mando para repetir el bloque.' }],
   });

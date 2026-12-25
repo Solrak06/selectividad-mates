@@ -52,7 +52,7 @@ ej: Foco a 30 mm de la directriz: el vértice está a 15 mm de cada uno.
 Es el mismo método en las tres cónicas: dos arcos o un arco y una recta que cumplen la definición. Si te acuerdas de la definición, no hace falta memorizar la construcción.
 ej: Paralela a 25 mm de la directriz y arco de radio 25 con centro en el foco: salen dos puntos simétricos respecto al eje.
 ## Por qué una antena es una parábola
-Sale de la bisectriz del apartado de las tangentes: el rayo paralelo al eje y el que va al foco forman ángulos iguales con la tangente. También funciona al revés, y por eso una lámpara en el foco da un haz de rayos paralelos.
+La razón es que la tangente es una bisectriz, como verás en la lección siguiente: el rayo paralelo al eje y el que va al foco forman ángulos iguales con la tangente. También funciona al revés, y por eso una lámpara en el foco da un haz de rayos paralelos.
 ej: Los hornos solares, los faros de los coches y los micrófonos de campo usan el mismo principio.
 
 # tangentes-conicas
@@ -297,7 +297,7 @@ ej: Un A3 mide 420 × 297 mm: es el doble de un A4 y la mitad de un A2.
 El corte se indica en otra vista con una línea de trazo y punto, gruesa en los extremos, con flechas que dicen hacia dónde se mira y letras para nombrarlo. Lo que queda detrás del plano sí se dibuja.
 ej: Corte A-A: en la planta se ve por dónde pasa el plano; en el alzado, la pieza cortada y rayada.
 ## Corte, sección, medio corte y rotura
-En una pieza con dos piezas en contacto, cada una se raya en un sentido o con otra separación, para distinguirlas. El corte puede quebrarse para pasar por varios agujeros que no están alineados: es el corte por planos paralelos.
+En un conjunto con dos piezas en contacto, cada una se raya en un sentido o con otra separación, para distinguirlas. El corte puede quebrarse para pasar por varios agujeros que no están alineados: es el corte por planos paralelos.
 ej: En un medio corte, a un lado del eje se ve el exterior sin líneas ocultas y al otro el interior rayado.
 ## Lo que no se raya
 No es que no se corten, es que se dibujan enteros aunque el plano pase por ellos. Cortados a lo ancho, en cambio, sí se rayan. La excepción se refiere solo al sentido largo.

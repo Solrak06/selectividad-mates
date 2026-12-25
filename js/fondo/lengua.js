@@ -164,7 +164,7 @@ ej: Entender gallego y contestar siempre en castellano es una señal de diglosia
 # acentos
 ## El castellano no suena igual
 El yeísmo, no distinguir *pollo* de *poyo*, ya es general en casi toda España. Laísmo (*la dije*) y loísmo no se aceptan en la norma; el leísmo de persona masculina singular (*le vi*, por *lo vi*) sí se admite.
-ej: En Cádiz, *caza* suena *casa*: seseo o ceceo según el pueblo. No es descuido: quien habla sigue una regla de su zona.
+ej: En la provincia de Cádiz, *casa* y *caza* suenan igual: con *s* donde hay seseo y con *z* donde hay ceceo. No es descuido: quien habla sigue una regla de su zona.
 ## Un acento que cruza el mar
 En América conviven muchas normas: la mexicana, la caribeña, la andina, la rioplatense. Hay palabras que aquí se perdieron y allí siguen vivas, los arcaísmos, y otras de lenguas indígenas, los indigenismos.
 ej: *Lindo* o *enojarse* suenan antiguos aquí y normales allí. *Tomate, canoa* y *cóndor* vinieron de América.

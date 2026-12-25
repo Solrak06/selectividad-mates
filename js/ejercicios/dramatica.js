@@ -69,7 +69,7 @@ s: Nadie delata: contestan todos lo mismo.
 s: El personaje es colectivo.
 s: El rey los perdona: el orden vuelve sin el tirano.
 clave: Una sola respuesta para todo un pueblo.
-caza: Del Barroco al fantasma | *La vida es sueño* es de ((Calderón)). Su protagonista es ((Segismundo)). *Valor, agravio y mujer* es de [[María de Zayas => Ana Caro => Zayas escribió *La traición en la amistad*.]]. *El sí de las niñas* es de [[Zorrilla => Moratín => Neoclásico: enseña con una sola casa y una noche.]]. *Don Juan Tenorio* es ((romántico)).
+caza: Del Barroco al fantasma | *La vida es sueño* es de ((Calderón)). Su protagonista es ((Segismundo)). *Valor, agravio y mujer* es de [[María de Zayas => Ana Caro => Zayas escribió *La traición en la amistad*.]]. *El sí de las niñas* es de [[Zorrilla => Moratín => Neoclásico: un solo lugar, una sola noche y una lección.]]. *Don Juan Tenorio* es ((romántico)).
 
 # teatro-siglo-xx
 caso: Un poeta ciego recorre Madrid en su última noche. Los personajes parecen muñecos y se habla de espejos deformes.

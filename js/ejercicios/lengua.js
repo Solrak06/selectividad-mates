@@ -309,7 +309,7 @@ caza: Romper y volver a contar | La novela que abre la etapa experimental es *Ti
 caso: Un poeta de 1955 escribe que la poesía es un arma cargada de futuro y que no puede ser un adorno.
 r: ¿A qué corriente pertenece? | A la poesía social | A la poesía arraigada => Ve el mundo en orden y habla de Dios, la familia o el paisaje. | A la generación del 50 => Vuelve a lo personal y desconfía de los grandes mensajes.
 s: Es Gabriel Celaya. La poesía es una herramienta para cambiar las cosas.
-s: Usa un lenguaje sencillo, porque habla «a la inmensa mayoría», como dirá Blas de Otero.
+s: Usa un lenguaje sencillo, porque habla «a la inmensa mayoría», como dice Blas de Otero.
 s: Es la corriente que domina en los años cincuenta.
 s: Después, la generación del 50 (Gil de Biedma, Ángel González) baja la voz y mira a la experiencia propia.
 clave: Pregunta para qué sirve la poesía: consolar, gritar, cambiar el mundo o entenderse.

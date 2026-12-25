@@ -29,7 +29,7 @@ pre: El estribillo vuelve, pero más lento y en tono triste. ¿Qué ha hecho qui
 - **ABACA**. Es la forma de muchas canciones. ^4
 ! Describir sensaciones sin apoyarlas en un parámetro musical.
 > Análisis de partitura y comentario de audición.
-clasifica: ¿Qué forma? | Vuelve un estribillo: rondó ; Vuelve entera al final: ternaria ABA ; Un tema que cambia de traje: variaciones ; Un tema que se persigue: fuga
+clasifica: ¿Qué forma? | Binaria: AB, dos partes distintas y acaba ; Ternaria: ABA, la primera regresa al final ; Rondó: ABACA, un estribillo entre episodios
 escribe: Escucha una canción que te guste y escribe su forma con letras. | Primera escucha: impresión; segunda: secciones; tercera: detalles ; Estrofa, estribillo y puente, con una letra para cada uno ; Dices qué se repite, qué varía y qué contrasta ; Nombras la forma: AB, ABA o rondó ABACA
 * ¿Qué buscas en la primera escucha para hallar la forma? | lo que se repite => De ahí salen las letras. | el volumen máximo => Es dinámica. | el número de músicos => Es plantilla.
 * Oyes A, luego B y otra vez A. ¿Qué forma es? | ternaria => La vuelta de A la cierra. | binaria => Solo tendría dos partes. | rondó => El estribillo volvería más veces.
@@ -311,7 +311,7 @@ pre: Dos violines, una viola y un violonchelo tocan en un salón. ¿Quién dirig
 - El **musical** añade el baile como tercera pata. ^3
 ! Llamar «sinfonía» a cualquier obra para orquesta.
 > Audición: plantilla, género y época con argumentos.
-escribe: Clasifica un cuarteto de cuerda, una sinfonía y una zarzuela. | Culta, popular y tradicional ; Cuarteto: música de cámara, una persona por parte ; Sinfonía: orquesta entera, varios movimientos ; Zarzuela: escénica, española, con partes habladas
+escribe: Clasifica un cuarteto de cuerda, una sinfonía y una zarzuela. | Primero, el medio: instrumental o escénica ; Cuarteto: música de cámara, una persona por parte ; Sinfonía: orquesta entera, varios movimientos ; Zarzuela: escénica, española, con partes habladas
 * Un piano toca frente a una orquesta que le responde. ¿Qué género es? | concierto => Hay un solista. | sinfonía => No lo tendría. | cuarteto => Serían cuatro.
 * Un escenario: cantan un número y después hablan en castellano. ¿Qué género propones? | zarzuela => Alterna canto y diálogo. | oratorio => No se actúa. | sinfonía => No tiene texto ni escena.
 * Se canta de principio a fin, con orquesta y decorados. ¿Qué género es? | ópera => Apenas hay diálogo hablado. | zarzuela => Alterna canto y habla. | sinfonía => Es para orquesta.

@@ -102,7 +102,7 @@ caza: Funcions i comes | A «La professora explica la lliçó», «la lliçó» 
 
 # lexic-cat
 caso: *Aquest noi té bastants calers i li mola el teu cotxe.*
-r: En quin registre està escrita? | Col·loquial | Estàndard => Diria: té diners i li agrada. | Científic => Faria servir termes precisos.
+r: En quin registre està escrita la frase? | Col·loquial | Estàndard => Diria: té diners i li agrada. | Científic => Faria servir termes precisos.
 s: *Calers*, *molar*: paraules de carrer.
 s: Estàndard: *té bastants diners i li agrada el teu cotxe*.
 s: Cap registre és dolent: depèn de qui escolta.

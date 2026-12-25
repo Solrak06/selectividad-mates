@@ -8,7 +8,7 @@
   const movil = () => innerWidth < 760, resto = $$('.barra,#app,.pie');
 
   sel.innerHTML = `<option value="">Todas</option>${MATERIAS.map(x => `<option value="${x.id}">${esc(x.corto)}</option>`).join('')}`; sel.onchange = () => { m = sel.value; t = ''; ult = null; if (!hist.length) saluda(); };
-  const prepara = () => listo || (listo = cargar('temas', 'calculo', 'pdfs', 'mates', 'cerebro', 'formulas').catch(e => { listo = null; throw e; }));
+  const prepara = () => listo || (listo = cargar('estudio', 'resueltos', 'temas', 'calculo', 'pdfs', 'mates', 'cerebro', 'formulas').catch(e => { listo = null; throw e; }));
 
   function abre() { caja.hidden = false; fab.hidden = true; if (movil()) resto.forEach(x => { x.inert = true; }); if (!log.children.length) saluda(); if (matchMedia('(pointer:fine)').matches) q.focus(); else $('[data-ac]', caja).focus(); prepara().then(() => { if (!hist.length && !log.dataset.dicho && !$('.hola .sigue', log)) saluda(); return CEREBRO.adelanta(); }).catch(() => { }); }
   function cierra(foco = true) { if (caja.hidden) return; caja.hidden = true; fab.hidden = false; resto.forEach(x => { x.inert = false; }); if (foco) fab.focus(); }
@@ -34,15 +34,18 @@
   async function pregunta(txt) {
     txt = String(txt).slice(0, 1500); log.dataset.dicho = 1; if (caja.hidden) abre(); if (!hist.length) log.innerHTML = ''; caja.classList.add('hablando'); const pz = cabeza(); PIEZAS.gesto(pz, 'piensa', 'piensa'); $$('.sigue', log).forEach(x => x.remove());
     const yo = document.createElement('p'); yo.className = 'yo'; yo.textContent = txt; const el = document.createElement('div'); el.className = 'el'; el.innerHTML = '<p class="pensando">Un momento</p>'; log.append(yo, el); baja(yo);
-    let r; try {
+    const c0 = ult || {}; let r; try {
       await prepara(); const n = CEREBRO.norm(txt), mq = CEREBRO.materiaEn(n) || (ult || {}).m || m; if (mq && /examen|modelo|enunciado|convocatoria|criterios/.test(n)) await Promise.all([cargar('ex-' + mq), esMates(mq) ? MATES.datos() : 0]); if (/ (que|cual) .*nota|^nota/.test(n)) await cargar('calculo');
-      const c = ult || { m, t }; r = CEREBRO.responde(txt, { m: c.m || m, t: c.t || t, ccaa: aj.comunidad, EX: MATES.EX });
+      const c = ult || { m, t }; r = CEREBRO.responde(txt, { m: c.m || m, t: c.t || t, s: c.s, mias: misMaterias(), visto: N.visto, test: N.prog.test, ccaa: aj.comunidad, EX: MATES.EX });
     } catch (e) { console.error(e); el.innerHTML = '<p>No he podido cargar el temario. Recarga la página y prueba otra vez.</p>'; hist.push(['user', txt]); return; }
     // un apartado se contesta también con su explicación a fondo y su ejemplo
-    if (r.sec && r.sec.s) try { await cargar('estudio', 'fondo-' + (esMates(r.sec.m) ? 'mates' : r.sec.m)); r.h += APUNTES.fondo(r.sec.m, r.sec.t, CEREBRO.plano(r.sec.s)); } catch (e) { }
+    // «ponme un ejemplo»: el del apartado del que se habla; a la siguiente, el de otro
+    if (r.ejem && r.sec) try { await cargar('estudio', 'fondo-' + (esMates(r.sec.m) ? 'mates' : r.sec.m)); const E = APUNTES.ejemplos(r.sec.m, r.sec.t), i = c0.t === r.sec.t && c0.e >= 0 ? (c0.e + 1) % E.length : Math.max(0, E.findIndex(x => CEREBRO.plano(x[0]) === CEREBRO.plano(r.sec.s))); if (E.length) { r.h = `<p>${E[i][0]}</p>${E[i][1]}`; r.sec.e = i; r.sigue = ['Otro ejemplo', ...(r.sigue || []).slice(1)]; } } catch (e) { }
+    else if (r.sec && r.sec.s) try { await cargar('estudio', 'fondo-' + (esMates(r.sec.m) ? 'mates' : r.sec.m)); r.h += APUNTES.fondo(r.sec.m, r.sec.t, CEREBRO.plano(r.sec.s)); } catch (e) { }
+    if (r.ejer) try { const g = 'ej-' + (esMates(r.ejer.m) ? 'mates' : r.ejer.m); await cargar('estudio', g); const h = window.EJER ? EJER.uno(r.ejer.m, r.ejer.t) : ''; if (h) { r.h = h; r.sigue = ['Otro ejercicio']; } } catch (e) { }
     PIEZAS.pose(pz, ''); PIEZAS.gesto(pz, r.nose ? 'no' : 'asiente', r.nose ? 'triste' : 'contenta');
     if (r.quiz) { hist.push(['user', txt], ['assistant', 'Preguntas de repaso']); return examina(el, r.quiz); }
-    const d0 = r.doc && r.doc[0] && !r.nose ? r.doc[0].d : null; if (d0) ult = { m: d0.m, t: d0.t };
+    const d0 = r.doc && r.doc[0] && !r.nose ? r.doc[0].d : null; const lig = r.fuentes && r.fuentes.map(f => /^#\/m\/([\w-]+)\/([\w-]+)$/.exec(f.u)).find(Boolean), dd = r.sec || r.ejer || d0 || (lig && { m: lig[1], t: lig[2] }); if (dd && !r.nose) ult = { m: dd.m, t: dd.t, s: dd.s, e: dd.e };
     if (aj.ia.tipo !== 'no' && (r.doc || r.nose)) { try { await conIA(txt, r, el); hist.push(['user', txt], ['assistant', el.textContent.slice(0, 1200)]); return; } catch (e) { if (e.name === 'AbortError') { hist.push(['user', txt]); return; } r = { ...r, aviso: e.message }; } }
     pinta(el, r); hist.push(['user', txt], ['assistant', CEREBRO.plano(r.h).slice(0, 1200)]); baja(yo);
   }

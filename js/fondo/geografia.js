@@ -83,7 +83,7 @@ ej: En Madrid estás a más de 650 metros sin haber subido ninguna cuesta. Es la
 La Submeseta norte es una sola cuenca, la del Duero, más alta y uniforme. La sur tiene dos, Tajo y Guadiana, y varios relieves. El Sistema Central incluye Somosierra, Guadarrama, Gredos y Gata; su techo es el Almanzor, en Gredos, con unos 2592 m.
 ej: Cruzar de Madrid a Segovia es pasar de una submeseta a la otra: por eso hay túneles bajo la sierra.
 ## Las montañas que la rodean
-Puntos altos: Torrecerredo en los Picos de Europa (unos 2650 m) y el Moncayo en el Sistema Ibérico (2314 m). Sierra Morena parece una sierra desde Andalucía, pero desde La Mancha casi no se nota: es el borde levantado de la Meseta.
+Puntos altos: Torre Cerredo en los Picos de Europa (unos 2650 m) y el Moncayo en el Sistema Ibérico (2314 m). Sierra Morena parece una sierra desde Andalucía, pero desde La Mancha casi no se nota: es el borde levantado de la Meseta.
 ej: El paso de Despeñaperros es la puerta en ese escalón.
 ## Lo que queda fuera
 El Ebro es triangular y lo cierran Pirineos, Ibérico y Costero-Catalana: por eso es seco. El Guadalquivir está abierto al Atlántico: por eso recibe borrascas. Aneto, en Pirineos, 3404 m; Mulhacén, en Sierra Nevada, unos 3480.

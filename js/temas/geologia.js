@@ -32,7 +32,7 @@ pre: En una columna, un tramo de arcilla es tres veces más alto que el de arena
 > Comparar un corte con su mapa, o situar capas en una columna.
 parejas: Herramientas | GPS = situar un punto ; Imágenes de satélite = ver cambios en grandes zonas ; Sismógrafo = registrar terremotos ; Microscopio petrográfico = identificar minerales en lámina delgada
 escribe: Explica qué información dan un mapa geológico, un corte y una columna estratigráfica. | El mapa muestra qué rocas asoman, su edad y las fallas, visto desde arriba ; El corte muestra el terreno de lado, en profundidad ; La columna ordena las capas de más antigua, abajo, a más moderna ; Un afloramiento o un fósil único es patrimonio y no se recupera
-* ¿Quién descubrió el núcleo interno estudiando ondas sísmicas? | Inge Lehmann, en 1936 => Unas ondas llegaban donde no debían. | Alfred Wegener, en 1912 => Propuso la deriva continental. | Marie Tharp, en los años 50 => Cartografió el fondo oceánico.
+* Las columnas de dos pueblos enseñan la misma serie: caliza con ammonites y, encima, arenisca. ¿Qué deduces? | que son las mismas capas => Las capas iguales y en el mismo orden se pueden unir. | que están a la misma altura => La altura la dan las curvas de nivel. | que son de épocas distintas => La misma serie indica la misma época.
 ver: tierra p :: Las ondas atraviesan la Tierra | interno ^0
 * ¿Qué capa es la más joven en este corte? | La C => Está encima: se depositó la última. | La A => Es la de abajo: la primera. | La B => Quedó en medio.
 ver: corte A B C :: Tres capas, por orden de depósito | marca C :: La de arriba ^0
@@ -116,6 +116,7 @@ orden: De fuera hacia dentro | corteza > manto > núcleo externo > núcleo inter
 escribe: Explica la estructura interna de la Tierra y cómo se conoce. | Por composición: corteza, manto y núcleo ; Por comportamiento: litosfera rígida, astenosfera plástica, núcleo externo líquido ; Se sabe por las ondas sísmicas, que cambian de velocidad; las S no pasan por líquidos ; Las placas son trozos de litosfera y las mueven la convección y el tirón de la placa que se hunde
 * Las ondas S no aparecen al otro lado de la Tierra. ¿Qué demuestra? | Que hay una capa líquida => Las S no atraviesan líquidos: es el núcleo externo. | Que el centro está hueco => Las ondas P sí lo cruzan. | Que la corteza es muy fina => No frena a las ondas S.
 ver: tierra s :: Las ondas S se paran a medio camino | externo ^0
+* ¿Quién descubrió el núcleo interno estudiando ondas sísmicas? | Inge Lehmann, en 1936 => Unas ondas llegaban donde no debían. | Alfred Wegener, en 1912 => Propuso la deriva continental. | Marie Tharp, en los años 50 => Cartografió el fondo oceánico.
 * ¿Qué capa de la Tierra es líquida? | el núcleo externo => Las ondas S no lo cruzan. | el manto => Es sólido, aunque fluye muy despacio. | el núcleo interno => La presión lo mantiene sólido.
 * ¿A qué velocidad se mueven las placas? | a centímetros por año => Como crecen las uñas. | a metros por año => Se notaría a simple vista. | a kilómetros por año => Un océano duraría poquísimo.
 * ¿Qué frontera separa la corteza del manto? | la de Mohorovičić => Se suele llamar Moho. | la de Gutenberg => Separa manto y núcleo. | la de Lehmann => Separa los dos núcleos.
@@ -884,7 +885,7 @@ pre: Un pueblo monta sirenas para avisar de una crecida. ¿Qué está haciendo? 
 ## Riesgos que creamos nosotros
 % compara filas: Causa ; Qué ocurre | [thermometer] Clima: $\mathrm{CO_2}$ y metano ; Más sequías y lluvias fuertes | [shield-off] Agujero de ozono: CFC ; Más rayos ultravioleta | [droplets] Acuíferos: Extraer de más y abonar ; Intrusión salina y nitratos
 - El **efecto invernadero** natural es necesario; lo peligroso es su aumento.
-- Un acuífero puede ser **libre** (la lluvia le entra desde arriba) o **confinado** (entre dos capas impermeables).
+- Sacar demasiada agua de un acuífero de la costa deja entrar el **agua del mar**.
 - La **eutrofización** la causan los nitratos y los fosfatos.
 ! Confundir el agujero de la capa de ozono con el efecto invernadero: son problemas distintos con causas distintas.
 > Caso práctico: separar peligrosidad, exposición y vulnerabilidad y proponer medidas.

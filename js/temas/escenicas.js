@@ -286,7 +286,7 @@ pre: Una obra de 1932 espera veinte años para estrenarse porque nadie entiende 
 ! Decir que La Barraca era una obra: era una compañía universitaria.
 > Contextualizar a un autor o una directora y citar una obra suya.
 parejas: ¿Quién la escribió? | Luces de bohemia = Valle-Inclán ; Tres sombreros de copa = Mihura ; El tragaluz = Buero Vallejo ; La mordaza = Sastre ; Pic-Nic = Arrabal
-escribe: Explica qué fue La Barraca y cita a dos directoras. | Grupo universitario de la República, desde 1932, dirigido por Lorca y Ugarte ; Llevaba teatro clásico a los pueblos ; Buero Vallejo y Sastre escriben después con la censura delante ; Directoras: Nuria Espert y Helena Pimenta, entre otras
+escribe: Explica qué fue La Barraca y cita a dos directoras. | Grupo universitario de la República, desde 1932, dirigido por Lorca y Ugarte ; Llevaba teatro clásico a los pueblos ; Buero Vallejo y Sastre escriben después con la censura delante ; Directoras: Mnouchkine, Bausch o Angélica Liddell, con un rasgo de cada una
 * ¿Qué llevaba La Barraca por los pueblos? | teatro clásico español => Con estudiantes y en plena República. | cine mudo => Eso lo hacían otras misiones. | óperas italianas => No era su repertorio.
 * ¿De qué se ríe Mihura en *Tres sombreros de copa*? | de la vida «normal» => De sus normas absurdas. | de los reyes godos => No es teatro histórico. | de los pobres => No es su blanco.
 * ¿Cómo creaba Pina Bausch sus piezas? | con preguntas a sus bailarines => Y montaba la obra con las respuestas. | con una partitura cerrada => Partía de las personas. | con marionetas => Trabajaba con cuerpos.
@@ -395,7 +395,7 @@ pre: En escena alguien pela cien naranjas de verdad. ¿Qué personaje hace? | Ni
 - A eso se le llama **performatividad**.
 - También nuestra manera de vestir y movernos construye quiénes somos ante los demás.
 ! Decir que en una *performance* se actúa: quien camina una hora, camina una hora.
-parejas: ¿De quién es? | teatro del oprimido = Augusto Boal ; teatro de la crueldad = Antonin Artaud ; teatro documento = Peter Weiss ; danza-teatro = Pina Bausch ; teatro épico = Bertolt Brecht
+parejas: ¿Con quién va? | performance = Marina Abramović ; danza-teatro = Pina Bausch ; mimo = Marcel Marceau y su Bip ; pedagogía del gesto = Jacques Lecoq
 escribe: Compara el mimo con la performance. | Mimo: representa objetos y personajes con el cuerpo ; Performance: no representa, hace una acción real ; Happening: acción con azar y público dentro ; El mimo se repite igual; la acción puede ser única
 * Alguien camina descalzo sobre nieve durante una hora ante el público. ¿Qué es? | una performance => El frío es de verdad. | una tragedia => No hay personaje ni historia. | un sainete => Es una pieza cómica con texto.
 * «Queda inaugurado este puente.» ¿Qué hace esa frase? | crea un hecho nuevo => Es performativa. | describe el puente => No dice cómo es. | expresa una duda => Es una declaración.
@@ -414,12 +414,12 @@ idea: Una torre humana, un ángel que baja del techo y una bailarina descalza.
 % dib 100 56 | fig 35 44 13 rojo persona & fig 50 44 13 rojo persona & fig 65 44 13 rojo persona & t 50 54 piña: la base | fig 42 33 13 naranja persona & fig 58 33 13 naranja persona | fig 50 22 13 ambar persona | fig 50 12 10 verde nino & t 78 11 enxaneta: arriba
 - Un **castell** no se ensaya para contar una historia: se hace de verdad. ^2
 - Hay reglas, vestuario, música y público. ¿Es teatro? Es **ritual**. ^3
-- Son Patrimonio de la Humanidad desde 2010.
+- Son Patrimonio Inmaterial de la Humanidad desde 2010.
 ## Un ángel que baja del techo
 % dib 100 56 | poli cielo 20,4 80,4 80,16 20,16 & poli tierra 4,46 96,46 96,52 4,52 & fig 30 36 18 azul mujer & fig 70 36 18 lila persona< & t 50 10 el cielo de la iglesia | linea 50 16 50 28 & fig 50 32 12 ambar persona & t 68 21 baja cantando
 - El **Misteri d'Elx**: un drama sacro cantado, cada agosto, en la basílica de Elche. ^1
 - Viene de la Edad Media y usa máquinas para volar.
-- Es Patrimonio de la Humanidad.
+- Es Patrimonio Inmaterial de la Humanidad.
 pre: En una iglesia de Elche, un ángel baja cantando desde la cúpula. ¿De qué época viene? | De la Edad Media => Es el Misteri d'Elx, y sigue vivo. | Del Barroco => Es anterior. | Del siglo XX => Se representa hoy, pero es muy antiguo.
 ## Sin una palabra
 % dib 100 56 | fig 20 32 24 azul persona & punt 32 12 32 46 & t 22 51 mimo & t 22 55 no hay muro | fig 52 34 16 rosa mujer & linea 44 8 60 8 & linea 46 8 47 32 & linea 58 8 57 32 & t 52 51 títere & t 52 55 alguien tira | bola 82 12 4 ambar & bola 76 18 4 rojo & bola 88 18 4 verde & fig 82 36 20 naranja persona & t 82 51 circo & t 82 55 riesgo real
@@ -428,9 +428,8 @@ pre: En una iglesia de Elche, un ángel baja cantando desde la cúpula. ¿De qu�
 % obra isadora | m 18 8 60 30 ambar brazos y cuello, libres | m 42 90 18 9 azul descalza
 - **Isadora Duncan** dejó el corsé y las zapatillas de punta. ^1
 - Nace la **danza moderna**: primero la emoción, después el paso.
-! Contar el final en una reseña.
 ! Llamar teatro a toda fiesta popular: piensa si hay historia, personajes o solo acción real.
-clasifica: ¿Con texto o sin él? | Con palabra: monólogo, verbatim ; Sin palabra: mimo, danza, circo
+clasifica: ¿Con texto o sin él? | Con palabra: monólogo, sainete ; Sin palabra: mimo, danza, circo
 escribe: Explica qué tienen de teatro una fiesta popular y la danza-teatro de Pina Bausch. | Fiesta: espacio, vestuario, papeles y un público que participa ; *Castells* o el *Misteri d'Elx*: técnica y tradición, patrimonio ; Pina Bausch: movimiento, gesto diario y emoción sin contar una historia seguida ; Isadora Duncan baila descalza contra el ballet
 * ¿Dónde se representa el *Misteri d'Elx*? | en una basílica => En Elche, cada agosto. | en un corral => Es un drama sacro. | en la playa => No sale de la iglesia.
 * ¿Qué tiene un *castell* en común con el teatro? | público, música y vestuario => Pero no representa una historia. | un texto que memorizar => No hay palabras. | personajes inventados => Cada cual es quien es.
@@ -459,6 +458,7 @@ pre: «La obra es aburrida.» ¿Cómo lo conviertes en crítica? | Diciendo qué
 % cadena [ticket] Ficha => título, autoría, lugar > [book-open] De qué va => sin destriparlo > [target] Qué propone > [lightbulb] Cómo lo hace => actuación, espacio, luz > [scale] Valoración => con razones
 - Primero informa, después opina. ^4
 ! Quedarse en «me gustó»: un argumento dice qué recurso, qué efecto y qué sentido.
+! Contar el final en una reseña: se dice de qué va, no cómo acaba.
 > Análisis de un espectáculo en foto o vídeo, o reseña.
 orden: Una crítica teatral | ficha: título, autoría y lugar > de qué va, sin destriparlo > qué propone > cómo lo hace: interpretación, espacio y luz > valoración con razones
 escribe: Escribe la crítica breve de un espectáculo que hayas visto. | Ficha: título, compañía, lugar y fecha ; Describes sin contar el final ; Valoras actuación, dirección y luz con un ejemplo ; Un juicio razonado, no solo «me gustó»
@@ -518,7 +518,7 @@ escribe: Escribe la propuesta de dirección de una escena de *Romeo y Julieta*. 
 * ¿Qué se decide antes de elegir luz y vestuario? | la idea que manda => De ella salen los demás recursos. | el precio => Es de producción. | el reparto de camerinos => No es una decisión de sentido.
 ? En Artes Escénicas, ¿qué es la idea o concepto de dirección? :: Una frase sacada del texto que guía todas las decisiones del montaje.
 ? ¿Por qué se usan verbos para dirigir a un personaje? :: Porque una acción se puede actuar y un adjetivo no.
-? ¿Qué tres pasos justifican un recurso escénico? :: Recurso, efecto y sentido.
+? ¿Qué tres preguntas se hacen sobre los personajes antes de dirigir una escena? :: Qué quiere cada uno, dónde chocan y quién tiene el poder.
 ? ¿Qué es una unidad dentro de una escena? :: Un tramo con una misma situación, que acaba cuando algo cambia.
 ? ¿Qué diferencia hay entre un sonido que oyen los personajes y otro que solo oye el público? :: El primero es parte de la ficción, como una radio; el segundo comenta la escena, como una música de fondo.
 guia: Escena: una hija vuelve a casa y la madre sigue pelando patatas sin mirarla. Propón la dirección.

@@ -104,7 +104,7 @@ Muchas obras alternan las dos: contrapunto para adornar una idea y homofonía cu
 ej: *Cumpleaños feliz* a varias voces es homofonía. Un canon es contrapunto.
 ## Agrupaciones y estilos
 Cada agrupación nació de una necesidad social. La capilla, del culto y la corte; el orfeón, de la educación obrera del siglo XIX, que buscaba cultura y convivencia; el cuarteto barbershop, del ocio en la calle.
-En España, Clavé impulsó los coros obreros en Cataluña a mediados del siglo XIX, y a finales de siglo se fundan el Orfeó Català y el Orfeón Donostiarra.
+En España, Clavé impulsó los coros obreros en Cataluña a mediados del siglo XIX, y a finales de siglo se fundan el Orfeó Català y el Orfeón Donostiarra. En el País Vasco y Navarra es típico el ochote: ocho voces graves a capela.
 ej: La Capilla Sixtina es también el nombre de un coro, no solo de una pintura.
 
 # repertorio
@@ -141,8 +141,8 @@ ej: En un fandango, el último «ay» puede durar más que todo el verso anterio
 ## Pintar la palabra
 Se llama también madrigalismo. En el siglo XVI italiano se convirtió casi en un juego: notas rápidas para «correr», disonancias para «dolor», silencio después de «muere».
 Es un recurso muy agradecido en el comentario, porque relaciona dos parámetros: qué dice el texto y qué hace la melodía.
-ej: En el *Agnus Dei* o en un *Descendit de caelis*, la melodía baja en la palabra que habla de bajar.
-## Una sílaba, muchas notas
+ej: En el *Credo* de muchas misas, la melodía baja al decir *descendit de caelis*: «descendió del cielo».
+## Silábico y melisma, seguidos
 La relación entre texto y notas tiene tres casos: silábico (una nota por sílaba), neumático (dos a cuatro) y melismático (muchas). El primero busca que se entienda; el último, que se sienta.
 Reconocerlo de oído es fácil: intenta seguir las palabras. Si te pierdes en una vocal que no acaba, es un melisma.
 ej: Un villancico popular suele ser silábico. El «aleluya» gregoriano se demora en la *a* final.
@@ -189,7 +189,7 @@ ej: *O magnum mysterium*, de Tomás Luis de Victoria, es un motete. *Il bianco e
 ## Cantata, oratorio y pasión
 Son géneros del Barroco con solistas, coro y orquesta. Se parecen a la ópera en todo menos en la escena: no hay vestuario, decorado ni acción.
 En el recitativo una voz casi habla y hace avanzar la historia; en el aria se detiene a sentir; el coro comenta o representa a la multitud.
-ej: El *Mesías* de Händel es un oratorio. La *Pasión según San Mateo* de Bach, una pasión. *Jesu, Joy of Man's Desiring* procede de la cantata 147 de Bach.
+ej: El *Mesías* de Händel es un oratorio. La *Pasión según San Mateo* de Bach, una pasión. *Jesús, alegría de los hombres* procede de la cantata 147 de Bach.
 ## Del siglo XIX a la calle
 La habanera llegó de Cuba en el siglo XIX y echó raíces en la costa mediterránea y cantábrica. Se reconoce por su ritmo balanceado y su compás de 2/4.
 La música coral actual mezcla todo: obras con efectos de percusión corporal, arreglos de canciones y coros góspel.

@@ -88,6 +88,7 @@ ver: dib 100 56 | caja a 26 18 30 14 azul regiones ricas & caja b 26 40 30 9 nar
 ? ¿Quién forma el Consejo Europeo? :: Los jefes de Estado o de Gobierno de los países de la Unión Europea. Marca las grandes líneas políticas.
 ? ¿Qué es el FEDER? :: El Fondo Europeo de Desarrollo Regional: dinero de la Unión para infraestructuras y empresas de las regiones con menos renta.
 ? ¿Cuántos países forman la Unión Europea tras la salida del Reino Unido? :: Veintisiete.
+? ¿Qué es el Fondo Social Europeo? :: El dinero de la Unión Europea para empleo, formación e inclusión.
 
 # territorio | Cómo se organiza España | España, Europa y el mundo
 idea: Cajas dentro de cajas. Cada una con su gobierno y sus tareas.
@@ -122,13 +123,12 @@ pre: Quieres quejarte porque hay lista de espera en el hospital. ¿A quién le t
 - **Comarca**: pueblos con un paisaje, una historia o un mercado comunes, como El Bierzo. ^3
 - **Municipio**: la pieza más pequeña con gobierno propio. ^4
 ! Llamar provincia a Ceuta o Melilla: son ciudades autónomas.
-> Definir conceptos y comentar pirámides, gráficos de paro o mapas por provincias.
+> Definir municipio, comarca, provincia o comunidad autónoma, y explicar cómo se organiza el territorio desde 1978.
 nombra: De lo grande a lo pequeño | 1 | una comunidad: Aragón ; una provincia: Huesca ; un municipio: Huesca
 parejas: Quién gobierna | Municipio = ayuntamiento ; Provincia = Diputación ; Isla canaria = cabildo ; Comunidad autónoma = Parlamento y Gobierno propios
 orden: De menor a mayor | municipio > comarca > provincia > comunidad autónoma > Estado
-clasifica: ¿De qué hablan? | De población: saldo migratorio, tasa de dependencia, censo ; De territorio: municipio, comarca, NUTS ; De ciudad: plano ortogonal, gentrificación, ciudad dormitorio
+clasifica: ¿Quién se encarga? | El Estado: defensa, aduanas, relaciones internacionales ; La comunidad autónoma: sanidad, educación ; El ayuntamiento: agua, basura, transporte urbano
 escribe: Explica la organización territorial de España según la Constitución. | Municipios, provincias y comunidades autónomas; 17 comunidades y dos ciudades autónomas ; Cada comunidad tiene Estatuto, parlamento y gobierno propios ; Competencias exclusivas del Estado, exclusivas de la comunidad y compartidas ; Financiación: régimen común y régimen foral en País Vasco y Navarra
-* ¿Qué es el estado del bienestar? | Los servicios públicos que cubren necesidades básicas => Sanidad, educación, pensiones y dependencia. Se paga con impuestos y cotizaciones. | El grado de felicidad que declara la población => No mide emociones. | El Gobierno propio de cada comunidad autónoma => Las comunidades gestionan parte de esos servicios.
 ver: red [help-circle] ¿? | [hospital] sanidad ; [graduation-cap] educación ; [coins] pensiones ; [user-check] dependencia ^3
 * ¿Qué son Ceuta y Melilla? | Ciudades autónomas => Tienen Estatuto y Asamblea, pero no son provincia ni comunidad. | Provincias andaluzas => Dejaron de depender de Andalucía. | Comunidades autónomas => Las comunidades son diecisiete.
 ver: atlas es@38,-8,34.8,-1 | p ceuta Ceuta & p melilla Melilla ^0
@@ -176,6 +176,7 @@ pre: Una empresa busca sede entre Barcelona y Bilbao, bien comunicada con las do
 > Mapa de comunidades, o pregunta sobre desequilibrios y políticas para corregirlos.
 clasifica: ¿De qué hablan? | Indicador económico: PIB por habitante, tasa de paro ; Indicador social: esperanza de vida, camas de hospital por habitante
 escribe: Explica los desequilibrios territoriales de España. | La población y la riqueza se concentran en Madrid, la costa y los valles del Ebro y del Guadalquivir ; El interior se vació con el éxodo rural de los años sesenta ; Los ejes con más actividad son el mediterráneo y el del Ebro ; Se mide con la renta, el paro, los servicios o la densidad
+* ¿Qué es el estado del bienestar? | Los servicios públicos que cubren necesidades básicas => Sanidad, educación, pensiones y dependencia. Se paga con impuestos y cotizaciones. | El grado de felicidad que declara la población => No mide emociones. | El Gobierno propio de cada comunidad autónoma => Las comunidades gestionan parte de esos servicios.
 * ¿Dónde se concentra la población española? | en la costa y en Madrid => Es una distribución periférica con una excepción. | en las dos mesetas => Son de lo menos poblado. | en los Pirineos => Hay pocos pueblos.
 * ¿Qué zona tira de la economía además de Madrid y la costa mediterránea? | el valle del Ebro => Une Cataluña con el País Vasco. | la frontera con Portugal => Pierde población. | el Sistema Ibérico => Es de lo más despoblado.
 * ¿Entre qué años fue más fuerte el éxodo rural? | entre 1950 y 1975 => Millones de personas dejan el campo. | entre 1900 y 1914 => Entonces se emigraba a América. | entre 2000 y 2015 => El campo ya estaba vacío.
@@ -228,9 +229,9 @@ pre: Una ciudad está a 40° norte. ¿Qué dato es ese? | la latitud => Norte y 
 > Definir cinco de diez conceptos (Madrid), o conceptos sueltos dentro de un comentario de mapa o de paisaje.
 nombra: Los dos nortes | 5 | norte geográfico ; norte magnético ; declinación
 parejas: ¿Qué une cada línea? | curva de nivel = la misma altitud ; isobara = la misma presión ; isoterma = la misma temperatura ; isoyeta = la misma lluvia
-clasifica: ¿Mapa o terreno? | Está en el mapa: escala, leyenda, curva de nivel, proyección ; Está en el terreno: falla, vega, berrocal, páramo
+clasifica: ¿Mapa o terreno? | Está en el mapa: escala, leyenda, curva de nivel, proyección ; Está en el terreno: río, montaña, playa, bosque
 escribe: Explica qué es la escala de un mapa y calcula: 4 cm en un mapa 1:50 000, ¿cuánto son en el terreno? | La escala es la relación entre el dibujo y la realidad ; 1 cm son 50 000 cm, o sea, 500 m ; $4\cdot500=2000$ m, 2 km ; Una definición lleva a qué clase pertenece, qué lo distingue y un ejemplo
-num: En un mapa 1:25 000, dos pueblos están a 4 cm. ¿Cuántos kilómetros hay entre ellos? | 1 | km => 4 × 25 000 = 100 000 cm, que son 1 000 m.
+num: En un mapa 1:25 000, dos pueblos están a 4 cm. ¿Cuántos kilómetros hay entre ellos? | 1 | km => 4 × 25 000 = 100 000 cm, que son 1000 m.
 * En un mapa, las curvas de nivel están muy separadas. ¿Cómo es el terreno? | casi llano => Hay que andar mucho para subir un poco. | muy empinado => Entonces estarían juntas. | una costa => Eso no lo dicen las curvas.
 * ¿Qué mapa enseña más detalle de un pueblo? | 1:5 000 => Un centímetro son solo 50 metros. | 1:50 000 => Un centímetro son 500 metros. | 1:1 000 000 => Un centímetro son 10 kilómetros.
 * ¿Qué une una isobara? | puntos con la misma presión => Sale en los mapas del tiempo. | puntos con la misma lluvia => Es una isoyeta. | puntos con la misma altitud => Es una curva de nivel.
@@ -340,6 +341,7 @@ ver: atlas fis | m rojo Sistema Central ^0
 ? ¿Qué dibujo hace la España caliza en el mapa? :: Una Z invertida: Pirineos y Cantábrica oriental, Sistema Ibérico y Béticas.
 ? ¿Qué es un sinclinal? :: La parte hundida de un pliegue, con forma de U y las rocas más jóvenes en el centro.
 ? ¿Qué es una falla? :: Una rotura del terreno en la que los dos bloques se han desplazado.
+? ¿Qué es un zócalo en el relieve? :: Un bloque de rocas muy antiguas y rígidas, arrasado por la erosión. La Meseta se apoya en uno.
 
 # paisajes-roca | Paisajes de granito, caliza y arcilla | El mapa y el relieve
 idea: Bolas, cuevas y zanjas. Dime la forma y te digo la roca.
@@ -381,7 +383,7 @@ ver: karst dolina :: Un hoyo redondo sobre una cueva hundida ^0
 ? ¿Qué es una dolina? :: Una cavidad circular u ovalada del relieve kárstico, formada por disolución de la caliza.
 ? ¿Qué es un berrocal? :: Un conjunto de bolos de granito redondeados por el agua, como en La Pedriza.
 ? ¿Qué son las cárcavas? :: Surcos profundos que abre la lluvia torrencial en suelos de arcilla sin vegetación.
-? ¿Qué es un zócalo en el relieve? :: Un bloque de rocas muy antiguas y rígidas, arrasado por la erosión. La Meseta se apoya en uno.
+? ¿Qué es un lapiaz? :: Los surcos que abre el agua de lluvia en la superficie de la caliza.
 ? ¿Qué es una penillanura? :: Una llanura ondulada que queda tras gastarse un relieve antiguo, como la extremeña.
 ? ¿Qué es un páramo? :: Una superficie alta y llana de caliza, entre valles de ríos, como los de la Alcarria.
 ? ¿Qué es el relieve apalachense? :: Crestas y valles paralelos: la erosión vacía las rocas blandas y deja en alto las duras, como en los Montes de Toledo.
@@ -543,7 +545,7 @@ escribe: Explica qué es el efecto foehn con un ejemplo. | El aire húmedo choca
 ? ¿Qué es un anticiclón? :: Una zona de alta presión en la que el aire desciende: trae tiempo estable y seco. En España influye el de las Azores.
 ? ¿Qué es una isobara? :: Línea del mapa del tiempo que une puntos con la misma presión atmosférica.
 ? ¿Qué diferencia una solana de una umbría? :: La solana es la ladera que mira al sur, más cálida y seca; la umbría mira al norte, más fresca y húmeda.
-? ¿Qué es una cliserie? :: El dibujo de cómo cambia la vegetación de una montaña según la altura.
+? ¿Qué es una borrasca? :: Una zona de baja presión en la que el aire sube, se enfría y llueve.
 ? ¿Qué es la calima? :: Aire turbio por el polvo en suspensión que llega del Sáhara. Es frecuente en Canarias.
 ? ¿Qué es un trópico? :: Cada uno de los dos paralelos, a unos 23,4° norte y sur, donde el sol llega a caer en vertical un día al año.
 ? ¿Qué es un solsticio? :: El momento del año en que el día es el más largo o el más corto. Hay uno en junio y otro en diciembre.
@@ -624,6 +626,7 @@ ver: atlas fis | r naranja Duero, Tajo, Guadiana ^0
 ? ¿Qué es una vertiente hidrográfica? :: El conjunto de territorios cuyos ríos desembocan en el mismo mar.
 ? ¿Qué río mediterráneo español es largo y caudaloso? :: El Ebro, gracias a los afluentes que bajan de los Pirineos.
 ? ¿Qué es una rambla? :: Un cauce ancho, casi siempre seco, que se llena de golpe con lluvias fuertes. Típica del sureste.
+? ¿Qué es una cuenca hidrográfica? :: El territorio cuyas aguas van a parar al mismo río y a sus afluentes.
 guia: Un hidrograma tiene el máximo en febrero y casi nada de agua en agosto. Coméntalo.
 ver: caudal atlantico | atlantico :: Mínimo en verano: estiaje | atlantico :: Máximo en invierno: lluvias | atlantico :: Vertiente atlántica ^0
 paso: ¿Cómo se llama el mínimo de agosto? | Estiaje => Coincide con la sequía del verano. | Crecida => Es lo contrario: un aumento brusco. | Deshielo => Haría subir el caudal en primavera.
@@ -670,8 +673,8 @@ ver: acuifero pozo | baja ^1
 ? ¿Qué es un acuífero? :: Una capa de roca porosa o agrietada que guarda agua subterránea y la deja circular.
 ? ¿Qué es la escorrentía? :: El agua de lluvia que corre por la superficie sin filtrarse.
 ? ¿Qué es el caudal de un río? :: La cantidad de agua que pasa por un punto en un segundo. Se mide en m³/s.
-? ¿Qué es una cuenca hidrográfica? :: El territorio cuyas aguas van a parar al mismo río y a sus afluentes.
-? ¿Qué es un parque nacional? :: Un espacio natural poco alterado y de valor excepcional, protegido por una ley estatal, como Doñana u Ordesa.
+? ¿Qué es un trasvase? :: Llevar agua de una cuenca a otra, como el Tajo-Segura, en marcha desde 1979.
+? ¿Cuándo se sobreexplota un acuífero? :: Cuando se saca más agua de la que entra. Cerca de la costa, además, se cuela agua salada.
 ? ¿Qué es un humedal? :: Un terreno llano cubierto de agua poco profunda, siempre o por temporadas, con mucha vida.
 ? ¿Qué amenaza a los humedales españoles? :: La extracción de agua de pozos, los vertidos y la construcción en la costa.
 
@@ -719,6 +722,7 @@ ver: dib 100 56 | poli tierra 4,40 96,40 96,54 4,54 & ico s 82 12 8 ambar sun & 
 ? ¿Qué es la laurisilva? :: Un bosque húmedo de hoja perenne que crece en las laderas de Canarias donde llegan las nieblas.
 ? ¿Por qué la vegetación de montaña se ordena en pisos? :: Porque al subir baja la temperatura y cada árbol soporta un frío distinto.
 ? ¿Qué es un árbol caducifolio? :: El que pierde la hoja en la estación mala, como el haya o el roble.
+? ¿Qué es una cliserie? :: El dibujo de cómo cambia la vegetación de una montaña según la altura.
 
 # proteger-medio | Perder el bosque y protegerlo | El agua y los paisajes
 idea: Bosque, matorral, hierba, roca. El camino de ida es rápido y el de vuelta, muy largo.
@@ -752,6 +756,7 @@ escribe: Explica las causas y las consecuencias de la deforestación y las medid
 ? ¿Qué es la Red Natura 2000? :: Una red europea de espacios protegidos para conservar hábitats y especies.
 ? ¿Qué es la desertificación? :: La degradación de tierras secas hasta que dejan de producir, por el clima y la acción humana.
 ? ¿Qué es la deforestación? :: La pérdida de bosque por talas, incendios o cultivos.
+? ¿Qué es un parque nacional? :: Un espacio natural poco alterado y de valor excepcional, protegido por una ley estatal, como Doñana u Ordesa.
 guia: Te piden definir «desertificación».
 ver: cadena [trees] Se pierde el bosque > [cloud-rain-wind] El agua arrastra el suelo > [sun] La tierra deja de producir > [map-pin] Sureste de España ^1
 paso: ¿Qué clase de cosa es? | un proceso del suelo => Se degrada poco a poco. | un tipo de clima => El clima influye, pero no es eso. | un paisaje con dunas => No hace falta que haya arena.
@@ -855,7 +860,7 @@ num: Hay 200 personas activas y 30 están en paro. ¿Cuál es la tasa de paro? |
 ? ¿Qué es la tasa de dependencia? :: El número de menores y mayores por cada cien personas en edad de trabajar.
 ? ¿Qué es el subempleo? :: Trabajar menos horas, o en un puesto por debajo, de lo que se podría y se querría.
 ? ¿Qué es el padrón municipal? :: El registro de los vecinos de un municipio, que lleva el ayuntamiento.
-guia: Un pueblo de 1 000 habitantes: en un año nacen 5, mueren 15, llegan 40 y se van 10.
+guia: Un pueblo de 1000 habitantes: en un año nacen 5, mueren 15, llegan 40 y se van 10.
 ver: dib 100 56 | caja 50 28 40 28 cielo & T 50 28 1 000 | flecha 50 3 50 13 verde & t 66 6 nacen: 5 & flecha 50 43 50 53 rojo & t 66 50 mueren: 15 | flecha 6 28 28 28 azul & t 15 22 llegan: 40 & flecha 72 28 94 28 naranja & t 86 22 se van: 10 ^1
 paso num: ¿Cuál es el crecimiento natural? | -10 | personas => 5 − 15: mueren más de los que nacen.
 paso num: ¿Y el saldo migratorio? | 30 | personas => 40 − 10: llegan más de los que se van.
@@ -884,7 +889,8 @@ pre: Un país tiene 1,1 hijos por mujer y su población sube. ¿Cómo puede ser?
 ! Creer que en la transición baja primero la natalidad: baja antes la mortalidad, y por eso la población crece.
 > Explicar causas y consecuencias del envejecimiento o de la despoblación rural.
 nombra: La transición demográfica | 1 | nacen muchos, mueren muchos ; nacen pocos, mueren pocos ; antiguo ; transición ; moderno
-clasifica: Migraciones | Favorecen la salida: paro, guerra, falta de servicios ; Favorecen la llegada: empleo, paz, familia ya instalada
+clasifica: ¿Qué hace con la natalidad? | La baja: vivienda cara, empleo inestable, hijos más tarde ; La ayuda: guarderías cerca, trabajo estable, permisos por nacimiento
+clasifica: ¿Causa o consecuencia del envejecimiento? | Causa: pocos nacimientos, más esperanza de vida, jóvenes que se marchan ; Consecuencia: más gasto en pensiones, menos personas cotizando, más necesidad de cuidados
 escribe: Explica la transición demográfica en España y las consecuencias del envejecimiento. | Régimen antiguo: natalidad y mortalidad altas; casi no crece ; Transición, de 1900 a 1975: baja la mortalidad y la población crece ; Régimen moderno: las dos bajas y menos de 1,3 hijos por mujer ; Consecuencias: más gasto en pensiones, sanidad y cuidados, y menos población activa
 * ¿Qué pasa si la fecundidad es de 2,1 hijos por mujer? | La población se mantiene => Es el nivel de reemplazo. | La población se duplica => Haría falta mucho más. | La población se reduce => Eso ocurre por debajo de 2,1.
 ver: barras hijos por mujer | Reemplazo 2,1 ^0
@@ -916,7 +922,6 @@ pre: En 1966 una familia de Jaén hace las maletas. ¿Qué destino es más proba
 - Vienen por trabajo, por estudios o huyendo de una crisis. ^2
 - Sin inmigración la población bajaría, porque mueren más personas de las que nacen. ^2
 - **Crecimiento real** = crecimiento natural + saldo migratorio (los que llegan menos los que se van). ^2
-! Describir la pirámide sin relacionar entrantes y salientes con hechos históricos.
 ! Pensar que España siempre ha recibido gente: hasta los años setenta fue un país de salida.
 > Ordenar las etapas migratorias y explicar causas, destinos y consecuencias.
 nombra: Adónde se fue la gente | 2 | Francia ; Suiza ; Alemania
@@ -1273,7 +1278,7 @@ ver: dib 100 56 | ico m 24 30 10 tierra pickaxe mina & ico f 74 30 10 gris facto
 ? ¿Qué es un astillero? :: La instalación donde se construyen y reparan barcos.
 ? ¿Qué es un oleoducto? :: Una tubería para transportar petróleo a larga distancia.
 ? ¿Qué es un puerto seco? :: Una terminal de mercancías en el interior, unida por tren a un puerto de mar, como la de Coslada.
-? ¿Qué es el Fondo Social Europeo? :: El dinero de la Unión Europea para empleo, formación e inclusión.
+? ¿Qué es un parque tecnológico? :: Un recinto que reúne empresas innovadoras y centros de investigación, como el de Málaga.
 
 # energia-espana | De dónde sale la energía | La industria y la energía
 idea: Más de la mitad de la luz es renovable, pero los coches siguen bebiendo petróleo.

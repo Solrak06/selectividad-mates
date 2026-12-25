@@ -300,6 +300,7 @@ Se gasta energía eléctrica para obtener una reacción que sola no iría. En ag
 ej: Cargar la batería del móvil es una electrólisis; usarla, una pila. Con sal fundida, $\mathrm{NaCl}$ da sodio y cloro.
 ## Pila y electrólisis, frente a frente
 Pila: la reacción es espontánea y da corriente; el ánodo es negativo. Electrólisis: no es espontánea y consume corriente; el ánodo es positivo. Los iones van siempre igual: cationes al cátodo, aniones al ánodo.
+ej: La batería del móvil es una pila cuando lo usas y una electrólisis cuando la cargas: cambia quién empuja a los electrones.
 ## De la corriente a los gramos
 Orden: carga $Q=I\,t$ en culombios, moles de electrones $Q/F$, moles de metal dividiendo entre $n$ y gramos. El tiempo, en segundos.
 ej: 2 A durante 1930 s: 3860 C, 0,04 mol de electrones, 0,02 mol de cobre, 1,27 g.
@@ -313,7 +314,7 @@ La familia de compuestos con el mismo grupo se llama serie homóloga: se comport
 ej: Metano, un gas. Pon un $-\mathrm{OH}$ y es metanol, un líquido tóxico. Pon un $-\mathrm{COOH}$ y es ácido acético, el del vinagre.
 ## Los que tienes que reconocer
 Terminaciones: ácido, -oico; éster, -oato de -ilo; amida, -amida; aldehído, -al; cetona, -ona; alcohol, -ol; amina, -amina. El éter va con -oxi.
-ej: $\mathrm{CH_3CHO}$, etanal. $\mathrm{CH_3COCH_3}$, propanona. $\mathrm{CH_3COOCH_3}$, etanoato de metilo. Quitaesmalte, vinagre y olor a pegamento.
+ej: $\mathrm{CH_3CHO}$, etanal. $\mathrm{CH_3COCH_3}$, propanona, el quitaesmalte. $\mathrm{CH_3COOCH_3}$, etanoato de metilo, un disolvente.
 ## Poner nombre, paso a paso
 El número más bajo es para el grupo principal, después para dobles y triples, y al final para las ramas. Las ramas se citan por orden alfabético, sin contar di- ni tri-.
 ej: $\mathrm{CH_3}-\mathrm{CH}(\mathrm{CH_3})-\mathrm{CH_2}-\mathrm{CH_2OH}$: el $-\mathrm{OH}$ manda, se numera desde él. Es el 3-metilbutan-1-ol.
@@ -330,7 +331,7 @@ Comprueba los dos carbonos por separado: en cada uno, sus dos grupos tienen que 
 ej: But-1-eno no tiene: su primer carbono lleva dos hidrógenos. Las grasas trans de la bollería son ácidos grasos con esa forma.
 ## Isomería óptica: imagen en el espejo
 Marca con un asterisco el carbono quiral. Los dos isómeros se llaman enantiómeros y tienen las mismas propiedades, salvo cómo giran la luz polarizada y cómo encajan en los seres vivos.
-ej: Butan-2-ol: el carbono 2 lleva H, OH, metilo y etilo. Dos enantiómeros de una misma molécula pueden oler distinto: a naranja y a limón, o a menta y a comino.
+ej: Butan-2-ol: el carbono 2 lleva H, OH, metilo y etilo. Dos enantiómeros pueden oler distinto: una forma de la carvona huele a menta y su reflejo, a alcaravea.
 
 # reacciones-organicas
 ## Adición: se abre el enlace doble

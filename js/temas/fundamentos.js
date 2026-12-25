@@ -580,7 +580,7 @@ ver: obra bauhaus~ ^0
 * ¿Qué ventaja tiene una silla de tubo? | se fabrica en serie => Ligera y barata de repetir. | es única => Es lo contrario de su idea. | imita una planta => No imita nada.
 * ¿Qué separa al Modernismo de la Bauhaus? | uno llena y la otra quita => Los dos quieren unir arte y vida. | uno es ruso y la otra, japonesa => Nacen en Europa occidental y Alemania. | uno pinta y la otra esculpe => Los dos hacen objetos y edificios.
 ? ¿Quién fundó la Bauhaus? :: Walter Gropius, en Weimar, en 1919.
-? ¿Por qué cerró la Bauhaus en 1933? :: Por la presión de los nazis, que la consideraban un arte degenerado.
+? ¿Por qué cerró la Bauhaus en 1933? :: Por la presión de los nazis, que consideraban degenerado el arte moderno.
 ? ¿Quién fue Anni Albers? :: Artista textil formada en la Bauhaus, que convirtió el tejido en arte moderno.
 guia: Una silla de los años 20, sin un solo adorno.
 ver: dib 100 56 | curva tinta 30,10 33,28 36,32 58,31 62,33 62,47 59,50 30,50 & curva tinta 44,4 47,22 50,26 72,25 76,27 76,41 73,44 44,44 & poli rojo 37,32 57,31 71,25 51,26 & poli rojo 30.5,13 44.5,7 46.5,20 32.5,26 | flecha 90 36 78 36 azul & t 90 32 acero | t 12 32 en serie & flecha 16 36 28 42 azul | T 66 8 Bauhaus ^0
@@ -695,7 +695,7 @@ pre: Entras en una sala llena de azul y no sabes dónde acaba la pared. ¿Qué e
 - El **arte en la red** se crea para internet: ahí existe y ahí se comparte. ^2
 - El público deja de mirar y empieza a tocar. ^3
 ! Separar el mensaje de la técnica: en el pop son lo mismo.
-clasifica: ¿Qué emplea? | Luz: James Turrell, Dan Flavin ; Tierra y piedra: Robert Smithson ; Serigrafía: Andy Warhol ; Participación: Joseph Beuys
+clasifica: ¿Con qué trabaja? | Luz: James Turrell, Dan Flavin ; Imágenes de consumo: Andy Warhol, Roy Lichtenstein ; Pantallas: Nam June Paik, el arte en la red
 escribe: Explica cómo usan nuevos materiales Warhol, Flavin y Nam June Paik. | Warhol: serigrafía, repetición y marcas ; Flavin: tubos fluorescentes; la luz es la obra ; Paik: televisores y vídeo ; El arte entra en la era de los medios y la tecnología
 * ¿Por qué usa Warhol la serigrafía? | para repetir como una fábrica => La técnica dice lo mismo que el tema. | para lograr una pieza única => Es justo lo contrario. | para imitar el óleo antiguo => Deja colores planos.
 ver: estampa tamiz ^3
@@ -753,7 +753,7 @@ pre: Una foto en blanco y negro de Yosemite, nítida del primer árbol a la últ
 - **José Luis Garci**: primer Óscar para una película española. ^3
 - **Pedro Almodóvar**: *Todo sobre mi madre*. ^3
 ! Decir que la cámara oscura es una cámara de fotos: proyecta la imagen, pero no la guarda.
-parejas: ¿Quién lo hizo? | El violín de Ingres = Man Ray ; Spiral Jetty = Robert Smithson ; Tintín = Hergé ; Viaje a la Luna = Georges Méliès ; Columna sin fin = Brancusi
+parejas: ¿Quién lo hizo? | El violín de Ingres = Man Ray ; Viaje a la Luna = Georges Méliès ; Paisajes de Yosemite = Ansel Adams ; Un perro andaluz = Luis Buñuel ; Todo sobre mi madre = Pedro Almodóvar
 escribe: Explica qué es la cámara oscura y caracteriza a dos fotógrafos. | Caja o cuarto con un agujero por el que entra la imagen invertida ; Con un material sensible a la luz se fija: la fotografía ; Cartier-Bresson: el instante decisivo ; Dorothea Lange: la Gran Depresión; o Robert Capa, la guerra
 * ¿Qué hace que una imagen de cámara oscura salga del revés? | el cruce de los rayos => Lo de arriba va abajo. | el color de la caja => Solo evita otra luz. | el blanco del papel => Solo recoge la imagen.
 * ¿Quién hizo la primera fotografía que se conserva? | Niépce => Hacia 1826, con horas de luz. | Man Ray => Es del siglo XX. | Lumière => Son los del cinematógrafo.
@@ -790,7 +790,7 @@ pre: Un museo cuelga entero de dos grandes vigas rojas y deja la plaza libre deb
 ! Atribuir los dos Guggenheim a la misma persona: el de Nueva York es de Wright; el de Bilbao, de Gehry.
 > Preguntas de una línea: quién hizo una obra, a qué movimiento pertenece o qué es un término (Madrid).
 nombra: Las partes de El Escorial | 3 | patio ; galerías ; iglesia
-clasifica: ¿Cuál es su oficio? | Arquitectura: Zaha Hadid, Norman Foster, Lina Bo Bardi ; Cine: Kurosawa, Garci ; Moda: McQueen, Galliano ; Música: Coltrane, Paco de Lucía
+parejas: ¿Quién lo proyectó? | Guggenheim de Nueva York = Frank Lloyd Wright ; Guggenheim de Bilbao = Frank Gehry ; cúpula del Reichstag = Norman Foster ; Palacio de Cristal del Retiro = Velázquez Bosco ; museo de São Paulo = Lina Bo Bardi
 escribe: Elige tres edificios del siglo XX, di quién los hizo y qué los distingue. | Nombre, autor o autora, ciudad y fecha aproximada ; *Villa Savoye*, Le Corbusier: pilotis ; *Casa de la cascada*, Wright: sobre el río ; Incluyes una arquitecta, como Zaha Hadid o Lina Bo Bardi
 * ¿Quién es arquitecta? | Lina Bo Bardi => Museo de Arte de São Paulo. | Tamara de Lempicka => Es pintora. | Dorothea Lange => Es fotógrafa.
 * ¿Quién fue la primera arquitecta titulada en España? | Matilde Ucelay => Acabó la carrera en 1936. | Zaha Hadid => Nació en Irak y trabajó en Londres. | Lina Bo Bardi => Italiana, trabajó en Brasil.
@@ -873,7 +873,7 @@ escribe: Explica cómo cambian la danza y la moda en el siglo XX con un ejemplo 
 * ¿Qué hace Paco de Lucía con el flamenco? | lo abre al jazz => Sin dejar de tocar flamenco. | lo prohíbe en el teatro => Hizo lo contrario. | lo pasa al piano => Tocaba la guitarra.
 * ¿Con qué materiales trabaja el *arte povera*? | con trapos y ramas => Lo que nadie valora. | con oro y diamantes => Es justo lo contrario. | con píxeles => Eso es arte digital.
 ? ¿Qué es el *arte povera*? :: Un movimiento italiano de los años sesenta que usa materiales pobres: tierra, trapos, madera.
-? ¿Qué es el *land art*? :: El arte que trabaja directamente en el paisaje, como *Spiral Jetty*, de Robert Smithson.
+? ¿Quién fue Jorge Oteiza? :: Escultor vasco que vaciaba cubos de acero: sus «cajas metafísicas».
 ? ¿Quién creó la danza *contact improvisation*? :: Steve Paxton, en 1972.
 ? ¿Qué es la línea clara en el cómic? :: El estilo de Hergé: contornos de grosor igual y colores planos, sin sombras.
 ? ¿Qué fue la Escuela de Ulm? :: Una escuela alemana de diseño, abierta en 1953, que siguió el camino de la Bauhaus.

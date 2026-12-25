@@ -158,14 +158,14 @@ clave: Nervio, pilar, arbotante, contrafuerte: el camino del peso.
 caza: Paredes de luz | El arco gótico es ((apuntado)). Empuja [[más => menos => Por eso puede subir más alto.]] hacia los lados que el de medio punto. La gran ventana redonda es ((el rosetón)). La catedral de España con más vidriera medieval es la de [[Burgos => León => Tiene unos 1800 m².]]. La luz de colores representaba [[la riqueza del rey => a Dios => La luz era una imagen de lo divino.]].
 
 # imagen-medieval
-caso: Compara dos Cristos. El de Taüll mira fijo, enorme, con ojos muy abiertos y líneas negras. En el Pórtico de la Gloria, un profeta sonríe a su vecino.
+caso: Compara dos obras. El Cristo de Tahull mira fijo, enorme, con ojos muy abiertos y líneas negras. En el Pórtico de la Gloria, un profeta sonríe a su vecino.
 r: ¿Qué ha cambiado? | Las figuras se vuelven humanas | Los artistas aprenden a esculpir => Sabían hacerlo antes. Lo que cambia es lo que quieren decir. | Se deja de hacer arte religioso => Los dos son religiosos.
-s: Taüll, hacia 1123: románico. Dios es juez, no se parece a nadie.
+s: Tahull, hacia 1123: románico. Dios es juez, no se parece a nadie.
 s: Maestro Mateo, 1188: las figuras hablan entre sí. Daniel sonríe.
 s: Es el paso al Gótico: lo sagrado se acerca a la persona.
 s: Los dos enseñan a quien no sabe leer, pero uno impone y el otro conversa.
 clave: En el Románico se representa la idea. En el Gótico empieza a representarse la persona.
-caza: Pintar para enseñar | La almendra que rodea a Cristo es ((la mandorla)). El Cristo juez que bendice es ((el Pantocrátor)). El Pórtico de la Gloria está en [[Burgos => Santiago de Compostela => En la catedral.]] y lo hizo ((el Maestro Mateo)). Las pinturas de Taüll están hoy en [[Madrid => Barcelona => En el MNAC. Se arrancaron para protegerlas.]].
+caza: Pintar para enseñar | La almendra que rodea a Cristo es ((la mandorla)). El Cristo juez que bendice es ((el Pantocrátor)). El Pórtico de la Gloria está en [[Burgos => Santiago de Compostela => En la catedral.]] y lo hizo ((el Maestro Mateo)). Las pinturas de Tahull están hoy en [[Madrid => Barcelona => En el MNAC. Se arrancaron para protegerlas.]].
 
 # pintura-gotica
 caso: En un cuadro pequeño ves el pelo de un perro, el reflejo de la sala en un espejo y cada naranja con su brillo.

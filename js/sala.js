@@ -1,5 +1,5 @@
 /* La sala de examen: cualquier examen se lee aquí dentro, con reloj, los criterios al lado y tu nota. Ruta: #/examenes/<materia>/<comunidad>/<año>/<convocatoria>.
-   Los PDF no están en esta web: EXAM.como() dice cómo se enseña cada uno desde su sitio oficial. Cuando el servidor lo permite, lo dibuja nuestro visor (vendor/pdfjs), que además
+   EXAM.como() dice cómo se enseña cada uno: desde el sitio que lo publica o desde la copia de esta web. Cuando el servidor lo permite, lo dibuja nuestro visor (vendor/pdfjs), que además
    recorta márgenes en el móvil, deja subrayar y saca el texto para leerlo en pantallas pequeñas. */
 (function () {
   'use strict';
@@ -57,11 +57,11 @@
   /* ---------- un documento ---------- */
   const DE = { marco: '', google: ' Se ve con el visor de Google.', drive: ' Se ve con Google Drive.', ficha: ' No deja leer el PDF desde fuera: bájalo de esta ficha y ábrelo aquí.' };
   function doc(el, x) {
-    if (el.fin) el.fin(); el.fin = null; const c = x.c, pie = `<p class="doc-p">Original en <a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.f)}</a>.${DE[c.v] || ''}</p>`; el.setAttribute('aria-label', x.t);
+    if (el.fin) el.fin(); el.fin = null; const c = x.c, pie = c.copia ? `<p class="doc-p">Examen oficial de ${esc(x.f)}. <a href="${esc(x.u)}" target="_blank" rel="noopener">Abrir el PDF</a></p>` : `<p class="doc-p">Original en <a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.f)}</a>.${DE[c.v] || ''}</p>`; el.setAttribute('aria-label', x.t);
     if (c.v === 'archivo') return archivo(el, x);
     if (c.v !== 'visor') return marco(el, x, c, pie);
     el.innerHTML = `<div class="doc-e" role="status"><div class="pj">${pieza(S.m, 'fija')}</div><p>Trayendo el examen<i style="--p:0"></i></p></div>`; const ctl = new AbortController(); let vivo = true; el.fin = () => { vivo = false; ctl.abort(); };
-    Promise.all([baja(x.c.u, ctl.signal, p => { const b = $('.doc-e i', el); if (b) b.style.setProperty('--p', p); }), cargar('visor')]).then(([b]) => { if (vivo) return abreBytes(el, b, x, pie); }).catch(e => { if (!vivo || e.name === 'AbortError') return; marco(el, x, EXAM.google(x.u), pie); });
+    Promise.all([baja(x.c.u, ctl.signal, p => { const b = $('.doc-e i', el); if (b) b.style.setProperty('--p', p); }), cargar('visor')]).then(([b]) => { if (vivo) return abreBytes(el, b, x, pie); }).catch(e => { if (!vivo || e.name === 'AbortError') return; marco(el, x, c.copia ? { v: 'marco', u: x.u } : EXAM.google(x.u), pie); });
   }
   function marco(el, x, c, pie) {
     // un PDF enmarcado no se puede aislar con sandbox: el navegador no lo pinta. Las páginas ajenas sí van aisladas, para que no se lleven la pestaña
@@ -69,7 +69,7 @@
     const f = $('iframe', el); f.onload = () => { const e = $('.doc-e', el); if (e) e.hidden = true; }; const o = $('[data-otra]', el), a = $('[data-ar]', el); if (o) o.onclick = () => { $('.doc-e', el).hidden = false; f.src = c.u; }; if (a) a.onchange = async () => { const q = a.files[0]; if (!q) return; try { await cargar('visor'); await abreBytes(el, new Uint8Array(await q.arrayBuffer()), x, `<p class="doc-p">Abierto desde tu ordenador: ${esc(q.name)}.</p>`); } catch (e) { a.parentNode.lastChild.textContent = 'Ese archivo no se puede leer: prueba con otro'; } };
   }
   function archivo(el, x) {
-    const zip = /\.zip/i.test(x.u); el.innerHTML = `<div class="doc-a"><div class="pj">${pieza(S.m)}</div><div><h2>Este viene en ${zip ? 'un ZIP' : 'su carpeta'}</h2><p>${esc(x.f)} lo publica así y no deja leerlo desde otra web. Bájalo y ábrelo aquí: se queda en tu ordenador.</p><ol><li><a class="btn" href="${esc(x.u)}" target="_blank" rel="noopener">${zip ? 'Bajar el ZIP' : 'Ir a la carpeta'}</a></li><li><label class="suelta"><input type="file" accept=".pdf,.zip" class="oculto"><b>Abrir el archivo</b><span>o suéltalo aquí</span></label></li></ol></div></div>`;
+    const zip = /\.zip/i.test(x.u); el.innerHTML = `<div class="doc-a"><div class="pj">${pieza(S.m)}</div><div><h2>Este ${x.c.fuera ? 'se abre en la web de su universidad' : `viene en ${zip ? 'un ZIP' : 'su carpeta'}`}</h2><p>${x.c.fuera ? 'No deja leerlo desde otra web' : `${esc(x.f)} lo publica así y no deja leerlo desde otra web`}. Bájalo y ábrelo aquí: se queda en tu ordenador.</p><ol><li><a class="btn" href="${esc(x.u)}" target="_blank" rel="noopener">${x.c.fuera ? 'Abrir el PDF' : zip ? 'Bajar el ZIP' : 'Ir a la carpeta'}</a></li><li><label class="suelta"><input type="file" accept=".pdf,.zip" class="oculto"><b>Abrir el archivo</b><span>o suéltalo aquí</span></label></li></ol></div></div>`;
     const lee = async f => { if (!f) return; await cargar('visor'); abreBytes(el, new Uint8Array(await f.arrayBuffer()), x, `<p class="doc-p">Abierto desde tu ordenador: ${esc(f.name)}.</p>`).catch(() => { const p = $('.suelta span', el); if (p) p.textContent = 'Ese archivo no se puede leer. Tiene que ser un PDF o un ZIP con PDF dentro.'; }); }, z = $('.suelta', el);
     $('input', z).onchange = e => lee(e.target.files[0]); el.ondragover = e => { e.preventDefault(); z.classList.add('sobre'); }; el.ondragleave = () => z.classList.remove('sobre'); el.ondrop = e => { e.preventDefault(); z.classList.remove('sobre'); lee(e.dataTransfer.files[0]); }; el.fin = () => { el.ondragover = el.ondrop = el.ondragleave = null; };
   }

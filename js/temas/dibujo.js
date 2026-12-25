@@ -47,8 +47,8 @@ ver: traza e=hz 42 azul & p T 50 42 s | v=perp T e rojo | p _o 50 24 & c _o T ve
 ? ¿Qué es el arco capaz de 90° de un segmento? :: La circunferencia que tiene ese segmento como diámetro: sus puntos lo ven con un ángulo recto.
 guia: Un punto está a 10 cm del centro de una circunferencia de radio 6 cm.
 ver: traza p O 66 30 e & c O 18 azul & p P 36 30 o & r P O & cota P O 10 cm 6 & p _r 66 48 & r O _r & t 72 40 6 cm :: Los datos | t 20 8 potencia: 64 cm² :: $10^2-6^2$ | tg T P cO 1 n & r P T rojo & r O T & t 38 14 8 cm :: La raíz de la potencia | m _m P O & c _m P verde fina & recto T P O :: Arco capaz de 90° ^0
-paso num: ¿Cuál es la potencia del punto? | 64 | cm² => $10^2-6^2$.
-paso num: ¿Cuánto mide el segmento tangente? | 8 | cm => La raíz de la potencia: Pitágoras con el radio.
+paso num: El radio y la tangente forman 90°. ¿Cuánto vale el cuadrado del segmento tangente? | 64 | cm² => Pitágoras: $10^2-6^2$.
+paso num: ¿Cuánto mide el segmento tangente? | 8 | cm => La raíz de 64.
 paso: ¿Cómo encuentras el punto de tangencia? | Con el arco capaz de 90° => Radio y tangente son perpendiculares. | Con una paralela al radio => No sería tangente. | Con la vista y la regla => En el examen se piden las construcciones.
 fin: 8 cm de tangente, desde los dos lados.
 
@@ -187,7 +187,7 @@ idea: La tangente es una bisectriz. Y con una circunferencia auxiliar se traza s
 % traza p F 34 28 s & p F' 66 28 s & e=elipse F F' 44 azul & va P e 0.8 60 & r F P & r F' P :: Los dos radios vectores de un punto | bi F P F' trazos & _b=bi F P F' trazos & perp P _b rojo :: La tangente es perpendicular a la bisectriz
 - En una elipse, une el punto con los dos focos: esos segmentos son los **radios vectores**. ^0
 - La **tangente** es la bisectriz **exterior**: la perpendicular a la bisectriz del ángulo que forman. ^1
-- En el tema de cónicas está paso a paso. ^1
+- En el papel: alargas uno de los radios vectores y partes en dos el ángulo de fuera. ^1
 pre: Un espejo con forma de elipse tiene una luz en un foco. ¿Adónde van los rayos? | Al otro foco => La tangente forma el mismo ángulo con los dos radios. | Al centro => Allí no hay ningún foco. | A cualquier sitio => El rebote sigue siempre la misma regla.
 ## La circunferencia focal
 % traza p F 40 28 so & p F' 56 28 se & e=elipse F F' 26 azul :: Una elipse con sus focos | c F 26 naranja fina :: Focal: centro en un foco y radio $2a$ | pol G F 26 50 ne & r F' G trazos & tt=med F' G rojo :: Une F' con un punto suyo: la mediatriz es tangente | x P F-G tt n & r F G verde :: Y toca la elipse en la recta FG
@@ -765,7 +765,7 @@ pre: Dos faldones vecinos: uno muy tumbado y otro muy de pie. ¿Hacia cuál se i
 > Resolver la cubierta de una planta en L o en T con todos los aleros a la misma cota.
 nombra: Las líneas de un tejado | 4 | cumbrera ; limatesa ; limahoya ; alero
 parejas: Líneas de un tejado | Alero = borde inferior del faldón ; Cumbrera = arista horizontal más alta ; Limatesa = arista saliente por la que el agua se separa ; Limahoya = arista entrante por la que el agua se junta
-escribe: Explica cómo se resuelve una cubierta con todos los aleros a la misma altura y la misma pendiente. | Cada alero da un faldón ; Con la misma pendiente, las limas van por la bisectriz de los aleros ; Lima tesa: esquina que sobresale; limahoya: rincón que recoge agua ; Donde se juntan dos limas empieza la siguiente línea, muchas veces la cumbrera
+escribe: Explica cómo se resuelve una cubierta con todos los aleros a la misma altura y la misma pendiente. | Cada alero da un faldón ; Con la misma pendiente, las limas van por la bisectriz de los aleros ; Limatesa: esquina que sobresale; limahoya: rincón que recoge agua ; Donde se juntan dos limas empieza la siguiente línea, muchas veces la cumbrera
 * Dos faldones tienen aleros a la misma altura y distinta pendiente. ¿Dónde se cortan? | Donde coinciden sus cotas => Hay que unir puntos de igual altura de los dos. | En la bisectriz de los aleros => Solo vale con pendientes iguales. | En la mediatriz de un alero => Es de un segmento, no de una esquina.
 ver: traza p V 20 46 so & p _a 88 46 & p _b 20 6 & r V _a & r V _b & p _g 20 34 & p _e 88 34 & p _h 44 46 & p _f 44 6 & r _g _e azul & r _h _f verde & t 78 31 (1) & t 50 9 (1) ^0
 * ¿Dónde aparece una limahoya? | En una esquina entrante de la planta => Allí se junta el agua de dos faldones. | En una esquina saliente de la planta => Ahí hay una limatesa. | En la parte más alta del tejado => Eso es la cumbrera.
@@ -876,6 +876,7 @@ ver: traza p _a 10 34 & p _b 34 34 & p _c 34 22 & p _d 10 22 & poli _a _b _c _d 
 ? ¿Qué significa la escala 1:20? :: Que cada centímetro del papel son 20 cm en la realidad.
 ? ¿Qué datos lleva el cajetín de un plano? :: Título, autoría, escala, sistema de vistas, fecha y material.
 ? ¿Qué significa el símbolo Ø delante de una cota? :: Que la medida es un diámetro.
+? ¿Qué medida se escribe en una cota si el dibujo está a escala? :: La medida real de la pieza.
 guia: Pieza cilíndrica con un agujero a lo largo. ¿Qué dibujas?
 ver: dib 100 56 | caja a 54 28 50 28 azul & bola b 29 28 14 cian & bola c 29 28 6 papel :: La pieza | ! poli suave 19,12 81,12 81,44 19,44 & punt 14 28 86 28 rojo & t 50 7 una vista y su eje :: Una sola vista | poli papel 19,21 81,21 81,35 19,35 & punt 14 28 86 28 rojo & linea 24 21 32 12 gris & linea 36 21 44 12 gris & linea 48 21 56 12 gris & linea 60 21 68 12 gris & linea 24 44 32 35 gris & linea 36 44 44 35 gris & linea 48 44 56 35 gris & linea 60 44 68 35 gris :: Solo se raya el material | cota 19 49 81 49 azul 80 :: Y su cota, la real ^0
 paso: ¿Qué vistas necesitas? | Una en corte, con el símbolo Ø => El símbolo ya dice que es redonda. | Las tres de siempre => Las que sobran confunden. | Solo la planta y el perfil => Una bien elegida lo cuenta todo.
@@ -910,7 +911,7 @@ escribe: Explica la diferencia entre corte, sección y medio corte. | El corte e
 * Para enseñar entero un eje de dos metros en un A4, ¿qué se usa? | Una rotura => Quita el tramo central, que no cambia. | Un medio corte => Enseña el interior, pero no acorta. | Una sección => Enseña un punto del eje, no todo.
 ? ¿Qué elementos no se rayan al cortarlos a lo largo? :: Nervios, tornillos, ejes, remaches y bolas.
 ? ¿Qué diferencia un corte de una sección? :: El corte dibuja lo cortado y lo que hay detrás; la sección, solo lo que toca el plano.
-? ¿Qué medida se escribe en una cota si el dibujo está a escala? :: La medida real de la pieza.
+? ¿Para qué sirve una rotura en un plano? :: Para acortar una pieza larga o descubrir un detalle interior.
 
 # cad | Modelar en tres dimensiones | CAD y proyecto
 idea: El ordenador no piensa la geometría por ti: hace exacto lo que tú sabes construir.

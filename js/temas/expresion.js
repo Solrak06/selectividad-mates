@@ -94,18 +94,19 @@ idea: El ocre es tierra, la goma arábiga pega y la imprimación tapa los poros.
 pre: Compras papel de 300 gramos en vez de 90. ¿Qué ganas? | Que aguante el agua => Más gramaje, más grueso. | Que sea más blanco => El gramaje no dice el color. | Que sea más grande => Es el peso, no el tamaño.
 > Se definen términos en dos líneas: qué es y para qué sirve.
 nombra: Lo que sostiene un cuadro | 2 | bastidor de madera ; lienzo ; caballete
-parejas: ¿Para qué sirve? | gubia = vaciar la madera ; bastidor = tensar la tela ; goma de enmascarar = reservar blancos ; aceite de linaza = pegar el óleo ; estilógrafo = líneas de grosor igual
+parejas: ¿Para qué sirve? | bastidor = tensar la tela ; imprimación = tapar los poros de la tela ; aceite de linaza = pegar el pigmento del óleo ; goma arábiga = pegar el de la acuarela ; caballete = sujetar el cuadro
 escribe: Define pigmento, colorante, imprimación y gramaje. | Pigmento: polvo que no se disuelve ; Colorante: se disuelve y tiñe ; Imprimación: capa que prepara el soporte para que no absorba ; Gramaje: peso del papel por metro cuadrado
 * El ocre se saca de la tierra. ¿Qué tipo de pigmento es? | natural => Está hecho por la naturaleza. | sintético => Se fabricaría en un laboratorio. | líquido => Un pigmento es un polvo.
 * Pintas al óleo sobre tela sin imprimar. ¿Qué pasa? | la tela chupa el aceite => El color queda apagado y la tela sufre. | la tela se tensa => Eso lo hace el bastidor. | el color brilla más => Ocurre lo contrario.
 * ¿Qué pieza mantiene tensa la tela? | el bastidor => Es un marco de madera. | el paspartú => Es cartón para enmarcar. | el tórculo => Es una prensa de grabado.
 * «Polvo de color que aún no pega.» ¿Qué se está definiendo? | el pigmento => Le falta el aglutinante. | la pintura => Ya llevaría aglutinante. | el barniz => Es una capa protectora.
 ? ¿Qué es un pigmento? :: El polvo que da color a una pintura. Puede ser natural o sintético, orgánico o inorgánico.
-? ¿Qué es un aglutinante? :: La sustancia que une el pigmento y lo pega al soporte, como el aceite, la goma o el huevo.
+? ¿Qué diferencia un pigmento orgánico de uno inorgánico? :: El orgánico viene de seres vivos o lleva carbono; el inorgánico, de minerales o metales.
 ? ¿Para qué se usa el aceite de linaza? :: Como aglutinante y diluyente del óleo. Sale de la semilla del lino.
 ? ¿Para qué se usa la goma arábiga? :: Como aglutinante de la acuarela y el gouache, y para proteger la piedra en litografía.
 ? ¿Qué es un bastidor? :: El marco de madera sobre el que se tensa el lienzo.
 ? ¿Qué es la imprimación? :: Una capa que se da al soporte antes de pintar, para que no absorba la pintura.
+? ¿Qué es el gramaje? :: Lo que pesa un metro cuadrado de papel: cuanto mayor, más grueso.
 
 # dibujo-tecnicas | Técnicas secas | Dibujar
 idea: Grafito, carboncillo, sanguina y pastel: polvo o mina que se queda en el grano del papel.
@@ -178,7 +179,7 @@ escribe: Explica qué es la reserva con cera y cómo trabajarías sobre papel gr
 * Quieres un cielo gris en degradado con tinta. ¿Qué técnica usas? | aguada => Tinta con más o menos agua. | plumilla => Da líneas, no manchas. | rotulador => Da un tono plano.
 * Dibujas en papel gris. ¿Qué pones con la barra blanca? | las luces => El medio tono ya lo da el papel. | las sombras => Van con la barra oscura. | el contorno entero => Aplanaría el dibujo.
 * ¿Con qué se moja una plumilla? | tinta => Es una punta de metal. | cera => Se usa en barra. | aceite => Es del óleo.
-? ¿Qué es el gramaje? :: Lo que pesa un metro cuadrado de papel: cuanto mayor, más grueso.
+? ¿Se puede borrar la tinta en un dibujo? :: No: la mancha se integra en la obra o se empieza de nuevo.
 ? ¿Qué es una aguada? :: Tinta rebajada con agua, que da distintos tonos.
 ? ¿Por qué se usa cera debajo de la acuarela? :: Porque la grasa repele el agua y reserva el dibujo.
 ? ¿Qué ventaja tiene dibujar sobre papel gris? :: El papel hace de medio tono: solo hay que añadir sombras y luces.
@@ -221,7 +222,7 @@ escribe: Define *frottage*, *sfumato*, trama y aguada. | *Frottage*: frotar sobr
 * Un dibujo de sombras hechas solo con líneas cruzadas. ¿Qué técnica es? | trama => Cruza líneas. | aguada => Usa agua. | frottage => Copia una textura.
 * Pones una moneda bajo el papel y frotas con el lápiz. ¿Qué técnica es? | *frottage* => La usó Max Ernst. | esgrafiado => Es rascar una capa. | estarcido => Es pintar por un hueco.
 * Rascas la pintura negra y aparece el color de abajo. ¿Qué técnica es? | esgrafiado => También se hace en fachadas. | degradado => Es pasar de un tono a otro. | *frottage* => Es frotar sobre un relieve.
-? ¿Qué es la sanguina? :: Una barra de color rojizo, hecha con óxido de hierro, muy usada para retratos y figuras.
+? ¿Qué diferencia una textura táctil de una visual? :: La táctil se nota con el dedo; la visual solo se ve.
 ? ¿Qué es una plumilla? :: Una punta de metal que se moja en tinta y da líneas finas o gruesas según la presión.
 ? ¿Para qué sirve la goma de enmascarar? :: Para tapar zonas del papel que deben quedar en blanco al pintar con acuarela.
 ? ¿Qué es el *frottage*? :: Frotar un lápiz sobre un papel puesto encima de una superficie con relieve para copiar su textura.
@@ -309,7 +310,7 @@ ver: dib 100 56 | poli #f3d24b 14,12 62,12 62,44 14,44 & poli #5e9fd6 38,8 86,8 
 ? ¿Qué es una veladura? :: Una capa de color transparente sobre otra ya seca.
 ? ¿Qué es un empaste en pintura? :: Una capa gruesa que se ve en relieve.
 ? ¿Qué es pintar *alla prima*? :: Terminar en una sola sesión, con la pintura todavía húmeda.
-? ¿Qué es la imprimación? :: La base que se da al lienzo o a la tabla antes de pintar.
+? ¿Por qué no se barniza un óleo recién acabado? :: Porque puede tardar meses en secar, aunque al tocarlo parezca seco.
 guia: Un cuadro al óleo se ha agrietado al año.
 ver: dib 100 56 | poli tierra 14,42 86,42 86,48 14,48 & poli #e0a63c 14,28 86,28 86,42 14,42 & poli #e9c98a 14,18 86,18 86,28 14,28 & t 50 53 un corte del cuadro | t 50 35 abajo, mucho aceite: aún se mueve & t 50 23 arriba, poco: ya está rígida & curva tinta 32,18 34,22 31,28 & curva tinta 66,18 64,23 67,28 | t 50 10 al revés aguanta ^0
 paso: ¿Qué pudo pasar? | capas magras sobre capas grasas => La de abajo sigue moviéndose y rompe la de arriba. | demasiadas capas del mismo color => El color no agrieta. | una pared con demasiada altura => No influye.

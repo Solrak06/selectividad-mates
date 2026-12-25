@@ -184,7 +184,7 @@ escribe: Escreve três frases com *talvez*, *para que* e *se* com imperfeito. | 
 * *Oxalá não ___ amanhã.* ¿Qué falta? | chova => *Oxalá* pide conjuntivo. | chove => Es indicativo. | choveu => Es pasado.
 * *Não ___ tão alto!* A un amigo. | fales => En negativo, conjuntivo. | fala => Es la orden afirmativa. | falar => Es infinitivo.
 * *Se eu ___, ajudava-te.* (poder) | pudesse => De *puderam*, con *-sse*. | puder => Es para algo posible. | posso => Es presente.
-? ¿Qué modo lleva siempre *embora* en portugués? :: *Conjuntivo*: *embora seja caro*.
+? ¿Cómo se dice «si tuviera tiempo» en portugués? :: *Se eu tivesse tempo*: imperfeito do conjuntivo.
 ? ¿Cómo se dice «si tengo tiempo mañana» en portugués? :: *Se eu tiver tempo amanhã*: futuro do conjuntivo.
 ? ¿Cómo se forma el imperfecto de conjuntivo portugués? :: Del pasado de *eles*: se quita *-ram* y se añade *-sse*: *tiveram, tivesse*.
 ? ¿Cómo se dice «no hables» a un amigo en portugués? :: *Não fales*.
@@ -243,7 +243,6 @@ pre: Hablas por teléfono y tu amiga tiene un libro en la mano. ¿Cómo lo seña
 - También con la familia. ^2
 - *Dele* y *dela* aclaran de quién: *o carro **dela***.
 ! Leer *no* como una negación: *no carro* es *en el coche*.
-> Comprensión de texto, gramática y composición.
 > Completar huecos con la contracción.
 nombra: Este, esse, aquele | 2 | este ; esse ; aquele
 clasifica: Contracciones | Con *em*: no, numa, nesse ; Con *de*: da, disto, dele ; Con *por*: pelo, pelas ; Con *a*: à, ao, àquele
@@ -331,7 +330,7 @@ escribe: Passa para português: *noche, leche, hacer, llave, corazón*, e escrev
 * ¿Qué significa *desligar o telemóvel*? | apagarlo => *Des-* deshace *ligar*. | encenderlo => Eso es *ligar*. | llamar con él => Eso es *telefonar*.
 ? ¿Qué género tienen los nombres portugueses en *-agem*? :: Femenino: *a viagem, a mensagem*.
 ? ¿Qué significa *ter saudades* en portugués? :: Echar de menos.
-? ¿Qué significa *poupar* en portugués? :: Ahorrar.
+? ¿Qué significa *meter água* en portugués? :: Meter la pata.
 ? ¿En qué se convierte la terminación española *-ción* en portugués? :: En *-ção*: *nação, solução*.
 ? ¿Qué significa *desligar* en portugués? :: Apagar un aparato o colgar el teléfono.
 guia: No conoces *« desligar »*. En el texto pone: *« Convém **desligar** o telemóvel antes de dormir. »*
@@ -372,6 +371,7 @@ escribe: «Os telemóveis na escola: sim ou não?» Dá a tua opinião em 80 pal
 ? ¿Qué significa *lixo* en portugués? :: Basura. El lujo es *luxo*.
 ? ¿Cómo se dice «teléfono móvil» en Portugal? :: *Telemóvel*. En Brasil, *celular*.
 ? ¿Qué significa *chumbar num exame* en Portugal? :: Suspenderlo.
+? ¿Qué significa *poupar* en portugués? :: Ahorrar.
 
 # escrita | Letras, plurais e comparações | Léxico e escrita
 idea: *Mas* no es *mais*, la nariz también habla y tres plurales para *-ão*.
@@ -398,7 +398,7 @@ pre: «Naciones» acaba en *-ones*. ¿Cómo es en portugués? | *nações* => Co
 - Igualdad: ***tão… como***. ^2
 - Irregulares: ***melhor, pior, maior, menor***.
 ! Escribir *mais* cuando quieres decir pero: es *mas*.
-> Transformaciones: comparar, sustituir y pasar a estilo indirecto.
+> Corregir una frase, pasarla al plural o comparar dos cosas.
 parejas: Plurales | o pão = os pães ; a lição = as lições ; o irmão = os irmãos ; o animal = os animais
 escribe: Corrige: «Eu gosto do pão, mais prefiro as limões. O Porto é mais pequeno de que Lisboa». Depois faz o plural de *pão*, *mão* e *avião*. | *Mas* es «pero»; *mais* es «más» ; *Os limões*, masculino ; *Mais pequeno do que Lisboa* ; *Pães, mãos, aviões*
 * ¿Qué frase lleva bien la tilde? | Vou à escola => *A* más *a*. | Vou à pé => *A pé* no lleva artículo. | Vou à Lisboa => *Lisboa* va sin artículo.
@@ -446,7 +446,7 @@ escribe: Planeia em cinco linhas um texto sobre «Viajar ensina mais do que os l
 * ¿Qué conector suma una segunda razón? | Além disso => Además. | Porém => Sin embargo. | Em suma => En resumen.
 * *Embora ___ caro, comprei-o.* | seja => *Embora* pide conjuntivo. | é => Es indicativo. | será => Es futuro.
 * ¿Qué va en el primer párrafo de una redacción de opinión? | el tema y tu opinión => Dos o tres frases. | un ejemplo largo => Va con cada razón. | la conclusión => Va al final.
-? ¿Qué modo lleva «embora» en portugués? :: Conjuntivo: *embora seja tarde*.
+? ¿Cómo se dicen «y» y «pero» en portugués? :: *E* y *mas*.
 ? ¿Qué significa *hoje em dia*? :: Hoy en día.
 ? ¿Con qué conector se cierra una redacción en portugués? :: *Em conclusão* o *em suma*.
 ? ¿Qué conector portugués suma otra razón? :: *Além disso*, además.
@@ -497,7 +497,7 @@ escribe: Escreve um correio eletrónico formal a pedir informações sobre um cu
 ? ¿Cómo se dice «muy» en portugués? :: *Muito*: *muito bonito*.
 ? ¿Cuántas palabras pide la redacción de portugués en Madrid? :: Entre 190 y 200.
 ? ¿Cómo empieza una carta formal en portugués? :: *Exmo. Senhor* o *Exma. Senhora*, y el cargo.
-? ¿Cómo se despide una carta formal en portugués? :: *Com os melhores cumprimentos*.
+? ¿Con quién se usa la despedida *beijinhos* en portugués? :: Solo con gente de confianza: quiere decir «besitos».
 ? ¿Con qué pareja reconoces y contestas un argumento contrario en portugués? :: *É verdade que… no entanto…*
 ? ¿Con qué letra acaban muchas palabras portuguesas que en español acaban en *n*? :: Con *m*: *bom, também, falam*.
 guia: Corrige: *Eu gosto o cinema mas que a televisão.*

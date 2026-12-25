@@ -64,7 +64,7 @@ escribe: Haz tres miniaturas del mismo objeto con composiciones distintas y just
 * ¿Dónde afinas la línea? | donde da la luz => Casi desaparece. | donde hay sombra => Ahí engorda. | donde se apoya => Ahí también pesa.
 * Un bodegón queda en el centro exacto y aburre. ¿Qué pruebas? | llevarlo a un tercio => Los cruces atraen la mirada. | hacerlo más pequeño => Sobraría más papel. | borrar la sombra => Flotaría.
 * Durero dibujó una liebre pelo a pelo. ¿Qué hizo antes? | encajarla entera => El detalle llegó al final. | dibujar un ojo => Así se pierde la proporción. | pintar el fondo => Está casi vacío.
-? ¿Qué diferencia la sombra propia de la proyectada? :: La propia está en el objeto; la proyectada cae sobre otra superficie.
+? ¿Qué se decide antes de encajar un dibujo? :: La composición, con un boceto muy pequeño.
 ? ¿Qué es encajar un dibujo? :: Situar con líneas suaves el tamaño, la posición y las proporciones del conjunto antes de los detalles.
 ? ¿Qué es la composición en un dibujo? :: La manera de repartir las formas en el papel para guiar la mirada.
 ? ¿Qué es la regla de los tercios? :: Dividir el papel en tres por tres y colocar lo importante cerca de los cruces.
@@ -171,6 +171,7 @@ ver: esfera plana | luz -1 -1 ^0
 ? ¿Qué es la clave baja en un dibujo? :: Que casi todo es oscuro, con pocas luces: da un tono dramático.
 ? ¿Qué es la clave alta en un dibujo? :: Que casi todo es claro: da ligereza y calma.
 ? ¿Qué es la luz reflejada en una esfera? :: La que rebota en la mesa y aclara un poco el borde de la sombra propia.
+? ¿Qué diferencia la sombra propia de la proyectada? :: La propia está en el objeto; la proyectada cae sobre otra superficie.
 
 # color-ojo | Color, aire y engaños del ojo | Luz y color
 idea: Un color son tres, la sombra también tiene color y el mismo gris parece dos.
@@ -236,7 +237,7 @@ pre: Una figura mide nueve cabezas, y la gente mide unas siete y media. ¿Está 
 - Traza primero la línea del cuello al pie que carga. ^4
 ! Poner la mitad del cuerpo en la cintura: cae en el pubis.
 > Apunte de figura, retrato o interior con perspectiva intuitiva.
-nombra: El contraposto | 3 | toda la fuerza aquí ; esta descansa ; hombros: bajan ; caderas: al revés ; eje de equilibrio
+nombra: El contrapposto | 3 | toda la fuerza aquí ; esta descansa ; hombros: bajan ; caderas: al revés ; eje de equilibrio
 escribe: Dibuja una figura de pie con el peso en una pierna y explica las proporciones. | Adulto real: unas siete cabezas y media; el ideal, ocho ; La cadera sube del lado que carga y el hombro baja ; La línea del cuello cae sobre el pie que sostiene ; La mitad del cuerpo está cerca del pubis
 * ¿Dónde está la mitad de un cuerpo adulto de pie? | en el pubis => No en la cintura. | en el ombligo => Queda por encima. | en las rodillas => Queda muy abajo.
 * Una figura descarga el peso en la pierna derecha. ¿Cómo se inclinan hombros y caderas? | al revés => Es el contrapposto. | igual => Se caería. | nada => Estaría rígida.
@@ -273,10 +274,11 @@ pre: Dibujas a alguien muy nervioso sin tocar su cara. ¿Con qué lo cuentas? | 
 - **Käthe Kollwitz** dibujó el dolor y a la clase obrera. ^1
 - No hay fondo ni adornos: solo peso.
 ! Dibujar el pelo antes que el cráneo.
-parejas: ¿Quién dibujaba así? | Degas = bailarinas en encuadres cortados ; Egon Schiele = línea angulosa y tensa ; Käthe Kollwitz = dolor y clase obrera ; Henri Matisse = una sola línea continua
+parejas: ¿Quién dibuja así? | Egon Schiele = línea angulosa y nerviosa ; Käthe Kollwitz = dolor, solo peso y sin fondo ; quien mide con regla = tres tercios de la frente a la barbilla
 escribe: Explica cómo encajas una cara de frente y cómo resuelves un brazo en escorzo. | Los ojos, a media altura de la cabeza ; Entre los ojos cabe otro ojo ; En escorzo, dibujas lo que ves, no lo que sabes: formas cortas que se tapan ; La línea puede expresar, como en Schiele o Kollwitz
 * Un brazo apunta hacia ti y en el papel mide un palmo. ¿Cómo se llama eso? | escorzo => Se acorta al venir hacia ti. | encaje => Es la fase de situar el conjunto. | canon => Es una medida ideal.
 * ¿Cuánto espacio hay entre los dos ojos? | un ojo => Cabe otro igual. | medio ojo => Quedarían muy juntos. | dos ojos => Quedarían muy separados.
+* ¿Dónde colocan los ojos casi todas las personas que empiezan? | demasiado arriba => Se olvidan de la frente y el cráneo. | demasiado abajo => Es menos común. | justo a la mitad => Es su sitio, y casi nadie acierta.
 * Käthe Kollwitz dibuja un abrazo sin fondo. ¿Qué consigue? | que mande el dolor => Nada distrae. | que parezca un paisaje => No hay lugar. | que se vea la moda => No hay adornos.
 * ¿Qué dibujante usa un contorno anguloso y nervioso? | Egon Schiele => La línea cuenta cómo se siente. | Edgar Degas => Sus líneas atrapan el movimiento. | Paul Klee => La suya sale de paseo.
 ? ¿Qué es un apunte en dibujo? :: Un dibujo rápido que recoge lo esencial de una pose o un lugar.
@@ -303,9 +305,8 @@ pre: Quieres que un perro pequeño parezca un gigante. ¿Dónde te colocas? | Tu
 @ encuadre
 ! Poner el horizonte siempre en la mitad del papel: va a la altura de los ojos de quien mira.
 > Se pide un interior con perspectiva hecha a ojo: horizonte y fuga tienen que coincidir.
-clasifica: ¿Qué transmite el encuadre? | Primer plano: intimidad ; Plano general: soledad o contexto ; Contrapicado: poder
+clasifica: ¿Desde dónde se mira? | Picado: desde un balcón, desde lo alto de una escalera ; Contrapicado: desde el suelo, tumbado bajo un árbol ; De frente: a la altura de los ojos, sentado ante una pared
 escribe: Dibuja la habitación donde estás con un punto de fuga y explica el encuadre. | Marcas la línea de horizonte a la altura de tus ojos ; Las paralelas que se alejan van al punto de fuga ; Eliges qué dejas fuera ; Punto de vista alto, bajo o cortado, como hace Degas
-* ¿Dónde colocan los ojos casi todas las personas que empiezan? | demasiado arriba => Se olvidan de la frente y el cráneo. | demasiado abajo => Es menos común. | justo a la mitad => Es su sitio, y casi nadie acierta.
 * Miras un edificio desde el suelo y parece caerse hacia atrás. ¿Qué punto de vista es? | contrapicado => De abajo arriba. | picado => Sería desde arriba. | frontal => Las verticales no se inclinan.
 * Miras la esquina de una habitación. ¿Cuántos puntos de fuga hay? | dos => Es una perspectiva oblicua. | uno => Sería mirar una pared de cara. | ninguno => No habría profundidad.
 * Dibujas una mesa vista desde el techo. ¿Qué punto de vista es? | picado => Desde arriba. | contrapicado => Desde abajo. | frontal => A la altura de los ojos.
@@ -335,7 +336,7 @@ pre: En un dibujo de Degas, el borde corta a una bailarina por la mitad. ¿De d�
 - Cada pincelada es una línea dibujada. ^1
 - La dirección del trazo **es** la emoción. ^2
 ! Entregar un dibujo «expresivo» sin ninguna decisión que lo explique.
-orden: El dibujo cambia de papel | Goya: caprichos y desastres > Degas: el instante > Van Gogh: trazos que son textura > Klee y la Bauhaus: dibujar para pensar > Dibujo expandido: fuera del papel
+orden: Cuatro maneras de usar el dibujo | Durero: estudios para un altar > Goya: grabados que acusan > Degas: el instante > Van Gogh: el trazo a la vista
 escribe: Compara el dibujo de Goya con el de Van Gogh. | Goya: aguada y tinta, manchas, crítica de su tiempo ; Van Gogh: caña y tinta, trazos cortos con dirección ; En los dos el dibujo vale por sí mismo, no solo como ensayo ; Antes, en Durero, solía ser estudio previo
 * ¿Qué ganó el dibujo con la fotografía? | libertad para no copiar => Degas la aprovecha enseguida. | un papel mucho mejor => No es cosa del material. | más trabajo de retratista => Ese lo perdió.
 * ¿Qué diferencia a *Los desastres de la guerra* de un cuadro de batalla? | enseña víctimas, no héroes => Goya acusa a la guerra misma. | está pintado al óleo => Son grabados. | celebra una victoria => No celebra nada.
@@ -372,6 +373,7 @@ pre: Un dibujo aún parece un árbol, pero ya son casi solo líneas. ¿En qué p
 ! Decir que abstraer es dibujar al azar: es elegir qué se queda.
 > Interpretar un modelo en un estilo dado y justificar los recursos.
 clasifica: ¿Figurativo o abstracto? | Figurativo: Goya, Degas, Kollwitz ; Abstracto: Kandinsky, Mondrian, Gego
+orden: El dibujo cambia de papel | Goya: caprichos y desastres > Degas: el instante > Van Gogh: trazos que son textura > Klee y la Bauhaus: dibujar para pensar > Dibujo expandido: fuera del papel
 escribe: Haz tres pasos para llevar un árbol hacia la abstracción y explica cada uno. | Primero, dibujo del natural ; Segundo, simplificas en líneas y formas principales ; Tercero, queda un ritmo que ya no parece un árbol ; Citas a Mondrian o a Klee
 * Una escultura está hecha solo con líneas de alambre en el aire. ¿Cómo se llama ese dibujo? | expandido => Ha salido del papel. | preparatorio => Serviría para otra obra. | académico => Seguiría las normas de la escuela.
 * Mondrian dibujó el mismo árbol varias veces. ¿Qué fue quitando? | hojas y color => Quedan los ritmos de las ramas. | las ramas => Son lo que conserva. | el papel => Eso lo hará Calder.

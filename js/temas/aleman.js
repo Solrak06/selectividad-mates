@@ -88,7 +88,7 @@ pre: *Den Mann beißt der Hund.* ¿Quién muerde? | El perro => *Der* marca el s
 - ¿**Qué**? *Den Ball*. ^4
 @ casosAleman
 ! Decir *ich habe der Hund*: en acusativo es *den Hund*.
-> Leseverstehen, gramática y redacción.
+> Huecos con artículos y adjetivos. En la redacción, el caso cuenta en cada frase.
 escribe: Escribe «Le doy el balón al niño» y explica cada caso. | *Ich gebe dem Kind den Ball* ; *Ich*: nominativo, sujeto ; *Den Ball*: acusativo, lo que doy ; *Dem Kind*: dativo, a quién
 * *Ich sehe ___ Hund.* (der Hund) | den => Recibe la acción: acusativo. | der => Es el del sujeto. | dem => Es el del dativo.
 * *Die Frau hilft dem Kind.* ¿Quién ayuda? | la mujer => Va en nominativo. | el niño => *Dem* es dativo: recibe la ayuda. | los dos => El verbo está en singular.
@@ -304,7 +304,7 @@ ver: cambia a Ich / b fahre / c morgen / d nach Hamburg => c Morgen / b ¿? / d 
 * *Ich muss heute ___.* | arbeiten => Con modal, infinitivo sin *zu*. | zu arbeiten => Los modales no llevan *zu*. | arbeite => El segundo verbo no se conjuga.
 * *Ich versuche, dich ___.* | anzurufen => El *zu* se mete entre las piezas. | zu anrufen => Con separables va dentro. | anrufen => *Versuchen* pide *zu*.
 ? ¿Qué lugar ocupa el verbo en una oración principal alemana? :: El segundo, empiece como empiece la frase.
-? ¿Con qué preposición va *warten* en alemán? :: Con *auf* y acusativo: *Ich warte auf den Bus*.
+? ¿Qué significa *du musst nicht* en alemán? :: Que no hace falta. «No debes» es *du darfst nicht*.
 ? ¿Lleva *zu* el infinitivo detrás de un modal alemán? :: No: *Ich will schlafen*.
 ? ¿Dónde va *zu* en un verbo alemán separable? :: Entre el prefijo y el verbo: *anzurufen*.
 
@@ -330,7 +330,7 @@ escribe: Escribe una frase con *warten auf*, *sich freuen auf*, *denken an* y *s
 * *Ich denke oft ___ dich.* | an => *Denken an* y acusativo. | auf => Es de *warten*. | von => Es de *träumen*.
 * *Er wäscht ___.* | sich => Tercera persona, siempre *sich*. | ihn => Sería lavar a otro. | mich => Es de *ich*.
 * *Wir freuen uns ___ die Ferien.* Todavía no han llegado. | auf => Ilusión por lo que viene. | über => Alegría por lo que ya ha pasado. | an => No va con *freuen*.
-? ¿Qué significa *du musst nicht* en alemán? :: Que no hace falta. «No debes» es *du darfst nicht*.
+? ¿Con qué preposición va *warten* en alemán? :: Con *auf* y acusativo: *Ich warte auf den Bus*.
 ? ¿Con qué preposición va *träumen* en alemán? :: Con *von* y dativo: *Ich träume von dir*.
 ? ¿Cómo se dice «me lavo las manos» en alemán? :: *Ich wasche mir die Hände*: el pronombre va en dativo.
 ? ¿Con qué preposición va *denken* en alemán? :: Con *an* y acusativo: *Ich denke an dich*.
@@ -360,7 +360,7 @@ pre: *Ich bleibe hier, weil ich ___.* ¿Qué orden va? | *keine Zeit habe* => Co
 - Con *wo, wann, warum*: se conserva la palabra. ^3
 - Y el verbo, siempre **al final**. ^3
 ! Dejar el verbo en segunda posición después de *weil*.
-> Transformaciones y huecos: preposición del verbo, *zu*, reflexivo y pregunta indirecta.
+> Unir dos frases con el conector que te dan, o pasar una pregunta directa a indirecta: vigila dónde cae el verbo.
 clasifica: ¿Dónde va el verbo? | Segundo, sin cambios: denn, aber, und ; Justo detrás: deshalb, trotzdem, außerdem ; Al final: weil, dass, obwohl
 escribe: Une *Ich bleibe zu Hause* y *Es regnet* con *denn*, *deshalb* y *weil*. | *Ich bleibe zu Hause, denn es regnet* ; *Es regnet, deshalb bleibe ich zu Hause* ; *Ich bleibe zu Hause, weil es regnet* ; Con *denn* no cambia el orden, con *deshalb* se invierte y con *weil* el verbo va al final
 * *Er kommt nicht, weil er krank ___.* | ist => Con *weil*, el verbo va al final. | sein => Hay que conjugarlo. | es => Eso es un pronombre.
@@ -368,7 +368,7 @@ escribe: Une *Ich bleibe zu Hause* y *Es regnet* con *denn*, *deshalb* y *weil*.
 * *Ich bleibe zu Hause, denn ich ___ krank.* | bin => Con *denn*, orden normal. | krank bin => Eso es con *weil*. | sein => Falta conjugar.
 * *Ich weiß nicht, wann er ___.* | kommt => El verbo cierra la frase. | kommt er => Ya no es una pregunta directa. | kommen => Hay que conjugarlo.
 ? ¿Dónde va el verbo tras «dass» en alemán? :: Al final: *Ich weiß, dass er morgen kommt*.
-? Wie schließt man einen formellen Brief? :: *Mit freundlichen Grüßen*.
+? ¿Qué conectores alemanes dejan el verbo en segundo lugar, sin cambiar nada? :: *Denn*, *aber*, *und* y *oder*.
 ? ¿Dónde va el verbo detrás de *deshalb*? :: Justo después: *Deshalb bleibe ich zu Hause*.
 ? ¿Con qué palabra empieza en alemán una pregunta indirecta de sí o no? :: Con *ob*, y el verbo al final.
 guia: Cuéntalo tú: *« Wann beginnt der Film? »* → *Sie fragt, …*
@@ -395,7 +395,6 @@ pre: «Cuando cumplí diez años me dieron un perro». ¿Con qué empieza en ale
 - Pero dentro de su frase es *a quien ayudo*: *helfen* pide **dativo**. ^2
 - *Der Mann, **dem** ich helfe*. Y el verbo, al final. ^4
 ! Usar *wenn* para algo que pasó una sola vez: es *als*.
-> Redacción de opinión o carta. Revisa caso, verbo y mayúsculas.
 > Unir dos frases con *um… zu*, *als* o un relativo.
 clasifica: ¿Als o wenn? | als: el día que nací, cuando tenía seis años ; wenn: cada vez que llueve, cuando tenga tiempo
 escribe: Escribe tres frases con *um… zu*, *als* y un pronombre relativo. | *Ich lerne, um die Prüfung zu bestehen*: mismo sujeto; si cambia, *damit* ; *Als ich klein war*: una vez en el pasado; *wenn*: varias veces o futuro ; *Der Mann, den ich sehe*: género del antecedente y caso de su función ; Verbo al final y coma delante
@@ -444,7 +443,7 @@ escribe: Forma la familia de *fahren* y el contrario de *glücklich*, *möglich*
 ? ¿Qué diferencia hay entre *lernen* y *studieren*? :: *Lernen* es aprender o preparar un examen; *studieren*, hacer una carrera.
 ? ¿Qué añade el sufijo alemán *-los*? :: «Sin»: *arbeitslos*, sin trabajo.
 ? ¿Qué añade el sufijo alemán *-bar*? :: Que se puede hacer: *lesbar*, legible.
-? ¿Qué significa *bekommen* en alemán? :: Recibir. «Convertirse» es *werden*.
+? ¿Qué significa *also* en alemán? :: «Así que». «También» se dice *auch*.
 ? ¿Qué significa *fast* en alemán? :: Casi. «Rápido» es *schnell*.
 ? ¿Qué quiere decir *Ich drücke dir die Daumen*? :: Te deseo suerte: es el «cruzo los dedos» alemán.
 guia: En el texto pone *« ein **arbeitsloser** Mann »*. Descífralo por piezas.
@@ -554,7 +553,7 @@ escribe: Escribe un correo a una escuela de idiomas para pedir información y co
 * ¿Qué frase está bien escrita? | Ich glaube, dass er kommt. => Coma, *dass* y verbo al final. | Ich glaube, das er kommt. => *Das* es artículo. | Ich glaube dass er kommt. => Falta la coma.
 * *Heutzutage ___ viele Leute ein Handy.* | haben => El verbo, segundo. | viele haben => Quedaría tercero. | gehabt => No está conjugado.
 * ¿Qué frase está bien escrita? | Das Haus ist groß. => El nombre, con mayúscula. | Das haus ist groß. => *Haus* es un nombre. | Das Haus ist Groß. => El adjetivo va en minúscula.
-? ¿Qué palabras alemanas se escriben siempre con mayúscula inicial? :: Todos los nombres: *die Schule*, *das Haus*.
+? ¿Con qué palabra alemana empiezas el resumen final de un texto? :: *Zusammenfassend*, en resumen.
 ? ¿Qué signo va delante de *weil* y *dass* en alemán? :: Una coma, obligatoria.
 ? ¿Qué hace el verbo detrás de *Ich bin der Meinung, dass…*? :: Se va al final de la frase.
 ? ¿Qué va justo detrás de *außerdem* en alemán? :: El verbo conjugado: *Außerdem **ist** es teuer*.

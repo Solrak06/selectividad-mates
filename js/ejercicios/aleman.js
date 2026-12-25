@@ -143,7 +143,7 @@ s: A una amiga, *du*: *Liebe Lena, wie geht es dir?*
 s: A una empresa, *Sie*: *Sehr geehrte Damen und Herren*.
 s: No se mezclan en un mismo texto.
 clave: Decide el tratamiento antes de la primera línea.
-caza: Vier Blöcke | El orden es Einleitung, Vorteile, ((Nachteile)), Schluss. *Einerseits* va con ((andererseits)). La conclusión empieza con [[zuerst => zum Schluss => *Zuerst* es primero.]]. *Ich finde, dass Handys nützlich* [[sind nicht => sind => Con *dass* el verbo cierra la frase.]].
+caza: Vier Blöcke | El orden es Einleitung, Vorteile, ((Nachteile)), Schluss. *Einerseits* va con ((andererseits)). La conclusión empieza con [[zuerst => zum Schluss => *Zuerst* es primero.]]. *Ich finde, dass Handys* [[sind nützlich => nützlich sind => Con *dass* el verbo cierra la frase.]].
 
 # korrigieren
 caso: *Gestern ich habe mit mein freund gespielt.*

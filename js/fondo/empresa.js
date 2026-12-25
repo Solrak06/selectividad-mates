@@ -200,7 +200,7 @@ ej: Coste 8 €, rivales a 14, y la gente pagaría hasta 20. Cualquier precio en
 ## De la fábrica a tus manos
 Estrategias de distribución: intensiva, en todas partes, como el agua; selectiva, en algunas tiendas, como los electrodomésticos; exclusiva, en una por zona, como un coche de lujo.
 ej: Naranjas de la huerta a casa por mensajero, canal directo. Las del supermercado pasan por mayorista y tienda.
-## Del taller a tus manos
+## Directo, corto y largo
 Longitud del canal: cuántos intermediarios. Funciones del intermediario: transportar, almacenar, juntar surtido y dar crédito. Quitarlo ahorra su margen, pero alguien tiene que hacer su trabajo.
 ej: Un comercio pequeño que vende por internet compite de golpe con todo el mundo, y paga envíos y devoluciones.
 

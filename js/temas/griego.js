@@ -95,7 +95,7 @@ pre: Un insecto es *efímero*. ¿Qué te dice ἡμέρα? | Que vive un día =>
 - Si el sujeto es **neutro plural**, el verbo va en **singular**. ^2
 - En español hay que pasarlo a plural. ^3
 ! Olvidar que un sujeto neutro plural lleva el verbo en singular.
-parejas: Enunciado y declinación | ἡμέρα, ἡμέρας = primera ; λόγος, λόγου = segunda ; δῶρον, δώρου = segunda, neutro ; φύλαξ, φύλακος = tercera
+parejas: Enunciado y declinación | ἡμέρα, ἡμέρας = primera ; λόγος, λόγου = segunda ; δῶρον, δώρου = segunda, neutro ; κεφαλή, κεφαλῆς = primera, con -η
 escribe: Declina *λόγος* en singular y explica la regla *τὰ ζῷα τρέχει*. | *Λόγος, λόγε, λόγον, λόγου, λόγῳ* ; Es de la segunda declinación, masculino ; Un sujeto neutro plural lleva el verbo en singular ; «Los animales corren»; *ἡμέρα* es de la primera
 * ¿Qué caso es τοῦ λόγου? | Genitivo singular => El artículo τοῦ no deja dudas. | Acusativo singular => Sería τὸν λόγον. | Dativo singular => Sería τῷ λόγῳ, con iota suscrita.
 ver: declina λόγ | ος azul Nominativo | ον verde Acusativo | ου naranja ¿? ^2
@@ -132,7 +132,7 @@ ver: palabra ἐλπίδ-ος | 2 naranja genitivo | 1 verde la raíz ^1
 * El genitivo de σῶμα es σώματος. ¿Cuál es la raíz? | σωματ- => Se quita la terminación -ος. | σωμ- => Faltan dos letras que se ven en el genitivo. | σωματο- => La omicron ya es de la terminación.
 * φύλακας. ¿Qué caso es? | Acusativo plural => La -ας de la tercera es acusativo plural. | Genitivo singular => Sería φύλακος. | Nominativo plural => Sería φύλακες.
 ? ¿Cómo se reconoce un nombre griego de la tercera declinación? :: Por el genitivo singular en -ος: φύλαξ, φύλακος.
-? ¿Qué terminación tiene el genitivo singular de la tercera declinación griega? :: -ος: φύλαξ, φύλακος.
+? En griego, ¿qué letra sale de unir κ, γ o χ con una sigma? :: ξ: φύλαξ, φύλακος, guardián.
 ? En griego, ¿qué letra sale de unir π, β o φ con una sigma? :: ψ: φλέψ, φλεβός, vena.
 
 # verbo-griego | Presente, pasado y futuro | El verbo
@@ -161,7 +161,7 @@ pre: Ves ἔπαυσε, de παύω. ¿Qué te dicen la ε de delante y la σ? |
 - Aumento, y nada en medio: imperfecto. ^2
 - Aumento y sigma: aoristo. ^4
 ! Buscar en el diccionario una forma con aumento: primero hay que quitárselo.
-clasifica: ¿Qué pista ves? | Solo aumento: ἔλυον, ἔλυες ; Solo sigma: λύσω, λύσεις ; Aumento y sigma: ἔλυσα, ἔλυσαν ; Reduplicación: λέλυκα, λέλυκας
+clasifica: ¿Qué pista ves? | Solo aumento: ἔλυον, ἔλυες ; Solo sigma: λύσω, λύσεις ; Aumento y sigma: ἔλυσα, ἔλυσαν
 escribe: Analiza *λύει*, *ἔλυε*, *λύσει* y *ἔλυσε*. | *Λύει*: presente, «desata» ; *Ἔλυε*: imperfecto, con aumento; «desataba» ; *Λύσει*: futuro, con sigma; «desatará» ; *Ἔλυσε*: aoristo, con aumento y sigma; «desató»
 * ¿Qué significa λύσομεν? | desataremos => Sigma sin aumento, y -ομεν. | desatamos => Sería λύομεν, sin sigma. | desatábamos => Sería ἐλύομεν, con aumento.
 ver: palabra λύ-σ-ομεν | parte | 1 ambar desatar | 3 azul nosotros | 2 verde sigma ^3
@@ -205,6 +205,7 @@ pre: ¿Cuál es el futuro de γράφω? | γράψω => φ y σ se juntan en ψ
 - No hay truco: son muy frecuentes y se aprenden.
 ! Confundir imperfecto y aoristo: el imperfecto dura; el aoristo es un hecho entero.
 orden: Identificar una forma verbal | Mira si hay aumento o reduplicación > Busca una sigma o una kappa > Lee la persona al final > Quita todo y busca el presente
+clasifica: ¿Qué tiempo es? | Imperfecto: ἔλυον, ἐλάμβανον ; Aoristo: ἔλυσα, ἔλαβον ; Perfecto: λέλυκα, τέθνηκα
 escribe: Compara *λέλυκα*, *ἔλυσα* y *ἔλαβον*. | *Λέλυκα*: perfecto, con reduplicación y kappa ; Dice el resultado que dura: «he desatado, y está desatado» ; *Ἔλυσα*: aoristo con sigma; un hecho puntual ; *Ἔλαβον*: aoristo segundo de *λαμβάνω*, cambia la raíz y lleva finales de imperfecto
 * τέθνηκε viene de θνῄσκω, morir. ¿Qué tiempo es? | Perfecto => Repite la primera letra y lleva κ: ha muerto. | Aoristo => Tendría aumento. | Imperfecto => Tendría aumento.
 ver: palabra τέ-θνη-κ-ε | parte | 2 ambar morir | 1 lila ¿? & 3 naranja kappa ^2
@@ -288,7 +289,7 @@ idea: Las partículas te dicen cómo sigue la frase y los participios, qué pasa
 - Los **artículos** atan las palabras de dos en dos. ^1
 - Pregunta de quién depende cada **participio**. ^2
 - Traduce por grupos, y ordena al final. ^4
-## Tres palabras en Delfos
+## Dos palabras en Delfos
 % version γνῶθι σεαυτόν | 1 rojo imperativo: conoce | 2 verde directo: a ti mismo | = 1 2
 - Estaba escrito a la entrada del templo de Apolo.
 - γνῶθι, *conoce*: un imperativo. ^1
@@ -343,7 +344,7 @@ ver: palabra ὁ -γράφ-ων | parte | 2 ambar escribir | 3 verde participio 
 * En un genitivo absoluto con participio de aoristo, ¿cuándo pasó la acción? | Antes que la principal => Se traduce por *después de*. | A la vez que la principal => Eso es con participio de presente. | Después de la principal => Para eso existe el participio de futuro.
 ? ¿Qué es un genitivo absoluto en griego? :: Un nombre y un participio en genitivo que no dependen de la oración principal: «mientras los enemigos huían».
 ? ¿Cómo se reconoce un infinitivo de presente activo griego? :: Acaba en -ειν: λέγειν, γράφειν.
-? ¿Con qué construcción latina se compara el genitivo absoluto griego? :: Con el ablativo absoluto: funcionan igual, en otro caso.
+? ¿Cómo se traduce un participio griego con artículo, como ὁ φεύγων? :: Como un nombre: el que huye.
 ? ¿Qué es un participio concertado en griego? :: El que va en el mismo caso, género y número que un nombre de la oración y habla de él.
 guia: τοῦ στρατηγοῦ κελεύοντος, οἱ στρατιῶται μάχονται (κελεύω, ordenar; μάχομαι, luchar).
 ver: version τοῦ στρατηγοῦ κελεύοντος, οἱ στρατιῶται μάχονται | 6 rojo verbo: luchan | 4-5 azul sujeto: los soldados & 1-3 lila genitivo absoluto: como el general lo ordena | = 1 4 6 ^0
@@ -403,7 +404,7 @@ pre: Un médico habla de una prueba *endoscópica*. ¿Qué preposición griega o
 - Con genitivo, *con*. ^1
 - Con acusativo, *después de*. ^2
 ! Traducir siempre μέν y δέ con «por un lado… por otro»: casi nunca hace falta.
-parejas: Partículas y nexos | καί = y, también ; γάρ = pues, porque ; ἀλλά = pero ; οὖν = así pues ; εἰ = si ; ὅτι = que
+parejas: ¿Qué quiere decir? | ἐν con dativo = dentro, quieto ; εἰς con acusativo = hacia dentro ; ἐκ con genitivo = desde dentro ; διά con genitivo = a través de ; διά con acusativo = a causa de
 clasifica: ¿Qué caso lleva? | Dativo: ἐν ; Acusativo: εἰς ; Genitivo: ἐκ, ἀπό
 escribe: Explica *μέν… δέ* y los sentidos de *διά* según el caso. | *Μέν… δέ* contrapone dos partes: «por un lado… por otro» ; Muchas veces basta con traducir la segunda por «pero» o «y» ; *Διά* con genitivo: «a través de» ; *Διά* con acusativo: «a causa de»
 * εἰς τὴν οἰκίαν τρέχει. ¿Qué hace? | Corre hacia la casa => εἰς con acusativo: movimiento. | Corre dentro de la casa => Sería ἐν τῇ οἰκίᾳ. | Sale corriendo de casa => Sería ἐκ τῆς οἰκίας.
@@ -477,7 +478,7 @@ pre: *Fósforo* quiere decir «que lleva…». ¿Qué lleva? | Luz => φῶς, �
 - El espíritu áspero da **h**: ἥλιος, *heliocéntrico*.
 ! Definir una palabra empezando por la primera pieza: lo principal suele estar al final.
 > Dar derivados de un étimo o definir un término por sus componentes.
-parejas: Descífralas | Hipodermis = debajo de la piel ; Cardiopatía = enfermedad del corazón ; Bibliófilo = amante de los libros ; Oligarquía = gobierno de unos pocos ; Filántropo = que ama a las personas
+parejas: Descífralas | Cardiopatía = enfermedad del corazón ; Taquicardia = corazón que late deprisa ; Cardiólogo = quien estudia el corazón ; Fotografía = escribir con luz ; Fotosíntesis = juntar piezas con luz
 escribe: Explica con sus raíces *democracia*, *biblioteca* y *cronómetro* y añade una palabra de cada raíz. | *Demos*, pueblo, y *kratos*, poder; aristocracia ; *Biblion*, libro, y *theke*, depósito; discoteca ; *Khronos*, tiempo, y *metron*, medida; termómetro ; Dices cómo cambian las letras: *χ* da c, *φ* da f, *θ* da t
 * Un *polígono* tiene muchos… ¿qué? | ángulos => γωνία es ángulo: *trigonometría*. | colores => Sería *policromo*. | dioses => Sería *politeísta*.
 ver: palabra polí-gono | parte | 1 azul muchos | 2 ambar ángulo ^2
@@ -570,7 +571,7 @@ ver: palabra hiper-mercado | parte | 1 azul por encima | 2 ambar mercado ^1
 * Una *neuralgia* afecta a los nervios. ¿En qué consiste? | En un dolor => -algia es dolor. | En un tumor => Sería -oma. | En una inflamación => Sería -itis: *neuritis*.
 ver: palabra neur-algia | parte | 1 azul nervio | 2 rojo dolor ^2
 * ¿Qué significa *hipoglucemia*? | Poco azúcar en la sangre => hipo-, poco; -emia, sangre. | Mucho azúcar en la sangre => Eso es *hiperglucemia*. | Falta de sangre en el azúcar => Las piezas se leen al revés.
-* ¿Qué tiene en común *anónimo*, *afonía* y *anarquía*? | El prefijo que niega => Sin nombre, sin voz, sin gobierno. | El prefijo que repite => Ese sería *re-*, latino. | El prefijo que alaba => Ese es *eu-*.
+* ¿Qué tienen en común *anónimo*, *afonía* y *anarquía*? | El prefijo que niega => Sin nombre, sin voz, sin gobierno. | El prefijo que repite => Ese sería *re-*, latino. | El prefijo que alaba => Ese es *eu-*.
 * ¿Qué indica *-itis* en *bronquitis*? | Inflamación => De los bronquios. | Dolor => Eso es *-algia*. | Tumor => Eso es *-oma*.
 ? ¿Qué diferencia hay entre los prefijos griegos hiper- e hipo-? :: Hiper- es por encima o exceso; hipo-, por debajo o defecto.
 ? ¿Qué significa el sufijo griego -itis en medicina? :: Inflamación: *otitis*, del oído; *gastritis*, del estómago.
@@ -605,7 +606,7 @@ pre: Aquiles deja de luchar en mitad de la guerra. ¿Por qué? | Por orgullo her
 - El viejo **Príamo** entra de noche a pedirle el cadáver de su hijo. ^3
 - Así acaba. Ni caballo ni caída de Troya: eso se cuenta en otros sitios.
 ! Decir que la *Ilíada* cuenta el final de Troya: acaba con el funeral de Héctor, y la ciudad sigue en pie.
-! Situar en la *Ilíada* el caballo de Troya: el poema acaba antes.
+! Tomar las repeticiones de Homero por descuidos: las fórmulas son la técnica de quien compone sin escribir.
 > Un tema de literatura: rasgos del género, autores, obras y huella posterior.
 parejas: ¿De qué trata? | Ilíada = la cólera de Aquiles en Troya ; Odisea = el regreso de Ulises ; Teogonía = el origen de los dioses ; Anábasis = la retirada de diez mil mercenarios griegos
 clasifica: ¿Qué género? | Épica: Homero, Hesíodo ; Lírica: Safo, Píndaro, Arquíloco ; Historia: Heródoto, Tucídides, Jenofonte ; Oratoria: Lisias, Demóstenes
@@ -616,7 +617,7 @@ ver: cadena [flame] Aquiles se retira > [shield] Muere Patroclo > [swords] Aquil
 * ¿Cuál es el tema de la *Ilíada*? | La cólera de Aquiles => Es la primera palabra del poema. | La caída de Troya => El poema acaba antes. | El rapto de Helena => Es la causa de la guerra, no el tema.
 * ¿Quién pide a Aquiles el cadáver de Héctor? | Príamo, su padre => Entra de noche en el campamento griego. | Patroclo, su primo => Ya ha muerto, y es amigo de Aquiles. | Agamenón, el rey => Es el jefe de los griegos.
 * ¿En qué verso se compone la épica griega? | En hexámetros => Seis pies: marcan el compás del canto. | En endecasílabos => Son de la poesía italiana y española. | En trímetros yámbicos => Son los de las partes habladas del teatro.
-? ¿De qué trata la *Ilíada*? :: De la cólera de Aquiles en el último año de la guerra de Troya. Acaba con el funeral de Héctor.
+? ¿De qué trata la *Ilíada*? :: De la cólera de Aquiles, que deja de luchar en el último año de la guerra de Troya.
 ? ¿Qué es un epíteto en la épica griega? :: Una expresión fija que acompaña a un nombre: «Aquiles, el de los pies ligeros».
 ? ¿Con qué escena termina la *Ilíada*? :: Con el funeral de Héctor, después de que Príamo recupere su cuerpo.
 guia: Te piden comparar la *Ilíada* y la *Odisea*.
@@ -703,7 +704,7 @@ escribe: Compara a Heródoto y Tucídides como historiadores. | Heródoto: guerr
 ver: compara filas: Tema ; Fuentes | [map] Heródoto: guerras contra los persas ; viajes y relatos | [search] Tucídides: guerra del Peloponeso ; testigos y documentos ^1
 * ¿Quién aplica a la historia la búsqueda de causas y desconfía de los relatos? | Tucídides => Vivió la guerra que cuenta. | Heródoto => Recoge también lo que le cuentan. | Esopo => Escribe fábulas.
 * ¿Qué enseña la fábula de la liebre y la tortuga? | Que la constancia gana => La moraleja va al final. | Que el fuerte manda => Esa idea aparece en otras fábulas. | Que no hay que correr => La liebre pierde por confiada, no por correr.
-* ¿Contra quién hablaba Demóstenes en sus discursos más famosos? | Contra Filipo de Macedonia => De ahí *filípica*. | Contra Jerjes de Persia => Vivió siglo y medio antes. | Contra Pericles de Atenas => Había muerto mucho antes.
+* ¿Contra quién hablaba Demóstenes en sus discursos más famosos? | Contra Filipo de Macedonia => De ahí *filípica*. | Contra Jerjes de Persia => Vivió más de un siglo antes. | Contra Pericles de Atenas => Había muerto mucho antes.
 ? ¿Qué diferencia a Heródoto de Tucídides? :: Heródoto recoge viajes y relatos; Tucídides busca causas y contrasta testigos.
 ? ¿Qué cuenta la *Anábasis* de Jenofonte? :: La retirada de diez mil mercenarios griegos desde Mesopotamia hasta el mar Negro.
 ? ¿Qué es una fábula, y qué griego las hizo famosas? :: Un relato breve con animales y moraleja. Esopo.
@@ -887,7 +888,7 @@ idea: Primero, juntos contra Persia. Luego, entre ellos. Al final, un macedonio 
 pre: Atenas pierde a muchísima gente sin que la mate ningún soldado. ¿Qué ocurrió? | Una peste => Estalló con la ciudad encerrada tras sus murallas. | Un terremoto => No es lo que cuenta Tucídides. | Un incendio => Las murallas no ardieron.
 ## Alejandro llega a la India
 % atlas mundo@46,16,20,80 | p pella Pella :: 336 a. C.: rey de Macedonia con veinte años | f pella > 40.2,27.3 azul & f 40.2,27.3 > alejandria azul & p alejandria Alejandría :: Vence a los persas y funda ciudades con su nombre | f alejandria > 32.54,44.42 azul & p 32.54,44.42 Babilonia | f 32.54,44.42 > 34.5,69.2 rojo & f 34.5,69.2 > 31.5,74 rojo & p 31.5,74 el Punyab :: Sus soldados se niegan a seguir | f 31.5,74 > 32.54,44.42 lila :: Muere en Babilonia en 323 a. C., con treinta y dos años
-- En trece años conquista el imperio persa. ^2
+- Reina trece años y conquista el imperio persa. ^2
 - Sus generales se reparten las tierras.
 - El griego se convierte en la lengua común, de Egipto a Asia: época **helenística**. ^4
 ! Confundir las dos guerras: las médicas son contra Persia; la del Peloponeso, entre griegos.
@@ -949,7 +950,7 @@ idea: Votar, competir, ir al teatro y construir con columnas: seguimos usando su
 ## Lo que nos queda
 % red [landmark] Nos dejaron | [vote] La democracia => y la palabra ; [drama] El teatro => tragedia y comedia ; [brain] La filosofía => preguntar por qué ; [trophy] Los Juegos Olímpicos => desde 776 a. C. ; [type] El alfabeto => el abuelo del nuestro
 - Votar, ir al teatro, competir y discutir. ^3
-- Los **Juegos** detenían las guerras por unos días. ^4
+- Durante los **Juegos** había tregua, para que se pudiera viajar a ellos. ^4
 - Su alfabeto fue el primero con **vocales**. ^5
 ! Decir que el alfabeto lo inventaron los griegos: lo tomaron de los fenicios y le añadieron las vocales.
 pre: El alfabeto fenicio solo escribía consonantes. ¿Qué problema arregló el griego? | Leer sin adivinar => Con vocales, cada palabra se lee de una manera. | Escribir más rápido => Hay más letras, no menos. | Dibujar las ideas => Eso son los jeroglíficos.

@@ -72,7 +72,7 @@ Partes de un pliegue que se piden: charnela, la zona de máxima curvatura; flanc
 ej: Una barra de plastilina fría se parte; templada en la mano, se dobla. A las rocas les pasa lo mismo.
 ## Rocas que se rompen: fallas
 Para identificarla en un dibujo, busca el plano de falla y pregúntate qué bloque tiene el plano debajo: ese es el de encima, o techo. Si ha bajado, normal.
-ej: Varias fallas normales seguidas dejan un bloque hundido entre dos altos: una fosa tectónica, como la del Guadalquivir o la del Tajo.
+ej: Varias fallas normales seguidas dejan un bloque hundido entre dos altos: una fosa tectónica, como la del Rin o el valle del Rift africano.
 ## La falla inversa y la de desgarre
 Relaciona esfuerzo y resultado: estirar, falla normal; comprimir, inversa; cizalla, desgarre. Una inversa muy tumbada, que arrastra kilómetros de roca, es un cabalgamiento.
 ej: Dobla una regla de plástico: se curva y vuelve. Si te pasas, se parte y vibra. Esa vibración es el terremoto.

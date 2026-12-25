@@ -69,9 +69,9 @@
       { q: 'Conviértela en una onda como la del sonido.', pon: s => { s.t = 'tra'; }, ok: s => s.t === 'lon', si: 'En el sonido el aire vibra en la misma dirección en que avanza la onda: se aprieta y se separa. Es longitudinal.', p: 'El aire no sube y baja: va y viene.' }],
   });
 
-  const MTL = { 2.28: 'Sodio', 2.14: 'Cesio', 4.31: 'Cinc', 4.65: 'Cobre' }, foto = s => 1239.84 / s.l - s.w, luz = l => l < 380 ? '#a78bfa' : `hsl(${l < 440 ? 270 : l < 490 ? 220 : l < 570 ? 135 : l < 590 ? 50 : l < 620 ? 30 : 5} 80% 50%)`;
+  const MTL = { 2.28: 'Sodio', 2.14: 'Cesio', 4.31: 'Zinc', 4.65: 'Cobre' }, foto = s => 1239.84 / s.l - s.w, luz = l => l < 380 ? '#a78bfa' : `hsl(${l < 440 ? 270 : l < 490 ? 220 : l < 570 ? 135 : l < 590 ? 50 : l < 620 ? 30 : 5} 80% 50%)`;
   L.fotones = el => banco(el, {
-    t: 'Arranca electrones con luz', s: { w: 2.28, l: 650, i: 3, t: 0 }, seco: ['t', 'w', 'i'], alto: W => W < 480 ? 290 : 390, m: [{ r: 'l', t: 'Longitud de onda de la luz', min: 200, max: 700, p: 10, f: v => `${v} nm${v < 380 ? ', ultravioleta' : ''}` }, { r: 'i', t: 'Cantidad de luz', min: 1, max: 10 }, { o: 'w', t: 'Metal', v: [[2.28, 'Sodio'], [4.31, 'Cinc'], [4.65, 'Cobre']] }],
+    t: 'Arranca electrones con luz', s: { w: 2.28, l: 650, i: 3, t: 0 }, seco: ['t', 'w', 'i'], alto: W => W < 480 ? 290 : 390, m: [{ r: 'l', t: 'Longitud de onda de la luz', min: 200, max: 700, p: 10, f: v => `${v} nm${v < 380 ? ', ultravioleta' : ''}` }, { r: 'i', t: 'Cantidad de luz', min: 1, max: 10 }, { o: 'w', t: 'Metal', v: [[2.28, 'Sodio'], [4.31, 'Zinc'], [4.65, 'Cobre']] }],
     cada: (dt, s) => { s.t += dt * .55; },
     pinta: (v, W, H, s) => { const m = H - 74, K = foto(s), col = luz(s.l); let o = re(0, m, W, 90, 0, C.t2) + tx(16, m + 40, MTL[s.w], { a: 'i', f: 20, b: 800, c: C.ca });
       for (let i = 0; i < s.i; i++) { const q = (s.t + azar(i + 1) + i * .37) % 1, x = W * (.24 + .6 * ((i * .381 + .1) % 1)); if (q < .55 || K <= 0) { const z = Math.min(1, q / .55), X = x - 110 * (1 - z), Y = m * z, per = s.l / 26; let d = ''; for (let j = 0; j <= 30; j++) { const r = j * 2.2, ox = X - r * .62, oy = Y - r * .78, a = Math.sin(r / per * 2 * Math.PI) * 6; d += (j ? 'L' : 'M') + f1(ox + a * .78) + ',' + f1(oy - a * .62); } if (q < .55) o += via(d, { c: col, g: 4 }); }
@@ -81,7 +81,7 @@
     retos: [
       { q: 'Arranca electrones del sodio.', ok: s => s.w === 2.28 && foto(s) > 0, si: 'Con luz roja no sale ninguno por mucha que eches: cada fotón actúa solo y no trae bastante energía. Fue la explicación de Einstein.', p: 'Subir la cantidad no sirve. Prueba con otra luz.' },
       { q: 'Que salgan muchos más, sin que vayan más rápido.', pon: s => { s.w = 2.28; s.l = 400; s.i = 2; }, ok: s => s.w === 2.28 && s.l === 400 && s.i >= 6, si: 'Más luz son más fotones: arrancan más electrones, pero cada uno recibe lo mismo que antes.', p: 'La velocidad depende de la longitud de onda: no la toques.' },
-      { q: 'Pasa al cinc y consigue que salgan.', pon: s => { s.w = 2.28; s.l = 400; s.i = 4; }, ok: s => s.w === 4.31 && foto(s) > 0, si: 'El cinc sujeta más sus electrones y hace falta luz ultravioleta, por debajo de unos 288 nm. Cada metal tiene su umbral.', p: 'Hace falta más energía por fotón: menos longitud de onda.' }],
+      { q: 'Pasa al zinc y consigue que salgan.', pon: s => { s.w = 2.28; s.l = 400; s.i = 4; }, ok: s => s.w === 4.31 && foto(s) > 0, si: 'El zinc sujeta más sus electrones y hace falta luz ultravioleta, por debajo de unos 288 nm. Cada metal tiene su umbral.', p: 'Hace falta más energía por fotón: menos longitud de onda.' }],
   });
 
   const ISO = { C: ['Carbono 14', 5730, 'años'], I: ['Yodo 131', 8, 'días'], Tc: ['Tecnecio 99', 6, 'horas'] }, TURNO = Array.from({ length: 200 }, (_, i) => i).sort((a, b) => azar(a + 3) - azar(b + 3)).reduce((o, x, i) => { o[x] = i; return o; }, []);

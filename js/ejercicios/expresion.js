@@ -126,7 +126,7 @@ r: ¿Es correcto? | Sí: es una cita declarada | No: toda copia es un robo => Re
 s: La obra de Velázquez es de dominio público.
 s: Cambias personas y sentido: hay aportación.
 s: Dices de dónde viene.
-s: Picasso hizo más de cincuenta versiones.
+s: Picasso le dedicó una serie de 58 cuadros.
 clave: La diferencia entre citar y copiar es decirlo.
 caza: Lo tuyo es tuyo | Que pongan tu nombre es un derecho ((moral)). Cobrar por reproducir tu obra es un derecho [[moral => de explotación => Se puede vender.]]. Los derechos morales [[se venden => no se pueden vender => Siguen siendo tuyos siempre.]]. En la memoria se explica ((la idea y el proceso)).
 

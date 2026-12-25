@@ -64,7 +64,7 @@ caso: Dos obras de 1740, con solistas, coro y orquesta. En la primera los cantan
 r: ¿Qué son? | Ópera y oratorio | Oratorio y ópera => El que no se representa es el oratorio. | Zarzuela y ópera => La zarzuela alterna canto y diálogo hablado.
 s: Ópera: teatro cantado, con decorado y trajes.
 s: Oratorio: también cuenta una historia, pero sin representarla.
-s: *El Mesías*, de Haendel, es un oratorio.
+s: *El Mesías*, de Händel, es un oratorio.
 s: La zarzuela es española: partes habladas y partes cantadas.
 clave: ¿Actúan? Ópera. ¿Solo cantan? Oratorio.
 caza: El rey baila | El rey que bailó de Sol fue ((Luis XIV)). Su compositor era [[Bach => Lully => Que murió por la herida de su bastón de marcar el compás.]]. Las cinco posiciones de los pies las fijó ((Beauchamp)). *Orfeo*, de 1607, es de [[Vivaldi => Monteverdi => Una de las primeras óperas.]]. El clavicémbalo [[golpea => pellizca => El piano las golpea con martillos.]] las cuerdas.
@@ -110,7 +110,7 @@ clave: Doce notas iguales: nadie es el jefe.
 caza: Niebla y escándalo | *Preludio a la siesta de un fauno* es de ((Debussy)). *La consagración de la primavera* se estrenó en París en ((1913)) y fue [[un éxito tranquilo => un escándalo => Hubo gritos en la sala.]]. La música es de Stravinsky y la coreografía, de [[Petipa => Nijinsky => Petipa es del siglo XIX.]]. El empresario era ((Diáguilev)). El neoclasicismo [[rechaza => recupera => Stravinsky en *Pulcinella*, por ejemplo.]] formas antiguas.
 
 # ruido-repeticion
-caso: Un pianista se sienta, abre la tapa y no toca nada durante cuatro minutos y medio.
+caso: Un pianista se sienta ante el piano y no toca nada durante cuatro minutos y medio.
 r: ¿Qué se escucha en esa obra? | Los ruidos de la sala | Nada en absoluto => Cage decía que el silencio completo no existe. | Una grabación => No hay ningún altavoz.
 s: Es *4′33″*, de John Cage, de 1952.
 s: Toses, sillas, la lluvia fuera: eso es la obra.

@@ -26,7 +26,7 @@ for m, d in sorted(M.items()):
         for x in sorted(L, key=lambda x: (-x[3], x[4], x[5])):
             u = x[7]; p = 'https://drive.google.com/file/d/' if 'drive.google' in u else u[:u.rfind('/') + 1]
             if U[p] < 2: p = '/'.join(u.split('/')[:3]) + '/'
-            R.append([x[3] % 100 if x[3] else 0, x[4], ix(V, x[5]), ix(T, x[6]), ix(N, x[2]), ix(P, (p, ix(S, x[8]))), u[len(p):]])
+            R.append([(x[3] % 100 or 100) if x[3] else 0, x[4], ix(V, x[5]), ix(T, x[6]), ix(N, x[2]), ix(P, (p, ix(S, x[8]))), u[len(p):]])
         out['c'][cc] = R; tot['oficiales'] += len(R)
     for cc, R in sorted(d['e'].items()):
         out['e'][cc] = {s: ''.join(f'{y % 100:02d}{c}{i}' for y, c, i in sorted(L, reverse=True)) for s, L in sorted(R.items())}; tot['fichas'] += sum(map(len, R.values()))

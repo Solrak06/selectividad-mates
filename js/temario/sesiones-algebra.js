@@ -1,4 +1,4 @@
-/* Sesiones de Matemáticas, Álgebra: lo esencial de cada tema para Míralo, Tócalo, Hazlo y Así cayó. Formato en js/materias.js; los apuntes completos están en algebra.js. */
+/* Sesiones de Matemáticas, Álgebra: lo esencial de cada tema para Míralo, Practica, Ejercicios y Prueba. Formato en js/materias.js; los apuntes completos están en algebra.js. */
 window.SESIONES = window.SESIONES || {};
 window.leerTemas(String.raw`
 # matrices | Matrices
@@ -193,7 +193,7 @@ pre: El determinante de $\begin{pmatrix}4&1\\7&2\end{pmatrix}$ es 1. ¿Cuál es 
 ## Orden 3: adjuntos
 % matriz A = 1 2 0 ; 0 1 1 ; 1 0 2 | menor 1 1 Tapa la fila y la columna | menor 1 2 Aquí el signo cambia | traspone Al final, filas por columnas
 - Para cada casilla, tapa su fila y su columna. El determinante de lo que queda es su **menor**. ^1
-- Pónle el signo del tablero: $+\,-\,+$, $-\,+\,-$, $+\,-\,+$. Ese es el **adjunto**. ^2
+- Ponle el signo del tablero: $+\,-\,+$, $-\,+\,-$, $+\,-\,+$. Ese es el **adjunto**. ^2
 - Con los nueve adjuntos haces otra matriz, la traspones y la divides entre $\det A$. ^3
 = Fórmula: $A^{-1}=\dfrac{1}{\det A}\,(\operatorname{Adj}A)^t$
 ## Comprobar siempre

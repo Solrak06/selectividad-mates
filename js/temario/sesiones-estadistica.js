@@ -69,11 +69,11 @@ idea: Las medias bailan menos que los datos: cuanto mayor es la muestra, más qu
 - Con cuatro veces más datos, la mitad de desviación. ^2
 = Media muestral: $\overline X\sim N\left(\mu,\,\dfrac{\sigma}{\sqrt n}\right)$
 ## Aunque los datos no sean normales
-% arbol ¿Puedo usar la normal con la media? > La población es normal: Sí, con cualquier tamaño ; No lo es, pero $n$ llega a 30: Sí, por el Teorema Central del Límite ; No lo es y $n$ es pequeño: No
+% arbol ¿Puedo usar la normal con la media? > La población es normal: Sí, con cualquier tamaño ; No lo es, pero $n$ llega a 30: Sí, por el teorema central del límite ; No lo es y $n$ es pequeño: No
 - Si la población es normal, la media también lo es. ^1
 - Si no lo es, pero la muestra es grande, la media **acaba siendo casi normal**. ^2
-- Eso dice el Teorema Central del Límite. Suele pedirse $n\geq30$. ^2
-pre: Los sueldos de un país no son normales. ¿Con cuántos datos la media ya se porta casi como una normal? | Con 50 => Pasa de 30. | Con 5 => Son muy pocos. | Con ninguno => El Teorema Central del Límite dice que sí se puede.
+- Eso dice el teorema central del límite. Suele pedirse $n\geq30$. ^2
+pre: Los sueldos de un país no son normales. ¿Con cuántos datos la media ya se porta casi como una normal? | Con 50 => Pasa de 30. | Con 5 => Son muy pocos. | Con ninguno => El teorema central del límite dice que sí se puede.
 ## La misma pregunta, dos respuestas
 % campana 500 4 | menos 492 :: La media de 25 paquetes por debajo de 492 | tip 492
 - ¿Es raro que un paquete pese menos de 492? No: pasa en 1 de cada 3. ^0
@@ -95,7 +95,7 @@ num: $\sigma=15$ y la media muestral tiene desviación 3. ¿De qué tamaño es l
 clasifica: ¿Qué desviación usas? | $\sigma$: una persona al azar, un solo paquete ; $\frac{\sigma}{\sqrt n}$: la media de 40 personas, el peso medio de una caja de 25
 ? ¿Qué distribución sigue la media de una muestra de tamaño $n$? :: $N\left(\mu,\dfrac{\sigma}{\sqrt n}\right)$.
 ? ¿Entre qué se divide $\sigma$ para hallar la desviación de la media muestral? :: Entre la raíz cuadrada del tamaño de la muestra.
-? ¿Qué dice el Teorema Central del Límite? :: Que la media de muestras grandes sigue aproximadamente una normal, aunque la población no lo sea.
+? ¿Qué dice el teorema central del límite? :: Que la media de muestras grandes sigue aproximadamente una normal, aunque la población no lo sea.
 ? ¿Cuántas veces hay que aumentar la muestra para reducir a la mitad la desviación de la media? :: Cuatro veces.
 ! Usar $\sigma$ en lugar de $\frac{\sigma}{\sqrt n}$.
 > Probabilidad sobre la media de una muestra, junto a un intervalo.

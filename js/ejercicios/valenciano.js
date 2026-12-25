@@ -44,7 +44,7 @@ vf: L'última lectura
 
 # llengua-val
 caso: Compares *anglès* i *anglés*, *cafè* i *café*.
-r: Quines són les formes valencianes? | anglés, café | anglès, cafè => Són les del català oriental, on la e sona oberta. | anglés, cafè => Totes dues tenen la e tancada en valencià.
+r: Quines són les formes valencianes? | anglés, café | anglès, cafè => Són les del català oriental, on la e sona oberta. | anglés, cafè => Les dos tenen la e tancada en valencià.
 s: En valencià eixa e sona tancada.
 s: Vocal tancada, accent agut: *é*.
 s: Passa igual en *francés*, *depén*, *aprén*.

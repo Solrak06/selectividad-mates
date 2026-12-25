@@ -3,5 +3,6 @@ respaldo-*/
 __pycache__/
 .env*
 *.pdf
+!data/pdf/**/*.pdf
 Thumbs.db
 desktop.ini

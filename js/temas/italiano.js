@@ -86,7 +86,7 @@ pre: *Ho camminato* y *sono andato* son de moverse. ¿Qué hay que aprender de *
 - Varios, *-i*. Varias, *-e*. ^3
 - Con *avere* se queda quieto: *Anna ha mangiat**o***.
 ! Usar *avere* con *andare*, *venire* o *partire*.
-> Comprensión de texto, gramática y redacción breve.
+> Completar con el tiempo que toca, o pasar una frase del presente al pasado.
 clasifica: ¿Essere o avere? | Essere: andare, nascere, piacere, alzarsi ; Avere: mangiare, vedere, dormire, camminare
 escribe: Racconta la tua ultima vacanza in 60 parole. | *Passato prossimo* para los hechos: *sono andato/a, ho visto* ; *Imperfetto* para la escena: *faceva caldo* ; Con *essere*, el participio concuerda ; *Prima, poi, alla fine*
 * *Da bambino ___ sempre a calcio.* | giocavo => Una costumbre: imperfetto. | ho giocato => Sería un hecho concreto. | gioco => Es presente.
@@ -133,7 +133,7 @@ ver: balanza [help-circle] Congiuntivo: sebbene ; prima che | [check] Indicativo
 * *Se fossi in te, ___ la verità.* | direi => La otra mitad, en condicional. | dicessi => El congiuntivo va solo con *se*. | dirò => No encaja con *fossi*.
 ? Completa: «Se io ___ (essere) ricco, viaggerei». :: *fossi*: detrás de *se*, congiuntivo imperfetto.
 ? ¿Qué modo pide *penso che* en italiano? :: Congiuntivo: *penso che sia tardi*.
-? ¿Qué modo pide *sebbene*, y cuál *anche se*? :: *Sebbene*, congiuntivo; *anche se*, indicativo.
+? ¿Qué modo pide *prima che* en italiano, y cuál *dopo che*? :: *Prima che*, congiuntivo; *dopo che*, indicativo.
 
 # discorso-indiretto | Adesso, fra poco e il discorso indiretto | I verbi
 idea: Qué está pasando ahora, qué está a punto de pasar y cómo contar lo que otro dijo.
@@ -199,7 +199,7 @@ pre: ¿Qué artículo lleva *studente*? | *lo* => *S* y otra consonante: *lo stu
 ! Escribir *il studente* o *il zaino*: son *lo studente* y *lo zaino*.
 > Uso de la lengua: completar con artículos, posesivos, relativos y comparativos.
 > Completar huecos con el artículo o la preposición articulada.
-parejas: Plurales raros | la mano = le mani ; l'uovo = le uova ; il problema = i problemi ; l'uomo = gli uomini
+parejas: Singular y plural | la mano = le mani ; l'uovo = le uova ; lo zaino = gli zaini ; il libro = i libri ; l'amico = gli amici
 escribe: Metti l'articolo e fai il plurale: *studente, zaino, amica, libro*. Poi scrivi «voy a la escuela». | *Lo studente, gli studenti; lo zaino, gli zaini* ; *L'amica, le amiche; il libro, i libri* ; *Vado a scuola*, sin artículo ; *Mia madre*, sin artículo; *la mia casa*, con artículo
 * *Il libro è ___ zaino.* (in + lo) | nello => *In* y *lo* se sueldan. | in lo => Hay que juntarlos. | nel => Es con *il*.
 * *___ amici di Luca sono simpatici.* | Gli => Plural delante de vocal. | I => Va delante de consonante normal. | Le => Es femenino.
@@ -319,7 +319,7 @@ ver: compara filas: Cuántos ; Ejemplo | [circle] c'è: uno solo ; c'è un probl
 ? Al passivo: «Tutti leggono il giornale». :: *Il giornale è letto da tutti*, o *viene letto da tutti*.
 ? ¿Qué significa «va fatto» en italiano? :: Hay que hacerlo: *andare* con participio indica obligación.
 ? Come si dice «sin embargo» in italiano? :: *Tuttavia* o *però*.
-? ¿Qué modo lleva «sebbene» en italiano? :: Congiuntivo: *sebbene sia tardi*.
+? ¿Cómo se dice «es más alto que su hermano» en italiano? :: *È più alto di suo fratello*: al comparar dos personas o cosas, *di*.
 ? ¿Cómo se dice en italiano «me gustan los libros»? :: *Mi piacciono i libri.*
 ? ¿Cuándo se usa *c'è* y cuándo *ci sono*? :: *C'è*, con uno; *ci sono*, con varios.
 ? ¿Cuándo se usa *più che* en vez de *più di*? :: Cuando se comparan dos cosas del mismo tipo: dos adjetivos, dos verbos: *più simpatico che bello*.

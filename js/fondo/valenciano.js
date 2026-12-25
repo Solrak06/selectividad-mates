@@ -192,7 +192,7 @@ La Renaixença valenciana (Teodor Llorente, Constantí Llombart) torna a escriur
 ej: Entre *Tirant lo Blanc* (1490) i *Nosaltres, els valencians* (1962) hi ha quasi cinc segles.
 ## El segle d'or
 València va ser al segle XV una de les ciutats més riques de la Mediterrània, i la literatura ho reflectix. March parla d'un jo que patix i dubta; Martorell escriu una novel·la amb humor i detalls reals que Cervantes va elogiar en el *Quixot*.
-Isabel de Villena escriu una *Vita Christi* per a les monges del seu convent, en la qual les dones tenen veu pròpia. Jaume Roig, en *Spill*, representa el contrari: la sàtira misògina.
+Isabel de Villena escriu una *Vita Christi* per a les monges del seu convent, en la qual les dones tenen veu pròpia. Jaume Roig, en *L'espill*, representa el contrari: la sàtira misògina.
 ej: March firma dins del poema: «jo só aquest que em dic Ausiàs March». El *jo* del poeta passa a primer pla, i això era nou.
 ## Veus de la postguerra i la democràcia
 La postguerra va deixar la literatura en valencià quasi sense públic, i alguns autors van escriure en les dos llengües, com Maria Beneyto. La seua poesia parla de les dones i dels qui no tenen veu.

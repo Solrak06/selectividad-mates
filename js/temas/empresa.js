@@ -68,8 +68,8 @@ guia: Tres amigas montan una app con 5000 € y no quieren arriesgar su casa.
 ver: dib 100 56 | fig a 14 20 18 azul mujer & fig b 26 20 18 rosa mujer & fig c 38 20 18 verde mujer & ico d 62 20 8 ambar coins 5000 € & ico e 84 20 8 cian smartphone la app | fig f 14 46 12 naranja casa & fig g 26 46 12 naranja casa & fig h 38 46 12 naranja casa & fig i 26 34 12 verde escudo | ico j 62 46 6 lila users & ico k 84 46 6 lima wifi & t 73 38 cerca | flecha 50 50 50 8 verde ^0
 paso: ¿Qué forma jurídica les conviene? | Sociedad limitada => Responden solo con lo aportado. | Sociedad anónima => Pide 60 000 €. | Sociedad colectiva => Responderían con su patrimonio.
 paso: ¿Qué factor pesa más para elegir dónde instalarse? | Encontrar personal formado => En lo digital, el almacén importa poco. | Estar junto a la materia prima => No usan. | Ahorrar en transporte pesado => No envían nada.
-paso: ¿Cómo se llama crecer con sus propias inversiones? | Interno => Sin comprar a nadie. | Por fusión => Es unirse con otra. | Por absorción => Es comprar otra.
-fin: S. L., con talento cerca y crecimiento propio.
+paso: ¿Qué capital mínimo pide la ley para esa sociedad? | 1 € => Desde 2022. Con 5000 € pasan además de los 3000 en los que acaban las obligaciones extra. | 3000 € => Era el mínimo hasta 2022. | 60 000 € => Es el de la sociedad anónima.
+fin: S. L. con 5000 € de capital, instalada donde haya gente formada.
 
 # entorno-innovacion | Entorno, innovación y responsabilidad | La empresa y cómo crece
 idea: Lo de fuera no lo eliges. Lo que haces con ello, sí.
@@ -445,6 +445,7 @@ pre: Un puesto alcanza el umbral en 80 bocadillos. Hoy ha vendido 100. ¿De cuá
 - Reparte los costes fijos entre ese margen. ^2
 - 1500 mochilas. ^3
 = Umbral de rentabilidad: $Q^*=\dfrac{CF}{P-CV_u}$
+ej: Costes fijos de 12 000 €, coste variable de 5 € y precio de 8 €. ¿Cuántas unidades hay que vender para no perder? || $Q^*=\dfrac{12000}{8-5}=4000$ unidades.
 ! Restar los costes fijos del precio: el margen es precio menos coste variable.
 > Calcular el umbral y dibujarlo, señalando pérdidas y beneficios.
 clasifica: ¿Fijo o variable? | Fijo: alquiler, seguro, sueldo de la gerente ; Variable: materia prima, comisión por venta, embalaje
@@ -476,10 +477,10 @@ idea: Con pocas unidades, que lo haga otro. Con muchas, hazlo tú.
 - Si necesitas muchas, fabrica. ^5
 = Fabricar o comprar: $CF+CV_u\cdot Q=P\cdot Q$
 ## ¿Lo fabrico o lo encargo?
-% tabla Opción ; 1 000 cajas ; 2 000 cajas ; 3 000 cajas / Encargarlas a 8 € ; 8 000 € ; 16 000 € ; 24 000 € / Fabricarlas ; 11 000 € ; 16 000 € ; 21 000 € | col 1 | col 2 | col 3
+% tabla Opción ; 1000 cajas ; 2000 cajas ; 3000 cajas / Encargarlas a 8 € ; 8000 € ; 16 000 € ; 24 000 € / Fabricarlas ; 11 000 € ; 16 000 € ; 21 000 € | col 1 | col 2 | col 3
 - **Externalizar**: encargar a otra empresa algo que podrías hacer tú. ^0
 - Con **pocas** cajas sale mejor encargarlas: te ahorras el coste fijo. ^1
-- Fabricar cuesta 6 000 € fijos y 5 € por caja. En 2 000 da igual. Se calcula igualando: 8q = 6 000 + 5q. ^2
+- Fabricar cuesta 6000 € fijos y 5 € por caja. En 2000 da igual. Se calcula igualando: 8q = 6000 + 5q. ^2
 - Con **muchas**, conviene fabricar. Mira también la calidad y el plazo. ^3
 pre: Fabricar tiene un coste fijo de 6000 €; comprar, ninguno. Vas a necesitar muy pocas piezas. ¿Qué haces? | Comprarlas => El coste fijo se repartiría entre muy pocas. | Fabricarlas => Solo compensa cuando son muchas. | Es lo mismo => Solo coincide en un punto concreto.
 ## Maneras de producir
@@ -509,6 +510,7 @@ idea: Hacer más no es lo mismo que hacerlo mejor.
 - La producción sube un 32 %, pero la **productividad**, un 10 %: de 20 a 22. ^1
 = Productividad del trabajo: $\dfrac{\text{producción}}{\text{horas trabajadas}}$
 = Variación de la productividad: $\dfrac{P_1-P_0}{P_0}\cdot100$
+ej: Tres personas trabajan 40 horas cada una y hacen 480 camisetas. ¿Cuál es la productividad por hora? || $\dfrac{480}{3\cdot40}=4$ camisetas por hora trabajada.
 ## Contar todos los recursos
 % cadena [users] Trabajo => 400 € > [shirt] Materiales => 500 € > [zap] Energía => 100 € > [package] Producción => 1500 € > [calculator] 1500 / 1000 = 1,5
 - La productividad **global** mira todos los factores, no solo las personas. ^0
@@ -523,8 +525,6 @@ pre: La productividad global de una fábrica es 0,9. ¿Qué significa? | Que pie
 - Planifica un cambio pequeño y hazlo. ^1
 - Comprueba con datos. ^2
 - Corrige y vuelve a empezar. Es el ciclo de **Deming**. ^3
-ej: Costes fijos de 12 000 €, coste variable de 5 € y precio de 8 €. ¿Cuántas unidades hay que vender para no perder? || $Q^*=\dfrac{12000}{8-5}=4000$ unidades.
-ej: Una tienda vende 10 000 unidades al año; cada pedido cuesta 50 € y guardar una unidad, 4 € al año. ¿Cuánto pide cada vez? || $Q=\sqrt{\dfrac{2\cdot50\cdot10\,000}{4}}=500$ unidades: 20 pedidos al año.
 ! Confundir producción con productividad.
 > Calcular la productividad de dos años y decir cuánto ha variado.
 orden: El ciclo de Deming | planificar > hacer > comprobar > actuar
@@ -547,6 +547,7 @@ idea: Pedir mucho llena el almacén; pedir poco gasta en portes. Y lo que queda 
 - Pide a menudo y se disparan los **pedidos**. ^1
 - El mejor punto está donde las dos barras se igualan: 500 unidades cada vez. Es el **modelo de Wilson**. ^2
 = Lote económico (Wilson): $Q=\sqrt{\dfrac{2\,D\,S}{H}}$, con $D$ demanda, $S$ coste por pedido y $H$ coste de almacenar una unidad
+ej: Una papelería vende 3600 cajas al año; cada pedido cuesta 8 € y guardar una caja, 1 € al año. ¿Cuántas pide cada vez? || $Q=\sqrt{\dfrac{2\cdot3600\cdot8}{1}}=240$ cajas: 15 pedidos al año.
 ## Dos cajas iguales, dos precios
 % dib 100 56 | caja 19 19 22 14 azul & t 19 19 100 a 2 € & t 19 33 enero | caja 51 19 22 14 verde & t 51 19 100 a 3 € & t 51 33 marzo | fig 84 22 24 rojo persona & flecha 66 20 76 20 tinta & t 84 42 vende 150 & t 50 52 ¿cuánto te han costado?
 - Compras 100 unidades a 2 € y otras 100 a 3 €. ^1
@@ -566,7 +567,7 @@ pre: Los precios suben y usas FIFO. ¿Qué queda en el almacén al final? | Lo m
 - 200 + 300 = 500 €. Entre 200 unidades: **2,5 €** cada una. ^2
 - Lo vendido: 150 × 2,5 = **375 €**. Lo que queda: 50 × 2,5 = **125 €**. ^3
 ! Calcular el PMP como media simple de los precios: hay que contar las unidades de cada compra.
-> Calcular existencias por FIFO y PMP, el periodo medio de maduración o el resultado del ejercicio, e interpretarlo.
+> Calcular el lote económico o valorar las existencias por FIFO y PMP, e interpretar el resultado.
 escribe: Hay 100 unidades a 10 € y compras 200 a 13 €. Vendes 150. Valora la salida y lo que queda por FIFO y por PMP. | FIFO, salida: $100\cdot10+50\cdot13=1650$ € ; Queda: $150\cdot13=1950$ € ; PMP: $\frac{1000+2600}{300}=12$ € ; Salida $150\cdot12=1800$ €, y queda lo mismo
 * Una empresa pide mercancía 100 veces al año en vez de 20. ¿Qué coste baja? | El de almacenar => Guarda menos cada vez. | El de hacer pedidos => Al contrario: paga más envíos. | El de comprar la mercancía => Compra lo mismo en total.
 num: Compras 10 a 4 € y 30 a 6 €. ¿Cuál es el precio medio ponderado? | 5,5 | € => (40 + 180) : 40 = 5,5.
@@ -648,7 +649,7 @@ idea: Producto, precio, distribución y promoción. Las cuatro tienen que contar
 - Canal **directo**: de la fábrica a tu casa, por su web. ^3
 - Cada paso acerca el producto y añade coste. ^3
 pre: Una quesería pasa de vender a mayoristas a vender en su web. ¿Qué gana? | Margen y trato directo => Se quita a los intermediarios. | Más puntos de venta => Los pierde: ahora solo tiene la web. | Menos trabajo => Ahora prepara y envía ella.
-## Del taller a tus manos
+## Directo, corto y largo
 % dib 100 56 | ico fa 22 9 4.6 gris factory & fig pa 93 9 12 azul persona & linea 27 9 88 9 gris & bola ca 28 9 1.8 rojo & mueve ca 87 9 & t 8 9 directo :: Sin nadie en medio: todo el margen es tuyo, y el reparto también | ico fb 22 27 4.6 gris factory & fig pb 93 27 12 azul persona & ico sb0 58 27 4.6 ambar store & linea 27 27 88 27 gris & bola cb 28 27 1.8 rojo & mueve cb 87 27 & t 8 27 corto :: La tienda lo enseña y cobra su parte | ico fc 22 45 4.6 gris factory & fig pc 93 45 12 azul persona & ico sc0 45 45 4.6 naranja warehouse & ico sc1 68 45 4.6 ambar store & linea 27 45 88 45 gris & bola cc 28 45 1.8 rojo & mueve cc 87 45 & t 8 45 largo :: Con un mayorista llega a todas partes, a un precio más alto
 - **Canal de distribución**: el camino del producto hasta quien lo compra. ^0
 - **Vender por internet** es un canal directo: abierto a todas horas y sin alquiler de tienda. A cambio hay envíos, devoluciones y más competencia. ^0
@@ -737,7 +738,7 @@ escribe: Explica las funciones de la dirección y los estilos de mando. | Planif
 guia: Una jefa fija los turnos sin preguntar y el equipo protesta.
 ver: compara filas: Quién decide ; La información | [megaphone] Ahora: solo ella ; baja | [messages-square] Después: con el equipo ; sube y baja ^1
 paso: ¿Qué estilo usa? | autoritario => Decide sola. | participativo => No ha preguntado. | liberal => Sí controla.
-paso: ¿Qué comunicación falta? | la ascendente => Nadie puede proponer nada. | la descendente => Ya da órdenes. | la externa => Es con clientes.
+paso: ¿Qué estilo le convendría para que el equipo opine? | participativo => Pregunta antes de decidir. | liberal => Dejaría los turnos sin organizar. | más autoritario => Es lo que ya provoca la protesta.
 paso: ¿Qué ganaría cambiando? | compromiso => La gente cumple mejor lo que ha ayudado a decidir. | rapidez => Será más lento. | menos sueldos => No depende de eso.
 fin: Estilo, consecuencia y propuesta: así se razona un caso.
 
@@ -1101,7 +1102,7 @@ idea: Desde que pagas hasta que cobras, el dinero está fuera. Cuenta los días.
 ! Sumar los días de pago a proveedores: se restan, porque son días que te prestan.
 pre: Tu periodo económico es de 70 días y logras pagar a los 60 en vez de a los 40. ¿Cuántos días financias? | 10 => 70 menos 60. | 30 => Eso era pagando a los 40. | 130 => Los días de pago se restan, no se suman.
 > Calcular los dos periodos de maduración y proponer cómo acortarlos.
-parejas: ¿Qué mide? | FIFO = coste según el orden de entrada ; PMP = coste medio de las compras ; periodo económico = días hasta cobrar ; periodo financiero = días que financias tú
+parejas: ¿Qué días cuenta cada etapa? | aprovisionamiento = los que el material espera en el almacén ; fabricación = los que tarda en hacerse ; venta = los que el producto espera comprador ; cobro = los que tarda en pagar el cliente
 escribe: Una empresa tarda 20 días en vender y 40 en cobrar, y paga a los 30. Halla los periodos medios de maduración. | Económico: $20+40=60$ días ; Financiero: $60-30=30$ días ; Son los días que la empresa adelanta el dinero ; Se acorta vendiendo o cobrando antes, o pagando más tarde
 num: Compras, vendes y cobras en 60 días, y pagas a los 45. ¿Cuántos días financias tú? | 15 | días => 60 − 45 = 15.
 * Una tienda cobra al contado y paga a 60 días. ¿Cómo es su maduración financiera? | muy corta o negativa => La financian sus proveedores. | muy larga y costosa => Sería si cobrara tarde. | igual que la económica => Lo sería si pagara al contado.

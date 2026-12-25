@@ -1,10 +1,16 @@
-/* Genera data/figuras.js: la figura que acompaña a cada solución animada.  node herramientas/generar-figuras.mjs
-   Las fórmulas de las funciones están puestas a mano (FN). Los puntos, áreas, asíntotas, vértices, campanas y árboles salen de los pasos de
+/* Genera data/figuras.js: la figura que acompaña a cada solución animada.  node herramientas/generar-figuras.mjs [-v]
+   Las fórmulas de las funciones están puestas a mano: en FN las de data/explicaciones.js y, en data/pau, en una línea del propio problema:
+     %f apartado | trozo ; desde ; hasta  &  trozo … | la otra curva | x0 x1 y0 y1       (el apartado, contado desde 0, desde el que vale)
+     %op x,y expresión en x e y        el óptimo de una región cuando el texto no lo dice con sus coordenadas (la expresión, máxima en él)
+     %area apartado desde hasta valor  un área que el texto cuenta sin escribir su integral de forma que se pueda leer
+    Los puntos, áreas, asíntotas, vértices, campanas y árboles salen de los pasos de
    data/explicaciones.js y solo se dibujan si las cuentas cuadran: si un número no coincide, esa pieza se deja fuera y se avisa. */
 import fs from 'node:fs'; import vm from 'node:vm';
-const w = { console }; w.window = w; vm.createContext(w); for (const f of ['data/explicaciones.js', 'data/mat.js', 'data/cs.js']) vm.runInContext(fs.readFileSync(f, 'utf8'), w);
+const w = { console }; w.window = w; vm.createContext(w); for (const f of ['data/explicaciones.js', 'data/mat.js', 'data/cs.js', 'js/pau.js', ...fs.readdirSync('data/pau').map(x => 'data/pau/' + x)]) vm.runInContext(fs.readFileSync(f, 'utf8'), w);
 const { EXPL: E, DATA } = w, D = {}; for (const s of ['mat', 'cs']) for (const p of DATA[s]) D[s + ':' + p.id] = p;
 
+const FUN = { exp: Math.exp, sin: Math.sin, cos: Math.cos, ln: Math.log, sqrt: Math.sqrt, cbrt: Math.cbrt, abs: Math.abs, pi: Math.PI, e: Math.E };
+const ev = s => { try { return Function(...Object.keys(FUN), 'x', `return (${s})`)(...Object.values(FUN)); } catch { return NaN; } };
 // clave: [[apartado desde el que vale, [[trozo, a, b], …], g, [x0, x1, y0, y1]], …]
 const FN = {
   'mat:3.23.1': [[0, [['1-sin(x)/x', -6, -1e-3], ['x*exp(4-x^2)', 0, 6]], '', [-5, 3, -4, 26]]], 'mat:3.23.2': [[0, [['x+x^2']], '2*x', [-1.6, 1.8, -.8, 3.4]]], 'mat:3.23.3': [[0, [['x^3*exp(-1/x^2)']], '', [-2, 2, -4, 4]]], 'mat:3.23.4': [[0, [['x/(x^2+1)']], '', [-4.5, 4.5, -.8, .8]]],
@@ -30,8 +36,6 @@ const MANO = {
   'cs:23.1.2': { op: ['B', 5, (x, y) => 10 * x + 5 * y] }, 'cs:23.4.2': { op: ['C', 6, (x, y) => x + 1.2 * y] }, 'cs:23.8.2': { op: ['C', 7, (x, y) => x + 2 * y] }, 'cs:24.1.5': { op: ['C', 5, (x, y) => 10 * x + 11 * y] }, 'cs:24.2.5': { op: ['C', 5, (x, y) => 1.5 * x + y] }
 };
 /* ---------- números escritos en LaTeX ---------- */
-const FUN = { exp: Math.exp, sin: Math.sin, cos: Math.cos, ln: Math.log, sqrt: Math.sqrt, cbrt: Math.cbrt, abs: Math.abs, pi: Math.PI, e: Math.E };
-const ev = s => { try { return Function(...Object.keys(FUN), 'x', `return (${s})`)(...Object.values(FUN)); } catch { return NaN; } };
 function num(t) {
   let s = t.replace(/\\left|\\right|\\ |\\,|\\;|\s/g, '').replace(/\\d?frac(\w)(\w)/g, '\\frac{$1}{$2}').replace(/\{,\}/g, '.').replace(/(\d),(\d)/g, '$1.$2').replace(/\\d?t?frac/g, '\\frac'); for (let i = 0; i < 6; i++) s = s.replace(/\\frac\{([^{}]*)\}\{([^{}]*)\}/, '(($1)/($2))').replace(/\\sqrt\{([^{}]*)\}/, 'sqrt($1)').replace(/\^\{([^{}]*)\}/, '**($1)').replace(/\\sqrt(\d)/, 'sqrt($1)');
   s = s.replace(/\\cdot|\\times/g, '*').replace(/\\pi/g, 'pi').replace(/\\ln\(?(\w+)\)?/g, 'ln($1)').replace(/\^(\w)/g, '**$1').replace(/−/g, '-').replace(/(\d|\))(?=\(|pi|sqrt|ln|e\b|e\*)/g, '$1*').replace(/\)(?=\d)/g, ')*'); return /^[\d.+\-*/() a-z]+$/.test(s) && !/[a-z]{2,}/.test(s.replace(/sqrt|ln|pi/g, '')) && !/[xyzabcdfgh]/.test(s.replace(/sqrt|ln|pi|e/g, '')) ? ev(s.replace(/(^|[(+*/-])-(\w[\w.]*)\*\*/g, '$1-1*$2**')) : NaN;
@@ -40,6 +44,11 @@ const js = s => s.replace(/\^/g, '**').replace(/(^|[(+*/])-(\w+|\([^()]*\))\*\*/
 const PAR = '((?:[^(),;{}]|\\{[^{}]*(?:\\{[^{}]*\\}[^{}]*)*\\}|\\([^()]*\\))+)', PT = new RegExp(`(?:\\\\left)?\\(${PAR}[,;]${PAR.replace('((', '((')}(?:\\\\right)?\\)`, 'g'), r4 = x => +x.toFixed(4);
 const integra = (h, a, b, n = 4000) => { let s = 0; const d = (b - a) / n; for (let i = 0; i < n; i++) s += h(a + (i + .5) * d) * d; return s; };
 const lineas = e => { const L = []; if (e.idea) L.push({ h: e.idea, i: -1 }); (e.apartados || []).forEach((a, i) => { (a.pasos || []).forEach(h => L.push({ h, i })); if (a.resultado) L.push({ h: a.resultado, i, r: 1 }); }); return L; };
+for (const a of fs.readdirSync('data/pau')) for (const t of fs.readFileSync('data/pau/' + a, 'utf8').split(/\n# (?=\d)/).slice(1)) for (const id of t.slice(0, t.indexOf('\n')).trim().split(/\s+/)) {
+  const k = `${a.split('-')[0]}:${id}`, F = [...t.matchAll(/^%f (\d) \|(.+)\|(.*)\|(.+)$/gm)]; if (F.length) FN[k] = F.map(([, ap, f, g, v]) => [+ap, f.split('&').map(x => x.split(';').map((y, i) => i ? ev(y.trim()) : y.trim())), g.trim(), v.trim().split(/\s+/).map(Number)]);
+  const o = t.match(/^%op ([\d.-]+),([\d.-]+) (.+)$/m); if (o) MANO[k] = { op: [+o[1], +o[2], Function('x', 'y', `return ${o[3]}`)] };
+  for (const [, ap, a, b, v] of t.matchAll(/^%area (\d) (\S+) (\S+) (\S+)$/gm)) { const L = lineas(E[k]).map((l, n) => ({ ...l, n })).filter(l => l.i === +ap); ((MANO[k + (+ap && FN[k].some(z => z[0] === +ap) ? '/' + ap : '')] ??= {}).area ??= []).push([ev(a), ev(b), (L.find(l => /int_/.test(l.h)) || L[0]).n, ev(v.replace(/\^/g, '**'))]); }
+}
 const Phi = z => { const t = 1 / (1 + .2316419 * Math.abs(z)), d = .3989423 * Math.exp(-z * z / 2), p = d * t * (.3193815 + t * (-.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return z > 0 ? 1 - p : p; };
 const es = (x, d = 4) => String(+x.toFixed(d)).replace('.', ',');
 const OUT = {}, res = { funciones: 0, puntos: 0, areas: 0, asintotas: 0, regiones: 0, campanas: 0, arboles: 0 }, avisos = [];
@@ -62,10 +71,10 @@ function funcion(k, L, [ap, f, g, v]) {
   res.funciones++; res.puntos += pt.length; res.areas += area.length; res.asintotas += as.length; const o = { d: Math.max(0, L.findIndex(l => l.i === ap)), v, f }; if (ap === 0) o.d = 0; if (g) { o.g = g; o.gen = gen; } if (pt.length) o.pt = pt.slice(0, 5); if (as.length) o.as = as; if (area.length) o.area = area; return o;
 }
 function region(k, L) {
-  let mejor = null; L.forEach((l, n) => { if (!/[vV]értice/.test(l.h)) return; const P = []; for (const m of l.h.matchAll(new RegExp(`([A-Z])(?:_\\d)?\\s*(?:\\\\left)?\\(${PAR}[,;]${PAR}(?:\\\\right)?\\)`, 'g'))) { const x = num(m[2]), y = num(m[3]); if (Number.isFinite(x) && Number.isFinite(y) && !P.some(p => p[0] === x && p[1] === y)) P.push([r4(x), r4(y), m[1]]); } if (P.length >= 3 && (!mejor || P.length > mejor.P.length)) mejor = { P, n }; }); if (!mejor) return null; const { P, n } = mejor, cx = P.reduce((a, p) => a + p[0], 0) / P.length, cy = P.reduce((a, p) => a + p[1], 0) / P.length; P.sort((a, b) => Math.atan2(a[1] - cy, a[0] - cx) - Math.atan2(b[1] - cy, b[0] - cx));
+  let mejor = null; L.forEach((l, n) => { if (!/[vV]értice/.test(l.h)) return; const P = [], h = l.h.replace(/\\,/g, ''), puntos = (h.match(/\$\([^()$]*,[^()$]*\)\$/g) || []).length; for (const m of h.matchAll(new RegExp(`(?:([A-Z])(?:_\\d)?\\s*)?(?:\\\\left)?\\(${PAR}[,;]${PAR}(?:\\\\right)?\\)`, 'g'))) { const x = num(m[2]), y = num(m[3]); if (Number.isFinite(x) && Number.isFinite(y) && !P.some(p => p[0] === x && p[1] === y)) P.push([r4(x), r4(y), m[1] || '']); } if (P.length < puntos) { avisos.push(`${k}: no se leen todos los vértices`); return; } if (P.length >= 3 && (!mejor || P.length > mejor.P.length)) mejor = { P, n }; }); if (!mejor) return null; const { P, n } = mejor, cx = P.reduce((a, p) => a + p[0], 0) / P.length, cy = P.reduce((a, p) => a + p[1], 0) / P.length; P.sort((a, b) => Math.atan2(a[1] - cy, a[0] - cx) - Math.atan2(b[1] - cy, b[0] - cx));
   for (let i = 0; i < P.length; i++) { const a = P[i], b = P[(i + 1) % P.length], c = P[(i + 2) % P.length]; if ((b[0] - a[0]) * (c[1] - b[1]) - (b[1] - a[1]) * (c[0] - b[0]) <= 1e-9) { avisos.push(`${k}: la región no sale convexa`); return null; } }
   const o = { k: 'region', d: 0, v: P, en: n }; for (let j = L.length - 1; j > n; j--) if (/m[áa]xim|m[íi]nim/i.test(L[j].h)) { for (const m of L[j].h.matchAll(PT)) { const x = num(m[1]), y = num(m[2]), p = P.find(p => Math.abs(p[0] - x) < 1e-3 && Math.abs(p[1] - y) < 1e-3); if (p) o.op = [p[0], p[1], j]; } if (o.op) break; }
-  const m = !o.op && (MANO[k] || {}).op; if (m) { const p = P.find(p => p[2] === m[0]); if (!p || P.some(q => q !== p && m[2](q[0], q[1]) >= m[2](p[0], p[1])) || !(m[1] > n && L[m[1]])) throw Error(`${k}: ${m[0]} no es el óptimo`); o.op = [p[0], p[1], m[1]]; }
+  const m = !o.op && (MANO[k] || {}).op; if (m) { const xy = typeof m[0] === 'number', p = P.find(p => xy ? p[0] === m[0] && p[1] === m[1] : p[2] === m[0]), en = xy ? L.findIndex((l, j) => j > n && l.r && [m[0], m[1]].every(z => new RegExp(`(^|\\D)${String(z).replace('.', '[.,{}]+')}(\\D|$)`).test(l.h))) : m[1]; if (!p || P.some(q => q !== p && m[2](q[0], q[1]) >= m[2](p[0], p[1])) || !(en > n && L[en])) throw Error(`${k}: ${m[0]} no es el óptimo`); o.op = [p[0], p[1], en]; }
   res.regiones++; return o;
 }
 function campanas(L) {
@@ -77,6 +86,6 @@ function arbol(k, L) {
   for (const y of Object.keys(PR)) { const c = y.startsWith('no ') ? y.slice(3) : 'no ' + y; if (!(c in PR)) PR[c] = [1 - PR[y][0], PR[y][1]]; }
   for (const x of Object.keys(CO)) { const Y = Object.keys(CO[x]).filter(y => PR[y]); if (Y.length < 2 || Math.abs(Y.reduce((a, y) => a + PR[y][0], 0) - 1) > 2e-3) continue; const tot = Y.reduce((a, y) => a + PR[y][0] * CO[x][y][0], 0), txt = L.map(l => l.h).join(' $ '), ok = txt.split(/[$=]|\\approx|\\Rightarrow/).some(t => Math.abs(num(t.replace(/[.,;]\s*$/, '')) - tot) < 6e-4); if (!ok) { avisos.push(`${k}: árbol sin comprobar (total ${r4(tot)})`); continue; } const nx = x.startsWith('no ') ? x.slice(3) : 'no ' + x; res.arboles++; return { k: 'arbol', d: 0, r: Y.map(y => [y, r4(PR[y][0]), PR[y][1], [[x, r4(CO[x][y][0]), CO[x][y][1]], [nx, r4(1 - CO[x][y][0]), CO[x][y][1]]]]) }; } return null;
 }
-for (const k in E) { const p = D[k]; if (!p) continue; const L = lineas(E[k]); let F = []; if (p.b === 'ana') F = (FN[k] || []).map(z => funcion(k, L, z)); else if (p.b === 'alg') { const r = region(k, L); if (r) F = [r]; } else { const a = arbol(k, L), c = campanas(L); if (a) { const ps = a.r.map(z => z[2]), antes = c.filter(x => x.en < Math.min(...ps, ...a.r.map(z => z[3][0][2]))); if (antes.length) a.d = L.findIndex(l => l.i === L[Math.min(...ps)].i); F = [...antes, a, ...c.filter(x => x.en > Math.max(...ps))]; } else F = c;; } if (F.length) OUT[k] = F; }
+for (const k in E) { const p = D[k]; if (!p) continue; const L = lineas(E[k]); let F = []; if (p.b === 'ana' && FN[k]) F = (FN[k] || []).map(z => funcion(k, L, z)); else if (p.b === 'alg' || p.b === 'ana') { const r = region(k, L); if (r) F = [r]; } else { const a = arbol(k, L), c = campanas(L); if (a) { const ps = a.r.map(z => z[2]), antes = c.filter(x => x.en < Math.min(...ps, ...a.r.map(z => z[3][0][2]))); if (antes.length) a.d = L.findIndex(l => l.i === L[Math.min(...ps)].i); F = [...antes, a, ...c.filter(x => x.en > Math.max(...ps))]; } else F = c;; } if (F.length) OUT[k] = F; }
 fs.writeFileSync('data/figuras.js', '/* Figuras de las soluciones animadas. Generado con herramientas/generar-figuras.mjs: no editar a mano. */\nwindow.FIGURAS={\n' + Object.entries(OUT).map(([k, v]) => `${JSON.stringify(k)}:${JSON.stringify(v)}`).join(',\n') + '\n};\n');
 console.log(res, Object.keys(OUT).length + ' problemas con figura'); if (process.argv.includes('-v')) console.log(avisos.join('\n'));

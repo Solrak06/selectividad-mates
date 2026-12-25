@@ -1,6 +1,5 @@
 /* Soluciones animadas. SOL.monta(el, p) pone el reproductor de un problema de mates:
-   - con explicación (EXPL): los pasos se escriben de uno en uno, con su figura si la tiene (FIGURAS), y se puede hacer uno mismo eligiendo el paso que toca;
-   - sin ella: la solución escaneada se descubre renglón a renglón (RENGLONES).
+   los pasos de su explicación (EXPL) se escriben de uno en uno, con su figura si la tiene (FIGURAS), y se puede hacer uno mismo eligiendo el paso que toca.
    FIGURAS se genera con herramientas/generar-figuras.mjs, que comprueba cada número antes de dibujarlo. */
 (function () {
   'use strict';
@@ -14,7 +13,8 @@
   function figura(F) {
     const capa = (en, h) => `<g data-en="${en}" class="no">${h}</g>`; if (F.k === 'arbol') return arbol(F, capa); if (F.k === 'normal') return campana(F, capa); if (F.k === 'region') return region(F, capa);
     const [x0, x1, y0, y1] = F.v, X = x => (x - x0) / (x1 - x0) * W, Y = y => (y1 - y) / (y1 - y0) * H, f = F.f.map(([s, a, b]) => ({ g: M.compile(s), a: a ?? x0, b: b ?? x1 })), g = F.g ? M.compile(F.g) : null;
-    const traza = (fn, a, b, n = 700) => { let d = '', on = false, ant = 0; for (let i = 0; i <= n; i++) { const x = a + (b - a) * i / n, y = fn(x); const ok = Number.isFinite(y) && y > y0 - (y1 - y0) * .6 && y < y1 + (y1 - y0) * .6 && !(on && Math.abs(y - ant) > (y1 - y0) * .9); if (ok) { d += `${on ? 'L' : 'M'}${X(x).toFixed(1)},${Y(y).toFixed(1)}`; } on = ok; ant = y; } return d; };
+    const traza = (fn, a, b, n = 700) => { let d = '', on = false, ant = 0, vale = NaN; const borde = (m, z) => { for (let j = 0; j < 30; j++) { const q = (m + z) / 2; Number.isFinite(fn(q)) ? z = q : m = q; } return `${X(z).toFixed(1)},${Y(fn(z)).toFixed(1)}`; }, h = (b - a) / n; // donde empieza o acaba el dominio se busca el punto justo
+      for (let i = 0; i <= n; i++) { const x = a + (b - a) * i / n, y = fn(x), va = Number.isFinite(y); if (i && va !== vale) { if (va && Math.abs(y) < (y1 - y0) / 4) { d += `M${borde(x - h, x)}`; on = true; ant = y; } else if (!va && on && Math.abs(ant) < (y1 - y0) / 4) d += `L${borde(x, x - h)}`; } vale = va; const ok = Number.isFinite(y) && y > y0 - (y1 - y0) * .6 && y < y1 + (y1 - y0) * .6 && !(on && Math.abs(y - ant) > (y1 - y0) * .9); if (ok) { d += `${on ? 'L' : 'M'}${X(x).toFixed(1)},${Y(y).toFixed(1)}`; } on = ok; ant = y; } return d; };
     const id = 'rc' + Math.random().toString(36).slice(2, 7), evalua = x => { const t = f.find(t => x >= t.a - 1e-9 && x <= t.b + 1e-9) || f[0]; return t.g(x); };
     const paso = r => { const p = 10 ** Math.floor(Math.log10(r / 4)), q = r / 4 / p; return p * (q > 5 ? 10 : q > 2 ? 5 : q > 1 ? 2 : 1); }, px = paso(x1 - x0); let mar = ''; for (let k = Math.ceil(x0 / px); k * px <= x1; k++) if (k) { const s = num(k * px), m = s.length * 5 + 3; mar += `<text class="gr-num" style="paint-order:stroke;stroke:var(--mesa);stroke-width:4px" x="${Math.min(W - m, Math.max(m, X(k * px)))}" y="${Math.min(H - 4, Math.max(16, Y(0) + 20))}">${s}</text>`; }
     const area = (F.area || []).map(([a, b, en]) => { let d = ''; const n = 80; for (let i = 0; i <= n; i++) { const x = a + (b - a) * i / n; d += `${i ? 'L' : 'M'}${X(x).toFixed(1)},${Y(evalua(x)).toFixed(1)}`; } for (let i = n; i >= 0; i--) { const x = a + (b - a) * i / n; d += `L${X(x).toFixed(1)},${Y(g ? g(x) : 0).toFixed(1)}`; } return capa(en, `<path class="gr-area" d="${d}Z"/>`); }).join('');
@@ -41,7 +41,7 @@
   function region(F, capa) { // F.v: vértices en orden; F.op: el óptimo
     const xs = F.v.map(p => p[0]), ys = F.v.map(p => p[1]), mx = Math.max(...xs, 0), my = Math.max(...ys, 0), nx = Math.min(...xs, 0), ny = Math.min(...ys, 0), X = x => 46 + (x - nx) / (mx - nx || 1) * 440, Y = y => 372 - (y - ny) / (my - ny || 1) * 320, cx = xs.reduce((a, b) => a + b, 0) / xs.length, cy = ys.reduce((a, b) => a + b, 0) / ys.length;
     const puestos = [], rot = ([x, y, n]) => { // hacia fuera de la región, sin salirse, sin tapar el vértice y sin pisar otro rótulo
-      const s = `${n} (${num(x)}; ${num(y)})`, w = s.length * 4.6 + 4, a = Math.atan2(Y(y) - Y(cy), X(x) - X(cx)), cabe = q => Math.min(W - w, Math.max(w, q)); let tx = cabe(X(x) + Math.cos(a) * (w + 4)), ty = Y(y) + Math.sin(a) * 28 + 6;
+      const s = `${n} (${num(x)}; ${num(y)})`.trim(), w = s.length * 4.6 + 4, a = Math.atan2(Y(y) - Y(cy), X(x) - X(cx)), cabe = q => Math.min(W - w, Math.max(w, q)); let tx = cabe(X(x) + Math.cos(a) * (w + 4)), ty = Y(y) + Math.sin(a) * 28 + 6;
       if (Math.abs(tx - X(x)) < w + 12 && Math.abs(ty - 6 - Y(y)) < 24) ty = Y(y) + (Math.sin(a) < 0 ? -20 : 34);
       const p = puestos.find(p => Math.abs(p[0] - tx) < p[2] + w + 6 && Math.abs(p[1] - ty) < 20); if (p) { const q = p[0] + (X(x) < p[0] ? -1 : 1) * (p[2] + w + 10); if (cabe(q) === q) tx = q; else ty = p[1] + 24; }
       ty = Math.min(H - 8, Math.max(20, ty)); puestos.push([tx, ty, w]); return `<text class="gr-tx" x="${tx}" y="${ty}">${s}</text>`;
@@ -89,17 +89,7 @@
     $$('[data-mo]', el).forEach(b => { b.onclick = () => { if (b.dataset.mo === modo) return; modo = b.dataset.mo; $$('[data-mo]', el).forEach(x => x.setAttribute('aria-pressed', x === b)); modo === 'ver' ? ver() : yo(); }; }); ver(); return { para: () => R && R.para() };
   }
 
-  /* ---------- solución escaneada, renglón a renglón ---------- */
-  function conRenglones(el, p) {
-    const d = p.s2 || p.s_ || null, id = p.id, B = (window.RENGLONES && RENGLONES[p.s] && RENGLONES[p.s][id]) || [1000], src = `data/img/${p.s}/${id.replace(/\./g, '_')}s.webp`, dim = MATES.dim(p); if (!dim) { el.innerHTML = '<p class="muted">Este problema no tiene solución escaneada.</p>'; return { para() { } }; }
-    const hoja = MATES.hoja(p, 's', 'Solución de Isaac Musat');
-    const guia = GUIAS.steps[GUIAS.classify(p)[0]] || [];
-    el.innerHTML = `${guia.length ? `<details class="mas" ${innerWidth < 620 ? '' : 'open'}><summary>Cómo se aborda este tipo de problema</summary><ol class="stepper">${guia.map(x => `<li>${x}</li>`).join('')}</ol></details>` : ''}<div class="lienzo" style="margin-top:20px;max-width:${Math.round(dim[0] * .9) + 58}px">${RUEDA}${hoja || `<img src="${src}" width="${dim[0]}" height="${dim[1]}" alt="Solución de Isaac Musat" style="width:100%">`}</div><div class="man"></div>`; montar(el);
-    const li = $('.lienzo', el), im = $('img,.hoja', li), rueda = $('.rueda', li), F = hoja ? $$('.ren', li) : null; let k = 0; const base = n => n < 0 ? 0 : F ? F[n].offsetTop + F[n].offsetHeight : B[n] / 1000 * im.clientWidth * dim[1] / dim[0];
-    const pon = n => { k = n; const y = base(n), y0 = base(n - 1); li.style.height = `${y}px`; gira(rueda, (y + y0) / 2 - 22); boca(rueda, n === B.length - 1 ? 'bien' : ''); const r = li.getBoundingClientRect(); if (R.on && r.top + y > innerHeight - 140) scrollBy({ top: r.top + y - innerHeight + 260, behavior: PIEZAS.QUIETO() ? 'auto' : 'smooth' }); };
-    const R = new Repro(B.map((y, i) => ({ n: `renglón ${i + 1}`, g: [{ ms: 1500 + (y - (B[i - 1] || 0)) * 12, voz: '' }] })), { alGolpe: i => pon(i) }); R.controles($('.man', el)); $('.man ol', el).className = 'muchos'; const v = $('.voz', el); if (v) v.remove(); requestAnimationFrame(() => { R.ir(0, !PIEZAS.QUIETO()); }); const re = new ResizeObserver(() => { if (!li.isConnected) return re.disconnect(); li.style.height = `${base(k)}px`; }); re.observe(im); return { para: () => R.para() };
-  }
   let viva = [];
-  async function monta(el, p) { el.classList.add('sol-p'); const e = EXPL[MATES.gk(p)]; await N.cargar(...(e ? ['figuras', 'graficos'] : ['renglones'])); if (!el.isConnected) return; const c = e ? conPasos(el, p, e) : conRenglones(el, p); viva.push(c); }
+  async function monta(el, p) { el.classList.add('sol-p'); const e = EXPL[MATES.gk(p)]; await N.cargar('figuras', 'graficos'); if (el.isConnected) viva.push(conPasos(el, p, e)); }
   window.SOL = { monta, para() { viva.forEach(c => c.para()); viva = []; }, lineas, figura };
 })();

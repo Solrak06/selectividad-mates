@@ -25,15 +25,15 @@ pre: Te quedas sin aire a mitad de frase. ¿Qué te falta? | Apoyo => El aire ti
 - Los límites son aproximados: cada garganta es distinta. ^5
 - La **tesitura** es la zona donde cantas cómodo. La **extensión**, todo lo que alcanzas.
 ! Respirar subiendo los hombros.
-> Análisis de una partitura coral y criterios de interpretación.
+> Definir en una o dos líneas términos de la voz: apoyo, impostación, tesitura o respiración costodiafragmática.
 orden: Del aire a la palabra | El diafragma baja y entra aire > El aire sube por la tráquea > Las cuerdas vocales vibran > El sonido resuena > Lengua y labios articulan
-escribe: Explica cómo se produce la voz y nombra las seis voces. | Pulmones y diafragma empujan el aire ; Las cuerdas vocales vibran en la laringe ; Resuena en faringe, boca y nariz, y se articula ; Soprano, mezzosoprano, contralto, tenor, barítono y bajo
-* ¿Qué parte del cuerpo produce el sonido de la voz? | las cuerdas vocales => Vibran al pasar el aire. | el diafragma => Mueve el aire. | la lengua => Da forma a las palabras.
+escribe: Explica cómo se produce la voz y nombra las seis voces. | El diafragma baja y entra aire; al salir, lo controla con el abdomen ; Las cuerdas vocales vibran en la laringe ; Resuena en faringe, boca y nariz, y se articula ; Soprano, mezzosoprano, contralto, tenor, barítono y bajo
+* ¿Qué parte del cuerpo produce el sonido de la voz? | las cuerdas vocales => Vibran al pasar el aire. | el diafragma => Hace entrar el aire y regula la salida. | la lengua => Da forma a las palabras.
 ver: fonador aire | sube | cuerdas ^1
 * ¿Qué voz canta la parte más grave de un coro mixto? | el bajo => Está por debajo del barítono. | el tenor => Es la masculina aguda. | la contralto => Es la femenina grave.
 * Al respirar para cantar, ¿qué se ensancha? | el abdomen => Y las costillas: el diafragma ha bajado. | los hombros => Si suben, entra poco aire. | el cuello => Se tensa y molesta.
 * Un cantante tiene una voz masculina ni muy aguda ni muy grave. ¿Qué es? | barítono => Está entre tenor y bajo. | tenor => Es la aguda. | contralto => Es femenina.
-? ¿Qué es el empaste de un coro? :: Que las voces suenen como una sola, sin que destaque ninguna.
+? ¿Qué es el apoyo al cantar? :: Controlar la salida del aire desde abajo, para que no se escape de golpe.
 ? ¿Dónde nace el sonido de la voz? :: En las cuerdas vocales, dentro de la laringe, al vibrar con el aire.
 ? ¿Qué es la respiración costodiafragmática? :: La que baja el diafragma y ensancha costillas y abdomen, sin subir los hombros.
 ? ¿Cuáles son las tres voces femeninas, de aguda a grave? :: Soprano, mezzosoprano y contralto.
@@ -74,8 +74,8 @@ escribe: Prepara un calentamiento de seis minutos y tres normas para cuidar la v
 * ¿Qué le va peor a unas cuerdas vocales cansadas? | gritar => Las hace chocar con fuerza. | beber agua => Las mantiene húmedas. | dormir bien => Las recupera.
 * Alguien ha perdido la voz del todo. ¿Cómo se llama eso? | afonía => No sale sonido. | disfonía => Es una voz alterada, pero suena. | melisma => Son muchas notas en una sílaba.
 * En una vocalización de cinco notas, ¿qué cambia en cada repetición? | la altura => Un poco más agudo cada vez. | el idioma => Se usa la misma vocal. | el volumen, hasta gritar => Nunca se fuerza.
-? ¿Qué es la tesitura de una voz? :: La zona de notas en la que canta cómoda.
-? ¿Qué es una disfonía? :: Una alteración de la voz, como la ronquera, por esfuerzo, infección o mal uso.
+? ¿Qué diferencia una disfonía de una afonía? :: La disfonía altera la voz, como la ronquera; la afonía la deja sin sonido.
+? ¿Cuándo conviene ir al médico por una ronquera? :: Cuando dura más de dos semanas.
 ? ¿Por qué hay que beber agua para cantar? :: Porque las cuerdas vocales necesitan estar húmedas para vibrar sin rozarse.
 
 # registros | Tesitura, registros y recursos | La voz
@@ -117,11 +117,12 @@ escribe: Explica la diferencia entre extensión, tesitura y registro. | Extensi�
 ? ¿Qué tesitura tiene un barítono? :: La masculina intermedia, entre el tenor y el bajo.
 ? ¿Qué es un contratenor? :: Un cantante masculino que canta en registro de contralto o soprano con la voz de cabeza.
 ? ¿Qué papel tiene el diafragma al cantar? :: Baja al tomar aire y sube despacio al cantar, lo que permite controlar la salida del aire.
-? ¿Qué es impostar la voz? :: Colocarla en los resonadores para que suene plena, clara y sin esfuerzo.
+? ¿Qué diferencia la voz de pecho de la voz de cabeza? :: La de pecho es grave y se nota vibrar en el pecho; la de cabeza es aguda y ligera.
 ? ¿Qué es el *vocal fry*? :: El registro más grave de la voz, con un sonido de crujido porque las cuerdas vibran muy despacio.
 ? ¿Qué es el vibrato? :: Una oscilación rápida y pequeña de la altura de una nota.
 ? ¿Qué es la *messa di voce*? :: Cantar una nota que empieza suave, crece y vuelve a apagarse sin cambiar de altura.
 ? ¿Qué es el falsete? :: Un registro muy agudo y ligero en el que solo vibra el borde de las cuerdas vocales.
+? ¿Qué es la tesitura de una voz? :: La zona de notas en la que canta cómoda.
 
 # cantar-juntos | Entrar a la vez y mirar a quien dirige | Cantar juntos
 idea: La misma vocal, el mismo ataque y una mano que avisa antes de que suene nada.
@@ -153,9 +154,10 @@ escribe: Explica los gestos de dirección y cómo se empieza y se acaba a la vez
 * Suena mal, pero todas las notas son correctas. ¿Qué revisas primero? | las vocales => Si cada boca abre distinto, no empasta. | la letra => Las palabras no desafinan. | el título => No cambia el sonido.
 * ¿Qué parte de una sílaba dura al cantar? | la vocal => La consonante es un instante. | la consonante => Casi no tiene duración. | el silencio => No suena.
 * En un compás de tres, ¿cuál es el gesto? | abajo, fuera, arriba => El uno siempre cae. | arriba, abajo, arriba => El uno no puede subir. | dentro, dentro, fuera => Falta el golpe hacia abajo.
-? ¿Qué es la percusión corporal? :: Usar palmas, pecho, muslos y pies como instrumentos.
+? ¿Cómo avisa quien dirige un coro de que hay que entrar? :: Con un gesto previo en el que respira con el coro.
 ? ¿Por qué se unifican las vocales en un coro? :: El sonido dura en la vocal: si cada persona la abre distinto, no empasta.
 ? ¿En qué dirección se marca siempre el primer tiempo del compás? :: Hacia abajo.
+? ¿Qué es el empaste de un coro? :: Que las voces suenen como una sola, sin que destaque ninguna.
 
 # montar-una-pieza | Afinar, respirar y montar una pieza | Cantar juntos
 idea: Oír la distancia antes de cantarla y respirar sin que nadie lo note.
@@ -188,7 +190,7 @@ pre: Tu grupo entra el segundo en un canon y te vas con el primero. ¿Qué te fa
 - El matiz llega cuando las notas ya están. ^4
 ! Cantar siempre fuerte para «ayudar».
 > Preparar una pieza y explicar qué decisiones interpretativas se toman.
-clasifica: ¿Dinámica o articulación? | Dinámica: piano, forte, crescendo ; Articulación: ligado, picado
+orden: Montar una pieza | Cada cuerda aprende su línea > Se juntan dos cuerdas > Canta todo el coro > Se trabajan los matices
 escribe: Explica los pasos para montar una pieza coral de cero. | Leer el texto y su sentido ; Aprender ritmo, notas y voces por separado y luego juntas ; Afinar oyendo a los demás, y en los semitonos con cuidado ; Respiración por turnos, dinámica y memoria
 * Un acorde larguísimo no puede cortarse. ¿Qué hace el coro? | respira por turnos => Respiración escalonada. | respira a la vez => Se oiría un hueco. | aguanta sin respirar => Acabaría sin aire.
 ver: voces 72 4 | voz azul Voz 1: sol4:3 _:.5 sol4:8.5 | voz ambar Voz 2: mi4:6 _:.5 mi4:5.5 | voz verde Voz 3: do4:9 _:.5 do4:2.5 ^0
@@ -227,7 +229,7 @@ pre: En un himno, todos cambian de sílaba en el mismo instante. ¿Qué textura 
 ! Decir que un orfeón es un instrumento: es una gran agrupación coral de aficionados.
 > Definir en una o dos líneas términos de técnica vocal y práctica coral, y un test corto (Madrid).
 parejas: ¿Qué grupo es? | capilla musical = cantores de una iglesia o un rey ; orfeón = gran coro de aficionados ; *barbershop* = cuatro voces a capela ; coro mixto = voces de hombre y mujer
-escribe: Explica qué es el empaste y compara un coro mixto, uno de voces iguales y un ochote. | Empaste: ninguna voz sobresale y suena un solo instrumento ; Mixto: voces femeninas y masculinas, SATB ; Voces iguales: solo agudas o solo graves ; Ochote: ocho voces graves; las texturas pueden ser homofónica o contrapuntística
+escribe: Explica qué es el empaste y compara una capilla musical, un orfeón y un cuarteto *barbershop*. | Empaste: ninguna voz sobresale y todas suenan como una ; Capilla: cantores y músicos de una iglesia o de una corte ; Orfeón: gran coro de aficionados, desde el siglo XIX ; Barbershop: cuatro voces a capela con acordes muy juntos
 * Un coro canta y siempre distingues a una soprano por encima. ¿Qué falla? | el empaste => Una voz no se funde. | la letra => No depende del texto. | el compás => Van a la vez.
 * Cuatro personas cantan sin instrumentos, con acordes muy juntos y chaleco a rayas. ¿Qué estilo es? | *barbershop* => Cuarteto a capela de Estados Unidos. | *bel canto* => Es de ópera. | *scat* => Es improvisar con sílabas.
 * ¿Qué nota da un diapasón? | un la => 440 vibraciones por segundo. | un do => No es la de referencia. | un sol => No es la de referencia.
@@ -299,10 +301,11 @@ idea: Una nota por sílaba o doce en la misma. Y cantar hacia abajo cuando el te
 - Dice *cae*… y baja. ^3
 - Es **pintar la palabra**. Los madrigales están llenos.
 pre: En un madrigal, la palabra «suspiro» se corta con un silencio. ¿Qué hace la música? | Pintar la palabra => Suena como quien coge aire. | Marcar el final => La frase sigue. | Dejar descansar => El silencio cuenta algo.
-## Una sílaba, muchas notas
+## Silábico y melisma, seguidos
 % pauta 96 voz sol 4/4 sol4 la4 si4:2 / sol4:.5 la4:.5 si4:.5 do5:.5 si4:.5 la4:.5 sol4 | m 1-3 azul una nota por sílaba & t 1 san & t 2 to & t 3 es | m 4-10 ambar una sílaba para todas & t 4-10 a
-- Canto **silábico**: cada sílaba, una nota. ^1
-- **Melisma**: muchas notas sobre **una** sola sílaba. Es típico del gregoriano y del flamenco. ^2
+- Primero, tres sílabas y tres notas. ^1
+- Después, siete notas para una sola «a»: es un **melisma**. ^2
+- Entre los dos está el canto **neumático**: de dos a cuatro notas por sílaba.
 ## Cantar sin palabras, o con otra voz
 % compara col filas: Qué hace la voz ; De dónde viene | [mic] *Scat*: improvisa sílabas ; jazz | [drum] *Beatbox*: imita la batería ; hip hop | [flame] Voz afillá: ronca y rozada ; flamenco | [sparkles] *Bel canto*: línea limpia y adornos ; ópera italiana
 - **Aria**: la canción de un solista en una ópera, para lucir la voz y contar lo que siente. ^3
@@ -424,6 +427,7 @@ escribe: Compara motete, madrigal, cantata y oratorio. | Motete: religioso, en l
 ? ¿Qué sinfonía incluye un coro con la *Oda a la alegría*? :: La Novena de Beethoven, de 1824.
 ? ¿Qué es un réquiem? :: Una misa de difuntos con música.
 ? ¿Qué hace el recitativo en una cantata o un oratorio? :: Hace avanzar la historia con una voz que casi habla.
+? ¿Qué es la percusión corporal? :: Usar palmas, pecho, muslos y pies como instrumentos.
 guia: Suenan cuatro voces sin instrumentos, en italiano. En «morire», la música se detiene y suena una disonancia.
 ver: cadena [languages] italiano > [volume-x] sin instrumentos > [heart] amor y muerte > [music] pinta la palabra ^0
 paso: ¿Qué clase de texto es? | profano => Italiano y tema amoroso. | religioso => Sería casi siempre latín. | patriótico => Habla de amor, no de un país.
@@ -464,12 +468,12 @@ escribe: Define «textura contrapuntística» y comenta un coro que conozcas. | 
 ? ¿Qué tres piezas tiene una buena definición de un término musical? :: La clase a la que pertenece, el rasgo que lo distingue y un ejemplo.
 ? Define *homofonía*. :: Textura en la que todas las voces cambian de nota a la vez, con el mismo ritmo.
 ? Define *contralto*. :: La voz femenina más grave.
-? Define *a cappella*. :: Canto sin acompañamiento de instrumentos.
+? Define *polifonía*. :: Textura en la que suenan a la vez varias melodías distintas, cada una con su ritmo.
 ? En el comentario de una audición coral, ¿por qué la época va al final? :: Porque es una conclusión que se apoya en lo que se ha oído.
 guia: Define *orfeón* en dos líneas.
 ver: cadena [box] Qué es > [split] En qué se distingue > [quote] Ejemplo ^0
 paso: ¿A qué clase pertenece? | agrupación => Es gente que canta junta. | textura => Dice quién canta, no cómo. | registro => No es una zona de la voz.
 paso: ¿Qué rasgo lo distingue de una capilla? | son aficionados, sin vínculo con la Iglesia => Nace en el siglo XIX, entre obreros. | cantan en latín y en la catedral => Eso es la capilla. | son siempre cuatro => Es un coro grande.
 paso: ¿Qué ejemplo pones? | el Orfeón Donostiarra => Fundado en 1897. | un cuarteto barbershop => Es otra agrupación. | la Capilla Sixtina => Es una capilla.
-fin: Agrupación coral numerosa de aficionados, sin instrumentos, nacida en el siglo XIX con fines culturales y sociales, como el Orfeón Donostiarra.
+fin: Agrupación coral numerosa de aficionados, nacida en el siglo XIX con fines culturales y sociales, como el Orfeón Donostiarra.
 `);

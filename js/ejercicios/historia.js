@@ -116,7 +116,7 @@ s: La idea central: soberanía nacional. Las leyes las hace la nación, reunida 
 s: En el Antiguo Régimen la soberanía es del rey, y él hace la ley.
 s: Consecuencia: el rey pasa a tener poderes limitados y separados de los de las Cortes.
 clave: Ante una constitución, pregunta siempre de quién es la soberanía.
-caza: La primera constitución | Las Cortes se reúnen en Cádiz porque era ((una ciudad que los franceses no pudieron tomar)). La Constitución se aprueba en ((1812)). Establece el sufragio [[censitario => universal masculino e indirecto => Votan los hombres, pero en varios escalones: vecinos que eligen a otros que eligen.]]. Suprime ((los señoríos y la Inquisición)). En religión es [[laica => católica => Fue la concesión a los más conservadores.]]. Fernando VII la [[jura => anula => En 1814 volvió como rey absoluto.]] al regresar.
+caza: La primera constitución | Las Cortes se reúnen en Cádiz porque era ((una ciudad que los franceses no pudieron tomar)). La Constitución se aprueba en ((1812)). Establece el sufragio [[censitario => universal masculino e indirecto => Votan los hombres, pero en varios escalones: vecinos que eligen a otros que eligen.]]. Las Cortes suprimen además ((los señoríos y la Inquisición)). En religión, la Constitución es [[laica => católica => Fue la concesión a los más conservadores.]]. Fernando VII la [[jura => anula => En 1814 volvió como rey absoluto.]] al regresar.
 
 # fernando-vii
 caso: Ordena el reinado: Fernando VII anula la Constitución, un general se subleva y la restablece, un ejército francés entra y el rey recupera todo el poder.
@@ -377,7 +377,7 @@ r: ¿Qué necesitaba entonces? | Un permiso especial | Un marido que firmara => 
 s: Las primeras universitarias son excepciones, desde la década de 1870.
 s: Cada una tenía que pedir autorización, y a veces asistía a clase junto al profesor.
 s: En 1910 se permite matricularse sin permiso.
-s: Concepción Arenal, medio siglo antes, tuvo que ir a clase vestida de hombre.
+s: Concepción Arenal, más de medio siglo antes, tuvo que ir a clase vestida de hombre.
 clave: Antes de un derecho general hay excepciones que lo abren.
 caza: Antes del voto | El Código Civil de 1889 obligaba a la mujer casada a ((obedecer al marido)). Concepción Arenal trabajó por ((la educación y la reforma de las cárceles)). Las mujeres votan por primera vez en unas generales en [[1931 => 1933 => En 1931 pudieron ser elegidas, pero aún no votar.]]. La primera ministra de España fue [[Clara Campoamor => Federica Montseny => Fue ministra de Sanidad desde noviembre de 1936.]]. La República aprobó en 1932 ((el divorcio)).
 
@@ -461,7 +461,7 @@ vf: Fechas y tiempo
 - Conviene dedicar la mitad del tiempo al resumen => El resumen es corto. El tiempo hace falta en el contexto y las consecuencias.
 
 # fuente-diez-lineas
-caso: Una caricatura de 1880 (imagínala) enseña a dos políticos en un columpio. Cuando uno baja, el otro sube. Abajo, un campesino empuja.
+caso: Una caricatura de 1890 (imagínala) enseña a dos políticos en un columpio. Cuando uno baja, el otro sube. Abajo, un campesino empuja.
 r: ¿Qué critica? | El turno de partidos | La guerra de Cuba => No hay nada militar en la imagen. | La reforma agraria => El campesino no recibe tierra: sostiene el juego de otros.
 s: Primero lo que ves: dos políticos, un columpio, un campesino que empuja.
 s: Después lo que significa: suben y bajan por turnos, sin que nadie decida.

@@ -292,7 +292,7 @@ ver: tabla Tiempo ; Indicativo ; Subjuntivo / Presente ; amat ; amet ^0
 ver: palabra memora-ndum | parte | 2 rojo hay que hacerlo | 1 ambar recordar ^2
 * *Amaturus.* ¿Qué indica? | Lo que va a pasar => Participio de futuro. | Lo que ya ha pasado => Ese es *amatus*. | Lo que está pasando => Ese es *amans*.
 * *Legatis* junto a *ut*: *ut legatis*. ¿Qué forma es? | Presente de subjuntivo => La *a* sustituye a la *i* de *legitis*. | Presente de indicativo => Sería *legitis*. | Imperfecto de subjuntivo => Sería *legeretis*.
-? ¿Qué tiempo latino marca -ba-? :: El imperfecto de indicativo: *amabat*, amaba.
+? ¿Cómo se forma el presente de subjuntivo de *amare*? :: Cambiando la *a* por *e*: *amat*, ama; *amet*, ame.
 ? ¿Cómo se traduce *amatus est*? :: «Fue amado» o «ha sido amado». Es perfecto pasivo, no presente.
 ? ¿Qué indica en latín el gerundivo con el verbo *sum*? :: Obligación: *Carthago delenda est*, Cartago debe ser destruida.
 ? ¿Qué participio latino acaba en *-ns, -ntis*? :: El de presente: *amans, amantis*, el que ama.
@@ -353,8 +353,6 @@ pre: *Urbe capta, milites discesserunt.* ¿Qué pasó primero? | La toma de la c
 - Eso es un **participio concertado**: tiene de quién depender. ^4
 ! Traducir el infinitivo con acusativo palabra por palabra: «dice a César venir».
 escribe: Analiza y traduce: *Urbe capta, Caesar dixit hostes fugere*. | *Urbe capta*: ablativo absoluto, nombre y participio en ablativo ; *Hostes fugere*: oración de infinitivo; su sujeto va en acusativo ; La oración es complemento directo de *dixit* ; «Tomada la ciudad, César dijo que los enemigos huían»
-* *Milites pugnant ut patriam defendant.* ¿Qué expresa *ut*? | Finalidad => Con subjuntivo: para defender la patria. | Comparación => Llevaría indicativo. | Causa => Sería *quod* o *quia*.
-ver: version Milites pugnant ut patriam defendant | 2 rojo verbo: luchan | 1 azul sujeto: los soldados | 3 ambar nexo | 4 verde directo: la patria & 5 naranja subjuntivo: defiendan ^3
 * *Sciebat amicum venturum esse.* ¿Quién va a venir? | El amigo => Acusativo sujeto del infinitivo. | Quien lo sabía => Es el sujeto de *sciebat*, no de *venturum esse*. | Los amigos => *Amicum* es singular.
 ver: version Sciebat amicum venturum esse | 1 rojo verbo: sabía | 2 azul acusativo: ¿? | 3-4 naranja infinitivo de futuro: iba a venir ^3
 * *His rebus cognitis, Caesar castra movit.* ¿Cuándo levanta César el campamento? | Después de enterarse => El participio de perfecto indica algo anterior. | Mientras se entera => Sería un participio de presente. | Antes de enterarse => Es justo al revés.
@@ -411,6 +409,8 @@ clasifica: Subordinadas | Final: ut patriam defendant, ne pereat ; Causal: quod 
 escribe: Traduce *Ut* en *Ut vidit, fugit* y en *Venit ut videret*, y explica la diferencia. | Con indicativo es temporal: «Cuando lo vio, huyó» ; Con subjuntivo es final: «Vino para ver» ; El modo del verbo decide ; *Cum* con subjuntivo suele ser «como» o «al»; con indicativo, «cuando»
 * *Cum amicis cenabat.* ¿Qué significa *cum*? | con => Detrás hay un ablativo: con los amigos. | cuando => Haría falta un verbo detrás de *cum*. | aunque => Haría falta un verbo en subjuntivo.
 ver: version Cum amicis cenabat | 3 rojo verbo: cenaba | 1-2 lila ablativo: ¿?  ^2
+* *Milites pugnant ut patriam defendant.* ¿Qué expresa *ut*? | Finalidad => Con subjuntivo: para defender la patria. | Comparación => Llevaría indicativo. | Causa => Sería *quod* o *quia*.
+ver: version Milites pugnant ut patriam defendant | 2 rojo verbo: luchan | 1 azul sujeto: los soldados | 3 ambar nexo | 4 verde directo: la patria & 5 naranja subjuntivo: defiendan ^3
 * *Milites in castra venerunt.* ¿Qué indica *in castra*? | Adónde van => Acusativo con *in*: movimiento hacia dentro. | Dónde están => Sería ablativo: *in castris*. | De dónde salen => Sería *ex castris*.
 ver: version Milites in castra venerunt | 4 rojo verbo: llegaron | 1 azul sujeto: los soldados | 2-3 verde acusativo: ¿? ^3
 * *Puer quem vides.* ¿Por qué *quem* va en acusativo? | Porque es lo que ves => Copia género y número, pero el caso es el de su función. | Porque *puer* va en acusativo => *Puer* es nominativo. | Porque todos los relativos lo llevan => Tienen todos los casos.
@@ -755,7 +755,7 @@ parejas: ¿Quién lo escribió? | Eneida = Virgilio ; Metamorfosis = Ovidio ; La
 escribe: Explica la historiografía latina con tres autores. | César: *Guerra de las Galias*, claro y en tercera persona ; Salustio: *La conjuración de Catilina*, breve y moral ; Tito Livio: *Ab urbe condita*, la historia de Roma desde su origen ; Tácito, crítico con los emperadores; la historia enseña y también defiende intereses
 * ¿Por qué escribe César «César ordenó» y no «ordené»? | Para parecer objetivo => Suena a informe, pero se elogia a sí mismo. | Porque lo escribió otra persona => Lo escribió él, salvo el último libro. | Porque el latín no tiene «yo» => *Ego* existe, y las desinencias también.
 ver: hoja # La guerra de las Galias / {a:César} manda romper el puente. {b:César} llega a marchas forzadas. | m a ambar ¿quién escribe? & m b ambar ^0
-* ¿Contra quién van las *Catilinarias*? | Contra un senador que conspira => Catilina, en 63 a. C. | Contra Julio César => Era un aliado incómodo, no el acusado. | Contra los cartagineses => Llevaban un siglo vencidos.
+* ¿Contra quién van las *Catilinarias*? | Contra un senador que conspira => Catilina, en 63 a. C. | Contra Julio César => Pidió que no ejecutaran a los conjurados; no era el acusado. | Contra los cartagineses => Llevaban más de ochenta años vencidos.
 * ¿Qué escritor nacido en Hispania aconsejó a Nerón? | Séneca => Cordobés, filósofo y autor de tragedias. | Marcial => Escribió epigramas. | Lucano => Era sobrino de Séneca y poeta.
 * ¿Qué busca Salustio en la historia? | Las causas morales de la crisis => Culpa a la ambición y a la avaricia. | La gloria de sus propias campañas => Eso hace César. | El origen troyano de Roma => Eso canta Virgilio.
 ? ¿Quién escribió las *Catilinarias*? :: Cicerón: cuatro discursos contra Catilina, del año 63 a. C.
@@ -825,7 +825,7 @@ escribe: Escribe en doce líneas la respuesta «La épica en Roma». | Defines e
 * ¿Qué tiene que llevar siempre un tema sobre un género? | Una obra contada en pocas líneas => Demuestra que la conoces. | Las fechas de todos los autores => Con el siglo basta. | Citas literales en latín => Son un extra, no una condición.
 ? ¿Qué cuatro partes puede tener una respuesta sobre un género latino? :: Definición del género, autores, una obra contada y su influencia.
 ? ¿Qué diferencia a Eneas de Ulises? :: Ulises vuelve a su casa; Eneas busca una patria nueva por deber.
-? ¿Qué obra de Plauto inspiró *El avaro* de Molière? :: *Aulularia*, la comedia de la olla.
+? ¿Qué separa a César de Salustio como historiadores? :: César escribe para justificarse; Salustio busca la culpa en la ambición.
 ? ¿Quién guía a Dante en el Infierno? :: Virgilio.
 ? ¿Qué cuenta la *Farsalia* de Lucano? :: La guerra civil entre César y Pompeyo.
 guia: Pregunta: «La comedia latina». Prepara la respuesta.
@@ -870,6 +870,7 @@ escribe: Resume las etapas políticas de Roma y explica qué cambió con Augusto
 * ¿Por qué eligen los romanos dos cónsules, y no uno? | Para que se frenen entre ellos => Cada uno puede parar al otro. | Para repartirse el Imperio => El Imperio es muy posterior. | Para que uno sea el rey => Justo eso querían evitar.
 * ¿Cuál es el cargo más alto del *cursus honorum* ordinario? | El consulado => Se comparte entre dos y dura un año. | La cuestura => Es el primer peldaño. | La edilidad => Está a mitad de camino.
 * ¿En qué orden se suceden los regímenes de Roma? | Monarquía, República e Imperio => Desde 753, 509 y 27 a. C. | República, Monarquía e Imperio => Primero hubo reyes. | Imperio, República y Monarquía => Está del revés.
+* ¿Qué hizo Augusto con la República? | La vació por dentro => Dejó los cargos, pero decidía él. | La abolió por ley => Presumía de haberla restaurado. | La extendió a Hispania => Hispania se gobernaba como provincia.
 * ¿Qué título recibió el primer emperador en 27 a. C.? | Augusto => El Senado se lo dio a Octavio. | Dictador => Ese lo tuvo Julio César. | Cónsul => Era un cargo de la República.
 ? ¿Quién fue el primer emperador romano? :: Augusto, desde 27 a. C. Julio César fue dictador, no emperador.
 ? ¿Qué tres regímenes tuvo la antigua Roma, y en qué orden? :: Monarquía, República e Imperio.
@@ -895,7 +896,6 @@ idea: De una ciudad del Lacio a un imperio alrededor del mar. Hispania tarda dos
 pre: En un pueblo de Extremadura hay un teatro romano y se habla una lengua que viene del latín. ¿Cómo se llama ese proceso? | Romanización => Lengua, ciudades, calzadas y derecho. | Reconquista => Es de la Edad Media. | Colonización griega => Se quedó en la costa.
 orden: Roma crece | Domina Italia > Vence a Cartago > Conquista Grecia > Augusto somete el norte de Hispania
 escribe: Explica la conquista y la romanización de Hispania. | Empieza en 218 a. C., en la guerra contra Cartago, y acaba con Augusto, en 19 a. C. ; Resistencia de Viriato y de Numancia ; Provincias: primero dos, Citerior y Ulterior; con Augusto, tres ; Latín, ciudades, calzadas y derecho; emperadores como Trajano y Adriano
-* ¿Qué hizo Augusto con la República? | La vació por dentro => Dejó los cargos, pero decidía él. | La abolió por ley => Presumía de haberla restaurado. | La extendió a Hispania => Hispania se gobernaba como provincia.
 * ¿Contra qué ciudad luchó Roma en las guerras púnicas? | Contra Cartago => La rival por el Mediterráneo occidental. | Contra Atenas => Grecia fue vencida más tarde, en otras guerras. | Contra Troya => Es una leyenda, no un enemigo.
 * ¿Por dónde desembarcan los romanos en Hispania? | Por Ampurias => En 218 a. C., en plena guerra con Cartago. | Por Cádiz => Era un puerto fenicio y luego cartaginés. | Por Tarifa => Por ahí entrarán los musulmanes en 711.
 * ¿Qué tres provincias había en Hispania con Augusto? | Bética, Lusitania y Tarraconense => Con capitales en Córdoba, Mérida y Tarragona. | Bética, Galia y Tarraconense => La Galia es la actual Francia. | Citerior, Ulterior y Lusitania => Las dos primeras son de la época republicana.

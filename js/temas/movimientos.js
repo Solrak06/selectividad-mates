@@ -30,7 +30,7 @@ escribe: Compara el Romanticismo y el Realismo con una obra de cada uno. | Roman
 * Una novela retrata con detalle los barrios de Madrid y sus vecinos. ¿A qué movimiento pertenece? | Realismo => Observa la sociedad, como Galdós. | Romanticismo => Se centra en el yo y lo exótico. | Modernismo => Busca la belleza y el adorno.
 ? ¿Qué es lo sublime en el Romanticismo? :: La belleza que sobrecoge: una naturaleza inmensa que hace sentir pequeño.
 ? ¿Quién pintó *Los picapedreros*? :: Gustave Courbet, el gran nombre del Realismo francés.
-? ¿Quién pintó *Caminante sobre un mar de nubes*? :: Caspar David Friedrich, pintor romántico alemán, hacia 1818.
+? ¿Quién pintó *El caminante sobre el mar de nubes*? :: Caspar David Friedrich, pintor romántico alemán, hacia 1818.
 
 # impresionismo | Impresionismo, en luz y en sonido | Del Romanticismo al Modernismo
 idea: Atrapar un minuto. Monet lo hace con manchas y Debussy, con acordes que flotan.
@@ -202,7 +202,7 @@ pre: Una obra es una frase en la pared: «Imagina que esta sala está llena de a
 - Y pinta a mano los puntos de la imprenta. Pregunta qué es arte y qué no. ^2
 ! Decir que el arte conceptual «no tiene técnica» sin explicar que la idea es la obra.
 > Comentario comparado de una obra audiovisual y una plástica.
-parejas: Del mundo popular al museo | Warhol = latas y estrellas ; Lichtenstein = viñetas ; Duchamp = objetos corrientes ; Equipo Crónica = cuadros famosos con crítica
+parejas: Del mundo popular al museo | Warhol = latas y estrellas ; Lichtenstein = viñetas de cómic ampliadas ; arte conceptual = la idea vale más que el objeto
 escribe: Compara el pop art con el arte conceptual. | Pop: imágenes del consumo y los medios; Warhol, *Latas de sopa Campbell* ; Conceptual: la idea pesa más que el objeto; Kosuth, *Una y tres sillas* ; El pop se reconoce de un vistazo; el conceptual pide pensar ; Los dos preguntan qué es arte
 * ¿De dónde saca Lichtenstein sus imágenes? | de los cómics => Las amplía y pinta los puntos de la imprenta. | de la Biblia => No es su mundo. | de sus sueños => Eso es surrealismo.
 * ¿Qué parte de la producción industrial imita Warhol? | la repetición => Serigrafía, como en una fábrica. | la artesanía => Busca lo contrario de lo único. | el reciclaje => No es su tema.
@@ -518,7 +518,6 @@ idea: Cincuenta horas para que alguien cambie, y salas que reaccionan cuando pas
 % dib 100 56 | poli azul 0,0 26,12 26,42 0,56 & caja 50 27 48 30 lila & poli azul 100,0 74,12 74,42 100,56 & poli cian 0,56 26,42 74,42 100,56 & bola 14 24 3 ambar & bola 50 24 5 ambar & bola 86 24 3 ambar | fig 50 41 18 papel persona & t 50 8 la obra te rodea
 - **Arte inmersivo**: proyecciones, sonido y sensores que te rodean y a veces reaccionan. El colectivo japonés **teamLab**. ^1
 - A favor: atrae a quien no va a museos. En contra: puede quedarse en espectáculo. ^1
-- **Videoarte**: el televisor como material. **Nam June Paik**, años sesenta. ^1
 ## Una misma mano, muchos medios
 % compara col filas: Qué hace ; Dónde | [palette] Alberto Mielgo: dirección de arte ; animación y videojuegos | [armchair] Patricia Urquiola: muebles y espacios ; industria y artesanía | [lamp] Philippe Starck: objetos y hoteles ; diseño para todos
 - **Alberto Mielgo**: madrileño, Óscar en 2022 por el corto *El limpiaparabrisas*. ^0
@@ -588,7 +587,7 @@ idea: Guardar, enseñar, vender y premiar: cada institución da valor de una man
 ## ¿Qué hace un museo de arte contemporáneo?
 % red [landmark] El museo | [box] conservar ; [shopping-bag] adquirir ; [search] investigar ; [images] exponer ; [graduation-cap] educar
 - No solo guarda: **decide** qué se recuerda. ^0
-- **MoMA** (Nueva York, 1929): el primero dedicado al arte moderno. Metió cine, foto y diseño en el museo. ^4
+- **MoMA** (Nueva York, 1929): de los primeros dedicados al arte moderno. Metió cine, foto y diseño en el museo. ^4
 - **Reina Sofía** (Madrid): *Guernica*. **Tate Modern** (Londres, 2000): una central eléctrica reformada. ^4
 ## La Bienal de Venecia
 % ciclo [calendar] Cada dos años > [flag] Cada país, su pabellón > [images] Una gran exposición común > [trophy] León de Oro
@@ -685,13 +684,13 @@ idea: Dos cosas se relacionan con un puente: qué comparten, cómo lo hace cada 
 - Se queda con el encuadre y **cambia** la materia: óleo, color, marco. ^0
 pre: Van Gogh copia un puente de Hiroshige y lo llena de pasta de óleo. ¿Qué toma y qué cambia? | Toma el encuadre => Y cambia la materia y el color. | Toma la técnica => Hiroshige estampaba con madera. | Toma el tamaño => No es lo que los une.
 ## Un concepto y su obra
-% tabla Concepto ; Obra que lo explica / lo sublime ; *Caminante sobre el mar de niebla* / obra de arte total ; Casa Batlló, de Gaudí / *ready-made* ; *Fuente*, de Duchamp / arte efímero ; Reichstag envuelto / intertextualidad ; *Las meninas* de Picasso | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+% tabla Concepto ; Obra que lo explica / lo sublime ; *El caminante sobre el mar de nubes* / obra de arte total ; Casa Batlló, de Gaudí / *ready-made* ; *Fuente*, de Duchamp / arte efímero ; Reichstag envuelto / intertextualidad ; *Las meninas* de Picasso | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
 - Define el **concepto** en una línea. ^1
 - Enseña **dónde** aparece en la obra. ^3
 - Y qué **aporta** esa obra al concepto. ^5
 ! Escribir dos descripciones seguidas sin unirlas: falta el puente.
 > En Madrid: tres relaciones entre autores, obras y conceptos, un punto cada una.
-parejas: Cada concepto, con su obra | Lo sublime = *Caminante sobre el mar de niebla* ; *Land art* = *Spiral Jetty* ; *Ready-made* = *Fuente* ; Japonismo = copia de Van Gogh
+parejas: Cada concepto, con su obra | Lo sublime = *El caminante sobre el mar de nubes* ; *Land art* = *Spiral Jetty* ; *Ready-made* = *Fuente* ; Japonismo = copia de Van Gogh
 escribe: Relaciona *Las meninas* de Velázquez con las de Picasso, usando un concepto. | Nombras autores, fechas y estilos ; Eliges un tipo de relación: aquí, cita o influencia ; Dices qué se conserva: personajes y sala ; Dices qué cambia: perspectiva rota y sin aire, y por qué importa
 * Bauhaus y Memphis. ¿Qué clase de relación es? | oposición => Memphis se burla del «buen gusto» funcional. | copia => No la rehace. | coincidencia => Defienden lo contrario.
 * ¿Cuál es una idea común y no solo un tema? | la ciudad vuelve anónimo => Afirma algo. | la ciudad y sus calles => Es un tema. | el siglo veinte europeo => Es una época.
@@ -700,7 +699,7 @@ escribe: Relaciona *Las meninas* de Velázquez con las de Picasso, usando un con
 ? ¿Qué tres partes tiene una buena relación entre dos obras? :: La idea común, cómo la resuelve cada una y una diferencia que aporte algo.
 ? ¿Qué cuatro clases de relación puede haber entre dos obras? :: Influencia, oposición, cita y misma idea en artes distintas.
 ? ¿Qué conviene decir si no consta que un artista conociera a otro? :: Que coinciden en algo, no que uno influyó en el otro.
-? ¿Qué obra sirve para explicar el concepto de *ready-made*? :: *Fuente*, de Marcel Duchamp, de 1917.
+? ¿Qué toma Van Gogh de las estampas de Hiroshige? :: El encuadre. Cambia la materia: óleo, color y pincelada.
 ? ¿Qué comparten Monet y Debussy? :: Disuelven los contornos: uno, los de la forma; otro, los del ritmo y la tonalidad.
 guia: Relaciona *La gran ola* de Hokusai con *Ice Watch* de Eliasson.
 ver: obra hokusai ^0

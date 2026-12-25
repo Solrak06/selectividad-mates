@@ -7,7 +7,7 @@ ej: Frase de arranque que sirve casi siempre: «Se trata de una pintura al óleo
 Describir es decir lo que vería cualquiera, sin interpretar. Ve de lo grande a lo pequeño: tema, número de figuras, dónde están, qué hacen, qué hay al fondo. Con cuatro o cinco líneas basta.
 ej: Mal: «una mujer valiente». Bien: «una mujer con el pecho descubierto, un gorro rojo y un fusil en la mano izquierda».
 ## Paso 2: la composición
-Otras composiciones que conviene reconocer: simétrica (calma), en diagonal (movimiento), en círculo (unión) y en friso (una figura al lado de otra). Di cuál es y qué efecto produce: sin el efecto, no puntúa.
+Otras composiciones que conviene reconocer: simétrica (calma), en diagonal (movimiento), en círculo (unión) y en friso (una figura al lado de otra). Di cuál es y qué efecto produce: sin el efecto, se queda a medias.
 ej: Dibuja con el dedo, sobre la lámina, la línea que une las cabezas. Casi siempre sale la figura.
 ## Paso 3: luz y color
 Tres preguntas: de dónde viene la luz, qué colores mandan (cálidos o fríos) y cómo es la pincelada (lisa o suelta). La luz puede ser natural, artificial o inventada para señalar algo.
@@ -66,7 +66,7 @@ ej: El retablo es como un cómic gigante. Se lee por calles y por pisos.
 
 # primeras-civilizaciones
 ## Un bisonte en el techo
-En 1879 la descubrió María, una niña de ocho años que acompañaba a su padre, Marcelino Sanz de Sautuola. Los expertos tardaron más de veinte años en aceptar que era prehistórica: les parecía demasiado buena.
+Las pinturas las descubrió en 1879 María, una niña de ocho años que acompañaba a su padre, Marcelino Sanz de Sautuola. Los expertos tardaron más de veinte años en aceptar que eran prehistóricas: les parecían demasiado buenas.
 ej: Compárala con Lascaux, en Francia: allí hay toros enormes y más colores. Las dos son arte franco-cantábrico.
 ## Una figura que cabe en la mano
 Es de piedra caliza, mide unos once centímetros y tenía restos de ocre rojo. No se sostiene de pie: quizá se llevaba en la mano. Hay muchas parecidas por Europa; se las llama venus por costumbre, no porque fueran diosas.
@@ -139,7 +139,7 @@ ej: La Victoria de Samotracia se posaba sobre la proa de un barco de piedra. La 
 
 # escultores-clave
 ## Cuatro cosas y ya está
-Fórmula: quién, cuándo y dónde, dos rasgos y una obra. En cinco o seis líneas cabe todo. Si no recuerdas la fecha, da el siglo; si no recuerdas la obra, describe una.
+Fórmula: quién, cuándo y dónde, dos rasgos y una obra. En ocho o diez líneas cabe todo. Si no recuerdas la fecha, da el siglo; si no recuerdas la obra, describe una.
 ej: «Escultor barroco italiano del siglo XVII. Busca el instante de más tensión y efectos de teatro. *Apolo y Dafne*.»
 ## Tres maneras de estar de pie
 En el siglo IV a. C. los dioses se humanizan: descansan, juegan, dudan. El *Hermes con Dioniso niño* se halló en Olimpia, y se discute si es original de Praxíteles. Con Escopas aparece el dolor en los rostros.
@@ -183,7 +183,7 @@ ej: Cuarenta ventanas en la base de la cúpula. La luz borra el apoyo, y parece 
 ## España antes del Románico
 Está en Zamora, y la movieron piedra a piedra en 1930 para que no la tapara un embalse. En los capiteles hay relieves de Daniel en el foso de los leones y del sacrificio de Isaac.
 ej: Otra iglesia visigoda: San Juan de Baños, en Palencia, encargada por el rey Recesvinto en 661.
-## Asturias: antes del románico
+## Asturias: antes del Románico
 Está en el monte Naranco, junto a Oviedo, y es de hacia 848. Tiene dos pisos y miradores abiertos en los extremos. Cerca está San Miguel de Lillo. Son Patrimonio de la Humanidad.
 ej: Arco peraltado: un semicírculo subido sobre dos tramos rectos. Dibújalo así y no lo confundes con el apuntado.
 
@@ -240,7 +240,7 @@ ej: Los pliegues son líneas, casi un dibujo. Compara luego con Giotto: allí la
 Trabajó allí entre 1168 y 1211, por encargo del rey Fernando II. Los apóstoles forman grupos que conversan. La figura de rodillas detrás del parteluz se tiene por su autorretrato.
 ej: El profeta Daniel sonríe. La leyenda dice que por la reina Ester, que tiene enfrente.
 ## Románico y Gótico, frente a frente
-Para comparar: contexto (monasterio, ciudad), arco, bóveda, soporte, luz, escultura (rígida, natural) y altura. El Pórtico se terminó hacia 1188 y conserva restos de color.
+Para comparar: contexto (monasterio, ciudad), arco, bóveda, soporte, luz, escultura (rígida, natural) y altura. Los dinteles del Pórtico se colocaron en 1188, y aún conserva restos de color.
 ej: Dos palabras para cada uno. Románico: macizo, oscuro. Gótico: ligero, luminoso.
 
 # pintura-gotica
@@ -688,7 +688,7 @@ Otros planos: americano, hasta las rodillas; medio, hasta la cintura; detalle. Y
 ej: *Ciudadano Kane* (1941) filma a su protagonista desde el suelo, y se ven los techos. Parece un gigante. O un preso.
 ## El montaje: 1 + 1 = 3
 El experimento de la cara es de Kuleshov. Griffith ordena el montaje para contar; Eisenstein, para que pienses. También hay expresionismo en el cine: *El gabinete del doctor Caligari* (1920), con decorados torcidos.
-ej: La escena de la escalera de Odesa: botas, cochecito, cara. En ningún plano se ve un golpe, y te duele.
+ej: La escena de la escalera de Odesa: botas, cochecito, cara. El golpe de sable no llega a verse, y te duele.
 
 # ciudad-patrimonio
 ## La ciudad es una obra

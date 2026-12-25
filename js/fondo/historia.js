@@ -106,7 +106,7 @@ ej: En 1556 abdica, agotado. Deja España, Italia, Flandes y América a su hijo 
 Su meta es defender el catolicismo y conservar la herencia. Desde 1568 lucha en Flandes, una guerra que durará ochenta años, y ese mismo año se rebelan los moriscos de Granada.
 ej: Su Hacienda quebró varias veces: 1557, 1575 y 1596. Con el mayor imperio de Europa y la caja vacía.
 ## La plata va y vuelve
-El quinto real era la parte de la plata que tocaba al rey: un 20 %. El Potosí y Zacatecas daban la mayor parte. La subida de precios la encarece todo en Castilla y perjudica a su artesanía.
+El quinto real era la parte de la plata que tocaba al rey: un 20 %. El Potosí y Zacatecas daban la mayor parte. La subida de precios lo encarece todo en Castilla y perjudica a su artesanía.
 ej: La plata llega a Sevilla y sale enseguida hacia los banqueros genoveses. Se decía que España era las Indias de Europa.
 ## Lo que supuso para los pueblos de América
 Las Leyes Nuevas de 1542 intentaron limitar la encomienda, en parte por las denuncias de Bartolomé de las Casas. Se cumplieron a medias. Se trajeron además personas esclavizadas de África.

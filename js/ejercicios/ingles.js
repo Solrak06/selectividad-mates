@@ -142,8 +142,8 @@ r: Which sentence is right? | You don't have to pay | You mustn't pay => Querrí
 s: *Mustn't*: prohibido.
 s: *Don't have to*: no hace falta, pero puedes.
 s: En español los dos pueden sonar parecido con «no tienes que».
-clave: *Mustn't* es una prohibición. *Don't have to*, un permiso.
-caza: How sure are you? | The lights are off. They [[must => can't => Es seguro que no.]] be at home. She got full marks. She ((must have)) studied a lot. The ground is wet. It must [[rain => have rained => Es una deducción sobre ayer.]]. You look tired. You ((should)) go to bed. He might [[to come => come => Los modales van sin *to*.]] later.
+clave: *Mustn't* prohíbe. *Don't have to* dice que no hace falta.
+caza: How sure are you? | The lights are off. They [[must => can't => Es seguro que no.]] be at home. She got full marks. She ((must have)) studied a lot. The ground is wet. It must [[rain => have rained => Es una deducción sobre algo que ya ha pasado.]]. You look tired. You ((should)) go to bed. He might [[to come => come => Los modales van sin *to*.]] later.
 
 # ing-or-to
 caso: *He stopped to smoke* y *He stopped smoking*.

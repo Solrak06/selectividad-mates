@@ -175,8 +175,8 @@ escribe: Accentua i explica: *cafe, angles, interes, arros, camio, telefon*. | *
 * Quantes vocals amb força té el valencià? | set => La *e* i la *o* en són dos cada una. | cinc => Són les que queden sense força. | huit => Hi hauria la neutra.
 ? Quantes vocals sense força té el valencià? :: Cinc: *a, e, i, o, u*. No té vocal neutra.
 ? Com s'escriu en valencià *cafè* i *francès*? :: *Café* i *francés*, amb accent tancat.
-? Com es diu en valencià «vint-i-vuit»? :: *Vint-i-huit*.
-? Com es diu en valencià «tengo que venir»? :: *He de vindre*.
+? Quantes vocals amb força té el valencià? :: Set: la *e* i la *o* poden ser obertes o tancades.
+? Què indica un accent obert, com el de *sèrie*? :: Que la vocal es pronuncia oberta, amb la boca més oberta que en *francés*.
 ? Per què s'escriu *francés* i no *francès* en valencià? :: Perquè l'*e* es pronuncia tancada.
 
 # formes-propies | Jo cante, este i eixe | Sons i formes valencianes
@@ -207,6 +207,7 @@ hueco: Present de *cantar*, model valencià: jo [cante] => La primera persona fa
 ? Quina és la primera persona del present de *perdre* en valencià? :: *Jo perd*.
 ? Quina diferència hi ha entre *este* i *eixe*? :: *Este* és a prop de qui parla; *eixe*, a prop de qui escolta.
 ? Com es diu en valencià «si yo cantara»? :: *Si jo cantara*: l'imperfet de subjuntiu acaba en *-ara*.
+? Com es diu en valencià «vint-i-vuit»? :: *Vint-i-huit*.
 
 # verbs-val | El verb valencià | Verbs i pronoms
 idea: Les formes del verb són el que més identifica un text valencià, i el que més es corregix.
@@ -250,6 +251,7 @@ escribe: Escriu quatre frases: un passat perifràstic, un subjuntiu, un imperati
 ? Com es diu en valencià «hay que estudiar»? :: *Cal estudiar* o *s'ha d'estudiar*.
 ? Quin és l'imperfet de subjuntiu de *vindre* en valencià? :: *Vinguera*.
 ? Com es fa negatiu l'imperatiu *vine*? :: *No vingues*, en subjuntiu.
+? Com es diu en valencià «tengo que venir»? :: *He de vindre*.
 guia: Corregix: *« Demà vaig a dir-li que hi ha que vindre prompte. »*
 ver: tabla Tros ; Pista / demà vaig a dir-li ; és futur / hi ha que vindre ; és obligació | fila 1 | fila 2 ^0
 paso: Quin temps demana *demà*? | el futur: li diré => El perifràstic seria passat. | el perifràstic: li vaig dir => És d'ahir. | el perfet: li he dit => És de hui.
@@ -360,7 +362,7 @@ pre: Un xiquet de València diu *jove* amb *tx*. Com ho ha d'escriure? | *jove* 
 ! Dir en un text acadèmic que valencià i català són dos llengües diferents.
 > Pregunta curta: característiques d'un parlar o importància d'una data.
 nombra: Els parlars valencians | 2 | septentrional ; apitxat ; meridional ; alacantí
-clasifica: Terme correcte? | Valencià: bústia, llavadora, ordinador ; Castellanisme: buzón, lavadora, ordenador
+parejas: Cada cosa, amb la seua | septentrional = al nord ; apitxat = València i l'Horta ; alacantí = al sud ; Normes de Castelló = l'ortografia de Fabra ; AVL = la institució normativa
 escribe: Explica els parlars valencians i les dates de la norma. | Septentrional, apitxat o central, meridional i alacantí ; L'apitxat ensordix les consonants sonores ; 1932: Normes de Castelló ; 1998-2001: creació i constitució de l'Acadèmia Valenciana de la Llengua
 * Quina norma ortogràfica adopten les Normes de Castelló? | la de Pompeu Fabra => El 1932. | la de Joan Fuster => Era assagista, i més jove. | la de l'AVL => Naix molt després.
 * A Alacant, quin parlar trobaràs? | l'alacantí => És el més al sud. | l'apitxat => És el de València i l'Horta. | el septentrional => És el de Castelló.

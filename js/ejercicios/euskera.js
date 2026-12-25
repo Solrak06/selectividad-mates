@@ -107,7 +107,7 @@ s: *Baino* va detrás de la persona con quien comparas: *Mikel baino*.
 s: Para igualdad: *Mikel bezain altua*.
 s: El más alto: *altuena*. Demasiado: *altuegia*.
 clave: *Baino* con *-ago*; *bezain* sin nada.
-caza: Poder, querer, mandar | *Behar dut* es ((necesito)). *Nahi dut* es [[puedo => quiero => Puedo va con *ahal*.]]. *Ezin dut etorri* es [[no quiero venir => no puedo venir => *Ezin* es no poder.]]. *Ez dago dirurik*: la terminación *-rik* sale ((en la negativa)).
+caza: Poder, querer, mandar | *Behar dut* es ((necesito)). *Nahi dut* es [[puedo => quiero => Puedo va con *ahal*.]]. *Ezin naiz etorri* es [[no quiero venir => no puedo venir => *Ezin* es no poder.]]. *Ez dago dirurik*: la terminación *-rik* sale ((en la negativa)).
 
 # hitzak
 caso: *Liburu* es libro. *-tegi* es lugar.

@@ -18,7 +18,7 @@ s: *Dominus*, en -us: nominativo singular. El señor.
 s: *Servos*, en -os: acusativo plural. A los esclavos.
 s: De ese acusativo viene nuestro plural en -os.
 clave: -us llama, -os recibe.
-caza: Neutros y vecinas | En los neutros, nominativo y acusativo son ((iguales)). Su plural acaba en [[-os => -a => *Templum, templa*.]]. *Bella* puede querer decir ((guerras)). *Manus, manus* es de la [[segunda => cuarta => El genitivo es -us, no -i.]]. *Dies, diei* es de la ((quinta)). El vocativo de *dominus* es [[dominus => domine => Es el único caso en que se distingue del nominativo.]].
+caza: Neutros y vecinas | En los neutros, nominativo y acusativo son ((iguales)). Su plural acaba en [[-os => -a => *Templum, templa*.]]. *Bella* puede querer decir ((guerras)). *Manus, manus* es de la [[segunda => cuarta => El genitivo es -us, no -i.]]. *Dies, diei* es de la ((quinta)). El vocativo de *dominus* es [[dominus => domine => Solo los nombres en -us de la segunda lo distinguen del nominativo.]].
 
 # tercera-latina
 caso: En el diccionario lees *rex, regis*. En el texto encuentras *regem*.
