@@ -141,12 +141,12 @@ idea: Qué está pasando ahora, qué está a punto de pasar y cómo contar lo qu
 % verbal Passato ; Adesso ; Futuro | h 0 azul sto mangiando | ! f 18 verde sto per mangiare | ! a 0 -18 naranja ho appena mangiato
 - ***Stare*** y gerundio: ahora mismo. ^1
 - ***Stare per*** e infinitivo: a punto de. ^2
-- ***Avere appena*** y participio: acabo de. ^3
+- ***Avere*** o ***essere***, *appena* y participio: acabo de. ^3
 ## Dijo que vendría
 % verbal Passato ; Adesso ; Futuro | h -70 azul «Verrò domani» | h -30 gris domani | a -70 -30 rojo Ha detto che sarebbe venuto
 - Luca habla: *verrò*. ^1
-- Aquel «mañana» también ha pasado ya. ^2
-- Por eso el italiano usa el condicional **compuesto**: *sarebbe venuto*. ^3
+- Aquel «mañana» se mira desde el pasado. ^2
+- Para ese futuro visto desde atrás, el italiano usa el condicional **compuesto**: *sarebbe venuto*. ^3
 pre: *Anna: «Arriverò presto».* Lo cuentas días después. ¿Qué pones? | *sarebbe arrivata* => El futuro pasa a condicional compuesto. | *arriverà* => Aún estaría por llegar. | *arrivava* => Eso sale de un presente.
 ## El paso atrás
 % tabla Diretto ; Indiretto / presente ; imperfetto / passato prossimo ; trapassato prossimo / futuro ; condizionale passato / domani ; il giorno dopo / ieri ; il giorno prima / qui ; lì | fila 1 | fila 2 | fila 3 | fila 4 | fila 5 | fila 6
@@ -200,7 +200,7 @@ pre: ¿Qué artículo lleva *studente*? | *lo* => *S* y otra consonante: *lo stu
 > Uso de la lengua: completar con artículos, posesivos, relativos y comparativos.
 > Completar huecos con el artículo o la preposición articulada.
 parejas: Singular y plural | la mano = le mani ; l'uovo = le uova ; lo zaino = gli zaini ; il libro = i libri ; l'amico = gli amici
-escribe: Metti l'articolo e fai il plurale: *studente, zaino, amica, libro*. Poi scrivi «voy a la escuela». | *Lo studente, gli studenti; lo zaino, gli zaini* ; *L'amica, le amiche; il libro, i libri* ; *Vado a scuola*, sin artículo ; *Mia madre*, sin artículo; *la mia casa*, con artículo
+escribe: Metti l'articolo e fai il plurale: *studente, zaino, amica, libro*. Poi scrivi «voy a la escuela». | *Lo studente, gli studenti; lo zaino, gli zaini* ; *L'amica, le amiche; il libro, i libri* ; *Vado a scuola*, sin artículo
 * *Il libro è ___ zaino.* (in + lo) | nello => *In* y *lo* se sueldan. | in lo => Hay que juntarlos. | nel => Es con *il*.
 * *___ amici di Luca sono simpatici.* | Gli => Plural delante de vocal. | I => Va delante de consonante normal. | Le => Es femenino.
 * *Vengo ___ cinema.* (da + il) | dal => Se sueldan. | dello => Es *di + lo*. | da il => El italiano no lo deja suelto.
@@ -237,7 +237,7 @@ pre: «La chica con la que salgo». ¿Cómo se dice? | *la ragazza con cui esco*
 ! Decir *la ragazza con che parlo*: detrás de preposición va *cui*.
 > Sustituir o unir dos frases con un relativo.
 clasifica: ¿Che o cui? | che: il film ___ ho visto, la donna ___ parla ; cui: il film di ___ parlo, l'amico con ___ esco, la casa in ___ vivo
-escribe: Sostituisci: «Vado a Roma», «Ho tre libri» e unisci: «È l'amico. Parlo con lui». | *Ci vado* ; *Ne ho tre* ; *È l'amico con cui parlo* ; *Qualche libro* va en singular; *alcuni libri*, en plural
+escribe: Sostituisci: «Vado a Roma», «Ho tre libri» e unisci: «È l'amico. Parlo con lui». | *Ci vado* ; *Ne ho tre* ; *È l'amico con cui parlo*
 * *Quanti fratelli hai?* — *___ ho tre.* | Ne => Tres de ellos: cantidad. | Ci => Es para lugares. | Li => Sin número sí: *li ho*.
 * *La città ___ vivo è piccola.* ¿Qué falta? | in cui => Vivo **en** ella. | che => No admite la preposición que falta. | cui => Falta la preposición.
 * *Ogni ___ faccio sport.* ¿Qué falta? | giorno => *Ogni* va con singular. | giorni => Sería *tutti i giorni*. | i giorni => *Ogni* no lleva artículo.
@@ -322,7 +322,7 @@ ver: compara filas: Cuántos ; Ejemplo | [circle] c'è: uno solo ; c'è un probl
 ? ¿Cómo se dice «es más alto que su hermano» en italiano? :: *È più alto di suo fratello*: al comparar dos personas o cosas, *di*.
 ? ¿Cómo se dice en italiano «me gustan los libros»? :: *Mi piacciono i libri.*
 ? ¿Cuándo se usa *c'è* y cuándo *ci sono*? :: *C'è*, con uno; *ci sono*, con varios.
-? ¿Cuándo se usa *più che* en vez de *più di*? :: Cuando se comparan dos cosas del mismo tipo: dos adjetivos, dos verbos: *più simpatico che bello*.
+? ¿Cuándo se usa *più che* en vez de *più di*? :: Cuando se comparan dos cualidades o dos acciones, no dos personas: *più simpatico che bello*.
 ? ¿Qué diferencia hay entre *migliore* y *meglio*? :: *Migliore* acompaña a un nombre; *meglio*, a un verbo.
 guia: Corrige: *Mi piace i film perché c'è molte sorprese.*
 ver: hoja {a:Mi piace} i film perché {b:c'è} molte sorprese. | m a rojo ¿cuántas películas? & m b rojo ¿cuántas sorpresas? | c a Mi piacciono | c b ci sono ^0
@@ -421,7 +421,7 @@ pre: Vas a un examen y te dicen *In bocca al lupo*. ¿Qué contestas? | *Crepi* 
 ! Leer *in bocca al lupo* como una amenaza: es *mucha suerte*.
 > Vocabulario: sinónimo, contrario o palabra de la misma familia dentro del texto.
 parejas: Expresiones italianas | in bocca al lupo = mucha suerte ; acqua in bocca = guarda el secreto ; essere al verde = no tener dinero ; prendere in giro = tomar el pelo
-escribe: Dai la famiglia di *lavoro* e il contrario di *felice*, *utile* e *possibile*; poi usa un modo di dire. | *Lavorare, lavoratore, lavorativo* ; *Infelice, inutile, impossibile* ; *In bocca al lupo*, y se contesta *crepi* ; Las dobles cambian la palabra: *pala* y *palla*
+escribe: Dai la famiglia di *lavoro* e il contrario di *felice*, *utile* e *possibile*; poi usa un modo di dire. | *Lavorare, lavoratore, lavorativo* ; *Infelice, inutile, impossibile* ; *In bocca al lupo*, y se contesta *crepi*
 * *Mia ___ ha ottant'anni.* | nonna => Mi abuela, con doble n. | nona => Es *novena*. | nonno => Es masculino.
 * ¿Cuál es el nombre de *felice*? | felicità => Con *-ità*. | felicezza => No existe. | felicemente => Es un adverbio.
 * *Spegni la luce.* ¿Qué te piden? | que la apagues => *Spegnere*. | que la enciendas => Sería *accendi*. | que la limpies => Sería *pulisci*.
@@ -548,7 +548,7 @@ escribe: Scrivi un testo di 160 parole: «È meglio vivere in città o in campag
 guia: Resume: *« Ogni mattina Anna prende il treno, poi l'autobus e infine cammina venti minuti per arrivare al lavoro. »*
 ver: cambia a treno, autobus e venti minuti a piedi => a un lungo viaggio ^0
 paso: ¿Cuál es la idea principal? | que tarda mucho en llegar => Todos los datos apuntan ahí. | que va en tren => Es solo un detalle. | que le gusta caminar => El texto no lo dice.
-paso: ¿Qué palabra recoge los tres transportes? | un viaggio => Los abarca a todos. | un treno => Solo es el primero. | una macchina => No aparece.
+paso: ¿Qué palabra recoge los tres trayectos? | un viaggio => Los abarca a todos. | un treno => Solo es el primero. | una macchina => No aparece.
 paso: ¿Qué dato sobra en el resumen? | los veinte minutos => Es una cifra. | que va a trabajar => Es el destino. | que ocurre cada día => Dice que es habitual.
 fin: Anna fa ogni giorno un lungo viaggio per andare al lavoro.
 `);

@@ -5,7 +5,7 @@ El italiano se entiende casi todo, y ese es el peligro: se lee deprisa y se da p
 La costumbre útil es desconfiar de una palabra «fácil» cuando la frase queda rara. Una calle larga con poca gente y una calle ancha con poca gente no cuentan lo mismo.
 ej: *Una strada **larga** e **lunga*** es una calle ancha y larga. Las dos palabras juntas despejan la duda.
 ## Falsi amici
-Los falsos amigos italianos son muchos porque las dos lenguas vienen del latín y luego cada una llevó la palabra a un sitio. *Burro* viene de la mantequilla, no del animal, que es *asino*.
+Los falsos amigos italianos son muchos porque las dos lenguas vienen del latín y luego cada una llevó la palabra a un sitio. *Burro* es la mantequilla, no el animal, que es *asino*.
 Los que más salen: *guardare* (mirar), *salire* (subir), *subito* (enseguida), *caldo* (caliente), *gamba* (pierna), *topo* (ratón), *esito* (resultado), *autista* (conductor), *camino* (chimenea).
 ej: *Vieni **subito**, l'acqua è **calda**.* Ven enseguida, el agua está caliente.
 ## Cómo contestar
@@ -104,7 +104,7 @@ ej: *Ho letto **qualche libro** di Calvino* equivale a *Ho letto **alcuni libri*
 # pronomi-periodo
 ## Te lo doy: cambia una vocal
 Cuando se juntan dos pronombres, el primero cambia de vocal por comodidad: *mi, ti, ci, vi* pasan a *me, te, ce, ve*. El orden es el mismo que en español, primero la persona y después la cosa.
-Van delante del verbo conjugado y detrás, pegados, del infinitivo, del gerundio y del imperativo de *tu*: *Vuoi dir**melo**? Dam**melo***.
+Van delante del verbo conjugado y detrás, pegados, del infinitivo, del gerundio y del imperativo de *tu*, *noi* y *voi*: *Vuoi dir**melo**? Dam**melo***.
 ej: *Mi presti la penna? Sì, **te la** presto.*
 ## A él, a ella, a ellos: glielo
 El italiano no pasa a «se» como el español (*se lo doy*): funde *gli* con el otro pronombre y mete una *e* en medio. La forma es única para él, para ella, para usted y para ellos, así que el contexto decide.
@@ -167,7 +167,7 @@ ej: ***Viaggiando** si conoscono altre culture.* Viajando se conocen otras cultu
 
 # lessico
 ## Una raíz, muchas palabras
-Los sufijos italianos se parecen a los españoles y se traducen casi solos: *-zione* es «-ción» (*soluzione*), *-ità* es «-dad» (*città, libertà*), *-mento* es «-miento», *-mente* es «-mente», *-tore* es «-dor» (*scrittore*).
+Los sufijos italianos se parecen a los españoles y se traducen casi solos: *-zione* es «-ción» (*soluzione*), *-ità* es «-dad» (*città, libertà*), *-mento* es «-miento», *-mente* es «-mente», *-tore* es «-tor» o «-dor» (*scrittore*, *giocatore*).
 También hay sufijos que dan tamaño o cariño: *-ino* (pequeño), *-one* (grande), *-accio* (malo). *Un libretto* es un libro pequeño; *una parolaccia*, una palabrota.
 ej: *inquinare* da *l'inquinamento* (la contaminación) y *inquinato* (contaminado).
 ## Contrarios

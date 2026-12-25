@@ -225,7 +225,7 @@ vf: De la plaza al salón
 
 # grecia
 caso: En la Atenas de Pericles viven unas 300 000 personas. Votan unas 40 000.
-r: ¿Quién no podía votar? | Mujeres, metecos y esclavos | Esclavos y nadie más => Tampoco las mujeres ni los extranjeros. | Los ciudadanos pobres => Los ciudadanos pobres sí votaban, y se les pagaba por asistir.
+r: ¿Quién no podía votar? | Mujeres, metecos y esclavos | Esclavos y nadie más => Tampoco las mujeres ni los extranjeros. | Los ciudadanos pobres => Los ciudadanos pobres sí votaban, y cobraban por ser jurados.
 s: Ciudadano era el varón adulto, hijo de padres atenienses.
 s: Los metecos, extranjeros libres, pagaban impuestos y luchaban, pero no votaban.
 s: Las leyes las votaban ellos mismos en la asamblea: democracia directa.

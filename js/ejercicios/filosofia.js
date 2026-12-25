@@ -106,7 +106,7 @@ caza: Fe y razón | Aristóteles vuelve a Europa gracias a ((filósofos árabes 
 # ley-navaja
 caso: Una ley de un país permite vender personas. Un juez dice que es ley y hay que cumplirla.
 r: ¿Qué le respondería Tomás de Aquino? | Que contradice la ley natural | Que toda ley aprobada es justa => Para Tomás una ley injusta no es propiamente ley. | Que la ley natural la hacen los reyes => La ley natural no la hace nadie: se descubre con la razón.
-s: Hay tres leyes, una dentro de otra: la eterna, la natural y la humana.
+s: De sus cuatro leyes, tres van una dentro de otra: la eterna, la natural y la humana. La divina es la revelada.
 s: La ley natural es lo que la razón descubre que conviene al ser humano: conservar la vida, vivir en sociedad, buscar la verdad.
 s: La ley humana tiene que concretarla. Si la contradice, pierde su fuerza.
 clave: Según Tomás, que una ley sea legal no basta para que sea justa.

@@ -186,7 +186,7 @@ clave: Orgánica: solo podría estar ahí.
 caza: Cinco puntos y una frase | «Menos es más» es de ((Mies van der Rohe)). Los pilotis son [[ventanas => pilares => Levantan la casa del suelo.]]. La cubierta de Le Corbusier es ((un jardín)). El Art Déco toma su nombre de una exposición de [[1889 => 1925 => En París. En 1889 fue la de la Torre Eiffel.]]. El edificio Chrysler es de estilo [[orgánico => Art Déco => Con su corona de metal.]].
 
 # arte-comunicacion
-caso: Un cartel de 1891 tiene pocos colores planos, una silueta negra en primer plano y una bailarina recortada.
+caso: Un cartel de 1891 tiene pocos colores planos, una silueta gris en primer plano, el público en negro y una bailarina recortada.
 r: ¿De quién es? | De Toulouse-Lautrec | De El Lissitzky => Usa formas geométricas y es de 1919. | De Warhol => Repite imágenes con serigrafía, en los sesenta.
 s: Es el del Moulin Rouge.
 s: Se veía desde un coche de caballos: tenía que entenderse al pasar.

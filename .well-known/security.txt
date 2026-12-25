@@ -1,0 +1,4 @@
+Contact: https://github.com/Solrak06/selectividad/issues
+Expires: 2027-12-25T00:00:00Z
+Preferred-Languages: es
+Canonical: https://solrak06.github.io/selectividad/.well-known/security.txt

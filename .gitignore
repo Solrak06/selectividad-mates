@@ -6,3 +6,7 @@ __pycache__/
 !data/pdf/**/*.pdf
 Thumbs.db
 desktop.ini
+.hyperframes/
+herramientas/video-*/mudo.mp4
+herramientas/video-*/mezcla.wav
+salida/

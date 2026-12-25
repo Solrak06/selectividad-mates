@@ -159,7 +159,7 @@ ej: Compáralo con una foto y verás un cuerno de más en el lomo.
 ## Todo sale del revés
 La inversión ocurre en todas las técnicas en las que el papel toca la matriz. Por eso muchos zurdos aparecen en los grabados antiguos: el original era diestro.
 Truco para no fallar: dibuja en papel vegetal, dale la vuelta y calca.
-ej: La palabra «ROMA» se talla empezando por la derecha y con cada letra girada.
+ej: La palabra «ROMA» se talla empezando por la derecha y con cada letra en espejo.
 
 # hueco
 ## Hueco: la tinta se esconde

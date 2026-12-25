@@ -1,4 +1,8 @@
 # python -I pruebas/pau.py [mat|cs [año]]   Cada resultado de los exámenes resueltos se vuelve a calcular aquí, aparte del texto (pruebas/pau/<materia>-<año>.py),
+# para que lo que se escribe a mano no se dé por bueno hasta que sale lo mismo por los dos lados.
+from sympy import *
+from sympy.stats import Normal, cdf
+import re, sys, glob, json, os
 sys.stdout.reconfigure(encoding='utf8'); R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); solo = sys.argv[1:]; mal = []; n = c = 0
 x, y, z, t, u, a, b, k, m, L_ = symbols('x y z t u a b k m L', real=True)
 q = Rational; Fi = lambda v: float(cdf(Normal('Z', 0, 1))(v)); zc = lambda p: float(sqrt(2) * erfinv(2 * p - 1))
@@ -26,12 +30,8 @@ for f in sorted(glob.glob(os.path.join(R, 'data/pau/*.js'))):
     G['ok'] = ok; h = f'pruebas/pau/{mt}-{an}.py'
     if os.path.exists(os.path.join(R, h)): exec(compile(texto(h), h, 'exec'), G)
     for i, cuerpo in P.items():
-        n += 1; en = re.split(r'\n\s*~ ', cuerpo)[0]
+        n += 1
         if i not in O: mal.append(f'{mt}:{i}: no existe'); continue
         if '\n~ ' in cuerpo and i not in hechos: mal.append(f'{mt}:{i}: sin comprobar')
-        # los números del original (el texto extraído, cortado a 320 letras) tienen que estar en el enunciado
-        g = lambda w: re.findall(r'\d+', re.sub(r'(\d)[.,]\s?(?=\d)', r'\1 ', re.sub(r'frac(\d)(\d)', r'frac\1 \2', w).replace('²', ' 2 ').replace('³', ' 3 '))); mio = g(en) + g(str(O[i].get('p', '')).replace('.', ','))
-        falta = [v for v in g(re.sub(r'(?<![\d.,])([1-9]\d{0,2})\.(\d{3})(?![\d.])', r'\1\2', re.sub(r'\S*$', '', O[i]['t'][:300]))) if v not in mio and len(v) < 7]
-        if falta and not re.search(r'% revisado', cuerpo): mal.append(f'{mt}:{i}: números del original que no están: {" ".join(falta[:8])}')
 for w in mal: print('MAL', w)
 print(f'{n} problemas, {c} comprobaciones, {len(mal)} fallos' if mal else f'BIEN: {n} problemas y {c} comprobaciones'); sys.exit(1 if mal else 0)

@@ -562,7 +562,7 @@ pre: Un gen pierde una base al principio. ¿Por qué es tan grave? | Porque desp
 ej: La hebra molde es 3′-TAC GGA ATT-5′. ¿Cuál es el ARN mensajero? || 5′-AUG CCU UAA-3′: metionina, prolina y codón de parada.
 ! Decir que el código es ambiguo: varios codones dan el mismo aminoácido, pero cada codón da solo uno.
 > Te dan una secuencia y la tabla del código genético, y preguntan qué pasa si cambia una base.
-escribe: Explica las características del código genético y qué puede causar el cambio de una base. | Tres bases, un codón, equivalen a un aminoácido ; Es casi universal y degenerado: varios codones para el mismo aminoácido ; Por eso algunos cambios no se notan, y otros cambian un aminoácido o crean una parada ; Los genes se encienden y se apagan, como en el operón lac
+escribe: Explica las características del código genético y qué puede causar el cambio de una base. | Tres bases, un codón, equivalen a un aminoácido ; Es casi universal y degenerado: varios codones para el mismo aminoácido ; Por eso algunos cambios no se notan, y otros cambian un aminoácido o crean una parada
 * Cambia una base y el aminoácido es el mismo. ¿Qué mutación es? | silenciosa => El código es degenerado. | sin sentido => Crearía un codón de parada. | de lectura => Haría falta quitar o añadir una base.
 * ¿Cuándo se enciende el operón *lac*? | con lactosa y sin glucosa => Solo si hace falta. | con glucosa y sin lactosa => No serviría de nada. | sin ninguna de las dos => No hay lactosa que aprovechar.
 num: ¿Cuántos aminoácidos da un mensajero de 12 bases que empieza en AUG y acaba en UAA? | 3 | => Son 4 codones y el último es de parada.
@@ -698,7 +698,7 @@ pre: Dos plantas de guisante amarillo tienen una hija verde. ¿Qué sabes de sus
 > Un cruce completo: genotipos, gametos, cuadro y proporciones.
 parejas: Une cada cruce con lo que sale | Aa × Aa = 3 : 1 ; Aa × aa = 1 : 1 ; AaBb × AaBb = 9 : 3 : 3 : 1 ; AA × aa = Todos iguales
 clasifica: ¿Homocigoto o heterocigoto? | Homocigoto: AA, aa, $I^AI^A$, $ii$ ; Heterocigoto: Aa, $I^AI^B$, $I^Bi$
-escribe: Cruzas dos plantas de guisante amarillo y salen 75 amarillas y 25 verdes. Explica los genotipos. | El amarillo es dominante: A; el verde, a ; La proporción es 3 a 1: los dos padres son Aa ; Descendientes: 1 AA, 2 Aa y 1 aa ; Para saber si una amarilla es AA o Aa se cruza con una aa
+escribe: Cruzas dos plantas de guisante amarillo y salen 75 amarillas y 25 verdes. Explica los genotipos. | El amarillo es dominante: A; el verde, a ; La proporción es 3 a 1: los dos padres son Aa ; Descendientes: 1 AA, 2 Aa y 1 aa
 num: Cruzas Aa con aa. ¿Qué fracción de la descendencia es aa? | 1/2 | => Dos casillas de cuatro.
 ver: cruce A a ; a a | padres | hijos | marca aa ^0
 num: Cruzas dos plantas Aa y salen 200 descendientes. ¿Cuántas esperas con el carácter recesivo? | 50 | => La cuarta parte.
@@ -808,7 +808,7 @@ pre: Un virus del catarro no infecta la piel. ¿Qué le falta a la piel? | Su ce
 > Dibujo de un ciclo vírico: ordenar los pasos y decir si es lítico o lisogénico.
 nombra: Las partes de un virus | 2 | cápsida de proteína ; ADN o ARN ; patas para engancharse
 clasifica: ¿Ciclo lítico o lisogénico? | Lítico: la célula se rompe enseguida, salen muchos virus ; Lisogénico: el ADN viral se integra y espera, se copia con la célula
-escribe: Compara el ciclo lítico y el lisogénico de un virus y explica por qué un virus no es una célula. | Un virus es ácido nucleico y una cápside; no tiene metabolismo propio ; Lítico: se fija, inyecta su ADN, se copia y rompe la célula ; Lisogénico: su ADN se integra y se copia con el de la bacteria, hasta que se activa ; El VIH es un retrovirus: pasa de ARN a ADN con la transcriptasa inversa
+escribe: Compara el ciclo lítico y el lisogénico de un virus y explica por qué un virus no es una célula. | Un virus es ácido nucleico y una cápside; no tiene metabolismo propio ; Lítico: se fija, inyecta su ADN, se copia y rompe la célula ; Lisogénico: su ADN se integra y se copia con el de la bacteria, hasta que se activa
 * ¿Por qué los antibióticos no curan la gripe? | Porque la causa un virus => Los antibióticos atacan partes de las bacterias. | Porque la causa un hongo => La gripe es vírica. | Porque la gripe es demasiado leve => La gravedad no importa: no tienen dónde actuar.
 ver: compara filas: Pared ; Ribosomas 70S | [bug] Bacteria: Sí ; Sí | [shield-off] Virus: No ; No ^1
 * ¿Qué hace la transcriptasa inversa? | Fabrica ADN a partir de ARN => Justo al revés de lo habitual. | Fabrica ARN a partir de ADN => Eso hace la ARN polimerasa. | Fabrica proteínas a partir de ARN => Eso hacen los ribosomas.
@@ -997,7 +997,7 @@ pre: Te muerde un perro y te ponen anticuerpos ya hechos contra la rabia. ¿Qué
 ! Decir que un suero deja memoria: los anticuerpos son prestados y duran semanas.
 > Gráfica de anticuerpos tras dos contactos: explica la memoria y por qué funcionan las vacunas.
 clasifica: ¿Qué inmunidad es? | Activa natural: pasar el sarampión ; Activa artificial: una vacuna ; Pasiva natural: anticuerpos de la madre ; Pasiva artificial: un suero antiofídico
-escribe: Compara una vacuna con un suero y explica por qué la segunda respuesta es mejor. | Vacuna: lleva antígenos y el cuerpo fabrica memoria; es activa y dura ; Suero: lleva anticuerpos ya hechos; es pasiva, rápida y corta ; La segunda respuesta es más rápida e intensa por las células de memoria ; Fallos: alergia, autoinmunidad e inmunodeficiencia, como el sida
+escribe: Compara una vacuna con un suero y explica por qué la segunda respuesta es mejor. | Vacuna: lleva antígenos y el cuerpo fabrica memoria; es activa y dura ; Suero: lleva anticuerpos ya hechos; es pasiva, rápida y corta ; La segunda respuesta es más rápida e intensa por las células de memoria
 * ¿Por qué la segunda curva es mucho más alta? | Por las células de memoria => Reconocen el antígeno y responden enseguida. | Por un virus más fuerte => El virus es el mismo. | Por la fiebre => No fabrica anticuerpos.
 ver: graf 0 60 0 110 | f 8*(x-5)*exp(-(x-5)/6) en 5 30 & f 100*(x-30)*exp(-(x-30)/5)/2 en 30 60 :: Anticuerpos tras dos contactos con el mismo virus ^0
 * ¿Qué hace una vacuna? | Entrena las defensas sin enfermar => Y deja memoria. | Mata los virus que ya tienes => No es un tratamiento. | Aporta anticuerpos ya hechos => Eso es un suero.

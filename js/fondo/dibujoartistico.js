@@ -57,7 +57,7 @@ El volumen no lo da la línea, sino el paso de la luz a la sombra. Cuando ese pa
 La luz reflejada es más oscura que cualquier medio tono, aunque el ojo la exagera porque está rodeada de sombra. Si la aclaras demasiado, la bola parece de metal.
 ej: Un cubo tiene tres tonos planos con aristas; una bola tiene todos los tonos, sin ninguna línea.
 ## Mueve la lámpara
-La posición del foco decide la forma de la sombra propia, el lado y la longitud de la proyectada. Alto, sombra corta; bajo, sombra larga. Muy cerca, borde nítido; una ventana amplia, borde suave.
+La posición del foco decide la forma de la sombra propia, el lado y la longitud de la proyectada. Alto, sombra corta; bajo, sombra larga. Un foco pequeño o lejano da un borde nítido; una ventana amplia, un borde suave.
 En un examen, dibuja una flecha pequeña al margen que indique de dónde viene la luz: así todas las sombras huyen hacia el mismo lado.
 ej: Con la lámpara a la izquierda y arriba, la sombra proyectada va a la derecha y es corta.
 ## Cinco grises bastan

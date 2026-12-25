@@ -2,12 +2,13 @@ TEMARIO_DE('arte', String.raw`
 # comentar-obra | Comentar una obra en cinco pasos | Aprender a mirar
 idea: Primero lo que ves. El nombre, al final.
 ## Los cinco pasos
-% cadena [tag] Identificar => qué es, de quién, cuándo > [eye] Describir => qué se ve > [ruler] Analizar => cómo está hecho > [message-circle] Explicar => qué significa > [clock] Situar => su época
+% cadena [eye] Describir => qué se ve > [ruler] Analizar => cómo está hecho > [message-circle] Explicar => qué significa > [clock] Situar => su época > [tag] Identificar => qué es, de quién, cuándo
 - El comentario tiene un orden, y siempre es el mismo. ^0
-- Primero cuentas **qué ves**. ^1
-- Luego, **cómo** está hecho. ^2
-- Después, **qué quiere decir** y para quién. ^3
-- Y por último lo colocas en su tiempo. ^4
+- Primero cuentas **qué ves**. ^0
+- Luego, **cómo** está hecho. ^1
+- Después, **qué quiere decir** y para quién. ^2
+- Lo colocas en su tiempo. ^3
+- Y por último dices **qué obra es** y de quién. ^4
 - Vamos a hacerlo entero con un cuadro. ^4
 ## Paso 1: mira sin adivinar
 % obra libertad | m 47 4 24 58 ambar una mujer con una bandera | m 0 14 38 55 azul gente armada | m 0 66 98 32 rojo muertos en primer plano | m 86 34 12 24 verde una ciudad con humo
@@ -51,7 +52,7 @@ ver: obra libertad~ | l 3 96 55 3 ambar & l 97 96 55 3 ambar ^1
 hueco: Una idea representada como una persona, por ejemplo la Libertad, se llama [alegoría/alegoria]. => También la Justicia con los ojos vendados.
 * ¿Qué se escribe primero en un comentario? | lo que se ve => Sin interpretar todavía. | lo que se siente => No es el punto de partida. | lo que vale la obra => No se pide.
 ? ¿Qué es la iconografía? :: La identificación de los personajes, los temas y los símbolos de una imagen.
-? ¿En qué orden se comenta una obra de arte? :: Identificar, describir, analizar la forma, explicar el significado y la función, y situarla en su época.
+? ¿En qué orden se comenta una obra de arte? :: Describir, analizar la forma, explicar el significado y la función, situarla en su época e identificarla. Si la reconoces, puedes decirlo ya al empezar.
 ? ¿Qué es una alegoría en arte? :: Una idea representada como una persona, como la Libertad en el cuadro de Delacroix.
 
 # palabras-mirar | Palabras para mirar | Aprender a mirar
@@ -385,7 +386,7 @@ idea: Un pie adelantado, una cadera que baja y, al final, un grito.
 - En el **Laocoonte** todo se retuerce. ^3
 - En dos o tres siglos, la piedra ha cobrado vida. ^3
 ## El peso en una pierna
-% obra doriforo | l 38 25 66 23 ambar hombros | l 35 45 67 42 rojo cadera | m 50 45 20 47 azul pierna que aguanta :: La otra descansa, doblada hacia atrás | ! r 50 3 94 7
+% obra doriforo | l 32 22 73 20 ambar hombros | l 33 39 67 43 rojo cadera | m 31 46 18 52 azul pierna que aguanta :: La otra descansa, doblada hacia atrás | ! r 50 3 94 7
 - El **Doríforo** lleva una lanza que se ha perdido. Fíjate en cómo está de pie. ^0
 - Los hombros y la cadera se inclinan un poco. ^2
 - Es porque el peso cae en una sola pierna. Esa postura se llama **contrapposto**. ^3
@@ -1547,7 +1548,7 @@ idea: Columnas como árboles y un tejado que parece un dragón.
 - La fachada no sostiene el edificio: detrás hay pilares. ^3
 - La **Sagrada Familia** lleva la idea al extremo: columnas que se abren como árboles. ^3
 ## Modernismo: el edificio crece
-% galeria tassel Horta: Bruselas ; batllo Gaudí: huesos y escamas ; sagrada Gaudí: un bosque de piedra
+% galeria tassel Horta: Bruselas ; casa-batllo Gaudí: huesos y antifaces ; sagrada Gaudí: un bosque de piedra
 - **Modernismo** o *Art Nouveau*, hacia 1900: curvas de planta, hierro, vidrio y cerámica. ^0
 - **Antoni Gaudí**: Barcelona. Arcos parabólicos y ***trencadís***, mosaico de trozos. ^1
 - *Casa Batlló*, *La Pedrera*, *Park Güell*, *Sagrada Familia*. ^2
@@ -2030,7 +2031,7 @@ idea: Una cara que no cambia y tú, que ves en ella hambre o pena.
 ## Cine: trucos y sueños
 % obra melies | l 2 66 40 44 rojo la nave llega desde la Tierra | f 44 8 42 62 aterriza en el ojo de la Luna
 - 1895: los hermanos **Lumière** proyectan obreros que salen de una fábrica. El cine **documenta**. ^0
-- 1902: **Méliès**, que era mago, descubre que puede **inventar**. ^1
+- **Méliès**, que era mago, lo usa para **inventar**: *Viaje a la Luna*, de 1902. ^1
 - *Viaje a la Luna*: decorados, trucos, ciencia ficción. Este dibujo es suyo. ^2
 ## ¿Desde dónde miras?
 % dib 100 56 | linea 3 47 48 47 tierra & ico c 8 41 4.6 tinta video & linea 12 40 44 30 ambar & linea 12 42 44 46 ambar & fig p 38 41 11 azul persona & fig a 44 38 16 verde arbol & poli negro 55,3 98,3 98,45 55,45 & poli cielo 57,5 96,5 96,43 57,43 & poli lima 57,36 96,36 96,43 57,43 & fig b 67 29 16 rojo casa & fig q 78 34 8 azul persona & fig d 88 28 18 verde arbol & t 76 51 plano general: el lugar | ! linea 3 47 48 47 tierra & ico c 18 28 4.6 tinta video & fig p 36 33 28 azul persona & linea 22 27 31 22 ambar & linea 22 29 31 32 ambar & poli negro 55,3 98,3 98,45 55,45 & poli cielo 57,5 96,5 96,43 57,43 & bola k 76 24 17 azul & bola e 70 22 4.6 papel & bola g 82 22 4.6 papel & bola h 70 23 2.2 negro & bola i 82 23 2.2 negro & bola l 84 32 1.8 cielo & t 76 51 primer plano: la emoción | ! linea 3 47 48 47 tierra & ico c 12 9 4.6 tinta video & fig p 38 39 16 azul persona & linea 16 10 42 33 ambar & linea 15 13 33 46 ambar & poli negro 55,3 98,3 98,45 55,45 & poli tierra 57,5 96,5 96,43 57,43 & poli negro 78,33 90,37 89,39 77,36 & fig q 76 31 9 azul persona & t 76 51 picado: pequeño y débil | ! linea 3 47 48 47 tierra & ico c 12 42 4.6 tinta video & fig p 36 32 30 azul persona & linea 16 40 31 18 ambar & linea 17 43 31 44 ambar & poli negro 55,3 98,3 98,45 55,45 & poli cielo 57,5 96,5 96,43 57,43 & poli azul 62,43 71,18 81,18 90,43 & bola k 76 14 6.6 azul & bola e 73.8 13 1.7 papel & bola g 78.2 13 1.7 papel & bola h 73.8 13.6 0.9 negro & bola i 78.2 13.6 0.9 negro & t 76 51 contrapicado: da poder

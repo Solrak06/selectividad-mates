@@ -59,17 +59,18 @@
   }
   /* Cómo se enseña cada documento dentro de la web, sin copiarlo: { v, u }.
      'visor': su servidor deja leerlo y lo dibujamos aquí (js/sala.js). 'marco': se enmarca y lo dibuja el navegador. 'google': no se deja ninguna de las dos cosas y lo dibuja el visor de Google.
-     'drive' y 'ficha': páginas que se enmarcan enteras. 'archivo': solo se puede bajar, y la sala lo abre desde el disco. pdfDentro: si el navegador sabe pintar un PDF enmarcado (en el móvil, casi nunca). */
+     'suena': un audio o un vídeo suelto, con su reproductor. 'drive' y 'ficha': páginas que se enmarcan enteras. 'archivo': solo se puede bajar, y la sala lo abre desde el disco. t: qué documento es. pdfDentro: si el navegador sabe pintar un PDF enmarcado (en el móvil, casi nunca). */
   const google = u => ({ v: 'google', u: 'https://docs.google.com/gview?embedded=true&hl=es&url=' + encodeURIComponent(u) });
-  function como(u, pdfDentro = true) {
+  function como(u, pdfDentro = true, t = '') {
     if (/^data\//.test(u)) return { v: (raiz.location || {}).protocol === 'file:' ? 'marco' : 'visor', u, copia: true }; // con doble clic no se puede leer un archivo propio: lo pinta el navegador
     let h; try { h = new URL(u).host; } catch (e) { return { v: 'archivo', u }; }
+    if (h === 'www.uniovi.es' && /^(Audio|Vídeo)/.test(t)) return { v: 'suena', u };
     if (h === 'gitlab.com') return { v: 'visor', u: 'https://gitlab.com/api/v4/projects/fiquipedia%2Fdrive.fiquipedia/repository/files/' + encodeURIComponent(decodeURIComponent(u.split('/raw/main/')[1])) + '/raw?ref=main&lfs=true' };
     if (h === 'drive.google.com') { const d = u.match(/\/d\/([\w-]+)|[?&]id=([\w-]+)/), c = u.match(/folders\/([\w-]+)/); return c ? { v: 'drive', u: `https://drive.google.com/embeddedfolderview?id=${c[1]}#list` } : d ? { v: 'drive', u: `https://drive.google.com/file/d/${d[1] || d[2]}/preview` } : { v: 'archivo', u }; }
     if (h === 'www.examenesdepau.com') return { v: 'ficha', u };
     if (/^(www\.ehu\.eus|www\.um\.es|universitats\.gencat\.cat|www\.educa\.jcyl\.es)$/.test(h)) return { v: 'visor', u };
     if (h === 'www.uclm.es') return { v: 'archivo', u, fuera: true }; // su servidor solo atiende a quien entra en persona
-    if (h === 'unirioja.sharepoint.com' || /\.zip(\W|$)/i.test(u) || /[?&]folderId=/.test(u)) return { v: 'archivo', u };
+    if (h === 'unirioja.sharepoint.com' || /\.zip(\W|$)/i.test(u) || /[?&]folderId=|\.html?$/.test(u)) return { v: 'archivo', u };
     if (/^(academico\.unizar\.es|www\.gobiernodecanarias\.org|www\.comunidad\.madrid|www\.selecat\.cat|www\.upm\.es|www2?\.unavarra\.es|vrestudiantes\.unex\.es|(www|precomunicacion)\.uah\.es)$/.test(h) && pdfDentro) return { v: 'marco', u: u + '#navpanes=0&view=FitH' };
     return google(u);
   }

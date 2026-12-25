@@ -257,7 +257,7 @@ ej: Objeto a 15 cm y $f'=10$ cm: $\dfrac1{s'}=\dfrac1{10}-\dfrac1{15}=\dfrac1{30
 Virtual quiere decir que los rayos no pasan por allí: parece que vienen de allí. No se puede recoger en una pantalla, pero el ojo sí la ve. En el cálculo, $s'$ sale negativa.
 ej: Objeto a 5 cm de una lente de 10 cm: $s'=-10$ cm y aumento $+2$.
 ## La lente divergente
-No hay que estudiar casos: haga lo que haga el objeto, la imagen es la misma. Por eso los ojos parecen más pequeños detrás de unas gafas de miope.
+No hay que estudiar casos: esté donde esté el objeto, la imagen es virtual, derecha y más pequeña. Por eso los ojos parecen más pequeños detrás de unas gafas de miope.
 ej: $f'=-50$ cm son $1/(-0{,}5)=-2$ dioptrías. Si juntas dos lentes, sus potencias se suman.
 
 # ojo-espejos

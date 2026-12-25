@@ -21,7 +21,7 @@
   const apartados = () => { const X = (TEMAS[m] || []).find(x => x.id === t), H = window.TOPICS && TOPICS[t]; return [...new Set((X ? X.secciones.map(s => s.titulo || '') : H ? [...H.html.matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>/g)].map(x => x[1]) : []).map(s => s.replace(/<[^>]+>/g, '').trim()))].filter(s => s.length > 5 && s.length < 46 && !/[$&*]|^Autoeval/.test(s)); };
   function saluda() {
     cabeza(); const T = t && tema(m, t), ap = T ? apartados().slice(0, 3) : [], L = !window.CEREBRO && !ap.length ? [] : ap.length ? [...ap, `Errores típicos: ${T.titulo}`] : CEREBRO.ejemplos(m).slice(0, 4);
-    log.innerHTML = `<div class="hola"><p class="di">${T ? `¿Qué no te cuadra de «${esc(T.titulo)}»?` : m ? `Pregunta lo que quieras de ${esc(materia(m).corto)}.` : 'Pregunta una duda, pide un cálculo o busca un examen.'}</p>${L.length ? sugiere(L) : ''}<div class="pj" aria-hidden="true">${PIEZAS.pieza(m || 'lengua')}</div></div>`; if (L.length) PIEZAS.gesto($('.hola .pz', log), 'saluda', 'abierta');
+    log.innerHTML = `<div class="hola"><p class="di">${T ? `¿Qué no te cuadra de «${esc(T.titulo)}»?` : m ? `Pregunta lo que quieras de ${esc(materia(m).corto)}.` : 'Pregunta una duda, pide un cálculo o busca un examen.'}</p>${L.length ? sugiere(L) : ''}<p class="aut">${aj.ia.tipo === 'no' ? 'Contesta un programa automático, con lo que hay escrito en la web.' : 'Contesta la IA que has conectado, y puede equivocarse. No le des datos personales.'}</p><div class="pj" aria-hidden="true">${PIEZAS.pieza(m || 'lengua')}</div></div>`; if (L.length) PIEZAS.gesto($('.hola .pz', log), 'saluda', 'abierta');
   }
   log.addEventListener('click', e => { const b = e.target.closest('[data-q]'); if (b) pregunta(b.dataset.q); });
   const baja = el => { const r = el.offsetTop - log.offsetTop - 12; log.scrollTo({ top: Math.min(r, log.scrollHeight), behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); };
@@ -32,7 +32,7 @@
 
   /* ---------- una pregunta ---------- */
   async function pregunta(txt) {
-    txt = String(txt).slice(0, 1500); log.dataset.dicho = 1; if (caja.hidden) abre(); if (!hist.length) log.innerHTML = ''; caja.classList.add('hablando'); const pz = cabeza(); PIEZAS.gesto(pz, 'piensa', 'piensa'); $$('.sigue', log).forEach(x => x.remove());
+    txt = String(txt).slice(0, 1500); log.dataset.dicho = 1; if (caja.hidden) abre(); if (!hist.length && !$('.yo', log)) log.innerHTML = ''; caja.classList.add('hablando'); const pz = cabeza(); PIEZAS.gesto(pz, 'piensa', 'piensa'); $$('.sigue', log).forEach(x => x.remove());
     const yo = document.createElement('p'); yo.className = 'yo'; yo.textContent = txt; const el = document.createElement('div'); el.className = 'el'; el.innerHTML = '<p class="pensando">Un momento</p>'; log.append(yo, el); baja(yo);
     const c0 = ult || {}; let r; try {
       await prepara(); const n = CEREBRO.norm(txt), mq = CEREBRO.materiaEn(n) || (ult || {}).m || m; if (mq && /examen|modelo|enunciado|convocatoria|criterios/.test(n)) await Promise.all([cargar('ex-' + mq), esMates(mq) ? MATES.datos() : 0]); if (/ (que|cual) .*nota|^nota/.test(n)) await cargar('calculo');
@@ -40,9 +40,10 @@
     } catch (e) { console.error(e); el.innerHTML = '<p>No he podido cargar el temario. Recarga la página y prueba otra vez.</p>'; hist.push(['user', txt]); return; }
     // un apartado se contesta también con su explicación a fondo y su ejemplo
     // «ponme un ejemplo»: el del apartado del que se habla; a la siguiente, el de otro
-    if (r.ejem && r.sec) try { await cargar('estudio', 'fondo-' + (esMates(r.sec.m) ? 'mates' : r.sec.m)); const E = APUNTES.ejemplos(r.sec.m, r.sec.t), i = c0.t === r.sec.t && c0.e >= 0 ? (c0.e + 1) % E.length : Math.max(0, E.findIndex(x => CEREBRO.plano(x[0]) === CEREBRO.plano(r.sec.s))); if (E.length) { r.h = `<p>${E[i][0]}</p>${E[i][1]}`; r.sec.e = i; r.sigue = ['Otro ejemplo', ...(r.sigue || []).slice(1)]; } } catch (e) { }
+    if (r.ejem && r.sec) try { await cargar('estudio', 'fondo-' + (esMates(r.sec.m) ? 'mates' : r.sec.m)); const E = APUNTES.ejemplos(r.sec.m, r.sec.t); if (r.de) { const P = E.map(x => CEREBRO.plano(x[0] + ' ' + x[1]).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')), k = P.map(x => r.de.filter(w => x.includes(w)).length), i = k.indexOf(Math.max(...k)); if (k[i] > 0) { r.h += E[i][1]; r.sec.s = CEREBRO.plano(E[i][0]); r.sec.e = i; E.length = 0; } } const i = c0.t === r.sec.t && c0.e >= 0 ? (c0.e + 1) % E.length : Math.max(0, E.findIndex(x => CEREBRO.plano(x[0]) === CEREBRO.plano(r.sec.s))); if (E.length) { r.h = `<p>${E[i][0]}</p>${E[i][1]}`; r.sec.e = i; r.sigue = ['Otro ejemplo', ...(r.sigue || []).slice(1)]; } } catch (e) { }
     else if (r.sec && r.sec.s) try { await cargar('estudio', 'fondo-' + (esMates(r.sec.m) ? 'mates' : r.sec.m)); r.h += APUNTES.fondo(r.sec.m, r.sec.t, CEREBRO.plano(r.sec.s)); } catch (e) { }
     if (r.ejer) try { const g = 'ej-' + (esMates(r.ejer.m) ? 'mates' : r.ejer.m); await cargar('estudio', g); const h = window.EJER ? EJER.uno(r.ejer.m, r.ejer.t) : ''; if (h) { r.h = h; r.sigue = ['Otro ejercicio']; } } catch (e) { }
+    if (!el.isConnected) { PIEZAS.pose(pz, ''); return; } // la conversación se ha vaciado mientras se buscaba
     PIEZAS.pose(pz, ''); PIEZAS.gesto(pz, r.nose ? 'no' : 'asiente', r.nose ? 'triste' : 'contenta');
     if (r.quiz) { hist.push(['user', txt], ['assistant', 'Preguntas de repaso']); return examina(el, r.quiz); }
     const d0 = r.doc && r.doc[0] && !r.nose ? r.doc[0].d : null; const lig = r.fuentes && r.fuentes.map(f => /^#\/m\/([\w-]+)\/([\w-]+)$/.exec(f.u)).find(Boolean), dd = r.sec || r.ejer || d0 || (lig && { m: lig[1], t: lig[2] }); if (dd && !r.nose) ult = { m: dd.m, t: dd.t, s: dd.s, e: dd.e };

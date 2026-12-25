@@ -25,7 +25,7 @@ clave: Si $A^2=kA$, entonces $A^n=k^{n-1}A$: un exponente menos.
 # determinantes
 gen: m-sarrus
 gen: m-det-reglas
-caza: Propiedades | Si cambias dos filas de sitio, el determinante ((cambia de signo)). $\det(A+B)$ es [[$\det A+\det B$ => otra cosa distinta en general => La regla vale para el producto, no para la suma.]]. $\det(AB)$ es ((igual a $\det A\cdot\det B$)). Si a una fila le sumas el doble de otra, el determinante [[se duplica => no cambia => Por eso sirve Gauss.]]. $\det(A^t)$ es [[$-\det A$ => $\det A$ => Al girar la matriz no cambia nada.]].
+caza: Propiedades | Si cambias dos filas de sitio, el determinante ((cambia de signo)). $\det(A+B)$ es [[siempre $\det A+\det B$ => distinto, en general, de $\det A+\det B$ => La regla vale para el producto, no para la suma.]]. $\det(AB)$ es ((igual a $\det A\cdot\det B$)). Si a una fila le sumas el doble de otra, el determinante [[se duplica => no cambia => Por eso sirve Gauss.]]. $\det(A^t)$ es [[$-\det A$ => $\det A$ => Al girar la matriz no cambia nada.]].
 
 # inversa
 gen: m-inversa
@@ -47,7 +47,7 @@ s: Saca factor común por la derecha: $(A-2I)X=-B$. El 2 lleva la identidad.
 s: Multiplica por la inversa por la izquierda: $X=(A-2I)^{-1}(-B)$.
 s: Sale $X=-(A-2I)^{-1}B$.
 clave: Tres pasos: juntar, sacar factor común con $I$ y multiplicar por el lado bueno.
-caza: Despejar | De $AX=B$ sale $X=$ [[$BA^{-1}$ => $A^{-1}B$ => $A$ estaba a la izquierda.]]. De $XA=B$ sale ((multiplicar por $A^{-1}$ por la derecha)). De $AX+X=B$ sale [[$(A+1)X=B$ => $(A+I)X=B$ => La $X$ sola es $I\cdot X$.]]. Si $\det A=0$, la ecuación $AX=B$ ((puede tener solución)).
+caza: Despejar | De $AX=B$ sale $X=$ [[$BA^{-1}$ => $A^{-1}B$ => $A$ estaba a la izquierda.]]. En $XA=B$ se despeja ((multiplicando por $A^{-1}$ por la derecha)). De $AX+X=B$ sale [[$(A+1)X=B$ => $(A+I)X=B$ => La $X$ sola es $I\cdot X$.]]. Si $\det A=0$, la ecuación $AX=B$ ((puede tener solución)).
 
 # rango
 gen: m-rango

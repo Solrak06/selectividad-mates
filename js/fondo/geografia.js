@@ -21,7 +21,7 @@ ej: Viajar de Girona a Perpiñán sin enseñar el pasaporte es Schengen. Pagar a
 Tratado de Roma, 1957: Francia, Alemania Occidental, Italia, Bélgica, Países Bajos y Luxemburgo. Croacia, en 2013, fue la última en entrar. El nombre Unión Europea llega con el Tratado de Maastricht, en vigor desde 1993.
 ej: Entrar trajo a España ayudas para autovías y campo, y también competencia: muchas fábricas pequeñas no resistieron.
 ## Quién hace qué en la Unión
-Tres nombres muy parecidos: Consejo Europeo, presidentes que fijan el rumbo; Consejo de la Unión, ministros que votan leyes; Consejo de Europa, otra organización que no es de la Unión y defiende los derechos humanos.
+Tres nombres muy parecidos: Consejo Europeo, jefes de Estado o de Gobierno que fijan el rumbo; Consejo de la Unión, ministros que votan leyes; Consejo de Europa, otra organización que no es de la Unión y defiende los derechos humanos.
 ej: Una norma sobre envases: la Comisión la propone, el Parlamento y el Consejo de la Unión la debaten y la aprueban juntos.
 ## El dinero que iguala
 Las regiones se comparan por su PIB por habitante respecto a la media europea. Las que no llegan al 75 % son las que más reciben. España fue durante años una de las grandes beneficiadas.
@@ -140,7 +140,7 @@ Es el clima de Galicia y la cornisa cantábrica. La causa: borrascas del Atlánt
 ej: Santander, unos 1100 mm. En A Coruña el verano es algo más seco: la transición al mediterráneo se nota poco a poco.
 ## Mediterráneo de costa: Valencia
 En otoño el mar está templado y el aire carga vapor: por eso el máximo de lluvia cae en octubre y a veces en un par de días. En la costa de Cádiz y Huelva, abierta al Atlántico, llueve más en invierno.
-ej: Dos lugares con 450 mm al año: en Santiago caerían en tres meses de lluvia fina; en Valencia pueden caer la mitad en tres tardes.
+ej: 450 mm de lluvia: en Santiago caen en unos tres meses de lluvia fina; en Valencia son los de todo el año, y la mitad puede caer en pocos días.
 ## Mediterráneo de interior: Madrid
 También se llama mediterráneo continentalizado. La continentalidad es la falta de efecto del mar. En la Submeseta norte los inviernos son más fríos; en Extremadura y el Guadalquivir interior, los veranos más duros.
 ej: Dicho de Burgos: «nueve meses de invierno y tres de infierno». Exagera, pero describe la amplitud.
@@ -212,13 +212,13 @@ ej: Pregunta típica: a favor, empleo y huerta en Murcia; en contra, el Tajo pie
 Escorrentía es lo que corre; infiltración, lo que se cuela; evapotranspiración, lo que vuelve al aire por el sol y las plantas. En España, de cada diez gotas que caen, unas seis o siete vuelven al aire.
 ej: En una ciudad con todo asfaltado, casi nada se cuela: por eso una tormenta inunda las calles.
 ## Humedales: ni tierra ni mar
-Tipos: lagunas, marismas, deltas, albuferas y turberas. Albufera es una laguna salada separada del mar por una barra de arena. Por ser llanos y con agua, se secaron muchos para cultivar.
+Tipos: lagunas, marismas, deltas, albuferas y turberas. Una albufera es una laguna separada del mar por una barra de arena. Por ser llanos y con agua, se secaron muchos para cultivar.
 ej: Doñana, el delta del Ebro, la Albufera de Valencia, las Tablas de Daimiel y el mar Menor, que sufre por los abonos que llegan del campo.
 
 # vegetacion
 ## Tres paisajes vegetales
 Se llama clímax la vegetación que crecería sola en un sitio. España es de los países europeos con más especies de plantas, porque se juntan tres regiones y dos archipiélagos. Muchas de Canarias son endemismos: solo existen allí.
-ej: El drago y el pinsapo. El eucalipto y muchos pinares del norte, en cambio, son plantados para hacer papel y madera.
+ej: El pino canario, en Canarias, y el pinsapo, en Cádiz y Málaga. El eucalipto y muchos pinares del norte, en cambio, son plantados para hacer papel y madera.
 ## Cómo aguanta una encina
 Las plantas que aguantan la sequía se llaman xerófilas, y su hoja dura, esclerófila. Otros trucos: espinas en vez de hojas, aceites que huelen bien (tomillo, romero) y hojas claras que reflejan el sol.
 ej: Toca una hoja de encina: rígida y con pinchos. Una de haya es fina como papel.
@@ -386,7 +386,7 @@ Entre las dos primeras hay un parón: la Guerra Civil y la autarquía, cuando se
 ej: El SEAT 600, desde 1957, es el símbolo de la segunda etapa.
 ## La reconversión industrial
 Se crearon Zonas de Urgente Reindustrialización para atraer otras empresas. La lección que queda: depender de una sola fábrica hace muy frágil a una comarca.
-ej: Sagunto perdió sus altos hornos en 1984. Bilbao cerró los suyos y, donde hubo astilleros, abrió en 1997 el museo Guggenheim.
+ej: Sagunto perdió sus altos hornos en 1984. Bilbao cerró los suyos y en los antiguos muelles de la ría abrió en 1997 el museo Guggenheim.
 
 # areas-industriales
 ## La industria en el mapa

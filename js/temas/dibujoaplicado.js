@@ -24,7 +24,7 @@ pre: Redondeas una esquina y el arco no llega a tocar los lados. ¿Qué te salta
 > Se pide la construcción a la vista: centros, puntos de tangencia y arco.
 parejas: ¿Qué curva hay detrás? | Un huevo = ovoide ; Una pista de atletismo = rectas enlazadas con arcos ; Una antena parabólica = parábola ; Una concha de nautilo = espiral
 orden: Redondear una esquina recta | paralelas a los lados, a la distancia del radio > centro donde se cortan > perpendiculares desde el centro > puntos de tangencia > arco
-escribe: Redondea la esquina de un tablero en ángulo recto con radio 30 mm y escribe los pasos. | El centro está a 30 mm de los dos lados: paralelas a esa distancia ; Los puntos de tangencia salen con perpendiculares desde el centro ; Arco de un punto al otro ; Entre dos circunferencias, el punto de tangencia está en la línea de centros
+escribe: Redondea la esquina de un tablero en ángulo recto con radio 30 mm y escribe los pasos. | El centro está a 30 mm de los dos lados: paralelas a esa distancia ; Los puntos de tangencia salen con perpendiculares desde el centro ; Arco de un punto al otro
 * Una recta toca una circunferencia en un punto. ¿Qué ángulo forma con el radio? | 90° => Siempre, en el punto de tangencia. | 45° => La cortaría en dos puntos. | 180° => Sería la prolongación del radio.
 ver: traza p O 50 24 n & c O 15 azul & e=hz 39 rojo & pie T O e s | r O T verde & p _q 80 39 & recto T O _q ^0
 * Al unir dos arcos se ve un pico. ¿Qué ha fallado? | no comparten tangente => El cambio de dirección se nota. | no tienen el mismo radio => Pueden tener radios distintos. | no tienen el mismo color => Eso no hace un pico.
@@ -103,7 +103,7 @@ escribe: Explica el orden para resolver un trazado de examen con enlaces. | Anal
 ? Si un arco enlaza por fuera con una circunferencia, ¿los radios se suman o se restan? :: Se suman: el centro está a la suma de los dos radios.
 ? ¿Qué diferencia hay entre un óvalo y un ovoide? :: El óvalo tiene dos ejes de simetría; el ovoide, uno solo.
 guia: Enlaza con un arco de radio 8 una circunferencia de radio 14 y otra de radio 10, por fuera.
-ver: traza p A 26 32 s & c A 14 azul & p B 72 32 s & c B 10 azul & t 50 8 radio del enlace: 8 ^0
+ver: traza p A 32 34 s & c A 14 azul & p B 66 34 s & c B 10 azul & t 50 8 radio del enlace: 8 ^0
 paso: ¿A qué distancia de A está el centro del arco? | 22 => 14 + 8, por fuera. | 6 => Sería por dentro. | 14 => Es solo el primer radio.
 paso: ¿Y a qué distancia de B? | 18 => 10 + 8. | 2 => Sería por dentro. | 10 => Es solo el segundo radio.
 paso: ¿Dónde pinchas el compás para el arco? | donde se cortan las auxiliares => Cumple las dos distancias. | en el punto medio de AB => No está a 22 y a 18. | en el centro de la primera => Ese arco ya está hecho.
@@ -171,7 +171,7 @@ escribe: Explica qué polígonos regulares llenan el plano solos y diseña un m�
 ver: isometria deslizada ^0
 * Recortas un triángulo de un lado y lo pegas en el lado opuesto. ¿Qué pasa con el área? | sigue igual => Quitas y pones lo mismo. | se hace menor => Has vuelto a pegar el trozo. | se hace mayor => No has añadido nada nuevo.
 * ¿Cuántos hexágonos regulares caben alrededor de un punto? | tres => 120 por 3 son 360. | cuatro => Serían 480. | seis => Son los triángulos los que caben seis veces.
-? ¿Qué movimientos conservan forma y tamaño? :: Las isometrías: traslación, giro y simetría.
+? ¿Qué movimientos conservan forma y tamaño? :: Las isometrías: traslación, giro, simetría y deslizamiento.
 ? ¿Qué polígonos regulares cubren el plano por sí solos? :: El triángulo equilátero, el cuadrado y el hexágono.
 ? ¿Por qué el pentágono regular no cubre el plano? :: Porque su ángulo, 108°, no divide a 360°.
 ? ¿Qué es un deslizamiento en el plano? :: Una simetría axial seguida de una traslación, como las huellas al andar.
@@ -361,7 +361,7 @@ idea: Mirar la pieza desde tres sitios y dibujar solo lo que cada uno ve.
 % dib 100 56 | poli papel 11,13 45,13 45,43 11,43 & t 28 50 de frente | punt 22 13 22 43 & punt 34 13 34 43 & t 28 8 un agujero la atraviesa | poli papel 57,13 91,13 91,43 57,43 & bola 74 28 6 azul & t 74 50 desde arriba, un círculo
 - Una arista escondida va con **trazos**. ^1
 - Desde otra vista, el mismo agujero se ve **redondo**. ^2
-pre: Miras de frente un cubo con un taladro de lado a lado. ¿Cómo se ve el agujero? | Como dos trazos => Está dentro: va con línea de trazos. | Como un círculo => Eso se ve desde el lado por el que entra. | Como un óvalo => Eso sale en la isométrica.
+pre: Miras de frente un cubo con un taladro vertical, de arriba abajo. ¿Cómo se ve el agujero? | Como dos trazos => Está dentro: va con línea de trazos. | Como un círculo => Eso se ve desde arriba. | Como un óvalo => Eso sale en la isométrica.
 ## Contar cubos para no perderse
 % pieza 2 1 2 / 2 1 2 / 2 2 2 | caja | iso | vistas
 - Mete la pieza en su **caja**. ^0
@@ -459,7 +459,7 @@ pre: El logotipo de una tienda sale a cuadros en la lona de la fachada. ¿Qué a
 ! Ampliar un logotipo en mapa de bits: se ven los cuadraditos.
 > Se pregunta qué escala usar y qué formato entregar, y por qué.
 clasifica: ¿Vectorial o mapa de bits? | Vectorial: logotipo, plano, tipografía ; Mapa de bits: fotografía, textura escaneada
-escribe: Un mueble mide 1800 × 900 mm. ¿Cabe a escala 1:10 en un A4? Explícalo. | A 1:10 mide 180 × 90 mm ; A4: 297 × 210 mm ; Cabe una vista con sus cotas; para tres vistas, mejor A3 o 1:20 ; Cada formato es la mitad del anterior; en vectorial se agranda sin perder calidad
+escribe: Un mueble mide 1800 × 900 mm. ¿Cabe a escala 1:10 en un A4? Explícalo. | A 1:10 mide 180 × 90 mm ; A4: 297 × 210 mm ; Cabe una vista con sus cotas; para tres vistas, mejor A3 o 1:20
 num: Un estante mide 90 cm y lo dibujas a escala 1:10. ¿Cuántos centímetros mide en el papel? | 9 | cm => 90 : 10 = 9.
 * ¿En qué formato entregas un logotipo a una imprenta? | vectorial => Vale para un bolígrafo y para una fachada. | una foto del móvil => Se pixela. | una captura de pantalla => También se pixela.
 * Un salón de 5 m se dibuja a escala 1:50. ¿Cuántos centímetros mide en el papel? | 10 => 500 cm entre 50. | 50 => Sería a escala 1:10. | 5 => Sería a escala 1:100.

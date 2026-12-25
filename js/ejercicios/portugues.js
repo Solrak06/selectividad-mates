@@ -21,7 +21,7 @@ s: *No entanto*, sin embargo.
 s: *Portanto* y *logo* anuncian la consecuencia.
 s: *Já que* y *como*, la causa.
 clave: Primero decide si las ideas chocan o si una lleva a la otra.
-caza: Do espanhol ao português | Puerta es ((porta)). Hijo es [[hijo => filho => La h- del español suele ser f-.]]. Fuego es ((fogo)). Hacer es [[hacer => fazer => Otra vez f-.]]. Cielo es [[cielo => céu => Sin diptongo.]]. Noche es ((noite)).
+caza: Do espanhol ao português | Puerta es ((porta)). Hijo es [[hijo => filho => La h- del español suele ser f-.]]. Fuego es ((fogo)). Hacer es [[hacer => fazer => Otra vez f-.]]. Cielo es [[cielo => céu => Sin *ie*.]]. Noche es ((noite)).
 
 # tempos
 caso: Dices que has estudiado esta mañana, una sola vez.
@@ -85,7 +85,7 @@ caza: Quem atrai o pronome | [[Me chamo => Chamo-me => No se empieza con pronomb
 
 # lexico
 caso: *Meti água na entrevista.*
-r: ¿Qué pasó? | Metió la pata | Se le cayó un vaso => Es la traducción palabra por palabra. | Bebió mucha agua => No habla de beber.
+r: ¿Qué pasó? | Metió la pata | Se le cayó un vaso => No habla de vasos. | Bebió mucha agua => No habla de beber.
 s: *Meter água* es equivocarse, meter la pata.
 s: *Entrevista* es entrevista: de esa fíate.
 s: Otras: *estar-se nas tintas*, pasar de todo; *um bicho de sete cabeças*, algo dificilísimo.

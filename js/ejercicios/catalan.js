@@ -76,7 +76,7 @@ r hueco: [L'hi] dono.
 s: *El llibre*: *el*.
 s: *A la Marta*: *li*.
 s: Junts, *el* i *li* fan *l'hi*.
-s: En plural: *els hi*. Amb *la carta*: *la hi dono*.
+s: Amb *la carta*: *la hi dono*. En plural: *els el dono*; col·loquialment, *els hi dono*.
 clave: *Li* es converteix en *hi* quan s'ajunta amb *el, la, els, les*.
 caza: Anar i venir | Vas a Girona? Sí, ((hi vaig)). Vens de Girona? Sí, [[hi => en => D'on: *en*.]] vinc. Parles de política? No, no [[ho => en => *Parlar de*.]] parlo mai. Penses en les vacances? Sí, ((hi penso)). Vull [[el veure => veure'l => Amb infinitiu, el pronom va darrere.]]. No ((ho facis)).
 
@@ -123,7 +123,7 @@ caza: Un mapa de parlars | El català central és un dialecte ((oriental)). El v
 # literatura-cat
 caso: Un pastor baixa de la muntanya per casar-se. Descobreix que l'amo l'ha enganyat i crida: «He mort el llop».
 r: Quina obra és? | *Terra baixa* | *Solitud* => Hi ha un pastor, però la protagonista és la Mila. | *La plaça del Diamant* => Passa a Barcelona, amb la Colometa.
-s: És d'Àngel Guimerà, de 1896.
+s: És d'Àngel Guimerà, estrenada en català el 1897.
 s: En Manelic ve de la terra alta: pura i lliure.
 s: En Sebastià és l'amo de la terra baixa: el poder i la mentida.
 s: El llop de l'inici anuncia el final.
@@ -136,7 +136,7 @@ r: De quins moviments són? | Modernisme i Noucentisme | Noucentisme i Modernism
 s: La primera és la Mila de *Solitud*, de Víctor Català.
 s: Víctor Català és el pseudònim de Caterina Albert.
 s: El Noucentisme vol ordre, ciutat i feina ben feta.
-s: Una crida i l'altra conversa.
+s: Una es rebel·la; l'altra busca la calma.
 clave: Modernisme, muntanya. Noucentisme, jardí.
 caza: Noms | El terme Noucentisme és d'((Eugeni d'Ors)). El poeta noucentista més conegut és ((Josep Carner)). Joan Maragall és [[noucentista => modernista => *La vaca cega*.]]. El Modernisme va contra [[la natura => la vida grisa i burgesa => La natura és el seu refugi.]].
 

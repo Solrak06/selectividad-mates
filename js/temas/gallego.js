@@ -194,7 +194,7 @@ idea: Parte a palabra, busca a forza e mira o final. E lembra: *cantei* non leva
 - Pero remata en **ditongo decrecente**: *ei*. Por iso, **sen til**. ^2
 - O mesmo en *azuis*. ^3
 pre: Por que *café* leva til e *falei* non? | *Falei* remata en ditongo => As agudas en ditongo decrecente van sen til. | *Falei* é unha palabra grave => A forza vai ao final nas dúas. | *Falei* é un verbo => O til non depende diso.
-## A til que separa dúas palabras
+## O til que separa dúas palabras
 % dib 100 56 | ico 24 18 9 ambar bone & T 24 38 óso & t 24 48 o do can | fig 74 20 24 tierra leon & T 74 38 oso & t 74 48 o do monte
 - *Óso*, con til: o do **esqueleto**. ^0
 - *Oso*, sen til: o **animal**. ^1
@@ -416,7 +416,7 @@ pre: A Academia publica un dicionario e unha tenda rotula en galego. Quen normal
 clasifica: Normalizar ou normativizar? | Normalizar: series en galego, atención no centro de saúde ; Normativizar: dicionario, normas ortográficas
 escribe: Explica a diferenza entre bilingüismo e diglosia e entre normalizar e normativizar. | Bilingüismo: saber e usar dúas linguas ; Diglosia: unha para o formal e outra para a casa ; Normativizar: fixar as regras; normalizar: estender o uso ; A substitución comeza cando non se transmite aos fillos
 * «Na aldea todos falan galego, pero os contratos asínanos en castelán.» Que é? | diglosia => Os usos están repartidos por prestixio. | seseo => É un xeito de pronunciar. | normalización => Sería o contrario.
-* Que medida é de normalización? | dobrar series ao galego => Dálle un uso novo. | publicar un dicionario => É fixar a norma. | cambiar unha regra da til => É fixar a norma.
+* Que medida é de normalización? | dobrar series ao galego => Dálle un uso novo. | publicar un dicionario => É fixar a norma. | cambiar unha regra do til => É fixar a norma.
 * A nai sabe galego, pero á filla fálalle en castelán. Que se rompe? | a transmisión => A lingua xa non pasa aos fillos. | a norma => As regras seguen igual. | a gheada => É un trazo do son.
 * Que fai unha gramática nova da Academia? | normativizar => Fixa regras. | normalizar => Sería dar uso. | substituír => Sería perder a lingua.
 ? Que é a diglosia? :: Que unha lingua se use para o formal e outra para a casa.
@@ -559,7 +559,7 @@ pre: Na *Odisea*, Penélope agarda na casa. Que cambia Xohana Torres? | Que tam�
 > O temario concreto cambia cada curso: consulta as lecturas da túa convocatoria.
 clasifica: De que época? | Posguerra: Cunqueiro, Blanco Amor, Celso Emilio Ferreiro ; Desde os sesenta: Nova Narrativa, Xohana Torres, Manuel Rivas
 parejas: De quen é? | A esmorga = Eduardo Blanco Amor ; Merlín e familia = Álvaro Cunqueiro ; Longa noite de pedra = Celso Emilio Ferreiro ; A lingua das bolboretas = Manuel Rivas ; Cantares gallegos = Rosalía de Castro
-escribe: Explica a narrativa galega desde a posguerra ata hoxe. | Fole, Cunqueiro e Blanco Amor: popular, fantástica e realista ; Nova Narrativa Galega, desde os sesenta: técnicas novas; Méndez Ferrín ; Hoxe: Rivas, *O lapis do carpinteiro*, e moitas autoras ; O 17 de maio, Día das Letras Galegas, por *Cantares gallegos*
+escribe: Explica a narrativa galega desde a posguerra ata hoxe. | Fole, Cunqueiro e Blanco Amor: popular, fantástica e realista ; Nova Narrativa Galega, desde os sesenta: técnicas novas; Méndez Ferrín ; Hoxe: Rivas, *O lapis do carpinteiro*, e moitas autoras
 * Que fai Penélope no poema de Xohana Torres? | navega ela tamén => Dálle a volta ao mito. | tece e agarda => É a versión antiga. | morre no mar => O poema é unha saída.
 * Quen escribiu *A esmorga*? | Eduardo Blanco Amor => Vinte e catro horas de tres homes. | Álvaro Cunqueiro => Escribiu *Merlín e familia*. | Xohana Torres => Cambiou o mito de Penélope.
 * Que trae a Nova Narrativa Galega? | técnicas europeas => Monólogo e tempo roto. | cantigas medievais => Son moito anteriores. | contos para nenos => Non é o seu fin.

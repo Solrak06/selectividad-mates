@@ -159,7 +159,7 @@ pre: *Eskola* es escuela. ¿Cómo dices «desde la escuela»? | *eskolatik* => *
 nombra: Etxe, con sus terminaciones | 2 | etxea: la casa ; etxean: en casa ; etxera: a casa ; etxetik: desde casa ; etxeko: de casa
 parejas: Traduce | etxetik = desde casa ; etxera = a casa ; etxean = en casa ; etxeko = de casa ; etxearekin = con la casa
 parejas: ¿Qué pregunta responde? | *etxean* = ¿dónde? ; *etxera* = ¿adónde? ; *etxetik* = ¿desde dónde? ; *lagunarekin* = ¿con quién?
-escribe: Declina *etxe* y *Miren* en cinco casos y tradúcelos. | *Etxean*, en casa; *etxera*, a casa ; *Etxetik*, de casa; *etxeko*, de la casa ; *Mirenekin*, con Miren; *Mirenentzat*, para Miren ; *Mireni*, a Miren; *Mirenen*, de Miren: con personas no valen las mismas que con lugares
+escribe: Declina *etxe* y *Miren* en cinco casos y tradúcelos. | *Etxean*, en casa; *etxera*, a casa ; *Etxetik*, de casa; *etxeko*, de la casa; *etxearekin*, con la casa ; *Mirenekin*, con Miren; *Mirenentzat*, para Miren ; *Mireni*, a Miren; *Mirenen*, de Miren; *Mirenengana*, hacia Miren: con personas no valen las mismas que con lugares
 * *Lagunak etorri dira.* ¿Quién ha venido? | los amigos => El plural lo da *dira*. | el amigo => Sería *laguna etorri da*. | la amiga => Sería *laguna etorri da*.
 * Quieres decir «voy a casa». ¿Qué forma eliges? | etxera noa => *-ra*: hacia. | etxean noa => *-an* es «en». | etxetik noa => *-tik* es «desde».
 ver: dib 100 56 | fig 60 28 38 tierra casa & fig p 14 38 16 azul persona & flecha 22 38 38 38 verde ^0
@@ -196,7 +196,7 @@ pre: *Neskek ogia erosi dute.* ¿Quién ha comprado el pan? | Las chicas => En p
 - Si varias hacen algo: ***lagunek***. ^3
 ! Olvidar la -k del sujeto con *du*.
 clasifica: ¿Con ergativo o sin él? | Nork (con -k): jan du, ikusi du, erosi du ; Nor (sin -k): etorri da, joan da, erori da
-escribe: Explica por qué se dice *Anek liburua irakurri du* y *Ane etorri da*. | *Irakurri* tiene quien hace y lo que se hace: sujeto con *-k* ; *Etorri* no tiene objeto: sin *-k* ; El auxiliar cambia: *du* y *da* ; *Lagunak*: «los amigos» o «el amigo» con *-k*; lo aclara el verbo
+escribe: Explica por qué se dice *Anek liburua irakurri du* y *Ane etorri da*. | *Irakurri* tiene quien hace y lo que se hace: sujeto con *-k* ; *Etorri* no tiene objeto: sin *-k* ; El auxiliar cambia: *du* y *da*
 * *___ ogia erosi du.* ¿Cuál encaja, si ha sido Jon? | Jonek => Compra algo, y *Jon* acaba en consonante. | Jon => Sería con *etorri da*. | Joni => Es «a Jon».
 * *___ etorri da.* («Miren ha venido».) ¿Qué encaja? | Miren => Con *da* no hay *-k*. | Mirenek => Haría falta *du*. | Mireni => Sería «a Miren».
 * *Lagunak ogia erosi du.* ¿Cuántos amigos compran? | uno => El verbo es *du*: la *-k* es de ergativo. | varios => Sería *lagunek… dute*. | ninguno => El verbo no está negado.
@@ -220,7 +220,7 @@ idea: Un auxiliar lleva dentro a quien lo hace, a quien lo recibe y cuántas cos
 - *-**zu**-* eres **tú**, que lo recibes. ^3
 - Y si te doy **varias** cosas, entra *-**izki**-*: *dizkizut*. ^4
 ## Cuatro tipos según quién participa
-% dib 100 56 | fig 13 22 18 azul persona & t 13 40 nor & t 13 48 joan naiz | fig 33 22 18 azul persona & ico 43 24 4 rojo apple & t 38 40 nor-nork & t 38 48 jan dut | ico 57 24 4 rosa music & fig 67 22 18 verde persona & t 62 40 nor-nori & t 62 48 gustatzen zait | fig 81 22 18 azul persona & ico 88 12 4 ambar gift & fig 95 22 18 verde persona & t 87 40 nori-nork & t 87 48 eman diot
+% dib 100 56 | fig 13 22 18 azul persona & t 13 40 nor & t 13 48 joan naiz | fig 33 22 18 azul persona & ico 43 24 4 rojo apple & t 38 40 nor-nork & t 38 48 jan dut | ico 57 24 4 rosa music & fig 67 22 18 verde persona & t 62 40 nor-nori & t 62 48 gustatzen zait | fig 81 22 18 azul persona & ico 88 12 4 ambar gift & fig 95 22 18 verde persona & t 88 40 nor-nori-nork & t 88 48 eman diot
 - Alguien va: ***nor***. ^0
 - Alguien come algo: ***nor-nork***. ^1
 - Algo le gusta a alguien: ***nor-nori***. ^2
@@ -238,7 +238,7 @@ pre: *Liburua erosi dut.* Ahora compras tres. ¿Qué cambia? | El auxiliar: *dit
 ! Usar *dut* con objeto plural.
 > Transformar tiempos o personas y completar auxiliares.
 clasifica: ¿Qué auxiliar? | Nor: joan naiz, etorri da ; Nor-nork: jan dut, ikusi du ; Nor-nori: gustatzen zait ; Nor-nori-nork: eman diot
-escribe: Explica qué dice cada parte de *dizkiot* y escribe una frase. | *Nork*: yo; *nori*: a él o a ella; *nor*: varias cosas ; *-zki-* marca que son varias ; *Lagunari liburuak eman dizkiot* ; Los cuatro tipos: *da, du, zaio, dio*
+escribe: Explica qué dice cada parte de *dizkiot* y escribe una frase. | *Nork*: yo; *nori*: a él o a ella; *nor*: varias cosas ; *-zki-* marca que son varias ; *Lagunari liburuak eman dizkiot*
 * *Bi film ikusi ___.* («He visto dos películas».) ¿Qué auxiliar falta? | ditut => Dos películas: objeto plural. | dut => Es para una. | naiz => *Ikusi* no es de tipo nor.
 * *Kalera joan ___.* («He ido a la calle».) ¿Qué auxiliar falta? | naiz => *Joan* es de tipo nor. | dut => Es para hacer algo a una cosa. | zait => Es para «me gusta».
 * *Nik liburu bat irakurri ___.* («He leído un libro».) ¿Qué falta? | dut => Un objeto, y lo hago yo. | ditut => Serían varios libros. | naiz => Es para verbos como *joan*.
@@ -331,7 +331,7 @@ pre: *Ogia erosi dut.* Ponlo en negativo. | *Ez dut ogia erosi* => El auxiliar s
 ! Dejar el auxiliar al final en una negativa: se dice *ez dut ikusi*, no *ikusi ez dut*.
 > Unir oraciones y colocar el galdegaia.
 clasifica: ¿Qué marca pide? | -(e)la: uste dut, esan du ; -(e)n: ez dakit, galdetu du
-escribe: Traduce: «No he visto la película», «Creo que vendrá», «No sé si vendrá». | *Ez dut filma ikusi*: el auxiliar salta delante ; *Uste dut etorriko dela* ; *Ez dakit etorriko den* ; Lo importante va justo delante del verbo: *galdegaia*
+escribe: Traduce: «No he visto la película», «Creo que vendrá», «No sé si vendrá». | *Ez dut filma ikusi*: el auxiliar salta delante ; *Uste dut etorriko dela* ; *Ez dakit etorriko den*
 * *Nork idatzi du liburua?* ¿Qué respuesta es natural? | Mirenek idatzi du => El foco va delante del verbo. | Idatzi du Mirenek => El foco queda fuera de sitio. | Liburua idatzi du => No contesta a quién.
 * ¿Cómo dices «no he visto la película»? | ez dut filma ikusi => El auxiliar salta detrás de *ez*. | filma ikusi ez dut => El auxiliar se ha quedado atrás. | filma ez ikusi dut => *Ez* y *dut* van juntos.
 * *Ez dakit etorriko ___.* («No sé si vendrá».) ¿Qué forma falta? | den => Es una duda. | dela => Va con *esan du* o *uste dut*. | delako => Es «porque».
@@ -367,7 +367,7 @@ pre: En euskera, «el chico que ha venido» es *etorri den mutila*. ¿Qué va pr
 ! Colocar la oración de relativo detrás del nombre: en euskera va delante, *ikusi dudan filma*.
 > Se unen dos frases en una con la marca que se pide.
 parejas: ¿Qué expresa? | dagoelako = causa ; ikasteko = finalidad ; etortzen bada = condición ; iristen naizenean = tiempo ; euria egin arren = concesión
-escribe: Traduce: «Si llueve, me quedaré en casa», «He venido para aprender», «Aunque llueva, saldré». | *Euria egiten badu, etxean geratuko naiz* ; *Ikasteko etorri naiz* ; *Euria egin arren, aterako naiz* ; La frase de relativo va delante: *ikusi dudan filma*
+escribe: Traduce: «Si llueve, me quedaré en casa», «He venido para aprender», «Aunque llueva, saldré». | *Euria egiten badu, etxean geratuko naiz* ; *Ikasteko etorri naiz* ; *Euria egin arren, aterako naiz*
 * ¿Qué significa *etortzen bada*? | si viene => *Ba-* es la condición. | porque viene => Sería *etortzen delako*. | cuando viene => Sería *etortzen denean*.
 hueco: «Para aprender»: [ikasteko] => *Ikas* + *-teko*.
 * ¿Cómo dices «el libro que he leído»? | irakurri dudan liburua => La oración va delante. | liburua irakurri dudan => El nombre va al final. | irakurri dut liburua => Es «he leído el libro».
@@ -462,7 +462,7 @@ idea: Con diez terminaciones y cuatro temas se descifra casi cualquier texto de 
 - ***Sare*** es red: *sare sozialak*. ^1
 - ***Pasahitza***: *hitz* es palabra. ^3
 - ***Mendekotasuna***: la dependencia, la adicción. ^5
-pre: *Hitz* es palabra y *hitzegi* se parece. ¿Qué es *hiztegia*? | El diccionario => *-tegi* es el lugar donde se guarda algo. | La frase => Es *esaldia*. | El alfabeto => Es *alfabetoa*.
+pre: *Hitz* es palabra y *-tegi*, lugar. ¿Qué es *hiztegia*? | El diccionario => *-tegi* es el lugar donde se guarda algo. | La frase => Es *esaldia*. | El alfabeto => Es *alfabetoa*.
 ## Ikasketak eta lana: estudios y trabajo
 % cadena [school] institutua => el instituto > [graduation-cap] azterketa => el examen > [book-open] unibertsitatea => la universidad > [briefcase] praktikak => las prácticas > [handshake] lana => el trabajo
 - ***Azterketa***: el examen. ***Gainditu***: aprobar. ^1
@@ -558,7 +558,7 @@ orden: Camino hacia el batua | Primer libro impreso: Etxepare, 1545 > Se crea Eu
 clasifica: ¿Uso o conocimiento? | Conocimiento: aprobar un examen de nivel, entender un artículo ; Uso: hablarlo en el recreo, chatear con amigos
 parejas: Conceptos | Elebitasuna = bilingüismo ; Diglosia = una lengua para lo formal y otra para casa ; Normalizazioa = recuperar todos los usos ; Euskaltzaindia = academia de la lengua vasca
 escribe: Explica qué es el *euskara batua* y la situación del euskera hoy. | Forma común que empieza a fijarse en Arantzazu, en 1968, con Euskaltzaindia ; Koldo Mitxelena dirigió la propuesta ; Sirve para la escuela, los medios y la administración; los dialectos siguen vivos ; Hay más hablantes que uso: saberlo no es usarlo
-* ¿Para qué nació el batua? | para tener una forma escrita común => Escuela, prensa y administración. | para acabar con los dialectos => Conviven con él. | para traducir la Biblia entera => Eso es de 1571, por Leizarraga.
+* ¿Para qué nació el batua? | para tener una forma escrita común => Escuela, prensa y administración. | para acabar con los dialectos => Conviven con él. | para traducir el Nuevo Testamento => Eso es de 1571, por Leizarraga.
 * ¿Quién redactó la propuesta del batua? | Koldo Mitxelena => En 1968. | Bernat Etxepare => Es del siglo XVI. | Gabriel Aresti => Es poeta.
 * ¿Dónde se habla el dialecto suletino? | en el lado francés => Al norte del Pirineo. | en la costa de Bizkaia => Ahí está el occidental. | en el centro de Gipuzkoa => Ahí está el central.
 * ¿Dónde se acordaron las bases del batua? | en Arantzazu => En 1968. | en Gernika => Allí está el árbol. | en Bilbao => No fue allí.
@@ -582,7 +582,7 @@ idea: Sal a la calle, ya lo haré luego, en el corazón y en los ojos, la casa d
 - En la dictadura, **poesía social** y novela moderna. ^4
 - Después, **Obaba**. ^5
 ## Etxepare: sal a la calle
-% poema {a:Euskara}, / {b:jalgi hadi} {c:kanpora} | m a azul le habla a la lengua | m b ambar sal | m c verde fuera
+% poema {a:Euskara}, / {b:jalgi hadi} {c:kanpora} / ~ Bernat Etxepare, 1545 | m a azul le habla a la lengua | m b ambar sal | m c verde fuera
 - Le habla al **euskera** como a una persona. ^1
 - Y le dice: **sal fuera**, que te vea el mundo. ^3
 - Era cura, y en el mismo libro hay versos religiosos y versos de **amor**.

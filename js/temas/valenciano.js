@@ -165,10 +165,10 @@ pre: Una amiga de València diu *cantar*. Què sentiràs al final? | La *-r* => 
 ## L'accent que canvia de costat
 % tabla En general ; En valencià / cafè ; café / francès ; francés / comprèn ; comprén / conèixer ; conéixer | col 2
 - Les regles són les mateixes. El que canvia és que ací moltes ***e*** són **tancades**. ^1
-- Continuen obertes *què, perquè, València, cinquè*.
+- Continuen obertes *què, perquè, València, sèrie*.
 ! Escriure *cafè* i *café* en el mateix text: tria el model valencià i mantin-lo.
 clasifica: Accent obert o tancat, en valencià? | Obert: què, perquè, València ; Tancat: café, francés, anglés
-escribe: Accentua i explica: *cafe, angles, interes, arros, camio, telefon*. | *Café, anglés, interés*: e tancada, forma pròpia valenciana ; *Arròs*: aguda acabada en vocal més s, o oberta ; *Camió*: aguda acabada en vocal, o tancada ; *Telèfon*: plana acabada en consonant
+escribe: Accentua i explica: *cafe, angles, interes, arros, camio, telefon*. | *Café, anglés, interés*: e tancada, forma pròpia valenciana ; *Arròs*: aguda acabada en vocal més s, o oberta ; *Camió*: aguda acabada en vocal, o tancada ; *Telèfon*: plana que no acaba en vocal, en vocal més *s*, en *-en* ni en *-in*
 * Quina paraula manté l'accent obert en valencià? | perquè => Com *què* i *València*. | café => En valencià, tancat. | francés => En valencià, tancat.
 * Què distinguix el valencià quan la vocal no té força? | la *a* de la *e* => No hi ha vocal neutra. | la *è* de la *é* => Només es distingixen amb força. | res de res => Això passa en l'oriental.
 * Com s'escriu en valencià? | anglés => L'*e* és tancada. | anglès => És la forma del català oriental. | angles => Li falta l'accent.
@@ -451,7 +451,7 @@ idea: Un que pregunta amb ironia i un altre que fa cabre l'amor en una ciutat tr
 - **Vicent Andrés Estellés** canta l'amor de cada dia contra tot allò: *Llibre de meravelles* (1971). ^2
 pre: Uns enamorats es besen en una ciutat en ruïnes. Què vol dir Estellés? | Que l'amor resistix => Canta la vida contra la por. | Que l'amor destruïx => La que destruïx és la postguerra. | Que la ciutat és bonica => La pinta fosca i trista.
 ## Paraules de cada dia dins del vers
-% poema {a:No hi havia a València} / {b:dos amants} {c:com nosaltres} | m a azul un lloc de veres | m b rojo un amor | m c ambar i una mica de fanfarronada
+% poema {a:No hi havia a València} / {b:dos amants} {c:com nosaltres} / ~ Vicent Andrés Estellés, *Llibre de meravelles* | m a azul un lloc de veres | m b rojo un amor | m c ambar i una mica de fanfarronada
 - Comença com si contara una **notícia**. ^1
 - Tot seguit, l'**amor**. ^2
 - I un to **col·loquial i solemne** alhora: ho diu amb paraules planes, però ho diu en gran. ^3
@@ -466,7 +466,7 @@ escribe: Comenta l'obra de Fuster i la d'Estellés. | Fuster: assaig, dubte i ir
 ? Quin és el tema central del *Llibre de meravelles*? :: L'amor i la vida de cada dia en la València de la postguerra.
 ? Quins trets té l'assaig de Joan Fuster? :: Ironia, dubte i frases curtes que fan pensar.
 guia: Estellés escriu: «No hi havia a València dos amants com nosaltres».
-ver: poema {a:No hi havia a València} / {b:dos amants} {c:com nosaltres} | m b rojo de què parla? | m a azul com si ho contara a un veí & m c ambar i en gran ^1
+ver: poema {a:No hi havia a València} / {b:dos amants} {c:com nosaltres} / ~ Vicent Andrés Estellés | m b rojo de què parla? | m a azul com si ho contara a un veí & m c ambar i en gran ^1
 paso: Quin tema obri? | l'amor quotidià en una ciutat trista => Eros contra la postguerra. | la guerra i els seus combats => N'és el fons, no el tema. | el paisatge de l'horta valenciana => Parla d'una ciutat.
 paso: Quin to té? | col·loquial i solemne alhora => Paraules de cada dia dins del vers. | científic i molt objectiu => Parla en primera persona. | burlesc de principi a fi => Té humor, però va de veres.
 fin: Tema, to i context en tres línies.

@@ -63,7 +63,7 @@ idea: Seis países que no querían otra guerra. Hoy son veintisiete y comparten 
 - La **Comisión** propone y gestiona el día a día. ^0
 - El **Parlamento** lo vota la ciudadanía. El **Consejo de la UE** reúne a los ministros. ^1
 - El **Tribunal de Justicia** interpreta las leyes europeas. ^3
-- Por encima, el **Consejo Europeo**: los presidentes marcan el rumbo. ^3
+- Por encima, el **Consejo Europeo**: los jefes de Estado o de Gobierno marcan el rumbo. ^3
 pre: Los ministros de Agricultura de los 27 se reúnen para votar una norma. ¿Dónde están? | En el Consejo de la UE => Reúne a los ministros de cada asunto. | En el Consejo Europeo => Ahí van los presidentes a marcar el rumbo. | En la Comisión => La Comisión propone la norma.
 ## El dinero que iguala
 % dib 100 56 | caja a 26 18 30 14 azul regiones ricas & caja b 26 40 30 9 naranja regiones pobres | caja f 74 28 26 18 ambar fondos europeos & flecha 42 20 59 25 azul | quita b & flecha 60 33 43 40 verde & caja b2 26 40 30 14 verde carreteras, empresas, cursos :: La distancia se acorta
@@ -96,7 +96,7 @@ idea: Cajas dentro de cajas. Cada una con su gobierno y sus tareas.
 % atlas prov | z ambar España = Estado | z azul Aragón & e 41.2,-3.2 una comunidad: Aragón | z rojo Huesca & e 43.4,.6 una provincia: Huesca | p huesca un municipio: Huesca
 - El **Estado** se ocupa de lo común: moneda, defensa, fronteras. ^0
 - Hay **17 comunidades autónomas**, con Parlamento y Gobierno propios. ^1
-- Dentro hay **50 provincias**, con su Diputación (en las islas, cabildos y consejos). ^2
+- Dentro hay **50 provincias**, casi todas con su Diputación (en las islas, cabildos y consejos). ^2
 - Y más de **8000 municipios**, cada uno con su ayuntamiento. ^3
 - Ceuta y Melilla son **ciudades autónomas**, no provincias. ^3
 ## Cómo se llegó aquí
@@ -230,7 +230,7 @@ pre: Una ciudad está a 40° norte. ¿Qué dato es ese? | la latitud => Norte y 
 nombra: Los dos nortes | 5 | norte geográfico ; norte magnético ; declinación
 parejas: ¿Qué une cada línea? | curva de nivel = la misma altitud ; isobara = la misma presión ; isoterma = la misma temperatura ; isoyeta = la misma lluvia
 clasifica: ¿Mapa o terreno? | Está en el mapa: escala, leyenda, curva de nivel, proyección ; Está en el terreno: río, montaña, playa, bosque
-escribe: Explica qué es la escala de un mapa y calcula: 4 cm en un mapa 1:50 000, ¿cuánto son en el terreno? | La escala es la relación entre el dibujo y la realidad ; 1 cm son 50 000 cm, o sea, 500 m ; $4\cdot500=2000$ m, 2 km ; Una definición lleva a qué clase pertenece, qué lo distingue y un ejemplo
+escribe: Explica qué es la escala de un mapa y calcula: 4 cm en un mapa 1:50 000, ¿cuánto son en el terreno? | La escala es la relación entre el dibujo y la realidad ; 1 cm son 50 000 cm, o sea, 500 m ; $4\cdot500=2000$ m, 2 km
 num: En un mapa 1:25 000, dos pueblos están a 4 cm. ¿Cuántos kilómetros hay entre ellos? | 1 | km => 4 × 25 000 = 100 000 cm, que son 1000 m.
 * En un mapa, las curvas de nivel están muy separadas. ¿Cómo es el terreno? | casi llano => Hay que andar mucho para subir un poco. | muy empinado => Entonces estarían juntas. | una costa => Eso no lo dicen las curvas.
 * ¿Qué mapa enseña más detalle de un pueblo? | 1:5 000 => Un centímetro son solo 50 metros. | 1:50 000 => Un centímetro son 500 metros. | 1:1 000 000 => Un centímetro son 10 kilómetros.
@@ -299,7 +299,7 @@ ver: atlas fis | a ambar mnorte & a ambar msur | M rojo Sierra Morena & e 37.5,-
 ? ¿Qué dos grandes depresiones hay fuera de la Meseta española? :: La del Ebro y la del Guadalquivir.
 ? ¿Qué cordilleras españolas nacieron con el plegamiento alpino? :: Los Pirineos y las Béticas, sobre todo, a partir de sedimentos marinos plegados.
 ? ¿Qué origen tiene el relieve de Canarias? :: Volcánico: islas levantadas por erupciones en el fondo del Atlántico.
-guia: Te dan un corte del relieve de oeste a este, del Atlántico al Mediterráneo. Ponle nombres.
+guia: Te dan un corte del relieve por el norte, de oeste a este, del Atlántico al Mediterráneo. Ponle nombres.
 ver: relieve oe | marca norte | marca iberico | marca ebro ^0
 paso: ¿Qué es la zona plana y elevada de la izquierda? | La Submeseta norte => Llanura antigua, a unos 800 m. | La depresión del Ebro => Está más al este y mucho más baja. | El valle del Guadalquivir => No aparece en un corte por el norte.
 paso: ¿Qué montaña separa la Meseta de la zona hundida? | El Sistema Ibérico => Es el reborde oriental. | El Sistema Central => Parte la Meseta por dentro. | La Cordillera Cantábrica => Está al norte del corte.
@@ -374,7 +374,7 @@ pre: Un terreno negro y rugoso, en el que cuesta andar, rodea un volcán de Lanz
 ! Llamar páramo a cualquier sitio frío y vacío: es una mesa llana de caliza.
 > Foto de un paisaje: di la roca, la forma, cómo se creó y dónde hay otras parecidas.
 parejas: Cada forma, con su roca | berrocal = granito ; dolina = caliza ; cárcava = arcilla ; malpaís = lava
-escribe: Compara el relieve silíceo, el calizo y el arcilloso. | Silíceo, al oeste: granito, berrocales y bolas ; Calizo, en forma de Z invertida: karst, cuevas, dolinas y cañones ; Arcilloso, en las depresiones y las llanuras: campiñas y cárcavas ; El volcánico está en Canarias, Olot, Cabo de Gata y Campo de Calatrava
+escribe: Compara el relieve silíceo, el calizo y el arcilloso. | Silíceo, al oeste: granito, berrocales y bolas ; Calizo, en forma de Z invertida: karst, cuevas, dolinas y cañones ; Arcilloso, en las depresiones y las llanuras: campiñas y cárcavas
 * ¿Qué roca forma dolinas y cuevas? | La caliza => El agua la disuelve poco a poco. | El granito => Da bolos y berrocales. | La arcilla => Da campiñas y cárcavas.
 ver: karst dolina :: Un hoyo redondo sobre una cueva hundida ^0
 * ¿Qué roca deja un berrocal? | el granito => Se redondea por las esquinas. | la caliza => Forma cuevas y surcos. | la arcilla => Forma cárcavas.
@@ -616,7 +616,7 @@ pre: Un río lleva casi la misma agua en enero que en julio. ¿Dónde estará? |
 > Mapa de cuencas o hidrograma: régimen, caudal y factores.
 > Definir cinco de diez conceptos. El tiempo, el agua y las plantas aparecen casi siempre.
 clasifica: ¿En qué mar desemboca? | Cantábrico: Nalón, Nervión, Bidasoa ; Atlántico: Duero, Tajo, Guadiana, Guadalquivir, Miño ; Mediterráneo: Ebro, Júcar, Segura, Turia
-escribe: Compara los ríos cantábricos con los mediterráneos. | Cantábricos: cortos, caudalosos y regulares, porque llueve todo el año ; Mediterráneos: cortos, con poco caudal, estiaje en verano y crecidas en otoño ; El Ebro es la excepción: largo y caudaloso ; Los atlánticos son largos, por la inclinación de la Meseta hacia el oeste
+escribe: Compara los ríos cantábricos con los mediterráneos. | Cantábricos: cortos, caudalosos y regulares, porque llueve todo el año ; Mediterráneos: cortos, con poco caudal, estiaje en verano y crecidas en otoño ; El Ebro es la excepción: largo y caudaloso
 * ¿Por qué el Duero y el Tajo van hacia el oeste? | Porque la Meseta está inclinada => Baja hacia el Atlántico. | Porque el viento sopla del este => El viento no mueve los ríos. | Porque el oeste es más lluvioso => Decide la pendiente, no la lluvia.
 ver: atlas fis | r naranja Duero, Tajo, Guadiana ^0
 * ¿Por qué los ríos cantábricos son cortos? | nacen muy cerca del mar => Las montañas están al lado. | reciben muy poca lluvia => Llueve todo el año. | se secan cada verano => Su caudal es regular.
@@ -1091,7 +1091,7 @@ pre: Un olivar de 300 hectáreas lleva riego por goteo y muchísimos árboles. �
 ! Confundir extensivo con latifundio: uno es la forma de cultivar; el otro, el tamaño de la finca.
 > Definir latifundio, regadío o monocultivo y poner un ejemplo español.
 clasifica: ¿De qué habla? | Tamaño de la finca: minifundio, latifundio ; Forma de cultivar: intensivo, extensivo ; Agua: secano, regadío
-escribe: Compara la agricultura intensiva y la extensiva en España. | Intensiva: mucha producción en poca tierra, con riego, abono e invernaderos ; Extensiva: mucha tierra con poca inversión, como el cereal de la Meseta ; Regadío y secano ; Latifundio en el sur y minifundio en el norte
+escribe: Compara la agricultura intensiva y la extensiva en España. | Intensiva: mucha producción en poca tierra, con riego, abono e invernaderos ; Extensiva: mucha tierra con poca inversión, como el cereal de la Meseta ; Regadío y secano
 * ¿Cómo se llama una finca de más de 100 hectáreas? | Latifundio => Frecuente en Andalucía y Extremadura. | Minifundio => Es muy pequeña. | Barbecho => Es dejar descansar la tierra.
 ver: dib 100 56 | caja l 50 26 60 36 ambar & t 50 50 una sola finca ^0
 * Una comarca solo cultiva olivos y este año el aceite se paga mal. ¿Qué riesgo se ha cumplido? | el del monocultivo => Todo depende de un producto. | el de la estabulación => Eso es de ganado. | el del regadío => El problema aquí es el precio.
@@ -1133,7 +1133,7 @@ pre: Desde el espacio se ve una mancha blanca en la costa de Almería. ¿Qué es
 nombra: Los campos de España | 1 | vacas y prados ; cereal, vid y olivo ; fruta y hortaliza de regadío ; olivar ; dehesa
 clasifica: ¿Secano o regadío? | Secano: trigo, cebada, olivar tradicional, viñedo ; Regadío: arroz, naranjo, tomate, maíz
 parejas: Paisaje y producto | Oceánico = leche y carne ; Mediterráneo de interior = trigo, vid y olivo ; Costa mediterránea = naranja y tomate ; Canarias = plátano
-escribe: Compara el paisaje agrario atlántico con el de la Meseta y el mediterráneo. | Atlántico: parcelas pequeñas y cerradas, prados y vacas; pueblos dispersos ; Meseta: campos abiertos, cereal, barbecho y ovejas; pueblos concentrados ; Mediterráneo: regadío de frutas y hortalizas, invernaderos y secano de olivo, vid y almendro ; Dehesa: encinas, ganado y pastos juntos
+escribe: Compara el paisaje agrario atlántico con el de la Meseta y el mediterráneo. | Atlántico: parcelas pequeñas y cerradas, prados y vacas; pueblos dispersos ; Meseta: campos abiertos, cereal, barbecho y ovejas; pueblos concentrados ; Mediterráneo: regadío de frutas y hortalizas, invernaderos y secano de olivo, vid y almendro
 * ¿Qué paisaje combina encinas, pasto y ganado? | La dehesa => En Extremadura, Huelva y Salamanca. | La huerta => Verduras y frutas de regadío. | El páramo => Llanura alta y fría de la Meseta.
 ver: dib 100 56 | poli lima 4,40 96,40 96,54 4,54 & caja t1 26 36 3 12 tierra & bola c1 26 24 9 verde & caja t2 74 36 3 12 tierra & bola c2 74 24 9 verde & ico p 50 38 7 rosa paw-print ^0
 * Ves un prado verde con setos y vacas. ¿Qué paisaje es? | oceánico => Hay hierba todo el año. | mediterráneo de costa => Tiene huerta y naranjos. | de interior => Domina el cereal.

@@ -3,6 +3,20 @@
    @@ obras: título; otro título | autoría | fecha | qué es | materia/lección */
 window.REPERTORIO = String.raw`
 @ historia
+# etapas de la dictadura de primo de rivera; fases de la dictadura de primo de rivera; directorio militar y directorio civil; directorio militar; directorio civil | primo-de-rivera
+1. **Directorio militar, 1923-1925**: gobiernan generales. Suspende la Constitución de 1876 y prohíbe la actividad de los partidos. En 1925, el desembarco de Alhucemas decide la guerra de Marruecos.
+2. **Directorio civil, 1925-1930**: entran también civiles. Obras públicas y monopolios como CAMPSA, con mucha deuda.
+Cae en enero de 1930, sin apoyo del rey, del ejército ni de los estudiantes. Quince meses después llega la República.
+# que paso en 1898; que ocurrio en 1898; 1898; desastre del 98; el desastre del 98; crisis del 98; perdida de cuba | nacionalismos-98 restauracion
+**España pierde sus últimas colonias en América y Asia.**
+- Cuba llevaba en guerra desde 1895. Estados Unidos entra en 1898, tras la explosión del *Maine*, y vence en el mar en pocos meses.
+- Por el **Tratado de París**, España deja Cuba y cede Puerto Rico, Filipinas y Guam a Estados Unidos.
+- **Consecuencias**: el sistema político sigue, pero llega una crisis de confianza. De ahí salen el regeneracionismo de Joaquín Costa y la Generación del 98.
+# que hizo isabel la catolica; que hizo la reina isabel la catolica; isabel la catolica; quien fue isabel la catolica; que hicieron los reyes catolicos; politica de los reyes catolicos | monarquia-hispanica
+Isabel I, reina de Castilla de 1474 a 1504. Gobernó con su marido, **Fernando de Aragón**: por eso se estudian juntos.
+- **Unión**: se casan en 1469. Comparten reyes, pero cada corona conserva sus leyes.
+- **Más poder para la Corona**: Santa Hermandad, corregidores, Consejo Real con juristas e Inquisición, desde 1478.
+- **1492**: toman Granada, obligan a los judíos a bautizarse o irse y financian el viaje de Colón.
 # cuando murio franco; muerte de franco; en que ano murio franco; fecha de la muerte de franco | franquismo transicion
 El **20 de noviembre de 1975**, en Madrid. Dos días después, las Cortes proclaman rey a Juan Carlos I.
 - Llevaba en el poder desde la guerra civil: su dictadura duró de 1939 a 1975.
@@ -45,7 +59,7 @@ No hay una sola causa: se juntan problemas viejos y una decisión concreta, la d
 | Fuera | Alemania, Italia y Portugal | Unión Soviética, México y las Brigadas Internacionales |
 | Mando | Único: Franco, desde el 1 de octubre de 1936 | Dividido: ¿primero ganar la guerra o hacer la revolución? |
 Francia y Reino Unido optaron por la no intervención.
-# etapas del franquismo; fases del franquismo; resumen del franquismo | franquismo economia-franquismo
+# etapas del franquismo; la dictadura de franco etapas; etapas de la dictadura de franco; la dictadura de franco; dictadura de franco; dictadura franquista; resumen de la dictadura de franco; fases del franquismo; resumen del franquismo | franquismo economia-franquismo
 1. **1939-1951, autarquía y aislamiento.** España intenta producirlo todo sola: hambre, racionamiento y mercado negro. En 1946 la ONU recomienda retirar los embajadores.
 2. **1951-1959, apertura al exterior.** En 1953, Concordato con la Santa Sede y pactos con Estados Unidos. En 1955, entrada en la ONU.
 3. **1959-1973, desarrollismo.** El Plan de Estabilización de 1959 abre la economía. Industria, turismo y emigración a Europa. La Ley Orgánica es de 1967.
@@ -124,6 +138,14 @@ En septiembre de 1868, Topete, Prim y Serrano se sublevan y la reina se va a Fra
 2. **1871-1873, Amadeo I.** Llega sin su valedor, asesinado días antes. Guerra en Cuba, guerra carlista y seis gobiernos. Abdica.
 3. **1873-1874, Primera República.** Cuatro presidentes en once meses. En enero de 1874, golpe de Pavía.
 4. **1874, gobierno de Serrano.** En diciembre, Martínez Campos proclama rey a Alfonso XII en Sagunto.
+# por que cayo la segunda republica; por que fracaso la segunda republica; por que fracaso la republica; por que cayo la republica; causas de la caida de la segunda republica; causas del fracaso de la segunda republica; por que termino la segunda republica; por que acabo la segunda republica | bienio-frente-popular guerra-civil
+Cayó por las armas: una parte del ejército se sublevó en julio de 1936 y ganó la guerra en 1939. Antes ya estaba debilitada.
+- **Reformas a medias**: la agraria fue lenta y no contentó ni a los jornaleros ni a los propietarios.
+- **Enemigos desde el principio**: parte del ejército, de la Iglesia y de los grandes propietarios. Sanjurjo ya lo intentó en 1932.
+- **Crisis económica**: la de 1929 llegó con paro y poco dinero para las reformas.
+- **Violencia y bandos cada vez más lejanos**: Casas Viejas en 1933, Asturias en 1934 y los atentados de la primavera de 1936.
+- **La ayuda de fuera**: Alemania e Italia apoyaron a los sublevados; Francia y Reino Unido no intervinieron.
+? Causas de la guerra civil ; Reformas de la Segunda República
 # por que fracaso la primera republica; causas del fracaso de la primera republica | sexenio
 - Casi nadie la defendía: se proclamó porque Amadeo se fue, y en las Cortes había muchos monárquicos.
 - Los propios republicanos estaban partidos entre federales y unitarios.
@@ -282,7 +304,27 @@ Hija de Fernando VII, reina de 1833 a 1868. Con ella se asienta el Estado libera
 - **Privilegios**: nobles y clero casi no pagan impuestos.
 - **Economía agraria**, con mucha tierra que no se podía vender.
 ? ¿Qué cambia con el liberalismo?
+# partidos politicos de la segunda republica; partidos de la segunda republica; partidos de la republica; partidos de izquierda y de derecha en la republica; que partidos habia en la segunda republica | segunda-republica bienio-frente-popular
+- **Izquierda**: PSOE, con Prieto y Largo Caballero; Izquierda Republicana, de Azaña; y el PCE, pequeño hasta la guerra.
+- **Centro**: Partido Radical, de Lerroux, cada vez más a la derecha.
+- **Derecha**: CEDA, de Gil Robles, católica y la más votada en 1933; Renovación Española, monárquica, de Calvo Sotelo; y Falange, de José Antonio Primo de Rivera, desde 1933.
+- **Nacionalistas**: ERC y la Lliga en Cataluña, y el PNV en el País Vasco.
+La **CNT**, anarquista, no era un partido y a menudo pedía no votar.
 @ lengua
+# argumento de fortunata y jacinta; resumen de fortunata y jacinta; fortunata y jacinta resumen; de que va fortunata y jacinta; fortunata y jacinta | lit-realismo
+De **Galdós**, 1886-1887. Juanito Santa Cruz, un señorito rico de Madrid, seduce a **Fortunata**, una muchacha del pueblo, y se casa con su prima **Jacinta**, que no puede tener hijos.
+Fortunata se casa sin amor con Maximiliano Rubín, pero vuelve con Juanito una y otra vez. Tiene un hijo de él y, antes de morir, se lo entrega a Jacinta.
+- **Temas**: las clases sociales, el matrimonio por conveniencia y el Madrid de 1869 a 1876.
+# diferencia entre verso y prosa; verso y prosa; en que se diferencian el verso y la prosa; prosa y verso | generos-discursivos poesia-posguerra
+- **Prosa**: renglones seguidos, sin medida ni rima. Es la forma normal de escribir.
+- **Verso**: líneas que se cortan donde quiere el autor, con un ritmo que suele venir del número de sílabas, los acentos o la rima.
+Verso no es lo mismo que poesía: hay teatro en verso y hay poemas en prosa.
+# personajes de la casa de bernarda alba; personajes de bernarda alba; quienes son las hijas de bernarda alba; hijas de bernarda alba; quien es pepe el romano | lit-teatro-xx
+- **Bernarda**, sesenta años: manda en la casa e impone ocho años de luto.
+- **Sus hijas**: Angustias (39 años, la única con dinero), Magdalena (30), Amelia (27), Martirio (24) y Adela (20, la que se rebela).
+- **María Josefa**, su madre, encerrada: dice en voz alta lo que las demás callan.
+- **La Poncia**, la criada: lo ve venir y avisa.
+- **Pepe el Romano**: no sale nunca a escena y lo mueve todo. Va a casarse con Angustias y se ve con Adela.
 # valores de se; valores del se; tipos de se; como distingo los valores de se; clases de se; usos de se | gramaticalidad
 - **Reflexivo**: a sí mismo. *Ana se peina.*
 - **Recíproco**: el uno al otro. *Ana y Luis se escriben.*
@@ -379,7 +421,7 @@ Un sintagma es un grupo de palabras que hace una sola función. Se llama como su
 | Fática | El canal: comprobar que sigue abierto | «¿Me oyes?» |
 | Metalingüística | La propia lengua | «"Ayer" es un adverbio» |
 | Poética | La forma del mensaje | «En abril, aguas mil» |
-# figuras retoricas; recursos literarios; lista de recursos literarios; recursos estilisticos; tipos de figuras retoricas | comentario-texto generacion-27
+# figuras retoricas; figuras literarias; lista de figuras literarias; tipos de figuras literarias; recursos expresivos; figuras estilisticas; recursos literarios; lista de recursos literarios; recursos estilisticos; tipos de figuras retoricas | comentario-texto generacion-27
 | Figura | Qué hace | Ejemplo |
 | Metáfora | Llama a una cosa con el nombre de otra | «Nuestras vidas son los ríos» |
 | Símil | Compara con «como» | «Verde como la albahaca» |
@@ -452,7 +494,7 @@ El **Naturalismo** añade la idea de Zola: la herencia y el ambiente empujan a l
 - Colores, sensaciones y palabras raras.
 - Detrás del lujo, melancolía.
 Lo abre Rubén Darío con *Azul…* (1888). En España, el primer Machado, Juan Ramón Jiménez y Manuel Machado.
-# caracteristicas de la generacion del 98; rasgos de la generacion del 98; temas de la generacion del 98; autores de la generacion del 98 | lit-98-27 machado-valle
+# caracteristicas de la generacion del 98; autores del 98; escritores del 98; escritores de la generacion del 98; quienes son los del 98; rasgos de la generacion del 98; temas de la generacion del 98; autores de la generacion del 98 | lit-98-27 machado-valle
 **Autores**: Unamuno, Baroja, Azorín, Maeztu y Antonio Machado. Valle-Inclán va por libre.
 - Les duele España: buscan qué es y por qué va mal.
 - Miran a Castilla: su paisaje, sus pueblos y su historia pequeña.
@@ -530,7 +572,7 @@ Julián, un cura joven y tímido, llega a un pazo gallego donde el señor vive a
 Andrés Hurtado estudia Medicina en un Madrid mediocre, ejerce en un pueblo atrasado y vuelve a la capital. Se casa con Lulú y parece tranquilo, pero ella y el niño mueren en el parto y él se envenena. **Temas**: la España atrasada y la idea de que saber más hace sufrir más. Baroja la publicó en 1911.
 # argumento de niebla; de que va niebla | lit-98-27
 Augusto Pérez, rico y perdido, se enamora de Eugenia, que lo deja. Decide matarse y va a Salamanca a consultarlo con el autor. Unamuno le dice que no puede, porque es un personaje, y que será él quien lo mate. Augusto le contesta que también morirán el autor y quien lee. Es una *nivola*, de 1914.
-# argumento de san manuel bueno martir; de que va san manuel bueno martir; resumen de san manuel bueno | lit-98-27
+# argumento de san manuel bueno martir; resumen de san manuel bueno martir; san manuel bueno martir; san manuel bueno martir resumen; de que va san manuel bueno martir; resumen de san manuel bueno | lit-98-27
 Ángela cuenta la vida de don Manuel, el párroco de Valverde de Lucerna, a quien todos tienen por santo. Guarda un secreto: no cree en la otra vida, y calla para que el pueblo sea feliz. **Pregunta de fondo**: ¿verdad que duele o mentira que consuela? Unamuno la publicó en 1931.
 # argumento de nada; de que va nada de laforet; resumen de nada de carmen laforet | lit-posguerra
 Andrea llega a Barcelona después de la guerra para estudiar y vive en casa de su abuela, en la calle de Aribau, entre hambre, gritos y secretos. Al final se marcha a Madrid sin haber encontrado lo que esperaba. Carmen Laforet ganó con ella el primer premio Nadal, el de 1944.
@@ -839,6 +881,32 @@ $P=m\,g$. Alguien de 60 kg pesa 588 N en la Tierra y unos 97 N en la Luna, y sig
 | Residuos | Radiactivos durante mucho tiempo | Muchos menos |
 En las dos sobra energía porque falta masa: $E=\Delta m\,c^2$.
 @ quimica
+# como ajustar una reaccion; como se ajusta una reaccion; ajustar una reaccion quimica; ajuste de reacciones; como igualar una reaccion | redox
+1. Cuenta los átomos de cada elemento a los dos lados.
+2. Pon **coeficientes** delante de las fórmulas. Los subíndices no se tocan: cambiarían la sustancia.
+3. Empieza por el elemento que sale en menos sitios y deja para el final el hidrógeno, el oxígeno y los que van solos.
+4. Vuelve a contar.
+$\mathrm{C_3H_8+5\,O_2\to3\,CO_2+4\,H_2O}$: tres C, ocho H y diez O a cada lado.
+Si hay cambio de números de oxidación, usa el método del **ion-electrón**.
+# como nombrar compuestos organicos; como se nombran los compuestos organicos; nomenclatura organica; formulacion organica; como formular organica; terminaciones de los grupos funcionales | organica
+1. Busca el **grupo principal**: da la terminación.
+2. Elige la cadena más larga que lo contenga y numera desde el extremo más cercano a él.
+3. Pon delante las ramas, con su número y en orden alfabético.
+| Grupo | Acaba en | Ejemplo |
+| Ácido | -oico | ácido etanoico |
+| Éster | ‑oato de ‑ilo | etanoato de metilo |
+| Aldehído | -al | etanal |
+| Cetona | -ona | propanona |
+| Alcohol | -ol | etanol |
+| Amina | -amina | metilamina |
+| Doble y triple enlace | -eno, -ino | eteno, etino |
+# diferencia entre acido y base; acidos y bases; acido y base; en que se diferencian un acido y una base; propiedades de los acidos y las bases | acido-base acidos-debiles
+| | Ácido | Base |
+| Qué hace (Brønsted) | Cede un protón, H⁺ | Acepta un protón |
+| pH a 25 °C | Menor que 7 | Mayor que 7 |
+| Con tornasol | Rojo | Azul |
+| Ejemplos | HCl, ácido acético | NaOH, amoniaco |
+Juntos se neutralizan: dan una sal y agua.
 # tipos de enlace; tipos de enlace quimico; clases de enlace; diferencia entre enlace ionico y covalente; tipos de enlaces quimicos | enlace fuerzas-solidos
 | | Entre | Funde | Conduce |
 | Iónico | Metal y no metal: se dan electrones | Alto | Fundido o disuelto |
@@ -1113,11 +1181,41 @@ Solo se heredan las que ocurren en las células de los gametos.
 - **Gametos** (óvulo y espermatozoide): 23, uno de cada pareja. Son **haploides**, $n$.
 Al juntarse dos gametos se vuelve a 46. Por eso hace falta la meiosis: sin ella, cada generación tendría el doble.
 @ generales
+# formula de la velocidad; como se calcula la velocidad; formulas de velocidad y aceleracion; formulas del movimiento; formula de la aceleracion; formulas de cinematica; formulas mru y mrua; mru; mrua | fuerzas-energia energia-trabajo
+- **Velocidad constante**: $v=\dfrac{d}{t}$ y $x=x_0+v\,t$
+- **Aceleración**: $a=\dfrac{v-v_0}{t}$
+- **Con aceleración constante**: $v=v_0+a\,t$ y $x=x_0+v_0t+\tfrac12at^2$
+- **Sin el tiempo**: $v^2=v_0^2+2a\,\Delta x$
+Para pasar de km/h a m/s se divide entre 3,6. En una caída libre, la aceleración es la de la gravedad: 9,8 m/s².
+# por que el cielo es azul; por que es azul el cielo; de que color es el cielo | clima-riesgos
+Porque el aire desvía en todas direcciones mucho más la luz **azul** que la roja, y nos llega azul desde todo el cielo.
+Al atardecer la luz cruza mucho más aire: el azul se pierde por el camino y queda el rojo.
 # estados de la materia; cambios de estado; tipos de cambios de estado | materia-reacciones
 Sólido a líquido, **fusión**; líquido a gas, **vaporización**; sólido a gas, **sublimación**.
 Al enfriar: gas a líquido, **condensación**; líquido a sólido, **solidificación**; gas a sólido, sublimación inversa.
 Mientras cambia de estado, la temperatura no sube: la energía se va en separar partículas.
 @ geografia
+# clima oceanico caracteristicas; clima oceanico; caracteristicas del clima oceanico; clima atlantico; como es el clima oceanico | climas-peninsula clima
+- **Lluvia**: más de 800 mm al año, repartidos, y ningún mes seco.
+- **Temperatura**: suave, con poca amplitud, porque el mar la templa.
+- **Dónde**: la franja del norte, de Galicia a los Pirineos occidentales.
+- **Por qué**: le llegan las borrascas del Atlántico durante casi todo el año.
+En el climograma, las barras no quedan nunca por debajo de la línea.
+# clima de montaña caracteristicas; clima de montaña; caracteristicas del clima de montaña; como es el clima de montaña | climas-extremos clima
+- **Lluvia**: más de 1000 mm al año, y una parte cae en forma de nieve.
+- **Temperatura**: inviernos fríos y veranos frescos. Baja unos 0,6 °C por cada 100 metros que subes.
+- **Dónde**: Pirineos, cordillera Cantábrica, Sistema Central, Sistema Ibérico, Sierra Nevada y las cumbres de Canarias.
+# evolucion de la poblacion española; evolucion de la poblacion de españa; como ha cambiado la poblacion española; crecimiento de la poblacion española; cuanta gente vive en españa; cuantos habitantes tiene españa | poblacion envejecimiento migraciones
+1. **Hasta 1900, despacio**: nacen muchos y mueren muchos. De 10,5 millones en 1797 a 18,6 en 1900.
+2. **Siglo XX, deprisa**: la mortalidad cae antes que la natalidad. El *baby boom* llega entre finales de los cincuenta y mediados de los setenta.
+3. **Desde finales de los setenta**: cada vez nacen menos y la población envejece.
+4. **Siglo XXI**: crece por la inmigración. En 2025 pasó de 49 millones, según el INE, y casi una de cada cinco personas había nacido fuera.
+# como comentar una grafica en geografia; comentar una grafica de geografia; comentar un grafico en geografia; comentario de un grafico de geografia; como se comenta una grafica de geografia | clima poblacion conceptos-mapa-relieve
+1. **Qué es**: tipo de gráfico, qué mide, unidades, lugar, años y fuente.
+2. **Qué se ve**: la tendencia general, el máximo, el mínimo y los cambios bruscos, con dos o tres datos.
+3. **Por qué**: las causas, con el vocabulario del tema.
+4. **Qué consecuencias tiene** y una frase de cierre.
+Dos muy frecuentes tienen su propio método: el **climograma** (temperatura, lluvia, meses secos y qué clima es) y la **pirámide de población** (forma, base, cima, entrantes y salientes).
 # climas de espana; tipos de clima; tipos de climas de espana; climas; tabla de climas | clima climas-peninsula climas-extremos
 | Clima | Lluvia al año | Temperatura | Dónde |
 | Oceánico | Más de 800 mm, todo el año | Suave, poca amplitud | Norte, de Galicia a los Pirineos |
@@ -1793,6 +1891,23 @@ También llevan dativo el complemento indirecto y verbos como *helfen, danken, g
 - **El verbo va detrás del conector**: deshalb, trotzdem, außerdem, dann. *Es regnet, deshalb **bleibe** ich zu Hause*.
 - **El verbo se va al final**: weil, dass, obwohl, wenn, als, damit, ob. *…, weil es **regnet***.
 @ arte
+# las meninas analisis; analisis de las meninas; comentario de las meninas; comentar las meninas; las meninas; que se ve en las meninas; las meninas de velazquez | velazquez
+**Diego Velázquez, 1656**, óleo sobre lienzo, Museo del Prado. Barroco español.
+- **Qué se ve**: la infanta Margarita y sus damas en un cuarto del palacio. Velázquez pinta un lienzo del que solo vemos el revés, y un espejo refleja a los reyes.
+- **Cómo está hecho**: la luz entra por dos sitios; la perspectiva es lineal en el techo y las paredes, y aérea en el fondo, donde todo pierde color y contorno. De cerca son manchas; de lejos, figuras.
+- **Qué quiere decir**: los reyes estarían donde estás tú. Y el pintor se retrata junto a la familia real: pintar es un oficio noble.
+- **Después**: Picasso le dedicó 58 cuadros en 1957.
+# guernica analisis; analisis del guernica; comentario del guernica; comentar el guernica; el guernica; guernica de picasso; que representa el guernica; que significa el guernica | guernica
+**Pablo Picasso, 1937**, óleo sobre lienzo de casi ocho metros, Museo Reina Sofía.
+- **Por qué**: la Legión Cóndor, aliada de Franco, bombardeó Gernika en abril de 1937. La República le había encargado un mural para la Exposición Internacional de París.
+- **Qué se ve**: un toro, una madre con su hijo muerto, un soldado roto, un caballo que se retuerce, una bombilla y alguien que se quema.
+- **Cómo está hecho**: formas rotas que vienen del cubismo, y solo blanco, negro y gris, como el luto y como un periódico.
+- **Qué quiere decir**: no salen aviones ni bombas, solo el dolor. Por eso sirve para cualquier guerra.
+# comentario de la venus de botticelli; analisis del nacimiento de venus; comentario del nacimiento de venus; el nacimiento de venus; la venus de botticelli | gran-pintura
+**Sandro Botticelli, hacia 1485**, temple sobre lienzo, Galería de los Uffizi, Florencia. *Quattrocento*.
+- **Qué se ve**: Venus llega de pie en una concha; los vientos la empujan a la orilla, y allí la van a vestir.
+- **Cómo está hecho**: manda la línea, más que el volumen; la postura viene de esculturas antiguas.
+- **Qué quiere decir**: los dioses griegos vuelven en una ciudad cristiana. La belleza se entiende como camino hacia lo divino, idea de los neoplatónicos de Florencia.
 # estilos artisticos; estilos artisticos en orden; estilos de arte en orden; movimientos artisticos en orden; orden de los estilos artisticos; linea del tiempo del arte | palabras-mirar comentar-obra
 1. **Prehistoria, Mesopotamia y Egipto**, hasta el siglo V a. C.
 2. **Griego y romano**, del siglo VII a. C. al V.
@@ -1963,6 +2078,30 @@ Tres o más notas a la vez. El más básico, la **tríada**: fundamental, tercer
 | Aumentada | Mayor + mayor | do mi sol♯ |
 Si la nota más grave no es la fundamental, está **invertido**.
 @ mat
+# como calculo un limite; como se calcula un limite; como calcular un limite; como hacer un limite; como se hace un limite; como resolver un limite; pasos para calcular un limite | limites
+1. **Sustituye** el valor de $x$. Si sale un número, ese es el límite.
+2. Si sale un número entre cero, es infinito: mira el signo por cada lado.
+3. Si sale $\frac00$, factoriza y simplifica, multiplica por el conjugado si hay raíces o usa **L'Hôpital**.
+4. Si es $\frac{\infty}{\infty}$, compara los grados: gana el mayor. Si son iguales, el cociente de los coeficientes.
+5. Si es $1^\infty$, sale $e$ elevado a $\lim g(x)\,(f(x)-1)$.
+? límite de (x^2-4)/(x-2) cuando x tiende a 2 ; indeterminaciones
+# como se calcula un determinante; como calcular un determinante; como se hace un determinante; regla de sarrus; sarrus; determinante de orden 3; determinante 3x3; determinante de una matriz 3x3 | determinantes
+- **Orden 2**: $ad-bc$.
+- **Orden 3, Sarrus**: suma los tres productos de la diagonal principal y sus paralelas, y resta los tres de la otra diagonal y las suyas.
+- **Orden 4**: haz ceros en una fila o una columna y desarrolla por ella, con el signo que le toca a cada hueco.
+Si dos filas son iguales o proporcionales, vale cero sin hacer cuentas.
+? determinante de 1 2 3 ; 0 1 4 ; 5 6 0
+# como saber si es maximo o minimo; como se calculan los maximos y minimos; como hallar maximos y minimos; maximos y minimos; como calcular los extremos relativos; extremos relativos | monotonia curvatura
+1. Calcula $f'(x)$ e iguálala a cero: salen los candidatos.
+2. Mira el signo de $f'$ a cada lado: de **+ a −**, máximo; de **− a +**, mínimo; si no cambia, ninguno.
+3. O usa la segunda derivada: si $f''(a)<0$, máximo; si $f''(a)>0$, mínimo.
+4. Pon el punto entero, $(a,f(a))$, y no olvides los puntos donde no hay derivada.
+# integrales por sustitucion; integral por sustitucion; cambio de variable; integral por cambio de variable; como hacer un cambio de variable en una integral | tecnicas-integracion
+1. Llama $t$ a la parte cuya **derivada también está**: en $\int 2x\,e^{x^2}dx$, $t=x^2$.
+2. Deriva: $dt=2x\,dx$.
+3. Cámbialo todo, sin que quede ninguna $x$: $\int e^t\,dt=e^t+C$.
+4. Vuelve a poner la $x$: $e^{x^2}+C$.
+En una integral definida puedes cambiar también los límites y ya no hace falta volver.
 # limite del numero e; numero e; indeterminacion 1 elevado a infinito; 1 elevado a infinito | limites
 $\displaystyle\lim_{x\to\infty}\left(1+\dfrac1x\right)^x=e\approx2,718$.
 Con cualquier $1^\infty$: $\lim f^{\,g}=e^{\lim g\,(f-1)}$.
@@ -2000,7 +2139,7 @@ Ejemplo: $\left(1+\dfrac{2}{x}\right)^{3x}\to e^{6}$.
 | $\operatorname{arctg}x$ | $\dfrac{1}{1+x^2}$ |
 Si dentro no hay una $x$ sola, multiplica por la derivada de lo de dentro. Todas las tablas están juntas en Tablas.
 ? Reglas de derivación ; Tabla de integrales
-# tabla de integrales; integrales inmediatas; lista de integrales; formulas de integrales; integrales basicas; todas las integrales | integrales tecnicas-integracion
+# tabla de integrales; integrales inmediatas; lista de integrales; formulas de integrales; integrales basicas | integrales tecnicas-integracion
 | Función | Integral |
 | $x^n$, con $n\neq-1$ | $\dfrac{x^{n+1}}{n+1}$ |
 | $\dfrac1x$ | $\ln|x|$ |
@@ -2020,6 +2159,13 @@ Falta siempre el $+C$ del final.
 - Cociente: $\left(\dfrac fg\right)'=\dfrac{f'g-f\,g'}{g^2}$.
 - Cadena: $\big(f(g(x))\big)'=f'(g(x))\cdot g'(x)$. Es la que más se olvida.
 ? Tabla de derivadas
+# como se deriva una funcion; como derivar una funcion; como hago una derivada; como se hace una derivada; como derivar; pasos para derivar | derivadas
+1. Mira **qué hay por fuera**: una suma, un producto, un cociente o una función dentro de otra.
+2. **Suma**: cada trozo por su cuenta. **Producto**: $(fg)'=f'g+fg'$. **Cociente**: $\left(\frac fg\right)'=\frac{f'g-fg'}{g^2}$.
+3. **Una dentro de otra**: deriva la de fuera sin tocar lo de dentro y multiplica por la derivada de dentro.
+4. Simplifica, y saca factor común si después vas a igualar a cero.
+Con $f(x)=e^{x^2}$: $f'(x)=e^{x^2}\cdot2x$.
+? derivada de e^(x^2) ; derivada de x*ln(x)
 # metodos de integracion; tecnicas de integracion; trucos para integrales; consejos para integrales; como resolver integrales; tipos de integrales; como se hace una integral | tecnicas-integracion integrales
 1. **¿Es inmediata?** Prueba a ver si tienes la derivada de lo de dentro.
 2. **¿Es un cociente de polinomios?** Divide si el grado de arriba es mayor o igual, y luego fracciones simples.
@@ -2079,7 +2225,7 @@ Polinomios, exponenciales, senos y cosenos son continuos siempre. Mira solo los 
 2. Deriva cada trozo por separado.
 3. Las derivadas por la izquierda y por la derecha tienen que ser iguales en el punto donde cambia.
 Si son distintas hay un pico: es continua y no derivable, como $|x|$ en 0.
-# integral por partes; integracion por partes; formula de la integral por partes; integrales por partes; alpes; regla alpes | integrales
+# integral por partes; integracion por partes; como se hace una integral por partes; como integrar por partes; como hago una integral por partes; formula de la integral por partes; integrales por partes; alpes; regla alpes | integrales
 $\displaystyle\int u\,dv=u\,v-\int v\,du$
 Para elegir $u$, el primero que salga en **ALPES**: arcos, logaritmos, polinomios, exponenciales, senos y cosenos. El resto es $dv$.
 Con $\int x\,e^x\,dx$: $u=x$, $dv=e^x\,dx$, y queda $x\,e^x-e^x+C$.
@@ -2102,7 +2248,7 @@ Si después de hacerla dos veces vuelve a salir la de partida, pásala al otro l
 # como saber si una matriz tiene inversa; cuando tiene inversa una matriz; matriz invertible; para que valores tiene inversa; como se calcula la inversa; como se hace una matriz inversa | inversa
 Tiene que ser cuadrada y con **determinante distinto de cero**.
 1. Calcula $|A|$. Con parámetro, iguala a cero: en esos valores no hay inversa.
-2. Haz la matriz de adjuntos y traspónla.
+2. Haz la matriz de adjuntos y trasponla.
 3. Divide entre el determinante: $A^{-1}=\dfrac{1}{|A|}\,\big(\text{adj}\,A\big)^t$.
 Comprueba al final que $A\,A^{-1}=I$.
 ? inversa de [[2,1],[1,1]]
@@ -2189,6 +2335,11 @@ Después la erosión las va rebajando durante millones de años.
 # tsunami; que es un tsunami; como se forma un tsunami | terremotos-volcanes
 Olas enormes que nacen cuando el **fondo del mar se mueve de golpe**, casi siempre por un terremoto. También por un gran deslizamiento o un volcán.
 En mar abierto apenas se notan y van a cientos de kilómetros por hora. Al llegar a la costa frenan y crecen. Antes, a menudo el agua se retira: es la señal para subir a un sitio alto.
+# tipos de rocas; clases de rocas; clasificacion de las rocas; rocas igneas sedimentarias y metamorficas; diferencia entre rocas igneas sedimentarias y metamorficas | igneas sedimentarias-metamorficas
+| | Cómo se forma | Ejemplos |
+| **Ígnea** | Al enfriarse el magma: despacio, plutónica; deprisa, volcánica | Granito, basalto |
+| **Sedimentaria** | Se acumulan y se compactan restos de otras rocas, de seres vivos o sales | Arenisca, caliza, yeso |
+| **Metamórfica** | Otra roca cambia por presión y calor, sin llegar a fundirse | Pizarra, mármol, gneis |
 @ dibujoartistico
 # encaje; que es el encaje; como se encaja un dibujo; encajar un dibujo; encajar una figura | dibujar-examen interpretar-modelo
 Situar en el papel el tamaño, la inclinación y las proporciones antes de dibujar ningún detalle.

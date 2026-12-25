@@ -48,7 +48,7 @@
       { q: 'Azul y amarillo. ¿Te sale verde?', ok: s => s.p === 'azul+amarillo' && s.d >= 14, si: 'Sale gris. En la paleta se mezclan pigmentos; aquí se suman luces. Para un prado, Seurat ponía puntos verdes.', p: 'Aléjate y compáralo con lo que pasa en una paleta.' }],
   });
 
-  const POP = [['#ffc629', '#ff5436', '#2f6bff'], ['#ff8fc0', '#12a66a', '#ffc629'], ['#4cc3f0', '#ff8a1f', '#ff8fc0'], ['#a3d13a', '#a78bfa', '#ff5436'], ['#ff5436', '#4cc3f0', '#ffc629']];
+  const POP = [['#ffc629', '#ff5436', '#2e6aff'], ['#ff8fc0', '#12a66a', '#ffc629'], ['#4cc3f0', '#ff8a1f', '#ff8fc0'], ['#a3d13a', '#a78bfa', '#ff5436'], ['#ff5436', '#4cc3f0', '#ffc629']];
   L.serie = el => banco(el, {
     t: 'Una lata, muchas latas', s: { n: 1, d: 0, c: false }, alto: W => W < 480 ? 360 : 440, m: [{ r: 'n', t: 'Copias por fila', min: 1, max: 6 }, { r: 'd', t: 'Pantalla de color movida', min: 0, max: 14, f: v => v + ' mm' }, { i: 'c', t: 'Cambiar las tintas en cada copia' }],
     pinta: (v, W, H, s) => {

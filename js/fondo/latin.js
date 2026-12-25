@@ -190,7 +190,7 @@ ej: «Invitó a los pueblos vecinos de Roma a un espectáculo de juegos y raptó
 ## De literal a bueno
 Relee la versión final en voz baja como si fuera de otra persona. Si algo no se entiende, la gramática está mal, no el texto: Eutropio es muy claro.
 Deja siempre una traducción para cada palabra importante. Una frase sin traducir resta más que una acepción imperfecta.
-ej: Este episodio es el rapto de las sabinas, que pintaron Rubens y David.
+ej: Este episodio es el rapto de las sabinas, que pintaron Rubens y Poussin.
 
 # analisis-latin
 ## El molde de un nombre

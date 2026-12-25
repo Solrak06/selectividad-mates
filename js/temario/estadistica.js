@@ -45,7 +45,7 @@ TOPIC({
 <p>Es el más sencillo y el que se supone en todas las fórmulas de inferencia de este bloque. Su inconveniente: con poblaciones muy grandes es pesado numerar a todos, y puede salir una muestra «desequilibrada» por puro azar.</p>
 
 <h3>Muestreo sistemático</h3>
-<div class="box def"><b>Muestreo sistemático</b>Con los individuos ordenados en una lista, se calcula el <b>coeficiente de elevación</b> $k=\dfrac{N}{n}$ (redondeado a entero). Se elige al azar un número de arranque $a$ entre $1$ y $k$ y se toman los individuos $a,\ a+k,\ a+2k,\ \ldots,\ a+(n-1)k$.</div>
+<div class="box def"><b>Muestreo sistemático</b>Con los individuos ordenados en una lista, se calcula el <b>coeficiente de elevación</b> $k=\dfrac{N}{n}$ (si no es entero, se le quitan los decimales). Se elige al azar un número de arranque $a$ entre $1$ y $k$ y se toman los individuos $a,\ a+k,\ a+2k,\ \ldots,\ a+(n-1)k$.</div>
 <div class="box ex"><b>Ejemplo</b>Una empresa tiene $N=840$ empleados y queremos una muestra de $n=35$. $k=840/35=24$. Si al azar sale $a=7$, la muestra la forman los empleados número $7,\,31,\,55,\,79,\ldots$ hasta el $7+34\cdot 24=823$.</div>
 <div class="box warn"><b>Cuidado con la periodicidad</b>Si la lista tiene un patrón que se repite con el mismo periodo $k$ (por ejemplo, viviendas en las que cada 24 hay una de esquina, o turnos de trabajo que se repiten), el muestreo sistemático puede salir muy sesgado.</div>
 
@@ -218,7 +218,7 @@ Es la misma idea que con la media: $\hat p$ es una media de ceros y unos, y el T
 <li>Tipificar con $\sigma$ en lugar de con $\sigma/\sqrt n$. Si preguntan por <b>un individuo</b> se usa $\sigma$; si preguntan por <b>la media de la muestra</b>, $\sigma/\sqrt n$.</li>
 <li>Confundir $N(\mu,\sigma)$ con varianza: en España la normal se escribe con la <b>desviación típica</b>, no con la varianza.</li>
 <li>Olvidar pasar de la suma a la media (o hacerlo dividiendo solo un lado).</li>
-<li>Restar mal en la tabla: $P(Z\gt a)=1-P(Z\le a)$, nunca $P(Z\le -a)$ sin pensar.</li>
+<li>Mirar la tabla para $P(Z\gt a)$ y no restar: la tabla da $P(Z\le a)$, y hace falta $1-P(Z\le a)$.</li>
 </ul></div>
 
 <div class="box tip"><b>En la PAU de Madrid</b>Suele aparecer como primer apartado de un ejercicio de inferencia: «calcule la probabilidad de que la media de una muestra de tamaño $n$ sea mayor/menor/esté entre…». Puntúa: escribir la distribución de $\bar X$ con sus parámetros, justificar (normal o TCL), tipificar correctamente y leer bien la tabla.</div>

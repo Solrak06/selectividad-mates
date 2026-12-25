@@ -99,7 +99,7 @@
     retos: [
       { q: 'Pregunta a 20 personas, repartidas como el instituto.', ok: s => s.a === 12 && s.b === 6 && s.c === 2, si: 'Muestreo estratificado con afijación proporcional: el 60 %, el 30 % y el 10 % de 20. Dentro de cada grupo, al azar.', p: 'El 60 % de 20 son 12.' },
       { q: 'Ahora, con una muestra de 50.', ok: s => s.a === 30 && s.b === 15 && s.c === 5, si: 'Se multiplica cada parte por lo mismo. Es una regla de tres: 50/100 de cada grupo.', p: 'La mitad de cada grupo.' },
-      { q: 'Haz una muestra de 20 o más que nunca podrá representar al instituto.', ok: s => s.a + s.b + s.c >= 20 && (!s.a || !s.b || !s.c), si: 'Si un grupo no entra, la muestra está sesgada, por grande que sea. Preguntar a más gente de los otros no lo arregla.', p: '¿Y si dejas a alguien fuera?' }],
+      { q: 'Haz una muestra de 20 o más que nunca podrá representar al instituto.', pon: s => { s.a = 12; s.b = 6; s.c = 2; }, ok: s => s.a + s.b + s.c >= 20 && (!s.a || !s.b || !s.c), si: 'Si un grupo no entra, la muestra está sesgada, por grande que sea. Preguntar a más gente de los otros no lo arregla.', p: '¿Y si dejas a alguien fuera?' }],
   });
 
   const ZC = { 90: 1.645, 95: 1.96, 99: 2.576 }, eT = s => ZC[s.c] * 10 / s.r;

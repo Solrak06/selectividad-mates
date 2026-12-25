@@ -114,7 +114,7 @@ Todo pasa en estado sólido: si se funde, ya no es metamorfismo. Hay dos tipos: 
 ej: Arcilla, pizarra, filita, esquisto, gneis: la misma roca, cada vez más cocida.
 ## Metamórficas sin láminas
 Para distinguirlas basta con dos pruebas. El ácido hace burbujas en el mármol y no en la cuarcita. La cuarcita raya el vidrio y el mármol, no.
-ej: El David de Miguel Ángel es mármol de Carrara. La lluvia ácida lo iría deshaciendo: por eso está bajo techo.
+ej: El David de Miguel Ángel es mármol de Carrara. En la calle, la lluvia ácida lo iría deshaciendo.
 ## El ciclo de las rocas
 No hay un camino obligatorio. Una ígnea puede pasar a metamórfica sin salir a la superficie, y una sedimentaria puede volver a romperse. Lo mueven dos motores: el calor interno y el Sol, que mueve el agua.
 ej: En las zonas de subducción se cierra el círculo: el sedimento del fondo baja con la placa y vuelve hecho magma.
@@ -150,7 +150,7 @@ Tres acciones: se lleva lo fino (deflación), lija con la arena (corrasión) y d
 ej: En la duna, la cara suave mira hacia el viento. Una duna móvil, como la de Valdevaqueros, en Tarifa, avanza y tapa la carretera.
 ## El mar
 Formas de erosión: acantilado, plataforma de abrasión, arco y farallón. De depósito: playa, flecha, tómbolo, albufera (laguna cerrada por una barra de arena).
-ej: La playa de las Catedrales, en Lugo, tiene arcos. Peñíscola y Gibraltar están unidos por tómbolos. El mar Menor es una albufera.
+ej: La playa de las Catedrales, en Lugo, tiene arcos. Peñíscola y Gibraltar están unidos a tierra por tómbolos. El mar Menor es una albufera.
 
 # karst
 ## El karst: agua que disuelve caliza
@@ -171,7 +171,7 @@ ej: Si solo están dobladas las de abajo, el plegamiento ocurrió entre las dobl
 Vale para fallas, diques, erosiones e intrusiones. También cuentan los trozos incluidos: si una roca lleva dentro cantos de otra, la otra ya existía.
 ej: Una tarta con un corte de cuchillo: primero se hizo la tarta. Si el corte llega también al glaseado, el glaseado ya estaba.
 ## La página que falta: la discordancia
-Hay tres tipos: angular, si las de abajo están inclinadas; paraconformidad o erosiva, si las capas son paralelas pero falta tiempo; e inconformidad, si las de abajo son rocas ígneas o metamórficas.
+Hay tres tipos: angular, si las de abajo están inclinadas; erosiva o disconformidad, si las capas son paralelas pero las separa una superficie de erosión; e inconformidad, si las de abajo son rocas ígneas o metamórficas.
 ej: En una sola línea del dibujo pueden faltar cien millones de años. Escribe siempre: plegamiento, emersión, erosión, hundimiento y nuevo depósito.
 ## Cómo se lee un corte entero
 Redáctalo como una lista numerada, de lo más antiguo a lo más reciente, y pon en cada punto el principio que usas. Al final, revisa que cada línea del dibujo salga en tu lista.
@@ -222,7 +222,7 @@ Una B y valores por debajo de 1013. Isobaras juntas, viento fuerte. Suele llevar
 ej: Una DANA es una bolsa de aire frío en altura que se queda aislada. Sobre un Mediterráneo caliente, en otoño, puede dejar en horas la lluvia de un año.
 ## Dónde está el agua
 El ciclo del agua lo mueve el Sol: evaporación, condensación, precipitación, escorrentía e infiltración. Una gota pasa unos días en la atmósfera y puede pasar miles de años en un acuífero.
-ej: Si toda el agua del planeta cupiera en una garrafa de 5 litros, la de ríos y lagos sería menos de una gota.
+ej: Si toda el agua del planeta cupiera en una garrafa de 5 litros, la de ríos y lagos serían unas pocas gotas.
 ## El mar también reparte calor
 Las superficiales las mueve el viento; las profundas, la densidad. Cada mil años, más o menos, el agua da la vuelta entera al circuito.
 ej: Lisboa y Nueva York están a una latitud parecida, pero en Nueva York los inviernos son mucho más fríos. El Niño es un cambio de estas corrientes en el Pacífico.
@@ -323,5 +323,5 @@ Tipos: desprendimiento, caen bloques sueltos; deslizamiento, resbala una masa en
 ej: Señales de aviso: grietas en el suelo, muros abombados, puertas que dejan de cerrar.
 ## Hundimientos
 Colapso, de golpe; subsidencia, despacio. También los provocan las minas y sacar demasiada agua. Aparte están las arcillas expansivas, que se hinchan al mojarse y agrietan las casas.
-ej: En la zona de Zaragoza, los yesos provocan hundimientos. Ciudad de México baja hasta varios centímetros al año por extraer agua.
+ej: En la zona de Zaragoza, los yesos provocan hundimientos. Hay zonas de Ciudad de México que bajan decenas de centímetros al año por extraer agua.
 `);

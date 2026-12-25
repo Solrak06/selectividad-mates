@@ -94,7 +94,7 @@ caza: Paraules que canvien | «Ens ha deixat» per «ha mort» és ((un eufemism
 
 # parlars-valencians
 caso: Un parlant diu *caça* i *casa* igual, amb esse sorda en les dos.
-r: Quin parlar és? | Apitxat | Alacantí => El seu tret més conegut és un altre: la caiguda de la -r final. | Septentrional => Diferencia les dos esses.
+r: Quin parlar és? | Apitxat | Alacantí => El seu tret més conegut és un altre: la caiguda de la -d- entre vocals. | Septentrional => Diferencia les dos esses.
 s: En la majoria del valencià, la s de *casa* és sonora i la de *caça*, sorda.
 s: L'apitxat les fa totes dos sordes.
 s: És propi de València i la seua comarca.
@@ -116,7 +116,7 @@ vf: Usos i costums
 - Normalitzar una llengua és corregir-ne l'ortografia => Això és normativitzar. Normalitzar és estendre'n l'ús.
 
 # literatura-val
-caso: «Veles e vents han mos desigs complir». Un home vol tornar per mar amb la dona que estima i tem la mar i l'amor.
+caso: «Veles e vents han mos desigs complir». Un home vol tornar per mar fins a la dona que estima i tem la mar i l'amor.
 r: De qui és? | D'Ausiàs March | De Joanot Martorell => Va escriure una novel·la, *Tirant lo Blanc*. | D'Estellés => És del segle XX i parla de la València de la postguerra.
 s: És del segle XV, el segle d'or valencià.
 s: La mar en tempesta és el que sent per dins.

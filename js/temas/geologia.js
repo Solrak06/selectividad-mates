@@ -31,7 +31,7 @@ pre: En una columna, un tramo de arcilla es tres veces más alto que el de arena
 ! Leer un mapa geológico como uno de carreteras: los colores son rocas que siguen hacia abajo.
 > Comparar un corte con su mapa, o situar capas en una columna.
 parejas: Herramientas | GPS = situar un punto ; Imágenes de satélite = ver cambios en grandes zonas ; Sismógrafo = registrar terremotos ; Microscopio petrográfico = identificar minerales en lámina delgada
-escribe: Explica qué información dan un mapa geológico, un corte y una columna estratigráfica. | El mapa muestra qué rocas asoman, su edad y las fallas, visto desde arriba ; El corte muestra el terreno de lado, en profundidad ; La columna ordena las capas de más antigua, abajo, a más moderna ; Un afloramiento o un fósil único es patrimonio y no se recupera
+escribe: Explica qué información dan un mapa geológico, un corte y una columna estratigráfica. | El mapa muestra qué rocas asoman, su edad y las fallas, visto desde arriba ; El corte muestra el terreno de lado, en profundidad ; La columna ordena las capas de más antigua, abajo, a más moderna
 * Las columnas de dos pueblos enseñan la misma serie: caliza con ammonites y, encima, arenisca. ¿Qué deduces? | que son las mismas capas => Las capas iguales y en el mismo orden se pueden unir. | que están a la misma altura => La altura la dan las curvas de nivel. | que son de épocas distintas => La misma serie indica la misma época.
 ver: tierra p :: Las ondas atraviesan la Tierra | interno ^0
 * ¿Qué capa es la más joven en este corte? | La C => Está encima: se depositó la última. | La A => Es la de abajo: la primera. | La B => Quedó en medio.
@@ -52,7 +52,7 @@ idea: Una canica diría hacia dónde cae la capa. Las bandas repetidas delatan u
 - El **buzamiento** es cuánto se inclina y hacia qué lado: por donde caería una canica. Es perpendicular a la dirección. ^2
 - Se miden con una **brújula con clinómetro**. ^3
 ## Pistas para leer un mapa
-% tabla Lo que ves ; Lo que significa / Bandas rectas y paralelas ; Capas inclinadas / Bandas que siguen las curvas de nivel ; Capas horizontales / Bandas repetidas a los dos lados ; Un pliegue / Bandas cortadas y desplazadas ; Una falla | fila 1 Las corta el relieve en línea recta | fila 2 Van a la misma altura | fila 3 La erosión cortó sus dos lados | fila 4 El terreno se ha roto y movido
+% tabla Lo que ves ; Lo que significa / Bandas rectas ; Capas verticales / Bandas que siguen las curvas de nivel ; Capas horizontales / Bandas repetidas a los dos lados ; Un pliegue / Bandas cortadas y desplazadas ; Una falla | fila 1 El relieve no las desvía | fila 2 Van a la misma altura | fila 3 La erosión cortó sus dos lados | fila 4 El terreno se ha roto y movido
 - Mira primero la **leyenda**: ordena las rocas por edad. ^0
 - Si una banda sigue la misma altura que las curvas de nivel, la capa es horizontal. ^1
 - Si las bandas se repiten como en un espejo, hay un pliegue. ^2
@@ -66,7 +66,7 @@ pre: En un mapa, el límite entre dos rocas sigue siempre la misma curva de nive
 - Si en el centro está la **más antigua**, es un **anticlinal**. Si está la más joven, un **sinclinal**. ^4
 ! Confundir dirección con buzamiento: la dirección es la línea horizontal; el buzamiento, la bajada.
 > Cae como ejercicio práctico: leer un mapa o un corte, o reconocer una estructura en una foto.
-escribe: En un mapa, las capas se repiten a los dos lados de una más antigua. ¿Qué pliegue es? Razónalo. | Es un anticlinal: lo más antiguo está en el centro ; En un sinclinal, el centro es lo más moderno ; La dirección es la línea horizontal de la capa; el buzamiento, su ángulo de inclinación ; El símbolo de buzamiento de un anticlinal señala hacia fuera
+escribe: En un mapa, las capas se repiten a los dos lados de una más antigua. ¿Qué pliegue es? Razónalo. | Es un anticlinal: lo más antiguo está en el centro ; En un sinclinal, el centro es lo más moderno ; El símbolo de buzamiento de un anticlinal señala hacia fuera
 * ¿Qué es la dirección de un estrato? | La orientación de su línea horizontal => Es perpendicular al buzamiento. | El lado hacia el que se inclina => Eso es el sentido del buzamiento. | El grosor que tiene la capa => Eso se lee en la columna.
 ver: dib 100 56 | poli naranja 20,14 62,14 80,40 38,40 :: Un estrato inclinado | linea 26 23 68 23 azul :: Su línea horizontal ^0
 * En un mapa, una línea corta las bandas y las desplaza. ¿Qué es? | Una falla => El terreno se rompió y se movió. | Un pliegue => Repite las bandas, no las corta. | Un río => No desplaza las capas.
@@ -113,7 +113,7 @@ pre: Una placa se desplaza. ¿Qué capa entera se mueve con ella? | La litosfera
 > Dibujo de la Tierra por capas: nombrarlas y decir su estado.
 nombra: Las capas de la Tierra | 3 | corteza ; manto ; núcleo externo ; núcleo interno
 orden: De fuera hacia dentro | corteza > manto > núcleo externo > núcleo interno
-escribe: Explica la estructura interna de la Tierra y cómo se conoce. | Por composición: corteza, manto y núcleo ; Por comportamiento: litosfera rígida, astenosfera plástica, núcleo externo líquido ; Se sabe por las ondas sísmicas, que cambian de velocidad; las S no pasan por líquidos ; Las placas son trozos de litosfera y las mueven la convección y el tirón de la placa que se hunde
+escribe: Explica la estructura interna de la Tierra y cómo se conoce. | Por composición: corteza, manto y núcleo ; Por comportamiento: litosfera rígida, astenosfera plástica, núcleo externo líquido ; Se sabe por las ondas sísmicas, que cambian de velocidad; las S no pasan por líquidos
 * Las ondas S no aparecen al otro lado de la Tierra. ¿Qué demuestra? | Que hay una capa líquida => Las S no atraviesan líquidos: es el núcleo externo. | Que el centro está hueco => Las ondas P sí lo cruzan. | Que la corteza es muy fina => No frena a las ondas S.
 ver: tierra s :: Las ondas S se paran a medio camino | externo ^0
 * ¿Quién descubrió el núcleo interno estudiando ondas sísmicas? | Inge Lehmann, en 1936 => Unas ondas llegaban donde no debían. | Alfred Wegener, en 1912 => Propuso la deriva continental. | Marie Tharp, en los años 50 => Cartografió el fondo oceánico.
@@ -194,7 +194,7 @@ pre: Sacas una roca pegada a la dorsal y otra a 2000 km. ¿Cuál es más vieja? 
 ! Decir que Wegener descubrió las placas: propuso que los continentes se movían, sin saber cómo.
 > Dar pruebas de la tectónica de placas o situar un océano actual en su etapa.
 orden: La vida de un océano | Un continente se abomba y se rompe: rift africano > Entra el mar: mar Rojo > Océano maduro: Atlántico > La corteza vieja se hunde: Pacífico > El océano se cierra: Mediterráneo > Chocan los continentes: Himalaya
-escribe: Explica las pruebas de la deriva continental y de la expansión del fondo oceánico. | Encaje de las costas, fósiles iguales y rocas que siguen en otro continente ; El fondo oceánico es más joven cerca de la dorsal ; Bandas magnéticas simétricas a los dos lados ; Ciclo de Wilson: un océano se abre, crece y se cierra; los puntos calientes, como Hawái, marcan el movimiento
+escribe: Explica las pruebas de la deriva continental y de la expansión del fondo oceánico. | Encaje de las costas, fósiles iguales y rocas que siguen en otro continente ; El fondo oceánico es más joven cerca de la dorsal ; Bandas magnéticas simétricas a los dos lados
 * Hawái está en medio de una placa. ¿Por qué tiene volcanes? | Por un punto caliente => La placa pasa por encima y deja una fila de islas. | Por una subducción => Está lejos de los bordes. | Por una dorsal => Las dorsales son límites de placa.
 ver: dib 100 56 | caja p 50 30 92 8 gris & bola a 78 22 7 rojo & bola b 60 23 5 verde & bola c 44 24 4 verde & bola d 30 25 3 verde :: Una fila de islas, lejos de cualquier borde | flecha 78 54 78 36 rojo :: Algo caliente sube y no se mueve ^0
 * En una fila de islas volcánicas, ¿cuál es la más joven? | la que está activa => Está encima del punto caliente. | la más alejada => Es la más antigua. | la más grande => El tamaño no da la edad.
@@ -227,7 +227,7 @@ pre: Una roca está agrietada, pero los dos lados siguen a la misma altura. ¿Qu
 ! Llamar falla a cualquier grieta: si los bloques no se han movido, es una diaclasa.
 > Reconocer en un dibujo el tipo de falla y el esfuerzo que la causó.
 parejas: Fallas | Normal = se estira, el bloque de arriba baja ; Inversa = se comprime, el bloque de arriba sube ; De desgarre = los bloques se deslizan de lado
-escribe: Compara una falla normal, una inversa y una de desgarre. | Normal: por estiramiento, el bloque de encima baja ; Inversa: por compresión, el bloque de encima sube ; Desgarre: los bloques se mueven en horizontal ; Un pliegue se forma si la roca se dobla sin romperse
+escribe: Compara una falla normal, una inversa y una de desgarre. | Normal: por estiramiento, el bloque de encima baja ; Inversa: por compresión, el bloque de encima sube ; Desgarre: los bloques se mueven en horizontal
 * Un bloque ha subido respecto al otro por compresión. ¿Qué falla es? | Inversa => El terreno se acorta. | Normal => Sale cuando el terreno se estira. | De desgarre => Se mueve de lado.
 ver: dib 100 56 | caja a 30 34 36 20 tierra & caja b 70 26 36 20 naranja & flecha 4 34 12 34 rojo & flecha 98 26 90 26 rojo :: Empujan desde los dos lados ^0
 * ¿Qué esfuerzo produce una falla normal? | estirar el terreno => El bloque de encima baja. | comprimir el terreno => Da fallas inversas. | rozar de lado => Da fallas de desgarre.
@@ -270,7 +270,7 @@ pre: La navaja raya un cristal transparente. ¿Por qué no puede ser cuarzo? | P
 ! Confundir mineral con roca: una roca es un conjunto de uno o varios minerales.
 > Identificar un mineral por dureza, brillo, raya y exfoliación.
 clasifica: ¿De qué clase es? | Silicato: cuarzo, feldespato, olivino ; Carbonato: calcita, dolomita ; Óxido: hematites, magnetita ; Elemento nativo: oro, azufre
-escribe: Explica qué es un mineral y cómo distinguirías la calcita del cuarzo. | Mineral: sólido natural, inorgánico, con composición definida y estructura ordenada ; La roca es una mezcla de uno o varios minerales ; El cuarzo raya el vidrio, dureza 7; la calcita no, dureza 3 ; La calcita burbujea con ácido clorhídrico diluido; diamante y grafito son el mismo elemento con distinta estructura
+escribe: Explica qué es un mineral y cómo distinguirías la calcita del cuarzo. | Mineral: sólido natural, inorgánico, con composición definida y estructura ordenada ; El cuarzo raya el vidrio, dureza 7; la calcita no, dureza 3 ; La calcita burbujea con ácido clorhídrico diluido; el cuarzo, no
 * Un mineral raya el vidrio y no hace burbujas con ácido. ¿Cuál puede ser? | cuarzo => Tiene dureza 7. | calcita => Se deja rayar y hace burbujas. | talco => Es el más blando.
 * ¿Por qué el vidrio no es un mineral? | sus átomos no están ordenados => Le falta estructura cristalina. | se rompe con facilidad => Muchos minerales también. | le falta un color propio => Al cuarzo también.
 * ¿Qué propiedad engaña más para reconocer un mineral? | el color => El mismo mineral puede tener varios. | la raya => Suele ser fija. | la dureza => Es muy fiable.
@@ -325,7 +325,7 @@ idea: Arena que se hace piedra. Y piedra que, sin fundirse, se convierte en otra
 % roca arena | arenisca | conglomerado | caliza
 - Empiezan sueltas: arena, barro, conchas. ^0
 - Al enterrarse se **compactan** y algo las pega: la **cementación**. Todo eso es la **diagénesis**. ^1
-- Arena: arenisca. Cantos: conglomerado. Barro: arcilla. ^2
+- Arena: arenisca. Cantos: conglomerado. Barro: lutita. ^2
 - La caliza se forma con calcita y restos de seres vivos: por eso tiene **fósiles**. ^3
 ## Rocas metamórficas
 % roca arcilla | pizarra | esquisto | gneis
@@ -335,7 +335,7 @@ idea: Arena que se hace piedra. Y piedra que, sin fundirse, se convierte en otra
 - Y al final, bandas claras y oscuras: el gneis. ^3
 ## Metamórficas sin láminas
 % roca caliza | marmol
-- Si la roca es de un solo mineral de granos redondeados, no se forman láminas. ^0
+- Si los minerales de la roca no son planos ni alargados, no se forman láminas. ^0
 - La **caliza** se convierte en **mármol**. ^1
 - La **arenisca** de cuarzo, en **cuarcita**. ^1
 pre: Una caliza queda enterrada a mucha presión y temperatura. ¿En qué se convierte? | En mármol => Sus granos crecen, pero no se forman láminas. | En cuarcita => Eso sale de una arenisca. | En pizarra => Eso sale de una arcilla.
@@ -439,7 +439,7 @@ idea: Tres escultores muy distintos. Cada uno deja su firma en el paisaje.
 % duna viento
 - Solo puede con granos pequeños, así que manda en los desiertos y las playas.
 - La arena sube por la cara suave y cae por la empinada: la **duna** avanza.
-- Los granos golpean la base de las rocas y las afina: rocas en **seta** y **alvéolos**.
+- Los granos golpean la base de las rocas y la afinan: rocas en **seta** y **alvéolos**.
 - El polvo más fino viaja lejos y forma depósitos de **loess**.
 pre: Ves una duna con una cara suave al oeste y una empinada al este. ¿De dónde sopla el viento? | Del oeste => La arena sube por la cara suave. | Del este => Por la cara empinada la arena cae. | Del norte => La duna estaría girada.
 ## El mar
@@ -681,7 +681,7 @@ pre: De cada 100 litros de agua del planeta, ¿cuántos hay en ríos y lagos? | 
 ! Mezclar tiempo (lo que hace hoy) con clima (la media de muchos años).
 > Comentar un mapa del tiempo: centros de presión, frentes y viento.
 clasifica: ¿Anticiclón o borrasca? | Anticiclón: el aire desciende, cielo despejado, altas presiones ; Borrasca: el aire asciende, frentes y lluvia, bajas presiones
-escribe: Compara un anticiclón con una borrasca y explica qué hacen las corrientes marinas. | Anticiclón: presión alta, el aire baja y hay tiempo estable ; Borrasca: presión baja, el aire sube, se enfría y llueve ; Casi toda el agua está en el mar; la dulce, sobre todo en hielo ; Las corrientes llevan calor del ecuador a los polos
+escribe: Compara un anticiclón con una borrasca y explica qué hacen las corrientes marinas. | Anticiclón: presión alta, el aire baja y hay tiempo estable ; Borrasca: presión baja, el aire sube, se enfría y llueve ; Las corrientes llevan calor del ecuador a los polos
 * En el mapa del tiempo hay una B sobre España. ¿Qué tiempo hará? | Nubes y lluvia => En una borrasca el aire sube y se condensa. | Cielo despejado => Eso es un anticiclón. | Calma y niebla => Es propio de altas presiones en invierno.
 ver: dib 100 56 | bola a 50 28 22 claro & bola b 50 28 15 suave & T 50 28 B :: Una B: bajas presiones ^0
 * En un mapa del tiempo las isobaras están muy juntas. ¿Qué habrá? | viento fuerte => La presión cambia deprisa. | calma => Estarían separadas. | niebla => Pide aire quieto.
@@ -766,7 +766,7 @@ pre: De una roca se saca cinabrio para obtener mercurio y se tira el cuarzo. ¿Q
 ! Usar «recurso» y «reserva» como si fueran lo mismo.
 > Clasificar recursos y comparar dos fuentes de energía.
 parejas: No es lo mismo | Recurso = todo lo que hay y podría aprovecharse ; Reserva = la parte que se puede extraer con beneficio hoy ; Yacimiento = lugar donde un mineral está concentrado ; Mena = el mineral que interesa ; Ganga = lo que lo acompaña y se desecha
-escribe: Explica la diferencia entre recurso y reserva, y entre mena y ganga. | Recurso: todo lo que hay; reserva: lo que hoy sale rentable sacar ; Una reserva cambia con el precio y la tecnología ; Mena: el mineral útil; ganga: lo que se tira ; Un recurso es renovable si se repone al ritmo al que se gasta
+escribe: Explica la diferencia entre recurso y reserva, y entre mena y ganga. | Recurso: todo lo que hay; reserva: lo que hoy sale rentable sacar ; Una reserva cambia con el precio y la tecnología ; Mena: el mineral útil; ganga: lo que se tira
 * ¿Cuándo es renovable el agua subterránea? | Si sacas menos de lo que entra => Algunas son fósiles y tardan milenios. | Si el pozo es bastante hondo => La profundidad no la repone. | Si se usa solo para regar => Cuenta cuánto se saca, no para qué.
 ver: acuifero lluvia :: La lluvia lo llena | pozo ^0
 * Sube el precio del litio. ¿Qué aumenta? | Las reservas => Compensa extraer más yacimientos. | Los recursos => El litio que hay es el mismo. | La ganga => Es el material que se desecha.
@@ -877,7 +877,7 @@ idea: Un volcán en una isla vacía no es un riesgo. Hace falta alguien en su ca
 - **Predecir**: anunciar qué va a pasar. Se puede con muchas inundaciones; con los terremotos, hoy no. ^0
 - **Prevenir**: decidir dónde no se construye. ^1
 - **Proteger**: reducir el daño cuando llegue. ^2
-pre: Un pueblo monta sirenas para avisar de una crecida. ¿Qué está haciendo? | Predecir => Anuncia lo que va a llegar. | Prevenir => Sería no construir en la zona. | Proteger => Sería levantar un muro.
+pre: Un servicio anuncia que mañana habrá una crecida. ¿Qué está haciendo? | Predecir => Anuncia lo que va a llegar. | Prevenir => Sería no construir en la zona. | Proteger => Sería levantar un muro.
 ## El mapa de los riesgos
 % tabla Riesgo ; Origen ; Cómo se reduce / Terremoto ; Interno ; Edificios sismorresistentes / Volcán ; Interno ; Vigilar gases y temblores / Inundación ; Externo ; Dejar libre la llanura / Deslizamiento ; Externo ; Drenar y plantar / Hundimiento ; Externo ; Estudiar el subsuelo | fila 1 Hoy no se puede predecir | fila 2 Suele avisar | fila 3 El que más daño hace en España | fila 4 El agua lo dispara | fila 5 Donde hay caliza o yeso
 - **Internos**: los mueve el calor de la Tierra. ^0

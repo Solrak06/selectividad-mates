@@ -41,7 +41,7 @@ ej: Entra con el dedo de fuera adentro: arquivoltas, jambas, tímpano, parteluz,
 Entre las esquinas y la cúpula se puede poner un tambor, un cilindro con ventanas que la levanta. Así, de abajo arriba: pilares, arcos, pechinas, tambor, cúpula, linterna.
 ej: Piensa en una taza boca abajo sobre un vaso, con un dedal encima.
 ## Encima de las columnas
-Entablamento es la suma de arquitrabe, friso y cornisa. La columna se divide en basa, fuste y capitel. Dentro del templo: *pronaos*, *naos* u *opistodomos*, es decir, entrada, sala de la estatua y parte de atrás.
+Entablamento es la suma de arquitrabe, friso y cornisa. La columna se divide en basa, fuste y capitel. Dentro del templo: *pronaos*, *naos* y *opistodomos*, es decir, entrada, sala de la estatua y parte de atrás.
 ej: Triglifo tiene *tres*: tres rayas. Metopa, no.
 ## Entrar en una iglesia, bajar a una tumba
 Más palabras de tumba y templo: cámara, serdab, sarcófago, vasos canopos. Teatro y anfiteatro no son lo mismo: el teatro es un semicírculo para obras; el anfiteatro, dos juntos.
@@ -52,7 +52,7 @@ ej: Las torres de Teruel: campanarios cristianos con aspecto de alminar.
 
 # vocabulario-imagen
 ## Cuatro figuras alrededor de Cristo
-Mateo es el ángel u hombre; Marcos, el león; Lucas, el toro; Juan, el águila. Vienen de una visión del Apocalipsis. La almendra que rodea a Cristo es la mandorla.
+Mateo es el ángel u hombre; Marcos, el león; Lucas, el toro; Juan, el águila. Vienen de una visión del profeta Ezequiel que recoge el Apocalipsis. La almendra que rodea a Cristo es la mandorla.
 ej: En Venecia hay leones alados por todas partes. Es la ciudad de san Marcos.
 ## Cómo se hace una imagen
 Temple, pigmento con huevo; óleo, con aceite; acuarela, con agua y goma. En escultura: talla, quitar; modelado, añadir; fundición, verter metal en un molde. A la cera perdida se hacen los bronces.
@@ -61,7 +61,7 @@ ej: Si se equivoca, el fresco obliga a picar la pared. Miguel Ángel lo tuvo que
 Otras palabras útiles: empaste, pintura gruesa; veladura, capa transparente; paleta, conjunto de colores; perspectiva caballera, aérea o lineal. Úsalas señalando dónde están: «hay un escorzo en el brazo derecho».
 ej: El *Cristo muerto* de Mantegna es el escorzo más famoso: los pies casi te tocan.
 ## Muebles que cuentan historias
-Díptico, dos tablas; tríptico, tres; políptico, más. Partes de un retablo: banco, abajo; cuerpos, los pisos; calles, las columnas; ático, arriba. *El políptico de Gante* es de los hermanos Van Eyck, 1432.
+Díptico, dos tablas; tríptico, tres; políptico, más. Partes de un retablo: banco, abajo; cuerpos, los pisos; calles, las franjas verticales; ático, arriba. *El políptico de Gante* es de los hermanos Van Eyck, 1432.
 ej: El retablo es como un cómic gigante. Se lee por calles y por pisos.
 
 # primeras-civilizaciones
@@ -229,7 +229,7 @@ ej: Burgos y Toledo, siglo XIII, crucerías sencillas. Capilla del Condestable, 
 Se empezó en 1163. Las torres quedaron sin las agujas previstas, y la flecha del centro era del siglo XIX. Tras el incendio, reabrió en diciembre de 2024.
 ej: Las gárgolas echan el agua lejos del muro. Las quimeras, esos monstruos que miran París, son del siglo XIX.
 ## Paredes de cristal
-Tiene unos 1.800 metros cuadrados de vidrieras. Se empezó en el siglo XIII siguiendo modelos franceses como Reims y Amiens. Alzado típico: arcos abajo, triforio en medio y ventanas arriba, el claristorio.
+Tiene unos 1800 metros cuadrados de vidrieras. Se empezó en el siglo XIII siguiendo modelos franceses como Reims y Amiens. Alzado típico: arcos abajo, triforio en medio y ventanas arriba, el claristorio.
 ej: Las otras dos grandes góticas del siglo XIII en Castilla: Burgos y Toledo. Las tres son la pregunta clásica.
 
 # imagen-medieval
@@ -351,7 +351,7 @@ ej: Mira la mano de Plutón en *El rapto de Proserpina*: los dedos se hunden en 
 
 # arquitectura-barroca
 ## Una plaza que abraza
-Se construye entre 1656 y 1667. Son 284 columnas. Si te pones en uno de los dos focos de la elipse, las cuatro filas se ven como una sola. El obelisco del centro ya estaba allí.
+Se construye entre 1656 y 1667. Son 284 columnas. Si te pones en uno de los dos puntos marcados en el suelo, las cuatro filas se ven como una sola. El obelisco del centro ya estaba allí.
 ej: Desde arriba, la plaza parece una cerradura; el espacio trapezoidal que llega a la basílica es la llave.
 ## La fachada que ondula
 Es San Carlo alle Quattro Fontane, llamada San Carlino, en Roma. La iglesia entera cabría en uno de los pilares de San Pedro. La cúpula es ovalada, con casetones que se encogen para parecer más alta.

@@ -62,7 +62,7 @@ En palabras: «no ocurre ninguno» es lo contrario de «ocurre al menos uno»; y
 <div class="box def"><b>Regla de Laplace</b> Si el espacio muestral es finito y todos los sucesos elementales son <b>equiprobables</b>:
 $$P(A)=\frac{\text{número de casos favorables a }A}{\text{número de casos posibles}}$$</div>
 <div class="box warn"><b>Cuidado con la equiprobabilidad</b> Al lanzar dos dados, la suma puede valer 2, 3, …, 12 (11 valores), pero <b>no</b> son equiprobables: hay que contar sobre los 36 pares ordenados. Sumar 7 tiene probabilidad $6/36$, mientras que sumar 2 tiene probabilidad $1/36$.</div>
-<div class="box ex"><b>Ejemplo</b> Se lanzan dos dados. Casos posibles: 36. «Suma 7»: $(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)$, luego $P=6/36=1/6$. «Al menos un seis»: lo contrario es «ningún seis», con $5\cdot5=25$ casos, así que $P=1-25/36=11/36$.</div>
+<div class="box ex"><b>Ejemplo</b> Se lanzan dos dados. Casos posibles: 36. «Suma 7»: $(1,6)$, $(2,5)$, $(3,4)$, $(4,3)$, $(5,2)$, $(6,1)$, luego $P=6/36=1/6$. «Al menos un seis»: lo contrario es «ningún seis», con $5\cdot5=25$ casos, así que $P=1-25/36=11/36$.</div>
 
 <h3>Técnicas de recuento</h3>
 <p>Cuando hay muchos casos, en lugar de enumerarlos se cuentan con combinatoria. La pregunta clave es: <b>¿importa el orden?</b> y <b>¿se pueden repetir elementos?</b></p>

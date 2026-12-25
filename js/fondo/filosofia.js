@@ -223,7 +223,7 @@ Los tres elementos que sí vemos: contigüidad, sucesión y repetición constant
 ej: Al adulto no le sorprende que la segunda bola salga rodando. Un bebé no espera nada: aún no tiene costumbre.
 ## De dónde sale la necesidad
 Es el problema de la inducción: usar el pasado para el futuro supone que el futuro se parecerá al pasado, y eso no se puede demostrar sin usar otra vez el pasado. Su postura es un escepticismo moderado.
-ej: El pavo de Russell: cada mañana le dan de comer a las nueve. Concluye que siempre será así. Y llega la víspera de Navidad.
+ej: El pavo inductivista, una versión del pollo de Russell: cada mañana le dan de comer a las nueve. Concluye que siempre será así. Y llega la víspera de Navidad.
 ## ¿Dónde estás tú?
 La memoria une las percepciones y nos hace creer que hay un yo fijo. Fenomenismo: solo conocemos lo que aparece. Kant dirá que Hume lo despertó de su «sueño dogmático».
 ej: Un equipo de fútbol cambia de jugadores, de campo y de escudo y sigue siendo «el mismo». ¿Qué es lo que sigue? Un nombre y una historia.

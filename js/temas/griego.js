@@ -1,7 +1,7 @@
 TEMARIO_DE('griego', String.raw`
 # alfabeto-declinaciones | El alfabeto y las marcas | Leer y declinar
 idea: Un tercio de las letras ya lo lees sin saberlo. Las demás se aprenden en una tarde.
-## Medio alfabeto ya lo sabes
+## Un tercio del alfabeto ya lo sabes
 % alfabeto | azul αβεικμοτ :: Se escriben y suenan como las nuestras | rojo ηνρυχω :: Se parecen a otras: no te fíes | verde γδζθλξπσφψ :: Nuevas, aunque muchas te suenan de Matemáticas
 - Veinticuatro letras. Ocho las lees sin estudiar. ^1
 - Seis engañan. La **ρ** no es una p: es una r. La **ν** no es una v: es una n. ^2
@@ -96,7 +96,7 @@ pre: Un insecto es *efímero*. ¿Qué te dice ἡμέρα? | Que vive un día =>
 - En español hay que pasarlo a plural. ^3
 ! Olvidar que un sujeto neutro plural lleva el verbo en singular.
 parejas: Enunciado y declinación | ἡμέρα, ἡμέρας = primera ; λόγος, λόγου = segunda ; δῶρον, δώρου = segunda, neutro ; κεφαλή, κεφαλῆς = primera, con -η
-escribe: Declina *λόγος* en singular y explica la regla *τὰ ζῷα τρέχει*. | *Λόγος, λόγε, λόγον, λόγου, λόγῳ* ; Es de la segunda declinación, masculino ; Un sujeto neutro plural lleva el verbo en singular ; «Los animales corren»; *ἡμέρα* es de la primera
+escribe: Declina *λόγος* en singular y explica la regla *τὰ ζῷα τρέχει*. | *Λόγος, λόγε, λόγον, λόγου, λόγῳ* ; Es de la segunda declinación, masculino ; Un sujeto neutro plural lleva el verbo en singular ; «Los animales corren»
 * ¿Qué caso es τοῦ λόγου? | Genitivo singular => El artículo τοῦ no deja dudas. | Acusativo singular => Sería τὸν λόγον. | Dativo singular => Sería τῷ λόγῳ, con iota suscrita.
 ver: declina λόγ | ος azul Nominativo | ον verde Acusativo | ου naranja ¿? ^2
 * τὰ δῶρα καλά ἐστιν. ¿Cómo se traduce? | Los regalos son bonitos => Neutro plural con el verbo en singular. | El regalo es bonito => Sería τὸ δῶρον καλόν ἐστιν. | La puerta es bonita => δῶρον es *regalo*; de ahí, *Teodoro*.
@@ -126,7 +126,7 @@ pre: Conoces φύλακος y quieres «al guardia» como complemento directo. �
 > Análisis morfológico de sustantivos del texto: caso, número, género y enunciado.
 orden: Encontrar la raíz de un nombre de la tercera | Busca el nominativo en el diccionario > Lee el genitivo que lo acompaña > Quita la terminación -ος > Ya puedes declinarlo
 escribe: Explica por qué *φύλαξ* tiene el genitivo *φύλακος*. | El genitivo muestra la raíz: *φυλακ-* ; En nominativo se añade una sigma: *κ + σ = ξ* ; Dativo plural: *φύλαξι*, con el mismo choque ; Por eso el diccionario da nominativo y genitivo
-* El diccionario dice ἐλπίς, ἐλπίδος (esperanza). ¿De qué declinación es? | De la tercera => El genitivo acaba en -ος. | De la segunda => El genitivo acabaría en -ου. | De la primera => El genitivo acabaría en -ας o -ης.
+* El diccionario dice ἐλπίς, ἐλπίδος (esperanza). ¿De qué declinación es? | De la tercera => El genitivo acaba en -ος. | De la segunda => El genitivo acabaría en -ου. | De la primera => El genitivo acabaría en -ας, -ης u -ου.
 ver: palabra ἐλπίδ-ος | 2 naranja genitivo | 1 verde la raíz ^1
 * ¿Qué resulta de juntar κ y ς en φύλαξ? | ξ => Se escribe con una sola letra. | ψ => Esa sale de π, β o φ con sigma. | ζ => Es otra consonante, sin relación.
 * El genitivo de σῶμα es σώματος. ¿Cuál es la raíz? | σωματ- => Se quita la terminación -ος. | σωμ- => Faltan dos letras que se ven en el genitivo. | σωματο- => La omicron ya es de la terminación.
@@ -197,7 +197,7 @@ idea: Repetir la primera letra, esconder la sigma o cambiar la raíz: tres maner
 - **κ, γ, χ** con σ dan **ξ**. ^1
 - **π, β, φ** con σ dan **ψ**: βλέπω, βλέψω.
 - **τ, δ, θ** desaparecen: πείθω, πείσω.
-pre: ¿Cuál es el futuro de γράφω? | γράψω => φ y σ se juntan en ψ. | γράξω => La ξ sale de κ, γ, χ. | γράσω => Se come la letra una dental, no la φ.
+pre: ¿Cuál es el futuro de γράφω? | γράψω => φ y σ se juntan en ψ. | γράξω => La ξ sale de κ, γ, χ. | γράσω => Ante la σ desaparece una dental, no la φ.
 ## Los que cambian de cara
 % tabla Presente ; Aoristo ; Significa / λαμβάνω ; ἔλαβον ; coger / λείπω ; ἔλιπον ; dejar / λέγω ; εἶπον ; decir / ὁράω ; εἶδον ; ver / ἔρχομαι ; ἦλθον ; ir, venir | col 2 | col 3
 - Unos verbos hacen el aoristo **sin sigma**: cambian la raíz. ^1
@@ -207,7 +207,7 @@ pre: ¿Cuál es el futuro de γράφω? | γράψω => φ y σ se juntan en ψ
 orden: Identificar una forma verbal | Mira si hay aumento o reduplicación > Busca una sigma o una kappa > Lee la persona al final > Quita todo y busca el presente
 clasifica: ¿Qué tiempo es? | Imperfecto: ἔλυον, ἐλάμβανον ; Aoristo: ἔλυσα, ἔλαβον ; Perfecto: λέλυκα, τέθνηκα
 escribe: Compara *λέλυκα*, *ἔλυσα* y *ἔλαβον*. | *Λέλυκα*: perfecto, con reduplicación y kappa ; Dice el resultado que dura: «he desatado, y está desatado» ; *Ἔλυσα*: aoristo con sigma; un hecho puntual ; *Ἔλαβον*: aoristo segundo de *λαμβάνω*, cambia la raíz y lleva finales de imperfecto
-* τέθνηκε viene de θνῄσκω, morir. ¿Qué tiempo es? | Perfecto => Repite la primera letra y lleva κ: ha muerto. | Aoristo => Tendría aumento. | Imperfecto => Tendría aumento.
+* τέθνηκε viene de θνῄσκω, morir. ¿Qué tiempo es? | Perfecto => Repite la θ, que delante se queda en τ, y lleva κ: ha muerto. | Aoristo => Tendría aumento. | Imperfecto => Tendría aumento.
 ver: palabra τέ-θνη-κ-ε | parte | 2 ambar morir | 1 lila ¿? & 3 naranja kappa ^2
 * ἔλαβον, de λαμβάνω. ¿Qué es? | Un aoristo sin sigma => Cambia la raíz: λαβ- en vez de λαμβαν-. | Un imperfecto regular => Sería ἐλάμβανον. | Un perfecto con κ => No repite la primera letra.
 * βλέψω, de βλέπω. ¿Dónde está la sigma del futuro? | Dentro de la ψ => π y σ se escriben juntas. | Se ha perdido => Se pierde con τ, δ y θ. | En la omega final => La omega es la marca de «yo».
@@ -273,7 +273,7 @@ pre: Analizas ἔλυσαν y dices: «aoristo, indicativo, activa, de λύω».
 > En Madrid, el análisis morfológico y el sintáctico valen un punto cada uno, aparte de la traducción.
 orden: Analizar una palabra en el examen | Di si es nombre o verbo > Da los datos de su forma > Escribe su enunciado > Añade el significado
 escribe: Escribe el análisis morfológico de *τοῖς πολίταις* y de *ἔγραψαν*. | *Τοῖς πολίταις*: dativo plural masculino, de *πολίτης*, primera declinación ; «A los ciudadanos» o «para los ciudadanos» ; *Ἔγραψαν*: 3.ª plural del aoristo de indicativo activo, de *γράφω* ; «Escribieron»: aumento y *φ + σ = ψ*
-* Al analizar un nombre, ¿qué dato dice a qué declinación pertenece? | El genitivo del enunciado => Con -ος, tercera; con -ου, segunda. | El género de la palabra => Hay femeninos en las tres. | El caso del texto => Todas las declinaciones tienen todos los casos.
+* Al analizar un nombre, ¿qué dato dice a qué declinación pertenece? | El genitivo del enunciado => Con -ος, tercera; con -ου, casi siempre segunda. | El género de la palabra => Hay femeninos en las tres. | El caso del texto => Todas las declinaciones tienen todos los casos.
 * κελεύει τοὺς στρατιώτας μάχεσθαι. ¿Quién lucha? | Los soldados => Son el sujeto del infinitivo, en acusativo. | El general => Es el sujeto de κελεύει. | Los enemigos => No aparecen en la frase.
 * ¿Qué dato no se da al analizar un infinitivo? | La persona => Los infinitivos no tienen persona. | El tiempo => λύειν es presente; λῦσαι, aoristo. | La voz => λύειν es activo; λύεσθαι, medio.
 * λυόμενος. ¿Qué forma es? | Un participio => La marca -μενος es de participio medio o pasivo. | Un infinitivo => Acabaría en -σθαι. | Un imperativo => No tiene caso, y λυόμενος sí.
@@ -397,7 +397,7 @@ idea: Palabras muy cortas que organizan la frase. El caso que las acompaña camb
 - **εἰς** con acusativo: entra. ^2
 - **ἐκ** o **ἐξ** con genitivo: sale. ^3
 - **διά** con genitivo: atraviesa. Con acusativo significa *a causa de*. ^4
-pre: Un médico habla de una prueba *endoscópica*. ¿Qué preposición griega oyes? | ἐν, dentro => *Endo-* mira por dentro. | ἐκ, fuera => Está en *éxodo*. | διά, a través => Está en *diámetro*.
+pre: El *encéfalo* está dentro de la cabeza, κεφαλή. ¿Qué preposición griega oyes? | ἐν, dentro => *Encéfalo* es lo de dentro de la cabeza. | ἐκ, fuera => Está en *éxodo*. | διά, a través => Está en *diámetro*.
 ## La misma preposición, dos sentidos
 % compara filas: Ejemplo ; Quiere decir | [users] μετά con genitivo: μετὰ τῶν φίλων ; con los amigos | [clock] μετά con acusativo: μετὰ τὴν μάχην ; después de la batalla
 - El **caso** cambia el significado.
@@ -426,7 +426,7 @@ idea: Dos frases de Jenofonte, del griego al castellano: verbo, sujeto, lo demá
 - μέν y δέ parten la primera en dos. ^2
 - ἐπεί abre una temporal: *cuando*. ^3
 ## Nacen dos hijos
-% version Δαρείου καὶ Παρυσάτιδος γίγνονται παῖδες δύο | 4 rojo verbo: nacen | 5-6 azul sujeto: dos hijos | 1-3 naranja genitivo: de Darío y Parisatis | = 1 4 5
+% version Δαρείου καὶ Παρυσάτιδος γίγνονται παῖδες δύο | 4 rojo verbo: nacen | 5-6 azul sujeto: dos hijos | 1-3 naranja genitivo: de Darío y Parisátide | = 1 4 5
 - γίγνονται, presente medio: *nacen*. Es un presente que cuenta el pasado. ^1
 - παῖδες δύο, nominativo plural: el **sujeto**. ^2
 - Los dos genitivos dicen de quién. ^3
@@ -445,7 +445,7 @@ pre: πρεσβύτερος μὲν Ἀρταξέρξης, νεώτερος δ�
 ! Traducir palabra por palabra y dejar el orden griego: al final hay que reescribir en buen español.
 > En Madrid, la traducción de un texto con diccionario vale cinco puntos de los diez.
 orden: Traducir en el examen | Lee la introducción y el texto > Marca verbos y nexos > Resuelve cada oración con el diccionario > Une las piezas > Relee solo el español
-escribe: Traduce y comenta el comienzo de la *Anábasis*: *Δαρείου καὶ Παρυσάτιδος γίγνονται παῖδες δύο*. | *Γίγνονται*: presente histórico, 3.ª plural; «nacen» ; Sujeto: *παῖδες δύο*, «dos hijos» ; *Δαρείου καὶ Παρυσάτιδος*: genitivos de origen ; «De Darío y Parisatis nacen dos hijos»
+escribe: Traduce y comenta el comienzo de la *Anábasis*: *Δαρείου καὶ Παρυσάτιδος γίγνονται παῖδες δύο*. | *Γίγνονται*: presente histórico, 3.ª plural; «nacen» ; Sujeto: *παῖδες δύο*, «dos hijos» ; *Δαρείου καὶ Παρυσάτιδος*: genitivos de origen ; «De Darío y Parisátide nacen dos hijos»
 * En «Δαρείου καὶ Παρυσάτιδος γίγνονται παῖδες δύο», ¿cuál es el sujeto? | παῖδες δύο => Está en nominativo plural y concuerda con el verbo. | Δαρείου => Está en genitivo: dice de quién nacen. | Παρυσάτιδος => También es genitivo.
 * «πρεσβύτερος μὲν Ἀρταξέρξης» no lleva verbo. ¿Cuál falta? | El verbo ser => En frases cortas el griego lo omite. | El verbo nacer => Ya está dicho en la frase anterior. | El verbo tener => No tendría sentido con dos nominativos.
 * ¿Qué tipo de oración abre ἐπεί? | Una temporal => Se traduce por *cuando*. | Una final => Sería ἵνα. | Una condicional => Sería εἰ.
@@ -565,7 +565,7 @@ pre: El médico escribe *gastralgia*. ¿Qué tienes? | Dolor de estómago => -al
 > Definir un término por sus componentes: di qué significa cada pieza y después el conjunto.
 nombra: Encima, debajo, alrededor y fuera | 1 | ὑπέρ, encima: hipertensión ; ὑπό, debajo: hipotermia ; περί: perímetro ; ἐξ, fuera: éxodo
 clasifica: ¿Griego o latín? | De origen griego: hidráulico, cefalea, hemisferio ; De origen latino: acuático, capital, semicírculo
-escribe: Explica los prefijos de *hipertensión*, *hipotermia*, *periferia* y *anestesia*. | *Hiper-*: por encima; *hipo-*: por debajo ; *Peri-*: alrededor ; *An-*: sin ; *Televisión* es híbrida: *tele* es griego y *visión*, latino
+escribe: Explica los prefijos de *hipertensión*, *hipotermia*, *periferia* y *anestesia*. | *Hiper-*: por encima; *hipo-*: por debajo ; *Peri-*: alrededor ; *An-*: sin
 * *Hipermercado* mezcla dos lenguas. ¿Cuáles? | Griego y latín => ὑπέρ y *mercatus*: es un híbrido. | Griego y árabe => *Mercado* no viene del árabe. | Latín e inglés => En latín «encima» es *super*.
 ver: palabra hiper-mercado | parte | 1 azul por encima | 2 ambar mercado ^1
 * Una *neuralgia* afecta a los nervios. ¿En qué consiste? | En un dolor => -algia es dolor. | En un tumor => Sería -oma. | En una inflamación => Sería -itis: *neuritis*.
@@ -699,7 +699,7 @@ pre: Una zorra dice que las uvas están verdes porque no las alcanza. ¿Qué gé
 ! Decir que Heródoto y Tucídides cuentan la misma guerra: uno, las médicas; el otro, la del Peloponeso.
 > Jenofonte y Esopo son de los autores más frecuentes en los textos de traducción.
 clasifica: ¿Qué escribió cada uno? | Historia: Heródoto, Tucídides, Jenofonte ; Fábula: Esopo ; Discursos: Demóstenes, Lisias
-escribe: Compara a Heródoto y Tucídides como historiadores. | Heródoto: guerras médicas; cuenta costumbres, viajes y anécdotas ; Tucídides: guerra del Peloponeso; busca causas y contrasta testigos ; Uno deja sitio a los dioses; el otro explica por motivos humanos ; Jenofonte sigue el relato en las *Helénicas* y narra la *Anábasis*
+escribe: Compara a Heródoto y Tucídides como historiadores. | Heródoto: guerras médicas; cuenta costumbres, viajes y anécdotas ; Tucídides: guerra del Peloponeso; busca causas y contrasta testigos ; Uno deja sitio a los dioses; el otro explica por motivos humanos
 * Un historiador escribe: «Contaré lo que me han dicho, aunque no me obligo a creerlo todo». ¿A quién recuerda? | A Heródoto => Recoge relatos, también los dudosos. | A Tucídides => Prefiere lo que puede comprobar. | A Demóstenes => Es un orador, no un historiador.
 ver: compara filas: Tema ; Fuentes | [map] Heródoto: guerras contra los persas ; viajes y relatos | [search] Tucídides: guerra del Peloponeso ; testigos y documentos ^1
 * ¿Quién aplica a la historia la búsqueda de causas y desconfía de los relatos? | Tucídides => Vivió la guerra que cuenta. | Heródoto => Recoge también lo que le cuentan. | Esopo => Escribe fábulas.
@@ -874,7 +874,7 @@ idea: Primero, juntos contra Persia. Luego, entre ellos. Al final, un macedonio 
 ## Contra el gran rey
 % atlas mundo@42,18,34,34 | z rojo Turquía & f 38.5,31 > 38.15,24 rojo & p 38.15,23.96 Maratón :: 490 a. C.: los persas desembarcan, y pierden | f 40.6,29 > 40.8,23 rojo & f 40.8,23 > 38.9,22.5 rojo & p 38.8,22.54 Termópilas :: 480 a. C.: Leónidas y sus trescientos los frenan unos días | p 37.95,23.5 Salamina :: 480 a. C.: la flota de Atenas los vence en el mar
 - **Persia** era el imperio más grande del mundo.
-- **Maratón**: ganan los atenienses solos. ^1
+- **Maratón**: ganan los atenienses, con la sola ayuda de Platea. ^1
 - **Termópilas**: los espartanos mueren para ganar tiempo. ^2
 - **Salamina**: Temístocles los atrae a un paso estrecho. ^3
 - Lo contó **Heródoto**.

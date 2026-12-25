@@ -54,7 +54,7 @@ ej: Escurrir una bayeta es torsión; cortar papel con tijeras, cortante; colgart
 Es la única figura de barras que es rígida por sí misma. Una estructura de triángulos se llama celosía, y sus barras trabajan solo a tracción o a compresión.
 ej: Mueve una estantería sin fondo: se tumba hacia un lado. Atornilla una diagonal y se acaba el problema.
 ## El momento: la fuerza que hace girar
-La distancia se mide en perpendicular, desde el punto hasta la línea de la fuerza. Si la fuerza pasa por el punto, no hay giro. Se da en newton por metro y con signo: elige un sentido como positivo y no lo cambies.
+La distancia se mide en perpendicular, desde el punto hasta la línea de la fuerza. Si la fuerza pasa por el punto, no hay giro. Se da en newton metro (N·m) y con signo: elige un sentido como positivo y no lo cambies.
 ej: 100 N al final de una llave de 0,3 m dan 30 N·m. Con una llave de 0,6 m, 60 N·m: por eso cuesta menos.
 
 # reacciones
@@ -194,7 +194,7 @@ Dibuja cada puerta con su símbolo y su tabla. AND es un producto: un solo 0 la 
 ej: Microondas: funciona si la puerta está cerrada *y* has pulsado el botón. AND.
 ## Las que salen de ellas
 XOR se escribe con un signo más dentro de un círculo: $A\oplus B=\overline A\,B+A\,\overline B$. Es la puerta de los sumadores.
-ej: Una NAND con las dos entradas unidas es una NOT. Otra NAND detrás de ella, y tienes una AND.
+ej: Una NAND con las dos entradas unidas es una NOT. Ponla detrás de otra NAND y tienes una AND.
 ## Las reglas del álgebra de Boole
 Las que más se usan: $A+\overline A=1$, $A\cdot\overline A=0$, $A+A=A$, $A\cdot1=A$ y $A+AB=A$. No es el álgebra de siempre: aquí $1+1=1$.
 ej: $AB+A\overline B=A(B+\overline B)=A$. Dos puertas menos.
@@ -258,7 +258,7 @@ ej: Un columpio, tras un empujón, acaba quieto abajo: estable. Un lápiz de pie
 Con $M=G/(1+GH)$, la ecuación característica es $1+GH=0$, y sus soluciones son los polos. En el dibujo, el eje vertical es la frontera. Justo encima, el sistema oscila sin parar.
 ej: $s^2+3s+2=0$ da $s=-1$ y $s=-2$: los dos a la izquierda, estable.
 ## Routh: saberlo sin resolver
-Primera comprobación, sin tabla: si falta un término o hay un coeficiente negativo, ya es inestable. Si todos son positivos, haz la tabla. Cada cambio de signo en la primera columna es un polo a la derecha.
+Primera comprobación, sin tabla: si falta un término o hay un coeficiente negativo, ya no es estable. Si todos son positivos, haz la tabla. Cada cambio de signo en la primera columna es un polo a la derecha.
 ej: La fila de $s^1$ es $\dfrac{2\cdot3-K}{2}$. Para que sea positiva, $K<6$; y por la última fila, $K>0$.
 
 # informatica-emergente
@@ -303,7 +303,7 @@ ej: «Su paquete está retenido, pague 1,99 €», desde un número desconocido:
 ## Cifrar un mensaje
 En el simétrico, la misma clave cierra y abre: rápido, pero hay que pasársela a la otra persona. En el asimétrico hay dos: la pública cierra y solo la privada abre. Las webs usan el segundo para acordar la clave del primero.
 Que haya candado no dice que la web sea honrada, solo que nadie lee por el camino.
-ej: Si cada letra avanza tres puestos, SOL se convierte en VRÑ. Solo hay 26 claves que probar: se rompe en un minuto.
+ej: Si cada letra avanza tres puestos, SOL se convierte en VRO. Solo hay 25 claves que probar: se rompe en un minuto.
 ## Objetos conectados
 Suele tener cuatro piezas: sensor, conexión, un lugar donde se guardan y analizan los datos y una aplicación. Conviene cambiar la contraseña de fábrica: es lo primero que prueba quien ataca.
 ej: Contenedores que avisan cuando están llenos: el camión solo va donde hace falta.

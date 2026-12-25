@@ -41,7 +41,7 @@ clave: Dos conservan su religión en tierra ajena: mudéjar y mozárabe. Dos la 
 caza: Tres religiones | Al-Ándalus era una sociedad [[rural => urbana y comercial => Córdoba fue una de las ciudades más grandes de Europa.]]. Los judíos llamaban a la península ((Sefarad)). En 1391 hubo [[un acuerdo de paz => matanzas en las juderías => Muchos se convirtieron por miedo.]]. Los Reyes Católicos los expulsaron en ((1492)). Sus descendientes, los sefardíes, conservan [[el árabe => el ladino => Es un castellano antiguo.]]. En Toledo se tradujeron al latín obras ((árabes y griegas)).
 
 # reinos-cristianos
-caso: Tras tomar Sevilla en 1248, Fernando III reparte tierras enormes entre nobles y órdenes militares. En el valle del Duero, dos siglos antes, cada familia se quedaba la tierra que cultivaba.
+caso: Tras tomar Sevilla en 1248, Fernando III reparte tierras enormes entre nobles y órdenes militares. En el valle del Duero, más de tres siglos antes, cada familia se quedaba la tierra que cultivaba.
 r: ¿Qué consecuencia tuvo a largo plazo? | Latifundios en el sur y pequeñas propiedades en el norte | Latifundios en el norte y pequeñas propiedades en el sur => Es al revés: las parcelas pequeñas vienen de la presura, en el norte. | Reparto igual en toda la península => El modo de repoblar fue distinto en cada zona.
 s: En el Duero se repobló por presura: quien ocupa y cultiva se queda la tierra. Salen parcelas pequeñas.
 s: En el Guadalquivir había mucha tierra de golpe y pocos colonos: se hicieron grandes repartimientos.
@@ -89,7 +89,7 @@ clave: Los decretos fueron un castigo y también un modelo: centralizar como en 
 caza: La paz de Utrecht | La guerra termina en 1713 con el tratado de ((Utrecht)). Felipe V es reconocido rey si renuncia al trono de [[Austria => Francia => Nadie quería las dos coronas en una misma cabeza.]]. España pierde ((sus territorios en Italia y los Países Bajos)). Gran Bretaña se queda con Gibraltar y [[Mallorca => Menorca => La recuperó España más tarde. Gibraltar, no.]]. Los Decretos de Nueva Planta imponen en Aragón las leyes de ((Castilla)). La nueva dinastía es la de los [[Austrias => Borbones => Los Austrias acaban con Carlos II.]].
 
 # reformismo-ilustrado
-caso: Un ministro de Carlos III quiere que todos los propietarios paguen el mismo impuesto, según su riqueza. Los nobles y la Iglesia protestan y el proyecto se abandona.
+caso: En 1749, un ministro de Fernando VI quiere que todos los propietarios paguen el mismo impuesto, según su riqueza. Los nobles y la Iglesia protestan y el proyecto se abandona.
 r: ¿Qué límite del reformismo muestra? | No toca los privilegios | No tiene ideas nuevas => Las tenía: la de un impuesto único lo era. | Es enemigo del rey => El rey era quien impulsaba las reformas.
 s: La Ilustración propone mejorar la economía, la educación y la administración.
 s: El rey reforma desde arriba: todo para el pueblo, pero sin el pueblo.
@@ -179,7 +179,7 @@ clave: Explica cada imagen del texto con una idea concreta.
 caza: El desastre | La guerra de Cuba empieza en 1895, con ((José Martí)). Estados Unidos entra en guerra tras la explosión del ((Maine)). Por el Tratado de París España pierde Cuba, Puerto Rico y [[Marruecos => Filipinas => Y también la isla de Guam.]]. El PNV lo funda ((Sabino Arana)). Las Bases de Manresa son de [[Galicia => Cataluña => De 1892: pedían un gobierno propio.]]. Tras perder las colonias, la economía española [[se hundió => aguantó bien => Volvieron capitales de América. El golpe fue sobre todo moral.]].
 
 # economia-sociedad-xix
-caso: Un duque pierde en 1837 el derecho a cobrar rentas y a juzgar a los vecinos de un pueblo, pero las tierras pasan a ser suyas a todos los efectos.
+caso: Un duque pierde en 1837 el derecho a cobrar tributos de señor y a juzgar a los vecinos de un pueblo, pero las tierras pasan a ser suyas a todos los efectos.
 r: ¿Qué se ha abolido? | El señorío jurisdiccional | El mayorazgo => Era lo que impedía vender o dividir la herencia. | La propiedad privada => Al contrario: sale reforzada.
 s: El señorío unía dos cosas: mandar sobre las personas y poseer la tierra.
 s: Se suprime la primera: todos quedan bajo la misma ley y los mismos jueces.

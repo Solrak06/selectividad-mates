@@ -49,7 +49,7 @@ La grandeza de Edipo está en que no para. Cada paso para librarse lo acerca, y 
 La *hamartia* no es un pecado, sino un error de juicio. Suele ir unida a la *hybris*, el exceso de confianza ante los dioses.
 ej: Edipo maldice al asesino del rey sin saber que se está maldiciendo a sí mismo.
 ## Las cuatro piezas de la caída
-*Hybris* (exceso), *hamartia* (error), *anagnórisis* (descubrimiento) y *catarsis* (purificación). A veces se añade la *peripecia*, el giro de la fortuna.
+*Hamartia* (error), *peripecia* (giro de la fortuna), *anagnórisis* (descubrimiento) y *catarsis* (purificación). A veces se añade la *hybris*, el exceso de orgullo.
 Casi todos son términos de Aristóteles, y siguen sirviendo para analizar películas. Lo importante es saber quién vive cada uno: los tres primeros, el héroe; la catarsis, el público.
 ej: Cuando Edipo comprende quién es, anagnórisis. Cuando tú sales del teatro temblando, catarsis.
 ## Dos mil quinientos años en siete personajes
@@ -79,7 +79,7 @@ ej: En *Romeo y Julieta*, Mercucio bromea con su herida mortal.
 ## Bocados de teatro
 Los géneros breves daban ritmo a una tarde larga. Eran populares, directos y a menudo más atrevidos que la comedia principal.
 Quevedo, Cervantes y Quiñones de Benavente los cultivaron. El sainete de Ramón de la Cruz, en el XVIII, recoge esa herencia y prepara el género chico.
-ej: *El retablo de las maravillas*, de Cervantes: unos pícaros venden un teatro invisible, y nadie confiesa que no ve nada.
+ej: *El retablo de las maravillas*, de Cervantes: unos pícaros venden un teatro invisible, y los vecinos no se atreven a confesar que no ven nada.
 ## Arlequín: un tipo
 En la commedia dell'arte, el actor se especializaba en un tipo de por vida. La máscara cubría media cara y obligaba a actuar con todo el cuerpo.
 Los *lazzi* eran gags preparados que se metían en cualquier momento. Molière y Goldoni aprendieron de ella, y sigue viva en el payaso.
@@ -151,7 +151,7 @@ ej: André Antoine llegó a colgar carne de verdad en el decorado de una carnice
 ## Stanislavski: por dentro
 Stanislavski busca una actuación creíble en cada función, sin depender de la inspiración. Primero trabaja desde el recuerdo; más tarde, desde las acciones físicas, que son más fáciles de repetir.
 Su influencia es enorme. En Estados Unidos, el Actors Studio desarrolló su propia versión, conocida como el Método.
-ej: El «sí mágico»: ¿qué haría yo si estuviera en esta situación?
+ej: El «si mágico»: ¿qué haría yo si estuviera en esta situación?
 ## Brecht: por fuera
 Brecht parte de una idea política: si el público se limita a sentir, acepta el mundo como es. Si se extraña, puede querer cambiarlo.
 Sus herramientas son narradores, carteles, canciones, luz a la vista, escenas sueltas y actores que muestran el personaje en vez de fundirse con él.

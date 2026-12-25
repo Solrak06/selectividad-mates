@@ -22,7 +22,7 @@ def cataluna():
             if o[0] == 'h' and o[1] == 'h1': nom = o[2]
             if o[0] == 'h' and (g := re.search(r'(20\d\d)', o[2])): y = int(g[1]); c = MES(sin(o[2]))
             if o[0] == 'a' and re.search(DOC, o[2]) and y and c:
-                s = sin(o[1]); t = 'Audio' if re.search(r'\.zip|\.mp3|audio', o[2] + s) else 'Examen y corrección' if 'examen i corr' in s else 'Corrección' if re.search('correc|pautes|criteri|solucio', s) else 'Examen' if 'examen' in s else None
+                s = sin(o[1]); t = 'Audio' if re.search(r'\.zip|\.mp3|audio(?!vis)', o[2] + s) else 'Examen y corrección' if 'examen i corr' in s else 'Corrección' if re.search('correc|pautes|criteri|solucio', s) else 'Examen' if 'examen' in s else None
                 if not t: raros['catalunya'].append((nom, o[1], o[2][-50:])); continue
                 pon('catalunya', nom, y, c, 'incidencias' if re.search('especial|incidenc', s) else '', t, urljoin('https://universitats.gencat.cat', o[2]), 'Generalitat de Catalunya')
 
@@ -59,7 +59,7 @@ def vasco():
         for o in pag(f):
             if o[0] == 'h' and o[1] == 'h3': nom = o[2]
             if o[0] == 'a' and '/documents/d/' in o[2] and nom:
-                s = sin(o[1]); t = 'Soluciones' if 'soluc' in s else 'Examen' if 'examen' in s else 'Láminas' if re.search('imagen|opcion|anexo', s) else 'Audio' if 'audio' in s else None
+                s = sin(o[1]); t = 'Soluciones' if 'soluc' in s else 'Examen' if 'examen' in s else 'Láminas' if re.search('imagen|opcion|anexo', s) else 'Audio' if re.search('audio(?!vis)', s) else None
                 if not t: raros['pais-vasco'].append((nom, o[1])); continue
                 v = ''; g = re.search(r'opcion ([ab])\b|modelo ([ad])\b', s); v = g[0] if g and t == 'Examen' else ''
                 if t == 'Láminas': continue

@@ -3,6 +3,34 @@
    y que ningún término sale dos veces en la misma materia. */
 window.GLOSARIO = String.raw`
 @ lengua
+prosa | generos-discursivos | La forma normal de escribir: renglones seguidos, sin medida ni rima. Una novela, una noticia y esta respuesta están en prosa.
+haiku | novela-hoy | Poema japonés de tres versos, de cinco, siete y cinco sílabas, que fija un instante, casi siempre de la naturaleza. En español lo han escrito José Juan Tablada o Mario Benedetti.
+fábula | generos-discursivos | Un relato breve, a menudo con animales que hablan, que termina en una moraleja.
+leyenda | generos-discursivos | Un relato que mezcla algo que se da por ocurrido con lo fantástico, y que va ligado a un lugar. Las más conocidas en España son las de Bécquer.
+oda | poesia-posguerra | Un poema que alaba a alguien o algo, en tono elevado. Neruda la llevó a lo cotidiano en las *Odas elementales*.
+elegía | poesia-posguerra | Un poema que llora una muerte o una pérdida. Dos muy citadas: *Llanto por Ignacio Sánchez Mejías*, de Lorca, y la *Elegía* a Ramón Sijé, de Miguel Hernández.
+égloga | generacion-27 | Un poema en el que unos pastores idealizados hablan de amor en medio de la naturaleza. Las de Garcilaso son las más conocidas en castellano.
+narrador; tipos de narrador | la-regenta | La voz que cuenta la historia, que no es el autor. En **primera persona** es un personaje; en **tercera**, puede saberlo todo (omnisciente) o contar solo lo que se ve (objetivo).
+novela | lit-realismo | Un relato largo en prosa, con personajes, tiempo y lugar, contado por un narrador. Es ficción, aunque cuente hechos que pudieron pasar.
+novela picaresca; pícaro; picaresca | lit-realismo | La que cuenta, en primera persona, la vida de alguien pobre que sirve a varios amos y sale adelante con engaños. Empieza con el *Lazarillo de Tormes* (1554) y sigue con el *Guzmán de Alfarache* y el *Buscón*. Es anterior a la literatura que se estudia en segundo de Bachillerato.
+adjetivo | morfologia | La palabra que dice cómo es un nombre y concuerda con él: «casa **blanca**», «días **largos**».
+sustantivo; nombre sustantivo | morfologia | La palabra que nombra personas, cosas, lugares o ideas: «mesa», «Lucía», «libertad». Es el núcleo del sintagma nominal.
+adverbio | morfologia | Una palabra que no cambia de género ni de número y que acompaña a un verbo, a un adjetivo o a otro adverbio: «llegó **tarde**», «**muy** alto».
+preposición | morfologia | Una palabra que no cambia y que enlaza un término con lo anterior: *a, ante, bajo, con, contra, de, desde, en, entre, hacia, hasta, para, por, según, sin, sobre, tras*…
+conjunción | morfologia | La palabra que une palabras u oraciones: *y, o, pero, que, porque, si, aunque*.
+prefijo | formar-palabras | La pieza que se pone delante de la raíz y forma otra palabra: **in**útil, **re**hacer, **des**orden.
+sufijo | formar-palabras | La pieza que se pone detrás de la raíz y forma otra palabra: pan**adero**, nacion**al**, bell**eza**.
+hiato | tildes | Dos vocales seguidas que están en sílabas distintas: *te-a-tro*, *pa-ís*. Si la *i* o la *u* llevan la fuerza junto a una abierta, siempre van con tilde.
+diptongo | tildes | Dos vocales que se dicen en la misma sílaba: *cie-lo*, *cau-sa*, *ciu-dad*.
+sinónimo; sinónimos | lexico | Palabras distintas con un significado igual o muy parecido: «empezar» y «comenzar».
+antónimo; antónimos | lexico | Palabras de significado opuesto: «frío» y «caliente», «vivo» y «muerto», «comprar» y «vender».
+símbolo; símbolo literario | lit-teatro-xx | Una cosa concreta que, además de ser lo que es, quiere decir otra. En Lorca, la luna suele traer la muerte, y el caballo, el deseo.
+sintagma; grupo sintáctico; sintagma nominal; sintagma verbal | sintaxis | Una palabra o un grupo de palabras que hace una sola función. Toma el nombre de su núcleo: «**casa** de campo» es nominal; «**cerca** del mar», adverbial.
+oración subordinada; subordinación | compuesta | La que hace una función dentro de otra y no puede ir sola: «Quiero **que vengas**». Hay sustantivas, adjetivas y adverbiales.
+soneto | poesia-posguerra | Catorce versos, casi siempre de once sílabas, en dos cuartetos y dos tercetos. La rima habitual es ABBA ABBA CDC DCD.
+verso libre | generacion-27 | El que no tiene rima ni un número fijo de sílabas. El ritmo sale de repetir palabras, ideas o estructuras.
+romance | generacion-27 | Una serie de versos de ocho sílabas que riman en asonante los pares y dejan sueltos los impares. Lorca lo renueva en el *Romancero gitano*.
+rima asonante; rima consonante; rima | generacion-27 | Consonante: se repiten vocales y consonantes desde la última tónica («amor», «dolor»). Asonante: solo las vocales («luna», «bruma»).
 tema de un texto | comentario-texto | De qué trata, dicho en una línea que empieza por un nombre: «La crítica al turismo masivo».
 tesis | estructura-argumentos | La opinión que defiende quien escribe. Se puede estar de acuerdo o no con ella; con el tema, no.
 argumento de autoridad | estructura-argumentos | El que se apoya en lo que dice alguien que sabe del asunto: una científica, un informe, una ley.
@@ -113,6 +141,26 @@ personificación; prosopopeya | origen-palabras | Dar rasgos humanos a lo que no
 hipérbaton | generacion-27 | Cambiar el orden normal de la frase: «Del salón en el ángulo oscuro».
 oxímoron | origen-palabras | Juntar dos palabras que se contradicen: «música callada».
 @ historia
+revolución | cadiz-1812 | Un cambio profundo y rápido en quién manda o en cómo vive una sociedad. La liberal acaba con el Antiguo Régimen; la obrera quiere acabar con el capitalismo.
+golpe de estado | guerra-civil | La toma del poder por la fuerza y contra la ley, casi siempre por militares. En España: Primo de Rivera en 1923, julio de 1936 y el fallido 23-F de 1981. En el XIX se llama pronunciamiento, y suele hacerse para cambiar el gobierno.
+democracia | constitucion-1978 | El sistema en el que manda la ciudadanía, que elige a quien gobierna en elecciones libres. Lleva consigo separación de poderes, ley igual para todos y derechos que nadie puede quitar.
+dictadura | franquismo | El gobierno de una persona o un grupo que concentra el poder sin elecciones libres ni quien lo controle, y que limita las libertades. En España, las de Primo de Rivera (1923-1930) y Franco (1939-1975).
+república | segunda-republica | La forma de Estado en la que la jefatura no se hereda: se elige. España ha tenido dos, de 1873 a 1874 y de 1931 a 1939.
+monarquía | restauracion | La forma de Estado con un rey o una reina, cargo que casi siempre se hereda. Puede ser absoluta, si concentra el poder, o parlamentaria, como hoy en España, si reina pero no gobierna.
+burguesía | clases-ciudades | La clase que vive de sus negocios, sus propiedades o su profesión: comerciantes, fabricantes, banqueros, abogados. Es la que más gana con la revolución liberal del XIX.
+nobleza | crisis-antiguo-regimen | El estamento con títulos, tierras y privilegios de nacimiento, como no pagar impuestos directos. Los pierde al caer el Antiguo Régimen.
+feudalismo; sistema feudal | reinos-cristianos | La manera de organizarse la Europa medieval: el rey da tierras a los nobles a cambio de fidelidad y ayuda en la guerra, y los campesinos las trabajan y entregan parte de la cosecha.
+absolutismo; monarquía absoluta; absolutista | borbones | El sistema en el que el rey reúne todos los poderes y dice tenerlos de Dios. En España lo refuerzan los Borbones en el XVIII, y Fernando VII lo restaura en 1814 y en 1823.
+capitalismo | movimiento-obrero | El sistema económico en el que las fábricas, las tierras y las empresas son privadas, se produce para ganar dinero en un mercado y se trabaja a cambio de un salario.
+socialismo | movimiento-obrero | La idea de que la riqueza y los medios para producirla deben estar al servicio de todos, no de unos pocos. En España lo organizan el PSOE, desde 1879, y la UGT, desde 1888.
+comunismo | movimiento-obrero | La corriente que, desde Marx, quiere una sociedad sin clases ni propiedad privada de los medios de producción. En España, el PCE nace en 1921.
+fascismo | bienio-frente-popular | El movimiento que Mussolini lleva al poder en Italia en 1922: jefe único, nación por encima de la persona, violencia contra el rival y rechazo de la democracia. En España lo sigue Falange, fundada en 1933.
+nacionalismo | nacionalismos-98 | La idea de que un pueblo con lengua, historia o costumbres propias forma una nación y debe decidir sobre sí mismo.
+revolución industrial | industria | El paso de fabricar a mano a fabricar con máquinas y en fábricas, desde finales del XVIII en Gran Bretaña. A España llega tarde y por zonas: textil en Cataluña, hierro en el País Vasco.
+sufragio universal; sufragio universal masculino; sufragio femenino | segunda-republica | Que voten todos los adultos, sin mirar cuánto dinero tienen. En España, para los hombres, en 1868 y otra vez en 1890. Las mujeres votaron por primera vez en unas generales en 1933.
+liberalismo; liberales | crisis-antiguo-regimen | La idea contraria al absolutismo: soberanía nacional, Constitución, división de poderes, igualdad ante la ley y propiedad privada.
+monarquía parlamentaria | constitucion-1978 | El rey es jefe del Estado pero no gobierna: el gobierno sale del Parlamento, que eligen los ciudadanos. Es la forma del Estado en España desde 1978.
+constitución | cadiz-1812 | La ley más importante de un Estado: dice quién manda, cómo se reparte el poder y qué derechos hay. Ninguna otra ley puede ir contra ella.
 Atapuerca | raices | Yacimientos de Burgos con restos humanos de hace más de ochocientos mil años, entre los más antiguos de Europa occidental.
 Tartessos | raices | Pueblo del suroeste peninsular, rico en metales, que comerció con los fenicios entre los siglos IX y VI a. C.
 romanización | roma-visigodos | El proceso por el que los pueblos de la Península adoptaron la lengua, las leyes y la vida de Roma.
@@ -237,6 +285,13 @@ OTAN | espana-europa-mundo | La alianza militar occidental. España entró en 19
 ley D'Hondt; ley de D'Hondt; sistema D'Hondt; ley de hondt | transicion | El sistema que reparte los escaños de cada provincia dividiendo los votos de cada partido entre 1, 2, 3… y eligiendo los cocientes más altos.
 fuente primaria | comentario-historia | La hecha en la misma época que se estudia: una carta, una ley, una foto. La secundaria se escribe después.
 @ filosofia
+libertad en Sartre; condenados a ser libres; la libertad según Sartre | libertad-beauvoir | No venimos con un guion hecho: siempre elegimos, y no elegir también es elegir. Por eso Sartre dice que estamos «condenados a ser libres». Echarle la culpa a otro es **mala fe**.
+filosofía | presocraticos | Pensar con razones, y no por costumbre, sobre las preguntas más generales: qué hay, qué podemos saber, cómo hay que vivir. La palabra es griega y quiere decir «amor a la sabiduría».
+moral; diferencia entre ética y moral | etica-kant | Las normas y costumbres con las que una persona o un grupo separa lo que está bien de lo que está mal. La ética es la reflexión sobre esas normas.
+libertad | libertad-beauvoir | Poder elegir y responder de lo que se elige. Para Kant es obedecer la ley que se da uno mismo; para Sartre, algo de lo que no se puede escapar.
+ilustración; siglo de las luces; la ilustración | ilustracion-feminismo | El movimiento del siglo XVIII que confía en la razón, la educación y la ciencia para mejorar la vida y criticar el poder sin límites. Kant la resume en «atrévete a pensar por ti mismo».
+ética | etica-aristoteles | La parte de la filosofía que se pregunta cómo hay que vivir y por qué algo está bien o mal.
+metafísica | aristoteles | La parte de la filosofía que se pregunta por lo que hay más allá de lo que se mide: qué es ser, qué es el alma, si existe Dios.
 arjé | presocraticos | El principio del que sale todo, según los primeros filósofos: el agua para Tales, el aire para Anaxímenes.
 logos | presocraticos | Razón, palabra y orden. Para Heráclito, la ley que gobierna los cambios.
 relativismo | socrates | La idea de que la verdad depende de quien mira. «El hombre es la medida de todas las cosas», decía Protágoras.
@@ -348,6 +403,7 @@ make o do; make y do | phrasal-verbs | *Do* para tareas («do homework»); *make
 so y such; such | comparison-quantity | *So* + adjetivo («so cold»); *such* + (a) + adjetivo + nombre («such a cold day»).
 topic sentence | writing | La primera frase de un párrafo: dice de qué va a tratar.
 @ fisica
+energía nuclear; central nuclear | desintegracion | La que sale del núcleo de los átomos. Las centrales rompen uranio en una reacción controlada, el calor hierve agua y el vapor mueve una turbina. Casi no emite CO₂, pero deja residuos peligrosos durante miles de años y gasta un recurso que se agota.
 campo gravitatorio; intensidad del campo gravitatorio | campo-gravitatorio | La fuerza que sentiría cada kilo puesto en un punto. Se mide en N/kg, que es lo mismo que m/s².
 ley de gravitación universal; gravitación universal | campo-gravitatorio | Dos masas se atraen con una fuerza proporcional a su producto e inversa al cuadrado de la distancia: $F=G\frac{Mm}{r^2}$.
 campo conservativo; fuerza conservativa | potencial-gravitatorio | Aquel en que el trabajo no depende del camino, solo del principio y del final. Por eso se puede hablar de energía potencial.
@@ -429,6 +485,11 @@ leptón | particulas | Partícula que no siente la fuerza nuclear fuerte: el ele
 interacciones fundamentales; cuatro interacciones; cuatro fuerzas; fuerzas fundamentales | interacciones | Gravitatoria, electromagnética, nuclear fuerte y nuclear débil. La más intensa es la fuerte; la más débil, la gravitatoria.
 antimateria; antipartícula | interacciones | Partícula igual que otra, con la carga contraria. Al juntarse se aniquilan y queda energía.
 @ quimica
+ion; catión; anión; iones | iones | Un átomo o un grupo de átomos con carga. Si ha perdido electrones es positivo, un **catión** (Na⁺); si los ha ganado es negativo, un **anión** (Cl⁻).
+ácido; ácidos | acido-base | Una sustancia que cede protones, H⁺. En agua, su pH es menor que 7: el vinagre, el limón.
+base química; sustancia básica; hidróxido | acido-base | Una sustancia que acepta protones. En agua, su pH es mayor que 7: la lejía, la sosa.
+valencia; valencia química; electrones de valencia | tabla-periodica | Cuántos enlaces forma un átomo, según los electrones de su última capa: el hidrógeno, uno; el oxígeno, dos; el carbono, cuatro.
+velocidad de reacción | cinetica | Cuánto cambia la concentración de una sustancia en cada unidad de tiempo. Se mide en mol·L⁻¹·s⁻¹ y sube con la temperatura, la concentración y un catalizador.
 número cuántico; números cuánticos | configuracion | Cuatro números que describen a un electrón: *n* (nivel), *l* (forma), *mₗ* (orientación) y *mₛ* (espín).
 orbital | estructura-atomica | Zona del átomo donde es muy probable encontrar al electrón. No es un camino.
 modelo de Bohr | estructura-atomica | El electrón gira en órbitas de energía fija y solo absorbe o emite luz al saltar de una a otra. Explica el hidrógeno.
@@ -499,6 +560,13 @@ saponificación | oxidacion-esteres | Un éster o una grasa con una base fuerte 
 polímero; monómero | polimeros | Molécula muy larga hecha al repetir una pequeña, el monómero: el polietileno repite el eteno.
 polimerización por adición; polimerización por condensación | polimeros | Adición: los monómeros se abren y se unen sin perder nada. Condensación: al unirse sueltan una molécula pequeña, como agua.
 @ biologia
+célula | celula | La parte más pequeña de un ser vivo que ya está viva. Todas tienen membrana, citoplasma y ADN; si el ADN está dentro de un núcleo, es eucariota, y si no, procariota.
+hormona; hormonas | glucidos-lipidos | Una sustancia que fabrica una glándula, viaja por la sangre y da una orden a células lejanas, como la insulina, que hace que tomen glucosa.
+vitamina; vitaminas | enzimas | Sustancias que el cuerpo necesita en cantidades muy pequeñas y casi no sabe fabricar. Muchas ayudan a las enzimas a trabajar.
+ADN; ácido desoxirribonucleico | genetica-molecular | La molécula que guarda las instrucciones de un ser vivo. Son dos cadenas enrolladas en doble hélice, unidas por parejas de bases: A con T y G con C.
+proteína; proteínas | proteinas | Una cadena de aminoácidos unidos por enlaces peptídicos y plegada. Su forma decide su trabajo: enzima, transporte, defensa o estructura.
+lípido; lípidos | glucidos-lipidos | Moléculas que no se disuelven en agua: grasas, fosfolípidos, ceras y esteroides. Guardan energía y forman las membranas.
+glúcido; glúcidos; hidrato de carbono; azúcares | glucidos-lipidos | Moléculas de carbono, hidrógeno y oxígeno que dan energía rápida (glucosa), la guardan (almidón, glucógeno) o sostienen (celulosa).
 bioelemento | biomoleculas | Cada elemento químico de los seres vivos. C, H, O, N, P y S son casi todo.
 ósmosis | biomoleculas | El paso del agua por una membrana hacia donde hay más soluto. En agua salada, la célula se arruga; en agua dulce, se hincha.
 capilaridad | biomoleculas | La subida del agua por tubos muy finos, porque se pega a las paredes y a sí misma. Ayuda a la savia bruta.
@@ -581,6 +649,12 @@ inmunidad innata; respuesta inespecífica; inflamación | inmunologia | La defen
 vacuna; inmunidad activa; inmunidad pasiva; suero | vacunas | Activa: el cuerpo fabrica sus anticuerpos (infección o vacuna) y guarda memoria. Pasiva: los recibe hechos (suero, lactancia) y dura poco.
 enfermedad autoinmune; alergia; inmunodeficiencia | vacunas | Autoinmune: el sistema ataca lo propio. Alergia: exagera ante algo inofensivo. Inmunodeficiencia: no defiende bien.
 @ geologia
+volcán | terremotos-volcanes | Una abertura por la que sale a la superficie el magma, con gases y cenizas. Casi todos están en los bordes de las placas.
+terremoto; sismo; seísmo | terremotos-volcanes | Una sacudida del suelo cuando la roca, forzada durante años, se rompe de golpe. Empieza en el foco, y el epicentro es el punto de la superficie que está justo encima.
+roca; tipos de rocas | minerales-rocas | Un sólido natural hecho de uno o varios minerales. Según cómo se forme, es ígnea, sedimentaria o metamórfica.
+fósil; fósiles | datacion | El resto o la huella de un ser vivo del pasado, conservado en una roca.
+delta | rio | La tierra que un río deja en su desembocadura cuando trae más sedimento del que el mar se lleva, como en el Ebro.
+estuario | rio | La desembocadura ancha de un río donde manda la marea, que se lleva los sedimentos.
 principio de superposición de estratos; estrato | tiempo-geologico | Si nada los ha volcado, el estrato de abajo es más antiguo que el de arriba.
 discordancia | tiempo-geologico | Superficie que separa rocas entre las que falta tiempo: hubo erosión o no se depositó nada.
 fósil guía | datacion | El de una especie que vivió poco tiempo y en muchos sitios. Sirve para fechar la roca.
@@ -612,6 +686,14 @@ efecto Coriolis; Coriolis | capas-fluidas | El desvío de vientos y corrientes p
 inversión térmica | contaminacion | El aire frío queda abajo, tapado por uno más cálido. La contaminación no sube y se acumula.
 recurso y reserva; mena; ganga | recursos-suelo | Recurso es todo lo que hay; reserva, lo que se puede sacar ganando dinero. Mena es el mineral útil; ganga, lo que sobra.
 @ geografia
+población | poblacion | El conjunto de personas que viven en un lugar en un momento dado. Cambia por los nacimientos, las muertes y las migraciones.
+natalidad | conceptos-poblacion-ciudad | Los nacimientos de un año por cada mil habitantes.
+mortalidad | conceptos-poblacion-ciudad | Las muertes de un año por cada mil habitantes.
+paro; desempleo | conceptos-poblacion-ciudad | Está en paro quien puede trabajar, busca empleo y no lo tiene. La tasa de paro es su porcentaje sobre la población activa, no sobre toda la población.
+clima | clima | El tiempo que hace de costumbre en un sitio, sacado de unos treinta años de datos de temperatura y lluvia. Lo de hoy no es el clima: es el tiempo.
+oferta y demanda | conceptos-economia | La oferta es lo que se quiere vender a cada precio; la demanda, lo que se quiere comprar. Si sube el precio, suele crecer la primera y bajar la segunda.
+relieve | relieve | Las formas de la superficie: montañas, mesetas, depresiones y llanuras. Lo levantan las fuerzas internas y lo gastan el agua, el hielo y el viento.
+turismo | turismo-transporte | Viajar y dormir fuera de casa por ocio u otros motivos. En España da mucho empleo, pero se concentra en verano y en la costa.
 latitud; longitud geográfica | conceptos-mapa-relieve | Latitud: distancia al ecuador, norte o sur. Longitud: distancia al meridiano de Greenwich, este u oeste.
 escala de un mapa; escala | conceptos-mapa-relieve | La relación entre el mapa y la realidad. A 1:50 000, 1 cm son 500 m.
 isoyeta; isoterma; isobara; curva de nivel | conceptos-mapa-relieve | Líneas que unen puntos de igual lluvia, temperatura, presión o altura.
@@ -666,6 +748,14 @@ estacionalidad; turismo de masas | turismo-transporte | Estacionalidad: que casi
 huella ecológica | proteger-medio | La superficie de tierra y mar que haría falta para dar lo que consumes y absorber lo que ensucias.
 desarrollo sostenible; ODS | proteger-medio | Vivir bien hoy sin quitar a los que vienen la posibilidad de hacerlo. Los ODS son los 17 objetivos de la ONU para 2030.
 @ empresa
+marketing; mercadotecnia | cuatro-p | Todo lo que hace una empresa para conocer a sus clientes, ofrecerles lo que quieren y que lo compren. Se resume en las cuatro P: producto, precio, distribución y comunicación.
+empresa | empresa-entorno | Una organización que junta trabajo, dinero y materiales para ofrecer un producto o un servicio, casi siempre para ganar dinero.
+factura | maduracion | El documento que prueba una venta: qué se ha vendido, a quién, por cuánto y con qué impuestos.
+beneficio | resultados | Lo que queda al restar los gastos a los ingresos. Si sale negativo, es una pérdida.
+impuesto; impuestos | resultados | Lo que se paga al Estado sin recibir a cambio nada concreto. El IVA va en casi todas las compras; el de sociedades, sobre el beneficio de la empresa; el IRPF, sobre la renta de las personas.
+demanda | marketing-rrhh | Lo que los clientes están dispuestos a comprar de un producto a cada precio.
+oferta | marketing-rrhh | Lo que las empresas están dispuestas a vender de un producto a cada precio.
+patrimonio de una empresa | contabilidad | El conjunto de sus bienes, sus derechos de cobro y sus obligaciones de pago. El balance lo ordena en activo, pasivo y patrimonio neto.
 IBEX 35; ibex | rentabilidad | El índice de la bolsa española: resume cómo van las 35 empresas con más peso y más compraventa de acciones. Si sube, el conjunto vale más, aunque alguna baje.
 coste fijo; coste variable | produccion | Fijo: el que pagas aunque no produzcas (alquiler). Variable: el que sube con cada unidad (materiales).
 umbral de rentabilidad; punto muerto | produccion | Las unidades con las que ni ganas ni pierdes: $Q=\frac{CF}{P-CV_u}$.
@@ -726,6 +816,13 @@ outsourcing; externalización; subcontratación | fabricar-comprar | Encargar a 
 crowdfunding; business angel; capital riesgo | finanzas | Tres maneras de financiar una idea: muchas personas con poco, una con experiencia, o un fondo que entra en el capital.
 convenio colectivo | contratar | El acuerdo entre representantes de trabajadores y empresa sobre sueldos, horarios y condiciones.
 @ arte
+escultura | palabras-mirar | El arte de crear formas con volumen, en piedra, madera, metal o barro. Si se puede rodear, es de bulto redondo; si sale de un fondo, es un relieve.
+perspectiva | renacimiento-barroco | La manera de dibujar la profundidad en un plano. En la lineal, las líneas que se alejan van a un mismo punto, el de fuga, y lo lejano se hace pequeño.
+bodegón; naturaleza muerta | pintura-barroca | Un cuadro de cosas quietas: comida, flores, cacharros, libros. En España destaca en el siglo XVII, con Sánchez Cotán y Zurbarán.
+arte gótico; gótico | gotico | El de las catedrales, de los siglos XII al XV: arco apuntado, bóveda de crucería y arbotantes. El peso sale fuera y el muro se abre en vidrieras.
+arte románico; románico | romanico | El de los siglos XI y XII: muros gruesos, arco de medio punto, bóveda de cañón y pocas ventanas. Esculturas y pinturas que enseñan la fe.
+Renacimiento; arte renacentista | renacimiento-barroco | El arte de los siglos XV y XVI que nace en Florencia: vuelve a Grecia y Roma, mide las proporciones y pinta el espacio con perspectiva.
+cúpula | vocabulario-arte | Una bóveda en forma de media esfera. Para apoyarla en una planta cuadrada se usan pechinas o trompas; muchas se levantan sobre un tambor.
 bóveda de cañón; bóveda de arista; bóveda de crucería | vocabulario-arte | De cañón: un arco alargado. De arista: dos cañones que se cruzan. De crucería: lleva nervios que reparten el peso; es la gótica.
 arbotante; contrafuerte | gotico | El arbotante es un arco que lleva por el aire el empuje de la bóveda hasta un contrafuerte, un pilar macizo de fuera.
 arco apuntado; arco ojival; arco de medio punto; arco de herradura | vocabulario-arte | De medio punto: medio círculo, romano y románico. Apuntado: en punta, gótico. De herradura: más de medio círculo, visigodo y andalusí.
@@ -772,6 +869,15 @@ fresco; témpera; óleo | vocabulario-imagen | Fresco: sobre cal húmeda. Témpe
 veladura; empaste | vocabulario-imagen | Veladura: capa fina y transparente. Empaste: capa gruesa que se nota.
 mozárabe; mudéjar; arte mudéjar | al-andalus-arte | Mozárabe: de cristianos con influencia andalusí. Mudéjar: ladrillo, yeso y cerámica de tradición islámica en edificios de los reinos cristianos.
 @ tecnologia
+algoritmo | informatica-emergente | Una lista de pasos claros y ordenados que resuelve un problema, como una receta o la manera de dividir a mano. Un programa es un algoritmo escrito para un ordenador.
+transistor | control-digital | Un componente con tres patillas: con una corriente o una tensión pequeña en una se controla otra mayor entre las otras dos. Sirve de interruptor y de amplificador.
+resistencia eléctrica; resistencia | electricidad | Lo que se opone un material al paso de la corriente. Se mide en ohmios, y en una resistencia $V=R\,I$.
+bobina; inductancia | electricidad | Un hilo enrollado que guarda energía en su campo magnético. En alterna retrasa la corriente respecto a la tensión.
+condensador; capacidad | electricidad | Dos placas separadas por un aislante que guardan carga. Se mide en faradios. En alterna adelanta la corriente respecto a la tensión.
+engranaje; engranajes; relación de transmisión | aceros-fases | Dos ruedas dentadas que se empujan sin resbalar. La pequeña gira más deprisa y con menos par: $z_1\,n_1=z_2\,n_2$.
+torno | materiales | Una máquina que hace girar la pieza mientras una cuchilla fija le quita material. Salen piezas redondas: ejes, tornillos, conos.
+fresadora | materiales | Una máquina en la que gira la herramienta y la pieza avanza. Hace caras planas, ranuras y huecos.
+soldadura | materiales | Unir piezas de metal fundiendo sus bordes o un material de aporte. Es una unión fija: para separarlas hay que romperlas.
 ensayo de tracción; módulo de Young; límite elástico | materiales | Estirar una probeta hasta romperla. El módulo de Young es la pendiente del tramo elástico; pasado el límite elástico, ya no vuelve a su forma.
 dureza; ensayo Brinell; ensayo Vickers; ensayo Rockwell | dureza-choque-fatiga | La resistencia a ser rayado o marcado. Se mide apretando una bola (Brinell) o una pirámide (Vickers) y midiendo la huella.
 resiliencia; péndulo de Charpy | dureza-choque-fatiga | La energía que absorbe un material al romperse de un golpe. Se mide con el péndulo de Charpy.
@@ -802,6 +908,10 @@ análisis del ciclo de vida; ciclo de vida de un producto | ciclo-vida | Contar 
 economía circular | circular | Diseñar para reparar, reutilizar y reciclar, de modo que los residuos vuelvan a ser material.
 obsolescencia programada | ciclo-vida | Diseñar un producto para que deje de servir en un plazo y haya que comprar otro.
 @ dibujo
+polígono; polígono regular | solidos | Una figura plana y cerrada, de lados rectos. Es regular si todos sus lados y sus ángulos son iguales.
+ángulo | tangencias | La abertura entre dos rectas que se cortan. Recto, 90°; agudo, menos; obtuso, más.
+circunferencia; diferencia entre circunferencia y círculo | tangencias | La línea cuyos puntos están todos a la misma distancia del centro, el radio. El círculo es lo que queda dentro.
+tangencia; tangencias | tangencias | Dos líneas que se tocan en un solo punto sin cortarse. En una circunferencia, la recta tangente es perpendicular al radio en ese punto.
 arco capaz | potencia | Los puntos desde los que un segmento se ve con el mismo ángulo. Si es de 90°, es la circunferencia que tiene ese segmento por diámetro.
 eje radical; centro radical; potencia de un punto | potencia | Potencia de un punto: el producto de las distancias a los dos cortes con una circunferencia. Eje radical: los puntos con la misma potencia respecto a dos.
 elipse | conicas | Los puntos cuya suma de distancias a los dos focos es siempre la misma, igual al eje mayor.
@@ -819,6 +929,8 @@ perspectiva cónica; línea de horizonte; punto de vista | conica-perspectiva | 
 sistema acotado; intervalo de una recta | acotados | Dibujar en planta con la altura escrita al lado. Intervalo: lo que hay que andar en horizontal para subir 1.
 corte y sección; corte; sección en dibujo | cortes | Sección: solo lo que toca el plano. Corte: eso y lo que se ve detrás.
 @ latin
+declinación; declinaciones | declinaciones | Las terminaciones que toma un nombre según su caso y su número. En latín hay cinco, y se distinguen por el genitivo: -ae, -i, -is, -us, -ei.
+Senado; senado romano | roma | La asamblea de antiguos magistrados que aconsejaba y, en la República, dirigía la política exterior y el dinero de Roma. Con el Imperio perdió casi todo su poder.
 caso; casos latinos | declinaciones | La forma que toma un nombre según su función. Son seis: nominativo, vocativo, acusativo, genitivo, dativo y ablativo.
 nominativo | declinaciones | El caso del sujeto y del atributo.
 acusativo | declinaciones | El caso del complemento directo. Con *ad* o *in* indica también a dónde.
@@ -837,10 +949,31 @@ cursus honorum | sociedad-romana | La carrera de cargos de un político romano: 
 patricios; plebeyos; patricios y plebeyos | sociedad-romana | Patricios: las familias que mandaban al principio. Plebeyos: el resto de los ciudadanos, que fueron ganando derechos.
 carpe diem; beatus ille; locus amoenus; tempus fugit | lirica-latina | Tópicos latinos: aprovecha el día, dichoso el que vive en el campo, el lugar agradable y el tiempo vuela.
 @ griego
+polis; ciudad-estado | grecia | Una ciudad con su territorio que se gobierna sola: sus leyes, sus dioses, su ejército. Atenas y Esparta son las más conocidas.
 aoristo | perfecto-aoristos | El tiempo del pasado que cuenta la acción entera, como «dije». Se reconoce por el aumento y, a menudo, por *-σα-*.
 genitivo absoluto | participios-griegos | Participio y nombre en genitivo, sueltos de la oración. Equivale al ablativo absoluto latino.
 hexámetro; epíteto épico | literatura-griega | Hexámetro: el verso de seis pies de Homero. Epíteto: el adjetivo fijo que acompaña a un nombre, como «Aquiles, el de los pies ligeros».
 @ generales
+molécula | materia-reacciones | Dos o más átomos unidos por enlaces, que forman la parte más pequeña de una sustancia: dos de hidrógeno y uno de oxígeno, una de agua.
+átomo | materia-reacciones | La parte más pequeña de un elemento. Tiene un núcleo con protones y neutrones, y electrones alrededor. Está casi vacío: si el núcleo fuera una canica, los electrones estarían a cientos de metros.
+electrón; electrones | materia-reacciones | La partícula de carga negativa que rodea el núcleo del átomo. Los de la última capa son los que hacen los enlaces y la corriente eléctrica.
+protón; protones | materia-reacciones | La partícula de carga positiva del núcleo. Cuántos hay dice qué elemento es: uno, hidrógeno; seis, carbono.
+neutrón; neutrones | materia-reacciones | La partícula sin carga del núcleo. Pesa casi lo mismo que el protón y ayuda a que el núcleo no se rompa.
+fuerza | fuerzas-energia | Lo que cambia el movimiento de un cuerpo o lo deforma. Es la masa por la aceleración, $F=ma$, y se mide en newtons.
+masa | fuerzas-energia | La cantidad de materia de un cuerpo y lo que le cuesta cambiar de velocidad. Se mide en kilogramos y es la misma en la Tierra y en la Luna.
+peso; diferencia entre masa y peso | fuerzas-energia | La fuerza con la que la gravedad tira de un cuerpo: $P=mg$. Se mide en newtons. En la Luna pesas la sexta parte, con la misma masa.
+trabajo; trabajo en física | energia-trabajo | La energía que se da a un cuerpo al empujarlo mientras se mueve: $W=F\,d\cos\alpha$. Se mide en julios. Si no se mueve, no hay trabajo.
+energía | energia-trabajo | La capacidad de producir cambios: mover, calentar, iluminar. No se crea ni se destruye: pasa de una forma a otra. Se mide en julios.
+especie | evolucion-salud | El conjunto de seres vivos parecidos que pueden tener entre ellos crías que también pueden tenerlas.
+evolución; evolución biológica | evolucion-salud | El cambio de las especies a lo largo de muchas generaciones. Surgen diferencias al azar, y quien está mejor adaptado deja más descendientes.
+antibiótico; antibióticos | evolucion-salud | Un medicamento que mata bacterias o frena su crecimiento. No sirve contra los virus, y usarlo sin necesidad ayuda a que las bacterias se hagan resistentes.
+velocidad | fuerzas-energia | Cuánto cambia la posición en cada segundo, y hacia dónde. Si es constante, se calcula dividiendo la distancia entre el tiempo: $v=\dfrac dt$. Se mide en m/s; para pasar de km/h a m/s, se divide entre 3,6.
+densidad | mol | La masa que hay en cada unidad de volumen: $d=\dfrac mV$. La del agua es de 1 g/cm³, que son 1000 kg/m³; lo que tiene menos, flota en ella.
+temperatura | calor | La medida de cuánto se mueven, de media, las partículas de un cuerpo. Se mide en grados o en kelvin: K = °C + 273.
+gravedad; fuerza de la gravedad | fuerzas-energia | La atracción entre dos cuerpos por tener masa. En la superficie de la Tierra hace que todo caiga con 9,8 m/s² de aceleración, si no hay aire que frene.
+tejido; tejidos | biologia-general | Un grupo de células parecidas que hacen juntas la misma tarea, como el muscular o el nervioso. Varios tejidos forman un órgano.
+bacteria | biologia-general | Un ser vivo de una sola célula sin núcleo, de pocas milésimas de milímetro. Algunas causan enfermedades; la mayoría, no, y muchas hacen falta para vivir.
+virus | evolucion-salud | Un trozo de material genético dentro de una cubierta de proteína. No es una célula: solo se copia dentro de una, y por eso los antibióticos no le hacen nada.
 método científico; hipótesis | metodo-cientifico | Observar, preguntar, proponer una hipótesis, probarla y sacar conclusiones que otros puedan repetir.
 ecosistema; biocenosis; biotopo | ecosistemas | Un lugar (biotopo), los seres vivos que hay en él (biocenosis) y sus relaciones.
 nicho ecológico; hábitat | relaciones-nicho | Hábitat: dónde vive una especie. Nicho: qué papel tiene, qué come y cuándo.
@@ -848,6 +981,11 @@ mol | mol | Una cantidad: 6,022·10²³ partículas. La masa de un mol, en gramo
 estaciones; solsticio; equinoccio | dia-estaciones | Hay estaciones porque el eje de la Tierra está inclinado, no por estar más cerca del Sol. Solsticio: el día más largo o el más corto. Equinoccio: día y noche iguales.
 eclipse; eclipse de sol; eclipse de luna | luna | De Sol: la Luna se pone delante. De Luna: la Tierra le da sombra.
 @ mat
+integral; integrar | integrales | Integrar es lo contrario de derivar. La **indefinida** son todas las funciones cuya derivada es la que te dan, por eso lleva $+C$: $\int 2x\,dx=x^2+C$. La **definida** es un número: si la función es positiva, el área que hay debajo.
+función | funciones | Una regla que da a cada número de entrada uno solo de salida: $f(x)=x^2$ convierte 3 en 9.
+ecuación | sistemas | Una igualdad con algún número desconocido. Resolverla es encontrar los valores que la hacen cierta: en $2x+1=7$, $x=3$.
+logaritmo | funciones | El exponente al que hay que elevar la base para llegar a un número: $\log_{10}1000=3$, porque $10^3=1000$. El neperiano, $\ln$, usa la base $e$.
+vector | vectores | Una flecha con longitud, dirección y sentido. En el espacio se escribe con tres números, los que hay que avanzar en cada eje: $\vec v=(v_1,v_2,v_3)$.
 límite; límite de una función; límite en un punto | limites | El valor al que se acerca la función cuando x se acerca a un punto, aunque justo en ese punto no exista. Hay límite si por la izquierda y por la derecha sale lo mismo.
 matriz inversa | inversa | La que multiplicada por A da la identidad. Existe solo si el determinante no es cero.
 rango; rango de una matriz | rango | Cuántas filas aportan algo nuevo, es decir, no salen de combinar otras.
@@ -879,12 +1017,21 @@ distribución binomial; binomial | binomial | Cuenta los éxitos en *n* pruebas 
 distribución normal; campana de Gauss | normal | La campana simétrica alrededor de la media. Entre la media y una desviación a cada lado cae el 68 %.
 tipificar | normal | Restar la media y dividir entre la desviación, para poder usar la tabla: $Z=\frac{X-\mu}{\sigma}$.
 @ cs
+media; mediana; moda; media, mediana y moda | muestreo | **Media**: la suma de los datos entre cuántos son. **Mediana**: el que queda en el centro al ordenarlos. **Moda**: el que más se repite. En 1, 2, 2, 3, 7: media 3, mediana 2 y moda 2.
+porcentaje; tanto por ciento | proporcion | Una parte de cada cien. El 20 % de 50 es $50\cdot0{,}20=10$; subir un 20 % es multiplicar por 1,20.
+varianza | muestreo | Mide cuánto se separan los datos de su media: es la media de los cuadrados de esas distancias. Su raíz cuadrada es la desviación típica.
+nivel de significación; nivel de confianza | intervalos | Confianza: el porcentaje de muestras cuyo intervalo acierta, por ejemplo el 95 %. Significación: lo que falta hasta el 100 %, $\alpha=0{,}05$.
 región factible; función objetivo; programación lineal | pl | Buscar el máximo o el mínimo de una función (objetivo) en la zona que cumple todas las condiciones (región factible). Está en un vértice o en un lado.
 intervalo de confianza | intervalos | Zona, alrededor de lo medido en la muestra, donde se espera que esté el valor real, con una confianza dada.
 error máximo admisible; margen de error | tamano | La mitad de la anchura del intervalo: $E=z_{\alpha/2}\frac{\sigma}{\sqrt n}$. Baja si la muestra crece.
 distribución de la media muestral; media muestral | media-muestral | La media de una muestra de tamaño *n* sigue una normal con la misma media y desviación $\frac{\sigma}{\sqrt n}$.
 muestreo; muestra; población estadística | muestreo | Población: todos. Muestra: la parte que se estudia. Tiene que elegirse al azar para representar al resto.
 @ musica
+escala musical; escala mayor | contestar-musica | Una serie de notas ordenadas de grave a aguda. La mayor sigue siempre los mismos pasos: tono, tono, semitono, tono, tono, tono, semitono.
+compás | edad-media-renacimiento | Cada uno de los trozos iguales en que se reparte el pulso de una música, separados en la partitura por una línea vertical. Los más usados son 2/4, 3/4 y 4/4.
+ritmo | contestar-musica | Cómo se reparten en el tiempo los sonidos y los silencios, unos largos y otros cortos.
+melodía | polifonia-partitura | Una serie de notas, una detrás de otra, que se oye como una sola línea: lo que tararearías.
+armonía | polifonia-partitura | Las notas que suenan a la vez y cómo se siguen unos acordes a otros.
 canto gregoriano; gregoriano | edad-media-renacimiento | Canto litúrgico medieval: una sola melodía, en latín, sin instrumentos y con ritmo libre.
 polifonía; contrapunto; homofonía; monodia | polifonia-partitura | Monodia: una melodía sola. Polifonía: varias a la vez. Homofonía: todas las voces se mueven juntas.
 bajo continuo | barroco-clasicismo | La línea grave del Barroco sobre la que se improvisan los acordes, con clave u órgano y un instrumento grave.

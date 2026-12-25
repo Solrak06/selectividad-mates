@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<title>Laboratorio IA</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:Gab;src:url(assets/fonts/gabarito-latin.woff2) format("woff2");font-weight:400 900}
+:root{--ink:#1b1b1f}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#fbfaf7}
+#root{position:relative;width:1920px;height:1080px;overflow:hidden;background:#fbfaf7;font-family:Gab,sans-serif;color:#1b1b1f}
+.pl{position:absolute;inset:0;overflow:hidden}
+.pl>*,.abs{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+.t{font-weight:800;font-size:176px;line-height:.95;letter-spacing:-.035em;white-space:nowrap}
+.t span{display:block;overflow:hidden;padding:0 .12em .14em .04em;margin-bottom:-.14em}
+.t i{display:block;font-style:normal}
+.bl{color:#fff}
+.vent{border-radius:22px;overflow:hidden;box-shadow:0 40px 90px -30px rgba(20,22,40,.5);background:#fbfaf7}
+.vent img,.vent video{display:block;position:absolute;left:0;top:0;width:100%;height:100%}
+.mu,.cr{overflow:visible}
+.pies,.bz{fill:none;stroke:#1b1b1f;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+.bz{stroke-width:9.5;transform-origin:0 0}
+.num{font-weight:800;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="42.1" data-width="1920" data-height="1080">
+  <div class="pl" id="tapete"></div>
+  <div class="pl" id="aprende"></div>
+  <div class="pl" id="piensa"><div class="vent" id="w-rata" style="width:1640px;height:922.5px"><video id="v-rata" class="clip" muted playsinline src="assets/ui/rata.mp4" data-start="15.6" data-duration="4.6" data-track-index="1"></video></div></div>
+  <div class="pl" id="cerebro"><div id="w-cer" style="width:1920px;height:1080px"><video id="v-cer" class="clip" muted playsinline src="assets/ui/cerebro.mp4" data-start="19.7" data-duration="2.25" data-track-index="2" style="position:absolute;left:0;top:0;width:1920px;height:1080px"></video><video id="v-roto" class="clip" muted playsinline src="assets/ui/roto.mp4" data-start="21.95" data-duration="2.7" data-track-index="3" style="position:absolute;left:0;top:0;width:1920px;height:1080px"></video></div></div>
+  <div class="pl" id="trampas"></div>
+  <div class="pl" id="carrera"></div>
+  <div class="pl" id="cierre"></div>
+  <div id="mando" class="clip" data-start="0" data-duration="42.1" data-track-index="0"></div>
+</div>
+<script src="assets/piezas.js"></script>
+<script src="assets/intentos.js"></script>
+<script src="assets/pelicula.js"></script>
+<script>
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  const mando = { v: 0, get t() { return this.v; }, set t(x) { this.v = x; window.PINTA(x); } };
+  tl.fromTo(mando, { t: 0 }, { t: 42.1, duration: 42.1, ease: "none" }, 0);
+  window.__timelines["main"] = tl;
+  window.PINTA(0);
+</script>
+</body>
+</html>

@@ -128,7 +128,7 @@
       { q: 'Lleva el acético justo a la equivalencia. ¿Sale pH 7?', pon: s => { s.v = 15; s.a = 'd'; }, ok: s => s.a === 'd' && s.v === 30, si: 'No: 8,7. El acetato que queda es una base débil. Por eso aquí se usa un indicador que vira por encima de 7.', p: 'Iguala los moles de sosa a los 3 mmol de ácido.' }],
   });
 
-  const POT = { Mg: ['Mg²⁺', -2.37], Zn: ['Zn²⁺', -.76], Fe: ['Fe²⁺', -.44], Pb: ['Pb²⁺', -.13], Cu: ['Cu²⁺', .34], Ag: ['Ag⁺', .8] }, TONO = { Mg: '#b9bcc9', Zn: '#8f97b3', Fe: '#7d6f69', Pb: '#5d6478', Cu: '#d9744a', Ag: '#d5dbe6' }, volt = s => +(POT[s.b][1] - POT[s.a][1]).toFixed(2);
+  const POT = { Mg: ['Mg²⁺', -2.37], Zn: ['Zn²⁺', -.76], Fe: ['Fe²⁺', -.44], Pb: ['Pb²⁺', -.13], Cu: ['Cu²⁺', .34], Ag: ['Ag⁺', .8] }, TONO = { Mg: '#b9bcc9', Zn: '#8f97b3', Fe: '#7d6f69', Pb: '#5d6478', Cu: '#d9744a', Ag: '#d5dbe6' }, volt = s => +(POT[s.b][1] - POT[s.a][1]).toFixed(2), dos = x => x.toFixed(2).replace('.', ',').replace('-', '−');
   L.electrodos = el => banco(el, {
     t: 'Monta una pila', s: { a: 'Cu', b: 'Ag', t: 0 }, seco: ['t'], alto: W => W < 480 ? 310 : 400, m: [{ o: 'a', t: 'Metal de la izquierda', v: Object.keys(POT).map(k => [k, k]) }, { o: 'b', t: 'Metal de la derecha', v: Object.keys(POT).map(k => [k, k]) }],
     cada: (dt, s) => { if (!volt(s)) return false; s.t = (s.t + dt * (.08 + Math.abs(volt(s)) * .06)) % 1; },
@@ -137,9 +137,9 @@
       [[A, s.a, sg > 0], [B, s.b, sg < 0]].forEach(([x, m, an]) => { const g = !sg ? 22 : an ? 15 : 32; o += re(x - w, t + 14, 2 * w, b - t - 14, 0, C.ce, { op: .35 }) + poli([[x - w, t - 8], [x - w, b], [x + w, b], [x + w, t - 8]], { abre: 1, c: C.ti, g: 4 }) + re(x - g / 2, ye, g, b - ye - 22, 4, TONO[m], { c: C.ti, g: 2.5 }) + tx(x + (x === A ? -1 : 1) * w * .55, ye + 12, m, { f: 21, b: 800 }) + tx(x + (x === A ? -1 : 1) * w * .62, b - 24, POT[m][0], { f: 16 }) + tx(x, H - 18, sg ? an ? 'ánodo: se gasta' : 'cátodo: engorda' : 'nada', { f: 16, b: 700, c: C.t2 }); });
       o += via(`M${f1(A + w * .55)},${f1(b - 40)}V${f1(t - 20)}H${f1(B - w * .55)}V${f1(b - 40)}`, { c: C.li, g: 13 }) + via(`M${f1(A)},${f1(ye)}V${f1(up)}H${f1(B)}V${f1(ye)}`, { c: C.ti, g: 4 });
       const l1 = ye - up, l2 = B - A, T = 2 * l1 + l2; if (sg) o += rango(9, i => { let q = ((i / 9 + s.t) % 1) * T; if (sg < 0) q = T - q; const p = q < l1 ? [A, ye - q] : q < l1 + l2 ? [A + q - l1, up] : [B, up + q - l1 - l2]; return ci(p[0], p[1], 6, C.am, { c: C.ti, g: 2 }); });
-      return o + ci(W / 2, up + 4, 31, C.ca, { c: C.ti, g: 4 }) + tx(W / 2, up + 4, es(Math.abs(V), 2) + ' V', { f: 17, b: 800 });
+      return o + ci(W / 2, up + 4, 31, C.ca, { c: C.ti, g: 4 }) + tx(W / 2, up + 4, dos(Math.abs(V)) + ' V', { f: 17, b: 800 });
     },
-    dice: s => { const V = volt(s), [c, a] = V > 0 ? [s.b, s.a] : [s.a, s.b]; return V ? `E = ${es(POT[c][1], 2)} − (${es(POT[a][1], 2)}) = ${es(Math.abs(V), 2)} V<br>Los electrones van del ${a} al ${c}` : 'El mismo metal a los dos lados: no hay pila'; }, pie: 'Las bolitas amarillas son electrones. El tubo morado es el puente salino.',
+    dice: s => { const V = volt(s), [c, a] = V > 0 ? [s.b, s.a] : [s.a, s.b]; return V ? `E = ${dos(POT[c][1])} − ${POT[a][1] < 0 ? `(${dos(POT[a][1])})` : dos(POT[a][1])} = ${dos(Math.abs(V))} V<br>Los electrones van del ${a} al ${c}` : 'El mismo metal a los dos lados: no hay pila'; }, pie: 'Las bolitas amarillas son electrones. El tubo morado es el puente salino.',
     retos: [
       { q: 'Consigue una pila de 1,10 V.', ok: s => Math.abs(volt(s)) === 1.1, si: 'Zinc y cobre: es la pila de Daniell. El zinc suelta electrones y se va gastando; el cobre se deposita.', p: 'Prueba con el cobre a un lado y ve cambiando el otro.' },
       { q: 'Haz que los electrones vayan de derecha a izquierda.', pon: s => { s.a = 'Zn'; s.b = 'Cu'; }, ok: s => volt(s) < 0, si: 'Salen siempre del metal con menor potencial, esté donde esté. Ese es el ánodo.', p: 'Da la vuelta a los metales.' },

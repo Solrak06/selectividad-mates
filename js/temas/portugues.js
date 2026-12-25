@@ -29,7 +29,7 @@ escribe: Lê: «O museu está fechado à segunda-feira; nos outros dias, a entra
 ? ¿Qué significa «embora» al empezar una frase en portugués? :: Aunque, y lleva conjuntivo: *embora chova*.
 ? ¿Qué significa «polvo» en portugués? :: Pulpo. «Polvo» es *pó*.
 ? ¿Qué significa «largo» en portugués? :: Ancho. «Largo» es *comprido* o *longo*.
-guia: «O prato era esquisito, mas o João comeu tudo.» Verdadeiro ou falso: o João não gostou do aspeto, mas acabou o prato.
+guia: «O prato era esquisito, mas o João comeu tudo.» Verdadeiro ou falso: o João achou o prato estranho, mas acabou-o.
 ver: hoja {a:O prato era esquisito}, {b:mas} {c:o João comeu tudo}. / ~ Verdadeiro ou falso: o João acabou o prato. | m a ambar raro | m b verde pero & m c azul lo comió todo ^0
 paso: ¿Qué significa *esquisito*? | raro => Tenía mala pinta. | exquisito => Es el falso amigo. | pequeño => Sería *pequeno*.
 paso: ¿Qué anuncia *mas*? | un contraste => Es «pero». | una suma => «Más» es *mais*. | una causa => Sería *porque*.
@@ -42,7 +42,7 @@ idea: Palabras que giran la frase y cambios de letra que se repiten.
 % red [signpost] O texto vira | [undo-2] Contraste => mas, porém, no entanto, contudo ; [arrow-left] Causa => porque, visto que, já que ; [arrow-right] Consequência => portanto, por isso, logo
 - ***No entanto***: sin embargo. ^1
 - ***Já que***: ya que. ^2
-- ***Portanto***: por tanto. ***Logo*** no es *luego*: es *así que*. ^3
+- ***Portanto***: por tanto. ***Logo***, como conector, no es *luego*: es *así que*. ^3
 ## Del español al portugués, letra a letra
 % muda noche > noite :: -ch- da -it-
 - Hay cambios que se repiten.
@@ -151,14 +151,14 @@ guia: Completa: *« Se eu ___ (ser) rico, ___ (comprar) uma casa na praia. »*
 ver: verbal Passado ; Agora ; Futuro | p 0 naranja se eu fosse rico | f 55 verde compraria ^0
 paso: ¿Es rico quien habla? | se lo imagina => Es una condición irreal. | seguro que lo es => Iría en indicativo. | lo será mañana => Pediría el futuro.
 paso: ¿Cuál es la forma de *ser*? | fosse => De *foram*, *fosse*. | for => Es futuro. | seja => Es presente.
-paso: ¿Cómo sigue la frase? | compraria => Condicional, o *comprava*. | comprasse => El conjuntivo va solo detrás de *se*. | comprar => Falta conjugar.
+paso: ¿Cómo sigue la frase? | compraria => Condicional, o *comprava*. | comprasse => Aquí el conjuntivo va en la parte de *se*. | comprar => Falta conjugar.
 fin: Se eu fosse rico, compraria uma casa na praia.
 
 # conjuntivo | Conjuntivo e condições | Verbos
 idea: Quizá, aunque, ojalá y no hables: lo que no es un hecho.
 ## Talvez, embora, para que
 % tabla Palabra ; Significa ; Ejemplo / talvez ; quizá ; talvez chova / embora ; aunque ; embora chova / para que ; para que ; para que saibas / oxalá ; ojalá ; oxalá venhas | fila 1 | fila 2 | fila 3 | fila 4
-- Las cuatro piden ***conjuntivo*** siempre. ^4
+- Las cuatro piden ***conjuntivo***; *talvez*, cuando va delante del verbo. ^4
 - *Embora* no deja elegir, al contrario que «aunque». ^2
 ## Si pudiera: se + imperfeito
 % cambia a Se eu / b tenho / c tempo, viajo => a Se eu / b tiver / c tempo, viajo => a Se eu / b tivesse / c tempo, viajava
@@ -323,9 +323,9 @@ pre: ¿Cuál es el nombre que sale de *feliz*? | *felicidade* => *-dade* hace no
 ! Escribir *o viagem* o *a leite*: es *a viagem* y *o leite*.
 > Léxico del texto: sinónimos, contrarios y palabras de la misma familia.
 parejas: Expresiones portuguesas | ter saudades = echar de menos ; meter água = equivocarse ; ficar de boca aberta = quedarse asombrado ; um bicho de sete cabeças = un problema enorme
-escribe: Passa para português: *noche, leche, hacer, llave, corazón*, e escreve uma frase com uma expressão. | *Noite, leite, fazer, chave, coração* ; Reglas: *-ch-* de *-ct-* da *-it-*; *ll-* inicial, *ch-*; *h-* de *hacer*, *f-* ; Contrarios con *in-* o *des-* ; Una expresión hecha bien usada
+escribe: Passa para português: *noche, leche, hacer, llave, corazón*, e escreve uma frase com uma expressão. | *Noite, leite, fazer, chave, coração* ; Reglas: *-ch-* de *-ct-* da *-it-*; *ll-* inicial, *ch-*; *h-* de *hacer*, *f-* ; Una expresión hecha bien usada
 * ¿Qué palabra es de la familia de *crescer*? | crescimento => El nombre de la acción. | crença => Viene de *crer*. | criança => Es un niño.
-* ¿Cómo sería en portugués la palabra «lluvia»? | chuva => *Ll-* da *ch-*. | lhuva => *Lh* no abre la palabra. | luvia => La *ll-* sí cambia.
+* ¿Cómo sería en portugués la palabra «lluvia»? | chuva => *Ll-* da *ch-*. | lhuva => La *ll-* del principio no da *lh-*. | luvia => La *ll-* sí cambia.
 * ¿Cómo sería *canción* en portugués? | canção => *-ción* es *-ção*. | cancião => Le sobra la *i*. | cançon => No acaba así.
 * ¿Qué significa *desligar o telemóvel*? | apagarlo => *Des-* deshace *ligar*. | encenderlo => Eso es *ligar*. | llamar con él => Eso es *telefonar*.
 ? ¿Qué género tienen los nombres portugueses en *-agem*? :: Femenino: *a viagem, a mensagem*.

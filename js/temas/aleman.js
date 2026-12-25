@@ -4,7 +4,7 @@ idea: Mira el verbo, mira el final y solo entonces traduce.
 ## Busca el verbo, y mira el final
 % oracion Er ruft seine Mutter jeden Abend an | v 2 | l 2 > 7 rojo el prefijo se ha ido al final | b 1 azul él | b 3-4 verde a su madre | b 5-6 naranja cada noche
 - El **verbo conjugado** está en segundo lugar. ^1
-- Pero *rufen* solo es *gritar*. Mira la última palabra: *an*. ^2
+- Pero *rufen* solo es *llamar a voces*. Mira la última palabra: *an*. ^2
 - ***Anrufen***: llamar por teléfono. ^2
 - Llama a su madre cada noche. ^5
 ## Un prefijo cambia el verbo
@@ -78,7 +78,7 @@ idea: El artículo cambia de cola según el trabajo que hace el nombre.
 % tabla Caso ; Masc. ; Fem. ; Neutr. ; Plural / Nominativ ; der ; die ; das ; die / Akkusativ ; den ; die ; das ; die / Dativ ; dem ; der ; dem ; den / Genitiv ; des ; der ; des ; der | fila 1 | fila 2 solo cambia el masculino | fila 3 m, r, m, n | fila 4
 - En acusativo **solo se mueve el masculino**. ^2
 - El dativo suena a *m, r, m, n*. ^3
-- En dativo plural, el nombre también lleva **-n**: *den Kinder**n***. ^3
+- En dativo plural, el nombre también lleva **-n**, menos los plurales en *-s*: *den Kinder**n***. ^3
 pre: *Den Mann beißt der Hund.* ¿Quién muerde? | El perro => *Der* marca el sujeto, aunque vaya al final. | El hombre => *Den* marca a quien lo recibe. | Los dos => Solo hay un sujeto: el que lleva *der*.
 ## Doy el balón al niño
 % oracion Ich gebe dem Kind den Ball | v 2 | b 1 azul Nominativ | b 3-4 lila Dativ: a quién | b 5-6 verde Akkusativ: qué
@@ -119,11 +119,11 @@ pre: *Er springt ins Wasser.* ¿Por qué *ins* y no *im*? | Porque se mueve haci
 ## El adjetivo también se viste
 % tabla Género ; Nominativ ; Dativ / Masc. ; ein guter Freund ; mit einem guten Freund / Fem. ; eine gute Idee ; mit einer guten Idee / Neutr. ; ein gutes Buch ; mit einem guten Buch | fila 1 | fila 2 | fila 3 | col 3
 - *Ein* no dice si es masculino o neutro. Lo dice el adjetivo: *gut**er***, *gut**es***. ^3
-- En dativo, siempre **-en**. ^4
+- Detrás de *ein*, en dativo, siempre **-en**. ^4
 ! Poner siempre dativo con *in*: si hay movimiento hacia un sitio, acusativo.
 > Completar terminaciones de artículos y adjetivos.
 clasifica: ¿Qué caso piden? | Akkusativ: für, ohne, durch, gegen ; Dativ: mit, bei, nach, zu ; Depende: in, auf, an, unter
-escribe: Escribe «Voy al cine» y «Estoy en el cine» y explica la diferencia. | *Ich gehe ins Kino*: movimiento, acusativo ; *Ich bin im Kino*: posición, dativo ; *Mit, nach, von, zu, bei, aus, seit* piden siempre dativo ; *Für, ohne, durch, gegen, um*, siempre acusativo
+escribe: Escribe «Voy al cine» y «Estoy en el cine» y explica la diferencia. | *Ich gehe ins Kino*: movimiento, acusativo ; *Ich bin im Kino*: posición, dativo ; *Ins* es *in das* e *im* es *in dem*: la misma preposición con dos casos
 * *Das Buch liegt auf ___ Tisch.* (der Tisch) | dem => Está quieto: dativo. | den => Haría falta movimiento. | der => Es nominativo.
 ver: dib 100 56 | poli tierra 30,34 74,34 74,37 30,37 & linea 34 37 34 50 tierra & linea 70 37 70 50 tierra & caja a 52 31 16 5 azul das Buch | t 52 14 liegt: está ^0
 * *ein klein___ Hund* (der Hund). ¿Qué terminación falta? | -er => *Ein* no marca el masculino; lo marca el adjetivo. | -es => Sería neutro: *ein kleines Haus*. | -en => Sería acusativo o dativo.
@@ -144,7 +144,7 @@ idea: La terminación dice el género. Y para comparar basta con una *-er*.
 ## Más rápido, más grande, mejor
 % dib 100 56 | linea 6 46 94 46 tinta & fig a 18 38 16 azul persona & T 18 52 groß :: Normal | fig b 48 34 24 verde persona & T 48 52 größer :: Más: se añade -er. Nunca «mehr groß» | fig c 80 29 34 rojo persona & T 80 52 am größten :: El más: am … -sten | ! linea 6 46 94 46 tinta & bola d 18 40 6 azul 6 & bola e 48 37 9 verde 8 & bola f 80 33 13 rojo 10 & T 18 52 gut & T 48 52 besser & T 80 52 am besten :: Este va por libre: bueno, mejor, el mejor
 - Se añade ***-er***, nunca *mehr schnell*. ^1
-- Los cortos ponen **diéresis**: *älter, jünger, größer*. ^1
+- Muchos cortos ponen **diéresis**: *älter, jünger, größer*. ^1
 - *Gut* y *viel* van por libre: *besser*, *mehr*. ^3
 pre: «Mi casa es más vieja que la tuya». ¿Cómo empieza? | *Mein Haus ist älter* => *Alt* pone diéresis y *-er*. | *Mein Haus ist mehr alt* => *Mehr* no sirve para comparar adjetivos. | *Mein Haus ist alter* => Falta la diéresis.
 ## Als o wie
@@ -284,7 +284,7 @@ idea: Seis verbos que mandan otro al final y uno que nunca deja su silla.
 - ***Müssen***: no hay otra. ***Sollen***: me lo ha dicho alguien. ^4
 - ***Wollen***: quiero. *Ich **möchte***: querría, más amable. ^6
 ## Zu o sin zu
-% compara filas: Detrás ; Ejemplo | [square] Modales, gehen, lassen: infinitivo solo ; Ich will schlafen | [plus] Los demás: zu e infinitivo ; Ich versuche zu schlafen
+% compara filas: Detrás ; Ejemplo | [square] Modales, gehen, lassen, hören: infinitivo solo ; Ich will schlafen | [plus] Casi todos los demás: zu e infinitivo ; Ich versuche zu schlafen
 - Con modal, **sin** *zu*. ^1
 - Con *versuchen, hoffen, vergessen, anfangen*, **con** *zu*. ^2
 - También con *es ist wichtig, …zu*.
@@ -296,7 +296,7 @@ pre: *Ich kann heute nicht ___.* ¿Qué falta? | *kommen* => Con un modal, sin *
 - Si empieza el tiempo, el sujeto pasa detrás. ^1
 ! Traducir *du musst nicht* por «no debes»: significa que no hace falta.
 clasifica: ¿Con zu o sin zu? | Sin zu: müssen, können, wollen, dürfen ; Con zu: versuchen, hoffen, vergessen, anfangen
-escribe: Escribe tres frases: una con modal, una con *zu* y una que empiece por *Heute*. | *Ich muss heute arbeiten*: sin *zu*, infinitivo al final ; *Ich versuche, früh zu schlafen* ; *Heute gehe ich nicht aus*: verbo en segundo lugar ; *Dürfen* es permiso y *müssen*, obligación
+escribe: Escribe tres frases: una con modal, una con *zu* y una que empiece por *Heute*. | *Ich muss heute arbeiten*: sin *zu*, infinitivo al final ; *Ich versuche, früh zu schlafen* ; *Heute gehe ich nicht aus*: verbo en segundo lugar
 * *Morgen ___ nach Hamburg.* ¿Qué va en el hueco? | fahre ich => El verbo, en segundo lugar. | ich fahre => Quedaría tercero. | ich fahren => Además, falta conjugarlo.
 ver: cambia a Ich / b fahre / c morgen / d nach Hamburg => c Morgen / b ¿? / d nach Hamburg ^0
 * *Hier darfst du nicht parken.* ¿Qué te dicen? | que está prohibido => *Dürfen* es permiso. | que no hace falta => Sería *musst nicht*. | que no sabes => Sería *kannst nicht*.
@@ -435,7 +435,7 @@ pre: *Wer ist das?* ¿Qué te preguntan? | Quién es => *Wer* no es *where*. | D
 ! Traducir *also* por «también»: es «así que». «También» es *auch*.
 > Léxico: sinónimos, contrarios y palabras de la misma familia sacadas del texto.
 parejas: Expresiones alemanas | Daumen drücken = desear suerte ; Schwein haben = tener suerte ; die Nase voll haben = estar harto ; nur Bahnhof verstehen = no entender nada
-escribe: Forma la familia de *fahren* y el contrario de *glücklich*, *möglich* y *sicher*, y escribe una frase. | *Fahrer, Fahrt, Abfahrt, Fahrrad* ; *Unglücklich, unmöglich, unsicher* ; Falsos amigos: *bekommen* es recibir ; Una frase hecha, como *Ich drücke dir die Daumen*
+escribe: Forma la familia de *fahren* y el contrario de *glücklich*, *möglich* y *sicher*, y escribe una frase. | *Fahrer, Fahrt, Abfahrt, Fahrrad* ; *Unglücklich, unmöglich, unsicher* ; Una frase hecha, como *Ich drücke dir die Daumen*
 * ¿Qué nombre sale de *wohnen*? | die Wohnung => Con *-ung*, y siempre femenino. | der Wohner => No es la palabra habitual. | das Wohnbar => *-bar* forma adjetivos.
 * *Das Wasser ist trinkbar.* ¿Qué quiere decir? | que se puede beber => *-bar*, que se puede hacer. | que alguien lo bebe => Eso es *trinkt*. | que no hay agua => Eso sería *wasserlos*.
 * *Also, wir gehen.* ¿Qué significa *also*? | así que => «También» es *auch*. | también => Es la trampa del inglés. | además => Eso es *außerdem*.
@@ -515,7 +515,7 @@ escribe: *Handys in der Schule: ja oder nein?* Escribe un texto de unas 100 pala
 * Escribes a tu amigo Jonas. ¿Cómo empiezas? | Lieber Jonas, => Masculino y de confianza. | Liebe Jonas, => Es para una mujer. | Sehr geehrter Jonas, => Es formal y va con apellido.
 ? ¿Cómo se da una opinión al empezar una frase en alemán? :: *Meiner Meinung nach* y el verbo detrás: *Meiner Meinung nach ist das wichtig*.
 ? ¿Cómo empieza una carta formal en alemán si no sabes a quién escribes? :: *Sehr geehrte Damen und Herren,*
-? ¿Cómo se despide una carta formal en alemán? :: *Mit freundlichen Grüßen.*
+? ¿Cómo se despide una carta formal en alemán? :: *Mit freundlichen Grüßen*, sin punto ni coma detrás.
 ? ¿Cómo se escribe «usted» en alemán? :: *Sie*, siempre con mayúscula.
 
 # korrigieren | Schreiben und korrigieren | Wortschatz und Schreiben

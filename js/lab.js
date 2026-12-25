@@ -13,10 +13,11 @@
      cada: (dt, s) => {…},                                              si hay tiempo: solo corre a la vista y sin «reducir movimiento»
      dice: s => 'texto', pie: 'nota',
      retos: [ { q: 'Consigue que…', ok: s => …, si: 'Qué ha pasado y por qué', p: 'Pista', pon: s => {…} } ] })
+   Antes de los retos, la primera vez, va la apuesta (js/lab-apuestas.js). Con data-reto="1" sale solo ese reto, para la ronda; con data-sg="#/…", adónde se va al acabar los tres.
    Todo lo que se arrastra tiene además su mando, para usarlo con el teclado. */
 (function () {
   'use strict';
-  const C = { az: '#2f6bff', ro: '#ff5436', am: '#ffc629', ve: '#12a66a', rs: '#ff8fc0', na: '#ff8a1f', li: '#a78bfa', ce: '#4cc3f0', lm: '#a3d13a', te: '#d98a5b', no: '#1b1b1f', ti: 'var(--ink)', t2: 'var(--ink-2)', ln: 'var(--line-2)', l1: 'var(--line)', ca: 'var(--card)', su: 'var(--suave)', k: 'var(--k)', kt: 'var(--kt)', t: 'var(--t)' };
+  const C = { az: '#2e6aff', ro: '#ff5436', am: '#ffc629', ve: '#12a66a', rs: '#ff8fc0', na: '#ff8a1f', li: '#a78bfa', ce: '#4cc3f0', lm: '#a3d13a', te: '#d98a5b', no: '#1b1b1f', ti: 'var(--ink)', t2: 'var(--ink-2)', ln: 'var(--line-2)', l1: 'var(--line)', ca: 'var(--card)', su: 'var(--suave)', k: 'var(--k)', kt: 'var(--kt)', t: 'var(--t)' };
   // letra blanca u oscura sobre un color: la que más contraste da
   const sobre = h => { const m = /^#(..)(..)(..)$/.exec(h.trim()); if (!m) return '#1b1b1f'; const [r, g, b] = m.slice(1).map(x => { x = parseInt(x, 16) / 255; return x <= .04045 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4; }); return .2126 * r + .7152 * g + .0722 * b < .19 ? '#ffffff' : '#1b1b1f'; };
   const lim = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x)), mez = (a, b, q) => a + (b - a) * q, es = (v, d = 1) => String(+(+v).toFixed(d)).replace('.', ',').replace('-', '−'), f1 = x => (+x).toFixed(1);
@@ -53,11 +54,14 @@
       : m.i ? `<label data-m class="llave"><input type="checkbox" data-i="${m.i}"><i></i><span>${m.t}</span></label>` : `<div data-m><button type="button" class="btn peq hueco" data-b>${m.b}</button></div>`;
 
   function banco(el, o) {
-    const s = { ...o.s }, v = { ...s }, nom = el.dataset.w, q = x => el.querySelector(x), qa = x => [...el.querySelectorAll(x)], seco = new Set(o.seco || []), M = o.m || [], G = window.N && N.prog ? (N.prog.lab = N.prog.lab || {}) : {};
-    let W = 0, H = 0, raf = 0, ult = 0, i = 0, hecho = false, espera = 0, vista = true, agarra = null;
-    el.classList.add('widget', 'lab'); el.style.setProperty('--kt', sobre(getComputedStyle(el).getPropertyValue('--k'))); el.innerHTML = `<div class="lab-c"><h3>${o.t}</h3><ol aria-hidden="true">${o.retos.map(() => '<li></li>').join('')}</ol><div class="lab-q" role="status"><p></p></div><div class="lab-b"><button type="button" class="btn peq" data-sg hidden></button><button type="button" class="enlace" data-pi hidden>Pista</button></div></div>
+    const s = { ...o.s }, v = { ...s }, nom = el.dataset.w, q = x => el.querySelector(x), qa = x => [...el.querySelectorAll(x)], seco = new Set(o.seco || []), M = o.m || [], PR = window.N && N.prog ? N.prog : {}, G = PR.lab = PR.lab || {}, MARCA = PR.labm = PR.labm || {}, VISTA = PR.laba = PR.laba || {}, uno = el.dataset.reto === undefined ? -1 : +el.dataset.reto, A = uno < 0 && !VISTA[nom] && !G[nom] ? (window.APUESTAS || {})[nom] : null;
+    let W = 0, H = 0, raf = 0, ult = 0, i = 0, hecho = false, espera = 0, vista = true, agarra = null, lento = false, mov = 0, ayuda = false, sueno = 0, pre = !!A;
+    el.classList.add('widget', 'lab'); el.style.setProperty('--kt', sobre(getComputedStyle(el).getPropertyValue('--k'))); const PZ = window.PIEZAS, quien = el.dataset.pz || ((window.LABS || {})[nom] || [])[2] || 'mat';
+    el.innerHTML = `<div class="lab-c">${PZ ? `<div class="lab-p" aria-hidden="true">${PZ.pieza(quien)}</div>` : ''}<h3>${o.t}</h3><ol aria-hidden="true">${o.retos.map(() => '<li></li>').join('')}</ol><div class="lab-q" role="status"><p></p><small></small></div><div class="lab-b"><button type="button" class="btn peq" data-sg hidden></button><button type="button" class="enlace" data-pi hidden>Pista</button></div><div class="lab-ap" role="group" aria-label="Tu apuesta" hidden></div></div>
       <div class="wb"><div class="lab-d">${o.html ? '' : '<svg role="img"></svg>'}</div><div class="ctrl">${M.map(mando).join('').replace(/(?:<div data-m><button[^>]*data-b>[^<]*<\/button><\/div>){2,}/g, x => `<div class="bts">${x}</div>`)}${o.dice ? '<div class="readout" data-out></div>' : ''}${o.pie ? `<p class="small muted">${o.pie}</p>` : ''}</div></div>`;
-    const d = q('.lab-d'), svg = q('svg'), sal = q('[data-out]'), P = qa('.lab-c li'); if (svg) svg.setAttribute('aria-label', o.t);
+    const d = q('.lab-d'), svg = q('svg:not(.pz)'), sal = q('[data-out]'), P = qa('.lab-c li'), pz = q('.lab-p .pz'); if (svg) svg.setAttribute('aria-label', o.t);
+    // el personaje: mira lo que mueves, piensa si se atasca contigo, salta cuando sale y se duerme si lo dejas solo
+    const gesto = (g, b) => { if (pz) PZ.gesto(pz, g, b); }, cara = b => { if (pz) PZ.cara(pz, b); }, despierta = () => { if (!pz) return; if (pz.classList.contains('c-duerme')) cara('contenta'); clearTimeout(sueno); sueno = setTimeout(() => { if (el.isConnected && !hecho) { PZ.pose(pz, '', 0); cara('dormida'); } }, 45000); };
 
     const refleja = () => {
       qa('[data-m]').forEach((x, j) => { if (M[j].si) x.hidden = !M[j].si(s); });
@@ -71,7 +75,7 @@
     const paso = t => {
       raf = 0; if (!el.isConnected) return; const dt = Math.min(.05, (t - ult) / 1000 || .016), Q = QUIETO(); ult = t; let sigue = false;
       if (o.cada && vista && !Q && o.cada(dt, s, v) !== false) sigue = true;
-      for (const k in s) { if (typeof s[k] !== 'number' || seco.has(k) || Q) { v[k] = s[k]; continue; } const e = s[k] - v[k]; if (Math.abs(e) > Math.max(1e-3, Math.abs(s[k]) * 1e-3)) { v[k] += e * (1 - Math.exp(-dt * 16)); sigue = true; } else v[k] = s[k]; }
+      for (const k in s) { if (typeof s[k] !== 'number' || seco.has(k) || Q) { v[k] = s[k]; continue; } const e = s[k] - v[k]; if (Math.abs(e) > Math.max(1e-3, Math.abs(s[k]) * 1e-3)) { v[k] += e * (1 - Math.exp(-dt * (lento ? 7 : 16))); sigue = true; } else v[k] = s[k]; }
       dibuja(); if (sigue) pide();
     };
     const pide = () => { if (!raf) { raf = requestAnimationFrame(paso); } };
@@ -81,25 +85,46 @@
       if (svg) { svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.style.height = H + 'px'; } pide(); };
 
     /* los retos: se dan por buenos cuando el estado se queda quieto medio segundo */
-    const fijo = t => t.replace(/ (?=%|metros?\b|\d+(?:[\s,.:]|$))/g, '\u00a0'), reto = () => { const r = o.retos[i]; hecho = false; if (r.pon) { r.pon(s); refleja(); pide(); } else if (r.ok(s)) { Object.assign(s, o.s); refleja(); pide(); } q('.lab-q').classList.remove('si', 'pi'); q('.lab-q p').innerHTML = fijo(r.q); q('[data-sg]').hidden = true; q('[data-pi]').hidden = !r.p; P.forEach((x, j) => { x.className = j < i ? 'ya' : j === i ? 'va' : ''; }); };
-    const mira = () => {
-      const r = o.retos[i]; if (hecho || agarra || !r.ok(s)) return; hecho = true; const u = i === o.retos.length - 1, z = q('.lab-q'); P[i].className = 'ya'; z.classList.remove('pi'); z.classList.add('si'); z.firstElementChild.innerHTML = fijo(typeof r.si === 'function' ? r.si(s) : r.si); q('[data-pi]').hidden = true;
-      const b = q('[data-sg]'); b.hidden = false; b.textContent = u ? 'Empezar otra vez' : 'Siguiente reto'; b.classList.toggle('hueco', u); G[nom] = Math.max(G[nom] || 0, i + 1); if (window.N && N.guardaProg) N.guardaProg(); el.dispatchEvent(new CustomEvent('reto', { bubbles: true, detail: { nom, n: i + 1, de: o.retos.length } }));
+    const fijo = t => t.replace(/ (?=%|metros?\b|\d+(?:[\s,.:]|$))/g, '\u00a0'), z = q('.lab-q'), dilo = (t, c = '', nota = '') => { z.className = 'lab-q ' + c; z.firstElementChild.innerHTML = fijo(t); z.lastElementChild.textContent = nota; }, B = q('[data-sg]'), pone = (k, c) => { Object.assign(s, typeof k === 'function' ? {} : k); if (typeof k === 'function') k(s, o); else if (o.al) for (const x in k) o.al(s, x); };
+    const reto = () => {
+      const r = o.retos[i]; hecho = false; mov = 0; ayuda = false; if (r.pon) { r.pon(s); refleja(); pide(); } else if (r.ok(s)) { Object.assign(s, o.s); refleja(); pide(); } const m = (MARCA[nom] || [])[i];
+      dilo(r.q, '', m ? `Tu mejor marca: ${m} ${m === 1 ? 'movimiento' : 'movimientos'}` : ''); B.hidden = true; q('[data-pi]').hidden = !r.p; q('[data-pi]').textContent = 'Pista'; P.forEach((x, j) => { x.className = j < i ? 'ya' : j === i ? 'va' : ''; }); if (pz) { PZ.pose(pz, '', 0); cara('contenta'); } despierta();
     };
-    const cambia = () => { refleja(); pide(); clearTimeout(espera); espera = setTimeout(mira, 480); };
-    q('[data-sg]').onclick = () => { i = (i + 1) % o.retos.length; if (!i) { Object.assign(s, o.s); refleja(); pide(); } reto(); q('.lab-q').scrollIntoView({ block: 'nearest', behavior: QUIETO() ? 'auto' : 'smooth' }); };
-    q('[data-pi]').onclick = () => { const z = q('.lab-q'), on = z.classList.toggle('pi'); z.firstElementChild.innerHTML = fijo(on ? o.retos[i].p : o.retos[i].q); q('[data-pi]').textContent = on ? 'Ver el reto' : 'Pista'; };
+    const mira = () => {
+      const r = o.retos[i]; if (pre || hecho || agarra) return; if (!r.ok(s)) { if (mov === 9) gesto('piensa', 'piensa'); return; }
+      hecho = true; const u = i === o.retos.length - 1, L = MARCA[nom] = MARCA[nom] || [], antes = L[i], n = Math.max(1, mov); if (!antes || n < antes) L[i] = n; P[i].className = 'ya';
+      dilo(typeof r.si === 'function' ? r.si(s) : r.si, 'si', `${n === 1 ? 'En un movimiento' : `En ${n} movimientos`}${antes && n < antes ? ', tu mejor marca' : antes && n > antes ? `. Tu mejor marca es ${antes}` : ''}`); q('[data-pi]').hidden = true;
+      B.hidden = false; B.textContent = uno >= 0 ? 'Siguiente' : u ? el.dataset.sg ? 'Otro laboratorio' : 'Empezar otra vez' : 'Siguiente reto'; B.classList.toggle('hueco', u && uno < 0 && !el.dataset.sg);
+      gesto('fiesta', 'abierta'); if (u && uno < 0) lluvia(); G[nom] = Math.max(G[nom] || 0, uno >= 0 ? Math.min(G[nom] || 0, 3) : i + 1); if (window.N && N.guardaProg) N.guardaProg(); el.dispatchEvent(new CustomEvent('reto', { bubbles: true, detail: { nom, n: i + 1, de: o.retos.length, mov: n, ayuda } }));
+    };
+    // al completar los tres, saltan unas cuantas piezas desde el personaje
+    const lluvia = () => { if (!pz || QUIETO()) return; const c = q('.lab-p'), K = [C.az, C.ro, C.am, C.ve, C.rs, C.li]; for (let j = 0; j < 14; j++) { const x = document.createElement('i'), a = -Math.PI * (.12 + .76 * j / 13), f = 90 + 70 * ((j * 7) % 5) / 4; x.style.background = K[j % 6]; x.style.borderRadius = ['50%', '4px', '50% 50% 0 0'][j % 3]; c.append(x); x.animate([{ transform: 'translate(0,0) rotate(0)', opacity: 1 }, { transform: `translate(${f1(Math.cos(a) * f)}px,${f1(Math.sin(a) * f)}px) rotate(${j * 40}deg)`, opacity: 1, offset: .45, easing: 'ease-in' }, { transform: `translate(${f1(Math.cos(a) * f * 1.25)}px,${f1(Math.sin(a) * f + 170)}px) rotate(${j * 90}deg)`, opacity: 0 }], { duration: 1300 + j * 30, easing: 'cubic-bezier(.2,.7,.4,1)' }).onfinish = () => x.remove(); } };
 
-    const c = q('.ctrl'); c.addEventListener('input', e => { const x = e.target; if (x.dataset.r) { s[x.dataset.r] = +x.value; if (o.al) o.al(s, x.dataset.r); cambia(); } else if (x.dataset.i) { s[x.dataset.i] = x.checked; if (o.al) o.al(s, x.dataset.i); cambia(); } });
-    c.addEventListener('click', e => { const x = e.target.closest('button'); if (!x) return; if (x.dataset.o) { const n = typeof o.s[x.dataset.o] === 'number'; s[x.dataset.o] = n ? +x.value : x.value; if (o.al) o.al(s, x.dataset.o); cambia(); } else if ('b' in x.dataset) { M[qa('[data-m]').indexOf(x.closest('[data-m]'))].f(s, v, el); cambia(); } });
+    /* la apuesta: dices qué va a pasar y el laboratorio mueve sus mandos solo */
+    const ap = q('.lab-ap'), MR = M.filter(m => m.r), empieza = () => { pre = false; lento = false; el.classList.remove('lab-pre'); q('.wb').inert = false; ap.hidden = true; VISTA[nom] = 1; if (window.N && N.guardaProg) N.guardaProg(); Object.assign(s, JSON.parse(JSON.stringify(o.s))); refleja(); reto(); pide(); };
+    const actua = fin => {
+      Object.assign(s, JSON.parse(JSON.stringify(o.s))); if (A[5]) pone(A[5]); Object.assign(v, s); refleja(); pide(); const de = { ...s }; pone(A[3]); const a = { ...s }, X = MR.filter(m => a[m.r] !== de[m.r]), t0 = performance.now(), T = 1700; if (!X.length || QUIETO()) { refleja(); pide(); setTimeout(fin, QUIETO() ? 0 : 900); return; }
+      lento = true; const va = t => { if (!el.isConnected || !pre) return; const u = lim((t - t0 - 250) / T), e = u < .5 ? 2 * u * u : 1 - (2 - 2 * u) ** 2 / 2; for (const m of X) { const p = m.p || 1, y = de[m.r] + (a[m.r] - de[m.r]) * e; s[m.r] = u === 1 ? a[m.r] : lim(+(m.min + Math.round((y - m.min) / p) * p).toFixed(4), m.min, m.max); } refleja(); pide(); if (u < 1) requestAnimationFrame(va); else setTimeout(fin, 350); }; requestAnimationFrame(va);
+    };
+    const apuesta = () => {
+      el.classList.add('lab-pre'); q('.wb').inert = true; dilo(A[0]); ap.hidden = false; q('[data-pi]').hidden = true; B.hidden = true; ap.innerHTML = A[1].map((t, j) => `<button type="button" class="btn hueco peq" data-ap="${j}">${t}</button>`).join(''); if (A[5]) { pone(A[5]); Object.assign(v, s); refleja(); pide(); }
+      ap.onclick = e => { const b = e.target.closest('[data-ap]'); if (!b || ap.classList.contains('ya')) return; const j = +b.dataset.ap, bien = j === A[2]; ap.classList.add('ya'); b.classList.add('mia'); b.setAttribute('aria-pressed', 'true'); cara('sorpresa'); z.className = 'lab-q mira'; z.lastElementChild.textContent = 'Míralo';
+        actua(() => { if (!el.isConnected) return; lento = false; ap.children[A[2]].classList.add('ok'); gesto(bien ? 'salta' : 'asiente', bien ? 'abierta' : 'contenta'); dilo(A[4], bien ? 'si' : 'si casi', bien ? 'Has acertado' : 'Esta no era'); B.hidden = false; B.textContent = 'A los retos'; B.classList.remove('hueco'); el.dispatchEvent(new CustomEvent('apuesta', { bubbles: true, detail: { nom, bien } })); }); };
+    };
+    const cambia = () => { refleja(); pide(); despierta(); clearTimeout(espera); espera = setTimeout(mira, 480); }, cuenta = () => { if (!hecho && !pre) mov++; };
+    B.onclick = () => { if (pre) { empieza(); return; } if (uno >= 0) { el.dispatchEvent(new CustomEvent('sigue', { bubbles: true })); return; } if (i === o.retos.length - 1 && el.dataset.sg) { location.hash = el.dataset.sg; return; } i = (i + 1) % o.retos.length; if (!i) { Object.assign(s, o.s); refleja(); pide(); } reto(); z.scrollIntoView({ block: 'nearest', behavior: QUIETO() ? 'auto' : 'smooth' }); };
+    q('[data-pi]').onclick = () => { const on = z.classList.toggle('pi'); ayuda = true; gesto(on ? 'ensena' : '', 'contenta'); z.firstElementChild.innerHTML = fijo(on ? o.retos[i].p : o.retos[i].q); q('[data-pi]').textContent = on ? 'Ver el reto' : 'Pista'; };
+
+    const c = q('.ctrl'); c.addEventListener('input', e => { const x = e.target; if (x.dataset.r) { s[x.dataset.r] = +x.value; if (o.al) o.al(s, x.dataset.r); cambia(); } else if (x.dataset.i) { s[x.dataset.i] = x.checked; if (o.al) o.al(s, x.dataset.i); cambia(); } }); c.addEventListener('change', cuenta);
+    c.addEventListener('click', e => { const x = e.target.closest('button'); if (!x) return; cuenta(); if (x.dataset.o) { const n = typeof o.s[x.dataset.o] === 'number'; s[x.dataset.o] = n ? +x.value : x.value; if (o.al) o.al(s, x.dataset.o); cambia(); } else if ('b' in x.dataset) { M[qa('[data-m]').indexOf(x.closest('[data-m]'))].f(s, v, el); cambia(); } });
     if (svg) {
       const mueve = e => { const r = svg.getBoundingClientRect(); o.arr[agarra](s, (e.clientX - r.left) * W / r.width, (e.clientY - r.top) * H / r.height, W, H); cambia(); };
-      svg.addEventListener('pointerdown', e => { const a = e.target.closest('[data-a]'); if (!a || !o.arr) return; agarra = a.dataset.a; svg.setPointerCapture(e.pointerId); e.preventDefault(); el.classList.add('coge'); mueve(e); });
-      svg.addEventListener('pointermove', e => { if (agarra) mueve(e); }); const suelta = () => { if (!agarra) return; agarra = null; el.classList.remove('coge'); if (o.suelta) o.suelta(s); cambia(); }; svg.addEventListener('pointerup', suelta); svg.addEventListener('pointercancel', suelta);
-      const pulsa = e => { const t = e.target.closest('[data-t]'); if (t && o.toca) { o.toca(s, t.dataset.t); cambia(); return true; } }; svg.addEventListener('click', pulsa); svg.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && pulsa(e)) e.preventDefault(); });
+      svg.addEventListener('pointerdown', e => { const a = e.target.closest('[data-a]'); if (!a || !o.arr) return; agarra = a.dataset.a; svg.setPointerCapture(e.pointerId); e.preventDefault(); el.classList.add('coge'); if (!hecho) cara('sorpresa'); mueve(e); });
+      svg.addEventListener('pointermove', e => { if (agarra) mueve(e); }); const suelta = () => { if (!agarra) return; agarra = null; cuenta(); if (!hecho) cara('contenta'); el.classList.remove('coge'); if (o.suelta) o.suelta(s); cambia(); }; svg.addEventListener('pointerup', suelta); svg.addEventListener('pointercancel', suelta);
+      const pulsa = e => { const t = e.target.closest('[data-t]'); if (t && o.toca) { cuenta(); o.toca(s, t.dataset.t); cambia(); return true; } }; svg.addEventListener('click', pulsa); svg.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && pulsa(e)) e.preventDefault(); });
     }
-    new ResizeObserver(mide).observe(d); new IntersectionObserver(E => { vista = E[0].isIntersecting; if (vista) pide(); }).observe(el);
-    refleja(); mide(); reto(); return { s, cambia, el };
+    new ResizeObserver(() => requestAnimationFrame(mide)).observe(d); new IntersectionObserver(E => { vista = E[0].isIntersecting; if (vista) pide(); }).observe(el);
+    refleja(); mide(); if (A) apuesta(); else { i = uno >= 0 ? uno : (G[nom] || 0) < o.retos.length ? G[nom] || 0 : 0; reto(); } return { s, cambia: () => { cuenta(); cambia(); }, el };
   }
   window.LAB = Object.assign(window.LAB || {}, { banco });
   window.LABU = { C, lim, mez, es, f1, esc, QUIETO, ancho, tx, li, via, poli, ci, re, fl, cha, asa, tac, banco, ejes, trazo };

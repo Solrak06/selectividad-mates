@@ -100,7 +100,7 @@ Se resta <b>extremo menos origen</b>. Además $\overrightarrow{BA}=-\overrightar
 <li>Restar origen menos extremo al calcular $\overrightarrow{AB}$.</li>
 <li>Usar los <b>puntos</b> en el determinante en lugar de los <b>vectores</b> $\overrightarrow{AB},\overrightarrow{AC},\overrightarrow{AD}$: el determinante de las coordenadas de los cuatro puntos no tiene sentido (ni siquiera es cuadrado).</li>
 <li>Olvidar el $\pm$ cuando piden un vector de módulo dado: hay dos sentidos.</li>
-<li>Concluir «independientes» con dos vectores en el espacio solo porque no son proporcionales... ¡y luego decir que son base! Una base del espacio necesita <b>tres</b>.</li>
+<li>Ver que dos vectores del espacio son independientes, porque no son proporcionales, y decir que forman una base. Una base del espacio necesita <b>tres</b>.</li>
 </ul></div>
 <div class="box tip"><b>En la PAU de Madrid</b>Este tema rara vez es un ejercicio entero, pero aparece en casi todos: el punto medio en el plano mediador, el simétrico como $2M-P$, la coplanariedad con un determinante con parámetro… Escribe siempre el vector que usas y justifica con la palabra clave («como el determinante es distinto de cero, los vectores son linealmente independientes»).</div>
 
@@ -473,7 +473,7 @@ TOPIC({
 <p>Mueve las rectas y observa cuándo se cortan, son paralelas o se cruzan (y la distancia entre ellas):</p>
 <div data-w="space3d" data-o='{"mode":"lines"}'></div>
 
-<div class="box ex"><b>Rectas paralelas</b>$r:\ \dfrac{x-1}{2}=\dfrac{y}{-1}=\dfrac{z+2}{4}$ y $s:\ x=3+4t,\ y=1-2t,\ z=8t$. Directores $(2,-1,4)$ y $(4,-2,8)=2(2,-1,4)$: paralelos. $\overrightarrow{PQ}=(3,0,0)-(1,0,-2)=(2,0,2)$, no proporcional a $(2,-1,4)$ ⇒ $Q\notin r$ ⇒ <b>paralelas</b>.</div>
+<div class="box ex"><b>Rectas paralelas</b>$r:\ \dfrac{x-1}{2}=\dfrac{y}{-1}=\dfrac{z+2}{4}$ y $s:\ x=3+4t,\ y=1-2t,\ z=8t$. Directores $(2,-1,4)$ y $(4,-2,8)=2(2,-1,4)$: paralelos. $\overrightarrow{PQ}=(3,1,0)-(1,0,-2)=(2,1,2)$, no proporcional a $(2,-1,4)$ ⇒ $Q\notin r$ ⇒ <b>paralelas</b>.</div>
 
 <div class="worked"><div class="wt">Ejemplo resuelto · tipo PAU (parámetro)</div>
 <p>Dadas $r:\ \begin{cases}x=1+\lambda\\y=\lambda\\z=2-\lambda\end{cases}$ y $s:\ \begin{cases}x=\mu\\y=1+2\mu\\z=a+\mu\end{cases}$, estudia su posición relativa según $a$. Para el valor en que se cortan, halla el punto de corte.</p>
@@ -563,7 +563,7 @@ TOPIC({
 <li>Decir «paralelas» a dos rectas solo porque no se cortan: pueden <b>cruzarse</b>. Hay que mirar los directores.</li>
 <li>Para recta–plano, comparar el director de la recta con el normal buscando <b>proporcionalidad</b>: eso significa que la recta es <b>perpendicular</b> al plano (caso particular de secante), no paralela.</li>
 <li>Con tres planos y $\text{rg}\,M=2,\ \text{rg}\,M^*=3$, no comprobar si hay dos paralelos.</li>
-<li>Olvidar estudiar el caso que anula el determinante «para todo $b$» y el que lo anula «según $b$».</li>
+<li>En el valor de $a$ que anula el determinante, no distinguir según $b$: aquí, $b=3$ por un lado y $b\neq3$ por otro.</li>
 </ul></div>
 <div class="box tip"><b>En la PAU de Madrid</b>Es el tipo de ejercicio más repetido de geometría: «estudia la posición relativa según el parámetro y, en el caso…, halla el punto/la recta/el plano». Puntúa la <b>discusión completa</b> (todos los casos, con su justificación por rangos o vectores) y luego el cálculo final. Termina con una frase clara para cada caso.</div>
 

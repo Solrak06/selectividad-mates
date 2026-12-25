@@ -157,7 +157,7 @@ ej: La PET Lamp de Catalán de Ocón: el cuello de una botella hace de unión en
 ## Una letra tiene cuerpo
 Las partes tienen utilidad práctica: una letra con ojo grande y ascendentes claras se lee mejor pequeña. Los remates guían la línea en textos largos impresos.
 Nombres que se preguntan: asta, remate o serifa, ojo, ascendente, descendente, línea base y altura de la x.
-ej: Compara «ilustración» en dos letras: en algunas, la I mayúscula y la l minúscula son idénticas.
+ej: Compara «Ilustración» en dos letras: en algunas, la I mayúscula y la l minúscula son idénticas.
 ## Cuatro voces para la misma palabra
 Cada familia arrastra asociaciones: la romana, libro y tradición; la palo seco, modernidad; la egipcia, fuerza; la caligráfica, cercanía o ceremonia. Se elige por función y por tono.
 Combinar dos familias distintas funciona; combinar dos parecidas parece un error.

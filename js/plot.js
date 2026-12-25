@@ -61,16 +61,22 @@
       if (a && ((a.t === 'n' || a.t === 'v' || a.v === ')') && (b.t === 'n' || b.t === 'v' || b.t === 'f' || b.v === '('))) out.push({ t: 'o', v: '*' });
       out.push(b);
     }
-    // menos unario: -x^2 no es válido en JS → (-1)*x**2
-    for (let k = 0; k < out.length; k++) {
-      const p = out[k - 1];
-      if (out[k].v === '-' && out[k].t === 'o' && (!p || (p.t === 'o' && p.v !== ')' && p.v !== '^'))) out[k] = { t: 'o', v: '(-1)*' };
-    }
-    const js = out.map(t => t.t === 'f' ? `F.${t.v}` : t.t === 'v' ? (CONST[t.v] !== undefined && !vars.includes(t.v) ? `K.${t.v}` : t.v) : t.v === '^' ? '**' : t.v).join('');
-    // eslint-disable-next-line no-new-func
-    const fn = new Function('F', 'K', ...vars, `"use strict";return (${js});`);
-    fn(FN, CONST, ...vars.map(() => 0.5)); // test sintaxis
-    return (...a) => { try { const r = fn(FN, CONST, ...a); return typeof r === 'number' ? r : NaN; } catch (e) { return NaN; } };
+    // De ahí a una función, sin pasar por el evaluador de JavaScript: suma, producto, signo y potencia, por ese orden. El signo va
+    // después de la potencia (-x^2 es menos x al cuadrado) y la potencia se asocia por la derecha.
+    let q = 0; const es = v => out[q] && out[q].t === 'o' && out[q].v === v, mal = () => { throw new Error('Fórmula incompleta'); };
+    const suma = () => { let a = prod(); while (es('+') || es('-')) { const s_ = out[q++].v, x = a, y = prod(); a = s_ === '+' ? e => x(e) + y(e) : e => x(e) - y(e); } return a; };
+    const prod = () => { let a = signo(); while (es('*') || es('/')) { const s_ = out[q++].v, x = a, y = signo(); a = s_ === '*' ? e => x(e) * y(e) : e => x(e) / y(e); } return a; };
+    const signo = () => { if (es('-')) { q++; const x = signo(); return e => -x(e); } if (es('+')) { q++; return signo(); } return pot(); };
+    const pot = () => { const x = base(); if (!es('^')) return x; q++; const y = signo(); return e => Math.pow(x(e), y(e)); };
+    const base = () => {
+      const t = out[q++]; if (!t) mal();
+      if (t.t === 'n') { const n = +t.v; if (!Number.isFinite(n)) mal(); return () => n; }
+      if (t.t === 'v') { const k = vars.indexOf(t.v); if (k >= 0) return e => e[k]; const c = CONST[t.v]; return () => c; }
+      if (t.t === 'f') { if (!es('(')) mal(); const g = FN[t.v], x = base(); return e => g(x(e)); }
+      if (t.v !== '(') mal(); const x = suma(); if (!es(')')) mal(); q++; return x;
+    };
+    const fn = suma(); if (q < out.length) mal();
+    return (...a) => { const r = fn(a); return typeof r === 'number' ? r : NaN; };
   }
   const D = (f, x, h = 1e-4) => (f(x + h) - f(x - h)) / (2 * h);
   const D2 = (f, x, h = 1e-3) => (f(x + h) - 2 * f(x) + f(x - h)) / (h * h);

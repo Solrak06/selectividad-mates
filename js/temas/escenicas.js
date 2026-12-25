@@ -21,7 +21,7 @@ pre: Dos personas se hablan con cariño, cada una en una punta del escenario. ¿
 - Volumen, ritmo, pausa y tono: con eso trabaja la voz.
 ! Analizar solo el texto: gesto, distancia y voz también dicen cosas.
 > Análisis de una fotografía o vídeo de un espectáculo.
-escribe: Escribe tres formas de decir «Estoy bien» en escena y explica qué signos cambian. | Voz: tono, volumen, ritmo y pausas ; Cuerpo: gesto, postura y mirada ; Distancia entre personajes: íntima o fría ; Un objeto puede significar otra cosa: una silla, un trono
+escribe: Escribe tres formas de decir «Estoy bien» en escena y explica qué signos cambian. | Voz: tono, volumen, ritmo y pausas ; Cuerpo: gesto, postura y mirada ; Distancia entre personajes: íntima o fría
 * Dos personajes hablan del tiempo, pero cada vez están más cerca. ¿Qué cuenta la escena? | la proxémica => La distancia dice lo que callan. | la prosodia => Eso es la melodía de la voz. | la escenografía => El decorado no ha cambiado.
 * Una silla vacía junto a una mesa puesta para dos. ¿Qué cuenta? | que falta alguien => En escena todo es signo. | que el decorado está incompleto => Está puesta a propósito. | que hay muchos invitados => Es lo contrario.
 * ¿Qué cambia al decir «estoy bien» de tres maneras? | la entonación => Las palabras son las mismas. | el texto => No se toca. | la gramática => Es la misma frase.
@@ -55,7 +55,7 @@ pre: Un actor se pone un sombrero y ya es su abuelo. ¿Qué ha hecho el vestuari
 - El espacio decide cómo se actúa.
 ! Decir que la luz solo sirve para ver: también dirige la mirada y da sentido.
 parejas: Tipos de escenario | A la italiana = público enfrente ; Circular = público alrededor ; Corral = patio con público en tres lados ; *Site specific* = un lugar real, como una fábrica
-escribe: Explica cómo contarías con luz, ropa y espacio que un personaje está solo. | Luz: un foco estrecho y el resto a oscuras ; Ropa: un color distinto al de los demás ; Espacio: lejos del grupo, en una esquina o en el centro vacío ; Dices dónde se sienta el público: a la italiana, circular o en dos frentes
+escribe: Explica cómo contarías con luz, ropa y espacio que un personaje está solo. | Luz: un foco estrecho y el resto a oscuras ; Ropa: un color distinto al de los demás ; Espacio: lejos del grupo, en una esquina o en el centro vacío
 * El público rodea la escena por completo. ¿Qué espacio es? | circular => No hay lado malo ni telón. | a la italiana => El público está enfrente. | pasarela => Hay dos grupos que se miran.
 ver: sala italiana | circular ^0
 * La cara se ve por la mitad: una parte brilla y la otra desaparece. ¿Qué luz es? | lateral => Media cara en sombra. | frontal => Lo aplana todo. | cenital => Viene de arriba.
@@ -80,14 +80,14 @@ idea: Cinco preguntas antes de hablar y tres escuelas para contestarlas.
 - Sin ellas recitas. Con ellas, actúas.
 pre: Una actriz dice su texto sin fallar y no la crees. ¿Qué no se ha preguntado? | Qué quiere su personaje => Sin objetivo se recita. | Cuántas frases tiene => Se las sabe todas. | Dónde está el foco => No arregla la verdad de la escena.
 ## El método de Stanislavski, en cuatro llaves
-% cadena [help-circle] Circunstancias dadas => quién, dónde, cuándo > [sparkles] El «sí mágico» => ¿y si me pasara a mí? > [target] Objetivo => qué quiero en esta escena > [flag] Superobjetivo => qué quiero en toda la obra
+% cadena [help-circle] Circunstancias dadas => quién, dónde, cuándo > [sparkles] El «si mágico» => ¿y si me pasara a mí? > [target] Objetivo => qué quiero en esta escena > [flag] Superobjetivo => qué quiero en toda la obra
 - El actor empieza por los datos del texto. ^0
 - Luego se pregunta qué haría **él** ahí. ^1
 - En cada escena persigue un **objetivo**. ^2
 - Todos apuntan a uno mayor: el **superobjetivo**. Hamlet quiere hacer justicia. ^3
 ! Hablar de la interpretación solo como «buena» o «mala».
 clasifica: ¿Qué método? | Desde dentro: Stanislavski, memoria emotiva ; Desde el cuerpo: Meyerhold, Lecoq ; Con lo mínimo: Grotowski
-escribe: Prepara a un personaje que conozcas con el método de Stanislavski. | Circunstancias dadas: quién, dónde y cuándo ; Objetivo: qué quiere en la escena y en la obra ; «Si mágico»: qué harías tú en su lugar ; Memoria emocional o acciones físicas; comparas con Brecht o Grotowski
+escribe: Prepara a un personaje que conozcas con el método de Stanislavski. | Circunstancias dadas: quién, dónde y cuándo ; Objetivo: qué quiere en la escena y en la obra ; «Si mágico»: qué harías tú en su lugar ; Memoria emocional o acciones físicas
 * ¿Quién decía que el movimiento preciso trae la emoción? | Meyerhold => Su método es la biomecánica. | Stanislavski => Empezaba por dentro. | Brecht => Quería distancia crítica.
 * ¿Qué se pregunta primero un actor? | quién soy y dónde estoy => Son las circunstancias dadas. | cómo sonará mi voz => Viene después. | cuánto dura la escena => No construye el personaje.
 * Mi personaje quiere que su hermana se quede. ¿Qué es eso? | su objetivo => Lo que persigue en la escena. | su circunstancia => Sería dónde y cuándo está. | su subtexto => Es lo que calla.
@@ -261,7 +261,7 @@ escribe: Compara la comedia del arte con la comedia nueva de Lope. | Comedia del
 * ¿Cuántos actos propone Lope? | tres => Planteamiento, nudo y desenlace. | cinco => Es el modelo clásico. | uno => Es el del auto sacramental.
 ? ¿Cómo es Pantalone en la *commedia dell'arte*? :: Un comerciante veneciano, viejo, rico, avaro y enamoradizo, al que engañan sus criados.
 ? ¿Qué es una mojiganga? :: Una pieza breve, cómica y musical, con disfraces grotescos, que cerraba la función en el Siglo de Oro.
-? ¿Qué cuatro géneros de teatro breve había en el Siglo de Oro? :: Loa, entremés, jácara y mojiganga.
+? ¿Qué géneros de teatro breve había en el Siglo de Oro? :: Loa, entremés, jácara, baile y mojiganga.
 ? ¿Qué cuatro ideas defiende Lope en el *Arte nuevo*? :: Mezclar lo trágico y lo cómico, tres actos, libertad de tiempo y lugar, y versos distintos para cada situación.
 
 # espana-directoras | El siglo XX en España y las directoras | De Grecia a la escena española
@@ -286,7 +286,7 @@ pre: Una obra de 1932 espera veinte años para estrenarse porque nadie entiende 
 ! Decir que La Barraca era una obra: era una compañía universitaria.
 > Contextualizar a un autor o una directora y citar una obra suya.
 parejas: ¿Quién la escribió? | Luces de bohemia = Valle-Inclán ; Tres sombreros de copa = Mihura ; El tragaluz = Buero Vallejo ; La mordaza = Sastre ; Pic-Nic = Arrabal
-escribe: Explica qué fue La Barraca y cita a dos directoras. | Grupo universitario de la República, desde 1932, dirigido por Lorca y Ugarte ; Llevaba teatro clásico a los pueblos ; Buero Vallejo y Sastre escriben después con la censura delante ; Directoras: Mnouchkine, Bausch o Angélica Liddell, con un rasgo de cada una
+escribe: Explica qué fue La Barraca y cita a dos directoras. | Grupo universitario de la República, desde 1932, dirigido por Lorca y Ugarte ; Llevaba teatro clásico a los pueblos ; Directoras: Mnouchkine, Bausch o Angélica Liddell, con un rasgo de cada una
 * ¿Qué llevaba La Barraca por los pueblos? | teatro clásico español => Con estudiantes y en plena República. | cine mudo => Eso lo hacían otras misiones. | óperas italianas => No era su repertorio.
 * ¿De qué se ríe Mihura en *Tres sombreros de copa*? | de la vida «normal» => De sus normas absurdas. | de los reyes godos => No es teatro histórico. | de los pobres => No es su blanco.
 * ¿Cómo creaba Pina Bausch sus piezas? | con preguntas a sus bailarines => Y montaba la obra con las respuestas. | con una partitura cerrada => Partía de las personas. | con marionetas => Trabajaba con cuerpos.
@@ -322,7 +322,7 @@ pre: Un narrador dice: «Ahora os cuento lo que pasó diez años después». ¿Q
 - Es una de las herramientas del **distanciamiento** o extrañamiento: ver raro lo que parecía normal. ^3
 ! Decir que en el teatro épico no hay emoción. La hay, pero se corta para que el público piense.
 > Preguntas cortas: contextualizar a un autor y citar dos obras, o explicar los rasgos de una corriente.
-escribe: Compara el teatro dramático con el épico de Brecht. | Dramático: el público se identifica y se emociona ; Épico: se distancia y juzga ; Recursos: narrador, carteles, canciones y luces a la vista ; Posdramático: el texto ya no manda
+escribe: Compara el teatro dramático con el épico de Brecht. | Dramático: el público se identifica y se emociona ; Épico: se distancia y juzga ; Recursos: narrador, carteles, canciones y luces a la vista
 * Un actor deja de actuar, enciende la luz de sala y explica lo que va a pasar. ¿Qué busca? | distanciar al público => Es un recurso del teatro épico. | emocionar al público => Lo saca de la emoción. | ahorrar decorado => No tiene que ver.
 * ¿Qué pierde el público cuando el narrador adelanta el final? | la intriga => Y gana atención al porqué. | la emoción => Sigue habiéndola. | la historia => Se la están contando.
 * ¿Cómo encadena sus escenas el teatro aristotélico? | por causa y efecto => Hasta la catarsis. | al azar => Eso sería un *happening*. | por números de circo => Son independientes.
@@ -396,7 +396,7 @@ pre: En escena alguien pela cien naranjas de verdad. ¿Qué personaje hace? | Ni
 - También nuestra manera de vestir y movernos construye quiénes somos ante los demás.
 ! Decir que en una *performance* se actúa: quien camina una hora, camina una hora.
 parejas: ¿Con quién va? | performance = Marina Abramović ; danza-teatro = Pina Bausch ; mimo = Marcel Marceau y su Bip ; pedagogía del gesto = Jacques Lecoq
-escribe: Compara el mimo con la performance. | Mimo: representa objetos y personajes con el cuerpo ; Performance: no representa, hace una acción real ; Happening: acción con azar y público dentro ; El mimo se repite igual; la acción puede ser única
+escribe: Compara el mimo con la performance. | Mimo: representa objetos y personajes con el cuerpo ; Performance: no representa, hace una acción real ; El mimo se repite igual; la acción puede ser única
 * Alguien camina descalzo sobre nieve durante una hora ante el público. ¿Qué es? | una performance => El frío es de verdad. | una tragedia => No hay personaje ni historia. | un sainete => Es una pieza cómica con texto.
 * «Queda inaugurado este puente.» ¿Qué hace esa frase? | crea un hecho nuevo => Es performativa. | describe el puente => No dice cómo es. | expresa una duda => Es una declaración.
 * ¿Qué diferencia un *happening* de una función normal? | que es irrepetible => El público forma parte. | que tiene guion cerrado => Se prepara a medias. | que exige un teatro => Puede ser en cualquier sitio.
@@ -430,7 +430,7 @@ pre: En una iglesia de Elche, un ángel baja cantando desde la cúpula. ¿De qu�
 - Nace la **danza moderna**: primero la emoción, después el paso.
 ! Llamar teatro a toda fiesta popular: piensa si hay historia, personajes o solo acción real.
 clasifica: ¿Con texto o sin él? | Con palabra: monólogo, sainete ; Sin palabra: mimo, danza, circo
-escribe: Explica qué tienen de teatro una fiesta popular y la danza-teatro de Pina Bausch. | Fiesta: espacio, vestuario, papeles y un público que participa ; *Castells* o el *Misteri d'Elx*: técnica y tradición, patrimonio ; Pina Bausch: movimiento, gesto diario y emoción sin contar una historia seguida ; Isadora Duncan baila descalza contra el ballet
+escribe: Explica qué tienen de teatro una fiesta popular y la danza-teatro de Pina Bausch. | Fiesta: espacio, vestuario, papeles y un público que participa ; *Castells* o el *Misteri d'Elx*: técnica y tradición, patrimonio ; Pina Bausch: movimiento, gesto diario y emoción sin contar una historia seguida
 * ¿Dónde se representa el *Misteri d'Elx*? | en una basílica => En Elche, cada agosto. | en un corral => Es un drama sacro. | en la playa => No sale de la iglesia.
 * ¿Qué tiene un *castell* en común con el teatro? | público, música y vestuario => Pero no representa una historia. | un texto que memorizar => No hay palabras. | personajes inventados => Cada cual es quien es.
 * ¿Qué dejó de usar Isadora Duncan? | el corsé y las puntas => Bailaba descalza. | la música => Bailaba con ella. | el escenario => Actuaba en teatros.

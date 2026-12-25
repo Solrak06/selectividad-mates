@@ -131,7 +131,7 @@ pre: Una tienda quiere que la gente se pare a mirar desde la calle. ¿A quién l
 > Emparejar campos con descripciones y clasificar objetos en artesanales, artísticos o industriales.
 nombra: Las ramas del diseño gráfico | 2 | editorial ; publicitario ; identidad ; señalética ; tipográfico ; envase
 clasifica: ¿De qué rama es? | Editorial: una revista, una novela ; Identidad: un logotipo, un manual de marca ; Señalética: el plano de un hospital, las flechas de un aeropuerto ; Espacios: un escaparate, un decorado
-escribe: Explica la diferencia entre arte, artesanía y diseño y nombra ramas del diseño. | Arte: expresa; artesanía: a mano y piezas distintas ; Diseño: resuelve una necesidad y se puede producir en serie ; Ramas: gráfico, producto, interiores, moda ; Ecodiseño: piensa en todo el ciclo de vida desde el principio
+escribe: Explica la diferencia entre arte, artesanía y diseño y nombra ramas del diseño. | Arte: expresa; artesanía: a mano y piezas distintas ; Diseño: resuelve una necesidad y se puede producir en serie ; Ramas: gráfico, producto, interiores, moda
 * Una vasija torneada a mano, firmada y con pequeñas diferencias entre piezas. ¿Qué es? | artesanía => Manos expertas y pocas unidades. | producto industrial => Serían todas idénticas. | diseño gráfico => No es una imagen impresa.
 * ¿Quién decide el margen y el tamaño de letra de una novela? | quien hace el diseño editorial => Piensa en horas de lectura. | quien hace la señalética => Piensa en orientarse. | quien hace la escenografía => Piensa en un escenario.
 * Una silla que se atornilla y se desmonta, ¿qué facilita? | repararla y reciclarla => Es ecodiseño. | que pese más => Los tornillos apenas pesan. | que sea única => Se fabrica en serie.
@@ -516,8 +516,8 @@ pre: A la izquierda hay un círculo gris enorme. ¿Qué pones a la derecha para 
 > Definir una ley de la Gestalt, el ritmo, el módulo o el peso visual, a menudo con un dibujo pequeño.
 nombra: Tres ritmos | 1 | constante ; alterno ; creciente
 clasifica: ¿Qué transmite? | Composición estática: simetría, horizontal, objeto centrado ; Composición dinámica: diagonal, curva, ritmo creciente
-escribe: Explica la diferencia entre módulo y ritmo y entre mezcla aditiva y sustractiva. | Módulo: pieza que se repite; ritmo: el orden de la repetición ; Equilibrio: lo grande u oscuro pesa más ; Aditiva: luz, RGB, suma blanco ; Sustractiva: tinta, CMY, tiende a negro
-num: Un cartel áureo mide 50 cm de ancho. ¿Cuántos centímetros mide de alto, redondeando? | 81 | cm => 50 × 1,618 = 80,9.
+escribe: Explica la diferencia entre módulo y ritmo y entre mezcla aditiva y sustractiva. | Módulo: pieza que se repite; ritmo: el orden de la repetición ; Aditiva: luz, RGB, suma blanco ; Sustractiva: tinta, CMY, tiende a negro
+num: Un cartel áureo vertical mide 50 cm de ancho. ¿Cuántos centímetros mide de alto, redondeando? | 81 | cm => 50 × 1,618 = 80,9.
 * ¿Qué mezcla usa la pantalla de un móvil? | aditiva => Suma luz roja, verde y azul. | sustractiva => Esa es de las tintas. | neutra => No existe.
 * ¿Qué pesa más en una composición? | una mancha oscura y grande => Tira de la mirada. | una mancha gris y pequeña => Pasa más desapercibida. | un hueco en blanco => Da aire, no peso.
 * Quieres que un cartel de atletismo dé energía. ¿Qué usas? | diagonales => Dan sensación de movimiento. | horizontales => Dan calma. | simetría central => Da quietud.
@@ -594,7 +594,7 @@ pre: Dibujas una caja en plano. ¿Qué no puede faltar? | Las solapas => Sin ell
 ! Añadir capas al envase para que parezca mejor: cada material pegado lo hace más difícil de reciclar.
 > Proyecto de objeto, envase o espacio con vistas y justificación.
 orden: Diseñar un envase | conocer el objeto > medirlo y protegerlo > desplegar la caja en plano > colocar los gráficos > prototipo en cartulina > prueba de uso y reciclaje
-escribe: Explica qué tiene que cumplir un buen envase y qué es el diseño para todos. | Protege, informa, se transporta y se abre bien ; Menos material y fácil de reciclar ; Diseño para todos: lo puede usar el mayor número de personas sin adaptarlo ; Se protege con patente, diseño industrial o marca
+escribe: Explica qué tiene que cumplir un buen envase y qué es el diseño para todos. | Protege, informa, se transporta y se abre bien ; Menos material y fácil de reciclar ; Diseño para todos: lo puede usar el mayor número de personas sin adaptarlo
 * Una caja lleva cartón, plástico y espuma pegados. ¿Qué problema tiene? | no se puede reciclar bien => Hay que separar materiales. | no protege el producto => Protege de más. | no se puede imprimir => El cartón se imprime.
 * ¿De dónde salió la idea del velcro? | de semillas pegajosas => Se enganchaban al pelo de un perro. | de una cremallera rota => No es el origen. | de una telaraña => No es el origen.
 * Una rampa ayuda a quien va en silla y a quien lleva un carrito. ¿Qué diseño es? | inclusivo => Sirve a todo el mundo. | exclusivo => Dejaría gente fuera. | decorativo => Tiene una función clara.

@@ -118,10 +118,10 @@ caza: Comparing | This bag is [[more heavy => heavier => Los cortos llevan -er.]
 
 # rephrasing
 caso: *«Let's go to the beach», said Tom.* Empieza por *Tom suggested…*
-r hueco: Tom suggested [going to the beach].
+r hueco: Tom suggested [going to the beach/that we should go to the beach/we should go to the beach/that we go to the beach/that they should go to the beach].
 s: *Suggest* no lleva *to*.
 s: Lo más corto es *suggest* más -ing.
-s: También valdría *suggested that we should go*.
+s: También vale *suggested that we should go*.
 s: Comprueba: mismo sentido y una sola pieza cambiada.
 clave: Cada verbo de decir trae su propia construcción: apréndela pegada a él.
 caza: Six families | I started playing the piano six years ago: I [[play => have played => Sigue: *present perfect*.]] the piano for six years. People say he is rich: he ((is said to be)) rich. I didn't bring an umbrella, so I got wet: if I ((had brought)) one, I [[wouldn't get => wouldn't have got => Los dos pasados: *third conditional*.]] wet. «Sorry I'm late»: she apologised [[to be => for being => *Apologise for* más -ing.]] late.

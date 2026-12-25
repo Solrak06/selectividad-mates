@@ -306,7 +306,7 @@ num: ¿Cuál es el rango de $\begin{pmatrix}2&6\\1&3\end{pmatrix}$? | 1 | => La 
 * ¿Qué operación puede cambiar el rango? | Borrar una fila => Puede llevarse información. | Cambiar dos filas de sitio => La información es la misma. | Trasponer => El rango por filas y por columnas coincide. | Multiplicar una fila por 5 => Sigue diciendo lo mismo.
 num: ¿Para qué valor de $m$ tiene rango 1 la matriz $\begin{pmatrix}1&3\\2&m\end{pmatrix}$? | 6 | => Con $m=6$ la segunda fila es el doble de la primera.
 clasifica: ¿Cambia el rango? | No cambia: cambiar filas de sitio, trasponer, multiplicar una fila por 5 ; Puede cambiar: borrar una fila, multiplicar una fila por 0
-? ¿Qué es el rango de una matriz? :: El número de filas (o de columnas) que no dependen de las demás.
+? ¿Qué es el rango de una matriz? :: El mayor número de filas (o de columnas) que son independientes entre sí.
 ? ¿Cómo se ve el rango con Gauss? :: Es el número de filas que no se quedan enteras a cero.
 ? ¿Cómo se ve el rango con determinantes? :: Es el tamaño del mayor menor que no vale cero.
 ? Una matriz $3\times3$ tiene determinante 0. ¿Qué sabes de su rango? :: Que es menor que 3.
@@ -356,7 +356,7 @@ escribe: Resuelve por Gauss $x+y+z=6$, $x-y+z=2$, $2x+y-z=1$ y comprueba. | Rest
 num: Un sistema con 3 incógnitas tiene rangos 1 y 1. ¿Cuántos parámetros lleva la solución? | 2 | => Incógnitas menos rango: $3-1$.
 num: Tras Gauss queda $x+y+z=6$, $y+z=5$ y $2z=4$. ¿Cuánto vale $y$? | 3 | => De abajo arriba: $z=2$, y entonces $y=5-2$.
 parejas: Une cada sistema con su dibujo | Una solución = tres planos en un punto ; Infinitas = tres planos en una recta ; Ninguna = un prisma de tres caras
-? ¿Qué dice el teorema de Rouché-Frobenius? :: Un sistema tiene solución solo si el rango de $A$ y el de la ampliada $A^*$ son iguales.
+? ¿Qué dice el teorema de Rouché-Frobenius? :: Un sistema tiene solución si el rango de $A$ y el de la ampliada $A^*$ son iguales, y solo en ese caso.
 ? ¿Cuándo tiene un sistema una única solución? :: Cuando los dos rangos coinciden y son iguales al número de incógnitas.
 ? ¿Cuándo tiene un sistema infinitas soluciones? :: Cuando los dos rangos coinciden y son menores que el número de incógnitas.
 ? ¿Cuántos parámetros tiene la solución de un sistema indeterminado? :: El número de incógnitas menos el rango.

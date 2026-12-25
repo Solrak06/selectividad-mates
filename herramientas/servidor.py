@@ -5,7 +5,13 @@ import functools, http.server, os, sys, webbrowser
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Las mismas cabeceras de seguridad que tendría publicada (archivo _headers, que leen Netlify y Cloudflare Pages)
 with open(os.path.join(RAIZ, '_headers'), encoding='utf8') as f:
-    CABECERAS = [x.strip().split(': ', 1) for x in f if x.startswith('  ')]
+    REGLAS, ruta = {}, ''
+    for x in f:
+        if x.startswith('  '):
+            REGLAS[ruta].append(x.strip().split(': ', 1))
+        elif x.strip():
+            ruta = x.strip()
+            REGLAS[ruta] = []
 
 
 class Pagina(http.server.SimpleHTTPRequestHandler):
@@ -14,8 +20,9 @@ class Pagina(http.server.SimpleHTTPRequestHandler):
 
     def end_headers(self):
         self.send_header('Cache-Control', 'no-cache')
-        for c, v in CABECERAS:
-            self.send_header(c, v)
+        for c, v in REGLAS.get('/*', []) + REGLAS.get(self.path.split('?')[0], []):
+            if c != 'Strict-Transport-Security':  # aquí no hay https
+                self.send_header(c, v)
         super().end_headers()
 
     def list_directory(self, path):

@@ -342,7 +342,7 @@ idea: Cuatro familias, una huella para cada una y una fecha que lo cambia todo.
 - Cambia la mezcla de **armónicos**, los sonidos que van dentro. ^1
 - Tu oído lee esa mezcla y dice «oboe». Pulsa «Escuchar» en cada paso. ^3
 ## Cuándo pudo sonar
-% tiempo 1500 [guitar] vihuela y laúd ; 1600 [music] clave y viola da gamba ; 1700 [piano] primeros pianos, de Cristofori ; 1840 [music-2] saxofón, de Adolphe Sax ; 1920 [radio] theremín ; 1964 [sliders-horizontal] sintetizador Moog
+% tiempo 1300 [guitar] laúd ; 1500 [music] viola da gamba y vihuela ; 1700 [piano] primeros pianos, de Cristofori ; 1840 [music-2] saxofón, de Adolphe Sax ; 1920 [radio] theremín ; 1964 [sliders-horizontal] sintetizador Moog
 - Si oyes un **saxofón**, la obra no puede ser de 1800. ^3
 - El instrumento pone un límite: antes de esa fecha, imposible.
 - Las primeras fechas son aproximadas.
@@ -356,7 +356,7 @@ orden: ¿Cuándo aparecen? | Vihuela y laúd > Piano: hacia 1700 > Saxofón: hac
 clasifica: Familias de instrumentos | Cuerda: violín, arpa, guitarra ; Viento: oboe, trompa, órgano ; Percusión: timbales, xilófono ; Electrónicos: theremín, sintetizador
 escribe: Clasifica los instrumentos y explica cómo ayuda el timbre a fechar una pieza. | Cuerda, viento madera, viento metal y percusión; o por cómo vibran ; Timbre: distingue la misma nota en dos instrumentos ; Clave: Barroco; piano: desde el Clasicismo ; Saxofón, desde mediados del XIX; sintetizador, siglo XX
 * Oyes un saxofón en una obra para orquesta. ¿Qué época descartas? | el Barroco => El saxofón se inventó hacia 1840. | el siglo XX => Es donde más se usa. | la actualidad => Se sigue tocando.
-ver: tiempo 1600 [sun] Barroco ; 1750 [music] Clasicismo ; 1840 [music-2] saxofón ; 1950 [disc] jazz y pop ^0
+ver: tiempo 1600 [sun] Barroco ; 1750 [music] Clasicismo ; 1840 [music-2] saxofón ; 1920 [disc] jazz ; 1955 [radio] rock ^0
 * Un violín y una flauta tocan la misma nota y suenan distinto. ¿Qué cambia? | el timbre => Cambia la mezcla de armónicos. | la altura => Es la misma nota. | la duración => Pueden durar igual.
 ver: timbre flauta ; violin ^0
 * ¿En qué familia está el saxofón? | viento madera => Suena con una lengüeta de caña. | viento metal => El material no decide. | percusión => No se golpea.
@@ -398,7 +398,7 @@ pre: En un concierto de rock, alguien da palmas en el uno y el tres. ¿Por qué 
 > Puede caer una audición de música popular urbana o flamenco.
 nombra: Los tres golpes de una batería | 3 | bombo: uno y tres ; caja: dos y cuatro ; platillo: corcheas
 parejas: Cada música, con su seña | Blues = doce compases ; Jazz = improvisación ; Rock = *backbeat* ; Flamenco = compás de doce
-escribe: Compara el blues, el jazz, el rock y el flamenco. | Blues: doce compases, tres acordes y notas a medio camino ; Jazz: tema, improvisación y *swing* ; Rock y pop: acento en el dos y el cuatro, y el estudio como instrumento ; Flamenco: compás de doce, cante, toque y baile
+escribe: Compara el blues, el jazz, el rock y el flamenco. | Blues: doce compases, tres acordes y notas a medio camino ; Jazz: tema, improvisación y *swing* ; Rock y pop: acento en el dos y el cuatro, y el estudio como instrumento ; Flamenco: palos con su compás, muchos de doce; cante, toque y baile
 * Un grupo de cuatro músicos toca un tema, luego cada uno inventa por turnos y al final vuelve el tema. ¿Qué es? | jazz => Tema, solos, tema. | flamenco => Se organiza por palos y coplas. | música de cámara => Está escrita.
 * ¿En qué tiempos da palmas el público en una canción de rock? | dos y cuatro => Es el *backbeat*. | uno y tres => Es propio de la marcha. | solo el uno => Sería un acento por compás.
 * Una canción repite un trozo de batería sacado de un disco antiguo. ¿Qué técnica usa? | *sampling* => Reutiliza una grabación. | *rubato* => Es libertad de pulso. | bajo continuo => Es del Barroco.

@@ -24,7 +24,7 @@ ej: Con $PA=4$ y $PB=9$, la tangente desde $P$ mide 6, porque $6^2=4\cdot9$. Con
 Cuando las circunferencias no se cortan, el eje radical se halla con una auxiliar que corte a las dos. Los dos ejes que forma con ellas se cruzan en un punto del eje buscado; desde ahí, la perpendicular a la línea de centros.
 ej: Si son tangentes entre sí, no hace falta auxiliar: el eje radical es la tangente común en el punto de contacto.
 ## Centro radical: con tres
-El centro radical es la llave de los problemas de Apolonio, los que piden circunferencias tangentes a tres elementos: basta con saber que desde él se puede trazar una circunferencia que corta a las tres en ángulo recto.
+El centro radical es la llave de los problemas de Apolonio, los que piden circunferencias tangentes a tres elementos: si queda fuera de las tres circunferencias, desde él se puede trazar otra que las corta en ángulo recto.
 ej: Para hallarlo no necesitas los tres ejes: con dos ya tienes el punto, y el tercero sirve de comprobación.
 
 # conicas
@@ -46,7 +46,7 @@ ej: Con $2a=40$, los trozos 14 y 26 dan cuatro puntos; 17 y 23, otros cuatro. Co
 Las asíntotas se dibujan antes que la curva: son las diagonales del rectángulo de lados $2a$ y $2b$. Con ellas y los vértices, el trazado a mano sale mucho mejor. Si $a=b$, la hipérbola es equilátera y las asíntotas forman 90°.
 ej: Con $a=3$ y $c=5$, sale $b=4$: el foco está más lejos del centro que el vértice, al revés que en la elipse.
 ## Parábola: un foco y una recta
-La parábola no tiene centro ni segundo foco: es el caso límite de una elipse con el otro foco en el infinito. La distancia del foco a la directriz se llama parámetro, y ella sola decide si la curva es abierta o cerrada.
+La parábola no tiene centro ni segundo foco: es el caso límite de una elipse con el otro foco en el infinito. La distancia del foco a la directriz se llama parámetro, y ella sola decide cuánto se abre la curva.
 ej: Foco a 30 mm de la directriz: el vértice está a 15 mm de cada uno.
 ## Una parábola por puntos
 Es el mismo método en las tres cónicas: dos arcos o un arco y una recta que cumplen la definición. Si te acuerdas de la definición, no hace falta memorizar la construcción.
@@ -176,7 +176,7 @@ ej: Radio 3 y generatriz 5: $360\cdot\frac35=216°$.
 
 # axonometrico
 ## Tres caras a la vez
-Lo que se gana en claridad se pierde en medida: solo hay un tipo de dibujo que se entienda de golpe y otro que se mida sin pensar. Por eso los planos de taller llevan las vistas y, si acaso, una perspectiva pequeña al lado.
+Lo que se gana en claridad se pierde en medida: la perspectiva se entiende de golpe, y las vistas se miden sin pensar. Por eso los planos de taller llevan las vistas y, si acaso, una perspectiva pequeña al lado.
 ej: Las instrucciones de un mueble van en axonometría; el plano para cortarlo, en vistas.
 ## Tres ejes a 120°
 El 0,816 aparece porque los tres ejes están igual de inclinados respecto al papel, y todo lo inclinado se ve más corto. Es la raíz de dos tercios. En la práctica casi siempre se dibuja sin reducir y se dice que es dibujo isométrico.
@@ -194,7 +194,7 @@ ej: Los planos que enseñan un piso sin techo, vistos desde arriba y en diagonal
 # pieza-isometrica
 ## Solo se mide sobre los ejes
 Las direcciones que no son paralelas a los ejes cambian de escala: dos diagonales iguales en la pieza pueden medir distinto en el dibujo. Los ángulos tampoco se conservan, así que nada de transportador.
-ej: Un chaflán de 45° se dibuja marcando 10 mm en un eje y 10 mm en el otro, y uniendo.
+ej: Un chaflán de 10 mm a 45° se dibuja marcando 10 mm en un eje y 10 mm en el otro, y uniendo.
 ## El óvalo isométrico
 El óvalo se inscribe en el rombo que sale de dibujar el cuadrado que rodea al círculo. Toca los lados en sus puntos medios, igual que el círculo toca el cuadrado. En cada cara el rombo está girado, y el óvalo con él.
 ej: Un agujero en la cara de arriba y otro en la de la derecha tienen óvalos con distinta orientación.
@@ -219,7 +219,7 @@ ej: En la foto de un niño hecha por un adulto de pie, el horizonte queda por en
 # dibujar-conica
 ## Frontal: un punto de fuga
 La cara apoyada en el cuadro se dibuja a escala y las que están detrás salen más pequeñas, pero con la misma forma. Es la perspectiva de un pasillo, una calle recta o un escenario visto desde el centro.
-ej: *La última cena* de Leonardo es una frontal: todas las líneas del techo van a la cabeza de Cristo.
+ej: *La última cena* de Leonardo es una frontal: las líneas del techo que van hacia el fondo se juntan en la cabeza de Cristo.
 ## Oblicua: dos puntos de fuga
 Las dos fugas suelen quedar lejos, a veces fuera del papel. Si las pones demasiado juntas, el cubo parece un pico. La suma de los dos ángulos con el cuadro es de 90°, porque las caras del cubo son perpendiculares.
 ej: Un cubo girado 30° respecto al cuadro: una familia de aristas fuga a 30° y la otra a 60°, a lados opuestos de $P$.

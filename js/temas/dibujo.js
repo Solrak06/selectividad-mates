@@ -31,7 +31,7 @@ pre: Desde P trazas las dos tangentes a una circunferencia. ¿Cuál de las dos e
 - Los puntos de tangencia dicen dónde **empieza y acaba** el arco. Márcalos siempre. ^3
 ! No marcar los puntos de tangencia: suelen puntuar aparte.
 orden: Tangentes desde un punto exterior | Une el punto con el centro > Halla el punto medio > Circunferencia con ese diámetro > Marca los dos cortes > Une el punto con ellos
-orden: Circunferencias tangentes a una recta en T que pasan por P | Perpendicular a la recta por T > Mediatriz del segmento TP > El corte es el centro > Radio hasta T
+orden: Circunferencia tangente a una recta en T que pasa por P | Perpendicular a la recta por T > Mediatriz del segmento TP > El corte es el centro > Radio hasta T
 escribe: Dibuja las rectas tangentes a una circunferencia de 30 mm de radio desde un punto a 70 mm del centro. Escribe los pasos. | Unes el punto con el centro y hallas el punto medio ; Con centro ahí trazas la circunferencia que pasa por los dos ; Donde corta a la primera están los puntos de tangencia ; El radio en ese punto es perpendicular a la tangente, y hay dos soluciones
 * Dos circunferencias se tocan por fuera. ¿Dónde está el punto de tangencia? | En la recta que une los centros => Es la primera propiedad que se usa siempre. | En la perpendicular a esa recta => La perpendicular por ese punto es la tangente común. | En el centro de la mayor => Ahí no se tocan.
 ver: traza p A 34 27 s & c A 16 azul & p B 60 27 s & c B 10 ambar | r A B rojo & llev T A B 16 n ^0
@@ -164,7 +164,7 @@ pre: Dibujas una parábola y trazas una paralela a 40 mm de la directriz. ¿Qué
 - Por eso el receptor de una antena está en el foco, y la bombilla de un faro, también. ^2
 ! Buscar el foco de la hipérbola entre los dos vértices: siempre queda fuera, porque $c$ es mayor que $a$.
 orden: Parábola por puntos | Eje, foco y directriz > Vértice en el punto medio > Paralelas a la directriz > Desde el foco, arco con radio igual a la distancia de cada paralela a la directriz > Unir los puntos a mano alzada
-escribe: Explica cómo se dibuja una parábola por puntos si conoces el foco y la directriz. | Cada punto está a la misma distancia del foco y de la directriz ; El vértice está a mitad de camino entre los dos ; Trazas paralelas a la directriz y, desde el foco, arcos con esa misma distancia ; En la hipérbola lo constante es la diferencia de distancias a los focos
+escribe: Explica cómo se dibuja una parábola por puntos si conoces el foco y la directriz. | Cada punto está a la misma distancia del foco y de la directriz ; El vértice está a mitad de camino entre los dos ; Trazas paralelas a la directriz y, desde el foco, arcos con esa misma distancia
 * En una hipérbola, ¿qué son las asíntotas? | Rectas a las que la curva se acerca => Pasan por el centro y no se llegan a tocar. | Rectas que unen los dos focos => Eso es el eje real. | Rectas tangentes en los vértices => Esas son perpendiculares al eje real.
 ver: traza p F 34 28 o & p F' 66 28 e & hiperbola F F' 22 azul & p _o 50 28 & p _a 61 39.6 & p _b 61 16.4 & R _o _a rojo trazos & R _o _b rojo trazos ^0
 * Un espejo concentra en un punto todos los rayos que llegan paralelos. ¿Qué curva es? | La parábola => Todo rayo paralelo al eje pasa por el foco. | La elipse => Lleva los rayos de un foco al otro. | La hipérbola => Los refleja como si vinieran del otro foco.
@@ -200,7 +200,7 @@ pre: Un espejo con forma de elipse tiene una luz en un foco. ¿Adónde van los r
 > Reproducir una pieza con enlaces o trazar tangentes a una cónica desde un punto.
 > Se pide construir una cónica con pocos datos (un foco, una tangente, un punto) y trazar una tangente desde un punto exterior.
 orden: Tangente a una elipse en un punto P | Halla los dos focos > Une P con cada foco > Alarga uno de los segmentos > Traza la bisectriz del ángulo de fuera
-escribe: Explica cómo se traza la tangente a una elipse en uno de sus puntos. | Unes el punto con los dos focos ; La tangente es la bisectriz exterior de ese ángulo ; La normal es la bisectriz interior, perpendicular a la tangente ; Desde un punto exterior se usa la circunferencia focal, de radio $2a$
+escribe: Explica cómo se traza la tangente a una elipse en uno de sus puntos. | Unes el punto con los dos focos ; La tangente es la bisectriz exterior de ese ángulo ; La normal es la bisectriz interior, perpendicular a la tangente
 * ¿Qué recta es la tangente a una elipse en un punto P? | La bisectriz exterior de los radios vectores => Forma el mismo ángulo con los dos segmentos que van a los focos. | La bisectriz interior de los radios vectores => Esa es la normal, perpendicular a la tangente. | La perpendicular al eje mayor por P => Solo pasa en los extremos del eje mayor.
 * ¿Qué radio tiene la circunferencia focal de una elipse? | El eje mayor entero, 2a => Centro en un foco y radio 2a. | El semieje mayor, a => Ese es el radio de la principal. | La distancia entre focos, 2c => Con ese radio pasaría por el otro foco.
 * ¿Dónde tiene el centro la circunferencia principal? | En el centro de la curva => Y su radio es a, el semieje mayor. | En uno de los focos => Esa es la focal. | En uno de los vértices => Ninguna de las dos se pincha ahí.
@@ -255,7 +255,7 @@ idea: Si el centro se aleja sin fin, las rectas que salían de él se vuelven pa
 - Es como la sombra del sol en vez de la de una lámpara. ^1
 - La segunda regla no cambia: rectas afines se cortan en el eje. ^2
 ## Las dos, frente a frente
-% dib 100 56 | bola v 24 6 3.2 rojo V & linea 24 6 8 38 gris & linea 24 6 20 42 gris & linea 24 6 40 38 gris & linea 24 6 30 34 gris & +poli #ffb8a8 8,38 20,42 40,38 30,34 & +poli #ff5533 15.4,23 21.9,24.9 32.5,22 27.2,20 & t 24 47 homología & t 24 53 todo va a un punto :: En pirámides y conos, las aristas se juntan en el vértice | linea 60 38 60 8 gris & linea 72 42 72 12 gris & linea 92 38 92 8 gris & linea 82 34 82 4 gris & +poli #b8ccff 60,38 72,42 92,38 82,34 & +poli #2f6bff 60,20 72,22 92,14 82,12 & flecha 97 34 97 12 rojo & t 76 47 afinidad & t 76 53 siempre en paralelo :: En prismas y cilindros, el centro está en el infinito: es una dirección
+% dib 100 56 | bola v 24 6 3.2 rojo V & linea 24 6 8 38 gris & linea 24 6 20 42 gris & linea 24 6 40 38 gris & linea 24 6 30 34 gris & +poli #ffb8a8 8,38 20,42 40,38 30,34 & +poli #ff5533 15.4,23 21.9,24.9 32.5,22 27.2,20 & t 24 47 homología & t 24 53 todo va a un punto :: En pirámides y conos, las aristas se juntan en el vértice | linea 60 38 60 8 gris & linea 72 42 72 12 gris & linea 92 38 92 8 gris & linea 82 34 82 4 gris & +poli #b8ccff 60,38 72,42 92,38 82,34 & +poli #2e6aff 60,20 72,22 92,14 82,12 & flecha 97 34 97 12 rojo & t 76 47 afinidad & t 76 53 siempre en paralelo :: En prismas y cilindros, el centro está en el infinito: es una dirección
 - Pirámide y cono: las aristas van a un vértice. **Homología**. ^0
 - Prisma y cilindro: las aristas son paralelas. **Afinidad**. ^1
 pre: Cortas una columna redonda con un plano inclinado. ¿Qué une la base con el corte? | Una afinidad => Las líneas del cilindro son paralelas. | Una homología con centro => Necesitaría un vértice, como el cono. | Una simetría => El corte es una elipse, no otro círculo.
@@ -294,7 +294,7 @@ pre: Una circunferencia no toca la recta límite. ¿En qué se transforma? | En 
 - Es lo que hace un proyector. ^2
 ! Decir que la homóloga de una circunferencia es siempre una elipse: depende de si toca la recta límite.
 clasifica: ¿Qué curva sale de una circunferencia? | Elipse: no toca la recta límite ; Parábola: la toca en un punto ; Hipérbola: la corta en dos puntos
-escribe: Explica qué es una recta límite y en qué se convierte una circunferencia por homología. | Los puntos de la recta límite tienen su homólogo en el infinito ; Es paralela al eje ; Si la circunferencia no la toca, sale una elipse; si es tangente, una parábola; si la corta, una hipérbola ; La homotecia es el caso con el eje en el infinito: figuras semejantes
+escribe: Explica qué es una recta límite y en qué se convierte una circunferencia por homología. | Los puntos de la recta límite tienen su homólogo en el infinito ; Es paralela al eje ; Si la circunferencia no la toca, sale una elipse; si es tangente, una parábola; si la corta, una hipérbola
 * Una circunferencia toca la recta límite en un punto. ¿Qué es su homóloga? | Una parábola => Un solo punto se va al infinito. | Una elipse => Ocurre si no la toca. | Una hipérbola => Ocurre si la corta en dos puntos.
 ver: traza l=hz 14 verde & t 14 9 recta límite & e=hz 46 naranja & t 92 51 eje & p _o 50 27 & c _o 13 azul ^0
 * En una homotecia, ¿cómo son los lados que se corresponden? | Paralelos => El eje está en el infinito. | Perpendiculares => La figura no gira. | Iguales => Cambia el tamaño.
@@ -361,7 +361,7 @@ pre: Buscas dónde atraviesa una varilla un tejado inclinado. ¿Qué dibujas pri
 ! Trazar una perpendicular a un plano en la planta y olvidar el alzado: tiene que cumplirse en las dos vistas.
 > Cortar una recta con un plano y trazar una perpendicular son los dos pasos que más se repiten dentro de un problema largo.
 orden: Distancia de un punto a un plano | Recta perpendicular al plano por el punto (sus proyecciones, perpendiculares a las trazas) > Intersección de la recta con el plano > Verdadera magnitud del segmento
-escribe: Explica cómo hallas la intersección de una recta con un plano en diédrico. | Metes la recta en un plano auxiliar, casi siempre proyectante ; Hallas la recta en que se cortan los dos planos ; Donde esa recta corta a la dada está el punto ; Una recta es perpendicular a un plano si sus proyecciones lo son a las trazas del mismo nombre
+escribe: Explica cómo hallas la intersección de una recta con un plano en diédrico. | Metes la recta en un plano auxiliar, casi siempre proyectante ; Hallas la recta en que se cortan los dos planos ; Donde esa recta corta a la dada está el punto
 * Una recta es perpendicular a un plano. ¿Cómo se nota en el papel? | Sus proyecciones son perpendiculares a las trazas => Cada una, a la del mismo nombre. | Sus proyecciones son paralelas entre sí => Eso no indica perpendicularidad. | Sus proyecciones se juntan en un punto => Solo si el plano es horizontal o vertical.
 ver: traza LT=hz 28 & p N 14 28 o & p _v 80 4 & p _h 86 50 & a2=r N _v rosa & a1=r N _h rosa & t 78 11 $\alpha''$ & t 82 43 $\alpha'$ ^0
 * ¿Qué plano se ve como una línea en el alzado? | Un plano de canto => Es proyectante vertical: todo lo que contiene cae sobre su traza. | Un plano oblicuo => Se ve deformado en las dos vistas. | Un plano frontal => En el alzado se ve en verdadera magnitud.
@@ -397,7 +397,7 @@ pre: Abates un triángulo y mides sus lados. ¿Qué puntos no se han movido? | L
 ! Medir longitudes sobre una proyección oblicua: solo son reales si la recta es paralela al plano.
 > Sección de un sólido por un plano y su verdadera magnitud.
 nombra: Medir en diédrico | 2 | vertical ; horizontal ; en planta ; desnivel ; distancia real
-escribe: Explica dos formas de hallar la verdadera longitud de un segmento oblicuo. | Un segmento solo se ve de verdad si es paralelo al plano de proyección ; Triángulo: un cateto es la proyección y el otro, la diferencia de cotas; la hipotenusa mide de verdad ; Cambio de plano: se elige uno paralelo al segmento ; Para una figura plana entera conviene abatir
+escribe: Explica dos formas de hallar la verdadera longitud de un segmento oblicuo. | Un segmento solo se ve de verdad si es paralelo al plano de proyección ; Triángulo: un cateto es la proyección y el otro, la diferencia de cotas; la hipotenusa mide de verdad ; Cambio de plano: se elige uno paralelo al segmento
 * Un segmento se ve en planta de su tamaño real. ¿Cómo está? | Horizontal => Es paralelo al suelo. | Vertical => En planta se vería como un punto. | Inclinado => En planta se vería más corto.
 ver: diedro A 25 15 25 ; B 75 38 25 ; A-B | arriba | proyecta ^0
 num: La planta de un segmento mide 40 mm y la diferencia de cotas es de 30 mm. ¿Cuánto mide de verdad? | 50 | mm => Es la hipotenusa: raíz de 1600 + 900.
@@ -509,7 +509,7 @@ pre: Desenrollas la etiqueta de una lata de 3 cm de radio. ¿Cuánto mide de lar
 = Ángulo del sector del cono: $\alpha=360^\circ\cdot\dfrac{r}{g}$
 ! Llevar al desarrollo una arista medida en la planta: si está inclinada, sale corta.
 clasifica: ¿Cómo es el desarrollo de la cara lateral? | Rectángulo: cilindro recto, prisma recto ; Sector circular: cono recto ; Triángulos iguales: pirámide regular
-escribe: Explica cómo dibujas el desarrollo de un cono de radio 30 mm y generatriz 90 mm. | La superficie lateral es un sector de radio 90, la generatriz ; El arco mide lo mismo que la circunferencia de la base ; Ángulo: $360\cdot\frac{30}{90}=120^\circ$ ; Se añade el círculo de la base; en un cilindro, el lateral es un rectángulo
+escribe: Explica cómo dibujas el desarrollo de un cono de radio 30 mm y generatriz 90 mm. | La superficie lateral es un sector de radio 90, la generatriz ; El arco mide lo mismo que la circunferencia de la base ; Ángulo: $360\cdot\frac{30}{90}=120^\circ$ ; Se añade el círculo de la base
 * ¿Qué ancho tiene el desarrollo de la cara lateral de un cilindro? | La vuelta entera de la base => Al abrirlo, la circunferencia se estira. | El diámetro de la base => Es lo que se ve de frente. | El radio de la base => Es bastante más.
 ver: desarrolla cilindro | cerrado | abre ^0
 num: Un cono tiene 3 cm de radio y 5 cm de generatriz. ¿Cuántos grados tiene el sector de su desarrollo? | 216 | ° => 360 por 3 entre 5.
@@ -599,7 +599,7 @@ escribe: Explica los pasos para pasar de tres vistas a una perspectiva isométri
 ver: traza p _a 28.68 36 & p _b 54.66 51 & p _c 71.98 41 & p _d 28.68 16 & p _g 46 6 & p P 54.66 46 e & p Q 71.98 36 e & r _a _b & r _b _c & r _a _d & r _d _g & r _b P & r _c Q & r _d P azul & r _g Q azul & r P Q ^0
 * Un círculo en una cara isométrica, ¿qué se dibuja? | Un óvalo de cuatro arcos => Sustituye a la elipse y se traza con compás. | Un círculo del mismo radio => Solo es redondo si la cara está de frente. | Un rombo de ángulos de 60° => El rombo es el cuadrado que lo rodea.
 * ¿Qué se dibuja primero al pasar de vistas a isométrica? | La caja con las tres medidas totales => Todo lo demás se recorta de ella. | El agujero más grande de la pieza => Sin la caja no sabrías dónde ponerlo. | Las aristas ocultas del fondo => Suelen quedar fuera del dibujo final.
-* Un chaflán de 45° en una esquina, ¿cómo se traza en isométrica? | Marcando 10 mm en cada eje y uniendo => Las líneas inclinadas se colocan por sus extremos. | Con la escuadra, a 45° de la arista => Los ángulos no se conservan. | Con un arco de 10 mm de radio => Eso sería un redondeo.
+* Un chaflán de 10 mm a 45° en una esquina, ¿cómo se traza en isométrica? | Marcando 10 mm en cada eje y uniendo => Las líneas inclinadas se colocan por sus extremos. | Con la escuadra, a 45° de la arista => Los ángulos no se conservan. | Con un arco de 10 mm de radio => Eso sería un redondeo.
 ? ¿Qué es el óvalo isométrico? :: Cuatro arcos de compás que sustituyen a la elipse de un círculo dibujado en isométrica.
 ? En isométrica, ¿en qué direcciones se puede medir con la regla? :: Solo en las paralelas a los ejes.
 ? ¿Cómo se dibuja una arista inclinada en isométrica? :: Se colocan sus dos extremos midiendo por los ejes y se unen.
@@ -798,7 +798,7 @@ pre: En el mapa tu camino cruza curvas muy separadas y luego muy juntas. ¿Qué 
 ! Dibujar un perfil con la escala vertical exagerada y medir en él la pendiente: sale más fuerte de lo que es.
 nombra: Mover la tierra | 3 | desmonte ; terraplén ; explanada
 orden: Hacer un perfil | Traza la línea de corte en el mapa > Marca dónde cruza cada curva > Lleva esos puntos a una base horizontal > Levanta cada uno a su cota > Une con una línea suave
-escribe: Explica cómo se dibuja el perfil de un terreno a partir de sus curvas de nivel. | Trazas la línea del corte sobre el plano ; Marcas dónde corta a cada curva y llevas esos puntos a una recta ; Levantas en cada uno su cota y los unes a mano alzada ; Curvas juntas: mucha pendiente; una explanada necesita desmonte y terraplén
+escribe: Explica cómo se dibuja el perfil de un terreno a partir de sus curvas de nivel. | Trazas la línea del corte sobre el plano ; Marcas dónde corta a cada curva y llevas esos puntos a una recta ; Levantas en cada uno su cota y los unes a mano alzada ; Curvas juntas: mucha pendiente
 * En un mapa, ¿qué significa que las curvas de nivel estén muy juntas? | Que la cuesta es fuerte => Se sube mucho avanzando poco. | Que el terreno es llano => Entonces casi no habría curvas. | Que la montaña es alta => La altura la dicen las cotas.
 ver: dib 100 56 | curva azul 26,6 30,28 24,50 & curva azul 31,6 35,28 29,50 & curva azul 36,6 40,28 34,50 & curva azul 41,6 45,28 39,50 & curva verde 62,6 66,28 60,50 & curva verde 78,6 82,28 76,50 ^0
 * Dos curvas de nivel de cotas distintas, ¿dónde se cruzan? | En ningún sitio => Un punto no puede tener dos alturas. | En las cimas => En una cima se cierran. | En los ríos => En un río forman una V.
@@ -889,7 +889,7 @@ idea: Cuando hay demasiadas líneas ocultas, se corta la pieza en el papel y se 
 ## Cortar para ver dentro
 % casquillo oculta | eje | corta
 - Con muchas líneas de trazos, el dibujo se lee mal. ^0
-- Se hace como si se cortara la pieza y se quita la parte de delante: es un **corte**. ^2
+- Se hace como si se cortara la pieza y se quitara la parte de delante: es un **corte**. ^2
 - El material cortado se **raya a 45°**. El hueco queda en blanco. ^2
 ## Corte, sección, medio corte y rotura
 % dib 100 56 | poli #b9c0d0 3,10 21,10 21,34 3,34 & +poli papel 9,10 15,10 15,34 9,34 & +linea 3 12.5 5.5 10 #3a3b44 & +linea 3 17.5 9 11.5 #3a3b44 & +linea 3 22.5 9 16.5 #3a3b44 & +linea 3 27.5 9 21.5 #3a3b44 & +linea 3 32.5 9 26.5 #3a3b44 & +linea 6.5 34 9 31.5 #3a3b44 & +linea 15 12.5 17.5 10 #3a3b44 & +linea 15 17.5 21 11.5 #3a3b44 & +linea 15 22.5 21 16.5 #3a3b44 & +linea 15 27.5 21 21.5 #3a3b44 & +linea 15 32.5 21 26.5 #3a3b44 & +linea 18.5 34 21 31.5 #3a3b44 & +linea 9 14 15 14 gris & t 12 41 corte & t 12 47 y lo de detrás :: Lo cortado se raya, y se ve lo que queda detrás | poli #b9c0d0 28,16 46,16 46,20 39,20 39,30 46,30 46,34 28,34 28,30 35,30 35,20 28,20 & +linea 28 18.5 30.5 16 #3a3b44 & +linea 31.5 20 35.5 16 #3a3b44 & +linea 36.5 20 40.5 16 #3a3b44 & +linea 41.5 20 45.5 16 #3a3b44 & +linea 35 22.5 37.5 20 #3a3b44 & +linea 35 27.5 39 23.5 #3a3b44 & +linea 37.5 30 39 28.5 #3a3b44 & +linea 28 32.5 30.5 30 #3a3b44 & +linea 31.5 34 35.5 30 #3a3b44 & +linea 36.5 34 40.5 30 #3a3b44 & +linea 41.5 34 45.5 30 #3a3b44 & t 37 41 sección & t 37 47 solo el plano :: Solo la superficie que toca el plano | poli #b9c0d0 53,10 71,10 71,34 53,34 & +poli papel 59,10 62,10 62,34 59,34 & +linea 53 12.5 55.5 10 #3a3b44 & +linea 53 17.5 59 11.5 #3a3b44 & +linea 53 22.5 59 16.5 #3a3b44 & +linea 53 27.5 59 21.5 #3a3b44 & +linea 53 32.5 59 26.5 #3a3b44 & +linea 56.5 34 59 31.5 #3a3b44 & +linea 62 7 62 37 rojo & t 62 41 medio corte & t 62 47 mitad y mitad :: En piezas simétricas: por un lado dentro, por el otro fuera | poli #b9c0d0 78,16 86,16 84,22 87,27 85,32 78,32 & poli #b9c0d0 98,16 90,16 88,22 91,27 89,32 98,32 & +curva #1b1b1f 86,16 84,22 87,27 85,32 & +curva #1b1b1f 90,16 88,22 91,27 89,32 & t 88 41 rotura & t 88 47 se acorta :: Quita un trozo que no aporta nada y la pieza cabe
@@ -916,7 +916,7 @@ escribe: Explica la diferencia entre corte, sección y medio corte. | El corte e
 # cad | Modelar en tres dimensiones | CAD y proyecto
 idea: El ordenador no piensa la geometría por ti: hace exacto lo que tú sabes construir.
 ## Dos maneras de trabajar
-% dib 100 56 | poli papel 4,8 44,8 44,40 4,40 & +linea 10 14 24 14 azul & +linea 24 14 24 24 azul & +linea 24 24 10 24 azul & +linea 10 24 10 14 azul & +linea 10 29 24 29 azul & +linea 24 29 24 36 azul & +linea 24 36 10 36 azul & +linea 10 36 10 29 azul & +arco 35 19 5 0 360 rojo & t 24 45 CAD en 2D & t 24 51 dibujas cada vista :: Líneas, arcos y capas: el tablero de siempre, en pantalla | poli #2f6bff 60,20 72,24 72,38 60,34 & poli #5d8bff 72,24 84,20 84,34 72,38 & poli #a9c4ff 60,20 72,16 84,20 72,24 & flecha 86 26 91 26 rojo & flecha 72 14 72 8 rojo & +poli papel 92,20 99,20 99,32 92,32 & +poli papel 66,2 78,2 78,7 66,7 & t 74 45 modelado en 3D & t 74 51 las vistas salen solas :: Construyes el objeto y el programa saca los planos
+% dib 100 56 | poli papel 4,8 44,8 44,40 4,40 & +linea 10 14 24 14 azul & +linea 24 14 24 24 azul & +linea 24 24 10 24 azul & +linea 10 24 10 14 azul & +linea 10 29 24 29 azul & +linea 24 29 24 36 azul & +linea 24 36 10 36 azul & +linea 10 36 10 29 azul & +arco 35 19 5 0 360 rojo & t 24 45 CAD en 2D & t 24 51 dibujas cada vista :: Líneas, arcos y capas: el tablero de siempre, en pantalla | poli #2e6aff 60,20 72,24 72,38 60,34 & poli #5d8bff 72,24 84,20 84,34 72,38 & poli #a9c4ff 60,20 72,16 84,20 72,24 & flecha 86 26 91 26 rojo & flecha 72 14 72 8 rojo & +poli papel 92,20 99,20 99,32 92,32 & +poli papel 66,2 78,2 78,7 66,7 & t 74 45 modelado en 3D & t 74 51 las vistas salen solas :: Construyes el objeto y el programa saca los planos
 - El **2D** sustituye al tablero de dibujo. ^0
 - El **3D** construye el objeto y luego saca las vistas. ^1
 ## Estirar un dibujo

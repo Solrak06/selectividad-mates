@@ -93,7 +93,7 @@ caza: Una cola para cada idea | *Uste dut* etorriko [[den => dela => «Que», de
 # baldintza-helburua
 caso: *Denbora badut, etorriko naiz.*
 r: ¿Qué quiere decir? | Si tengo tiempo, vendré | Tengo tiempo y vendré => *Ba-* aquí es la condición. | Aunque tenga tiempo, no vendré => Aunque se hace con *arren* o *nahiz eta*.
-s: *Badut*: *ba-* delante del auxiliar *dut*. Si tengo.
+s: *Badut*: *ba-* delante de *dut*, tengo. Si tengo.
 s: *Etorriko naiz*: futuro, vendré.
 s: La condición va pegada al verbo, no suelta como en castellano.
 clave: Busca *ba-* al principio del verbo.
@@ -111,7 +111,7 @@ caza: Poder, querer, mandar | *Behar dut* es ((necesito)). *Nahi dut* es [[puedo
 
 # hitzak
 caso: *Liburu* es libro. *-tegi* es lugar.
-r: ¿Qué es *liburutegi*? | Biblioteca | Librero => Una persona llevaría *-zale* o *-saltzaile*. | Librito => El diminutivo es *liburuxka*.
+r: ¿Qué es *liburutegi*? | Biblioteca | Librero => Una persona sería *liburu-saltzaile*. | Librito => El diminutivo es *liburuxka*.
 s: Separa las piezas: *liburu* y *-tegi*.
 s: *-tegi*, lugar: donde están los libros.
 s: *-tasun* hace nombres: *askatasun*, libertad.

@@ -11,7 +11,7 @@ TOPIC({
 <h3>Definición y notación</h3>
 <div class="box def"><b>Definición</b> Una <b>matriz de dimensión</b> $m\times n$ es una tabla de $m\cdot n$ números reales dispuestos en $m$ <b>filas</b> y $n$ <b>columnas</b>:
 $$A=(a_{ij})=\begin{pmatrix}a_{11}&a_{12}&\cdots&a_{1n}\\a_{21}&a_{22}&\cdots&a_{2n}\\\vdots&\vdots&\ddots&\vdots\\a_{m1}&a_{m2}&\cdots&a_{mn}\end{pmatrix}$$
-El elemento $a_{ij}$ está en la <b>fila $i$</b> y la <b>columna $j$</b> (primero fila, luego columna; como en «filas y columnas», por orden alfabético).</div>
+El elemento $a_{ij}$ está en la <b>fila $i$</b> y la <b>columna $j$</b> (primero fila, luego columna: igual que se dice «filas y columnas»).</div>
 <p>Dos matrices son <b>iguales</b> si tienen la misma dimensión y coinciden elemento a elemento. Por eso una igualdad matricial $2\times 2$ equivale a <b>cuatro ecuaciones</b> numéricas: es la herramienta básica para hallar parámetros.</p>
 <div class="box ex"><b>Ejemplo</b> $\begin{pmatrix}x+y&2\\3&x-y\end{pmatrix}=\begin{pmatrix}5&2\\3&1\end{pmatrix}\iff x+y=5,\; x-y=1\iff x=3,\;y=2.$</div>
 
@@ -796,7 +796,7 @@ TOPIC({
 <li><b>Si $a\neq1$ y $a\neq-2$:</b> $\operatorname{rg}(A)=\operatorname{rg}(A^*)=3$ ⇒ <b>S.C.D.</b></li>
 <li><b>Si $a=1$:</b> las tres ecuaciones son $x+y+z=1$. $\operatorname{rg}(A)=\operatorname{rg}(A^*)=1\lt3$ ⇒ <b>S.C.I. con 2 parámetros</b>.</li>
 <li><b>Si $a=-2$:</b> $A^*=\left(\begin{array}{ccc|c}-2&1&1&1\\1&-2&1&-2\\1&1&-2&4\end{array}\right)$. $|A|=0$ y $\begin{vmatrix}-2&1\\1&-2\end{vmatrix}=3\neq0$ ⇒ $\operatorname{rg}(A)=2$. Orlo con la columna de términos: $\begin{vmatrix}-2&1&1\\1&-2&-2\\1&1&4\end{vmatrix}=-2(-8+2)-1(4+2)+1(1+2)=12-6+3=9\neq0$ ⇒ $\operatorname{rg}(A^*)=3$ ⇒ <b>S.I.</b></li>
-<li><b>Resolución S.C.D. (Cramer):</b> $|A_x|=\begin{vmatrix}1&1&1\\a&a&1\\a^2&1&a\end{vmatrix}=-(a-1)^2(a+1)$, $\;|A_y|=\begin{vmatrix}a&1&1\\1&a&1\\1&a^2&a\end{vmatrix}=(a-1)^2$, $\;|A_z|=\begin{vmatrix}a&1&1\\1&a&a\\1&1&a^2\end{vmatrix}=(a-1)^2(a+1)^2$. Dividiendo entre $(a+2)(a-1)^2$ (se simplifica $(a-1)^2$, que no es 0 en este caso).</li>
+<li><b>Resolución S.C.D. (Cramer):</b> $|A_x|=\begin{vmatrix}1&1&1\\a&a&1\\a^2&1&a\end{vmatrix}=-(a-1)^2(a+1)$, $\;|A_y|=\begin{vmatrix}a&1&1\\1&a&1\\1&a^2&a\end{vmatrix}=(a-1)^2$, $\;|A_z|=\begin{vmatrix}a&1&1\\1&a&a\\1&1&a^2\end{vmatrix}=(a-1)^2(a+1)^2$. Al dividir cada uno entre $|A|=(a+2)(a-1)^2$ se va $(a-1)^2$, que no es 0 en este caso, y salen $x$, $y$ y $z$.</li>
 <li><b>Resolución $a=1$:</b> $x=1-\lambda-\mu$, $y=\lambda$, $z=\mu$.</li>
 <li><b>Comprobación</b> del S.C.D. con $a=0$: la fórmula da $(-\frac12,\frac12,\frac12)$; en el sistema $y+z=1$ ✓, $x+z=0$ ✓, $x+y=0$ ✓.</li>
 </ol>
@@ -961,7 +961,7 @@ TOPIC({
 <div class="box tip"><b>En la PAU de Madrid</b> Suele valer 2 puntos: aproximadamente la mitad por el <b>planteamiento</b> (incógnitas definidas y ecuaciones correctas) y la otra mitad por la resolución e interpretación. Escribe qué representa cada incógnita, justifica cada ecuación con la frase del enunciado y termina con una respuesta en palabras («Hay 30 kg de…»).</div>
 
 <div class="quiz"><h3>Autoevaluación</h3>
-<div class="q"><p>1. Traduce: «El precio de A es un 20% más caro que el de B».</p><details><summary>Ver solución</summary><p>$a=1{,}2\,b$.</p></details></div>
+<div class="q"><p>1. Traduce: «A es un 20 % más caro que B».</p><details><summary>Ver solución</summary><p>$a=1{,}2\,b$.</p></details></div>
 <div class="q"><p>2. Traduce: «Hace 3 años, la edad de Ana era el triple de la de Luis».</p><details><summary>Ver solución</summary><p>$a-3=3(l-3)\iff a-3l=-6$.</p></details></div>
 <div class="q"><p>3. Un sistema de enunciado da $x=7{,}5$ alumnos. ¿Qué concluyes?</p><details><summary>Ver solución</summary><p>Que el problema, tal como está planteado, no tiene solución con sentido (o que hay un error de planteamiento: revísalo).</p></details></div>
 <div class="q"><p>4. Tres números suman 12; el segundo es el doble del primero y el tercero es la suma de los otros dos. Hállalos.</p><details><summary>Ver solución</summary><p>$y=2x$, $z=x+y=3x$, $x+2x+3x=12\Rightarrow x=2$: los números son $2$, $4$, $6$.</p></details></div>

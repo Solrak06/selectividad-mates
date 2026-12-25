@@ -97,7 +97,7 @@ s: *Piacere* en plural: *piacciono*.
 s: Con uno: *mi piace il film*.
 s: Funciona como gustar en español.
 clave: Cuenta lo que gusta, no a quién le gusta.
-caza: Confronti | Marco è più alto [[che => di => Se comparan dos personas.]] Luca. È più bello ((che)) utile. [[C'è => Ci sono => Son varios.]] tre gatti. ((C'è)) un gatto. Il giornale viene [[leggere => letto => *Venire* y participio: pasiva.]] da molti. Aspetto [[a l'autobus => l'autobus => Sin preposición con cosas.]].
+caza: Confronti | Marco è più alto [[che => di => Se comparan dos personas.]] Luca. È più bello ((che)) utile. [[C'è => Ci sono => Son varios.]] tre gatti. ((C'è)) un gatto. Il giornale viene [[leggere => letto => *Venire* y participio: pasiva.]] da molti. Aspetto [[a l'autobus => l'autobus => *Aspettare* va sin preposición: *aspetto Marco*.]].
 
 # connettivi
 caso: *Sebbene ___ (essere) tardi, usciamo.*

@@ -56,7 +56,7 @@
     parejas(el, J, ok, mal, id) {
       const N_ = J.pares.length; let s = null, n = 0, ult = null;
       el.innerHTML = cabeza(J.n, 'Toca dos piezas que encajen, o lleva una hasta la otra.', id) + `<div class="encaja">${J.pares.map((p, i) => `<button class="pza izq" data-a="${i}" data-f="${i + 1}" aria-pressed="false" style="grid-row:${i + 1}">${L(p[0])}</button>`).join('')}${mezcla(J.pares.map((_, i) => i)).map((i, f) => `<button class="pza der" data-z="${i}" data-f="${f + 1}" aria-pressed="false" style="grid-row:${f + 1}">${L(J.pares[i][1])}</button>`).join('')}</div>`;
-      const X = $$('.pza', el), pj = $('.pj', el), pi = pista(() => $(ult.dataset.a ? `[data-z="${ult.dataset.a}"]` : `[data-a="${ult.dataset.z}"]`, el)), elige = b => { s = b; X.forEach(x => { x.classList.toggle('sel', x === b); x.setAttribute('aria-pressed', x === b); if (!b) x.classList.remove('aqui'); }); }, fila = (x, f) => { x.dataset.f = f; x.style.gridRow = f; };
+      const X = $$('.pza', el); PIEZAS.entera(X); const pj = $('.pj', el), pi = pista(() => $(ult.dataset.a ? `[data-z="${ult.dataset.a}"]` : `[data-a="${ult.dataset.z}"]`, el)), elige = b => { s = b; X.forEach(x => { x.classList.toggle('sel', x === b); x.setAttribute('aria-pressed', x === b); if (!b) x.classList.remove('aqui'); }); }, fila = (x, f) => { x.dataset.f = f; x.style.gridRow = f; };
       const une = (x, y, r) => {
         const a = x.dataset.a ? x : y, z = a === x ? y : x; if (a.dataset.a !== z.dataset.z) { mal(y, `Esa no va con «${plano(J.pares[a === x ? a.dataset.a : z.dataset.z][a === x ? 0 : 1]).slice(0, 60)}».`); ult = x; if (!r && s !== x) elige(x); pi.falla(); return false; }
         const oc = X.find(q => q.dataset.z && q.dataset.f === a.dataset.f), f = z.dataset.f; recoloca([z, oc], () => { if (oc !== z) { fila(z, a.dataset.f); fila(oc, f); } [a, z].forEach(q => { q.classList.add('junta'); q.disabled = true; }); }); if (r) llega(x, r); elige(null); pi.bien(); n++; pj.style.setProperty('--p', n / N_); ok(n === N_ && 'Todas encajan.'); return true;
@@ -66,11 +66,11 @@
     },
     clasifica(el, J, ok, mal, id) {
       const T = SESION.baraja(J.grupos.flatMap((g, i) => g.l.map(x => [x, i])), 11); let n = 0;
-      el.innerHTML = cabeza(J.n, 'Lanza la carta a su caja, o toca la caja.', id) + `<div class="pila"><p class="cual"></p></div><div class="cubos">${J.grupos.map((g, i) => `<button class="cubo" data-g="${i}"><strong>${L(g.n)}</strong></button>`).join('')}</div>`; montar($('.cubos', el));
+      el.innerHTML = cabeza(J.n, 'Lanza la carta a su caja, o toca la caja.', id) + `<div class="pila"><p class="cual"></p></div><div class="cubos">${J.grupos.map((g, i) => `<button class="cubo" data-g="${i}"><strong>${L(g.n)}</strong></button>`).join('')}</div>`; montar($('.cubos', el)); PIEZAS.entera($$('.cubo strong', el));
       const pila = $('.pila', el), q = $('.cual', el), pj = $('.pj', el), pi = pista(() => $(`[data-g="${T[n][1]}"]`, el)), pon = () => { pila.dataset.q = Math.min(3, T.length - n); q.innerHTML = L(T[n][0]); montar(q); anima(q, [{ scale: '.94', opacity: .3 }, { scale: '1', opacity: 1 }], { duration: 260 }); }; pon();
       const echa = (b, de) => { const r = de || q.getBoundingClientRect();
         if (+b.dataset.g !== T[n][1]) { const c = b.getBoundingClientRect(); if (!de) anima(q, [{ translate: '0 0' }, { translate: `${(c.left + c.width / 2 - r.left - r.width / 2) * .45}px ${(c.top - r.top) * .45}px` }, { translate: '0 0' }], { duration: 420 }); mal(b, `«${plano(T[n][0])}» no va en «${plano(J.grupos[b.dataset.g].n)}».`); pi.falla(); return false; }
-        b.insertAdjacentHTML('beforeend', `<span>${L(T[n][0])}</span>`); const c = b.lastElementChild; montar(c); llega(c, r); $$('.aqui', el).forEach(x => x.classList.remove('aqui')); pi.bien(); n++; pj.style.setProperty('--p', n / T.length);
+        b.insertAdjacentHTML('beforeend', `<span>${L(T[n][0])}</span>`); const c = b.lastElementChild; montar(c); PIEZAS.entera([c]); llega(c, r); $$('.aqui', el).forEach(x => x.classList.remove('aqui')); pi.bien(); n++; pj.style.setProperty('--p', n / T.length);
         if (n === T.length) { pila.remove(); $$('.cubo', el).forEach(x => { x.disabled = true; }); ok('Cada una en su caja.'); } else { $('.ay', el).textContent = T.length - n > 1 ? `Quedan ${T.length - n}.` : 'La última.'; pon(); ok(); } return true;
       };
       $$('.cubo', el).forEach(b => { b.onclick = () => echa(b); }); arrastre(el, '.cual', '.cubo', (_, b, r) => echa(b, r));
@@ -88,7 +88,7 @@
           Object.assign(b.style, { left: (r.left + r.width / 2 - d.left) / f + 'px', top: (r.top + r.height / 2 - d.top) / f + 'px' }); H[x] = { e, b }; e.style.opacity = 1; e.style.visibility = ya.has(x) ? '' : 'hidden'; if (!ya.has(x)) S.z.d.append(b);
         });
         // más estrechos si están muy juntos; y si pisan un rótulo que no se pregunta, se encogen o se apartan
-        const V = R.filter(r => !J.l.some(x => H[x] && H[x].e === r)).map(r => { const z = r.getBoundingClientRect(); return { x: z.left + z.width / 2 - d.left, y: z.top + z.height / 2 - d.top, w: z.width, h: z.height }; });
+        const V = R.filter(r => t(r) && !J.l.some(x => H[x] && H[x].e === r)).map(r => { const z = r.getBoundingClientRect(); return { x: z.left + z.width / 2 - d.left, y: z.top + z.height / 2 - d.top, w: z.width, h: z.height }; });
         const Q = J.l.filter(x => H[x] && !ya.has(x)).map(x => H[x].b), P = Q.map(b => [parseFloat(b.style.left) * f, parseFloat(b.style.top) * f]);
         Q.forEach((b, i) => {
           let w = Math.max(38, Math.min(58, W * .11)), h = Math.max(28, w * .68); P.forEach((p, j) => { if (j === i) return; const dx = Math.abs(p[0] - P[i][0]), dy = Math.abs(p[1] - P[i][1]); if (dx < w + 4 && dy < h + 4) { if (dy / h > dx / w) h = Math.max(22, dy - 4); else w = Math.max(30, dx - 4); } });

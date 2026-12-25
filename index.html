@@ -2,12 +2,27 @@
 <html lang="es" data-tema="claro">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; media-src 'self' blob: https://www.uniovi.es; worker-src 'self'; frame-src https://docs.google.com https://drive.google.com https://www.examenesdepau.com https://academico.unizar.es https://www.gobiernodecanarias.org https://www.comunidad.madrid https://www.selecat.cat https://www.upm.es https://www.unavarra.es https://www2.unavarra.es https://vrestudiantes.unex.es https://www.uah.es https://precomunicacion.uah.es; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Selectividad</title>
-<meta name="description" content="Sesiones guiadas de todas las materias, exámenes resueltos paso a paso y tarjetas de repaso para preparar la PAU.">
+<!--sitio-->
+<title>Selectividad: prepara la PAU gratis</title>
+<meta name="description" content="Prepara la PAU gratis: lecciones con dibujos animados de las 37 materias, ejercicios resueltos, exámenes de todas las comunidades y tarjetas de repaso.">
+<link rel="canonical" href="https://solrak06.github.io/selectividad/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Selectividad">
+<meta property="og:title" content="Selectividad: prepara la PAU gratis">
+<meta property="og:description" content="Prepara la PAU gratis: lecciones con dibujos animados de las 37 materias, ejercicios resueltos, exámenes de todas las comunidades y tarjetas de repaso.">
+<meta property="og:url" content="https://solrak06.github.io/selectividad/">
+<meta property="og:image" content="https://solrak06.github.io/selectividad/iconos/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Selectividad","url":"https://solrak06.github.io/selectividad/","inLanguage":"es","description":"Prepara la PAU gratis: lecciones con dibujos animados de las 37 materias, ejercicios resueltos, exámenes de todas las comunidades y tarjetas de repaso."}</script>
+<!--/sitio-->
 <meta name="theme-color" content="#ffffff">
 <meta name="referrer" content="no-referrer">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpath d='M8,180C52,180 54,18 100,18S148,180 192,180Z' fill='%232f6bff' stroke='%232f6bff' stroke-width='10' stroke-linejoin='round'/%3E%3Ccircle cx='78' cy='84' r='19' fill='%23fff'/%3E%3Ccircle cx='122' cy='84' r='19' fill='%23fff'/%3E%3Ccircle cx='80' cy='86' r='10' fill='%231b1b1f'/%3E%3Ccircle cx='124' cy='86' r='10' fill='%231b1b1f'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpath d='M8,180C52,180 54,18 100,18S148,180 192,180Z' fill='%232e6aff' stroke='%232e6aff' stroke-width='10' stroke-linejoin='round'/%3E%3Ccircle cx='78' cy='84' r='19' fill='%23fff'/%3E%3Ccircle cx='122' cy='84' r='19' fill='%23fff'/%3E%3Ccircle cx='80' cy='86' r='10' fill='%231b1b1f'/%3E%3Ccircle cx='124' cy='86' r='10' fill='%231b1b1f'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="iconos/icono-180.png">
 <script src="js/inicio.js"></script>
 <link rel="preload" href="fuentes/gabarito-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -31,10 +46,10 @@
   <button class="lupa" data-buscar aria-label="Buscar" title="Buscar ( / )"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5,4a6.5,6.5 0 1 0 0,13a6.5,6.5 0 1 0 0,-13M15.5,15.5L20,20"/></svg></button>
   <button class="fab" id="fab" aria-haspopup="dialog" aria-controls="asis">Preguntar</button>
 </header>
-<main id="app" tabindex="-1"><noscript><h1>Hace falta JavaScript</h1><p>Actívalo para usar esta web.</p></noscript></main>
+<main id="app" tabindex="-1"><noscript><h1>Selectividad</h1><p>Las lecciones animadas, la práctica y la sala de examen necesitan JavaScript. Sin él puedes leer los <a href="apuntes/index.html">apuntes de todas las materias</a> y los <a href="resueltos/index.html">exámenes de Matemáticas resueltos</a>.</p><p>El <a href="legal/aviso-legal.html">aviso legal</a> dice quién hace esta web y cómo escribir.</p></noscript></main>
 <footer class="pie">
   <p>Los exámenes se leen aquí, traídos de las universidades y comunidades que los publican, <a href="https://www.fiquipedia.es" target="_blank" rel="noopener">FiQuiPedia</a> y <a href="https://www.examenesdepau.com" target="_blank" rel="noopener">examenesdepau.com</a>. <a href="#/creditos">Todas las fuentes</a>.</p>
-  <nav aria-label="Más"><a href="#/nota">Calcular mi nota</a><a href="#/pau">Cómo es la PAU</a><a href="#/ajustes">Ajustes</a><a href="#/creditos">Créditos</a><a href="#/privacidad">Privacidad</a></nav>
+  <nav aria-label="Más"><a href="#/nota">Calcular mi nota</a><a href="#/pau">Cómo es la PAU</a><a href="#/ajustes">Ajustes</a><a href="apuntes/index.html">Apuntes para leer</a><a href="resueltos/index.html">Exámenes resueltos</a><a href="legal/sobre.html">Cómo se hace</a><a data-fallo="https://github.com/Solrak06/selectividad/issues/new?title=Un%20fallo%20en%20la%20web&amp;body=" href="https://github.com/Solrak06/selectividad/issues/new?title=Un%20fallo%20en%20la%20web&amp;body=P%C3%A1gina%3A%20https%3A%2F%2Fsolrak06.github.io%2Fselectividad%2F%0A%0AQu%C3%A9%20falla%3A%0A" target="_blank" rel="noopener">Avisar de un fallo</a><a href="legal/aviso-legal.html">Aviso legal</a><a href="legal/privacidad.html">Privacidad</a><a href="legal/cookies.html">Cookies</a></nav>
 </footer>
 <section class="asis" id="asis" role="dialog" aria-labelledby="asis-t" hidden>
   <header role="none"><span class="quien-a" aria-hidden="true"></span><h2 id="asis-t">Preguntar</h2><label><span class="oculto">Materia</span><select data-am></select></label><button data-ac>Cerrar</button></header>

@@ -2,7 +2,7 @@ TEMARIO_DE('catalan', String.raw`
 # comprensio-cat | Tema, tesi i resum | El text
 idea: Què passa, per què importa i què en pensa qui escriu. El tema és una etiqueta; la tesi, una postura.
 ## Un text, tres preguntes
-% hoja # La botiga de la cantonada / {a:Ha tancat la ferreteria del barri.} {b:Hi compràvem un cargol i ens enduíem un consell.} / {c:Ara comprem més de pressa, però ja no ens coneix ningú.} | m a azul el fet | m b verde què s'hi perd | m c ambar què en pensa
+% hoja # La botiga de la cantonada / {a:Ha tancat la ferreteria del barri.} {b:Hi compràvem un cargol i ens endúiem un consell.} / {c:Ara comprem més de pressa, però ja no ens coneix ningú.} | m a azul el fet | m b verde què s'hi perd | m c ambar què en pensa
 - *Què passa?* Un **fet**: tanca una botiga. ^1
 - *Per què importa?* Allà s'hi comprava i s'hi **parlava**. ^2
 - *Què en pensa qui escriu?* Que hi hem **sortit perdent**. ^3
@@ -155,7 +155,7 @@ pre: Treu la dièresi de *països*. Què passaria en llegir-la? | La *i* s'engan
 > Es demana apostrofar, accentuar o explicar per què una grafia és com és.
 parejas: Què vol dir | bé = correctament ; be = xai ; mà = part del cos ; ma = la meva ; més = major quantitat ; mes = part de l'any
 clasifica: S'apostrofa? | Amb apòstrof: l'escola, l'illa, l'única, l'hora ; Sense apòstrof: la universitat, la inflació, la història
-escribe: Corregeix: «La amiga de el Oriol te l'ungla trencada i estudia al institut». Explica-ho. | *L'amiga de l'Oriol* ; *Té*, del verb tenir, porta accent diacrític ; *A l'institut*: davant de vocal no es contreu ; *La* no s'apostrofa davant d'i o u àtones: *la universitat*
+escribe: Corregeix: «La amiga de el Oriol te l'ungla trencada i estudia al institut». Explica-ho. | *L'amiga de l'Oriol* ; *Té*, del verb tenir, porta accent diacrític ; *A l'institut*: davant de vocal no es contreu ; *L'ungla*: la *u* és tònica; si fos àtona no s'apostrofaria, com a *la universitat*
 * Per què *la història* no s'apostrofa? | perquè la *i* no té força => Davant d'*i* o *u* àtones, *la* es manté. | perquè comença amb *h* => La *h* no compta: *l'hora*. | perquè és un nom molt llarg => La llargada no hi té res a veure.
 ver: tabla Article + nom ; Escriu / la + hora ; l'hora / la + illa ; l'illa / la + història ; la història | fila 3 ^0
 num: Quants accents diacrítics té avui el català? | 15 | => De *bé* a *vós*.
@@ -329,7 +329,7 @@ pre: «Estic content de que vinguis.» Què hi sobra? | La preposició *de* => D
 ! Escriure *tinc que* en una redacció.
 > Es corregeixen frases: calcs, preposicions davant de *que* i relatius.
 parejas: Corregeix el calc | tinc que marxar = he de marxar ; confio en que = confio que ; per què ho sàpigues = perquè ho sàpigues
-escribe: Corregeix: «Tinc que marxar, perquè no m'escoltes?», «La noia amb la que parlo». | *He de marxar* ; *Per què no m'escoltes?*: pregunta ; *La noia amb qui parlo* ; Davant de *que* la preposició cau: *confio que vindràs*
+escribe: Corregeix: «Tinc que marxar, perquè no m'escoltes?», «La noia amb la que parlo». | *He de marxar* ; *Per què no m'escoltes?*: pregunta ; *La noia amb qui parlo*
 * Quina frase és correcta? | he de marxar => L'obligació es fa amb *haver de*. | tinc que marxar => És un calc del castellà. | hi ha que marxar => També ho és.
 * «Estic segur ___ vindrà.» Què hi falta? | que => Davant de *que*, la preposició cau. | de que => Hi sobra *de*. | en que => Hi sobra *en*.
 * «___ plores?» Què hi falta? | Per què => Pregunta: separat i amb accent. | Perquè => Serveix per respondre. | Per que => Hi falta l'accent.
@@ -454,7 +454,7 @@ pre: En una empresa es parla català al pati, però tots els papers són en una 
 ! Dir que un dialecte és «parlar malament»: tothom en parla algun.
 nombra: Els dialectes, al mapa | 1 | oriental ; occidental ; rossellonès
 clasifica: A quin bloc va? | Oriental: central, balear, rossellonès, alguerès ; Occidental: nord-occidental, valencià
-escribe: Explica els dos grans blocs dialectals del català i què és la substitució lingüística. | Oriental: central, rossellonès, balear i alguerès; neutralitza les vocals àtones ; Occidental: nord-occidental i valencià; no les redueix igual ; Substitució: una llengua deixa pas a una altra i es trenca la transmissió als fills ; Pompeu Fabra: normes de 1913, gramàtica de 1918 i diccionari de 1932
+escribe: Explica els dos grans blocs dialectals del català i què és la substitució lingüística. | Oriental: central, rossellonès, balear i alguerès; neutralitza les vocals àtones ; Occidental: nord-occidental i valencià; no les redueix igual ; Substitució: una llengua deixa pas a una altra i es trenca la transmissió als fills
 * «Tothom sap català i castellà, però al jutjat només se'n sent un.» Quin concepte és? | diglòssia => Els usos estan repartits per prestigi. | derivació => És formar paraules noves. | dialecte => És una varietat del territori.
 * Quin tret és propi del català occidental? | distingir *a* i *e* sense força => No fa vocal neutra. | fer la *o* sense força com una *u* => És del bloc oriental. | dir *sa lluna* i *es mar* => És l'article salat del balear.
 * On sentiries *sa lluna*? | a les Balears => És l'article salat. | a Lleida => Hi diuen *la lluna*. | a València => Hi diuen *la lluna*.
@@ -474,7 +474,7 @@ fin: Una llengua es perd quan es deixa de parlar amb les criatures.
 # literatura-cat | De Llull a la Renaixença | Literatura
 idea: Llull pensa en català al segle XIII, Aribau el torna a escriure al XIX i Manelic baixa de la muntanya.
 ## La línia del temps
-% tiempo 1833 [feather] Renaixença ; 1905 [mountain] Modernisme ; 1906 [trees] Noucentisme ; 1919 [zap] Avantguarda ; 1939 [luggage] exili ; 1962 [bird] postguerra
+% tiempo 1833 [feather] Renaixença ; 1892 [mountain] Modernisme ; 1906 [trees] Noucentisme ; 1919 [zap] Avantguarda ; 1939 [luggage] exili ; 1962 [bird] postguerra
 - Un poema obre la **Renaixença**. ^0
 - El **Modernisme** i el **Noucentisme** se succeeixen de pressa. ^2
 - Les **avantguardes** trenquen el vers. ^3
@@ -512,7 +512,7 @@ escribe: Explica què va ser la Renaixença i comenta *Terra baixa*. | Moviment 
 # modernisme-noucentisme | Modernisme i Noucentisme | Literatura
 idea: El bosc salvatge i el jardí endreçat: dues maneres de voler un país modern.
 ## Modernisme: contra la grisor
-% obra batllo | m 6 12 86 16 azul baranes com onades | m 2 80 96 18 ambar columnes com ossos
+% obra casa-batllo | m 7 19 93 13 azul baranes com antifaços | m 8 53 22 29 ambar columnes com ossos
 - L'artista se sent **sol** davant d'una societat que només compta diners. ^0
 - Tria la **natura** i la **rebel·lia**. Mira la façana de Gaudí: ni una línia recta. ^2
 - Maragall ho fa amb versos; Rusiñol, amb teatre i pintura.
@@ -563,7 +563,7 @@ pre: A la casa de la Natàlia cada cop hi ha més coloms. Què ens fa sentir la 
 ! Explicar l'argument sense relacionar-lo amb el tema.
 > Preguntes sobre les lectures obligatòries, que canvien cada curs: consulta la llista de la teva comunitat.
 parejas: Obra i autoria | Solitud = Víctor Català ; La plaça del Diamant = Mercè Rodoreda ; La pell de brau = Salvador Espriu ; Terra baixa = Àngel Guimerà ; L'Atlàntida = Jacint Verdaguer
-escribe: Explica *La plaça del Diamant* i relaciona-la amb el seu temps. | Mercè Rodoreda, 1962, escrita a l'exili ; La Colometa explica la seva vida en primera persona, al barri de Gràcia, de la República a la postguerra ; Símbols: els coloms, l'embut, les balances ; Espriu, *La pell de brau*, 1960; abans, Salvat-Papasseit i els cal·ligrames
+escribe: Explica *La plaça del Diamant* i relaciona-la amb el seu temps. | Mercè Rodoreda, 1962, escrita a l'exili ; La Colometa explica la seva vida en primera persona, al barri de Gràcia, de la República a la postguerra ; Símbols: els coloms, l'embut, les balances
 * Què demana Espriu a *La pell de brau*? | diàleg entre els pobles => En plena dictadura. | tornar a l'edat mitjana => No és nostàlgia. | una guerra per la llengua => Demana el contrari.
 * Per què en Quimet diu Colometa a la Natàlia? | per fer-la seva => Li canvia fins el nom. | per fer-la volar => Fa el contrari. | per riure amb ella => No és un joc entre iguals.
 * Un poema té la forma d'una pluja que cau. Què és? | un cal·ligrama => Les paraules dibuixen. | un sonet => Té catorze versos fixos. | una oda => És un cant d'elogi.

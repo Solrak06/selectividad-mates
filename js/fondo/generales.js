@@ -81,7 +81,7 @@ El hierro líquido en movimiento del núcleo externo crea el campo magnético, q
 ej: Las ondas S de un terremoto no llegan al otro lado del planeta: no cruzan líquidos. Así se supo que hay una capa fundida.
 ## Una cáscara rota en placas
 No confundas corteza y litosfera. La corteza se define por de qué está hecha; la litosfera, por cómo se comporta: es la parte rígida, corteza y un trozo de manto juntos.
-Una placa puede llevar encima continente, océano o las dos cosas. La placa Sudamericana, por ejemplo, lleva media Sudamérica y medio Atlántico.
+Una placa puede llevar encima continente, océano o las dos cosas. La placa Sudamericana, por ejemplo, lleva Sudamérica y la mitad oeste del Atlántico sur.
 ej: La Península viaja sobre la placa Euroasiática; Canarias, sobre la Africana.
 ## El motor: el calor de dentro
 Hay dos fuerzas en marcha: el calor que sube desde dentro y el peso de las placas viejas y frías, que se hunden y tiran del resto. Hoy se piensa que ese tirón es lo que más empuja.
@@ -295,6 +295,6 @@ ej: Agua: $2\cdot1+16=18$ g/mol. En un vaso de 180 g hay 10 moles. Si disuelves 
 Es siempre el mismo puente: gramos, moles, moles, gramos. Los números de delante solo sirven para el paso de en medio.
 ej: Con 1 mol de metano y 1 mol de oxígeno, sobra metano: harían falta 2 de oxígeno. El limitante es el oxígeno y sale solo medio mol de $\mathrm{CO_2}$.
 ## Los nombres que caen siempre
-Un óxido es algo con oxígeno; un ácido suele empezar por H; una base lleva OH; una sal sale de juntar los dos. El pH mide la acidez: por debajo de 7, ácido; por encima, básico; 7, neutro.
+Un óxido une oxígeno con otro elemento; un ácido suele empezar por H; casi todas las bases llevan OH (el amoniaco, no); una sal sale de juntar los dos. El pH mide la acidez: por debajo de 7, ácido; por encima, básico; 7, neutro.
 ej: Ácido más base da sal más agua: $\mathrm{HCl}+\mathrm{NaOH}\rightarrow \mathrm{NaCl}+\mathrm{H_2O}$. Es lo que hace un antiácido en el estómago.
 `);

@@ -15,7 +15,7 @@ ej: Tema: el turisme a Barcelona. Tesi: la ciutat hauria de limitar els apartame
 ## El resum, a escala
 Resumir és triar i tornar a dir. Es queden les idees que, si les treus, fan caure el text; se'n van els exemples, les xifres exactes, les cites i les repeticions.
 Un bon resum es llegeix sol, sense necessitat de conèixer l'original. No ha de començar amb «el text parla de», sinó amb la idea mateixa.
-ej: Una llista com «panaderies, ferreteries i merceries» es resumeix amb «el petit comerç».
+ej: Una llista com «fleques, ferreteries i merceries» es resumeix amb «el petit comerç».
 
 # connectors-ironia
 ## Quina mena de text és?
@@ -43,14 +43,14 @@ ej: «És cert que comprar per internet estalvia temps; ara bé, aquest temps el
 ## Vuit vocals per a cinc lletres
 L'alfabet té cinc lletres per a vocals i el català central en fa vuit sons. Per això l'accent gràfic té dues formes: cal dir a qui llegeix si la *e* o la *o* són obertes o tancades.
 La vocal neutra és la més freqüent de totes. És un so relaxat, amb la boca mig oberta, i per escrit pot ser una *a* o una *e*: aquí neixen la majoria de dubtes d'ortografia.
-ej: *Déu* i *deu* sonen diferent de *peu*, i *món* de *dona*: la lletra és la mateixa, el so no.
+ej: *Déu* sona diferent de *deu* i de *peu*, i *món*, de *dona*: la lletra és la mateixa, el so no.
 ## Sense força, la vocal canvia
 En català oriental, quan una síl·laba perd la força, la seva vocal es redueix. La *a* i la *e* es tornen neutres, i la *o* passa a *u*. Per això *cantar* i *senyor* no sonen com s'escriuen.
 La conseqüència pràctica és per a l'ortografia: no et pots refiar de l'orella. Has de buscar una paraula de la família on aquella vocal porti la força.
 ej: *Portar* sona amb *u*, però ve de *porta*, on la *o* se sent clara. Per tant, *o*.
 ## On cau la força?
 Abans de posar un accent cal saber on cau la força, i abans de saber-ho cal separar bé les síl·labes. L'errada més comuna és comptar malament els diftongs: *aigua* en té dues, no tres.
-Els diftongs decreixents acaben en *i* o *u* (*rei, meu, cuina*); els creixents només apareixen amb *qu* i *gu* o a principi de paraula (*quatre, iogurt*).
+Els diftongs decreixents acaben en *i* o *u* (*rei, meu, cuina*); els creixents només apareixen amb *qu* i *gu*, a principi de paraula o entre vocals (*quatre, iogurt, noia*).
 ej: *Història* és esdrúixola: *his-tò-ri-a*, quatre síl·labes, perquè *ia* no fa diftong.
 ## Quan porta accent
 La regla es pot recordar com una llista de dotze acabaments: vocal, vocal i *s*, *en* i *in*. Les agudes porten accent si acaben així; les planes, si no hi acaben.
@@ -81,7 +81,7 @@ ej: *Els avis* té una essa sonora; *els pares*, una essa sorda. L'ortografia no
 
 # verbs-cat
 ## Vaig anar: un passat amb cara de present
-El passat perifràstic és una construcció única entre les llengües romàniques: es fa amb formes que s'assemblen a les d'*anar*, però no indica moviment ni futur. Les formes són *vaig, vas, va, vam, vau, van* i un infinitiu.
+El passat perifràstic és una construcció gairebé única entre les llengües romàniques: es fa amb formes que s'assemblen a les d'*anar*, però no indica moviment ni futur. Les formes són *vaig, vas, va, vam, vau, van* i un infinitiu.
 Qui té el castellà de referència l'interpreta com «voy a cantar». Per a això el català fa servir el futur (*cantaré*) o *aniré a cantar* si realment hi ha desplaçament.
 ej: *Ahir **vam sopar** a les nou* i *Demà **soparem** a les nou*.
 ## Avui he, ahir vaig
@@ -139,7 +139,7 @@ Quan el verb demana una preposició, el pronom depèn d'ella. *De* dona *en*: *p
 També el complement de mode es fa amb *hi*: *Treballa bé: hi treballa*. En canvi, si la manera comença amb *de*, torna a ser *en*.
 ej: *S'ha oblidat de les claus: se **n'**ha oblidat.* *S'ha acostumat al fred: s'**hi** ha acostumat.*
 ## Dos pronoms es fonen
-En ajuntar-se, els pronoms es deformen, i cada varietat ho resol a la seva manera. En central, *li + el* fa *l'hi*, *li + la* fa *la hi* i *li + en* fa *n'hi*. En plural, *els hi*.
+En ajuntar-se, els pronoms es deformen, i cada varietat ho resol a la seva manera. En central, *li + el* fa *l'hi*, *li + la* fa *la hi* i *li + en* fa *n'hi*. En plural, la llengua formal diu *els el* i *els la*; la col·loquial, *els hi*.
 Com a regla d'ordre, *es* va primer, després els de segona i de primera persona, després els de tercera, i al final *en, ho, hi*.
 ej: *Dono el llibre a l'Anna: **l'hi** dono.* *Dono pomes a l'Anna: **n'hi** dono.*
 ## Davant o darrere
@@ -159,7 +159,7 @@ ej: *No sé **per què** ha marxat.* És una pregunta indirecta, i per això va 
 ## La preposició que cau
 És una regla sense equivalent en castellà: davant de la conjunció *que* cauen *a, de, en* i *amb*. *Estic segur de tu*, però *estic segur que vindràs*.
 La preposició que sí que es manté és la que va davant d'un infinitiu, tot i que *en* i *amb* s'hi converteixen en *a* o *de*: *confio a arribar-hi*.
-ej: *Me n'adono **de** l'error* però *Me n'adono **que** m'he equivocat*.
+ej: *M'adono **de** l'error*, però *M'adono **que** m'he equivocat*.
 ## Qui, què, on
 El relatiu *que* àtonic, sense accent, serveix per a persones i coses si no hi ha preposició. Amb preposició apareixen les formes tòniques: *qui* per a persones, *què* per a coses.
 *El qual, la qual* funcionen sempre i sonen més formals: són una bona sortida quan es dubta. El que no existeix és *lo que*: es diu *el que* o *allò que*.

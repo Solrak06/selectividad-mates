@@ -100,7 +100,7 @@ idea: De provincia de Damasco a Califato, y de Califato a veinte reinos pequeño
 ## Cinco etapas
 % tiempo 711 [map-pin] Emirato dependiente de Damasco ; 756 [crown] Emirato independiente ; 929 [star] Califato de Córdoba ; 1031 [split] Taifas y dinastías africanas ; 1238-1492 [castle] Reino nazarí de Granada
 - **Emirato dependiente**: una provincia de Damasco. ^0
-- **Independiente**: Abderramán I deja de obedecer a Bagdad. ^1
+- **Independiente**: Abderramán I, un omeya, deja de obedecer al califa abasí. ^1
 - **Califato**: Abderramán III también manda en lo religioso. Esplendor de Córdoba. ^2
 - **Taifas**: muchos reinos. **Almorávides y almohades** vienen de África y lo reunifican por un tiempo. ^3
 - **Reino nazarí**: Granada, con la **Alhambra**. ^4
@@ -287,7 +287,7 @@ ver: atlas prov~ | z ambar España & z rojo Corona de Aragón & T 40.6,-4.2 leye
 idea: Un chico de dieciséis años hereda media Europa. Pagarla será otra historia.
 ## La herencia de Carlos I
 % atlas eu@60,-12,34,30 | z ambar España & T madrid Castilla y Aragón :: De sus abuelos maternos | a ambar 41.9,13.4 41.9,16 40,18.4 37.9,15.9 40,15 & a ambar 38.2,12.6 38.2,15.5 36.8,15 37.5,12.6 & a ambar 41.1,8.3 41,9.7 39.2,9.6 39,8.4 & T 39.3,17.4 Nápoles, Sicilia, Cerdeña :: Y con Aragón, Italia | z azul Países Bajos, Bélgica, Luxemburgo & T bruselas Borgoña :: De su padre, los Países Bajos | z rojo Austria & a rojo 54,8 54,14 51,15 49,13 47.6,10.5 47.8,7.8 51,6.6 : Imperio :: Y el título de emperador
-- **Carlos I** hereda cuatro coronas en 1516 sin conquistar ninguna. ^0
+- **Carlos I** reúne la herencia de sus cuatro abuelos sin conquistar nada. Castilla y Aragón le llegan en 1516. ^0
 - Castilla trae además **América**. ^1
 - Todo eso rodea a **Francia**: habrá guerra. ^3
 ## Demasiados frentes a la vez
@@ -347,7 +347,7 @@ pre: La Unión de Armas repartía soldados y dinero entre todos los reinos. ¿A 
 - **Pirineos**: Francia gana el Rosellón y pasa a mandar en Europa. ^3
 - **1700**: Carlos II muere sin hijos. ^4
 @ linea {"h":[["1469","Boda de Isabel y Fernando"],["1492","Granada, América y expulsión de los judíos"],["1520","Comunidades"],["1571","Lepanto"],["1609","Expulsión de los moriscos"],["1640","Rebeliones de Cataluña y Portugal"],["1700","Muere Carlos II"]]}
-flujo: Reyes Católicos > Carlos I hereda cuatro coronas (1516) > Felipe II añade Portugal (1580) > el imperio cuesta más de lo que ingresa > bancarrotas > crisis de 1640 > Paz de Westfalia (1648) > fin de la hegemonía
+flujo: Reyes Católicos > Carlos I hereda Castilla y Aragón (1516) y es elegido emperador (1519) > Felipe II añade Portugal (1580) > el imperio cuesta más de lo que ingresa > bancarrotas > crisis de 1640 > Paz de Westfalia (1648) > fin de la hegemonía
 ! Decir que Cataluña se independizó: volvió en 1652; quien se fue es Portugal.
 > Crisis de 1640 y conde-duque de Olivares: causas, hechos y consecuencias.
 escribe: Explica la crisis de 1640 y por qué la Monarquía Hispánica perdió su hegemonía. | Los reyes gobiernan con validos, como Lerma u Olivares ; La Unión de Armas de Olivares pedía a todos los reinos hombres y dinero ; En 1640 se rebelan Cataluña y Portugal, que se independiza ; La paz de Westfalia, de 1648, y la de los Pirineos, de 1659, confirman el declive
@@ -425,7 +425,7 @@ idea: Un rey que quiere calles limpias, puertos abiertos y nadie que le discuta.
 % red [lightbulb] Despotismo ilustrado | [graduation-cap] educación y ciencia ; [road] caminos y canales ; [wheat] agricultura ; [building-2] ciudades más limpias ; [crown] el rey decide todo
 - La **Ilustración** confía en la razón y la educación. ^0
 - Los reyes toman sus ideas para mejorar el país, sin perder poder. ^5
-- **Carlos III** (1759-1788) gobierna con Esquilache, Campomanes, Floridablanca y Jovellanos. ^5
+- **Carlos III** (1759-1788) gobierna con Esquilache, Aranda, Campomanes y Floridablanca. ^5
 ## Las reformas, en fechas
 % tiempo 1749 [calculator] Catastro de Ensenada ; 1766 [flame] Motín de Esquilache ; 1767 [door-open] Fuera los jesuitas ; 1778 [ship] Comercio libre con América
 - **Ensenada** quiso un impuesto único: que todos pagaran según lo que tenían. ^0
@@ -434,7 +434,7 @@ idea: Un rey que quiere calles limpias, puertos abiertos y nadie que le discuta.
 - **1778**: muchos puertos pueden comerciar con América. ^3
 ## Fin del monopolio de Cádiz
 % atlas mundo@55,-110,-45,15 | z ambar América española & f cadiz > veracruz rojo & f cadiz > buenosaires rojo & p cadiz Cádiz, el único puerto :: Antes: todo salía de un puerto | ! f barcelona > habana azul & f santander > veracruz azul & f coruna > buenosaires azul & f malaga > caracas azul :: 1778: varios puertos
-- Hasta 1778 un solo puerto controlaba el comercio con América. ^0
+- Durante más de dos siglos un solo puerto controló el comercio con América: Sevilla, y desde 1717 Cádiz. ^0
 - Después, muchos más. Crecen Barcelona, Málaga o Santander. ^1
 pre: Un comerciante de Santander quiere vender en América en 1780. ¿Puede hacerlo desde su puerto? | Sí, desde 1778 => El comercio libre abre muchos puertos, y Santander crece. | No, solo desde Cádiz => Ese monopolio acaba en 1778. | No, solo desde Barcelona => Barcelona fue uno más de los que se abrieron.
 ## El límite de las reformas
@@ -554,7 +554,7 @@ idea: Jura la Constitución, la borra, la vuelve a jurar y la vuelve a borrar.
 flujo: Fernando VII solo tiene una hija > deroga la Ley Sálica (Pragmática Sanción, 1830) > su hermano Carlos no lo acepta > muere el rey en 1833 > primera guerra carlista
 pre: ¿Qué habría pasado sin la Pragmática Sanción de 1830? | Habría reinado Carlos => Con la Ley Sálica, Isabel no podía heredar. | Habría reinado Isabel sin guerra => Sin esa norma ni siquiera tenía derecho al trono. | Habría vuelto José Bonaparte => Se había ido de España en 1813.
 ## América se independiza
-% atlas mundo@34,-120,-56,-30 | z ambar América española :: 1808: con el rey preso, se forman juntas | f caracas > quito rojo Bolívar & f buenosaires > lima azul San Martín :: Dos avances: desde el norte y desde el sur | z verde América española & z ambar Cuba, Puerto Rico & p ayacucho Ayacucho, 1824 :: Solo quedan Cuba y Puerto Rico, además de Filipinas
+% atlas mundo@34,-120,-56,-30 | z ambar América española :: 1810: con el rey preso, se forman juntas | f caracas > quito rojo Bolívar & f buenosaires > lima azul San Martín :: Dos avances: desde el norte y desde el sur | z verde América española & z ambar Cuba, Puerto Rico & p ayacucho Ayacucho, 1824 :: Solo quedan Cuba y Puerto Rico, además de Filipinas
 - Los **criollos**, descendientes de españoles, eran ricos pero no mandaban. ^0
 - El regreso del absolutismo los empuja a romper. ^0
 - **Bolívar** desde el norte y **San Martín** desde el sur. ^1
@@ -756,7 +756,7 @@ parejas: Cada nombre, con lo suyo | Sabino Arana = el PNV ; Lliga Regionalista =
 escribe: Explica las causas y las consecuencias del desastre del 98. | Cuba se rebela en 1895 por la falta de autonomía y el proteccionismo ; Estados Unidos entra en la guerra tras la explosión del Maine ; España pierde Cuba, Puerto Rico y Filipinas en el tratado de París ; Surge el regeneracionismo y crecen los nacionalismos
 * ¿Qué fue el regeneracionismo? | La corriente que pide modernizar España => Joaquín Costa denuncia «oligarquía y caciquismo». | El partido que dirigía Sagasta => Era el Liberal. | El movimiento para recuperar Cuba => Nadie lo planteó en serio.
 ver: red [pencil] Regeneracionismo | [graduation-cap] escuela ; [wheat] despensa ^2
-* ¿Qué territorios se pierden en 1898? | Cuba, Puerto Rico y Filipinas => Por el Tratado de París. | Cuba, México y Perú => Los dos últimos eran independientes desde los años veinte. | Marruecos, Guinea y el Sáhara => Son colonias africanas posteriores.
+* ¿Qué territorios se pierden en 1898? | Cuba, Puerto Rico y Filipinas => Por el Tratado de París. | Cuba, México y Perú => Los dos últimos eran independientes desde los años veinte. | Marruecos, Guinea y el Sáhara => Son territorios de África, y se dejaron en el siglo XX.
 ver: atlas mundo@48,-110,-20,130 | p habana ¿? & p sanjuan ¿? & p manila ¿? ^0
 * ¿Quién encabeza el levantamiento cubano de 1895? | José Martí => Muere ese mismo año. | Simón Bolívar => Es de principios de siglo. | Valeriano Weyler => Es el general español.
 * ¿Qué pide Joaquín Costa? | escuela y despensa => Educar y dar de comer. | rey y fueros => Es el lema carlista. | más colonias => Mira hacia dentro.
@@ -1236,7 +1236,7 @@ idea: ¿Ganar la guerra o hacer la revolución? Mientras lo discuten, la pierden
 - En mayo de 1937 llegan a combatir entre ellos en Barcelona. ^1
 - Franco une a falangistas y carlistas en **FET y de las JONS**, en abril de 1937. ^2
 ## Quién gobierna la República
-% dib 100 56 | linea 6 40 94 40 tinta & fig g 18 26 28 azul persona Giral & t 18 51 julio de 1936 :: Gobierno de republicanos, con las armas en la calle | fig l 50 26 28 rojo persona Largo Caballero & t 50 51 septiembre de 1936 :: Entran socialistas, comunistas y la CNT | fig n 82 26 28 verde persona Negrín & t 82 51 mayo de 1937 :: Resistir, a la espera de una guerra en Europa
+% dib 100 56 | linea 6 40 94 40 tinta & fig g 18 26 28 azul persona Giral & t 18 51 julio de 1936 :: Gobierno de republicanos, con las armas en la calle | fig l 50 26 28 rojo persona Largo Caballero & t 50 51 septiembre de 1936 :: Entran socialistas y comunistas, y en noviembre la CNT | fig n 82 26 28 verde persona Negrín & t 82 51 mayo de 1937 :: Resistir, a la espera de una guerra en Europa
 - **Largo Caballero** intenta reunir a todos y crear un ejército regular. ^1
 - **Negrín** quiere resistir hasta que estalle la guerra en Europa. ^2
 - Azaña sigue de presidente de la República, sin mando real. ^2
@@ -1618,7 +1618,7 @@ pre: ¿Qué ley se ocupa de que el Estado busque las fosas? | La de 2022 => Tamb
 ! Atribuir a ETA los atentados del 11 de marzo de 2004: fueron de un grupo yihadista.
 > Puede caer como tema breve, como texto de un estatuto o como imagen de un lugar de memoria.
 clasifica: ¿1977, 2007 o 2022? | Amnistía (1977): libertad de presos políticos, impide juzgar crímenes de la dictadura ; Memoria (2007 y 2022): reconocimiento de víctimas, búsqueda en fosas, nulidad de sentencias franquistas
-escribe: Explica qué es la memoria democrática y qué leyes la han desarrollado. | Es recordar y reparar a las víctimas de la guerra y la dictadura ; La amnistía de 1977 perdonó los delitos políticos y también los de la dictadura ; Leyes de 2007 y 2022, con exhumaciones y retirada de símbolos ; ETA mató a más de ochocientas personas y se disolvió en 2018
+escribe: Explica qué es la memoria democrática y qué leyes la han desarrollado. | Es recordar y reparar a las víctimas de la guerra y la dictadura ; La amnistía de 1977 perdonó los delitos políticos y también los de la dictadura ; Leyes de 2007 y 2022, con exhumaciones y retirada de símbolos
 * ¿Qué añade la ley de 2022 respecto a la de 2007? | El Estado asume la búsqueda en fosas => Antes dependía sobre todo de familias y asociaciones. | El Estado libera a los presos políticos => Eso es la amnistía de 1977. | El Estado permite los partidos => Son legales desde 1977.
 ver: tiempo 1977 [door-open] Ley de Amnistía ; 2007 [heart-handshake] Memoria Histórica ; 2022 [help-circle] Memoria Democrática ^2
 * ¿Qué efecto tuvo la Ley de Amnistía sobre los crímenes de la dictadura? | Impidió juzgarlos => También liberó a los presos políticos. | Obligó a juzgarlos => Hizo lo contrario. | Los dejó en manos del rey => No interviene en juicios.
@@ -1649,7 +1649,7 @@ pre: La Comunidad Europea nace en 1957. ¿Por qué España no entra hasta 1986? 
 ! Confundir Consejo de Europa (1977, derechos humanos) con Unión Europea (1986).
 > El proceso de integración de España en Europa y su significado.
 orden: España entra en el mundo | ONU (1955) > Consejo de Europa (1977) > OTAN (1982) > Comunidad Económica Europea (1986) > Euro en los bolsillos (2002)
-escribe: Explica la entrada de España en Europa y sus efectos. | La dictadura lo impedía: la Comunidad pedía democracia ; Firma en 1985 y entra el 1 de enero de 1986, junto con Portugal ; Entra también en la OTAN en 1982, confirmada en referéndum en 1986 ; Recibe fondos para infraestructuras, a cambio de reconvertir industria y campo
+escribe: Explica la entrada de España en Europa y sus efectos. | La dictadura lo impedía: la Comunidad pedía democracia ; Firma en 1985 y entra el 1 de enero de 1986, junto con Portugal ; Recibe fondos para infraestructuras, a cambio de reconvertir industria y campo
 * ¿Por qué se rechazó la petición de 1962? | España no era una democracia => La Comunidad exigía instituciones democráticas. | España no quería comerciar => El régimen sí buscaba el acuerdo. | España no estaba en la OTAN => No era requisito.
 ver: cadena [mail] 1962: España pide entrar > [ban] Respuesta: no ^1
 * ¿A qué se dedica el Consejo de Europa? | A los derechos humanos => España entra en 1977. No es la Unión Europea. | A la moneda única => Eso, la Unión Europea. | A la defensa militar => Eso, la OTAN.
@@ -1686,7 +1686,7 @@ pre: ¿Por qué la crisis de 2020 golpea a España más que a otros países? | P
 ! Leer una curva de paro sin decir la causa: al dato hay que ponerle lo que pasaba ese año.
 > Como tema breve, como gráfico de crecimiento o paro, o como mapa de la ampliación de la UE.
 clasifica: ¿Ventaja o coste de entrar en la CEE? | Ventaja: fondos para carreteras, mercado sin aranceles ; Coste: reconversión de astilleros, cuotas de leche
-escribe: Explica los principales problemas económicos y sociales de la España actual. | Crece hasta 2008, con mucho peso de la construcción ; La crisis dispara el paro, sobre todo el juvenil ; Envejecimiento, despoblación rural, vivienda y cambio climático ; Forma parte de la zona euro y de misiones internacionales
+escribe: Explica los principales problemas económicos y sociales de la España actual. | Crece hasta 2008, con mucho peso de la construcción ; La crisis dispara el paro, sobre todo el juvenil ; Envejecimiento, despoblación rural, vivienda y cambio climático
 * ¿Qué supuso la reconversión industrial? | Cerrar o reducir fábricas que no competían => Con miles de despidos en Sagunto o los astilleros. | Abrir fábricas textiles en Cataluña => Es del siglo XIX. | Volver a producirlo todo dentro => Eso es la autarquía.
 ver: balanza [coins] Se gana: fondos ; mercado | [hammer] Se paga: reconversión ^1
 * ¿Qué provoca el frenazo de los años setenta? | el precio del petróleo => Crisis de 1973. | la burbuja inmobiliaria => Es de 2008. | la pandemia => Es de 2020.

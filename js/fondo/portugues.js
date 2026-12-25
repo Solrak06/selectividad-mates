@@ -38,7 +38,7 @@ ej: *Já **almocei*** (ya he comido). *Ultimamente **tenho almoçado** em casa* 
 ej: *Quando soube a notícia, **ficou** muito contente.*
 ## Verbos con su preposición
 *Gostar* no funciona como «gustar»: en portugués yo hago la acción, *eu gosto*. Si preguntas a otro, *tu gostas*. Y la preposición se suelda: *gosto **do** mar, **da** música, **disso***.
-También cambian respecto al español: *telefonar a, lembrar-se de* (acordarse), *esquecer-se de, chegar a, acabar de*.
+Otros verbos con su preposición: *telefonar a, lembrar-se de* (acordarse), *esquecer-se de, chegar a, acabar de*.
 ej: ***Lembras-te da** professora que **gostava de** poesia?*
 ## Contar lo que otro dijo
 Es el mismo paso atrás que hace el español, así que basta con traducir la idea y cuidar las palabras de tiempo: *hoje, nesse dia; ontem, na véspera; aqui, ali; este, aquele*.
@@ -94,7 +94,7 @@ ej: *Saramago escreveu este romance* pasa a *Este romance **foi escrito por** Sa
 # contracoes
 ## Todo se suelda
 Las contracciones son obligatorias: *em o carro* es un error. Se sueldan *de, em, a* y *por* con los artículos, y también *de* y *em* con los demostrativos y con *ele, ela*: *deste, nessa, naquele, dela*.
-Al leer, el riesgo es confundir *no, na* con una negación, que es *não*. Y *pelo* no tiene que ver con el cabello.
+Al leer, el riesgo es confundir *no, na* con una negación, que es *não*. Y *pelo*, por el, no tiene que ver con el cabello.
 ej: *Passei **pela** praça e deixei o livro **na** mesa **dele**.*
 ## Este, esse, aquele
 Los tres se corresponden con «este, ese, aquel» y se sueldan con *de*, *em* y *a*: *deste, nesse, àquele*. Los neutros *isto, isso, aquilo* se usan sin nombre detrás.
@@ -111,7 +111,7 @@ En la norma de Portugal, que es la que suele seguir el examen, el pronombre va d
 Con el futuro y el condicional ocurre algo que solo tiene el portugués: el pronombre se mete dentro del verbo. *Dir-**te**-ei*, te diré. Se reconoce al leer y se puede evitar con *vou dizer-te*.
 ej: *Ela **levanta-se** cedo. Ela **não se levanta** tarde.*
 ## Comprar + o
-El cambio es de sonido: la consonante final se cae y el pronombre recupera una *l* antigua. Al caer la *-r*, la vocal que queda lleva tilde si era tónica: *comprá-lo, vendê-la*. Los verbos en *-ir* no la llevan: *abri-lo*.
+El cambio es de sonido: la consonante final se cae y el pronombre recupera una *l* antigua. Al caer la *-r*, la vocal que queda lleva tilde si era tónica: *comprá-lo, vendê-la*. Los verbos en *-ir* no suelen llevarla: *abri-lo*.
 Lo mismo pasa con *-s* y *-z*: *compramos + o* es *compramo-lo*; *fez + o*, *fê-lo*.
 ej: *Vou **vê-la** amanhã. Podes **ajudá-los**?*
 ## Compram + o
@@ -157,8 +157,8 @@ Es la confusión que más se ve en las redacciones de quien habla español, porq
 Una comprobación: si puedes poner *porém*, es *mas*. Si puedes poner *menos*, es *mais*.
 ej: *Tenho **mais** tempo, **mas** menos dinheiro.*
 ## Tres signos que no tenemos
-El *til* marca que la vocal sale por la nariz, y siempre está en sílabas que en español acaban en *n*: *não, pão, manhã*. La cedilla suena como *s* y no se pone delante de *e* ni de *i*.
-El acento grave aparece en un solo caso: cuando la preposición *a* se funde con el artículo *a*. Prueba con una palabra masculina: si diría *ao*, en femenino va *à*.
+El *til* marca que la vocal sale por la nariz, y a menudo está donde el español tiene una *n*: *pão* es pan; *irmã*, hermana; *manhã*, mañana. La cedilla suena como *s* y no se pone delante de *e* ni de *i*.
+El acento grave marca una fusión: la preposición *a* con el artículo *a*, o con *aquele* (*àquele*). Prueba con una palabra masculina: si diría *ao*, en femenino va *à*.
 ej: *Vou **à** praia*, porque se dice *vou **ao** cinema*. *Vou **a** Lisboa*, porque *Lisboa* no lleva artículo.
 ## Los plurales de -ão
 Hay tres salidas para *-ão* y el español las chiva: «-ones» es *-ões* (*leões, corações*), «-anos» es *-ãos* (*mãos, cidadãos*) y «-anes» es *-ães* (*cães, capitães*).

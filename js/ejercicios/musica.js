@@ -23,7 +23,7 @@ caza: Más y más gente | La orquesta de Mozart era [[mayor => menor => Entre tr
 caso: Una melodía en latín tiene una sola nota por sílaba. Otra se queda veinte notas en la última «a» de «aleluya».
 r: ¿Cómo se llaman esos dos estilos? | Silábico y melismático | Melismático y silábico => Muchas notas en una sílaba es melisma. | Monódico y polifónico => Las dos son una sola línea.
 s: Silábico: una nota, una sílaba. Se entiende bien el texto.
-s: Melismático: muchas notas en una sílaba. Se reserva a palabras de alegría.
+s: Melismático: muchas notas en una sílaba. Es propio de los cantos más adornados, como el aleluya.
 s: En medio está el neumático, con dos o tres.
 s: En los tres casos el texto manda.
 clave: Cuenta notas por sílaba.

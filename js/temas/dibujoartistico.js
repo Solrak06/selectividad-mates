@@ -161,7 +161,7 @@ pre: Tu dibujo está bien proporcionado, pero parece hecho con niebla. ¿Qué le
 ! Poner la sombra propia hasta el borde: junto al filo hay una luz reflejada.
 nombra: Las cinco luces de una esfera | 1 | luz ; medio tono ; sombra propia ; luz reflejada ; sombra proyectada
 orden: De más clara a más oscura en una esfera | Brillo > Luz > Medio tono > Sombra propia > Sombra proyectada junto al objeto
-escribe: Dibuja una esfera iluminada desde la izquierda y nombra sus zonas. | Luz, medio tono, sombra propia, luz reflejada y sombra proyectada ; La más oscura no está en el borde: ahí llega luz reflejada ; Bastan unos cinco grises ; Clave alta: casi todo claro; clave baja: casi todo oscuro
+escribe: Dibuja una esfera iluminada desde la izquierda y nombra sus zonas. | Luz, medio tono, sombra propia, luz reflejada y sombra proyectada ; La más oscura no está en el borde: ahí llega luz reflejada ; Bastan unos cinco grises
 * La luz viene de la izquierda. ¿Dónde cae la sombra proyectada? | a la derecha => Huye del foco. | a la izquierda => Ahí está la luz. | encima del objeto => Cae en la mesa.
 ver: esfera plana | luz -1 -1 ^0
 * El foco está arriba a la derecha. ¿Hacia dónde va la sombra proyectada? | abajo a la izquierda => Huye de la luz. | arriba a la derecha => Ahí está el foco. | justo debajo => Sería una luz cenital.
@@ -202,7 +202,7 @@ pre: Una manzana roja con luz cálida. ¿Hacia qué color va su sombra? | Hacia 
 > Interpretación con luz o color de un dibujo de base.
 parejas: Complementarios | Rojo = verde ; Azul = naranja ; Amarillo = violeta
 clasifica: ¿Cálido o frío? | Cálido: naranja, rojo ; Frío: azul, violeta azulado
-escribe: Explica cómo darías profundidad a un paisaje con color. | Lo cercano, más saturado y contrastado ; Lo lejano, más claro, frío y borroso ; Cálidos avanzan, fríos se alejan ; Un color cambia según lo que tiene al lado
+escribe: Explica cómo darías profundidad a un paisaje con color. | Lo cercano, más saturado y contrastado ; Lo lejano, más claro, frío y borroso ; Cálidos avanzan, fríos se alejan
 * ¿Qué busca el arte óptico? | crear movimiento con líneas => El ojo hace el trabajo. | copiar fotografías con detalle => Eso es hiperrealismo. | contar una historia real => No hay relato.
 * Quieres que una montaña parezca lejana. ¿Cómo la pintas? | más clara y azulada => El aire se pone por medio. | más oscura y nítida => Se acercaría. | más grande y roja => Se vendría encima.
 * Luz cálida de atardecer. ¿Cómo es la sombra? | fría => Tira al azul. | más cálida => Va al lado contrario. | negra => Casi nunca lo es.
@@ -210,7 +210,7 @@ escribe: Explica cómo darías profundidad a un paisaje con color. | Lo cercano,
 ? ¿Qué es el contraste simultáneo? :: Que un color parece distinto según el que tenga al lado.
 ? ¿Qué es la perspectiva atmosférica? :: Dar profundidad pintando lo lejano más claro, azulado y borroso.
 ? ¿Qué diferencia el color local del ambiental? :: El local es el propio del objeto; el ambiental, el que refleja de lo que tiene cerca.
-? ¿Hacia qué color tiende la sombra de un objeto? :: Hacia el complementario del color de la luz.
+? ¿Hacia qué color tira la sombra de un objeto amarillo? :: Hacia el violeta, su complementario. Con luz cálida, además, se enfría.
 ? ¿Qué artistas representan el *op art*? :: Bridget Riley y Victor Vasarely.
 guia: Una manzana roja sobre un mantel amarillo.
 ver: dib 100 56 | poli ambar 4,38 96,38 96,50 4,50 & forma rojo 65.0,26.0 63.0,33.5 57.5,39.0 50.0,41.0 42.5,39.0 37.0,33.5 35.0,26.0 37.0,18.5 42.5,13.0 50.0,11.0 57.5,13.0 63.0,18.5 & poli #8f1526 62.3,17.4 63.8,20.2 64.7,23.2 65.0,26.4 64.6,29.5 63.5,32.5 61.8,35.2 59.6,37.5 57.0,39.3 54.1,40.4 50.9,41.0 47.8,40.8 44.7,40.0 41.9,38.6 39.4,36.6 42.9,36.9 46.1,36.4 48.6,35.3 50.5,33.9 51.9,32.6 52.9,31.5 53.9,30.6 54.9,29.8 56.2,29.0 57.7,27.9 59.4,26.2 60.9,23.9 62.0,21.0 & flecha 12 8 34 18 tinta & t 12 5 la luz | poli #f08a2c 62.3,34.6 61.1,36.1 59.8,37.3 58.3,38.5 56.7,39.4 55.0,40.1 53.2,40.6 51.4,40.9 49.6,41.0 47.7,40.8 45.9,40.4 44.2,39.8 42.5,39.0 44.5,39.1 46.3,38.9 48.1,38.6 49.6,38.2 51.1,37.9 52.6,37.5 54.0,37.2 55.5,36.9 57.1,36.6 58.8,36.1 60.5,35.5 & t 82 34 reflejo del mantel | forma #a5794a 50,41 60,39.5 74,41 84,43.5 74,46 60,45 & t 76 54 sombra: ocre violáceo ^0
@@ -275,7 +275,7 @@ pre: Dibujas a alguien muy nervioso sin tocar su cara. ¿Con qué lo cuentas? | 
 - No hay fondo ni adornos: solo peso.
 ! Dibujar el pelo antes que el cráneo.
 parejas: ¿Quién dibuja así? | Egon Schiele = línea angulosa y nerviosa ; Käthe Kollwitz = dolor, solo peso y sin fondo ; quien mide con regla = tres tercios de la frente a la barbilla
-escribe: Explica cómo encajas una cara de frente y cómo resuelves un brazo en escorzo. | Los ojos, a media altura de la cabeza ; Entre los ojos cabe otro ojo ; En escorzo, dibujas lo que ves, no lo que sabes: formas cortas que se tapan ; La línea puede expresar, como en Schiele o Kollwitz
+escribe: Explica cómo encajas una cara de frente y cómo resuelves un brazo en escorzo. | Los ojos, a media altura de la cabeza ; Entre los ojos cabe otro ojo ; En escorzo, dibujas lo que ves, no lo que sabes: formas cortas que se tapan
 * Un brazo apunta hacia ti y en el papel mide un palmo. ¿Cómo se llama eso? | escorzo => Se acorta al venir hacia ti. | encaje => Es la fase de situar el conjunto. | canon => Es una medida ideal.
 * ¿Cuánto espacio hay entre los dos ojos? | un ojo => Cabe otro igual. | medio ojo => Quedarían muy juntos. | dos ojos => Quedarían muy separados.
 * ¿Dónde colocan los ojos casi todas las personas que empiezan? | demasiado arriba => Se olvidan de la frente y el cráneo. | demasiado abajo => Es menos común. | justo a la mitad => Es su sitio, y casi nadie acierta.

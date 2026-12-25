@@ -245,7 +245,7 @@ pre: *Puer a matre amatur.* ¿Quién quiere a quién? | La madre al niño => *A 
 ! Traducir *amatus est* como «es amado»: es perfecto, «fue amado» o «ha sido amado».
 > Reconocer formas verbales y cambiarlas de voz o de tiempo.
 orden: Pasar una frase activa a pasiva | El complemento directo pasa a nominativo > El sujeto pasa a ablativo con *a* o *ab* > El verbo toma las desinencias en -r
-escribe: Pasa a pasiva *Caesar hostes vincit* y explica el cambio. | *Hostes a Caesare vincuntur* ; El complemento directo pasa a sujeto, en nominativo ; El sujeto pasa a agente: *a* con ablativo ; Los deponentes, como *sequor*, tienen forma pasiva y significado activo
+escribe: Pasa a pasiva *Caesar hostes vincit* y explica el cambio. | *Hostes a Caesare vincuntur* ; El complemento directo pasa a sujeto, en nominativo ; El sujeto pasa a agente: *a* con ablativo
 * *Urbs capta est.* ¿Cómo se traduce? | La ciudad fue tomada => Participio con *est*: perfecto pasivo. | La ciudad es tomada => Sería *capitur*. | La ciudad tomó => La forma es pasiva.
 ver: version Urbs cap·ta est | 1 azul sujeto: la ciudad | 2-3 rojo perfecto pasivo: fue tomada ^1
 * *Hostes a militibus vincuntur.* ¿Quién vence? | Los soldados => *A militibus* es el complemento agente. | Los enemigos => Son el sujeto, pero de una pasiva. | Los generales => No aparecen en la frase.
@@ -406,7 +406,7 @@ pre: *Ut supra dixi…* ¿Cómo se traduce ese *ut*? | Como => *Dixi* está en i
 ! Traducir *cum* siempre por «con»: si detrás hay un verbo, es una conjunción.
 > El nexo decide la pregunta de sintaxis: di qué une y qué tipo de oración abre.
 clasifica: Subordinadas | Final: ut patriam defendant, ne pereat ; Causal: quod pluebat, quia timet ; Temporal: postquam venit, ubi vidit ; Condicional: si vis pacem
-escribe: Traduce *Ut* en *Ut vidit, fugit* y en *Venit ut videret*, y explica la diferencia. | Con indicativo es temporal: «Cuando lo vio, huyó» ; Con subjuntivo es final: «Vino para ver» ; El modo del verbo decide ; *Cum* con subjuntivo suele ser «como» o «al»; con indicativo, «cuando»
+escribe: Traduce *Ut* en *Ut vidit, fugit* y en *Venit ut videret*, y explica la diferencia. | Con indicativo es temporal: «Cuando lo vio, huyó» ; Con subjuntivo es final: «Vino para ver» ; El modo del verbo decide
 * *Cum amicis cenabat.* ¿Qué significa *cum*? | con => Detrás hay un ablativo: con los amigos. | cuando => Haría falta un verbo detrás de *cum*. | aunque => Haría falta un verbo en subjuntivo.
 ver: version Cum amicis cenabat | 3 rojo verbo: cenaba | 1-2 lila ablativo: ¿?  ^2
 * *Milites pugnant ut patriam defendant.* ¿Qué expresa *ut*? | Finalidad => Con subjuntivo: para defender la patria. | Comparación => Llevaría indicativo. | Causa => Sería *quod* o *quia*.
@@ -500,10 +500,10 @@ pre: *Regis* puede venir de *rex* o de *rego*. ¿Cómo decides? | Mirando si ya 
 - Qué **función** tiene la subordinada: temporal.
 - Por último, las piezas de la **principal**.
 ## Etimología con un paso cada vez
-% muda auriculam > auricula :: cae la -m > auricla :: cae la vocal débil > oricla :: au pasa a o > oreja :: -cl- da j
+% muda auriculam > auricula :: cae la -m > auricla :: cae la vocal débil > oricla :: au pasa a o > orecla :: la i breve tónica pasa a e > oreja :: -cl- da j
 - Un **cambio** en cada paso. ^2
 - Di su **nombre** o qué ocurre. ^3
-- Añade una palabra **culta** de la misma raíz: *auricular*. ^4
+- Añade una palabra **culta** de la misma raíz: *auricular*. ^5
 ! Dar todos los casos posibles de una forma «por si acaso»: se pide el que tiene en el texto.
 > En Madrid: cinco palabras del texto, un punto. Dos décimas cada una.
 clasifica: ¿Es de un nombre o de un verbo? | Se dice de un nombre: caso, género, declinación ; Se dice de un verbo: voz, modo, persona, conjugación
@@ -628,8 +628,8 @@ idea: Muchas palabras latinas entraron dos veces: por la calle y por los libros.
 pre: Un producto es *plaguicida*. ¿Qué hace con la plaga? | La mata => *-cida* viene de *caedere*, matar. | La lleva => Eso es *-fero*. | La rodea => Eso lo da *circun-*.
 ## Latín sin traducir
 % red [quote] Se dicen en latín | [user-round-plus] alter ego => otro yo ; [alarm-clock] in extremis => en el último momento ; [key] sine qua non => condición imprescindible ; [equal] ex aequo => en empate ; [hand] motu proprio => por iniciativa propia
-- Van en cursiva y sin preposición delante.
-- Se dice *motu proprio*, no «de motu propio». ^5
+- Van en **cursiva**, porque no son español.
+- No les añadas nada: se dice *motu proprio*, no «de motu propio». ^5
 ! Presentar un cultismo como evolución popular: *óculo* no sigue las reglas, *ojo* sí.
 > Evolución de una palabra paso a paso, y derivados o expresiones latinas.
 clasifica: ¿Popular o culta? | Patrimonial: ojo, llave, delgado, hecho ; Cultismo: óculo, clave, delicado, factor
@@ -779,7 +779,7 @@ idea: Reírse del viejo tacaño, del soldado fanfarrón y del vecino, con el gol
 pre: Un poema de dos versos alaba a un médico y acaba diciendo que ahora es enterrador. ¿De quién es el estilo? | De Marcial => Breve y con el golpe al final. | De Virgilio => Escribe obras largas y solemnes. | De Fedro => Sus personajes suelen ser animales.
 > Tema de desarrollo sobre un género: define, nombra dos autores y cuenta una obra.
 clasifica: ¿Verso o prosa? | Verso: épica, lírica, sátira, fábula de Fedro ; Prosa: historia, oratoria, epistolario
-escribe: Explica la comedia de Plauto y qué ha dejado en el teatro posterior. | Adapta comedias griegas para el público romano ; Personajes tipo: el esclavo astuto, el viejo avaro, el soldado fanfarrón ; *Aulularia* y *Miles gloriosus* ; Influye en Molière y en Shakespeare; Marcial y Juvenal hacen epigrama y sátira
+escribe: Explica la comedia de Plauto y qué ha dejado en el teatro posterior. | Adapta comedias griegas para el público romano ; Personajes tipo: el esclavo astuto, el viejo avaro, el soldado fanfarrón ; *Aulularia* y *Miles gloriosus* ; Influye en Molière y en Shakespeare
 * En la comedia de Plauto, ¿quién resuelve el enredo? | El esclavo => Es más listo que su amo. | El senador => No aparecen cargos romanos. | El dios => Eso pasa en alguna tragedia.
 * *Panem et circenses.* ¿Qué critica Juvenal? | Que el pueblo solo pida comida y juegos => Y deje de pensar en la política. | Que en Roma falten el pan y los circos => Los emperadores los daban a menudo. | Que los gladiadores cobren demasiado => No habla de sueldos.
 * ¿Qué tiene de particular un epigrama de Marcial? | Es breve y pica al final => El último verso da el golpe. | Es largo y habla de dioses => Eso es la épica. | Es un diálogo para actores => Eso es la comedia.
@@ -897,7 +897,7 @@ pre: En un pueblo de Extremadura hay un teatro romano y se habla una lengua que 
 orden: Roma crece | Domina Italia > Vence a Cartago > Conquista Grecia > Augusto somete el norte de Hispania
 escribe: Explica la conquista y la romanización de Hispania. | Empieza en 218 a. C., en la guerra contra Cartago, y acaba con Augusto, en 19 a. C. ; Resistencia de Viriato y de Numancia ; Provincias: primero dos, Citerior y Ulterior; con Augusto, tres ; Latín, ciudades, calzadas y derecho; emperadores como Trajano y Adriano
 * ¿Contra qué ciudad luchó Roma en las guerras púnicas? | Contra Cartago => La rival por el Mediterráneo occidental. | Contra Atenas => Grecia fue vencida más tarde, en otras guerras. | Contra Troya => Es una leyenda, no un enemigo.
-* ¿Por dónde desembarcan los romanos en Hispania? | Por Ampurias => En 218 a. C., en plena guerra con Cartago. | Por Cádiz => Era un puerto fenicio y luego cartaginés. | Por Tarifa => Por ahí entrarán los musulmanes en 711.
+* ¿Por dónde desembarcan los romanos en Hispania? | Por Ampurias => En 218 a. C., en plena guerra con Cartago. | Por Cádiz => Era un puerto fenicio y luego cartaginés. | Por Gibraltar => Por ahí entrarán los musulmanes en 711.
 * ¿Qué tres provincias había en Hispania con Augusto? | Bética, Lusitania y Tarraconense => Con capitales en Córdoba, Mérida y Tarragona. | Bética, Galia y Tarraconense => La Galia es la actual Francia. | Citerior, Ulterior y Lusitania => Las dos primeras son de la época republicana.
 * ¿Qué influencia recibe Roma al conquistar Grecia? | Su cultura => El arte, la filosofía y la literatura. | Su idioma oficial => El latín siguió siéndolo. | Su democracia directa => Nunca se aplicó en Roma.
 ? ¿Cuándo y por dónde llegaron los romanos a Hispania? :: En 218 a. C., por Ampurias, en la guerra contra Cartago.
@@ -932,7 +932,7 @@ pre: Conoces a dos hermanas romanas, hijas de un Cornelio. ¿Cómo se llaman? | 
 ! Creer que plebeyo significa pobre: había plebeyos muy ricos, y llegaron a ser cónsules.
 > Pregunta breve de cultura, a menudo relacionada con el patrimonio de tu zona.
 nombra: Las habitaciones de una domus | 3 | entrada ; atrio ; dormitorios ; tablino ; peristilo ; triclinio ; cocina
-escribe: Describe las clases de la sociedad romana y las partes de una *domus*. | Patricios y plebeyos, libres; libertos y esclavos ; El *pater familias* manda en la casa ; Tres nombres: *praenomen, nomen, cognomen* ; *Atrium*, *tablinum*, *triclinium* y *peristylium*
+escribe: Describe las clases de la sociedad romana y las partes de una *domus*. | Patricios y plebeyos, libres; libertos y esclavos ; El *pater familias* manda en la casa ; *Atrium*, *tablinum*, *triclinium* y *peristylium*
 * En una domus llueve dentro de una sala, y está hecho a propósito. ¿Cuál es? | El atrio => Tiene un hueco en el techo y un estanque debajo. | El triclinio => Es el comedor. | El tablino => Es el despacho del dueño.
 ver: dib 100 56 | caja m 50 28 88 46 papel & caja e 12 28 10 9 claro & caja a 32 28 22 22 cian & caja i 32 28 8 5 azul & caja t 50 28 10 16 ambar & caja p 74 28 32 22 lima | t 32 20 atrio ^0
 * *Gaius Iulius Caesar.* ¿Cuál es el nombre de la familia? | Iulius => El *nomen*: la gens Julia. | Gaius => Es el suyo, el *praenomen*. | Caesar => Es el *cognomen*, el de la rama.
@@ -972,7 +972,7 @@ pre: Un acueducto va casi siempre por el suelo y solo a veces sobre arcos. ¿Cu�
 nombra: Tres edificios para mirar | 1 | teatro ; anfiteatro ; circo
 parejas: Huellas en España | Segovia = acueducto ; Mérida = teatro ; Itálica = anfiteatro ; Tarragona = circo ; Alcántara = puente
 clasifica: ¿Qué nos dejaron? | Lengua: castellano, catalán, gallego ; Derecho: presunción de inocencia, contratos ; Ingeniería: calzadas, acueductos, cloacas
-escribe: Explica la diferencia entre teatro, anfiteatro y circo y pon un ejemplo de Hispania. | Teatro: semicircular, comedias y tragedias; Mérida ; Anfiteatro: ovalado, gladiadores y fieras; Itálica o Tarragona ; Circo: alargado, carreras de carros; Mérida o Toledo ; El acueducto lleva agua con una pendiente muy suave; Segovia
+escribe: Explica la diferencia entre teatro, anfiteatro y circo y pon un ejemplo de Hispania. | Teatro: semicircular, comedias y tragedias; Mérida ; Anfiteatro: ovalado, gladiadores y fieras; Itálica o Tarragona ; Circo: alargado, carreras de carros; Mérida o Toledo
 * Un edificio romano tiene forma de óvalo cerrado, con gradas alrededor. ¿Qué es? | Un anfiteatro => Para gladiadores y fieras. | Un teatro => Es solo medio círculo. | Un circo => Es muy alargado, con un muro en medio.
 ver: dib 100 56 | poli azul 64.5,27.0 64.1,29.7 63.1,32.2 61.3,34.5 59.0,36.4 56.3,37.8 53.2,38.7 50.0,39.0 46.8,38.7 43.7,37.8 41.0,36.4 38.7,34.5 36.9,32.2 35.9,29.7 35.5,27.0 35.9,24.3 36.9,21.8 38.7,19.5 41.0,17.6 43.7,16.2 46.8,15.3 50.0,15.0 53.2,15.3 56.3,16.2 59.0,17.6 61.3,19.5 63.1,21.8 64.1,24.3 64.5,27.0 & poli ambar 57.0,27.0 56.8,28.1 56.3,29.2 55.5,30.1 54.4,30.9 53.0,31.5 51.6,31.9 50.0,32.0 48.4,31.9 47.0,31.5 45.6,30.9 44.5,30.1 43.7,29.2 43.2,28.1 43.0,27.0 43.2,25.9 43.7,24.8 44.5,23.9 45.6,23.1 47.0,22.5 48.4,22.1 50.0,22.0 51.6,22.1 53.0,22.5 54.4,23.1 55.5,23.9 56.3,24.8 56.8,25.9 57.0,27.0 | t 50 46 anfiteatro ^0
 * ¿Qué se veía en un circo romano? | Carreras de carros => De ahí su forma alargada. | Luchas de gladiadores => Eran en el anfiteatro. | Comedias y tragedias => Eran en el teatro.

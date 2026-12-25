@@ -23,7 +23,7 @@ pre: Entrecierras los ojos y el tren de Turner desaparece en la lluvia. ¿Qué a
 - Nada de ruinas ni tormentas: la calle.
 ! Llamar romántico a un cuadro porque sale una pareja: el Romanticismo habla del yo, la naturaleza y lo sublime.
 clasifica: ¿Romántico o realista? | Romántico: la tormenta, el yo solitario, las ruinas ; Realista: el taller, la calle, los campesinos
-escribe: Compara el Romanticismo y el Realismo con una obra de cada uno. | Romanticismo: emoción, individuo y naturaleza inmensa ; *El caminante sobre el mar de nubes*, de Friedrich ; Realismo: la vida cotidiana y el trabajo, sin adornos ; *Las espigadoras*, de Millet; y Turner pinta la velocidad en *Lluvia, vapor y velocidad*
+escribe: Compara el Romanticismo y el Realismo con una obra de cada uno. | Romanticismo: emoción, individuo y naturaleza inmensa ; *El caminante sobre el mar de nubes*, de Friedrich ; Realismo: la vida cotidiana y el trabajo, sin adornos ; *Las espigadoras*, de Millet
 * Un hombre de espaldas mira un mar de niebla. ¿Qué siente el Romanticismo ante la naturaleza? | asombro y pequeñez => Es lo sublime. | control científico => Eso es propio de la Ilustración. | indiferencia => La naturaleza refleja su interior.
 * ¿Por qué escandalizó Courbet con *Los picapedreros*? | por pintar obreros a gran tamaño => Ese formato era para héroes y reyes. | por usar colores imposibles => Son tierras y grises. | por pintar un sueño => Pinta una escena de trabajo real.
 * ¿Qué pinta Turner en su cuadro del tren? | la sensación de velocidad => La forma se deshace en lluvia y vapor. | los detalles de la máquina => Apenas se distinguen. | la vida de los viajeros => No se los ve.
@@ -70,7 +70,7 @@ fin: Obra, rasgos, idea y puente a otro arte.
 # modernismo | Modernismo: Gaudí, Mucha y Klimt | Del Romanticismo al Modernismo
 idea: Una línea que crece como una planta y lo cubre todo, del edificio al pomo.
 ## Modernismo: hasta el pomo de la puerta
-% obra batllo | m 6 12 86 16 azul barandillas como olas | m 2 80 96 18 ambar ventanas que parecen bocas :: Ni una línea recta
+% obra casa-batllo | m 7 19 93 13 azul barandillas como antifaces | m 8 53 22 29 ambar una ventana que parece una boca :: Ni una línea recta
 - **Gaudí** diseña el edificio, la escalera, las sillas y los tiradores. ^2
 - Es la **obra de arte total**: todo habla el mismo idioma.
 - Responde a la fábrica, que hacía objetos iguales y feos.
@@ -89,7 +89,7 @@ pre: En un café ves lámparas con forma de tallo y un cartel de melenas infinit
 clasifica: ¿De qué movimiento? | Romanticismo: Friedrich, Verdi, Bécquer ; Realismo: Courbet, Galdós ; Impresionismo: Monet, Debussy, Morisot ; Modernismo: Gaudí, Klimt
 escribe: Explica qué tienen en común Gaudí, Mucha y Klimt. | Línea curva inspirada en las plantas ; Arte total: edificio, mueble, cartel y joya siguen el mismo estilo ; Gaudí: la estructura nace de la naturaleza; Mucha: carteles con figuras femeninas ; Klimt, Secesión de Viena: oro y adorno plano, *El beso*
 * ¿Por qué el Modernismo diseña hasta los pomos de las puertas? | busca una obra de arte total => Todo con un mismo lenguaje. | busca gastar menos dinero => Era un estilo caro. | busca fabricar en serie => Reaccionaba contra eso.
-ver: obra batllo~ ^0
+ver: obra casa-batllo~ ^0
 * Un hombre y una mujer cubiertos de oro, con dibujos planos. ¿De quién es? | Klimt => El pan de oro es su firma. | Monet => No usa oro. | Courbet => Pinta trabajadores.
 ver: obra klimt~ ^0
 * ¿Qué línea domina en el Modernismo? | la curva vegetal => Tallos, pelo, olas. | la recta en retícula => Eso es Mondrian. | la diagonal rota => Eso es el expresionismo.
@@ -154,10 +154,10 @@ idea: Reírse de la razón, contar un sueño y pegar dos planos para que nazca u
 - El **montaje** soviético crea ideas juntando planos. ^1
 - La ***nouvelle vague*** sale a la calle con Truffaut, Godard y Agnès Varda. ^4
 ## Montar es pensar
-% dib 100 56 | poli claro 5,8 45,8 45,42 5,42 & fig a 25 27 26 azul persona & t 25 47 una cara seria | poli ambar 55,8 95,8 95,42 55,42 & ico b 75 25 9 papel soup & s0=t 75 47 un plato de sopa :: «Tiene hambre» | quita b s0 & ico c 75 25 9 papel baby & t 75 47 un bebé :: «Siente ternura»
+% dib 100 56 | poli claro 5,8 45,8 45,42 5,42 & fig a 25 27 26 azul persona & t 25 47 una cara seria | poli ambar 55,8 95,8 95,42 55,42 & ico b 75 25 9 papel soup & s0=t 75 47 un plato de sopa :: «Tiene hambre» | quita b s0 & poli tierra 70,12 80,12 84,19 79,38 71,38 66,19 & linea 75 17 75 29 papel & linea 71 21 79 21 papel & t 75 47 niña en un ataúd :: «Siente pena»
 - Una cara que no expresa nada. ^0
 - Al lado, un plato de sopa: tiene hambre. ^1
-- La misma cara, ahora con un bebé: siente ternura. ^2
+- La misma cara, ahora con una niña en un ataúd: siente pena. ^2
 - Lo descubrió **Kuleshov**. El sentido está en el **corte**, no en el plano.
 pre: Un plano de una puerta cerrada y, después, una niña que tiembla. ¿Quién ha contado que hay peligro? | El corte => El sentido nace al juntar los dos planos. | La puerta => Sola no dice nada. | La niña => Sola podría tener frío.
 ## Un cartel que ataca
@@ -217,14 +217,14 @@ idea: Todo el arte aprende de otro. La cuestión es cómo, y si se reconoce.
 ## Copiar para aprender
 % obra hiroshige + puente | m 6 54 90 40 ambar el mismo puente & 2m 14 54 72 40 ambar el mismo puente | 2m 0 0 14 98 rojo un marco inventado
 - A la izquierda, una estampa de **Hiroshige**. A la derecha, **Van Gogh** la copia al óleo treinta años después. ^1
-- Añade un marco con letras japonesas que no significan nada: le gustaba cómo quedaban. ^2
+- Añade un marco con letras japonesas copiadas de otras estampas: no hablan de la escena, le gustaba cómo quedaban. ^2
 - La fiebre por lo japonés se llama **japonismo**.
 ## De la estampa al cartel
 % obra goulue | m 0 26 98 20 azul público en silueta, sin detalle | m 54 34 38 60 ambar una figura cortada por el borde | f 16 28 54 46 color plano y contorno
 - **Toulouse-Lautrec** aprende de Japón: colores planos, contornos y cortes bruscos. ^3
 - Y lo pone en la calle, para anunciar un cabaré.
 ## Máscaras y museos
-% obra benin | m 40 22 22 26 ambar un rey con sus guardias | m 0 0 98 98 azul cientos de placas de bronce
+% obra benin | m 41 49 18 26 ambar un rey con sus guardias | m 0 0 98 98 azul cientos de placas de latón
 - Son del **reino de Benín**, en la actual Nigeria: siglos XVI y XVII. ^1
 - Los británicos se las llevaron en **1897**, en un ataque militar. Hoy se pide que vuelvan. ^2
 - Picasso y otros miraron el arte africano y cambiaron su pintura. Lo llamaban *primitivo*: esa palabra **juzga**.
@@ -303,7 +303,7 @@ pre: Un iglú hecho con ramas y trapos ocupa una sala. ¿Qué es lo pobre? | Los
 - Así funciona *Spiral Jetty*, de **Robert Smithson**, 1970. Este dibujo es un esquema.
 ! Llamar land art a cualquier escultura en un jardín: tiene que trabajar con el lugar.
 clasifica: ¿Pinta la naturaleza o trabaja con ella? | La pinta: *La gran ola*, un paisaje romántico ; Trabaja con ella: una espiral de piedras, un iglú con ramas, un camino en un lago
-escribe: Compara un paisaje romántico con una obra de *land art*. | Friedrich pinta la naturaleza para sentir lo pequeños que somos ; Smithson, *Spiral Jetty*, 1970: rocas en el lago, el paisaje es el material ; Uno se mira en el museo; el otro cambia con el tiempo y se conoce por fotos ; Arte povera: materiales pobres
+escribe: Compara un paisaje romántico con una obra de *land art*. | Friedrich pinta la naturaleza para sentir lo pequeños que somos ; Smithson, *Spiral Jetty*, 1970: rocas en el lago, el paisaje es el material ; Uno se mira en el museo; el otro cambia con el tiempo y se conoce por fotos
 * ¿Por qué el arte povera usaba materiales pobres? | para oponerse al lujo del mercado => Lo cotidiano también emociona. | para imitar mejor la naturaleza => No imita: presenta. | para gastar menos en el taller => Fue una elección de sentido.
 * Tres opciones en un parque. ¿Cuál es land art? | un camino de piedras hecho para ese lago => Trabaja con el lugar. | una estatua de bronce sobre un pedestal => Podría estar en otro sitio. | un banco de madera con respaldo => Es mobiliario.
 * ¿Qué ves en esta estampa japonesa que resume su idea? | la ola es mayor que el monte => La naturaleza nos supera. | las barcas son mayores que la ola => Son diminutas. | el monte ocupa el centro => Está pequeño y lejos.
@@ -564,7 +564,7 @@ pre: Monet planta nenúfares y construye un puente. ¿Para qué? | Para pintarlo
 - Pintó cuerpos reales, sin idealizar, y también desnudos masculinos: algo muy raro en una mujer de su época. ^0
 ! Contar qué es la institución y olvidar su función. Casi siempre preguntan para qué sirve o qué cambió.
 > Pregunta breve: qué fue el Salón de los Rechazados, para qué sirve un museo o un festival, qué es el arte inmersivo.
-escribe: Explica qué fue el Salón de los Rechazados y qué lugares cambiaron el arte moderno. | París, 1863: exponen los cuadros que el jurado oficial no quiso ; Manet, *Almuerzo sobre la hierba*, escandaliza ; La institución decidía qué era arte y pierde poder ; Suzanne Valadon pasa de modelo a pintora; Exposición de 1889 y torre Eiffel
+escribe: Explica qué fue el Salón de los Rechazados y qué lugares cambiaron el arte moderno. | París, 1863: exponen los cuadros que el jurado oficial no quiso ; Manet, *Almuerzo sobre la hierba*, escandaliza ; La institución decidía qué era arte y pierde poder ; Exposición de 1889 y torre Eiffel
 * ¿Quién decidía qué se exponía en el Salón de París? | un jurado => Quien se quedaba fuera apenas vendía. | el público => Solo podía visitarlo. | los propios pintores nuevos => Eran los que se quedaban fuera.
 * ¿Para qué se levantó la torre Eiffel? | para una exposición universal => La de París de 1889. | para la radio => Ese uso la salvó más tarde. | para vigilar la ciudad => No tuvo función militar al principio.
 * ¿Qué hicieron los pintores de Barbizon? | salir a pintar al bosque => Prepararon el camino al impresionismo. | pintar solo retratos de corte => Les interesaba el paisaje. | fundar un museo => Era un pueblo donde se reunían.

@@ -67,7 +67,7 @@ pre: Un criado se vuelve hacia ti y susurra: «Este no sabe la que le espera». 
 ! Confundir monólogo y aparte: el aparte lo oye el público mientras otro personaje no se entera.
 > En el comentario de un fragmento: conflicto, espacios y una propuesta de puesta en escena.
 parejas: Palabras del teatro | Aparte = lo oye el público y no los demás personajes ; Monólogo = habla un personaje sin esperar respuesta ; *Dramatis personae* = lista de personajes ; Subtexto = lo que se quiere decir sin decirlo
-escribe: Explica la curva dramática y los tipos de espacio con una obra que conozcas. | Planteamiento, nudo, clímax y desenlace ; Espacio escénico, dramático y espacio que se nombra y no se ve ; Monólogo, soliloquio y aparte ; Un ejemplo concreto en cada punto
+escribe: Explica la curva dramática y los tipos de espacio con una obra que conozcas. | Planteamiento, nudo, clímax y desenlace ; Espacio escénico, dramático y lúdico ; Un ejemplo concreto en cada punto
 * Un personaje habla al público y el otro, a su lado, no se entera. ¿Qué es? | un aparte => Es un pacto con la sala. | un monólogo => El otro no estaría escuchando ni presente. | una acotación => Eso no se dice en voz alta.
 * Los actores pisan tablas, pero tú ves un castillo. ¿Qué espacio es el castillo? | dramático => El lugar imaginado. | escénico => Son las tablas reales. | lúdico => Lo crean los cuerpos al moverse.
 * ¿Qué pasa en el clímax? | ya no hay vuelta atrás => Es el punto de más tensión. | se presentan los personajes => Eso es el planteamiento. | se cierran las historias => Eso es el desenlace.
@@ -234,13 +234,13 @@ idea: Un pueblo que no delata, un príncipe que sueña, unas dramaturgas olvidad
 - **María de Zayas** defendía que las mujeres no eran menos, sino menos enseñadas. ^1
 pre: ¿Por qué sorprende que Ana Caro cobrara por sus comedias en el siglo XVII? | Porque era una profesión de hombres => Vivía de escribir. | Porque nadie pagaba el teatro => Los corrales cobraban entrada. | Porque escribía en secreto => Firmaba y estrenaba.
 ## De la razón al fantasma
-% dib 100 56 | poli #f0e2c4 4,8 46,8 46,40 4,40 & +poli #a9d4f5 9,13 18,13 18,25 9,25 & +poli #a9d4f5 32,13 41,13 41,25 32,25 & linea 4 40 46 40 tinta & fig a 20 32 16 verde mujer & fig b 30 32 16 azul persona & t 25 46 Moratín, 1806 & t 25 52 un salón y la razón :: Casa, día y conversación: nadie debe casarse por obligación | poli #23243a 54,8 96,8 96,40 54,40 & +bola l 88 14 3.4 #f4f1ea & fig e 63 31 19 #8d90a6 estatua & fig j 77 32 16 rojo persona & fig f 89 30 14 #f4f1ea mujer & vibra f 0 .8 & t 75 46 Zorrilla, 1844 & t 75 52 un cementerio y un alma :: De noche, una estatua viva y un amor muerto que lo salva
+% dib 100 56 | poli #f0e2c4 4,8 46,8 46,40 4,40 & +poli #a9d4f5 9,13 18,13 18,25 9,25 & +poli #a9d4f5 32,13 41,13 41,25 32,25 & linea 4 40 46 40 tinta & fig a 20 32 16 verde mujer & fig b 30 32 16 azul persona & t 25 46 Moratín, 1806 & t 25 52 una posada y la razón :: Una noche y conversación: nadie debe casarse por obligación | poli #23243a 54,8 96,8 96,40 54,40 & +bola l 88 14 3.4 #f4f1ea & fig e 63 31 19 #8d90a6 estatua & fig j 77 32 16 rojo persona & fig f 89 30 14 #f4f1ea mujer & vibra f 0 .8 & t 75 46 Zorrilla, 1844 & t 75 52 un cementerio y un alma :: De noche, una estatua viva y un amor muerto que lo salva
 - **Moratín**: una chica no debe casarse por obligación. Teatro para educar. ^0
 - **Zorrilla**: cementerio, estatua que cena y un alma salvada en el último segundo. ^1
 ! Decir que Moratín era romántico: escribe para educar, con las reglas clásicas.
 clasifica: ¿De quién es? | Lope: Fuenteovejuna, El perro del hortelano ; Calderón: La vida es sueño, El alcalde de Zalamea ; Ana Caro: Valor, agravio y mujer
 orden: Del Barroco al Romanticismo | Fuenteovejuna: Lope > La vida es sueño: Calderón > El sí de las niñas: Moratín > Don Juan Tenorio: Zorrilla
-escribe: Compara *Fuenteovejuna*, *La vida es sueño* y *Don Juan Tenorio*. | Fuenteovejuna: el honor también es del pueblo, que responde unido ; La vida es sueño: libertad y destino; Segismundo duda de lo real ; Don Juan: rebelde, fantasmas y salvación por amor ; Barroco frente a Romanticismo; y autoras como Ana Caro o María de Zayas
+escribe: Compara *Fuenteovejuna*, *La vida es sueño* y *Don Juan Tenorio*. | Fuenteovejuna: el honor también es del pueblo, que responde unido ; La vida es sueño: libertad y destino; Segismundo duda de lo real ; Don Juan: rebelde, fantasmas y salvación por amor ; Barroco frente a Romanticismo
 * ¿Quién es el protagonista de *Fuenteovejuna*? | el pueblo entero => Responden todos a una. | el Comendador => Es a quien matan. | el juez que pregunta => Llega al final.
 ver: teatro Fuenteovejuna | fondo calle & e Juez 26 tinta & e Vecina 58 rosa & e Vecino 78 azul ^1
 * ¿Qué responde Fuenteovejuna cuando preguntan quién mató al Comendador? | que lo hizo el pueblo => Nadie da un nombre. | que fue el alcalde => Nadie señala a nadie. | que fue un accidente => Lo reconocen todos.
@@ -259,7 +259,7 @@ idea: Un espejo que deforma, un silencio que aprieta y una censura que obliga a 
 - Deforma para que veas mejor.
 ## Lorca: el silencio
 % teatro La casa de Bernarda Alba | fondo casa & e Bernarda 30 tinta & e Adela 70 verde | d Bernarda ¡Silencio! | luz Adela :: Verde: el deseo | s Adela | d Bernarda ¡Silencio, silencio he dicho! ¡Silencio!
-- La obra empieza y acaba con la misma palabra. ^4
+- La primera y la última palabra de Bernarda es la misma. ^4
 - Paredes blancas, luto negro y un vestido verde. ^2
 - Lorca lleva la **tragedia** a una casa de pueblo.
 ## Escribir con censura
@@ -284,7 +284,7 @@ ver: callejon concavo ^0
 ? ¿Qué es el esperpento? :: El género de Valle-Inclán que deforma a personajes y ambientes para criticar la realidad.
 ? ¿Qué obra de Buero Vallejo se estrena en 1949? :: *Historia de una escalera*.
 ? ¿Qué fue el *posibilismo* de Buero Vallejo? :: Escribir teatro crítico que pudiera pasar la censura franquista.
-guia: *La casa de Bernarda Alba* empieza y termina con la palabra «silencio».
+guia: En *La casa de Bernarda Alba*, lo primero y lo último que dice Bernarda es «silencio».
 ver: teatro La casa de Bernarda Alba | fondo casa & e Bernarda 30 tinta & e Adela 70 verde | d Bernarda ¡Silencio! | luz Adela | s Adela | d Bernarda ¡Silencio! ^1
 paso: ¿Qué efecto tiene? | encierra la obra en un círculo => Nada ha cambiado y todo se ha roto. | manda callar al público => Habla a sus hijas. | anuncia el descanso => Está al principio y al final.
 paso: ¿Qué significa el vestido verde de Adela? | deseo y rebeldía => Es el único color de la casa. | respeto por el luto => El luto es negro. | dinero de la familia => No tiene que ver.
@@ -459,7 +459,7 @@ fin: Definición, escena y función: el punto entero.
 # absurdo-bunraku | Pánico, absurdo, bunraku y dos obras | Términos que caen
 idea: Tres maneras de deformar, unos muñecos casi de tamaño real y dos obras para tener preparadas.
 ## Pánico, absurdo y esperpento
-% compara col filas: De dónde sale ; Cómo se nota ; Una obra | [scan-line] Esperpento: la España de 1920 ; todo deformado, trágico y ridículo ; *Luces de bohemia* | [clock] Absurdo: la posguerra europea ; nada avanza, nadie se entiende ; *Esperando a Godot* | [flame] Pánico: París, 1962 ; ternura y crueldad de niños ; *Fando y Lis*
+% compara col filas: De dónde sale ; Cómo se nota ; Una obra | [scan-line] Esperpento: la España de 1920 ; todo deformado, trágico y ridículo ; *Luces de bohemia* | [clock] Absurdo: la posguerra europea ; nada avanza, nadie se entiende ; *Esperando a Godot* | [flame] Pánico: París, 1962 ; humor, terror y azar ; *El arquitecto y el emperador de Asiria*
 - **Esperpento**: Valle-Inclán mira a los héroes en espejos curvos. ^0
 - **Absurdo**: la forma también se rompe, para enseñar un mundo sin sentido. ^1
 - **Teatro pánico**: lo inventan **Fernando Arrabal**, Alejandro Jodorowsky y Roland Topor. El nombre viene del dios **Pan**: humor, miedo, azar y fiesta. ^2
@@ -487,7 +487,7 @@ escribe: Define absurdo, teatro pánico y bunraku y comenta *¡Ay, Carmela!*. | 
 * ¿Por qué visten de negro los que mueven el muñeco de bunraku? | para que no los mires => El público los olvida. | para señalar un duelo => No es una ceremonia. | para no mancharse => Es una convención.
 * ¿Qué castigo tienen los tres muertos de *A puerta cerrada*? | estar juntos para siempre => Cada uno es el castigo de los otros. | arder en el fuego => No hay llamas. | volver a nacer => No salen de la habitación.
 * ¿Qué obligan a hacer a Carmela y Paulino? | actuar para el enemigo => En plena Guerra Civil. | luchar en el frente => Son artistas de variedades. | huir a Francia => No llegan a salir.
-? ¿Qué es el teatro pánico? :: Un teatro de humor, terror, azar y fiesta creado en 1962 por Arrabal, Jodorowsky y Topor. Ejemplo: *Fando y Lis*.
+? ¿Qué es el teatro pánico? :: Un teatro de humor, terror, azar y fiesta creado en 1962 por Arrabal, Jodorowsky y Topor. *Fando y Lis*, de Arrabal, ya lo anunciaba.
 ? ¿Qué es el bunraku? :: Teatro japonés de marionetas grandes, movidas por tres personas a la vista, con un narrador y música.
 ? ¿Qué diferencia el teatro del absurdo del existencialista? :: Los dos hablan de un mundo sin sentido, pero el existencialista lo cuenta con una historia ordenada y el absurdo rompe también la trama y el lenguaje.
 ? ¿Quién escribió *Fando y Lis*? :: Fernando Arrabal. Dos jóvenes viajan hacia un lugar, Tar, al que nunca llegan.
@@ -513,7 +513,7 @@ idea: Quién habla, qué quiere, cómo lo dice y cómo lo pondrías en pie.
 - **Obstáculo**: no puede comprobarlo. ^1
 - El conflicto es **interior**. ^1
 ## El lenguaje, con su efecto
-% tabla Recurso ; Dónde ; Para qué / Pregunta retórica ; ¿Qué es la vida? ; piensa en voz alta / Anáfora ; se repite la pregunta ; insiste, no se conforma / Enumeración ; ilusión, sombra, ficción ; la realidad se deshace / Paradoja ; los sueños, sueños son ; cierra sin salida | fila 1 | fila 2 | fila 3 | fila 4
+% tabla Recurso ; Dónde ; Para qué / Pregunta retórica ; ¿Qué es la vida? ; piensa en voz alta / Anáfora ; se repite la pregunta ; insiste, no se conforma / Enumeración ; ilusión, sombra, ficción ; la realidad se deshace / Paradoja ; toda la vida es sueño ; lo real no es real | fila 1 | fila 2 | fila 3 | fila 4
 - **Pregunta retórica** y **anáfora**: insistencia. ^2
 - **Enumeración**: cada palabra es menos sólida. ^3
 - El cierre **suena** a sentencia. ^4

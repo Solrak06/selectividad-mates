@@ -151,7 +151,7 @@ ej: Jovellanos escribe un informe sobre el campo: hay demasiada tierra que no se
 Orden: Catastro de Ensenada (desde 1749), motín de Esquilache (1766), expulsión de los jesuitas (1767), colonización de Sierra Morena (1767), libre comercio (1778).
 ej: En el motín se juntan dos cosas: el pan había subido mucho y se prohibieron las capas largas y los sombreros grandes. La ropa fue la chispa; el pan, la leña.
 ## Fin del monopolio de Cádiz
-No era libertad de comercio completa: se podía comerciar desde puertos autorizados con puertos autorizados, y siempre españoles. Aun así, el tráfico creció con fuerza.
+No era libertad de comercio completa: se podía comerciar desde puertos autorizados con puertos autorizados, y siempre españoles. En 1765 ya se habían abierto nueve puertos para comerciar con las Antillas; en 1778 se amplía a casi toda América. El tráfico creció con fuerza.
 ej: Cataluña vende en América aguardiente y telas estampadas, las *indianas*. Ahí se forma el capital de su industria.
 ## El límite de las reformas
 Cuando estalla la Revolución francesa, en 1789, el gobierno se asusta y frena las reformas. Con Carlos IV y Godoy llega la crisis: guerras, deuda y la derrota de Trafalgar (1805).
@@ -283,12 +283,12 @@ En el algodón, la primera fábrica de vapor importante es la Bonaplata, en Barc
 ej: Arancel de 1891: triunfan los que lo piden juntos, los textiles catalanes, el hierro vasco y el trigo castellano.
 ## El hierro va, el carbón vuelve
 Es el eje Bilbao-Cardiff. El hierro vizcaíno no tenía fósforo, lo que pedía el convertidor Bessemer. En 1902 se fusionan empresas y nace Altos Hornos de Vizcaya.
-ej: Málaga lo había intentado primero, pero fundía con carbón vegetal, más caro. Asturias tenía carbón. Vizcaya, los dos.
+ej: Málaga lo había intentado primero, pero fundía con carbón vegetal, más caro. Asturias tenía carbón. Vizcaya tenía hierro, y el carbón le llegaba barato por mar.
 ## El ferrocarril, a toda prisa
 La primera línea en la Península fue Barcelona-Mataró, 1848. El ancho de vía distinto al europeo complicó el comercio. Muchas compañías quebraron en la crisis de 1866.
 ej: Se importaron raíles sin pagar arancel. Si se hubieran hecho aquí, la siderurgia habría tenido clientes durante veinte años.
 ## Por qué se retrasa todo
-Suma causas: poca demanda, energía cara, falta de capital, transporte difícil e inestabilidad política. El capital extranjero se quedó con las minas más ricas: Riotinto, Almadén.
+Suma causas: poca demanda, energía cara, falta de capital, transporte difícil e inestabilidad política. El capital extranjero compró las minas de Riotinto, y los Rothschild vendían el mercurio de Almadén, que era del Estado.
 ej: Una familia que gasta casi todo en pan no compra camisas. Sin campo próspero no hay industria textil.
 
 # movimiento-obrero
@@ -333,7 +333,7 @@ Reina desde 1902, con dieciséis años. La muerte de Cánovas (1897) y la de Sag
 ej: Entre 1902 y 1923 hubo más de treinta gobiernos. Muchos no llegaron a cumplir un año.
 ## 1909: la Semana Trágica
 Había una forma legal de librarse del servicio militar: pagar una cantidad, la redención en metálico. Por eso la guerra la hacían los pobres. Se quemaron decenas de iglesias y conventos.
-ej: 1.500 pesetas costaba librarse. Un obrero ganaba tres o cuatro al día.
+ej: 1500 pesetas costaba librarse. Un obrero ganaba tres o cuatro al día.
 ## 1917: tres protestas que no se unen
 Contexto: España es neutral en la Primera Guerra Mundial. Se vende mucho a los dos bandos, suben los precios y los sueldos no. Hay grandes beneficios y mucha hambre a la vez.
 ej: Es una pregunta típica de causa común: tres grupos enfadados por razones distintas y ningún proyecto compartido.

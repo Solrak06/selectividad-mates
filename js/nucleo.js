@@ -27,14 +27,14 @@
     temas: Object.keys(INDICE).map(m => `js/temas/${m}.js`), // y 'temas-<materia>': las lecciones de esa materia
     formulas: ['vendor/katex/katex.min.js', 'vendor/katex/contrib/auto-render.min.js'],
     graficos: ['js/plot.js', 'js/widgets.js'], linea: ['js/linea.js'],
-    'lab-ciencias': ['js/lab.js', 'js/lab-ciencias.js'], 'lab-mas': ['data/climas.js', 'js/lab.js', 'js/lab-mas.js'], 'lab-mates': ['js/lab.js', 'js/lab-mates.js'], 'lab-letras': ['js/lab.js', 'js/lab-letras.js'], 'lab-artes': ['js/escenas.js', 'js/escenas-musica.js', 'js/lab.js', 'js/lab-artes.js'],
+    'lab-ciencias': ['js/lab.js', 'js/lab-apuestas.js', 'js/lab-ciencias.js'], 'lab-mas': ['data/climas.js', 'js/lab.js', 'js/lab-apuestas.js', 'js/lab-mas.js'], 'lab-mates': ['js/lab.js', 'js/lab-apuestas.js', 'js/lab-mates.js'], 'lab-letras': ['js/lab.js', 'js/lab-apuestas.js', 'js/lab-letras.js'], 'lab-artes': ['js/escenas.js', 'js/escenas-musica.js', 'js/lab.js', 'js/lab-apuestas.js', 'js/lab-artes.js'],
     mates: ['algebra', 'geometria', 'analisis1', 'analisis2', 'probabilidad', 'estadistica', 'sesiones-algebra', 'sesiones-geometria', 'sesiones-analisis', 'sesiones-probabilidad', 'sesiones-estadistica'].map(T),
     problemas: ['data/mat.js', 'data/cs.js', 'data/explicaciones.js', 'js/pau.js', ...['mat', 'cs'].flatMap(m => [2027, 2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013, 2012, 2011, 2010, 2009, 2008, 2007, 2006, 2005, 2004, 2003, 2002, 2001, 2000].map(y => `data/pau/${m}-${y}.js`))], // data/pau: un archivo por materia y año.
     figuras: ['data/figuras.js'],
     pdfs: ['js/examenes.js', 'data/modelos-madrid.js', 'js/sala.js'], visor: ['vendor/pdfjs/pdf.min.js'], // y 'ex-<materia>': los enlaces de esa materia
     calculo: ['js/calculo.js'], ideas: ['js/ideas.js'], buscar: ['js/ideas.js', 'data/buscar.js'],
     // lo que solo usa parte de la web: se pide al entrar en ella o, si no, cuando el navegador está libre
-    estudio: ['js/juegos.js', 'js/sesion.js', 'js/apuntes.js'], resueltos: ['js/sesion.js', 'js/solucion.js', 'js/mates.js'], universalis: ['js/universalis.js'], 'ia-lab': ['css/ialab.css', 'js/lapiz.js', 'js/ialab.js'], asistente: ['js/asistente.js'],
+    estudio: ['js/juegos.js', 'js/sesion.js', 'js/apuntes.js'], resueltos: ['js/sesion.js', 'js/solucion.js', 'js/mates.js'], universalis: ['js/cine.js', 'js/universalis.js'], 'ia-lab': ['css/ialab.css', 'js/aprende.js', 'js/cine.js', 'js/ialab.js'], asistente: ['js/asistente.js'],
     fechas: ['data/fechas-pau.js'], cerebro: ['data/fechas-pau.js', 'data/glosario.js', 'data/repertorio.js', 'data/arte.js', 'js/casos.js', 'js/cuentas.js', 'js/cerebro.js'], arte: ['data/arte.js'],
     escenas: ['js/iconos.js', 'data/climas.js', 'js/escenas.js', 'js/escenas-mates.js', 'js/escenas-ciencias.js', 'js/escenas-quimica.js', 'js/escenas-bio.js', 'js/escenas-geo.js', 'js/escenas-mundo.js', 'js/escenas-tecno.js', 'js/escenas-dibujo.js', 'js/escenas-mapas.js', 'js/escenas-geografia.js', 'js/escenas-lengua.js', 'js/escenas-figuras.js', 'js/escenas-filosofia.js', 'data/arte.js', 'js/escenas-arte.js', 'js/escenas-empresa.js', 'js/escenas-clasicas.js', 'js/escenas-idiomas.js', 'js/escenas-musica.js', 'js/escenas-taller.js'], mapas: ['data/mapas.js'],
   };
@@ -48,9 +48,9 @@
 
   /* ---------- temas ---------- */
   const esMates = id => id === 'mat' || id === 'cs';
-  const cache = {};
+  const cache = Object.create(null); // la dirección puede traer cualquier palabra, hasta «constructor»
   function temasDe(id) {
-    if (cache[id]) return cache[id];
+    if (cache[id]) return cache[id]; if (!materia(id)) return [];
     if (esMates(id)) return cache[id] = TEMARIO[id].blocks.flatMap(b => b.groups.flatMap(g => g.topics.filter(t => TITULOS[t]).map(t => ({ id: t, titulo: TITULOS[t][0], sub: TITULOS[t][1], bloque: b.name, b: b.key }))));
     return cache[id] = (INDICE[id] || []).map(([t, titulo, bloque]) => ({ id: t, titulo, bloque, get sub() { return ((window.IDEAS || {})[id] || {})[t] || ''; } }));
   }
@@ -83,7 +83,7 @@
     w.forEach(el => de(el.dataset.w) ? io.observe(el) : el.remove());
   }
   // el punto o la coma que sigue a una fórmula no se queda solo al principio de la línea siguiente
-  const pega = root => $$('.katex', root).forEach(k => { const n = k.parentNode.nextSibling; if (n && n.nodeType === 3 && /^[.,;:)»?]/.test(n.data)) n.data = '\u2060' + n.data; });
+  const pega = root => $$('.katex', root).forEach(k => { const n = k.parentNode.nextSibling; const x = n && n.nodeType === 3 && /^[.,;:)»?!…]+/.exec(n.data); if (!x) return; n.data = n.data.slice(x[0].length); const B = $$('.base', k); if (B.length > 1) { const s = document.createElement('span'); s.className = 'cola'; s.textContent = x[0]; B.pop().append(s); return; } const g = document.createElement('span'); g.className = 'nw'; k.parentNode.before(g); g.append(k.parentNode, x[0]); });
   // un botón con una fórmula dentro se queda sin nombre para el lector de pantalla: se le pone leído con palabras
   const nombra = root => { if (!window.SESION || !SESION.hablado) return; new Set($$('button .katex', root).map(k => k.closest('button'))).forEach(b => { const c = b.cloneNode(true); $$('.katex', c).forEach(k => { k.replaceWith(` ${SESION.hablado(`$${($('annotation', k) || k).textContent}$`)} `); }); b.setAttribute('aria-label', c.textContent.replace(/\s+/g, ' ').trim()); }); };
   const formulas = root => { renderMathInElement(root, { delimiters: [{ left: '$$', right: '$$', display: true }, { left: '\\(', right: '\\)', display: false }, { left: '$', right: '$', display: false }], throwOnError: false }); pega(root); nombra(root); };

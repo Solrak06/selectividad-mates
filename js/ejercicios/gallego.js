@@ -42,7 +42,7 @@ caza: Xénero e plural | *O* leite. [[A sangue => O sangue => En galego é mascu
 
 # gramatica-gal
 caso: Queres escribir *cantei* e dubidas se leva til.
-r: Leva til? | Non: remata en ditongo decrecente | Si: é aguda e remata en vogal => O i é semivogal: o final é un ditongo decrecente. | Si: é un verbo en pasado => O tempo do verbo non decide a til.
+r: Leva til? | Non: remata en ditongo decrecente | Si: é aguda e remata en vogal => O i é semivogal: o final é un ditongo decrecente. | Si: é un verbo en pasado => O tempo do verbo non decide o til.
 s: A forza cae na última: *-tei*. É aguda.
 s: As agudas levan til se rematan en vogal, vogal e n, ou vogal e s.
 s: Pero *-ei* é un ditongo decrecente: non conta.
@@ -126,7 +126,7 @@ caza: Mapa e prexuízos | Os bloques son occidental, ((central)) e oriental. *Ca
 
 # literatura-gal
 caso: «Cando penso que te fuches, / negra sombra que me asombras».
-r: Que pasa coa sombra no poema? | Volve sempre, en todo | Desaparece ao final => «Nin me deixarás ti nunca», di. | É unha persoa concreta => É un símbolo aberto: ninguén sabe exactamente que é.
+r: Que pasa coa sombra no poema? | Volve sempre, en todo | Desaparece ao final => «Nin me abandonarás nunca», di. | É unha persoa concreta => É un símbolo aberto: ninguén sabe exactamente que é.
 s: É de Rosalía de Castro, de *Follas novas*, de 1880.
 s: Cre que marcha e volve: está no sol, na estrela, no vento.
 s: É un símbolo: pode ser a dor, a morte, a memoria.

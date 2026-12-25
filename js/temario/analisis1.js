@@ -267,7 +267,7 @@ TOPIC({
 <tr><td><b>Evitable</b></td><td>Existe $\lim_{x\to a}f(x)=L$ finito, pero $f(a)$ no existe o $f(a)\neq L$</td><td>Un «agujero» en la curva (o un punto suelto fuera de ella)</td><td>$\frac{x^2-1}{x-1}$ en $x=1$</td></tr>
 <tr><td><b>Salto finito</b></td><td>Laterales finitos pero distintos. Salto $=|L^+-L^-|$</td><td>La curva «salta» de un nivel a otro, como un escalón</td><td>$\frac{|x|}{x}$ en $x=0$ (salto 2)</td></tr>
 <tr><td><b>Salto infinito (asintótica)</b></td><td>Algún lateral es $\pm\infty$</td><td>La curva se dispara junto a una asíntota vertical</td><td>$\frac1x$ en $x=0$</td></tr>
-<tr><td><b>Esencial</b></td><td>Algún lateral no existe (ni finito ni infinito)</td><td>La curva oscila sin parar o no hay función a un lado</td><td>$\sin\frac1x$ en $x=0$ (Matemáticas II)</td></tr>
+<tr><td><b>Esencial</b></td><td>Algún lateral no existe (ni finito ni infinito)</td><td>La curva oscila sin parar al acercarse</td><td>$\sin\frac1x$ en $x=0$ (Matemáticas II)</td></tr>
 </table></div>
 <p>La discontinuidad evitable se llama así porque se «arregla» redefiniendo $f(a)=L$. Las de salto (finito o infinito) y la esencial son <b>no evitables</b>: ningún valor de $f(a)$ las arregla. En la PAU basta con nombrar el tipo y justificarlo con los límites.</p>
 
@@ -479,7 +479,7 @@ TOPIC({
 
 <h3>Derivadas laterales</h3>
 <div class="box def"><b>Derivadas laterales</b>$$f'(a^-)=\lim_{h\to0^-}\frac{f(a+h)-f(a)}{h},\qquad f'(a^+)=\lim_{h\to0^+}\frac{f(a+h)-f(a)}{h}$$ $f$ es derivable en $a$ si y solo si ambas existen, son <b>finitas</b> y <b>coinciden</b>. Entonces $f'(a)$ es ese valor común.</div>
-<div class="box tip"><b>Atajo práctico</b>Si $f$ es <b>continua en $a$</b> y los trozos son derivables, la derivada lateral coincide con el límite lateral de la derivada de cada trozo: $f'(a^-)=\lim_{x\to a^-}f_1'(x)$ y $f'(a^+)=\lim_{x\to a^+}f_2'(x)$. Así no hace falta aplicar la definición: se derivan los trozos y se sustituye. <b>Este atajo exige comprobar antes la continuidad.</b></div>
+<div class="box tip"><b>Atajo práctico</b>Si $f$ es <b>continua en $a$</b> y los trozos son derivables, la derivada lateral coincide con el límite lateral de la derivada de cada trozo: $f'(a^-)=\lim_{x\to a^-}f_1'(x)$ y $f'(a^+)=\lim_{x\to a^+}f_2'(x)$. Así no hace falta aplicar la definición: se derivan los trozos y se sustituye. <b>Este atajo exige comprobar antes la continuidad</b>, y que esos dos límites existan.</div>
 
 <h3>Puntos angulosos y de tangente vertical</h3>
 <div class="tw"><table class="t"><tr><th>Situación (con $f$ continua en $a$)</th><th>Nombre</th><th>Ejemplo</th></tr>
@@ -522,7 +522,7 @@ TOPIC({
 <div class="box warn"><b>Error clásico: saltarse la continuidad</b>Sea $f(x)=\begin{cases}x^2 & x\lt1\\ x^2+1 & x\ge1\end{cases}$. Las derivadas de los trozos son $2x$ en ambos lados, que en $x=1$ dan $2$ y $2$. Pero $f$ <b>no es derivable</b> en $x=1$: ni siquiera es continua ($1\neq2$). El atajo de sustituir en las derivadas de los trozos solo vale si antes has comprobado la continuidad.</div>
 
 <h3>Funciones con valor absoluto</h3>
-<p>Se reescriben a trozos y se aplica la receta. Regla útil: si $g$ es derivable y $g(a)=0$ con $g'(a)\neq0$, entonces $|g(x)|$ tiene un <b>punto anguloso</b> en $x=a$ (las derivadas laterales son $-g'(a)$ y $g'(a)$). Si $g'(a)=0$, $|g|$ puede ser derivable en $a$.</p>
+<p>Se reescriben a trozos y se aplica la receta. Regla útil: si $g$ es derivable y $g(a)=0$ con $g'(a)\neq0$, entonces $|g(x)|$ tiene un <b>punto anguloso</b> en $x=a$ (las derivadas laterales son $-g'(a)$ y $g'(a)$). Si $g'(a)=0$, $|g|$ sí es derivable en $a$, y su derivada vale 0.</p>
 <div class="worked"><div class="wt">Ejemplo resuelto · valor absoluto</div>
 <p>Estudia la derivabilidad de $f(x)=|x^2-4x+3|$ y de $g(x)=x|x|$.</p>
 <details class="steps"><summary>Ver resolución paso a paso</summary>
@@ -628,7 +628,7 @@ TOPIC({
 <p class="result">Resultado: la ecuación tiene exactamente una solución real, situada en $(1,2)$.</p></details></div>
 
 <h3>L'Hôpital como teorema y cómo redactar en el examen</h3>
-<div class="box def"><b>Regla de L'Hôpital (enunciado como teorema)</b>Sean $f,g$ continuas en $[a,b]$ y derivables en $(a,b)$ salvo quizá en un punto $x_0$, con $g'(x)\neq0$ cerca de $x_0$. Si $\lim_{x\to x_0}f(x)=\lim_{x\to x_0}g(x)=0$ (o ambos $\pm\infty$) y existe $\lim_{x\to x_0}\frac{f'(x)}{g'(x)}=L$, entonces $\lim_{x\to x_0}\frac{f(x)}{g(x)}=L$. Se demuestra con el teorema del valor medio generalizado de Cauchy, que es una extensión del de Lagrange a dos funciones.</div>
+<div class="box def"><b>Regla de L'Hôpital (enunciado como teorema)</b>Sean $f,g$ derivables cerca de $x_0$, salvo quizá en el propio $x_0$, con $g'(x)\neq0$ en esos puntos. Si $\lim_{x\to x_0}f(x)=\lim_{x\to x_0}g(x)=0$ (o ambos $\pm\infty$) y existe $\lim_{x\to x_0}\frac{f'(x)}{g'(x)}=L$, entonces $\lim_{x\to x_0}\frac{f(x)}{g(x)}=L$. Se demuestra con el teorema del valor medio generalizado de Cauchy, que es una extensión del de Lagrange a dos funciones.</div>
 <div class="box tip"><b>Plantilla de redacción (vale para todos los teoremas)</b><ol><li>Define la función a la que aplicas el teorema (por ejemplo $h=f-g$).</li>
 <li>Comprueba <b>cada hipótesis</b> con su razón: «$h$ es continua en $[0,1]$ por ser suma de funciones continuas»; «$h$ es derivable en $(0,1)$ por...».</li>
 <li>Calcula los valores necesarios ($h(a)$, $h(b)$) y di qué se cumple («tienen signos opuestos»).</li>

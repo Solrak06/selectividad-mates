@@ -447,7 +447,7 @@ ej: Las dos con flores y mujeres: si hay oro y mosaico, Klimt; si hay contorno n
 ## Vanguardias: qué han roto
 Tres abstractos y dos figurativos deformados. La primera criba es esa: ¿hay algo reconocible? Después, orden o emoción.
 El error más común es mezclar Malévich y Mondrian. El primero deja una forma en el vacío; el segundo llena la superficie con una red.
-ej: Rectas y rojo, azul y amarillo, sin diagonales: Mondrian. Con diagonales y objetos flotando: Suprematismo o Constructivismo.
+ej: Rectas y rojo, azul y amarillo, sin diagonales: Mondrian. Con diagonales y formas geométricas que flotan: Suprematismo o Constructivismo.
 ## Escultura: peso, hueco o movimiento
 Los dos David son la comparación perfecta: uno piensa, otro lanza. Renacimiento y Barroco en la misma historia.
 Para el resto, mira la superficie: pulida en Canova, rugosa en Rodin, reducida al mínimo en Brancusi.

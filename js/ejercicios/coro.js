@@ -106,7 +106,7 @@ caza: Tres preguntas | El motete es ((religioso y en latín)). El madrigal es [[
 
 # definir-comentar
 caso: Te piden definir *madrigal*. Escribes: *«Es una canción antigua».*
-r: ¿Qué le falta? | Lo que lo distingue de otras | Más adjectivos => «Muy antigua» no aclara nada. | La fecha exacta de cada autor => No hace falta para definir.
+r: ¿Qué le falta? | Lo que lo distingue de otras | Más adjetivos => «Muy antigua» no aclara nada. | La fecha exacta de cada autor => No hace falta para definir.
 s: Clase: composición vocal polifónica.
 s: Rasgo: profana, en lengua vulgar, con la música al servicio del texto.
 s: Ejemplo: Monteverdi o Gesualdo, entre los siglos XVI y XVII.

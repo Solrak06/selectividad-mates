@@ -1,0 +1,7 @@
+# Las páginas sueltas (apuntes, exámenes resueltos y legales) y la portada se pueden leer. Los PDF son copias de los oficiales.
+User-agent: *
+Disallow: /data/pdf/
+Disallow: /herramientas/
+Disallow: /pruebas/
+
+Sitemap: https://solrak06.github.io/selectividad/sitemap.xml

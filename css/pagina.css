@@ -1,0 +1,36 @@
+/* Páginas sueltas de apuntes, exámenes resueltos y textos legales (las hace herramientas/generar-paginas.mjs). Usan styles.css; aquí solo lo suyo. */
+.hoja-p .barra nav a.on{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px}
+.hoja-p .barra>.fab{text-decoration:none;margin:0 0 0 8px}
+.hoja-p .migas span{color:var(--ink-3)}
+.hoja-p .lamina .marco{width:100%}
+/* los dibujos se copian en un cuadro de 500 × 500 y se escalan enteros, con sus rótulos: tan(atan2()) da el cociente de dos medidas */
+.hoja-p .lamina .esc-d{height:auto;aspect-ratio:1;max-width:500px;margin:0 auto;container-type:inline-size}
+.hoja-p .esc-d>.lz{scale:tan(atan2(100cqw,500px))}
+.enlace-w a{font-weight:600;display:inline-block;padding:4px 0}
+.hoja-p .partes a{display:block;padding:4px 0}
+.sigue{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:72px 0 0;padding-top:28px;border-top:2px solid var(--line)}
+.sigue a{display:grid;gap:4px;font:700 21px/1.2 var(--s);color:var(--ink);text-decoration:none;text-wrap:balance}
+.sigue a:last-child{text-align:right}
+.sigue a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.sigue small{font:500 16px/1.3 var(--u);color:var(--ink-2)}
+.cabi{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:40px;align-items:end;padding:36px 48px 0;border-radius:32px;background:var(--suave);overflow:hidden}
+.cabi>div:first-child{padding-bottom:40px}.cabi h1{margin-top:0}.cabi-p svg{display:block;width:220px;height:auto}
+.bl{margin-top:64px}.bl h2{font:800 clamp(28px,3vw,40px)/1.05 var(--s);letter-spacing:-.02em;margin:0 0 20px}
+.bl ol{list-style:none;margin:0;padding:0;columns:2;column-gap:64px}.bl ol li{break-inside:avoid;padding:14px 0;border-top:1px solid var(--line)}
+.bl ol a{font:700 20px/1.25 var(--s);color:var(--ink);text-decoration:none}.bl ol a:hover{text-decoration:underline;text-underline-offset:4px}.bl ol p{margin:4px 0 0;font-size:16px;line-height:1.45;color:var(--ink-2);text-wrap:pretty}
+.mats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px 40px}
+.mats a{display:grid;grid-template-columns:64px 1fr;column-gap:18px;align-items:center;padding:12px 0;color:var(--ink);text-decoration:none}
+.mats a>span{grid-row:1/3;display:block}.mats a svg{display:block;width:64px;height:64px}
+.mats b{font:700 20px/1.15 var(--s);align-self:end;text-wrap:balance}.mats small{font-size:16px;color:var(--ink-2);align-self:start}.mats a:hover b{text-decoration:underline;text-underline-offset:4px}
+.anios{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:36px 48px;margin-top:48px}
+.anios h2{font:800 34px/1 var(--s);letter-spacing:-.02em;margin:0 0 10px}.anios ul{list-style:none;margin:0;padding:0}.anios li{padding:7px 0}.anios a{font-size:18px}
+.exr .opcion{font:800 clamp(28px,3vw,40px)/1.05 var(--s);letter-spacing:-.02em;margin:64px 0 0}
+.exr .hcab h3{font:700 22px/1.25 var(--s);margin:0;text-wrap:balance}.exr .hcab>span{white-space:nowrap;color:var(--ink-2)}
+.solu{margin-top:20px}.solu>summary{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;border-radius:16px;background:var(--ink);color:var(--mesa);font:600 18px/1.2 var(--u);cursor:pointer;list-style:none}.solu>summary::-webkit-details-marker{display:none}.solu>summary::after{content:"";width:9px;height:9px;border:solid currentColor;border-width:0 2.5px 2.5px 0;rotate:45deg;translate:0 -3px;transition:rotate .2s}.solu[open]>summary::after{rotate:225deg;translate:0 2px}
+.sol-e{margin-top:24px}.sol-e.con{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:48px;align-items:start}.figs{display:grid;gap:20px;position:sticky;top:96px}.figs svg{display:block;width:100%;height:auto}
+.pasos-e{list-style:none;margin:0;padding:0;display:grid;gap:14px;max-width:760px}.pasos-e>li{overflow-x:auto;overflow-y:hidden;padding:2px 0 2px 20px;border-left:3px solid var(--line);line-height:1.6}.pasos-e .ap{border:0;padding:12px 0 0;font:700 21px/1.3 var(--s)}.pasos-e .res{border-color:#2e6aff;font-weight:600}.pasos-e .ojo{border-color:#ff5a3c}.pasos-e .idea{border-color:#ffc83d}
+.pasos-e .rt{display:block;font:700 16px/1.3 var(--s);margin-bottom:2px}.pasos-e li ul{list-style:none;margin:0;padding:0}.pasos-e li li+li{margin-top:4px}.solu .repasa{margin:20px 0 0;color:var(--ink-2)}
+.legal{max-width:760px}.legal h2{font:800 28px/1.15 var(--s);margin:44px 0 10px}.legal p,.legal li{font-size:18px;line-height:1.6;text-wrap:pretty}.legal p+p,.legal .tw+p{margin-top:12px}.legal ul{margin:4px 0 14px;padding-left:22px}.legal li+li{margin-top:6px}.legal p:has(>.btn){margin:18px 0 30px}.legal .falta{padding:3px 8px;border-radius:8px;background:#ffe39a;color:#1b1b1f}.legal .tw table{width:100%}
+.anuncio{margin:48px auto;min-height:300px;max-width:970px;text-align:center}.anuncio p{margin:0 0 6px;font-size:14px;color:var(--ink-2)}.anuncio ins{display:block}
+@media (max-width:760px){.hoja-p .barra nav{display:none}.sigue{gap:12px;margin-top:48px}.sigue a{font-size:18px}.cabi{grid-template-columns:1fr;padding:28px 22px 0;gap:0}.cabi>div:first-child{padding-bottom:20px}.cabi-p{justify-self:end}.cabi-p svg{width:140px}.bl{margin-top:44px}.bl ol{columns:1}.sol-e.con{grid-template-columns:1fr;gap:24px}.sol-e.con .figs{position:static;order:-1}.exr .hcab{display:grid;gap:4px}}
+@media print{.anuncio,.sigue{display:none}}

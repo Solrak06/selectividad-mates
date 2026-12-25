@@ -95,7 +95,7 @@ r: ¿Qué quiere decir? | Tomada la ciudad, los enemigos huyeron | Los enemigos 
 s: *Fugerunt*, huyeron. Sujeto: *hostes*, los enemigos.
 s: *Urbe capta*: nombre y participio en ablativo, separados del resto por una coma.
 s: Es un ablativo absoluto: después de tomada la ciudad, cuando tomaron la ciudad.
-s: El que la tomó no es el sujeto principal. Por eso va aparte.
+s: *Urbe* no hace ningún papel en la frase de *fugerunt*: ni sujeto ni complemento. Por eso va aparte.
 clave: Dos ablativos sueltos, uno de ellos participio: ablativo absoluto.
 caza: Dicen que | En *dicunt Marcum venire*, el sujeto de *venire* es ((*Marcum*)). Está en [[nominativo => acusativo => El sujeto del infinitivo va en acusativo.]]. Se traduce con ((que)): dicen que Marco viene. Con *venisse* sería dicen que Marco [[vendrá => ha venido => Es infinitivo de perfecto. El de futuro es *venturum esse*.]]. Un participio que concuerda con el sujeto es [[absoluto => concertado => El absoluto va por libre, en ablativo.]].
 

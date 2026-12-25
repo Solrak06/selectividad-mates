@@ -13,7 +13,7 @@ El vocabulario de examen se construye con piezas, así que aprender el sufijo ay
 *-tasun* hace nombres abstractos: *eder* (bonito), *edertasun* (belleza); *berdin* (igual), *berdintasun* (igualdad).
 ej: *Aldatu* es cambiar; *aldaketa*, el cambio. *Klima-aldaketa*, el cambio climático.
 ## Testu motak: qué busca cada texto
-Los nombres de los tipos terminan en *-tzaile* o *-zko*, y casi todos se reconocen: *narratzailea, deskribatzailea, azalpenezkoa, argudiatzailea*.
+Los nombres de los tipos terminan en *-tzaile* o *-zko*, y casi todos se reconocen: *narraziozkoa, deskribatzailea, azalpenezkoa, argudiatzailea*.
 Para justificarlo se citan pistas: verbos en pasado (*zen, zuen*) si es narrativo; adjetivos si es descriptivo; *nire ustez, izan ere* si es argumentativo.
 ej: *Nire ustez, telebista txarra da, **izan ere**…* (en mi opinión, la televisión es mala, de hecho…) es argumentativo.
 
@@ -49,7 +49,7 @@ El título significa «El móvil, ¿amigo o enemigo?». Fíjate en *ala*: es la 
 El cierre usa la condición con *ba-*. Una sola estructura así, bien puesta, demuestra más que tres frases sencillas.
 ej: Para cambiar de tema bastan los nombres: *Telebista, laguna ala etsaia?*
 ## Correo formal y mensaje
-*Agur t'erdi* es un saludo tradicional y formal; también se usa *Jaun andreok* (señoras y señores). En un correo corriente vale *Egun on* (buenos días).
+*Agur t'erdi* es un saludo tradicional y formal; también se usa *Jaun-andreok* (señoras y señores). En un correo corriente vale *Egun on* (buenos días).
 La cortesía se marca con el condicional: *nahi nuke* (querría), *lagunduko al didazu?* (¿me ayudarías?), y con *mesedez* (por favor) y *eskerrik asko* (gracias).
 ej: *Mesedez, jakin **nahi nuke** ikastaroa noiz hasten **den**.* Quisiera saber cuándo empieza el curso.
 ## La lista de repaso
@@ -127,7 +127,7 @@ La fila de personas en dativo se repite en todos los auxiliares: *niri -t-, zuri
 Si lo que gusta es plural, entra *-zki-*: *zaizkit, zaizkizu, zaizkio*.
 ej: *Aneri txokolatea gustatzen **zaio**. Aneri filmak gustatzen **zaizkio**.*
 ## Te lo doy, me lo das
-Los de tres personas parecen difíciles porque llevan dos personas dentro. Se leen de derecha a izquierda: la última es quien da, la de en medio, quien recibe.
+Los de tres personas parecen difíciles porque llevan dos personas dentro. Se leen de derecha a izquierda: la última es quien da, la de en medio, quien recibe. Si quien da es él o ella, no deja letra, y la última es quien recibe: *dit, digu*.
 *Dizut*: a ti, yo. *Didazu*: a mí, tú. *Diot*: a él, yo. *Dit*: a mí, él. *Digu*: a nosotros, él.
 ej: *Amak esan **dit*** : mi madre me ha dicho. *Amari esan **diot*** : le he dicho a mi madre.
 
@@ -148,24 +148,24 @@ ej: *Uste dut etorriko **dela*** (creo que vendrá). *Ez dakit etorriko **den***
 # baldintza-helburua
 ## Si…, y va delante
 La condición se marca con *ba-* pegado delante del auxiliar, y la frase suele ir antes que la principal. Sirve para lo posible: *euria egiten badu*, si llueve.
-Para lo que no es real se usan *-ko balitz* y otro auxiliar en la principal: *Dirua **banu**, etxea erosiko **nuke*** (si tuviera dinero, compraría una casa).
+Para lo que no es real, *ba-* va con otro auxiliar (*banu, balu, balitz*), y la principal, con *-ko* y *nuke* o *litzateke*: *Dirua **banu**, etxea erosiko **nuke*** (si tuviera dinero, compraría una casa).
 ej: *Garaiz iristen **bazara**, elkarrekin joango gara.* Si llegas a tiempo, iremos juntos.
 ## Para aprender, para escribir
 La finalidad se forma con el nombre verbal (*ikaste-, idazte-, joate-*) y *-ko*. Es la forma más sencilla y basta cuando la persona es la misma.
 El mismo sufijo aparece con *behar, asmo, gogo*: *joateko asmoa dut* (tengo intención de ir), *ikasteko gogoa* (ganas de estudiar).
 ej: *Azterketa **gainditzeko**, egunero ikasi behar da.* Para aprobar el examen hay que estudiar todos los días.
 ## La película que he visto
-La oración que explica un nombre va entera delante de él y acaba en *-n*. No hay ninguna palabra equivalente a «que»: el orden y esa letra lo dicen todo.
+La oración que explica un nombre va entera delante de él y acaba en *-n*. No hace falta ninguna palabra equivalente a «que»: bastan el orden y esa letra.
 Se lee desde el nombre hacia atrás: *filma*, la película; *ikusi dudan*, que he visto. Con otro caso, la terminación va en el nombre: *ikusi dudan film**ean***.
 ej: *Atzo **erosi nuen** liburua interesgarria da.* El libro que compré ayer es interesante.
 ## Aunque llueva
-*Arren* se pega al final, detrás del nombre verbal o de una forma en *-n*: *euria egin arren*. *Nahiz eta* abre la frase, y detrás el verbo lleva también una terminación: *nahiz eta euria egin*.
+*Arren* se pega al final, detrás del participio o de una forma en *-n*: *euria egin arren*. *Nahiz eta* abre la frase, y detrás van las mismas formas: *nahiz eta euria egin*, *nahiz eta euria egiten duen*.
 Las dos dicen que hay un obstáculo que no impide el resultado. En una redacción suben mucho el nivel.
 ej: ***Nekatuta egon arren**, lana amaitu du.* Aunque está cansado, ha terminado el trabajo.
 
 # konparatu
 ## Más, el que más, demasiado
-Cuatro terminaciones sustituyen a cuatro palabras del castellano. Son irregulares los dos adjetivos de siempre: *on* (bueno) da *hobe, onena, onegi*; *asko* (mucho) da *gehiago, gehien, gehiegi*.
+Tres terminaciones sustituyen a tres expresiones del castellano. Hay dos irregulares que salen siempre: *on* (bueno) da *hobe, onena, onegi*; *asko* (mucho) da *gehiago, gehien, gehiegi*.
 El superlativo suele llevar delante el grupo en partitivo: *etxe**rik** handiena* (la casa más grande) o el lugar con *-ko*: *herri**ko** etxerik handiena* (del pueblo).
 ej: *Kafea **bero** dago, **beroegi**.* El café está caliente, demasiado caliente.
 ## Baino y bezain

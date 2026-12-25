@@ -13,7 +13,7 @@
   function abre(app, m, cc, año, slug) {
     const M = materia(m), C = COMUNIDADES.find(c => c.id === cc), R = EXAM.de(m, cc), lista = R.años.flatMap(a => a.convs.map(k => ({ a, k }))), i = lista.findIndex(x => String(x.a.y || 'todos') === año && EXAM.clave(x.k) === slug);
     if (i < 0) return false;
-    const { a, k } = lista[i], id = `${m}|${cc}|${año}|${slug}`, D = k.l.map(x => ({ ...x, t: k.l.length === 1 && x.t === 'Otra copia' ? 'Ver el examen' : x.t, c: EXAM.como(x.u, navigator.pdfViewerEnabled !== false) })), que = `${k.n}${k.v ? `, ${k.v}` : ''}${a.y ? ` de ${a.y}` : ''}`, corr = D.findIndex(x => /riterios|orrecci|oluci/.test(x.t) && !/^Examen/.test(x.t));
+    const { a, k } = lista[i], id = `${m}|${cc}|${año}|${slug}`, D = k.l.map(x => ({ ...x, t: k.l.length === 1 && x.t === 'Otra copia' ? 'Ver el examen' : x.t, c: EXAM.como(x.u, navigator.pdfViewerEnabled !== false, x.t) })), que = `${k.n}${k.v ? `, ${k.v}` : ''}${a.y ? ` de ${a.y}` : ''}`, corr = D.findIndex(x => /riterios|orrecci|oluci/.test(x.t) && !/^Examen/.test(x.t));
     // primero lo que se lee mejor aquí: el examen oficial antes que las copias
     const ini = Math.max(0, D.findIndex(x => x.c.v !== 'archivo' && x.c.v !== 'ficha')), dos = corr >= 0 && corr !== ini;
     app.innerHTML = `<div class="sala" style="--k:${PIEZAS.color(m)}"><header class="sala-c"><a href="#/examenes/${m}/${cc}">Salir</a><h1><b>${esc(M.corto)}</b> <span>${esc(C.nombre)}, ${esc(que.toLowerCase())}</span></h1><div class="sala-r"><time role="timer" data-t>${MIN}:00</time><button data-r>Con reloj</button></div></header>
@@ -59,6 +59,7 @@
   function doc(el, x) {
     if (el.fin) el.fin(); el.fin = null; const c = x.c, pie = c.copia ? `<p class="doc-p">Examen oficial de ${esc(x.f)}. <a href="${esc(x.u)}" target="_blank" rel="noopener">Abrir el PDF</a></p>` : `<p class="doc-p">Original en <a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.f)}</a>.${DE[c.v] || ''}</p>`; el.setAttribute('aria-label', x.t);
     if (c.v === 'archivo') return archivo(el, x);
+    if (c.v === 'suena') return suena(el, x, pie);
     if (c.v !== 'visor') return marco(el, x, c, pie);
     el.innerHTML = `<div class="doc-e" role="status"><div class="pj">${pieza(S.m, 'fija')}</div><p>Trayendo el examen<i style="--p:0"></i></p></div>`; const ctl = new AbortController(); let vivo = true; el.fin = () => { vivo = false; ctl.abort(); };
     Promise.all([baja(x.c.u, ctl.signal, p => { const b = $('.doc-e i', el); if (b) b.style.setProperty('--p', p); }), cargar('visor')]).then(([b]) => { if (vivo) return abreBytes(el, b, x, pie); }).catch(e => { if (!vivo || e.name === 'AbortError') return; marco(el, x, c.copia ? { v: 'marco', u: x.u } : EXAM.google(x.u), pie); });
@@ -67,6 +68,11 @@
     // un PDF enmarcado no se puede aislar con sandbox: el navegador no lo pinta. Las páginas ajenas sí van aisladas, para que no se lleven la pestaña
     el.innerHTML = `<div class="doc-e" role="status"><div class="pj">${pieza(S.m, 'fija')}</div><p>Trayendo el examen<i class="sin"></i></p></div><iframe title="${esc(x.t)}" referrerpolicy="no-referrer" ${c.v === 'marco' ? '' : 'sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-downloads allow-forms"'} src="${esc(c.u)}"></iframe>${pie.replace('</p>', c.v === 'ficha' ? ' <label class="enlace"><input type="file" accept=".pdf,.zip" class="oculto" data-ar>Abrir el archivo</label></p>' : ' <button class="enlace" data-otra>¿No se ve? Cargarlo otra vez</button></p>')}`;
     const f = $('iframe', el); f.onload = () => { const e = $('.doc-e', el); if (e) e.hidden = true; }; const o = $('[data-otra]', el), a = $('[data-ar]', el); if (o) o.onclick = () => { $('.doc-e', el).hidden = false; f.src = c.u; }; if (a) a.onchange = async () => { const q = a.files[0]; if (!q) return; try { await cargar('visor'); await abreBytes(el, new Uint8Array(await q.arrayBuffer()), x, `<p class="doc-p">Abierto desde tu ordenador: ${esc(q.name)}.</p>`); } catch (e) { a.parentNode.lastChild.textContent = 'Ese archivo no se puede leer: prueba con otro'; } };
+  }
+  // el audio o el vídeo oficial, desde la web de su universidad
+  function suena(el, x, pie) {
+    const v = /^Vídeo/.test(x.t) ? 'video' : 'audio'; el.innerHTML = `<div class="doc-s"><h2>${esc(x.t)}</h2><div><${v} controls preload="metadata" playsinline aria-label="${esc(x.t)}" src="${esc(x.u)}"></${v}><p role="status"></p></div></div>${pie}`;
+    const m = $(v, el); m.onerror = () => { $('[role=status]', el).textContent = 'No se deja reproducir aquí. Ábrelo en su web, con el enlace de abajo.'; }; el.fin = () => m.pause();
   }
   function archivo(el, x) {
     const zip = /\.zip/i.test(x.u); el.innerHTML = `<div class="doc-a"><div class="pj">${pieza(S.m)}</div><div><h2>Este ${x.c.fuera ? 'se abre en la web de su universidad' : `viene en ${zip ? 'un ZIP' : 'su carpeta'}`}</h2><p>${x.c.fuera ? 'No deja leerlo desde otra web' : `${esc(x.f)} lo publica así y no deja leerlo desde otra web`}. Bájalo y ábrelo aquí: se queda en tu ordenador.</p><ol><li><a class="btn" href="${esc(x.u)}" target="_blank" rel="noopener">${x.c.fuera ? 'Abrir el PDF' : zip ? 'Bajar el ZIP' : 'Ir a la carpeta'}</a></li><li><label class="suelta"><input type="file" accept=".pdf,.zip" class="oculto"><b>Abrir el archivo</b><span>o suéltalo aquí</span></label></li></ol></div></div>`;

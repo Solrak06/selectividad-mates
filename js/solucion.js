@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   const { $, $$, esc, montar } = N, { gesto, BOLA } = PIEZAS, { Repro, tiempo, baraja } = SESION;
-  const RUEDA = '<svg class="rueda" viewBox="-40 -40 80 80" aria-hidden="true">' + BOLA('#2f6bff') + '</svg>';
+  const RUEDA = '<svg class="rueda" viewBox="-40 -40 80 80" aria-hidden="true">' + BOLA('#2e6aff') + '</svg>';
   const boca = (r, t) => { const b = $('.bb', r); b.setAttribute('d', t === 'bien' ? 'M-12,7q12,17 24,0Z' : t === 'ojo' ? 'M-5,11a5,6 0 1 0 10,0a5,6 0 1 0 -10,0' : 'M-10,12q10,9 20,0'); b.setAttribute('fill', t ? '#1b1b1f' : 'none'); };
   const gira = (r, y) => { r.style.translate = `0 ${y}px`; const g = $('.gira', r); g.style.transition = 'rotate .7s cubic-bezier(.2,.7,.2,1)'; g.style.rotate = `${y * 1.6}deg`; };
 
@@ -12,7 +12,7 @@
   const W = 560, H = 440, num = (x, d = 2) => String(+x.toFixed(d)).replace('.', ',').replace('-', '−');
   function figura(F) {
     const capa = (en, h) => `<g data-en="${en}" class="no">${h}</g>`; if (F.k === 'arbol') return arbol(F, capa); if (F.k === 'normal') return campana(F, capa); if (F.k === 'region') return region(F, capa);
-    const [x0, x1, y0, y1] = F.v, X = x => (x - x0) / (x1 - x0) * W, Y = y => (y1 - y) / (y1 - y0) * H, f = F.f.map(([s, a, b]) => ({ g: M.compile(s), a: a ?? x0, b: b ?? x1 })), g = F.g ? M.compile(F.g) : null;
+    const [x0, x1, y0, y1] = F.v, X = x => (x - x0) / (x1 - x0) * W, Y = y => (y1 - y) / (y1 - y0) * H, f = F.f.map(([s, a, b]) => ({ g: M.compile(s), a: a ?? x0, b: b ?? x1 })), G = F.g ? F.g.split('&').map(t => { const [s, a, b] = t.split(';'); return { g: M.compile(s), a: a === undefined ? x0 : +a, b: b === undefined ? x1 : +b }; }) : [], g = G.length ? x => (G.find(t => x >= t.a - 1e-9 && x <= t.b + 1e-9) || G[0]).g(x) : null; // la segunda curva puede ir a trozos: «fórmula ; desde ; hasta & …»
     const traza = (fn, a, b, n = 700) => { let d = '', on = false, ant = 0, vale = NaN; const borde = (m, z) => { for (let j = 0; j < 30; j++) { const q = (m + z) / 2; Number.isFinite(fn(q)) ? z = q : m = q; } return `${X(z).toFixed(1)},${Y(fn(z)).toFixed(1)}`; }, h = (b - a) / n; // donde empieza o acaba el dominio se busca el punto justo
       for (let i = 0; i <= n; i++) { const x = a + (b - a) * i / n, y = fn(x), va = Number.isFinite(y); if (i && va !== vale) { if (va && Math.abs(y) < (y1 - y0) / 4) { d += `M${borde(x - h, x)}`; on = true; ant = y; } else if (!va && on && Math.abs(ant) < (y1 - y0) / 4) d += `L${borde(x, x - h)}`; } vale = va; const ok = Number.isFinite(y) && y > y0 - (y1 - y0) * .6 && y < y1 + (y1 - y0) * .6 && !(on && Math.abs(y - ant) > (y1 - y0) * .9); if (ok) { d += `${on ? 'L' : 'M'}${X(x).toFixed(1)},${Y(y).toFixed(1)}`; } on = ok; ant = y; } return d; };
     const id = 'rc' + Math.random().toString(36).slice(2, 7), evalua = x => { const t = f.find(t => x >= t.a - 1e-9 && x <= t.b + 1e-9) || f[0]; return t.g(x); };
@@ -26,7 +26,7 @@
       return capa(en, `<text class="gr-tx" x="${x}" y="${y}" style="text-anchor:${a}">${t} = ${num(v)}</text>`);
     }).join('');
     const pt = (F.pt || []).map(([x, y, tx, en]) => { const arriba = !/m[íi]n/.test(tx), px_ = Math.min(W - 60, Math.max(60, X(x))); return capa(en, `<circle class="gr-pt" cx="${X(x)}" cy="${Y(y)}" r="9"/><text class="gr-tx" x="${px_}" y="${Math.min(H - 6, Math.max(18, Y(y) + (arriba ? -20 : 34)))}">${tx ? tx + ' ' : ''}(${num(x)}; ${num(y)})</text>`); }).join('');
-    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(F.alt || 'Gráfica de la función del problema')}"><clipPath id="${id}"><rect x="-4" y="-4" width="${W + 8}" height="${H + 8}"/></clipPath><path class="gr-eje" d="M0,${Y(0)}H${W}M${X(0)},0V${H}"/><g clip-path="url(#${id})">${area}${as}${g ? capa(F.gen || 0, `<path class="gr-g" pathLength="1" d="${traza(g, x0, x1)}"/>`) : ''}${f.map(t => `<path class="gr-f traza" pathLength="1" d="${traza(t.g, Math.max(x0, t.a), Math.min(x1, t.b))}"/>`).join('')}</g>${mar}${asn}${pt}</svg>`;
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(F.alt || 'Gráfica de la función del problema')}"><clipPath id="${id}"><rect x="-4" y="-4" width="${W + 8}" height="${H + 8}"/></clipPath><path class="gr-eje" d="M0,${Y(0)}H${W}M${X(0)},0V${H}"/><g clip-path="url(#${id})">${area}${as}${g ? capa(F.gen || 0, G.map(t => `<path class="gr-g" pathLength="1" d="${traza(t.g, Math.max(x0, t.a), Math.min(x1, t.b))}"/>`).join('')) : ''}${f.map(t => `<path class="gr-f traza" pathLength="1" d="${traza(t.g, Math.max(x0, t.a), Math.min(x1, t.b))}"/>`).join('')}</g>${mar}${asn}${pt}</svg>`;
   }
   function arbol(F, capa) { // F.r: [[suceso, p, en, [[suceso, p, en], …]], …]
     const n = F.r.reduce((a, r) => a + r[3].length, 0), h = Math.max(300, n * 62), y = i => (i + .5) * h / n; let k = 0, s = ''; const nodo = (x, yy, t) => `<text class="gr-tx" x="${x}" y="${yy + 7}">${esc(t)}</text>`, rama = (x, a, z, b, p) => `<path class="gr-eje" style="stroke:var(--ink);stroke-width:4" d="M${x},${a}C${x + 50},${a} ${z - 50},${b} ${z},${b}"/><text class="gr-num" style="font-size:18px;font-weight:600;fill:var(--ink);paint-order:stroke;stroke:var(--mesa);stroke-width:6px" x="${(x + z) / 2}" y="${(a + b) / 2 + (b < a ? -8 : 20)}">${num(p, 4)}</text>`;

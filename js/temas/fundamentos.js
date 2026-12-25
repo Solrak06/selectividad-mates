@@ -66,7 +66,7 @@ pre: Un jersey naranja te parece apagado en la tienda y chillón junto a una par
 nombra: Los tres mandos del color | 2^0 | tono ; saturación ; luminosidad
 parejas: Contrastes de color | Rojo y verde = complementarios ; Azul y naranja claro = frío y cálido ; Blanco y negro = luminosidad ; Rojo puro y rojo grisáceo = saturación
 clasifica: ¿Qué función tiene el color? | Descriptiva: un limón amarillo, el césped verde ; Expresiva: un caballo azul de Franz Marc ; Simbólica: el azul del manto de la Virgen, el luto negro
-escribe: Explica las tres propiedades del color y qué ocurre al poner juntos dos complementarios. | Tono, saturación y luminosidad ; Complementarios: opuestos en el círculo, como rojo y verde ; Juntos se refuerzan; mezclados se apagan ; El color puede ser simbólico o expresivo, no solo copia
+escribe: Explica las tres propiedades del color y qué ocurre al poner juntos dos complementarios. | Tono, saturación y luminosidad ; Complementarios: opuestos en el círculo, como rojo y verde ; Juntos se refuerzan; mezclados se apagan
 * En este cuadro, ¿qué función tiene el color? | expresiva => Marc pinta lo que siente, no lo que ve. | descriptiva => Los caballos no son azules. | decorativa => No rellena: es el centro del cuadro.
 ver: obra marc~ ^0
 * ¿Qué ha cambiado entre estos dos rojos? | la saturación => El segundo tiene menos color. | la luminosidad => Los dos son igual de claros. | el tono => Los dos siguen siendo rojos.
@@ -156,7 +156,7 @@ pre: Quieres una sala enorme sin columnas en medio. ¿A quién copias? | A Roma 
 - Los cristianos no copian el templo: copian la **basílica**, donde cabe la gente. ^1
 - El arte clásico no desaparece: sigue debajo. ^3
 ! Decir que Roma solo copió a Grecia: el hormigón y la cúpula le dan espacios que Grecia no tuvo.
-escribe: Compara el retrato griego con el romano y di qué añade Roma a la arquitectura. | Grecia idealiza; Roma, en la República, retrata arrugas y edad ; En el Imperio, el retrato es propaganda: *Augusto de Prima Porta* ; Arco, bóveda, cúpula y hormigón ; Edad Media: la imagen enseña la fe
+escribe: Compara el retrato griego con el romano y di qué añade Roma a la arquitectura. | Grecia idealiza; Roma, en la República, retrata arrugas y edad ; En el Imperio, el retrato es propaganda: *Augusto de Prima Porta* ; Arco, bóveda, cúpula y hormigón
 * Un busto muestra a un hombre mayor, con papada y arrugas. ¿De dónde será? | de Roma => Buscaba el parecido. | de Atenas => Buscaba el ideal. | de Bizancio => Hacía figuras planas.
 * ¿Qué permite a Roma cubrir espacios enormes? | el arco y el hormigón => Con ellos se hacen bóvedas y cúpulas. | las columnas dóricas => Son de origen griego. | las vigas de hierro => Llegan en el siglo XIX.
 * ¿Qué era una basílica romana antes de ser iglesia? | un edificio público => Tribunal y lugar de negocios. | un templo pequeño => El templo se usaba de otra manera. | una casa rica => Eso es una *domus*.
@@ -285,7 +285,7 @@ idea: El ojo puede pasear por la escena, inclinar una mesa o rodear una guitarra
 - **Sintético**: pegan periódico y papel pintado. Nace el ***collage***.
 pre: Una guitarra en trozos grises y marrones, vista por todos lados. ¿Qué cubismo es? | Analítico => Rompe el objeto, casi sin color. | Sintético => Pegaría papel y usaría colores. | Ninguno => Varios puntos de vista a la vez es cubismo.
 ## Fuera de Europa
-% obra benin | m 40 22 22 26 ambar el rey, en el centro y más grande | m 0 0 98 98 azul placas de latón del palacio
+% obra benin | m 41 49 18 26 ambar el rey, en el centro y más grande | m 0 0 98 98 azul placas de latón del palacio
 - **Benín**, en la actual Nigeria: jerarquía por tamaño, como en Egipto. ^0
 - En América, mayas, incas y aztecas trabajan piedra, tejido y oro con formas llenas de símbolos.
 - Las máscaras africanas, de uso ritual, impresionaron a Picasso.
@@ -346,7 +346,7 @@ idea: Dos grupos sueltan el color a la vez. Uno lo hace con alegría y el otro, 
 - El fauvismo busca el placer de mirar.
 ## 1905: el puente
 % obra kirchner | m 20 18 45 42 ambar caras como máscaras | m 35 30 60 68 azul hombres apretados, sin mirarse | l 10 95 70 5 rojo todo es ángulo y prisa
-- En Dresde, **Die Brücke** («El puente») pinta la ciudad que agobia. ^2
+- **Die Brücke** («El puente») nace en Dresde. Ya en Berlín, Kirchner pinta la ciudad que agobia. ^2
 - **Kirchner**: línea rota, color ácido, figuras alargadas. ^0
 - Mismo año que los fauves, ánimo contrario.
 ## 1911: el jinete azul
@@ -435,7 +435,7 @@ pre: Ves un escaparate pintado con tanto detalle que marea. ¿Qué lo hace raro?
 - Por eso tardó años en un cuadro de la Gran Vía. ^1
 ! Usar «realista» como sinónimo de «muy detallado»: el Realismo es un movimiento que mira a la gente corriente.
 parejas: ¿Qué enseña cada uno? | Courbet = obreros a tamaño de héroe ; Antonio López = una calle con la misma luz ; el hiperrealismo = cromados y reflejos
-escribe: Compara el Realismo de Courbet con el hiperrealismo. | Courbet, siglo XIX: gente corriente en gran formato, con intención social ; Hiperrealismo, desde los años sesenta: parte de fotos y es frío y exacto ; Uno enseña lo que nadie quería ver; el otro nos hace dudar de la imagen ; Ejemplos: *Los picapedreros* y Antonio López o Richard Estes
+escribe: Compara el Realismo de Courbet con el hiperrealismo. | Courbet, siglo XIX: gente corriente en gran formato, con intención social ; Hiperrealismo, desde los años sesenta: parte de fotos y es frío y exacto ; Uno enseña lo que nadie quería ver; el otro nos hace dudar de la imagen ; Ejemplos: *Los picapedreros* y Richard Estes
 * ¿Qué escandalizó de este cuadro en 1850? | dar tamaño de héroe a unos obreros => Lo grande se guardaba para reyes y santos. | pintar un paisaje con montañas => Era de lo más normal. | usar colores sin mezclar => Los colores son apagados.
 ver: obra picapedreros~ ^0
 * ¿Por qué Antonio López tardaba años en un cuadro de calle? | por buscar siempre la misma luz => Solo duraba un rato cada mañana. | por pintar de memoria => Pintaba en el sitio. | por usar piezas de mosaico => Es óleo.
@@ -466,7 +466,7 @@ pre: Un pintor cierra los ojos y deja correr el lápiz. Otro pinta un reloj blan
 - Es un esquema del cuadro *La traición de las imágenes* (1929).
 ! Llamar surrealista a cualquier imagen rara: el surrealismo busca el inconsciente.
 > Identificar y comparar tres maneras de tratar la realidad.
-clasifica: ¿Quién es? | Surrealista: Magritte, Remedios Varo ; Abstracto: Mondrian, Rothko ; Hiperrealista: Antonio López
+clasifica: ¿Quién es? | Surrealista: Magritte, Remedios Varo ; Abstracto: Mondrian, Rothko ; Hiperrealista: Richard Estes, Chuck Close
 escribe: Explica las dos maneras de pintar surrealista y comenta *La traición de las imágenes*. | Automatismo: dejar que salga solo; Miró, Masson ; Sueño pintado con detalle: Dalí, Magritte ; Magritte pinta una pipa y escribe que no lo es: es una imagen ; Freud y el inconsciente; manifiesto de Breton, 1924
 * Un piano lleno de hormigas flota en una playa, pintado con todo detalle. ¿Qué es? | surrealismo => Cosas reales en un lugar imposible. | realismo => No podría pasar. | abstracción => Se reconocen los objetos.
 * ¿Qué intenta el automatismo? | dibujar sin control => Que la razón no mande. | copiar con máquinas => No tiene que ver con aparatos. | repetir un modelo => Es lo contrario.
@@ -538,7 +538,7 @@ pre: En 1889 algunos artistas firman contra una torre «inútil». ¿Qué les mo
 - Curva, naturaleza y artesanía de lujo.
 - Es una respuesta a los objetos feos y repetidos de la fábrica.
 ## La casa sin rectas
-% obra batllo | m 6 12 86 16 azul barandillas como antifaces | m 2 80 96 18 ambar columnas como huesos
+% obra casa-batllo | m 7 19 93 13 azul barandillas como antifaces | m 8 53 22 29 ambar columnas como huesos
 - **Gaudí** no decora la fachada: la modela. ^1
 ! Decir que el Modernismo es lo mismo que el Movimiento Moderno: uno adorna, el otro quita.
 > Análisis de un objeto o edificio: forma, función, material y época.
@@ -562,10 +562,9 @@ idea: Un tubo como el de una bicicleta y una escuela donde el arte y la fábrica
 - Allí trabajan **Marianne Brandt** (metal) y **Anni Albers** (tejido).
 ## Una silla con tubo de bicicleta
 % dib 100 56 | curva tinta 30,10 33,28 36,32 58,31 62,33 62,47 59,50 30,50 & curva tinta 44,4 47,22 50,26 72,25 76,27 76,41 73,44 44,44 & t 52 55 tubo de acero, de una pieza | poli rojo 37,32 57,31 71,25 51,26 & poli rojo 30.5,13 44.5,7 46.5,20 32.5,26 & t 82 12 rejilla o cuero | flecha 52 46 52 36 azul & t 88 34 sin patas atrás
-- **Marcel Breuer**, desde 1925: dobla tubo de acero, como el del manillar de su bici. ^0
+- **Marcel Breuer** dobla tubo de acero, como el del manillar de su bici. La primera, la **Wassily**, es de 1925. ^0
 - Ligera, fabricable en serie, fácil de limpiar. ^1
-- El asiento vuela: el acero aguanta sin patas detrás. ^2
-- Es un esquema de una de sus sillas.
+- En esta, de hacia 1928, el asiento vuela: el acero aguanta sin patas detrás. ^2
 pre: Una silla se sostiene solo por delante y tú pareces flotar. ¿Qué lo permite? | El tubo de acero => Aguanta doblado, sin patas detrás. | La madera maciza => Se partiría. | El asiento blando => El asiento no la sostiene.
 ## Curva contra recta
 % dib 100 56 | curva verde 8,40 10,28 18,22 24,12 34,9 38,17 31,22 27,16 & curva verde 12,40 20,32 32,33 40,26 & curva #0a5c3a 16,40 26,38 36,40 43,34 & bola f1 27 16 2.6 rojo & bola f2 40 26 3 lila & bola f3 43 34 2.4 rojo & bola f4 14 25 2 ambar & t 24 46 modernismo & t 24 52 a mano y con adorno :: Todo se curva y se llena de plantas | poli rojo 56,40 56,24 72,24 72,40 & poli azul 73,40 73,12 84,12 84,40 & bola c 91 33 6.6 ambar & linea 56 20 72 20 tinta & t 75 46 Bauhaus & t 75 52 en serie y sin adorno :: Rectas, círculos y nada que sobre
@@ -578,7 +577,7 @@ escribe: Explica qué fue la Bauhaus y comenta la silla Wassily. | Escuela alema
 ver: obra bauhaus~ ^0
 * ¿De dónde sacó Breuer la idea de su silla? | del manillar de su bicicleta => Tubo de acero doblado. | de un trono antiguo => No lleva adornos. | de una rama curva => Eso es el Modernismo.
 * ¿Qué ventaja tiene una silla de tubo? | se fabrica en serie => Ligera y barata de repetir. | es única => Es lo contrario de su idea. | imita una planta => No imita nada.
-* ¿Qué separa al Modernismo de la Bauhaus? | uno llena y la otra quita => Los dos quieren unir arte y vida. | uno es ruso y la otra, japonesa => Nacen en Europa occidental y Alemania. | uno pinta y la otra esculpe => Los dos hacen objetos y edificios.
+* ¿Qué separa al Modernismo de la Bauhaus? | uno llena y la otra quita => Los dos quieren unir arte y vida. | uno es ruso y la otra, japonesa => Los dos nacen en Europa occidental. | uno pinta y la otra esculpe => Los dos hacen objetos y edificios.
 ? ¿Quién fundó la Bauhaus? :: Walter Gropius, en Weimar, en 1919.
 ? ¿Por qué cerró la Bauhaus en 1933? :: Por la presión de los nazis, que consideraban degenerado el arte moderno.
 ? ¿Quién fue Anni Albers? :: Artista textil formada en la Bauhaus, que convirtió el tejido en arte moderno.
@@ -622,7 +621,7 @@ ver: obra cascada~ ^0
 ? ¿Qué es la arquitectura orgánica? :: La que busca unirse al lugar y a la vida de quien la habita, como la Casa de la Cascada.
 ? ¿Cuáles son los cinco puntos de Le Corbusier? :: Pilotes, planta libre, fachada libre, ventana alargada y terraza jardín.
 ? ¿Qué arquitecto resumió su trabajo en «menos es más»? :: Ludwig Mies van der Rohe.
-? ¿Qué arquitecto hizo la Casa de la Cascada? :: Frank Lloyd Wright, entre 1936 y 1939.
+? ¿Qué arquitecto hizo la Casa de la Cascada? :: Frank Lloyd Wright. La proyectó en 1935 y se acabó en 1939.
 
 # arte-comunicacion | El cartel | Arte y comunicación
 idea: Tres segundos para enterarte. Pocos colores, un contorno y una palabra.
@@ -789,7 +788,7 @@ pre: Un museo cuelga entero de dos grandes vigas rojas y deja la plaza libre deb
 ! Escribir solo el apellido cuando hay dos personas famosas. «Velázquez» puede ser el pintor o el arquitecto Velázquez Bosco.
 ! Atribuir los dos Guggenheim a la misma persona: el de Nueva York es de Wright; el de Bilbao, de Gehry.
 > Preguntas de una línea: quién hizo una obra, a qué movimiento pertenece o qué es un término (Madrid).
-nombra: Las partes de El Escorial | 3 | patio ; galerías ; iglesia
+nombra: Las partes de un claustro | 3 | patio ; galerías ; iglesia
 parejas: ¿Quién lo proyectó? | Guggenheim de Nueva York = Frank Lloyd Wright ; Guggenheim de Bilbao = Frank Gehry ; cúpula del Reichstag = Norman Foster ; Palacio de Cristal del Retiro = Velázquez Bosco ; museo de São Paulo = Lina Bo Bardi
 escribe: Elige tres edificios del siglo XX, di quién los hizo y qué los distingue. | Nombre, autor o autora, ciudad y fecha aproximada ; *Villa Savoye*, Le Corbusier: pilotis ; *Casa de la cascada*, Wright: sobre el río ; Incluyes una arquitecta, como Zaha Hadid o Lina Bo Bardi
 * ¿Quién es arquitecta? | Lina Bo Bardi => Museo de Arte de São Paulo. | Tamara de Lempicka => Es pintora. | Dorothea Lange => Es fotógrafa.
@@ -956,7 +955,7 @@ idea: Cada autor deja una seña que se ve en tres segundos: luz, línea, color o
 - **Boccioni**: velocidad hecha forma. ^3
 pre: Una figura de bronce parece hecha de barro, con marcas de dedos. ¿De quién es? | De Rodin => Deja la huella a propósito. | De Bernini => Pule el mármol hasta que parece piel. | De Boccioni => Convierte la velocidad en llamas.
 ## Edificios: qué sostiene y qué se ve
-% galeria batllo Gaudí: fachada que ondula ; bauhaus Gropius: vidrio y función ; cascada Wright: terrazas sobre el agua ; gugg Gehry: titanio como escultura ; chrysler Van Alen: Art Déco
+% galeria casa-batllo Gaudí: fachada que ondula ; bauhaus Gropius: vidrio y función ; cascada Wright: terrazas sobre el agua ; gugg Gehry: titanio como escultura ; chrysler Van Alen: Art Déco
 - **Curva** y color: Gaudí. ^0
 - **Vidrio** y ángulo recto: Bauhaus. ^1
 - **Voladizos** en la naturaleza: Wright. ^2

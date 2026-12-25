@@ -184,7 +184,7 @@ ver: dib 100 56 | bola s 50 28 12 ambar | flecha 50 4 50 14 rojo & flecha 50 52 
 ? ¿Qué es el radio de Schwarzschild? :: El tamaño al que hay que comprimir una masa para que ni la luz pueda escapar: $R_s=2GM/c^2$.
 ? ¿Qué es una enana blanca? :: Lo que queda de una estrella parecida al Sol cuando agota su combustible.
 guia: ¿Qué radio debería tener el Sol para ser un agujero negro? $M=2\cdot10^{30}$ kg, $G=6{,}67\cdot10^{-11}$, $c=3\cdot10^8$ m/s.
-ver: resuelve v_e=\sqrt{\dfrac{2GM}{R}} => c=\sqrt{\dfrac{2GM}{R_s}} :: la escape, igual a la luz => R_s=\dfrac{2GM}{c^2} :: despejo => R_s\approx3000\text{ m} :: sustituyo ^0
+ver: resuelve v_e=\sqrt{\dfrac{2GM}{R}} => c=\sqrt{\dfrac{2GM}{R_s}} :: la de escape, igual a la luz => R_s=\dfrac{2GM}{c^2} :: despejo => R_s\approx3000\text{ m} :: sustituyo ^0
 paso: ¿Qué debe valer la velocidad de escape en su superficie? | $c$, como la luz => Así ni la luz puede salir. | Cero => Entonces cualquier cosa saldría. | Infinito => Basta con llegar a $c$.
 paso: Despeja el radio. | $R_s=\dfrac{2GM}{c^2}$ => Elevas al cuadrado y pasas $R$. | $R_s=\dfrac{2GM}{c}$ => Falta el cuadrado de $c$. | $R_s=\dfrac{c^2}{2GM}$ => Está del revés.
 paso num: ¿Cuántos kilómetros salen? Redondea al entero. | 3 | km => $\dfrac{2\cdot6{,}67\cdot10^{-11}\cdot2\cdot10^{30}}{9\cdot10^{16}}\approx2\,960$ m.
@@ -358,7 +358,7 @@ paso: ¿Qué trayectoria sigue? | Una circunferencia => La fuerza siempre es per
 paso: ¿Qué ecuación da el radio? | $qvB=\dfrac{mv^2}{R}$ => Fuerza magnética igual a centrípeta. | $qE=\dfrac{mv^2}{R}$ => Aquí no hay campo eléctrico. | $qvB=mg$ => El peso es despreciable.
 paso num: ¿Qué radio sale, en metros? Con dos decimales. | 0,21 | m => $R=\dfrac{mv}{qB}=\dfrac{1{,}67\cdot10^{-27}\cdot2\cdot10^6}{1{,}6\cdot10^{-19}\cdot0{,}1}$.
 paso: Si entra el doble de rápido, ¿qué le pasa al periodo? | Sigue igual => $T=\dfrac{2\pi m}{qB}$: no depende de $v$. | Se duplica => Lo que se duplica es el radio. | Se reduce a la mitad => El camino también es el doble de largo.
-fin: Circunferencia de 21 cm y periodo de $6{,}6\cdot10^{-7}$ s, sea cual sea la velocidad.
+fin: Circunferencia de 21 cm de radio. El periodo, $6{,}6\cdot10^{-7}$ s, es el mismo a cualquier velocidad.
 
 # corrientes | Corrientes que crean campo | Campo electromagnético
 idea: Todo cable con corriente es un imán. Si lo enrollas, uno muy bueno.
@@ -968,7 +968,7 @@ ej: ¿Qué longitud de onda tiene un electrón que va a $2\cdot10^6$ m/s? ($m=9{
 pre: Con un aparato perfecto, ¿sabrías a la vez dónde está un electrón y a qué velocidad va? | No, lo impide la naturaleza => Cuanto más fijas una, más se borra la otra. | Sí, si no hay errores => No es un problema de los aparatos. | Sí, si va despacio => El límite vale a cualquier velocidad.
 > Calcular una longitud de onda de De Broglie o explicar el principio de indeterminación.
 parejas: Quién propuso qué | Planck = la energía va en paquetes ; Einstein = explicación del efecto fotoeléctrico ; De Broglie = ondas de materia ; Heisenberg = indeterminación
-escribe: Explica la hipótesis de De Broglie y por qué no notas la onda de una pelota. | Toda partícula en movimiento tiene una onda: $\lambda=\frac{h}{mv}$ ; Se comprobó con la difracción de electrones ; Con una masa grande, $\lambda$ es demasiado pequeña para notarse ; Heisenberg: no se pueden saber a la vez la posición y el momento con toda la precisión
+escribe: Explica la hipótesis de De Broglie y por qué no notas la onda de una pelota. | Toda partícula en movimiento tiene una onda: $\lambda=\frac{h}{mv}$ ; Se comprobó con la difracción de electrones ; Con una masa grande, $\lambda$ es demasiado pequeña para notarse
 * ¿Por qué no notamos la onda de una pelota? | Su longitud de onda es diminuta => Del orden de $10^{-34}$ m, por su masa enorme. | Las pelotas no tienen onda => La tienen: $\lambda=h/mv$. | Su velocidad es muy baja => Eso alarga la onda, y aun así es minúscula.
 * Un electrón va al doble de velocidad. ¿Qué le pasa a su longitud de onda? | baja a la mitad => Es inversa a la velocidad. | se duplica => Va al revés. | sigue igual => Depende de la velocidad.
 * Conoces muy bien la posición de un electrón. ¿Qué queda borroso? | su velocidad => Las dos a la vez no se pueden. | su carga => Es siempre la misma. | su masa => No entra en esta relación.
@@ -1041,7 +1041,7 @@ flujo: Michelson y Morley buscan el éter y no lo encuentran (1887) > Einstein a
 ! Confundir quién mide el tiempo propio.
 > Cae como cuestión con $\gamma$ o con masa y energía: aceleradores, muones, gemelos.
 clasifica: Una nave pasa a gran velocidad. ¿Quién lo mide? | Desde fuera: la nave más corta, su reloj más lento ; Desde dentro: la longitud propia, el tiempo propio
-escribe: Explica qué significa $E=mc^2$ y pon un ejemplo. | La masa es una forma de energía ; $c^2$ es enorme: 1 g equivale a $9\cdot10^{13}$ J ; En la fisión y en la fusión desaparece un poco de masa y sale energía ; Un objeto en movimiento se mide más corto en la dirección en la que avanza
+escribe: Explica qué significa $E=mc^2$ y pon un ejemplo. | La masa es una forma de energía ; $c^2$ es enorme: 1 g equivale a $9\cdot10^{13}$ J ; En la fisión y en la fusión desaparece un poco de masa y sale energía ; Un cuerpo en reposo ya tiene energía por tener masa
 num: Una nave de 100 m pasa a $0{,}8c$. ¿Cuánto mide para ti? | 60 | m => $100/1{,}67$: se acorta en la dirección del movimiento.
 * ¿Por qué nada con masa llega a la velocidad de la luz? | Haría falta energía infinita => $\gamma$ crece sin límite. | Los motores no dan para más => No es un problema técnico. | El roce del espacio lo frena => En el vacío tampoco se puede.
 ver: graf -0.05 1.05 -0.5 8 | f 1/sqrt(1-x^2) en 0 0.991 :: La energía crece con $\gamma$ | vert 1 $c$ ^0

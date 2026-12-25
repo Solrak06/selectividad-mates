@@ -41,6 +41,10 @@ La lista de laboratorios enseña el dibujo de cada uno, no el personaje repetido
 
 Un dibujo que se maneja: se arrastra la propia pieza, se gira una rueda o se mueve un mando, y el resultado se ve en el acto. Cada uno trae tres retos que se comprueban solos, sin botón de «corregir». El reto se escribe con lo que hay que conseguir, no con lo que hay que tocar. Todo se puede hacer también con el teclado.
 
+Antes de los retos va **la apuesta**: una pregunta sobre lo que va a pasar, con tres respuestas y los mandos quietos. Al elegir, el laboratorio se mueve solo y lo demuestra. Sale la primera vez y no regala ningún reto. El personaje de la materia está encima del banco, reacciona a lo que haces y cuenta los movimientos: la siguiente vez se juega contra la mejor marca. **Cinco retos al azar** (`#/laboratorio/ronda`) mezcla materias, con reloj, para entrar sin elegir.
+
+Dentro de unos apuntes el banco puede ser estrecho en un monitor ancho: la cabecera cambia de orden por el ancho del propio banco, no por el de la ventana.
+
 ## La sala de examen
 
 Todo examen se lee sin salir de la web: el PDF llega de su sitio oficial y lo dibuja nuestro visor. A un lado el examen y al otro el reloj, los criterios de corrección y tu nota. En el móvil, el papel ocupa la pantalla y lo demás espera en una barra abajo. Si un sitio no deja leer su PDF, se enmarca su ficha y se dice; el bloqueo no se rodea. Siempre se ve de dónde viene.
@@ -77,7 +81,8 @@ El dibujo que acompaña a cada apartado (y a muchas preguntas). Se explica con e
 - Los gráficos leen `--ana`, `--geo`, `--ok`… Siempre en `#rrggbb`.
 - Textos en frase normal, sin exclamaciones, sin emojis y sin prometer nada que no esté.
 - La presentación de Universalis usa la interfaz real y las piezas, en la página y en el vídeo. La primera pantalla dice qué es desde el principio: las piezas y los papeles sueltos («Ondas, jueves», «¿Qué nota me falta?») caen, y al poner orden los papeles entran en la ventana. El vídeo no arranca solo con sonido y la página se entiende sin verlo. **Nunca la imagen del profesor.**
-- La presentación de Laboratorio IA es el tapete verde del programa, a sangre y con su cuadrícula. Firma: lo que la rata aprende se extiende en amarillo desde la bandera hacia atrás, y su camino sale en naranja. Las dos demostraciones de debajo son claras también de noche.
+- La presentación de Laboratorio IA usa el mismo lenguaje que el resto (violeta `#8f72f2`, fondos planos, personajes de `js/piezas.js`). Firma: aprende de verdad delante de ti. Lo que la rata sabe se extiende en amarillo desde la bandera hacia atrás, y su camino sale en azul. Las demostraciones son claras también de noche.
+- Los dos vídeos, el de Universalis y el de Laboratorio IA, van al final de su página, con portada, duración y lo que cuentan escrito para quien no los ve. No arrancan solos ni se bajan hasta que se piden.
 - La web entera se comprueba además en tableta (820 × 1180), en pantalla ancha (2560 × 1300) y en oscuro: son las que más se olvidan.
 - La portada de cada lección enseña al personaje en su mundo, sobre un suelo que llega al borde. El texto no pasa de 640 px y nunca pisa el dibujo.
 - En la línea de apartados de la sesión solo se lee el nombre de la parte en la que estás, o el de la que señalas.

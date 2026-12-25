@@ -143,7 +143,7 @@ pre: Una estantería cuadrada baila hacia los lados. ¿Cuál es el arreglo más 
 ! Olvidar el sentido de giro al sumar momentos.
 > Se dan dibujos de piezas y se pide el tipo de esfuerzo de cada una.
 clasifica: ¿Tracción o compresión? | Tracción: cable de un ascensor, tirante de un puente colgante ; Compresión: pilar, pata de una silla
-escribe: Explica los cinco esfuerzos con un ejemplo y por qué se usan triángulos. | Tracción, un cable; compresión, un pilar ; Flexión, una estantería; torsión, un eje; cortadura, unas tijeras ; El triángulo no se deforma sin cambiar la longitud de sus barras ; El momento es fuerza por distancia
+escribe: Explica los cinco esfuerzos con un ejemplo y por qué se usan triángulos. | Tracción, un cable; compresión, un pilar ; Flexión, una estantería; torsión, un eje; cortadura, unas tijeras ; El triángulo no se deforma sin cambiar la longitud de sus barras
 * ¿Por qué se triangulan las estructuras? | Porque el triángulo no se deforma => Tendría que cambiar la longitud de un lado. | Porque así gastan menos pintura => La razón es la rigidez. | Porque así pesan bastante más => Suelen ser más ligeras.
 ver: marco cuadro :: Sin triángulos ^0
 * Una balda se comba por el peso de los libros. ¿Qué esfuerzo sufre? | Flexión => Se dobla. | Torsión => Tendría que retorcerse. | Cortante => Ahí una parte resbala sobre otra.
@@ -446,7 +446,7 @@ pre: Un río ancho entra en un cañón estrecho. ¿Qué hace el agua? | Corre m�
 > Una prensa hidráulica: calcula la fuerza o la superficie que falta y compara el aceite con el aire.
 nombra: La prensa hidráulica | 1 | baja 10 cm ; sube 1 cm ; superficie 1 ; superficie 10 ; la misma presión
 clasifica: ¿Neumática o hidráulica? | Neumática: puerta de autobús, taladro del dentista ; Hidráulica: excavadora, gato de un taller
-escribe: En una prensa, el émbolo pequeño tiene $5\ \text{cm}^2$ y el grande, $200\ \text{cm}^2$. Empujas con 100 N. ¿Qué levantas? Explícalo. | Pascal: la presión es la misma en todo el líquido ; $F_2=100\cdot\frac{200}{5}=4000$ N ; El émbolo pequeño tiene que recorrer 40 veces más ; El aceite no se comprime: es más preciso que el aire
+escribe: En una prensa, el émbolo pequeño tiene $5\ \text{cm}^2$ y el grande, $200\ \text{cm}^2$. Empujas con 100 N. ¿Qué levantas? Explícalo. | Pascal: la presión es la misma en todo el líquido ; $F_2=100\cdot\frac{200}{5}=4000$ N ; El émbolo pequeño tiene que recorrer 40 veces más
 * Una prensa hidráulica multiplica la fuerza por 10. ¿Qué pierdes? | Recorrido => El émbolo grande se mueve 10 veces menos. | Presión => Es la misma en los dos lados. | Energía => Sin rozamiento se conserva.
 ver: prensa fuerza ^0
 * En una manguera, tapas media boquilla con el dedo. ¿Qué hace el agua? | Sale más rápido => Pasa lo mismo por menos sitio. | Sale más despacio => Al revés: tiene que correr. | Sale a la misma velocidad => Depende de la superficie.
@@ -525,7 +525,7 @@ pre: En una caña de cerveza, la espuma ocupa sitio y no quita la sed. ¿A qué 
 ! Sumar directamente resistencias y reactancias.
 > Triángulo de potencias y corrección del factor de potencia.
 parejas: Potencias | Activa = vatios (W) ; Reactiva = voltamperios reactivos (VAr) ; Aparente = voltamperios (VA)
-escribe: Un circuito serie tiene $R=30\ \Omega$ y $X=40\ \Omega$ a 230 V. Halla la impedancia, la intensidad y el factor de potencia. | $Z=\sqrt{30^2+40^2}=50\ \Omega$ ; $I=\frac{230}{50}=4{,}6$ A ; $\cos\varphi=\frac{30}{50}=0{,}6$ ; Se mejora con condensadores, para que circule menos corriente
+escribe: Un circuito serie tiene $R=30\ \Omega$ y $X=40\ \Omega$ a 230 V. Halla la impedancia, la intensidad y el factor de potencia. | $Z=\sqrt{30^2+40^2}=50\ \Omega$ ; $I=\frac{230}{50}=4{,}6$ A ; $\cos\varphi=\frac{30}{50}=0{,}6$
 * ¿Para qué se ponen condensadores junto a los motores de una fábrica? | Para subir el factor de potencia => Compensan la bobina y baja la corriente de la línea. | Para que giren más rápido => No cambian la velocidad. | Para guardar luz para la noche => No son baterías.
 ver: dib 100 56 | ico m 26 22 11 naranja cog & t 26 42 motor & ico c 74 22 11 lila battery & t 74 42 condensador & linea 38 22 62 22 tinta ^0
 num: Un circuito tiene $R=6\ \Omega$ y $X_L-X_C=8\ \Omega$. ¿Cuánto vale la impedancia? | 10 | Ω => $\sqrt{36+64}$.
@@ -817,7 +817,7 @@ pre: Tienes millones de opiniones, pero la mitad las escribieron robots. ¿Qué 
 ! Pensar que una máquina es imparcial: aprende lo que hay en sus ejemplos, también los prejuicios.
 > Pregunta de concepto con ejemplo: una V, un tipo de aprendizaje o un caso de sesgo.
 parejas: ¿Cómo aprende? | Supervisado = fotos con la etiqueta «perro» o «gato» ; No supervisado = agrupa clientes parecidos ; Por refuerzo = gana puntos al jugar bien
-escribe: Explica los tipos de aprendizaje automático y cómo entra un sesgo. | Supervisado: ejemplos con respuesta; no supervisado: busca grupos ; Por refuerzo: prueba y recibe premios ; Si los ejemplos no representan a todos, el sistema repite esa injusticia ; Datos masivos: volumen, velocidad, variedad, veracidad y valor
+escribe: Explica los tipos de aprendizaje automático y cómo entra un sesgo. | Supervisado: ejemplos con respuesta; no supervisado: busca grupos ; Por refuerzo: prueba y recibe premios ; Si los ejemplos no representan a todos, el sistema repite esa injusticia
 * Le das a un programa mil fotos con la etiqueta «perro» o «gato». ¿Cómo aprende? | De forma supervisada => Cada ejemplo lleva su respuesta. | De forma no supervisada => No habría etiquetas. | Por refuerzo => Aprendería con premios.
 ver: dib 100 56 | ico a 24 22 11 ambar dog & t 24 40 perro & ico b 50 22 11 ambar cat & t 50 40 gato & ico c 76 22 11 ambar dog & t 76 40 perro ^0
 * Un programa agrupa clientes parecidos sin que nadie le dé etiquetas. ¿Cómo aprende? | sin supervisión => Busca parecidos por su cuenta. | con supervisión => Tendría las respuestas. | por refuerzo => Recibiría premios.

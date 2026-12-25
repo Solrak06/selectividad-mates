@@ -124,7 +124,7 @@ pre: «Compró una guitarra. El instrumento era de segunda mano». ¿Qué une la
 ! Hacer una lista de recursos sin decir qué efecto tienen en el texto.
 > Localiza tres mecanismos de cohesión, pon un ejemplo exacto con su línea y explica qué une a qué.
 parejas: Nombra el mecanismo | «Vi a Marta. Ella no me vio» = anáfora pronominal ; «El perro… el animal» = hiperónimo ; «Ana estudia y Luis también» = elipsis ; «Sin embargo» = conector contraargumentativo ; «coche… automóvil» = sinonimia
-escribe: «Marta abrió el paraguas. Este no le sirvió de nada: el viento se lo arrancó». Señala los mecanismos que cosen estas frases y explica dos. | «Este» señala hacia atrás: es una anáfora de «paraguas» ; «Lo» y «le» son pronombres que evitan repetir los nombres ; El sujeto de «abrió» se calla en lo que sigue porque ya se sabe quién es ; Paraguas y viento son del mismo campo de sentido
+escribe: «Marta abrió el paraguas. Este no le sirvió de nada: el viento se lo arrancó». Señala los mecanismos que cosen estas frases y explica dos. | «Este» señala hacia atrás: es una anáfora de «paraguas» ; «Lo» y «le» son pronombres que evitan repetir los nombres ; Los dos puntos unen la causa: no le sirvió porque el viento se lo arrancó ; Paraguas y viento son del mismo campo de sentido
 * «Te diré esto: vete.» ¿Qué es «esto»? | Una catáfora => Anuncia lo que viene detrás. | Una anáfora => Señalaría hacia atrás. | Una elipsis => No falta ninguna palabra.
 ver: hoja Te diré {a:esto}: {b:vete}. | m a ambar | l a > b rojo ^1
 * Un texto enlaza bien las frases, pero cambia de tema en cada una. ¿Qué le falta? | Coherencia => No forma un todo con sentido. | Cohesión => Las frases sí están unidas. | Adecuación => Eso depende de la situación.
@@ -285,7 +285,7 @@ idea: Una coma puede salvar a dos soldados o comerse a unos niños.
 - Sin la primera coma, los niños serían la comida. ^1
 - Lo que se puede quitar va **entre dos comas**, nunca con una sola. ^2
 - Si la subordinada va delante, se separa. ^3
-- Delante de *pero*, *aunque* y *sino*, coma. ^4
+- Delante de *pero* y *sino*, coma. También de *aunque*, si equivale a *pero*. ^4
 pre: ¿Cuál está bien puntuada? | Mi tía, que vive en Soria, llega hoy => Lo que se puede quitar va entre dos comas. | Mi tía, que vive en Soria llega hoy => Falta cerrar con la segunda coma. | Mi tía que vive en Soria, llega hoy => Esa coma separa el sujeto del verbo.
 ## Los otros signos
 % hoja Unos rieron{a:;} otros, no. / Traje tres {b:cosas:} pan, queso y agua. / El tren {c:—por fin—} llegó. | m a azul dos ideas muy próximas | m b rojo anuncia lo que viene | m c verde un comentario aparte
@@ -1338,7 +1338,7 @@ idea: Unos escriben desde lejos. Otros, desde dentro, gritan, consuelan o cuenta
 % atlas mundo@52,-120,-42,20 | p mexico Max Aub y Ramón J. Sender | p buenosaires Francisco Ayala y Rosa Chacel | p washington Pedro Salinas y Jorge Guillén
 - Miles de personas se marcharon en 1939, y con ellas buena parte de la literatura. ^0
 - **Max Aub** cuenta la guerra en *El laberinto mágico*; **Sender**, en *Réquiem por un campesino español*. ^0
-- **Francisco Ayala** y **Rosa Chacel** escriben en Argentina. ^1
+- **Francisco Ayala** escribe en Argentina; **Rosa Chacel**, entre Brasil y Argentina. ^1
 - Parte de los poetas del 27 enseñó en universidades de Estados Unidos. ^2
 - Varios cambiaron de país más de una vez. ^2
 ## La poesía: cinco maneras
@@ -1348,7 +1348,7 @@ idea: Unos escriben desde lejos. Otros, desde dentro, gritan, consuelan o cuenta
 - **Social**: la poesía como herramienta. **Blas de Otero**, **Celaya**, **Gloria Fuertes**. ^2
 - **Generación del 50**: la vida propia, con ironía. **Gil de Biedma**, **Ángel González**, **Valente**, Claudio Rodríguez. ^3
 - **Novísimos** (1970): cine, cultura, juego. ^4
-- **De la experiencia** (años 80): contar lo cotidiano. **García Montero**, **Ana Rossetti**. ^5
+- **De la experiencia** (años 80): contar lo cotidiano. **García Montero**, **Felipe Benítez Reyes**. ^5
 pre: Un poema de 1944 grita a Dios por un mundo sin sentido. ¿Qué poesía es? | Desarraigada => Como «Hijos de la ira», de Dámaso Alonso. | Arraigada => Encuentra orden y consuelo. | Novísima => Llega hacia 1970 y juega con el cine.
 ## Miguel Hernández: entre dos épocas
 % poema En la cuna del {a:hambre} / mi niño estaba. / Con sangre de {b:cebolla} / se amamantaba. / ~ Miguel Hernández, «Nanas de la cebolla» | m a rojo una cuna hecha de hambre | m b naranja lo único que había para comer | p 5 ambar lo escribió en la cárcel, para su hijo
@@ -1415,7 +1415,7 @@ ver: teatro Los hijos | fondo escalera & e Hijo 58 cian & e Hija 76 lila ^1
 ? ¿Quién escribió *¡Ay, Carmela!*? :: José Sanchis Sinisterra.
 
 # lit-actual-hispanoamerica | El realismo mágico | Literatura desde 1939
-idea: Una mujer sube al cielo tendiendo sábanas y la familia se queja por las sábanas.
+idea: Una mujer sube al cielo doblando sábanas y la familia se queja por las sábanas.
 ## Un continente de novelas
 % atlas mundo@34,-120,-56,-30 | p mexico Juan Rulfo | p bogota García Márquez | p lima Vargas Llosa | p -33.45,-70.67 Neruda y Mistral | p buenosaires Borges y Cortázar
 - **México**: Rulfo, un pueblo donde hablan los muertos. ^0
@@ -1438,7 +1438,7 @@ pre: Un personaje sube al cielo entre sábanas y nadie se asombra. ¿Qué es? | 
 ! Llamar realismo mágico a todo lo raro: si el hecho inquieta, es fantástico.
 > Entra como tema de literatura contemporánea o a partir de la lectura obligatoria.
 nombra: Cada nombre, en su país | 1 | Juan Rulfo ; García Márquez ; Vargas Llosa ; Neruda y Mistral ; Borges y Cortázar
-clasifica: ¿Realismo mágico o fantástico? | Realismo mágico: una mujer sube al cielo tendiendo sábanas y nadie se asombra, llueve cuatro años seguidos ; Fantástico: algo imposible entra en una casa normal y da miedo
+clasifica: ¿Realismo mágico o fantástico? | Realismo mágico: una mujer sube al cielo doblando sábanas y nadie se asombra, llueve cuatro años seguidos ; Fantástico: algo imposible entra en una casa normal y da miedo
 escribe: Explica qué es el realismo mágico y pon un ejemplo de *Cien años de soledad*. | Lo extraordinario se cuenta como algo normal ; Nadie se sorprende: por eso no es literatura fantástica ; Ejemplo: Remedios la Bella sube al cielo mientras dobla las sábanas ; García Márquez cuenta la historia de los Buendía en Macondo
 * ¿Qué fue el *boom* hispanoamericano? | La difusión mundial de su novela en los sesenta => Con Barcelona como centro editorial. | La unión de sus poetas de vanguardia => Fueron sobre todo novelistas. | La primera novela escrita en América => Se escribía desde mucho antes.
 ver: atlas mundo@56,-120,-42,20 | p mexico & p bogota & p lima & p buenosaires | f bogota > barcelona rojo & f buenosaires > barcelona rojo ^0
@@ -1448,9 +1448,9 @@ ver: atlas mundo@56,-120,-42,20 | p mexico & p bogota & p lima & p buenosaires |
 ? ¿Qué es el realismo mágico? :: Contar lo extraordinario con naturalidad, como si fuera un hecho más.
 ? ¿Qué diferencia el realismo mágico de la literatura fantástica? :: En el realismo mágico nadie se asombra de lo imposible; en la fantástica, inquieta.
 ? ¿Qué novela cuenta la historia de Macondo y la familia Buendía? :: *Cien años de soledad*, de Gabriel García Márquez (1967).
-guia: «Una mujer sube al cielo mientras tiende sábanas. Su familia se queja de haber perdido las sábanas.» Comenta la escena.
+guia: «Una mujer sube al cielo mientras dobla sábanas. Su familia se queja de haber perdido las sábanas.» Comenta la escena.
 ver: dib 100 56 | caja s 50 46 80 6 verde & ico a 20 34 6 naranja user & ico b 80 34 6 naranja user & ico m 50 34 7 rosa user | mueve m 50 8 & t 50 22 sube al cielo | t 50 40 «¿Y las sábanas?» | t 80 14 *Cien años de soledad* ^0
-paso: ¿Qué hay de imposible? | Que una persona suba al cielo => Es el hecho mágico. | Que una mujer tienda sábanas => Es lo cotidiano de la escena. | Que una familia se queje => También es corriente.
+paso: ¿Qué hay de imposible? | Que una persona suba al cielo => Es el hecho mágico. | Que una mujer doble sábanas => Es lo cotidiano de la escena. | Que una familia se queje => También es corriente.
 paso: ¿Cómo reacciona la familia? | Como si fuera normal => Solo le preocupan las sábanas. | Con terror => Entonces sería literatura fantástica. | Buscando una explicación => Nadie la pide.
 paso: ¿Cómo se llama esa forma de contar? | Realismo mágico => Lo maravilloso se cuenta sin sorpresa. | Ciencia ficción => Daría una explicación técnica. | Naturalismo => Se limita a lo que puede observarse.
 fin: Hecho imposible más reacción normal: esa es la fórmula del realismo mágico. La escena es de Remedios, la bella, en *Cien años de soledad*.

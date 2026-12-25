@@ -201,7 +201,7 @@ escribe: Write a short story (about 60 words) beginning: «When I got home, the 
 * *We ___ dinner when the lights went out.* | were having => El fondo de la escena. | had => Contaría dos hechos seguidos. | have had => Llega hasta hoy.
 ver: verbal Past ; Now ; Future | h -50 rojo the lights went out | b -85 -20 azul dinner ^1
 * *When I got home, my brother ___ all the pizza.* | had eaten => Pasó antes de llegar. | has eaten => El relato está en pasado. | was eaten => El hermano no fue comido.
-* *While I ___, the phone rang.* | was cooking => Es el fondo de la escena. | cooked => Lo que irrumpe va en past simple, no el fondo. | have cooked => No encaja con un relato cerrado.
+* *While I ___, the phone rang.* | was cooking => Es el fondo de la escena. | cook => El relato está en pasado. | have cooked => No encaja con un relato cerrado.
 * ¿Qué tiempo pide *two weeks ago*? | Past simple => *Ago* cierra la puerta. | Present perfect => Va con *since* o *for*. | Past perfect => Necesita otro pasado de referencia.
 * *After she ___ the letter, she cried.* | had read => Primero leyó, luego lloró. | has read => No combina con *cried*. | reads => El relato es pasado.
 ? ¿Cómo se forma el past perfect inglés? :: *Had* y participio: *the film had started*.

@@ -6,7 +6,7 @@
    dialogo, mapa, formula y resuelve. Las de Matemáticas están en escenas-mates.js y las de ciencias en escenas-ciencias.js. */
 (function () {
   'use strict';
-  const NS = 'http://www.w3.org/2000/svg', C = { az: '#2f6bff', ro: '#ff5436', am: '#ffc629', ve: '#12a66a', rs: '#ff8fc0', na: '#ff8a1f', li: '#a78bfa', ce: '#4cc3f0', lm: '#a3d13a', te: '#d98a5b', ti: 'var(--ink)', t2: 'var(--ink-2)', ln: 'var(--line-2)', ca: 'var(--card)' };
+  const NS = 'http://www.w3.org/2000/svg', C = { az: '#2e6aff', ro: '#ff5436', am: '#ffc629', ve: '#12a66a', rs: '#ff8fc0', na: '#ff8a1f', li: '#a78bfa', ce: '#4cc3f0', lm: '#a3d13a', te: '#d98a5b', ti: 'var(--ink)', t2: 'var(--ink-2)', ln: 'var(--line-2)', ca: 'var(--card)' };
   const PAL = [C.az, C.na, C.ve, C.rs, C.li, C.am, C.ce, C.ro], OSC = new Set([C.az, C.ve]); // sobre estos colores, letra blanca
   const lim = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x)), mez = (a, b, q) => a + (b - a) * q;
   const E = { sale: x => 1 - (1 - x) ** 3, va: x => x < .5 ? 4 * x ** 3 : 1 - (-2 * x + 2) ** 3 / 2, pop: x => x <= 0 ? 0 : x >= 1 ? 1 : 1 + 2.4 * (x - 1) ** 3 + 1.4 * (x - 1) ** 2, lin: x => x };

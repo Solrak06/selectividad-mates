@@ -71,7 +71,7 @@ pre: Un vídeo dice «lo afirma un estudio» y no lo enlaza. ¿Qué haces? | Bus
 > Diseñar un experimento o detectar errores en uno ya descrito.
 clasifica: ¿Qué es? | Hipótesis: «si riego más, crecerá más» ; Teoría: evolución, tectónica de placas ; Ley: gravitación universal
 parejas: ¿Quién lo hizo? | Marie Curie = radio y polonio ; Rosalind Franklin = la imagen de rayos X del ADN ; Lynn Margulis = origen simbiótico de la mitocondria ; Severo Ochoa = síntesis de ARN en el laboratorio
-escribe: «Cuando se venden más helados hay más ahogamientos: los helados son peligrosos». Responde. | Que dos cosas suban juntas no quiere decir que una cause la otra ; Hay una causa común: el calor ; Haría falta un estudio que controle esa variable ; Una teoría científica no es una suposición: explica muchas pruebas
+escribe: «Cuando se venden más helados hay más ahogamientos: los helados son peligrosos». Responde. | Que dos cosas suban juntas no quiere decir que una cause la otra ; Hay una causa común: el calor ; Haría falta un estudio que controle esa variable
 * En ciencia, ¿qué es una **teoría**? | Una explicación muy comprobada => No es una corazonada. | Una idea aún sin pruebas => Eso, como mucho, es una hipótesis. | Una ley ya aprobada => Las leyes describen; las teorías explican.
 ver: red [network] Teoría de la evolución | [bone] Fósiles ; [dna] ADN ; [map] Geografía ; [bug] Bacterias resistentes ^0
 * Los helados y los ahogamientos suben a la vez. ¿Qué concluyes? | Que los dos dependen del calor => Correlación no es causa. | Que el helado causa ahogamientos => Falta la tercera variable. | Que los datos están mal => Son correctos, pero no indican causa.
@@ -148,7 +148,7 @@ pre: En diciembre es verano en Argentina. ¿Por qué? | El sur mira hacia el Sol
 - Las estaciones necesitan dos cosas: dar la vuelta y estar **inclinada**. ^1
 ! Decir que las estaciones se deben a la distancia al Sol: se deben a la inclinación del eje.
 > Te dan una situación, como un verano en Buenos Aires, y piden la explicación.
-escribe: «En verano hace calor porque la Tierra está más cerca del Sol». Corrige esta idea. | Es falsa: en el hemisferio norte, el Sol está más lejos en julio ; La causa es la inclinación del eje, unos $23{,}5^\circ$ ; En verano los rayos llegan más directos y el día dura más ; En el hemisferio sur es invierno a la vez
+escribe: «En verano hace calor porque la Tierra está más cerca del Sol». Corrige esta idea. | Es falsa: la Tierra está más lejos del Sol en julio, en pleno verano del hemisferio norte ; La causa es la inclinación del eje, unos $23{,}5^\circ$ ; En verano los rayos llegan más directos y el día dura más ; En el hemisferio sur es invierno a la vez
 * ¿Qué movimiento causa el día y la noche? | la rotación => La Tierra gira sobre sí misma. | la traslación => Es la vuelta al Sol. | la marea => Es del agua del mar.
 * En enero la Tierra está más cerca del Sol. ¿Qué estación hay en Madrid? | invierno => La inclinación pesa más que la distancia. | verano => Es lo que pasa en el hemisferio sur. | primavera => Empieza en marzo.
 * ¿Por qué calienta más el Sol en junio, en España? | cae más de frente => Los rayos se reparten en menos suelo. | está más cerca => En junio está más lejos. | brilla más => Su luz es la misma.
@@ -186,7 +186,7 @@ pre: Hay luna llena. ¿Qué eclipse podría verse esa noche? | El de Luna => La 
 > Se pide relacionar un dibujo del Sol, la Tierra y la Luna con lo que se ve desde aquí.
 nombra: Un eclipse de Luna | 2 | Sol ; Tierra ; Luna, en la sombra
 clasifica: ¿En qué fase puede ocurrir? | Luna nueva: eclipse de Sol, no se ve la Luna ; Luna llena: eclipse de Luna, se ve entera
-escribe: Explica por qué vemos fases en la Luna y por qué no hay un eclipse cada mes. | El Sol ilumina siempre media Luna; cambia la parte que vemos ; Las fases no son la sombra de la Tierra ; Eclipse: los tres se alinean ; La órbita de la Luna está inclinada unos $5^\circ$; las mareas se deben sobre todo a ella
+escribe: Explica por qué vemos fases en la Luna y por qué no hay un eclipse cada mes. | El Sol ilumina siempre media Luna; cambia la parte que vemos ; Las fases no son la sombra de la Tierra ; Eclipse: los tres se alinean ; La órbita de la Luna está inclinada unos $5^\circ$
 * ¿Cuándo hay un eclipse de Sol? | Cuando la Luna tapa el Sol => Solo en luna nueva. | Cuando la Tierra tapa a la Luna => Eso es un eclipse de Luna. | Cada vez que hay luna nueva => La órbita lunar está inclinada: casi nunca coinciden.
 ver: dib 100 56 | bola S 12 28 10 ambar Sol & bola T 84 28 7 azul Tierra & bola L 60 10 3 gris Luna :: Normalmente la Luna pasa por encima o por debajo | mueve L 56 28 :: A veces se alinean ^0
 num: Entre una pleamar y la siguiente pasan unas 12 horas. ¿Cuántas pleamares hay al día? | 2 | => El agua se abomba por dos lados y pasas por los dos.
@@ -247,7 +247,7 @@ pre: Los Andes tienen volcanes y, frente a la costa, una fosa muy profunda. ¿Qu
 ## Donde se rozan
 % tectonica transforma
 - Se atascan y saltan de golpe: **terremotos**.
-- En el sur de España pasa algo parecido: África y Europa se acercan unos milímetros al año.
+- En el sur de España hay de las dos cosas: África y Europa se rozan y además se acercan unos milímetros al año.
 @ placas
 ! Decir que todos los choques de placas dan volcanes: entre dos continentes casi no los hay.
 > Un mapa de placas con flechas: di qué borde es y qué ocurre allí.
@@ -317,7 +317,7 @@ idea: La energía pasa de largo y se va gastando; la materia da vueltas.
 - El conejo no se come todo, y casi todo lo que come lo gasta en vivir y en dar calor. ^1
 - Al siguiente nivel pasa, de media, un **10 %**. ^2
 - Por eso hay pocos niveles y muy pocos grandes depredadores. ^3
-pre: ¿Por qué hay muchos conejos y muy pocos águilas en un monte? | Porque se pierde energía en cada paso => Al siguiente nivel llega cerca de un 10 %. | Porque los conejos corren más => No depende de la velocidad. | Porque las águilas emigran => Aunque se queden, son pocas.
+pre: ¿Por qué hay muchos conejos y muy pocas águilas en un monte? | Porque se pierde energía en cada paso => Al siguiente nivel llega cerca de un 10 %. | Porque los conejos corren más => No depende de la velocidad. | Porque las águilas emigran => Aunque se queden, son pocas.
 ## La materia sí da vueltas
 % ciclo [sprout] La planta toma nutrientes > [rabbit] El animal come la planta > [leaf] Quedan restos > [bug] Los descomponen bacterias y hongos | ciclo de la materia
 - Un mismo átomo de carbono ha estado en muchísimos seres vivos. ^1
@@ -363,7 +363,7 @@ pre: Dos pájaros viven en el mismo árbol: uno come semillas y el otro insectos
 ! Confundir hábitat (dónde vive) con nicho (qué hace y cómo).
 > Una gráfica de presa y depredador: di quién es cada curva y por qué va con retraso.
 clasifica: Relaciones entre seres vivos | Beneficio para los dos: mutualismo, abeja y flor ; Uno gana y otro pierde: parasitismo, depredación ; Los dos pierden: competencia
-escribe: Explica la diferencia entre hábitat y nicho y cómo se regulan depredador y presa. | Hábitat: dónde vive; nicho: qué papel tiene ; Dos especies con el mismo nicho compiten y una acaba desplazada ; Si sube la presa, después sube el depredador, y baja la presa ; Otras relaciones: mutualismo, parasitismo, comensalismo
+escribe: Explica la diferencia entre hábitat y nicho y cómo se regulan depredador y presa. | Hábitat: dónde vive; nicho: qué papel tiene ; Dos especies con el mismo nicho compiten y una acaba desplazada ; Si sube la presa, después sube el depredador, y baja la presa
 * ¿Por qué dos especies muy parecidas no suelen convivir? | Compiten por el mismo nicho => Una acaba desplazando a la otra. | Se comen la una a la otra => Eso es depredación. | Se contagian enfermedades => Puede pasar, pero no es la razón general.
 ver: dib 100 56 | ico a 24 20 9 papel squirrel & ico b 76 20 9 naranja squirrel & bola c 50 42 6 tierra piñas & flecha 32 26 43 37 rojo & flecha 68 26 57 37 rojo :: Dos ardillas distintas y la misma comida ^0
 * Desaparecen los linces de un monte. ¿Qué pasa primero con los conejos? | Aumentan => Nadie los caza. | Desaparecen => Han perdido a su depredador, no su comida. | Se quedan igual => Los linces los limitaban.
@@ -397,7 +397,7 @@ pre: ¿Qué demuestra que un acuerdo entre países puede arreglar un problema de
 = Riesgo: $\text{peligrosidad}\times\text{exposición}\times\text{vulnerabilidad}$
 ! Culpar al agujero de ozono del calentamiento: son dos problemas distintos.
 > Noticias de actualidad: causa, consecuencia y una medida.
-escribe: Explica qué es un proceso que se alimenta a sí mismo en el cambio climático y diferencia peligro y riesgo. | Si el hielo se funde, queda suelo o mar oscuro ; Absorbe más calor y se funde más hielo ; Causa principal actual: gases de efecto invernadero por quemar combustibles ; Riesgo: peligro, personas expuestas y vulnerabilidad
+escribe: Explica qué es un proceso que se alimenta a sí mismo en el cambio climático y diferencia peligro y riesgo. | Si el hielo se funde, queda suelo o mar oscuro ; Absorbe más calor y se funde más hielo ; Riesgo: peligro, personas expuestas y vulnerabilidad
 * El hielo se derrite, el mar oscuro absorbe más luz y se derrite más hielo. ¿Qué es? | un cambio que se refuerza => Es una retroalimentación positiva. | un ciclo que se cierra => No vuelve al inicio. | un equilibrio estable => Se aleja de él.
 * ¿Qué gas retiene calor en la atmósfera? | el dióxido de carbono => Y también el metano. | el nitrógeno => Es el más abundante, pero no lo retiene. | el argón => No influye.
 * Prohibir construir en una rambla, ¿qué baja? | la exposición => Nadie estará en medio. | la peligrosidad => Lloverá igual. | la erosión => No es un factor del riesgo.
@@ -507,7 +507,7 @@ pre: Dejas el antibiótico a medias porque ya te encuentras bien. ¿Qué bacteri
 ! Decir que las bacterias se vuelven resistentes *para* defenderse. Ya había resistentes, y el antibiótico las selecciona.
 orden: Cómo actúa la selección natural | Hay individuos distintos > El ambiente aprieta > Algunos sobreviven más > Tienen más descendencia > La población cambia
 clasifica: ¿Qué sirve? | Contra bacterias: antibiótico ; Contra virus: antiviral, vacuna antes del contagio ; Contra los dos: lavarse las manos
-escribe: «Las bacterias se acostumbran al antibiótico». Corrige la frase con la selección natural. | No se acostumbra cada bacteria: algunas ya eran resistentes por una mutación ; El antibiótico mata a las demás ; Las resistentes se reproducen y quedan más ; Los antibióticos no sirven contra virus; hay que acabar el tratamiento pautado
+escribe: «Las bacterias se acostumbran al antibiótico». Corrige la frase con la selección natural. | No se acostumbra cada bacteria: algunas ya eran resistentes por una mutación ; El antibiótico mata a las demás ; Las resistentes se reproducen y quedan más
 * Una jirafa tiene el cuello largo. ¿Cómo lo explica la selección natural? | Las de cuello largo dejaron más crías => Comían mejor y sobrevivían más. | Lo estiraron y lo heredaron sus hijos => Lo adquirido en vida no se hereda así. | Lo necesitaban, así que les creció => La evolución no tiene un propósito.
 ver: dib 100 56 | caja t 88 34 5 34 tierra & bola h 88 12 11 verde & caja q10 10 37 11 6 naranja & linea 6 39 6 50 naranja & linea 14 39 14 50 naranja & linea 15 36 17 29 naranja & bola j10 18 29 2.4 naranja & caja q34 34 37 11 6 naranja & linea 30 39 30 50 naranja & linea 38 39 38 50 naranja & linea 39 36 41 23 naranja & bola j34 42 23 2.4 naranja & caja q60 60 37 11 6 naranja & linea 56 39 56 50 naranja & linea 64 39 64 50 naranja & linea 65 36 67 14 naranja & bola j60 68 14 2.4 naranja :: Las hay con el cuello más y menos largo ^0
 * ¿Qué necesita un virus para multiplicarse? | entrar en una célula => Solo no puede. | comer azúcar => No se alimenta. | dividirse en dos => Lo hacen las bacterias.
@@ -626,7 +626,7 @@ ej: ¿Cuánto cuesta tener un horno de 2000 W encendido 1,5 h si el kWh vale 0,2
 ! Confundir kW con kWh: el primero es potencia; el segundo, energía.
 > Situaciones cotidianas: frenado, electricidad en casa, consumo energético.
 parejas: Cada magnitud, con su unidad | voltaje = voltio ; intensidad = amperio ; resistencia = ohmio ; potencia = vatio
-escribe: Una estufa de 2000 W funciona 3 horas a 0,15 € el kWh, a 230 V. Halla el coste y la intensidad. | Energía: $2\cdot3=6$ kWh ; Coste: $6\cdot0{,}15=0{,}90$ € ; $I=\frac{2000}{230}=8{,}7$ A ; Los enchufes van en paralelo: todos a 230 V, y si uno se apaga, los demás siguen
+escribe: Una estufa de 2000 W funciona 3 horas a 0,15 € el kWh, a 230 V. Halla el coste y la intensidad. | Energía: $2\cdot3=6$ kWh ; Coste: $6\cdot0{,}15=0{,}90$ € ; $I=\frac{2000}{230}=8{,}7$ A
 * ¿Qué gasta más: 1000 W durante 1 hora o 100 W durante 10 horas? | Lo mismo => Los dos gastan 1 kWh. | El de 1000 W => También cuenta el tiempo. | El de 100 W => Diez veces menos potencia, diez veces más tiempo.
 ver: compara filas: Potencia ; Tiempo | [microwave] Horno: 1000 W ; 1 hora | [lamp] Lámpara: 100 W ; 10 horas ^2
 num: Una bombilla de 6 Ω se conecta a 12 V. ¿Qué corriente pasa? | 2 | A => $I=V/R=12/6$.
@@ -682,7 +682,7 @@ idea: Unas cien piezas, ordenadas por protones, que se dan, comparten o reparten
 - Ordena los elementos por su **número de protones**. ^0
 - Los de una misma columna se parecen porque acaban igual por fuera. ^1
 - La publicó **Mendeléiev** en 1869 y dejó huecos para elementos sin descubrir. Acertó. ^1
-pre: El sodio y el potasio reaccionan igual de mal con el agua. ¿Qué te dice eso de la tabla? | Que están en la misma columna => Acaban igual por fuera. | Que están en la misma fila => En una fila las propiedades cambian. | Que tienen los mismos protones => Entonces serían el mismo elemento.
+pre: El sodio y el potasio reaccionan con violencia con el agua. ¿Qué te dice eso de la tabla? | Que están en la misma columna => Acaban igual por fuera. | Que están en la misma fila => En una fila las propiedades cambian. | Que tienen los mismos protones => Entonces serían el mismo elemento.
 ## Tres maneras de unirse
 % solido ionico :: Iónico: metal con no metal. La sal | molecular :: Covalente: no metales. El hielo | metal :: Metálico: metales. El hierro
 - **Iónico**: un átomo da electrones a otro. Duro, frágil y funde a temperatura alta. ^0

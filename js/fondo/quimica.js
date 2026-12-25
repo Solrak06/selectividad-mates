@@ -288,7 +288,7 @@ ej: $\mathrm{MnO_4^-}+8\mathrm{H^+}+5e^-\rightarrow \mathrm{Mn^{2+}}+4\mathrm{H_
 Dos trucos de memoria: ánodo y oxidación empiezan por vocal; cátodo y reducción, por consonante. En una pila, el ánodo es el polo negativo. Notación: $\mathrm{Zn}|\mathrm{Zn^{2+}}||\mathrm{Cu^{2+}}|\mathrm{Cu}$, primero el ánodo.
 ej: Con el tiempo, la lámina de zinc adelgaza y la de cobre engorda.
 ## Quién gana los electrones
-El potencial no se multiplica por los coeficientes, aunque multipliques la semirreacción. Un metal con potencial negativo se disuelve en ácido y suelta hidrógeno; uno con potencial positivo, no.
+El potencial no se multiplica por los coeficientes, aunque multipliques la semirreacción. Un metal con potencial negativo se disuelve en ácido clorhídrico y suelta hidrógeno; uno con potencial positivo, como el cobre, no.
 ej: El zinc, −0,76 V, burbujea en $\mathrm{HCl}$. El cobre, +0,34 V, ni se entera.
 ## El óxido es una pila sin querer
 La protección con otro metal se llama ánodo de sacrificio: un trozo de zinc o magnesio que se gasta en lugar del hierro. Galvanizar es cubrir el acero con zinc.

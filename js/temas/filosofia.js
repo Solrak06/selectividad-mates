@@ -3,7 +3,7 @@ TEMARIO_DE('filosofia', String.raw`
 idea: Alguien dejó de contar cuentos sobre el trueno y pidió una razón.
 ## Del mito al logos
 % dib 100 56 | ico n 50 12 9 gris cloud-lightning & t 50 27 ¿Por qué truena? | fig z 20 38 20 ambar rey & t 20 53 «Zeus está furioso» | fig p 80 38 20 azul persona & t 80 53 «Las nubes chocan» | flecha 72 30 58 18 azul & t 50 40 se puede discutir
-- Hace 2.600 años alguien oye un trueno y pregunta por qué. ^0
+- Hace 2600 años alguien oye un trueno y pregunta por qué. ^0
 - El **mito** responde con una historia de dioses. Se hereda y no se discute. ^1
 - El **logos** busca una causa en la propia naturaleza. ^2
 - La gran novedad es esa: una razón se puede **criticar y mejorar**. ^3
@@ -32,7 +32,7 @@ pre: Una vela se consume. ¿Qué diría Parménides de ese cambio? | Que solo es
 ! Decir que Heráclito niega el orden: todo cambia, pero siguiendo una ley, el logos.
 > Explicar el problema del cambio en Heráclito y Parménides y cómo lo hereda Platón.
 parejas: Cada idea con su autor | Todo cambia, según una ley = Heráclito ; El ser es uno e inmóvil = Parménides ; Todo sale del agua = Tales ; El número está en todo = Pitágoras ; Todo son átomos = Demócrito
-escribe: Compara lo que dicen Heráclito y Parménides sobre el cambio. | Heráclito: todo cambia y hay una ley que lo ordena, el *logos* ; Parménides: lo que es no puede dejar de ser, así que el cambio es una apariencia ; Uno se apoya en lo que ven los sentidos; el otro, en la razón ; Los pluralistas buscan unir las dos cosas con varios elementos que se mezclan
+escribe: Compara lo que dicen Heráclito y Parménides sobre el cambio. | Heráclito: todo cambia y hay una ley que lo ordena, el *logos* ; Parménides: lo que es no puede dejar de ser, así que el cambio es una apariencia ; Uno se apoya en lo que ven los sentidos; el otro, en la razón
 * ¿En qué se diferencia el logos del mito? | Da razones que se pueden discutir => Lo decisivo es que se puede criticar y corregir. | Cuenta historias más antiguas => El mito es anterior. | Deja de hablar de la naturaleza => Los primeros filósofos hablan sobre todo de ella.
 ver: dib 100 56 | ico n 50 14 9 gris cloud-lightning & fig z 22 38 20 ambar rey & fig p 78 38 20 azul persona ^0
 * ¿Qué responde Demócrito al problema del cambio? | Que cambian las mezclas de átomos => Los átomos son eternos; sus combinaciones, no. | Que el cambio es solo una apariencia => Eso lo dice Parménides. | Que cambia hasta la última pieza => Eso se acerca a Heráclito.
@@ -123,7 +123,7 @@ idea: Unas sombras en una pared, y alguien que se da la vuelta.
 - La vuelta es la **política**: quien conoce el Bien tiene que gobernar, aunque no le apetezca. ^4
 pre: Alguien sale de la caverna, entiende el Bien y prefiere quedarse fuera. ¿Qué le diría Platón? | Que tiene que volver a gobernar => Quien conoce el Bien está obligado con la ciudad. | Que ya ha cumplido su parte => La vuelta también forma parte del mito. | Que olvide lo que ha visto => Lo que ha visto es lo que le hace falta para gobernar.
 ## Cuatro escalones para saber
-% dib 100 56 | caja a 14 45 21 10 naranja imaginación & ico i 14 32 5 papel ghost | caja b 37 41 21 18 ambar creencia & ico j 37 24 5 papel trees | caja c 61 36 21 28 cian pensamiento & ico k 61 14 5 papel triangle | caja d 85 31 21 38 azul inteligencia & ico l 85 5 5 ambar sun | cota 4 53.5 47 53.5 rojo opinión & cota 51 53.5 95 53.5 azul ciencia
+% dib 100 56 | caja a 13 45 22 10 naranja imaginación & ico i 13 32 5 papel ghost | caja b 36.5 41 22 18 ambar creencia & ico j 37 24 5 papel trees | caja c 61 36 24 28 cian pensamiento & ico k 61 14 5 papel triangle | caja d 86 31 23 38 azul inteligencia & ico l 86 5 5 ambar sun | cota 4 53.5 47 53.5 rojo opinión & cota 51 53.5 95 53.5 azul ciencia
 - Sombras y reflejos: **imaginación**. ^0
 - Las cosas mismas, vistas con los ojos: **creencia**. ^1
 - Las matemáticas: **pensamiento** que aún necesita dibujos. ^2
@@ -426,9 +426,9 @@ ver: dib 100 56 | fig h 60 30 48 lila cabeza & ico b 62 22 8 ambar lightbulb ^0
 # tomas-aquino | Tomás de Aquino | Edad Media y Renacimiento
 idea: Aristóteles da un rodeo por Córdoba y Toledo antes de llegar a París.
 ## El viaje de Aristóteles
-% atlas mundo@56,-14,24,52 | p atenas Atenas | f atenas > bagdad azul & p bagdad Bagdad: Avicena | f bagdad > cordoba azul & p cordoba Córdoba: Averroes y Maimónides | p toledo Toledo: se traduce | f toledo > paris rojo & p paris París: Tomás de Aquino
+% atlas mundo@56,-14,24,52 | p atenas Atenas | f atenas > bagdad azul & p bagdad Bagdad: se traduce al árabe | f bagdad > cordoba azul & p cordoba Córdoba: Averroes y Maimónides | p toledo Toledo: se traduce al latín | f toledo > paris rojo & p paris París: Tomás de Aquino
 - Europa occidental había perdido casi todo Aristóteles. ^0
-- Se conservó y se comentó en árabe. ^1
+- Se tradujo al árabe en Bagdad y **Avicena**, en Persia, lo comentó. ^1
 - En Córdoba lo explican **Averroes** y el judío **Maimónides**. ^2
 - En Toledo se traduce al latín. ^3
 - Y llega a París, donde **Tomás de Aquino** lo une al cristianismo. ^4
@@ -454,7 +454,7 @@ pre: ¿De dónde parte la primera vía para llegar a Dios? | De algo que se ve e
 - Solo en Dios **son lo mismo**. Es la gran idea propia de Tomás. ^3
 ! Presentar las cinco vías como argumentos a priori: todas parten de la experiencia.
 > Relación entre razón y fe en Tomás de Aquino, o comparación con Agustín.
-nombra: El viaje de Aristóteles | 1 | Atenas ; Bagdad: Avicena ; Córdoba: Averroes y Maimónides ; Toledo: se traduce ; París: Tomás de Aquino
+nombra: El viaje de Aristóteles | 1 | Atenas ; Bagdad: se traduce al árabe ; Córdoba: Averroes y Maimónides ; Toledo: se traduce al latín ; París: Tomás de Aquino
 parejas: De qué parte cada vía | Primera = el movimiento ; Segunda = las causas eficientes ; Tercera = lo que puede no existir ; Cuarta = los grados de perfección ; Quinta = el orden del mundo
 escribe: Explica la relación entre fe y razón en Tomás de Aquino y una de sus vías. | Fe y razón son caminos distintos que no se contradicen ; Algunas verdades se alcanzan por los dos, como la existencia de Dios ; Primera vía: lo que se mueve es movido por otro, y no se puede seguir hasta el infinito ; Tiene que haber un primer motor, al que llama Dios
 * ¿Qué hace Tomás con Aristóteles? | Lo une al cristianismo => Como Agustín hizo con Platón. | Lo rechaza por pagano => Lo llama «el Filósofo». | Lo traduce del griego => Usó traducciones de otros.
@@ -480,6 +480,7 @@ idea: Una ley dentro de otra, una navaja que corta lo que sobra y una abadesa qu
 - El mundo entero sigue un orden. ^0
 - El ser humano lo descubre en sus propias inclinaciones: conservar la vida, cuidar a los hijos, conocer, convivir. ^1
 - Las leyes de cada país deben respetarlo. Si no, dice Tomás, son **injustas**. ^2
+- Hay una cuarta, la ley **divina**: la que Dios revela en la Biblia. ^2
 ## La navaja de Ockham
 % dib 100 56 | caja a 14 14 16 9 naranja & caja b 34 14 16 9 naranja & caja c 54 14 16 9 naranja & caja d 74 14 16 9 naranja & flecha 22 14 26 14 tinta & flecha 42 14 46 14 tinta & flecha 62 14 66 14 tinta & t 50 25 explicación larga | caja e 24 40 16 9 verde & t 24 50 explicación corta | ico s 62 40 7 rojo scissors & tinte a claro & tinte b claro & tinte c claro & tinte d claro
 - Dos explicaciones para el mismo hecho. ^0
@@ -538,7 +539,7 @@ escribe: Explica qué cambia en el pensamiento del Renacimiento. | El ser humano
 * ¿Qué une a los humanistas? | la vuelta a los clásicos => Y la confianza en las personas. | el rechazo de los libros => La imprenta los multiplica. | la fe en la magia => No es su rasgo común.
 * Crees que tu barrio es como el mundo entero. ¿Qué ídolo de Bacon es? | el de la caverna => Una manía de cada cual. | el del foro => Es de las palabras. | el del teatro => Es de las teorías famosas.
 * ¿Cómo se llega a la ley según Francis Bacon? | por inducción => De muchos casos a lo general. | por revelación => No es su método. | por deducción pura => Es más propio de Descartes.
-? ¿Qué defendió Lutero en 1517? :: Que basta la fe y que cada creyente puede leer la Biblia sin intermediarios.
+? ¿Qué defendió Lutero? :: En 1517 denunció la venta de indulgencias. Después, que basta la fe y que cada creyente puede leer la Biblia sin intermediarios.
 ? ¿Qué separa Maquiavelo en *El príncipe*? :: La política de la moral: al príncipe se le juzga por conservar el Estado, no por ser bueno.
 ? ¿Qué son los ídolos de Francis Bacon? :: Prejuicios que estorban al conocimiento: de la tribu, de la caverna, del foro y del teatro.
 
@@ -743,7 +744,7 @@ pre: Hume cierra los ojos y busca su «yo». ¿Qué encuentra? | Solo percepcion
 - Es el **emotivismo**: los juicios morales nacen de lo que sentimos, y la simpatía nos hace sentirlo por los demás. ^3
 ! Decir que Hume niega que haya causas: niega que podamos **conocer** una conexión necesaria.
 > Explicar la crítica de Hume a la causalidad y compararla con Descartes o Kant.
-escribe: Explica la crítica de Hume a la idea de causa. | Vemos que un hecho sigue a otro, no que uno obligue al otro ; La idea de necesidad nace de la costumbre ; Por eso del futuro hay creencia, no certeza ; También critica el yo, que es un haz de percepciones, y el paso del «es» al «debe»
+escribe: Explica la crítica de Hume a la idea de causa. | Vemos que un hecho sigue a otro, no que uno obligue al otro ; La idea de necesidad nace de la costumbre ; Por eso del futuro hay creencia, no certeza
 * ¿Qué es el emotivismo moral? | Que juzgamos por sentimiento => La razón ayuda, pero no mueve. | Que juzgamos por mandato divino => Hume la busca en la naturaleza humana. | Que juzgamos por cálculo => Eso se acerca al utilitarismo.
 ver: balanza [brain] Razón: informa | [heart] Corazón: aprueba ; mueve ^1
 * «Siempre ha habido pobres, así que está bien que los haya.» ¿Qué falla? | Pasa del «es» al «debe» => Es la falacia naturalista. | Se apoya en un dato falso => Aunque sea cierto, no justifica nada. | Confunde causa y efecto => No habla de causas.
@@ -925,7 +926,7 @@ pre: Nueve vecinos de diez votan aparcar en el parque infantil. ¿Es la voluntad
 - Quien juzga si se cumplen. ^2
 - **Montesquieu** completa la idea de Locke: «que el poder frene al poder». ^3
 ! Confundir la voluntad general con la suma de voluntades: busca el bien común, no la mayoría de intereses.
-> Aplicar a Hobbes, Locke y Rousseau a un conflicto actual entre seguridad y libertad.
+> Aplicar las ideas de Hobbes, Locke y Rousseau a un conflicto actual entre seguridad y libertad.
 parejas: Cada filósofo, con lo que busca | Hobbes = seguridad ; Locke = derechos ; Rousseau = libertad en común ; Montesquieu = poderes separados
 escribe: Explica qué es la voluntad general de Rousseau y qué propone Montesquieu. | La voluntad general busca el bien común ; No es lo mismo que la suma de intereses ni que la mayoría ; Al obedecer una ley que te has dado, sigues siendo libre ; Montesquieu separa el poder en legislativo, ejecutivo y judicial para que se frenen
 * ¿Qué es la voluntad general? | Lo que conviene a la comunidad => No es la suma de intereses. | Lo que quiere la mayoría => Rousseau la distingue de la voluntad de todos. | Lo que ordena el soberano => Es el modelo de Hobbes.
@@ -1058,7 +1059,7 @@ pre: Una máquina nueva hace que el salario se cubra en dos horas en vez de tres
 > Texto del prólogo a la *Contribución a la crítica de la economía política* o de *La ideología alemana*.
 nombra: La jornada, partida en dos | 3 | una jornada: produces 160 € ; tu salario: 60 € ; plusvalía: 100 €
 orden: Los modos de producción | Comunismo primitivo > Esclavismo > Feudalismo > Capitalismo > Socialismo > Comunismo
-escribe: Explica la plusvalía y la alienación en Marx. | La infraestructura económica condiciona las leyes, la política y las ideas ; La historia es una lucha entre clases ; Plusvalía: el valor que produce el obrero y no se le paga ; Alienación: pierde el producto, la actividad, a los demás y a sí mismo
+escribe: Explica la plusvalía y la alienación en Marx. | Plusvalía: el valor que produce el obrero y no se le paga ; De ella sale la ganancia del dueño: por eso el trabajo asalariado es explotación ; Alienación: pierde el producto, la actividad, a los demás y a sí mismo
 * Una ley prohíbe las huelgas. ¿En qué planta del edificio está? | En la superestructura => El derecho protege a quien posee. | En la infraestructura => Ahí están la producción y la propiedad. | Fuera del edificio => Las leyes forman parte de la sociedad.
 ver: torre Economía ; Leyes ; Ideas ^0
 * ¿Quién posee los medios de producción en el capitalismo? | la burguesía => Fábricas, tierras, máquinas. | el proletariado => Solo tiene su trabajo. | la nobleza => Mandaba en el feudalismo.
@@ -1193,7 +1194,7 @@ pre: Alguien acepta repetir su vida entera, con sus dolores. ¿Qué demuestra pa
 ! Leer al superhombre en clave racial o biológica: es quien crea sus propios valores. El nazismo manipuló sus textos.
 > Comentar un texto de Nietzsche: problema, conceptos y comparación con Platón.
 orden: Las tres transformaciones del espíritu | Camello: carga con el deber > León: dice «yo quiero» y rompe > Niño: juega y crea valores
-escribe: Explica qué son el superhombre y el eterno retorno en Nietzsche. | Tres transformaciones: camello que obedece, león que se rebela y niño que crea ; El superhombre crea sus propios valores y ama esta vida ; Eterno retorno: vive como si todo fuera a repetirse sin fin ; La verdad es una metáfora gastada que olvidamos que lo es
+escribe: Explica qué son el superhombre y el eterno retorno en Nietzsche. | Tres transformaciones: camello que obedece, león que se rebela y niño que crea ; El superhombre crea sus propios valores y ama esta vida ; Eterno retorno: vive como si todo fuera a repetirse sin fin
 * ¿Quién es el superhombre? | Quien crea sus valores => Y ama la vida tal como es. | Quien nace superior => Es la manipulación que hizo el nazismo. | Quien tiene más fuerza => Es fuerza para crear.
 ver: dib 100 56 | fig c 18 28 28 ambar camello & fig l 52 28 28 naranja leon & fig n 86 28 26 cian nino ^0
 * Alguien cumple todo lo que le ordenan y está orgulloso de aguantar. ¿Qué transformación es? | El camello => Dice «debo» y carga. | El león => Diría «quiero» y rompería. | El niño => Jugaría y crearía.
@@ -1285,7 +1286,7 @@ pre: «La verdad aparece a ratos, como un claro entre los árboles». ¿Quién l
 ! Decir que el hombre-masa es el pobre: puede ser rico y tener varias carreras.
 > Ortega cae con textos de *El tema de nuestro tiempo* o *La rebelión de las masas*; Zambrano gana sitio en los modelos nuevos.
 clasifica: ¿Ortega o Zambrano? | Ortega: circunstancia, hombre-masa, ideas y creencias ; Zambrano: razón poética, claros del bosque, exilio como experiencia filosófica
-escribe: Explica la diferencia entre ideas y creencias en Ortega y qué es la razón poética de Zambrano. | Las ideas se tienen y se discuten; en las creencias se está sin pensarlo ; El hombre masa se conforma con ser como todos y cree que todo se le debe ; Zambrano: la razón sola no llega a lo más hondo del ser humano ; La razón poética une pensamiento y poesía
+escribe: Explica la diferencia entre ideas y creencias en Ortega y qué es la razón poética de Zambrano. | Las ideas se tienen y se discuten; en las creencias se está sin pensarlo ; Zambrano: la razón sola no llega a lo más hondo del ser humano ; La razón poética une pensamiento y poesía
 * ¿Quién es el hombre-masa? | Quien no se exige nada => Puede ser rico, pobre o especialista. | Quien trabaja en una fábrica => Ortega avisa de que no habla de clases. | Quien dirige a los demás => Es más bien quien se deja llevar.
 ver: dib 100 56 | fig a 14 30 22 gris persona & fig b 32 30 22 gris persona & fig c 50 30 22 gris persona & fig d 68 30 22 gris persona & fig e 86 30 22 gris persona ^0
 * «Mañana habrá suelo bajo mis pies.» Nunca lo habías pensado. ¿Qué es, para Ortega? | Una creencia => Vives en ella sin darte cuenta. | Una idea => Las ideas se piensan y se discuten. | Una duda => Justo no habías dudado.
@@ -1368,7 +1369,7 @@ pre: Un funcionario cumple una orden terrible y dice: «Yo solo firmaba papeles�
 ! Tratar «totalitarismo» y «dictadura» como sinónimos: el primero busca dominar la vida entera, también por dentro.
 > Arendt aparece en los modelos de varias comunidades, sobre todo con la condición humana y el totalitarismo.
 parejas: Las tres actividades de Arendt | Labor = lo necesario para vivir, se consume ; Trabajo = fabricar cosas que duran ; Acción = hablar y actuar con otros, la política
-escribe: Explica qué entiende Hannah Arendt por banalidad del mal. | Lo piensa en el juicio a Eichmann, en Jerusalén ; Era un funcionario corriente que obedecía sin pensar ; No quita la culpa: el mal puede venir de no pararse a juzgar ; El totalitarismo destruye a la persona; la acción y la natalidad permiten empezar de nuevo
+escribe: Explica qué entiende Hannah Arendt por banalidad del mal. | Lo piensa en el juicio a Eichmann, en Jerusalén ; Era un funcionario corriente que obedecía sin pensar ; No quita la culpa: el mal puede venir de no pararse a juzgar
 * ¿Qué quiere decir «banalidad del mal»? | Que se puede hacer un mal enorme sin pensarlo => No hace falta una maldad especial. | Que el mal tiene poca importancia en la vida => Dice lo contrario: es más peligroso. | Que Eichmann no era culpable de sus actos => Arendt apoyó su condena.
 ver: dib 100 56 | ico a 14 26 7 gris briefcase & flecha 24 26 32 26 tinta & ico b 40 26 7 gris file-text & flecha 50 26 58 26 tinta & ico c 66 26 7 gris train-front ^0
 * ¿Qué necesita el totalitarismo, según Arendt? | Personas aisladas => La soledad las hace disponibles para una ideología. | Personas que participan mucho => La participación es el antídoto. | Personas de otro país => Surge desde dentro.
@@ -1411,7 +1412,7 @@ pre: No elegiste tu época, ni tu país, ni tu cuerpo. ¿Cómo lo llama Heidegge
 > Beauvoir es habitual en varios modelos; Sartre y Heidegger, según comunidad.
 nombra: Qué va antes | 1 | idea ; objeto ; primero la idea ; existes ; eliges ; después te haces
 clasifica: ¿Vida auténtica o inauténtica? | Auténtica: decidir por ti, asumir que hay un final ; Inauténtica: hacer lo que se hace, pensar lo que se dice
-escribe: Explica qué significa «la existencia precede a la esencia». | Un cortapapeles se piensa antes de fabricarlo; el ser humano no ; Primero existe y después se hace con lo que elige ; Heidegger: estamos arrojados al mundo y somos un proyecto ; Vivir como «se» vive es una existencia impropia
+escribe: Explica qué significa «la existencia precede a la esencia». | Un cortapapeles se piensa antes de fabricarlo; el ser humano no ; Primero existe y después se hace con lo que elige ; Heidegger: estamos arrojados al mundo y somos un proyecto
 * ¿Qué significa que la existencia precede a la esencia? | Que te haces al elegir => No hay un plano previo. | Que lo primero es sobrevivir => No habla de supervivencia. | Que las cosas no tienen esencia => Los objetos fabricados sí: se piensan antes.
 ver: dib 100 56 | ico a 24 28 9 ambar lightbulb & flecha 38 28 56 28 tinta & ico b 70 28 9 naranja scissors ^0
 * «Todo el mundo lo lleva, así que me lo compro.» ¿Qué diría Heidegger? | Que es vida inauténtica => Decide el «se», no tú. | Que es vida auténtica => Sería elegir por ti. | Que es mala suerte => No es cuestión de suerte.
@@ -1452,7 +1453,7 @@ pre: A una niña le regalan cocinitas y le dicen «qué guapa». ¿Qué está ap
 - Con ella empieza la **segunda ola** del feminismo. ^2
 ! Decir que el existencialismo es pesimista sin más: Sartre lo presentó como un humanismo, porque todo depende de lo que hagamos.
 > Relacionar la libertad de Sartre con la situación de las mujeres en Beauvoir.
-escribe: Explica «No se nace mujer, se llega a serlo», de Beauvoir. | Lo que se espera de una mujer lo construye la sociedad, no la biología ; El varón se ha puesto como lo universal, y la mujer como «lo Otro» ; Parte de Sartre: estamos condenados a ser libres ; La mala fe es fingir que no se elige; hacen falta condiciones reales para ser libre
+escribe: Explica «No se nace mujer, se llega a serlo», de Beauvoir. | Lo que se espera de una mujer lo construye la sociedad, no la biología ; El varón se ha puesto como lo universal, y la mujer como «lo Otro» ; Parte de Sartre: estamos condenados a ser libres
 * ¿Qué quiere decir que la mujer es «lo Otro»? | Que se la define en relación con el hombre => Él es el sujeto; ella, lo relativo. | Que viene de un país diferente => Es una categoría filosófica. | Que tiene más valor que el hombre => Denuncia una subordinación.
 ver: dib 100 56 | bola a 34 28 17 azul él & bola b 76 28 8 rosa ella & punt 52 28 67 28 tinta ^0
 * «No tenía otra opción», dice quien pudo negarse. ¿Qué es, para Sartre? | mala fe => Finge que no era libre. | angustia => Es notar la libertad. | autenticidad => Sería asumir lo elegido.

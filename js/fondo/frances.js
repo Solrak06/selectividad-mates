@@ -166,7 +166,7 @@ Con cantidades de cosas se usa *plus de, moins de, autant de*: *Il a **autant de
 ej: *Ce film est **meilleur que** l'autre, mais l'autre est **mieux** joué.*
 ## En France, au Maroc, à Paris
 La preposición es la misma para estar y para ir: *J'habite **en** Espagne, je vais **en** Italie*. Los países que acaban en *-e* son femeninos, con pocas excepciones, como *le Mexique*.
-Para decir de dónde vienes: *de Paris, **de** France, **du** Maroc, **des** États-Unis*. Con vocal, también los masculinos llevan *en*: *en Iran*.
+Para decir de dónde vienes: *de Paris, **de** France, **du** Maroc, **des** États-Unis*. Para ir o estar, los masculinos que empiezan por vocal llevan *en* (*en Iran*); para venir, *d'Iran*.
 ej: *Je suis né **à** Lisbonne, **au** Portugal, et je travaille **en** Belgique.*
 ## Depuis, pendant, il y a, dans
 *Depuis* lleva el verbo en presente si la acción continúa, igual que en español «vivo aquí desde hace tres años». Con *pendant* e *il y a* el verbo va en pasado.
@@ -203,7 +203,7 @@ ej: *Après le bac, je voudrais faire des études de médecine et partir un an �
 ## La salud y el cuerpo
 En francés no duele la cabeza: tú *tienes mal a* la cabeza. La preposición se une al artículo: *au dos, à la gorge, aux dents*.
 Vocabulario que se repite: *être en bonne santé, tomber malade, guérir* (curarse), *soigner* (cuidar), *un rhume* (un catarro), *le sommeil* (el sueño), *une alimentation équilibrée*.
-ej: *Bien dormir et faire du sport aide à rester en bonne santé.*
+ej: *Bien dormir et faire du sport aident à rester en bonne santé.*
 
 # rediger
 ## Cuántas palabras van en cada parte

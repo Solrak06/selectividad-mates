@@ -49,7 +49,7 @@ vf: Leer el mapa
 
 # relieve
 caso: Viajas en línea recta de Santander a Granada y anotas lo que cruzas.
-r: ¿Cuál es el orden? | Cordillera Cantábrica, submeseta norte, Sistema Central, submeseta sur, Guadalquivir, Béticas | Pirineos, submeseta norte, Sistema Ibérico, Guadalquivir, Béticas => Los Pirineos y el Sistema Ibérico quedan al este del viaje. | Cordillera Cantábrica, Ebro, Sistema Central, Béticas, Guadalquivir => El Guadalquivir está antes de las Béticas, y falta la Meseta.
+r: ¿Cuál es el orden? | Cordillera Cantábrica, submeseta norte, Sistema Central, submeseta sur, Sierra Morena, Guadalquivir, Béticas | Pirineos, submeseta norte, Sistema Ibérico, submeseta sur, Guadalquivir, Béticas => Los Pirineos y el Sistema Ibérico quedan al este del viaje. | Cordillera Cantábrica, Ebro, Sistema Central, Sierra Morena, Béticas, Guadalquivir => El Guadalquivir está antes de las Béticas, y falta la Meseta.
 s: Sales de la costa y subes la Cordillera Cantábrica.
 s: Bajas a la submeseta norte, a unos 800 m. Cruzas el Sistema Central, que parte la Meseta en dos.
 s: Sigues por la submeseta sur, más baja, y pasas Sierra Morena.
@@ -176,9 +176,9 @@ vf: Perder y proteger
 + Los árboles frenan la erosión => Sus raíces sujetan el suelo y sus copas paran la lluvia.
 
 # poblacion
-caso: Una pirámide actual tiene la base estrecha, un saliente muy ancho entre los 45 y los 60 años y mucha gente por encima de 80, sobre todo mujeres.
+caso: Una pirámide actual tiene la base estrecha, un saliente muy ancho entre los 50 y los 67 años y mucha gente por encima de 80, sobre todo mujeres.
 r: ¿Qué explica el saliente? | El baby boom | La Guerra Civil => Dejó un entrante, no un saliente: nacieron menos niños. | La inmigración de los años dos mil => También ensancha esas edades, pero no es la causa principal.
-s: Resta: quien hoy tiene entre 45 y 60 años nació entre 1965 y 1980, más o menos.
+s: Resta: quien hoy tiene entre 50 y 67 años nació entre 1958 y 1976, más o menos.
 s: Son los años del desarrollo: empleo, optimismo y muchas bodas.
 s: La base estrecha indica que ahora nacen pocos: es una pirámide regresiva.
 s: Consecuencia: cuando esa generación se jubile, habrá más pensiones y menos cotizantes.
@@ -218,7 +218,7 @@ s: Cuadrícula: ensanche del siglo XIX, para la burguesía.
 s: Bloques: polígonos de viviendas de los años cincuenta a setenta, para quien llegaba del campo.
 s: Casas con jardín: periferia reciente, ligada al coche.
 clave: Una ciudad se lee de dentro afuera, como los anillos de un árbol.
-caza: Cuatro dibujos de calles | El plano de cuadrícula se llama ((ortogonal)). El que sale de un punto central como una rueda es el [[lineal => radiocéntrico => El lineal sigue una calle o un río.]]. El ensanche de Barcelona lo diseñó ((Ildefonso Cerdá)) y el de Madrid, [[Arturo Soria => Carlos María de Castro => Arturo Soria hizo la Ciudad Lineal.]]. Las esquinas cortadas se llaman ((chaflanes)). El uso principal del centro hoy es [[agrícola => comercial y de oficinas => Con menos vecinos cada vez.]].
+caza: Cuatro dibujos de calles | El plano de cuadrícula se llama ((ortogonal)). El que sale de un punto central como una rueda es el [[lineal => radioconcéntrico => El lineal sigue una calle o un río.]]. El ensanche de Barcelona lo diseñó ((Ildefonso Cerdá)) y el de Madrid, [[Arturo Soria => Carlos María de Castro => Arturo Soria hizo la Ciudad Lineal.]]. Las esquinas cortadas se llaman ((chaflanes)). El uso principal del centro hoy es [[agrícola => comercial y de oficinas => Con menos vecinos cada vez.]].
 
 # red-urbana
 caso: Una persona vive en un municipio de casas baratas a 25 km de Madrid. Sale a las 6:45, trabaja en la capital y vuelve a dormir.
@@ -254,7 +254,7 @@ caza: Fincas y riego | En Galicia domina ((el minifundio)). En Andalucía y Extr
 
 # paisajes-agrarios
 caso: Una foto aérea del Campo de Dalías, en Almería: una mancha blanca enorme junto al mar.
-r: ¿Cuál es su mayor problema ambiental? | El fin del agua subterránea | El exceso de lluvia en otoño => Es la zona más seca de Europa. | La falta de sol en invierno => Le sobra: por eso están ahí.
+r: ¿Cuál es su mayor problema ambiental? | El fin del agua subterránea | El exceso de lluvia en otoño => Es una de las zonas más secas de Europa. | La falta de sol en invierno => Le sobra: por eso están ahí.
 s: Son invernaderos: agricultura intensiva de exportación.
 s: Ventajas: sol, temperatura suave, varias cosechas y mucho empleo.
 s: El agua sale del subsuelo, más deprisa de lo que se repone, y entra agua del mar.
@@ -268,7 +268,7 @@ r: ¿Por qué cambió? | Sobraba comida | Faltaba comida => Faltaba al principio
 s: La PAC nació en 1962 para que no faltaran alimentos y el agricultor viviera bien.
 s: Pagar por producir llenó los almacenes: montañas de mantequilla y lagos de vino.
 s: Además, producir más gastaba suelo y agua.
-s: Desde 1992 se paga por superficie y por cumplir normas ambientales.
+s: Desde 1992 se paga por superficie, y desde 2003 hay que cumplir normas ambientales para cobrar.
 clave: Lo que se paga es lo que se consigue: cambiar la ayuda cambia el campo.
 caza: El mar | Una zona con mucha pesca es ((un caladero)). La pesca que vuelve a puerto cada día es la [[de altura => de bajura => La de altura pasa semanas fuera.]]. La Unión Europea limita las capturas con ((cuotas)). Criar peces o mejillones es ((la acuicultura)). La región que más pesca es [[Andalucía => Galicia => Y también es la que más mejillón cría.]]. Las cuotas sirven para [[proteger los precios => que no se agoten los peces => Si se pesca más de lo que nace, el caladero se pierde.]].
 

@@ -80,7 +80,7 @@ s: El río corta solo por donde pasa el agua: baja en línea y deja una V.
 s: El hielo ocupa todo el valle y raspa el fondo y los lados: una U.
 s: Si ves una U sin hielo, hubo un glaciar.
 clave: La forma cuenta quién estuvo allí.
-caza: Romper, llevar, dejar | Romper la roca sin moverla es ((meteorización)). Llevarse los trozos es ((transporte)). La materia orgánica oscura del suelo es [[la arcilla => el humus => Resto de hojas y animales deshechos.]]. Formar un centímetro de suelo tarda [[una semana => cientos de años => Perderlo, una tormenta.]]. La capa de agua del planeta es la [[atmósfera => hidrosfera => La atmósfera es la de gas.]].
+caza: Romper, llevar, dejar | Romper la roca sin moverla es ((meteorización)). Arrancar los trozos es ((erosión)); llevarlos a otro sitio, ((transporte)). La materia orgánica oscura del suelo es [[la arcilla => el humus => Resto de hojas y animales deshechos.]]. Formar un centímetro de suelo tarda [[una semana => cientos de años => Perderlo, una tormenta.]]. La capa de agua del planeta es la [[atmósfera => hidrosfera => La atmósfera es la de gas.]].
 
 # ecosistemas
 caso: En una pradera, la hierba guarda 50 000 kJ. La comen los conejos y a los conejos, los zorros.

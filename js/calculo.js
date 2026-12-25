@@ -17,7 +17,10 @@
   const tiene = (x, v = 'x') => x.t === 'V' ? x.n === v : x.t === 'W' ? tiene(x.b, v) || tiene(x.e, v) : x.t === 'F' ? tiene(x.a, v) : x.a ? x.a.some(y => tiene(y, v)) : false;
 
   const FN = { sen: 'sen', sin: 'sen', cos: 'cos', tan: 'tg', tg: 'tg', ln: 'ln', log: 'log', arctan: 'arctg', arctg: 'arctg', atan: 'arctg', arcsen: 'arcsen', arcsin: 'arcsen', arccos: 'arccos', exp: 'exp', raiz: 'raiz', sqrt: 'raiz', abs: 'abs' };
+  // tope de pasos por expresión: una torre como x^x^x^x… crece sin fin y dejaría la página parada
+  let gasto = 0; const TOPE = 20000;
   function lee(src, vars = 'xyztnkabcm') {
+    gasto = 0; if (String(src).length > 400) throw Error('Es demasiado larga');
     let s = String(src).toLowerCase().replace(/\\(left|right|,|;|!)/g, '').replace(/\\frac\{([^{}]*)\}\{([^{}]*)\}/g, '(($1)/($2))').replace(/\\cdot|\\times/g, '*').replace(/\\/g, '')
       .replace(/[·×]/g, '*').replace(/[÷:]/g, '/').replace(/[−–]/g, '-').replace(/π/g, 'pi').replace(/√\s*\(/g, 'raiz(').replace(/√\s*([a-z0-9.,]+)/g, 'raiz($1)').replace(/raíz/g, 'raiz')
       .replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]+/g, m => '^' + [...m].map(c => '⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)).join('')).replace(/⁻\^/g, '^-').replace(/\{/g, '(').replace(/\}/g, ')').replace(/\[/g, '(').replace(/\]/g, ')').replace(/(\d),(\d)/g, '$1.$2').replace(/\|([^|]+)\|/g, 'abs($1)').replace(/\*\*/g, '^');
@@ -50,6 +53,7 @@
 
   /* ---------- simplificación ---------- */
   function simp(x) {
+    if (++gasto > TOPE) throw Error('Es demasiado larga');
     if (x.t === 'N' || x.t === 'V' || x.t === 'C') return x;
     if (x.t === 'F') { const a = simp(x.a); if (x.n === 'ln') { if (es(a, 1)) return CERO; if (a.t === 'C' && a.n === 'e') return UNO; if (a.t === 'W' && a.b.t === 'C' && a.b.n === 'e') return a.e; } if ((x.n === 'sen' || x.n === 'tg' || x.n === 'arctg') && es(a, 0)) return CERO; if (x.n === 'cos' && es(a, 0)) return UNO; return F(x.n, a); }
     if (x.t === 'W') {

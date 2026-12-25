@@ -24,10 +24,10 @@ pre: Cuatro voces cantan lo mismo, pero cada una entra un poco más tarde. ¿Cu�
 ! Dar la época por la fecha del disco o del intérprete: se decide por lo que suena.
 > En una audición se pide época, textura y los rasgos que lo demuestran.
 clasifica: ¿Qué oyes? | Edad Media: una sola melodía sin acompañar, latín sin compás marcado ; Renacimiento: voces iguales que se imitan, cuatro melodías a la vez ; Barroco: un clave que no calla, melodía sobre un bajo continuo
-escribe: Resume la música de la Edad Media, el Renacimiento y el Barroco con un rasgo de cada una. | Edad Media: canto gregoriano, una sola voz ; Renacimiento: varias voces iguales que se imitan ; Barroco: melodía sobre un bajo continuo ; Un autor o género de cada: Palestrina, Bach
+escribe: Resume la música de la Edad Media, el Renacimiento y el Barroco con un rasgo de cada una. | Edad Media: canto gregoriano, una sola voz ; Renacimiento: varias voces iguales que se imitan ; Barroco: melodía sobre un bajo continuo
 * Oyes una sola voz en latín, sin instrumentos ni compás marcado. ¿De qué época es? | Edad Media => Es canto gregoriano. | Barroco => Tendría bajo continuo. | Romanticismo => Tendría orquesta o piano.
 ver: voces 132 4 | voz k ¿?: fa4 mi4 fa4 re4 mi4 do4 re4 re4:3 ^0
-* ¿Qué nombre recibe un grupo de voces que entran una tras otra con el mismo dibujo? | imitación => Es lo propio del Renacimiento. | monodia => Es una sola voz. | cadencia => Es un final.
+* ¿Cómo se llama que varias voces entren una tras otra con el mismo dibujo? | imitación => Es lo propio del Renacimiento. | monodia => Es una sola voz. | cadencia => Es un final.
 ver: voces 150 4 | voz azul Voz 1: re5:2 sol4:2 re5:3 do5 sib4:2 re5:2 sib4:2 do5:2 sib4:4 | voz rojo Voz 2: _:4 sol4:2 re4:2 sol4:3 fa4 re4:2 mib4:2 fa4:4 ^1
 * ¿Qué instrumento rellena los acordes en el Barroco? | el clave => Junto al bajo, forma el continuo. | el piano => Llega con el Clasicismo. | la guitarra eléctrica => Es del siglo XX.
 * ¿Qué textura es típica del Renacimiento? | varias voces iguales => Se imitan unas a otras. | una melodía sola => Eso es la Edad Media. | melodía con acordes => Eso es el Clasicismo.
@@ -136,7 +136,7 @@ pre: Un monje aprende un canto que nadie le ha cantado nunca. ¿Gracias a quién
 - **Hildegard von Bingen** (siglo XII): abadesa y compositora. **Alfonso X** (siglo XIII): *Cantigas de Santa María*. ^1
 ! Llamar polifonía a un coro que canta la misma melodía: hacen falta voces distintas a la vez.
 clasifica: ¿Una voz o varias? | Una sola línea: canto gregoriano, melodía de Hildegard von Bingen, cantiga de Alfonso X ; Varias a la vez: organum, piezas de Pérotin, misa de Machaut
-escribe: Explica cómo nacen la polifonía y la escritura musical. | *Organum*: se añade una segunda voz al canto, en Notre Dame ; Léonin y Pérotin; de dos a cuatro voces ; Neumas, líneas y Guido d'Arezzo ; Escribir permite coordinar voces y conservar la música
+escribe: Explica cómo nacen la polifonía y la escritura musical. | *Organum*: se añade una segunda voz al canto; en Notre Dame llega a su apogeo ; Léonin y Pérotin; de dos a cuatro voces ; Neumas, líneas y Guido d'Arezzo ; Escribir permite coordinar voces y conservar la música
 * Escuchas dos voces que hacen el mismo dibujo en paralelo. ¿Qué es? | un organum => El primer paso de la polifonía. | un madrigal => Las voces serían independientes. | una sinfonía => Sería para orquesta.
 ver: voces 120 4 | voz k Voz 1: fa4 mi4 fa4 re4 mi4 do4 re4:3 | voz rojo Voz 2: sib3 la3 sib3 sol3 la3 fa3 sol3:3 ^1
 * ¿De dónde salen los nombres de las notas? | de un himno en latín => Los fijó Guido de Arezzo. | de los planetas => No tienen relación. | de un rey francés => No fue así.
@@ -291,7 +291,7 @@ idea: Una melodía que se silba, un piano que sabe susurrar y dos temas que se p
 - Por eso el Barroco cambia de volumen **en escalones** y el Clasicismo puede **crecer** poco a poco.
 ## La forma sonata
 % forma Exposición: A tema 1, B^ tema 2 ; Desarrollo: D se mezclan ; Reexposición: A tema 1, B tema 2
-- Dos temas. El segundo suena en **otra tonalidad**: por eso está más alto. ^0
+- Dos temas. El segundo suena en **otra tonalidad**: por eso está dibujado a otra altura. ^0
 - El desarrollo los revuelve. ^1
 - Vuelven los dos, y ahora **en casa los dos**. ^2
 pre: En una sonata, al final vuelve el segundo tema. ¿Qué notas distinto? | Que ya está en casa => Ahora suena en la tonalidad principal. | Que es más lento => El tempo no tiene que cambiar. | Que lo toca otro => Puede tocarlo el mismo.

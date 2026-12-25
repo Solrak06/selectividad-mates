@@ -102,7 +102,7 @@ ej: «Estoy seguro de que viene»: estoy seguro de eso. Lleva «de». «Creo que
 Truco: si puedes poner «razón», es *por qué* o *porqué*. «Dime por qué razón», separado. «El porqué», con artículo, se puede poner en plural: *los porqués*.
 ej: «No vino porque estaba enfermo; no me explicó por qué no avisó; ignoro el porqué; esa es la razón por que me enfadé».
 ## Parejas que suenan igual
-Otras parejas: *halla* (encuentra), *haya* (de haber o el árbol), *allá* (lugar); *hecho* (de hacer), *echo* (de echar); *valla* (cerca), *vaya* (de ir); *tan bien* y *también*.
+Otras parejas: *halla* (encuentra), *haya* (de haber o el árbol), *aya* (cuidadora); *hecho* (de hacer), *echo* (de echar); *valla* (cerca), *vaya* (de ir); *tan bien* y *también*.
 ej: «Debe de estar en casa»: lo supongo. «Debe estar en casa a las diez»: es su obligación.
 
 # tildes
@@ -346,7 +346,7 @@ Etapas: *Soledades* (1903, ampliado en 1907), *Campos de Castilla* (1912), *Nuev
 ej: Leonor, su mujer, murió en 1912. En «A un olmo seco» espera que ella se cure como el árbol rebrota.
 ## El esperpento: deformar para ver
 El término es del propio autor. Rasgos: personas convertidas en muñecos o animales, contraste entre lo elevado y lo vulgar, habla de la calle mezclada con cultismos, y acotaciones muy literarias.
-ej: Un ministro que recuerda versos mientras no hace nada por un preso inocente: da risa y a la vez da rabia. Eso es lo que busca.
+ej: Un ministro recuerda sus versos de joven y tapa el atropello a Max con dinero de los fondos secretos: da risa y rabia a la vez.
 ## Una noche en Madrid
 Tiene quince escenas y pasa en unas veinticuatro horas. Max se inspira en Alejandro Sawa, un escritor bohemio que murió pobre y ciego. En 1924 se añadieron tres escenas, más políticas: la del preso catalán es una de ellas.
 ej: Contraste final: tras la muerte de Max, su compañero cobra un décimo de lotería que le había quitado. Ni la muerte es solemne.
@@ -412,7 +412,7 @@ ej: 1949, *Historia de una escalera*. 1951, *La colmena*. 1955, *Pido la paz y l
 *Tiempo de silencio* (Martín-Santos, 1962) abre el camino. Siguen *Señas de identidad* (Juan Goytisolo), *Últimas tardes con Teresa* (Marsé) y *Volverás a Región* (Benet). El argumento importa menos que la manera de contarlo.
 ej: Un investigador sin ratones para sus experimentos, un barrio de chabolas y un lenguaje culto que se burla de todo: *Tiempo de silencio*.
 ## Dentro de una cabeza
-Con él se llama corriente de conciencia al flujo sin orden lógico, a veces sin puntuación. Carmen habla toda la noche ante el cuerpo de su marido y, al acusarlo, se retrata a sí misma.
+Si ese pensamiento sale sin orden lógico, a veces sin puntuación, se llama corriente de conciencia. Carmen habla toda la noche ante el cuerpo de su marido y, al acusarlo, se retrata a sí misma.
 ej: «…y el coche, Mario, que hasta las que friegan suelos tienen coche…»: así salta de una queja a otra (imitación, no es una cita).
 ## Desde 1975: contar otra vez
 *La verdad sobre el caso Savolta* salió en 1975, meses antes de morir Franco. Después: Vázquez Montalbán y su detective Carvalho, Muñoz Molina con *El jinete polaco*, Marías con *Corazón tan blanco*, Llamazares con *La lluvia amarilla*, Almudena Grandes, Rosa Montero.

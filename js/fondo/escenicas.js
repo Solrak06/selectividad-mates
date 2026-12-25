@@ -37,11 +37,11 @@ Son caminos distintos hacia lo mismo: que el público crea o entienda. Desde den
 Casi ningún actor usa uno solo. Con un texto cómico y rápido se suele empezar por fuera; con uno íntimo, por dentro.
 ej: Corre en el sitio un minuto y luego di el texto: el cansancio ya no hay que fingirlo.
 ## Cinco preguntas antes de hablar
-Quién soy, dónde estoy, de dónde vengo, qué quiero y qué me lo impide. Contestarlas con datos del texto y completar lo que falta con imaginación es el primer trabajo del actor.
-La pregunta que más ayuda es la tercera. Nadie entra en escena desde la nada.
+Quién soy, dónde estoy, cuándo, qué quiero y qué me lo impide. Contestarlas con datos del texto y completar lo que falta con imaginación es el primer trabajo del actor.
+Hay una sexta que ayuda mucho: de dónde vengo. Nadie entra en escena desde la nada.
 ej: No es lo mismo entrar en una cocina viniendo de un entierro que de una fiesta.
 ## El método de Stanislavski, en cuatro llaves
-Las circunstancias dadas son los datos; el «sí mágico», el puente entre actor y personaje; el objetivo, lo que mueve cada escena; el superobjetivo, el hilo de toda la obra.
+Las circunstancias dadas son los datos; el «si mágico», el puente entre actor y personaje; el objetivo, lo que mueve cada escena; el superobjetivo, el hilo de toda la obra.
 Sirven también para dirigir: si dos actores no saben qué quieren, la escena no arranca por muy bien que digan el texto.
 ej: Objetivo de escena: que me abra la puerta. Superobjetivo: que me perdone.
 

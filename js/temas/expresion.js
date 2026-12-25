@@ -7,7 +7,7 @@ idea: El mismo polvo azul da cinco pinturas. Lo que cambia es lo que lo pega.
 - **Aglutinante**: lo pega al papel o al lienzo. ^1
 - **Disolvente**: la hace más líquida y luego se evapora. ^3
 ## Un azul, cinco pinturas
-% dib 100 56 | forma #a9c0ff 3,24 7,18 14,19 18,25 16,33 9,36 3,32 & ico b0 10 11 4 ambar droplet & t 10 43 acuarela :: El polvo azul con goma y agua: transparente | poli #5d82ea 23,19 37,19 37,35 23,35 & ico b1 30 11 4 ambar egg & t 30 48 temple :: Con yema de huevo: mate y seca enseguida | poli #2f6bff 43,19 57,19 57,35 43,35 & ico b2 50 11 4 ambar flask-conical & t 50 43 acrílico :: Con resina: plano y resistente al agua | poli #1c43c4 63,19 77,19 77,35 63,35 & +curva #4f78f0 64,22 68,24 72,21 76,23 & +curva #4f78f0 64,28 69,26 73,29 76,27 & +curva #4f78f0 64,33 68,31 72,33 76,31 & ico b3 70 11 4 ambar droplets & t 70 48 óleo :: Con aceite: espeso, tarda días en secar | forma #4059b8 83,19 90,18 97,19 97,33 95,39 93,33 89,34 87,38 85,34 83,33 & ico b4 90 11 4 ambar flame & t 90 43 encáustica :: Con cera caliente: el mismo azul, otra pintura
+% dib 100 56 | forma #a9c0ff 3,24 7,18 14,19 18,25 16,33 9,36 3,32 & ico b0 10 11 4 ambar droplet & t 10 43 acuarela :: El polvo azul con goma y agua: transparente | poli #5d82ea 23,19 37,19 37,35 23,35 & ico b1 30 11 4 ambar egg & t 30 48 temple :: Con yema de huevo: mate y seca enseguida | poli #2e6aff 43,19 57,19 57,35 43,35 & ico b2 50 11 4 ambar flask-conical & t 50 43 acrílico :: Con resina: plano y resistente al agua | poli #1c43c4 63,19 77,19 77,35 63,35 & +curva #4f78f0 64,22 68,24 72,21 76,23 & +curva #4f78f0 64,28 69,26 73,29 76,27 & +curva #4f78f0 64,33 68,31 72,33 76,31 & ico b3 70 11 4 ambar droplets & t 70 48 óleo :: Con aceite: espeso, tarda días en secar | forma #4059b8 83,19 90,18 97,19 97,33 95,39 93,33 89,34 87,38 85,34 83,33 & ico b4 90 11 4 ambar flame & t 90 43 encáustica :: Con cera caliente: el mismo azul, otra pintura
 - El mismo polvo azul en todas. Cambia el **aglutinante**, y con él, el nombre. ^4
 - La **témpera** o **gouache** es goma con una carga que la vuelve opaca.
 ## Lo que pasa por dentro
@@ -59,7 +59,7 @@ pre: Pintas al óleo sobre un cartón sin preparar y a los días aparece un cerc
 - Empieza por lo que quieres que sienta quien mira. ^0
 ! Pintar óleo magro sobre graso: se cuartea. La regla es **graso sobre magro**.
 > Obra con una técnica propuesta y breve memoria.
-escribe: Un cielo luminoso con manchas suaves: ¿qué técnica eliges y por qué? | Acuarela: el blanco es el papel, así que lo reservas ; Mojado sobre mojado para que se funda ; Papel grueso, para que no se ondule ; Al óleo, la regla es graso sobre magro
+escribe: Un cielo luminoso con manchas suaves: ¿qué técnica eliges y por qué? | Acuarela: el blanco es el papel, así que lo reservas ; Mojado sobre mojado para que se funda ; Papel grueso, para que no se ondule
 * Un óleo tiene debajo una capa muy grasa y encima otra magra. ¿Qué le pasará? | se agrietará => La de abajo sigue moviéndose. | brillará más => El brillo lo da el aceite de arriba. | se borrará => El óleo no se borra solo.
 * Quieres una nube blanca en una acuarela. ¿Qué haces? | dejar el papel sin pintar => El blanco es el papel. | pintarla de blanco al final => La acuarela blanca no tapa. | rascarla con una llave => Rompería el papel.
 * ¿Por qué el papel de acuarela es grueso? | para que no se ondule => Aguanta el agua. | para que brille => Es mate. | para que pese => El peso es la consecuencia.
@@ -81,7 +81,7 @@ idea: El ocre es tierra, la goma arábiga pega y la imprimación tapa los poros.
 - **Pigmento natural**: sale de la tierra, de plantas o de animales. El ocre es tierra. ^0
 - **Orgánico**: de seres vivos, o con carbono. **Inorgánico**: mineral o de metales. ^0
 - **Aceite de linaza**: se saca de la semilla del lino. Es el aglutinante del **óleo**. ^1
-- **Goma arábiga**: resina de acacia. Es la de la **acuarela** y el **gouache**. ^1
+- **Goma arábiga**: sale de la acacia y se disuelve en agua. Es la de la **acuarela** y el **gouache**. ^1
 - Con yema de huevo tienes **temple**. ^2
 ## Sobre qué se pinta
 % dib 100 56 | caja 44 23 40 34 tierra & caja 44 23 32 26 papel & t 44 45 bastidor de madera | caja 44 23 40 34 papel & t 44 23 lienzo | caja 44 23 34 28 ambar & t 44 32 con imprimación | linea 30 54 44 2 tinta & linea 58 54 44 2 tinta & linea 20 41 68 41 tinta & t 84 30 caballete
@@ -113,7 +113,7 @@ idea: Grafito, carboncillo, sanguina y pastel: polvo o mina que se queda en el g
 ## Cinco barras secas
 % trazo grafito | carboncillo | sanguina | pastel | cera
 - **Grafito**: gris y preciso. ^0
-- **Carboncillo**: negro mate, se borra con soplar. ^1
+- **Carboncillo**: negro mate, se borra con un trapo. ^1
 - **Sanguina**: rojiza, para la piel. ^2
 - **Pastel**: casi todo pigmento. **Cera**: grasa. ^4
 ## De la H a la B
@@ -174,7 +174,7 @@ pre: Se te cae una gota de tinta en mitad del cielo. ¿Qué haces? | La conviert
 ! Intentar borrar una mancha de tinta: se integra en el dibujo o se empieza de nuevo.
 > La técnica mixta más agradecida: cera debajo, acuarela o tinta encima.
 clasifica: ¿Seca o húmeda? | Seca: sanguina, pastel, grafito ; Húmeda: aguada, plumilla
-escribe: Explica qué es la reserva con cera y cómo trabajarías sobre papel gris. | La cera repele el agua: lo que tapa queda del color del papel ; La tinta no se borra: se planifica ; Papel gris: es el medio tono ; Añades luz con blanco y sombra con negro
+escribe: Explica qué es la reserva con cera y cómo trabajarías sobre papel gris. | La cera repele el agua: lo que tapa queda del color del papel ; Papel gris: es el medio tono ; Añades luz con blanco y sombra con negro
 * La acuarela resbala sobre una zona del papel. ¿Qué había debajo? | cera => La grasa repele el agua. | grafito => El agua pasaría por encima. | papel gris => El color no cambia la absorción.
 * Quieres un cielo gris en degradado con tinta. ¿Qué técnica usas? | aguada => Tinta con más o menos agua. | plumilla => Da líneas, no manchas. | rotulador => Da un tono plano.
 * Dibujas en papel gris. ¿Qué pones con la barra blanca? | las luces => El medio tono ya lo da el papel. | las sombras => Van con la barra oscura. | el contorno entero => Aplanaría el dibujo.
@@ -205,7 +205,7 @@ idea: Cada recurso, con su nombre: rayar, cruzar, frotar, rascar y tapar.
 - **Aguada**: tinta o acuarela con mucha agua. ^2
 pre: Necesitas cien líneas de 0,3 mm idénticas. ¿Qué coges? | Un estilógrafo => Da siempre el mismo grosor. | Una plumilla => Cambia según aprietas. | Un pincel => Cambia todavía más.
 ## Con agua
-% dib 100 56 | forma #b4c8ff 5,16 12,12 22,13 27,20 25,32 14,35 6,30 & +linea 3 24 29 24 #1b1b1f & t 16 43 acuarela & t 16 49 se ve lo de abajo :: Transparente: el blanco es el papel sin pintar | linea 36 24 62 24 tinta & +forma #5d82ea 40,16 47,12 56,13 59,21 57,32 47,35 41,29 & +bola b 50 20 2.6 #ffffff & t 49 43 gouache & t 49 49 lo tapa :: Opaco: el blanco se pinta encima | +linea 70.0 34 74.0 14 #2f6bff & +linea 72.6 34 76.6 14 #2f6bff & +linea 75.2 34 79.2 14 #2f6bff & +linea 77.8 34 81.8 14 #2f6bff & +linea 80.4 34 84.4 14 #2f6bff & +linea 83.0 34 87.0 14 #2f6bff & +linea 85.6 34 89.6 14 #2f6bff & +linea 88.2 34 92.2 14 #2f6bff & t 83 43 lápiz acuarelable & t 83 49 rayas :: Primero se dibuja en seco | +forma #7ea0ff 81,14 88,12 95,16 96,28 90,35 82,33 & linea 97 8 91 20 tierra :: Y al pasar el pincel mojado, la raya se vuelve mancha
+% dib 100 56 | forma #b4c8ff 5,16 12,12 22,13 27,20 25,32 14,35 6,30 & +linea 3 24 29 24 #1b1b1f & t 16 43 acuarela & t 16 49 se ve lo de abajo :: Transparente: el blanco es el papel sin pintar | linea 36 24 62 24 tinta & +forma #5d82ea 40,16 47,12 56,13 59,21 57,32 47,35 41,29 & +bola b 50 20 2.6 #ffffff & t 49 43 gouache & t 49 49 lo tapa :: Opaco: el blanco se pinta encima | +linea 70.0 34 74.0 14 #2e6aff & +linea 72.6 34 76.6 14 #2e6aff & +linea 75.2 34 79.2 14 #2e6aff & +linea 77.8 34 81.8 14 #2e6aff & +linea 80.4 34 84.4 14 #2e6aff & +linea 83.0 34 87.0 14 #2e6aff & +linea 85.6 34 89.6 14 #2e6aff & +linea 88.2 34 92.2 14 #2e6aff & t 83 43 lápiz acuarelable & t 83 49 rayas :: Primero se dibuja en seco | +forma #7ea0ff 81,14 88,12 95,16 96,28 90,35 82,33 & linea 97 8 91 20 tierra :: Y al pasar el pincel mojado, la raya se vuelve mancha
 - **Goma de enmascarar**: líquido que tapa una zona; pintas encima, la quitas y queda blanca. ^0
 - **Gouache** o témpera: tapa lo de abajo. ^1
 - **Lápices acuarelables**: dibujas en seco y pasas un pincel mojado. ^2
@@ -360,7 +360,7 @@ idea: Un surco con tinta, un papel húmedo y una prensa. Con tu mano o con ácid
 - El aguafuerte da líneas; la aguatinta, manchas de tono.
 ## Un aguafuerte, paso a paso
 % dib 100 56 | poli #c9793a 10,30 90,30 90,42 10,42 & b=poli #1b1b1f 10,27 90,27 90,30 10,30 & t 50 47 plancha de cobre :: Un barniz cubre el metal | quita b & v0=poli #1b1b1f 10,27 28.4,27 28.4,30 10,30 & v1=poli #1b1b1f 31.6,27 48.4,27 48.4,30 31.6,30 & v2=poli #1b1b1f 51.6,27 68.4,27 68.4,30 51.6,30 & v3=poli #1b1b1f 71.6,27 90,27 90,30 71.6,30 & l=+linea 70 26 78 10 gris & s=t 50 14 rayas el barniz :: La punta lo raya y deja el metal al aire | quita l s & a=poli #9fdcb4 10,20 90,20 90,27 10,27 & h0=+poli #8a4a1c 28.2,30 31.8,30 30,37 & h1=+poli #8a4a1c 48.2,30 51.8,30 50,37 & h2=+poli #8a4a1c 68.2,30 71.8,30 70,37 & r=t 50 16 ácido :: El ácido muerde solo donde no hay barniz. Más tiempo, línea más negra | quita a r v0 v1 v2 v3 :: Se limpia todo: quedan los surcos | n0=+poli #111114 28.2,30 31.8,30 30,37 & n1=+poli #111114 48.2,30 51.8,30 50,37 & n2=+poli #111114 68.2,30 71.8,30 70,37 & e=t 50 24 tinta en los surcos :: Se entinta y se limpia la superficie: la tinta se queda dentro | quita e & poli #fffdf3 10,26.6 90,26.6 90,30 10,30 & bola q 50 16 9 gris & flecha 74 8 74 22 rojo & t 86 14 presión & t 26 14 papel húmedo :: El tórculo aprieta el papel y la tinta sale
-- Dibujas sobre barniz blando, casi como con un lápiz. ^1
+- Dibujas con una punta sobre el barniz, casi como con un lápiz. ^1
 - Más tiempo en el ácido, línea más negra. ^2
 pre: Quieres una línea gris y otra muy negra en la misma plancha. ¿Qué cambias? | El tiempo en el ácido => Más tiempo, surco más hondo y más negro. | El color de la tinta => La plancha se entinta entera. | El tamaño del papel => No toca la línea.
 ## Goya junta las dos

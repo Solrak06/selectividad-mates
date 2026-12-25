@@ -98,8 +98,8 @@ clave: Policleto mide, Praxíteles curva, Lisipo alarga.
 caza: Caracterizar | Para caracterizar a un artista hacen falta época, ((rasgos)) y una obra. Lisipo fue el retratista de [[Pericles => Alejandro Magno => Pericles es del siglo anterior.]]. El helenismo empieza con la muerte de Alejandro, en [[480 a. C. => 323 a. C. => En 480 a. C. es la batalla de Salamina.]]. Las esculturas helenísticas buscan ((el movimiento y la emoción)). El canon de Lisipo es de ((ocho cabezas)).
 
 # roma-arco
-caso: Quitas una piedra de la mitad de un arco mientras lo construyes, justo la de arriba.
-r: ¿Qué pasa si quitas la cimbra de madera? | Se cae | No pasa nada => Sin la clave, las dos mitades no se apoyan entre sí. | Aguanta mejor => El arco necesita estar cerrado.
+caso: Construyes un arco de piedra. Te falta por poner la piedra central, la de arriba.
+r: ¿Qué pasa si quitas ya el molde de madera? | Se cae | No pasa nada => Sin la clave, las dos mitades no se apoyan entre sí. | Aguanta mejor => El arco necesita estar cerrado.
 s: La piedra central se llama clave.
 s: Cada dovela empuja a la siguiente. La clave cierra el empuje.
 s: Hasta que está puesta, lo que sostiene el arco es un molde de madera: la cimbra.
@@ -189,7 +189,7 @@ caza: Florencia mide el mundo | La cúpula de la catedral de Florencia es de ((B
 
 # gran-pintura
 caso: En un fresco, dos hombres caminan en el centro. Uno señala al cielo y el otro extiende la mano hacia el suelo.
-r: ¿Quiénes son? | Platón y Aristóteles | Leonardo y Miguel Ángel => Sus caras aparecen en otros personajes, y Platón lleva la de Leonardo. | Cristo y san Pedro => Es una escena de filósofos.
+r: ¿Quiénes son? | Platón y Aristóteles | Leonardo y Miguel Ángel => Rafael les pone sus caras a Platón y a Heráclito, pero los personajes son filósofos. | Cristo y san Pedro => Es una escena de filósofos.
 s: Es *La escuela de Atenas*, de Rafael, en el Vaticano.
 s: Platón señala arriba: la verdad está en las ideas.
 s: Aristóteles señala el mundo: la verdad está en las cosas.
@@ -277,7 +277,7 @@ s: Delante está el espacio de quien mira el cuadro.
 s: Por eso Velázquez, la infanta y varias damas miran hacia fuera.
 s: El cuadro te pone en el lugar del rey. Y el pintor se retrata trabajando, como un señor.
 clave: *Las meninas* es un cuadro que te mira.
-caza: De Sevilla al aire | En Sevilla Velázquez pintó con ((tenebrismo)), como en *Vieja friendo huevos*. En *La rendición de Breda* el vencedor [[humilla => frena la reverencia de => Es una victoria con respeto.]] al vencido. Las figuras del fondo son menos nítidas: es la perspectiva [[lineal => aérea => Pinta el aire que hay en medio.]]. En *Las hilanderas* la rueca ((gira y no se ven sus radios)), y al fondo está el mito de [[Apolo y Dafne => Aracne => La tejedora que retó a Atenea.]].
+caza: De Sevilla al aire | En Sevilla Velázquez pintó con ((tenebrismo)), como en *Vieja friendo huevos*. En *La rendición de Breda* el vencedor [[humilla al vencido => no deja arrodillarse al vencido => Es una victoria con respeto.]]. Las figuras del fondo son menos nítidas: es la perspectiva [[lineal => aérea => Pinta el aire que hay en medio.]]. En *Las hilanderas* la rueca ((gira y no se ven sus radios)), y al fondo está el mito de [[Apolo y Dafne => Aracne => La tejedora que retó a Atenea.]].
 
 # siglo-oro-arte
 caso: Un santo tallado en madera, pintado con color de piel, con ojos de cristal y una lágrima brillante.
@@ -347,7 +347,7 @@ s: Van Gogh: la pincelada dice lo que siente.
 s: Cézanne: busca la estructura, el volumen.
 s: Gauguin: color plano, sin sombra, lejos de Europa.
 clave: Los cuatro parten del Impresionismo y cada uno va por su lado.
-caza: Qué deja cada uno | Cézanne abre el camino al ((Cubismo)). Van Gogh, al [[Surrealismo => Expresionismo => Deformar para expresar.]]. Gauguin, al ((Fauvismo)), por el color libre. En *La noche estrellada* el cielo es [[como se veía => como lo sentía => La pintó de memoria, en el sanatorio.]]. *De dónde venimos* se lee [[de izquierda a derecha => de derecha a izquierda => Del bebé a la anciana.]].
+caza: Qué deja cada uno | Cézanne abre el camino al ((Cubismo)). Van Gogh, al [[Surrealismo => Expresionismo => Deformar para expresar.]]. Gauguin, al ((Fauvismo)), por el color libre. En *La noche estrellada* el cielo es [[como se veía => como lo sentía => Parte de la vista de su ventana, pero la pintó en el taller y la cambió.]]. *De dónde venimos* se lee [[de izquierda a derecha => de derecha a izquierda => Del bebé a la anciana.]].
 
 # escultura-xix
 caso: Un bronce con la superficie llena de bultos y huellas de los dedos. La luz tiembla en él.

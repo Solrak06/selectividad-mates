@@ -20,7 +20,7 @@ Los disacáridos que caen son tres: maltosa (glucosa y glucosa), lactosa (glucos
 ej: Con el reactivo de Fehling, la glucosa da color rojo ladrillo; la sacarosa se queda azul.
 ## α o β: un detalle que lo cambia todo
 Los enlaces α hacen que la cadena se enrolle: fácil de guardar y de cortar. Los β la dejan recta, y muchas rectas juntas forman fibras resistentes.
-ej: Las vacas y las termitas tampoco tienen esa enzima: llevan microbios en el aparato digestivo que la fabrican por ellas.
+ej: Las vacas tampoco fabrican esa enzima: llevan microbios en el aparato digestivo que la fabrican por ellas.
 ## Lípidos: energía guardada
 Dan más del doble de energía por gramo que los azúcares, unas 9 kcal frente a 4, y ocupan poco porque no retienen agua. Por eso los animales, que se mueven, guardan grasa.
 ej: La reacción de saponificación es grasa más sosa: jabón y glicerina. Es el jabón casero de aceite usado.
@@ -70,7 +70,7 @@ Para distinguirlas en un dibujo busca, por este orden: pared gruesa, cloroplasto
 ej: Una lechuga mustia recupera la firmeza en agua: las vacuolas se llenan y empujan la pared.
 ## La célula procariota
 Partes que se nombran: pared de peptidoglucano, membrana, citoplasma, ribosomas, nucleoide y, en algunas, cápsula, flagelo y pili. Según la pared son grampositivas, moradas al teñirlas, o gramnegativas, rosas.
-ej: Muchos antibióticos atacan la pared o los ribosomas 70S: el citoplasma de nuestras células no tiene ni una cosa ni otra.
+ej: Muchos antibióticos atacan la pared o los ribosomas 70S. Nuestras células no tienen pared y los ribosomas de su citosol son 80S.
 ## Una bacteria que se quedó a vivir
 La membrana de dentro sería la de la bacteria, y la de fuera, la de la célula que la engulló. Por eso son dos. En el examen, con tres pruebas bien explicadas basta.
 ej: Las mitocondrias las heredas casi solo de tu madre, porque vienen en el óvulo. Con su ADN se siguen linajes familiares.
@@ -84,7 +84,7 @@ Fluido, porque las piezas se mueven de lado; mosaico, porque hay proteínas repa
 ej: Los grupos sanguíneos A y B son glúcidos distintos en la superficie de tus glóbulos rojos.
 ## Pasar sin gastar energía
 Lo que manda es la diferencia de concentración, como una bola que rueda cuesta abajo. En la facilitada hay un límite: cuando todas las proteínas están ocupadas, no entra más deprisa.
-ej: El oxígeno pasa de los pulmones a la sangre por difusión simple. La glucosa entra en el músculo por una proteína que abre la insulina.
+ej: El oxígeno pasa de los pulmones a la sangre por difusión simple. La glucosa entra en el músculo por proteínas que la insulina hace llegar a la membrana.
 ## Pasar gastando energía
 La bomba saca tres iones sodio y mete dos de potasio por cada ATP. Gracias a eso el interior queda algo negativo, y las neuronas pueden mandar señales.
 ej: Un glóbulo blanco que se come una bacteria hace fagocitosis, un tipo de endocitosis. Una neurona que suelta su mensaje, exocitosis.
@@ -216,7 +216,7 @@ Frase que evita el error: el antibiótico no crea la resistencia, la selecciona.
 ej: Staphylococcus aureus resistente es un problema serio en los hospitales de todo el mundo.
 ## El genoma de procariotas y eucariotas
 Tabla para comparar: procariota, un cromosoma circular, sin histonas, casi todo codifica, sin intrones. Eucariota, varios lineales, con histonas, mucho ADN que no codifica, con intrones.
-ej: Una bolita de ADN y ocho histonas es un nucleosoma. Muchos seguidos parecen un collar de perlas.
+ej: Un tramo de ADN enrollado en ocho histonas es un nucleosoma. Muchos seguidos parecen un collar de perlas.
 ## Un genoma, muchas células
 Las marcas químicas (metilos en el ADN, cambios en las histonas) no tocan las letras, solo dejan un gen más abierto o más cerrado. Pueden cambiar con la dieta, el estrés o la edad.
 ej: Dos gemelos idénticos tienen el mismo ADN, pero con los años sus marcas se van diferenciando.

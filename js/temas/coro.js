@@ -107,7 +107,7 @@ pre: Cantas una nota aguda y suave, y la notas en la frente. ¿Qué voz usas? | 
 ! Decir que el diafragma «empuja el aire». Al inspirar baja; al cantar sube despacio, y los músculos del abdomen lo controlan.
 nombra: Tres maneras de sostener una nota | 4 | vibrato ; messa di voce ; falsete
 clasifica: ¿Altura o intensidad? | Cambia la altura: vibrato, *glissando*, portamento ; Cambia la intensidad: *messa di voce*, *crescendo*
-escribe: Explica la diferencia entre extensión, tesitura y registro. | Extensión: todas las notas que alcanzas ; Tesitura: la zona donde cantas con comodidad ; Registro: de pecho, de cabeza y mixto ; Recursos: *vibrato*, *messa di voce* y *portamento*
+escribe: Explica la diferencia entre extensión, tesitura y registro. | Extensión: todas las notas que alcanzas ; Tesitura: la zona donde cantas con comodidad ; Registro: de pecho, de cabeza y mixto
 * La voz sube de una nota a otra como una sirena. ¿Qué recurso es? | *glissando* => Pasa por todos los sonidos. | *staccato* => Son notas cortas y separadas. | melisma => Son notas distintas en una sílaba.
 * ¿Dónde notas la vibración en los graves? | en el pecho => De ahí, voz de pecho. | en la frente => Eso ocurre más en los agudos. | en los pies => No vibran.
 * Una nota empieza suave, crece y vuelve a apagarse. ¿Qué es? | *messa di voce* => Exige mucho control del aire. | vibrato => Es una oscilación de la altura. | *glissando* => Es deslizarse a otra nota.
@@ -313,7 +313,7 @@ pre: En un madrigal, la palabra «suspiro» se corta con un silencio. ¿Qué hac
 ! Decir que el melisma es un error de dicción: es un adorno sobre una sola sílaba.
 clasifica: ¿Silábico o melismático? | Silábico: un coral, un himno ; Melismático: un aleluya gregoriano, un canto flamenco
 parejas: ¿Qué es? | melisma = muchas notas en una sílaba ; glissando = deslizarse entre dos notas ; scat = improvisar con sílabas ; empaste = voces que se funden ; diapasón = da la nota la
-escribe: Explica canto silábico, neumático y melismático y qué es el madrigalismo. | Silábico: una nota por sílaba; se entiende el texto ; Neumático: dos o más notas; melismático: muchas ; Madrigalismo: la música pinta la palabra, como subir en «cielo» ; Otras maneras: vocalización, *scat*, falsete
+escribe: Explica canto silábico, neumático y melismático y qué es el madrigalismo. | Silábico: una nota por sílaba; se entiende el texto ; Neumático: dos o más notas; melismático: muchas ; Madrigalismo: la música pinta la palabra, como subir en «cielo»
 * Una sola sílaba se estira durante doce notas. ¿Qué tipo de canto es? | melismático => Adorna la sílaba. | silábico => Sería una nota por sílaba. | hablado => No tendría notas fijas.
 ver: pauta 132 voz sol 4/4 re4 fa4 sol4 la4:.5 sol4:.5 / la4:.5 sib4:.5 la4:.5 sol4:.5 fa4 re4 | t 1 A- & t 2 le- & t 3-9 lu- & t 10 ya ^1
 * ¿Por qué los himnos son casi siempre silábicos? | para que se entiendan => Una nota por sílaba: el texto llega claro. | para lucir la voz => Eso hace el melisma. | para ir más lentos => No depende de eso.
@@ -416,7 +416,7 @@ pre: Cinco voces cantan en italiano sobre un amor que duele. ¿Qué es? | Un mad
 ! Llamar ópera a un oratorio: el oratorio no se representa, solo se canta.
 > Audiciones breves con preguntas de género, época y textura.
 clasifica: ¿Sacro o profano? | Sacro: motete, misa, pasión ; Profano: madrigal, *lied*, habanera
-escribe: Compara motete, madrigal, cantata y oratorio. | Motete: religioso, en latín; madrigal: profano ; Cantata: varios números, con instrumentos ; Oratorio: historia religiosa, larga y sin escena ; Misa: Kyrie, Gloria, Credo, Sanctus y Agnus Dei
+escribe: Compara motete, madrigal, cantata y oratorio. | Motete: religioso, en latín; madrigal: profano ; Cantata: varios números, con instrumentos ; Oratorio: historia religiosa, larga y sin escena
 * Suena «Sanctus, sanctus» con gran orquesta y solistas. ¿Qué es? | una parte de una misa => Es el cuarto número del ordinario. | un madrigal => Es profano. | un espiritual => Se canta en inglés.
 * Un coro y una orquesta cuentan la historia de Sansón, sin decorado. ¿Qué género es? | oratorio => Narra sin representar. | ópera => Tendría escena. | motete => No narra con orquesta.
 * ¿Qué pista separa mejor un motete de un madrigal? | el idioma => Latín frente a italiano. | el número de voces => Puede ser igual. | la velocidad => Varía en los dos.

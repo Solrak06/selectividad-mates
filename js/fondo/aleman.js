@@ -65,7 +65,7 @@ El comparativo alemán se parece al inglés corto: *-er* para «más» y *am …
 Delante de un nombre, el comparativo se declina como cualquier adjetivo: *ein größer**es** Haus*. Y el superlativo lleva artículo: *das größte Haus*.
 ej: *Berlin ist groß, London ist größer, aber Tokio ist am größten.*
 ## Als o wie
-*Als* acompaña siempre a una forma en *-er*. *Wie* acompaña a la forma normal, con *so*, *genauso* o *nicht so* delante. Mezclarlos (*älter wie*) se oye en la calle, pero en un examen es un error.
+*Als* acompaña al comparativo, casi siempre una forma en *-er*. *Wie* acompaña a la forma normal, con *so*, *genauso* o *nicht so* delante. Mezclarlos (*älter wie*) se oye en la calle, pero en un examen es un error.
 «Cuanto más, más» se dice *je… desto*, y manda el verbo a sitios distintos: *Je mehr ich **lese**, desto besser **verstehe** ich*.
 ej: *Der Zug ist **nicht so teuer wie** das Flugzeug* equivale a *Das Flugzeug ist **teurer als** der Zug*.
 
@@ -76,7 +76,7 @@ Los años van sin preposición o con *im Jahr*: *2020* o *im Jahr 2020*. Decir *
 ej: *Der Kurs beginnt **im** September, **am** ersten Montag, **um** neun Uhr.*
 ## Desde, hace, dentro de
 Las tres llevan dativo, y por eso *Jahren* termina en *-n*. La trampa está en *vor*, que con lugares es «delante de» y con tiempo es «hace».
-*Seit* no admite *Perfekt* si la situación continúa: *Ich **wohne** seit drei Jahren hier*, no *ich habe gewohnt*.
+Con *seit*, lo que todavía continúa va en presente: *Ich **wohne** seit drei Jahren hier*, no *ich habe gewohnt*.
 ej: *Ich habe **vor** zwei Jahren angefangen und lerne also **seit** zwei Jahren Deutsch.*
 ## Nicht o kein
 La prueba es rápida: si en la frase afirmativa pondrías *ein* o nada delante del nombre, la negativa lleva *kein*. Si pondrías *der, die, das* o *mein*, lleva *nicht*.
@@ -117,12 +117,12 @@ ej: *An deiner Stelle **würde** ich mit ihr **sprechen**.* En tu lugar, hablar�
 
 # infinitiv
 ## Seis modales, seis actitudes
-El modal ocupa el segundo lugar y el otro verbo va al final en infinitivo, sin *zu*: *Ich **muss** heute **lernen***. En singular cambian la vocal y no llevan terminación en *ich* ni en *er*: *ich kann, er kann*.
+El modal ocupa el segundo lugar y el otro verbo va al final en infinitivo, sin *zu*: *Ich **muss** heute **lernen***. En singular casi todos cambian la vocal (*sollen*, no) y no llevan terminación en *ich* ni en *er*: *ich kann, er kann*.
 La negación guarda una trampa: *du **musst nicht*** no es «no debes», sino «no hace falta». Para prohibir se dice *du **darfst nicht***.
 ej: *Hier **darf** man nicht rauchen* (está prohibido). *Du **musst** nicht kommen* (no es necesario).
 ## Zu o sin zu
 La construcción con *zu* va al final y suele separarse con coma. En los separables, *zu* se mete entre el prefijo y el verbo: *Ich habe vergessen, dich an**zu**rufen*.
-Solo se puede usar si quien hace las dos acciones es la misma persona. Si cambia, hay que pasar a *dass*: *Ich hoffe, **dass du** kommst*.
+Se usa sobre todo cuando las dos acciones son de la misma persona. Si cambia, hay que pasar a *dass*: *Ich hoffe, **dass du** kommst*.
 ej: *Es ist wichtig, jeden Tag ein bisschen **zu lesen**.* Una frase útil para cualquier redacción.
 ## El verbo se sienta en la segunda silla
 La regla del segundo lugar cuenta bloques, no palabras. *Am nächsten Montag* son tres palabras y un solo bloque: el verbo va justo detrás.
@@ -223,7 +223,7 @@ Aprender ocho o diez fórmulas enteras, con su orden de palabras incluido, da se
 Otras que se pueden combinar: *Es ist klar, dass…*, *Zum Beispiel…*, *Auf der einen Seite…*, *Aus diesem Grund…*, *Ich würde vorschlagen, …zu*.
 ej: ***Heutzutage** haben fast alle Schüler ein Handy. **Außerdem** benutzen sie es auch im Unterricht.*
 ## Un texto entero, desmontado
-En siete frases aparecen los tres órdenes del alemán: verbo segundo (*haben*), verbo tras conector (*deshalb sollte*) y verbo al final (*weil… findet*). Eso es lo que hace que un texto parezca de buen nivel.
+En seis frases aparecen los tres órdenes del alemán: verbo segundo (*haben*), verbo tras conector (*deshalb sollte*) y verbo al final (*weil… findet*). Eso es lo que hace que un texto parezca de buen nivel.
 También hay un verbo separable en uso (*lenkt… ab*) y un comparativo con *als*. No hace falta más vocabulario difícil.
 ej: Para adaptar el modelo a otro tema solo cambian los nombres: *Sollte man Autos in der Stadt verbieten?*
 ## Corrige con cuatro lupas

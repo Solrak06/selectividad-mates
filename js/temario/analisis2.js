@@ -105,7 +105,7 @@ Olvidar evaluar en los extremos del intervalo. En los problemas de optimización
 <li><b>Ordenadas:</b> $f(1)=1-6+9+1=5$; $\;f(3)=27-54+27+1=1$.</li>
 <li><b>Comprobación con $f''$:</b> $f''(x)=6x-12$; $f''(1)=-6\lt 0$ (máximo), $f''(3)=6\gt 0$ (mínimo). Coincide.</li>
 </ol>
-<p class="result">Resultado: creciente en $(-\infty,1)\cup(3,+\infty)$, decreciente en $(1,3)$; máximo relativo en $(1,5)$ y mínimo relativo en $(3,1)$.</p></details></div>
+<p class="result">Resultado: creciente en $(-\infty,1)$ y en $(3,+\infty)$, decreciente en $(1,3)$; máximo relativo en $(1,5)$ y mínimo relativo en $(3,1)$.</p></details></div>
 
 <div class="worked"><div class="wt">Ejemplo resuelto 2 · con exponencial (tipo PAU)</div>
 <p>Halla los intervalos de monotonía y los extremos relativos de $f(x)=x^2e^{-x}$.</p>
@@ -117,7 +117,7 @@ Olvidar evaluar en los extremos del intervalo. En los problemas de optimización
 <li><b>Signo:</b> como $e^{-x}\gt 0$, el signo es el de $x(2-x)$: negativo en $(-\infty,0)$, positivo en $(0,2)$, negativo en $(2,\infty)$.</li>
 <li><b>Conclusión:</b> ↘ en $(-\infty,0)$, ↗ en $(0,2)$, ↘ en $(2,\infty)$. Mínimo en $x=0$, $f(0)=0$; máximo en $x=2$, $f(2)=4e^{-2}=\dfrac{4}{e^2}\approx 0{,}54$.</li>
 </ol>
-<p class="result">Resultado: decreciente en $(-\infty,0)\cup(2,\infty)$, creciente en $(0,2)$; mínimo relativo $(0,0)$ y máximo relativo $\left(2,\frac{4}{e^2}\right)$.</p></details></div>
+<p class="result">Resultado: decreciente en $(-\infty,0)$ y en $(2,\infty)$, creciente en $(0,2)$; mínimo relativo $(0,0)$ y máximo relativo $\left(2,\frac{4}{e^2}\right)$.</p></details></div>
 
 <div class="worked"><div class="wt">Ejemplo resuelto 3 · problema inverso (tipo PAU)</div>
 <p>Determina $a$, $b$ y $c$ para que la función $f(x)=x^3+ax^2+bx+c$ tenga extremos relativos en $x=-1$ y en $x=3$ y su gráfica corte al eje $OY$ en $y=4$. Clasifica los extremos.</p>
@@ -140,7 +140,7 @@ La monotonía aparece dentro de casi todos los ejercicios de funciones: «estudi
 
 <div class="quiz"><h3>Autoevaluación</h3>
 <div class="q"><p>1. ¿Tiene $f(x)=x^3+3x$ extremos relativos?</p><details><summary>Ver solución</summary><p>$f'(x)=3x^2+3\gt 0$ para todo $x$: $f$ es siempre creciente y no tiene extremos relativos.</p></details></div>
-<div class="q"><p>2. Estudia la monotonía de $f(x)=\dfrac{x}{x^2+1}$.</p><details><summary>Ver solución</summary><p>$f'(x)=\dfrac{(x^2+1)-2x^2}{(x^2+1)^2}=\dfrac{1-x^2}{(x^2+1)^2}$. Se anula en $x=\pm1$. Decreciente en $(-\infty,-1)\cup(1,\infty)$, creciente en $(-1,1)$. Mínimo $\left(-1,-\frac12\right)$, máximo $\left(1,\frac12\right)$.</p></details></div>
+<div class="q"><p>2. Estudia la monotonía de $f(x)=\dfrac{x}{x^2+1}$.</p><details><summary>Ver solución</summary><p>$f'(x)=\dfrac{(x^2+1)-2x^2}{(x^2+1)^2}=\dfrac{1-x^2}{(x^2+1)^2}$. Se anula en $x=\pm1$. Decreciente en $(-\infty,-1)$ y en $(1,\infty)$, creciente en $(-1,1)$. Mínimo $\left(-1,-\frac12\right)$, máximo $\left(1,\frac12\right)$.</p></details></div>
 <div class="q"><p>3. Halla $k$ para que $f(x)=x^2+kx+3$ tenga un mínimo relativo en $x=2$.</p><details><summary>Ver solución</summary><p>$f'(2)=4+k=0\Rightarrow k=-4$. Como $f''(x)=2\gt 0$, es un mínimo: $(2,-1)$.</p></details></div>
 <div class="q"><p>4. Calcula los extremos absolutos de $f(x)=x^2-4x$ en $[0,5]$.</p><details><summary>Ver solución</summary><p>$f'(x)=2x-4=0\Rightarrow x=2$. $f(0)=0$, $f(2)=-4$, $f(5)=5$. Mínimo absoluto $-4$ en $x=2$; máximo absoluto $5$ en $x=5$.</p></details></div>
 <div class="q"><p>5. ¿Tiene $f(x)=|x^2-1|$ un extremo en $x=1$? ¿Es derivable allí?</p><details><summary>Ver solución</summary><p>$f(1)=0$ y $f\ge 0$, luego hay un mínimo (absoluto) en $(1,0)$. No es derivable: las derivadas laterales son $-2$ y $2$.</p></details></div>
@@ -816,7 +816,7 @@ $\displaystyle\int\frac{dx}{\sqrt x\,(1+x)}$: con $t=\sqrt x$, $x=t^2$, $dx=2t\,
 <ol>
 <li>¿Es <b>inmediata</b> (o casi, ajustando constantes)? Hazla así. Prueba siempre esto primero.</li>
 <li>¿Es un <b>cociente de polinomios</b>? Racional: divide si hace falta, busca $\frac{f'}{f}$ y si no, descompón.</li>
-<li>¿Es un <b>producto</b> de funciones de distinto tipo (polinomio·exponencial, polinomio·trigonométrica, logaritmo·polinomio, exponencial·trigonométrica) o un $\ln x$ o $\mathrm{arctg}\,x$ solo? <b>Partes</b> con ALPES.</li>
+<li>¿Es un <b>producto</b> de funciones de distinto tipo (polinomio · exponencial, polinomio · trigonométrica, logaritmo · polinomio, exponencial · trigonométrica) o un $\ln x$ o $\mathrm{arctg}\,x$ solo? <b>Partes</b> con ALPES.</li>
 <li>¿Hay raíces de expresiones lineales, exponenciales $e^x$ por todas partes o $\ln x$ con $\frac1x$? <b>Cambio de variable</b> (a menudo lleva a una racional).</li>
 </ol></div>
 <div class="tw"><table class="t">
@@ -931,7 +931,7 @@ Permite estudiar funciones como $F(x)=\int_0^xe^{-t^2}dt$, cuya primitiva no se 
 <li><b>Clasificación:</b> $F''(x)=2x-4$; $F''(1)=-2\lt0$ (máximo), $F''(3)=2\gt0$ (mínimo).</li>
 <li><b>Valores</b> (con Barrow): $F(x)=\frac{x^3}{3}-2x^2+3x$. $F(1)=\frac13-2+3=\frac43$; $F(3)=9-18+9=0$.</li>
 </ol>
-<p class="result">Resultado: $F$ crece en $(-\infty,1)\cup(3,\infty)$ y decrece en $(1,3)$; máximo $\left(1,\frac43\right)$, mínimo $(3,0)$.</p></details></div>
+<p class="result">Resultado: $F$ crece en $(-\infty,1)$ y en $(3,\infty)$ y decrece en $(1,3)$; máximo $\left(1,\frac43\right)$, mínimo $(3,0)$.</p></details></div>
 
 <div class="worked"><div class="wt">Ejemplo resuelto 3 · límite con función integral (Mat II, tipo PAU)</div>
 <p>Calcula $\displaystyle\lim_{x\to0}\frac{\int_0^x\mathrm{sen}(t^2)\,dt}{x^3}$.</p>

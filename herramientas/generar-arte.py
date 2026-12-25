@@ -123,7 +123,7 @@ klimt: The Kiss - Gustav Klimt - Google Cultural Institute.jpg | El beso | Gusta
 mucha: Alphonse Mucha - Advertisment for Job cigarettes, 1896.jpg | Cartel de papel de fumar Job | Alphonse Mucha | 1896 | litografía
 turner: Turner - Rain, Steam and Speed - National Gallery file.jpg | Lluvia, vapor y velocidad | J. M. W. Turner | 1844 | National Gallery, Londres
 lissitzky: Klinom Krasnym Bej Belych.JPG | Golpead a los blancos con la cuña roja | El Lissitzky | 1919-1920 | cartel en litografía
-batllo: Casa Batlló, Barcelona 28.jpg | *Casa Batlló | Antoni Gaudí | 1904-1906 | Barcelona
+casa-batllo: Fachada Casa Batlló . Modernismo .Barcelona ..JPG | *Casa Batlló | Antoni Gaudí | 1904-1906 | Barcelona
 metro: Paris (75018) Métro Abbesses Édicule Guimard.jpg | *Boca de metro de Abbesses | Hector Guimard | hacia 1900 | París
 chrysler: View of Chrysler Building from Empire State Building, New York City, 20231001 1510 1364.jpg | *Edificio Chrysler | William Van Alen | 1928-1930 | Nueva York
 benin: Benin Bronzes - British Museum - Joy of Museums (cropped).jpg | *Bronces de Benín | reino de Benín, actual Nigeria | siglos XVI-XVII | Museo Británico, Londres
@@ -193,6 +193,8 @@ lira: Apollo black bird AM Delphi 8140.jpg | Apolo con la lira | cerámica grieg
 # autoría de la foto cuando la ficha de Commons pone la de la obra
 FOTO = {'teresa': 'Alvesgaspar', 'judit-c': 'Architas', 'discobolo': 'Valerio Perticone', 'doriforo': 'Marie-Lan Nguyen y Tetraktys', 'willendorf': 'Matthias Kabel', 'madura': 'Pierre André Leclercq'}
 # reproducciones demasiado oscuras para una pantalla: se aclaran un poco
+# parte de la foto que se usa (izquierda, arriba, derecha, abajo, de 0 a 1): fuera la casa de al lado
+RECORTE = {'casa-batllo': (.2145, 0, 1, 1)}
 CLARO = {'saturno': 1.4, 'antonieta': 1.25, 'meninas': 1.6, 'noche-r': 1.3, 'arnolfini': 1.25}
 de = sys.argv[1]; os.makedirs(de, exist_ok=True); os.makedirs('data/arte', exist_ok=True)
 def pide(u):
@@ -224,7 +226,7 @@ for k, (a, t, au, f, l, la) in L.items():
         b = pide(q['url'] if la > 1300 and q['w'] * q['h'] < 4e7 else q['mini']); open(ori, 'wb').write(b); print('bajada', k, len(b) // 1024, 'KB', flush=True); time.sleep(3)
     we = f'data/arte/{k}.webp'
     if os.path.exists(we) and os.path.getmtime(we) > os.path.getmtime(ori): im = Image.open(we)
-    else: im = Image.open(ori).convert('RGB'); im.thumbnail((la, la), Image.LANCZOS); g = CLARO.get(k, 1); im = im.point([round(255 * (v / 255) ** (1 / g)) for v in range(256)] * 3) if g != 1 else im; im.save(we, quality=76, method=6)
+    else: im = Image.open(ori).convert('RGB'); im = im.crop([round(v * im.size[i % 2]) for i, v in enumerate(RECORTE[k])]) if k in RECORTE else im; im.thumbnail((la, la), Image.LANCZOS); g = CLARO.get(k, 1); im = im.point([round(255 * (v / 255) ** (1 / g)) for v in range(256)] * 3) if g != 1 else im; im.save(we, quality=76, method=6)
     libre = re.match(r'(Public domain|CC0|PDM|No restrictions)', q['lic'], re.I); S[k] = [*im.size, t, au, f, l, '' if libre else FOTO.get(k, q['autor']), '' if libre else q['lic'], q['pag']]
 open('data/arte.js', 'w', encoding='utf8', newline='\n').write('/* Lo escribe herramientas/generar-arte.py. id: [ancho, alto, título, autoría, fecha, dónde está, autoría de la foto, licencia, página en Commons] */\nwindow.ARTE = {\n' + ',\n'.join(f'{json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}' for k, v in S.items()) + '\n};\n')
 print(len(S), 'obras,', sum(os.path.getsize(f'data/arte/{k}.webp') for k in S) // 1024, 'KB')

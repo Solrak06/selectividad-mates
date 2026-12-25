@@ -1,11 +1,11 @@
 FONDO('griego', String.raw`
 # alfabeto-declinaciones
-## Medio alfabeto ya lo sabes
+## Un tercio del alfabeto ya lo sabes
 El alfabeto se aprende antes escribiendo que leyendo. Diez minutos al día copiando palabras bastan, y es tiempo bien gastado: si dudas al leer, buscarás mal en el diccionario, que va en orden griego y no en el nuestro.
 ej: ψυχή está casi al final del diccionario, porque la ψ es la penúltima letra; ζῷον, en cambio, está muy cerca del principio, porque la ζ es la sexta.
 ## Cambia las letras y aparece la palabra
 Haz la prueba con cada palabra nueva antes de abrir el diccionario. Muchas veces el significado está a la vista y solo hay que quitarle el disfraz: κ pasa a *c*, υ a *i* o *u*, φ a *f*, αι a *e*.
-ej: ἱστορία, *historia*. πρόβλημα, *problema*. κρίσις, *crisis*. μαθήματα, *matemáticas*.
+ej: ἱστορία, *historia*. πρόβλημα, *problema*. κρίσις, *crisis*. μαθηματικά, *matemáticas*.
 ## Las marcas de encima
 Los acentos no cambian el sentido casi nunca, así que no te frenan al traducir. El espíritu sí ayuda: hay parejas de palabras que solo se distinguen por él. La iota suscrita es la marca más rentable, porque señala el dativo.
 ej: ὁ, con espíritu áspero, es el artículo «el»; ἐν, con suave, es la preposición «en».
@@ -141,7 +141,7 @@ Con el texto marcado ya sabes casi todo: la primera frase presenta a dos hermano
 ej: En la introducción del examen suele venir una línea que resume el texto. Léela primero: aquí diría algo como «Darío y sus dos hijos».
 ## Nacen dos hijos
 El presente histórico se traduce por presente o por pasado, pero hay que mantener la elección en toda la frase. Con γίγνομαι, el genitivo indica el origen: de quién nace alguien.
-ej: *De Darío y Parisatis nacen dos hijos.*
+ej: *De Darío y Parisátide nacen dos hijos.*
 ## El mayor y el menor
 El griego omite ἐστί muchas veces, sobre todo en frases cortas y equilibradas como esta. En español puedes ponerlo o dejar una coma. Los nombres propios se escriben en su forma castellana, no transcritos.
 ej: *El mayor, Artajerjes; el menor, Ciro.*
@@ -179,7 +179,7 @@ ej: *Geología*, estudio de la tierra. *Diálogo*, palabra entre dos. *Lógica*,
 Vienen casi todos de preposiciones que ya has visto en la sintaxis: hiper- es ὑπέρ, hipo- es ὑπό, peri- es περί. Aprenderlas una vez sirve para dos partes del examen.
 ej: *Perímetro*, medida de alrededor. *Hipodermis*, debajo de la piel. *Éxodo*, camino hacia fuera.
 ## Sin, bien, mal
-Ojo con la *a-*: no toda *a* inicial es negativa. En *amar* o *arena* no hay prefijo. Para comprobarlo, quita la letra y mira si lo que queda tiene sentido por sí solo.
+Ojo con la *a-*: no toda *a* inicial es negativa. En *amar* o *arena* no hay prefijo. Para comprobarlo, cambia la *a-* por «sin»: *átono* es sin tono, pero *amar* no es «sin mar».
 ej: *Afonía*, sin voz. *Anarquía*, sin gobierno: aparece la *n* porque *arquía* empieza por vocal.
 ## Los finales de la medicina
 Son sufijos con sentido fijo, así que definir una enfermedad es casi una traducción. Otros que caen: *-oma*, tumor o bulto; *-osis*, proceso o alteración; *-tomía*, corte; *-terapia*, tratamiento.
@@ -267,7 +267,7 @@ Es la comedia antigua, propia de una ciudad libre: habla de política, usa coros
 ej: En *Las ranas*, Dioniso baja al Hades a buscar un buen poeta y Esquilo gana a Eurípides.
 ## De la plaza al salón
 Es la comedia nueva. Ya no hay casi coro ni personajes reales, sino tipos: el viejo gruñón, el joven enamorado, el esclavo listo. A través de Plauto y Terencio llega a Molière.
-ej: *El misántropo*, o *Díscolo*, es su única comedia conservada casi entera: apareció en un papiro en el siglo XX.
+ej: *El misántropo*, o *Díscolo*, es la única comedia de Menandro conservada casi entera: apareció en un papiro en el siglo XX.
 
 # grecia
 ## Mil quinientos años en una línea
@@ -281,7 +281,7 @@ La imagen de Esparta nos llega sobre todo por autores de fuera, que la admiraban
 ej: *Lacónico*, que habla poco, viene de Laconia, la región de Esparta.
 ## ¿Quién votaba?
 Había mecanismos contra el abuso de poder: cargos de un año, rendición de cuentas y ostracismo, una votación para desterrar diez años a quien se considerara peligroso. El nombre se escribía en un trozo de cerámica, el óstrakon.
-ej: Pericles pagó por asistir a los tribunales, para que también pudieran ir los pobres.
+ej: Pericles hizo que se pagara a los jurados de los tribunales, para que también pudieran ir los pobres.
 
 # guerras-griegas
 ## Contra el gran rey

@@ -13,7 +13,7 @@ La polifonía renacentista busca equilibrio, como la pintura de su tiempo. No ha
 La imitación da unidad al conjunto, porque el mismo motivo recorre todas las voces.
 ej: Compáralo con una pintura de Rafael: muchas figuras, ninguna sobra y ninguna grita.
 ## Un bajo que no para: Barroco
-El bajo continuo suele estar escrito como una sola línea con cifras. Al menos dos instrumentos lo realizan: uno melódico grave (chelo, fagot) y otro que hace acordes (clave, órgano, tiorba).
+El bajo continuo suele estar escrito como una sola línea con cifras. Lo normal es que lo hagan dos instrumentos: uno melódico grave (chelo, fagot) y otro que hace acordes (clave, órgano, tiorba).
 Es un sostén permanente. Cuando desaparece, hacia 1750-1770, ha cambiado la época.
 ej: Es el equivalente barroco de la base de bajo y guitarra rítmica de una banda de rock.
 
@@ -34,7 +34,7 @@ ej: *La consagración* rompe el ritmo regular; Schönberg, la tonalidad; Cage, l
 # edad-media-renacimiento
 ## Canto gregoriano: el texto manda
 El gregoriano es palabra cantada. Sus estilos dependen de cuántas notas lleva cada sílaba: silábico, neumático y melismático. Los modos eclesiásticos sustituyen al mayor y menor actuales.
-Puede cantarlo un solista, un coro o los dos alternando (responsorial, antifonal).
+Puede cantarlo un solista, un coro, un solista que alterna con el coro (responsorial) o dos coros que se alternan (antifonal).
 ej: Un salmo es casi una sola nota repetida; un aleluya, un arabesco.
 ## Hildegarda de Bingen
 Hildegarda destaca por el ámbito enorme de sus melodías y por los saltos de quinta con que empiezan muchas. Escribió también *Ordo virtutum*, un drama moral con música.
@@ -107,7 +107,7 @@ ej: La zarabanda, lenta y con peso en el segundo tiempo, llegó de América a Es
 ## Cantar una historia
 La ópera nace en Florencia, en un círculo de intelectuales que quería recuperar la tragedia griega. Con el primer teatro público, en Venecia en 1637, se convierte en negocio.
 En ella se separan recitativo y aria. Los *castrati* fueron sus grandes estrellas en el siglo XVIII.
-ej: *Dido y Eneas*, de Purcell, termina con un lamento sobre un bajo que se repite.
+ej: *Dido y Eneas*, de Purcell, tiene casi al final un lamento sobre un bajo que se repite.
 ## El rey baila
 En Versalles, el baile es política: aprender la coreografía es aprender el lugar de cada cual. El *ballet de cour* mezcla danza, poesía, música y decorado.
 Con la Academia, el baile se profesionaliza. Al retirarse el rey de la escena, los nobles pasan a mirar.
@@ -181,7 +181,7 @@ ej: El motivo de un héroe puede volver en modo menor y muy lento cuando muere.
 
 # siglo-xx-musica
 ## Una línea de saltos
-La línea ayuda a ver que las rupturas son casi simultáneas. Entre 1908 y 1913 se abandona la tonalidad, estalla el ritmo y se suben los pies descalzos al escenario.
+La línea ayuda a ver que las rupturas son casi simultáneas. Entre 1900 y 1913 se suben los pies descalzos al escenario, se abandona la tonalidad y estalla el ritmo.
 Después de 1945 hay otra ola: electrónica, azar y minimalismo. Entre medias, el jazz y la radio cambian lo que escucha todo el mundo.
 ej: 1913, *La consagración*; 1948, música concreta; 1952, *4′33″*; 1964, *In C* de Terry Riley.
 ## Debussy: niebla en vez de casa
@@ -225,7 +225,7 @@ El *ragtime* de Scott Joplin está escrito, no improvisado, y mezcla forma de ma
 Es el puente entre la música de salón europea y el jazz. También gustó a los compositores cultos: Debussy y Stravinsky escribieron piezas en ese estilo.
 ej: *The Entertainer*, de 1902, que muchos conocen por el cine.
 ## España
-Falla une vanguardia y raíz popular; la Generación del 27 musical y la guerra parten el camino; después, la Generación del 51 recupera el contacto con Europa. En la escena popular, copla, flamenco, cantautores y pop.
+Falla une vanguardia y raíz popular; la guerra corta el camino de la Generación del 27 musical; después, la Generación del 51 recupera el contacto con Europa. En la escena popular, copla, flamenco, cantautores y pop.
 El concurso de cante jondo de Granada de 1922, organizado por Falla y Lorca, quiso dignificar el flamenco.
 ej: *El amor brujo* (1915) lleva el cante a la orquesta.
 ## Más allá de Europa
@@ -237,7 +237,7 @@ ej: En la música árabe, el sistema de *maqam* organiza escalas e improvisació
 ## La bailarina que no pesa
 *La sílfide* (1832) y *Giselle* (1841) inventan el ballet blanco: seres irreales, amor imposible y luz de luna, con el gas como novedad técnica. La bailarina pasa a ser la protagonista.
 En Rusia, Petipa fija el gran ballet en varios actos, con cuerpo de baile, solistas y el *pas de deux*.
-ej: *El lago de los cisnes*, con música de Chaikovski: el mismo papel para la princesa blanca y la negra.
+ej: *El lago de los cisnes*, con música de Chaikovski: la misma bailarina suele hacer los dos papeles, el cisne blanco y el negro.
 ## Danza de cada época
 La danza refleja el cuerpo ideal de cada momento: control en la corte barroca, ingravidez en el Romanticismo, libertad en el XX. El vestuario lo confirma: tacones y peluca, tutú y puntas, pies descalzos.
 En una pregunta de danza, relaciona siempre cuerpo, música y sociedad.
@@ -249,7 +249,7 @@ ej: En *Lamentation* (1930), Graham baila sentada dentro de una tela que se esti
 ## La danza que se rebela
 La danza del siglo XX se define por oposición al ballet: peso en lugar de ligereza, suelo en lugar de puntas, emoción en lugar de cuento. Pero el ballet también se renueva, con los Ballets Rusos y Balanchine.
 Laban aporta algo distinto: un sistema para analizar y escribir el movimiento, útil para conservar coreografías.
-ej: Los Ballets Rusos juntaron a Stravinsky, Picasso y Nijinsky en un mismo escenario.
+ej: Por los Ballets Rusos pasaron Stravinsky, Nijinsky y Picasso: música, baile y decorados.
 
 # contestar-musica
 ## La audición, en noventa segundos
@@ -273,5 +273,5 @@ ej: Cierre para el Barroco: «De ese bajo continuo nace la manera de pensar por 
 ## Repasar por parejas
 Otras parejas útiles: concierto y sinfonía (con y sin solista), juglar y trovador, pavana y gallarda, lied y aria, música programática y pura.
 En un test, elimina primero lo imposible por fecha: un compositor no puede haber usado un instrumento que no existía.
-ej: ¿Bach y clarinete en una sinfonía romántica? Bach murió en 1750: imposible.
+ej: ¿Una sinfonía romántica de Bach? Bach murió en 1750: imposible.
 `);

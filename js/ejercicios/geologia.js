@@ -110,7 +110,7 @@ vf: El viaje de una piedra
 gen: caudal-rio
 caso: Un meandro de un río se desplaza unos metros cada década. Quieres construir una casa y puedes elegir entre las dos orillas de la curva.
 r: ¿Cuál es peor? | La de fuera | La de dentro => Ahí el agua va más despacio y deja arena: la orilla crece. | Las dos igual => El agua no va a la misma velocidad en los dos lados.
-s: En una curva el agua va más deprisa por fuera, porque recorre más camino.
+s: En una curva el agua va más deprisa por fuera: la inercia la lleva hacia esa orilla.
 s: Rápida, erosiona: come la orilla de fuera y la deja en escarpe.
 s: Por dentro va despacio y suelta la arena.
 s: El meandro se desplaza hacia fuera, hacia la casa.

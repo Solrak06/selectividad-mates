@@ -132,9 +132,9 @@ vf: Una lengua, muchos acentos
 
 # morfologia
 caso: Divide la palabra *panaderías*.
-r: ¿Cuáles son sus piezas? | *pan-ader-ía-s* | *pana-derías* => Eso corta por sílabas, no por significado. | *panadería-s* => Falta separar lo que se añadió a *pan*.
+r: ¿Cuáles son sus piezas? | *pan-ad-er-ía-s* | *pana-derías* => Eso corta por sílabas, no por significado. | *panadería-s* => Falta separar lo que se añadió a *pan*.
 s: Busca la raíz con palabras de la familia: *pan, panecillo, empanar*. Es *pan-*.
-s: *-ader-* es un sufijo derivativo: quien trabaja con el pan, *panadero*.
+s: *-er-* viene de *-ero*, sufijo derivativo: quien trabaja con el pan. *-ad-* no significa nada, solo une.
 s: *-ía* es otro sufijo derivativo: el lugar.
 s: *-s* es un morfema flexivo: plural.
 clave: Los derivativos hacen palabras nuevas. Los flexivos solo cambian género, número, persona o tiempo.
@@ -282,7 +282,7 @@ r: ¿Qué representa el vestido? | La rebeldía y las ganas de vivir | El luto p
 s: Bernarda es la autoridad: silencio, luto, puertas cerradas.
 s: Adela es el deseo. El verde, entre tanto negro, la enfrenta a la madre sin una palabra.
 s: Todo el teatro de Lorca gira sobre ese choque: deseo contra autoridad.
-s: Acaba en tragedia. La obra empieza y termina con Bernarda pidiendo silencio.
+s: Acaba en tragedia. La primera y la última palabra de Bernarda es la misma: «silencio».
 clave: En Lorca los colores y los objetos hablan: explica qué dicen en esa escena.
 caza: Dos teatros a la vez | El teatro que triunfaba antes de la guerra gustaba a ((la burguesía)). Su autor más famoso fue [[Lorca => Jacinto Benavente => Ganó el Nobel en 1922.]]. Arniches escribió ((sainetes y tragedias grotescas)). *Bodas de sangre* es de ((Lorca)). Con La Barraca, Lorca llevó por los pueblos [[sus propias obras => teatro clásico => Sobre todo del Siglo de Oro.]]. En la casa de Bernarda solo aparecen en escena [[hombres => mujeres => Pepe el Romano se nombra, pero no sale.]].
 

@@ -67,7 +67,7 @@ El presente simple sirve para lo estable y para horarios oficiales: *The train l
 Hay verbos que casi nunca van en continuo, porque son estados: *know, want, believe, belong, like*.
 ej: *I know* y no *I'm knowing*. Pero *I'm thinking about it* sí: ahí pensar es una acción.
 ## Con fecha o sin fecha
-En español de España decimos «hoy he comido» y «ayer comí», y la regla del inglés se parece, pero no es igual. En inglés manda la expresión de tiempo: si dices cuándo, pasado simple, sin excepción.
+En español de España decimos «hoy he comido» y «ayer comí», y la regla del inglés se parece, pero no es igual. En inglés manda la expresión de tiempo: si dices un momento ya cerrado (*yesterday*, *in 2019*, *two days ago*), pasado simple.
 Con el *present perfect* van *already, yet, just, ever, never, so far* y *this week* si la semana no ha acabado.
 ej: *I have seen it yesterday* es imposible. *I saw it yesterday* o *I've already seen it*.
 ## Since y for
@@ -293,7 +293,7 @@ ej: *Prices rose. The shop raised its prices.*
 
 # writing
 ## Quince minutos bien repartidos
-En Madrid la redacción es de 140 a 180 palabras y vale tres puntos: la tercera parte del examen. Se valoran contenido, organización, corrección y riqueza de lengua.
+En Madrid la redacción es de 140 a 180 palabras y vale tres puntos: casi la tercera parte del examen. Se valoran contenido, organización, corrección y riqueza de lengua.
 Elegir el tema en el que tienes ejemplos concretos ahorra tiempo, porque lo difícil no es la gramática sino tener algo que decir.
 ej: Cuenta cuántas palabras escribes por línea: con diez, el texto entero ocupa entre catorce y dieciocho líneas.
 ## Una opinión en cuatro párrafos

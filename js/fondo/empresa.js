@@ -107,7 +107,7 @@ ej: Un reloj caro no vende la hora: el móvil ya la da. Vende prestigio.
 # pensar-diseno
 ## Ponerse en la piel de alguien
 Casillas: qué piensa y siente, qué oye, qué ve, qué dice y hace, qué le frena y qué desea. Se rellena con entrevistas, no con imaginación.
-ej: Lucía, 19 años, estudia fuera. Dice que come sano; cena cereales. Le frena llegar a casa a las nueve. Desea no llamar a su madre para decir que está bien y mentir.
+ej: Lucía, 19 años, estudia fuera. Dice que come sano; cena cereales. Le frena llegar a casa a las nueve. Desea poder decirle a su madre que come bien sin mentir.
 ## Abrir y cerrar
 Técnicas para divergir: lluvia de ideas, mapa mental, SCAMPER (sustituir, combinar, adaptar…). Para converger: votar, matriz de esfuerzo e impacto, los seis sombreros.
 ej: Regla útil: en los primeros diez minutos está prohibido decir «eso no se puede».
@@ -209,7 +209,7 @@ ej: Un comercio pequeño que vende por internet compite de golpe con todo el mun
 En cada fase cambia la estrategia. Lanzamiento: dar a conocer. Crecimiento: ampliar puntos de venta. Madurez: diferenciarse o bajar precio. Declive: renovar, dejar un nicho o retirarlo.
 ej: El vinilo: declive en los noventa y, treinta años después, un nicho que crece.
 ## Tu trozo del mercado
-Hay una versión que cae mucho: la cuota relativa, tus ventas entre las del líder. Si es mayor que 1, el líder eres tú.
+Hay una versión que cae mucho: la cuota relativa, tus ventas entre las del mayor de tus competidores. Si es mayor que 1, el líder eres tú.
 ej: 60 000/400 000 = 15 %. Al año siguiente, 65 000/500 000 = 13 %: vendes 5000 € más y pesas menos.
 
 # direccion-organizacion

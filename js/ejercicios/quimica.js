@@ -22,7 +22,7 @@ vf: Números cuánticos
 caso: Las energías de ionización sucesivas de un elemento son 738, 1451, 7733 y 10 540 kJ/mol.
 r: ¿En qué grupo está? | En el 2 | En el 3 => Haría falta que el salto grande viniera después del tercer electrón. | En el 1 => En ese caso el segundo electrón ya costaría muchísimo más que el primero.
 s: Cada electrón cuesta más que el anterior, porque el ion es más positivo.
-s: Busca el salto que no encaja: de 1451 a 7733, más de zinco veces más.
+s: Busca el salto que no encaja: de 1451 a 7733, más de cinco veces más.
 s: Eso pasa al sacar el tercero: ya es de una capa interior, más cerca del núcleo.
 s: Por tanto en la última capa había dos electrones: grupo 2. Es el magnesio.
 clave: El salto grande está justo después del último electrón de valencia.
@@ -286,6 +286,6 @@ s: Por eso aguanta el calor de la sartén y no se puede reciclar fundiéndolo.
 clave: Pocas uniones entre cadenas, elástico. Muchas, rígido para siempre. Ninguna, se funde.
 vf: Plásticos y naturaleza
 + El polietileno de alta densidad tiene cadenas rectas => Se empaquetan mejor: sale más rígido y denso.
-- Todos los polímeros son artificiales => El almidón, la celulosa, las proteínas y el ADN también lo son.
+- Todos los polímeros son artificiales => El almidón, la celulosa, las proteínas y el ADN son polímeros naturales.
 - Vulcanizar el caucho es fundirlo para moldearlo => Es unir sus cadenas con puentes de azufre, para que recupere la forma.
 `);

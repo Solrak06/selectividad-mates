@@ -81,19 +81,19 @@ ej: *O ouxeto de estudo* corríxese *o obxecto de estudo*: parecerse ao castelá
 
 # gramatica-gal
 ## Onde cae a forza?
-Antes de poñer unha til cómpre saber onde cae a forza, e para iso hai que partir ben as sílabas. En galego, *-io, -ia, -ua* ao final contan como un ditongo só: *historia* é grave e non leva til.
+Antes de poñer un til cómpre saber onde cae a forza, e para iso hai que partir ben as sílabas. En galego, *-io, -ia, -ua* ao final contan como un ditongo só: *historia* é grave e non leva til.
 Os hiatos si levan til cando a vogal pechada é tónica: *saír, aínda, muíño, baúl*.
 ej: *his-to-ria* ten tres sílabas; *aínda*, tamén: *a-ín-da*.
 ## Cando leva til
-As agudas levan til se rematan en vogal, vogal máis *n* ou vogal máis *s*: *avó, camión, inglés*. As graves, se non rematan así: *difícil, móbil*. As esdrúxulas, sempre: *médico*.
+As agudas levan til se rematan en vogal ou en vogal seguida de *n*, *s* ou *ns*: *avó, camión, inglés, camións*. As graves, se non rematan así: *difícil, móbil*. As esdrúxulas, sempre: *médico*.
 A norma coincide case toda coa do castelán. As diferenzas están nos ditongos decrecentes finais e nos adverbios en *-mente*, que nunca levan til: *facilmente*.
 ej: *Comicamente* vai sen til, aínda que *cómico* a leve.
 ## Cantei non leva til
 É a diferenza que máis erros produce. Unha aguda que remata en ditongo decrecente (*-ei, -ai, -eu, -ou, -oi*), con ou sen *s*, non leva til: *cantei, falou, animais, papeis*.
-Por iso o pasado galego escríbese sen til e o castelán con ela: *cantó, cantou*; *canté, cantei*.
+Por iso o pasado galego escríbese sen til e o castelán con el: *cantó, cantou*; *canté, cantei*.
 ej: *Azuis, españois, andei, correu*: as catro son agudas e ningunha leva til.
-## A til que separa dúas palabras
-A til diacrítica separa dúas palabras que se escriben igual. En galego distingue ademais a vogal aberta da pechada: *óso* leva *o* aberto e *oso*, pechado.
+## O til que separa dúas palabras
+O til diacrítico separa dúas palabras que se escriben igual. En galego distingue ademais a vogal aberta da pechada: *óso* leva *o* aberto e *oso*, pechado.
 Convén aprendelas cunha frase que teña as dúas. Nalgunhas, a que leva til é o verbo: *dá, dás, é, vén, vés*.
 ej: ***É** alto **e** forte. **Dá** a man **da** nena. **Máis** cedo, **mais** non hoxe.*
 
@@ -113,9 +113,9 @@ ej: *Ana **chámase** así. Xa **se chama** así. Dixo que **se chama** así.*
 ## TE ou CHE
 *Te* é a quen se ve, se chama ou se quere: complemento directo. *Che* é a quen se dá, se di ou se manda algo: indirecto. En castelán as dúas son «te», e por iso se confunden.
 A proba é pasar a frase a *el*: se di *vin**o***, é *te*; se di *din**lle***, é *che*. Con *vós* e *nós* non hai diferenza.
-ej: ***Quérote** moito* (quéro*o*). ***Quérocho** dicir* leva *che* e *o*: díxen*llo*.
+ej: ***Quérote** moito* (quéro*o*). ***Quérocho** dicir* leva *che* e *o*: con *el*, *quéro**llo** dicir*.
 ## O CHE que che fai cómplice
-O dativo de solidariedade non fai ningunha función sintáctica: pódese quitar e a frase segue completa. Serve para achegar a quen escoita, e só existe en galego.
+O dativo de solidariedade non fai ningunha función sintáctica: pódese quitar e a frase segue completa. Serve para achegar a quen escoita, e é moi propio do galego.
 Hai tamén un dativo de interese, que si sinala a quen lle afecta: *Morreume o can*. Ese non se pode quitar sen perder información.
 ej: *Isto **éche** moi caro* e *Teño**che** unha fame…* Ninguén che dá nada: só te fan partícipe.
 
@@ -207,7 +207,7 @@ Os prexuízos repítense en frases feitas: «o galego é de aldea», «non serve
 A idea de fondo é que todas as linguas teñen gramática e poden crear o vocabulario que precisen. O que muda é o apoio que reciben.
 ej: «Non serve para a ciencia»: hai teses, revistas e congresos científicos en galego.
 ## Cambiar de lingua por cortesía
-Cambiar ao castelán cando a outra persona o fala parece educación, pero é un hábito que reduce os espazos da lingua. Ao final, dúas persoas galegofalantes poden acabar falando castelán entre si.
+Cambiar ao castelán cando a outra persoa o fala parece educación, pero é un hábito que reduce os espazos da lingua. Ao final, dúas persoas galegofalantes poden acabar falando castelán entre si.
 A alternativa é o bilingüismo receptivo ou pasivo: cada quen fala a súa e enténdense. É unha conduta normal noutros lugares con dúas linguas próximas.
 ej: —*Que desexa?* —*Un café, por favor.* —*Agora llo poño.* Ninguén precisou cambiar.
 
@@ -245,7 +245,7 @@ ej: A anáfora «de pedra» en verso tras verso fai sentir o peche antes de expl
 
 # narrativa-actual
 ## Posguerra: tres camiños
-Os tres narradores renovan por camiños distintos. Álvaro Cunqueiro mestura fantasía e vida diaria en *Merlín e familia* (1955). Eduardo Blanco Amor conta en *A esmorga* (1959) unha noite de alcohol e violencia, na declaración dun home diante do xuíz.
+Os tres narradores renovan por camiños distintos. Álvaro Cunqueiro mestura fantasía e vida diaria en *Merlín e familia* (1955). Eduardo Blanco Amor conta en *A esmorga* (1959) unha xornada de alcohol e violencia, na declaración dun home diante do xuíz.
 Ánxel Fole recolle o ton da narración oral en *Á lus do candil*. O que os une é que fan narrativa moderna cunha lingua popular.
 ej: En *A esmorga* só ouvimos as respostas de Cibrán: as preguntas do xuíz quedan en branco.
 ## Desde os sesenta

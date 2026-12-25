@@ -221,7 +221,7 @@ caza: Cada cosa en su sitio | Un ordenador es activo ((no corriente)). El dinero
 
 # liquidez
 gen: fondo-maniobra
-caza: Poder pagar | El fondo de maniobra es activo corriente menos ((pasivo corriente)). Si es negativo, la empresa [[está siempre en quiebra => puede tener problemas para pagar a corto => Un supermercado vive así: cobra al contado y paga a 60 días.]]. La ratio de liquidez compara activo corriente con ((pasivo corriente)). Si vale 0,6, la empresa [[va sobrada => no cubre sus deudas a corto => Por cada euro que vence tiene 60 céntimos.]]. Cuanto más alta es la ratio de endeudamiento, [[menos => más => Compara lo que debe con lo que es suyo.]] depende de otros.
+caza: Poder pagar | El fondo de maniobra es activo corriente menos ((pasivo corriente)). Si es negativo, la empresa [[está siempre en quiebra => puede tener problemas para pagar a corto => Un supermercado vive así: cobra al contado y paga a 60 días.]]. La ratio de liquidez compara activo corriente con ((pasivo corriente)). Si vale 0,6, la empresa [[va sobrada => no cubre sus deudas a corto => Por cada euro que vence tiene 60 céntimos.]]. Cuanto más alta es la ratio de endeudamiento, [[menos => más => Compara lo que debe con todo lo que tiene.]] depende de otros.
 
 # resultados
 gen: beneficio-neto

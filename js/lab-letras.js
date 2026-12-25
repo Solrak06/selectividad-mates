@@ -218,7 +218,7 @@
     dice: s => { const Q = esc(s); return `Escaños: ${Q[0]} conservadores, ${Q[1]} liberales y ${Q[2]} de los demás`; }, pie: 'Cifras inventadas para ver el mecanismo. Los demás: republicanos, socialistas, nacionalistas…',
     retos: [
       { q: 'Haz que los liberales tengan mayoría con solo un 20 % de los votos.', ok: s => s.lib <= 20 && esc(s)[1] > 50, si: 'Primero el rey nombra gobierno, y luego el gobierno fabrica la mayoría. Al revés que en una democracia.', p: 'No toques los votos. ¿Quién llama a gobernar?' },
-      { q: 'Dale la vuelta al Congreso sin mover un solo voto.', ok: s => s.g === 'con' && esc(s)[0] > 50 && s.con < 50, si: 'Es el turno: se reparten los escaños antes de votar, en el «encasillado», y los caciques lo hacen cumplir.', p: 'Que cambie el que gobierna.' },
+      { q: 'Dale la vuelta al Congreso sin mover un solo voto.', pon: s => { s.g = 'lib'; s.con = 40; s.lib = 20; s.c = 90; }, ok: s => s.g === 'con' && esc(s)[0] > 50 && s.con < 50, si: 'Es el turno: se reparten los escaños antes de votar, en el «encasillado», y los caciques lo hacen cumplir.', p: 'Que cambie el que gobierna.' },
       { q: 'Quita a los caciques. ¿A quién dejaban fuera?', pon: s => { s.con = 30; s.lib = 25; s.c = 90; }, ok: s => s.c <= 5, si: s => `A todos los demás, que ahora tienen ${esc(s)[2]} de cada 100. Pasa primero en las ciudades, donde el cacique manda menos.`, p: 'Baja su poder a cero.' }],
   });
 

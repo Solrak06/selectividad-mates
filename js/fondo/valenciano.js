@@ -74,7 +74,7 @@ Cap d'estos trets és una incorrecció: formen part de l'estàndard oral valenci
 ej: *Pare* i *para* sonen diferents a Castelló; a Barcelona, igual.
 ## L'accent que canvia de costat
 Les regles per a saber si una paraula porta accent són idèntiques en tot el domini. El que varia és el costat, perquè l'accent representa la pronúncia de cada lloc. En valencià, moltes *e* que en central són obertes es pronuncien tancades.
-Això afecta sobretot tres grups: els gentilicis i participis en *-és* (*anglés, permés*), els infinitius en *-éixer* (*conéixer*) i els ordinals i verbs en *-én* (*comprén, depén*).
+Això afecta sobretot tres grups: els gentilicis i participis en *-és* (*anglés, permés*), els infinitius en *-éixer* (*conéixer*) i els ordinals i verbs com *cinqué*, *comprén* i *depén*.
 ej: *Francés, café, interés* en valencià; *francès, cafè, interès* en català central. Les dos grafies són normatives.
 
 # formes-propies
@@ -95,13 +95,13 @@ ej: *Hui **isc** de casa a les huit* és un model; *Avui **surto** de casa a les
 ## Servix, patisc, dorm
 La majoria dels verbs en *-ir* són incoatius: porten *-isc, -ixes, -ix* en les persones del singular i en la tercera del plural (*servixen*). També es consideren correctes *serveixes, serveix*, més pròpies d'altres parlars.
 Els que no ho són formen una llista curta que cal saber: *dormir, sentir, morir, eixir, obrir, fugir, bullir, collir, cosir, tossir, pudir*.
-ej: *Jo **isc** a les huit i ella **ix** a les nou*, de *eixir*. *Jo **òbric**, ella **obri***, de *obrir*.
+ej: *Jo **isc** a les huit i ella **ix** a les nou*, d'*eixir*. *Jo **òbric**, ella **obri***, d'*obrir*.
 ## Vaig dir és passat
 El perifràstic (*vaig dir*) i el simple (*diguí*) signifiquen el mateix. El simple es conserva viu en algunes comarques valencianes, sobretot al voltant de la Safor i la Ribera, i en la llengua literària.
 La interferència va en dos direccions: entendre *va dir* com «va a decir» i escriure *vaig a dir* per a parlar del futur. Per al futur, *diré*.
 ej: *L'any passat **vam anar** a Morella; enguany **hem anat** a Xàtiva.*
 ## Que vinga, si vinguera
-En valencià, el present de subjuntiu dels verbs en *-ar* coincidix amb l'indicatiu en la primera persona: *jo cante, que jo cante*. En la resta es veu la diferència: *ell canta, que ell cante*.
+En valencià, el present de subjuntiu dels verbs en *-ar* coincidix quasi del tot amb l'indicatiu: *jo cante, que jo cante*. Només es distingix en la tercera persona del singular: *ell canta, que ell cante*.
 Molts irregulars afigen una *g*: *vinga, tinga, puga, siga, diga, estiga*. Les formes *vingui, tingui, sigui* són del català central.
 ej: *Cal que **siga** prompte* i *M'agradaria que **fora** prompte*. De *ser*, present i imperfet.
 ## Haver-hi, tindre, estar
@@ -143,11 +143,11 @@ ej: *El peu de la muntanya, el coll de la botella, el ratolí de l'ordinador.*
 ## Beure un got sense mossegar el vidre
 En la metonímia no hi ha semblança, sinó contacte: el recipient pel contingut, l'autor per l'obra, el lloc pel producte, la causa per l'efecte.
 Per a distingir-les, prova a dir «és com». *La fulla de paper és com la d'un arbre* funciona: metàfora. *El got és com l'aigua* no: metonímia.
-ej: *Llegir Estellés* (l'obra per l'autor), *un xerés* (el lloc pel vi), *viure de les seues mans*.
+ej: *Llegir Estellés* (l'autor per l'obra), *un xerés* (el lloc pel vi), *viure de les seues mans*.
 ## Paraules que amortixen
 L'eufemisme substituïx una paraula tabú: la mort, el sexe, les malalties, l'excrement. Té una cara amable i una altra de sospitosa, quan el poder l'usa per a amagar una realitat.
 El contrari és el disfemisme, que tria a posta la paraula més dura o burlesca: *palmar-la* per *morir*.
-ej: *Reajustament de plantilla* és un eufemisme de *despatxaments*.
+ej: *Reajustament de plantilla* és un eufemisme d'*acomiadaments*.
 ## La mateixa cosa, un altre nom
 Els geosinònims són paraules distintes per a la mateixa cosa segons el lloc. No tenen cap diferència de significat ni de categoria; només de geografia.
 En un text formal valencià és preferible la forma pròpia, i en llegir un text d'un altre lloc cal reconéixer l'altra.

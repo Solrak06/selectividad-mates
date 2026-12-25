@@ -2,11 +2,11 @@ TEMARIO_DE('empresa', String.raw`
 # empresa-entorno | Qué es una empresa y quién la pone en marcha | La empresa y cómo crece
 idea: Compra algo, lo mejora y lo vende por más. Alguien se arriesga para que eso ocurra.
 ## Qué hace una empresa
-% dib 100 56 | forma #ead9b5 8,40 7,26 11,19 19,19 23,26 22,40 & +poli blanco 10,27 20,27 20,35 10,35 & poli gris 28,40 28,37 34,37 34,40 & t 15 46 harina & t 31 33 0,30 € :: Compra algo barato | poli #8b5a3a 42,40 42,18 60,18 60,40 & +fig f 51 33 9 naranja fuego & t 51 46 el horno :: Lo transforma con trabajo y máquinas | forma #d8a05a 66,40 67,32 74,29 81,32 82,40 & +linea 71 31 73 37 #8a5a24 & +linea 75 30 77 36 #8a5a24 & poli verde 88,40 88,28 94,28 94,40 & t 74 46 pan & t 91 24 1,20 € :: Lo vende por más, porque ahora sirve para más | +poli gris 88,40 88,37 94,37 94,40 & +cota 97 28 97 37 rojo & t 80 14 valor añadido & t 80 19 0,90 € :: La diferencia paga sueldos, luz e impuestos. Lo que sobra es beneficio
+% dib 100 56 | forma #ead9b5 8,40 7,26 11,19 19,19 23,26 22,40 & +poli blanco 10,27 20,27 20,35 10,35 & poli gris 28,40 28,37 34,37 34,40 & t 15 46 harina & t 31 33 0,30 € :: Compra algo barato | poli #8b5a3a 42,40 42,18 60,18 60,40 & +fig f 51 33 9 naranja fuego & t 51 46 el horno :: Lo transforma con trabajo y máquinas | forma #d8a05a 66,40 67,32 74,29 81,32 82,40 & +linea 71 31 73 37 #8a5a24 & +linea 75 30 77 36 #8a5a24 & poli verde 88,40 88,28 94,28 94,40 & t 74 46 pan & t 91 24 1,20 € :: Lo vende por más, porque ahora sirve para más | +poli gris 88,40 88,37 94,37 94,40 & +cota 97 28 97 37 rojo & t 80 14 valor añadido & t 80 19 0,90 € :: La diferencia paga sueldos, intereses e impuestos. Lo que sobra es beneficio
 - Mira una panadería. Compra algo barato. ^0
 - Lo **transforma** con trabajo y máquinas. ^1
 - Lo vende por más, porque ahora sirve para más. ^2
-- Esa diferencia es el **valor añadido**. Con ella paga sueldos, luz e impuestos; lo que sobra es beneficio. ^3
+- Esa diferencia es el **valor añadido**. Con ella paga sueldos, intereses e impuestos; lo que sobra es beneficio. ^3
 ## Por qué gana quien emprende
 % red [user] Quien emprende | [dices] Knight => asume riesgo ; [lightbulb] Schumpeter => innova ; [eye] Kirzner => ve la oportunidad ; [users] Galbraith => decide un equipo
 - ¿Por qué cobra un beneficio? Hay cuatro respuestas famosas. ^0
@@ -29,7 +29,7 @@ pre: Un cliente pide un cambio y la empresa lo hace esa misma tarde. ¿Qué tama
 ! Confundir valor añadido con beneficio: del valor añadido salen también sueldos e impuestos.
 > Definir empresa o valor añadido, o reconocer una teoría del empresario en un texto.
 parejas: Teorías del empresario | Knight = cobra por asumir riesgo ; Schumpeter = innova y rompe el mercado ; Kirzner = está alerta a oportunidades ; Galbraith = decide un equipo de directivos: la tecnoestructura
-escribe: Explica qué hace una empresa, sus áreas y qué factores pesan al elegir dónde instalarse. | Une recursos para producir bienes o servicios y crear valor ; Áreas: producción, comercial, financiera y recursos humanos ; El beneficio paga el riesgo o la innovación, según el autor ; Localización: clientes, proveedores, transporte, coste del suelo y personal
+escribe: Explica qué hace una empresa, sus áreas y qué factores pesan al elegir dónde instalarse. | Une recursos para producir bienes o servicios y crear valor ; Áreas: producción, comercial, financiera y recursos humanos ; Localización: clientes, proveedores, transporte, coste del suelo y personal
 num: Una carpintería compra madera por 40 € y vende la mesa por 190 €. ¿Cuál es el valor añadido? | 150 | € => $190-40$.
 * Alguien monta un negocio con un invento que cambia su mercado. ¿Qué teoría lo describe? | la de Schumpeter => Innovar rompe el mercado. | la de Knight => Habla de asumir riesgo. | la de Galbraith => Habla de la tecnoestructura.
 * Una empresa tiene 40 personas. ¿Qué tamaño tiene en la Unión Europea? | pequeña => De 10 a 49 personas. | micro => Menos de 10. | mediana => De 50 a 249.
@@ -95,7 +95,7 @@ pre: Una marca de maquinillas saca cada año una hoja un poco mejor. ¿Qué inno
 ! Llamar responsabilidad social a cumplir la ley: es lo que se hace de más.
 > Caso de una empresa: distinguir entorno general y específico, o valorar su responsabilidad social.
 clasifica: ¿Qué entorno es? | General: una subida del IVA, una ley nueva ; Específico: el bar de enfrente, quien te vende el café
-escribe: Explica la diferencia entre entorno general y específico y qué es la responsabilidad social. | General: afecta a todas; economía, leyes, tecnología, sociedad ; Específico: clientes, proveedores, competidores ; Responsabilidad social: tener en cuenta a personas y medio ambiente, más allá de la ley ; Innovar puede ser cambiar el producto, el proceso o la organización
+escribe: Explica la diferencia entre entorno general y específico y qué es la responsabilidad social. | General: afecta a todas; economía, leyes, tecnología, sociedad ; Específico: clientes, proveedores, competidores ; Responsabilidad social: tener en cuenta a personas y medio ambiente, más allá de la ley
 * ¿Qué forma parte del entorno **específico**? | Los proveedores => Afectan de cerca a tu empresa. | La inflación => La sufren todas: es entorno general. | Las leyes del país => También es entorno general.
 ver: anida Entorno general > Entorno específico > Tu empresa ^2
 * Alquilar taladros en vez de venderlos, ¿qué tipo de innovación es? | De modelo de negocio => Cambia de qué cobras. | De producto => El taladro es el mismo. | De proceso => No cambia cómo se fabrica.
@@ -165,7 +165,7 @@ pre: Alguien abre una hamburguesería con el nombre y las recetas de una cadena,
 ! Confundir fusión con absorción: en la absorción, la empresa que compra sigue existiendo.
 > Definir crecimiento interno y externo y decir cuál sigue la empresa del caso.
 clasifica: ¿Cómo crece? | Por dentro: abrir otra tienda, comprar más máquinas ; Por fuera: absorber a un rival, fusionarse con otra empresa
-escribe: Compara el crecimiento interno y el externo de una empresa. | Interno: invierte en su propia capacidad; más lento y con más control ; Externo: compra, fusión o alianza; más rápido y con choque de culturas ; Integración vertical: proveedores o clientes; horizontal: competidores ; Multinacional: produce en varios países; ventajas y críticas
+escribe: Compara el crecimiento interno y el externo de una empresa. | Interno: invierte en su propia capacidad; más lento y con más control ; Externo: compra, fusión o alianza; más rápido y con choque de culturas ; Integración vertical: proveedores o clientes; horizontal: competidores
 * Una cadena de gimnasios compra a otra con 40 locales. ¿Qué crecimiento es? | externo => Los locales ya existían. | interno => Los abriría ella. | negativo => Está creciendo.
 * Dos bancos desaparecen y nace uno nuevo. ¿Qué ha ocurrido? | una fusión => Las dos dejan de existir. | una absorción => Una de las dos seguiría. | una participación => Las dos seguirían.
 * Una marca de ropa abre sus propias tiendas. ¿Qué integración es? | vertical hacia delante => Se acerca a la clientela. | vertical hacia atrás => Sería comprar la fábrica de tela. | horizontal => Sería unirse a otra marca.
@@ -358,7 +358,7 @@ idea: Escuchar, abrir el abanico y después cerrarlo. En ese orden.
 - Qué le dicen y qué acaba haciendo. No siempre coincide. ^4
 - Lo que le duele y lo que desea: ahí está tu negocio. ^6
 ## Abrir y cerrar
-% dib 100 56 | bola p 9 26 3.6 rojo & t 10 38 problema | linea 13 25 46 6 tinta & linea 13 27 46 46 tinta & bola a 26 26 2 azul & bola b 34 20 2 verde & bola c 34 32 2 lila & bola d 43 13 2 rosa & bola e 43 22 2 naranja & bola f 43 30 2 cian & bola g 43 39 2 lima & bola h 26 21 2 ambar & t 38 52 divergir: muchas ideas | linea 50 6 85 25 tinta & linea 50 46 85 27 tinta & bola i 55 18 2 azul & bola j 55 34 2 naranja & bola k 63 26 2 verde & bola l 74 26 2 verde & t 66 52 convergir: elegir | bola m 90 26 4.6 verde & t 90 38 solución
+% dib 100 56 | bola p 9 26 3.6 rojo & t 10 38 problema | linea 13 25 46 6 tinta & linea 13 27 46 46 tinta & bola a 26 26 2 azul & bola b 34 20 2 verde & bola c 34 32 2 lila & bola d 43 13 2 rosa & bola e 43 22 2 naranja & bola f 43 30 2 cian & bola g 43 39 2 lima & bola h 26 21 2 ambar & t 26 52 divergir: muchas ideas | linea 50 6 85 25 tinta & linea 50 46 85 27 tinta & bola i 55 18 2 azul & bola j 55 34 2 naranja & bola k 63 26 2 verde & bola l 74 26 2 verde & t 73 52 convergir: elegir | bola m 90 26 4.6 verde & t 90 38 solución
 - Para crear hacen falta dos momentos, y no se mezclan. ^0
 - **Divergir**: cuantas más ideas, mejor. Sin juzgar. ^1
 - **Convergir**: ahora sí, comparar y descartar. ^2
@@ -528,7 +528,7 @@ pre: La productividad global de una fábrica es 0,9. ¿Qué significa? | Que pie
 ! Confundir producción con productividad.
 > Calcular la productividad de dos años y decir cuánto ha variado.
 orden: El ciclo de Deming | planificar > hacer > comprobar > actuar
-escribe: Un taller hizo 1200 sillas con 400 horas y ahora hace 1430 con 440. Halla la productividad y su variación. | Antes: $\frac{1200}{400}=3$ sillas por hora ; Ahora: $\frac{1430}{440}=3{,}25$ ; Sube un $\frac{3{,}25-3}{3}=8{,}33\,\%$ ; Con varios factores se divide el valor de lo producido entre el coste de todos
+escribe: Un taller hizo 1200 sillas con 400 horas y ahora hace 1430 con 440. Halla la productividad y su variación. | Antes: $\frac{1200}{400}=3$ sillas por hora ; Ahora: $\frac{1430}{440}=3{,}25$ ; Sube un $\frac{3{,}25-3}{3}=8{,}33\,\%$
 * Produces 100 sillas con 5 personas y pasas a 132 con 6. ¿Cuánto cambia la productividad? | Sube un 10 % => De 20 a 22 sillas por persona. | Sube un 32 % => Eso sube la producción. | Sube un 20 % => Eso sube la plantilla.
 ver: reparto silla | 5 100 Antes ? | 6 132 Ahora ? ^1
 num: En 40 horas se hacen 100 sillas. ¿Cuántas salen por hora? | 2,5 | => $100/40$.
@@ -652,7 +652,7 @@ pre: Una quesería pasa de vender a mayoristas a vender en su web. ¿Qué gana? 
 ## Directo, corto y largo
 % dib 100 56 | ico fa 22 9 4.6 gris factory & fig pa 93 9 12 azul persona & linea 27 9 88 9 gris & bola ca 28 9 1.8 rojo & mueve ca 87 9 & t 8 9 directo :: Sin nadie en medio: todo el margen es tuyo, y el reparto también | ico fb 22 27 4.6 gris factory & fig pb 93 27 12 azul persona & ico sb0 58 27 4.6 ambar store & linea 27 27 88 27 gris & bola cb 28 27 1.8 rojo & mueve cb 87 27 & t 8 27 corto :: La tienda lo enseña y cobra su parte | ico fc 22 45 4.6 gris factory & fig pc 93 45 12 azul persona & ico sc0 45 45 4.6 naranja warehouse & ico sc1 68 45 4.6 ambar store & linea 27 45 88 45 gris & bola cc 28 45 1.8 rojo & mueve cc 87 45 & t 8 45 largo :: Con un mayorista llega a todas partes, a un precio más alto
 - **Canal de distribución**: el camino del producto hasta quien lo compra. ^0
-- **Vender por internet** es un canal directo: abierto a todas horas y sin alquiler de tienda. A cambio hay envíos, devoluciones y más competencia. ^0
+- **Vender en tu propia web** es un canal directo: abierto a todas horas y sin alquiler de tienda. A cambio hay envíos, devoluciones y más competencia. ^0
 - Cada intermediario acerca el producto y suma su parte al precio. ^2
 ! Llamar publicidad a todo el marketing: es solo una parte de la promoción.
 > Proponer una estrategia de marketing para el caso de una empresa.
@@ -916,7 +916,7 @@ pre: Una empresa tiene una liquidez de 0,6. ¿Qué le puede ocurrir? | Que no pu
 = Endeudamiento: $\dfrac{\text{pasivo}}{\text{patrimonio neto + pasivo}}$
 ! Interpretar un ratio sin compararlo con un valor de referencia.
 > Ejercicio fijo: ordenar el balance, calcular fondo de maniobra y ratios, y **comentarlos**.
-clasifica: ¿Qué hace con el colchón? | Lo aumenta: ampliar capital, pasar deuda corta a larga ; Lo reduce: comprar una máquina al contado, pedir una deuda a tres meses
+clasifica: ¿Qué hace con el colchón? | Lo aumenta: ampliar capital, pasar deuda corta a larga ; Lo reduce: comprar una máquina al contado, pagar antes de tiempo un préstamo a largo
 escribe: Activo corriente 30 000 €, pasivo corriente 20 000 €, existencias 14 000 €. Halla el fondo de maniobra, la liquidez y la tesorería, e interprétalos. | Fondo de maniobra: $30\,000-20\,000=10\,000$ €, positivo ; Liquidez: $\frac{30\,000}{20\,000}=1{,}5$ ; Sin existencias: $\frac{16\,000}{20\,000}=0{,}8$ ; Puede pagar, pero si no vende el almacén irá justa
 * Una empresa tiene un activo corriente de 30 000 € y un pasivo corriente de 40 000 €. ¿Qué riesgo corre? | Quedarse sin dinero para pagar => Su fondo de maniobra es negativo. | Tener demasiado dinero parado => Le falta, no le sobra. | Deber más de lo que tiene en total => No se sabe: falta el resto del balance.
 num: Activo corriente de 45 000 € y pasivo corriente de 30 000 €. ¿Cuál es la liquidez? | 1,5 | => $45\,000/30\,000$.

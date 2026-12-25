@@ -221,7 +221,7 @@ pre: *On parle français ici.* ¿Quién lo habla? | La gente en general => *On* 
 ! Dejar el participio sin concordar en la pasiva: *la lettre est écrite*.
 > Transformación de frases: pasiva, indirecto, relativos.
 clasifica: Negaciones | Persona: ne… personne ; Cosa: ne… rien ; Tiempo: ne… jamais, ne… plus
-escribe: Mettez au passif « La ville a construit ce pont » et dites la même idée avec *on*. | *Ce pont a été construit par la ville* ; *Être* toma el tiempo y el participio concuerda ; *On a construit ce pont* ; Negación en el pasado: *on n'a pas construit*
+escribe: Mettez au passif « La ville a construit ce pont » et dites la même idée avec *on*. | *Ce pont a été construit par la ville* ; *Être* toma el tiempo y el participio concuerda ; *On a construit ce pont*
 * *Il ne fume plus.* ¿Qué sabes de él? | que antes fumaba => *Ne… plus*: ya no. | que fuma más que antes => Sería *il fume plus*. | que nunca ha fumado => Sería *il n'a jamais fumé*.
 * *Le chat a mangé la souris.* ¿Cómo queda en pasiva? | La souris a été mangée par le chat => *Souris* es femenino: *mangée*. | La souris est mangée par le chat => Eso es presente. | La souris a mangé le chat => Cambia el sentido.
 ver: cambia a Le chat / b a mangé / c la souris => c La souris / b ¿? / a par le chat ^0
@@ -366,7 +366,7 @@ parejas: Masculino y femenino | heureux = heureuse ; actif = active ; bon = bonn
 escribe: Corrigez : « Je mange de le pain et ma amie boit de la eau. C'est contente. » | *Je mange du pain* ; *Mon amie boit de l'eau* ; *Elle est contente*: con adjetivo que describe a alguien, *elle est* ; Repasas masculino, femenino y plural
 * *Il n'y a pas ___ lait.* ¿Qué falta? | de => Detrás de una negación, *de*. | du => Es la forma de la frase afirmativa. | le => Hablaría de una leche concreta.
 * *___ une excellente actrice.* ¿Cómo empieza? | C'est => Detrás hay artículo. | Elle est => Iría sin artículo: *elle est actrice*. | Il est => Es para masculinos, y sin artículo.
-* *Je voudrais ___ eau.* | de l' => Una cantidad sin contar, ante vocal. | une => El agua no se cuenta así. | des => Es plural.
+* *Je voudrais ___ eau.* | de l' => Una cantidad sin contar, ante vocal. | du => *Eau* es femenino y empieza por vocal. | des => Es plural.
 * *Une étudiante ___.* (sérieux) | sérieuse => *-x* pasa a *-se*. | sérieuxe => No se añade una *e* sin más. | sérieux => Falta el femenino.
 ? ¿Qué le pasa a *du* en una frase negativa francesa? :: Se convierte en *de*: *je ne mange pas de pain*.
 ? ¿Cuál es el femenino de *actif* en francés? :: *Active*.
