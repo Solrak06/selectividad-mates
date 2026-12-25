@@ -54,7 +54,9 @@
     const pos = t => { const i = ORDEN.indexOf(t.replace(/ \d+$/, '')); return t === 'Otra copia' ? 99 : i < 0 ? 50 : i; };
     // primero la carpeta con todas las convocatorias (año 0), luego de más nuevo a más viejo
     const años = Object.keys(A).map(y => ({ y: +y, convs: Object.values(A[y]).sort((a, b) => a.m.localeCompare(b.m) || a.c - b.c || a.n.localeCompare(b.n) || a.v.localeCompare(b.v)) })).filter(a => a.convs.length).sort((a, b) => (a.y ? 1 : 0) - (b.y ? 1 : 0) || b.y - a.y);
-    let total = 0; for (const a of años) for (const g of a.convs) { g.l.sort((x, z) => pos(x.t) - pos(z.t)); total++; }
+    // dos documentos que se llaman igual se numeran: «Examen 1», «Examen 2»
+    const numera = l => { const N = {}, hay = new Set(l.map(x => x.t)); for (const x of l) N[x.t] = (N[x.t] || 0) + 1; const v = {}; for (const x of l) { const t = x.t; if (N[t] < 2) continue; do v[t] = (v[t] || 0) + 1; while (hay.has(`${t} ${v[t]}`)); x.t = `${t} ${v[t]}`; } };
+    let total = 0; for (const a of años) for (const g of a.convs) { g.l.sort((x, z) => pos(x.t) - pos(z.t)); numera(g.l); total++; }
     return { años, fuentes: [...F], total };
   }
   /* Cómo se enseña cada documento dentro de la web, sin copiarlo: { v, u }.
