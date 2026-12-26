@@ -42,7 +42,7 @@ ej: Un huevo cocido no vuelve a ser crudo. El limón «cuece» el pescado del ce
 # enzimas
 ## Ácidos nucleicos: la información
 Nucleósido es azúcar más base; al añadirle el fosfato, nucleótido. Las bases púricas, A y G, tienen dos anillos; las pirimidínicas, C, T y U, uno. También hay nucleótidos sueltos con otros trabajos.
-ej: El ATP es un nucleótido con tres fosfatos. El NAD⁺ lleva electrones.
+ej: El ATP es un nucleótido con tres fosfatos. El NAD⁺ recoge electrones y los lleva como NADH.
 ## Enzimas: una pieza que encaja
 Tres palabras que se piden: específicas, reutilizables y saturables. Con poco sustrato, la velocidad sube al añadir más; cuando todas están ocupadas, ya no sube: es $V_{max}$. $K_M$ es la concentración con la que se llega a la mitad; si es baja, hay mucha afinidad.
 ej: La pepsina del estómago trabaja a pH 2; la tripsina del intestino, a pH 8.
@@ -58,7 +58,7 @@ ej: Los marineros enfermaban de escorbuto en viajes largos: les faltaba vitamina
 En el examen casi siempre hay un dibujo con números. Reconoce por la forma: mitocondria, alargada con pliegues dentro; Golgi, sacos planos apilados; retículo, tubos junto al núcleo.
 ej: Una célula del corazón tiene miles de mitocondrias: gasta mucha energía. Un glóbulo rojo maduro no tiene ni núcleo.
 ## La ruta de una proteína
-Es el orden que más se pide: núcleo, ribosoma, retículo rugoso, vesícula, Golgi, vesícula, membrana. Las proteínas que se quedan dentro de la célula las hacen los ribosomas libres.
+Es el orden que más se pide: núcleo (sale el ARN), ribosoma, retículo rugoso, vesícula, Golgi, vesícula, membrana. Las proteínas que se quedan en el citosol las hacen los ribosomas libres.
 ej: Una célula del páncreas, que fabrica insulina todo el día, tiene muchísimo retículo rugoso.
 ## Los demás departamentos
 Faltan dos: los peroxisomas, que destruyen agua oxigenada, y el citoesqueleto, una red de filamentos que da forma y mueve cosas por dentro. Los lisosomas nacen del Golgi.
@@ -108,18 +108,18 @@ Muchas quimioterapias atacan a las células que se dividen: por eso cae el pelo,
 La pista para no confundirla con la mitosis: si en el centro hay parejas de X pegadas, es metafase I; si hay X de una en una, es mitosis o metafase II.
 ej: Con $2n=4$ hay dos parejas. En la anafase I van dos cromosomas a cada lado, todavía en forma de X.
 ## La meiosis II separa cromátidas
-Entre las dos divisiones no se copia el ADN: si se copiara, no se reduciría a la mitad. Para distinguirla de la mitosis, cuenta: si hay un número impar de cromosomas en el centro, o la mitad de los que tocan, es meiosis II.
+Entre las dos divisiones no se copia el ADN: por eso cada gameto acaba con la mitad. Para distinguirla de la mitosis de una célula diploide, cuenta: si en el centro hay la mitad de los cromosomas que tocan, o un número impar, es meiosis II.
 ej: $2n=6$: en la metafase II hay 3 cromosomas en cada célula.
 ## Las dos, frente a frente
 Haz siempre la tabla: cuántas divisiones (una y dos), cuántas células (dos y cuatro), cuántos cromosomas ($2n$ y $n$), si son iguales o no, y para qué sirve.
 ej: Curar una herida o crecer, mitosis. Formar polen, meiosis.
 ## Por qué te pareces, pero no eres igual
 Solo con el reparto al azar, una persona puede formar $2^{23}$ gametos distintos: más de ocho millones. Con los intercambios, el número se vuelve inabarcable.
-ej: Dos hermanos comparten de media la mitad de sus genes, pero cada uno recibe una mezcla distinta. Los gemelos idénticos salen de un solo cigoto.
+ej: Dos hermanos comparten de media la mitad de lo que heredaron, pero cada uno recibe una mezcla distinta. Los gemelos idénticos salen de un solo cigoto.
 
 # metabolismo
 ## El ATP es una pila recargable
-La energía está en el enlace entre el segundo y el tercer fosfato. No se almacena: tienes unos pocos gramos y se gastan y rehacen sin parar.
+La energía se libera al separar el tercer fosfato con agua (hidrólisis). No se almacena: tienes unos pocos gramos y se gastan y rehacen sin parar.
 ej: Al cabo de un día, una persona recicla más o menos su propio peso en ATP.
 ## Dos direcciones
 Las dos direcciones usan mensajeros: el ATP lleva energía, y NADH y NADPH, electrones. Según de dónde saquen el carbono, los seres vivos son autótrofos, del $\mathrm{CO_2}$, o heterótrofos, de la materia orgánica.
@@ -176,7 +176,7 @@ ej: Molde 3′-TAC GGA-5′: ARN 5′-AUG CCU-3′.
 Además se protege el ARN: una caperuza en el extremo 5′ y una cola de muchas A en el 3′. Según qué exones se junten, de un mismo gen pueden salir varias proteínas.
 ej: Tenemos unos 20 000 genes, pero muchas más proteínas distintas. Las bacterias no hacen este paso.
 ## Traducir: del ARN a la proteína
-Tres momentos: inicio, alargamiento y final. Por el ribosoma pasan los sitios A, donde entra el ARNt, y P, donde está la cadena. Varios ribosomas leen a la vez el mismo ARN.
+Tres momentos: inicio, alargamiento y final. El ribosoma tiene dos sitios: A, donde entra el ARNt, y P, donde está la cadena. Varios ribosomas leen a la vez el mismo ARN.
 ej: 5′-AUG CCU GAA UAA-3′ da tres aminoácidos: metionina, prolina y ácido glutámico. El último codón no pone ninguno.
 
 # codigo-genetico
@@ -192,7 +192,7 @@ ej: Es ahorro puro: no fabricas la herramienta hasta que tienes el tornillo.
 
 # mutaciones-evolucion
 ## Un error en el texto
-Sinónimos que caen: puntual o génica. Las de sustitución cambian una base por otra; las de adición y deleción añaden o quitan, y corren la lectura.
+Sinónimos que caen: puntual o génica. Las de sustitución cambian una base por otra; las de adición y deleción añaden o quitan, y corren la lectura si no son tres o un múltiplo.
 ej: En la anemia falciforme cambia un GAG por un GTG: un ácido glutámico pasa a valina, y el glóbulo rojo se deforma en hoz.
 ## Errores en trozos de cromosoma
 Reconócelas en un dibujo de letras. ABCDEF: deleción ABEF; duplicación ABCDCDEF; inversión ABEDCF; translocación, aparece un trozo de otro cromosoma.
@@ -215,7 +215,7 @@ ej: En los sitios con malaria, llevar una sola copia del alelo de la anemia falc
 Frase que evita el error: el antibiótico no crea la resistencia, la selecciona. La población cambia porque unas mueren y otras no. Además, las bacterias se pasan esos genes entre ellas.
 ej: Staphylococcus aureus resistente es un problema serio en los hospitales de todo el mundo.
 ## El genoma de procariotas y eucariotas
-Tabla para comparar: procariota, un cromosoma circular, sin histonas, casi todo codifica, sin intrones. Eucariota, varios lineales, con histonas, mucho ADN que no codifica, con intrones.
+Tabla para comparar: bacteria, un cromosoma circular, sin histonas, casi todo codifica, sin intrones. Eucariota, varios lineales, con histonas, mucho ADN que no codifica, con intrones.
 ej: Un tramo de ADN enrollado en ocho histonas es un nucleosoma. Muchos seguidos parecen un collar de perlas.
 ## Un genoma, muchas células
 Las marcas químicas (metilos en el ADN, cambios en las histonas) no tocan las letras, solo dejan un gen más abierto o más cerrado. Pueden cambiar con la dieta, el estrés o la edad.
@@ -268,7 +268,7 @@ ej: El de la gripe entra en células de las vías respiratorias; el de la hepati
 Al ADN escondido se le llama profago, y a la bacteria que lo lleva, lisogénica. Le puede dar propiedades nuevas.
 ej: El herpes labial hace algo parecido: se queda dormido en una neurona y reaparece con el estrés o el sol.
 ## El VIH va al revés
-Ciclo: se une al linfocito, entra, pasa su ARN a ADN, se mete en el genoma y desde allí fabrica copias. Los tratamientos frenan justo sus enzimas. No lo eliminan, pero lo dejan en niveles tan bajos que no se transmite.
+Ciclo: se une al linfocito, entra, pasa su ARN a ADN, se mete en el genoma y desde allí fabrica copias. Los tratamientos frenan justo sus enzimas. No lo eliminan, pero, bien tomados, lo dejan en niveles tan bajos que no se transmite por vía sexual.
 Tener VIH no es tener sida: el sida es la fase final, sin tratamiento.
 ej: El AZT, primer fármaco contra el VIH (1987), se cuela en el ADN que fabrica la transcriptasa inversa y le impide seguir.
 
@@ -318,7 +318,7 @@ ej: Vías: aire, agua y alimentos, contacto, sangre y animales, como el mosquito
 De los millones de linfocitos B que tienes, solo se activa el que encaja, y se multiplica: es la selección clonal. Una célula plasmática puede soltar miles de anticuerpos por segundo.
 ej: Funciones del anticuerpo: neutralizar, agrupar invasores y marcarlos para los macrófagos.
 ## Destruir células infectadas
-Todas las células enseñan en su superficie trozos de lo que fabrican. Si aparece algo de un virus, el citotóxico lo ve y la obliga a morir. También vigilan células tumorales.
+Casi todas las células enseñan en su superficie trozos de lo que fabrican. Si aparece algo de un virus, el citotóxico lo ve y la obliga a morir. También vigilan células tumorales.
 ej: Truco: B, de médula ósea (*bone*); T, de timo. Contra una bacteria en la sangre, anticuerpos. Contra un virus dentro de una célula, citotóxicos.
 ## Un anticuerpo de cerca
 La parte variable cambia de un anticuerpo a otro; la constante dice de qué clase es. Cada Y agarra dos antígenos a la vez, uno con cada brazo.

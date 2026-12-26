@@ -13,15 +13,15 @@ ej: A 400 km de altura, $g=9{,}8\cdot(6370/6770)^2\approx8{,}7$ m/s². Los astro
 
 # potencial-gravitatorio
 ## La energía es un pozo
-El signo menos dice que hay que pagar para salir. En el suelo se usa $mgh$, que es una aproximación: vale mientras $h$ sea muy pequeña comparada con el radio.
-ej: Pasar de −60 MJ a −20 MJ es ganar 40 MJ. El número es más pequeño, pero la energía es mayor.
+El signo menos dice que hay que pagar para salir. Cerca del suelo se usa $mgh$, que pone el cero en el suelo y da lo que cambia la energía al subir. Es una aproximación: vale mientras $h$ sea muy pequeña comparada con el radio.
+ej: Pasar de −60 MJ a −20 MJ es ganar 40 MJ. Sin el signo parece menos, pero −20 es mayor que −60.
 ## Sumar campos: flechas, no números
 Orden de trabajo: dibuja los puntos, pinta un vector por masa hacia ella, calcula cada módulo, descompón en ejes y suma por componentes. Aprovecha la simetría para tachar lo que se anula.
 ej: En el punto medio entre dos masas iguales, el campo es cero, pero el potencial no: vale $-2GM/r$.
 ## El trabajo solo mira la salida y la llegada
 Que sea conservativo tiene dos consecuencias: existe una energía potencial y, si no hay rozamiento, la energía mecánica se mantiene. Con esa igualdad se resuelven casi todos los problemas de velocidades.
-Cuidado con el orden: el trabajo del campo es $m(V_A-V_B)$; el que haces tú contra el campo es el contrario.
-ej: Si $W$ sale positivo, la masa se mueve sola. Si sale negativo, alguien tiene que empujar.
+Cuidado con el orden: el trabajo del campo es $m(V_A-V_B)$; el que haces tú para llevarla despacio, sin que gane velocidad, es el contrario.
+ej: Si $W$ sale positivo, la masa baja y puede ir sola. Si sale negativo, sube: hay que empujarla o tiene que llegar con velocidad.
 
 # orbitas
 ## Caer sin llegar al suelo
@@ -86,14 +86,14 @@ ej: Un electrón acelerado con 100 V gana 100 eV, que son $1{,}6\cdot10^{-17}$ J
 
 # gauss
 ## Flujo: contar las líneas que salen
-Cómo se usa: elige una superficie con la misma simetría que la carga, para que el campo valga lo mismo en toda ella. Entonces $\Phi=E\cdot S$ y despejas.
+Cómo se usa: elige una superficie con la misma simetría que la carga, para que el campo valga lo mismo en toda ella y la atraviese de frente. Entonces $\Phi=E\cdot S$ y despejas.
 ej: Carga puntual, esfera de radio $r$: $E\cdot4\pi r^2=Q/\varepsilon_0$. Sale otra vez la ley de Coulomb.
 ## Lo que da Gauss
 En un conductor las cargas pueden moverse; si hubiera campo dentro, se moverían hasta anularlo. Es la jaula de Faraday: dentro de un coche estás a salvo de un rayo.
 Que el campo sea cero no significa que el potencial lo sea: dentro es constante e igual al de la superficie.
 ej: Esfera metálica de 10 cm de radio con 1 nC: a 30 cm del centro, $E=\dfrac{9\cdot10^9\cdot10^{-9}}{0{,}3^2}=100$ N/C. Dentro, cero.
 ## En qué se parece al gravitatorio
-Cambia $G$ por $K$ y masas por cargas, y tienes las mismas fórmulas. Diferencias que se piden: la eléctrica atrae y repele, depende del medio y es mucho más intensa; la gravitatoria solo atrae y es la misma en cualquier medio.
+Cambia $G$ por $K$ y masas por cargas, y las fórmulas tienen la misma forma. Cuidado con el signo: el potencial gravitatorio lleva un menos, $-\frac{GM}{r}$; el eléctrico toma el de la carga. Diferencias que se piden: la eléctrica atrae y repele, depende del medio y es mucho más intensa; la gravitatoria solo atrae y es la misma en cualquier medio.
 ej: Un electrón entre dos placas cae como una piedra en el suelo: campo uniforme y aceleración constante.
 
 # campo-magnetico
@@ -124,7 +124,7 @@ ej: Dos cables a 10 cm con 20 A cada uno: $\dfrac FL=\dfrac{2\cdot10^{-7}\cdot40
 Imagina la espira como una ventana y el campo como lluvia. Pasa más si la ventana está de frente. Hay tres maneras de cambiar el flujo: cambiar $B$, cambiar $S$ o girar.
 ej: Una espira de 100 cm² en un campo de 0,5 T, de frente: $\Phi=0{,}5\cdot0{,}01=5$ mWb. Inclinada 60°, la mitad.
 ## Mover el imán crea corriente
-Dice dos cosas: cuanto más deprisa cambie el flujo, mayor la tensión, y cuantas más espiras, también. Si el flujo viene dado con una fórmula, se deriva; si cambia de un valor a otro, se divide entre el tiempo.
+Dice dos cosas: cuanto más deprisa cambie el flujo, mayor la tensión, y cuantas más espiras, también. Si el flujo viene dado con una fórmula, se deriva; si cambia de un valor a otro, se divide entre el tiempo y sale la fem media.
 ej: Si $\Phi=0{,}02\,\cos(100t)$, entonces $\varepsilon=2\,\text{sen}(100t)$ voltios.
 ## Lenz: siempre a la contra
 Es la conservación de la energía: si la corriente ayudara al cambio, tendríamos energía gratis. Para el examen, tres frases: qué hace el flujo, qué campo crea la espira para oponerse y, con la mano derecha, el sentido de la corriente.
@@ -152,7 +152,7 @@ ej: Si tarda 0,5 s en ir y volver, $f=2$ Hz y $\omega=4\pi$ rad/s. En un periodo
 Para demostrar que algo es armónico simple basta con llegar a una fuerza del tipo $F=-kx$. De igualarla a $ma$ sale $\omega^2=k/m$.
 ej: $k=100$ N/m y te separas 5 cm: la fuerza es de 5 N hacia el centro.
 ## La posición es un seno
-La fase inicial $\varphi_0$ dice dónde empieza. Se saca poniendo $t=0$: si parte del centro, 0; si parte del extremo positivo, $\pi/2$, y entonces el seno se convierte en coseno.
+La fase inicial $\varphi_0$ dice dónde empieza. Se saca poniendo $t=0$: si parte del centro hacia el lado positivo, 0, y hacia el negativo, $\pi$; si parte del extremo positivo, $\pi/2$, y entonces el seno se convierte en coseno.
 ej: $x=0{,}1\,\text{sen}(20t)$: amplitud 0,1 m, velocidad máxima $0{,}1\cdot20=2$ m/s, aceleración máxima $0{,}1\cdot400=40$ m/s².
 
 # energia-mas
@@ -225,7 +225,7 @@ ej: Ambulancia a 680 Hz y 25 m/s que se acerca: $f'=680\cdot\dfrac{340}{340-25}\
 De menos a más frecuencia: radio, microondas, infrarrojo, visible, ultravioleta, rayos X y gamma. Al subir la frecuencia baja la longitud de onda y sube la energía. El visible va de 400 nm, violeta, a 700 nm, rojo.
 ej: Luz verde de 550 nm: $f=\dfrac{3\cdot10^8}{5{,}5\cdot10^{-7}}\approx5{,}5\cdot10^{14}$ Hz.
 ## ¿Onda o partícula?
-Cada modelo explica unas cosas. Como onda: interferencia, difracción, polarización. Como partícula: efecto fotoeléctrico. No es que sea las dos a la vez en un mismo experimento: se comporta de una forma u otra según lo que midas.
+Cada modelo explica unas cosas. Como onda: interferencia, difracción, polarización. Como partícula: efecto fotoeléctrico. Las dos pueden verse en un mismo experimento: la luz llega a la pantalla en golpes sueltos, como partículas, y miles de golpes juntos dibujan franjas, como una onda.
 ej: Un láser que pasa por dos rendijas da franjas: onda. Luz ultravioleta que arranca electrones de un metal: partícula.
 ## Más lenta dentro de las cosas
 El índice no tiene unidades y nunca es menor que 1 en estos problemas. Vacío y aire, 1; agua, 1,33; vidrio, alrededor de 1,5; diamante, 2,42.
@@ -236,7 +236,7 @@ ej: Del aire al agua con 45°: $\text{sen}\,r=0{,}707/1{,}33=0{,}53$, así que $
 
 # reflexion-total
 ## Reflexión total
-Se calcula poniendo 90° en el ángulo de salida. Si en la calculadora el seno te sale mayor que 1, no te has equivocado: es que hay reflexión total.
+Se calcula poniendo 90° en el ángulo de salida. Si con la ley de Snell el seno del ángulo de salida te da mayor que 1, no te has equivocado: es que hay reflexión total.
 ej: Vidrio de índice 1,5 al aire: $\text{sen}\,L=1/1{,}5$ y $L\approx41{,}8°$. Un rayo que llegue con 45° no sale.
 ## El prisma separa los colores
 Cuanto menor es la longitud de onda, mayor es el índice del vidrio y más se desvía. El arcoíris es lo mismo con gotas de agua: refracción al entrar, reflexión dentro y otra refracción al salir.
@@ -251,7 +251,7 @@ ej: Desplazamiento lateral: $d=\dfrac{e\,\text{sen}(i-r)}{\cos r}$, con $e$ el g
 Hay un tercer rayo para comprobar: el que pasa por el foco objeto $F$ sale paralelo. Dibuja a escala y con regla: si el dibujo no cuadra con el cálculo, uno de los dos está mal.
 ej: Objeto más allá de $2f$: imagen real, invertida y menor. En $2f$: igual tamaño. Entre $f$ y $2f$: mayor, como en un proyector.
 ## Los signos
-En una convergente $f'$ es positiva; en una divergente, negativa. El signo del aumento cuenta la orientación (negativo, invertida) y su valor, el tamaño (menor que 1, reducida).
+En una convergente $f'$ es positiva; en una divergente, negativa. El signo del aumento cuenta la orientación (negativo, invertida) y su valor sin signo, el tamaño (menor que 1, reducida).
 ej: Objeto a 15 cm y $f'=10$ cm: $\dfrac1{s'}=\dfrac1{10}-\dfrac1{15}=\dfrac1{30}$, luego $s'=30$ cm. Aumento, $30/(-15)=-2$: invertida y doble.
 ## La lupa
 Virtual quiere decir que los rayos no pasan por allí: parece que vienen de allí. No se puede recoger en una pantalla, pero el ojo sí la ve. En el cálculo, $s'$ sale negativa.
@@ -335,7 +335,7 @@ ej: $^{226}_{88}\mathrm{Ra}\rightarrow{}^{222}_{86}\mathrm{Rn}+{}^4_2\mathrm{He}
 Si el tiempo es un número entero de periodos, no hace falta la exponencial: divide entre dos tantas veces como periodos. Si no, usa $N=N_0e^{-\lambda t}$ con las mismas unidades en $\lambda$ y $t$. La ley vale igual para masas y para actividades.
 ej: 80 mg con periodo de 8 días: a los 24 días han pasado 3, y quedan 10 mg.
 ## Partir un núcleo
-Si cada fisión provoca más de una, la reacción se dispara: es la bomba. Si provoca justo una, se mantiene: es la central. Las barras de control absorben los neutrones que sobran, y el agua los frena para que acierten más.
+Si cada fisión provoca más de una, la reacción crece; sin control, es la bomba. Si provoca justo una, se mantiene: es la central. Las barras de control absorben los neutrones que sobran, y el agua los frena para que acierten más.
 El calor calienta agua, el vapor mueve una turbina y ahí ya es como cualquier otra central.
 ej: $^{235}\mathrm{U}+n\rightarrow{}^{141}\mathrm{Ba}+{}^{92}\mathrm{Kr}+3n$. Cuenta protones y neutrones: 236 a cada lado.
 ## Para qué sirve
@@ -351,7 +351,7 @@ En la desintegración beta un quark *d* se convierte en *u*: por eso un neutrón
 ej: *uud*: $\frac23+\frac23-\frac13=1$. *udd*: $\frac23-\frac13-\frac13=0$.
 ## La familia completa
 Hay seis quarks (*u, d, c, s, t, b*) y seis leptones (electrón, muon, tau y sus tres neutrinos). Los neutrinos casi no interactúan: miles de millones te atraviesan cada segundo.
-Falta un tercer grupo, los bosones, que transmiten las fuerzas.
+Falta un tercer grupo, los bosones: casi todos transmiten las fuerzas, y el de Higgs da masa a otras partículas.
 ej: El muon pesa unas 200 veces más que el electrón y dura dos millonésimas de segundo. Llueven del cielo sin parar.
 ## Hadrones: de tres o de dos
 Todos los hadrones tienen carga entera, nunca con decimales. Los mesones viven poquísimo. De los bariones, solo el protón es estable por su cuenta; el neutrón suelto dura unos quince minutos.
@@ -366,5 +366,5 @@ Dirac predijo el positrón en 1928 y se encontró cuatro años después. Se fabr
 ej: Electrón más positrón en reposo: dos fotones de 0,511 MeV cada uno, en sentidos opuestos.
 ## Cómo se buscan
 En el CERN, bajo Suiza y Francia, el anillo mide 27 km. Más energía permite dos cosas: ver detalles más pequeños y crear partículas más pesadas, que duran un instante y se reconocen por los restos.
-ej: El bosón de Higgs tiene una masa de unos 125 GeV, como un átomo de tamaño medio.
+ej: El bosón de Higgs tiene una masa de unos 125 GeV/$c^2$, parecida a la de un átomo de xenón.
 `);

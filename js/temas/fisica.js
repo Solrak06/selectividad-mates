@@ -63,7 +63,7 @@ escribe: Dos masas iguales están en dos vértices de un triángulo equilátero.
 ver: dib 100 56 | punt 8 8 97 8 gris & t 80 4 $E_p=0$ | curva azul 13,56 18,38.7 24,28.4 34,21.1 50,16.4 70,13.8 95,12.1 & bola a 18.5 34.5 2.6 rojo | mueve a 24 24.6 34 17.6 50 13 :: Sube por la cuesta ^1
 * ¿Dónde puede anularse el campo creado por dos masas? | Entre las dos => Solo ahí las flechas tienen sentidos opuestos. | Fuera, junto a la mayor => Ahí las dos flechas apuntan al mismo lado. | En el infinito y en ningún sitio más => Entre ellas siempre hay un punto.
 * En el punto medio entre dos masas iguales, ¿cuánto vale el campo? | cero => Las dos flechas se anulan. | el doble => Tienen sentidos contrarios. | infinito => Solo si te acercas mucho a una.
-* Llevas una masa de A a B por un camino más largo. ¿Qué le pasa al trabajo del campo? | sigue igual => Solo cuentan la salida y la llegada. | aumenta => Eso ocurre con el rozamiento. | se anula => Solo si vuelves al punto de partida.
+* Llevas una masa de A a B por un camino más largo. ¿Qué le pasa al trabajo del campo? | sigue igual => Solo cuentan la salida y la llegada. | aumenta => Eso ocurre con el rozamiento. | se anula => Solo si el potencial de salida y el de llegada son iguales.
 ? ¿Puede anularse el potencial gravitatorio entre dos masas? :: No. Es siempre negativo y solo vale cero en el infinito. El campo sí puede anularse.
 ? ¿Qué significa que un campo sea conservativo? :: Que el trabajo entre dos puntos no depende del camino. En una trayectoria cerrada es cero.
 ? ¿Por qué la energía potencial gravitatoria es negativa? :: Porque el cero se pone en el infinito, y acercar dos masas que se atraen libera energía.
@@ -99,7 +99,7 @@ pre: Dos satélites van por la misma órbita y uno pesa el doble. ¿Cuál va má
 - Por eso cerca del Sol (perihelio) va más rápido que lejos (afelio). ^2
 - **Tercera**: $T^2/r^3$ vale lo mismo para todo lo que gira alrededor del mismo astro. ^2
 = Conservación del momento angular: $r_p\,v_p=r_a\,v_a$
-! Poner el periodo en horas o días: siempre en segundos.
+! Poner el periodo en horas o días en una fórmula con $G$: ahí, siempre en segundos.
 > Calcular el periodo o el radio de una órbita, o comparar dos planetas con la tercera ley.
 nombra: Kepler en una órbita | 3 | Sol, en un foco ; rápido ; despacio
 clasifica: ¿Dónde ocurre? | Perihelio: más cerca del Sol, más velocidad ; Afelio: más lejos del Sol, menos velocidad
@@ -145,7 +145,7 @@ num: Un satélite en órbita circular tiene 3 GJ de energía cinética. ¿Cuánt
 * ¿Cuál es la velocidad de escape comparada con la de una órbita rasante? | $\sqrt2$ veces mayor => Sale de comparar las dos fórmulas. | el doble => Es la energía la que se dobla. | la misma => Con esa solo giras.
 * Lanzas dos sondas, una de 100 kg y otra de 500 kg. ¿Cuál necesita más velocidad para escapar? | las dos igual => La masa se va de la ecuación. | la de 500 kg => Necesita más energía, no más velocidad. | la de 100 kg => La velocidad no depende de la masa.
 ? ¿Por qué la energía mecánica de un satélite es negativa? :: Porque está ligado al planeta: hay que aportarle energía para llevarlo al infinito.
-? ¿Qué es un satélite geoestacionario? :: El que gira con periodo de 24 horas sobre el ecuador, así que parece quieto desde el suelo. Está a unos 35 800 km de altura.
+? ¿Qué es un satélite geoestacionario? :: El que gira sobre el ecuador en el mismo sentido que la Tierra y tarda lo mismo que ella, unas 24 horas. Desde el suelo parece quieto. Está a unos 35 800 km de altura.
 ? ¿Qué relación hay entre la velocidad de escape y la orbital a la misma distancia? :: La de escape es $\sqrt2$ veces mayor.
 guia: Un satélite de 500 kg gira a 600 km de altura sobre la Tierra. $GM_T=3{,}98\cdot10^{14}$ y $R_T=6{,}37\cdot10^6$ m.
 ver: dib 100 56 | bola T 30 28 15 azul Tierra & ico s 76 28 4.5 ambar satellite | punt 30 28 72 28 gris & t 56 23 $r=6{,}97\cdot10^6$ m | flecha 76 23 76 6 verde $v$ :: $7{,}56$ km/s | arco 30 28 46 -28 28 naranja & t 89 46 97 min | T 50 52 $E_m\lt0$ :: Ligado a la Tierra ^0
@@ -194,7 +194,7 @@ fin: Toda la masa del Sol en una bola de 3 km de radio.
 idea: La luz llega estirada y el cielo guarda un resto de calor. Con eso se cuenta la historia entera.
 ## Un universo que se expande
 % hubble
-- Miremos donde miremos, las galaxias se alejan. ^1
+- Miremos donde miremos, las galaxias lejanas se alejan. ^1
 - No es que viajen por el espacio: es el espacio el que **crece** entre ellas. ^1
 - Las más lejanas se alejan más deprisa: al doble de distancia, el doble de velocidad. ^2
 = Ley de Hubble: $v=H_0\,d$
@@ -253,7 +253,7 @@ idea: Las líneas salen del más y entran en el menos. Una carga suelta busca si
 - Fuerza y campo son flechas: calcula el módulo y decide el sentido en el dibujo. ^1
 - Potencial y energía son números: el signo de la carga **sí** se pone. ^2
 = Energía potencial: $E_p=K\dfrac{q_1q_2}{r}$
-pre: Calculas la fuerza entre dos cargas negativas. ¿Qué haces con los signos? | Usarlos para dibujar el sentido => Se repelen; el módulo sale sin signos. | Meterlos en la fórmula del módulo => Un módulo no puede ser negativo. | Ignorarlos del todo => Dicen si se atraen o se repelen.
+pre: Calculas la fuerza entre dos cargas negativas. ¿Qué haces con los signos? | Usarlos para dibujar el sentido => Se repelen; el módulo sale sin signos. | Decidir que se atraen, por ser las dos negativas => Con el mismo signo se repelen. | Ignorarlos del todo => Dicen si se atraen o se repelen.
 ## Hacia dónde se mueve sola una carga
 % placas + | -
 - Entre dos placas el campo es uniforme: igual en todas partes. ^0
@@ -317,10 +317,10 @@ escribe: Halla el campo de un plano infinito cargado con el teorema de Gauss. | 
 * Te alejas de un plano infinito cargado. ¿Qué le pasa al campo? | sigue igual => La fórmula no lleva distancia. | baja con $r$ => Eso ocurre con el hilo. | baja con $r^2$ => Eso ocurre con la carga puntual.
 ? ¿Qué dice el teorema de Gauss? :: Que el flujo eléctrico a través de una superficie cerrada es la carga que encierra dividida entre $\varepsilon_0$.
 ? ¿Dónde se coloca la carga sobrante de un conductor en equilibrio? :: En la superficie: dentro el campo es cero.
-? ¿En qué se parecen el campo eléctrico y el gravitatorio? :: Los dos bajan con el cuadrado de la distancia y son conservativos.
+? ¿En qué se parecen el campo eléctrico y el gravitatorio? :: Los dos son conservativos y, alrededor de una masa o de una carga puntual, bajan con el cuadrado de la distancia.
 
 # campo-magnetico | Una fuerza que empuja de lado | Campo electromagnético
-idea: Sin velocidad no hay fuerza. Con velocidad, la carga gira y no acelera.
+idea: Sin velocidad no hay fuerza. Con velocidad, la carga gira sin ganar rapidez.
 ## Empuja de lado
 % carga quieta | + | - | rapida
 - Una carga quieta no nota el campo magnético. ^0
@@ -330,7 +330,7 @@ idea: Sin velocidad no hay fuerza. Con velocidad, la carga gira y no acelera.
 = Fuerza de Lorentz: $\vec F=q\,(\vec v\times\vec B),\quad F=|q|vB\,\text{sen}\,\alpha$
 ## El radio y el tiempo de una vuelta
 % carga + | rapida
-- La fuerza magnética es la que hace falta para girar: $qvB=\frac{mv^2}{R}$. ^0
+- La fuerza magnética es la que hace falta para girar: $\lvert q\rvert vB=\frac{mv^2}{R}$. ^0
 - Con más velocidad, el círculo es más grande. ^1
 - Pero tarda **lo mismo** en dar la vuelta: el periodo no depende de $v$. ^1
 = Radio de la trayectoria: $R=\dfrac{mv}{|q|B}$
@@ -658,7 +658,7 @@ idea: Aire que se aprieta y se separa. El oído cuenta multiplicaciones, no suma
 pre: Un ruido pasa de 60 a 80 dB. ¿Cuánto ha crecido la intensidad? | 100 veces => Dos saltos de 10 dB: 10 por 10. | 20 veces => Los decibelios cuentan multiplicaciones, no sumas. | 2 veces => Cada 10 dB ya son 10 veces más.
 ## Dos altavoces no son el doble de decibelios
 % dib 100 56 | linea 3 44 97 44 tinta & poli naranja 9,44 9,40.8 17,40.8 17,44 & poli azul 19,44 19,17 27,17 27,44 & t 18 12 60 dB & t 18 49 1 altavoz :: En naranja, la intensidad. En azul, los decibelios | poli naranja 41,44 41,37.6 49,37.6 49,44 & poli azul 51,44 51,15.6 59,15.6 59,44 & t 50 11 63 dB & t 50 49 2 altavoces :: La intensidad se dobla. Los decibelios suben solo 3 | poli naranja 73,44 73,12 81,12 81,44 & poli azul 83,44 83,12.5 91,12.5 91,44 & t 82 7 70 dB & t 82 49 10 altavoces :: Diez veces más intensidad son solo 10 decibelios más
-- Lo que se suma es la **intensidad**, no los decibelios. ^1
+- Con dos focos independientes se suma la **intensidad**, no los decibelios. ^1
 - El doble de intensidad son solo unos 3 dB más. ^1
 - Diez veces más, 10 dB más. ^2
 ej: A 2 m de un altavoz se miden 80 dB. ¿Cuántos se miden a 20 m? || La distancia se multiplica por 10, así que la intensidad se divide entre 100. $\Delta\beta=10\log\dfrac1{100}=-20$ dB, luego quedan 60 dB.
@@ -688,7 +688,7 @@ idea: Dos ondas pueden sumar silencio. Y una ambulancia canta otra nota cuando s
 % fase 0 :: Llegan a la vez: se refuerzan | 180 :: Llegan al revés: se anulan | 90 :: En los demás casos, algo intermedio
 - Cuando dos ondas coinciden, se **suman**. ^0
 - Si llega cresta con cresta, el resultado es el doble: interferencia **constructiva**. ^0
-- Si llega cresta con valle, se anulan: interferencia **destructiva**. ^1
+- Si llega cresta con valle, se restan, y si son iguales se anulan: interferencia **destructiva**. ^1
 - Así funcionan los auriculares con cancelación de ruido. ^1
 = Interferencia: constructiva si $\Delta r=n\lambda$; destructiva si $\Delta r=(2n+1)\dfrac{\lambda}{2}$
 ej: Dos altavoces acompasados emiten a 680 Hz. Estás a 3 m de uno y a 3,25 m del otro. ¿Qué oyes? ($v=340$ m/s) || $\lambda=\dfrac{340}{680}=0{,}5$ m. La diferencia de caminos es $0{,}25$ m, media longitud de onda: se anulan y apenas oyes nada.
@@ -710,7 +710,7 @@ pre: Oyes a alguien detrás de una puerta abierta, pero no lo ves. ¿Por qué? |
 - Si avanza, delante las ondas se amontonan: se oye **más agudo**. ^1
 - Detrás se separan: se oye más grave. ^1
 - Lo usan el radar, la ecografía y quien mide la velocidad de las galaxias. ^1
-= Efecto Doppler: $f'=f\,\dfrac{v\pm v_{obs}}{v\mp v_{foco}}$, con los signos de arriba si se acercan
+= Efecto Doppler: $f'=f\,\dfrac{v\pm v_{obs}}{v\mp v_{foco}}$: arriba, + si el observador va hacia el foco; abajo, − si el foco va hacia el observador. Si se alejan, al revés
 ! Decir que con el efecto Doppler cambia el sonido que emite la ambulancia: cambia el que te llega.
 > Diferencia de caminos entre dos altavoces: decidir si se refuerzan o se anulan.
 parejas: Une cada situación con su fenómeno | Oyes a alguien tras la puerta = Difracción ; La sirena cambia de tono al pasar = Doppler ; Auriculares que quitan ruido = Interferencia ; Eco en una montaña = Reflexión
@@ -766,7 +766,7 @@ orden: De menor a mayor frecuencia | Radio > Microondas > Infrarrojo > Visible >
 escribe: Un rayo pasa del aire al agua ($n=1{,}33$) con un ángulo de $30^\circ$. Explica qué le ocurre y halla el ángulo de refracción. | Ley de Snell: $n_1\operatorname{sen}\theta_1=n_2\operatorname{sen}\theta_2$ ; $\operatorname{sen}\theta_2=\frac{0{,}5}{1{,}33}=0{,}376$, y $\theta_2\approx22^\circ$ ; Se acerca a la normal porque en el agua la luz va más despacio ; La frecuencia no cambia
 * La luz pasa del aire al vidrio. ¿Qué no cambia? | La frecuencia => Y con ella, el color. | La velocidad => Baja a $c/n$. | La longitud de onda => Se acorta al frenar.
 num: La luz va a 125 000 km/s dentro de un cristal. ¿Cuál es su índice de refracción? | 2,4 | => $n=c/v=300\,000/125\,000$.
-* La luz pasa del aire al agua. ¿Hacia dónde se dobla el rayo? | hacia la normal => Entra en un medio más lento. | lejos de la normal => Ocurre al salir al aire. | hacia ningún lado => Solo si entra perpendicular.
+* La luz pasa del aire al agua, de lado. ¿Hacia dónde se dobla el rayo? | hacia la normal => Entra en un medio más lento. | lejos de la normal => Ocurre al salir al aire. | hacia ningún lado => Solo si entra perpendicular.
 * ¿Qué experimento apoyó que la luz es una onda? | las rendijas de Young => Las interferencias son cosa de ondas. | el efecto fotoeléctrico => Apoya los paquetes. | el prisma de Newton => Separa colores.
 ? ¿Qué cambia y qué no cuando la luz pasa del aire al vidrio? :: Cambian la velocidad y la longitud de onda; la frecuencia (y el color) no.
 ? ¿Qué mide el índice de refracción? :: Cuántas veces más lenta va la luz en ese medio que en el vacío: $n=c/v$.
@@ -847,7 +847,7 @@ pre: Miras un sello con una lupa. ¿Dónde está la imagen que ves? | Al mismo l
 ! Calcular la potencia con la focal en centímetros.
 > Siempre piden cálculo **y** dibujo. Si no coinciden, revisa los signos.
 escribe: Un objeto está a 30 cm de una lente convergente de 10 cm de focal. Halla dónde está la imagen y cómo es. | $\frac{1}{s'}-\frac{1}{s}=\frac{1}{f'}$ con $s=-30$ cm ; $\frac{1}{s'}=\frac{1}{10}-\frac{1}{30}$, y $s'=15$ cm ; $M=\frac{s'}{s}=-0{,}5$ ; Es real, invertida y de la mitad de tamaño, y el dibujo lo confirma con dos rayos
-* ¿Dónde pones el objeto para usar una lente convergente como lupa? | Entre el foco y la lente => Sale una imagen virtual, derecha y mayor. | Más allá del foco => La imagen sería real e invertida. | Justo en el foco => Los rayos salen paralelos: no hay imagen.
+* ¿Dónde pones el objeto para usar una lente convergente como lupa? | Entre el foco y la lente => Sale una imagen virtual, derecha y mayor. | Un poco más allá del foco => La imagen sería real e invertida. | Más allá del doble del foco => La imagen sería real y más pequeña.
 ver: lente 20 -12 8 ^0
 num: Una lente tiene una focal de 25 cm. ¿Cuántas dioptrías son? | 4 | => $P=1/f'=1/0{,}25$, con la focal en metros.
 * Un aumento lateral vale $-0{,}5$. ¿Cómo es la imagen? | Invertida y menor => El signo da la vuelta; el 0,5, la mitad de tamaño. | Derecha y menor => El signo menos la pone cabeza abajo. | Invertida y mayor => 0,5 es menos que 1.
@@ -855,7 +855,7 @@ num: Un objeto está a 30 cm de una lente convergente de 15 cm de focal. ¿A cu�
 ? ¿Qué significa un aumento de −0,5? :: Imagen invertida y de la mitad de tamaño.
 ? ¿Cuándo forma una lente convergente una imagen virtual? :: Cuando el objeto está entre el foco y la lente.
 ? ¿Cómo es siempre la imagen de una lente divergente? :: Virtual, derecha y menor que el objeto.
-? ¿Qué dos rayos se trazan para hallar la imagen de una lente? :: El paralelo al eje, que sale por el foco imagen, y el que pasa por el centro, que no se desvía.
+? ¿Qué dos rayos se trazan para hallar la imagen de una lente? :: El que pasa por el centro, que no se desvía, y el paralelo al eje: en una convergente sale por el foco imagen; en una divergente, como si viniera de él.
 ? ¿Qué es una dioptría? :: La unidad de potencia de una lente: el inverso de su distancia focal en metros.
 guia: Un objeto está a 15 cm de una lente convergente de 10 cm de focal.
 ver: lente 10 -15 5 ^0
@@ -889,7 +889,7 @@ pre: A los 50 años una persona aleja el móvil para leer. ¿Qué le ocurre? | T
 ej: Un objeto está a 30 cm de un espejo cóncavo de 20 cm de focal. ¿Dónde se forma la imagen? || Con las normas DIN, $s=-30$ y $f=-20$ cm. $\dfrac1{s'}=-\dfrac1{20}+\dfrac1{30}=-\dfrac1{60}\Rightarrow s'=-60$ cm, delante del espejo. $\beta=-\dfrac{s'}{s}=-2$: real, invertida y del doble de tamaño.
 ! Poner una lente convergente a la miopía: necesita una divergente, que separe los rayos.
 > Defecto del ojo: di qué ocurre, qué lente lo corrige y dibújalo.
-parejas: ¿Qué imagen forma? | Convergente, objeto lejos = Real e invertida ; Convergente, objeto muy cerca = Virtual y mayor ; Divergente = Virtual y menor ; Objeto justo en el foco = No hay imagen
+parejas: ¿Qué imagen forma? | Convergente, objeto lejos = Real e invertida ; Convergente, objeto muy cerca = Virtual y mayor ; Divergente = Virtual y menor ; Objeto justo en el foco = En el infinito
 escribe: Explica qué es la miopía, qué lente la corrige y por qué. | La imagen de lo lejano se forma delante de la retina ; Se ve mal de lejos y bien de cerca ; Se corrige con una lente divergente, que abre los rayos ; Su potencia es negativa: $P=\frac{1}{f'}$
 * ¿Qué lente corrige la miopía? | Divergente => Abre los rayos y retrasa el punto hasta la retina. | Convergente => Esa corrige la hipermetropía. | Cilíndrica => Esa corrige el astigmatismo.
 ver: ojo miope | miope lente ^0
@@ -938,7 +938,7 @@ escribe: Explica el efecto fotoeléctrico y por qué la luz roja intensa puede n
 * Iluminas un metal con luz roja muy intensa y no sale nada. ¿Qué haces? | Usar luz de mayor frecuencia => Cada fotón debe traer energía suficiente. | Usar aún más luz roja => Más fotones, pero todos igual de flojos. | Esperar más tiempo => Los electrones no ahorran energía de varios fotones.
 ver: foto roja mucha | violeta ^0
 num: Un metal tiene un trabajo de extracción de 3 eV y le llegan fotones de 5 eV. ¿Cuántos voltios frenan a los electrones? | 2 | V => Sobran 2 eV: $eV_f=2$ eV.
-* En la gráfica de energía cinética frente a frecuencia, ¿qué es la pendiente? | La constante de Planck => De $E_c=hf-W_0$: multiplica a $f$. | El trabajo de extracción => Ese es el corte con el eje vertical. | La frecuencia umbral => Esa es el corte con el eje horizontal.
+* En la gráfica de energía cinética frente a frecuencia, ¿qué es la pendiente? | La constante de Planck => De $E_c=hf-W_0$: multiplica a $f$. | El trabajo de extracción => Con signo menos, es el corte con el eje vertical. | La frecuencia umbral => Esa es el corte con el eje horizontal.
 * Aumentas la frecuencia de la luz sobre un metal que ya emite. ¿Qué cambia? | la energía de los electrones => Cada fotón trae más. | el trabajo de extracción => Es propio del metal. | la constante de Planck => Es la misma siempre.
 ? ¿Por qué el efecto fotoeléctrico contradice la teoría ondulatoria? :: Porque existe una frecuencia umbral y la emisión es instantánea, algo que una onda continua no explica.
 ? ¿Qué es el trabajo de extracción? :: La energía mínima para arrancar un electrón de un metal: $W_0=hf_0$.
@@ -1067,7 +1067,7 @@ idea: Un núcleo pesa menos que sus piezas. Lo que falta es lo que lo mantiene u
 ## Qué núcleos aguantan más
 % nucleon
 - Lo que mide la estabilidad es la energía de enlace **por nucleón**. ^0
-- El hierro está en la cima: es el más estable. ^0
+- El hierro está en la cima: ahí están los núcleos más estables. ^0
 - Unir núcleos ligeros libera energía: **fusión**. Es lo que hace el Sol. ^1
 - Partir núcleos pesados también: **fisión**. Es lo que hacen las centrales. ^2
 ## Tres maneras de desintegrarse
@@ -1161,7 +1161,7 @@ idea: Dentro del átomo, el núcleo; dentro del protón, tres quarks. El electr�
 ## La familia completa
 % tabla Familia ; Quarks ; Leptones / 1.ª ; arriba (u), abajo (d) ; electrón y su neutrino / 2.ª ; encanto (c), extraño (s) ; muon y su neutrino / 3.ª ; cima (t), fondo (b) ; tau y su neutrino | fila 1 Con estos se construye toda la materia normal | fila 3 Cada familia pesa más que la anterior | col 2 Forman hadrones | col 3 Van sueltos
 - La primera familia basta para hacer todo lo que tocas. ^1
-- Las otras dos son copias más pesadas que duran poquísimo. ^2
+- Las otras dos son copias más pesadas, y casi todas duran poquísimo. ^2
 - Los **quarks** se agrupan en **hadrones**. ^3
 - Los **leptones** van por libre. ^4
 pre: ¿De qué familia salen las piezas de tu mano? | De la primera => Quarks arriba y abajo, y electrones. | De la segunda => Sus partículas duran poquísimo. | De la tercera => Es la más pesada y la más inestable.
@@ -1199,9 +1199,9 @@ idea: Cuatro fuerzas para todo lo que ocurre. Y choques que fabrican materia con
 % dib 100 56 | bola a 18 26 5 azul e⁻ & bola b 82 26 5 rojo e⁺ :: Misma masa, carga opuesta | mueve a 45 26 & mueve b 55 26 | quita a b & flecha 50 26 14 10 ambar fotón & flecha 50 26 86 42 ambar fotón :: Toda su masa se vuelve luz
 - Cada partícula tiene su **antipartícula**: igual masa y carga contraria. ^0
 - Si se encuentran, se **aniquilan**. ^1
-- Su masa se convierte en fotones: $E=mc^2$. ^2
+- Su masa se convierte en energía, aquí en fotones: $E=mc^2$. ^2
 - También ocurre al revés: de la energía de un choque salen partículas nuevas. ^2
-pre: Un choque muy energético crea un electrón que antes no existía. ¿Qué aparece con él? | Un positrón => La carga total tiene que seguir siendo la misma. | Un protón => Su antipartícula pesa lo mismo que él. | Un neutrón => No tiene carga: no compensaría la del electrón.
+pre: Un fotón muy energético crea un electrón junto a un núcleo. ¿Qué aparece con él? | Un positrón => La carga total tiene que seguir siendo la misma. | Un protón => Su antipartícula pesa lo mismo que él. | Un neutrón => No tiene carga: no compensaría la del electrón.
 ## Cómo se buscan
 % dib 100 56 | arco 50 28 22 0 360 gris & bola a 72 28 2 rojo & bola b 28 28 2 azul :: Un anillo de kilómetros bajo tierra | gira a 50 28 0,5 & gira b 50 28 -0,5 :: Campos eléctricos aceleran; campos magnéticos curvan | t 50 26 chocan y salen & t 50 32 partículas nuevas :: En 2012, el CERN detectó el bosón de Higgs
 - Un **acelerador** lanza partículas casi a la velocidad de la luz. ^0

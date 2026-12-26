@@ -71,11 +71,11 @@ idea: Un límite no pregunta cuánto vale la función en un punto, sino hacia d�
 ## Primero, sustituye
 % arbol Sustituye la $x$ > Sale un número: Ese es el límite ; Sale $\frac k0$: Mira los laterales, será infinito ; Sale $\frac00$ o $\frac\infty\infty$: Indeterminación, hay que trabajar
 - Siempre se empieza sustituyendo. Muchas veces ya está. ^1
-- Si divides un número entre 0, sale infinito. El signo lo dan los laterales. ^2
+- Si arriba queda un número y abajo se va a 0, el límite es infinito. El signo lo dan los laterales. ^2
 - Si sale $\frac00$, no significa nada todavía: hay que hacer algo más. ^3
 ## Cuando sale 0/0
 % resuelve \lim_{x\to2}\dfrac{x^2-4}{x-2} => \dfrac{4-4}{2-2}=\dfrac00 :: al sustituir => \dfrac{(x-2)(x+2)}{x-2} :: factoriza: arriba y abajo está x−2 => \lim_{x\to2}(x+2)=4 :: tacha y sustituye
-- Que salga $\frac00$ quiere decir que arriba y abajo hay un mismo factor que se anula. ^1
+- Con polinomios, que salga $\frac00$ quiere decir que arriba y abajo hay un mismo factor que se anula. ^1
 - Factoriza y táchalo. ^2
 - Ahora sí se puede sustituir. ^3
 pre: ¿Cuánto vale $\displaystyle\lim_{x\to2}\frac{x^2-4}{x-2}$? | $4$ => Tachas $x-2$ y queda $x+2$. | $0$ => El de abajo también se anula. | $+\infty$ => Eso saldría si arriba no se anulara.
@@ -173,7 +173,7 @@ idea: La derivada es la pendiente de la curva en un punto: cómo de deprisa sube
 ## Qué cuenta su signo
 % graf -2.6 2.6 -5 5 | f x^3-3*x | mueve -2.15 2.15 :: Verde, sube: positiva. Rojo, baja: negativa. Amarillo, llana: cero
 - Sigue la bola: la recta que la toca es la tangente. ^1
-- Si la curva sube, la derivada es positiva. Si baja, negativa. ^1
+- Donde la derivada es positiva, la curva sube. Donde es negativa, baja. ^1
 - Arriba y abajo del todo, la recta está tumbada: **vale 0**. ^1
 ## Las reglas que más usas
 % tabla Función ; Derivada / $x^n$ ; $n\,x^{n-1}$ / $e^x$ ; $e^x$ / $\ln x$ ; $\frac1x$ / $\operatorname{sen}x$ ; $\cos x$ / $\cos x$ ; $-\operatorname{sen}x$
@@ -244,7 +244,7 @@ pre: Pegas la recta $ax+b$ a la parábola $x^2$ en $x=1$ sin que haya pico. ¿Cu
 ## Un valor absoluto se dobla
 % graf -4 4 -5 7 | f x^2-4 :: La parábola baja del eje | ! f abs(x^2-4) & p -2 pico & p 2 pico :: Al doblar lo negativo hacia arriba aparecen dos picos
 - $|f(x)|$ dobla hacia arriba lo que estaba por debajo. ^1
-- Donde $f$ cruzaba el eje, aparece un pico: ahí no es derivable. ^1
+- Donde $f$ cruzaba el eje con pendiente, aparece un pico: ahí no es derivable. ^1
 guia: $f(x)=ax^2+b$ si $x\leq1$; $f(x)=4x-1$ si $x>1$. Halla $a$ y $b$ para que sea derivable.
 ver: graf -2 4 -3 12 | f x^2 en -2 1 & f 4*x-1 en 1 3 & vert 1 | p 1 3 altura 3 | tan 1 pendiente 4 | ! f 2*x^2+1 en -2 1 & f 4*x-1 en 1 3 & p 1 3 suave ^0
 paso: ¿Qué ecuación da la continuidad en $x=1$? | $a+b=3$ => El segundo trozo vale $4-1=3$. | $a+b=4$ => Falta restar 1. | $2a=4$ => Esa sale de las derivadas.
@@ -290,7 +290,7 @@ pre: Sales a correr por una calle recta y acabas donde empezaste. ¿Qué momento
 - Une el principio y el final: esa recta tiene la pendiente media. ^1
 - En algún punto la tangente es **paralela** a ella. ^2
 - Si vas de media a 100 km/h, en algún momento el velocímetro marca 100. ^2
-= Valor medio: hay un $c$ con $f'(c)=\dfrac{f(b)-f(a)}{b-a}$
+= Valor medio, si $f$ es continua y derivable: hay un $c$ con $f'(c)=\dfrac{f(b)-f(a)}{b-a}$
 ## Una sola solución
 % graf -1.5 1.8 -4 5 | f x^3+x-1 | p 0.682 un solo corte :: Si siempre sube, no puede volver a cruzar
 - Bolzano dice «al menos una». Para decir «solo una» falta algo. ^1
@@ -328,7 +328,7 @@ idea: El signo de la derivada te dice si subes o bajas. Donde cambia, hay una ci
 - Donde la derivada **cruza el eje**, la función tiene una cima o un valle. ^2
 ## La tabla de signos
 % signos f' | -1 1 | + - + | crece ; decrece ; crece | máximo ; mínimo
-- Resuelve $f'(x)=0$ y coloca esos puntos en una recta. ^0
+- Resuelve $f'(x)=0$ y coloca esos puntos en una recta, junto a los que no tengan derivada. ^0
 - Prueba un número de cada trozo en $f'$ y apunta el signo. ^1
 - Más es subir; menos es bajar. ^2
 - De subir a bajar, **máximo**. De bajar a subir, **mínimo**. ^3
@@ -453,7 +453,7 @@ num: El beneficio es $B(x)=-x^2+12x-20$. ¿Para qué $x$ es máximo? | 6 | => $-
 num: Dos números positivos suman 20 y su producto es el mayor posible. ¿Cuánto vale ese producto? | 100 | => $P=x(20-x)$, y $P'=20-2x$ se anula en $x=10$.
 ? ¿Cuáles son los dos ingredientes de un problema de optimización? :: La función que se hace máxima o mínima y la condición que une las variables.
 ? ¿Para qué se usa la condición en un problema de optimización? :: Para despejar una letra y dejar la función con una sola variable.
-? ¿Cómo se justifica que un punto es máximo? :: Con $f''<0$ en ese punto, o viendo que $f'$ pasa de positiva a negativa.
+? ¿Cómo se justifica que un punto es máximo? :: Con $f'=0$ y $f''<0$ en ese punto, o viendo que $f'$ pasa de positiva a negativa.
 ! Dar solo la $x$ cuando preguntan medidas, área o coste.
 > Enunciado con geometría o con beneficio. Justificar que es máximo o mínimo puntúa.
 
@@ -489,7 +489,7 @@ paso num: ¿En qué $x$ se anula el denominador? | 3 | => Y el numerador ahí va
 paso num: ¿A qué altura tiende cuando $x\to+\infty$? | 2 | => Mismo grado: $\frac21$.
 paso: ¿Cuántas asíntotas oblicuas tiene? | Ninguna => Si hay horizontal hacia un lado, no hay oblicua hacia ese lado. | Una => Hacia el mismo lado no pueden estar las dos. | Dos => Hacia los dos lados tiene ya la horizontal.
 fin: Vertical $x=3$ y horizontal $y=2$.
-escribe: Estudia y dibuja $f(x)=\frac{x}{x-1}$. | Dominio: todo menos 1; corta en $(0,0)$ ; Asíntota vertical $x=1$ y horizontal $y=1$ ; $f'(x)=\frac{-1}{(x-1)^2}<0$: siempre decrece ; El dibujo tiene dos ramas que respetan las asíntotas
+escribe: Estudia y dibuja $f(x)=\frac{x}{x-1}$. | Dominio: todo menos 1; corta en $(0,0)$ ; Asíntota vertical $x=1$ y horizontal $y=1$ ; $f'(x)=\frac{-1}{(x-1)^2}<0$: decrece en cada uno de sus dos tramos ; El dibujo tiene dos ramas que respetan las asíntotas
 * ¿Qué asíntota tiene $\frac{x^2+1}{x}$ cuando $x\to+\infty$? | Oblicua => El grado de arriba es uno más que el de abajo. | Horizontal => Harían falta grados iguales o menor arriba. | Vertical => Esa está en $x=0$, no en el infinito.
 * ¿Qué rectas puede cortar una gráfica? | Su asíntota horizontal => Solo importa lo que hace a lo lejos. | Su asíntota vertical => Ahí la función no existe.
 num: ¿A qué altura corta al eje Y la función $f(x)=\frac{x-6}{x+2}$? | -3 | => Con $x=0$: $\frac{-6}{2}$.
@@ -582,7 +582,7 @@ pre: En $\int x\cos x\,dx$, ¿a quién llamas $u$? | A $x$ => Al derivarla desap
 - Factoriza el denominador. ^0
 - Escribe una fracción por cada factor. ^1
 - Halla $A$ y $B$ dando valores fáciles a $x$. ^2
-- Cada trozo se integra con un logaritmo. ^3
+- Cada trozo se integra con un logaritmo, si su factor no está repetido. ^3
 - Si arriba el grado es igual o mayor, **divide primero**. ^3
 ## Cambio de variable
 % resuelve \int\dfrac{e^x}{1+e^x}\,dx => t=1+e^x :: llama t a lo que molesta => dt=e^x\,dx :: cambia también dx => \int\dfrac{dt}{t}=\ln|t|+C => \ln(1+e^x)+C :: vuelve a x
@@ -698,7 +698,7 @@ escribe: Halla el área encerrada entre $y=x^2$ e $y=2x$. | Se cortan en $x=0$ y
 * El área te sale $-6$. ¿Qué ha pasado? | Has restado al revés => Era abajo menos arriba. | El área es negativa => Un área no puede serlo. | Los límites no existen => Entonces no saldría un número.
 num: ¿Cuál es el área entre $y=x$ e $y=x^2$? | 1/6 | => $\int_0^1(x-x^2)dx=\frac12-\frac13$.
 ver: graf -0.5 1.7 -0.4 1.7 | f x & f x^2 | p 0 0 & p 1 1 | f x en 0 1 & f x^2 en 0 1 & area 0 1 entre ^0
-* Dos curvas se cortan en $x=0$, $x=1$ y $x=3$. ¿Cuántas integrales haces? | Dos => En $x=1$ puede cambiar quién va arriba. | Una de 0 a 3 => Los trozos podrían restarse. | Tres => Tres cortes dejan dos trozos.
+* Dos curvas se cortan en $x=0$, $x=1$ y $x=3$, y en $x=1$ cambia cuál va arriba. ¿Cuántas integrales haces? | Dos => De 0 a 1 y de 1 a 3, cada una con su orden. | Una de 0 a 3 => Los trozos podrían restarse. | Tres => Tres cortes dejan dos trozos.
 num: ¿Qué área hay entre $y=2x$ y el eje X, de $x=0$ a $x=3$? | 9 | => $\int_0^3 2x\,dx=9$. También es un triángulo de base 3 y altura 6.
 ? ¿Cómo se calcula el área entre dos curvas? :: Integrando la de arriba menos la de abajo entre los puntos de corte.
 ? ¿Cómo se hallan los límites de integración para el área entre dos curvas? :: Igualando las dos funciones.
@@ -713,12 +713,12 @@ idea: Beneficio es ingreso menos coste. El resto es buscar máximos.
 % graf 0 45 0 2800 | f I = 60*x en 0 45 :: Ingreso: 60 € por unidad | f C = x^2+20*x+100 en 0 45 :: Coste: sube cada vez más deprisa | area 2.7 37.3 entre :: Entre las dos: lo que ganas
 - El **ingreso** es precio por cantidad. ^0
 - El **coste** tiene una parte fija, aunque no fabriques nada, y otra que crece. ^1
-- El **beneficio** es la distancia entre las dos. ^2
+- El **beneficio** es lo que saca el ingreso al coste: ingreso menos coste. ^2
 = Beneficio: $B(q)=I(q)-C(q)$
 ## Dónde ganas más
 % graf 0 45 -150 400 | f B = -x^2+40*x-100 en 0 42 | p 2.7 umbral & p 37.3 umbral :: Aquí ni ganas ni pierdes | tan 20 máximo: 300 € :: $B'(q)=0$: el máximo
 - Donde $B(q)=0$ no ganas ni pierdes: es el **umbral de rentabilidad**. ^1
-- El máximo está donde $B'(q)=0$. ^2
+- El máximo se busca donde $B'(q)=0$, y se compara con los extremos si $q$ tiene límites. ^2
 - Ahí una unidad más ingresa lo mismo que cuesta. ^2
 ## Marginal quiere decir derivada
 % graf 0 30 0 1200 | f C = x^2+20*x+100 en 0 26 | tan 10 pendiente 40 :: $C'(10)=40$: hacer una más cuesta unos 40 €
@@ -728,7 +728,7 @@ pre: Una unidad más te cuesta 15 € y te ingresa 20 €. ¿Qué te conviene? |
 ## Coste medio
 % graf 0 40 0 60 | f C_m = x+100/x en 2 40 | tan 10 mínimo :: $C_m(q)=q+\frac{100}{q}$, mínimo en $q=10$
 - Divide el coste total entre las unidades. ^0
-- Al principio baja, porque el coste fijo se reparte. Después sube. ^1
+- Al principio baja, porque el coste fijo se reparte. Aquí después sube. ^1
 - El mínimo es la cantidad que sale más barata por unidad. ^1
 parejas: ¿Cómo se traduce? | Coste fijo = $C(0)$ ; Coste marginal = $C'(q)$ ; Umbral de rentabilidad = $B(q)=0$ ; Coste medio = $\frac{C(q)}{q}$
 guia: $C(q)=q^2+10q+75$ y cada unidad se vende a 50 €.
@@ -765,7 +765,7 @@ idea: En Análisis casi todo empieza por el dominio y acaba en una frase con uni
 - Pasa por el punto: $f(1)=3$. ^0
 - Y la tangente está tumbada: $f'(1)=0$. ^1
 - Con una inflexión, el dato es $f''=0$. ^1
-pre: «Tiene un máximo en $(2,5)$.» ¿Qué ecuaciones escribes? | $f(2)=5$ y $f'(2)=0$ => Pasa por el punto y la tangente está tumbada. | $f(5)=2$ y $f'(5)=0$ => Has cambiado las coordenadas. | $f(2)=5$ y $f''(2)=0$ => Eso sería una inflexión.
+pre: «Tiene un máximo en $(2,5)$.» ¿Qué ecuaciones escribes? | $f(2)=5$ y $f'(2)=0$ => Pasa por el punto y la tangente está tumbada. | $f(5)=2$ y $f'(5)=0$ => Has cambiado las coordenadas. | $f(2)=5$ y $f''(2)=0$ => Eso se escribe para una inflexión.
 ## Comprobar rápido
 % cadena [scan-line] ¿Respeta el dominio? > [trending-up] Deriva la primitiva > [dices] Prueba un número en la tabla > [message-circle] Relee la pregunta
 - Una integral se comprueba derivando. ^1

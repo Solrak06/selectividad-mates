@@ -1,6 +1,6 @@
 TEMARIO_DE('quimica', String.raw`
 # estructura-atomica | El átomo: de la órbita al orbital | Estructura de la materia
-idea: Un electrón no puede estar en cualquier sitio. Los colores de su luz lo delatan.
+idea: Un electrón no puede tener cualquier energía. Los colores de su luz lo delatan.
 ## Por qué hubo que cambiar el modelo
 % dib 100 56 | bola n 50 28 5 rojo + & arco 50 28 18 0 360 gris & bola e 68 28 2.6 azul − & gira e 50 28 0.3 :: Rutherford: el electrón gira alrededor del núcleo | ! bola n 50 28 5 rojo + & curva azul 68,28 64,39 52,44 38,38 36,25 45,15 57,18 61,27 55,35 47,33 & curva ambar 71,25 75,21 79,25 83,21 87,25 91,21 & t 82 15 luz :: Pero al girar perdería energía y caería | ! bola n 50 28 5 rojo + & arco 50 28 11 0 360 verde & arco 50 28 18 0 360 verde & arco 50 28 25 0 360 verde & bola e 68 28 2.6 azul − & gira e 50 28 0.3 :: Bohr: solo hay unas órbitas permitidas
 - Rutherford imaginó electrones girando alrededor de un núcleo positivo. ^0
@@ -95,7 +95,7 @@ ver: config 4 :: Hasta 2s² | 7 :: Los tres 2p, cada uno en su caja ^0
 # tabla-periodica | Por qué la tabla está ordenada así | Estructura de la materia
 idea: Las mismas capas y un núcleo que tira más. Con esa idea se explica casi todo.
 ## Cómo está ordenada
-% tp bloques :: Cada bloque dice qué orbital se está llenando | periodo 3 :: Periodo: una fila. Mismo número de capas | grupo 17 :: Grupo: una columna. Mismos electrones en la última capa
+% tp bloques :: Cada bloque dice qué orbital se está llenando | periodo 3 :: Periodo: una fila. Mismo número de capas | grupo 17 :: Grupo: una columna. Los mismos electrones de valencia
 - Los elementos van en orden de protones. ^0
 - El color dice qué orbital se está llenando: s, d o p. ^0
 - Un **periodo** es una fila: todos tienen las mismas capas. ^1
@@ -195,13 +195,13 @@ pre: A cada oxígeno le faltan dos electrones para llenar su capa. ¿Qué enlace
 % lewis NH3 | une | libres | octeto
 - Cuenta los electrones de valencia de todos los átomos. ^0
 - Une cada átomo al central con un par. ^1
-- Reparte los que quedan hasta que cada átomo tenga 8 (el H, 2). Los que no enlazan son **pares libres**. ^2
+- Reparte los que quedan hasta que cada átomo tenga 8 (el H, 2; el Be y el B se quedan con menos). Los que no enlazan son **pares libres**. ^2
 - Cuenta alrededor de cada uno: si a alguno le faltan, haz dobles o triples enlaces. ^3
 ! Olvidar los pares libres al dibujar la estructura de Lewis: cuentan para la forma.
 > Estructura de Lewis, geometría, hibridación y polaridad de dos moléculas. Es la pregunta más repetida.
 orden: Pasos de una estructura de Lewis | contar los electrones de valencia > unir cada átomo al central > repartir los que quedan > formar dobles enlaces si faltan
 escribe: Explica qué enlace forman $\text{NaCl}$ y $\text{Cl}_2$ y dibuja la estructura de Lewis de $\text{Cl}_2$. | $\text{NaCl}$: iónico, el sodio cede un electrón y el cloro lo gana ; Forman una red de iones, no moléculas ; $\text{Cl}_2$: covalente, comparten un par ; Cada cloro queda con tres pares libres y su octeto
-* ¿Qué enlace se forma entre un metal y un no metal? | Iónico => El metal cede electrones y el no metal los gana. | Covalente => Se da entre no metales. | Metálico => Se da entre átomos de metal.
+* ¿Qué enlace se forma entre un metal como el sodio y un no metal como el cloro? | Iónico => El metal cede electrones y el no metal los gana. | Covalente => Se da entre no metales. | Metálico => Se da entre átomos de metal.
 ver: capas_e Na 2 8 1 | carga | pierde 1 y Cl 2 8 7 | carga | gana 1 ^1
 num: ¿Cuántos pares libres tiene el oxígeno en el agua? | 2 | => Tiene 6 electrones de valencia y usa 2 en los enlaces: quedan 4, que son 2 pares.
 ver: mol H2O | libres ^0
@@ -304,7 +304,7 @@ ver: solido molecular | calor ^0
 ver: solido ionico | golpe ^0
 * ¿Qué sustancia conduce la electricidad en sólido? | Cobre => Sus electrones se mueven por todo el metal. | Sal común => En sólido los iones están fijos. | Diamante => Todos sus electrones están en enlaces.
 ver: solido metal | corriente ^0
-* ¿Por qué el grafito conduce y el diamante no? | tiene electrones libres => Se mueven entre las capas. | está hecho de metal => Los dos son carbono. | tiene iones sueltos => No hay iones.
+* ¿Por qué el grafito conduce y el diamante no? | tiene electrones libres => Se mueven a lo largo de sus capas. | está hecho de metal => Los dos son carbono. | tiene iones sueltos => No hay iones.
 ? ¿Por qué los metales conducen la electricidad? :: Porque sus electrones externos se mueven con libertad por todo el sólido.
 ? ¿Por qué el diamante es duro y el grafito blando, si los dos son carbono? :: En el diamante hay una red de enlaces en las tres direcciones; el grafito son capas unidas por fuerzas débiles.
 ? ¿Cuándo conduce la electricidad una sal iónica? :: Fundida o disuelta en agua, porque entonces los iones pueden moverse.
@@ -331,7 +331,7 @@ pre: ¿Cuál necesita más temperatura para fundir: $\mathrm{NaCl}$ o $\mathrm{M
 ## Conductores, semiconductores y aislantes
 % dib 100 56 | caja a 18 38 20 14 k llena & caja b 18 24.5 20 13 papel vacía & t 18 51 metal :: Las bandas se tocan: los electrones pasan sin esfuerzo | caja c 50 40 20 12 k llena & caja d 50 20 20 12 papel vacía & t 50 51 semiconductor & flecha 50 33 50 27 naranja :: Un salto pequeño: con un poco de energía, pasan | caja e 82 40 20 12 k llena & caja f 82 9 20 12 papel vacía & t 82 51 aislante & cota 82 33 82 16 gris :: Un salto demasiado grande
 - En un sólido, los niveles de energía se juntan en **bandas**. ^0
-- Para conducir, los electrones tienen que llegar a la banda vacía. ^0
+- Para conducir, los electrones necesitan sitios vacíos a los que saltar. ^0
 - En un semiconductor, como el silicio, basta calor o luz para que salten. ^1
 - En un aislante el salto es demasiado grande. ^2
 ej: Ordena por punto de fusión: $\mathrm{NaCl}$, $\mathrm{MgO}$, $\mathrm{I_2}$. || $\mathrm{I_2}<\mathrm{NaCl}<\mathrm{MgO}$. El yodo es molecular: solo hay que vencer fuerzas de London. Los otros dos son iónicos, y el $\mathrm{MgO}$ tiene iones con carga 2 y más pequeños, así que su energía reticular es mayor.
@@ -358,7 +358,7 @@ idea: Romper cuesta y formar suelta. La diferencia es el calor que notas.
 ## Calor y trabajo
 % dib 100 56 | linea 32 4 32 46 tinta & linea 68 4 68 46 tinta & linea 32 46 68 46 tinta & caja p 50 30 35 4 gris & bola a 39 40 1.8 azul & bola b 47 37 1.8 azul & bola c 55 41 1.8 azul & bola d 62 37 1.8 azul :: Un gas encerrado por un émbolo | flecha 50 55 50 48 rojo & t 63 52.5 calor que entra :: Le das calor: el gas gana energía | mueve p 50 14 & mueve a 39 30 & mueve b 47 38 & mueve c 55 25 & mueve d 62 33 & flecha 76 30 76 14 verde trabajo :: El gas empuja el émbolo: hace trabajo y gasta parte
 - La **energía interna** ($U$) es toda la energía que guardan las partículas. ^0
-- Si entra calor, sube. ^1
+- El calor que entra la hace subir. ^1
 - Si el gas se expande, hace trabajo y gasta parte de esa energía. ^2
 - Lo que entra en el sistema es positivo; lo que sale, negativo. ^2
 = Primer principio: $\Delta U=q+w$
@@ -454,7 +454,7 @@ ver: graf 0 800 -100 80 | f -92.2+0.1987*x :: $\Delta G$ sube con la temperatura
 * ¿Qué significa que una reacción sea espontánea? | Que puede ocurrir sin aporte continuo de energía => No dice nada de la velocidad. | Que ocurre en muy poco tiempo una vez empieza => El diamante pasa a grafito de forma espontánea, pero en miles de millones de años. | Que siempre desprende calor => Las hay endotérmicas, como disolver algunas sales.
 * ¿Cuándo es espontánea una reacción con $\Delta H>0$ y $\Delta S>0$? | A temperatura alta => El término $T\Delta S$ crece hasta superar a $\Delta H$. | A temperatura baja => Entonces gana $\Delta H$, que está en contra. | A cualquier temperatura => Haría falta que los dos ayudaran.
 * ¿Dónde hay más desorden? | en el vapor de agua => Las moléculas van sueltas. | en el agua líquida => Está entre las otras dos. | en el hielo => Están ordenadas en una red.
-? ¿Cuándo aumenta la entropía? :: Al pasar a gas, al disolver un sólido o al aumentar los moles de gas.
+? ¿Cuándo aumenta la entropía? :: Al pasar de sólido a líquido o a gas, al aumentar los moles de gas y, casi siempre, al disolver un sólido.
 ? ¿Qué signo de $\Delta G$ indica que una reacción es espontánea? :: Negativo.
 ? ¿A qué temperatura está en equilibrio una reacción? :: A la que hace $\Delta G=0$: $T=\Delta H/\Delta S$.
 
@@ -505,7 +505,7 @@ idea: Dobla un reactivo y mira qué pasa. El laboratorio decide los órdenes, no
 ## Medir la velocidad
 % graf -0.4 10 -0.12 1.25 | f exp(-x/2.5) :: La concentración de un reactivo baja con el tiempo | tan 0.6 al principio, deprisa :: Mucha pendiente: mucha velocidad | tan 6 al final, despacio :: Queda poco reactivo: hay menos choques
 - La velocidad es cuánto cambia la concentración en cada segundo. ^0
-- Es la pendiente de la curva. ^1
+- Es la pendiente de la curva, sin el signo. ^1
 - Al gastarse el reactivo, la reacción se frena. ^2
 ## Los órdenes salen del laboratorio
 % tabla Ensayo ; [A] ; [B] ; Velocidad / 1 ; 0,1 ; 0,1 ; 0,002 / 2 ; 0,2 ; 0,1 ; 0,008 / 3 ; 0,1 ; 0,2 ; 0,002 | fila 2 Del 1 al 2 solo se dobla A, y la velocidad se multiplica por 4: orden 2 | fila 3 Del 1 al 3 solo se dobla B, y la velocidad no cambia: orden 0
@@ -629,7 +629,7 @@ escribe: $\text{N}_2+3\text{H}_2\rightleftharpoons2\text{NH}_3$, con $\Delta H<0
 ? En una reacción exotérmica, ¿qué pasa con $K$ al subir la temperatura? :: Disminuye, porque el equilibrio se desplaza hacia los reactivos.
 ? ¿Qué efecto tiene sobre un equilibrio añadir un gas inerte a volumen constante? :: Ninguno: no cambian las concentraciones ni las presiones parciales.
 ? ¿Qué dice el principio de Le Châtelier? :: Que si se altera un equilibrio, se desplaza en el sentido que contrarresta el cambio.
-? ¿Hacia dónde va un equilibrio de gases si aumenta la presión? :: Hacia el lado con menos moles de gas.
+? ¿Hacia dónde va un equilibrio de gases si reduces el volumen? :: Hacia el lado con menos moles de gas.
 
 # solubilidad | El tope de una sal | Equilibrio químico
 idea: Echas sal y llega un momento en que se disuelve tanta como vuelve. Ese tope es una constante.
@@ -804,7 +804,7 @@ idea: Gota a gota hasta el salto. Y una mezcla que aguanta los golpes sin cambia
 - Tienes un ácido de concentración desconocida y vas echando base de concentración conocida. ^0
 - Al principio el pH apenas cambia. ^1
 - En el **punto de equivalencia** has echado tantos moles de $\mathrm{OH^-}$ como $\mathrm{H^+}$ había. El pH da un salto enorme. ^2
-- El indicador cambia de color ahí: así sabes cuándo parar. ^3
+- Se elige un indicador que cambie de color cerca de ahí: así sabes cuándo parar. ^3
 = Neutralización: $n_a\,M_aV_a=n_b\,M_bV_b$, con $n$ = protones o hidróxidos por molécula
 ## Si el ácido es débil, la equivalencia pasa de 7
 % valora debil
@@ -817,7 +817,7 @@ pre: El naranja de metilo cambia entre pH 3,1 y 4,4. ¿Por qué no sirve para va
 - Una disolución **reguladora** resiste los cambios de pH. ^0
 - Si añades ácido, lo captura la base conjugada; si añades base, la neutraliza el ácido débil. ^2
 - Tu sangre lo hace con el par $\mathrm{H_2CO_3}/\mathrm{HCO_3^-}$. ^3
-! Decir que en toda valoración el pH de equivalencia es 7: solo si ambos son fuertes.
+! Decir que en toda valoración el pH de equivalencia es 7: lo es cuando ácido y base son fuertes.
 > Calcular la concentración de un ácido por valoración y elegir el indicador.
 clasifica: ¿Qué pH hay en la equivalencia? | Igual a 7: $\mathrm{HCl}$ con $\mathrm{NaOH}$ ; Mayor que 7: acético con $\mathrm{NaOH}$ ; Menor que 7: $\mathrm{NH_3}$ con $\mathrm{HCl}$
 escribe: Se gastan 20 mL de $\text{NaOH}$ 0,1 M para neutralizar 25 mL de $\text{HCl}$. Halla la concentración del ácido y describe el montaje. | En la equivalencia, moles de ácido = moles de base ; $0{,}1\cdot20=c\cdot25$ y $c=0{,}08$ M ; La base va en la bureta y el ácido con indicador, en el erlenmeyer ; Fuerte con fuerte: el pH de equivalencia es 7
@@ -935,7 +935,7 @@ pre: En una electrólisis se deposita cobre en una placa. ¿Qué placa es? | El 
 nombra: La cuba electrolítica | 1 | ánodo (+) ; cátodo (−) ; +  pila  −
 escribe: Pasa una corriente de 2 A durante 1 h por una disolución de $\text{Cu}^{2+}$. ¿Qué masa de cobre se deposita? ($M=63{,}5$) | $Q=I\,t=2\cdot3600=7200$ C ; Moles de electrones: $\frac{7200}{96500}=0{,}0746$ ; Cada $\text{Cu}^{2+}$ gana 2: 0,0373 mol de cobre ; $m\approx2{,}37$ g, en el cátodo
 * ¿Qué ocurre siempre en el ánodo? | Una oxidación => En una pila y en una electrólisis. | Una reducción => Esa es la del cátodo. | Un depósito de metal => Suele ocurrir en el cátodo, donde los iones ganan electrones.
-* En una electrólisis, ¿adónde van los cationes? | al cátodo => Allí ganan electrones. | al ánodo => Van los aniones. | al puente salino => Es una pieza de la pila.
+* En una electrólisis, ¿adónde van los cationes? | al cátodo => Es el polo negativo y allí hay electrones que ganar. | al ánodo => Van los aniones. | al puente salino => Es una pieza de la pila.
 * Una electrólisis dura el doble con la misma corriente. ¿Cuánto metal sale? | el doble => Es proporcional al tiempo. | lo mismo => Pasa el doble de carga. | la mitad => Crece con el tiempo.
 num: ¿Cuántos moles de electrones hacen falta para depositar 1 mol de $\mathrm{Al}$ desde $\mathrm{Al^{3+}}$? | 3 | mol => Tres por cada ion.
 ? ¿Qué signo tiene el ánodo en una pila y en una electrólisis? :: Negativo en la pila y positivo en la electrólisis; en los dos hay oxidación.
@@ -1063,7 +1063,7 @@ idea: El vino se vuelve vinagre, y un ácido con un alcohol acaba oliendo a frut
 % org CH3-COOH + HO-CH3 :: Ácido etanoico y metanol | -> CH3-COO-CH3 + H2O :: Un éster, el etanoato de metilo, y agua
 - Un ácido y un alcohol se unen y sueltan agua: es una **condensación**. ^1
 - El producto es un **éster**. Muchos huelen a fruta. ^1
-- En una **combustión**, cualquier compuesto orgánico da $\mathrm{CO_2}$ y agua. ^1
+- En una **combustión**, completa, un compuesto de carbono, hidrógeno y oxígeno da $\mathrm{CO_2}$ y agua. ^1
 ej: ¿Qué sale de unir ácido propanoico y etanol? || Propanoato de etilo y agua. El ácido da la primera parte del nombre; el alcohol, el final en -ilo.
 ! Oxidar un alcohol secundario hasta ácido: se queda en cetona.
 pre: Mezclas un ácido orgánico con un alcohol y huele a plátano. ¿Qué se ha formado? | Un éster => Y se ha soltado agua. | Un aldehído => Saldría de oxidar un alcohol. | Un alcano => No sale de unir un ácido y un alcohol.
@@ -1097,7 +1097,7 @@ pre: Al fabricar nailon sale también agua. ¿Qué tipo de polimerización es? |
 % org CH2=CHCl :: Cloroeteno, el monómero | -> CH2-CHCl :: Se abre el doble enlace: esta unidad se repite en el PVC
 - Para encontrar el monómero, mira la unidad entre corchetes. ^1
 - Si es de adición, devuélvele el doble enlace. ^1
-- En el polímero **ya no hay** doble enlace. ^1
+- Ese doble enlace **ya no está** en el polímero. ^1
 ! Escribir el polímero de adición conservando el doble enlace.
 > Se pide identificar monómeros, escribir la reacción y decir si es adición o condensación.
 clasifica: ¿Adición o condensación? | Adición: polietileno, PVC, teflón ; Condensación: nailon, PET, proteínas

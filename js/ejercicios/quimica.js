@@ -130,7 +130,7 @@ caso: La reacción $\mathrm{2A+B\to C}$ tiene la ecuación de velocidad $v=k[\ma
 r: ¿Qué pasa si se duplica solo la concentración de B? | La velocidad no cambia | Se duplica => Lo haría si el orden respecto a B fuera 1, pero B no aparece. | Se hace cuatro veces mayor => Eso pasaría al duplicar A.
 s: Mira la ecuación de velocidad, no la reacción ajustada.
 s: B no aparece: su orden es cero.
-s: Aunque B haga falta para reaccionar, no interviene en la etapa lenta, que es la que marca el ritmo.
+s: B hace falta para reaccionar, pero echar más no acelera la etapa lenta, que es la que marca el ritmo.
 clave: Reacción ajustada y ecuación de velocidad son dos cosas distintas. La segunda sale del laboratorio.
 vf: Medir la velocidad
 + La velocidad de una reacción suele bajar con el tiempo => Quedan menos reactivos y hay menos choques.

@@ -69,7 +69,7 @@ s: Un parámetro: $z=t$.
 s: $y=3-2t$.
 s: $x=2-y+z=2-(3-2t)+t=3t-1$.
 s: Comprueba con $t=0$: $(-1,3,0)$ cumple las dos.
-clave: $0=0$, infinitas. $0=5$, ninguna.
+clave: Con $0=5$ no hay solución. Con $0=0$ sobra una ecuación: si quedan menos ecuaciones que incógnitas, hay infinitas.
 caza: Rouché-Frobenius | Con rangos iguales y 3 incógnitas: si son 3, hay ((una sola solución)). Si son 2, hay [[dos soluciones => infinitas soluciones => Con un parámetro.]]. Si los rangos no coinciden, el sistema es [[indeterminado => incompatible => No hay ningún punto común.]]. Un sistema homogéneo ((siempre tiene solución)): la $(0,0,0)$.
 
 # discusion
@@ -115,7 +115,7 @@ caso: Un enunciado dice: «Calcula, si existe, la matriz $X$ que cumple $XA=B+X$
 r: ¿Cuál es el primer paso? | Juntar las $X$ y sacar factor común | Calcular la inversa de $A$ => La que hace falta es la de $A-I$. | Dar valores a $X$ => Es una matriz: serían cuatro o más incógnitas.
 s: $XA-X=B$.
 s: $X(A-I)=B$. La $X$ sale por la izquierda.
-s: Comprueba que $\det(A-I)\neq0$: por eso dice «si existe».
+s: Comprueba que $\det(A-I)\neq0$: así existe la inversa y la solución es única. Por eso dice «si existe».
 s: $X=B(A-I)^{-1}$.
 clave: Antes de calcular, despeja con letras.
 caza: Puntuar siempre | Si te atascas, conviene [[borrarlo todo => dejar escrito el planteamiento => El planteamiento puntúa.]]. Una solución de un sistema se comprueba ((sustituyendo)). Al final de una discusión se escribe ((una frase por cada caso)). «Halla los valores de $k$ para que tenga inversa» pide [[resolver un sistema => un determinante distinto de cero => Y despejar $k$.]].
@@ -455,7 +455,7 @@ s: Vectores desde $A$: $(-1,2,0)$, $(-1,0,1)$ y $(k-1,k,k)$.
 s: Determinante: $\begin{vmatrix}-1&2&0\\-1&0&1\\k-1&k&k\end{vmatrix}=5k-2$.
 s: $\frac{|5k-2|}{6}=1$, así que $|5k-2|=6$.
 s: Sale $k=\frac85$ o $k=-\frac45$. Con $k>1$, $k=\frac85$.
-clave: Un valor absoluto con incógnita da dos soluciones: míralas las dos.
+clave: Un valor absoluto con incógnita abre dos casos: resuelve los dos.
 
 # estrategia-geo
 gen: m-corte
@@ -492,13 +492,13 @@ caza: Qué va abajo | $P(A\mid B)$ se lee «$A$ ((sabiendo $B$))». Se calcula d
 
 # bayes
 gen: m-bayes
-caso: Una prueba acierta el 99 % de las veces. La enfermedad la tiene 1 de cada 1000 personas. Te sale positiva.
+caso: Una prueba acierta el 99 % de las veces, con personas enfermas y con sanas. La enfermedad la tiene 1 de cada 1000 personas. Te sale positiva.
 r: ¿Qué es más probable? | Que no tengas la enfermedad | Que la tengas, con un 99 % => Ese es $P(\text{positivo}\mid\text{enfermo})$, al revés. | Las dos cosas por igual => Haz la cuenta con 100 000 personas.
 s: Imagina 100 000 personas: 100 enfermas y 99 900 sanas.
 s: Positivos entre las enfermas: 99.
 s: Positivos falsos entre las sanas: el 1 % de 99 900, 999.
 s: $\frac{99}{99+999}\approx0{,}09$. Un positivo de cada once es verdadero: por eso se repite la prueba.
-clave: Si algo es muy raro, casi todos los avisos son falsas alarmas.
+clave: Si algo es mucho más raro que los fallos de la prueba, casi todos los avisos son falsas alarmas.
 caza: Dos preguntas | «¿Qué probabilidad hay de que salga defectuosa?» pide ((probabilidad total)). «Ha salido defectuosa: ¿de qué máquina es?» pide ((Bayes)). En un árbol, a lo largo de un camino se [[suma => multiplica => Se suman los caminos entre sí.]]. Las ramas que salen de un mismo punto suman [[0,5 => 1 => Alguna de ellas tiene que pasar.]].
 
 # binomial

@@ -384,7 +384,7 @@ $ \lambda_n=\frac{4L}{2n-1},\qquad f_n=\frac{(2n-1)\,v}{4L}
 # doppler | Efecto Doppler; formula del efecto doppler | interferencias
 $ f'=f\,\frac{v\pm v_o}{v\mp v_f}
 - f' = frecuencia que se oye [Hz] ; f = frecuencia que se emite [Hz] ; v = velocidad del sonido [m/s] ; v_o = velocidad de quien oye [m/s] ; v_f = velocidad del foco [m/s]
-> Los signos de arriba, cuando se acercan: la frecuencia tiene que subir.
+> Al acercarse, la frecuencia sube: arriba va + si se mueve quien oye; abajo va − si se mueve el foco. Al alejarse, al revés.
 ~ doppler|ambulancia|sirena
 ## Óptica
 # indice | Índice de refracción; formula del indice de refraccion; velocidad de la luz en un medio | optica-fisica

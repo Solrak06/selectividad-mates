@@ -76,7 +76,7 @@ Nunca escribas $\frac BA$: no dice por qué lado multiplicas. Y antes de usar $A
 ej: En $AX+C=B$ primero restas, $AX=B-C$, y después despejas: $X=A^{-1}(B-C)$.
 ## Si la A está al otro lado
 Cuando la $X$ está en medio, $AXB=C$, se quita cada una por su lado: $X=A^{-1}CB^{-1}$. El orden de las letras no se cambia nunca.
-ej: Si de $XA=B$ escribes $X=A^{-1}B$, saldrá otra matriz. Se nota al multiplicar $X\cdot A$: no da $B$.
+ej: Si de $XA=B$ escribes $X=A^{-1}B$, casi siempre saldrá otra matriz. Se nota al multiplicar $X\cdot A$: no da $B$.
 ## La X repetida
 El factor común sale por el lado en el que está la $X$. Si unas la llevan a la derecha y otras a la izquierda, no se puede sacar: toca ponerle letras a $X$.
 ej: $AX+3X=B$ se convierte en $(A+3I)X=B$, y $X=(A+3I)^{-1}B$.
@@ -103,7 +103,7 @@ ej: Si $|A|=m-4$, para $m\neq4$ el rango es 3. Con $m=4$, sustituye y busca un $
 Con dos incógnitas pasa lo mismo en el papel: cada ecuación es una recta y la solución es el punto donde se cortan. Con tres, el dibujo es en el espacio.
 ej: $x+y=5$ y $x-y=1$ son dos rectas que se cortan en $(3,2)$. Esa es la solución.
 ## Cuando hay infinitas
-Infinitas no quiere decir cualquiera. Las soluciones son los puntos de una recta, o de un plano, y se escriben con un parámetro: una letra queda libre y las demás dependen de ella.
+Infinitas no quiere decir cualquiera. Las soluciones son los puntos de una recta, o de un plano, y se escriben con parámetros, uno para la recta y dos para el plano: esas letras quedan libres y las demás dependen de ellas.
 ej: $x+y+z=3$ y $z=1$ tienen infinitas soluciones: $(t,\;2-t,\;1)$ para cualquier $t$.
 ## Cuando no hay ninguna
 En las cuentas se nota porque sale algo imposible, como $0=5$. También pasa con dos planos paralelos: ya no importa dónde esté el tercero.
@@ -327,7 +327,7 @@ En un cociente de polinomios aparece cuando el grado de arriba es justo uno más
 ej: $\frac{x^2+1}{x}=x+\frac1x$. El segundo trozo se va a 0 y la oblicua es $y=x$.
 ## Montar el dibujo
 Dibuja las asíntotas a trazos y marca los puntos antes de unir nada. Entre dos puntos marcados no puede haber cimas ni valles que no hayas encontrado.
-ej: Si a la derecha del muro viene de $+\infty$ y la horizontal es $y=2$, la curva baja y se pega a 2.
+ej: Si a la derecha del muro viene de $+\infty$ y la horizontal es $y=2$, la curva baja desde arriba y acaba pegada a 2.
 
 # integrales
 ## El camino de vuelta
@@ -351,7 +351,7 @@ ej: ¿$\int\operatorname{sen}x\,dx=\cos x$? Su derivada es $-\operatorname{sen}x
 Dos preguntas resuelven casi todo: ¿está la derivada al lado?, ¿es un producto de dos funciones de distinta familia? Mira antes de escribir.
 ej: $\int\frac{2x}{x^2+1}dx$ parece de fracciones, pero arriba está la derivada de abajo: $\ln(x^2+1)+C$.
 ## Por partes
-La fórmula es $\int u\,dv=uv-\int v\,du$. Si la integral nueva es más difícil que la primera, has elegido $u$ al revés. Con $x^2$ hay que aplicarla dos veces.
+La fórmula es $\int u\,dv=uv-\int v\,du$. Si la integral nueva es más difícil que la primera, has elegido $u$ al revés. Con $x^2e^x$ o $x^2\cos x$ hay que aplicarla dos veces.
 ej: $\int x\cos x\,dx$ con $u=x$ y $dv=\cos x\,dx$: $x\operatorname{sen}x-\int\operatorname{sen}x\,dx=x\operatorname{sen}x+\cos x+C$.
 ## Cómo elegir u
 El logaritmo es $u$ porque sabes derivarlo, pero no integrarlo de memoria. El polinomio es $u$ frente a la exponencial porque al derivarlo se hace más pequeño.

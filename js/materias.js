@@ -164,9 +164,10 @@
   window.leerTemas = leer; leer.partes = { parte, TIPO };
   // explicaciones a fondo: FONDOS[materia][tema][título] = { t, p: [líneas] }
   const FO = window.FONDOS = {}, clave = s => String(s || '').replace(/[$*\\]/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
-  window.FONDO = (m, txt) => {
-    const M = FO[m] = FO[m] || {}; let T = null, a = null;
+  const guarda = F => (m, txt) => {
+    const M = F[m] = F[m] || {}; let T = null, a = null;
     txt.split('\n').forEach(cr => { const l = cr.trim(); let x; if (!l) return; if ((x = l.match(/^# (\S+)/))) { T = M[x[1]] = M[x[1]] || {}; a = null; } else if ((x = l.match(/^## (.+)$/))) a = T[clave(x[1])] = { t: x[1], p: [] }; else if (a) a.p.push(l); });
   };
-  FONDO.clave = clave;
+  window.FONDO = guarda(FO); FONDO.clave = clave;
+  window.CURIOSO = guarda(window.CURIOSOS = {}); // las curiosidades, con el mismo formato: data/curiosidades/<materia>.js
 })();

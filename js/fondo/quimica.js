@@ -30,13 +30,13 @@ ej: $\mathrm{Fe^{3+}}$ pierde los dos 4s y un 3d: queda $[\mathrm{Ar}]\,3d^5$, a
 
 # tabla-periodica
 ## Cómo está ordenada
-De la configuración a la casilla: el mayor $n$ dice el periodo, y los electrones de valencia, el grupo. El bloque s son los dos primeros grupos; el p, los seis últimos; el d, los diez de en medio.
+De la configuración a la casilla: el mayor $n$ dice el periodo, y los electrones de valencia, el grupo. El bloque s son los dos primeros grupos, más el helio; el p, los seis últimos; el d, los diez de en medio.
 ej: $3s^2\,3p^5$: periodo 3, siete electrones de valencia, grupo 17. Es el cloro.
 ## La idea que lo explica todo
 Las capas interiores hacen de pantalla: tapan parte de la carga del núcleo. Al avanzar por una fila se añade un protón cada vez, pero la pantalla casi no cambia. Por eso el tirón aumenta.
 ej: Sodio: 11 protones y 10 electrones de pantalla, notan alrededor de +1. Cloro: 17 y 10, alrededor de +7.
 ## Radio atómico
-Para comparar dos elementos, mira primero las capas y después los protones. Capas distintas: más capas, más grande. Mismas capas: más protones, más pequeño.
+Para comparar dos elementos, mira primero las capas y después los protones. En una columna, más capas, más grande. En una fila, mismas capas y más protones, más pequeño.
 ej: K, Na, Cl: el potasio tiene 4 capas y es el mayor. Sodio y cloro tienen 3, y el cloro, más protones: es el menor.
 ## Energía de ionización
 En el examen no basta con la flecha de la tabla: hay que escribir la causa. Frase modelo: «Están en el mismo periodo; X tiene mayor carga nuclear efectiva, su electrón externo está más atraído y cuesta más arrancarlo».
@@ -78,18 +78,18 @@ ej: $\mathrm{CH_4}$: cuatro pares, ninguno libre, tetraedro de 109,5°.
 Dos preguntas distintas: cómo se colocan los pares y qué forma se ve. En el amoniaco los pares forman un tetraedro, pero la forma que se nombra es la de los átomos: pirámide trigonal.
 ej: $\mathrm{PCl_3}$ es igual: fósforo con tres enlaces y un par libre.
 ## Dos pares libres: el agua
-Dos pares libres aprietan más que uno: de 109,5° a 107° y a 104,5°. Si el agua fuera recta, sería apolar, herviría muy por debajo de cero y no habría vida como la conocemos.
+Dos pares libres aprietan más que uno: de 109,5° a 107° y a 104,5°. Si el agua fuera recta, sería apolar, como el $\mathrm{CO_2}$, y no disolvería las sales como lo hace.
 ej: Acerca un globo frotado a un chorrito de agua: se desvía, porque sus moléculas son polares.
 ## Enlaces polares, molécula apolar
 Regla corta: si alrededor del átomo central todo es igual y no hay pares libres, la molécula es apolar. Si algo rompe la simetría, es polar.
 ej: $\mathrm{CCl_4}$ es apolar. Cambia un cloro por un hidrógeno, $\mathrm{CHCl_3}$, y pasa a ser polar.
 ## La tabla que hay que saber
-Apréndela por número de pares: 2, $sp$, lineal, 180°; 3, $sp^2$, triangular, 120°; 4, $sp^3$, tetraedro, 109,5°. La hibridación se decide con los pares totales; el nombre de la forma, con los átomos.
+Apréndela por número de pares: 2, $sp$, lineal, 180°; 3, $sp^2$, triangular, 120°; 4, $sp^3$, tetraedro, 109,5°. La hibridación se decide con los pares totales, y un enlace doble o triple cuenta como uno; el nombre de la forma, con los átomos.
 ej: El eteno tiene tres grupos en cada carbono: $sp^2$ y plano. El etino, dos: $sp$ y recto.
 
 # fuerzas-solidos
 ## Sólidos iónicos: duros, pero frágiles
-Para explicar cualquier propiedad, di qué partículas hay, qué las une y qué pasa. Conducir pide cargas que se muevan. Se disuelven bien en agua porque sus moléculas polares rodean a los iones y los separan.
+Para explicar cualquier propiedad, di qué partículas hay, qué las une y qué pasa. Conducir pide cargas que se muevan. Muchos se disuelven bien en agua porque sus moléculas polares rodean a los iones y los separan; otros, como el $\mathrm{CaF_2}$, apenas.
 ej: La sal de cocina funde a 801 °C. Un golpe seco la parte en cubitos.
 ## Metales: un mar de electrones
 El modelo se llama del mar de electrones. Explica las cuatro propiedades típicas: brillo, conducción, dureza variable y que se puedan hacer hilos y láminas. No todos son duros: el sodio se corta con un cuchillo y el mercurio es líquido.
@@ -133,7 +133,7 @@ ej: $\mathrm{CH_4}+2\mathrm{O_2}$: se rompen 4 C−H y 2 O=O. Se forman 2 C=O y 
 # hess
 ## Ley de Hess: da igual el camino
 Es como subir a un monte: la altura ganada es la misma por la carretera que por el sendero. En los problemas, coloca cada reacción de forma que al sumar se tache todo lo que no está en la que buscas.
-ej: $\mathrm{C}\rightarrow \mathrm{CO_2}$, −394 kJ. $\mathrm{CO}\rightarrow \mathrm{CO_2}$, −283 kJ. Entonces $\mathrm{C}\rightarrow \mathrm{CO}$ es $-394+283=-111$ kJ.
+ej: Quemar C hasta $\mathrm{CO_2}$ da −394 kJ, y quemar CO hasta $\mathrm{CO_2}$, −283 kJ. Quemar C hasta CO es $-394+283=-111$ kJ.
 ## Con entalpías de formación
 Antes de sustituir, ajusta la reacción: los coeficientes multiplican. Y mira qué te piden, si por mol o por gramo.
 ej: Metano: $\Delta H=[-394+2(-286)]-[-75]=-891$ kJ por mol. Un mol son 16 g, así que cada gramo da unos 56 kJ.
@@ -147,7 +147,7 @@ Negativa, espontánea; positiva, no espontánea; cero, equilibrio. La temperatur
 ej: El diamante se convierte en grafito de forma espontánea, pero tarda miles de millones de años. Espontáneo no es rápido.
 ## Los cuatro casos
 Haz una tabla de signos. $\Delta H<0$ y $\Delta S>0$, siempre. $\Delta H>0$ y $\Delta S<0$, nunca. Los dos negativos, a temperatura baja. Los dos positivos, a temperatura alta.
-ej: Fundir hielo: necesita calor y aumenta el desorden. Solo ocurre por encima de 0 °C, que es justo $\Delta H/\Delta S$.
+ej: Fundir hielo: necesita calor y aumenta el desorden. Solo ocurre por encima de 273 K (0 °C), que es justo $\Delta H/\Delta S$.
 
 # cinetica
 ## Reaccionar es chocar
@@ -157,7 +157,7 @@ ej: Por eso la nevera conserva la comida: menos temperatura, menos choques efica
 En el diagrama hay dos medidas que no hay que mezclar. La altura de la cuesta es $E_a$ y decide la rapidez. La diferencia entre salida y llegada es $\Delta H$ y decide el calor.
 ej: Si $E_a$ es 80 kJ y $\Delta H$, −50 kJ, la vuelta necesita $80+50=130$ kJ.
 ## Por qué calentar acelera tanto
-Regla aproximada: subir 10 °C dobla la velocidad de muchas reacciones. En la ecuación, $T$ va en kelvin y $E_a$ en julios, con $R=8{,}31$.
+Regla aproximada: subir 10 °C dobla la velocidad de muchas reacciones. En la ecuación, $T$ va en kelvin y $E_a$ en julios por mol, con $R=8{,}31$.
 ej: Con dos temperaturas: $\ln\dfrac{k_2}{k_1}=\dfrac{E_a}{R}\left(\dfrac1{T_1}-\dfrac1{T_2}\right)$. Una olla a presión cuece antes porque el agua hierve a unos 120 °C.
 ## Qué hace un catalizador
 Lista para el examen. Cambia: la energía de activación, la velocidad y $k$. No cambia: $\Delta H$, $\Delta G$, la constante de equilibrio ni la cantidad final.
@@ -174,7 +174,7 @@ ej: [A] se triplica y $v$ se multiplica por 9: orden 2, porque $3^2=9$. Si $v$ t
 $k$ se calcula con cualquier fila de la tabla, ya sabiendo los órdenes, y siempre se escribe con sus unidades. No las memorices: despéjalas.
 ej: Orden total 2: $k=\dfrac{\text{mol}\,\text{L}^{-1}\,\text{s}^{-1}}{(\text{mol}\,\text{L}^{-1})^2}=\text{L}\,\text{mol}^{-1}\,\text{s}^{-1}$.
 ## La etapa lenta manda
-La ecuación de velocidad sale de la etapa lenta: por eso los órdenes no coinciden con los coeficientes de la reacción global. Lo que aparece en una etapa y se gasta en otra es un intermedio.
+La ecuación de velocidad sale de la etapa lenta: por eso los órdenes no tienen por qué coincidir con los coeficientes de la reacción global. Lo que aparece en una etapa y se gasta en otra es un intermedio.
 ej: $\mathrm{NO_2}+\mathrm{CO}\rightarrow \mathrm{NO}+\mathrm{CO_2}$ tiene orden 2 en $\mathrm{NO_2}$ y 0 en $\mathrm{CO}$: en la etapa lenta chocan dos $\mathrm{NO_2}$ y el $\mathrm{CO}$ aún no ha entrado.
 
 # equilibrio
@@ -310,7 +310,7 @@ ej: 2 A durante 1930 s: 3860 C, 0,04 mol de electrones, 0,02 mol de cobre, 1,27 
 El nombre tiene tres piezas: cuántos carbonos (met-, et-, prop-, but-, pent-, hex-), qué enlaces (-an-, -en-, -in-) y qué grupo. Los hidrógenos no se inventan: son los que faltan para llegar a cuatro enlaces.
 ej: $\mathrm{CH_3}-\mathrm{CH}=\mathrm{CH_2}$: 3 carbonos y un doble, propeno. Alcano, $\mathrm{C}_n\mathrm{H}_{2n+2}$; alqueno, $\mathrm{C}_n\mathrm{H}_{2n}$.
 ## El grupo funcional
-La familia de compuestos con el mismo grupo se llama serie homóloga: se comportan parecido, y al crecer la cadena suben los puntos de ebullición y baja la solubilidad en agua.
+Los compuestos con el mismo grupo que solo se diferencian en cuántos $\mathrm{CH_2}$ tienen forman una serie homóloga: se comportan parecido, y al crecer la cadena suben los puntos de ebullición y baja la solubilidad en agua.
 ej: Metano, un gas. Pon un $-\mathrm{OH}$ y es metanol, un líquido tóxico. Pon un $-\mathrm{COOH}$ y es ácido acético, el del vinagre.
 ## Los que tienes que reconocer
 Terminaciones: ácido, -oico; éster, -oato de -ilo; amida, -amida; aldehído, -al; cetona, -ona; alcohol, -ol; amina, -amina. El éter va con -oxi.
@@ -371,7 +371,7 @@ ej: Una botella, termoplástico. El mango de una sartén, termoestable. Una goma
 Las cadenas rectas se colocan juntas, como lápices en una caja; las ramificadas, como ramas en un saco. A más orden, más fuerzas de London, más rigidez y más densidad.
 ej: Bolsa de basura, baja densidad (LDPE). Tapón de botella, alta densidad (HDPE).
 ## También los fabrica la naturaleza
-La naturaleza usa condensación: glucosa con glucosa, aminoácido con aminoácido, siempre soltando agua. Al digerir haces lo contrario: hidrólisis.
+La naturaleza usa casi siempre condensación: glucosa con glucosa, aminoácido con aminoácido, soltando agua. El caucho es la excepción: es de adición. Al digerir haces lo contrario: hidrólisis.
 Los sintéticos tardan siglos en degradarse, y por eso se investigan plásticos hechos con almidón o con ácido láctico.
 ej: El algodón es celulosa casi pura; la lana y la seda, proteínas; el caucho, un polímero de isopreno.
 `);

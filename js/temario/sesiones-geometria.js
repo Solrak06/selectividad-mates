@@ -277,7 +277,7 @@ paso: ¿Cuál es la normal del plano $z=0$? | $(0,0,1)$ => Solo aparece la $z$. 
 paso: ¿Qué función usas? | El seno => Recta y plano: seno. | El coseno => Daría el ángulo con la normal. | La tangente => No sale del producto escalar.
 paso num: $\operatorname{sen}\alpha=\frac{1}{\sqrt2}$. ¿Cuántos grados son? | 45 | grados => La recta sube lo mismo que avanza.
 fin: Con un plano y una recta, seno.
-escribe: Halla el ángulo entre el plano $x+z=1$ y la recta de vector $(1,0,0)$. | Normal $(1,0,1)$ ; Con la recta y la normal se usa el seno: $\operatorname{sen}\alpha=\frac{|1|}{\sqrt2\cdot1}$ ; $\alpha=45^\circ$ ; El valor absoluto da siempre el ángulo agudo
+escribe: Halla el ángulo entre el plano $x+z=1$ y la recta de vector $(1,0,0)$. | Normal $(1,0,1)$ ; Con la recta y la normal se usa el seno: $\operatorname{sen}\alpha=\frac{|1|}{\sqrt2\cdot1}$ ; $\alpha=45^\circ$ ; El valor absoluto da siempre el ángulo menor, entre 0° y 90°
 * ¿Qué vectores usas para el ángulo entre dos planos? | Sus normales => El ángulo de los planos es el de sus normales. | Dos vectores contenidos en ellos => Depende de cuáles elijas. | El corte de los dos => Esa es una recta.
 * $\vec n_1\cdot\vec n_2=0$. ¿Qué ángulo forman los dos planos? | $90^\circ$ => Normales perpendiculares, planos perpendiculares. | $0^\circ$ => Eso es con normales proporcionales. | $45^\circ$ => El coseno sería $0{,}71$.
 num: Dos rectas tienen vectores $(1,1,0)$ y $(1,0,0)$. ¿Cuántos grados forman? | 45 | grados => $\cos\alpha=\frac{1}{\sqrt2\cdot1}$.
@@ -384,7 +384,7 @@ num: Bajas de $P(4,0,0)$ al plano $x+y+z=1$ por la recta $(4+t,\,t,\,t)$. ¿Qué
 ? Si $M$ es la proyección de $P$, ¿cuál es su simétrico? :: $P'=2M-P$.
 ? ¿Qué punto es siempre el punto medio entre $P$ y su simétrico? :: Su proyección $M$.
 ! Dar la proyección cuando piden el simétrico.
-! Usar una recta perpendicular a otra recta: hay infinitas. Con una recta, se usa un plano.
+! Buscar «la» recta perpendicular a otra: por cada punto pasan infinitas. Es más fácil con el plano perpendicular.
 > Proyección o simétrico de un punto, y la perpendicular común a dos rectas.
 
 # areas-volumenes | Áreas y volúmenes

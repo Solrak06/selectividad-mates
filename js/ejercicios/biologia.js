@@ -124,7 +124,7 @@ caso: A una planta se le da agua con un oxígeno marcado ($\mathrm{H_2{}^{18}O}$
 r: ¿Dónde aparece el oxígeno marcado? | En el oxígeno que suelta | En la glucosa => El oxígeno de la glucosa viene del dióxido de carbono. | En los dos sitios por igual => El experimento muestra que cada uno viene de un lado.
 s: En la fase luminosa la luz rompe moléculas de agua: es la fotólisis.
 s: Del agua salen electrones, protones y oxígeno. El oxígeno se va como gas.
-s: La glucosa se fabrica después, en el ciclo de Calvin, con los átomos del $\mathrm{CO_2}$.
+s: La glucosa se fabrica después, en el ciclo de Calvin, con el carbono y el oxígeno del $\mathrm{CO_2}$.
 s: Por tanto la marca del agua acaba en el gas.
 clave: El oxígeno que respiras fue agua, no dióxido de carbono.
 vf: Luz y azúcar
@@ -166,12 +166,12 @@ vf: El código y sus interruptores
 - En el operón *lac*, los genes se encienden cuando no hay lactosa => Se encienden cuando la hay: la lactosa quita el represor que los tapaba.
 
 # mutaciones-evolucion
-caso: Una frase de tres letras por palabra: LOS PEZ VEN SOL. Se borra la primera O y se vuelve a leer de tres en tres.
+caso: Una frase de tres letras por palabra: LOS DOS VEN SOL. Se borra la primera O y se vuelve a leer de tres en tres.
 r: ¿A qué se parece este fallo? | A quitar un nucleótido en un gen | A cambiar un nucleótido por otro => Cambiaría una sola palabra y las demás seguirían igual. | A repetir un cromosoma => Eso no cambia el texto, sino el número de copias.
-s: Quita la O y lee: LSP EZV ENS OL. A partir de ahí no se entiende nada.
+s: Quita la O y lee: LSD OSV ENS OL. A partir de ahí no se entiende nada.
 s: En un gen se lee de tres en tres. Si falta una letra, todos los codones siguientes cambian.
 s: Por eso quitar o añadir un nucleótido suele ser peor que cambiarlo.
-s: Si se quitan tres seguidos, en cambio, solo falta un aminoácido.
+s: Si se quita un triplete entero, en cambio, solo falta un aminoácido.
 clave: Lo grave no es la letra que falta, sino que se mueve la pauta de lectura.
 caza: Errores de tres tamaños | Una mutación génica cambia ((uno o pocos nucleótidos)). Si un trozo de cromosoma se repite es una [[inversión => duplicación => En la inversión el trozo se da la vuelta.]]. Tener tres cromosomas 21 es una mutación [[cromosómica => genómica => Cambia el número de cromosomas, no su estructura.]]. La luz ultravioleta es ((un mutágeno)). Una mutación en una célula de la piel [[la heredan los hijos => no la heredan los hijos => Solo pasan las que están en los gametos.]].
 

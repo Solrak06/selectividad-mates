@@ -47,11 +47,11 @@ s: En el Duero se repobló por presura: quien ocupa y cultiva se queda la tierra
 s: En el Guadalquivir había mucha tierra de golpe y pocos colonos: se hicieron grandes repartimientos.
 s: De ahí viene el latifundio del sur, que sigue detrás de los conflictos del campo en el siglo XX.
 clave: La forma de repoblar en el siglo XIII ayuda a explicar la reforma agraria de 1932.
-caza: Avance y crisis | En 1085 Alfonso VI toma ((Toledo)). La batalla de Las Navas de Tolosa, en 1212, abre el camino hacia [[el valle del Ebro => el valle del Guadalquivir => El Ebro se había tomado en el siglo XII.]]. En Castilla el rey tiene [[menos => más => En Aragón tenía que pactar con las Cortes.]] poder que en Aragón. Fernando III une para siempre ((Castilla y León)). En el siglo XIV la población cae por ((la peste negra)). Navarra se incorpora a Castilla en [[1230 => 1512 => 1230 es la unión de Castilla y León.]].
+caza: Avance y crisis | En 1085 Alfonso VI toma ((Toledo)). La batalla de Las Navas de Tolosa, en 1212, abre el camino hacia [[el valle del Ebro => el valle del Guadalquivir => El Ebro se había tomado en el siglo XII.]]. En Castilla el rey tiene [[menos => más => En Aragón tenía que pactar con las Cortes.]] poder que en Aragón. Fernando III une para siempre ((Castilla y León)). En el siglo XIV la población cae por ((la peste negra)). Fernando el Católico conquista Navarra en [[1230 => 1512 => 1230 es la unión de Castilla y León.]].
 
 # monarquia-hispanica
 caso: Un mercader de Barcelona viaja a Sevilla en 1490. Los dos lugares tienen los mismos reyes, pero en la frontera paga aduana, cambia de moneda y se le aplican otras leyes.
-r: ¿Qué tipo de unión es? | Dinástica | Un solo Estado con las mismas leyes => Entonces no habría aduanas ni monedas distintas. Eso llega con la Nueva Planta. | Una federación => Es un concepto muy posterior, y no había un gobierno común.
+r: ¿Qué tipo de unión es? | Dinástica | Un solo Estado con las mismas leyes => Entonces no habría aduanas ni monedas distintas. Eso se busca mucho después, con la Nueva Planta. | Una federación => Es un concepto muy posterior, y no había un gobierno común.
 s: Isabel es reina de Castilla y Fernando, rey de Aragón. Se casaron en 1469.
 s: Lo que se une son las personas, no los reinos: cada uno guarda sus leyes, Cortes y moneda.
 s: Comparten la política exterior y una institución, la Inquisición.
@@ -66,7 +66,7 @@ s: Se pagan con préstamos de banqueros extranjeros, que cobran en plata.
 s: En Castilla hay más moneda, pero no más productos: los precios suben.
 s: Con precios altos, sale más barato comprar fuera: la industria castellana se debilita.
 clave: Más dinero no es más riqueza si no se produce más.
-caza: Carlos I y Felipe II | Las Comunidades de Castilla se levantan contra [[Felipe II => Carlos I => Fue en 1520, al poco de llegar el rey.]]. Las Germanías fueron en ((Valencia y Mallorca)). Felipe II fija la capital en ((Madrid)) y en 1580 suma la corona de [[Francia => Portugal => La heredó de su madre.]]. En 1588 fracasa ((la Armada enviada contra Inglaterra)). Las Indias se gobiernan con ((virreinatos)). La mayor causa de muerte entre los indígenas fueron [[las guerras => las epidemias => No tenían defensas contra la viruela ni el sarampión.]].
+caza: Carlos I y Felipe II | Las Comunidades de Castilla se levantan contra [[Felipe II => Carlos I => Fue en 1520, al poco de llegar el rey.]]. Las Germanías fueron en ((Valencia y Mallorca)). Felipe II fija la capital en ((Madrid)) y en 1580 suma la corona de [[Francia => Portugal => La reclamó por su madre, hija de un rey portugués.]]. En 1588 fracasa ((la Armada enviada contra Inglaterra)). Las Indias se gobiernan con ((virreinatos)). La mayor causa de muerte entre los indígenas fueron [[las guerras => las epidemias => No tenían defensas contra la viruela ni el sarampión.]].
 
 # austrias-menores
 caso: El conde-duque de Olivares propone en 1625 que todos los reinos pongan soldados y dinero, no solo Castilla. Quince años después, Cataluña y Portugal se sublevan.
@@ -86,7 +86,7 @@ s: La Corona de Aragón apoya al archiduque y pierde. Felipe V suprime sus leyes
 s: Navarra y las provincias vascas fueron leales a Felipe: conservan sus fueros.
 s: Esa excepción está en el origen de los conciertos y el convenio de hoy.
 clave: Los decretos fueron un castigo y también un modelo: centralizar como en Francia.
-caza: La paz de Utrecht | La guerra termina en 1713 con el tratado de ((Utrecht)). Felipe V es reconocido rey si renuncia al trono de [[Austria => Francia => Nadie quería las dos coronas en una misma cabeza.]]. España pierde ((sus territorios en Italia y los Países Bajos)). Gran Bretaña se queda con Gibraltar y [[Mallorca => Menorca => La recuperó España más tarde. Gibraltar, no.]]. Los Decretos de Nueva Planta imponen en Aragón las leyes de ((Castilla)). La nueva dinastía es la de los [[Austrias => Borbones => Los Austrias acaban con Carlos II.]].
+caza: La paz de Utrecht | Las potencias firman la paz en 1713 con el tratado de ((Utrecht)). Felipe V es reconocido rey si renuncia al trono de [[Austria => Francia => Nadie quería las dos coronas en una misma cabeza.]]. España pierde ((sus territorios en Italia y los Países Bajos)). Gran Bretaña se queda con Gibraltar y [[Mallorca => Menorca => La recuperó España más tarde. Gibraltar, no.]]. Los Decretos de Nueva Planta imponen en Aragón las leyes de ((Castilla)). La nueva dinastía es la de los [[Austrias => Borbones => Los Austrias acaban con Carlos II.]].
 
 # reformismo-ilustrado
 caso: En 1749, un ministro de Fernando VI quiere que todos los propietarios paguen el mismo impuesto, según su riqueza. Los nobles y la Iglesia protestan y el proyecto se abandona.
@@ -119,7 +119,7 @@ clave: Ante una constitución, pregunta siempre de quién es la soberanía.
 caza: La primera constitución | Las Cortes se reúnen en Cádiz porque era ((una ciudad que los franceses no pudieron tomar)). La Constitución se aprueba en ((1812)). Establece el sufragio [[censitario => universal masculino e indirecto => Votan los hombres, pero en varios escalones: vecinos que eligen a otros que eligen.]]. Las Cortes suprimen además ((los señoríos y la Inquisición)). En religión, la Constitución es [[laica => católica => Fue la concesión a los más conservadores.]]. Fernando VII la [[jura => anula => En 1814 volvió como rey absoluto.]] al regresar.
 
 # fernando-vii
-caso: Ordena el reinado: Fernando VII anula la Constitución, un general se subleva y la restablece, un ejército francés entra y el rey recupera todo el poder.
+caso: Ordena el reinado: Fernando VII anula la Constitución, un militar se subleva y la restablece, un ejército francés entra y el rey recupera todo el poder.
 r: ¿Cómo se llama el periodo del centro? | Trienio Liberal | Sexenio Absolutista => Es el primero, de 1814 a 1820. | Década Ominosa => Es el último, de 1823 a 1833.
 s: 1814-1820: Sexenio Absolutista. El rey vuelve y anula lo hecho en Cádiz.
 s: 1820: Rafael del Riego se pronuncia y el rey jura la Constitución. Empieza el Trienio Liberal.
@@ -161,7 +161,7 @@ caza: De la Gloriosa a Sagunto | En 1868 la revolución llamada ((la Gloriosa)) 
 # restauracion
 caso: En 1886 el Ministerio de la Gobernación envía a los gobernadores una lista con los diputados que tienen que salir. Aún faltan semanas para votar.
 r: ¿Cómo se llama esa lista? | Encasillado | Pucherazo => Es la trampa en las urnas, si la lista no sale sola. | Programa electoral => No propone ideas: reparte escaños.
-s: El rey cambia de gobierno y el nuevo organiza las elecciones para ganarlas.
+s: La Corona cambia de gobierno (en 1886, la regente María Cristina) y el nuevo organiza las elecciones para ganarlas.
 s: Primero, el encasillado: Madrid decide quién gana en cada distrito.
 s: Después, el cacique local consigue los votos con favores o amenazas.
 s: Si falla, el pucherazo: votos falsos, muertos que votan, urnas escondidas.
@@ -227,7 +227,7 @@ caso: En un plano de Barcelona ves un centro de calles estrechas y torcidas, rod
 r: ¿Qué es la cuadrícula? | El ensanche de Cerdá | La ciudad romana => También era una cuadrícula, pero está dentro del centro antiguo y es muy pequeña. | La Ciudad Lineal => Es de Madrid, y sigue una calle con tranvía.
 s: El centro irregular es la ciudad medieval, encerrada en sus murallas.
 s: En 1854 se derriban las murallas: la ciudad estaba llena y era insalubre.
-s: Ildefonso Cerdá proyecta en 1860 calles anchas, manzanas iguales y esquinas en chaflán.
+s: Ildefonso Cerdá proyecta en 1859 calles anchas, manzanas iguales y esquinas en chaflán.
 s: La burguesía se muda allí. Los obreros quedan en el centro viejo y junto a las fábricas.
 clave: Un plano cuenta la historia: irregular, medieval; cuadrícula, siglo XIX.
 caza: Del privilegio al dinero | En el Antiguo Régimen pagaban menos impuestos ((la nobleza y el clero)). La revolución liberal trae la igualdad [[económica => ante la ley => La riqueza seguía muy mal repartida.]]. La clase que gana poder es ((la burguesía)). El ensanche de Madrid lo proyecta [[Cerdá => Carlos María de Castro => Cerdá hizo el de Barcelona.]]. La Ciudad Lineal es idea de ((Arturo Soria)). La mayoría de la población vivía [[en las ciudades => en el campo => España fue un país agrario hasta bien entrado el siglo XX.]].
@@ -250,7 +250,7 @@ s: En las ciudades el voto era libre: allí se veía la opinión real.
 s: Eran las primeras elecciones tras la dictadura, y se vivieron como un referéndum sobre el rey, que la había apoyado.
 s: Alfonso XIII se marcha el 14 de abril.
 clave: No fueron elecciones sobre la monarquía, pero todos las leyeron así.
-caza: Una dictadura con rey | Primo de Rivera da el golpe en ((septiembre de 1923)), con el apoyo de [[las Cortes => el rey => Las Cortes se cerraron.]]. Uno de los motivos era frenar el informe sobre ((Annual)). En 1925 desembarca con éxito en ((Alhucemas)). El partido que crea es ((la Unión Patriótica)). El sindicato que colabora con él al principio es [[la CNT => la UGT => La CNT fue prohibida.]]. Al general que le sigue, Berenguer, se le llama gobierno de ((la dictablanda)). Primo de Rivera dimite en [[1931 => 1930 => En 1931 llega la República.]].
+caza: Una dictadura con rey | Primo de Rivera da el golpe en ((septiembre de 1923)), con el apoyo de [[las Cortes => el rey => Las Cortes se cerraron.]]. Uno de los motivos era frenar el informe sobre ((Annual)). En 1925 desembarca con éxito en ((Alhucemas)). El partido que crea es ((la Unión Patriótica)). El sindicato que colabora con él al principio es [[la CNT => la UGT => La CNT fue prohibida.]]. Al gobierno que viene después, el del general Berenguer, se le llama ((la dictablanda)). Primo de Rivera dimite en [[1931 => 1930 => En 1931 llega la República.]].
 
 # segunda-republica
 caso: En las Cortes de 1931 dos diputadas debaten el voto femenino. Una dice que es un derecho y no puede esperar. La otra teme que las mujeres voten a la derecha por influencia de la Iglesia.
@@ -276,7 +276,7 @@ caza: Reformas y enemigos | La reforma militar de Azaña permitía ((retirarse c
 caso: En octubre de 1934 entran tres ministros de la CEDA en el gobierno. La izquierda convoca una huelga general. En Asturias los mineros toman Oviedo durante dos semanas.
 r: ¿Por qué temía tanto la izquierda a la CEDA? | No había declarado su lealtad a la República | Quería la independencia de Cataluña => Era un partido español y centralista. | Había perdido las elecciones => Había sido la minoría más votada en 1933.
 s: La CEDA era el partido más votado y su líder, Gil Robles, no se decía republicano.
-s: En 1933 Hitler había llegado al poder ganando elecciones. En Austria se acababa de aplastar a los socialistas.
+s: En enero de 1933 Hitler había llegado al poder dentro de la ley, y en meses acabó con la democracia. En Austria se acababa de aplastar a los socialistas.
 s: La izquierda ve en esos tres ministros el primer paso hacia lo mismo.
 s: En Asturias la huelga se convierte en revolución. La sofoca el ejército, con Franco dirigiendo desde Madrid.
 clave: Mira lo que pasaba en Europa: explica el miedo de unos y de otros.
@@ -339,7 +339,7 @@ s: La licencia marital era el permiso obligatorio para firmar contratos, trabaja
 s: La Sección Femenina la educaba para el hogar.
 s: La licencia se suprimió en 1975, poco antes de morir Franco.
 clave: Los derechos ganados en 1931 no volvieron de golpe: se recuperaron uno a uno.
-caza: La oposición y el final | El sindicato clandestino que más crece en las fábricas es ((Comisiones Obreras)). Los delitos políticos los juzgaba ((el Tribunal de Orden Público)). En 1973 ETA mata a [[Arias Navarro => Carrero Blanco => Arias Navarro fue quien le sustituyó.]], presidente del gobierno. En 1975 Marruecos ocupa ((el Sáhara)) con [[un ataque aéreo => la Marcha Verde => Miles de civiles cruzaron la frontera.]]. Franco muere el ((20 de noviembre de 1975)). El rey nombrado es [[Alfonso XIII => Juan Carlos I => Alfonso XIII era su abuelo.]].
+caza: La oposición y el final | El sindicato clandestino que más crece en las fábricas es ((Comisiones Obreras)). Los delitos políticos los juzgaba ((el Tribunal de Orden Público)). En 1973 ETA mata a [[Arias Navarro => Carrero Blanco => Arias Navarro fue quien le sustituyó.]], presidente del gobierno. En 1975 Marruecos ocupa ((el Sáhara)) con [[un ataque aéreo => la Marcha Verde => Cientos de miles de civiles fueron hacia la frontera.]]. Franco muere el ((20 de noviembre de 1975)). El rey nombrado es [[Alfonso XIII => Juan Carlos I => Alfonso XIII era su abuelo.]].
 
 # transicion
 caso: En noviembre de 1976 las Cortes de Franco votan una ley que crea un parlamento elegido por sufragio universal. Es decir, votan su propia desaparición.

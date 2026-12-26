@@ -50,7 +50,7 @@ clasifica: ¿Parámetro o estadístico? | Parámetro: media de toda la població
 ? ¿Qué es el muestreo estratificado? :: Dividir la población en grupos y hacer un sorteo dentro de cada uno, normalmente en proporción a su tamaño.
 ? ¿Qué es el muestreo por conglomerados? :: Sortear grupos enteros y estudiar a todos sus miembros.
 ? ¿Qué es el muestreo sistemático? :: Elegir una persona al azar en una lista y después una de cada $k$.
-? ¿Qué es una muestra sesgada? :: Aquella en la que no todas las personas tenían opción de salir, así que no representa a la población.
+? ¿Qué es una muestra sesgada? :: La que se elige de una manera que favorece a unas personas y deja fuera a otras, así que no representa a la población.
 ! Creer que una muestra grande siempre es buena.
 > Una pregunta teórica corta o un reparto proporcional.
 
@@ -93,7 +93,7 @@ num: $\sigma=12$ y tomas muestras de 9. ¿Cuál es la desviación de la media mu
 num: $\sigma=15$ y la media muestral tiene desviación 3. ¿De qué tamaño es la muestra? | 25 | => $\frac{15}{\sqrt n}=3$, así que $\sqrt n=5$.
 * La población no es normal y tomas muestras de 100. ¿Cómo se reparte la media muestral? | Casi como una normal => Con muestras de 30 o más lo asegura el teorema central del límite. | Igual que la población => Las medias se parecen entre sí más que los datos sueltos. | De una forma que no se puede saber => Con muestras grandes sale siempre una campana.
 clasifica: ¿Qué desviación usas? | $\sigma$: una persona al azar, un solo paquete ; $\frac{\sigma}{\sqrt n}$: la media de 40 personas, el peso medio de una caja de 25
-? ¿Qué distribución sigue la media de una muestra de tamaño $n$? :: $N\left(\mu,\dfrac{\sigma}{\sqrt n}\right)$.
+? ¿Qué distribución sigue la media de una muestra de tamaño $n$? :: $N\left(\mu,\dfrac{\sigma}{\sqrt n}\right)$, si la población es normal o la muestra es grande (30 o más).
 ? ¿Entre qué se divide $\sigma$ para hallar la desviación de la media muestral? :: Entre la raíz cuadrada del tamaño de la muestra.
 ? ¿Qué dice el teorema central del límite? :: Que la media de muestras grandes sigue aproximadamente una normal, aunque la población no lo sea.
 ? ¿Cuántas veces hay que aumentar la muestra para reducir a la mitad la desviación de la media? :: Cuatro veces.
@@ -196,7 +196,7 @@ num: $\sigma=10$, confianza del 95 % y error máximo 2. ¿Cuál es el tamaño m�
 * ¿Por qué el tamaño de la muestra se redondea hacia arriba? | Porque con menos datos el error pasaría del máximo => Con una persona de menos ya no se cumple lo pedido. | Porque así la fórmula sale con números enteros => También sería entero redondeando hacia abajo. | Porque hacia abajo cambiaría la confianza pedida => La confianza la has fijado tú, y no cambia.
 clasifica: ¿Qué le pasa al tamaño necesario? | Sube: más confianza, menos error, más desviación ; Baja: aceptar más error, menos confianza
 ? ¿Qué fórmula da el tamaño mínimo de la muestra para estimar una media? :: $n\geq\left(\dfrac{z_{\alpha/2}\,\sigma}{E}\right)^2$.
-? ¿Cómo se redondea el tamaño de una muestra? :: Siempre hacia el entero siguiente.
+? ¿Cómo se redondea el tamaño de una muestra? :: Siempre hacia arriba: 96,04 personas son 97.
 ? ¿Cuánto hay que aumentar la muestra para reducir el error a la mitad? :: Cuatro veces.
 ! Redondear hacia abajo, u olvidar el cuadrado.
 > Último apartado de un ejercicio de intervalos.

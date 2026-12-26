@@ -10,7 +10,7 @@ ej: De Tartessos hablan los griegos como de un reino riquísimo, con un rey llam
 Para compararlos usa cuatro filas: dónde, de qué vivían, cómo era su sociedad y con quién trataban. La escritura íbera se puede leer en voz alta, pero todavía no se entiende.
 ej: Restos íberos: la Dama de Elche, la Dama de Baza. Restos celtas del noroeste: los castros, como el de Coaña, y los toros de Guisando en la Meseta.
 ## Los que llegaron por mar
-Se les llama pueblos colonizadores. No conquistaron el interior: pusieron puertos y factorías en la costa. Influyeron sobre todo en Tartessos y en los íberos, que aprendieron la moneda, el torno y nuevos cultivos.
+Se les llama pueblos colonizadores. Al principio no conquistaron el interior: pusieron puertos y factorías en la costa. Solo Cartago lo hizo después, en el siglo III a. C. Influyeron sobre todo en Tartessos y en los íberos, que aprendieron la moneda, el torno y nuevos cultivos.
 ej: La tradición fecha Gadir hacia el 1100 a. C.; los restos hallados son de unos siglos después. Cartagena la fundó Asdrúbal hacia el 227 a. C.
 
 # roma-visigodos
@@ -100,7 +100,7 @@ ej: Las capitulaciones de Santa Fe, el contrato con Colón, se firman en abril, 
 De sus abuelos maternos, Castilla y Aragón, con América e Italia. De los paternos, los Países Bajos, el Franco Condado y las tierras de los Habsburgo. En 1519 es elegido emperador, con el nombre de Carlos V.
 ej: Mira el mapa desde París: enemigos al sur, al este y al norte. De ahí las guerras con Francisco I.
 ## Demasiados frentes a la vez
-En las Comunidades mandan ciudades como Toledo y Segovia; piden que el rey resida en Castilla y no dé cargos a extranjeros. Terminan en Villalar, con Padilla, Bravo y Maldonado ejecutados.
+En las Comunidades mandan ciudades como Toledo y Segovia; piden que el rey resida en Castilla y no dé cargos a extranjeros. La derrota llega en Villalar (1521), con Padilla, Bravo y Maldonado ejecutados; Toledo resiste unos meses más.
 ej: En 1556 abdica, agotado. Deja España, Italia, Flandes y América a su hijo Felipe, y el Imperio a su hermano Fernando.
 ## Felipe II, paso a paso
 Su meta es defender el catolicismo y conservar la herencia. Desde 1568 lucha en Flandes, una guerra que durará ochenta años, y ese mismo año se rebelan los moriscos de Granada.
@@ -134,7 +134,7 @@ ej: Esa fecha, el 11 de septiembre, es hoy la fiesta de Cataluña.
 Son varios tratados, de 1713 y 1714. Gran Bretaña es quien más gana: Gibraltar, Menorca, el derecho a vender esclavos en América y un barco anual de comercio.
 ej: Menorca se recuperó más tarde, de forma definitiva en 1802. Gibraltar, no.
 ## Nueva Planta: las mismas leyes
-Se suprimen las Cortes propias, las Generalitats y los virreyes; se introduce el derecho castellano, salvo en lo civil en Aragón, Mallorca y Cataluña. Se abren las aduanas interiores y se implantan impuestos nuevos.
+Se suprimen las Cortes propias, las Generalitats y los virreyes; se introduce el derecho castellano, salvo en lo civil en Aragón, Mallorca y Cataluña. Se quitan las aduanas con Castilla y se implantan impuestos nuevos.
 ej: Orden de los decretos: Valencia y Aragón, 1707; Mallorca, 1715; Cataluña, 1716.
 ## Los que conservaron sus fueros
 Los fueros incluían exenciones de impuestos y de servicio militar y aduanas propias. Su defensa explica después el carlismo y, más tarde, el nacionalismo vasco.
@@ -162,7 +162,7 @@ ej: Su hijo Carlos fue rey de Nápoles antes de reinar aquí como Carlos III. Es
 
 # crisis-antiguo-regimen
 ## Lo que va a romperse: el Antiguo Régimen
-Rasgos: monarquía absoluta, sociedad estamental y economía agraria con tierras que no se venden. Los tres caerán con la revolución liberal, pero a trompicones.
+Rasgos: monarquía absoluta, sociedad estamental y economía agraria con tierras que no se venden. La revolución liberal acabará con las dos primeras y pondrá las tierras en venta, pero a trompicones.
 ej: Nobleza y clero eran menos del 10 % de la población y tenían la mayor parte de la tierra.
 ## De aliados a invasores
 Hay dos hechos en un año: un golpe contra el propio rey y una invasión consentida. Godoy era el favorito de Carlos IV; Fernando, el heredero, estaba con quienes conspiraban contra él.
@@ -182,7 +182,7 @@ ej: Artículo 3: la soberanía reside esencialmente en la Nación. Una frase, y 
 Se aprueba el 19 de marzo y por eso la llaman la Pepa. Tiene 384 artículos. El rey conserva el gobierno y puede vetar una ley durante un tiempo. La base de la nación son los españoles «de ambos hemisferios».
 ej: Se aplicó poco: 1812-1814, 1820-1823 y unos meses entre 1836 y 1837. Influyó más por ejemplo que por uso.
 ## Qué es votar de forma indirecta
-Había cuatro niveles: parroquia, partido, provincia y diputado. Para ser diputado se pedía, además, una renta propia. No votaban mujeres, sirvientes ni personas sin empleo.
+Había cuatro niveles: parroquia, partido, provincia y diputado. Para ser diputado se preveía, además, una renta propia, aunque ese requisito quedó en suspenso. No votaban mujeres, sirvientes domésticos ni quien no tuviera oficio conocido.
 ej: Es como elegir delegado de clase, que elige al de curso, que elige al del instituto. Tu voto llega muy filtrado.
 
 # fernando-vii
@@ -257,7 +257,7 @@ ej: La oposición crece justo donde crece la industria: Barcelona, Bilbao, Madri
 Nacen con la burguesía de zonas que cambian más deprisa que el resto. La *Renaixença* y el *Rexurdimento* recuperan la lengua literaria. En Galicia destaca Rosalía de Castro, *Cantares gallegos* (1863).
 ej: El catalanismo de la Lliga quiere influir en España. El primer PNV, separarse. No son la misma idea.
 ## Cuba: de la guerra al desastre
-La primera guerra acabó en la Paz de Zanjón (1878), con reformas que no llegaron. Además, España y Estados Unidos competían por el azúcar y por el Caribe. La flota se hunde en Cavite y Santiago.
+La primera guerra acabó en la Paz de Zanjón (1878), con reformas que llegaron tarde. Además, España y Estados Unidos competían por el azúcar y por el Caribe. La flota se hunde en Cavite y Santiago.
 ej: En 1899 España vende a Alemania las Carolinas, las Marianas y Palaos. Entonces sí que no queda casi nada en el Pacífico.
 ## Regenerar España
 La economía no se hundió: volvieron capitales de Cuba y nacieron bancos. El golpe fue político y de ánimo. Gobiernos de Silvela y Maura intentan una «revolución desde arriba».
@@ -293,7 +293,7 @@ ej: Una familia que gasta casi todo en pan no compra camisas. Sin campo prósper
 
 # movimiento-obrero
 ## La vida en la fábrica
-Vivían en barrios sin agua ni alcantarillas. La primera ley que limitó el trabajo infantil es de 1873, y no se cumplió. Se la llama cuestión social.
+Vivían en barrios sin agua ni alcantarillas. La primera ley que limitó el trabajo infantil es de 1873, y no se cumplió. A todos estos problemas juntos se los llamó cuestión social.
 ej: Un niño de diez años en una fábrica textil podía cobrar la cuarta parte que un hombre. Para la empresa, era el argumento para contratarlo.
 ## El movimiento obrero
 Fases: ludismo (fábrica Bonaplata, 1835), sociedades de socorro mutuo (los tejedores, 1840), Internacional (1868), partidos y sindicatos. La huelga general de Barcelona en 1855 pedía «asociación o muerte».
@@ -310,7 +310,7 @@ ej: Densidad en 1900: unos 37 habitantes por kilómetro cuadrado. En Gran Breta�
 En un comentario, separa causas de muerte (hambre, epidemias, guerras) y causas de fondo (atraso del campo, falta de higiene). La mortalidad infantil rondaba el 20 % el primer año.
 ej: El cólera de 1885 mató a más de cien mil personas. Ferrán probó en Valencia una vacuna ese mismo año.
 ## Hacer la maleta
-Desde 1853 se facilita la salida. Entre 1882 y 1914 emigra al exterior alrededor de un millón de personas, sin contar las que volvieron. Mandaban dinero y pagaban escuelas en sus pueblos: son los *indianos*.
+Desde 1853 se facilita la salida. Entre 1882 y 1914 emigra al exterior alrededor de un millón de personas, sin contar las que volvieron. Mandaban dinero a sus pueblos. A quienes volvían ricos y pagaban allí escuelas se los llamó *indianos*.
 ej: Casas con palmera en Asturias o Cantabria: las construyó alguien que volvió rico de Cuba.
 
 # clases-ciudades
@@ -353,7 +353,7 @@ Directorio militar, 1923-1925; civil, 1925-1930. Se construyen carreteras y pant
 ej: Los comités paritarios sentaban a patronos y obreros. La UGT aceptó; la CNT estaba prohibida.
 ## Alhucemas acaba la guerra
 Fue uno de los primeros grandes desembarcos con apoyo de aviones y barcos a la vez. Francia ayuda porque Abd el-Krim también había atacado su zona.
-ej: De esa guerra salen los militares africanistas: Franco, Sanjurjo, Mola. Los tres vuelven a aparecer en 1932 y 1936.
+ej: De esa guerra salen los militares africanistas: Franco, Sanjurjo, Mola. Sanjurjo da el golpe fallido de 1932, y los tres están en el de 1936.
 ## Por qué se queda solo
 En contra: intelectuales (Unamuno, desterrado), estudiantes, republicanos, catalanistas, artilleros. La crisis de 1929 hunde la peseta. Cae sin violencia, pero deja al rey sin partidos que lo defiendan.
 ej: Ortega publica en noviembre de 1930 un artículo que termina: «Delenda est Monarchia», la monarquía debe ser destruida.
@@ -420,7 +420,7 @@ Noviembre de 1936. La defensa la dirigen Miaja y Rojo. Se bombardea a la poblaci
 ej: En esos días también hubo sacas de presos y fusilamientos en Paracuellos, en la zona republicana. Se cuenta todo.
 ## Guernica
 Fue el 26 de abril de 1937, un lunes de mercado. La propaganda franquista negó durante años el bombardeo y culpó a los propios vascos. El número de muertos aún se discute.
-ej: Picasso lo pintó para el pabellón de la República en la Exposición de París de 1937. Volvió a España en 1981.
+ej: Picasso lo pintó para el pabellón de la República en la Exposición de París de 1937. Llegó a España en 1981.
 ## El Ebro lo decide
 La República cruza el río para demostrar que sigue viva y esperar ayuda. Pero en septiembre, en Múnich, Francia y Gran Bretaña ceden ante Hitler: nadie vendrá.
 ej: Unas cien mil bajas entre los dos lados. Barcelona cae el 26 de enero de 1939.
@@ -439,7 +439,7 @@ ej: Antonio Machado murió en Collioure, a pocos kilómetros de la frontera, sem
 # franquismo
 ## Cuarenta años de un vistazo
 1939-1950, autarquía y hambre; 1951-1959, apertura al exterior; 1959-1975, desarrollo. La última acaba con crisis económica y política.
-ej: Truco para fechar una foto: cartilla de racionamiento, antes de 1952; bikini y Seiscientos, después de 1960.
+ej: Truco para fechar una foto: cartilla de racionamiento, hasta 1952; un Seiscientos, desde 1957.
 ## Todos los poderes, en una persona
 Dictadura personal, con partido único, sindicato único y censura. Se discute si fue fascista: al principio se parecía mucho; después fue un régimen autoritario y católico.
 ej: En las monedas ponía: «Caudillo de España por la gracia de Dios». Ni por votos ni por leyes.

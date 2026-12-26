@@ -48,12 +48,12 @@ idea: Energía rápida en cadenas de azúcar, energía guardada en grasa y una b
 % dib 100 56 | T 25 8 α & poli ambar 10,24 16,20 22,24 22,31 16,35 10,31 & poli ambar 30,24 36,20 42,24 42,31 36,35 30,31 & curva tinta 22,31 26,38 30,31 & t 26 46 almidón :: El enlace α deja la cadena doblada | T 75 8 β & poli naranja 58,24 64,20 70,24 70,31 64,35 58,31 & poli naranja 80,24 86,20 92,24 92,31 86,35 80,31 & linea 70 30 80 25 tinta & t 75 46 celulosa :: El enlace β la deja recta | t 26 52 lo digieres & t 75 52 no lo digieres :: Tu enzima solo encaja en el enlace α
 - Al cerrarse el anillo, un grupo OH puede quedar hacia abajo (**α**) o hacia arriba (**β**). ^0
 - El almidón tiene enlaces α; la celulosa, enlaces β. Las dos son solo glucosa. ^1
-- No tenemos la enzima que rompe los enlaces β(1→4). Por eso la celulosa es fibra y no alimento. ^2
+- No tenemos la enzima que rompe los enlaces β(1→4) de la celulosa. Por eso la celulosa es fibra y no alimento. ^2
 ## Lípidos: energía guardada
 % une grasa
 - Un triglicérido se forma con **glicerina** y tres **ácidos grasos**. ^0
 - Se unen por enlaces **éster**, y cada unión suelta una molécula de agua. ^1
-- Sin dobles enlaces, el ácido graso es **saturado**: recto y sólido, como la mantequilla. Con ellos es **insaturado**: doblado y líquido, como el aceite. ^2
+- Sin dobles enlaces, el ácido graso es **saturado**: recto y sólido, como la mantequilla. Con ellos es **insaturado**: casi siempre doblado y líquido, como el aceite. ^2
 - Los que llevan ácidos grasos son **saponificables**: con sosa dan jabón. El colesterol y las hormonas esteroideas no los llevan. ^2
 pre: El aceite de oliva es líquido y la mantequilla, sólida. ¿Qué tiene más el aceite? | Dobles enlaces => Doblan la cadena y no se empaqueta. | Moléculas de glicerina => Las dos grasas llevan una por cada tres ácidos grasos. | Aminoácidos en la cadena => Son de las proteínas, no de los lípidos.
 ## Los fosfolípidos hacen membranas
@@ -130,7 +130,7 @@ pre: Un veneno se une a una enzima lejos del centro activo y la deforma. ¿Sirve
 ## Vitaminas
 % arbol Vitaminas > Se disuelven en agua: grupo B, C ; Se disuelven en grasa: A, D, E, K
 - Hacen falta en cantidades muy pequeñas y casi todas hay que comerlas. ^0
-- Las hidrosolubles sobran por la orina; las liposolubles se acumulan. ^2
+- Las hidrosolubles que sobran salen por la orina; las liposolubles se acumulan. ^2
 ej: Una enzima deja de funcionar al calentarla a 80 °C. ¿Qué ha pasado y qué estructura conserva? || Se ha desnaturalizado: el calor rompe los enlaces débiles que mantienen las estructuras secundaria, terciaria y cuaternaria. Conserva la primaria, porque los enlaces peptídicos no se rompen.
 ! Decir que la enzima se gasta en la reacción: sale igual que entró.
 > Gráfica de velocidad de una enzima, con y sin inhibidor, para comentar.
@@ -246,7 +246,7 @@ pre: Una célula se queda sin ATP. ¿Qué transporte sigue funcionando? | La dif
 > Esquema de una membrana con flechas: decir qué tipo de transporte es cada una.
 nombra: Las piezas de la membrana | 1 | fuera ; dentro ; fosfolípidos ; proteína ; canal ; glúcido
 escribe: Compara el transporte pasivo y el activo a través de la membrana. | La membrana es una bicapa de fosfolípidos con proteínas, un mosaico fluido ; Pasivo: a favor de gradiente y sin gastar ATP; difusión simple o facilitada ; Activo: en contra de gradiente y con ATP, como la bomba de sodio y potasio ; Las partículas grandes entran por endocitosis y salen por exocitosis
-* ¿Qué transporte gasta ATP? | La bomba de sodio y potasio => Mueve iones contra gradiente. | La difusión de oxígeno => Pasa solo, a favor de gradiente. | La entrada de glucosa por un canal => Es difusión facilitada: a favor de gradiente.
+* ¿Qué transporte gasta ATP? | La bomba de sodio y potasio => Mueve iones contra gradiente. | La difusión de oxígeno => Pasa solo, a favor de gradiente. | La entrada de glucosa por su transportador => Es difusión facilitada: a favor de gradiente.
 ver: membrana mosaico :: Tres formas de cruzar | activo :: Contra gradiente, hace falta energía ^0
 * ¿Cómo atraviesa el oxígeno la membrana? | por difusión simple => Es pequeño y sin carga. | por una bomba => No hace falta gastar energía. | por endocitosis => Es para partículas grandes.
 * Un glóbulo blanco rodea una bacteria y se la traga. ¿Qué es? | endocitosis => La membrana la envuelve. | exocitosis => Va hacia fuera. | ósmosis => Solo pasa agua.
@@ -369,7 +369,7 @@ idea: Una pila que se recarga sin parar y un azúcar que se desmonta en dos etap
 % dib 100 56 | bola a 14 24 4 ambar C & bola b 22 24 4 ambar C & bola c 30 24 4 ambar C & bola d 38 24 4 ambar C & bola e 46 24 4 ambar C & bola f 54 24 4 ambar C & gl=t 34 34 glucosa: 6 carbonos :: La glucosa tiene seis carbonos | mueve a 14 14 & mueve b 22 14 & mueve c 30 14 & mueve d 14 40 & mueve e 22 40 & mueve f 30 40 & quita gl :: Se parte en dos piruvatos de tres | T 68 18 2 ATP & T 68 34 2 NADH :: Y deja un poco de energía
 - Ocurre en el **citosol** y no necesita oxígeno. ^0
 - La glucosa, de 6 carbonos, se parte en dos **piruvatos** de 3. ^1
-- Se ganan 2 ATP y 2 **NADH**, que lleva electrones cargados de energía. ^2
+- Se ganan 2 ATP y 2 **NADH**, que llevan electrones cargados de energía. ^2
 pre: Un corredor se queda sin oxígeno en los músculos. ¿Qué parte sigue dando ATP? | La glucólisis => No necesita oxígeno. | El ciclo de Krebs => Se para si no se recogen los electrones. | La cadena respiratoria => Es la que necesita el oxígeno.
 ## Dentro de la mitocondria: el ciclo de Krebs
 % ciclo [log-in] Entra acetil-CoA: 2 carbonos > [cloud] Salen 2 $\mathrm{CO_2}$ > [battery-charging] Se cargan NADH y FADH₂ > [zap] Se forma un ATP o GTP | ciclo de Krebs
@@ -540,7 +540,7 @@ ver: traduce TACGGACTTATC | codones :: El ARN mensajero, listo para leer | lee 1
 * ¿Qué se quita en la maduración del ARN? | los intrones => No codifican. | los exones => Son los que se empalman. | los codones => Se leen después.
 * ¿Quién trae cada aminoácido al ribosoma? | un ARN transferente => Encaja con su anticodón. | un ARN mensajero => Es el que se lee. | un ADN molde => No sale del núcleo.
 ? ¿Qué es un codón? :: Un trío de bases del ARN mensajero que corresponde a un aminoácido o a una señal de fin.
-? ¿Qué diferencia hay entre exones e intrones? :: Los exones codifican y se conservan; los intrones se eliminan al madurar el ARN.
+? ¿Qué diferencia hay entre exones e intrones? :: Los exones se conservan y llevan lo que se traduce; los intrones se eliminan al madurar el ARN.
 ? ¿Qué codón inicia la traducción? :: AUG, que codifica metionina.
 
 # codigo-genetico | El código genético y los interruptores | Genética
@@ -698,7 +698,7 @@ pre: Dos plantas de guisante amarillo tienen una hija verde. ¿Qué sabes de sus
 % cruce A a ; a a | padres :: Se cruza con un recesivo, aa | hijos :: Si salen verdes, era Aa | marca aa :: La mitad
 - Por fuera, AA y Aa son iguales. ^0
 - El **cruzamiento prueba** lo descubre: se cruza con un aa. ^0
-- Si la mitad de los hijos son aa, era Aa. Si todos son Aa, era AA. ^2
+- Si la mitad de los hijos son aa, era Aa. Si salen muchos y todos son Aa, era AA. ^2
 ! Tomar 3 : 1 como una promesa: es una probabilidad, y con pocos hijos puede salir otra cosa.
 > Un cruce completo: genotipos, gametos, cuadro y proporciones.
 parejas: Une cada cruce con lo que sale | Aa × Aa = 3 : 1 ; Aa × aa = 1 : 1 ; AaBb × AaBb = 9 : 3 : 3 : 1 ; AA × aa = Todos iguales
@@ -721,12 +721,12 @@ idea: A veces se reparten dos cosas a la vez, y a veces ninguno de los dos alelo
 % cruce AB Ab aB ab ; AB Ab aB ab | padres :: Cada planta AaBb da cuatro gametos | hijos :: 16 casillas y cuatro aspectos | marca aabb :: Solo 1 de 16 es recesivo en los dos
 - Si dos genes están en cromosomas distintos, se reparten por separado. ^0
 - Al cruzar dos AaBb salen cuatro aspectos en proporción **9 : 3 : 3 : 1**. ^1
-- Es la ley de la **independencia**. No se cumple si los genes están juntos en el mismo cromosoma. ^2
+- Es la ley de la **independencia**. No se cumple si los genes están cerca en el mismo cromosoma. ^2
 ## Cuando ninguno manda
 % dib 100 56 | bola r0 7.2 10.7 3.6 rojo & bola r1 14.8 10.7 3.6 rojo & bola r2 8.7 15.6 3.6 rojo & bola r3 13.3 15.6 3.6 rojo & bola r4 11.0 7.5 3.6 rojo & +bola rc 11 12 2.7 ambar & bola w0 33.2 10.7 3.6 blanco & bola w1 40.8 10.7 3.6 blanco & bola w2 34.7 15.6 3.6 blanco & bola w3 39.3 15.6 3.6 blanco & bola w4 37.0 7.5 3.6 blanco & +bola wc 37 12 2.7 ambar & t 24 13 × & flecha 24 20 24 27 & bola p0 20.2 34.7 3.6 rosa & bola p1 27.8 34.7 3.6 rosa & bola p2 21.7 39.6 3.6 rosa & bola p3 26.3 39.6 3.6 rosa & bola p4 24.0 31.5 3.6 rosa & +bola pc 24 36 2.7 ambar & t 24 48 intermedia :: Roja por blanca da rosa: a medio camino | bola g 76 24 13 rojo & poli azul 73,8 79,8 76,13 & poli azul 57,25 57,19 62.6,22 & poli azul 95,25 95,19 89.4,22 & bola b1 66 11.5 2.4 ambar & bola b2 86.5 12 2.4 ambar & bola b3 67 36 2.4 ambar & bola b4 85.5 36 2.4 ambar & poli azul 73,40 79,40 76,35.4 & t 76 48 codominancia & t 58 14 A & t 93 9 B :: Grupo AB: la célula lleva las dos marcas a la vez
 - **Herencia intermedia**: el heterocigoto queda a medio camino. ^0
 - **Codominancia**: se ven los dos alelos. ^1
-- En los dos casos, la proporción es 1 : 2 : 1. ^1
+- En los dos casos, al cruzar dos heterocigotos sale 1 : 2 : 1. ^1
 pre: Cruzas dos flores rosas, hijas de roja y blanca. ¿Qué proporción de rosas esperas? | La mitad => La proporción es 1 : 2 : 1. | Todas => También salen rojas y blancas. | Una cuarta parte => Esa es la de las rojas, y la de las blancas.
 ## Los grupos sanguíneos
 % dib 100 56 | bola a 14 24 8.5 rojo & +bola an 14 24 3.6 #d93f22 & +bola a0 14.0 14.6 1.9 azul & +bola a1 22.1 19.3 1.9 azul & +bola a2 22.1 28.7 1.9 azul & +bola a3 14.0 33.4 1.9 azul & +bola a4 5.9 28.7 1.9 azul & +bola a5 5.9 19.3 1.9 azul & t 14 41 grupo A & t 14 46 $I^AI^A$ o $I^Ai$ :: Glóbulos rojos con la marca A | bola b 38 24 8.5 rojo & +bola bn 38 24 3.6 #d93f22 & +bola b0 38.0 14.6 1.9 ambar & +bola b1 46.1 19.3 1.9 ambar & +bola b2 46.1 28.7 1.9 ambar & +bola b3 38.0 33.4 1.9 ambar & +bola b4 29.9 28.7 1.9 ambar & +bola b5 29.9 19.3 1.9 ambar & t 38 41 grupo B & t 38 51 $I^BI^B$ o $I^Bi$ :: Con la marca B | bola c 62 24 8.5 rojo & +bola cn 62 24 3.6 #d93f22 & +bola c0 62.0 14.6 1.9 azul & +bola c1 70.1 19.3 1.9 ambar & +bola c2 70.1 28.7 1.9 azul & +bola c3 62.0 33.4 1.9 ambar & +bola c4 53.9 28.7 1.9 azul & +bola c5 53.9 19.3 1.9 ambar & t 62 41 grupo AB & t 62 46 $I^AI^B$ :: Con las dos: A y B son codominantes | bola d 86 24 8.5 rojo & +bola dn 86 24 3.6 #d93f22 & t 86 41 grupo 0 & t 86 51 $ii$ :: Sin ninguna: solo con dos recesivos
@@ -740,7 +740,7 @@ parejas: ¿Qué proporción sale? | Aa × Aa con dominancia = 3 : 1 ; Aa × Aa i
 escribe: Un hombre AB y una mujer 0 tienen hijos. Explica qué grupos sanguíneos pueden tener. | A y B son codominantes y 0 es recesivo ; El padre da $I^A$ o $I^B$; la madre, siempre $i$ ; Hijos: la mitad del grupo A y la mitad del grupo B ; Ninguno puede ser AB ni 0
 * Dos personas del grupo A tienen un hijo del grupo 0. ¿Cómo son sus genotipos? | $I^Ai$ y $I^Ai$ => Cada una llevaba un $i$ escondido. | $I^AI^A$ y $I^AI^A$ => Solo podrían tener hijos del grupo A. | $I^AI^A$ e $I^Ai$ => El hijo tendría siempre un $I^A$.
 ver: arbol Padres del grupo A > $I^AI^A$: nunca da $i$ ; $I^Ai$: puede dar $i$ ^0
-* Cruzas una flor roja y una blanca y todas salen rosas. ¿Qué herencia es? | intermedia => El heterocigoto queda a medias. | dominante => Todas serían rojas. | ligada al sexo => El color no depende de eso.
+* Cruzas una flor roja y una blanca y todas salen rosas. ¿Qué herencia es? | intermedia => El heterocigoto queda a medias. | dominante => Todas serían del mismo color que uno de los padres. | ligada al sexo => El color no depende de eso.
 * ¿Qué grupo sanguíneo tiene alguien $I^AI^B$? | AB => Se notan los dos. | A => Los dos son codominantes. | 0 => Tendría que ser $ii$.
 num: En AaBb × AaBb, ¿cuántos de cada 16 descendientes esperas con los dos caracteres recesivos? | 1 | => $\frac14\cdot\frac14$.
 ? ¿Qué grupo sanguíneo puede tener el hijo de una persona AB y otra 0? :: A o B, nunca AB ni 0.
@@ -769,8 +769,8 @@ escribe: Una mujer portadora de daltonismo tiene hijos con un hombre que ve bien
 ver: dib 100 56 | caja a 36 14 9 9 papel & bola b 62 14 4.8 papel & linea 40.5 14 57 14 tinta & linea 49 14 49 34 tinta & bola d 49 39 4.8 rojo | t 36 23 Aa & t 62 23 Aa & t 49 50 aa ^0
 * ¿De quién recibe un hijo varón su cromosoma X? | de su madre => El padre le da el Y. | de su padre => A él le da el Y. | de los dos => Solo tiene uno.
 * Un hombre daltónico y una mujer que no lleva el alelo tienen hijas. ¿Cómo son? | todas portadoras => El padre les da su único X. | todas daltónicas => Haría falta otro alelo. | la mitad daltónicas => La madre no lo lleva.
-* En un árbol, dos personas enfermas tienen un hijo sano. ¿Cómo es el alelo de la enfermedad? | dominante => Los padres son Aa. | recesivo => Dos aa no tendrían hijos sanos. | del cromosoma Y => La madre también está enferma.
-? Si dos padres sanos tienen un hijo enfermo, ¿el alelo es dominante o recesivo? :: Recesivo: los padres son portadores.
+* En un árbol, dos personas enfermas tienen un hijo sano. ¿Cómo es el alelo de la enfermedad? | dominante => El hijo ha recibido un alelo sano que en sus padres no se veía. | recesivo => Dos aa no tendrían hijos sanos. | del cromosoma Y => La madre también está enferma.
+? Si dos padres sanos tienen un hijo enfermo, ¿el alelo es dominante o recesivo? :: Recesivo: los padres son portadores (solo la madre, si va en el cromosoma X y el hijo es varón).
 ? ¿Por qué hay más hombres que mujeres con daltonismo? :: Porque el gen está en el X y es recesivo: a un hombre le basta un alelo; una mujer necesita dos.
 ? ¿Qué es una mujer portadora? :: La que lleva un alelo recesivo en uno de sus X y no muestra el carácter.
 guia: Una mujer portadora de daltonismo ($X^DX^d$) y un hombre que ve bien ($X^DY$) esperan un hijo.
@@ -785,7 +785,7 @@ fin: Uno de cada cuatro, y siempre varón.
 idea: Una cápsula con instrucciones que no hace nada hasta que encuentra una célula.
 ## Quién es quién
 % dib 100 56 | linea 18.0 23.0 21.4 23.0 rojo & bola v0 21.8 23.0 1.2 rojo & linea 16.5 26.5 18.9 28.9 rojo & bola v1 19.2 29.2 1.2 rojo & linea 13.0 28.0 13.0 31.4 rojo & bola v2 13.0 31.8 1.2 rojo & linea 9.5 26.5 7.1 28.9 rojo & bola v3 6.8 29.2 1.2 rojo & linea 8.0 23.0 4.6 23.0 rojo & bola v4 4.2 23.0 1.2 rojo & linea 9.5 19.5 7.1 17.1 rojo & bola v5 6.8 16.8 1.2 rojo & linea 13.0 18.0 13.0 14.6 rojo & bola v6 13.0 14.2 1.2 rojo & linea 16.5 19.5 18.9 17.1 rojo & bola v7 19.2 16.8 1.2 rojo & bola v 13 23 5.4 rojo & +curva blanco 10.4,22 12,24.6 13.4,21.4 15.4,24 & t 13 38 virus & t 13 43 gripe, VIH :: Material genético y proteína: no es una célula | forma verde 28,24 30,18.5 38,17.5 46,18.5 48,24 46,29.5 38,30.5 30,29.5 & +curva blanco 33,24 35.4,21.4 37.4,26.4 39.6,21.6 42,25.4 43.4,23 & linea 48.5 24 53 22 verde & t 38 38 bacteria & t 38 43 salmonela :: Una célula sin núcleo | bola l 63 25 7 ambar & +bola ln 62 26 2.5 naranja & bola l2 69.4 17.6 3.6 ambar & t 63.5 38 hongo & t 63.5 43 levadura, moho :: Con núcleo y pared de quitina | forma lila 79,26 81,18 87,20 91,14.6 96,20 94.6,27 90,32 84,31.6 & +bola pn 88 24.6 2.6 #5b3fb0 & t 88 38 protozoo & t 87 48 malaria :: Una célula que se mueve y come
-- **Microorganismo** es todo lo que no ves sin microscopio. Los **virus** quedan fuera de los reinos: no son células. ^0
+- **Microorganismo** es el ser vivo que no ves sin microscopio. Los **virus** quedan fuera de los reinos: no son células. ^0
 - Una **bacteria** es una célula procariota: su ADN va suelto. Se combate con antibióticos. ^1
 - Un **hongo** es eucariota, como tú: tiene núcleo. ^2
 - Un **protozoo**, también. Saber cuál es importa: cada uno se combate de una forma. ^3
@@ -841,7 +841,7 @@ idea: Se copian cada veinte minutos y se pasan genes. También hacen yogur y lim
 - **Transformación**: absorben ADN suelto de bacterias muertas. ^1
 - **Transducción**: un bacteriófago lo transporta por error. ^2
 - Así se extiende la resistencia a los antibióticos. ^2
-pre: Una bacteria resistente le pasa un plásmido a su vecina. ¿Qué le ocurre a la vecina? | Que se vuelve resistente => Así se extiende la resistencia: por conjugación. | Que muere al recibirlo => El plásmido no la daña. | Que se convierte en virus => El plásmido es ADN de bacteria.
+pre: Una bacteria le pasa a su vecina un plásmido con un gen de resistencia. ¿Qué le ocurre a la vecina? | Que se vuelve resistente => Así se extiende la resistencia: por conjugación. | Que muere al recibirlo => El plásmido no la daña. | Que se convierte en virus => El plásmido es ADN de bacteria.
 ## Trabajan para nosotros
 % dib 100 56 | poli suave 5,24 5,41 21,41 21,24 & linea 5 24 5 41 gris & linea 5 41 21 41 gris & linea 21 41 21 24 gris & bola a0 9 31 1.7 ambar & bola a1 16.6 29 1.7 ambar & bola a2 12.4 35 1.7 ambar & bola a3 17.4 36 1.7 ambar & bola a4 8.4 38 1.7 ambar & vibra a0 .5 .5 & vibra a2 .5 .4 & vibra a3 .4 .5 & flecha 13 22 13 17 ambar & ico p1 9 10 4.6 ambar croissant & ico p2 19 10 4.6 ambar wine & t 13 46 levadura :: Fermenta azúcar: pan, vino y cerveza | poli suave 30,24 30,41 46,41 46,24 & linea 30 24 30 41 gris & linea 30 41 46 41 gris & linea 46 41 46 24 gris & bola b0 34 31 1.7 azul & bola b1 41.6 29 1.7 azul & bola b2 37.4 35 1.7 azul & bola b3 42.4 36 1.7 azul & bola b4 33.4 38 1.7 azul & vibra b0 .5 .5 & vibra b2 .5 .4 & vibra b3 .4 .5 & flecha 38 22 38 17 azul & ico p3 38 10 5 azul milk & t 38 51 *Lactobacillus* :: Con la leche hace yogur y queso | poli suave 55,24 55,41 71,41 71,24 & linea 55 24 55 41 gris & linea 55 41 71 41 gris & linea 71 41 71 24 gris & bola c0 59 31 1.7 verde & bola c1 66.6 29 1.7 verde & bola c2 62.4 35 1.7 verde & bola c3 67.4 36 1.7 verde & bola c4 58.4 38 1.7 verde & vibra c0 .5 .5 & vibra c2 .5 .4 & vibra c3 .4 .5 & flecha 63 22 63 17 verde & ico p4 63 10 5 verde pill & t 63 46 *Penicillium* :: Un hongo que fabrica penicilina | poli suave 80,24 80,41 96,41 96,24 & linea 80 24 80 41 gris & linea 80 41 96 41 gris & linea 96 41 96 24 gris & bola d0 84 31 1.7 tierra & bola d1 91.6 29 1.7 tierra & bola d2 87.4 35 1.7 tierra & bola d3 92.4 36 1.7 tierra & bola d4 83.4 38 1.7 tierra & vibra d0 .5 .5 & vibra d2 .5 .4 & vibra d3 .4 .5 & flecha 88 22 88 17 cian & ico p5 88 10 5 cian droplets & t 87 51 depuradora :: Bacterias que limpian el agua sucia
 - Las levaduras (*Saccharomyces*) fermentan azúcar: dan alcohol y $\mathrm{CO_2}$. ^0
@@ -929,14 +929,14 @@ idea: Primero la piel, después los que atacan a todos y, al final, los especial
 % defensa come | avisa
 - Un **macrófago** se come al invasor y enseña un trozo en su superficie: el **antígeno**. ^0
 - Un **linfocito T colaborador** lo reconoce y activa a los demás. ^1
-- Sin colaboradores no hay respuesta: por eso el VIH, que los destruye, es tan grave. ^1
+- Sin colaboradores la respuesta casi no arranca: por eso el VIH, que los destruye, es tan grave. ^1
 pre: El VIH destruye los linfocitos T colaboradores. ¿Por qué falla todo lo demás? | Porque nadie da la alarma => Son ellos quienes activan a los otros. | Porque son los que comen bacterias => Eso lo hacen los macrófagos. | Porque fabrican los anticuerpos => Los fabrican los linfocitos B.
 ## Las fases de una infección
 % dib 100 56 | linea 4 40 97 40 tinta & punt 4 34 97 34 gris & t 88 31 lo notas & curva azul 4,39 12,38 22,35 & t 13 45 incubación :: No notas nada, pero ya puedes contagiar | curva ambar 22,35 27,32 32,27 38,22 & t 30 50 malestar :: Prodrómica: cansancio y malestar general | curva rojo 38,22 43,13 50,10 56,13 60,18 & t 49 45 síntomas propios & t 49 5 lo peor :: Periodo de estado: aparecen los síntomas típicos | curva naranja 60,18 65,25 70,30 76,34 & t 68 50 declive :: Las defensas van ganando | curva verde 76,34 84,37 96,39 & t 86 45 convalecencia :: Te recuperas
 - En la **incubación** no notas nada, pero ya puedes contagiar. ^0
 - En el **periodo de estado** aparecen los síntomas típicos. ^2
 - Después las defensas ganan y te recuperas. ^4
-ej: ¿Por qué la segunda vez que entra el mismo virus no enfermas? || Porque tras el primer contacto quedaron linfocitos B y T de memoria. Reconocen el antígeno enseguida y producen muchos anticuerpos en poco tiempo, antes de que aparezcan los síntomas.
+ej: ¿Por qué la segunda vez que entra el mismo virus no enfermas, o enfermas menos? || Porque tras el primer contacto quedaron linfocitos B y T de memoria. Reconocen el antígeno enseguida, y los B producen muchos anticuerpos en poco tiempo, antes de que aparezcan los síntomas.
 ! Tratar la inflamación solo como un problema: es la defensa innata trabajando.
 > Clasificar una defensa: externa, innata o adaptativa.
 orden: Cómo se defiende el cuerpo de un virus | Un macrófago lo engulle > Enseña el antígeno > Un T colaborador da la alarma > Los B fabrican anticuerpos > Quedan células de memoria

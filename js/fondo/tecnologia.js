@@ -8,7 +8,7 @@ ej: Un clip que abres un poco y vuelve está en zona elástica. Si se queda abie
 Dividir entre la sección permite comparar piezas de distinto grosor. Se usa la sección inicial $S_0$, aunque durante el ensayo la barra adelgace. Para una barra redonda, $S_0=\pi D^2/4$.
 ej: 10 000 N sobre una barra de 100 mm² son 100 MPa. Sobre una de 50 mm², 200 MPa: la fina sufre el doble.
 ## Deformación: cuánto se estira, en proporción
-Dos barras del mismo material, una de 1 m y otra de 2 m, no se estiran lo mismo; en proporción, sí. A veces se da en tanto por ciento: 0,002 es un 0,2 %.
+Dos barras iguales salvo en la longitud, una de 1 m y otra de 2 m, no se estiran lo mismo con la misma fuerza; en proporción, sí. A veces se da en tanto por ciento: 0,002 es un 0,2 %.
 Usa las mismas unidades arriba y abajo, porque el resultado no lleva ninguna.
 ej: Una barra de 200 mm que pasa a 200,4 mm: $\varepsilon=0{,}4/200=0{,}002$.
 ## Rigidez: la pendiente
@@ -27,7 +27,7 @@ ej: Un péndulo de 20 kg cae desde 1 m y sube a 0,6 m. Energía absorbida: $20\c
 ## Fatiga: romper sin fuerza
 Lo que cuenta es el número de ciclos y el tamaño de la carga. En los aceros hay un valor por debajo del cual la pieza aguanta, en teoría, ciclos sin fin: el límite de fatiga.
 Las grietas nacen en esquinas, agujeros y rayas, donde el esfuerzo se concentra. Por eso las ventanas de los aviones son redondeadas.
-ej: Dobla un clip varias veces por el mismo sitio. No hace falta fuerza: se parte.
+ej: Dobla un clip varias veces por el mismo sitio. Con poca fuerza cada vez, acaba partiéndose.
 ## Los cuatro ensayos, juntos
 Relaciona siempre ensayo, propiedad y aparato. Tracción: resistencia y elasticidad. Dureza: resistencia a la huella. Charpy: tenacidad. Fatiga: aguante a cargas repetidas.
 Los ensayos no destructivos, como las radiografías o los ultrasonidos, buscan grietas sin romper la pieza.
@@ -48,7 +48,7 @@ ej: Un radiador antiguo o una tapa de alcantarilla: fundición. Una viga: acero.
 # estructuras
 ## Cinco maneras de sufrir
 Primero mira hacia dónde van las fuerzas. Las dos tiran hacia fuera, tracción; empujan hacia dentro, compresión. Una barra larga y fina comprimida se dobla de lado antes de aplastarse: es el pandeo.
-En una viga que se flexiona, la parte de arriba se comprime y la de abajo se estira. Por eso el acero del hormigón armado va abajo.
+En una viga apoyada en sus dos extremos, la parte de arriba se comprime y la de abajo se estira. Por eso ahí el acero del hormigón armado va abajo; en un balcón, que cuelga de un lado, va arriba.
 ej: Escurrir una bayeta es torsión; cortar papel con tijeras, cortante; colgarte de una barra, tracción en los brazos.
 ## Por qué se ven tantos triángulos
 Es la única figura de barras que es rígida por sí misma. Una estructura de triángulos se llama celosía, y sus barras trabajan solo a tracción o a compresión.
@@ -68,7 +68,7 @@ ej: Los puentes tienen un extremo sobre rodillos para que puedan alargarse con e
 Pasos: dibuja la viga con las fuerzas, toma momentos en un apoyo, saca la otra reacción y usa la suma vertical para la que falta. Comprueba al final tomando momentos en el otro apoyo.
 ej: Momentos en A: $12\cdot1=R_B\cdot4$, así que $R_B=3$ kN. Vertical: $R_A=12-3=9$ kN.
 ## ¿Se puede resolver con tres ecuaciones?
-Contar reacciones basta en las vigas. Viga con apoyo fijo y móvil, tres: isostática. Empotrada en los dos extremos, seis: hiperestática. Con menos de tres se mueve: es un mecanismo.
+En las vigas de examen basta con contar reacciones. Viga con apoyo fijo y móvil, tres: isostática. Empotrada en los dos extremos, seis: hiperestática. Con menos de tres se mueve: es un mecanismo.
 Las hiperestáticas aguantan mejor si algo falla, pero sufren más con los cambios de temperatura.
 ej: Una viga con apoyo fijo y móvil es isostática. Ponle otro apoyo en el centro: cuatro reacciones, hiperestática.
 
@@ -91,7 +91,7 @@ El diámetro del cilindro se llama calibre y lo que recorre el pistón, carrera.
 ej: Cuatro cilindros de 8 cm de diámetro y 9 cm de carrera: $\dfrac{\pi\cdot8^2}{4}\cdot9\cdot4\approx1810$ cm³, un «1.8».
 ## Comprimir más, aprovechar más
 Se calcula con dos volúmenes: el del cilindro con el pistón abajo entre el que queda con el pistón arriba, $r=V_1/V_2$. En el aire, $\gamma$ vale 1,4.
-Si se comprime demasiado, la gasolina detona antes de la chispa: es el «picado» del motor, y lo estropea.
+Si se comprime demasiado, parte de la gasolina arde sola, sin esperar a la llama de la chispa: es la detonación o «picado» del motor, y lo estropea.
 ej: Con $r=8$: $\eta=1-1/8^{0{,}4}\approx0{,}56$. Es el ideal; un motor real se queda cerca de la mitad.
 ## Gasolina o diésel
 El diésel puede comprimir mucho más, porque dentro solo hay aire y no hay riesgo de que explote antes de tiempo. Por eso rinde más y gasta menos. A cambio pesa más y emite más óxidos de nitrógeno y partículas.
@@ -247,7 +247,7 @@ ej: Dos bloques en serie de 3 y 4 valen 12. Esos mismos en paralelo, 7.
 Sale de seguir las señales: el error es la entrada menos $H$ por la salida. Si la realimentación fuera positiva, el denominador sería $1-GH$.
 ej: $G=8$ y $H=0{,}5$: $M=8/(1+4)=1{,}6$.
 ## Tres maneras de corregir: PID
-Con solo P queda siempre un pequeño error al final. La I lo va sumando hasta eliminarlo, pero puede provocar oscilaciones. La D las amortigua, aunque se vuelve loca si el sensor mete ruido.
+Con solo P suele quedar un pequeño error al final. La I lo va sumando hasta eliminarlo, pero puede provocar oscilaciones. La D las amortigua, aunque se vuelve loca si el sensor mete ruido.
 ej: Al aparcar: P, frenas según lo que falta; D, frenas más si te acercas muy deprisa; I, corriges ese palmo que siempre te queda.
 
 # estabilidad
@@ -255,7 +255,7 @@ ej: Al aparcar: P, frenas según lo que falta; D, frenas más si te acercas muy 
 Lo contrario es un micrófono delante de su propio altavoz: el sonido entra, se amplifica, vuelve a entrar y acaba en un pitido. Estable no quiere decir rápido: puede tardar mucho en calmarse.
 ej: Un columpio, tras un empujón, acaba quieto abajo: estable. Un lápiz de pie sobre su punta se cae al menor roce: inestable.
 ## Los polos lo dicen
-Con $M=G/(1+GH)$, la ecuación característica es $1+GH=0$, y sus soluciones son los polos. En el dibujo, el eje vertical es la frontera. Justo encima, el sistema oscila sin parar.
+Con $M=G/(1+GH)$, la ecuación característica es $1+GH=0$, y sus soluciones son los polos. En el dibujo, el eje vertical es la frontera. Con una pareja de polos justo encima, el sistema oscila sin parar.
 ej: $s^2+3s+2=0$ da $s=-1$ y $s=-2$: los dos a la izquierda, estable.
 ## Routh: saberlo sin resolver
 Primera comprobación, sin tabla: si falta un término o hay un coeficiente negativo, ya no es estable. Si todos son positivos, haz la tabla. Cada cambio de signo en la primera columna es un polo a la derecha.
@@ -297,7 +297,7 @@ ej: Una red social puede enseñarte un contador atrasado. Un banco, no.
 Se recuerdan como un triángulo. Confidencialidad: solo lo ve quien debe. Integridad: nadie lo cambia sin permiso. Disponibilidad: está cuando hace falta.
 ej: Te leen los mensajes, falla la primera. Te cambian una nota, la segunda. La web no abre, la tercera.
 ## Cuatro ataques
-Phishing: engaño para que des tus datos. Ransomware: cifra tus archivos y pide rescate. Denegación de servicio: miles de equipos saturan una web. Malware: cualquier programa dañino.
+Phishing: engaño para que des tus datos. Ransomware: cifra tus archivos y pide rescate. Denegación de servicio: se satura una web a peticiones para tirarla, a menudo desde miles de equipos a la vez. Malware: cualquier programa dañino.
 Defensas básicas: contraseñas distintas, verificación en dos pasos, actualizar y tener copias de seguridad.
 ej: «Su paquete está retenido, pague 1,99 €», desde un número desconocido: prisa, un enlace y tu tarjeta. Es phishing.
 ## Cifrar un mensaje
@@ -313,7 +313,7 @@ ej: Contenedores que avisan cuando están llenos: el camión solo va donde hace 
 En el examen puede salir como pregunta abierta: te dan un problema y cuentas las fases. Empieza por quién lo va a usar y qué límites hay: dinero, tiempo, materiales y normas.
 ej: «Los alumnos dejan luces encendidas». Investigar cuánto se gasta, proponer sensor o cartel, probar un mes en un aula, medir y decidir.
 ## Entregar poco a poco
-Se trabaja en ciclos de una a cuatro semanas. Hay una lista de tareas ordenada por importancia, una reunión corta cada día y, al final, se enseña lo hecho y se decide qué cambiar.
+El método más usado, Scrum, trabaja en ciclos de una a cuatro semanas. Hay una lista de tareas ordenada por importancia, una reunión corta cada día y, al final, se enseña lo hecho y se decide qué cambiar.
 Conviene cuando no se sabe bien qué quiere el usuario. Para construir un puente, el método clásico sigue siendo mejor.
 ej: Una app para pedir cita médica: primer *sprint*, pedirla; segundo, cancelarla; tercero, el recordatorio. Cada uno se prueba.
 ## El tablero Kanban

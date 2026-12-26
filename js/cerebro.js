@@ -386,7 +386,9 @@
   }
   // «explícame otra vez la mitosis, pero más fácil»: lo que dice cómo se quiere la explicación no dice de qué
   const MANERA = /[\s,;:]*(?:\b(?:pero|y|que sea)\s+)?(?:\bcon (?:tus|mis|otras) (?:propias )?palabras|\botra vez|\bde nuevo|\b(?:de (?:una |otra )?(?:forma|manera) )?(?:m[aá]s|muy) (?:f[aá]cil|sencill[oa]|simple|claro|clarito|despacio|breve|cort[oa])(?:mente)?|\bcon (?:un |alg[uú]n |unos |varios )?ejemplos?|\bpara tontos|\bcomo si (?:fuera|tuviera) .{3,30}|\bpaso a paso|\bque no (?:lo|la) (?:entiendo|pillo))(?![\wáéíóúñ])/gi;
-  function sinManera(q) { if (!/^[¿¡\s]*(?:(?:me )?(?:puedes|podr[ií]as) )?(?:expl[ií]c|cu[eé]nt|h[aá]bl|ense[ñn])/i.test(q)) return q; const s = q.replace(MANERA, ' ').replace(/\s+/g, ' ').trim(); return util(s).length ? s : q; }
+  function sinManera(q) { q = sinQueja(q); if (!/^[¿¡\s]*(?:(?:me )?(?:puedes|podr[ií]as) )?(?:expl[ií]c|cu[eé]nt|h[aá]bl|ense[ñn])/i.test(q)) return q; const s = q.replace(MANERA, ' ').replace(/\s+/g, ' ').trim(); return util(s).length ? s : q; }
+  // «no entiendo las integrales por partes», «no me salen los límites»: se contesta a lo que viene detrás
+  const sinQueja = q => { const s = q.replace(/^[¿¡\s]*(?:es que |jo,? |buf,? |ay,? )?(?:yo )?no (?:(?:lo )?(?:entiendo|comprendo|pillo|cojo)|me (?:sale|salen|entra|entran|aclaro|entero)|s[eé] (?:hacer|usar|resolver))(?: (?:muy bien|bien|nada))?(?: (?:de|con|lo de|eso de))?\s+(?=(?:el|la|los|las|un|una|unos|unas|lo|eso|qu[eé]|c[oó]mo|por|[a-záéíóúñ]{4,})(?:\s|$))/i, ''); return s !== q && util(s).filter(w => !/^(nad|tod|leccion|apartad|pas|ejerci|tem|eso|est)/.test(w)).length ? s : q; };
   // «xq cayó…», «k es…»: abreviaturas de mensaje
   const deMovil = q => q.replace(/(^|[\s¿])(?:[xp]q|xk|porq)(?=\s)/gi, '$1por qué').replace(/(^|[\s¿])[qk](?=\s+(?:es|son|era|eran|fue|fueron|pasa|pas[oó]|hay|diferencia|significa|quiere|hizo|entra|nota|tengo|puedo|hago|dice|tipos|partes)(?![\wáéíóúñ]))/gi, '$1qué').replace(/(^|\s)tb(?=\s)/gi, '$1también');
   // cuándo empezó y cuándo acabó: [nombres, cuándo, detalle, lección de historia]

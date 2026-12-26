@@ -44,11 +44,11 @@ idea: Entre la deuda y tu casa puede haber un escudo, o no haberlo.
 % dib 100 56 | ico a 12 15 6 naranja store & fig b 46 15 16 azul casa & t 78 15 autónoma: responde con todo & linea 12 15 46 15 tinta | bola d 12 15 3 rojo & mueve d 46 15 | ico e 12 41 6 naranja store & fig f 46 41 16 azul casa & t 78 41 S. L.: solo lo aportado & linea 12 41 46 41 tinta & fig g 29 41 16 verde escudo | bola h 12 41 3 rojo & mueve h 21 41
 - Una tienda y la casa de su dueña. ^0
 - Si es autónoma, la deuda puede llegar a su casa: responsabilidad **ilimitada**. ^1
-- Con una sociedad hay un escudo en medio. ^2
-- La deuda se para en lo que pusieron los socios: responsabilidad **limitada**. ^3
+- Con una sociedad limitada o anónima hay un escudo en medio. ^2
+- La sociedad paga con todo lo suyo, y los socios solo arriesgan lo que pusieron: responsabilidad **limitada**. ^3
 ## Elegir la forma jurídica
 % dib 100 56 | fig a 11 30 19 azul persona & t 11 44 autónomo & ico a1 11 14 5 azul house & t 11 5.5 sin mínimo :: Si hay deudas, responde con lo suyo | poli gris 26,40 46,40 46,22 26,22 & +fig b 36 32 14 verde persona & t 36 44 S. L. & t 36 17 desde 1 € & ico b1 45 11 3.6 verde shield :: La sociedad es otra «persona»: responde ella | poli gris 51,40 71,40 71,18 51,18 & +fig c1 56 32 13 ambar persona & +fig c2 61 32 13 ambar persona & +fig c3 66 32 13 ambar persona & t 61 44 S. A. & t 61 13 60 000 € & ico c4 61 5 3.6 ambar tags :: El capital, en acciones | fig d1 80 32 14 rosa persona & fig d2 86.5 32 14 rosa persona & fig d3 93 32 14 rosa persona & t 86.5 44 cooperativa & ico d4 80 20 3 rosa vote & ico d5 86.5 20 3 rosa vote & ico d6 93 20 3 rosa vote :: Un socio, un voto
-- **Autónomo**: empezar pequeño, sin papeleo ni capital mínimo. Paga las deudas con su patrimonio. ^0
+- **Autónomo**: empezar pequeño, con pocos trámites y sin capital mínimo. Paga las deudas con su patrimonio. ^0
 - **S. L.**: la más usada. Basta 1 €, pero hasta llegar a 3000 € hay que guardar parte del beneficio y los socios cubren la diferencia si se cierra con deudas. ^1
 - **S. A.**: el capital se divide en **acciones**. Hay que poner al menos el 25 % al empezar. ^2
 - **Cooperativa**: un socio, un voto. Casi siempre, tres socios o más. ^3
@@ -324,7 +324,7 @@ idea: Toda una empresa en una hoja, con lo que gana la persona en el centro.
 - A la derecha, el mundo de tu clientela. ^1
 - A la izquierda, tu taller. ^2
 - Debajo, las cuentas. Si los ingresos no cubren los costes, el modelo no funciona. ^3
-pre: Una panadería reparte el pan en bici. ¿En qué lado del lienzo va el reparto? | A la derecha => Es un canal: cómo llega a la clientela. | A la izquierda => Allí está el taller: recursos y socios. | En el centro => Allí solo va la propuesta de valor.
+pre: Una panadería reparte el pan en bici. ¿En qué lado del lienzo va esa forma de entregarlo? | A la derecha => Es un canal: cómo llega a la clientela. | A la izquierda => Allí está el taller: recursos y socios. | En el centro => Allí solo va la propuesta de valor.
 ## Nadie compra un taladro
 % dib 100 56 | poli azul 6,8 23,8 23,15 6,15 & poli azul 8,15 14,15 13,25 7,25 & linea 23 11.5 32 11.5 tinta & ico b 50 15 7.4 naranja soup & ico c 82 15 7.4 verde file-text & t 18 29 un taladro & t 50 29 unas lentejas & t 82 29 un seguro :: Esto es lo que se fabrica | ico d 18 41 6.4 ambar frame & t 18 52 cuadro colgado :: Nadie quiere un taladro: quiere el cuadro en la pared | ico e 50 41 6.4 ambar clock & t 50 52 tiempo :: Quien estudia fuera compra una tarde sin cocinar | ico f 82 41 6.4 ambar moon & t 82 52 dormir tranquilo :: Lo de abajo, lo que gana la persona, es la propuesta de valor
 - Nadie quiere un taladro: quiere el agujero. ^1
@@ -422,7 +422,7 @@ num: Una plataforma cobra una comisión del 12 %. ¿Cuánto se queda de una vent
 * ¿Con qué debe acabar un *elevator pitch*? | con una petición concreta => Una reunión, una prueba. | con la historia de la empresa => No cabe en un minuto. | con una lista de precios => Aún no toca.
 ? ¿Qué es el modelo *freemium*? :: Lo básico es gratis y se paga por funciones extra.
 ? ¿Qué cuatro cosas cuenta un *elevator pitch*? :: El problema, la solución, para quién es y qué pides.
-? ¿Qué es una plataforma como modelo de negocio? :: La que junta a quien busca con quien ofrece y cobra una comisión.
+? ¿Qué es una plataforma como modelo de negocio? :: La que junta a quien busca con quien ofrece y suele cobrar una comisión.
 
 # produccion | Costes y umbral de rentabilidad | Producción y almacén
 idea: Abrir ya cuesta. Hay una venta concreta a partir de la cual empiezas a ganar.
@@ -499,7 +499,7 @@ pre: Fabricar tiene un coste fijo de 6000 €; comprar, ninguno. Vas a necesitar
 > Umbral con gráfica, y decidir si conviene fabricar o comprar.
 parejas: Maneras de producir | Por encargo = un traje a medida ; En cadena = coches ; Just in time = casi sin almacén, llega cuando hace falta ; Por lotes = pan de cada tipo por tandas
 escribe: Comprar una pieza cuesta 15 €. Fabricarla, 9 € cada una más 12 000 € fijos. ¿Qué conviene con 1500 piezas? | Igualas: $15Q=9Q+12\,000$ ; $Q=2000$ unidades ; Con 1500, por debajo, conviene comprar: 22 500 € frente a 25 500 € ; También cuentan la calidad, los plazos y depender de otro
-num: Fabricar cuesta 3000 € fijos y 5 € por pieza. Comprarla, 8 €. ¿A partir de cuántas piezas conviene fabricar? | 1000 | => $3000+5q=8q$.
+num: Fabricar cuesta 3000 € fijos y 5 € por pieza. Comprarla, 8 €. ¿Con cuántas piezas da igual fabricar que comprar? | 1000 | => $3000+5q=8q$. Con más, conviene fabricar.
 * Necesitas menos piezas que las del punto de corte. ¿Qué conviene? | comprarlas => Te ahorras el coste fijo. | fabricarlas => Compensa con muchas. | da igual => Solo en el punto de corte.
 * ¿Qué manera de producir usa una central eléctrica? | continua => No se para nunca. | por lotes => Va por tandas. | por encargo => Hace piezas a medida.
 * Un fabricante trabaja *just in time* y se retrasa un camión. ¿Qué pasa? | se para la producción => No hay almacén de reserva. | suben las existencias => Casi no tiene. | baja la calidad => No depende del camión.
@@ -618,7 +618,7 @@ pre: En un mapa de posicionamiento hay un hueco: «muy caro y de mala calidad».
 - Primero, el **problema**. «¿Pagaría alguien por esto?» ^0
 - Después, el plan, los datos, el análisis y el **informe**. ^4
 ## Datos de otros o datos tuyos
-% dib 100 56 | ico l 16 20 9 azul library & ico g 38 12 5 azul chart-column & ico h 38 28 5 azul file-text & flecha 48 20 64 24 azul & fig t 78 28 28 verde persona & t 24 41 INE, informes, tus ventas & t 78 48 tú :: Secundarias: otra persona ya las recogió. Baratas y rápidas | ! fig t 16 28 28 verde persona & ico m 31 21 5 rojo mic & fig a 58 17 18 gris persona & fig b 72 17 18 gris mujer & fig c 86 17 18 gris persona & fig d 65 39 18 gris mujer & fig e 79 39 18 gris persona & flecha 53 26 39 23 rojo & t 16 48 tú :: Primarias: las recoges tú para tu pregunta. Caras y a medida
+% dib 100 56 | ico l 16 20 9 azul library & ico g 38 12 5 azul chart-column & ico h 38 28 5 azul file-text & flecha 48 20 64 24 azul & fig t 78 28 28 verde persona & t 24 41 INE, informes, tus ventas & t 78 48 tú :: Secundarias: ya estaban recogidas. Baratas y rápidas | ! fig t 16 28 28 verde persona & ico m 31 21 5 rojo mic & fig a 58 17 18 gris persona & fig b 72 17 18 gris mujer & fig c 86 17 18 gris persona & fig d 65 39 18 gris mujer & fig e 79 39 18 gris persona & flecha 53 26 39 23 rojo & t 16 48 tú :: Primarias: las recoges tú para tu pregunta. Caras y a medida
 - Se empieza por las **secundarias**: ya existen y son baratas. ^0
 - Si no contestan tu pregunta, vas a las **primarias**. ^1
 - **Encuesta**: muchas personas, preguntas cerradas. **Entrevista**: pocas, y a fondo. **Observación**: mirar sin preguntar. ^1
@@ -666,7 +666,7 @@ pre: Una quesería pasa de vender a mayoristas a vender en su web. ¿Qué gana? 
 ! Llamar publicidad a todo el marketing: es solo una parte de la promoción.
 > Proponer una estrategia de marketing para el caso de una empresa.
 parejas: Las cuatro P | Producto = qué vendes y qué necesidad cubre ; Precio = cuánto cuesta ; Distribución = dónde y cómo llega ; Promoción = cómo se comunica
-escribe: Diseña las cuatro P de un champú sólido. | Producto: qué necesidad cubre, marca y envase ; Precio: entre el coste y lo que el cliente pagaría, mirando a la competencia ; Distribución: canal corto por internet o largo con tiendas ; Comunicación: publicidad, promoción, redes o relaciones públicas
+escribe: Diseña las cuatro P de un champú sólido. | Producto: qué necesidad cubre, marca y envase ; Precio: entre el coste y lo que el cliente pagaría, mirando a la competencia ; Distribución: canal directo por internet o más largo, con mayoristas y tiendas ; Comunicación: publicidad, promoción, redes o relaciones públicas
 * Producir cuesta 8 € y la gente pagaría hasta 20. ¿Entre qué valores puede estar el precio? | entre 8 y 20 € => Suelo y techo. | entre 0 y 8 € => Perderías dinero. | por encima de 20 € => Nadie compraría.
 * Una granja vende por su web y envía a casa. ¿Qué canal usa? | directo => No hay intermediarios. | corto => Tendría una tienda en medio. | largo => Tendría dos o más.
 * ¿Cuál de las cuatro P trae ingresos? | el precio => Las otras tres cuestan dinero. | la promoción => Es un gasto. | la distribución => También cuesta.
@@ -883,7 +883,7 @@ pre: Una panadería tiene un horno y tres sacos de harina. ¿Qué es la harina e
 - El **balance** es la foto. ^1
 - **Pérdidas y ganancias**, la película. ^2
 - Los **cambios en el patrimonio neto**: lo de los socios. ^3
-- Los **flujos de efectivo**: el dinero que entra y sale. Las pymes hacen una versión reducida. ^4
+- Los **flujos de efectivo**: el dinero que entra y sale. A las pymes solo se les exigen el balance, la cuenta de resultados y la memoria. ^4
 - La **memoria** lo cuenta todo. Juntas deben dar la **imagen fiel**: la verdad de la empresa. ^5
 ! Poner el capital de los socios en el pasivo: va en el patrimonio neto.
 > Ordenar un balance con una lista de partidas y hallar la que falta.
@@ -912,7 +912,7 @@ idea: Se puede tener un local estupendo y no llegar a fin de mes.
 - Otra tienda. Tiene un local estupendo. ^0
 - Pero debe 40 antes de un año y solo tendrá 30. ^2
 - Fondo de maniobra **negativo**: puede no llegar a pagar, aunque tenga más de lo que debe. Es riesgo de **suspensión de pagos**. ^2
-- **Quiebra** es peor: deber más de todo lo que tienes. ^2
+- **Quiebra** es peor: deber más de lo que tienes. ^2
 ## ¿Puedes pagar?
 % escala 0 3 | 0,6 puedes no llegar ; 1,5 cómodo ; 2,7 dinero parado
 - **Liquidez**: por cada euro que debes pronto, ¿cuántos tendrás? ^0
@@ -939,7 +939,7 @@ num: Una empresa debe 60 000 € y su total es de 150 000 €. ¿Cuál es su end
 * ¿Qué medida mejora un fondo de maniobra negativo? | pasar deuda corta a larga => Baja el pasivo corriente. | comprar un local al contado => Gasta el dinero que falta. | pagar antes a proveedores => Vacía la caja.
 ? ¿Qué indica un fondo de maniobra negativo? :: Que el activo corriente no cubre las deudas a corto plazo: riesgo de suspensión de pagos.
 ? ¿Qué mide el ratio de liquidez? :: Cuántos euros tendrás pronto por cada euro que debes a corto plazo.
-? ¿Qué diferencia una suspensión de pagos de una quiebra? :: En la primera falta dinero ahora; en la quiebra se debe más de todo lo que se tiene.
+? ¿Qué diferencia una suspensión de pagos de una quiebra? :: En la primera falta dinero ahora; en la quiebra se debe más de lo que se tiene.
 
 # resultados | La cuenta de resultados | Las cuentas
 idea: Entran 100 y van bajando escalones. Lo que llega al suelo es el beneficio.
@@ -993,7 +993,7 @@ idea: Ganar 25 000 € no dice nada hasta que sabes cuánto hizo falta.
 - **Resultado del ejercicio** o beneficio neto: después del **impuesto de sociedades** (aquí, el 25 %). ^7
 pre: Dos negocios ganan lo mismo antes de intereses, pero uno debe mucho al banco. ¿En qué se diferencian? | En el BAI => Sale después de pagar los intereses. | En el BAII => Es el mismo: no mira cómo se financian. | En las ventas => El dato no dice nada de ellas.
 ## ¿Y si suben los intereses?
-% dib 100 56 | poli verde 8,45 26,45 26,9 8,9 & t 17 50 BAII & t 60 5 antes de los intereses & poli verde 72,45 90,45 90,17 72,17 & poli rojo 72,17 90,17 90,9 72,9 & t 81 50 neto & n1=+t 81 13 intereses & flecha 32 27 64 27 gris & t 48 22 se pagan al banco :: Del BAII salen los intereses, y queda el neto | quita n1 & poli rojo 72,29 90,29 90,9 72,9 & +t 81 19 intereses & +ico a1 17 27 6 papel equal :: Suben: el BAII no se mueve, así que la económica tampoco | +ico b 81 38 5 papel trending-down :: El neto encoge, y con él la financiera
+% dib 100 56 | poli verde 8,45 26,45 26,9 8,9 & t 17 50 BAII & t 60 5 antes de los intereses & poli verde 72,45 90,45 90,17 72,17 & poli rojo 72,17 90,17 90,9 72,9 & t 81 50 neto & n1=+t 81 13 intereses & flecha 32 27 64 27 gris & t 48 22 se pagan al banco :: Del BAII salen los intereses y después el impuesto: queda el neto | quita n1 & poli rojo 72,29 90,29 90,9 72,9 & +t 81 19 intereses & +ico a1 17 27 6 papel equal :: Suben: el BAII no se mueve, así que la económica tampoco | +ico b 81 38 5 papel trending-down :: El neto encoge, y con él la financiera
 - La **económica** usa el BAII, que es de **antes** de los intereses. La **financiera** usa el beneficio neto, que es de **después**. ^0
 - Si suben, la económica no cambia. ^1
 - La financiera baja. Es una pregunta de examen muy repetida, y se contesta mirando la fórmula. ^2
@@ -1006,7 +1006,7 @@ num: Beneficio neto de 9000 € con un patrimonio neto de 60 000 €. ¿Cuál es
 * ¿Qué beneficio usas para la rentabilidad económica? | el BAII => Antes de intereses. | el BAI => Ya descuenta intereses. | el neto => Es para la financiera.
 num: BAII de 30 000 € y activo de 200 000 €. ¿Cuál es la rentabilidad económica, en tanto por ciento? | 15 | % => $30/200\cdot100$.
 * Suben los intereses de los préstamos. ¿Qué rentabilidad baja? | la financiera => Usa el beneficio neto. | la económica => El BAII es de antes de los intereses. | las dos => Solo una lleva los intereses dentro.
-? ¿En qué se diferencian la rentabilidad económica y la financiera? :: La económica compara el BAII con todo el activo; la financiera, el beneficio neto con lo aportado por los socios.
+? ¿En qué se diferencian la rentabilidad económica y la financiera? :: La económica compara el BAII con todo el activo; la financiera, el beneficio neto con el patrimonio neto, que es lo de los socios.
 ? ¿Cómo afecta una subida de intereses a la rentabilidad económica? :: No le afecta, porque se calcula con el beneficio de antes de intereses.
 ? ¿Cómo afecta una subida de intereses a la rentabilidad financiera? :: La reduce, porque baja el beneficio neto.
 
@@ -1042,7 +1042,7 @@ escribe: Clasifica las fuentes de financiación y di cómo pagarías una nave y 
 * ¿Cómo conviene pagar una nave industrial? | con un préstamo a largo plazo => Tarda años en pagarse sola. | con el crédito de proveedores => Vence en semanas. | con la tarjeta de la empresa => Vence al mes y es cara.
 * Los socios ponen más dinero en la empresa. ¿Qué financiación es? | propia y externa => Es suya, pero viene de fuera. | propia e interna => Serían beneficios guardados. | ajena y externa => Habría que devolverla.
 * Una empresa cobra hoy sus facturas a cambio de un descuento. ¿Qué usa? | *factoring* => Vende las facturas pendientes. | *renting* => Es un alquiler con mantenimiento. | *leasing* => Es un alquiler con opción de compra.
-? ¿Qué es la autofinanciación? :: Los beneficios que la empresa guarda en lugar de repartir.
+? ¿Qué es la autofinanciación? :: El dinero que genera la propia empresa: los beneficios que no reparte y las amortizaciones.
 ? ¿Qué diferencia el *leasing* del *renting*? :: El *leasing* tiene opción de compra al final; el *renting* incluye el mantenimiento y no busca comprar.
 ? ¿Qué es el *factoring*? :: Vender a otra empresa las facturas pendientes para cobrarlas ya.
 
@@ -1120,7 +1120,7 @@ pre: Tu periodo económico es de 70 días y logras pagar a los 60 en vez de a lo
 parejas: ¿Qué días cuenta cada etapa? | aprovisionamiento = los que el material espera en el almacén ; fabricación = los que tarda en hacerse ; venta = los que el producto espera comprador ; cobro = los que tarda en pagar el cliente
 escribe: Una empresa tarda 20 días en vender y 40 en cobrar, y paga a los 30. Halla los periodos medios de maduración. | Económico: $20+40=60$ días ; Financiero: $60-30=30$ días ; Son los días que la empresa adelanta el dinero ; Se acorta vendiendo o cobrando antes, o pagando más tarde
 num: Compras, vendes y cobras en 60 días, y pagas a los 45. ¿Cuántos días financias tú? | 15 | días => 60 − 45 = 15.
-* Una tienda cobra al contado y paga a 60 días. ¿Cómo es su maduración financiera? | muy corta o negativa => La financian sus proveedores. | muy larga y costosa => Sería si cobrara tarde. | igual que la económica => Lo sería si pagara al contado.
+* Una tienda vende en 10 días lo que compra, cobra al contado y paga a 60 días. ¿Cómo es su maduración financiera? | muy corta o negativa => La financian sus proveedores. | muy larga y costosa => Sería si cobrara tarde. | igual que la económica => Lo sería si pagara al contado.
 * El almacén se vende en 10 días en vez de 20. ¿Qué pasa con la maduración económica? | baja 10 días => El dinero vuelve antes. | sube 10 días => Sería al revés. | sube 20 días => El almacén tarda menos, no más.
 num: Almacén 20 días, fabricación 5, venta 15 y cobro 30. ¿Cuántos días dura la maduración económica? | 70 | días => Se suman las cuatro etapas.
 ? ¿Qué es el periodo medio de maduración económico? :: Los días que pasan desde que se compran los materiales hasta que se cobra la venta.

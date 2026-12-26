@@ -2,13 +2,13 @@
 EJER('empresa', String.raw`
 # empresa-entorno
 caso: Una panadera ve que en su barrio nadie vende pan sin gluten, aunque muchas personas lo buscan. Lo ofrece ella y gana dinero.
-r: ¿Qué teoría explica mejor su beneficio? | La de Kirzner | La de Knight => Explica el beneficio como premio por correr un riesgo. | La de Schumpeter => Lo explica como premio por innovar, y ella no ha inventado nada nuevo. | La de Galbraith => Habla de grandes empresas dirigidas por técnicos.
+r: ¿Qué teoría explica mejor su beneficio? | La de Kirzner | La de Knight => Explica el beneficio como premio por correr un riesgo. | La de Schumpeter => Lo explica como premio por innovar, y ella no ha cambiado nada: ha visto un hueco. | La de Galbraith => Habla de grandes empresas dirigidas por técnicos.
 s: Kirzner dice que quien emprende está atento: ve una oportunidad que otros no ven.
 s: El pan sin gluten ya existía y la necesidad, también. Lo que faltaba era alguien que las juntara.
 s: Si hubiera inventado una harina nueva, sería Schumpeter.
 s: Si lo importante fuera que puede perder su dinero, sería Knight.
 clave: Busca la palabra clave: riesgo, innovación, oportunidad o técnicos.
-caza: Qué hace una empresa | Una empresa transforma recursos en ((bienes o servicios)). Lo que suma en ese paso es ((el valor añadido)). Las pyme tienen menos de [[1000 => 250 => Es el límite de la Unión Europea, junto con el de ventas o balance.]] trabajadores. En España, la mayoría de las empresas son [[grandes => muy pequeñas => Más del 90 % tiene menos de diez trabajadores.]]. Una fábrica de cemento se coloca cerca de ((la materia prima)). Una peluquería, cerca de [[la autopista => sus clientes => El cliente tiene que ir hasta ella.]].
+caza: Qué hace una empresa | Una empresa transforma recursos en ((bienes o servicios)). Lo que suma en ese paso es ((el valor añadido)). Las pymes tienen menos de [[1000 => 250 => Es el límite de la Unión Europea, junto con el de ventas o balance.]] trabajadores. En España, la mayoría de las empresas son [[grandes => muy pequeñas => Más del 90 % tiene menos de diez trabajadores.]]. Una fábrica de cemento se coloca cerca de ((la materia prima)). Una peluquería, cerca de [[la autopista => sus clientes => El cliente tiene que ir hasta ella.]].
 
 # formas-juridicas
 caso: Tres amigas montan un estudio de diseño. Ponen 3000 € entre las tres. No quieren perder su casa si va mal ni que entre gente desconocida.
@@ -41,7 +41,7 @@ s: ¿El mercado es nuevo? Sí: Portugal.
 s: Producto actual y mercado nuevo: desarrollo de mercado.
 s: Si allí vendiera café, serían nuevas las dos cosas: diversificación.
 clave: Producto y mercado, actual o nuevo. Cuatro casillas y dos preguntas.
-caza: Crecer | Bajar el precio para vender más a los mismos clientes es ((penetración de mercado)). La estrategia con más riesgo es [[la penetración => la diversificación => Todo es nuevo: ni conoces el producto ni a quien lo compra.]]. Si una empresa de zumos empieza a vender yogures, la diversificación es ((relacionada)). Si empieza a vender seguros, [[también es relacionada => no es relacionada => No comparte clientes, técnica ni canales.]].
+caza: Crecer | Bajar el precio para vender más a los mismos clientes es ((penetración de mercado)). La estrategia con más riesgo es [[la penetración => la diversificación => Todo es nuevo: ni conoces el producto ni a quien lo compra.]]. Si una empresa de zumos empieza a vender yogures a clientes nuevos, la diversificación es ((relacionada)). Si empieza a vender seguros, [[también es relacionada => no es relacionada => No comparte clientes, técnica ni canales.]].
 
 # crecer-investigar
 caso: Una fábrica de chocolate compra una plantación de cacao.
@@ -71,7 +71,7 @@ s: Segunda: ¿ayuda o perjudica? Ayuda. Es una oportunidad.
 s: Equipo: fortaleza. No vender por internet: debilidad. La web rápida: amenaza.
 s: Con eso se decide: aprovechar el equipo para hacer cuentacuentos a esas familias.
 clave: Dentro o fuera, ayuda o perjudica. No hace falta nada más.
-caza: Qué hago con el DAFO | Las debilidades se ((corrigen)), las amenazas se afrontan, las fortalezas se ((mantienen)) y las oportunidades se [[ignoran => explotan => Para eso se buscan.]]. Vender más barato que nadie es liderazgo en [[diferenciación => costes => Diferenciarse es ofrecer algo distinto por lo que se paga más.]]. Centrarse en zapatos para pies muy grandes es ((buscar un nicho)). Un nuevo impuesto es [[una debilidad => una amenaza => Viene de fuera.]].
+caza: Qué hago con el DAFO | Las debilidades se ((corrigen)), las amenazas se afrontan, las fortalezas se ((mantienen)) y las oportunidades se [[ignoran => explotan => Para eso se buscan.]]. Producir más barato que nadie, para poder bajar el precio, es liderazgo en [[diferenciación => costes => Diferenciarse es ofrecer algo distinto por lo que se paga más.]]. Centrarse en zapatos para pies muy grandes es ((buscar un nicho)). Un nuevo impuesto es [[una debilidad => una amenaza => Viene de fuera.]].
 
 # validar
 caso: Alguien quiere montar una aplicación para compartir herramientas entre vecinos. Antes de programar, cuelga un cartel en su portal con un teléfono y anota cuántos llaman en dos semanas.
@@ -125,7 +125,7 @@ gen: fabricar-comprar
 caso: Un periódico escribe sus noticias, pero contrata a otra empresa la limpieza y el reparto.
 r: ¿Qué está haciendo? | Externalizar lo que no es clave | Integrarse hacia atrás => Sería comprar la empresa que le vende el papel. | Reducir su calidad => No necesariamente: el reparto puede hacerlo mejor quien se dedica a ello.
 s: Lo que lo distingue es la información: eso lo hace dentro.
-s: Limpieza y reparto las hacen otros que tienen más clientes y menos coste por unidad.
+s: La limpieza y el reparto los hacen otros que tienen más clientes y menos coste por unidad.
 s: Ventaja: convierte un coste fijo en uno variable.
 s: Riesgo: depende de otros. Si falla el reparto, el lector culpa al periódico.
 clave: Se encarga fuera lo que no te hace especial.
@@ -166,7 +166,7 @@ caso: Las ventas de unos auriculares crecieron tres años. Ahora llevan un año 
 r: ¿En qué fase están? | Madurez | Crecimiento => Las ventas seguirían subiendo. | Declive => Las ventas caerían, no se quedarían planas.
 s: Mira la curva: ventas que se estabilizan.
 s: Mira el mercado: muchos competidores y guerra de precios.
-s: Es la madurez. Es donde más se gana, porque el producto ya está pagado.
+s: Es la madurez. Se vende mucho y con pocos gastos nuevos, aunque la competencia aprieta los precios.
 s: Para alargarla: mejorar el producto, buscar otros usos u otros mercados.
 clave: Las ventas dicen la fase; los competidores lo confirman.
 
@@ -187,7 +187,7 @@ s: Dibuja dos ejes: departamentos en columnas y proyectos en filas.
 s: Cada persona está en un cruce: es una matriz.
 s: Ventaja: junta especialistas de varias áreas.
 s: Problema: dos jefes pueden pedir cosas distintas el mismo día.
-clave: Cuenta los jefes de cada persona: uno, lineal; dos, matricial.
+clave: Mira los jefes de cada persona: uno, lineal; dos, el del departamento y el del proyecto, matricial.
 caza: Por dónde viaja un mensaje | Una orden del jefe es comunicación ((descendente)). Una sugerencia de un empleado es ((ascendente)). Entre dos personas del mismo nivel es [[ascendente => horizontal => Ayuda a coordinarse.]]. El *staff* [[da órdenes => aconseja => No tiene autoridad sobre la línea.]]. El grupo que toma café junto cada mañana es organización ((informal)) y [[aparece => no aparece => Nadie lo ha decidido, pero influye.]] en el organigrama.
 
 # motivacion

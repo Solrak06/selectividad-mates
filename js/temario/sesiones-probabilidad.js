@@ -160,7 +160,7 @@ escribe: El 2 % tiene una enfermedad. La prueba acierta en el 95 % de los enferm
 num: Una urna A tiene 1 bola roja de 4 y otra B tiene 3 de 4. Eliges urna a cara o cruz. ¿Qué probabilidad hay de sacar roja? | 1/2 | => $\frac12\cdot\frac14+\frac12\cdot\frac34$.
 ver: ramas A 1/2: roja 1/4, otra 3/4 ; B 1/2: roja 3/4, otra 1/4 | total 1 ^1
 num: A y B hacen cada una la mitad de las piezas. A falla en el 2 % y B en el 6 %. Una pieza sale defectuosa. ¿Qué probabilidad hay de que sea de A? | 0,25 | => $\frac{0{,}01}{0{,}01+0{,}03}$.
-clasifica: ¿Total o Bayes? | Total: probabilidad de que la pieza falle, probabilidad de que llueva ; Bayes: ha fallado y es de M1, dio positivo y está enfermo
+clasifica: ¿Total o Bayes? | Total: probabilidad de que la pieza falle, probabilidad de que llueva ; Bayes: ha fallado y quieres saber si es de M1, dio positivo y quieres saber si está enfermo
 ? En un árbol de probabilidad, ¿qué se hace a lo largo de un camino? :: Multiplicar las probabilidades de sus ramas.
 ? ¿Para qué sirve el teorema de la probabilidad total? :: Para hallar la probabilidad de un suceso sumando todos los caminos que llegan a él.
 ? ¿Cuándo se usa el teorema de Bayes? :: Cuando ya sabes el resultado final y preguntas de qué rama venía.
@@ -267,7 +267,7 @@ pre: Buscas $P(Z\leq1{,}25)$. ¿Dónde miras? | Fila 1,2 y columna 0,05 => Unida
 - Busca 0,975 **dentro** de la tabla y mira qué $z$ le toca. ^2
 - Deshaz el cambio: multiplica por $\sigma$ y suma $\mu$. ^3
 clasifica: ¿Qué haces con la tabla? | Leer directo: $P(Z\leq1{,}2)$, $P(Z\geq-1{,}2)$ ; Uno menos la tabla: $P(Z\geq1{,}2)$, $P(Z\leq-1{,}2)$
-guia: Un café tarda de media 60 segundos, con desviación típica 5. ¿Qué parte tarda más de 70 segundos?
+guia: Lo que tarda un café sigue una normal de media 60 segundos y desviación típica 5. ¿Qué parte tarda más de 70 segundos?
 ver: campana 60 5 | mas 70 :: Más de 70 segundos | tip 70 ^1
 paso num: ¿A cuántas desviaciones de la media está 70? | 2 | => $\frac{70-60}{5}$.
 paso num: La tabla da $P(Z\leq2)=0{,}9772$. ¿Cuánto vale la cola derecha? | 0,0228 | => $1-0{,}9772$.

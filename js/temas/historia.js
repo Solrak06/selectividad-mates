@@ -44,7 +44,7 @@ idea: Doscientos años de conquista y una lengua que todavía hablas.
 - La Meseta resiste: **Numancia** cae en 133 a. C. ^1
 - Acaba en el norte en **19 a. C.** ^2
 ## Romanizar no es conquistar
-% dib 100 56 | linea 2 43 98 43 tinta & poli #c9a27a 5,43 5,33 15,33 15,43 & poli ambar 2.5,33 10,23 17.5,33 & fig p 23 35 16 rojo persona & fig s 31 35 16 gris soldado & t 16 48 un pueblo íbero :: Las legiones ganan una guerra. La vida cambia después, poco a poco | caja la 30 13 18 8 papel latín & punt 24 26 28 18 gris :: Se deja de hablar íbero: todos acaban hablando latín | fig t 50 34 18 claro templo & +ico l 50 38 3.6 ambar scale & t 50 48 leyes :: El derecho romano vale para todos | poli gris 62,43 62,28 86,28 86,43 & +poli #e0f3ec 64.5,43 64.5,35 67,32 69.5,35 69.5,43 & +poli #e0f3ec 71.5,43 71.5,35 74,32 76.5,35 76.5,43 & +poli #e0f3ec 78.5,43 78.5,35 81,32 83.5,35 83.5,43 & t 72 48 ciudades :: Acueductos, puentes y calzadas unen las ciudades | ico c 74 16 5 lila church & t 74 24 cristianismo :: Al final, también la religión de Roma | fig b 93.5 37 11.5 tierra barco & fig v 93.5 24 8 ambar anfora & t 91 48 comercio :: Salen aceite, vino y metales. Y entra moneda romana
+% dib 100 56 | linea 2 43 98 43 tinta & poli #c9a27a 5,43 5,33 15,33 15,43 & poli ambar 2.5,33 10,23 17.5,33 & fig p 23 35 16 rojo persona & fig s 31 35 16 gris soldado & t 16 48 un pueblo íbero :: Las legiones ganan una guerra. La vida cambia después, poco a poco | caja la 30 13 18 8 papel latín & punt 24 26 28 18 gris :: Se deja de hablar íbero: casi todos acaban hablando latín | fig t 50 34 18 claro templo & +ico l 50 38 3.6 ambar scale & t 50 48 leyes :: El derecho romano vale para todos | poli gris 62,43 62,28 86,28 86,43 & +poli #e0f3ec 64.5,43 64.5,35 67,32 69.5,35 69.5,43 & +poli #e0f3ec 71.5,43 71.5,35 74,32 76.5,35 76.5,43 & +poli #e0f3ec 78.5,43 78.5,35 81,32 83.5,35 83.5,43 & t 72 48 ciudades :: Acueductos, puentes y calzadas unen las ciudades | ico c 74 16 5 lila church & t 74 24 cristianismo :: Al final, también la religión de Roma | fig b 93.5 37 11.5 tierra barco & fig v 93.5 24 8 ambar anfora & t 91 48 comercio :: Salen aceite, vino y metales. Y entra moneda romana
 - La **conquista** es militar. La **romanización** es cultural: cambia la forma de vivir. ^0
 - El **latín** sustituye a las lenguas de antes. Las élites íberas fueron las primeras en adoptarlo. ^1
 - El **derecho** romano sobrevivió a Roma. ^2
@@ -80,7 +80,7 @@ ver: tiempo 585 [map] Leovigildo ; 589 [church] Recaredo ; 654 [scale] Recesvint
 ver: atlas prov~ | z ambar Cataluña, Comunidad Valenciana, Murcia, Andalucía & z naranja Aragón, Castilla y León, Castilla-La Mancha, Extremadura, Madrid, La Rioja, Navarra, Portugal, Baleares | z rojo Galicia, Asturias, Cantabria, León, País Vasco :: 19 a. C. ^0
 num: Roma desembarca en 218 a. C. y termina la conquista en 19 a. C. ¿Cuántos años tardó? | 199 | años => $218-19$. Casi dos siglos.
 ver: tiempo 218 a.C. [ship] Desembarco ; 133 a.C. [flame] Numancia ; 19 a.C. [flag] Fin de la conquista ^2
-? ¿Qué pasó en el III Concilio de Toledo? :: Recaredo se convirtió al catolicismo (589) y unió religiosamente a visigodos e hispanorromanos.
+? ¿Qué pasó en el III Concilio de Toledo? :: Recaredo hizo católico al reino (589) y unió religiosamente a visigodos e hispanorromanos.
 ? ¿Por qué era débil la monarquía visigoda? :: Porque el rey se elegía: cada sucesión abría luchas entre nobles, y una de ellas facilitó la entrada musulmana en 711.
 ? ¿Qué fue la romanización? :: La adopción en Hispania de la lengua, el derecho, la religión y la vida urbana de Roma.
 ? ¿Entre qué años conquistó Roma la Península? :: Del 218 al 19 a. C.
@@ -228,13 +228,13 @@ pre: Un rey quiere cambiar una ley sin consultar a nadie. ¿Dónde lo tiene más
 nombra: Los reinos de la península | 2 | Castilla y León ; Corona de Aragón ; Navarra ; Portugal ; Granada
 orden: Ordena los hechos | reino de Pamplona > toma de Toledo > Las Navas de Tolosa > asaltos a las juderías > conquista de Navarra
 parejas: ¿Qué pasó? | 1085 = toma de Toledo ; 1212 = Las Navas de Tolosa ; 1391 = asaltos a las juderías ; 1512 = conquista de Navarra
-escribe: Compara cómo se gobernaban Castilla y Aragón al final de la Edad Media. | Castilla: rey con más poder y unas solas Cortes, que votan impuestos ; Aragón: varios territorios, cada uno con sus Cortes y sus fueros ; En Aragón el rey tiene que pactar ; Los dos sufren la crisis de los siglos XIV y XV: peste, hambre y guerras civiles
+escribe: Compara cómo se gobernaban Castilla y Aragón al final de la Edad Media. | Castilla: rey con más poder y unas solas Cortes, que votan impuestos ; Aragón: varios territorios, con sus propios fueros y Cortes ; En Aragón el rey tiene que pactar ; Los dos sufren la crisis de los siglos XIV y XV: peste, hambre y guerras civiles
 * ¿Por qué hay latifundios sobre todo en el sur? | Se repobló con grandes donaciones => A nobles y órdenes militares: mucha tierra tomada muy rápido. | Los musulmanes solo tenían grandes fincas => Predominaban las huertas y explotaciones medianas. | Los campesinos preferían fincas grandes => No pudieron elegir.
 ver: atlas prov~ | z lima Alto Duero & T 42,-5 fincas pequeñas & z ambar Duero-Tajo | z naranja Guadiana & z rojo Guadalquivir & T 38.3,-5.3 fincas grandes ^0
 * ¿Qué consecuencia tuvo la batalla de Las Navas de Tolosa? | Se abrió el valle del Guadalquivir => Se hundió el poder almohade. | Se perdió la ciudad de Toledo => Toledo era cristiana desde 1085. | Nació el Califato de Córdoba => Es tres siglos anterior.
 ver: atlas prov~ | z verde España, Portugal & z ambar Galicia, Asturias, Cantabria, Alto Duero, Duero-Tajo, Portugal norte, Portugal centro, País Vasco, Navarra, La Rioja, Aragón, Cataluña & p navas Las Navas, 1212 | z ambar Guadiana, Guadalquivir, Murcia, Comunidad Valenciana ^0
 * ¿Por qué Navarra dejó de crecer en la Reconquista? | porque perdió la frontera con el islam => Castilla y Aragón la rodearon. | porque firmó la paz de Utrecht => Es muy posterior. | porque la conquistaron los almohades => No llegaron a ocuparla.
-* ¿Qué une para siempre Fernando III en 1230? | Castilla y León => Bajo una misma corona. | Castilla y Aragón => Es la boda de 1469. | Navarra y Aragón => Van separadas.
+* ¿Qué une para siempre Fernando III en 1230? | Castilla y León => Bajo una misma corona. | Castilla y Aragón => Eso empieza con la boda de 1469. | Navarra y Aragón => Van separadas.
 ? ¿Qué cambió tras las Navas de Tolosa? :: Se hundió el poder almohade y se abrió a los cristianos el valle del Guadalquivir.
 ? ¿Qué diferencia hay entre las Cortes medievales de Castilla y las de Aragón? :: En Castilla sobre todo aprobaban impuestos; en Aragón el rey debía pactar las leyes con ellas (pactismo).
 ? ¿Qué fue la presura? :: La ocupación de tierras vacías por campesinos, sobre todo al norte del Duero.
@@ -263,7 +263,7 @@ idea: Una boda une a dos reyes. Los países tardarán mucho más.
 - **1512**: Fernando ocupa Navarra. ^2
 ## Unión de personas, no de leyes
 % dib 100 56 | fig i 43 14 20 ambar mujer & fig f 57 14 20 rojo rey & t 30 12 Isabel & t 71 12 Fernando :: 1469: se casan ellos | poli ambar 3,28 45,28 45,46 3,46 & poli rojo 55,28 97,28 97,46 55,46 & punt 50 27 50 47 tinta & +ico l1 13 35 4.4 papel scroll-text & +ico m1 24 35 4.4 papel coins & +ico c1 35 35 4.4 papel landmark & +ico l2 65 35 4.4 papel scroll-text & +ico m2 76 35 4.4 papel coins & +ico c2 87 35 4.4 papel landmark & +t 24 43 Castilla & +t 76 43 Aragón :: Leyes, moneda y Cortes: cada reino, las suyas | +ico s 50 33 5 lila swords & +ico n 50 43 5 lila flame & t 50 51 ejército e Inquisición :: Solo comparten la política exterior, el ejército y la Inquisición
-- Isabel y Fernando se casan y sus reinos pasan a tener los mismos reyes: es una unión **dinástica**. ^0
+- Isabel y Fernando se casan. Cuando los dos reinan, sus reinos tienen los mismos reyes: es una unión **dinástica**. ^0
 - Cada reino conserva sus leyes, sus Cortes y su moneda. Un aragonés seguía siendo casi extranjero en Castilla. ^1
 - Solo comparten la política exterior, el ejército y la **Inquisición**, de 1478. ^2
 ## Mandar más: el poder del rey
@@ -282,7 +282,7 @@ pre: ¿Qué tienen en común los corregidores y el Consejo Real lleno de jurista
 ! Decir que los Reyes Católicos crearon España como Estado unificado.
 > Los Reyes Católicos: unión dinástica y construcción del Estado moderno.
 clasifica: ¿Común o de cada reino? | Común a los dos: la Inquisición, el ejército, la política exterior ; De cada reino: las Cortes, la moneda, las leyes
-escribe: Explica cómo gobernaron los Reyes Católicos y por qué 1492 es una fecha clave. | La unión es de personas: cada reino conserva sus leyes ; Refuerzan el poder real con la Inquisición, la Santa Hermandad, los corregidores y las audiencias ; En 1492 cae Granada, se expulsa a los judíos y Colón llega a América ; Las dos coronas comparten rey, no instituciones
+escribe: Explica cómo gobernaron los Reyes Católicos y por qué 1492 es una fecha clave. | La unión es de personas: cada reino conserva sus leyes ; Refuerzan el poder real con la Inquisición, la Santa Hermandad, los corregidores y las audiencias ; En 1492 cae Granada, se expulsa a los judíos y Colón llega a América ; Las dos coronas comparten reyes e Inquisición, pero conservan sus leyes, Cortes y monedas
 * ¿Qué unión crearon los Reyes Católicos? | Dinástica => Dos coronas con los mismos reyes y leyes distintas. | Política => Un solo Estado llega con la Nueva Planta, en el XVIII. | Religiosa => También compartían ejército y política exterior.
 ver: atlas prov~ | z ambar España & z rojo Corona de Aragón & T 40.6,-4.2 leyes de Castilla & T 41.2,-.4 leyes de Aragón ^0
 * ¿Qué comparten Castilla y Aragón con los Reyes Católicos? | la Inquisición => Actúa en las dos coronas. | las Cortes => Cada corona tiene las suyas. | la moneda => Sigue siendo distinta.
@@ -366,7 +366,7 @@ flujo: Reyes Católicos > Carlos I hereda Castilla y Aragón (1516) y es elegido
 ! Decir que Cataluña se independizó: volvió en 1652; quien se fue es Portugal.
 > Crisis de 1640 y conde-duque de Olivares: causas, hechos y consecuencias.
 escribe: Explica la crisis de 1640 y por qué la Monarquía Hispánica perdió su hegemonía. | Los reyes gobiernan con validos, como Lerma u Olivares ; La Unión de Armas de Olivares pedía a todos los reinos hombres y dinero ; En 1640 se rebelan Cataluña y Portugal, que se independiza ; La paz de Westfalia, de 1648, y la de los Pirineos, de 1659, confirman el declive
-* ¿Qué pretendía la Unión de Armas? | Que todos los reinos pagaran la guerra => Cataluña y Portugal lo vieron como un ataque a sus fueros. | Que España se aliara con Francia => Estaban en guerra. | Que se unieran las órdenes militares => Eso lo hicieron los Reyes Católicos.
+* ¿Qué pretendía la Unión de Armas? | Que todos los reinos pagaran la guerra => Cataluña y Portugal lo vieron como un ataque a sus fueros. | Que España se aliara con Francia => Estaban en guerra. | Que la Corona controlara las órdenes militares => Eso lo hicieron los Reyes Católicos.
 ver: balanza [swords] Pagaba la guerra: Castilla ; Castilla ; Castilla | [shield] Pagaba menos: Aragón ^1
 * ¿Qué reino de la Monarquía se separó definitivamente tras 1640? | Portugal => Su independencia se reconoció en 1668. | Cataluña => Volvió a la Monarquía en 1652. | Navarra => Siguió dentro.
 ver: atlas prov~ | z ambar España, Portugal | i barcelona flame rojo & i lisboa flame rojo ^1
@@ -395,14 +395,14 @@ idea: Un rey sin hijos, dos primos lejanos y toda Europa echando cuentas.
 - La mayor parte de la Corona de Aragón, al **archiduque**. ^1
 - La guerra es europea y también **civil**. ^3
 ## Utrecht: el precio de reinar
-% atlas eu@56,-12,34,22 | z ambar España & z naranja Bélgica & a naranja 41.9,13.4 41.9,16 40,18.4 37.9,15.9 40,15 & a naranja 41.1,8.3 41,9.7 39.2,9.6 39,8.4 & a naranja 46,8.6 46,10 45,10 45,8.6 & a naranja 38.2,12.6 38.2,15.5 36.8,15 37.5,12.6 :: Antes: también Flandes, Milán, Nápoles, Sicilia y Cerdeña | z rojo Bélgica & a rojo 41.9,13.4 41.9,16 40,18.4 37.9,15.9 40,15 & a rojo 41.1,8.3 41,9.7 39.2,9.6 39,8.4 & a rojo 46,8.6 46,10 45,10 45,8.6 & a rojo 38.2,12.6 38.2,15.5 36.8,15 37.5,12.6 & T 47.4,14.5 se pierden :: 1713: se pierden | p gibraltar Gibraltar & p menorca Menorca :: Y dos puertos pasan a Gran Bretaña
+% atlas eu@56,-12,34,22 | z ambar España & z naranja Bélgica & a naranja 41.9,13.4 41.9,16 40,18.4 37.9,15.9 40,15 & a naranja 41.1,8.3 41,9.7 39.2,9.6 39,8.4 & a naranja 46,8.6 46,10 45,10 45,8.6 & a naranja 38.2,12.6 38.2,15.5 36.8,15 37.5,12.6 :: Antes: también Flandes, Milán, Nápoles, Sicilia y Cerdeña | z rojo Bélgica & a rojo 41.9,13.4 41.9,16 40,18.4 37.9,15.9 40,15 & a rojo 41.1,8.3 41,9.7 39.2,9.6 39,8.4 & a rojo 46,8.6 46,10 45,10 45,8.6 & a rojo 38.2,12.6 38.2,15.5 36.8,15 37.5,12.6 & T 47.4,14.5 se pierden :: 1713: se pierden | p gibraltar Gibraltar & p menorca Menorca :: Gibraltar y Menorca pasan a Gran Bretaña
 - Felipe V se queda la corona española y América. ^0
 - Pierde los **Países Bajos** y las posesiones de **Italia**. ^1
 - **Gibraltar** y **Menorca** pasan a Gran Bretaña. ^2
 pre: Felipe V gana la guerra. ¿Qué paga a cambio de quedarse en el trono? | Territorios en Europa => Pierde los Países Bajos y las posesiones de Italia. | Las colonias de América => América sigue siendo suya. | El derecho a tener ejército => Nadie se lo quitó en Utrecht.
 ## Nueva Planta: las mismas leyes
 % atlas prov~ | z ambar España & z naranja Aragón = Aragón & z rojo Cataluña = Cataluña & z verde Comunidad Valenciana = Valencia & z cian Baleares = Mallorca & z lila Navarra, Vizcaya, Álava, Guipúzcoa & e 40.4,-4.6 Castilla :: Antes: cada reino, con sus leyes, sus Cortes y su virrey | z ambar Aragón, Comunidad Valenciana :: 1707: Valencia y Aragón pasan a las leyes de Castilla | z ambar Cataluña, Baleares :: 1715 y 1716: Mallorca y Cataluña. Un capitán general en cada territorio | e 42.9,-2 fueros :: Navarra y las provincias vascas conservan los suyos: apoyaron a Felipe V
-- Hasta 1707, cada reino tenía sus leyes, sus Cortes y un virrey. ^0
+- Hasta 1707, los reinos de la Corona de Aragón tenían sus leyes, sus instituciones y un virrey. ^0
 - Los **Decretos de Nueva Planta** las suprimen. Primero, en Valencia y Aragón. ^1
 - Después, en Mallorca y Cataluña. Queda un capitán general y las leyes de Castilla. ^2
 - Es un castigo a quien apoyó al archiduque y una forma de **centralizar**. Navarra y las provincias vascas, que apoyaron a Felipe V, conservan sus fueros. ^3
@@ -456,11 +456,11 @@ idea: Un rey que quiere calles limpias, puertos abiertos y nadie que le discuta.
 % atlas mundo@55,-110,-45,15 | z ambar América española & f cadiz > veracruz rojo & f cadiz > buenosaires rojo & p cadiz Cádiz, el único puerto :: Antes: todo salía de un puerto | ! f barcelona > habana azul & f santander > veracruz azul & f coruna > buenosaires azul & f malaga > caracas azul :: 1778: varios puertos
 - Durante más de dos siglos un solo puerto controló el comercio con América: Sevilla, y desde 1717 Cádiz. ^0
 - Después, muchos más. Crecen Barcelona, Málaga o Santander. ^1
-pre: Un comerciante de Santander quiere vender en América en 1780. ¿Puede hacerlo desde su puerto? | Sí, desde 1778 => El comercio libre abre muchos puertos, y Santander crece. | No, solo desde Cádiz => Ese monopolio acaba en 1778. | No, solo desde Barcelona => Barcelona fue uno más de los que se abrieron.
+pre: Un comerciante de Santander quiere vender en América en 1780. ¿Puede hacerlo desde su puerto? | Sí, desde 1778 => El comercio libre abre muchos puertos, y Santander crece. | No, solo desde Cádiz => Ese monopolio se abre en 1765 y acaba en 1778. | No, solo desde Barcelona => Barcelona fue uno más de los que se abrieron.
 ## El límite de las reformas
 % balanza [lightbulb] Reformar: más escuelas ; caminos | [crown] Privilegios: nobleza ; clero ; no pagan impuestos
 - Se quería modernizar **sin tocar los privilegios** de la nobleza y el clero. ^1
-- Por eso el Catastro no llegó a aplicarse. ^1
+- Por eso el impuesto único del Catastro no llegó a cobrarse. ^1
 - El problema queda para el siglo XIX. ^1
 flujo: Los Borbones quieren un Estado más fuerte > secretarios e intendentes que obedecen al rey > Catastro de Ensenada (1749), para que paguen todos > la nobleza y el clero lo frenan > comercio con América desde muchos puertos (1778) > los privilegios siguen hasta el siglo XIX
 ## Pactos de Familia: primos que se ayudan
@@ -476,7 +476,7 @@ parejas: Cada medida con su efecto | Intendentes = el rey manda en cada provinci
 escribe: Explica las reformas de los Borbones del siglo XVIII y sus límites. | Centralizan el Estado con secretarios e intendentes, al modo francés ; Carlos III representa el despotismo ilustrado: «todo para el pueblo, pero sin el pueblo» ; Se liberaliza el comercio con América y se crean Sociedades Económicas de Amigos del País ; Los privilegios de la nobleza y el clero no se tocan
 * ¿Cuál fue el límite del reformismo ilustrado? | No tocó los privilegios => Por eso el catastro de Ensenada no llegó a aplicarse. | No tuvo apoyo de Carlos III => Fue su gran impulsor. | No quiso mejorar la economía => Era uno de sus objetivos.
 ver: red [lightbulb] Despotismo ilustrado | [graduation-cap] educación ; [road] caminos ; [building-2] ciudades ^3
-* ¿Qué hacía un intendente? | Representar al rey en la provincia => Hacienda, orden y obras. | Representar a la provincia ante el rey => Nadie los elegía. | Representar al rey en América => Allí mandaban los virreyes.
+* ¿Qué hacía un intendente? | Representar al rey en la provincia => Hacienda, orden y obras. | Representar a la provincia ante el rey => Nadie los elegía. | Gobernar América en nombre del rey => Eso lo hacían los virreyes.
 ver: arbol El rey > [scroll-text] Secretarías ; [user-check] Intendentes ; [shield] Capitanes generales ^2
 * ¿A quién unían los Pactos de Familia? | a los Borbones de España y Francia => Eran parientes. | a los Austrias de Madrid y Viena => Es del siglo anterior. | a España y Gran Bretaña => Era el rival.
 * ¿Qué cambia con los decretos de 1778? | se abre el comercio americano => A muchos puertos españoles. | se cierra el puerto de Cádiz => Sigue funcionando. | se independiza América => Es del siglo siguiente.
@@ -506,7 +506,7 @@ idea: Los aliados entran por la frontera y ya no se van.
 - Quienes lo apoyan para modernizar el país son los **afrancesados**. ^3
 pre: ¿Por qué el Estatuto de Bayona no se considera una constitución? | Porque lo concede el rey => Es una carta otorgada: la nación no la vota. | Porque está escrito en francés => La lengua no decide qué clase de ley es. | Porque dura pocos años => También hay constituciones muy breves.
 ## La guerra en tres fases
-% atlas prov | i bailen swords rojo Bailén, julio de 1808 :: 1. Levantamiento: primera derrota francesa en campo abierto | ! z azul España & z ambar Cádiz & p cadiz Cádiz resiste & i 41.3,-3 swords rojo guerrillas :: 2. Ocupación, con guerrillas | ! f oporto > arapiles rojo & p arapiles Arapiles, 1812 & f arapiles > vitoria rojo & p vitoria Vitoria, 1813 :: 3. Wellington avanza desde Portugal
+% atlas prov | i bailen swords rojo Bailén, julio de 1808 :: 1. Levantamiento: gran derrota francesa en campo abierto | ! z azul España & z ambar Cádiz & p cadiz Cádiz resiste & i 41.3,-3 swords rojo guerrillas :: 2. Ocupación, con guerrillas | ! f oporto > arapiles rojo & p arapiles Arapiles, 1812 & f arapiles > vitoria rojo & p vitoria Vitoria, 1813 :: 3. Wellington avanza desde Portugal
 - **Bailén**: José I tiene que salir de Madrid. ^0
 - Napoleón viene en persona y ocupa casi todo. La **guerrilla** ataca y desaparece. ^1
 - El ejército de **Wellington**, con españoles y portugueses, gana en **Arapiles** y **Vitoria**. ^2
@@ -527,7 +527,7 @@ ver: cadena [crown] Fernando VII > [crown] Carlos IV > [crown] Napoleón > [crow
 idea: Una ciudad sitiada, un rey preso y una frase: el poder es de la nación.
 ## Cádiz: el poder cambia de manos
 % dib 100 56 | fig r 18 32 28 ambar rey & linea 8 14 8 46 gris & linea 15 14 15 46 gris & linea 22 14 22 46 gris & linea 29 14 29 46 gris & t 18 51 preso en Francia & ico c 18 8 5 ambar crown & fig a 62 36 22 azul persona & fig b 73 34 24 rojo mujer & fig d 84 36 22 verde persona & t 73 51 Cortes en Cádiz, 1810 :: El trono está vacío y hay que decidir quién manda | mueve c 46 6 73 11 & t 73 19 soberanía nacional :: El poder pasa a la nación | ! fig a 18 26 26 azul persona & fig r 50 26 28 ambar rey & fig d 82 26 26 verde persona & t 18 6 hacer leyes & t 50 6 gobernar & t 82 6 juzgar & t 18 47 Cortes con el rey & t 50 47 el rey y sus ministros & t 82 47 los tribunales :: El poder se divide: nadie lo tiene entero
-- El rey está preso en Francia. En **1810** se reúnen Cortes en Cádiz, sitiada. ^0
+- El rey está preso en Francia. En **1810** se reúnen Cortes en la Isla de León y después en Cádiz, sitiada. ^0
 - Declaran la **soberanía nacional**: el poder es de la nación. ^1
 - También la **división de poderes** y la igualdad ante la ley. ^2
 ## La Constitución de 1812, por dentro
@@ -560,7 +560,7 @@ paso: ¿Qué consecuencia tuvo? | Fue modelo, pero rigió poco => 1812-1814, 182
 fin: Soberanía nacional frente a absolutismo, Cádiz en guerra y modelo del liberalismo español: tres ideas para el comentario.
 
 # fernando-vii | Fernando VII y la independencia de América | El siglo XIX: política
-idea: Jura la Constitución, la borra, la vuelve a jurar y la vuelve a borrar.
+idea: Anula la Constitución, la jura cuando lo obligan y la vuelve a anular.
 ## Fernando VII: ida y vuelta
 % dib 100 56 | poli verde 2,5 98,5 98,24 2,24 & poli gris 2,27 98,27 98,46 2,46 & +t 17 14.5 con Constitución & +t 17 36.5 rey absoluto & fig r 38 37 16 ambar rey & t 38 51 1814-1820 :: 1814: vuelve, anula la Constitución y persigue a los liberales | mueve r 38 37 60 15 & punt 43 33 55 20 tinta & t 60 51 1820-1823 :: 1820: Riego se pronuncia, y el rey jura la Constitución | mueve r 60 15 84 37 & punt 65 20 79 33 tinta & t 84 51 1823-1833 :: 1823: los Cien Mil Hijos de San Luis le devuelven todo el poder
 - **1814**: vuelve, anula la Constitución y persigue a los liberales. ^0
@@ -572,7 +572,7 @@ idea: Jura la Constitución, la borra, la vuelve a jurar y la vuelve a borrar.
 - La **Ley Sálica** apartaba a las mujeres del trono. ^0
 - Fernando la deroga con la **Pragmática Sanción** (1830), para que reine su hija. ^1
 - Su hermano **Carlos** no lo acepta. En 1833 empieza la guerra carlista. ^2
-flujo: Fernando VII solo tiene una hija > deroga la Ley Sálica (Pragmática Sanción, 1830) > su hermano Carlos no lo acepta > muere el rey en 1833 > primera guerra carlista
+flujo: Fernando VII no tiene hijos varones > deroga la Ley Sálica (Pragmática Sanción, 1830) y nace Isabel > su hermano Carlos no lo acepta > muere el rey en 1833 > primera guerra carlista
 pre: ¿Qué habría pasado sin la Pragmática Sanción de 1830? | Habría reinado Carlos => Con la Ley Sálica, Isabel no podía heredar. | Habría reinado Isabel sin guerra => Sin esa norma ni siquiera tenía derecho al trono. | Habría vuelto José Bonaparte => Se había ido de España en 1813.
 ## América se independiza
 % atlas mundo@34,-120,-56,-30 | z ambar América española :: 1810: con el rey preso, se forman juntas | f caracas > quito rojo Bolívar & f buenosaires > lima azul San Martín :: Dos avances: desde el norte y desde el sur | z verde América española & z ambar Cuba, Puerto Rico & p ayacucho Ayacucho, 1824 :: Solo quedan Cuba y Puerto Rico, además de Filipinas
@@ -600,7 +600,7 @@ idea: Una reina de tres años, un tío que quiere el trono y muchos generales.
 % atlas prov~ | z rojo Navarra, País Vasco & T 42.55,-1.5 Carlos :: Fuertes en el norte rural | z naranja Castellón, Teruel, Tarragona, Lérida & T 40.7,-.4 Maestrazgo :: Y en el Maestrazgo y la Cataluña interior | z azul resto & T 40.3,-4.4 Isabel II :: Las ciudades, con Isabel | p vergara Vergara, 1839 :: Un abrazo cierra la guerra
 - Empieza en **1833**, al morir Fernando VII. ^0
 - Los carlistas tienen el campo; las ciudades son liberales. ^2
-- El **Convenio de Vergara** (1839) cierra la primera guerra. ^3
+- El **Convenio de Vergara** (1839) cierra la primera guerra en el norte; Cabrera resiste hasta 1840. ^3
 ## Dos ideas de país
 % dib 100 56 | fig a 14 26 26 rojo persona & t 14 43 carlistas & ico a1 32 11 5 rojo crown & ico a2 32 23 5 rojo church & ico a3 32 35 5 rojo wheat & t 41 11 rey & t 42 23 Iglesia & t 42 35 fueros :: Rey absoluto, Estado católico y fueros. Los apoyan campesinos y parte del clero | punt 50 5 50 48 gris & fig b 86 25 26 azul persona & t 86 43 liberales & ico b1 68 11 5 azul scroll-text & ico b2 68 23 5 azul scale & ico b3 68 35 5 azul building-2 & t 57 11 ley & t 57 23 iguales & t 57 35 ciudad :: Una constitución, las mismas leyes y menos Iglesia. Los apoyan las ciudades y el ejército
 - El lema carlista: **Dios, Patria, Rey y Fueros**. ^0
@@ -622,7 +622,7 @@ escribe: Explica la primera guerra carlista y las diferencias entre moderados y 
 * ¿Cómo llegaban al poder los progresistas con Isabel II? | Con pronunciamientos => Apenas los llamaba la reina. | Con elecciones limpias => Las ganaba quien las convocaba. | Con referéndums => No se usaban.
 ver: ciclo [crown] La reina llama a los moderados > [ban] Los progresistas, fuera > [megaphone] ¿…? > [vote] Gobiernan ^1
 * ¿Dónde eran fuertes los carlistas? | en el campo del norte => País Vasco, Navarra y el Maestrazgo. | en los puertos del sur => Eran liberales. | en Madrid capital => Era liberal.
-* ¿Qué cierra la primera guerra carlista? | el Convenio de Vergara => En 1839. | el Pacto de Ostende => Es contra Isabel II. | el tratado de Utrecht => Es de 1713.
+* ¿Qué cierra la primera guerra carlista? | el Convenio de Vergara => En 1839, aunque Cabrera resiste un año más. | el Pacto de Ostende => Es contra Isabel II. | el tratado de Utrecht => Es de 1713.
 * ¿Quién votaba con el sufragio censitario? | quien pagaba cierto impuesto => Muy pocos hombres. | quien sabía escribir => No era el requisito general. | quien había hecho la guerra => No era la condición.
 ? En la España de Isabel II, ¿qué diferencia hay entre moderados y progresistas? :: Los moderados defienden soberanía compartida y sufragio muy restringido; los progresistas, soberanía nacional, más votantes y ayuntamientos elegidos.
 ? ¿Qué defendía el carlismo? :: El absolutismo, la religión católica y los fueros, con el infante Carlos como rey.
@@ -647,7 +647,7 @@ pre: Las tierras salen a subasta en lotes grandes. ¿Quién acaba comprándolas?
 - **Madoz** añade los de los **ayuntamientos**: leña, pastos y cultivo que usaban todos. ^1
 - Compran burgueses y nobles. Muchos campesinos acaban peor. ^1
 ! Presentar la desamortización como una reforma agraria: no repartió tierras.
-> Las desamortizaciones y sus consecuencias es uno de los temas más preguntados.
+> Las desamortizaciones y sus consecuencias son uno de los temas más preguntados.
 escribe: Compara las desamortizaciones de Mendizábal y de Madoz. | Desamortizar es quitar bienes a la Iglesia o a los ayuntamientos y venderlos en subasta ; Mendizábal, 1836: bienes del clero, para pagar deuda y ganar apoyos en la guerra ; Madoz, 1855: también bienes de los municipios, con dinero para el ferrocarril ; Compran quienes ya tenían dinero y el campesinado pierde los comunales
 * ¿Qué fue la desamortización de Mendizábal? | La venta de bienes del clero regular => En 1836, para pagar la guerra carlista y la deuda. | El reparto de tierras a campesinos => Se subastaron: las compró quien ya tenía dinero. | La venta de bienes de los ayuntamientos => Esa es sobre todo la de Madoz, en 1855.
 ver: cadena [church] Conventos y sus tierras > [landmark] El Estado > [gavel] Subasta ^2
@@ -671,7 +671,7 @@ idea: En seis años caben una revolución, un rey italiano, una república y cua
 % tiempo 1868 [flame] La Gloriosa ; 1869 [scroll-text] Constitución democrática ; 1871 [crown] Amadeo I ; 1873 [landmark] Primera República ; 1874 [swords] Pavía y Martínez Campos
 - **La Gloriosa**: crisis económica y una reina sin apoyos. Isabel II se va. ^0
 - **Amadeo I** pierde a su valedor, **Prim**, asesinado al llegar. Nadie lo quiere y renuncia en 1873. ^2
-- La **República** dura once meses como tal. ^3
+- La **República** funciona con sus Cortes once meses. ^3
 - Un golpe de **Pavía** y otro de **Martínez Campos** traen de vuelta a los Borbones. ^4
 @ linea {"h":[["1833","Primera guerra carlista"],["1836","Desamortización de Mendizábal"],["1845","Constitución moderada"],["1855","Desamortización de Madoz"],["1868","La Gloriosa"],["1873","Primera República"],["1874","Restauración"]]}
 ## Tres guerras a la vez
@@ -691,7 +691,7 @@ escribe: Resume las etapas del Sexenio Democrático y explica por qué fracasó.
 ver: atlas prov~ | i cartagena flag naranja Cartagena & i valencia flag naranja Valencia & i cadiz flag naranja Cádiz ^0
 * ¿Quién se marcha de España con la Gloriosa? | Isabel II => En septiembre de 1868. | Amadeo I => Renuncia en 1873. | Alfonso XIII => Se va en 1931.
 * ¿Qué general cierra las Cortes en enero de 1874? | Pavía => Acaba la República parlamentaria. | Prim => Había muerto en 1870. | Riego => Es de 1820.
-* ¿Qué guerra colonial había durante el Sexenio? | la de Cuba => Empezó en 1868. | la de Marruecos => Es del siglo XX. | la de Filipinas => Es de finales de siglo.
+* ¿Qué guerra colonial había durante el Sexenio? | la de Cuba => Empezó en 1868. | la de Marruecos => Una fue antes, en 1859, y otra después, en el siglo XX. | la de Filipinas => Es de finales de siglo.
 ? ¿Quiénes presidieron la Primera República? :: Figueras, Pi y Margall, Salmerón y Castelar.
 ? ¿Por qué fracasó Amadeo I? :: Murió Prim, su valedor, y no tuvo apoyo: ni carlistas, ni alfonsinos, ni republicanos lo querían.
 ? ¿Qué es el cantonalismo? :: El movimiento que en 1873 proclama cantones independientes, como Cartagena, para construir la federación desde abajo.
@@ -777,7 +777,7 @@ pre: ¿Qué usa Estados Unidos como motivo para entrar en la guerra de Cuba? | L
 ! Decir que el 98 hundió la economía: el golpe fue sobre todo político y moral.
 > La crisis del 98: causas, desarrollo y consecuencias.
 parejas: Cada nombre, con lo suyo | Sabino Arana = el PNV ; Lliga Regionalista = Cataluña ; Rosalía de Castro = el Rexurdimento ; Joaquín Costa = el regeneracionismo
-escribe: Explica las causas y las consecuencias del desastre del 98. | Cuba se rebela en 1895 por la falta de autonomía y el proteccionismo ; Estados Unidos entra en la guerra tras la explosión del Maine ; España pierde Cuba, Puerto Rico y Filipinas en el tratado de París ; Surge el regeneracionismo y crecen los nacionalismos
+escribe: Explica las causas y las consecuencias del desastre del 98. | Cuba se rebela en 1895 por la falta de autonomía y el proteccionismo ; Estados Unidos entra en la guerra tras la explosión del Maine ; España pierde Cuba, Puerto Rico y Filipinas en el tratado de París ; Gana fuerza el regeneracionismo y crecen los nacionalismos
 * ¿Qué fue el regeneracionismo? | La corriente que pide modernizar España => Joaquín Costa denuncia «oligarquía y caciquismo». | El partido que dirigía Sagasta => Era el Liberal. | El movimiento para recuperar Cuba => Nadie lo planteó en serio.
 ver: red [pencil] Regeneracionismo | [graduation-cap] escuela ; [wheat] despensa ^2
 * ¿Qué territorios se pierden en 1898? | Cuba, Puerto Rico y Filipinas => Por el Tratado de París. | Cuba, México y Perú => Los dos últimos eran independientes desde los años veinte. | Marruecos, Guinea y el Sáhara => Son territorios de África, y se dejaron en el siglo XX.
@@ -924,7 +924,7 @@ pre: Nacen muchos niños, pero la población crece poco. ¿Qué lo explica? | Qu
 ! Decir que la población bajó: creció, pero mucho menos que en Gran Bretaña.
 > Relacionar un plano, una gráfica o una tabla de población con las transformaciones del siglo XIX (Madrid).
 clasifica: ¿Frena o empuja el crecimiento? | Lo frena: el cólera, las malas cosechas, la emigración ; Lo empuja: la vacuna, más alimentos, mejor higiene
-escribe: Explica por qué la población española creció poco en el siglo XIX. | Pasa de unos 11 millones a unos 18,6 en 1900, menos que otros países de Europa ; La mortalidad sigue siendo muy alta ; Epidemias de cólera, malas cosechas y poca higiene ; Mucha gente emigra a América o a las ciudades industriales
+escribe: Explica por qué la población española creció poco en el siglo XIX. | Pasa de unos 11 millones a unos 18,6 en 1900, menos que otros países de Europa ; La mortalidad sigue siendo muy alta ; Epidemias de cólera, malas cosechas y poca higiene ; Mucha gente emigra a América
 * ¿Qué zona modernizó antes su población? | Cataluña => Bajó antes la mortalidad. | Extremadura => Fue más tarde. | Canarias => Fue más tarde.
 * ¿Qué enfermedad causó varias epidemias en el siglo XIX? | el cólera => La última grande, en 1885. | la peste negra => Es del siglo XIV. | la gripe de 1918 => Es del siglo XX.
 * ¿Adónde emigran muchos gallegos y asturianos? | a Argentina y Cuba => Desde 1880, sobre todo. | a Alemania y Suiza => Es de los años sesenta. | a Rusia y Polonia => No era un destino.
@@ -1292,7 +1292,7 @@ clasifica: ¿En qué zona? | Republicana: colectivizaciones, enfrentamientos de 
 escribe: Compara la política y la represión en las dos zonas durante la guerra. | Zona republicana: revolución social al principio y gobiernos de Largo Caballero y Negrín ; Zona sublevada: Franco concentra todo el poder y unifica los partidos en 1937 ; Hubo represión en las dos; en la sublevada estuvo dirigida por las autoridades y siguió tras la guerra ; Consecuencias: cientos de miles de muertos, exilio y un país arruinado
 * ¿Qué defendía la CNT en la zona republicana? | Hacer la revolución durante la guerra => Con el POUM. | Dejar la revolución para después => Comunistas y Negrín. | Rendirse para acabar cuanto antes => Fue la postura de Casado, en 1939.
 ver: compara filas: Economía | [flag] Zona republicana: Colectivizaciones | [shield] Zona sublevada: Al servicio del ejército ^1
-* ¿Quién une a falangistas y carlistas en 1937? | Franco => Crea un partido único. | Negrín => Preside la República. | Mola => Muere ese año.
+* ¿Quién une a falangistas y carlistas en 1937? | Franco => Crea un partido único. | Negrín => Preside el gobierno de la República. | Mola => Muere ese año.
 * ¿Qué quería Negrín al resistir? | enlazar con la guerra europea => Llegó cinco meses tarde. | ganar unas elecciones => No las había. | pasar a la clandestinidad => No era su plan.
 * ¿Adónde huyen miles de personas en enero de 1939? | a Francia => Casi medio millón cruza la frontera. | a Portugal => Apoyaba a Franco. | a Marruecos => No fue la gran vía.
 ? ¿Quién presidió el gobierno republicano desde mayo de 1937? :: Juan Negrín, partidario de resistir. Sucedió a Largo Caballero.
@@ -1419,7 +1419,7 @@ pre: ¿Qué distingue a Comisiones Obreras de los guerrilleros de los cuarenta? 
 orden: El final del régimen | crisis del petróleo y atentado de Carrero > Marcha Verde > muerte de Franco > Juan Carlos I, rey
 escribe: Explica cómo evolucionó la oposición al franquismo hasta 1975. | En los cuarenta, el maquis y el exilio ; Desde los sesenta, obreros con Comisiones Obreras, estudiantes y parte de la Iglesia ; ETA asesina a Carrero Blanco en 1973 ; Franco muere en noviembre de 1975, con el régimen dividido y en crisis
 * ¿Para qué educaba la Sección Femenina? | para ser esposa y madre => Era su modelo de mujer. | para entrar en la política => Estaba vedada. | para dirigir empresas => No era su idea.
-* ¿Qué sindicato clandestino crece en las fábricas? | Comisiones Obreras => Desde los años sesenta. | la UGT de Primo => Es de los años veinte. | el sindicato vertical => Es el del régimen.
+* ¿Qué sindicato clandestino crece en las fábricas? | Comisiones Obreras => Desde los años sesenta. | la CNT => Fue enorme en los años treinta; entonces ya contaba poco. | el sindicato vertical => Es el del régimen.
 * ¿Quién muere en un atentado en 1973? | Carrero Blanco => Presidía el gobierno. | Calvo Sotelo => Muere en 1936. | Eduardo Dato => Muere en 1921.
 * ¿Qué territorio se abandona con Franco enfermo? | el Sáhara => En noviembre de 1975. | Filipinas => Se pierde en 1898. | Ceuta => Sigue siendo española.
 ? ¿Qué lugar tenían las mujeres en el franquismo? :: El hogar: la Sección Femenina las educaba para ello, y las casadas necesitaban permiso del marido para trabajar o abrir una cuenta (hasta 1975).
@@ -1477,7 +1477,7 @@ idea: Siete personas que no se ponen de acuerdo escriben una ley para todos.
 - Se aprueba en referéndum el **6 de diciembre**. ^6
 ## Tres poderes que se vigilan
 % dib 100 56 | caja c 18 14 28 10 azul Cortes & t 18 24 hacen las leyes :: Legislativo | caja g 82 14 28 10 ambar Gobierno & t 82 24 dirige el país :: Ejecutivo | caja j 50 46 28 10 verde Jueces & t 50 55 aplican la ley :: Judicial | flecha 34 10 66 10 azul & t 50 5 lo eligen y lo controlan & flecha 40 40 24 28 verde & flecha 60 40 76 28 verde :: Nadie lo tiene todo
-- Las Cortes eligen al presidente y pueden echarlo con una **moción de censura**. ^3
+- El **Congreso** elige al presidente y puede echarlo con una **moción de censura**. ^3
 - Compáralo con el franquismo: allí todo salía de una persona. ^3
 pre: Franco fue jefe del Estado y del Gobierno a la vez. ¿Cómo es desde 1978? | Son dos personas distintas => El rey y el presidente, y solo el segundo gobierna. | Sigue siendo una sola persona => El rey no gobierna. | Se turnan cada cuatro años => No existe ningún turno entre ellos.
 ## Dos velocidades para la autonomía
@@ -1611,7 +1611,7 @@ fin: Avance, retroceso y recuperación: esa forma en tres tramos es la idea del 
 # nacionalismos-memoria | La cuestión territorial | Miradas de conjunto
 idea: Un péndulo que lleva tres siglos yendo del centro a los bordes.
 ## Un péndulo de tres siglos
-% dib 100 56 | curva gris 14,24 30,37 50,41 70,37 86,24 & t 15 49 todo se decide & t 15 54 en el centro & t 85 49 las regiones & t 85 54 deciden cosas & bola p 14 24 6 azul & a=T 50 14 1716 :: Nueva Planta: leyes de Castilla para todos | quita a & b=T 50 14 1876 :: Fin de los fueros vascos | quita b & c=T 50 14 1914 & mueve p 30 37 50 41 64 38.7 :: Mancomunitat: las cuatro diputaciones catalanas, juntas | quita c & d=T 50 14 1932 & mueve p 74 34.5 86 24 :: Cataluña aprueba su primer estatuto | quita d & e=T 50 14 1939 & mueve p 70 37 50 41 30 37 14 24 :: La dictadura los suprime | quita e & f=T 50 14 1978 & mueve p 30 37 50 41 70 37 86 24 :: La Constitución abre las autonomías
+% dib 100 56 | curva gris 14,24 30,37 50,41 70,37 86,24 & t 15 49 todo se decide & t 15 54 en el centro & t 85 49 las regiones & t 85 54 deciden cosas & bola p 14 24 6 azul & a=T 50 14 1716 :: Nueva Planta: leyes de Castilla en la Corona de Aragón | quita a & b=T 50 14 1876 :: Fin de los fueros vascos | quita b & c=T 50 14 1914 & mueve p 30 37 50 41 64 38.7 :: Mancomunitat: las cuatro diputaciones catalanas, juntas | quita c & d=T 50 14 1932 & mueve p 74 34.5 86 24 :: Cataluña aprueba su primer estatuto | quita d & e=T 50 14 1939 & mueve p 70 37 50 41 30 37 14 24 :: La dictadura los suprime | quita e & f=T 50 14 1978 & mueve p 30 37 50 41 70 37 86 24 :: La Constitución abre las autonomías
 - El Estado se **centraliza** y luego se **descentraliza**, más de una vez. ^3
 - La **Mancomunitat** une las cuatro diputaciones catalanas: es la primera institución común desde 1714. ^2
 - La dictadura borra los estatutos y persigue las lenguas. ^4
@@ -1685,8 +1685,8 @@ ver: cadena [scroll-text] Ley de Amnistía, 1977 > [door-open] Salen los presos 
 idea: Una carta enviada en 1962. La respuesta tardó veinticuatro años.
 ## Entrar en el mundo, por orden
 % tiempo 1955 [globe] ONU ; 1977 [scale] Consejo de Europa ; 1982 [shield] OTAN ; 1986 [flag] Comunidad Económica Europea ; 2002 [coins] Billetes de euro
-- Con la dictadura solo entra en la **ONU**, gracias a la Guerra Fría. ^0
-- Con la democracia entra en todo lo demás. ^3
+- Con la dictadura entra en la **ONU** y en el FMI, gracias a la Guerra Fría. ^0
+- Con la democracia llegan el Consejo de Europa, la OTAN y la Comunidad Europea. ^3
 - Ojo: el **Consejo de Europa** defiende derechos humanos. No es la Unión Europea. ^1
 ## Cómo crece la Unión Europea
 % atlas eu@66,-12,34,34 | z azul Francia, Alemania, Italia, Países Bajos, Bélgica, Luxemburgo :: 1957: seis países | z cian Reino Unido, Irlanda, Dinamarca, Grecia :: 1973 y 1981: diez | z ambar España, Portugal :: 1986: España y Portugal | z verde Austria, Suecia, Finlandia, Polonia, Chequia, Eslovaquia, Hungría, Eslovenia, Estonia, Letonia, Lituania, Chipre, Rumanía, Bulgaria, Croacia :: De 1995 a 2013: el norte y el este | z claro Reino Unido :: 2020: sale el Reino Unido, quedan 27

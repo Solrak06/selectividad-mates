@@ -110,7 +110,7 @@ num: $A^4=I$. ¿A qué exponente, de 0 a 3, se reduce $A^{50}$? | 2 | => $50=4\c
 clasifica: ¿Qué patrón es? | Da vueltas: $A^2=I$, $A^4=I$ ; Múltiplo de ella misma: $A^2=5A$, $A^2=-2A$ ; Una casilla crece: $\begin{pmatrix}1&7\\0&1\end{pmatrix}$
 ? ¿Cómo se calcula una potencia de exponente muy grande? :: Se calculan $A^2$ y $A^3$, se busca el patrón y se escribe $A^n$.
 ? Si $A^3=I$, ¿qué miras para calcular $A^{2027}$? :: El resto de dividir 2027 entre 3.
-? ¿Cuándo se puede elevar cada número de la matriz por separado? :: Solo cuando la matriz es diagonal.
+? ¿Cuándo se puede elevar cada número de la matriz por separado? :: Cuando la matriz es diagonal. En las demás hay que multiplicar matrices.
 ? ¿Cómo se demuestra una fórmula de $A^n$? :: Por inducción: se comprueba con $n=1$ y se ve que, si vale para $n$, vale para $n+1$.
 ! Elevar cada número de la matriz al exponente: solo vale si es diagonal.
 ! Decir el patrón sin haber calculado al menos $A^2$ y $A^3$.
@@ -121,7 +121,7 @@ idea: El determinante resume una matriz cuadrada en un número. Mide cuánto est
 ## Qué mide
 % plano 2 0 ; 0 1.5 :: El cuadrado pasa a tener área 3: determinante 3 | 1 1 ; 0 1 :: Se inclina, pero el área sigue siendo 1 | 1 2 ; 0.5 1 :: Se aplasta en una línea: determinante 0
 - Coge un cuadrado de área 1 y aplícale la matriz. ^0
-- El área que sale es su **determinante**. Aquí, 3. ^1
+- El área que sale es su **determinante**, sin el signo. Aquí, 3. ^1
 - Si solo se inclina, el área no cambia: vale 1. ^2
 - Y si se queda en una línea, vale **0**. Esa matriz ha perdido información. ^3
 ## Orden 2
@@ -279,7 +279,7 @@ idea: El rango cuenta cuántas filas dicen algo nuevo.
 - La tercera sí es nueva. ^3
 - Hay dos filas que cuentan, así que el rango es **2**. ^3
 ## Lo que se ve en el espacio
-% esp 4 | vec 3 0 1 fila 1 | vec -2 0 2 fila 2 & plano 0 1 0 0 :: Dos flechas distintas marcan un plano | vec 1 0 3 fila 3 :: La tercera cae en ese plano: no añade dirección
+% esp 4 | vec 3 0 1 fila 1 | vec -2 0 2 fila 2 & plano 0 1 0 0 :: Dos flechas no paralelas marcan un plano | vec 1 0 3 fila 3 :: La tercera cae en ese plano: no añade dirección
 - Dibuja cada fila como una flecha. ^1
 - Dos flechas que no van en la misma dirección marcan un plano: rango 2. ^2
 - Si la tercera cae en ese mismo plano, el rango **sigue siendo 2**. ^3
@@ -486,7 +486,7 @@ paso: En (0, 8) gana 160 € y en (5, 0), 150 €. ¿Qué respondes? | 2 mesas y
 fin: Vértices, tabla y frase final.
 escribe: Maximiza $z=3x+2y$ con $x+y\leq6$, $x\leq4$, $x\geq0$, $y\geq0$. | Dibujas la región: vértices $(0,0)$, $(4,0)$, $(4,2)$ y $(0,6)$ ; Evalúas $z$: 0, 12, 16 y 12 ; Máximo 16 en $(4,2)$ ; Justificas que el óptimo está en un vértice
 * «Al menos 10 coches». ¿Cómo se escribe? | $x\geq10$ => De 10 para arriba. | $x\leq10$ => Eso es «como máximo 10». | $x=10$ => Pueden ser más.
-* ¿Dónde está el máximo de una función lineal en una región cerrada? | En un vértice => O en todo un lado, si dos empatan. | En el centro => Siempre se puede mejorar yendo hacia un borde. | En el (0, 0) => Solo por casualidad.
+* La región permitida es un polígono. ¿Dónde está el máximo de una función lineal? | En un vértice => O en todo un lado, si dos empatan. | En el centro => Siempre se puede mejorar yendo hacia un borde. | En el (0, 0) => Solo por casualidad.
 * La función vale lo mismo, y es máxima, en dos vértices vecinos. ¿Dónde está el máximo? | En todo el lado que los une => Hay infinitas soluciones. | Solo en el primero => El otro da lo mismo. | En ninguno => Los dos valen.
 * ¿Cómo sabes qué lado de una recta cumple la condición? | Probando un punto, como el (0, 0) => Si cumple, es su lado. | Cogiendo el que queda debajo => Depende del signo. | Cogiendo el que tiene más puntos => Los dos son infinitos.
 num: Los vértices de la región son $(0,0)$, $(4,0)$, $(3,2)$ y $(0,3)$. ¿Cuánto vale el máximo de $z=2x+3y$? | 12 | => En los vértices sale 0, 8, 12 y 9.

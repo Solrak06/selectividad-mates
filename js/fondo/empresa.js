@@ -1,7 +1,7 @@
 FONDO('empresa', String.raw`
 # empresa-entorno
 ## Qué hace una empresa
-El valor añadido no es el beneficio: de ahí salen también los sueldos, los intereses y los impuestos. Sumando el valor añadido de todas las empresas de un país se obtiene su PIB.
+El valor añadido no es el beneficio: de ahí salen también los sueldos, los intereses y los impuestos. Sumando el valor añadido de todo lo que se produce en un país, más los impuestos sobre los productos, se obtiene su PIB.
 Una empresa cumple además una función social: crea empleo y reparte renta.
 ej: Harina y levadura, 0,20 €. Pan a 1 €. Valor añadido, 0,80 €. Tras pagar horno, sueldo y alquiler quedan quizá 0,08 €.
 ## Por qué gana quien emprende
@@ -28,7 +28,7 @@ ej: S. L.: participaciones que no se venden libremente. S. A.: acciones que sí,
 General: lo que se analiza con PESTEL. Específico: clientes, proveedores, competencia, intermediarios. La diferencia es si te afecta solo a ti y a tu sector o a todas las empresas.
 ej: Sube el IVA, general. Abre un gimnasio enfrente del tuyo, específico.
 ## Innovar no es solo inventar
-Invento es la idea; innovación, cuando llega al mercado y alguien la usa. Hay de producto, de proceso, de organización, de marketing y de modelo de negocio.
+Invento es la idea; innovación, cuando llega al mercado o se pone en uso. Hay de producto, de proceso, de organización, de marketing y de modelo de negocio.
 ej: La cadena de montaje de Ford no cambió el coche, cambió cómo se hacía: proceso. Vender música por suscripción en vez de discos: modelo de negocio.
 ## Responsabilidad de verdad
 Se resume en tres resultados: económico, social y ambiental. Para no quedarse en palabras, pide datos: cuánto, desde cuándo y quién lo comprueba.
@@ -335,8 +335,8 @@ ej: Ganar el 50 % de 100 € son 50 €. Ganar el 10 % de 10 000 son 1000. Con l
 
 # maduracion
 ## Cuánto tarda en volver tu dinero
-Cada etapa es 365 entre su rotación: consumo anual dividido entre existencias medias. Aprovisionamiento, fabricación, venta y cobro. Una tienda no tiene la de fabricación.
-ej: Compras 36 500 € al año y tienes en el almacén 2000 de media: rotación 18,25, así que cada unidad pasa 20 días guardada.
+Cada etapa es 365 entre su rotación. La del almacén: consumo anual dividido entre existencias medias. La del cobro: ventas entre lo que deben los clientes. Aprovisionamiento, fabricación, venta y cobro. Una tienda no tiene la de fabricación.
+ej: Gastas 36 500 € de materia prima al año y guardas 2000 de media: rotación 18,25, así que cada unidad pasa 20 días guardada.
 ## Y si pagas más tarde
 Se puede reducir vendiendo antes, cobrando antes o pagando más tarde. Si sale negativo, tus proveedores te financian a ti.
 ej: Un supermercado vende en 10 días, cobra al momento y paga a 60. Durante 50 días usa el dinero de otros.

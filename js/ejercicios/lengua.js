@@ -186,7 +186,7 @@ s: *Llegar* no es copulativo. *Cansada* dice cómo está Ana mientras llega.
 s: Concuerda con ella: «Luis llegó cansado». Es complemento predicativo.
 s: Un circunstancial no cambiaría: «Ana llegó tarde», «Luis llegó tarde».
 clave: Si concuerda y el verbo no es *ser, estar* ni *parecer*, es predicativo.
-caza: Pruebas para cada uno | «Confío en ti»: *en ti* es ((complemento de régimen)), porque el verbo [[admite cualquier => pide esa => Se confía *en*, no con ni de.]] preposición. «Vivo en Lugo»: *en Lugo* es ((circunstancial)). «El ladrón fue detenido por la policía»: *por la policía* es ((complemento agente)). «Tropezó con una piedra»: *con una piedra* es [[circunstancial => de régimen => Tropezar exige *con*. Si lo quitas, falta algo.]]. «Es médica»: *médica* es [[directo => atributo => Con *ser* no hay complemento directo.]].
+caza: Pruebas para cada uno | «Confío en ti»: *en ti* es ((complemento de régimen)), porque el verbo [[admite cualquier => pide esa => Se confía *en*, no con ni de.]] preposición. «Cenamos en Lugo»: *en Lugo* es ((circunstancial)). «El ladrón fue detenido por la policía»: *por la policía* es ((complemento agente)). «Tropezó con una piedra»: *con una piedra* es [[circunstancial => de régimen => Tropezar exige *con*. Si lo quitas, falta algo.]]. «Es médica»: *médica* es [[directo => atributo => Con *ser* no hay complemento directo.]].
 
 # compuesta
 caso: «Me preocupa que llegues tarde».

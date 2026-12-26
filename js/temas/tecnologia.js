@@ -207,7 +207,7 @@ idea: El cortante salta donde hay una fuerza; el flector es máximo donde el cor
 % viga 4 ; P 1 12 | carga | cortante | flector
 - El **esfuerzo cortante** suma las fuerzas que hay a la izquierda de cada punto. ^1
 - Salta justo donde hay una fuerza. ^1
-- El **momento flector** dice cuánto se dobla en cada punto. ^2
+- El **momento flector** dice con cuánta intensidad se intenta doblar en cada punto. ^2
 - Su máximo está donde el cortante cambia de signo: por ahí se rompería. ^2
 @ viga
 ## Una carga repartida
@@ -222,7 +222,7 @@ idea: El cortante salta donde hay una fuerza; el flector es máximo donde el cor
 pre: Una balda está llena de libros de punta a punta. ¿Por dónde se romperá? | Por el centro => Ahí está el flector máximo. | Junto a los apoyos => Ahí el flector es cero. | Por cualquier sitio => El momento cambia a lo largo de la balda.
 > Suele pedirse calcular reacciones y dibujar los diagramas de cortante y de flector.
 orden: Dibujar los diagramas de una viga | dibujar las fuerzas > calcular las reacciones > trazar el cortante > trazar el flector
-escribe: Una viga de 4 m lleva 1000 N en el centro. Halla las reacciones y el momento flector máximo. | Por simetría, $R_A=R_B=500$ N ; El cortante vale 500 N y cambia de signo en el centro ; $M_{máx}=500\cdot2=1000$ N·m ; El flector es máximo donde el cortante pasa por cero
+escribe: Una viga de 4 m lleva 1000 N en el centro. Halla las reacciones y el momento flector máximo. | Por simetría, $R_A=R_B=500$ N ; El cortante vale 500 N y cambia de signo en el centro ; $M_{máx}=500\cdot2=1000$ N·m ; El flector es máximo donde el cortante cambia de signo
 num: Una viga de 4 m lleva 3 kN en cada metro. ¿Cuánta carga soporta en total? | 12 | kN => $3\cdot4$. Para las reacciones, se pone en el centro.
 ver: viga 4 ; q 3 | carga ^0
 * En una viga con una sola carga, ¿dónde salta el cortante? | bajo la carga => Tanto como vale la fuerza. | en el centro siempre => Solo si la carga está ahí. | en ningún sitio => Salta en cada fuerza.
@@ -367,7 +367,7 @@ idea: Fuerza repartida en una superficie. Un cilindro que vuelve con muelle y ot
 - Tiene dos entradas, una a cada lado del **pistón**. ^0
 - El aire empuja para avanzar… ^1
 - …y también para volver. Así trabaja en los dos sentidos. ^2
-pre: Un cilindro tiene que empujar una caja y tirar de ella después. ¿Cuál eliges? | De doble efecto => El aire trabaja en los dos sentidos. | De simple efecto => Vuelve con un muelle, sin fuerza para tirar. | De cualquier tipo => La vuelta es distinta en cada uno.
+pre: Un cilindro tiene que empujar una caja y tirar de ella después. ¿Cuál eliges? | De doble efecto => El aire trabaja en los dos sentidos. | De simple efecto => Vuelve con un muelle, que solo da para recoger el vástago. | De cualquier tipo => La vuelta es distinta en cada uno.
 ## Empuja más de lo que tira
 % dib 100 56 | bola a 26 24 16 azul & t 26 46 al avanzar: el círculo entero :: El aire empuja en toda la cara | bola b 74 24 16 azul & bola c 74 24 6 papel & t 74 46 al volver: falta el vástago :: Por el otro lado, la barra ocupa el centro
 - Al avanzar, el aire empuja en el círculo entero, de diámetro $D$. ^0
@@ -451,7 +451,7 @@ clasifica: ¿Neumática o hidráulica? | Neumática: puerta de autobús, taladro
 escribe: En una prensa, el émbolo pequeño tiene $5\ \text{cm}^2$ y el grande, $200\ \text{cm}^2$. Empujas con 100 N. ¿Qué levantas? Explícalo. | Pascal: la presión es la misma en todo el líquido ; $F_2=100\cdot\frac{200}{5}=4000$ N ; El émbolo pequeño tiene que recorrer 40 veces más
 * Una prensa hidráulica multiplica la fuerza por 10. ¿Qué pierdes? | Recorrido => El émbolo grande se mueve 10 veces menos. | Presión => Es la misma en los dos lados. | Energía => Sin rozamiento se conserva.
 ver: prensa fuerza ^0
-* En una manguera, tapas media boquilla con el dedo. ¿Qué hace el agua? | Sale más rápido => Pasa lo mismo por menos sitio. | Sale más despacio => Al revés: tiene que correr. | Sale a la misma velocidad => Depende de la superficie.
+* En una manguera, tapas media boquilla con el dedo. ¿Qué hace el agua? | Sale más rápido => Casi la misma agua tiene que pasar por menos sitio. | Sale más despacio => Al revés: tiene que correr. | Sale a la misma velocidad => Depende de la superficie.
 ver: dib 100 56 | caja m 34 28 56 12 verde & corre azul 6 9 8,28 60,28 & caja d 65 24 8 10 rosa dedo ^0
 num: Empujas con 50 N un émbolo de 2 cm². El otro mide 40 cm². ¿Qué fuerza sale? | 1000 | N => $50\cdot40/2$.
 * ¿Qué fluido casi no se comprime? | el aceite => Por eso da precisión. | el aire => Se comprime mucho. | el vapor => También se comprime.
@@ -595,7 +595,7 @@ idea: El coche que pita: primero la tabla, luego el mapa y al final las puertas.
 ## Karnaugh: juntar los unos
 % karnaugh 3 : 5 6 7 | mapa | g 5 7 AC | g 6 7 AB
 - Se colocan los mismos datos en un mapa. ^0
-- Los unos vecinos se agrupan de 1, 2, 4 u 8. ^1
+- Los unos vecinos se agrupan de 1, 2, 4, 8 o 16. ^1
 - En cada grupo **desaparece** la variable que cambia. ^1
 - Una casilla puede estar en dos grupos. Queda $S=AC+AB$. ^2
 ## Los bordes también se tocan
@@ -619,7 +619,7 @@ ver: karnaugh 3 : 1 3 5 7 | mapa ^0
 * La fila $A=1,\ B=0$ tiene salida 1. ¿Qué producto se escribe? | $A\,\overline B$ => La que vale 0 va negada. | $A\,B$ => Sería la fila 1 y 1. | $\overline A\,B$ => Sería la fila 0 y 1.
 ? ¿Cuántas filas tiene una tabla de verdad con $n$ entradas? :: $2^n$.
 ? ¿Qué variable desaparece en un grupo de Karnaugh? :: La que cambia de valor dentro del grupo.
-? ¿Qué tamaños puede tener un grupo en un mapa de Karnaugh? :: 1, 2, 4 u 8 casillas: siempre potencias de dos.
+? ¿Qué tamaños puede tener un grupo en un mapa de Karnaugh? :: 1, 2, 4, 8 o 16 casillas: siempre potencias de dos.
 guia: Una alarma suena si se activan al menos dos de tres sensores (A, B, C).
 ver: karnaugh 3 : 3 5 6 7 | mapa | mapa | g 3 7 | g 5 7 | g 6 7 ^0
 paso num: ¿Cuántas filas tiene su tabla de verdad? | 8 | => $2^3$: dos opciones por cada sensor.
@@ -640,7 +640,7 @@ idea: El timbre olvida; el botón del ascensor se acuerda.
 ! Buscar una tabla de verdad sencilla para un contador: su salida depende también de lo anterior.
 pre: Entre dos pulsos de reloj, la entrada D cambia tres veces. ¿Qué hace la salida? | Nada => Solo mira la entrada cuando llega el pulso. | Cambia tres veces => Entonces no tendría memoria. | Se pone a cero => Conserva el último valor.
 > Distinguir combinacional de secuencial y decir qué hace un biestable.
-parejas: Biestables | RS = pone a 1, pone a 0 o mantiene ; JK = con las dos entradas a 1, cambia de estado ; D = copia la entrada en cada pulso ; T = cambia de estado en cada pulso
+parejas: Biestables | RS = pone a 1, pone a 0 o mantiene ; JK = con las dos entradas a 1, cambia de estado ; D = copia la entrada en cada pulso ; T = con la entrada a 1, cambia de estado en cada pulso
 escribe: Explica la diferencia entre un circuito combinacional y uno secuencial y cómo funciona un biestable D. | Combinacional: la salida depende solo de las entradas de ahora ; Secuencial: también de lo que pasó antes, tiene memoria ; El biestable D copia D en Q con cada flanco de reloj ; Entre flancos guarda el bit; varios seguidos forman un registro
 * Sueltas el botón del ascensor y la luz sigue encendida. ¿Qué tipo de circuito es? | Secuencial => Recuerda que pulsaste. | Combinacional => Se apagaría al soltar. | Analógico => Trabaja con ceros y unos.
 ver: dib 100 56 | caja p 50 28 30 48 gris & bola b 50 28 9 papel 3 :: Pulsas | tinte b ambar :: Sueltas, y sigue encendida ^1
@@ -655,12 +655,12 @@ ver: dib 100 56 | caja p 50 28 30 48 gris & bola b 50 28 9 papel 3 :: Pulsas | t
 idea: Cumplir sin mirar o mirar y corregir. Un termostato compara; un tostador, no.
 ## Cumplir sin mirar
 % lazo abierto
-- Un tostador apaga a los dos minutos, esté como esté el pan.
+- Un tostador se apaga a los dos minutos, esté como esté el pan.
 - La salida no influye en nada: es un **lazo abierto**.
 ## Mirar y corregir
 % lazo cerrado | ventana
 - Un termostato mide la temperatura y la compara con la que has pedido: **lazo cerrado**. ^0
-- La diferencia es el **error**. Mientras hay error, la caldera trabaja. ^0
+- La diferencia es el **error**. Mientras falte temperatura, la caldera trabaja. ^0
 - Si alguien abre la ventana, lo nota y lo corrige. Nadie lo había previsto. ^1
 ## Las piezas del lazo
 % dib 100 56 | poli papel 4,46 4,18 24,5 44,18 44,46 & +fig p 33 37 15 azul persona & +ico s 11 26 4.6 cian thermometer & +t 13 34 sensor, 18 °C :: El sensor mide: son los ojos | ico c 62 12 6 ambar equal & +flecha 16 24 54 13 cian & t 82 12 consigna: 21 °C & t 62 22.5 faltan 3 °C :: El comparador resta: lo que quieres menos lo que hay | ico r 86 28 6 lila cpu & flecha 69 15 80 23 ambar & t 86 38 controlador :: El controlador decide cuánto corregir | ico a 62 40 6 rojo flame & flecha 80 31 69 37 lila & t 62 49.5 actuador: la caldera & +flecha 55 40 40 40 rojo :: El actuador ejecuta: son las manos
@@ -790,7 +790,7 @@ escribe: Explica cómo aprende una red neuronal y qué es el sobreajuste. | Apre
 * Un modelo acierta el 99 % con sus ejemplos y falla con los nuevos. ¿Qué le ocurre? | Tiene sobreajuste => Se ha aprendido los ejemplos de memoria. | Le faltan neuronas => Suele ser al revés. | Está bien entrenado => Lo que importa es acertar con lo nuevo.
 ver: neurona memoria :: Acierta todos sus ejemplos ^0
 * ¿Qué cambia dentro de una red neuronal al aprender? | los pesos => Cuánto cuenta cada conexión. | las fotos => Son siempre las mismas. | los cables => No es un circuito físico.
-* ¿Con qué datos se prueba un modelo? | con datos nuevos => Así se ve si ha aprendido. | con los del entrenamiento => Los acertaría de memoria. | con datos inventados => No dirían nada.
+* ¿Con qué datos se prueba un modelo? | con datos nuevos => Así se ve si ha aprendido. | con los del entrenamiento => Los acertaría de memoria. | con datos al azar => No dirían nada.
 * Un programa calcula el IVA con una fórmula escrita. ¿Qué es? | un programa clásico => La regla la escribió una persona. | una red neuronal => No ha aprendido de ejemplos. | un modelo sesgado => No usa ejemplos.
 ? ¿Qué es el sobreajuste? :: Que un modelo se aprende sus ejemplos de memoria y falla con datos nuevos.
 ? ¿Cómo aprende una red neuronal? :: Cambiando los pesos de sus conexiones para fallar menos.
@@ -817,7 +817,7 @@ idea: Con respuestas, sin ellas o a base de premios. Y unos datos que nunca son 
 pre: Tienes millones de opiniones, pero la mitad las escribieron robots. ¿Qué V falla? | La veracidad => No sabes si son ciertas. | El volumen => Hay de sobra. | La variedad => No dice que sean todas iguales.
 ## Repartir los datos para no perderlos
 % dib 100 56 | ico a 20 16 8 azul server & ico b 50 16 8 azul server & ico c 80 16 8 azul server & linea 28 16 42 16 tinta & linea 58 16 72 16 tinta & ico u 50 46 6 papel user :: Los mismos datos, en tres equipos | tinte b rojo & t 50 30 averiado :: Uno se estropea | flecha 44 42 26 25 verde & flecha 56 42 74 25 verde :: Los otros dos siguen respondiendo
-- Una **base de datos distribuida** reparte copias entre varios equipos. ^0
+- Una **base de datos distribuida** reparte los datos entre varios equipos, casi siempre con copias. ^0
 - Si cae uno, los demás responden. ^2
 ! Pensar que una máquina es imparcial: aprende lo que hay en sus ejemplos, también los prejuicios.
 > Pregunta de concepto con ejemplo: una V, un tipo de aprendizaje o un caso de sesgo.
@@ -866,7 +866,7 @@ ver: dib 100 56 | ico k 26 24 10 ambar key-round & t 26 42 clave robada & ico s 
 * La web de un hospital deja de responder por un ataque. ¿Qué se ha roto? | La disponibilidad => No está cuando hace falta. | La confidencialidad => Nadie ha leído datos. | La integridad => Nadie los ha cambiado.
 ver: dib 100 56 | ico h 74 26 11 papel hospital & corre rojo 12 40 6,10 62,24 & corre rojo 12 34 6,28 62,27 & corre rojo 12 38 6,46 62,30 :: Miles de peticiones a la vez ^0
 * Un correo te mete prisa para que pulses un enlace. ¿Qué haces primero? | entrar por la web oficial => Sin usar el enlace. | pulsar para comprobar => Es lo que buscan. | responder pidiendo datos => Confirmas que existes.
-* Un riego conectado conserva la contraseña de fábrica. ¿Qué riesgo hay? | que entre cualquiera => Es la primera que se prueba. | que gaste más agua => No depende de la clave. | que no riegue => Funciona igual.
+* Un riego conectado conserva la contraseña de fábrica. ¿Qué riesgo tiene por eso? | que entre cualquiera => Es la primera que se prueba. | que pierda la conexión => La clave no cambia la señal. | que mida peor => El sensor no depende de la clave.
 ? ¿Qué es el internet de las cosas? :: Objetos con sensores y conexión que envían datos y reciben órdenes.
 ? ¿Qué es cifrar? :: Transformar un mensaje para que solo lo lea quien tiene la clave.
 ? ¿Qué tres cosas protege la ciberseguridad? :: Confidencialidad, integridad y disponibilidad.
@@ -902,7 +902,7 @@ escribe: Explica las fases de un proyecto tecnológico y qué aporta trabajar co
 * Un equipo entrega una versión que funciona cada dos semanas. ¿Cómo trabaja? | Con una metodología ágil => Ciclos cortos con entrega. | Con un plan en cascada => Se entregaría al final. | Con una economía circular => Trata de materiales.
 ver: dib 100 56 | caja d 14 28 18 14 verde v1 & caja e 38 28 18 14 verde v2 & caja f 62 28 18 14 verde v3 & caja g 86 28 18 14 verde v4 ^0
 * ¿De qué parte un proyecto técnico? | de una necesidad => Después vendrán las ideas. | de un invento => Podría no servir a nadie. | de un catálogo => Es una ayuda, no el origen.
-* En un tablero Kanban hay veinte tareas en «haciendo». ¿Qué ves? | un atasco => Se empieza mucho y se acaba poco. | un éxito => Lo sería en la columna «hecho». | un descanso => Hay demasiado abierto.
+* Un equipo de cuatro personas tiene veinte tareas en «haciendo». ¿Qué ves en su tablero Kanban? | un atasco => Se empieza mucho y se acaba poco. | un éxito => Lo sería en la columna «hecho». | un descanso => Hay demasiado abierto.
 * El prototipo falla en la prueba. ¿Qué toca? | volver al diseño => Para eso se prueba. | venderlo rebajado => El fallo seguiría ahí. | empezar otro proyecto => La necesidad no ha cambiado.
 ? ¿Qué es un *sprint* en Scrum? :: Un ciclo corto de trabajo con un objetivo y una entrega.
 ? ¿Qué es un prototipo? :: Una primera versión de un producto, hecha para probarla y mejorarla.
@@ -919,7 +919,7 @@ idea: Un móvil contamina antes de encenderlo. Para comparar, se mira desde la m
 % dib 100 56 | ico a 12 15 7 tierra pickaxe & t 13 27 litio, cobalto & caja m 12 38 7 12 gris :: ¿De dónde salen sus materiales? | flecha 21 15 29 15 gris & ico b 38 15 7 ambar battery-charging & t 38 27 energía & mueve m 12 38 38 38 & tinte m azul :: ¿Cuánta energía gasta al fabricarse y al usarse? | flecha 47 15 55 15 gris & ico c 64 15 7 verde wrench & t 64 27 reparar & mueve m 38 38 64 38 & w1=curva verde 60,46 50,51 42,46 & w2=flecha 43 47 40 44 verde :: ¿Se puede abrir y cambiarle la batería? | flecha 73 15 81 15 gris & ico d 90 15 7 rojo trash-2 & quita w1 w2 & t 89 27 residuo & mueve m 64 38 90 38 & tinte m gris :: ¿Y al tirarlo? Residuo electrónico
 - Cada pregunta es una fase de su vida. ^0
 - Gasta al fabricarse y cada vez que se carga. ^1
-- Una batería pegada convierte una avería barata en un residuo electrónico. ^2
+- Una batería pegada complica tanto cambiarla que muchos aparatos acaban en la basura por una avería barata. ^2
 - Al final, sus metales se pueden recuperar si se recicla. ^3
 pre: Preguntas si a un móvil se le puede cambiar la batería. ¿De qué fase de su vida hablas? | Del uso => Repararlo alarga su vida. | De la extracción => Es cuando se sacan los metales. | Del transporte => Es cuando viaja a la tienda.
 ## Un ejemplo: eléctrico o gasolina

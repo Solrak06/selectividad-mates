@@ -44,7 +44,7 @@ s: Por simetría cada apoyo aguanta 6 kN.
 s: El cortante vale 6 kN hasta el centro y −6 kN después. Cambia de signo justo bajo la carga.
 s: Ahí el momento es máximo: $M=6\cdot3=18$ kN·m.
 s: El diagrama de momentos es un triángulo. Con carga repartida sería una parábola.
-clave: El momento es máximo donde el cortante pasa por cero.
+clave: El momento es máximo donde el cortante cambia de signo.
 
 # termicas
 gen: cilindrada
@@ -94,7 +94,7 @@ vf: Aire o aceite
 # electricidad
 caso: En tu enchufe hay 230 V eficaces.
 r num: ¿Hasta qué tensión máxima llega? | 325 | V
-s: La tensión de casa cambia todo el rato: sube, baja y cambia de signo 50 veces por segundo.
+s: La tensión de casa cambia todo el rato: sube, baja, cambia de signo y vuelve a empezar 50 veces por segundo.
 s: El valor eficaz es el que daría el mismo calor con corriente continua.
 s: $V_{\text{máx}}=V_{\text{ef}}\cdot\sqrt2=230\cdot1{,}414=325$ V.
 s: Un voltímetro marca 230, pero los aparatos tienen que aguantar 325.

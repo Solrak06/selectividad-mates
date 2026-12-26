@@ -416,7 +416,7 @@ Empieza por tu postura, no por «En este texto…». Una entrada que funciona ti
 | Ejemplificar | por ejemplo, en concreto, así |
 | Aclarar | es decir, o sea, en otras palabras |
 | Cerrar | en definitiva, en suma, en conclusión |
-# tipos de subordinadas; tipos de oraciones subordinadas; clases de oraciones subordinadas | compuesta relativas
+# tipos de subordinadas; tipos de oraciones subordinadas; oraciones subordinadas; las subordinadas; clases de oraciones subordinadas | compuesta relativas
 | Tipo | Cómo se reconoce | Ejemplo |
 | Sustantiva | Se cambia por «eso» | Quiero **que vengas** |
 | De relativo | Se refiere a un nombre: «el cual» | El libro **que leíste** |
@@ -715,6 +715,14 @@ Un párrafo de cinco o seis líneas, **con tus palabras** y en tercera persona. 
 4. **Cierre** que vuelve a la tesis sin repetirla.
 Une los párrafos con conectores distintos y no uses «cosa», «hacer» ni «tener» si hay un verbo mejor.
 @ filosofia
+# comparar a platon con otro autor; comparar platon con otro filosofo; platon y otro autor; platon y otro filosofo; relacion de platon con otros autores; relacionar a platon con otro filosofo | platon aristoteles nietzsche
+Elige un tema y di en qué se parecen y en qué no. Los tres que más juego dan:
+| Con | En qué se parecen | En qué no |
+| Aristóteles | La razón conoce lo universal; la virtud lleva a la vida buena | Para Platón las ideas están aparte; para Aristóteles la forma está en las cosas |
+| Descartes | Desconfían de los sentidos; separan alma y cuerpo; hay conocimiento que no viene de la experiencia | Platón busca las ideas fuera de la mente; Descartes parte del «pienso, luego existo» |
+| Nietzsche | Los dos se preguntan qué vale la vida | Para Nietzsche, el mundo de las ideas es una invención que desprecia esta vida |
+Cierra con una frase que diga cuál de los dos te parece que responde mejor y por qué.
+? Diferencia entre Platón y Aristóteles ; ¿En qué se parecen Platón y Descartes?
 # diferencia entre platon y aristoteles; comparar platon y aristoteles; comparacion platon aristoteles | platon aristoteles
 | | Platón | Aristóteles |
 | Lo real | Las Ideas, aparte de las cosas | Las cosas: materia y forma juntas |
@@ -1336,7 +1344,7 @@ Solo se heredan las que ocurren en las células de los gametos.
 1. **Uniformidad**: si cruzas dos razas puras, todos los hijos son iguales.
 2. **Segregación**: los dos alelos se separan en los gametos. Al cruzar los hijos sale 3 a 1.
 3. **Transmisión independiente**: dos caracteres se reparten cada uno por su lado, 9:3:3:1. Solo si sus genes no van juntos en el mismo cromosoma.
-# partes del sistema inmunitario; sistema inmunitario; componentes del sistema inmunitario; defensas del organismo; lineas de defensa | inmunologia
+# partes del sistema inmunitario; sistema inmunitario; sistema inmune; sistema inmunologico; componentes del sistema inmunitario; defensas del organismo; lineas de defensa | inmunologia
 1. **Barreras**: piel, mucosas, ácido del estómago y bacterias propias.
 2. **Respuesta innata**: rápida y para todos igual. Inflamación, fagocitos, interferón y complemento.
 3. **Respuesta adaptativa**: tarda, pero es específica y deja memoria. Linfocitos B, que dan anticuerpos, y linfocitos T.
@@ -2696,7 +2704,7 @@ Ejemplo: $\left(1+\dfrac{2}{x}\right)^{3x}\to e^{6}$.
 - **Evitable**: hay límite, pero no vale lo mismo que la función o la función no está.
 - **De salto finito**: los límites laterales existen y son distintos.
 - **De salto infinito** (asintótica): alguno se va a infinito.
-# tipos de asintotas; como se calculan las asintotas; asintotas; asintotas de una funcion | limites representacion
+# tipos de asintotas; como se calculan las asintotas; asintotas; asintotas de una funcion; como hallo las asintotas de una funcion; como hallar las asintotas; como saco las asintotas; hallar las asintotas de una funcion | limites representacion
 - **Vertical** $x=a$: el límite en $a$ es infinito. Mira dónde se anula el denominador.
 - **Horizontal** $y=L$: el límite en $\pm\infty$ es $L$.
 - **Oblicua** $y=mx+n$: $m=\lim\dfrac{f(x)}{x}$ y $n=\lim\,(f(x)-mx)$. Solo si por ese lado no hay horizontal.
@@ -2803,7 +2811,7 @@ Polinomios, exponenciales, senos y cosenos son continuos siempre. Mira solo los 
 2. Deriva cada trozo por separado.
 3. Las derivadas por la izquierda y por la derecha tienen que ser iguales en el punto donde cambia.
 Si son distintas hay un pico: es continua y no derivable, como $|x|$ en 0.
-# integral por partes; integracion por partes; como se hace una integral por partes; como integrar por partes; como hago una integral por partes; formula de la integral por partes; integrales por partes; alpes; regla alpes | integrales
+# integral por partes; integracion por partes; como se hace una integral por partes; como integrar por partes; como hago una integral por partes; formula de la integral por partes; integrales por partes; alpes; regla alpes | tecnicas-integracion
 $\displaystyle\int u\,dv=u\,v-\int v\,du$
 Para elegir $u$, el primero que salga en **ALPES**: arcos, logaritmos, polinomios, exponenciales, senos y cosenos. El resto es $dv$.
 Con $\int x\,e^x\,dx$: $u=x$, $dv=e^x\,dx$, y queda $x\,e^x-e^x+C$.

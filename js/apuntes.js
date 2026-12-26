@@ -6,6 +6,8 @@
   const trozos = (m, id, titulo) => (((FONDOS[esMates(m) ? 'mates' : m] || {})[id] || {})[FONDO.clave(titulo)] || { p: [] }).p;
   // El ejemplo de un apartado, tal como está escrito: en la sesión lo da el personaje
   const ejemplo = (m, id, titulo) => (trozos(m, id, titulo).find(l => l.startsWith('ej: ')) || '').slice(4);
+  // La curiosidad de un apartado, si la tiene (data/curiosidades/<materia>.js, cargada con 'cur-<materia>')
+  const curioso = (m, id, titulo) => (((CURIOSOS[esMates(m) ? 'mates' : m] || {})[id] || {})[FONDO.clave(titulo)] || { p: [] }).p.join(' ');
   const grande = s => s.replace(/\\frac/g, '\\dfrac'); // en un ejemplo suelto hay sitio para fracciones a tamaño normal
   // HTML de la explicación de un apartado, o '' si no la tiene; sinEj: sin su ejemplo
   function fondo(m, id, titulo, sinEj) {
@@ -67,6 +69,7 @@
     if (mt) hilo($('.todo', app));
     $$('[data-ir]', app).forEach(b => { b.onclick = () => salta(+b.dataset.ir); });
     const b = $('[data-visto]', app), pinta = () => { const v = visto(m, id); b.innerHTML = v ? `Estudiado${TIC}` : 'Marcar como estudiado'; b.setAttribute('aria-pressed', v); }; pinta(); b.onclick = () => { marca(m, id, !visto(m, id)); pinta(); }; $('[data-imp]', app).onclick = () => print(); montar(app);
+    cargar('cur-' + m).then(() => { if (yo.isConnected) S.forEach((s, k) => { const c = curioso(m, id, s.titulo); if (!c) return; const d = document.createElement('details'); d.className = 'curio'; d.innerHTML = `<summary>${ICO.bom}Curiosidad</summary><p>${L(c)}</p>`; $('.cuerpo', B[k]).append(d); montar(d); }); }).catch(() => { });
     // las palabras del glosario se pueden tocar; en la página ya hecha para buscadores, no
     if (!window.SIN_GLOSA) cargar('glosa-' + m).then(() => { if (yo.isConnected) B.forEach(b => GLOSA.marca($('.cuerpo', b), m, id)); }).catch(() => { });
   }
@@ -76,5 +79,5 @@
   function muestra(m, id, ya = new Set()) { const X = esMates(m) ? (window.SESIONES || {})[id] : (TEMAS[m] || []).find(x => x.id === id), E = X ? X.secciones.map(s => s.esc).filter(e => e && !ya.has(e)) : []; return E.find(e => RICO.test(e)) || E.find(e => !/^(cadena|compara|tabla|red|capas)/.test(e)) || E[0] || ''; }
   // los ejemplos de una lección, cada uno con el título de su apartado
   const ejemplos = (m, id) => Object.values((FONDOS[esMates(m) ? 'mates' : m] || {})[id] || {}).map(a => [a.t, (a.p.find(l => l.startsWith('ej: ')) || '').slice(4)]).filter(x => x[1]).map(([t, e]) => [L(t), `<div class="ejem"><b>Ejemplo</b><p>${L(grande(e))}</p></div>`]);
-  window.APUNTES = { vista, salta, fondo, ejemplo, ejemplos, grande, muestra, limpia };
+  window.APUNTES = { vista, salta, fondo, ejemplo, ejemplos, curioso, grande, muestra, limpia };
 })();
