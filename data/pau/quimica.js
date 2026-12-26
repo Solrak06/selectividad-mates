@@ -123,7 +123,7 @@ c) (0,5 puntos) El cloro, cuando reacciona con hidrógeno en presencia de luz, p
 = A, butan-2-ol; B, metanoato de 1-metilpropilo
 + 0.2 | Butanona, $\mathrm{CH_3COCH_2CH_3}$, y ácido metanoico, $\mathrm{HCOOH}$ | metanoico/formico
 + 0.4 | A: butan-2-ol, $\mathrm{CH_3CHOHCH_2CH_3}$ | butan-2-ol/2-butanol
-+ 0.4 | B: metanoato de 1-metilpropilo, $\mathrm{HCOOCH(CH_3)CH_2CH_3}$ | metanoato/formiato, metilpropilo/sec-butilo/isobutilo
++ 0.4 | B: metanoato de 1-metilpropilo, $\mathrm{HCOOCH(CH_3)CH_2CH_3}$ | metanoato/formiato, 1-metilpropilo/sec-butilo/secbutilo/sec butilo
 ## c)
 - $\mathrm{H_{2}}+\mathrm{Cl_{2}}\to 2\,\mathrm{HCl}$
 - $\mathrm{CH{\equiv}CH}+\mathrm{HCl}\to \mathrm{CH_{2}\text{=}CHCl}$. El triple enlace se queda en doble.

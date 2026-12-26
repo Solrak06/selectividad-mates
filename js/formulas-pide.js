@@ -130,7 +130,7 @@
   function esquema(n, ctx, M) {
     if (!FO() || (M && !ENPAL(M))) return null; const m = M || (ctx.m && ENPAL(ctx.m) ? ctx.m : ''), Q = llanas(n); if (!Q.length || (!m && Q.join('').length < 4)) return null; const casa = f => { const w = f.alias.flatMap(llanas).map(x => x.slice(0, 5)); return Q.filter(x => w.includes(x.slice(0, 5))).length; };
     const d = n.match(/^(?:y )?(?:(?:cual|que) (?:es|hay|hace)? ?(?:la )?)?(?:diferencias?|en que se diferencian?|distingu\w+|compara\w*)(?: (?:hay|tiene))?(?: entre)? (?:el |la |los |las )?(.+?) (?:y|e|o|de) (?:el |la |los |las )?(.+?)(?: en (?:ingles|frances|aleman|italiano|portugues|latin|griego|catalan|valenciano|gallego|euskera|lengua))?$/), t = !M && m && m !== 'lengua' ? `${n} ${FO().norm(corto(m))}` : n; let b = null;
-    for (const x of new Set([t, t.replace(RELL, ' ')])) for (const r of FO().busca(x, m)) if (ENPAL(r.f.m) && (!M || r.f.m === M) && (!b || r.p > b.p) && casa(r.f) >= (d ? Q.length : 1)) b = r; if (b && b.p >= (m ? .62 : ctx.m ? .95 : .85)) return b;
+    for (const x of new Set([t, t.replace(RELL, ' ')])) for (const r of FO().busca(x, m)) if (ENPAL(r.f.m) && (!M || r.f.m === M) && (!b || r.p > b.p || (!m && r.p > b.p - .06 && r.f.m === 'lengua' && b.f.m !== 'lengua')) && casa(r.f) >= (d ? Q.length : 1)) b = r; if (b && b.p >= (m ? .62 : ctx.m ? .95 : .85)) return b;
     // «diferencia entre past simple y present perfect»: los dos cuadros, uno debajo de otro
     if (d) { const [x, y] = [d[1], d[2]].map(z => esquema(z, { m: m || ctx.m }, M)); if (x && y && x.f !== y.f && x.f.m === y.f.m) return { f: x.f, y: y.f, p: Math.min(x.p, y.p) }; } return null;
   }

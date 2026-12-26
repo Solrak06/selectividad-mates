@@ -3,6 +3,7 @@
    y que ningún término sale dos veces en la misma materia. */
 window.GLOSARIO = String.raw`
 @ lengua
+fonología; fonema; fonemas; fonética; alófono | acentos | **Fonema**: cada sonido que distingue palabras, como /p/ y /b/ en «pata» y «bata». La **fonología** estudia los fonemas; la **fonética**, cómo se pronuncian de verdad según el sitio y la persona.
 prosa | generos-discursivos | La forma normal de escribir: renglones seguidos, sin medida ni rima. Una novela, una noticia y esta respuesta están en prosa.
 haiku | novela-hoy | Poema japonés de tres versos, de cinco, siete y cinco sílabas, que fija un instante, casi siempre de la naturaleza. En español lo han escrito José Juan Tablada o Mario Benedetti.
 fábula | generos-discursivos | Un relato breve, a menudo con animales que hablan, que termina en una moraleja.
@@ -62,7 +63,7 @@ metáfora | origen-palabras | Llamar a una cosa con el nombre de otra a la que s
 extranjerismo | formar-palabras | Palabra tomada de otra lengua. Si se adapta se escribe normal («fútbol»); si no, en cursiva («*software*»).
 neologismo | formar-palabras | Palabra nueva en la lengua, inventada o tomada de otra: «tuitear», «gentrificación».
 cultismo | origen-palabras | Palabra tomada del latín o el griego casi sin cambios: «capítulo». La que sí cambió con el uso es patrimonial: «cabildo».
-parasíntesis; palabra parasintética | formar-palabras | Formar una palabra con dos piezas a la vez, de modo que con una sola no existe: «en-roj-ecer».
+parasíntesis; palabra parasintética; parasintético; parasintética; parasintéticas | formar-palabras | Formar una palabra con dos piezas a la vez, de modo que con una sola no existe: «en-roj-ecer».
 composición | formar-palabras | Formar una palabra uniendo dos: «sacacorchos», «agridulce».
 derivación | formar-palabras | Formar una palabra añadiendo prefijos o sufijos a una raíz: «des-hacer», «pan-adero».
 acortamiento | formar-palabras | Palabra recortada: «bici», «profe», «cine».
@@ -96,7 +97,7 @@ oración subordinada adverbial | relativas | La que expresa tiempo, causa, condi
 relativo especificativo; especificativa | relativas | La que limita de qué o de quiénes se habla y va sin comas: «Los alumnos que estudiaron aprobaron» (solo esos).
 explicativa | relativas | La que añade un dato y va entre comas: «Los alumnos, que estudiaron, aprobaron» (todos).
 deíxis | conectores | Palabras que solo se entienden sabiendo quién habla, dónde y cuándo: «yo», «aquí», «ayer».
-modalización | conectores | Las huellas que deja quien opina: «por desgracia», «quizá», «es evidente que».
+modalización; modalizador; modalizadores; marcas de modalización | conectores | Las huellas que deja quien opina: «por desgracia», «quizá», «es evidente que».
 conector | conectores | Palabra que une ideas y dice cómo se relacionan: «sin embargo», «por tanto», «además».
 falacia | falacias-repaso | Argumento que parece bueno y no lo es, como atacar a la persona en vez de a su idea.
 infinitivo, gerundio y participio; formas no personales; gerundio; infinitivo; participio | sintaxis | Las formas del verbo que no dicen quién hace la acción: cantar, cantando, cantado.
@@ -141,7 +142,7 @@ personificación; prosopopeya | origen-palabras | Dar rasgos humanos a lo que no
 hipérbaton | generacion-27 | Cambiar el orden normal de la frase: «Del salón en el ángulo oscuro».
 oxímoron | origen-palabras | Juntar dos palabras que se contradicen: «música callada».
 verbo; predicado; predicado nominal; predicado verbal | sintaxis | El **verbo** dice acción, proceso o estado, y es el centro del **predicado**, lo que se dice del sujeto. **Nominal**: con *ser, estar* o *parecer* y atributo. **Verbal**: con cualquier otro.
-sujeto paciente; oración pasiva; voz pasiva; activa y pasiva | sintaxis | En la **pasiva**, el sujeto no hace la acción: la recibe. *El cuadro fue robado por dos hombres*: «el cuadro» es el **sujeto paciente** y «por dos hombres», el complemento agente.
+sujeto paciente; oración pasiva; voz pasiva; voz activa; activa y pasiva | sintaxis | En la **activa**, el sujeto hace la acción: *Dos hombres robaron el cuadro*. En la **pasiva**, el sujeto no hace la acción: la recibe. *El cuadro fue robado por dos hombres*: «el cuadro» es el **sujeto paciente** y «por dos hombres», el complemento agente.
 oración yuxtapuesta; yuxtaposición; oración compuesta; proposición | compuesta | **Coordinadas**: unidas por *y, o, pero*; ninguna depende de otra. **Yuxtapuestas**: igual, pero sin nexo, con coma, punto y coma o dos puntos. **Subordinadas**: una hace un trabajo dentro de la otra.
 oración sustantiva; subordinada sustantiva; completiva | compuesta | La que hace de nombre: se cambia por «eso». *Quiero **que vengas*** → *Quiero **eso***. Puede ser sujeto, complemento directo, término de preposición…
 oración adverbial; subordinada adverbial; oración causal; oración final; oración condicional; oración temporal; oración concesiva; oración consecutiva; oración comparativa | compuesta | Las que dicen cuándo, dónde, cómo, por qué o para qué. **Causal** (*porque*), **final** (*para que*), **condicional** (*si*), **concesiva** (*aunque*: un obstáculo que no impide), **consecutiva** (*tan… que*), **comparativa** (*más que*), **temporal** (*cuando*).
@@ -186,7 +187,7 @@ Antonio Buero Vallejo; Buero Vallejo; Buero; Historia de una escalera; La fundac
 Benito Pérez Galdós; Pérez Galdós; Galdós; Fortunata y Jacinta; Episodios nacionales; Misericordia | lit-realismo | Novelista canario (1843-1920) que retrató el Madrid de su época. *Fortunata y Jacinta* (1886-1887): dos mujeres unidas al mismo hombre. Los *Episodios nacionales* cuentan el siglo XIX en cuarenta y seis novelas.
 Leopoldo Alas, Clarín; Leopoldo Alas; Clarín; La Regenta; Ana Ozores; Vetusta | la-regenta | Clarín (1852-1901) publicó *La Regenta* en 1884 y 1885. Ana Ozores, casada con un hombre mayor, queda entre su confesor, el Magistral, y el donjuán Álvaro Mesía, vigilada por toda Vetusta, que es Oviedo.
 Emilia Pardo Bazán; Pardo Bazán; Los pazos de Ulloa; Juan Valera; Pepita Jiménez | lit-realismo | **Emilia Pardo Bazán** (1851-1921) abrió el debate del Naturalismo en España y defendió los derechos de las mujeres; su novela más leída es *Los pazos de Ulloa* (1886). **Juan Valera** escribió *Pepita Jiménez* (1874), de amor y dudas religiosas.
-Gustavo Adolfo Bécquer; Bécquer; Rimas y leyendas; Rosalía de Castro; posromanticismo | lit-realismo | **Bécquer** (1836-1870), poeta íntimo y sencillo en plena época de la novela realista; las *Rimas* salieron en 1871, ya muerto, y las *Leyendas* están en prosa. **Rosalía de Castro** (1837-1885) escribió en gallego *Cantares gallegos* y en castellano *En las orillas del Sar*.
+Gustavo Adolfo Bécquer; Bécquer; Rimas y leyendas; Rimas de Bécquer; Rosalía de Castro; posromanticismo | lit-realismo | **Bécquer** (1836-1870), poeta íntimo y sencillo en plena época de la novela realista; las *Rimas* salieron en 1871, ya muerto, y las *Leyendas* están en prosa. **Rosalía de Castro** (1837-1885) escribió en gallego *Cantares gallegos* y en castellano *En las orillas del Sar*.
 Jacinto Benavente; Benavente; Los intereses creados | lit-teatro-xx | Dramaturgo madrileño (1866-1954), premio Nobel en 1922. Su comedia elegante era la que más público tenía antes de la guerra. En *Los intereses creados* (1907), dos pícaros consiguen lo que quieren porque a todos les conviene.
 Miguel Mihura; Mihura; Tres sombreros de copa; Enrique Jardiel Poncela; Jardiel Poncela | teatro-posguerra | Humor absurdo: **Jardiel**, *Eloísa está debajo de un almendro* (1940); **Mihura**, *Tres sombreros de copa*, escrita en 1932 y estrenada en 1952.
 boom latinoamericano; boom hispanoamericano; Gabriel García Márquez; García Márquez; Cien años de soledad; Mario Vargas Llosa; Vargas Llosa; La ciudad y los perros; Julio Cortázar; Cortázar; Rayuela; Carlos Fuentes | boom | Los años sesenta: la novela hispanoamericana se lee en todo el mundo. **García Márquez**: *Cien años de soledad* (1967), Nobel en 1982. **Vargas Llosa**: *La ciudad y los perros* (1963), Nobel en 2010. **Cortázar**: *Rayuela* (1963). **Fuentes**: *La muerte de Artemio Cruz*.
@@ -202,6 +203,7 @@ endecasílabo; octosílabo; heptasílabo; alejandrino; arte mayor; arte menor; e
 narrador omnisciente; narrador testigo; narrador protagonista; focalización; narrador en segunda persona | novela-experimental | **Omnisciente**: lo sabe todo. **Protagonista**: cuenta lo suyo, en primera persona. **Testigo**: cuenta lo que vio. **Objetivo**: solo lo que se ve y se oye, como una cámara. **Segunda persona**: se habla de tú.
 flashback; analepsis; prolepsis; in medias res; contrapunto narrativo; corriente de conciencia | novela-experimental | **Analepsis** o flashback: salto atrás. **Prolepsis**: adelanto. **In medias res**: empezar por la mitad. **Monólogo interior**: el pensamiento tal cual sale. **Estilo indirecto libre**: el narrador habla con las palabras del personaje.
 @ historia
+crisis del petróleo; crisis de 1973; crisis económica de 1973 | economia-franquismo | En 1973 los países exportadores multiplican el precio del petróleo. España, que lo importaba casi todo, pasa del desarrollismo a la inflación y el paro, y muchos emigrantes vuelven. Coincide con el final de la dictadura.
 revolución | cadiz-1812 | Un cambio profundo y rápido en quién manda o en cómo vive una sociedad. La liberal acaba con el Antiguo Régimen; la obrera quiere acabar con el capitalismo.
 golpe de estado | guerra-civil | La toma del poder por la fuerza y contra la ley, casi siempre por militares. En España: Primo de Rivera en 1923, julio de 1936 y el fallido 23-F de 1981. En el XIX se llama pronunciamiento, y suele hacerse para cambiar el gobierno.
 democracia | constitucion-1978 | El sistema en el que manda la ciudadanía, que elige a quien gobierna en elecciones libres. Lleva consigo separación de poderes, ley igual para todos y derechos que nadie puede quitar.
@@ -336,7 +338,7 @@ Adolfo Suárez | transicion | El presidente que dirigió la Transición, de 1976
 Pactos de la Moncloa | transicion | Los acuerdos de octubre de 1977 entre Gobierno, partidos y agentes sociales para frenar la crisis económica.
 Constitución de 1978 | constitucion-1978 | La vigente: monarquía parlamentaria, Estado social y democrático de derecho y autonomías. Se votó el 6 de diciembre.
 Estado de las autonomías; Estado autonómico | constitucion-1978 | El modelo de la Constitución de 1978: comunidades con parlamento, gobierno y competencias propias.
-23-F; golpe de Tejero | democracia | El intento de golpe de Estado del 23 de febrero de 1981, cuando Tejero asaltó el Congreso.
+23-F; 23F; 23 F; 23 de febrero; 23 de febrero de 1981; golpe del 23-F; golpe de Tejero | democracia | El intento de golpe de Estado del 23 de febrero de 1981, cuando Tejero asaltó el Congreso.
 estado de bienestar | democracia | Sanidad, educación, pensiones y ayudas para todos, pagadas con impuestos. En España se amplía en los ochenta.
 ETA | memoria | Organización terrorista vasca nacida en 1959. Mató a más de ochocientas personas y se disolvió en 2018.
 GAL | memoria | Los grupos que, entre 1983 y 1987, asesinaron a personas a las que relacionaban con ETA, con participación de cargos del Estado.
@@ -508,7 +510,7 @@ sapere aude; minoría de edad | ilustracion-feminismo | «Atrévete a saber»: e
 materialismo histórico | marx | La teoría de Marx: la manera de producir explica la política, el derecho y las ideas de cada época.
 infraestructura y superestructura; superestructura; infraestructura | marx | La infraestructura es la base económica; la superestructura, el derecho, la política, la religión y las ideas que se levantan sobre ella.
 plusvalía | marx | La parte del valor que crea el trabajador y no le pagan. Se la queda el dueño de los medios de producción.
-alienación | marx | En Marx, que el trabajador no se reconozca en lo que hace: ni el producto, ni la tarea, ni los demás son suyos.
+alienación; alienación en Marx; alienación del trabajador; trabajo alienado | marx | En Marx, que el trabajador no se reconozca en lo que hace: ni el producto, ni la tarea, ni los demás son suyos.
 lucha de clases | marx | El enfrentamiento entre quienes tienen los medios de producción y quienes solo tienen su trabajo. Para Marx, mueve la historia.
 ideología | ideologia | En Marx, las ideas que hacen parecer natural un orden que favorece a la clase dominante.
 apolíneo y dionisíaco; apolíneo; dionisíaco | nietzsche | Los dos impulsos de la tragedia griega para Nietzsche: orden y medida, frente a embriaguez y vida.
@@ -702,6 +704,7 @@ quark | particulas | Partícula que forma protones y neutrones, siempre en grupo
 leptón | particulas | Partícula que no siente la fuerza nuclear fuerte: el electrón, el muon, el tau y sus neutrinos.
 interacciones fundamentales; cuatro interacciones; cuatro fuerzas; fuerzas fundamentales | interacciones | Gravitatoria, electromagnética, nuclear fuerte y nuclear débil. La más intensa es la fuerte; la más débil, la gravitatoria.
 antimateria; antipartícula | interacciones | Partícula igual que otra, con la carga contraria. Al juntarse se aniquilan y queda energía.
+momento de inercia | orbitas | Lo que cuesta hacer girar un cuerpo o frenarlo. Depende de su masa y de lo lejos que esté del eje: para un punto, $I=m\,r^2$. Por eso una patinadora gira más deprisa al cerrar los brazos. No entra en la PAU: allí basta el momento angular.
 momento angular; conservación del momento angular | orbitas | Mide el giro de un cuerpo respecto a un punto: $L=m\,v\,r\sin\alpha$. En una órbita se conserva, porque la gravedad apunta al centro; por eso un planeta va más deprisa cuando está más cerca del Sol.
 líneas de campo; líneas de fuerza | campo-electrico | Dibujan hacia dónde empuja el campo. Salen de las cargas positivas y llegan a las negativas; donde están más juntas, el campo es más fuerte. Nunca se cortan. Las magnéticas son cerradas.
 campo magnético; imán; tesla | campo-magnetico | La zona donde un imán o una corriente empujan a otros imanes o a cargas que se mueven. Se mide en **teslas** (T). A una carga quieta no le hace nada.
@@ -830,6 +833,8 @@ polimerización; polietileno; PVC; nailon; poliéster; teflón | polimeros | **A
 gas ideal; ecuación de los gases ideales; presión parcial; ley de Dalton; condiciones normales | equilibrio | $pV=nRT$, con $R=0{,}082$ atm·L/(mol·K). **Presión parcial**: la que haría cada gas solo, $p_i=x_i\,p_T$. En condiciones normales (0 °C y 1 atm), un mol ocupa 22,4 L.
 alótropo; diamante; grafito; grafeno; sólido covalente; tipos de sólidos; sólido molecular; sólido iónico | fuerzas-solidos | **Alótropos**: formas distintas de un elemento. **Diamante**: red en 3D, durísimo y aislante. **Grafito**: láminas, blando y conductor. Sólidos: **iónicos**, **covalentes**, **metálicos** y **moleculares**, estos con punto de fusión bajo.
 @ biologia
+vacuna de ARN; vacunas de ARN; vacuna de ARN mensajero; vacunas de ARN mensajero | vacunas | No lleva el microbio, sino un ARN mensajero con la receta de una de sus proteínas. Tus células la fabrican, las defensas la reconocen y guardan **memoria**. El ARN se destruye en poco tiempo y no entra en el núcleo.
+neurona; partes de una neurona; dendritas; axón | evolucion | La célula del sistema nervioso. Recibe las señales por las **dendritas**, las junta en el **cuerpo**, donde está el núcleo, y las manda por el **axón** hasta la siguiente. El punto donde se pasan la señal es la **sinapsis**.
 célula | celula | La parte más pequeña de un ser vivo que ya está viva. Todas tienen membrana, citoplasma y ADN; si el ADN está dentro de un núcleo, es eucariota, y si no, procariota.
 hormona; hormonas | glucidos-lipidos | Una sustancia que fabrica una glándula, viaja por la sangre y da una orden a células lejanas, como la insulina, que hace que tomen glucosa.
 vitamina; vitaminas | enzimas | Sustancias que el cuerpo necesita en cantidades muy pequeñas y casi no sabe fabricar. Muchas ayudan a las enzimas a trabajar.
@@ -939,6 +944,8 @@ hongo; protozoo; alga; levadura; moho; microbiota; microorganismos | microbiolog
 pasteurización; esterilización; asepsia; antiséptico; desinfectante; autoclave | microbiologia | **Esterilizar**: matar todo, también esporas (autoclave, 121 °C). **Pasteurizar**: calentar lo justo para matar lo que enferma sin estropear el alimento. **Antiséptico**: sobre la piel. **Desinfectante**: sobre objetos.
 clonación; terapia génica; vector; oveja Dolly | biotecnologia | **ADN recombinante**: mezcla de ADN de dos orígenes. **Vector**: lo que mete el gen, un plásmido o un virus. **Clonar**: hacer copias de un gen o de un ser vivo, como **Dolly** (1996). **Terapia génica**: dar un gen sano a quien lo tiene dañado.
 macrófago; neutrófilo; fagocito; interferón; sistema del complemento; complemento; célula presentadora de antígenos; citocina | inmunologia | **Macrófagos** y **neutrófilos**: se comen lo extraño. **Complemento**: proteínas que agujerean microbios. **Interferón**: avisa de un virus. **Presentadora**: enseña el antígeno a los linfocitos T y pone en marcha la respuesta específica.
+complejo mayor de histocompatibilidad; CMH; MHC; HLA | anticuerpos | Proteínas de la superficie de las células que hacen de carné: dicen «soy de este cuerpo» y enseñan trozos de lo que hay dentro a los linfocitos T. Si las de un órgano trasplantado no se parecen a las tuyas, hay **rechazo**.
+selección clonal; teoría de la selección clonal; modelo de selección clonal | anticuerpos | De los millones de linfocitos que tienes, solo se activa el que encaja con el antígeno, y ese se multiplica. Unos atacan y otros quedan de **memoria**.
 autoinmunidad; sida; rechazo; trasplante; hipersensibilidad | anticuerpos | **Autoinmunidad**: las defensas atacan lo propio (diabetes tipo 1, celiaquía). **Alergia**: exageran con algo inofensivo. **Sida**: el VIH destruye los linfocitos T4. **Rechazo**: atacan un órgano trasplantado.
 @ geologia
 volcán | terremotos-volcanes | Una abertura por la que sale a la superficie el magma, con gases y cenizas. Casi todos están en los bordes de las placas.
@@ -1011,6 +1018,7 @@ tipos de volcanes; volcán en escudo; estratovolcán; caldera; hawaiano; estromb
 inundación; llanura de inundación; periodo de retorno | inundaciones | El riesgo que más daños hace en España. **Llanura de inundación**: el terreno que el río ocupa en las crecidas. **Periodo de retorno**: cada cuántos años, de media, se espera una así; no quiere decir que no pueda repetirse antes.
 gota fría; DANA | inundaciones | Aire muy frío en altura que se queda aislado. Si debajo hay aire cálido y húmedo del Mediterráneo, llueve muchísimo en pocas horas. Pasa sobre todo en otoño.
 @ geografia
+horst; graben; fosa tectónica | formacion-relieve | ***Horst***: el bloque que queda levantado entre dos fallas, como la sierra de Guadarrama. ***Graben*** o **fosa tectónica**: el que queda hundido.
 población | poblacion | El conjunto de personas que viven en un lugar en un momento dado. Cambia por los nacimientos, las muertes y las migraciones.
 natalidad | conceptos-poblacion-ciudad | Los nacimientos de un año por cada mil habitantes.
 mortalidad | conceptos-poblacion-ciudad | Las muertes de un año por cada mil habitantes.
@@ -1189,6 +1197,8 @@ crédito; préstamo; descuento comercial; confirming; línea de crédito; contra
 tipo de interés; IVA; IRPF; impuesto de sociedades; impuestos de la empresa; IAE; inflación | resultados | **Impuesto de sociedades**: sobre el beneficio; el general es del 25 %. **IRPF**: el de las personas, también autónomos. **IVA**: lo paga quien consume; la empresa lo cobra y lo entrega. **Tipo de interés**: el precio del dinero.
 lean startup; economía colaborativa; economía circular; modelo de negocio; freemium; pivotar | validar | **Lean startup**: construir, medir y aprender rápido. **MVP**: la versión más sencilla que ya se puede probar. **Pivotar**: cambiar de rumbo con lo aprendido. **Freemium**: gratis lo básico, de pago lo demás.
 @ arte
+arte paleolítico; arte prehistórico; pintura rupestre; pinturas de Altamira; arte levantino; arte neolítico | primeras-civilizaciones | **Paleolítico**: animales grandes en el fondo de las cuevas, en rojo, ocre y negro, que aprovechan los bultos de la roca, como en **Altamira**. **Arte levantino**, posterior: figuras pequeñas de un solo color, con personas que cazan y bailan, en abrigos al aire libre.
+basílica; basílica romana; basílica paleocristiana | medieval | En **Roma**, una sala grande con naves separadas por columnas, para juicios y negocios. Los **cristianos** toman esa forma para sus iglesias: nave central más alta, laterales y ábside al fondo.
 escultura | palabras-mirar | El arte de crear formas con volumen, en piedra, madera, metal o barro. Si se puede rodear, es de bulto redondo; si sale de un fondo, es un relieve.
 perspectiva | renacimiento-barroco | La manera de dibujar la profundidad en un plano. En la lineal, las líneas que se alejan van a un mismo punto, el de fuga, y lo lejano se hace pequeño.
 bodegón; naturaleza muerta | pintura-barroca | Un cuadro de cosas quietas: comida, flores, cacharros, libros. En España destaca en el siglo XVII, con Sánchez Cotán y Zurbarán.
@@ -1410,6 +1420,7 @@ declinación; declinaciones | declinaciones | Las terminaciones que toma un nomb
 Senado; senado romano | roma | La asamblea de antiguos magistrados que aconsejaba y, en la República, dirigía la política exterior y el dinero de Roma. Con el Imperio perdió casi todo su poder.
 caso; casos latinos | declinaciones | La forma que toma un nombre según su función. Son seis: nominativo, vocativo, acusativo, genitivo, dativo y ablativo.
 nominativo | declinaciones | El caso del sujeto y del atributo.
+acusativo de dirección; acusativo de lugar; complementos de lugar en latín; circunstancial de lugar en latín | declinaciones | **Adónde**: *in* o *ad* con acusativo, *in urbem venit*. **Dónde**: *in* con ablativo, *in urbe est*. **De dónde**: *ab*, *ex* o *de* con ablativo. Los nombres de ciudad van sin preposición: ***Romam** venit*, «llegó a Roma».
 acusativo | declinaciones | El caso del complemento directo. Con *ad* o *in* indica también a dónde.
 genitivo | declinaciones | El caso del complemento del nombre: «de». Su terminación dice a qué declinación pertenece la palabra.
 dativo | declinaciones | El caso del complemento indirecto: «a» o «para».
@@ -1761,6 +1772,8 @@ región crítica; región de aceptación; hipótesis nula; hipótesis alternativ
 error máximo; amplitud del intervalo; tamaño de la muestra | tamano | $E=z_{\alpha/2}\dfrac{\sigma}{\sqrt n}$, la mitad de lo que mide el intervalo. Para que sea menor: muestra más grande o menos confianza. $n=\left(\dfrac{z_{\alpha/2}\,\sigma}{E}\right)^2$, redondeando hacia arriba.
 grafo; vértice; arista; matriz de adyacencia; grafos | matrices | Puntos (**vértices**) unidos por líneas (**aristas**). La **matriz de adyacencia** pone 1 donde hay unión. Sus potencias cuentan caminos: la de $A^2$, los de dos pasos.
 @ musica
+fuga; fuga en música; fuga musical; sujeto de una fuga | barroco-clasicismo | Una pieza a varias voces con un solo tema, el **sujeto**. Entra una voz sola; luego otra lo repite más agudo o más grave, y otra después, mientras las primeras siguen con otra melodía. El maestro es **Bach**.
+zarzuela | opera-nacionalismos | Teatro musical español en el que se canta y también se habla. En el siglo XIX la escriben Barbieri y Chapí.
 escala musical; escala mayor | contestar-musica | Una serie de notas ordenadas de grave a aguda. La mayor sigue siempre los mismos pasos: tono, tono, semitono, tono, tono, tono, semitono.
 compás | edad-media-renacimiento | Cada uno de los trozos iguales en que se reparte el pulso de una música, separados en la partitura por una línea vertical. Los más usados son 2/4, 3/4 y 4/4.
 ritmo | contestar-musica | Cómo se reparten en el tiempo los sonidos y los silencios, unos largos y otros cortos.
@@ -1769,7 +1782,6 @@ armonía | polifonia-partitura | Las notas que suenan a la vez y cómo se siguen
 canto gregoriano; gregoriano | edad-media-renacimiento | Canto litúrgico medieval: una sola melodía, en latín, sin instrumentos y con ritmo libre.
 polifonía; contrapunto; homofonía; monodia | polifonia-partitura | Monodia: una melodía sola. Polifonía: varias a la vez. Homofonía: todas las voces se mueven juntas.
 bajo continuo | barroco-clasicismo | La línea grave del Barroco sobre la que se improvisan los acordes, con clave u órgano y un instrumento grave.
-fuga | barroco-clasicismo | Pieza en la que un tema pasa de una voz a otra, como si se persiguieran. Bach es el maestro.
 forma sonata; sonata | clasicismo-musical | Exposición de dos temas, desarrollo que los mueve de tono y reexposición en el tono principal.
 sinfonía; concierto; cuarteto de cuerda | clasicismo-musical | Sinfonía: para orquesta, casi siempre en cuatro movimientos. Concierto: solista y orquesta. Cuarteto: dos violines, viola y violonchelo.
 aria; recitativo; ópera | opera-ballet | En una ópera, el recitativo cuenta la acción casi hablando y el aria se para a sentir.

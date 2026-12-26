@@ -252,6 +252,12 @@ A la izquierda quedan los **demócratas** (1849), que piden el voto para todos l
 - **De sus abuelos maternos, los Reyes Católicos**: Castilla, con América y Canarias; Aragón, con Nápoles, Sicilia y Cerdeña, y Navarra.
 - **De su abuela paterna, María de Borgoña**: los Países Bajos y el Franco Condado.
 - **De su abuelo paterno, Maximiliano**: las tierras de Austria, y el camino para ser emperador en 1519.
+# ilustracion en españa; la ilustracion en españa; ilustracion española; la ilustracion española; ilustrados españoles | reformismo-ilustrado
+Las ideas del siglo XVIII, razón y educación para mejorar la vida, llegan de Francia y las aplican los reyes **desde arriba**: es el **despotismo ilustrado**.
+- **Quiénes**: Campomanes, Floridablanca, Jovellanos y Olavide, con **Carlos III** (1759-1788).
+- **Qué hacen**: academias, Sociedades Económicas de Amigos del País, caminos, canales, tierras nuevas y más puertos que comercian con América.
+- **Con qué chocan**: los privilegios de la nobleza y el clero. El motín de Esquilache, en 1766, es el aviso.
+? Reformas de los Borbones ; ¿Qué es el despotismo ilustrado?
 # reformas de los borbones; reformas borbonicas; reformas de carlos iii | reformismo-ilustrado borbones
 - **El Estado**: centralización, secretarios en lugar de consejos, capitanes generales e intendentes.
 - **La economía**: libre comercio con América (1778), Sociedades Económicas de Amigos del País, colonias en Sierra Morena y Canal de Castilla.
@@ -304,12 +310,15 @@ Hija de Fernando VII, reina de 1833 a 1868. Con ella se asienta el Estado libera
 - **Privilegios**: nobles y clero casi no pagan impuestos.
 - **Economía agraria**, con mucha tierra que no se podía vender.
 ? ¿Qué cambia con el liberalismo?
-# partidos politicos de la segunda republica; partidos de la segunda republica; partidos de la republica; partidos de izquierda y de derecha en la republica; que partidos habia en la segunda republica | segunda-republica bienio-frente-popular
-- **Izquierda**: PSOE, con Prieto y Largo Caballero; Izquierda Republicana, de Azaña; y el PCE, pequeño hasta la guerra.
-- **Centro**: Partido Radical, de Lerroux, cada vez más a la derecha.
-- **Derecha**: CEDA, de Gil Robles, católica y la más votada en 1933; Renovación Española, monárquica, de Calvo Sotelo; y Falange, de José Antonio Primo de Rivera, desde 1933.
-- **Nacionalistas**: ERC y la Lliga en Cataluña, y el PNV en el País Vasco.
-La **CNT**, anarquista, no era un partido y a menudo pedía no votar.
+# diferencia entre primera y segunda republica; diferencias entre la primera y la segunda republica; comparar las dos republicas; diferencia entre la primera republica y la segunda; las dos republicas | sexenio segunda-republica
+| | Primera República | Segunda República |
+| Cuándo | De febrero de 1873 a 1874 | De abril de 1931 a 1939 |
+| Cómo llega | Abdica Amadeo I y la votan las Cortes | Tras las elecciones municipales del 12 de abril; Alfonso XIII se va |
+| Constitución | Un proyecto federal que no se aprobó | La de 1931, con voto para las mujeres |
+| Quién la preside | Figueras, Pi y Margall, Salmerón y Castelar | Alcalá-Zamora y Azaña |
+| Problemas | Cantones, carlistas y guerra en Cuba | Reforma agraria, Iglesia, autonomías y conspiración militar |
+| Cómo acaba | Golpe de Pavía, en enero de 1874, y de Martínez Campos, en diciembre | Golpe de julio de 1936 y derrota en la guerra civil |
+? ¿Por qué fracasó la Primera República? ; Reformas de la Segunda República
 # causas de la revolucion industrial; por que empezo la revolucion industrial en inglaterra; causas de la industrializacion | industria
 Empieza en **Gran Bretaña** a finales del siglo XVIII, porque allí se juntan varias cosas:
 - **Más comida y más gente**: el campo produce más con menos brazos, y los que sobran van a la ciudad.
@@ -343,14 +352,14 @@ Las dos excepciones: el textil de **Cataluña** y el hierro de **Vizcaya**.
 | Canalejas | 1912 | Pardiñas, anarquista |
 | Dato | 1921 | Tres anarquistas |
 | Carrero Blanco | 1973 | ETA |
-# partidos de la segunda republica; que partidos habia en la republica; partidos politicos de la segunda republica; partidos politicos en la republica | segunda-republica bienio-frente-popular
+# partidos de la segunda republica; que partidos habia en la republica; que partidos habia en la segunda republica; partidos politicos de la segunda republica; partidos politicos en la republica; partidos de la republica; partidos de izquierda y de derecha en la republica | segunda-republica bienio-frente-popular
 | Lado | Partidos |
 | Izquierda obrera | PSOE, PCE, POUM; la CNT es un sindicato y no se presenta |
 | Republicanos de izquierda | Acción Republicana (luego Izquierda Republicana), de Azaña; radicalsocialistas |
 | Catalanes, vascos y gallegos | ERC, Lliga, PNV, ORGA |
 | Centro | Partido Radical, de Lerroux |
-| Derecha | CEDA, de Gil-Robles; agrarios |
-| Contra la República | Renovación Española, carlistas, Falange |
+| Derecha | CEDA, de Gil-Robles, católica y la más votada en 1933; agrarios |
+| Contra la República | Renovación Española, de Calvo Sotelo; carlistas; Falange, de José Antonio Primo de Rivera, desde 1933 |
 # que paso en annual; desastre de annual; que fue el desastre de annual; consecuencias del desastre de annual | alfonso-xiii primo-de-rivera
 Julio de 1921. En el Rif, **Abd el-Krim** derrota al ejército español, mal colocado y peor equipado: mueren unos 10 000 soldados. El **expediente Picasso** busca responsables, también cerca del rey. Días antes de que las Cortes lo debatan, en septiembre de 1923, **Primo de Rivera** da el golpe.
 # por que duro tanto el franquismo; por que duro tanto la dictadura de franco; cuanto duro la dictadura de franco; por que duro tanto franco; cuanto duro el franquismo | franquismo oposicion-franquismo
@@ -374,6 +383,33 @@ Cita entre comillas dos o tres palabras del texto en cada idea. No cuentes el te
 De **Galdós**, 1886-1887. Juanito Santa Cruz, un señorito rico de Madrid, seduce a **Fortunata**, una muchacha del pueblo, y se casa con su prima **Jacinta**, que no puede tener hijos.
 Fortunata se casa sin amor con Maximiliano Rubín, pero vuelve con Juanito una y otra vez. Tiene un hijo de él y, antes de morir, se lo entrega a Jacinta.
 - **Temas**: las clases sociales, el matrimonio por conveniencia y el Madrid de 1869 a 1876.
+# diferencia entre metafora y metonimia; diferencia entre metonimia y metafora; diferencia entre metafora y sinecdoque | origen-palabras
+Las dos llaman a una cosa con el nombre de otra. Cambia el motivo.
+- **Metáfora**: porque se **parecen**. «Tus dientes son perlas».
+- **Metonimia**: porque van **juntas**. «Beber una copa» (el vaso por lo que contiene), «un Goya» (el autor por el cuadro).
+Prueba: si puedes decir «es como», es metáfora.
+# diferencia entre metafora y comparacion; diferencia entre comparacion y metafora; diferencia entre metafora y simil; diferencia entre simil y metafora | origen-palabras
+Las dos juntan dos cosas que se parecen.
+- **Comparación** o símil: lo dice, con «como», «igual que» o «parece». «Tus ojos brillan **como** luceros».
+- **Metáfora**: llama a una cosa con el nombre de la otra. «Tus ojos **son** dos luceros», o solo «esos dos luceros».
+En el examen no basta con el nombre: di qué se parece a qué y qué consigue el autor con eso.
+# caracteristicas de luces de bohemia; luces de bohemia; resumen de luces de bohemia; argumento de luces de bohemia; de que va luces de bohemia; temas de luces de bohemia | machado-valle
+De **Valle-Inclán**, 1920, con la versión completa en 1924. Es su primer **esperpento**.
+**Qué pasa**: la última noche de **Max Estrella**, poeta ciego y pobre, por Madrid con don Latino. Taberna, cárcel, ministerio y calle, hasta que muere en la puerta de su casa.
+- **Deforma para enseñar la verdad**: como los espejos cóncavos del callejón del Gato.
+- **Personas como muñecos o animales**, y lo trágico junto a lo ridículo.
+- **Muchas voces**: habla culta, de la calle y de taberna.
+- **Escenas sueltas**, en muchos sitios, con acotaciones que parecen literatura.
+- **Crítica**: a un país injusto, a sus políticos y a su policía.
+? ¿Qué es el esperpento?
+# como se comenta un texto periodistico; comentar un texto periodistico; comentario de un texto periodistico; como comentar un articulo de opinion; comentario de un articulo de opinion | comentario-texto medios
+1. **Qué es**: noticia, editorial, columna, crónica… Mira si va firmado y si informa u opina.
+2. **Tema**: una frase, con un nombre abstracto. No cuentes el texto.
+3. **Resumen**: con tus palabras, sin ejemplos ni citas.
+4. **Tesis y argumentos**, si opina: qué defiende y con qué lo apoya (datos, ejemplos, autoridad).
+5. **Estructura**: en qué partes se divide y dónde está la tesis.
+6. **Lengua**: adjetivos que valoran, primera persona, conectores, ironía. Cada rasgo, con su cita y para qué sirve.
+? Tipos de argumentos ; Géneros periodísticos
 # diferencia entre verso y prosa; verso y prosa; en que se diferencian el verso y la prosa; prosa y verso | generos-discursivos poesia-posguerra
 - **Prosa**: renglones seguidos, sin medida ni rima. Es la forma normal de escribir.
 - **Verso**: líneas que se cortan donde quiere el autor, con un ritmo que suele venir del número de sílabas, los acentos o la rima.
@@ -715,6 +751,14 @@ Un párrafo de cinco o seis líneas, **con tus palabras** y en tercera persona. 
 4. **Cierre** que vuelve a la tesis sin repetirla.
 Une los párrafos con conectores distintos y no uses «cosa», «hacer» ni «tener» si hay un verbo mejor.
 @ filosofia
+# diferencia entre inductivo y deductivo; diferencia entre deductivo e inductivo; diferencia entre metodo inductivo y deductivo; diferencia entre induccion y deduccion; diferencia entre deduccion e induccion; metodo inductivo y deductivo; induccion y deduccion | revolucion-cientifica hume
+| | Inductivo | Deductivo |
+| Va de | Los casos a la regla | La regla a los casos |
+| Ejemplo | Todos los cisnes que he visto son blancos; luego todos lo son | Todos los humanos mueren; Sócrates es humano; luego muere |
+| ¿Es seguro? | No: es probable, y un caso lo tumba | Sí, si las premisas son verdad |
+| Quién | Bacon y los empiristas; Hume lo pone en duda | Aristóteles, Descartes y las matemáticas |
+Galileo une los dos: supone una ley, **deduce** qué se vería y lo comprueba con experimentos. En un texto, *deductivo* es que la tesis va al principio, e *inductivo*, al final.
+? ¿Qué es el método hipotético-deductivo?
 # comparar a platon con otro autor; comparar platon con otro filosofo; platon y otro autor; platon y otro filosofo; relacion de platon con otros autores; relacionar a platon con otro filosofo | platon aristoteles nietzsche
 Elige un tema y di en qué se parecen y en qué no. Los tres que más juego dan:
 | Con | En qué se parecen | En qué no |
@@ -786,6 +830,13 @@ Kant dijo que Hume lo despertó de su «sueño dogmático».
 Kant lo formula de varias maneras:
 1. Obra solo según una norma que puedas querer como ley para todos.
 2. Trata a las personas siempre también como fin, y nunca solo como medio.
+# mito del carro alado; el mito del carro alado; carro alado de platon; alegoria del carro alado; mito del auriga; el auriga y los caballos | alma-ciudad
+Está en el ***Fedro***. Platón compara el alma con un carro que tira hacia el cielo de las Ideas.
+- **El auriga** es la parte **racional**: lleva las riendas.
+- **El caballo blanco**, bueno y dócil, es la **irascible**: el valor.
+- **El caballo negro**, rebelde, es la **concupiscible**: los deseos.
+Si el auriga no domina al caballo negro, el alma pierde las alas, cae y entra en un cuerpo. Por eso, para Platón, conocer es **recordar** lo que vio antes de caer.
+? Partes del alma según Platón ; ¿Qué es la reminiscencia?
 # partes del alma segun platon; partes del alma de platon; alma de platon; clases sociales de platon | alma-ciudad
 | Parte del alma | Dónde | Virtud | En la ciudad |
 | Racional | Cabeza | Prudencia | Gobernantes |
@@ -897,6 +948,14 @@ $g=\dfrac{G\,M}{r^2}$, hacia el centro del planeta. Se mide en N/kg, que es lo m
 Con varias masas se suman los vectores, no los números.
 # ley de coulomb; fuerza electrica; fuerza entre cargas | campo-electrico
 $F=K\,\dfrac{|q_1\,q_2|}{r^2}$, con $K=9\cdot10^9$ N·m²/C². Mismo signo, se repelen; signo contrario, se atraen.
+# diferencia entre campo y potencial electrico; diferencia entre campo electrico y potencial electrico; diferencia entre campo y potencial; campo y potencial | campo-electrico
+| | Campo $\vec E$ | Potencial $V$ |
+| Qué dice | La fuerza sobre cada culombio | La energía de cada culombio |
+| Qué es | Un vector | Un número con signo |
+| De una carga | $E=\frac{K|Q|}{r^2}$ | $V=\frac{KQ}{r}$ |
+| Unidad | N/C o V/m | V |
+| Con varias cargas | Se suma por componentes | Se suma con su signo |
+El campo apunta hacia donde el potencial **baja**. Que uno valga cero en un punto no quiere decir que el otro también.
 # campo electrico; intensidad del campo electrico | campo-electrico
 $E=K\,\dfrac{|q|}{r^2}$. Sale de las cargas positivas y entra en las negativas. Es un vector: con varias cargas, se suma por componentes.
 La fuerza sobre una carga es $\vec F=q\,\vec E$.
@@ -1349,7 +1408,7 @@ Solo se heredan las que ocurren en las células de los gametos.
 2. **Respuesta innata**: rápida y para todos igual. Inflamación, fagocitos, interferón y complemento.
 3. **Respuesta adaptativa**: tarda, pero es específica y deja memoria. Linfocitos B, que dan anticuerpos, y linfocitos T.
 **Órganos**: médula ósea y timo, donde maduran los linfocitos; bazo y ganglios, donde actúan.
-# tipos de inmunidad; clases de inmunidad; diferencia entre inmunidad activa y pasiva; diferencia entre vacuna y suero | vacunas
+# tipos de inmunidad; clases de inmunidad; inmunidad activa y pasiva; inmunidad natural y artificial; diferencia entre inmunidad activa y pasiva; diferencia entre vacuna y suero | vacunas
 | | Natural | Artificial |
 | Activa: la fabricas tú y dura | Pasar la enfermedad | Vacuna |
 | Pasiva: te la dan hecha y dura poco | Placenta y leche materna | Suero |
@@ -2244,7 +2303,7 @@ Entre comas no se usa *that*. Se puede quitar si detrás va un sujeto: *the book
 | realise | darse cuenta | realizar (*carry out*) |
 | carpet | alfombra | carpeta (*folder*) |
 | exit | salida | éxito |
-# wish; como se usa wish; i wish; estructuras con wish; wish e if only | unless-wish
+# wish; como se usa wish; i wish; estructuras con wish; wish e if only; wish clauses; wish sentences | unless-wish
 - **wish + pasado**: ojalá ahora fuera distinto. *I wish I had more time*.
 - **wish + had + participio**: ojalá hubiera sido distinto. *I wish I had studied*.
 - **wish + would**: que otra persona cambie. *I wish you would listen*.
@@ -2424,6 +2483,35 @@ Las tres mandan el verbo al final cuando abren una subordinada.
 10. **Impresionismo**, 1874; **Posimpresionismo**, desde 1886; **Modernismo**, hacia 1900.
 11. **Vanguardias**, de 1905 a 1945.
 12. **Arte actual**, desde 1945.
+# caracteristicas de la escultura griega; escultura griega; escultura griega caracteristicas; rasgos de la escultura griega; etapas de la escultura griega; evolucion de la escultura griega | escultura-griega escultores-clave
+| Etapa | Cómo es | Ejemplo |
+| Arcaica | De frente, rígida, con un pie delante y sonrisa fija | *Kuros* y *kore* |
+| Clásica | Equilibrio, proporción y ***contrapposto***; cara serena | *Doríforo*, de Policleto; *Discóbolo*, de Mirón |
+| Clásica tardía, siglo IV a. C. | Más blanda, humana y esbelta | Praxíteles, Escopas y Lisipo |
+| Helenística | Movimiento, dolor y edades distintas | *Laocoonte*; *Victoria de Samotracia* |
+Busca la belleza **ideal** del cuerpo, con medidas: el **canon**. Muchas obras se conocen solo por copias romanas en mármol, y estaban pintadas.
+? ¿Qué es el contrapposto? ; Diferencias entre el arte griego y el romano
+# caracteristicas de la arquitectura romana; arquitectura romana; rasgos de la arquitectura romana; caracteristicas del arte romano; arte romano; aportaciones de roma a la arquitectura | roma-arco roma-panteon-retrato
+- **Arco, bóveda y cúpula**: cubren espacios mucho mayores que un dintel. Es la gran diferencia con Grecia.
+- **Hormigón**, ladrillo y piedra: barato, fuerte y rápido de levantar.
+- **Órdenes griegos**, muchas veces de adorno: el arco es el que sujeta.
+- **Importa el interior**: el *Panteón* se vive por dentro.
+- **Es útil y para mucha gente**: acueductos, puentes, termas, anfiteatros y basílicas.
+- **Es propaganda**: arcos de triunfo y columnas cuentan victorias.
+En escultura, el **retrato** realista y el **relieve histórico**, como el de la columna de Trajano.
+? Diferencias entre el arte griego y el romano ; Tipos de arcos
+# diferencia entre arte griego y romano; diferencias entre el arte griego y el romano; grecia y roma en el arte; comparar arte griego y romano; diferencia entre arquitectura griega y romana | antigua roma-panteon-retrato
+| | Grecia | Roma |
+| Cubre con | Dintel, plano | Arco, bóveda y cúpula |
+| Edificio típico | Templo, para verlo por fuera | Termas, basílicas y anfiteatros, para usarlos por dentro |
+| Material | Mármol | Hormigón y ladrillo, a menudo forrados de mármol |
+| Escultura | Belleza ideal | Retrato con arrugas y relieve histórico |
+# caracteristicas de la escultura barroca; escultura barroca; rasgos de la escultura barroca; escultura del barroco | bernini siglo-oro-arte
+- **Movimiento**: el cuerpo se retuerce y se elige el instante de más acción.
+- **Emoción**: caras con dolor, éxtasis o sorpresa, para conmover a quien mira.
+- **Luz y sombra**: pliegues hondos y texturas que imitan piel, tela o pelo.
+- **Se une al edificio**: luz escondida, mármoles de colores y teatro, como en el *Éxtasis de Santa Teresa*.
+**Italia**: Bernini, en mármol. **España**: madera **policromada** y religiosa, con Gregorio Fernández, Martínez Montañés, Alonso Cano, Luisa Roldán y, ya en el XVIII, Salzillo.
 # caracteristicas del romanico; rasgos del romanico; arte romanico caracteristicas; caracteristicas del arte romanico | romanico
 - Muros gruesos con pocas ventanas, y contrafuertes por fuera.
 - Arco de medio punto y bóveda de cañón.
@@ -2601,6 +2689,12 @@ Siglos XV y XVI.
 | Música concreta | Sonidos grabados | Schaeffer |
 | Aleatoria | Azar | Cage |
 | Minimalismo | Repetir y cambiar poco | Reich, Glass |
+# diferencia entre opera y zarzuela; opera y zarzuela; en que se diferencian la opera y la zarzuela | opera-nacionalismos
+| | Ópera | Zarzuela |
+| Se canta | Casi todo, con recitativos | Unas partes sí y otras se hablan |
+| De dónde es | Italia, hacia 1600 | España, desde el siglo XVII |
+| Lengua | Muchas: italiano, alemán, francés… | Español |
+| Ejemplo | *La traviata*, de Verdi | *El barberillo de Lavapiés*, de Barbieri |
 @ coro
 # como respiro para cantar; respiracion para cantar; como se respira al cantar; respiracion costodiafragmatica; respiracion diafragmatica | voz cuidar-la-voz
 - El aire entra abajo: se ensanchan el **abdomen** y las costillas. Los hombros no suben.
@@ -2813,7 +2907,7 @@ Corrige medio punto: $P(X=20)$ pasa a ser $P(19,5<Y<20,5)$, y $P(X\le20)$, $P(Y<
 - Entre dos que se cruzan: $\dfrac{|[\vec u,\vec v,\vec{RS}]|}{|\vec u\times\vec v|}$.
 - Entre planos paralelos: de un punto de uno al otro.
 
-# como saber si una funcion es continua; continuidad de una funcion; estudiar la continuidad; cuando es continua una funcion; continuidad en un punto | continuidad
+# como saber si una funcion es continua; continuidad de una funcion; continuidad de una funcion a trozos; como se estudia la continuidad de una funcion a trozos; estudiar la continuidad de una funcion a trozos; continuidad a trozos; estudiar la continuidad; cuando es continua una funcion; continuidad en un punto | continuidad
 En un punto $a$ tienen que coincidir tres cosas:
 1. El límite por la izquierda.
 2. El límite por la derecha.
@@ -3190,7 +3284,7 @@ Son proporciones medias: lo que hace que se parezca es en qué se aparta esa car
 6. **Evalúa** la función en cada vértice y elige.
 7. **Contesta** con una frase: cuántos de cada y cuánto se gana.
 Si dos vértices seguidos empatan, valen todos los puntos del lado que los une.
-# contraste de hipotesis; que es un contraste de hipotesis; test de hipotesis; hipotesis nula; hipotesis nula y alternativa; errores de tipo i y ii | intervalos
+# contraste de hipotesis; que es un contraste de hipotesis; como se hace un contraste de hipotesis; como hacer un contraste de hipotesis; test de hipotesis; hipotesis nula; hipotesis nula y alternativa; errores de tipo i y ii | intervalos
 Decidir con una muestra si una afirmación sobre la población se puede mantener. No entra en todas las comunidades: mira el modelo de la tuya.
 1. **$H_0$**, lo que se da por bueno, y **$H_1$**, lo contrario.
 2. Con el nivel de significación $\alpha$, busca el valor crítico y la **región de aceptación**.
