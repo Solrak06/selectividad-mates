@@ -8,11 +8,12 @@ idea: Dos mares, un estrecho y una puerta a África. El sitio explica media hist
 - África empieza a **14 km**, al otro lado del estrecho de Gibraltar. ^2
 - Con el resto de Europa se une por los **Pirineos**. ^3
 ## Qué trae esa posición
-% red [map-pin] España | [ship] rutas entre dos mares ; [sun] turismo del norte ; [plane] puente con América ; [users] llegada de migrantes ; [wind] energía de sol y viento
+% atlas mundo@58,-100,-10,40 | z ambar España :: Entre Europa y África, entre dos mares | f 36,-13 > 35.5,2 azul & f 37.5,8 > 38,18 azul & e 30,-32 rutas de barcos :: Por el Estrecho pasa una de las rutas más usadas del mundo | f londres > malaga naranja & f berlin > palma naranja & e 55.5,-14 turismo del norte :: El sol atrae a quien vive en países más fríos | f madrid > bogota verde & e 22,-62 puente con América :: El idioma y la historia la unen a América Latina | f dakar > canarias rojo & e 8,-26 puerta de África :: Y es una puerta de entrada a Europa
+- España está en un cruce. Y un cruce trae cosas. ^0
 - Por el Estrecho pasa una de las rutas de barcos más usadas del mundo. ^1
 - El sol atrae a visitantes de países más fríos. ^2
 - El idioma y la historia la unen a **América Latina**. ^3
-- Es una puerta de entrada a Europa desde África. ^4
+- Es una puerta de entrada a Europa desde África. También le sobran sol y viento para hacer energía. ^4
 ## Qué es la globalización
 % atlas mundo | f shanghai > valencia rojo ropa y móviles | f sevilla > nuevayork verde aceite | f argel > cartagonova ambar gas & f nuevayork > londres azul dinero e ideas
 - **Globalización**: productos, dinero, personas e ideas circulan por todo el mundo. ^0
@@ -47,10 +48,12 @@ fin: Nombre, causa y consecuencia, a los dos lados del mapa: así se comenta la 
 # union-europea | La Unión Europea por dentro | España, Europa y el mundo
 idea: Seis países que no querían otra guerra. Hoy son veintisiete y comparten leyes y dinero.
 ## Los clubes a los que pertenece
-% tiempo 1955 [globe] ONU ; 1977 [landmark] Consejo de Europa ; 1982 [shield] OTAN ; 1986 [flag] Comunidad Europea ; 2002 [coins] Euro en el bolsillo
+% dib 100 56 | fig e 50 36 17 ambar persona & t 50 48.5 España & ico a 12 14 7 azul globe & flecha 40 33 20 20 azul & t 12 25 ONU, 1955 :: Paz y cooperación entre casi todos los países | ico b 34 14 6.4 lila scale & flecha 45 28 38.5 21.5 lila & t 24.5 3.4 Consejo de Europa, 1977 :: Derechos humanos y democracia | ico c 66 14 6.4 rojo shield & flecha 55 28 61.5 21.5 rojo & t 79 3.4 OTAN, 1982 :: Si atacan a uno, responden todos | ico d 88 18 7 verde flag & flecha 60 33 80 22 verde & t 85 29 Unión Europea & t 85 33.5 1986 :: Mercado, leyes y, después, moneda en común | bola m1 88 42 5 ambar € & t 74 42 euro, 2002 :: El euro llega al bolsillo
 - **ONU**: paz y cooperación entre casi todos los países. ^0
+- **Consejo de Europa**: vigila los derechos humanos. No es de la Unión Europea. ^1
 - **OTAN**: defensa común. ^2
 - **Comunidad Europea**, hoy Unión Europea: mercado, leyes y moneda en común. ^3
+- Los billetes y las monedas de **euro** llegan en 2002. ^4
 ## La Unión Europea crece
 % atlas eu | z azul Francia, Alemania, Italia, Bélgica, Países Bajos, Luxemburgo & leyd azul 1957 | z cian Reino Unido, Irlanda, Dinamarca, Grecia & leyd azul 1957 ; cian 1973-1981 | z rojo España, Portugal & leyd azul 1957 ; cian 1973-1981 ; rojo 1986 | z ambar Austria, Suecia, Finlandia & z verde Polonia, República Checa, Eslovaquia, Hungría, Eslovenia, Estonia, Letonia, Lituania, Chipre, Rumanía, Bulgaria, Croacia & leyd azul 1957 ; cian 1973-1981 ; rojo 1986 ; ambar 1995 ; verde 2004-2013 | z claro Reino Unido & e 54,-3 Sale en 2020
 - Empiezan **seis** países que quieren evitar otra guerra comerciando juntos. ^0
@@ -59,11 +62,12 @@ idea: Seis países que no querían otra guerra. Hoy son veintisiete y comparten 
 - Tras la caída del bloque soviético, la Unión crece hacia el este. ^3
 - En **2020** sale el Reino Unido: quedan **27**. ^4
 ## Quién hace qué en la Unión
-% cadena [lightbulb] Comisión => propone la ley > [vote] Parlamento y Consejo de la UE => la discuten y la aprueban > [flag] Países => la aplican > [gavel] Tribunal de Justicia => vigila que se cumpla
+% dib 100 56 | ico a 12 24 8 ambar lightbulb & t 12 37 Comisión & ico l 28 24 3 papel file-text :: Propone la ley y lleva el día a día | flecha 32 24 38 24 gris & fig p1 44 28 15 azul persona & fig p2 51 28 15 azul persona & fig p3 58 28 15 azul persona & ico v 44.5 15 3.6 azul vote & ico v2 57.5 15 3.6 azul flag & t 51 39 Parlamento y Consejo :: El Parlamento lo vota la gente; al Consejo van los ministros | flecha 64 24 70 24 gris & fig c1 76 25 10 verde casa & fig c2 87 25 10 verde casa & fig c3 81.5 34 10 verde casa & t 82 43 los países :: Cada país la aplica | ico g 92 10 5.4 lila gavel & t 70 7 Tribunal de Justicia :: Y el Tribunal vigila que se cumpla | ico e 9 7 5 rojo compass & t 29 7 Consejo Europeo :: Por encima, los jefes de Gobierno marcan el rumbo
 - La **Comisión** propone y gestiona el día a día. ^0
-- El **Parlamento** lo vota la ciudadanía. El **Consejo de la UE** reúne a los ministros. ^1
+- El **Parlamento** lo vota la ciudadanía. El **Consejo de la UE** reúne a los ministros. Los dos la discuten y la aprueban. ^1
+- Los **países** la aplican. ^2
 - El **Tribunal de Justicia** interpreta las leyes europeas. ^3
-- Por encima, el **Consejo Europeo**: los jefes de Estado o de Gobierno marcan el rumbo. ^3
+- Por encima, el **Consejo Europeo**: los jefes de Estado o de Gobierno marcan el rumbo. ^4
 pre: Los ministros de Agricultura de los 27 se reúnen para votar una norma. ¿Dónde están? | En el Consejo de la UE => Reúne a los ministros de cada asunto. | En el Consejo Europeo => Ahí van los presidentes a marcar el rumbo. | En la Comisión => La Comisión propone la norma.
 ## El dinero que iguala
 % dib 100 56 | caja a 26 18 30 14 azul regiones ricas & caja b 26 40 30 9 naranja regiones pobres | caja f 74 28 26 18 ambar fondos europeos & flecha 42 20 59 25 azul | quita b & flecha 60 33 43 40 verde & caja b2 26 40 30 14 verde carreteras, empresas, cursos :: La distancia se acorta
@@ -100,13 +104,15 @@ idea: Cajas dentro de cajas. Cada una con su gobierno y sus tareas.
 - Y más de **8000 municipios**, cada uno con su ayuntamiento. ^3
 - Ceuta y Melilla son **ciudades autónomas**, no provincias. ^3
 ## Cómo se llegó aquí
-% tiempo 1833 [map] Provincias ; 1978 [scroll-text] Constitución ; 1979-1983 [flag] Estatutos ; 1995 [building-2] Ceuta y Melilla
-- En **1833** Javier de Burgos divide el país en provincias, casi las de hoy. ^0
-- La **Constitución de 1978** reconoce el derecho a la autonomía. ^1
-- Cada comunidad aprueba su **Estatuto**: su norma principal. ^2
-- Ceuta y Melilla reciben el suyo en 1995. ^3
+% atlas es | ley gris 1978 :: La Constitución reconoce el derecho a la autonomía | z rojo País Vasco, Cataluña & ley rojo 1979 :: Los dos primeros Estatutos | z naranja Galicia, Andalucía, Asturias, Cantabria & ley rojo 1979 ; naranja 1981 :: Cada comunidad aprueba su norma principal | z ambar La Rioja, Murcia, Comunidad Valenciana, Aragón, Castilla-La Mancha, Canarias, Navarra & ley rojo 1979 ; naranja 1981 ; ambar 1982 | z verde Extremadura, Baleares, Madrid, Castilla y León & ley rojo 1979 ; naranja 1981 ; ambar 1982 ; verde 1983 :: En 1983 el mapa está completo | z azul Ceuta, Melilla & p ceuta Ceuta & p melilla Melilla & ley rojo 1979 ; naranja 1981 ; ambar 1982 ; verde 1983 ; azul 1995 :: Ceuta y Melilla, en 1995
+- Las provincias vienen de **1833**, cuando Javier de Burgos divide el país casi como hoy. La **Constitución de 1978** reconoce además el derecho a la autonomía. ^0
+- Cada comunidad aprueba su **Estatuto**, su norma principal. Primero, País Vasco y Cataluña. ^1
+- En 1981, cuatro más. ^2
+- En 1982, otras siete. ^3
+- En 1983, las que faltaban. ^4
+- Ceuta y Melilla reciben el suyo en 1995. ^5
 ## Quién se encarga de qué
-% compara filas: Decide sobre ; Ejemplo | [landmark] Estado: Lo que es igual para todos ; El ejército | [flag] Comunidad: Muchos servicios ; El hospital | [house] Municipio: Lo más cercano ; La basura
+% dib 100 56 | caja e 50 26 92 46 suave & ico e1 14 12 5.4 rojo shield & t 14 21.5 defensa & ico e2 86 12 5.4 rojo globe & t 85 21.5 el exterior & t 50 7 Estado :: El Estado: lo que es igual para todos | caja c 50 30.5 58 35 papel & ico c1 30.5 27 5 verde hospital & t 30.5 36 hospital & ico c2 69.5 27 5 verde school & t 69.5 36 instituto & t 50 17 comunidad autónoma :: La comunidad: sanidad y educación | caja m 50 36.5 21 19 ambar & +fig h 50 33.5 9 naranja casa & +ico m1 43.5 42 2.6 papel trash-2 & +ico m2 50 42 2.6 papel droplet & +ico m3 56.5 42 2.6 papel bus & t 50 23 ayuntamiento :: El ayuntamiento: basura, agua y autobús
 - El Estado se reserva las relaciones internacionales, la defensa y las aduanas. ^0
 - Las comunidades gestionan **sanidad** y **educación**. ^1
 - El ayuntamiento, el agua, la basura y el transporte urbano. ^2
@@ -168,10 +174,11 @@ idea: Un mapa oscuro por los bordes, un punto en el centro y mucho blanco alrede
 - Pierden peso el interior y el oeste. ^2
 pre: Una empresa busca sede entre Barcelona y Bilbao, bien comunicada con las dos. ¿Qué eje le conviene? | El valle del Ebro => Une Cataluña con el País Vasco. | El eje mediterráneo => Sigue la costa y se aleja de Bilbao. | El interior del oeste => Es la zona que pierde peso.
 ## Cómo medir la desigualdad
-% compara filas: Qué dice ; Ejemplos | [coins] Económicos: Cuánta riqueza hay ; PIB por habitante, paro | [heart] Sociales: Cómo se vive ; Esperanza de vida, médicos
+% dib 100 56 | fig a 26 26 24 azul persona & fig b 74 26 24 naranja persona & t 26 42 vive en A & t 74 42 vive en B & punt 50 4 50 46 gris :: ¿Dónde se vive mejor? Hay que medirlo | ico a1 9 14 5 ambar coins & ico a2 42 14 5 ambar briefcase & ico b1 57.5 14 3.4 ambar coins & ico b2 91 14 3.4 ambar briefcase & t 26 5 PIB por habitante, paro :: Económicos: cuánta riqueza hay | ico a3 9 32 5 rojo heart-pulse & ico a4 42 32 5 rojo stethoscope & ico b3 57.5 32 3.4 rojo heart-pulse & ico b4 91 32 3.4 rojo stethoscope & t 74 5 esperanza de vida, médicos :: Sociales: cómo se vive | crece b1 5 & crece b2 5 & crece b3 5 & crece b4 5 & flecha 45 50 55 50 verde & t 74 50 mismas oportunidades :: Cohesión: que el sitio donde vives no decida por ti
 - Un **indicador** es un número que permite comparar territorios. ^0
-- El **estado del bienestar** (sanidad, educación, pensiones y dependencia) reduce esas diferencias. ^1
-- **Cohesión territorial**: que vivir en un sitio u otro no cambie tus oportunidades. ^1
+- Los **económicos** dicen cuánta riqueza hay. ^1
+- Los **sociales**, cómo se vive. ^2
+- El **estado del bienestar** (sanidad, educación, pensiones y dependencia) reduce esas diferencias. **Cohesión territorial**: que vivir en un sitio u otro no cambie tus oportunidades. ^3
 ! Explicar la despoblación solo por el clima: pesan más la industria, los transportes y la falta de servicios.
 > Mapa de comunidades, o pregunta sobre desequilibrios y políticas para corregirlos.
 clasifica: ¿De qué hablan? | Indicador económico: PIB por habitante, tasa de paro ; Indicador social: esperanza de vida, camas de hospital por habitante
@@ -194,11 +201,11 @@ fin: Describe, localiza, explica y añade consecuencias: ese es el orden de un c
 # conceptos-mapa-relieve | Leer un mapa y definir bien | El mapa y el relieve
 idea: Un mapa encoge el mundo sin mentir. Una definición hace lo mismo con una idea.
 ## Una definición tiene tres piezas
-% cadena [tag] Qué clase de cosa es => un río, una línea, un impuesto > [search] Qué lo distingue => su rasgo propio > [map-pin] Un ejemplo => con nombre y lugar
+% hoja # Isohipsa / {a:Línea del mapa} que {b:une puntos con la misma altitud}, como {c:la de 1000 metros en la sierra de Gredos}. | m a azul qué clase de cosa es | m b rojo qué la distingue | m c verde un ejemplo
 - En Madrid, el examen da diez conceptos y defines **cinco**. Valen 2,5 puntos en total. ^0
-- La primera pieza sitúa: «es una **línea** del mapa…». ^0
-- La segunda evita la confusión: «…que une puntos con la misma **altitud**». ^1
-- La tercera demuestra que lo entiendes. Con dos o tres líneas basta. ^2
+- La primera pieza sitúa: es una **línea** del mapa. ^1
+- La segunda evita la confusión: une puntos con la misma **altitud**. ^2
+- La tercera demuestra que lo entiendes. Con dos o tres líneas basta. ^3
 ## Situar un punto en la Tierra
 % dib 100 56 | bola 34 29 22 cielo | +linea 12 29 56 29 rojo & t 70 29 ecuador | +linea 34 7 34 51 azul & t 34 3.5 Greenwich | bola 46 17 1.8 ambar & +cota 46 18.5 46 28.5 rojo & t 68 21 latitud | +cota 35 17 44.5 17 azul & t 66 12 longitud
 - El **ecuador** parte la Tierra en norte y sur. ^1
@@ -361,7 +368,7 @@ idea: Bolas, cuevas y zanjas. Dime la forma y te digo la roca.
 - En Canarias, la lava solidificada forma el **malpaís**; los barrancos cortan las islas. ^1
 pre: Un terreno negro y rugoso, en el que cuesta andar, rodea un volcán de Lanzarote. ¿Qué es? | Un malpaís => Es lava solidificada. | Un berrocal => Son bolas de granito. | Una zona de cárcavas => Las abre la lluvia en la arcilla.
 ## Palabras del paisaje
-% compara col filas: Cómo es ; Dónde | [mountain] Berrocal: bolas de granito ; La Pedriza, Madrid | [minus] Páramo: caliza alta y llana ; La Alcarria | [spline] Penillanura: casi llana, ondulada ; Extremadura | [chart-bar] Apalachense: crestas en paralelo ; Montes de Toledo
+% dib 100 56 | poli #8a8f98 5,46 95,46 95,40 5,40 & bola g1 24 35 7 #a9aeb8 & bola g2 38 36.5 5 #a9aeb8 & bola g3 31 25 6 #c2c6ce & bola g4 62 34 8 #a9aeb8 & bola g5 63 20 6.4 #c2c6ce & bola g6 79 37 4.4 #a9aeb8 & t 50 51 La Pedriza, Madrid :: Berrocal: el granito se agrieta y se redondea | ! poli #d9b98a 5,46 5,42 20,40 28,20 74,20 82,40 95,42 95,46 & +poli #f0e2c4 28,20 74,20 75.6,24 26.4,24 & fig a 50 15.5 9 verde arbol & t 50 51 La Alcarria & t 50 7 caliza dura, llana :: Páramo: una mesa que los ríos no han podido gastar | ! forma #9fb36a 3,38 18,34 34,37 50,33 66,36.5 84,34 97,38 97,46 3,46 & fig a 27 31 9 verde arbol & fig b 71 30.5 9 verde arbol & fig t 51 28.5 10 gris toro & t 50 51 Extremadura :: Penillanura: lo que queda de una montaña muy antigua | ! poli #8f7a5a 3,46 3,40 14,40 20,20 26,40 40,40 46,18 52,40 66,40 72,21 78,40 97,40 97,46 & flecha 33 26 33 37 azul & flecha 59 26 59 37 azul & t 33 22 blando & t 59 22 blando & t 20 15 duro & t 46 13 duro & t 72 16 duro & t 50 51 Montes de Toledo :: Relieve apalachense: lo duro sobresale y lo blando se vacía
 - **Berrocal**: el granito se agrieta y se redondea. ^0
 - **Páramo**: mesa de caliza que los ríos no han podido gastar. ^1
 - **Penillanura**: lo que queda de una montaña muy antigua. ^2
@@ -413,10 +420,12 @@ idea: Barras de lluvia, una línea de temperatura y tres cuentas. El nombre va a
 - **Latitud**: cuanto más al sur, más alto está el Sol y más calor hace. ^1
 pre: Ávila está a más de 1100 m y tiene inviernos muy fríos. ¿Qué factor pesa más? | La altitud => Unos 0,6 °C menos por cada 100 m. | La latitud => Está casi a la misma que Madrid. | La cercanía al mar => Está lejos: el mar no la suaviza.
 ## Cómo comentar un climograma
-% cadena [cloud-rain] Lluvia => total, reparto, meses secos > [thermometer] Temperatura => media, amplitud, extremos > [map-pin] Clima y lugar => con los datos en la mano > [mountain] Causas => latitud, mar, relieve > [trees] Vegetación
-- Empieza por los datos, nunca por el nombre. ^0
-- Un mes es **seco** si $P\le 2T$. ^0
-- Cada afirmación, con su número: «Es oceánico **porque** llueve más de 1100 mm y ningún mes es seco». ^2
+% climo Sevilla | lluvia :: 1. Lluvia: cuánta cae y en qué meses | total :: Entre 300 y 800 mm: ni mucha ni muy poca | temp :: 2. Temperatura: verano muy caluroso | secos :: 3. Meses secos: la barra no llega a la línea | amplitud :: 4. Amplitud: 17,3 °C, lejos de la costa
+- Empieza por los datos, nunca por el nombre. Primero, la **lluvia**: total y reparto. ^0
+- El total dice si es un sitio húmedo o seco. ^1
+- Después, la **temperatura**: media y extremos. ^2
+- Un mes es **seco** si $P\le 2T$. Aquí, el verano entero. ^3
+- La **amplitud** dice si el mar está cerca. Ahora sí, di el clima, el lugar, las causas (latitud, mar, relieve) y la vegetación, cada cosa con su número. ^4
 ! Decir la localización sin justificarla con los datos.
 > El climograma es la práctica más frecuente.
 nombra: Lejos y cerca del mar | 3 | interior ; mar ; mucho contraste ; poco contraste
@@ -558,9 +567,10 @@ idea: Aire frío arriba, mar caliente abajo. Y un clima que se mueve.
 - Arriba llega una **bolsa de aire frío** separada de la corriente general. ^1
 - El choque descarga en horas la lluvia de meses. Antes se llamaba gota fría. ^2
 ## Un clima que cambia
-% compara filas: Qué busca ; Ejemplos | [factory] Mitigar: Emitir menos gases ; Renovables, transporte público | [shield] Adaptarse: Prepararse para lo que ya pasa ; Árboles, avisos, ahorro de agua
+% dib 100 56 | punt 50 4 50 48 gris & ico f 16 32 8 gris factory & bola n1 14 18 3.6 gris & bola n2 21 13 4.4 gris & bola n3 30 9 5.2 gris & poli gris 60,42 60,24 70,24 70,42 & poli gris 74,42 74,16 86,16 86,42 & fig p 93 36 12 rojo persona & ico s 60 10 6 naranja sun & linea 3 42 97 42 tinta :: Más gases, más calor y noches que no bajan de 20 °C | quita n2 & quita n3 & crece n1 2 & ico w 33 30 6 verde wind & ico v 42 36 4 verde bus & t 25 47.5 mitigar :: Mitigar: soltar menos gases | fig a1 55.8 37.5 9 verde arbol & +fig a2 72 37.5 9 verde arbol & tinte p azul & ico g 93 24 4.4 azul droplet & t 75 47.5 adaptarse :: Adaptarse: sombra, avisos y agua para lo que ya pasa
 - Suben las temperaturas y hay más olas de calor y **noches tropicales**: las que no bajan de 20 °C. ^0
-- Las sequías se alargan y las lluvias fuertes hacen más daño. ^1
+- **Mitigar** es emitir menos: renovables, transporte público. ^1
+- **Adaptarse** es prepararse para lo que ya pasa: las sequías se alargan y las lluvias fuertes hacen más daño. ^2
 pre: El termómetro marca 23 °C a las cinco de la mañana. ¿Cómo se llama esa noche? | Noche tropical => No ha bajado de 20 °C. | Ola de calor => Necesita varios días seguidos muy calurosos. | DANA => Es una bolsa de aire frío en altura.
 ## La lluvia que quema
 % dib 100 56 | linea 2 45 98 45 tinta & ico f 11 37 6.4 tierra factory & bola h1 16 27 1.8 gris & bola h2 19 22 2.4 gris & punt 48 6 48 45 gris & t 13 50 una provincia & t 74 50 otra :: Azufre y nitrógeno salen por la chimenea | bola n1 23 14 5 gris & bola n2 30 11 6.4 gris & bola n3 37 14 5 gris & w=t 34 25 con agua :: En la nube forman ácidos | quita w & mueve n1 66 14 & mueve n2 73 11 & mueve n3 80 14 & flecha 50 14 58 14 azul & linea 66 22 63 29 cian & linea 73 22 70 29 cian & linea 80 22 77 29 cian & t 51 9 viento :: El viento se la lleva lejos de quien contaminó | fig a 63 38 14 tierra brote & fig e 90 35 19 gris estatua & forma azul 70,45 76,43.4 83,45 76,46.6 :: Paga el que no tenía chimeneas: hojas, peces y monumentos
@@ -821,11 +831,12 @@ idea: Nacen, mueren, llegan y se van. Con cuatro números sabes si un pueblo cre
 - Quien estudia o está jubilado no cuenta como parado: es población **inactiva**. ^2
 - **Tasa de paro**: paradas entre **activas**, no entre toda la población. 7 de 60, un 11,7 %. ^2
 ## Quién cuenta a la gente
-% compara col filas: Qué es ; Quién lo hace | [clipboard-list] Censo: recuento de toda la población en una fecha ; INE | [house] Padrón: lista de vecinos de un municipio ; ayuntamiento | [users] EPA: encuesta trimestral sobre empleo y paro ; INE
-- El **censo** es una foto de todo el país. ^0
-- El **padrón** se actualiza cada vez que alguien se muda. ^1
-- La **EPA** pregunta a una muestra de hogares. ^2
-- Ojo con las siglas: **INE** es el Instituto Nacional de Estadística. **INI** fue el Instituto Nacional de Industria, el grupo de empresas públicas creado en 1941. ^2
+% dib 100 56 | fig c1 12 28 14 gris casa & fig c2 31 28 14 gris casa & fig c3 50 28 14 gris casa & fig c4 69 28 14 gris casa & fig c5 88 28 14 gris casa & linea 3 35 97 35 tinta :: Hay que saber cuánta gente vive aquí | tinte c1 azul & tinte c2 azul & tinte c3 azul & tinte c4 azul & tinte c5 azul & ico k 50 10 6 azul camera & n1=t 50 42 censo, del INE :: Censo: una foto de todas las casas en una fecha | quita n1 & quita k & tinte c1 gris & tinte c2 gris & tinte c4 gris & tinte c5 gris & tinte c3 verde & fig p 62 30 10 verde persona & ico k2 50 10 6 verde clipboard-list & n2=t 50 42 padrón, del ayuntamiento :: Padrón: la lista de cada municipio. Si te mudas, cambia | quita n2 & quita p & quita k2 & tinte c3 gris & tinte c1 naranja & tinte c4 naranja & ico k3 12 12 5 naranja message-circle-question-mark & ico k4 69 12 5 naranja message-circle-question-mark & t 50 42 EPA, del INE :: EPA: cada tres meses se pregunta a unas cuantas casas
+- Contar gente se hace de tres maneras. ^0
+- El **censo** es una foto de todo el país. ^1
+- El **padrón** se actualiza cada vez que alguien se muda. ^2
+- La **EPA** pregunta a una muestra de hogares por el empleo y el paro. ^3
+- Ojo con las siglas: **INE** es el Instituto Nacional de Estadística. **INI** fue el Instituto Nacional de Industria, el grupo de empresas públicas creado en 1941. ^3
 pre: Quieres saber cuántas personas están en paro este trimestre. ¿Qué miras? | La EPA => Pregunta a una muestra de hogares cada tres meses. | El censo => Es una foto de todo el país, muy de vez en cuando. | El padrón => Dice dónde vive la gente, no si trabaja.
 ## Contar nacimientos
 % formula \text{natalidad}=\dfrac{\p1{\text{nacimientos}}}{\p2{\text{población}}}\cdot\p3{1000} | los nacidos en un año ; toda la gente del lugar ; por cada mil personas
@@ -883,9 +894,11 @@ idea: Primero dejaron de morir niños. Después, nacieron menos. El resto es la 
 - Una de cada cinco personas tiene más de 65 años. ^1
 pre: Un país tiene 1,1 hijos por mujer y su población sube. ¿Cómo puede ser? | Porque llega gente de fuera => La inmigración compensa los nacimientos que faltan. | Porque 1,1 basta para crecer => Harían falta unos 2,1. | Porque la gente vive menos => Entonces bajaría.
 ## Reto demográfico
-% cadena [house] Pueblo sin servicios > [log-out] Se van los jóvenes > [wifi] Red, escuela y médico cerca => la respuesta > [user-check] Alguien se queda
-- **Despoblación rural** y **envejecimiento** van juntos. ^1
-- Se proponen servicios a menos de media hora, conexión de calidad, vivienda y ayudas a quien se instala. ^2
+% dib 100 56 | linea 2 42 98 42 tinta & fig c1 14 34 16 naranja casa & fig c2 34 34 16 naranja casa & fig c3 54 34 16 naranja casa & fig v 24.5 37 10 gris persona & ico x1 14 20 4 gris ban & ico x2 34 20 4 gris ban & n1=t 14 13 sin médico & n2=t 36 13 sin escuela :: Un pueblo se queda sin servicios | fig j1 66 36 12 azul persona & fig j2 73 36 12 azul persona & mueve j1 66 36 84 36 & mueve j2 73 36 91 36 & tinte c3 gris & tinte c2 gris & f1=flecha 78 24 94 24 azul & n3=t 84 18.5 se van :: Los jóvenes se van y queda gente mayor | quita x1 & quita x2 & quita n1 & quita n2 & ico y1 14 20 4 verde stethoscope & ico y2 34 20 4 verde school & ico y3 54 20 4 verde wifi & tinte c2 naranja :: La respuesta: médico, escuela y conexión cerca | quita f1 & quita n3 & tinte c3 naranja & mueve j1 84 36 64 36 & mueve j2 91 36 71 36 & tinte j1 verde & tinte j2 verde & fig n 78 38 8 ambar nino :: Y alguien se queda
+- **Despoblación rural** y **envejecimiento** van juntos. ^0
+- Si no hay servicios, quien puede se marcha. ^1
+- Se proponen servicios a menos de media hora, conexión de calidad y vivienda. ^2
+- Y ayudas a quien se instala. ^3
 ! Creer que en la transición baja primero la natalidad: baja antes la mortalidad, y por eso la población crece.
 > Explicar causas y consecuencias del envejecimiento o de la despoblación rural.
 nombra: La transición demográfica | 1 | nacen muchos, mueren muchos ; nacen pocos, mueren pocos ; antiguo ; transición ; moderno
@@ -960,10 +973,11 @@ idea: Una ciudad crece como un árbol, por anillos. Las calles torcidas suelen s
 - **Carlos María de Castro** hace el de Madrid. ^2
 pre: ¿Para qué cortó Cerdá las esquinas de las manzanas? | Para dar luz y espacio al cruce => Son los chaflanes de Barcelona. | Para defender la ciudad => Las murallas acababan de caer. | Para ahorrar piedra => Buscaba higiene y orden, no ahorro.
 ## Morfología, edificios y usos
-% compara filas: Pregunta ; Ejemplo | [grid-3x3] Plano: ¿Cómo son las calles? ; Cuadrícula | [building-2] Construcción: ¿Cómo son los edificios? ; Bloques altos | [shapes] Usos: ¿Para qué se usa? ; Comercio
-- Tres preguntas para describir cualquier barrio. ^0
-- El centro suele tener oficinas, tiendas y monumentos. ^2
-- La industria se ha ido a las afueras, donde el suelo es barato. ^2
+% dib 100 56 | poli suave 4,11 30,11 30,37 4,37 & linea 10.5 11 10.5 37 blanco & linea 17 11 17 37 blanco & linea 23.5 11 23.5 37 blanco & linea 4 17.5 30 17.5 blanco & linea 4 24 30 24 blanco & linea 4 30.5 30 30.5 blanco & t 17 43 plano :: ¿Cómo son las calles? Aquí, una cuadrícula | poli gris 38,37 38,12 47,12 47,37 & poli gris 49,37 49,20 57,20 57,37 & fig h 62 32 10 naranja casa & t 50 43 construcción :: ¿Cómo son los edificios? Altos o bajos, en bloque o sueltos | ico u1 77 17 5 azul briefcase & ico u2 90 17 5 rojo shopping-bag & ico u3 77 31 5 verde house & ico u4 90 31 5 lila landmark & t 83 43 usos :: ¿Para qué se usa? Oficinas, tiendas, casas, monumentos | ico u5 83.5 51 4 gris factory & flecha 89 51 97 51 gris & t 66 51 la industria, fuera :: La industria se ha ido a las afueras
+- Tres preguntas para describir cualquier barrio. La primera, cómo son sus **calles**. ^0
+- La segunda, cómo son sus **edificios**. ^1
+- La tercera, para qué se **usa**. El centro suele tener oficinas, tiendas y monumentos. ^2
+- La industria se ha ido a las afueras, donde el suelo es barato. ^3
 ! Llamar «plano radial» a cualquier ciudad antigua.
 > Comentar un plano: zonas, época, trama y uso de cada una.
 nombra: Las partes del ensanche | 3 | patio ; chaflán ; calles anchas
@@ -1036,20 +1050,23 @@ idea: Arreglar un barrio sin echar a quien ya vivía en él.
 - Los **pisos turísticos** reducen las viviendas para vivir. ^4
 - Además: atascos, contaminación y precio de la vivienda. ^4
 ## Ciudad sostenible
-% red [house] Todo a 15 minutos | [bus] transporte público ; [bike] carril bici ; [trees] árboles y sombra ; [zap] edificios que gastan poco ; [door-open] tienda, escuela y médico cerca
+% dib 100 56 | circ1=bola z 50 26 21 verde & +fig c 50 26 13 naranja casa :: Lo que necesitas, a 15 minutos de casa | +ico a 50 9 4.6 papel bus & +ico b 66 19 4.6 papel bike & t 84 19 autobús y bici :: Moverse gastando menos | +fig a1 63 36 10 lima arbol & +fig a2 37 36 10 lima arbol & t 85 36 árboles y sombra :: Los árboles bajan la temperatura en verano | +ico d 34 19 4.6 papel zap & t 15 19 casas que & t 15 23.5 gastan poco :: Edificios que gastan poca energía | +ico e 50 43 4.6 papel stethoscope & t 14 36 escuela y & t 14 40.5 médico cerca :: Tienda, escuela y médico, a un paseo
 - Se busca gastar menos energía y vivir mejor. ^0
-- **Ciudad de 15 minutos**: lo que necesitas a diario, a un paseo. ^4
+- Transporte público y carril bici. ^1
 - Los árboles bajan la temperatura en verano. ^2
+- Edificios bien aislados. ^3
+- **Ciudad de 15 minutos**: lo que necesitas a diario, a un paseo. ^4
 ## Juntas o repartidas
 % dib 100 56 | poli lima 4,6 46,6 46,46 4,46 & ico 20 22 4 rojo house & ico 28 22 4 rojo house & ico 24 29 4 rojo house & ico 32 29 4 rojo house & ico 17 30 4 rojo house & t 25 52 concentrado | poli lima 54,6 96,6 96,46 54,46 & ico 60 13 4 rojo house & ico 88 12 4 rojo house & ico 74 26 4 rojo house & ico 60 39 4 rojo house & ico 90 38 4 rojo house & t 75 52 disperso
 - **Hábitat concentrado**: todas las casas juntas y el campo alrededor. Es lo normal en Castilla. ^0
 - **Hábitat disperso**: cada casa en su tierra. Se ve en Galicia y en el Cantábrico, donde hay agua en todas partes. ^1
 pre: ¿Por qué en Galicia hay casas sueltas por todo el campo? | Porque hay agua en todas partes => No hace falta juntarse alrededor de un pozo. | Porque las fincas son enormes => Son pequeñas: es tierra de minifundio. | Porque no hay carreteras => Las casas ya estaban antes.
 ## Arreglar sin echar
-% cadena [house] Barrio viejo => pisos sin ascensor ni aislamiento > [hammer] Rehabilitación => se mejora sin derribar > [trending-up] Suben los alquileres > [user-x] Gentrificación => se van los vecinos de siempre
+% dib 100 56 | linea 3 42 97 42 tinta & poli gris 34,42 34,12 66,12 66,42 & +caja v1 42 19 6 6 suave & +caja v2 50 19 6 6 suave & +caja v3 58 19 6 6 suave & +caja v4 42 29 6 6 suave & +caja v5 50 29 6 6 suave & +caja v6 58 29 6 6 suave & fig a 22 36 12 azul persona & fig b 28.5 36 12 azul persona & n1=t 50 47 sin ascensor :: Un barrio viejo, con vecinos de siempre | poli verde 34,42 34,12 66,12 66,42 & +caja w1 42 19 6 6 ambar & +caja w2 50 19 6 6 ambar & +caja w3 58 19 6 6 ambar & +caja w4 42 29 6 6 ambar & +caja w5 50 29 6 6 ambar & +caja w6 58 29 6 6 ambar & ico h 50 6 4.6 naranja hammer & quita n1 & t 50 47 rehabilitado :: Rehabilitar: se mejora sin derribar | ico t 78 14 6 rojo trending-up & t 80 24 alquiler más caro :: Si se pone de moda, suben los alquileres | mueve a 22 36 7 36 & mueve b 28.5 36 13.5 36 & flecha 26 30 18 30 rojo & fig q1 73 36 12 lila persona & fig q2 80 36 12 lila persona & t 12 47 se van & t 77 47 llegan otros :: Gentrificación: se van los de siempre
+- Pisos sin ascensor ni aislamiento, y gente que lleva allí toda la vida. ^0
 - **Rehabilitación urbana**: mejorar edificios y calles que ya existen. ^1
-- Si el barrio se pone caro, puede llegar la **gentrificación**. ^3
-- Por eso muchos planes reservan ayudas para quien ya vivía allí. ^3
+- Pero si el barrio se pone de moda, el alquiler sube. ^2
+- Es la **gentrificación**: los vecinos de siempre se tienen que ir. Por eso muchos planes reservan ayudas para quien ya vivía allí. ^3
 ! Llamar gentrificación a cualquier obra: lo es si la gente de antes tiene que irse.
 > Caso de un barrio: explicar el problema urbano y proponer soluciones.
 clasifica: ¿Problema o solución? | Problema: gentrificación, atascos ; Solución: carril bici, rehabilitar edificios
@@ -1066,8 +1083,9 @@ escribe: Explica qué es la gentrificación y qué medidas tomarías. | Un barri
 # economia-espacios | Fincas, riego y maneras de cultivar | El campo y el mar
 idea: Cuánta tierra tienes y cómo la trabajas son dos preguntas distintas.
 ## Del arado al dron
-% tiempo 1900 [hand] Muchas manos ; 1950 [log-out] Éxodo rural ; 1965 [tractor] Máquinas y riego ; 1986 [flag] Entra en juego la PAC ; 2020 [layers] Pocas fincas, más grandes
+% dib 100 56 | poli #9fb36a 0,42 80,42 80,48 0,48 & poli gris 80,48 100,48 100,42 80,42 & poli gris 83,42 83,22 89,22 89,42 & poli gris 91,42 91,14 98,14 98,42 & fig a 14 35 13 azul persona & fig b 26 35 13 azul persona & fig c 38 35 13 azul persona & fig d 50 35 13 azul persona & fig e 62 35 13 azul persona & fig f 74 35 13 azul persona & n1=T 50 12 1900 :: Muchas manos y poca cosecha | quita n1 & n2=T 50 12 1950 & mueve c 38 35 81 35 & mueve d 50 35 86 35 & mueve e 62 35 91 35 & mueve f 74 35 96 35 :: Éxodo rural: se van a la ciudad | quita n2 & quita c & quita d & quita e & quita f & n3=T 50 12 1965 & ico t 56 34 8 rojo tractor & quita b & ico g 72 36 6 cian droplets :: Faltan manos: llegan máquinas y riego | quita n3 & n4=T 50 12 1986 & ico u 32 34 6 azul flag & t 32 24 ayudas y reglas :: Entra en juego Europa, con la PAC | quita n4 & n5=T 50 12 2020 & ico dr 56 21 4.6 gris satellite :: Pocas fincas, más grandes y guiadas por satélite
 - Antes la mayoría trabajaba en el campo y producía poco. ^0
+- A mitad de siglo, millones de personas se van a la ciudad. ^1
 - Al irse la gente, hacen falta **máquinas**. ^2
 - Desde 1986 las reglas y las ayudas vienen de Europa. ^3
 - Hoy trabaja en el campo alrededor del **4 %** de la población ocupada. ^4
@@ -1154,7 +1172,7 @@ fin: Describir, localizar, explicar y valorar: sirve para cualquier foto de pais
 # pac-pesca | La PAC, la pesca y el campo de hoy | El campo y el mar
 idea: Europa paga por cuidar la tierra y reparte cuántos peces se pueden sacar del mar.
 ## Qué hace la PAC
-% cadena [flag] Unión Europea => pone dinero > [tractor] Agricultor => recibe una ayuda > [leaf] Condiciones => cuidar suelo, agua y animales > [salad] Comida segura
+% dib 100 56 | ico u 14 20 8 azul flag & t 14 33 Unión Europea & bola m1 28 20 3 ambar € & bola m2 28 20 3 ambar € & fig a 54 24 17 verde persona & t 54 36 agricultor & mueve m1 28 20 42 17 & mueve m2 28 20 42 24 :: Una ayuda para que haya comida a buen precio | caja s1 78 33 8 8 ambar & caja s2 87 33 8 8 ambar & caja s3 78 24.5 8 8 ambar & caja s4 87 24.5 8 8 ambar & caja s5 82.5 16 8 8 ambar & n1=t 82 42 sobra comida :: Al principio pagaba por producir más | quita s3 & quita s4 & quita s5 & quita n1 & ico l1 72 14 4.6 verde sprout & ico l2 83 11 4.6 azul droplet & ico l3 93 16 4.6 naranja paw-print & t 83 42 suelo, agua y animales :: Hoy paga si los cuidas
 - **PAC**: Política Agraria Común. Se lleva una parte muy grande del presupuesto europeo. ^0
 - Al principio pagaba por producir más, y sobraba comida. ^1
 - Hoy paga por hectárea y pide **cuidar el medio ambiente**. ^2
@@ -1165,9 +1183,12 @@ idea: Europa paga por cuidar la tierra y reparte cuántos peces se pueden sacar 
 - La **Política Pesquera Común** fija **cuotas**: cuánto puede pescar cada país. ^2
 - La **acuicultura** cría peces y moluscos: mejillón en Galicia, dorada y lubina en el Mediterráneo. ^3
 ## Un campo con otros usos
-% red [house] Pueblo | [bed] turismo rural ; [wind] parques eólicos ; [sun] placas solares ; [key-round] segundas casas
+% dib 100 56 | poli #9fb36a 0,40 30,34 62,37 100,31 100,48 0,48 & fig c1 42 29 13 naranja casa & fig c2 54 30 13 naranja casa & fig v 33 30 9 gris persona :: Un pueblo que ya no vive solo de cultivar | ico h 42 14 4.6 rosa bed & t 42 6 casa rural :: Turismo rural | linea 14 36 14 18 gris & linea 14 18 14 8 gris & linea 14 18 22 22 gris & linea 14 18 6 22 gris & t 15 51.5 parque eólico :: Parques eólicos | poli azul 70,34 82,32.5 80,27 68,28.5 & poli azul 84,32.3 96,30.8 94,25.3 82,26.8 & ico s 90 11 5.4 ambar sun & t 82 51.5 placas solares :: Placas solares | ico k 58 14 4.6 lila key-round & t 65 6 segunda casa & t 50 51.5 falta relevo :: Segundas casas. Y siguen faltando jóvenes
 - El campo ya no vive solo de cultivar. ^0
-- Problemas: despoblación, falta de relevo, precios bajos y agua. ^3
+- El **turismo rural** llena casas que estaban vacías. ^1
+- El viento da energía y una renta por el terreno. ^2
+- El sol, también. A veces ocupa suelo que era de cultivo. ^3
+- Problemas: despoblación, falta de relevo, precios bajos y agua. ^4
 pre: Un pueblo abre casas rurales y vende queso por internet. ¿Qué problema del campo intenta frenar? | La despoblación => Da trabajo a quien quiere quedarse. | El exceso de lluvia => El problema suele ser la falta de agua. | La falta de turistas en la costa => Eso no es un problema del campo.
 ## Pescar o criar
 % dib 100 56 | poli cielo 4,20 96,20 96,50 4,50 | fig 26 14 14 rojo barco & ico 20 32 4 naranja fish & ico 32 38 4 naranja fish & ico 24 44 4 naranja fish & t 26 5 caladero | caja 75 33 28 20 papel & ico 69 30 3.4 rosa fish & ico 80 31 3.4 rosa fish & ico 74 37 3.4 rosa fish & t 75 14 acuicultura
@@ -1198,14 +1219,16 @@ idea: Un telar de vapor, un alto horno, un Seiscientos y una fábrica que cierra
 - **Asturias** pone el carbón. ^2
 - Málaga tuvo altos hornos antes, pero el carbón le salía caro. ^3
 ## Por qué fue tan despacio
-% red [factory] Pocas fábricas | [coins] poca inversión propia ; [user] compradores pobres ; [mountain] transporte difícil ; [pickaxe] carbón malo
-- Sin dinero propio, muchas minas y trenes quedan en manos extranjeras. ^0
-- La mayoría vivía del campo y compraba poco. ^1
-- Las montañas encarecían el transporte. ^2
+% dib 100 56 | ico f 50 25 10 gris factory & t 50 40 pocas fábricas :: Siglo XIX. ¿Por qué arranca tan despacio? | ico a 12 13 6 ambar coins & linea 20 15.5 38 21.5 ambar & t 13 23.5 poco dinero propio :: Muchas minas y trenes son de extranjeros | fig p 88 14 13 azul persona & linea 80 16 62 21.5 azul & t 85 25.5 compradores pobres :: Quien vive del campo compra poco | fig m 12 37 14 tierra montana & linea 21 35 38 28.5 tierra & t 13 48 transporte difícil :: Las montañas encarecen el transporte | ico k 88 37 6 gris pickaxe & linea 80 35 62 28.5 gris & t 86 48 carbón malo y caro :: Y el carbón es peor que el inglés
+- En el siglo XIX España se industrializa tarde y a trozos. ^0
+- Sin dinero propio, muchas minas y trenes quedan en manos extranjeras. ^1
+- La mayoría vivía del campo y compraba poco. ^2
+- Las montañas encarecían el transporte. ^3
+- Y el carbón español daba menos calor que el inglés. ^4
 ## Cuatro etapas
-% tiempo 1840 [factory] Arranque ; 1959 [trending-up] Desarrollismo ; 1975 [trending-down] Crisis ; 1986 [flag] Europa y globalización
+% atlas prov | i barcelona shirt azul telas & i bilbao factory rojo hierro :: Siglo XIX: telas en Cataluña, hierro en Vizcaya | p coruna A Coruña & p vigo Vigo & p valladolid Valladolid & p burgos Burgos & p zaragoza Zaragoza & p sevilla Sevilla & p huelva Huelva :: 1964: los polos de desarrollo, con ayudas públicas | ! i gijon ban gris Gijón & i bilbao ban gris Bilbao & i ferrol ban gris Ferrol & i sagunto ban gris Sagunto & i cadiz ban gris Cádiz :: 1975-1985: cierran altos hornos y astilleros | ! f 43.6,1.2 > madrid azul marcas de fuera & f valencia > 38,3 verde y ventas fuera :: Desde 1986, a competir con toda Europa
 - **Siglo XIX**: textil catalán y siderurgia vasca. ^0
-- **1959-1975**: coches, electrodomésticos y **polos de desarrollo**. ^1
+- **1959-1975**: coches, electrodomésticos y **polos de desarrollo**: ciudades elegidas para llevar allí industria. ^1
 - **1975-1985**: sube el petróleo y cierran astilleros y altos hornos. ^2
 - **Desde 1986**: se compite con toda Europa y, después, con el mundo. ^3
 pre: Un astillero de Cádiz despide a la mitad de su plantilla en 1983. ¿En qué etapa está? | En la reconversión => El petróleo había subido y sobraban barcos. | En los polos de desarrollo => Son de los años sesenta: se abrían fábricas. | En la primera industria => Es del siglo XIX, con el textil y el hierro.
@@ -1294,10 +1317,11 @@ idea: Más de la mitad de la luz es renovable, pero los coches siguen bebiendo p
 - Producir energía propia también es ser **independiente**. ^2
 pre: España produce cada vez más electricidad con sol y viento. ¿Por qué sigue comprando tanto petróleo? | Porque mueve el transporte => Casi todos los coches, barcos y aviones lo queman. | Porque hace falta para las placas => Las placas funcionan con luz. | Porque es más barato que el viento => El viento no se compra.
 ## Energía que vuelve o que se acaba
-% compara col filas: Fuente ; Problema | [recycle] Renovable: sol, viento, agua ; no siempre hay | [flame] No renovable: petróleo, gas, carbón, uranio ; se agota y contamina
+% dib 100 56 | punt 50 4 50 46 gris & ico s 12 14 6 ambar sun & ico w 26 14 6 cian wind & ico a 40 14 6 azul droplet & t 26 48 renovable :: Sol, viento y agua: la naturaleza los repone | ico b 26 32 6 verde leaf & t 26 41.5 biomasa :: También la biomasa: restos de plantas y animales | poli #4a4a55 62,42 62,14 74,14 74,42 & poli ambar 62,42 62,30 74,30 74,42 & ico u 87 20 6 lima radiation & t 87 30 uranio & t 68 9 petróleo, gas & t 75 48 no renovable :: Un depósito que solo baja | +poli #4a4a55 62,37 62,30 74,30 74,37 & ico x 87 39 4.6 rojo cloud & t 26 4.5 no siempre hay :: Una depende del tiempo; la otra se agota
 - **Renovable**: la naturaleza la repone tan rápido como la gastas. ^0
-- **Biomasa**: energía de restos vegetales y animales. También es renovable. ^0
-- **No renovable**: se gasta una vez. La **nuclear** no emite CO₂ al funcionar, pero usa uranio y deja residuos. ^1
+- **Biomasa**: energía de restos vegetales y animales. También es renovable. ^1
+- **No renovable**: se gasta una vez. ^2
+- La **nuclear** no emite CO₂ al funcionar, pero usa uranio y deja residuos. ^3
 ! Decir que España produce su petróleo: lo importa casi todo.
 > Definir conceptos, y comentar gráficos de energía, turismo o empleo por sectores.
 > Comentar un gráfico de fuentes de energía: describir, explicar la dependencia y proponer.
@@ -1333,10 +1357,11 @@ idea: De la lana al jersey, cada mano suma un poco. Esa suma es la riqueza de un
 - El **primario** saca productos de la naturaleza; el **secundario** los transforma. ^2
 pre: Un barco pesca atún, una fábrica lo enlata y una tienda lo vende. ¿En qué sector está la fábrica? | En el secundario => Transforma lo que sacó el barco. | En el primario => Ahí está el barco. | En el terciario => Ahí está la tienda.
 ## Comprar y vender fuera
-% balanza [ship] Exporta: coches (2) ; alimentos (2) | [zap] Importa: energía (3) ; máquinas y ropa (3)
+% dib 100 56 | poli ambar 34,42 34,22 66,22 66,42 & +t 50 32 España :: Un país compra y vende fuera | ico a 83 14 6 verde car & ico b 95 14 4.6 verde salad & flecha 68 26 88 26 verde & t 83 32.5 exporta :: Exportar: coches y alimentos | ico c 6 13 5 rojo zap & ico d 18 13 6 rojo cog & ico e 30 13 4.6 rojo shirt & flecha 10 26 32 26 rojo & t 18 32.5 importa :: Importar: energía, máquinas y ropa | bola g1 77 43 4 verde € & bola g2 86 43 4 verde € & bola r1 7 43 4 rojo € & bola r2 16 43 4 rojo € & bola r3 25 43 4 rojo € & t 50 49 balanza negativa :: Sale más dinero del que entra | ico t 50 10 6 azul luggage & bola g3 95 43 4 azul € & t 50 18.5 turismo :: El turismo trae dinero y lo compensa en parte
+- Ningún país produce todo lo que usa. ^0
 - **Exportar** es vender fuera. ^1
 - **Importar**, comprar fuera. ^2
-- **Balanza comercial**: exportaciones menos importaciones de bienes. La de España suele salir **negativa**. ^4
+- **Balanza comercial**: exportaciones menos importaciones de bienes. La de España suele salir **negativa**. ^3
 - El turismo ayuda a compensarlo: quien viene gasta aquí dinero de fuera. ^4
 ! Olvidar que administración, sanidad y educación también son sector terciario.
 > Definir PIB, valor añadido o balanza comercial, o comentar un gráfico de sectores.
@@ -1380,13 +1405,15 @@ idea: Sol barato y un avión. Casi noventa y cuatro millones de visitas después
 - El dibujo es un esquema, no datos de un hotel real. ^2
 pre: Un pueblo de costa tiene 5000 vecinos en enero y 60 000 en agosto. ¿Qué problema crea en invierno? | Falta trabajo => Muchos negocios cierran hasta el verano. | Falta agua => Eso pasa cuando está lleno. | Falta sitio => En invierno sobra.
 ## Lo bueno y lo malo
-% balanza [coins] A favor: empleo ; divisas ; patrimonio cuidado | [house] En contra: alquileres altos ; falta de agua ; empleo temporal
+% dib 100 56 | poli #f0d9a0 0,42 100,42 100,48 0,48 & fig h 50 31 22 lila casa & fig t1 38 36 12 azul persona & fig t2 62 36 12 azul persona :: Llega el turismo a un pueblo de costa | ico a 9 12 5.4 verde briefcase & t 25 12 empleo & ico b 9 25 5.4 verde coins & t 27 25 divisas :: Trae trabajo y dinero de fuera | ico c 9 37 5.4 verde landmark & t 25 37 patrimonio & t 14 52 a favor :: Con ese dinero se restauran monumentos | ico d 91 12 5.4 rojo house & t 72.5 12 alquiler caro :: Los pisos turísticos encarecen los alquileres | ico e 91 25 5.4 rojo droplet & t 75 25 poca agua & ico f 91 37 5.4 rojo calendar & t 77 37 temporal & t 86 52 en contra :: Falta agua, y el empleo dura un verano
+- Un pueblo de costa se llena en verano. ^0
 - El turismo aporta algo más de una décima parte de la economía. ^1
-- Los **pisos turísticos** encarecen los alquileres. ^2
-- Con el dinero que entra se restauran monumentos. ^5
-- **Turismo residencial**: tener una segunda casa y pasar allí largas temporadas. Ocupa mucho suelo y gasta agua. ^6
+- Con el dinero que entra se restauran monumentos. ^2
+- Los **pisos turísticos** encarecen los alquileres. ^3
+- **Turismo residencial**: tener una segunda casa y pasar allí largas temporadas. Ocupa mucho suelo y gasta agua. ^4
 ## Turistas de muchas clases
-% red [luggage] Turismo | [landmark] cultural: museos y ciudades ; [house] rural: pueblo y casa ; [leaf] ecoturismo: naturaleza, sin dañarla ; [sun] sol y playa ; [mountain-snow] de nieve
+% dib 100 56 | poli cian 0,48 0,38 22,38 28,48 & poli #f0d9a0 22,38 28,48 42,48 42,38 & poli #9fb36a 42,38 42,48 100,48 100,38 & fig p 32 32 11 azul persona & ico s 18 10 6 ambar sun & t 20 52.5 sol y playa :: El más conocido: sol y playa | fig t 50 28 18 papel templo & t 50 52.5 cultural & ico c 50 13 4 rojo camera :: Cultural: se viaja por el patrimonio | fig h 66 32 12 naranja casa & ico b 66 20 4 rosa bed & t 67.5 52.5 rural :: Rural: dormir en un pueblo y vivir su día a día | fig a1 77 31 14 verde arbol & fig a2 84 33 11 verde arbol & t 84 52.5 ecoturismo :: Ecoturismo: ver la naturaleza sin dañarla | bola e 90 10 5 verde € & t 74 10 ecotasa :: Ecotasa: un poco por noche para compensar
+- El más conocido es el de **sol y playa**. ^0
 - **Turismo cultural**: el patrimonio es el motivo del viaje. ^1
 - **Turismo rural**: alojarse en un pueblo y vivir su entorno. ^2
 - **Ecoturismo**: ver la naturaleza y ayudar a conservarla. ^3

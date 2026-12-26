@@ -14,9 +14,9 @@ idea: El aire sube, dos pliegues vibran y tu cabeza hace de altavoz.
 - Mal: suben los **hombros**. Entra poco aire y se tensa el cuello. ^1
 - Pruébalo: una mano en el pecho y otra en la tripa. Debe moverse la de abajo.
 ## Apoyo e impostación
-% compara filas: Qué es ; Para qué | [wind] Apoyo: soltar el aire poco a poco ; que la frase no se caiga | [volume-2] Impostación: colocar la voz en los resonadores ; que suene con cuerpo y sin esfuerzo
-- **Apoyo**: el aire sale controlado, no de golpe. ^2
-- **Impostación**: no es fingir otra voz, es aprovechar tus cavidades. ^2
+% dib 100 56 | T 25 5 Apoyo & fig a 9 28 24 azul persona & curva cian 15,22 22,20.5 30,22 38,20.5 & fig v 43 31 17 ambar vela & poli azul 6,45 44,45 44,50 6,50 :: El aire sale poco a poco: la frase no se cae | punt 50 4 50 54 gris & T 75 5 Impostación & fig c 74 28 26 rosa cabeza & arco 74 28 18 -40 40 ambar & arco 74 28 18 140 220 ambar & arco 74 28 22 -35 35 ambar & arco 74 28 22 145 215 ambar & t 75 49 la voz resuena :: En los resonadores: cuerpo sin esfuerzo
+- **Apoyo**: el aire sale controlado, no de golpe. ^0
+- **Impostación**: no es fingir otra voz, es aprovechar tus cavidades. ^1
 pre: Te quedas sin aire a mitad de frase. ¿Qué te falta? | Apoyo => El aire tiene que salir controlado. | Volumen => Cantar más fuerte gasta más aire. | Impostación => Coloca el sonido, no administra el aire.
 ## Las seis voces
 % teclado r do4 do6 rosa Soprano | r la3 la5 naranja Mezzosoprano | r fa3 fa5 rojo Contralto | r do3 do5 azul Tenor | r sol2 sol4 verde Barítono | r mi2 mi4 lila Bajo
@@ -49,18 +49,23 @@ fin: Aire abajo, hombros quietos y salida lenta.
 # cuidar-la-voz | Calentar y cuidar la voz | La voz
 idea: Seis minutos de lo suave a lo exigente, agua y nada de gritar.
 ## Calentar en seis minutos
-% cadena [person-standing] Cuello y hombros => soltar > [wind] Respirar => abajo y lento > [audio-lines] Labios que vibran => brrr > [music] Notas cómodas => vocales > [trending-up] Subir y bajar => medio tono cada vez > [users] Un canon sencillo
+% dib 100 56 | fig p 22 24 28 azul persona & poli gris 6,45 20,45 20,51 6,51 & poli gris 21,45 35,45 35,51 21,51 & poli gris 36,45 50,45 50,51 36,51 & poli gris 51,45 65,45 65,51 51,51 & poli gris 66,45 80,45 80,51 66,51 & poli gris 81,45 95,45 95,51 81,51 & ico a 64 16 9 azul person-standing & caja ta 64 34 24 7 azul soltar & +poli azul 6,45 20,45 20,51 6,51 : 1 :: Cuello y hombros | quita a ta & ico b 64 16 9 cian wind & caja tb 64 34 24 7 cian respirar & +poli cian 21,45 35,45 35,51 21,51 : 2 :: Abajo y lento | quita b tb & ico c 64 16 9 verde audio-lines & caja tc 64 34 24 7 verde brrr & +poli verde 36,45 50,45 50,51 36,51 : 3 :: Los labios vibran | quita c tc & ico d 64 16 9 ambar music & caja td 64 34 24 7 ambar a, e, i, o, u & +poli ambar 51,45 65,45 65,51 51,51 : 4 :: Notas cómodas | quita d td & ico e 64 16 9 naranja trending-up & caja te 64 34 24 7 naranja subir y bajar & +poli naranja 66,45 80,45 80,51 66,51 : 5 :: Medio tono cada vez | quita e te & ico f 64 16 9 rojo users & caja tf 64 34 24 7 rojo un canon & +poli rojo 81,45 95,45 95,51 81,51 : 6 :: Uno sencillo, entre todos
+- Primero, el cuerpo: cuello y hombros sueltos. ^0
+- Después, el aire. ^1
+- Los labios vibran sin apretar. ^2
 - De lo suave a lo exigente, como en el gimnasio. ^3
-- Nunca se empieza por los agudos. ^4
+- Nunca se empieza por los **agudos**: se llega. ^4
+- Y al final, cantar con los demás. ^5
 ## Vocalizar: cinco notas
 % pauta 120 voz sol 4/4 do4:.5 re4:.5 mi4:.5 fa4:.5 sol4 _ / fa4:.5 mi4:.5 re4:.5 do4:.5 do4 _ / do#4:.5 re#4:.5 fa4:.5 fa#4:.5 sol#4 _ | m 1-5 azul sube cinco notas | m 7-11 verde y baja | m 13-17 ambar igual, medio tono más arriba
 - Cinco notas arriba. ^1
 - Cinco abajo. ^2
 - Y se repite un poco más agudo, sin forzar. ^3
 ## Lo que la cuida y lo que la rompe
-% balanza [heart] Cuida: agua ; dormir ; calentar | [x] Daña: gritar ; tabaco ; carraspear
-- Las cuerdas son dos pliegues que chocan cientos de veces por segundo. Necesitan estar húmedas. ^3
-- Si hay ronquera más de dos semanas, consulta médica. ^6
+% dib 100 56 | curva rosa 47,10 45.6,20 47.4,28 45.6,36 47,46 & curva rosa 53,10 54.4,20 52.6,28 54.4,36 53,46 & t 50 5 las dos cuerdas & ico a 14 12 6 cian glass-water & t 14 22.5 agua & ico b 14 38 6 lila moon & t 14 48.5 dormir & ico c 32 25 6 verde music & t 32 35.5 calentar :: Lo que la cuida | ico d 86 12 6 rojo megaphone & t 86 22.5 gritar & ico e 86 38 6 rojo cigarette & t 86 48.5 tabaco & ico f 68 25 6 rojo zap & t 68 35.5 carraspear :: Lo que la daña | ico g 50 28 7 ambar stethoscope :: Más de dos semanas de ronquera: al médico
+- Las cuerdas son dos pliegues que chocan cientos de veces por segundo. Necesitan estar **húmedas**. ^0
+- Gritar, fumar o carraspear las **irrita**. ^1
+- Si hay ronquera más de dos semanas, consulta médica. ^2
 pre: Llevas tres semanas ronco. ¿Qué haces? | Ir a consulta => Más de dos semanas no es normal. | Calentar más tiempo => Forzarías unas cuerdas cansadas. | Hablar en susurros => También las cansa.
 ## Cuando algo va mal
 % dib 100 56 | forma #e59a86 50,3 67,9 72,28 67,47 50,53 33,47 28,28 33,9 & f=forma blanco 49.4,9 43,14 40.6,28 43,42 49.4,47 & f=forma blanco 50.6,9 57,14 59.4,28 57,42 50.6,47 & t 12 48 dos pliegues & punt 23 46 41 38 gris :: Las cuerdas, vistas desde arriba: al cantar se cierran del todo | ico g 12 18 6 rojo megaphone & g=t 12 28 gritar & g=flecha 19 20 38 26 rojo & g=flecha 81 20 62 26 rojo :: Al gritar chocan con demasiada fuerza | quita f g & h=forma #4a2320 50,7 40,16 42,28 40,40 50,49 60,40 58,28 60,16 & h=forma #ff6f61 46,9 39,14 38,22 45,28 38,34 39,42 46,47 & h=forma #ff6f61 54,9 61,14 62,22 55,28 62,34 61,42 54,47 & h=t 87 28 se escapa aire :: Se hinchan y ya no cierran bien: la voz sale ronca | quita h & k=forma blanco 49.4,9 43,14 40.6,28 43,42 49.4,47 & k=forma blanco 50.6,9 57,14 59.4,28 57,42 50.6,47 & ico w 87 18 6 azul glass-water & t 86 28 reposo y agua :: Descansadas y húmedas, vuelven a cerrar
@@ -137,9 +142,11 @@ idea: La misma vocal, el mismo ataque y una mano que avisa antes de que suene na
 - Si cada boca hace una forma distinta, el acorde no encaja, aunque las notas estén bien. ^0
 - Eso es el **empaste**. ^1
 ## Las manos de quien dirige
-% cadena [hand] Mano arriba y respira => preparar la entrada > [circle] Cerrar el círculo => cortar > [arrow-down] Palma hacia abajo => más suave > [arrow-up] Palma que sube => crecer
-- El gesto va **antes** que el sonido: avisa. ^0
-- Quien dirige respira con el coro. Si respiras a la vez, entras a la vez.
+% dib 100 56 | fig d 20 32 28 rojo persona & fig c1 72 41 15 azul persona & fig c2 82 41 15 rosa persona & fig c3 92 41 15 verde persona & ico m 39 16 5.6 naranja hand & flecha 39 36 39 24 naranja & ico w 82 20 5.6 cian wind :: Mano arriba y respira: prepara la entrada | ! fig d 20 32 28 rojo persona & fig c1 72 41 15 azul persona & fig c2 82 41 15 rosa persona & fig c3 92 41 15 verde persona & arco 39 25 8 100 430 naranja & ico m 39 25 5 naranja hand & ico w 82 20 5.6 gris volume-x :: Cierra el círculo: corta | ! fig d 20 32 28 rojo persona & fig c1 72 41 15 azul persona & fig c2 82 41 15 rosa persona & fig c3 92 41 15 verde persona & ico m 39 16 5.6 naranja hand & flecha 39 24 39 36 naranja & poli azul 70,15 94,20 70,25 :: Palma hacia abajo: más suave | ! fig d 20 32 28 rojo persona & fig c1 72 41 15 azul persona & fig c2 82 41 15 rosa persona & fig c3 92 41 15 verde persona & ico m 39 36 5.6 naranja hand & flecha 39 28 39 16 naranja & poli azul 70,20 94,12 94,28 :: Palma que sube: crece
+- El gesto va **antes** que el sonido: avisa. Quien dirige respira con el coro; si respiras a la vez, entras a la vez. ^0
+- Un círculo que se cierra, y todos callan. ^1
+- La palma baja: menos volumen. ^2
+- La palma sube: más. ^3
 pre: Quien dirige levanta las manos y coge aire. ¿Qué haces? | Respirar a la vez => Así todos entran juntos. | Empezar a cantar => El sonido viene después del gesto. | Mirar la partitura => Te perderías el aviso.
 ## Dibujar el compás
 % dib 100 56 | T 12 7 a dos & T 42 7 a tres & T 80 7 a cuatro | flecha 9 15 9 44 rojo 1 & flecha 15 44 15 15 azul 2 | flecha 38 15 38 44 rojo 1 & flecha 40 44 52 35 ambar 2 & flecha 51 31 41 15 azul 3 | flecha 82 15 82 44 rojo 1 & flecha 80 44 68 37 ambar 2 & flecha 69 32 96 32 verde 3 & flecha 95 28 85 15 azul 4
@@ -185,9 +192,11 @@ pre: Tu grupo entra el segundo en un canon y te vas con el primero. ¿Qué te fa
 - El público oye un acorde que no acaba nunca. ^3
 - Es la **respiración escalonada**.
 ## Montar una pieza
-% cadena [flame] Calentar > [user] Por voces => cada cuerda, su línea > [users] De dos en dos > [message-circle] Texto => pronunciación > [volume-2] Fraseo y dinámica > [star] De memoria => al concierto
-- No se empieza todos juntos: se **suman** líneas. ^2
-- El matiz llega cuando las notas ya están. ^4
+% voces 104 4 | voz azul Soprano: si4 si4 do5 re5 re5 do5 si4 la4 sol4 sol4 la4 si4 si4:1.5 la4:.5 la4:2 :: Por voces: cada cuerda, su línea | voz ambar Contralto: re4 re4 fa#4 sol4 sol4 fa#4 re4 re4 re4 re4 fa#4 sol4 sol4:1.5 fa#4:.5 fa#4:2 :: De dos en dos | voz verde Tenor: si3 si3 la3 si3 si3 la3 si3 la3 si3 si3 la3 re4 re4:1.5 re4:.5 re4:2 & voz rojo Bajo: sol3 sol3 re3 sol3 sol3 re3 sol3 fa#3 sol3 sol2 re3 sol3 sol3:1.5 re3:.5 re3:2 :: Todos, con el texto claro | = m 0-8 ambar crece & m 8-16 azul se recoge :: El fraseo y la dinámica
+- Tras calentar, cada **cuerda** aprende su línea. ^0
+- No se empieza todos juntos: se **suman** líneas. ^1
+- Con las cuatro, se cuida la **pronunciación**. ^2
+- El matiz llega cuando las notas ya están. Y de memoria, al concierto. ^3
 ! Cantar siempre fuerte para «ayudar».
 > Preparar una pieza y explicar qué decisiones interpretativas se toman.
 orden: Montar una pieza | Cada cuerda aprende su línea > Se juntan dos cuerdas > Canta todo el coro > Se trabajan los matices
@@ -222,7 +231,7 @@ idea: Sonar como uno, moverse juntos o cruzarse, y con qué nombre se llama a ca
 - **A capela**: sin instrumentos. ^1
 pre: En un himno, todos cambian de sílaba en el mismo instante. ¿Qué textura es? | Homofonía => Las voces se mueven juntas. | Contrapunto => Cada una iría por su lado. | Monodia => Solo habría una melodía.
 ## Agrupaciones y estilos
-% compara col filas: Qué es ; Dónde | [church] Capilla musical: cantores de una catedral o corte ; Renacimiento | [users] Orfeón: gran coro de aficionados ; siglo XIX | [scissors] *Barbershop*: cuatro voces sin instrumentos ; Estados Unidos
+% dib 100 56 | fig t 50 16 26 claro templo & fig a 20 36 18 tierra persona & fig b 32 36 18 tierra persona & fig m 50 39 18 rojo persona & fig c 68 36 18 tierra persona & fig d 80 36 18 tierra persona & t 50 52 maestro de capilla :: Capilla musical, Renacimiento: iglesia o corte | ! fig a1 8 18 13 azul persona & fig a2 20 18 13 rojo persona & fig a3 32 18 13 verde persona & fig a4 44 18 13 ambar persona & fig a5 56 18 13 rosa persona & fig a6 68 18 13 naranja persona & fig a7 80 18 13 lila persona & fig a8 92 18 13 cian persona & fig b1 14 34 13 naranja persona & fig b2 26 34 13 lila persona & fig b3 38 34 13 azul persona & fig b4 50 34 13 rojo persona & fig b5 62 34 13 verde persona & fig b6 74 34 13 ambar persona & fig b7 86 34 13 rosa persona & t 50 47 gran coro de aficionados :: Orfeón, siglo XIX | ! fig q1 26 24 24 azul persona & fig q2 42 24 24 rojo persona & fig q3 58 24 24 azul persona & fig q4 74 24 24 rojo persona & t 50 42 cuatro voces, ningún instrumento & t 50 48 acordes muy apretados :: Barbershop, Estados Unidos
 - **Capilla musical**: músicos y cantores al servicio de una iglesia o un rey. La dirige el **maestro de capilla**. ^0
 - **Orfeón**: sociedad coral, a menudo obrera. En España, desde mediados del XIX. ^1
 - ***Barbershop***: cuarteto a capela, con acordes muy apretados. ^2
@@ -242,12 +251,12 @@ escribe: Explica qué es el empaste y compara una capilla musical, un orfeón y 
 # repertorio | Cantar cada época a su manera | Texto y estilo
 idea: Cuatro voces, una frase que va hacia su palabra importante y un idioma que hay que entender.
 ## Mil años de coros
-% cadena [church] Edad Media => gregoriano, Llibre Vermell > [users] Renacimiento => motete, madrigal > [layers] Barroco => coral de Bach > [flame] Romanticismo => Mendelssohn, Brahms > [globe] Hoy => espiritual, folclore, pop
-- Cada época pide cantar de una manera.
-- Gregoriano: una voz, fluida. ^0
-- Renacimiento: voces iguales y ligeras. ^1
-- Coral: texto claro y armonía firme. ^2
-- Romanticismo: grandes arcos de volumen. ^3
+% dib 100 56 | curva tierra 3,20 7,17 11,21 15,16 18,19 & t 11 34 gregoriano :: Edad Media: una voz, fluida | curva azul 23,10 27,13 31,9 35,13 38,11 & curva rojo 23,16 27,19 31,15 35,19 38,17 & curva verde 23,22 27,25 31,21 35,25 38,23 & t 31 34 madrigal :: Renacimiento: voces iguales y ligeras | poli azul 43,8 58,8 58,11 43,11 & poli rojo 43,13 58,13 58,16 43,16 & poli verde 43,18 58,18 58,21 43,21 & poli ambar 43,23 58,23 58,26 43,26 & t 50.5 34 coral :: Barroco: texto claro y armonía firme | poli rojo 63,17 71,6 79,17 71,28 & t 71 34 romántico :: Romanticismo: grandes arcos de volumen | ico g 90 17 7 verde globe & t 90 34 del mundo :: Hoy: espiritual, folclore, pop
+- Cada época pide cantar de una manera. **Gregoriano**: una voz, fluida. ^0
+- **Renacimiento**: voces iguales y ligeras. ^1
+- **Coral** de Bach: texto claro y armonía firme. ^2
+- **Romanticismo**: grandes arcos de volumen. ^3
+- Hoy, un coro canta de todo. ^4
 ## Cuatro voces: SATB
 % voces 100 4 | voz azul Soprano: si4 si4 do5 re5 re5 do5 si4 la4 sol4 sol4 la4 si4 si4:1.5 la4:.5 la4:2 | voz ambar Alto: re4 re4 fa#4 sol4 sol4 fa#4 re4 re4 re4 re4 fa#4 sol4 sol4:1.5 fa#4:.5 fa#4:2 | voz verde Tenor: si3 si3 la3 si3 si3 la3 si3 la3 si3 si3 la3 re4 re4:1.5 re4:.5 re4:2 | voz rojo Bajo: sol3 sol3 re3 sol3 sol3 re3 sol3 fa#3 sol3 sol2 re3 sol3 sol3:1.5 re3:.5 re3:2 :: Himno a la alegría
 - **S**oprano: suele llevar la melodía. ^0
@@ -262,9 +271,12 @@ idea: Cuatro voces, una frase que va hacia su palabra importante y un idioma que
 - Creces hasta ahí y luego sueltas. ^4
 pre: «Y al fin llegó la LUZ.» ¿Dónde está la cima de la frase? | En «luz» => Es la palabra que más importa. | En «y» => Es solo el arranque. | En todas igual => Quedaría plana.
 ## El latín de los coros
-% tabla Se escribe ; Se canta / caelum ; chélum / agnus ; áñus / gratia ; grátsia / excelsis ; ekshélsis | fila 1 | fila 2 | fila 3 | fila 4
-- Se canta con pronunciación **italiana**, no con la de clase de latín. ^4
-- Antes de cantar en un idioma, entérate de qué dice.
+% hoja {a:caelum} / {b:agnus} / {c:gratia} / {d:excelsis} | m a azul chélum | m b verde áñus | m c ambar grátsia | m d rojo ekshélsis
+- Se canta con pronunciación **italiana**, no con la de clase de latín. ^0
+- *Cielo*: la *c* suena **ch**. ^1
+- *Cordero*: *gn* suena **ñ**. ^2
+- *Gracia*: *ti* suena **tsi**. ^3
+- *En las alturas*. Antes de cantar en un idioma, entérate de qué dice. ^4
 ## Uno pregunta, todos responden
 % voces 84 4 | voz ambar Solista: mi4:.5 do5 do5:.5 si4:.5 si4:.5 do5 do5:.5 la4:1.5 _:4.5 | voz azul Coro: _:6 mi4:.5 mi4:.5 mi4+sol#4+si4 mi4+sol#4+si4:.5 do4+mi4+la4:2 :: Go Down, Moses
 - El **espiritual** nace entre la población negra esclavizada de Estados Unidos. ^0
@@ -307,9 +319,11 @@ pre: En un madrigal, la palabra «suspiro» se corta con un silencio. ¿Qué hac
 - Después, siete notas para una sola «a»: es un **melisma**. ^2
 - Entre los dos está el canto **neumático**: de dos a cuatro notas por sílaba.
 ## Cantar sin palabras, o con otra voz
-% compara col filas: Qué hace la voz ; De dónde viene | [mic] *Scat*: improvisa sílabas ; jazz | [drum] *Beatbox*: imita la batería ; hip hop | [flame] Voz afillá: ronca y rozada ; flamenco | [sparkles] *Bel canto*: línea limpia y adornos ; ópera italiana
-- **Aria**: la canción de un solista en una ópera, para lucir la voz y contar lo que siente. ^3
-- ***Bel canto***: técnica italiana que busca belleza, agilidad y notas ligadas. ^3
+% dib 100 56 | punt 50 2 50 54 gris & punt 2 28 98 28 gris & fig a 9 13 20 azul persona & T 31 9 du-ba-du & t 31 17 scat: jazz :: Improvisa sílabas | fig b 59 13 20 rojo persona & T 80 9 pum-tss-ka & t 80 17 beatbox: hip hop :: Imita la batería | fig c 9 42 20 tierra persona & T 31 37 ¡ay! & t 31 45 voz afillá: flamenco :: Ronca y rozada | fig d 59 42 20 lila mujer & curva lila 66,38 70,34 74,39 78,34 82,39 86,34 90,38 & t 80 45 bel canto: ópera :: Línea limpia y adornos
+- El ***scat*** improvisa sílabas sin sentido. ^0
+- El ***beatbox*** hace de batería. ^1
+- La voz **afillá** suena ronca y rozada. ^2
+- El ***bel canto*** busca belleza, agilidad y notas ligadas. Luce en el **aria**, la canción de un solista en una ópera. ^3
 ! Decir que el melisma es un error de dicción: es un adorno sobre una sola sílaba.
 clasifica: ¿Silábico o melismático? | Silábico: un coral, un himno ; Melismático: un aleluya gregoriano, un canto flamenco
 parejas: ¿Qué es? | melisma = muchas notas en una sílaba ; glissando = deslizarse entre dos notas ; scat = improvisar con sílabas ; empaste = voces que se funden ; diapasón = da la nota la
@@ -352,16 +366,19 @@ idea: No hace falta leer cada nota: basta con saber qué voz miras, en qué comp
 - **Clave de fa**: bajo, y a veces tenor. ^2
 - El tenor en clave de sol suena una **octava más grave** de lo escrito. ^2
 ## No perderse: tres faros
-% red [compass] Para no perderte | [hash] Compás => cuenta los fuertes ; [type] Texto => sigue las sílabas ; [pause] Silencios => avisan de una entrada
+% pauta 96 voz sol 4/4 sol4 la4 si4 sol4 / la4:2 _:2 / si4 la4 sol4:2 | c 1 rojo uno & c 5 rojo uno & c 7 rojo uno :: El compás: cuenta los fuertes | t 1 can- & t 2 ta- & t 3 mos & t 4 a & t 5 dos & t 7 en- & t 8 tra & t 9 ya :: El texto: cada sílaba, bajo su nota | c 6 azul silencio :: Los silencios avisan de una entrada
+- Tres compases de una voz. ^0
 - El **compás**: marca el uno con el pie. ^1
 - El **texto**: las sílabas van debajo de su nota. ^2
 - Los **silencios**: después de uno, alguien entra. ^3
 pre: Hay un silencio largo en tu línea y de pronto se acaba. ¿Qué viene? | Tu entrada => Después de un silencio, alguien entra. | El final => Se vería la doble barra. | Un cambio de letra => El silencio no lo anuncia.
 ## Signos que oyes
-% tabla Signo ; Nombre ; Qué se oye / p ; piano ; suave / f ; forte ; fuerte / < ; crescendo ; crece / > ; diminuendo ; se apaga / arco con punto ; calderón ; la nota se alarga | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
-- ***Piano*** y ***forte***: volumen. ^2
-- Las **horquillas**: crece o se apaga. ^4
-- El **calderón**: la nota espera a la mano de quien dirige. ^5
+% dib 100 56 | T 17 8 *p* & bola a 17 17 2.6 azul & t 17 26 piano :: Suave | T 50 8 *f* & bola b 50 17 6 rojo & t 50 26 forte :: Fuerte | poli verde 72,14 94,8 94,20 & t 83 26 crescendo :: Crece | poli lila 22,38 22,50 44,44 & t 33 54 diminuendo :: Se apaga | arco 68 46 7 0 180 k & bola c 68 44 1.6 k & linea 80 45 96 45 ambar & t 82 54 calderón :: La nota espera
+- ***Piano***: suave. ^0
+- ***Forte***: fuerte. ^1
+- La **horquilla** que se abre: crece. ^2
+- La que se cierra: se apaga. ^3
+- El **calderón**: la nota espera a la mano de quien dirige. ^4
 ## Qué está pasando en este compás
 % voces 88 4 | voz azul Soprano: do5:2 re5 mi5 fa5:4 & voz rojo Bajo: do3:2 si2 do3 fa3:4 | = m 0-4 ambar homofonía: cambian juntas | ! voz verde Tenor: _:4 sol3 la3 si3 do4 | = m 4-8 lila una se mueve sola: contrapunto
 - Las notas caen **alineadas**: homofonía. ^1
@@ -390,21 +407,24 @@ fin: Dos parejas que se responden con el mismo motivo: textura imitativa, habitu
 # generos-corales | Motete, madrigal, cantata: qué suena | Escuchar, definir y comentar
 idea: El idioma, los instrumentos y el tema del texto casi siempre delatan el género.
 ## Tres preguntas para acertar
-% compara col filas: Texto ; Géneros | [church] Religioso: a Dios, a los santos ; misa, motete, oratorio | [heart] Profano: amor, burla, fiesta ; madrigal, villancico, *chanson*
-- ¿El texto es **religioso** o profano? ^1
+% dib 100 56 | T 50 5 ¿De qué habla? & ico a 26 20 8 lila church & t 26 33 a Dios, a los santos & t 26 40 misa, motete, oratorio & punt 50 11 50 50 gris & ico b 74 20 8 rosa heart & t 74 33 amor, burla, fiesta & t 74 40 madrigal, *chanson* :: Religioso o profano | ! T 50 5 ¿Hay instrumentos? & fig c 20 24 20 azul persona & fig d 32 24 20 rosa persona & t 26 41 a capela & punt 50 11 50 50 gris & fig e 66 24 20 azul persona & ico f 82 25 8 tierra guitar & t 74 41 con acompañamiento :: A capela o acompañado | ! T 50 5 ¿En qué idioma? & caja g 20 20 24 8 lila latín & t 20 31 iglesia & caja h 50 20 24 8 verde italiano & t 50 31 madrigal & caja i 80 20 24 8 ambar alemán & t 80 31 coral & caja j 35 42 24 8 azul francés & t 35 53 *chanson* & caja k1 65 42 24 8 rojo castellano & t 65 53 villancico :: Una pista, no una prueba
+- ¿El texto es **religioso** o profano? ^0
 - ¿Hay **instrumentos**? ^1
-- ¿En qué **idioma** se canta? ^1
+- ¿En qué **idioma** se canta? ^2
 ## La misa: cinco partes fijas
-% cadena [hand-heart] Kyrie => ten piedad > [sparkles] Gloria => alabanza > [book-open] Credo => la fe > [bell] Sanctus => santo > [feather] Agnus Dei => cordero de Dios
-- **Kyrie**, **Gloria**, **Credo**, **Sanctus**, **Agnus Dei**. ^4
-- Es el **ordinario**: el texto no cambia nunca. ^4
+% dib 100 56 | poli lila 4,40 4,16 11.5,7 19,16 19,40 & +ico a 11.5 24 4.6 claro hand-heart & t 11.5 47 Kyrie :: Ten piedad | poli ambar 23,40 23,16 30.5,7 38,16 38,40 & +ico b 30.5 24 4.6 claro sun & t 30.5 47 Gloria :: Alabanza | poli azul 42,40 42,16 49.5,7 57,16 57,40 & +ico c 49.5 24 4.6 claro book-open & t 49.5 47 Credo :: La fe | poli rojo 61,40 61,16 68.5,7 76,16 76,40 & +ico d 68.5 24 4.6 claro bell & t 68.5 47 Sanctus :: Santo | poli verde 80,40 80,16 87.5,7 95,16 95,40 & +ico e 87.5 24 4.6 claro feather & t 87 47 Agnus Dei :: Cordero de Dios
+- **Kyrie**: ten piedad. ^0
+- **Gloria**: alabanza. ^1
+- **Credo**: la fe. ^2
+- **Sanctus**: santo. ^3
+- **Agnus Dei**: cordero de Dios. Es el **ordinario**: el texto no cambia nunca. ^4
 ## Motete y madrigal
 % dib 100 56 | ico i 25 10 7 ambar church & fig a 9 31 22 azul persona & fig b 20 31 22 azul mujer & fig c 31 31 22 azul persona & fig d 42 31 22 azul mujer & t 25 50 motete, en latín :: Para rezar: las voces entran una detrás de otra, serenas | linea 51 6 51 52 gris & ico h 76 10 7 rojo heart & fig e 60 31 22 rosa mujer & fig f 71 31 22 rosa persona & fig g 82 31 22 rosa mujer & fig k 93 31 22 rosa persona & t 76 50 madrigal, en italiano :: Para el salón: habla de amor y pinta cada palabra
 - **Motete**: sacro, en latín, voces que se imitan. ^0
 - **Madrigal**: profano, en italiano, muy expresivo. ^1
 pre: Cinco voces cantan en italiano sobre un amor que duele. ¿Qué es? | Un madrigal => Profano y muy expresivo. | Un motete => Sería sacro y en latín. | Un oratorio => Tendría orquesta y contaría una historia.
 ## Cantata, oratorio y pasión
-% compara col filas: Qué cuenta ; Duración | [church] Cantata: reflexiona sobre un texto ; media hora, más o menos | [book-open] Oratorio: una historia sagrada ; más de una hora | [cross] Pasión: la muerte de Cristo ; hasta tres horas
+% dib 100 56 | ico a 9 12 6 lila church & t 32 8 cantata & poli lila 18,12 30,12 30,17 18,17 :: Media hora, más o menos: reflexiona sobre un texto | ico b 9 29 6 azul book-open & t 33 25 oratorio & poli azul 18,29 54,29 54,34 18,34 :: Más de una hora: una historia sagrada, sin actuar | ico c 9 46 6 rojo cross & t 32 42 pasión & poli rojo 18,46 94,46 94,51 18,51 :: Hasta tres horas: la muerte de Cristo
 - **Cantata**: breve, con arias, recitativos y coros. ^0
 - **Oratorio**: narra, pero **sin actuar**. ^1
 - **Pasión**: un oratorio sobre la muerte de Cristo. ^2
@@ -438,25 +458,30 @@ fin: Madrigal italiano del Renacimiento: profano, a cappella y con madrigalismos
 # definir-comentar | Definir en dos líneas y comentar un coro | Escuchar, definir y comentar
 idea: Una buena definición dice qué es, en qué se distingue y pone un ejemplo.
 ## La fórmula de tres piezas
-% cadena [box] Qué es => «Textura» > [split] En qué se distingue => «en la que todas las voces cambian de nota a la vez» > [quote] Ejemplo => «como en un coral de Bach»
-- La **clase**: textura, voz, género, técnica… ^0
-- El **rasgo** que la separa de las demás. ^1
-- Un **ejemplo**. ^2
+% hoja *Homofonía:* {a:textura} {b:en la que todas las voces cambian de nota a la vez,} {c:como en un coral de Bach.} | m a azul qué es | m b verde en qué se distingue | m c ambar ejemplo
+- Una definición redonda, en una línea. ^0
+- La **clase**: textura, voz, género, técnica… ^1
+- El **rasgo** que la separa de las demás. ^2
+- Un **ejemplo**. ^3
 ## Mal, regular y bien
 % dib 100 56 | fig p0 14 40 22 rojo persona & fig p1 32 40 22 ambar mujer & fig p2 50 40 22 verde persona & fig p3 68 40 22 azul mujer & fig p4 86 40 22 lila persona & bola b0 14 13 3.4 rojo & bola b1 32 22 5.4 ambar & bola b2 50 10 2.8 verde & bola b3 68 20 4.6 azul & bola b4 86 14 3.6 lila & vibra b0 1.1 0.7 & vibra b1 0.6 1.2 & vibra b2 1.1 1.2 & vibra b3 0.6 0.7 & vibra b4 1.1 1.2 :: Mal: «es cuando cantan bien». No dice qué hay que oír | ! fig p0 14 40 22 rojo persona & fig p1 32 40 22 ambar mujer & fig p2 50 40 22 verde persona & fig p3 68 40 22 azul mujer & fig p4 86 40 22 lila persona & bola b0 14 16 4.4 rojo & bola b1 32 16 4.4 ambar & bola b2 50 16 4.4 verde & bola b3 68 16 4.4 azul & bola b4 86 16 4.4 lila :: Regular: «las voces suenan juntas». Pero cada una con su color | ! fig p0 14 40 22 azul persona & fig p1 32 40 22 azul mujer & fig p2 50 40 22 azul persona & fig p3 68 40 22 azul mujer & fig p4 86 40 22 azul persona & caja s 50 16 80 9 azul un solo sonido :: Bien: fusión de las voces, con vocales, volumen y vibrato iguales
 - «Es cuando cantan bien» **no distingue** nada. ^0
 - «Suenan juntas» vale para cualquier coro. ^1
 - La buena dice **qué** y **cómo**. ^2
 ## Comentar lo que suena
-% cadena [users] Quién canta => voces, solista, coro > [layers] Cómo se juntan => textura > [type] Texto => idioma, silábico o melismático > [activity] Cómo se mueve => ritmo, matices > [calendar] De cuándo => época, género
-- De lo que **se oye** a lo que **se deduce**. ^4
-- La época va al **final**, apoyada en lo anterior. ^4
+% voces 72 4 | voz azul Soprano: la4 sol4 fa4 mi4 re4:2 mi4:2 do5 do5 si4 si4 la4:4 & voz ambar Contralto: mi4 mi4 do4 do4 si3:2 si3:2 mi4 fa4 mi4 mi4 mi4:4 & voz verde Tenor: do4 do4 la3 sol3 sol3:2 sol#3:2 la3 la3 sol#3 sol#3 do4:4 & voz rojo Bajo: la2 do3 fa3 do3 sol2:2 mi3:2 la2 fa3 mi3 mi3 la2:4 :: Quién canta: coro mixto, cuatro voces | = m 0-16 azul todas a la vez :: Cómo se juntan: homofonía | ! = m 0-1 ambar & m 1-2 ambar & m 2-3 ambar & m 3-4 ambar :: Texto: una nota por sílaba, silábico | ! = m 4-8 verde descansa & m 12-16 verde descansa :: Cómo se mueve: regular, y para en cada frase | ! = m 0-16 lila Barroco: coral luterano :: De cuándo: la época, al final
+- La melodía que Bach usa en la *Pasión según san Mateo*. ¿Quién canta? ^0
+- ¿Cómo se juntan las voces? ^1
+- ¿Una nota por sílaba, o varias? ^2
+- ¿Cómo se mueve? ^3
+- De lo que **se oye** a lo que **se deduce**: la época va al **final**, apoyada en lo anterior. ^4
 pre: Tu comentario empieza: «Es del Renacimiento». ¿Qué cambias? | El orden => Primero lo que oyes; la época, al final. | La época => Puede estar bien: falta la prueba. | El tema => El tema no es lo que falla.
 ## Palabras que hacen falta
-% tabla Para hablar de ; Usa / textura ; homofonía, contrapunto, unísono / texto ; silábico, melismático / volumen ; *crescendo*, *subito piano* / movimiento ; por grados, por saltos | fila 1 | fila 2 | fila 3 | fila 4
-- **Textura**: tres palabras. ^1
-- **Texto**: dos. ^2
-- **Volumen** y **movimiento**, dos más. ^4
+% dib 100 56 | T 50 4 Textura & poli azul 6,14 28,14 28,17 6,17 & poli rojo 6,20 28,20 28,23 6,23 & poli verde 6,26 28,26 28,29 6,29 & t 17 38 homofonía & curva azul 38,16 44,22 50,16 56,22 62,16 & curva rojo 38,26 44,20 50,27 56,20 62,26 & t 50 38 contrapunto & poli azul 72,19 94,19 94,24 72,24 & t 83 38 unísono :: Cómo se juntan las voces | ! T 50 4 Texto & T 26 32 san-to & bola a 21 22 2.4 azul & bola b 32 22 2.4 azul & t 26 42 silábico & punt 50 10 50 48 gris & T 75 32 a & bola c 62 24 2 ambar & bola d 68 20 2 ambar & bola e 74 16 2 ambar & bola f 80 20 2 ambar & bola g 86 24 2 ambar & t 75 42 melismático :: Cuántas notas por sílaba | ! T 50 4 Volumen & poli verde 8,24 44,13 44,35 & t 26 44 crescendo & punt 50 10 50 48 gris & poli rojo 58,13 73,13 73,22 92,22 92,26 73,26 73,35 58,35 & t 75 44 subito piano :: Poco a poco, o de golpe | ! T 50 4 Movimiento & bola h1 8 34 2.2 azul & bola h2 16 30 2.2 azul & bola h3 24 26 2.2 azul & bola h4 32 22 2.2 azul & bola h5 40 18 2.2 azul & t 25 44 por grados & punt 50 10 50 48 gris & bola i1 58 34 2.2 rojo & bola i2 67 16 2.2 rojo & bola i3 76 32 2.2 rojo & bola i4 85 14 2.2 rojo & bola i5 93 28 2.2 rojo & t 75 44 por saltos :: De nota a nota
+- **Textura**: tres palabras. ^0
+- **Texto**: dos. ^1
+- **Volumen**: crece poco a poco o cambia de golpe. ^2
+- **Movimiento**: escalera o saltos. ^3
 ! Empezar una definición con «es cuando»: usa un nombre, como textura, voz o género.
 > En Madrid se definen seis términos, además de las audiciones y el test.
 parejas: Cada término, con su clase | Contralto = voz ; Homofonía = textura ; Motete = género ; Falsete = registro

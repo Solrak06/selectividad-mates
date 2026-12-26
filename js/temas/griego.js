@@ -15,11 +15,12 @@ idea: Un tercio de las letras ya lo lees sin saberlo. Las demás se aprenden en 
 - Prueba con δημοκρατία, θέατρον, κόσμος.
 pre: Lees χάος en un texto. ¿Qué palabra española reconoces? | caos => χ suena como una *j* y pasó a *c*. | casa => No hay ninguna σ en medio. | taos => χ no es una *t*.
 ## Las marcas de encima
-% tabla Marca ; Nombre ; Se lee / ὁ, ὕδωρ ; espíritu áspero ; con h aspirada: ho, hýdor / ἀ, ἄνθρωπος ; espíritu suave ; no suena: a, ánzropos / λόγῳ, ἡμέρᾳ ; iota suscrita ; no suena, pero avisa del dativo | fila 1 | fila 2 | fila 3
-- Toda palabra que empieza por vocal lleva un **espíritu**.
-- El **áspero** es una h: por eso escribimos *hidráulico*. ^1
-- El **suave** no suena. ^2
-- La **iota suscrita**, debajo de la vocal, casi siempre es un dativo singular. ^3
+% palabra ὕ-δωρ / ἄ-νθρωπος / λόγ-ῳ | parte | 1.1 azul áspero: suena una h | 2.1 verde suave: no suena | 3.2 rojo iota debajo: dativo
+- Agua, ser humano y «a la palabra». ^0
+- Toda palabra que empieza por vocal lleva un **espíritu** encima. ^1
+- El **áspero** es una h: se lee *hýdor*, y por eso escribimos *hidráulico*. ^2
+- El **suave** mira al otro lado y no suena: *ánzropos*. ^3
+- La **iota suscrita**, debajo de la vocal, casi siempre es un dativo singular. ^4
 ! Leer ρ como *p* y ν como *v*: son *r* y *n*.
 > Análisis de sustantivos y verbos del texto.
 parejas: ¿Qué letra es? | φ = f ; θ = z ; χ = j ; ψ = ps ; η = e larga ; ω = o larga
@@ -37,24 +38,25 @@ ver: muda θέατρον > teatro ^0
 # articulo-griego | El artículo y los casos | Leer y declinar
 idea: El griego lleva el artículo delante del nombre, y el artículo te dice el caso.
 ## El artículo te chiva el caso
-% tabla Caso ; Masculino ; Femenino ; Neutro / Nominativo ; ὁ ; ἡ ; τό / Acusativo ; τόν ; τήν ; τό / Genitivo ; τοῦ ; τῆς ; τοῦ / Dativo ; τῷ ; τῇ ; τῷ | fila 1 | fila 2 | fila 3 | fila 4
-- El latín no tiene artículo. El griego sí, y es una suerte.
-- **ὁ, ἡ**: sujeto. Sin tau y con espíritu áspero. ^1
-- Acaba en **-ν**: acusativo. ^2
-- **τοῦ, τῆς**: genitivo. ^3
-- Con iota debajo: dativo. ^4
+% declina τ | ὁ· azul Nominativo: masculino => ὁ λόγος: la palabra. En femenino, ἡ; en neutro, τό | τό·ν verde Acusativo: masculino => τὸν λόγον: la palabra, como directo. En femenino, τήν | το·ῦ naranja Genitivo: masculino => τοῦ λόγου: de la palabra. En femenino, τῆς | τ·ῷ lila Dativo: masculino => τῷ λόγῳ: a la palabra. En femenino, τῇ
+- El latín no tiene artículo. El griego sí, y es una suerte. **ὁ, ἡ**: sujeto, sin tau y con espíritu áspero. ^0
+- Acaba en **-ν**: acusativo. ^1
+- **τοῦ, τῆς**: genitivo. ^2
+- Con iota debajo: dativo. ^3
 ## Y en plural
-% tabla Caso ; Masculino ; Femenino ; Neutro / Nominativo ; οἱ ; αἱ ; τά / Acusativo ; τούς ; τάς ; τά / Genitivo ; τῶν ; τῶν ; τῶν / Dativo ; τοῖς ; ταῖς ; τοῖς | fila 1 | fila 2 | fila 3 | fila 4
-- **οἱ, αἱ**: los, las que hacen la acción. ^1
-- **τούς, τάς**: quienes la reciben. Acaban en -s, como en español. ^2
-- **τῶν**: el genitivo plural, igual para los tres. ^3
+% declina τ | ο·ἱ azul Nominativo: masculino => οἱ φίλοι: los amigos. En femenino, αἱ | το·ύς verde Acusativo: masculino => τοὺς φίλους: a los amigos. En femenino, τάς | τ·ῶν naranja Genitivo: los tres géneros => τῶν φίλων: de los amigos | το·ῖς lila Dativo: masculino => τοῖς φίλοις: a los amigos. En femenino, ταῖς
+- **οἱ, αἱ**: los, las que hacen la acción. ^0
+- **τούς, τάς**: quienes la reciben. Acaban en -s, como en español. ^1
+- **τῶν**: el genitivo plural, igual para los tres. ^2
+- **τοῖς, ταῖς**: el dativo. El neutro plural es τά en nominativo y en acusativo. ^3
 pre: Dos palabras empiezan por τούς y οἱ. ¿Cuál hace la acción? | La de οἱ => Nominativo plural: el sujeto. | La de τούς => Acusativo plural: recibe la acción. | Ninguna => οἱ siempre marca nominativo.
 ## Cuatro trabajos y medio
-% tabla Caso ; Trabajo ; Además / Nominativo ; sujeto y atributo ; nada más / Acusativo ; directo ; adónde, cuánto tiempo / Genitivo ; del nombre ; de dónde, desde cuándo / Dativo ; indirecto ; con qué, dónde, cuándo | fila 1 | fila 2 | fila 3 | fila 4
-- El griego **no tiene ablativo**.
-- El **genitivo** se queda con el origen: *de*, *desde*. ^3
-- El **dativo**, con el instrumento y el lugar: *con*, *en*. ^4
-- Queda además un vocativo, para llamar: ὦ φίλε, ¡amigo!
+% dib 100 56 | fig a 14 22 20 azul persona & t 14 38 sujeto & t 14 43.5 nominativo :: Nominativo: quien hace la acción | flecha 22 22 32 22 verde & bola b 38 22 4 verde & t 38 38 directo & t 38 43.5 acusativo :: Acusativo: lo que la recibe, y adónde va | fig c 62 21 16 tierra casa & flecha 57 32 49 32 naranja & t 62 38 de, desde & t 62 43.5 genitivo :: Genitivo: de quién y de dónde | fig d 82 23 17 rosa persona & ico h 92 21 4.4 lila hammer & t 87 38 a, con, en & t 87 43.5 dativo :: Dativo: a quién, con qué y dónde | ico v 14 6 4 cian megaphone & t 37 6 ὦ φίλε: ¡amigo! :: Y el medio: el vocativo, para llamar
+- El griego **no tiene ablativo**: sus trabajos se reparten. ^0
+- El acusativo, además del directo, dice *adónde* y *cuánto tiempo*. ^1
+- El **genitivo** se queda con el origen: *de*, *desde*. ^2
+- El **dativo**, con el instrumento y el lugar: *con*, *en*. ^3
+- Queda además un vocativo, para llamar: ὦ φίλε, ¡amigo! ^4
 @ articuloGriego
 ! Confundir τάς, acusativo plural, con τῆς, genitivo singular.
 clasifica: ¿Qué caso marca el artículo? | Nominativo: ὁ, ἡ, οἱ ; Acusativo: τόν, τήν, τούς ; Genitivo: τοῦ, τῆς, τῶν ; Dativo: τῷ, τῇ, τοῖς
@@ -156,10 +158,14 @@ idea: Mira el principio, el medio y el final del verbo: cada letra añadida camb
 - El aoristo es el pasado con el que se cuentan las historias.
 pre: Ves ἔπαυσε, de παύω. ¿Qué te dicen la ε de delante y la σ? | Que es aoristo => Aumento y sigma juntos: pasado. | Que es futuro => El futuro lleva sigma sin aumento. | Que es presente => El presente no lleva ni una ni otra.
 ## Las pistas, juntas
-% tabla Tiempo ; Forma ; Pista / Presente ; λύω ; ninguna / Imperfecto ; ἔλυον ; aumento / Futuro ; λύσω ; sigma / Aoristo ; ἔλυσα ; aumento y sigma / Perfecto ; λέλυκα ; reduplicación y kappa | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
-- Mira primero el principio de la palabra. Luego, el medio. Luego, el final.
-- Aumento, y nada en medio: imperfecto. ^2
-- Aumento y sigma: aoristo. ^4
+% palabra λύ-ω / ἔ-λυ-ον / λύ-σ-ω / ἔ-λυ-σ-α / λέ-λυ-κ-α | parte | 1.1 ambar presente: desato | 2.1 rojo imperfecto: desataba | 3.2 verde futuro: desataré | 4.1 rojo & 4.3 verde aoristo: desaté | 5.1 lila & 5.3 naranja perfecto: he desatado
+- El mismo verbo, en cinco tiempos. ^0
+- Mira primero el principio de la palabra. Luego, el medio. Luego, el final. ^1
+- Nada delante, nada en medio: **presente**. ^2
+- **Aumento**, y nada en medio: imperfecto. ^3
+- **Sigma** sin aumento: futuro. ^4
+- Aumento y sigma: aoristo. ^5
+- **Reduplicación** y kappa: perfecto. ^6
 ! Buscar en el diccionario una forma con aumento: primero hay que quitárselo.
 clasifica: ¿Qué pista ves? | Solo aumento: ἔλυον, ἔλυες ; Solo sigma: λύσω, λύσεις ; Aumento y sigma: ἔλυσα, ἔλυσαν
 escribe: Analiza *λύει*, *ἔλυε*, *λύσει* y *ἔλυσε*. | *Λύει*: presente, «desata» ; *Ἔλυε*: imperfecto, con aumento; «desataba» ; *Λύσει*: futuro, con sigma; «desatará» ; *Ἔλυσε*: aoristo, con aumento y sigma; «desató»
@@ -199,10 +205,15 @@ idea: Repetir la primera letra, esconder la sigma o cambiar la raíz: tres maner
 - **τ, δ, θ** desaparecen: πείθω, πείσω.
 pre: ¿Cuál es el futuro de γράφω? | γράψω => φ y σ se juntan en ψ. | γράξω => La ξ sale de κ, γ, χ. | γράσω => Ante la σ desaparece una dental, no la φ.
 ## Los que cambian de cara
-% tabla Presente ; Aoristo ; Significa / λαμβάνω ; ἔλαβον ; coger / λείπω ; ἔλιπον ; dejar / λέγω ; εἶπον ; decir / ὁράω ; εἶδον ; ver / ἔρχομαι ; ἦλθον ; ir, venir | col 2 | col 3
-- Unos verbos hacen el aoristo **sin sigma**: cambian la raíz. ^1
-- Con las terminaciones del imperfecto. ἔλαβον, cogí.
-- No hay truco: son muy frecuentes y se aprenden.
+% declina λαμβάν | ω azul Presente: cojo => λαμβάνω, la raíz larga | ἔλαβ·ον rojo Aoristo: cogí => ἔλαβον: la raíz se acorta a λαβ- | λέγ·ω azul Presente: digo => λέγω | εἶπ·ον rojo Aoristo: dije => εἶπον: otra raíz distinta | ὁρά·ω azul Presente: veo => ὁράω | εἶδ·ον rojo Aoristo: vi => εἶδον: tampoco se parece | ἔρχ·ομαι azul Presente: voy, vengo => ἔρχομαι | ἦλθ·ον rojo Aoristo: fui, vine => ἦλθον
+- *Coger*, en presente. ^0
+- Unos verbos hacen el aoristo **sin sigma**: cambian la raíz y llevan las terminaciones del imperfecto. ^1
+- *Decir*, en presente. ^2
+- Y en aoristo parece otro verbo. ^3
+- *Ver*. ^4
+- *Vi*. En español pasa igual: *voy*, *fui*. ^5
+- *Ir* o *venir*. ^6
+- No hay truco: son muy frecuentes y se aprenden. ^7
 ! Confundir imperfecto y aoristo: el imperfecto dura; el aoristo es un hecho entero.
 orden: Identificar una forma verbal | Mira si hay aumento o reduplicación > Busca una sigma o una kappa > Lee la persona al final > Quita todo y busca el presente
 clasifica: ¿Qué tiempo es? | Imperfecto: ἔλυον, ἐλάμβανον ; Aoristo: ἔλυσα, ἔλαβον ; Perfecto: λέλυκα, τέθνηκα
@@ -231,11 +242,10 @@ idea: Quién recibe la acción, un verbo irregular y las formas que más abundan
 - El infinitivo es εἶναι; el imperfecto, ἦν: era.
 pre: En un texto lees ἦν varias veces. ¿A qué verbo latino y español equivale? | *erat*, «era» => Es el imperfecto de *ser*. | *est*, «es» => Eso es ἐστί(ν). | *esse*, «ser» => Eso es εἶναι.
 ## Participios por todas partes
-% tabla Participio ; Formas ; En español / Presente activo ; λύων, λύουσα, λῦον ; que desata, desatando / Aoristo activo ; λύσας, λύσασα, λῦσαν ; tras desatar / Presente medio ; λυόμενος, -η, -ον ; que se desata | fila 1 | fila 2 | fila 3
-- El griego encadena participios donde nosotros ponemos frases enteras.
-- **-ων, -οντος**: presente activo. ^1
-- **-σας, -σαντος**: aoristo, algo anterior. ^2
-- **-μενος**: medio o pasivo. *Fenómeno* es uno: lo que se muestra. ^3
+% declina λύ | ων azul Presente activo: que desata => λύων, λύουσα, λῦον. El genitivo, λύοντος | σας rojo Aoristo activo: tras desatar => λύσας, λύσασα, λῦσαν. El genitivo, λύσαντος | όμενος lila Presente medio: que se desata => λυόμενος, λυομένη, λυόμενον
+- El griego encadena participios donde nosotros ponemos frases enteras. **-ων, -οντος**: presente activo. ^0
+- **-σας, -σαντος**: aoristo, algo anterior. ^1
+- **-μενος**: medio o pasivo. *Fenómeno* es uno: lo que se muestra. ^2
 ! Traducir ὁ λύων por «el desatado»: es activo, *el que desata*.
 > Formas verbales y traducción de Jenofonte, Esopo o Apolodoro.
 parejas: εἰμί, ser | εἰμί = soy ; εἶ = eres ; ἐστί(ν) = es ; ἐσμέν = somos ; ἐστέ = sois ; εἰσί(ν) = son
@@ -284,11 +294,13 @@ escribe: Escribe el análisis morfológico de *τοῖς πολίταις* y de 
 # sintaxis-griega | Por dónde se empieza a traducir | Sintaxis y traducción
 idea: Las partículas te dicen cómo sigue la frase y los participios, qué pasaba mientras tanto.
 ## El orden de trabajo
-% cadena [search] Verbos y nexos => separa las oraciones > [link] Artículos => agrupan palabras y dan el caso > [git-branch] Participios e infinitivos => ¿de quién dependen? > [book-open] Diccionario => por la primera persona > [pencil] En buen español => vuelve a leerlo
-- Marca los verbos en forma personal y los nexos.
-- Los **artículos** atan las palabras de dos en dos. ^1
-- Pregunta de quién depende cada **participio**. ^2
-- Traduce por grupos, y ordena al final. ^4
+% version ὁ διδάσκαλος τὸν παῖδα γράφοντα ὁρᾷ | 6 rojo verbo: ve | 1-2 azul artículo y nombre: el maestro | 3-4 verde artículo y nombre: al niño | 5 lila participio: escribiendo | = 1 6 3 5
+- No empieces por la primera palabra. ^0
+- Marca los **verbos** en forma personal y los nexos. ^1
+- Los **artículos** atan las palabras de dos en dos. ὁ, sujeto. ^2
+- τόν, acusativo. ^3
+- Pregunta de quién depende cada **participio**: también es acusativo, así que va con el niño. ^4
+- Traduce por grupos, y ordena al final. ^5
 ## Dos palabras en Delfos
 % version γνῶθι σεαυτόν | 1 rojo imperativo: conoce | 2 verde directo: a ti mismo | = 1 2
 - Estaba escrito a la entrada del templo de Apolo.
@@ -368,10 +380,10 @@ idea: Un infinitivo con su sujeto en acusativo, un subjuntivo con ἵνα y dos 
 - Aprendemos para ser sabios. ^5
 pre: Una frase acaba con ἵνα y un verbo en subjuntivo. ¿Qué te va a contar? | El objetivo => ἵνα con subjuntivo es «para que». | La causa => Eso lo diría ὅτι. | El momento => Eso lo diría ὅτε o ἐπεί.
 ## Dos maneras de decir no
-% compara filas: Niega ; Ejemplo ; En español | [ban] οὐ, οὐκ, οὐχ: hechos ; οὐ λέγει ; no habla | [hand] μή: deseos y órdenes ; μὴ λέγε ; no hables
-- **οὐ** niega lo que pasa. ^1
-- **μή** niega lo que se quiere, se teme o se supone. ^2
-- Con ἵνα, siempre μή: ἵνα μή, para que no. ^3
+% dib 100 56 | punt 50 4 50 50 gris & fig a 25 23 20 azul persona & ico b 38 12 5 azul ban & t 25 39 οὐ λέγει & t 25 44.5 no habla :: οὐ: niega un hecho | fig c 66 23 20 rojo persona & fig d 86 25 15 gris nino & ico e 77 12 5 rojo hand & t 75 39 μὴ λέγε & t 75 44.5 no hables :: μή: prohíbe, desea o teme | t 75 51 ἵνα μή: para que no :: Con ἵνα, siempre μή
+- **οὐ** niega lo que pasa. Ante vocal, οὐκ; ante espíritu áspero, οὐχ. ^0
+- **μή** niega lo que se quiere, se teme o se supone. ^1
+- Con ἵνα, siempre μή: ἵνα μή, para que no. ^2
 ! Traducir el sujeto del infinitivo como complemento directo: va en acusativo, pero es quien hace la acción.
 orden: Traducir una oración de infinitivo | Localiza el verbo de decir o pensar > Busca el infinitivo > Encuentra su sujeto en acusativo > Tradúcelo con «que» y un verbo personal
 escribe: Traduce *λέγουσιν ὅτι Σωκράτης σοφός ἐστιν* y explica las dos negaciones. | «Dicen que Sócrates es sabio» ; *Ὅτι* une una subordinada con el verbo en indicativo ; También puede ir con infinitivo y sujeto en acusativo ; *Οὐ* niega hechos; *μή*, deseos, órdenes y finales
@@ -399,10 +411,9 @@ idea: Palabras muy cortas que organizan la frase. El caso que las acompaña camb
 - **διά** con genitivo: atraviesa. Con acusativo significa *a causa de*. ^4
 pre: El *encéfalo* está dentro de la cabeza, κεφαλή. ¿Qué preposición griega oyes? | ἐν, dentro => *Encéfalo* es lo de dentro de la cabeza. | ἐκ, fuera => Está en *éxodo*. | διά, a través => Está en *diámetro*.
 ## La misma preposición, dos sentidos
-% compara filas: Ejemplo ; Quiere decir | [users] μετά con genitivo: μετὰ τῶν φίλων ; con los amigos | [clock] μετά con acusativo: μετὰ τὴν μάχην ; después de la batalla
-- El **caso** cambia el significado.
-- Con genitivo, *con*. ^1
-- Con acusativo, *después de*. ^2
+% dib 100 56 | punt 50 4 50 50 gris & fig a 17 22 18 azul persona & fig b 26 23 16 verde persona & fig c 34 23 16 ambar persona & t 25 38 μετὰ τῶν φίλων & t 25 43.5 con los amigos :: Con genitivo: con | ico d 61 22 6 gris swords & flecha 69 22 81 22 rojo & fig e 89 22 18 azul persona & t 75 38 μετὰ τὴν μάχην & t 75 43.5 después de la batalla :: Con acusativo: después de
+- El **caso** cambia el significado. Con genitivo, μετά es *con*. ^0
+- Con acusativo, *después de*. ^1
 ! Traducir siempre μέν y δέ con «por un lado… por otro»: casi nunca hace falta.
 parejas: ¿Qué quiere decir? | ἐν con dativo = dentro, quieto ; εἰς con acusativo = hacia dentro ; ἐκ con genitivo = desde dentro ; διά con genitivo = a través de ; διά con acusativo = a causa de
 clasifica: ¿Qué caso lleva? | Dativo: ἐν ; Acusativo: εἰς ; Genitivo: ἐκ, ἀπό
@@ -463,11 +474,14 @@ idea: Una palabra técnica son dos o tres piezas griegas. Si reconoces una, ya t
 - Con **taqui-**, que late deprisa. ^4
 - Con **-logo**, quien lo estudia. ^5
 ## Una raíz, muchas hijas
-% red [sun] φῶς, φωτός: luz | [camera] fotografía => escribir con luz ; [leaf] fotosíntesis => construir con luz ; [flame] fósforo => que lleva luz ; [pencil] fotocopia => copia hecha con luz
-- El nominativo es φῶς, pero la raíz sale del genitivo: **φωτ-**.
-- *Fotografía*: φωτ- y γράφω, escribir. ^1
-- *Fotosíntesis*: juntar piezas con luz. ^2
-- Si sabes una raíz, abres toda la familia. ^4
+% palabra foto-grafía / foto-síntesis / fós-foro / foto-copia | parte | 1.1 ambar luz & 2.1 ambar luz & 3.1 ambar luz & 4.1 ambar luz | 1.2 azul escribir | 2.2 verde juntar piezas | 3.2 rojo que lleva | 4.2 gris copia
+- Cuatro palabras que usas, y una sola raíz griega. ^0
+- Pártelas. ^1
+- El nominativo es φῶς, pero la raíz sale del genitivo: **φωτ-**. ^2
+- *Fotografía*: φωτ- y γράφω, escribir. ^3
+- *Fotosíntesis*: juntar piezas con luz. ^4
+- *Fósforo*: el que lleva la luz. ^5
+- Si sabes una raíz, abres toda la familia. ^6
 @ raicesGriegas
 pre: *Fósforo* quiere decir «que lleva…». ¿Qué lleva? | Luz => φῶς, φωτός. | Fuego => «Fuego» es πῦρ. | Sonido => «Sonido» es φωνή.
 ## Cómo llegan las letras
@@ -504,22 +518,30 @@ idea: Cuatro familias de raíces que abren cientos de palabras.
 - **χείρ** es *mano*: en el *quirófano* se trabaja con las manos. ^5
 - **πούς, ποδός**, pie: *podólogo*, *trípode*. ^6
 ## Agua, tierra, fuego y vida
-% tabla Raíz ; Significa ; Aparece en / ὕδωρ ; agua ; hidratar, hidráulico / γῆ ; tierra ; geografía, geología / πῦρ, πυρός ; fuego ; pirotecnia, pirómano / θερμός ; caliente ; termómetro, termo / βίος ; vida ; biología, anfibio / ἀστήρ ; estrella ; astronomía, asterisco | fila 1 | fila 2 | fila 3 | fila 4 | fila 5 | fila 6
-- **ὕδωρ**: hidr-. ^1
-- **γῆ**: geo-. **πῦρ**: piro-. ^3
-- **βίος**: bio-. *Anfibio*, vida a los dos lados. ^5
-- Un *asterisco* es una estrellita. ^6
+% dib 100 56 | ico a 17 12 6.4 azul droplet & t 17 23 ὕδωρ & t 17 28 hidratar :: ὕδωρ, agua: hidráulico, hidratar | ico b 50 12 6.4 tierra globe & t 50 23 γῆ & t 50 28 geografía :: γῆ, tierra: geografía, geología | ico c 83 12 6.4 rojo flame & t 83 23 πῦρ & t 83 28 pirómano :: πῦρ, fuego: pirotecnia, pirómano | ico d 17 39 6.4 naranja thermometer & t 17 50 θερμός & t 17 55 termómetro :: θερμός, caliente: termo, termómetro | ico e 50 39 6.4 verde sprout & t 50 50 βίος & t 50 55 biología :: βίος, vida: biología, anfibio | ico f 83 39 6.4 ambar star & t 83 50 ἀστήρ & t 83 55 asterisco :: ἀστήρ, estrella: astronomía, asterisco
+- **ὕδωρ**: hidr-. ^0
+- **γῆ**: geo-. ^1
+- **πῦρ**: piro-. ^2
+- **θερμός**: termo-. ^3
+- **βίος**: bio-. *Anfibio*, vida a los dos lados. ^4
+- Un *asterisco* es una estrellita. ^5
 ## Personas y ciudades
-% tabla Raíz ; Significa ; Aparece en / ἄνθρωπος ; ser humano ; antropología / παῖς, παιδός ; niño ; pediatra, pedagogía / δῆμος ; pueblo ; democracia, epidemia / πόλις ; ciudad ; política, metrópoli / κράτος ; poder ; aristocracia / φίλος ; amigo ; filosofía, bibliófilo | fila 1 | fila 2 | fila 3 | fila 4 | fila 5 | fila 6
-- **δῆμος** y **κράτος**: *democracia*, el poder del pueblo. ^5
-- **παῖς**: *pediatra*, quien cura niños. ^2
-- **φίλος**: *filosofía*, amor por el saber. ^6
+% dib 100 56 | fig a 17 11 14 azul persona & t 17 23 ἄνθρωπος & t 17 28 antropología :: ἄνθρωπος, ser humano: antropología | fig b 50 12 11 rosa nino & t 50 23 παῖς & t 50 28 pediatra :: παῖς, niño: pediatra, pedagogía | fig c1 76 12 10 verde persona & fig c2 83 12 10 ambar persona & fig c3 90 12 10 lila persona & t 83 23 δῆμος & t 83 28 democracia :: δῆμος, pueblo: democracia, epidemia | fig d 17 39 13 papel templo & t 17 50 πόλις & t 17 55 política :: πόλις, ciudad: política, metrópoli | ico e 50 39 6.4 rojo crown & t 50 50 κράτος & t 50 55 aristocracia :: κράτος, poder: aristocracia | ico f 83 39 6.4 rosa heart & t 83 50 φίλος & t 83 55 filosofía :: φίλος, amigo: filosofía, bibliófilo
+- **ἄνθρωπος**: *antropología*, el estudio del ser humano. ^0
+- **παῖς**: *pediatra*, quien cura niños. ^1
+- **δῆμος**: el pueblo. ^2
+- **πόλις**: de la ciudad sale la *política*. ^3
+- **δῆμος** y **κράτος**: *democracia*, el poder del pueblo. ^4
+- **φίλος**: *filosofía*, amor por el saber. ^5
 pre: A alguien le llaman *bibliófilo*. ¿Qué le pasa con los libros? | Los ama => φίλος. | Los teme => Eso es φόβος. | Los escribe => Eso es γράφω.
 ## Palabra, tiempo, alma
-% tabla Raíz ; Significa ; Aparece en / λόγος ; palabra, estudio ; diálogo, biología / γράφω ; escribir ; ortografía, gráfico / χρόνος ; tiempo ; cronómetro, crónico / μέτρον ; medida ; termómetro, perímetro / ψυχή ; alma ; psicología / μῦθος ; relato ; mitología | fila 1 | fila 2 | fila 3 | fila 4 | fila 5 | fila 6
-- **λόγος**: palabra y, de ahí, estudio de algo. ^1
-- **χρόνος** y **μέτρον**: *cronómetro*, lo que mide el tiempo. ^4
-- **ψυχή**: por eso *psicología* lleva una p muda. ^5
+% dib 100 56 | ico a 17 12 6.4 azul message-square & t 17 23 λόγος & t 17 28 diálogo :: λόγος, palabra y estudio: diálogo, biología | ico b 50 12 6.4 tierra pencil & t 50 23 γράφω & t 50 28 ortografía :: γράφω, escribir: ortografía, gráfico | ico c 83 12 6.4 rojo clock & t 83 23 χρόνος & t 83 28 crónico :: χρόνος, tiempo: crónico, cronología | ico d 17 39 6.4 ambar ruler & t 17 50 μέτρον & t 17 55 perímetro :: μέτρον, medida: termómetro, perímetro | ico e 50 39 6.4 lila brain & t 50 50 ψυχή & t 50 55 psicología :: ψυχή, alma: psicología | ico f 83 39 6.4 verde scroll-text & t 83 50 μῦθος & t 83 55 mitología :: μῦθος, relato: mitología
+- **λόγος**: palabra y, de ahí, estudio de algo. ^0
+- **γράφω**: *ortografía*, escribir recto. ^1
+- **χρόνος**: el tiempo. ^2
+- **χρόνος** y **μέτρον**: *cronómetro*, lo que mide el tiempo. ^3
+- **ψυχή**: por eso *psicología* se puede escribir con una p que no suena. ^4
+- **μῦθος**: un relato. ^5
 ! Mezclar raíces latinas y griegas al explicar una palabra.
 nombra: El cuerpo, en griego | 1 | κεφαλή, cabeza: cefalea ; ὀφθαλμός, ojo: oftalmólogo ; καρδία, corazón: cardíaco ; γαστήρ, vientre: gastritis ; χείρ, mano: quirófano ; πούς, ποδός, pie: podólogo
 parejas: ¿Qué raíz es? | κεφαλή = cabeza ; χείρ = mano ; ὕδωρ = agua ; πῦρ = fuego ; δῆμος = pueblo ; χρόνος = tiempo
@@ -549,18 +571,22 @@ idea: Las piezas del principio dicen dónde o cuánto; las del final, qué pasa.
 - **εὐ-**: bien. *Eufonía*, que suena bien. ^3
 - **δυσ-**: mal, con dificultad. *Dislexia*. ^4
 ## Los finales de la medicina
-% tabla Final ; Dice ; Ejemplo / -itis ; inflamación ; otitis, gastritis / -algia ; dolor ; lumbalgia, neuralgia / -oma ; bulto, tumor ; hematoma / -patía ; enfermedad ; cardiopatía / -scopio ; para mirar ; microscopio | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
-- El final te dice qué pasa; el principio, dónde.
-- **-itis**: *otitis*, inflamación del oído. ^1
-- **-algia**: *neuralgia*, dolor de un nervio. ^2
-- αἷμα es *sangre*: *hematoma*, *hemorragia*, *anemia* (sin sangre). ^3
+% palabra ot-itis / neur-algia / hemat-oma / cardio-patía / micro-scopio | parte | 1.2 rojo inflamación | 2.2 naranja dolor | 3.2 lila bulto | 4.2 azul enfermedad | 5.2 verde para mirar
+- Parecen palabras de médico, y son dos piezas. ^0
+- El final te dice qué pasa; el principio, dónde. ^1
+- **-itis**: *otitis*, inflamación del oído. ^2
+- **-algia**: *neuralgia*, dolor de un nervio. ^3
+- **-oma**, un bulto. αἷμα es *sangre*: *hematoma*, *hemorragia*, *anemia* (sin sangre). ^4
+- **-patía**: *cardiopatía*, enfermedad del corazón. ^5
+- **-scopio**: *microscopio*, para mirar lo pequeño. ^6
 pre: El médico escribe *gastralgia*. ¿Qué tienes? | Dolor de estómago => -algia es dolor. | Inflamación de estómago => Sería *gastritis*. | Sangre en el estómago => Llevaría *hemo-*.
 ## Lo mismo, en griego y en latín
-% tabla Idea ; Desde el griego ; Desde el latín / agua ; hidráulico ; acuático / medio ; hemisferio ; semicírculo / cabeza ; cefalea ; capital / muchos ; polígono ; multicolor / alrededor ; perímetro ; circunferencia | col 2 | col 3
-- Muchas ideas tienen dos raíces, una por idioma.
+% dib 100 56 | t 22 5 del griego & t 78 5 del latín & punt 50 9 50 52 gris & ico a 50 14 4.4 azul droplet & t 22 14 hidráulico & t 78 14 acuático :: Agua | ico b 50 24 4.4 naranja contrast & t 22 24 hemisferio & t 78 24 semicírculo :: Medio, mitad | fig c 50 34 8 tierra cabeza & t 22 34 cefalea & t 78 34 capital :: Cabeza | ico d 50 44 4.4 verde layers & t 22 44 polígono & t 78 44 multicolor :: Muchos | caja e 50 53 40 5.4 lila televisión :: Tele-, griego; visión, latín: un híbrido
+- Muchas ideas tienen dos raíces, una por idioma. ^0
 - La griega suele quedarse en la ciencia. ^1
 - La latina, en la calle. ^2
-- Si una palabra mezcla las dos, es un **híbrido**: *hipermercado*, *televisión*.
+- *Polígono*, muchos ángulos; *multicolor*, muchos colores. ^3
+- Si una palabra mezcla las dos, es un **híbrido**: *hipermercado*, *televisión*. ^4
 ! Confundir hiper- (exceso) con hipo- (defecto): cambia el diagnóstico.
 > Definir un término por sus componentes: di qué significa cada pieza y después el conjunto.
 nombra: Encima, debajo, alrededor y fuera | 1 | ὑπέρ, encima: hipertensión ; ὑπό, debajo: hipotermia ; περί: perímetro ; ἐξ, fuera: éxodo
@@ -581,17 +607,21 @@ ver: palabra neur-algia | parte | 1 azul nervio | 2 rojo dolor ^2
 # literatura-griega | Homero y la «Ilíada» | Literatura
 idea: Quince mil versos que nacieron cantados, y una guerra contada a través de un enfado.
 ## El mapa de los géneros
-% tabla Género ; Qué hace ; Quién / Épica ; canta a los héroes ; Homero, Hesíodo / Lírica ; dice «yo» ; Safo, Píndaro / Tragedia ; hace temblar ; Esquilo, Sófocles, Eurípides / Comedia ; se burla ; Aristófanes / Historia ; investiga ; Heródoto, Tucídides / Oratoria ; convence ; Demóstenes, Lisias / Fábula ; da un consejo ; Esopo | fila 1 | fila 2 | fila 3 | fila 5 | fila 6 | fila 7
-- Los nombres también son suyos: *épica*, *lírica*, *drama*, *historia*.
-- La **épica** se cantaba en banquetes y fiestas. ^1
-- La **lírica**, con una lira. ^2
-- *Historia* significa *investigación*. ^4
+% dib 100 56 | ico a 13 11 5.6 rojo swords & t 13 21 épica & t 13 26 Homero :: Épica: canta a los héroes | ico b 38 11 5.6 rosa music & t 38 21 lírica & t 38 26 Safo :: Lírica: dice «yo» | ico c 63 11 5.6 lila skull & t 63 21 tragedia & t 63 26 Sófocles :: Tragedia: hace temblar | ico d 87 11 5.6 ambar laugh & t 87 21 comedia & t 87 26 Aristófanes :: Comedia: se burla | ico e 22 38 5.6 azul search & t 22 48 historia & t 22 53 Heródoto :: Historia: investiga | ico f 50 38 5.6 verde megaphone & t 50 48 oratoria & t 50 53 Demóstenes :: Oratoria: convence | ico g 78 38 5.6 naranja turtle & t 78 48 fábula & t 78 53 Esopo :: Fábula: da un consejo
+- Los nombres de los géneros también son suyos. La **épica** se cantaba en banquetes y fiestas: Homero, Hesíodo. ^0
+- La **lírica**, con una lira: Safo, Píndaro. ^1
+- La **tragedia**: Esquilo, Sófocles, Eurípides. ^2
+- La **comedia**: Aristófanes, Menandro. ^3
+- *Historia* significa *investigación*: Heródoto, Tucídides. ^4
+- La **oratoria**: Demóstenes, Lisias. ^5
+- Y la **fábula**, con animales que enseñan algo. ^6
 ## Cantar quince mil versos de memoria
-% red [music] El aedo canta de memoria | [ruler] Hexámetro => un ritmo fijo de seis pies ; [tag] Epíteto => «Aquiles, el de los pies ligeros» ; [repeat] Fórmula => «cuando apareció la Aurora de dedos rosados» ; [clock] Símil => «como un león entre ovejas»
-- La *Ilíada* tiene más de quince mil versos, y nació sin escribirse.
+% dib 100 56 | fig a 18 30 26 lila persona & ico l 31 34 5 ambar music & t 18 47 el aedo & fig p1 52 44 9 gris persona & fig p2 60 45 9 gris persona & fig p3 68 45 9 gris persona & fig p4 76 44 9 gris persona :: Un cantor, una lira y nada escrito | curva azul 40,8 44,14 48,8 52,14 56,8 60,14 64,8 & t 84 11 6 pies :: Hexámetro: un compás fijo | t 66 20 «el de los pies ligeros» :: Epíteto: describe y completa el verso | t 66 27 «la Aurora de rosados dedos» :: Fórmula: un respiro para pensar lo que sigue | t 66 34 «como un león entre ovejas» :: Símil: para que lo veas
+- La *Ilíada* tiene más de quince mil versos, y nació sin escribirse. ^0
 - El **hexámetro** marca el compás. ^1
 - El **epíteto** describe y completa el verso. ^2
 - Las **fórmulas** dan un respiro para pensar lo que sigue. ^3
+- El **símil** compara con algo que todos han visto. ^4
 ## Ilíada: empieza una pelea
 % teatro La Ilíada, canto I (resumido) | fondo griego & e Agamenón 30 rojo & e Aquiles 68 azul | d Agamenón Devuelvo a mi cautiva, pero me quedo con la tuya | d Aquiles Entonces luchad sin mí | v Aquiles 90 | luz Aquiles :: «Canta, diosa, la cólera de Aquiles»: es el primer verso
 - Llevan nueve años delante de **Troya**.
@@ -650,11 +680,10 @@ idea: Un viaje de vuelta, un campesino que ordena a los dioses y poetas que dice
 - Casi todo se ha perdido: nos quedan fragmentos.
 pre: Un poema describe el temblor y la voz que falla al ver a alguien. ¿De quién es? | De Safo => Cuenta el amor por sus síntomas. | De Homero => Habla de héroes y batallas. | De Hesíodo => Habla de dioses y del trabajo del campo.
 ## Tres liras distintas
-% compara filas: Canta ; Tono | [heart] Safo: el amor ; íntimo | [shield] Arquíloco: su propia vida de soldado ; burlón | [trophy] Píndaro: a los ganadores de los Juegos ; solemne
-- **Safo**, para unas pocas amigas. ^1
-- **Arquíloco** cuenta que tiró el escudo y huyó. Ya comprará otro. ^2
-- **Píndaro** cobra por celebrar a los atletas. ^2
-- También se cantaba en coro: de ahí nace el teatro.
+% dib 100 56 | fig a 14 24 19 rosa mujer & fig a1 25 28 11 gris mujer & fig a2 32 28 11 gris mujer & ico ah 22 10 4.6 rosa heart & t 21 41 Safo & t 21 46.5 el amor :: Safo: íntima, para unas pocas | fig b 58 24 19 azul persona & fig es 44 31 7 ambar escudo & flecha 63 24 72 24 azul & t 54 41 Arquíloco & t 54 46.5 su propia vida :: Arquíloco: tira el escudo y sale corriendo | fig c 87 26 18 verde persona & ico ct 87 10 4.8 ambar trophy & t 86 41 Píndaro & t 86 46.5 los ganadores :: Píndaro: solemne, para los atletas
+- **Safo**, para unas pocas amigas. ^0
+- **Arquíloco** cuenta que tiró el escudo y huyó. Ya comprará otro. ^1
+- **Píndaro** cobra por celebrar a los atletas. También se cantaba en coro: de ahí nace el teatro. ^2
 ! Contar la *Odisea* en el orden de los hechos: el poema empieza con Telémaco, y Ulises narra sus viajes más tarde.
 nombra: Las paradas de Ulises | 1 | Troya ; el cíclope ; Circe ; sirenas ; Calipso ; Ítaca
 parejas: Ilíada y Odisea | Aquiles = la cólera ; Héctor = la defensa de su ciudad ; Ulises = la astucia ; Penélope = la espera ; Príamo = el padre que suplica
@@ -671,10 +700,9 @@ escribe: Compara la *Ilíada* con la *Odisea* y caracteriza a Safo. | *Ilíada*:
 # prosa-griega | Historia, fábula y oratoria | Literatura
 idea: La prosa llega después del verso: para investigar, enseñar y convencer.
 ## Dos maneras de hacer historia
-% compara filas: Tema ; Fuentes ; Por qué pasan las cosas | [map] Heródoto: las guerras contra los persas ; viajes y lo que le cuentan ; dioses, costumbres, orgullo | [search] Tucídides: la guerra del Peloponeso ; testigos y documentos ; intereses y miedo
-- **Heródoto** viaja, pregunta y anota también lo dudoso. ^1
-- **Tucídides** vivió la guerra que cuenta. Busca causas y desconfía. ^2
-- Entre los dos inventan el oficio. ^3
+% dib 100 56 | punt 50 4 50 50 gris & fig a 12 27 20 naranja persona & curva naranja 18,34 25,28 32,32 41,20 & bola p1 25 28 1.6 rojo & bola p2 32 32 1.6 rojo & bola p3 41 20 1.6 rojo & t 25 44 Heródoto & t 25 49.5 viaja y pregunta :: Heródoto: las guerras contra los persas | fig b 63 27 20 azul persona & ico b1 77 17 5 azul file-text & ico b2 88 17 5 azul users & ico b3 82 30 5 rojo search & t 76 44 Tucídides & t 76 49.5 compara y desconfía :: Tucídides: la guerra que él mismo vivió
+- **Heródoto** viaja, pregunta y anota también lo dudoso. Explica por los dioses, las costumbres y el orgullo. ^0
+- **Tucídides** vivió la guerra del Peloponeso. Busca testigos y causas: intereses y miedo. Entre los dos inventan el oficio. ^1
 ## Diez mil soldados perdidos
 % atlas mundo@44,20,30,50 | p 38.49,28.04 Sardes :: 401 a. C.: diez mil griegos, a sueldo de un príncipe persa | f 38.49,28.04 > 36.9,34.9 azul & f 36.9,34.9 > 33.3,43.9 azul & p 33.3,43.9 Cunaxa :: Junto al Éufrates muere su jefe: se quedan solos | f 33.3,43.9 > 41,39.72 rojo & p 41,39.72 Trapezunte :: Cruzan montañas nevadas hasta el mar Negro
 - **Jenofonte** iba con ellos y lo contó en la ***Anábasis***.
@@ -692,10 +720,9 @@ idea: La prosa llega después del verso: para investigar, enseñar y convencer.
 - Le copiaron Fedro, La Fontaine y Samaniego.
 pre: Una zorra dice que las uvas están verdes porque no las alcanza. ¿Qué género es? | Fábula => Animales que se portan como personas. | Oratoria => Busca convencer a un público. | Historia => Cuenta hechos reales.
 ## Convencer es un oficio
-% compara col filas: Dónde habla ; Su truco ; Ejemplo | [landmark] Demóstenes: en la asamblea ; frases como golpes ; *Filípicas*, contra Filipo de Macedonia | [scale] Lisias: escribe para juicios ; habla como habla su cliente ; *Defensa de un inválido*
-- Sin abogados, cada uno se defendía solo. Pero podía comprar el discurso. ^0
-- **Demóstenes** avisa del peligro de Macedonia. ^0
-- **Lisias** se mete en la piel de quien va a hablar. ^1
+% dib 100 56 | punt 50 4 50 50 gris & fig a 16 21 20 rojo persona & caja t 16 34 14 5 tierra & flecha 25 18 33 18 rojo & fig p1 37 26 9 gris persona & fig p2 44 26 9 gris persona & t 25 43 Demóstenes & t 25 48.5 en la asamblea :: Demóstenes: las Filípicas, contra Filipo | fig b 60 24 18 azul persona & poli papel 68,20 76,20 76,30 68,30 & flecha 77 25 83 25 azul & fig c 90 24 18 ambar persona & t 75 43 Lisias & t 75 48.5 escribe para otro :: Lisias: un discurso a la medida del cliente
+- Sin abogados, cada uno se defendía solo. **Demóstenes** habla a la ciudad y avisa del peligro de Macedonia. ^0
+- **Lisias** vende el discurso y se mete en la piel de quien va a hablar: *Defensa de un inválido*. ^1
 ! Decir que Heródoto y Tucídides cuentan la misma guerra: uno, las médicas; el otro, la del Peloponeso.
 > Jenofonte y Esopo son de los autores más frecuentes en los textos de traducción.
 clasifica: ¿Qué escribió cada uno? | Historia: Heródoto, Tucídides, Jenofonte ; Fábula: Esopo ; Discursos: Demóstenes, Lisias
@@ -735,10 +762,11 @@ pre: En una tragedia salen un rey, una reina y dos mensajeros. ¿Cómo lo hacen 
 - Cuando la trama se atasca, baja uno y lo resuelve. ^2
 - Hoy llamamos ***deus ex machina*** a un final que sale de la nada. ^3
 ## El orden de una tragedia
-% cadena [user] Prólogo => un personaje sitúa la historia > [log-in] Párodos => entra el coro cantando > [messages-square] Episodio => los actores hablan > [music] Estásimo => el coro canta > [log-out] Éxodo => salen todos
-- Se alternan **hablar** y **cantar**.
-- **Prólogo**, antes de que llegue el coro. **Párodos**, su entrada. ^1
-- **Episodios** y **estásimos** se turnan varias veces. ^3
+% dib 100 56 | poli #d9c7a3 8,12 92,12 92,20 8,20 & arco 50 38 13 0 359 tierra & t 9 6 escena & t 50 54 orquestra & fig a 40 9 13 azul persona :: Prólogo: un actor sitúa la historia | flecha 8 38 32 38 lila & bola c1 40 35 1.8 lila & bola c2 46 32 1.8 lila & bola c3 54 32 1.8 lila & bola c4 60 35 1.8 lila & bola c5 45 40 1.8 lila & bola c6 55 40 1.8 lila & t 16 43 párodos :: Párodos: entra el coro cantando | fig b 56 9 13 rojo persona & flecha 44 8 51 8 gris & t 80 6 episodio :: Episodio: los actores hablan | ico m 50 36.4 3.4 ambar music & t 82 32 estásimo :: Estásimo: canta el coro. Y se repite | flecha 68 40 92 40 lila & t 82 45 éxodo :: Éxodo: salen todos
+- Se alternan **hablar** y **cantar**. Primero, el **prólogo**, antes de que llegue el coro. ^0
+- **Párodos**: su entrada. ^1
+- **Episodios**: hablan los actores. ^2
+- **Estásimos**: canta el coro. Los dos se turnan varias veces. ^3
 - **Éxodo**: la salida. ^4
 ! Llamar orquesta a los músicos: era el círculo donde cantaba y bailaba el coro.
 > Tema de desarrollo, casi siempre con comparación entre autores.
@@ -758,10 +786,10 @@ ver: graderio koilon las gradas | orquestra ? | escena la escena ^1
 # tragicos | Esquilo, Sófocles y Eurípides | Teatro
 idea: Tres autores, tres miradas y una misma pregunta: por qué cae alguien que lo tenía todo.
 ## Tres trágicos, tres miradas
-% compara filas: Obras ; Quién decide ; Cómo son sus personajes | [zap] Esquilo: *Los persas*, *Orestíada* ; los dioses ; enormes, solemnes | [user] Sófocles: *Edipo rey*, *Antígona* ; el héroe y su destino ; como deberían ser | [heart-crack] Eurípides: *Medea*, *Las troyanas* ; las pasiones ; como son
-- **Esquilo** luchó en Maratón. Añadió el segundo actor. ^1
-- **Sófocles** añadió el tercero. ^1
-- **Eurípides** dudaba de los dioses y daba voz a las mujeres y a los vencidos. ^3
+% dib 100 56 | fig a 17 30 18 azul persona & ico a1 17 10 7 ambar zap & t 17 43 Esquilo & t 17 48.5 mandan los dioses :: Esquilo: Los persas, Orestíada | fig b 50 26 24 rojo persona & ico b1 62 12 5 rojo crown & t 50 43 Sófocles & t 50 48.5 el héroe :: Sófocles: Edipo rey, Antígona | fig c 80 28 20 lila mujer & fig c1 90 30 14 gris mujer & ico c2 90 14 5 lila heart-crack & t 83 43 Eurípides & t 83 48.5 las pasiones :: Eurípides: Medea, Las troyanas
+- **Esquilo** luchó en Maratón. Añadió el segundo actor. Sus personajes son enormes y solemnes. ^0
+- **Sófocles** añadió el tercero. Los pinta como deberían ser. ^1
+- **Eurípides** los pinta como son. Dudaba de los dioses y daba voz a las mujeres y a los vencidos. ^2
 ## Edipo busca al culpable
 % dib 100 56 | fig t 10 31 16 #d9c7a3 templo & t 11 44 el oráculo & t 11 12 matará al padre :: Un oráculo anuncia lo peor | fig b 29 34 10 azul nino & t 30 49 lo abandonan :: Sus padres lo alejan para evitarlo, y otros lo crían | linea 40 40 56 26 tierra & linea 40 26 56 40 tierra & fig e 44 27 13 azul persona & fig v 53 27 13 gris rey & t 48 44 un cruce :: De mayor, mata a un viejo en un camino. No sabe quién es | fig e2 66 31 17 azul rey & fig q 75 32 15 lila mujer & t 70 49 rey de Tebas :: Se casa con la reina y es rey | fig e3 91 31 17 azul rey & ico l 91 12 5 rojo search & t 90 44 el culpable :: Investiga aquel crimen, y el culpable es él
 - **Edipo rey**, de **Sófocles**: casi una novela policíaca.
@@ -807,7 +835,8 @@ idea: Primero se ríe del poder con nombres y apellidos. Después, de los líos 
 - En ***Lisístrata***, las mujeres hacen huelga de sexo hasta que haya paz. ^3
 - En ***Las nubes*** se burla de Sócrates. ^4
 ## De la plaza al salón
-% compara filas: De quién se ríe ; Temas ; Quién lo hereda | [megaphone] Comedia antigua, Aristófanes: del poder ; guerra, política, ideas ; la sátira política | [house] Comedia nueva, Menandro: de la vida diaria ; hijos, amores, enredos ; Plauto, Terencio, Molière
+% dib 100 56 | fig a 14 20 18 naranja persona & ico a1 24 9 5 naranja laugh & fig a2 36 20 20 ambar rey & flecha 21 20 29 20 rojo & t 25 36 Aristófanes & t 25 41.5 del poder :: Comedia antigua: se ríe de quien manda | punt 50 4 50 50 gris & ico g 50 45 4.6 gris swords :: Atenas pierde la guerra y la libertad | fig c 74 20 24 tierra casa & fig c1 90 25 13 azul persona & fig c2 59 25 13 rosa mujer & t 75 36 Menandro & t 75 41.5 de la vida diaria :: Comedia nueva: hijos, amores y enredos | t 75 49 Plauto, Terencio, Molière :: Y esta es la que se hereda
+- **Aristófanes** se burla de políticos, generales y filósofos. ^0
 - Atenas pierde la guerra y su libertad: ya no se bromea con el poder. ^1
 - **Menandro** cuenta líos de familia. ^2
 - De él salen las comedias de enredo que conoces. ^3
@@ -879,12 +908,12 @@ idea: Primero, juntos contra Persia. Luego, entre ellos. Al final, un macedonio 
 - **Salamina**: Temístocles los atrae a un paso estrecho. ^3
 - Lo contó **Heródoto**.
 ## Y luego, entre ellos
-% cadena [ship] Atenas manda en el mar => y cobra a sus aliados > [shield] Esparta se asusta => y empieza la guerra, 431 a. C. > [skull] Una peste mata a Pericles => y a miles de atenienses > [flag] Atenas se rinde => 404 a. C.
-- La **guerra del Peloponeso**: veintisiete años.
-- Atenas trata a sus aliados como súbditos. ^0
-- Dentro de las murallas estalla la peste. ^2
-- Gana Esparta. Pierden todos. ^3
-- Lo contó **Tucídides**.
+% atlas mundo@40.5,18.5,35,29 | p atenas Atenas & p 37.07,22.43 Esparta :: Atenas y Esparta, antes aliadas | p 37.4,25.27 Delos & f 37.4,25.27 > atenas azul :: Atenas cobra a sus aliados, como si fueran súbditos | f 37.07,22.43 > atenas rojo :: 431 a. C.: Esparta, asustada, empieza la guerra | e 39.2,24.4 una peste :: Una peste mata a miles, y a Pericles | e 36.1,22.6 gana Esparta :: Atenas se rinde
+- La **guerra del Peloponeso**: veintisiete años. ^0
+- Atenas trata a sus aliados como súbditos. ^1
+- Esparta teme su poder y ataca. ^2
+- Dentro de las murallas de Atenas estalla la peste. ^3
+- Gana Esparta. Pierden todos. Lo contó **Tucídides**. ^4
 pre: Atenas pierde a muchísima gente sin que la mate ningún soldado. ¿Qué ocurrió? | Una peste => Estalló con la ciudad encerrada tras sus murallas. | Un terremoto => No es lo que cuenta Tucídides. | Un incendio => Las murallas no ardieron.
 ## Alejandro llega a la India
 % atlas mundo@46,16,20,80 | p pella Pella :: 336 a. C.: rey de Macedonia con veinte años | f pella > 40.2,27.3 azul & f 40.2,27.3 > alejandria azul & p alejandria Alejandría :: Vence a los persas y funda ciudades con su nombre | f alejandria > 32.54,44.42 azul & p 32.54,44.42 Babilonia | f 32.54,44.42 > 34.5,69.2 rojo & f 34.5,69.2 > 31.5,74 rojo & p 31.5,74 el Punyab :: Sus soldados se niegan a seguir | f 31.5,74 > 32.54,44.42 lila :: Muere en Babilonia en 323 a. C., con treinta y dos años
@@ -906,11 +935,14 @@ escribe: Resume las guerras médicas, la del Peloponeso y la obra de Alejandro. 
 # mitos-griegos | Dioses, héroes y mitos | Grecia: historia y mito
 idea: Un mito cuenta algo y, de paso, explica por qué el mundo es como es.
 ## Los del Olimpo
-% tabla En Grecia ; En Roma ; Se ocupa de / Zeus ; Júpiter ; el rayo y el cielo / Hera ; Juno ; el matrimonio / Poseidón ; Neptuno ; el mar / Atenea ; Minerva ; la sabiduría / Afrodita ; Venus ; el amor / Ares ; Marte ; la guerra / Hermes ; Mercurio ; los mensajes | fila 1 | fila 3 | fila 4 | fila 5 | fila 6 | fila 7
-- No son ejemplo de nada: se enfadan, engañan y se enamoran.
-- **Zeus** manda, más o menos. ^1
-- **Atenea** nació de su cabeza, ya armada. ^3
-- Los romanos les cambiaron el nombre. Los planetas llevan los de Roma. ^5
+% dib 100 56 | ico a 13 11 5.6 ambar zap & t 13 21 Zeus & t 13 26 Júpiter :: Zeus: el rayo y el cielo | ico b 38 11 5.6 rosa gem & t 38 21 Hera & t 38 26 Juno :: Hera: el matrimonio | ico c 63 11 5.6 azul waves & t 63 21 Poseidón & t 63 26 Neptuno :: Poseidón: el mar | fig d 87 11 11 tierra buho & t 87 21 Atenea & t 87 26 Minerva :: Atenea: la sabiduría, con su lechuza | ico e 22 38 5.6 rojo heart & t 22 48 Afrodita & t 22 53 Venus :: Afrodita: el amor | ico f 50 38 5.6 gris swords & t 50 48 Ares & t 50 53 Marte :: Ares: la guerra | ico g 78 38 5.6 verde mail & t 78 48 Hermes & t 78 53 Mercurio :: Hermes: los mensajes
+- No son ejemplo de nada: se enfadan, engañan y se enamoran. **Zeus** manda, más o menos. ^0
+- **Hera**, su mujer, protege los matrimonios. ^1
+- **Poseidón** agita el mar. ^2
+- **Atenea** nació de la cabeza de Zeus, ya armada. ^3
+- **Afrodita** nació de la espuma del mar. ^4
+- Los romanos les cambiaron el nombre: **Ares** es **Marte**. ^5
+- Los planetas llevan los nombres de Roma. ^6
 ## Mitos que has visto en un museo
 % galeria venus Afrodita nace del mar ; saturno Crono devora a sus hijos ; hilanderas Aracne reta a Atenea ; dafne Dafne huye de Apolo
 - Un mito explica algo: por qué existe la araña, el laurel o el invierno.
@@ -948,10 +980,12 @@ idea: Votar, competir, ir al teatro y construir con columnas: seguimos usando su
 - Sus columnas se curvan un poco para que el ojo las vea rectas. ^1
 - Dentro había una Atenea de oro y marfil, de **Fidias**. ^3
 ## Lo que nos queda
-% red [landmark] Nos dejaron | [vote] La democracia => y la palabra ; [drama] El teatro => tragedia y comedia ; [brain] La filosofía => preguntar por qué ; [trophy] Los Juegos Olímpicos => desde 776 a. C. ; [type] El alfabeto => el abuelo del nuestro
-- Votar, ir al teatro, competir y discutir. ^3
-- Durante los **Juegos** había tregua, para que se pudiera viajar a ellos. ^4
-- Su alfabeto fue el primero con **vocales**. ^5
+% dib 100 56 | ico a 17 12 6.4 azul vote & t 17 24 democracia :: La democracia, y la palabra | ico b 50 12 6.4 ambar drama & t 50 24 teatro :: El teatro: tragedia y comedia | fig c 83 12 13 tierra cabeza & t 83 24 filosofía :: La filosofía: preguntar por qué | ico d 33 37 6.4 verde trophy & t 33 49 Juegos Olímpicos :: Los Juegos: desde 776 a. C. | ico e 70 37 6.4 rojo type & t 70 49 alfabeto :: El alfabeto: el abuelo del nuestro
+- Votar es un invento suyo, aunque entonces votaban pocos. ^0
+- Ir al **teatro**, también. ^1
+- Y discutir por gusto. ^2
+- Durante los **Juegos** había tregua, para que se pudiera viajar a ellos. ^3
+- Su alfabeto fue el primero con **vocales**. ^4
 ! Decir que el alfabeto lo inventaron los griegos: lo tomaron de los fenicios y le añadieron las vocales.
 pre: El alfabeto fenicio solo escribía consonantes. ¿Qué problema arregló el griego? | Leer sin adivinar => Con vocales, cada palabra se lee de una manera. | Escribir más rápido => Hay más letras, no menos. | Dibujar las ideas => Eso son los jeroglíficos.
 > Pregunta breve de cultura o pervivencia, a veces con una imagen.

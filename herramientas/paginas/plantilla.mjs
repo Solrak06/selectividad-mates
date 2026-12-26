@@ -53,7 +53,7 @@ export function pagina(p, cuerpo, S = sitio()) {
 ${/class="lz"/.test(cuerpo) ? `<script${ad ? ` nonce="${NONCE}"` : ''} src="${R}js/hoja.js" defer></script>\n` : ''}<link rel="preload" href="${R}fuentes/gabarito-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${R}css/letras.css">
 ${/class="katex/.test(cuerpo) ? `<link rel="stylesheet" href="${R}vendor/katex/katex.min.css">\n` : ''}<link rel="stylesheet" href="${R}css/styles.css">
-<link rel="stylesheet" href="${R}css/pagina.css">
+${p.preguntas ? `<link rel="stylesheet" href="${R}css/pregunta.css">\n` : ''}<link rel="stylesheet" href="${R}css/pagina.css">
 ${ad ? `<script nonce="${NONCE}" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ad.cliente)}" crossorigin="anonymous"></script>\n<script nonce="${NONCE}" src="${R}js/anuncios.js" defer></script>\n` : ''}${json.map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('\n')}
 <!--datos ${JSON.stringify(p).replace(/--/g, '\\u002d\\u002d')}-->
 </head>

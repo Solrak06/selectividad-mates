@@ -2,14 +2,20 @@ TEMARIO_DE('musical', String.raw`
 # analisis | Escuchar la forma: AB, ABA y rondó | Formas musicales
 idea: Primera escucha, letras. Toda la música se hace repitiendo, contrastando o variando.
 ## Tres escuchas, tres preguntas
-% cadena [repeat] Primera => ¿qué vuelve? > [layers] Segunda => ¿cuántas voces, qué instrumentos? > [search] Tercera => ¿cadencias, ritmo, dinámica?
-- La primera vez, no anotes notas: anota **letras**. ^0
-- La segunda, quién suena. ^1
-- La tercera, los detalles que confirman lo anterior. ^2
+% voces 112 4 | violin azul Melodía: mi4 mi4 fa4 sol4 sol4 fa4 mi4 re4 do4 do4 re4 mi4 mi4:1.5 re4:.5 re4:2 mi4 mi4 fa4 sol4 sol4 fa4 mi4 re4 do4 do4 re4 mi4 re4:1.5 do4:.5 do4:2 & chelo verde Bajo: do3:2 sol2:2 do3:2 sol2:2 do3:2 sol2:2 do3:2 sol2:2 do3:2 sol2:2 do3:2 sol2:2 do3:2 sol2:2 sol2:2 do3:2 | = m 0-16 ambar A & m 16-32 ambar A, casi igual :: Primera escucha: ¿qué vuelve? | ! = m 0-32 azul dos voces: violín y chelo :: Segunda: ¿cuántas voces, qué instrumentos? | ! = m 12-16 naranja abierta & m 28-32 rojo cerrada :: Tercera: ¿cadencias, ritmo, dinámica?
+- El *Himno a la alegría*. Escúchalo tres veces. ^0
+- La primera vez, no anotes notas: anota **letras**. ^1
+- La segunda, quién suena. ^2
+- La tercera, los detalles que confirman lo anterior. ^3
 ## Siete cosas que mirar
-% red [music] La obra | [trending-up] Melodía ; [drum] Ritmo ; [layers] Armonía ; [users] Textura ; [guitar] Timbre ; [volume-2] Dinámica ; [blocks] Forma
-- Son los **parámetros**. Cualquier cosa que digas de una obra cae en uno de estos siete. ^7
-- Si una frase tuya no cabe en ninguno, seguramente es solo una impresión.
+% dib 100 56 | curva azul 4,14 9,9 14,12 19,5 24,8 & t 14 22 melodía :: La línea que tararearías | poli rojo 31,6 34,6 34,14 31,14 & poli rojo 36,6 37.5,6 37.5,14 36,14 & poli rojo 39,6 40.5,6 40.5,14 39,14 & poli rojo 43,6 48,6 48,14 43,14 & t 39 22 ritmo :: Largas y cortas | bola a1 61 14 2.4 verde & bola a2 61 9 2.4 verde & bola a3 61 4 2.4 verde & t 61 22 armonía :: Notas que suenan a la vez | curva naranja 75,6 81,10 87,5 94,8 & curva lila 75,13 81,9 87,14 94,11 & t 85 22 textura :: Cómo se juntan las voces | ico g 18 36 6.4 tierra guitar & t 18 48 timbre :: Quién suena | poli ambar 38,38 60,32 60,44 38,38.6 & t 49 50 dinámica :: Fuerte o suave | poli azul 70,34 78,34 78,42 70,42 : A & poli rojo 79,34 87,34 87,42 79,42 : B & poli azul 88,34 96,34 96,42 88,42 : A & t 83 48 forma :: Qué vuelve y qué no
+- Los **parámetros** son siete. La **melodía**. ^0
+- El **ritmo**. ^1
+- La **armonía**. ^2
+- La **textura**. ^3
+- El **timbre**. ^4
+- La **dinámica**. ^5
+- Y la **forma**. Si una frase tuya no cabe en ninguno, seguramente es solo una impresión. ^6
 ## Tres maneras de seguir
 % forma A idea ; A la repito ; B la contrasto ; A1 la cambio un poco
 - **Repetir**: vuelve lo mismo. ^1
@@ -59,11 +65,10 @@ idea: Un tema que cambia de traje, uno que se persigue y dos que se pelean por e
 - Lo que hace mientras la primera voz es el **contrasujeto**. ^2
 - Si las entradas se pisan unas a otras, se llama **estrecho**.
 ## Forma sonata: el mapa de tonos
-% tabla Sección ; Primer tema ; Segundo tema / Exposición ; tónica ; dominante, o relativo mayor si el tono es menor / Desarrollo ; cambia de tono ; cambia de tono / Reexposición ; tónica ; tónica | fila 1 presenta un conflicto | fila 2 lo revuelve | fila 3 lo resuelve | col 3 aquí está la clave
-- El primer tema suena en casa. El segundo, fuera. ^1
-- En medio, todo viaja. ^2
-- Al volver, **los dos en casa**. ^3
-- Para reconocerla, sigue al segundo tema. ^4
+% dib 100 56 | linea 2 42 98 42 gris & fig c 14 30 24 tierra casa & t 14 48 casa: la tónica & fig a 32 34 16 azul persona 1 & fig b 82 34 16 naranja persona 2 & t 80 48 fuera: la dominante & punt 58 8 58 42 gris :: Exposición: uno en casa; el otro, fuera | mueve a 48 18 & mueve b 68 18 & ico w 58 12 5 gris shuffle :: Desarrollo: todo viaja | quita w & mueve a 32 34 & mueve b 46 34 :: Reexposición: los dos en casa
+- El primer tema suena en casa. El segundo, fuera. ^0
+- En medio, todo viaja. ^1
+- Al volver, **los dos en casa**. Para reconocerla, sigue al segundo tema. ^2
 pre: Suena un segundo tema y no sabes si es el principio o el final de la sonata. ¿En qué te fijas? | En su tonalidad => Si está en casa, es la reexposición. | En su volumen => Puede ser el mismo. | En su instrumento => No decide la sección.
 ## Los acordes tiran unos de otros
 % cadencia I IV V I
@@ -215,10 +220,12 @@ pre: En una película de miedo suena un acorde extraño que no descansa. ¿Cuál
 - Entre si y fa hay un **tritono**: quiere resolver. ^1
 - Descansa en la **tónica**. ^2
 ## Cifrado americano y grados
-% tabla Letra ; Nota ; En do mayor es / C ; do ; I / F ; fa ; IV / G ; sol ; V / Am ; la menor ; VI | fila 1 | fila 2 | fila 3 | fila 4
-- **C D E F G A B** son do, re, mi, fa, sol, la, si. ^1
-- Una **m** minúscula: menor. Un **7**: séptima. ^4
-- Los **grados** dicen la función, sea cual sea el tono. ^3
+% teclado n do4 mi4 sol4 azul C, do mayor: I | ! n fa4 la4 do5 verde F, fa mayor: IV | ! n sol4 si4 re5 rojo G, sol mayor: V | ! n la4 do5 mi5 lila Am, la menor: VI | ! n sol4 si4 re5 fa5 naranja G7, sol con séptima
+- **C D E F G A B** son do, re, mi, fa, sol, la, si. ^0
+- Los **grados** dicen la función: en do mayor, fa es el IV. ^1
+- Y sol, el V. ^2
+- Una **m** minúscula: menor. ^3
+- Un **7**: séptima. ^4
 ! Decidir el modo por si suena triste o alegre: se decide por la tercera y por la nota de reposo.
 > Preguntas de teoría: tipos de escala, de acorde y funciones.
 clasifica: ¿Qué función tiene en do mayor? | Reposo: C, Am ; Se aleja: F, Dm ; Tensión: G7, B disminuido
@@ -293,10 +300,11 @@ idea: ¿Se canta, solo se toca o se actúa? Y después, ¿cuántos son?
 - ¿Solo instrumentos? **Instrumental**. ^2
 - ¿Se actúa o se baila? **Escénico**. ^3
 ## ¿Cuánta gente toca?
-% compara filas: Quiénes ; Movimientos | [user] Sonata: una o dos personas ; tres o cuatro | [users] Cuarteto: cuatro, uno por parte ; cuatro | [star] Concierto: solista y orquesta ; casi siempre tres | [music] Sinfonía: toda la orquesta ; casi siempre cuatro
-- Cuenta a la gente y ya tienes el género. ^1
-- Un solista delante de la orquesta: **concierto**. ^1
-- La **sinfonía** no tiene solista. ^2
+% dib 100 56 | fig a1 18 13 18 azul persona & ico a2 30 16 4.6 tierra piano & T 24 28 Sonata & punt 50 2 50 54 gris & punt 2 31 98 31 gris :: Una o dos personas; tres o cuatro movimientos | fig b1 62 13 16 verde persona & fig b2 71 13 16 azul persona & fig b3 80 13 16 rosa persona & fig b4 89 13 16 ambar persona & T 75 28 Cuarteto :: Cuatro, uno por parte; cuatro movimientos | fig c1 11 42 18 rojo persona & fig c2 24 43 11 gris persona & fig c3 30 43 11 gris persona & fig c4 36 43 11 gris persona & fig c5 42 43 11 gris persona & T 25 54 Concierto :: Solista y orquesta; casi siempre tres movimientos | fig d1 56 43 11 gris persona & fig d2 62 43 11 gris persona & fig d3 68 43 11 gris persona & fig d4 74 43 11 gris persona & fig d5 80 43 11 gris persona & fig d6 86 43 11 gris persona & fig d7 92 43 11 gris persona & T 75 54 Sinfonía :: Toda la orquesta; casi siempre cuatro movimientos
+- Cuenta a la gente y ya tienes el género. ^0
+- Uno por parte: **cuarteto**. ^1
+- Un solista delante de la orquesta: **concierto**. ^2
+- La **sinfonía** no tiene solista. ^3
 ## Un cuarteto: cuatro que conversan
 % voces 84 4 | violin azul Violín 1: sol4:1.5 la4:.5 si4 la4 do5 si4 la4:.5 fa#4:.5 sol4 mi5 re5 do5 si4 la4 si4:.5 sol4:.5 re5:2 | violin ambar Violín 2: re4:2 re4 fa#4 fa#4 re4 re4 re4 sol4 sol4 mi4 re4 fa#4 sol4 fa#4:2 | chelo verde Viola: si3:2 si3 re4 la3 si3 la3 si3 do4 si3 sol3 si3 re4 si3 la3:2 | chelo rojo Violonchelo: sol2:2 sol3 re3 re3 sol3 fa#3 sol3 do3 sol3 do3 sol3 re3 mi3 re3:2 :: Tema del cuarteto Emperador, de Haydn
 - Un violín canta. ^0
@@ -305,10 +313,10 @@ idea: ¿Se canta, solo se toca o se actúa? Y después, ¿cuántos son?
 - Es música de **cámara**: cabe en una habitación.
 pre: Dos violines, una viola y un violonchelo tocan en un salón. ¿Quién dirige? | Nadie: se escuchan => Es música de cámara. | Un director con batuta => Es para grupos grandes. | El violonchelo, siempre => Los cuatro conversan.
 ## Ópera, zarzuela, musical
-% compara filas: ¿Se habla? ; De dónde ; Ejemplo | [drama] Ópera: casi todo se canta ; Italia, hacia 1600 ; La traviata | [guitar] Zarzuela: alterna canto y diálogo ; España, siglo XVII ; La verbena de la Paloma | [star] Musical: canto, diálogo y baile ; Estados Unidos y Londres, siglo XX ; West Side Story
-- La **ópera** se canta de principio a fin. ^1
-- La **zarzuela** alterna canto y diálogo hablado. ^2
-- El **musical** añade el baile como tercera pata. ^3
+% dib 100 56 | fig a 17 20 26 rojo rey & ico a1 17 39 5.4 rosa music & T 17 50 Ópera :: Italia, hacia 1600. La traviata | punt 33.5 4 33.5 52 gris & fig b 50 20 26 ambar mujer & ico b1 43 39 5.4 rosa music & ico b2 57 39 5.4 azul message-circle & T 50 50 Zarzuela :: España, siglo XVII. La verbena de la Paloma | punt 66.5 4 66.5 52 gris & fig c 83 20 26 azul persona & ico c1 72 39 5.4 rosa music & ico c2 83 39 5.4 azul message-circle & ico c3 94 39 5.4 verde footprints & T 83 50 Musical :: Estados Unidos y Londres, siglo XX. West Side Story
+- La **ópera** se canta de principio a fin. ^0
+- La **zarzuela** alterna canto y diálogo hablado. ^1
+- El **musical** añade el baile como tercera pata. ^2
 ! Llamar «sinfonía» a cualquier obra para orquesta.
 > Audición: plantilla, género y época con argumentos.
 escribe: Clasifica un cuarteto de cuerda, una sinfonía y una zarzuela. | Primero, el medio: instrumental o escénica ; Cuarteto: música de cámara, una persona por parte ; Sinfonía: orquesta entera, varios movimientos ; Zarzuela: escénica, española, con partes habladas
@@ -348,9 +356,11 @@ idea: Cuatro familias, una huella para cada una y una fecha que lo cambia todo.
 - Las primeras fechas son aproximadas.
 pre: En una grabación «del siglo XVII» oyes un clarinete. ¿Qué piensas? | Que la fecha está mal => El clarinete aparece hacia 1700. | Que es un oboe muy grave => Es otro timbre. | Que es normal => El instrumento pone un límite.
 ## Música que cuida
-% red [heart-pulse] Musicoterapia | [brain] Memoria => canciones de su juventud ; [footprints] Movimiento => el ritmo ayuda a caminar ; [smile] Ansiedad => respirar con la música ; [user-check] Quién => una persona formada para ello
-- La **musicoterapia** usa la música con un objetivo de salud. ^4
-- No es poner música relajante: hay un plan y alguien que lo dirige.
+% dib 100 56 | fig a 40 30 26 azul persona & fig b 60 30 26 verde persona & ico g 50 36 5 ambar guitar :: Una persona formada para ello, y un plan | ico m 14 14 6 lila brain & t 14 25 memoria :: Canciones de su juventud | ico n 86 14 6 rojo footprints & t 86 25 movimiento :: El ritmo ayuda a caminar | ico s 14 40 6 rosa smile & t 14 51 ansiedad :: Respirar con la música
+- La **musicoterapia** usa la música con un objetivo de salud. No es poner música relajante: hay alguien que la dirige. ^0
+- Una canción de juventud despierta **recuerdos**. ^1
+- El ritmo ayuda a **caminar**. ^2
+- Y respirar con la música baja la **ansiedad**. ^3
 ! Poner la flauta y el saxofón en el metal: son viento madera, aunque estén hechos de metal.
 orden: ¿Cuándo aparecen? | Vihuela y laúd > Piano: hacia 1700 > Saxofón: hacia 1840 > Sintetizador: siglo XX
 clasifica: Familias de instrumentos | Cuerda: violín, arpa, guitarra ; Viento: oboe, trompa, órgano ; Percusión: timbales, xilófono ; Electrónicos: theremín, sintetizador
@@ -368,10 +378,11 @@ ver: timbre flauta ; violin ^0
 # urbana-jazz | Blues, jazz, rock, flamenco: la música popular | Géneros e instrumentos
 idea: Se analiza con los mismos parámetros que una sinfonía; cambian el pulso, la voz y el estudio.
 ## Doce compases de blues
-% tabla Compases ; Acorde ; Qué hace la letra / 1 a 4 ; I ; un verso / 5 a 8 ; IV, IV, I, I ; el mismo verso / 9 a 12 ; V, IV, I, I ; el remate | fila 1 | fila 2 | fila 3
-- Tres grupos de **cuatro compases**. ^3
-- Tres acordes: **I, IV y V**. ^3
-- La letra: verso, verso repetido y **remate**. ^3
+% voces 132 4 | piano azul Acordes: do4+mi4+sol4:4 do4+mi4+sol4:4 do4+mi4+sol4:4 do4+mi4+sol4:4 do4+fa4+la4:4 do4+fa4+la4:4 do4+mi4+sol4:4 do4+mi4+sol4:4 si3+re4+sol4:4 do4+fa4+la4:4 do4+mi4+sol4:4 do4+mi4+sol4:4 & chelo rojo Bajo: do2 mi2 sol2 mi2 do2 mi2 sol2 mi2 do2 mi2 sol2 mi2 do2 mi2 sol2 mi2 fa2 la2 do3 la2 fa2 la2 do3 la2 do2 mi2 sol2 mi2 do2 mi2 sol2 mi2 sol2 si2 re3 si2 fa2 la2 do3 la2 do2 mi2 sol2 mi2 do2:4 :: Doce compases, tres acordes | = m 0-16 azul I I I I :: Compases 1 a 4: un verso | = m 16-32 verde IV IV I I :: Compases 5 a 8: el mismo verso | = m 32-48 rojo V IV I I :: Compases 9 a 12: el remate
+- Tres acordes, **I, IV y V**, y tres grupos de **cuatro compases**. ^0
+- La letra empieza con un verso. ^1
+- Lo repite sobre otro acorde. ^2
+- Y llega el **remate**. ^3
 ## Jazz: el tema y las vueltas
 % forma A tema ; B improvisa el saxo ; C improvisa el piano ; A tema
 - Se presenta el **tema**. ^0
@@ -389,11 +400,11 @@ pre: En un concierto de rock, alguien da palmas en el uno y el tres. ¿Por qué 
 - **Cante**, **toque** y **baile**. ^0
 - Cada **palo** tiene su compás y su carácter. ^0
 ## El estudio es un instrumento
-% red [sliders-horizontal] Producción | [layers] Pistas => grabar por capas ; [disc-3] *Sampling* => reutilizar un sonido ; [repeat] *Loop* => un fragmento en bucle ; [waves] Efectos => eco, distorsión, *autotune*
-- Se graba por **pistas**, una encima de otra. ^1
-- El ***sampling*** toma un trozo de otra grabación. ^2
-- El ***loop*** lo repite. ^3
-- Los **efectos** cambian el timbre. ^4
+% dib 100 56 | poli azul 20,5 94,5 94,12 20,12 : voz & ico a 10 8.5 4 azul mic & poli verde 20,15 94,15 94,22 20,22 : guitarra & ico b 10 18.5 4 verde guitar & poli rojo 20,25 94,25 94,32 20,32 : batería & ico c 10 28.5 4 rojo drum :: Pistas: grabar por capas | poli lila 48,35 62,35 62,42 48,42 : trozo & ico d 10 38.5 4 lila scissors :: Sampling: reutilizar un sonido | poli lila 20,35 33,35 33,42 20,42 & poli lila 34,35 47,35 47,42 34,42 & poli lila 63,35 77,35 77,42 63,42 & poli lila 78,35 94,35 94,42 78,42 :: Loop: el fragmento, en bucle | curva naranja 20,49 26,45 32,53 38,45 44,53 50,45 56,53 62,45 68,53 74,45 80,53 86,45 94,49 & ico e 10 49 4 naranja waves :: Efectos: eco, distorsión, autotune
+- Se graba por **pistas**, una encima de otra. ^0
+- El ***sampling*** toma un trozo de otra grabación. ^1
+- El ***loop*** lo repite. ^2
+- Los **efectos** cambian el timbre. ^3
 ! Decir que el jazz se improvisa sin reglas: se improvisa sobre una rueda de acordes que se repite.
 > Puede caer una audición de música popular urbana o flamenco.
 nombra: Los tres golpes de una batería | 3 | bombo: uno y tres ; caja: dos y cuatro ; platillo: corcheas
@@ -439,7 +450,7 @@ pre: Oyes pregunta y respuesta del mismo tamaño, y entre ellas un respiro. ¿Qu
 - Volumen extremo, melodías largas y ***rubato***. ^2
 - Mucho **piano** solo, íntimo o virtuoso. ^2
 ## Siglo XX: ¿dónde está la casa?
-% compara col filas: Qué se oye ; Quién | [droplets] Impresionismo: timbres flotantes, sin tensión ; Debussy | [zap] Primitivismo: ritmo violento, acentos irregulares ; Stravinsky | [dices] Atonalidad: ninguna nota manda ; Schönberg | [repeat] Minimalismo: una célula que se repite ; Reich, Glass
+% dib 100 56 | curva cian 5,12 11,8 17,13 23,8 29,13 35,8 41,12 & curva cian 5,18 11,14 17,19 23,14 29,19 35,14 41,18 & t 23 25 flota: impresionismo :: Debussy: timbres sin tensión | punt 50 2 50 52 gris & poli rojo 56,18 60,18 60,6 56,6 & poli rojo 62,18 66,18 66,14 62,14 & poli rojo 68,18 72,18 72,14 68,14 & poli rojo 74,18 78,18 78,5 74,5 & poli rojo 80,18 84,18 84,14 80,14 & poli rojo 86,18 90,18 90,6 86,6 & t 74 25 golpea: primitivismo :: Stravinsky: acentos irregulares | punt 2 29 98 29 gris & bola p1 8 38 1.8 gris & bola p2 15 44 1.8 gris & bola p3 21 35 1.8 gris & bola p4 28 43 1.8 gris & bola p5 34 36 1.8 gris & bola p6 40 45 1.8 gris & t 23 52 sin centro: atonalidad :: Schönberg: ninguna nota manda | bola q1 56 43 1.8 verde & bola q2 60 37 1.8 verde & bola q3 64 43 1.8 verde & bola r1 69 43 1.8 verde & bola r2 73 37 1.8 verde & bola r3 77 43 1.8 verde & bola s1 82 43 1.8 verde & bola s2 86 37 1.8 verde & bola s3 90 40 1.8 ambar & t 74 52 repite: minimalismo :: Reich, Glass: una célula que se repite
 - Si **flota**: impresionismo. ^0
 - Si **golpea**: Stravinsky. ^1
 - Si no hay **centro**: atonal. ^2
@@ -468,11 +479,13 @@ fin: Barroco, por el bajo continuo con clave, el motor rítmico y la dinámica p
 # comentario-musical | Comentar una audición | De oído y por escrito
 idea: Primero qué es, después cómo está hecho y al final, con pruebas, qué te parece.
 ## El guion
-% cadena [file-text] Datos => título, autoría, género > [ear] Sonido => timbre, textura, dinámica > [blocks] Construcción => melodía, ritmo, forma > [landmark] Contexto => época, función, encargo > [message-square] Valoración => con argumentos
-- Primero, qué es. ^0
-- Después, qué suena y cómo está hecho. ^2
-- Luego, de dónde sale. ^3
-- La opinión, al final y con pruebas. ^4
+% hoja {a:Quinta sinfonía de Beethoven, primer movimiento.} {b:Orquesta clásica, a todo volumen.} {c:Cuatro notas lo construyen todo, en forma sonata.} {d:Se estrena en Viena en 1808.} {e:Impresiona porque saca tanto de tan poco.} | m a azul datos | m b verde sonido | m c ambar construcción | m d lila contexto | m e rojo valoración
+- Un comentario entero cabe en cinco frases. ^0
+- Primero, qué es. ^1
+- Después, qué suena. ^2
+- Y cómo está hecho. ^3
+- Luego, de dónde sale. ^4
+- La opinión, al final y con pruebas. ^5
 ## Un caso: oír y anotar
 % voces 112 4 | chelo rojo Violonchelos: mi3 mi3 fa3 sol3 sol3 fa3 mi3 re3 do3 do3 re3 mi3 mi3:1.5 re3:.5 re3:2 _:16 | oboe verde Fagot: _:16 do3:2 si2:2 do3 sol3 do3 sol2 do3:2 sol3:2 sol2:2 sol2:2 & violin azul Violas: _:16 mi4 mi4 fa4 sol4 sol4 fa4 mi4 re4 do4 do4 re4 mi4 re4:1.5 do4:.5 do4:2 | = m 0-16 rojo una línea sola, grave & m 16-32 azul se suma gente :: Al modo de la Novena de Beethoven
 - Suena una línea sola, en el grave y flojito. ^0
@@ -480,14 +493,16 @@ idea: Primero qué es, después cómo está hecho y al final, con pruebas, qué 
 - Ya tienes la frase: **la textura pasa de monofónica a varias voces y la dinámica crece**. ^2
 - Has dicho dos parámetros y cómo cambian. Eso es comentar.
 ## De la impresión al argumento
-% tabla En lugar de… ; Escribe… / Es bonita ; La melodía por grados conjuntos y el tempo lento dan calma / Es rara ; Evita la tónica y no resuelve las disonancias / Es triste ; El modo menor y el registro grave oscurecen el tema | fila 1 | fila 2 | fila 3
-- La impresión vale, pero **necesita una causa**. ^1
+% hoja {a:Es bonita.} / {b:Es rara.} / {c:Es triste.} | c a El tempo lento y la melodía sin saltos dan calma. | c b Evita la tónica y no resuelve las disonancias. | c c El modo menor y el registro grave la oscurecen.
+- La impresión vale, pero **necesita una causa**. ^0
+- ¿Bonita? Di qué la hace tranquila. ^1
+- ¿Rara? Di qué esperabas oír. ^2
 - La causa siempre es un parámetro: melodía, armonía, registro. ^3
 pre: «Esta música da miedo…» ¿Cómo sigues para que sea análisis? | «…por el registro grave» => La causa es un parámetro. | «…porque es de una película» => No está en el sonido. | «…a mí y a todo el mundo» => Sigue siendo una impresión.
 ## Se oye o se interpreta
-% compara filas: Ejemplo ; ¿Se puede discutir? | [ear] Dato: entra el oboe, hay un crescendo ; no, está ahí | [message-circle] Interpretación: transmite angustia ; sí, por eso se justifica
-- Un **dato** lo oye cualquiera. ^1
-- Una **interpretación** depende de quién escucha. ^2
+% dib 100 56 | fig a 20 32 26 azul persona & fig b 80 32 26 verde persona & ico o 50 12 7 ambar music & t 50 23 entra el oboe & t 50 29 y crece & flecha 42 14 28 22 gris & flecha 58 14 72 22 gris :: Dato: lo oye cualquiera | ico c 9 12 6 lila frown & t 14 50 «angustia» & ico d 91 12 6 rosa heart & t 86 50 «esperanza» :: Interpretación: depende de quién escucha
+- Un **dato** lo oye cualquiera. ^0
+- Una **interpretación** depende de quién escucha: por eso se justifica. ^1
 ## Repartir el tiempo
 % barras % | Escuchar y anotar 25 ; Ordenar el esquema 15 ; *Escribir 50 ; Repasar 10
 - El reparto es orientativo.

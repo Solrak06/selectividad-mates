@@ -1,5 +1,5 @@
 /* Apuntes de un tema: cada apartado con su escena al lado, su resumen, la explicación a fondo (js/fondo/<materia>.js, formato en materias.js) y un ejemplo.
-   La explicación también se abre en la sesión con el botón «Más a fondo». Aquí está además el escaparate de la portada de cada materia. */
+   La explicación también se abre en la sesión con el botón «Más a fondo». */
 (function () {
   'use strict';
   const { $, $$, esc, esMates, temasDe, tema, ruta, visto, marca, montar, cargar, TIC } = N, L = lineaTema, { QUIETO } = PIEZAS, ICO = SESION.ICO;
@@ -67,18 +67,14 @@
     if (mt) hilo($('.todo', app));
     $$('[data-ir]', app).forEach(b => { b.onclick = () => salta(+b.dataset.ir); });
     const b = $('[data-visto]', app), pinta = () => { const v = visto(m, id); b.innerHTML = v ? `Estudiado${TIC}` : 'Marcar como estudiado'; b.setAttribute('aria-pressed', v); }; pinta(); b.onclick = () => { marca(m, id, !visto(m, id)); pinta(); }; $('[data-imp]', app).onclick = () => print(); montar(app);
+    // las palabras del glosario se pueden tocar; en la página ya hecha para buscadores, no
+    if (!window.SIN_GLOSA) cargar('glosa-' + m).then(() => { if (yo.isConnected) B.forEach(b => GLOSA.marca($('.cuerpo', b), m, id)); }).catch(() => { });
   }
 
-  /* ---------- el escaparate de una materia: la escena del tema al que apuntas ---------- */
+  /* ---------- el dibujo que mejor representa una lección, para el camino de la materia; `ya`, los que han salido, para no repetir ---------- */
   const RICO = /^(dib|obra|galeria|atlas|traza|poema|hoja|oracion|torre|caverna|cosmos|teatro|pauta|voces|orquesta|teclado|rostro|encaje|esfera|estampa|mosaico|focos|declina|version|verbal|climograma|circuito|celula|cartel|croma|mezcla|mundo|mapa)/;
-  function muestra(m, id) { const X = esMates(m) ? (window.SESIONES || {})[id] : (TEMAS[m] || []).find(x => x.id === id), E = X ? X.secciones.map(s => s.esc).filter(Boolean) : []; return E.find(e => RICO.test(e)) || E.find(e => !/^(cadena|compara|tabla|red|capas)/.test(e)) || E[0] || ''; }
-  function escaparate(app, m, primero) {
-    limpia(); const el = $('.vitrina .esc-d', app); if (!el || !el.offsetWidth) return; let S = null, ya = '', tm = 0;
-    const pon = async id => { if (id === ya) return; ya = id; try { await cargar(`lec:${m}:${id}`); } catch (x) { return; } const e = muestra(m, id); if (!e || id !== ya || !el.isConnected) return; if (S) S.quita(); el.innerHTML = ''; S = ESC.monta(el, e, m); S.empieza(S.K - 1); $$('.camino a', app).forEach(a => a.classList.toggle('sale', a.dataset.t === id)); };
-    $$('.camino a', app).forEach(a => { a.onpointerenter = ev => { if (ev.pointerType === 'touch') return; clearTimeout(tm); tm = setTimeout(() => pon(a.dataset.t), 140); }; a.onpointerleave = () => clearTimeout(tm); a.onfocus = () => pon(a.dataset.t); });
-    pon(primero); ios.push(() => { clearTimeout(tm); if (S) S.quita(); S = null; });
-  }
+  function muestra(m, id, ya = new Set()) { const X = esMates(m) ? (window.SESIONES || {})[id] : (TEMAS[m] || []).find(x => x.id === id), E = X ? X.secciones.map(s => s.esc).filter(e => e && !ya.has(e)) : []; return E.find(e => RICO.test(e)) || E.find(e => !/^(cadena|compara|tabla|red|capas)/.test(e)) || E[0] || ''; }
   // los ejemplos de una lección, cada uno con el título de su apartado
   const ejemplos = (m, id) => Object.values((FONDOS[esMates(m) ? 'mates' : m] || {})[id] || {}).map(a => [a.t, (a.p.find(l => l.startsWith('ej: ')) || '').slice(4)]).filter(x => x[1]).map(([t, e]) => [L(t), `<div class="ejem"><b>Ejemplo</b><p>${L(grande(e))}</p></div>`]);
-  window.APUNTES = { vista, salta, fondo, ejemplo, ejemplos, grande, escaparate, muestra, limpia };
+  window.APUNTES = { vista, salta, fondo, ejemplo, ejemplos, grande, muestra, limpia };
 })();

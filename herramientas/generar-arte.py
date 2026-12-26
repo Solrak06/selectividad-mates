@@ -177,6 +177,9 @@ juni: Entierro de Cristo (Juan de Juni).jpg | Santo Entierro | Juan de Juni | 15
 cristo-cana: Cristo de la Caña - Gregorio Fernández - Iglesia de la Santa Vera Cruz de Valladolid (1).jpg | Ecce Homo (Cristo de la Caña) | Gregorio Fernández | hacia 1623 | Iglesia de la Vera Cruz, Valladolid
 murillo: Murillo immaculate conception.jpg | Inmaculada de Soult | Bartolomé Esteban Murillo | hacia 1678 | Museo del Prado
 murillo-n: Bartolomé Esteban Perez Murillo 004.jpg | Niños comiendo uvas y melón | Bartolomé Esteban Murillo | hacia 1650 | Alte Pinakothek, Múnich
+zurbaran: San Hugo en el refectorio de los cartujos.jpg | San Hugo en el refectorio de los cartujos | Francisco de Zurbarán | siglo XVII | Museo de Bellas Artes, Sevilla
+ribera: José de Ribera 054.jpg | El martirio de san Felipe | José de Ribera | 1639 | Museo del Prado, Madrid
+teodora: Mosaic of Theodora - Basilica San Vitale (Ravenna, Italy).jpg | *Mosaico de Teodora y su séquito | arte bizantino | hacia 547 | San Vital, Rávena
 magos: La adoración de los Reyes Magos (Rubens, Prado).jpg | La adoración de los Magos | Pedro Pablo Rubens | 1609 y 1628-1629 | Museo del Prado
 peeters: Clara Peeters - Presumed self-portrait with a vanitas still life and flowers in a glass vase.jpg | Vanitas, posible autorretrato | Clara Peeters (atribuida) | hacia 1610-1620 | colección particular
 sanesteban: Iglesia San Esteban Salamanca.jpg | *Fachada de San Esteban, Salamanca | Juan de Álava y otros | siglos XVI y XVII | Salamanca

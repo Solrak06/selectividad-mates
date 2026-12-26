@@ -310,6 +310,65 @@ Hija de Fernando VII, reina de 1833 a 1868. Con ella se asienta el Estado libera
 - **Derecha**: CEDA, de Gil Robles, católica y la más votada en 1933; Renovación Española, monárquica, de Calvo Sotelo; y Falange, de José Antonio Primo de Rivera, desde 1933.
 - **Nacionalistas**: ERC y la Lliga en Cataluña, y el PNV en el País Vasco.
 La **CNT**, anarquista, no era un partido y a menudo pedía no votar.
+# causas de la revolucion industrial; por que empezo la revolucion industrial en inglaterra; causas de la industrializacion | industria
+Empieza en **Gran Bretaña** a finales del siglo XVIII, porque allí se juntan varias cosas:
+- **Más comida y más gente**: el campo produce más con menos brazos, y los que sobran van a la ciudad.
+- **Dinero para invertir**, del comercio y las colonias.
+- **Carbón y hierro** cerca, y ríos y mar para transportarlos.
+- **Inventos**: la máquina de vapor de Watt y las hiladoras.
+- **Un parlamento** que protege la propiedad y los negocios.
+# por que se retraso la industrializacion en espana; causas del retraso industrial; problemas de la industrializacion espanola; causas del atraso economico de espana | industria economia-sociedad-xix
+- **Poca demanda**: la mayoría eran campesinos pobres que no podían comprar.
+- **Poco capital**: el dinero fue a comprar tierras desamortizadas y a la deuda del Estado.
+- **Carbón malo y caro**, y poca técnica propia.
+- **Mal transporte** hasta el ferrocarril, que se hizo con material de fuera.
+- **Inestabilidad**: guerras carlistas y cambios de gobierno.
+Las dos excepciones: el textil de **Cataluña** y el hierro de **Vizcaya**.
+? ¿Qué es el proteccionismo? ; Ley de Ferrocarriles
+# romanizacion consecuencias; herencia de roma; legado de roma en hispania; que dejo roma en espana | roma-visigodos raices
+- **La lengua**: del latín salen el castellano, el catalán y el gallego.
+- **El derecho**, base de nuestras leyes.
+- **Ciudades y calzadas**: Mérida, Tarragona, Zaragoza; la Vía de la Plata.
+- **Obras**: acueducto de Segovia, teatro de Mérida, puente de Alcántara.
+- **El cristianismo**, desde el siglo IV religión oficial.
+# por que perdio la republica la guerra; por que perdio la republica; por que gano franco la guerra; por que ganaron los sublevados; causas de la derrota de la republica | fases-guerra retaguardias
+- **Ayuda de fuera**: Alemania e Italia ayudaron a Franco desde el principio y sin pausa. Francia y el Reino Unido se quedaron al margen; la URSS vendió armas, con altibajos.
+- **Ejército**: los sublevados tenían las tropas de África y un mando único. La República empezó con milicias.
+- **División**: anarquistas y POUM querían hacer la revolución a la vez; comunistas y Negrín, primero ganar la guerra. Llegaron a luchar entre sí en Barcelona, en mayo de 1937.
+- **Comida y economía**: el campo de cereal quedó pronto en la zona sublevada.
+# quien mato a canalejas; quien asesino a canalejas; presidentes asesinados en espana; presidentes del gobierno asesinados; quien mato a canovas; quien mato a prim; quien mato a eduardo dato; quien mato a carrero blanco; magnicidios en espana | alfonso-xiii restauracion
+| Presidente | Año | Quién |
+| Prim | 1870 | Nunca se aclaró |
+| Cánovas | 1897 | Angiolillo, anarquista |
+| Canalejas | 1912 | Pardiñas, anarquista |
+| Dato | 1921 | Tres anarquistas |
+| Carrero Blanco | 1973 | ETA |
+# partidos de la segunda republica; que partidos habia en la republica; partidos politicos de la segunda republica; partidos politicos en la republica | segunda-republica bienio-frente-popular
+| Lado | Partidos |
+| Izquierda obrera | PSOE, PCE, POUM; la CNT es un sindicato y no se presenta |
+| Republicanos de izquierda | Acción Republicana (luego Izquierda Republicana), de Azaña; radicalsocialistas |
+| Catalanes, vascos y gallegos | ERC, Lliga, PNV, ORGA |
+| Centro | Partido Radical, de Lerroux |
+| Derecha | CEDA, de Gil-Robles; agrarios |
+| Contra la República | Renovación Española, carlistas, Falange |
+# que paso en annual; desastre de annual; que fue el desastre de annual; consecuencias del desastre de annual | alfonso-xiii primo-de-rivera
+Julio de 1921. En el Rif, **Abd el-Krim** derrota al ejército español, mal colocado y peor equipado: mueren unos 10 000 soldados. El **expediente Picasso** busca responsables, también cerca del rey. Días antes de que las Cortes lo debatan, en septiembre de 1923, **Primo de Rivera** da el golpe.
+# por que duro tanto el franquismo; por que duro tanto la dictadura de franco; cuanto duro la dictadura de franco; por que duro tanto franco; cuanto duro el franquismo | franquismo oposicion-franquismo
+De **1939 a 1975**, 36 años; en la zona sublevada, desde 1936. Aguantó por la **represión** y el miedo a otra guerra, el apoyo del **ejército, la Iglesia y Falange**, la **Guerra Fría**, que hizo útil a un dictador anticomunista, y, desde 1959, el **crecimiento** económico.
+# por que se acabo la restauracion; por que cayo la restauracion; crisis de la restauracion; causas de la crisis de la restauracion | alfonso-xiii primo-de-rivera
+- El **turno** deja de funcionar: los partidos se dividen y el voto de las ciudades ya no se compra.
+- Quedan fuera **obreros, republicanos y catalanistas**.
+- **Semana Trágica** (1909) y **crisis de 1917**: militares, parlamentarios y huelga general.
+- **Marruecos**: Annual, 1921.
+- Violencia en Barcelona, el pistolerismo.
+Acaba con el golpe de Primo de Rivera, en 1923.
+# como se comenta un texto historico; como hacer un comentario de texto historico; comentario de texto de historia; pasos del comentario de historia; como se hace un comentario historico | comentario-historia contexto-consecuencias
+1. **Qué es**: tipo de texto, autor, fecha, lugar y para quién.
+2. **Qué dice**: el tema en una frase y las ideas con tus palabras.
+3. **Por qué se escribe**: qué pasaba antes y en ese momento.
+4. **Qué pasó después**.
+5. **Qué vale**: intención de quien lo escribe y por qué importa.
+Cita entre comillas dos o tres palabras del texto en cada idea. No cuentes el tema entero sin mirarlo.
 @ lengua
 # argumento de fortunata y jacinta; resumen de fortunata y jacinta; fortunata y jacinta resumen; de que va fortunata y jacinta; fortunata y jacinta | lit-realismo
 De **Galdós**, 1886-1887. Juanito Santa Cruz, un señorito rico de Madrid, seduce a **Fortunata**, una muchacha del pueblo, y se casa con su prima **Jacinta**, que no puede tener hijos.
@@ -621,6 +680,40 @@ El movimiento de la primera mitad del siglo XIX que pone el sentimiento por dela
 - **El amor y la muerte**, casi siempre juntos.
 - **Formas libres**: mezclan verso y prosa, tragedia y humor.
 En España: Larra, Espronceda, el duque de Rivas y Zorrilla. Bécquer y Rosalía de Castro llegan después, con un tono más íntimo.
+# como se comenta un poema; como comentar un poema; comentario de un poema; comentario de poesia; como se analiza un poema; pasos para comentar un poema | comentario-texto
+1. **Tema** en una frase, sin contar el poema.
+2. **Partes**: dónde cambia la idea, el tono o la persona.
+3. **Forma**: medida, rima, estrofa, o verso libre.
+4. **Recursos**: tres o cuatro, y para cada uno **qué consigue**. Nombrarlo sin más no suma.
+5. **Autor y época**, unidos a lo que has visto en los versos.
+? Tipos de estrofas ; Figuras retóricas
+# como se si es cd o ci; como distinguir cd y ci; diferencia entre cd y ci; diferencia entre complemento directo e indirecto; como distinguir el complemento directo del indirecto; como distinguir cd de ci | complementos
+| | Directo | Indirecto |
+| Se cambia por | *lo, la, los, las* | *le, les* (*se* delante de *lo*) |
+| En pasiva | Pasa a ser el sujeto | No puede |
+| Con «a» | Solo personas y cosas personificadas | Siempre |
+«Vi **a Ana**»: *la vi*, directo. «Di un libro **a Ana**»: *le di*, indirecto. Ojo con el leísmo: «le vi» vale para un hombre, pero es directo.
+# como se si es atributo o predicativo; diferencia entre atributo y complemento predicativo; diferencia entre atributo y predicativo; como distinguir atributo y predicativo | complementos
+**Atributo**: con *ser, estar* y *parecer*, y se cambia por **lo**: «Está cansada», «lo está». **Predicativo**: con cualquier otro verbo; concuerda con el nombre y no se cambia por *lo*, sino por *así*: «Llegó cansada», «llegó así».
+# como se analiza una oracion; como hacer un analisis sintactico; analisis sintactico paso a paso; pasos del analisis sintactico; como se analiza una oracion compuesta | sintaxis compuesta
+1. **Verbos conjugados**: tantos como proposiciones.
+2. **Nexos**: qué une cada una.
+3. **Sujeto**: cambia el número del verbo; lo que cambia con él es el sujeto.
+4. ¿**Copulativo** o no? Atributo, o complementos.
+5. Prueba **lo/la** (directo) y **le** (indirecto); lo que quede, régimen o circunstancial.
+6. En las subordinadas: ¿se cambian por *eso*, por un *adjetivo* o por un *adverbio*?
+# como se hace un resumen; como hacer un resumen; hacer un resumen en la pau; resumen de un texto como se hace | comentario-texto estructura-argumentos
+Un párrafo de cinco o seis líneas, **con tus palabras** y en tercera persona. Va la tesis y las ideas que la apoyan; fuera ejemplos, citas y datos sueltos. No empieces por «El texto trata de», ni opines. Al final, léelo sin el texto: tiene que entenderse solo.
+# diferencia entre tema y resumen; diferencia entre tema resumen y tesis; que es la tesis de un texto; tema y tesis | comentario-texto estructura-argumentos
+- **Tema**: de qué habla, en una frase con nombre abstracto: «El rechazo del autor a…».
+- **Tesis**: lo que defiende, en una frase con verbo.
+- **Resumen**: todas las ideas importantes, en un párrafo.
+# como se escribe un texto argumentativo; como hacer un texto argumentativo; estructura de un texto argumentativo; como escribir un texto argumentativo | texto-argumentativo
+1. **Tesis** clara en el primer párrafo.
+2. **Dos o tres argumentos**, uno por párrafo, cada uno con su dato, ejemplo o autoridad.
+3. **Un contraargumento** y tu respuesta: demuestra que has pensado lo contrario.
+4. **Cierre** que vuelve a la tesis sin repetirla.
+Une los párrafos con conectores distintos y no uses «cosa», «hacer» ni «tener» si hay un verbo mejor.
 @ filosofia
 # diferencia entre platon y aristoteles; comparar platon y aristoteles; comparacion platon aristoteles | platon aristoteles
 | | Platón | Aristóteles |
@@ -745,6 +838,25 @@ Que la cultura occidental dice **no a la vida**:
 - **Al lenguaje**: con palabras fijas nos hace creer que las cosas no cambian.
 La salida es crear valores propios: el superhombre.
 ? ¿Qué es el superhombre? ; ¿Qué significa la muerte de Dios?
+# en que se parecen platon y descartes; semejanzas entre platon y descartes; platon y descartes; relacion entre platon y descartes; comparacion platon descartes | platon descartes
+- Los dos son **racionalistas**: los sentidos engañan y la razón llega a la verdad.
+- Los dos tienen **ideas innatas**: Platón las recuerda; Descartes las encuentra en la mente.
+- Los dos separan **alma y cuerpo**.
+- Los dos admiran las **matemáticas**.
+Se separan en que las Ideas de Platón existen fuera, y las de Descartes están en el que piensa.
+# en que se parecen platon y aristoteles; semejanzas entre platon y aristoteles; que tienen en comun platon y aristoteles | platon aristoteles
+Los dos buscan un saber **universal**, creen que la razón puede llegar a él, unen **virtud y felicidad**, ven a la persona como parte de la **ciudad** y desconfían de la democracia de su tiempo. Lo que los separa es dónde está lo real: fuera de las cosas, para Platón; en ellas, para Aristóteles.
+# en que se parecen kant y hume; semejanzas entre hume y kant; relacion entre hume y kant; kant y hume; hume y kant; diferencia entre hume y kant | hume kant
+**Hume** despierta a Kant de su «sueño dogmático»: no vemos la causa, solo que una cosa sigue a otra. **Kant** acepta que todo saber empieza en la experiencia, pero la causalidad la pone **nuestro entendimiento**: por eso la ciencia es segura. En moral, Hume parte del **sentimiento** y Kant, de la **razón** y el deber.
+# en que se parecen marx y nietzsche; marx y nietzsche; diferencia entre marx y nietzsche; filosofos de la sospecha; maestros de la sospecha | marx nietzsche
+Son, con **Freud**, los **maestros de la sospecha**: detrás de lo que creemos hay algo que no se ve. Para Marx, la economía y la clase; para Nietzsche, una vida que se niega; para Freud, el inconsciente. Marx quiere una sociedad sin clases; Nietzsche ve en la igualdad otra moral de rebaño.
+# como se comenta un texto de filosofia; como hacer un comentario de texto de filosofia; comentario de texto filosofico; comentario de filosofia; como se hace un comentario filosofico | platon
+1. **Tema y tesis**: qué problema trata y qué responde.
+2. **Ideas y su orden**: cómo pasa de una a otra.
+3. **Explica los términos** del texto con lo que sabes del autor.
+4. **Relaciona** con otra idea suya y con otro autor.
+5. **Opina** con un argumento, si te lo piden.
+Parte siempre del fragmento. Contar todo Platón sin tocarlo resta.
 @ fisica
 # diferencia entre velocidad y aceleracion; velocidad y aceleracion; que es la aceleracion | energia-orbital
 - **Velocidad**: cuánto cambia la posición en cada segundo, y hacia dónde. Se mide en m/s.
@@ -880,6 +992,51 @@ $P=m\,g$. Alguien de 60 kg pesa 588 N en la Tierra y unos 97 N en la Luna, y sig
 | Se usa en | Centrales nucleares | Todavía en pruebas |
 | Residuos | Radiactivos durante mucho tiempo | Muchos menos |
 En las dos sobra energía porque falta masa: $E=\Delta m\,c^2$.
+# leyes de kepler; que dicen las leyes de kepler; las tres leyes de kepler; kepler leyes | orbitas
+1. **Primera**: cada planeta da vueltas en una **elipse**, con el Sol en un foco.
+2. **Segunda**: la línea del Sol al planeta barre **áreas iguales en tiempos iguales**. Cerca del Sol va más deprisa.
+3. **Tercera**: $T^2=\dfrac{4\pi^2}{GM}\,r^3$. Cuanto más lejos, más tarda.
+? Demostración de la tercera ley de Kepler ; Fórmula de la velocidad orbital
+# quien descubrio la radiactividad; descubrimiento de la radiactividad; quien descubrio los rayos x; marie curie | desintegracion
+**Henri Becquerel**, en 1896, con sales de uranio que velaban una placa fotográfica guardada en un cajón. **Marie y Pierre Curie** descubrieron después el polonio y el radio, en 1898. Los rayos X son de **Röntgen**, 1895.
+# por que flotan los astronautas; por que los astronautas flotan; por que no hay gravedad en el espacio; ingravidez; hay gravedad en la estacion espacial | orbitas energia-orbital
+No es que falte la gravedad: a 400 km de altura es casi el 90 % de la del suelo. Flotan porque **caen a la vez que la nave**. Están en caída libre alrededor de la Tierra, y sin suelo que empuje no se nota el peso.
+# por que no se cae la luna; por que la luna no se cae; por que no se caen los satelites; por que los satelites no caen | orbitas
+Sí cae, todo el rato. Pero lleva tanta velocidad de lado que, mientras cae, la Tierra se curva debajo. La gravedad no la tira al suelo: le **dobla el camino** y hace de fuerza centrípeta.
+# por que se ve antes el relampago que se oye el trueno; por que se oye despues el trueno; por que el trueno llega despues | sonido
+La luz va a 300 000 km/s y el sonido, a unos 340 m/s. Cuenta los segundos entre uno y otro y divide entre 3: salen los kilómetros a los que ha caído el rayo.
+# por que cambia el sonido de una ambulancia; por que suena distinto una ambulancia al pasar; sonido de la ambulancia | sonido
+Es el **efecto Doppler**. Al acercarse, las ondas llegan más apretadas y suena más agudo. Al alejarse, más separadas: más grave. La sirena no cambia; cambia lo que te llega.
+# por que se dobla la luz en el agua; por que se dobla la luz al entrar en el agua; por que se dobla la luz; por que un lapiz parece doblado en el agua; por que parece roto un lapiz en el agua | optica-fisica
+Porque en el agua va **más despacio** que en el aire, y al cambiar de velocidad cambia de dirección. Es la refracción: $n_1\operatorname{sen}\theta_1=n_2\operatorname{sen}\theta_2$. Al ojo le parece que la luz llega recta, y ve el lápiz donde no está.
+# por que sale el arcoiris; como se forma el arcoiris; por que se forma el arcoiris; como se forma un arcoiris | optica-fisica
+La luz del Sol entra en cada gota, rebota al fondo y sale. Al entrar y al salir se dobla, y cada color un poco distinto: se separan. Lo ves con el Sol a la espalda.
+# por que brilla el sol; de donde saca la energia el sol; como produce energia el sol; de donde sale la energia del sol | fisica-nuclear masa-energia
+De la **fusión**: en el centro, el hidrógeno se junta y da helio. El helio pesa un poco menos que lo que se juntó, y esa masa que falta sale como energía, $E=mc^2$.
+# por que nada puede ir mas rapido que la luz; se puede viajar mas rapido que la luz; por que no se puede superar la velocidad de la luz | relatividad
+Cuanto más deprisa va algo con masa, más energía cuesta acelerarlo un poco más. Para llegar a $c$ haría falta una energía **infinita**. Solo va a $c$ lo que no tiene masa, como la luz.
+# por que hace falta una frecuencia minima en el efecto fotoelectrico; por que no depende de la intensidad el efecto fotoelectrico; por que einstein gano el nobel; efecto fotoelectrico intensidad | fisica-moderna
+Cada electrón se lleva **un solo fotón**. Si ese fotón no trae energía suficiente, no sale, por muchos que lleguen. Más intensidad son más fotones, y por eso más electrones, pero no más rápidos. Con esto Einstein ganó el Nobel de 1921.
+# por que se transporta la electricidad a alta tension; por que se usa alta tension; por que las lineas son de alta tension; alta tension | alternador
+Para la misma potencia, más tensión es menos corriente, $P=VI$. Y lo que se pierde en calor en el cable crece con el **cuadrado de la corriente**, $P=I^2R$. Los transformadores la suben al salir y la bajan al llegar.
+# por que atrae un iman al hierro; por que un iman atrae el hierro; como funciona un iman; por que los imanes atraen | campo-magnetico
+Dentro del hierro hay zonas diminutas, los **dominios**, que son como imanes en desorden. Al acercar un imán se orientan todas igual, y el hierro se vuelve imán por un rato.
+# que pasa si acerco un iman a una espira; que pasa al acercar un iman a una espira; sentido de la corriente inducida; como se sabe el sentido de la corriente inducida | induccion
+Cambia el flujo y aparece una corriente. Su sentido lo da **Lenz**: se opone al cambio. Si acercas el polo norte, la espira pone un polo norte enfrente, para frenarlo. Si lo alejas, pone un sur, para retenerlo. Quieto, no hay corriente.
+# como se dibuja un diagrama de rayos; trazado de rayos; diagrama de rayos; como se dibujan los rayos de una lente | optica-geometrica
+Desde la punta del objeto, dos rayos:
+1. **Paralelo al eje**: sale por el foco imagen (o como si viniera de él, en la divergente).
+2. **Por el centro**: sigue recto.
+Donde se cortan está la imagen. Si solo se cortan alargándolos hacia atrás, es **virtual**.
+# energia potencial elastica; formula de la energia potencial elastica; energia de un muelle; energia elastica | energia-mas mas
+$E_p=\dfrac12 k\,x^2$, con $k$ en N/m y $x$ lo que se ha estirado o encogido, en metros. En un movimiento armónico, la suma con la cinética no cambia: $E=\dfrac12 kA^2$.
+# como se resuelve un problema de fisica; como hacer un problema de fisica; pasos para resolver un problema de fisica; consejos para fisica | campo-gravitatorio
+1. **Dibujo** con todo lo que te dan y las fuerzas o los rayos.
+2. **Datos en el Sistema Internacional**: metros, kilos, segundos.
+3. **La ley** que lo une, escrita con letras.
+4. **Despeja antes** de poner números.
+5. Número **con unidad**, y con dirección si es un vector.
+6. ¿Tiene sentido? Un satélite no va a 3 m/s.
 @ quimica
 # como ajustar una reaccion; como se ajusta una reaccion; ajustar una reaccion quimica; ajuste de reacciones; como igualar una reaccion | redox
 1. Cuenta los átomos de cada elemento a los dos lados.
@@ -1026,6 +1183,61 @@ Precipita si el producto iónico es mayor que $K_s$. Un ion común baja la solub
 - En disolución: $n=C\cdot V$, con el volumen en litros.
 - Gases: $PV=nRT$, con $R=0,082$ atm·L/(mol·K).
 - Partículas: $N=n\cdot6,022\cdot10^{23}$.
+# por que el hielo flota; por que flota el hielo; por que el agua solida pesa menos | intermoleculares
+Al congelarse, cada molécula de agua se queda sujeta por **cuatro puentes de hidrógeno**, en una red con huecos. Ocupa más con la misma masa: es menos densa y flota.
+# por que el agua hierve a 100 grados; por que el agua tiene un punto de ebullicion tan alto; por que hierve tan tarde el agua; punto de ebullicion del agua; punto de ebullicion alto | intermoleculares
+Por los **puentes de hidrógeno**: hay que romperlos para que las moléculas se suelten. El $\mathrm{H_2S}$, más pesado pero sin ellos, hierve a −60 °C.
+# como se comparan puntos de ebullicion; comparar puntos de ebullicion; como saber que sustancia tiene mayor punto de ebullicion; ordenar puntos de ebullicion; ordenar por punto de ebullicion | intermoleculares
+1. ¿Red de iones, covalente o metal? Altísimo.
+2. Si son moléculas: ¿tienen H unido a F, O o N? **Puente de hidrógeno**, más alto.
+3. ¿Es polar? **Dipolo-dipolo**, además de London.
+4. A igualdad de lo anterior, la de **mayor masa**, porque London crece con los electrones.
+# por que conducen los metales; por que los metales conducen la electricidad; por que conduce la electricidad un metal | fuerzas-solidos
+Porque sus electrones de valencia no son de ningún átomo: forman un **mar de electrones** que se mueve por toda la pieza. También por eso se doblan sin romperse.
+# por que la sal conduce disuelta; por que la sal no conduce en estado solido; por que conduce el agua con sal; por que los compuestos ionicos conducen disueltos | enlace
+En sólido, los iones están clavados en la red. Al disolverla o fundirla, **pueden moverse** y llevan la corriente.
+# por que la sal se disuelve en agua; por que se disuelve la sal; por que el aceite no se mezcla con el agua; semejante disuelve a semejante; por que no se mezclan agua y aceite | intermoleculares
+El agua es polar: rodea a cada ion y lo arranca. El aceite es apolar, y al agua le sale más a cuenta seguir unida a sí misma. **Semejante disuelve a semejante**.
+# como varia el radio atomico; por que disminuye el radio atomico; propiedades periodicas; como varian las propiedades periodicas; tendencias de la tabla periodica | tabla-periodica
+| Propiedad | Hacia la derecha | Hacia abajo |
+| Radio atómico | Baja | Sube |
+| Energía de ionización | Sube | Baja |
+| Afinidad electrónica | Sube | Baja |
+| Electronegatividad | Sube | Baja |
+Hacia la derecha hay más protones tirando de la misma capa. Hacia abajo, una capa más, más lejos.
+# por que un catalizador acelera la reaccion; como actua un catalizador; que hace un catalizador; que es un catalizador y para que sirve; para que sirve un catalizador | cinetica
+Abre **otro camino** con menos energía de activación. Más moléculas pueden saltar, y va más rápido. No cambia $\Delta H$ ni la constante de equilibrio, y al final sigue ahí.
+# que pasa si aumenta la temperatura en un equilibrio; que le pasa al equilibrio si subo la temperatura; como afecta la temperatura al equilibrio; como afecta la presion al equilibrio; que pasa si aumenta la presion en un equilibrio; factores que afectan al equilibrio; factores que desplazan el equilibrio | le-chatelier
+| Si… | …va hacia |
+| Subes la temperatura | El lado que **absorbe** calor. Es lo único que cambia $K$ |
+| Subes la presión | Donde hay **menos moles de gas** |
+| Añades un reactivo | Los productos |
+| Quitas un producto | Los productos |
+| Pones un catalizador | Ninguno: solo llega antes |
+# como se si una reaccion es espontanea; cuando es espontanea una reaccion; como saber si una reaccion es espontanea; temperatura a la que es espontanea | espontaneidad
+Calcula $\Delta G=\Delta H-T\,\Delta S$. Si es negativo, sí.
+| $\Delta H$ | $\Delta S$ | Espontánea |
+| − | + | Siempre |
+| + | − | Nunca |
+| − | − | A temperatura baja |
+| + | + | A temperatura alta |
+La temperatura de cambio es $T=\Delta H/\Delta S$. Pasa $\Delta S$ a kJ.
+# como se nombra un compuesto organico; como se formula en organica; formulacion organica; nomenclatura organica; pasos para nombrar un compuesto organico; como nombrar compuestos organicos | organica
+1. Busca el **grupo que manda**: ácido, éster, amida, nitrilo, aldehído, cetona, alcohol, amina, doble o triple enlace.
+2. La **cadena más larga** que lo lleve.
+3. Numera desde el extremo que le dé el número **más bajo** al grupo que manda.
+4. Ramas delante, por **orden alfabético**, cada una con su número.
+Prefijos: met- 1, et- 2, prop- 3, but- 4, pent- 5, hex- 6.
+# por que se oxida el hierro; como se evita la corrosion; como se protege el hierro; por que se oxida un metal | pilas
+El hierro da electrones y el oxígeno, con agua, los coge: sale óxido. Se evita **tapándolo** (pintura, estaño), **galvanizándolo** con cinc o uniéndolo a un metal que se oxide antes, el **ánodo de sacrificio**.
+# como se distingue el anodo del catodo; donde es la oxidacion; en el anodo se oxida; anodo y catodo; diferencia entre anodo y catodo | pilas electrolisis
+| | Ánodo | Cátodo |
+| Qué pasa | Oxidación | Reducción |
+| En una pila | Polo − | Polo + |
+| En una electrolisis | Polo + | Polo − |
+Truco: **á**nodo y **o**xidación empiezan por vocal; **c**átodo y **r**educción, por consonante.
+# etanol; nombre de ch3-ch2-oh; ch3ch2oh; ch3-ch2-oh | organica
+**Etanol**: dos carbonos (et-), enlaces simples (-an-) y un alcohol (-ol). Es el alcohol de las bebidas y de las farmacias.
 @ biologia
 # organulos de la celula; funciones de los organulos; organulos celulares; tabla de organulos; partes de la celula | celula
 | Orgánulo | Qué hace |
@@ -1180,6 +1392,65 @@ Solo se heredan las que ocurren en las células de los gametos.
 - **Células del cuerpo**: 46 cromosomas, 23 parejas. Son **diploides**, $2n$.
 - **Gametos** (óvulo y espermatozoide): 23, uno de cada pareja. Son **haploides**, $n$.
 Al juntarse dos gametos se vuelve a 46. Por eso hace falta la meiosis: sin ella, cada generación tendría el doble.
+# partes de la celula eucariota; partes de la celula animal; partes de la celula vegetal; estructura de la celula | celula
+| Parte | Qué hace |
+| Membrana | Separa y decide qué entra |
+| Núcleo | Guarda el ADN |
+| Ribosomas | Fabrican proteínas |
+| Retículo rugoso | Proteínas que van fuera o a la membrana |
+| Retículo liso | Lípidos |
+| Aparato de Golgi | Empaqueta y reparte |
+| Mitocondria | Saca energía con oxígeno |
+| Lisosomas | Digieren |
+Solo en la **vegetal**: pared de celulosa, cloroplastos y una gran vacuola. Solo en la **animal**: centriolos.
+? Diferencia entre célula procariota y eucariota ; Fases de la mitosis
+# por que hay que vacunarse; por que son importantes las vacunas; como funciona una vacuna; como funcionan las vacunas; para que sirve una vacuna | vacunas
+La vacuna enseña al cuerpo una versión **muerta, floja o en trozos** del microbio, o las instrucciones para hacer un trozo. Sin enfermar, quedan **células de memoria**. Cuando llega el de verdad, la respuesta es rápida y fuerte. Y si casi todos están vacunados, no circula y protege también a quien no puede vacunarse.
+# por que los antibioticos no sirven contra los virus; por que no sirven los antibioticos para la gripe; antibioticos y virus | bacterias
+El antibiótico ataca piezas que solo tiene la **bacteria**: su pared, sus ribosomas. Un **virus** no las tiene: usa las de tu célula. Tomarlo sin necesidad solo sirve para seleccionar bacterias resistentes.
+# diferencia entre virus y bacteria; diferencia entre un virus y una bacteria; que diferencia hay entre un virus y una bacteria; virus y bacterias | microbiologia bacterias
+| | Bacteria | Virus |
+| Qué es | Célula procariota, viva por sí sola | Ácido nucleico con una cápsida; no es una célula |
+| Tamaño | Micrómetros | Unas cien veces menor |
+| Se reproduce | Por bipartición | Solo dentro de una célula |
+| Se trata con | Antibióticos | Antivirales; mejor, vacuna |
+| Ejemplos | Tuberculosis, salmonela | Gripe, sida, covid |
+# cuantos atp da la glucosa; atp de la glucosa; balance de la respiracion; balance energetico de la glucosa; balance de la respiracion celular; rendimiento de la glucosa | respiracion
+Depende del libro: **de 30 a 32 ATP** con los cálculos de hoy; **36 o 38** con los de antes.
+| Etapa | Dónde | Por glucosa |
+| Glucólisis | Citosol | 2 ATP y 2 NADH |
+| Piruvato a acetil-CoA | Matriz | 2 NADH |
+| Krebs | Matriz | 2 GTP, 6 NADH y 2 FADH₂ |
+| Cadena respiratoria | Crestas | El resto: cada NADH da unos 2,5 ATP y cada FADH₂, 1,5 |
+En fermentación, solo 2.
+# por que son hemofilicos sobre todo los hombres; por que hay mas hombres daltonicos; por que los hombres son mas daltonicos; por que la hemofilia afecta mas a los hombres | ligada-sexo
+El gen está en el **cromosoma X** y el alelo dañado es recesivo. Un hombre tiene un solo X: si lo lleva, se nota. A una mujer le hacen falta los dos; con uno es **portadora**.
+# por que las plantas son verdes; por que son verdes las plantas; por que las hojas son verdes | fotosintesis
+La clorofila aprovecha sobre todo el rojo y el azul. El **verde** lo refleja, y es el que te llega.
+# por que se considera que los virus no estan vivos; estan vivos los virus; es un virus un ser vivo; los virus son seres vivos | microbiologia
+No tienen célula, ni metabolismo, ni se copian solos. Fuera de una célula son una partícula quieta. Pero llevan información genética y evolucionan. Por eso se dice que están en el límite, y casi todos los libros no los cuentan como seres vivos.
+# por que las celulas son pequenas; por que las celulas son tan pequenas; relacion superficie volumen | celula
+Todo entra y sale por la membrana. Al crecer, el **volumen** aumenta mucho más que la **superficie**: a una célula grande no le daría tiempo a alimentarse.
+# por que se cree que las mitocondrias fueron bacterias; pruebas de la teoria endosimbiotica; pruebas de la endosimbiosis; argumentos a favor de la teoria endosimbiotica | tipos-celula celula
+- Tienen su propio **ADN**, circular, como el de las bacterias.
+- Sus **ribosomas** son del tamaño de los bacterianos, 70S.
+- Se dividen **solas**, por bipartición.
+- Llevan **dos membranas**: la de la bacteria y la de quien se la comió.
+La propuso **Lynn Margulis**.
+# por que se dice que el codigo genetico es degenerado; codigo genetico degenerado; caracteristicas del codigo genetico; por que el codigo genetico es universal | codigo-genetico
+- **Universal**: casi igual en todos los seres vivos. Por eso una bacteria puede fabricar insulina humana.
+- **Degenerado**: hay 61 codones para 20 aminoácidos, así que varios dicen lo mismo. Protege de algunas mutaciones.
+- **Sin comas ni solapes**: se lee de tres en tres, seguido.
+- **AUG** empieza; **UAA, UAG y UGA** paran.
+# por que la grasa da mas energia; por que las grasas tienen mas energia que los azucares; por que se guarda energia en grasa | glucidos-lipidos respiracion
+Sus carbonos están **más reducidos**: llevan más hidrógenos y sueltan más electrones al oxidarse. Unas 9 kcal por gramo, frente a 4 del azúcar. Y no se guardan con agua, así que pesan menos.
+# como se resuelve un problema de genetica; como hacer un problema de genetica; pasos para resolver un problema de genetica; problemas de genetica | herencia herencia-especial
+1. Decide qué alelo es **dominante**. Si dos padres iguales tienen un hijo distinto, lo suyo es dominante y los dos son heterocigotos.
+2. Pon **letras**: mayúscula y minúscula.
+3. Escribe los **genotipos** de los padres con lo que sabes de los hijos.
+4. Saca los **gametos** y haz el cuadro.
+5. Da las proporciones de **genotipo y fenotipo**, por separado.
+Si en hombres y mujeres sale distinto, piensa en el **X**.
 @ generales
 # formula de la velocidad; como se calcula la velocidad; formulas de velocidad y aceleracion; formulas del movimiento; formula de la aceleracion; formulas de cinematica; formulas mru y mrua; mru; mrua | fuerzas-energia energia-trabajo
 - **Velocidad constante**: $v=\dfrac{d}{t}$ y $x=x_0+v\,t$
@@ -1194,6 +1465,51 @@ Al atardecer la luz cruza mucho más aire: el azul se pierde por el camino y que
 Sólido a líquido, **fusión**; líquido a gas, **vaporización**; sólido a gas, **sublimación**.
 Al enfriar: gas a líquido, **condensación**; líquido a sólido, **solidificación**; gas a sólido, sublimación inversa.
 Mientras cambia de estado, la temperatura no sube: la energía se va en separar partículas.
+# partes de la celula; organulos | biologia-general
+- **Membrana**: el borde, deja pasar lo que interesa.
+- **Núcleo**: guarda el ADN.
+- **Mitocondrias**: sacan energía de la glucosa con oxígeno.
+- **Ribosomas**: fabrican proteínas.
+- **Cloroplastos** y **pared**: solo en las plantas.
+# etapas del metodo cientifico; pasos del metodo cientifico; fases del metodo cientifico; metodo cientifico | metodo-cientifico
+1. **Observar** algo que llama la atención.
+2. **Preguntar** y proponer una **hipótesis** que se pueda poner a prueba.
+3. **Experimentar**: cambiar una sola variable y dejar las demás quietas.
+4. **Analizar** los datos.
+5. **Concluir**: la hipótesis aguanta o se cambia.
+6. **Publicar**, para que otros lo repitan.
+? ¿Qué es una variable independiente? ; Diferencia entre ley y teoría
+# causas del cambio climatico; consecuencias del cambio climatico; soluciones al cambio climatico; medidas contra el cambio climatico | clima-riesgos
+**Causa**: más gases de efecto invernadero, sobre todo por quemar carbón, petróleo y gas; también por el ganado, los arrozales y la tala.
+**Consecuencias**: sube la temperatura y el nivel del mar, se funde el hielo, y hay más olas de calor, sequías y lluvias fuertes.
+**Qué se hace**: *mitigar* es emitir menos; *adaptarse*, prepararse para lo que ya llega.
+# clasificacion de los seres vivos; reinos de los seres vivos; cinco reinos; reinos | biologia-general
+| Reino | Células | Come |
+| Moneras (bacterias) | Procariotas | De todo tipo |
+| Protoctistas (algas, protozoos) | Eucariotas | De todo tipo |
+| Hongos | Eucariotas, con pared | Materia ya hecha |
+| Plantas | Eucariotas, con cloroplastos | La fabrican |
+| Animales | Eucariotas, sin pared | Otros seres |
+Los **virus** quedan fuera: no tienen células.
+# diferencia entre virus y bacteria; virus y bacterias; diferencia entre virus y bacterias | evolucion-salud
+| | Bacteria | Virus |
+| Qué es | Una célula sin núcleo | Material genético en una cápsula |
+| Se reproduce | Sola | Solo dentro de una célula |
+| Antibiótico | Sirve | No sirve de nada |
+| Ejemplos | Tuberculosis, salmonela | Gripe, sida, covid |
+# capas de la tierra; estructura interna de la tierra; capas de la atmosfera | universo-tierra
+**De la Tierra**, de fuera adentro: **corteza**, **manto**, **núcleo externo** (líquido) y **núcleo interno** (sólido).
+**De la atmósfera**, de abajo arriba: **troposfera** (el tiempo), **estratosfera** (el ozono), **mesosfera**, **termosfera** (auroras) y **exosfera**.
+# por que hay estaciones; por que hay estaciones del ano; por que hace mas calor en verano; por que hace calor en verano; causa de las estaciones | dia-estaciones
+Porque el eje de la Tierra está **inclinado 23,5°**. En verano tu hemisferio mira hacia el Sol: los rayos caen más rectos y el día dura más. No es por la distancia: en enero la Tierra está más cerca del Sol.
+# por que hay mareas; causa de las mareas; por que sube la marea; como se producen las mareas; mareas vivas y muertas | luna
+La **Luna** tira del agua, más del lado que tiene cerca. Se forman dos abultamientos, y al girar la Tierra pasas por los dos: dos mareas altas al día, más o menos. Si el Sol tira en la misma línea, con luna nueva o llena, son **vivas**; si tira en ángulo recto, **muertas**.
+# por que vemos siempre la misma cara de la luna; por que se ve siempre la misma cara de la luna; cara oculta de la luna | luna
+Tarda lo mismo en girar sobre sí misma que en dar la vuelta a la Tierra: unos 27 días. La otra cara existe y le da el Sol igual; solo que no la vemos desde aquí.
+# por que es de noche; por que hay dia y noche; por que existe el dia y la noche; causa del dia y la noche | dia-estaciones
+La Tierra **gira sobre sí misma** en casi 24 horas. A la mitad que mira al Sol le toca el día; a la otra, la noche.
+# por que se calienta el planeta; causas del cambio climatico; que es el efecto invernadero y por que aumenta; por que hay cambio climatico; causa del cambio climatico | clima-riesgos
+Los gases como el **CO₂** y el **metano** dejan entrar la luz del Sol y retienen parte del calor que sale. Sin ellos la Tierra estaría helada. Al quemar carbón, petróleo y gas, y talar bosques, hay más, y retienen más de la cuenta.
 @ geografia
 # clima oceanico caracteristicas; clima oceanico; caracteristicas del clima oceanico; clima atlantico; como es el clima oceanico | climas-peninsula clima
 - **Lluvia**: más de 800 mm al año, repartidos, y ningún mes seco.
@@ -1301,6 +1617,58 @@ Son **17 comunidades** y **2 ciudades autónomas**, Ceuta y Melilla. Suman 50 pr
 - **Comisión**: propone las leyes y vigila que se cumplan.
 - **Tribunal de Justicia** y **Banco Central Europeo**.
 España entró en 1986.
+# tipos de costa; tipos de costas; costas de espana; las costas espanolas; caracteristicas de las costas | relieve formacion-relieve
+- **Gallega**: rías, valles de río que inundó el mar.
+- **Cantábrica**: acantilados altos y rectos, con playas pequeñas.
+- **Atlántica andaluza**: baja y arenosa, con dunas y marismas, como Doñana.
+- **Mediterránea**: baja en el golfo de Valencia, con **albuferas** y el **delta del Ebro**; alta donde llegan las montañas, como la Costa Brava o Almería.
+- **Baleares y Canarias**: calas y acantilados; en Canarias, volcánicos.
+? ¿Qué es una ría? ; ¿Qué es un delta?
+# turismo en espana; caracteristicas del turismo en espana; problemas del turismo; consecuencias del turismo | turismo-transporte
+Es uno de los motores de la economía desde los años sesenta.
+- **Rasgos**: de sol y playa, en verano, y muy repartido por la costa, Baleares, Canarias, Madrid y Barcelona.
+- **A favor**: empleo, dinero de fuera e infraestructuras.
+- **En contra**: trabajo de temporada, costa urbanizada, gasto de agua y pisos caros para quien vive allí.
+- **Hacia dónde va**: turismo rural, cultural, de congresos y todo el año.
+# problemas del agua en espana; usos del agua; trasvase; trasvases; desequilibrio hidrico | agua-guardada agua-vegetacion
+Llueve mucho en el norte y poco en el sur y el este, que es donde más se riega.
+- **Usos**: el campo gasta la gran mayoría del agua; después, las ciudades y la industria.
+- **Soluciones de oferta**: embalses, **trasvases** como el Tajo-Segura, y desaladoras.
+- **Soluciones de demanda**: riego por goteo, reutilizar, arreglar fugas y subir el precio.
+# problemas ambientales de espana; problemas medioambientales; impactos ambientales | proteger-medio clima-riesgo
+- **Aire**: contaminación de las ciudades, lluvia ácida.
+- **Agua**: vertidos, abonos y acuíferos vaciados, como en Doñana y las Tablas de Daimiel.
+- **Suelo**: erosión y **desertificación**, sobre todo en el sureste.
+- **Vegetación**: incendios.
+- **Costa**: construcción sobre dunas y humedales.
+# por que llueve tanto en galicia; por que llueve mas en el norte; por que llueve en el norte de espana; por que llueve tanto en el norte | climas-peninsula
+Las borrascas del Atlántico llegan por el oeste y el noroeste, empujadas por la corriente en chorro. Entran cargadas de agua, chocan con las montañas, suben, se enfrían y **sueltan la lluvia**. Al otro lado llegan ya secas.
+# por que es seco el sureste; por que llueve poco en almeria; por que almeria es un desierto; por que es arido el sureste de espana | climas-extremos
+Las **cordilleras Béticas** paran las borrascas del Atlántico: Almería y Murcia quedan en **sombra de lluvia**. Además, las del Mediterráneo son pocas. Menos de 300 mm al año, y en Cabo de Gata, unos 200 o menos.
+# por que envejece la poblacion; por que envejece espana; causas del envejecimiento; por que hay tantos ancianos; causas del envejecimiento de la poblacion | envejecimiento
+- **Nacen pocos**: algo más de un hijo por mujer, y tarde.
+- **Se vive más**: más de 83 años de media.
+- Las generaciones grandes, las del **baby boom** (1957-1977), llegan a la jubilación.
+- En el interior, además, los jóvenes **se fueron**.
+Trae más gasto en pensiones y cuidados, y menos gente trabajando.
+# por que nacen pocos ninos; por que baja la natalidad; causas de la baja natalidad; por que nace poca gente en espana; causas del descenso de la natalidad | poblacion envejecimiento
+Casa cara y trabajo inseguro, que retrasan el primer hijo; más estudios y trabajo de las mujeres sin un reparto igual de los cuidados; anticonceptivos; y otra idea de la vida, en la que tener hijos es una opción y no una obligación.
+# como se comenta una piramide de poblacion; comentar una piramide de poblacion; comentario de una piramide de poblacion; como comentar una piramide de poblacion | poblacion
+1. **Qué es**: gráfico por edad y sexo, lugar y año.
+2. **Forma**: triángulo, campana o urna.
+3. **Base, centro y cima**: jóvenes, adultos y mayores, con porcentajes.
+4. **Entrantes y salientes**: calcula el año de nacimiento y busca la causa (guerra, baby boom, inmigración).
+5. **Sexos**: más niños al nacer, más mujeres arriba.
+6. **Futuro**: qué va a pasar.
+# como se comenta un mapa del tiempo; comentar un mapa del tiempo; comentario de un mapa del tiempo; como se comenta un mapa meteorologico; como comentar un mapa del tiempo | clima
+1. **Qué es**: de superficie o de altura, y su fecha.
+2. **Centros**: anticiclones (A, más de 1016 hPa) y borrascas (B), y dónde.
+3. **Isobaras**: juntas, viento fuerte.
+4. **Frentes** y masas de aire que llegan.
+5. **Tiempo en España** según eso, y en qué **estación** suele darse.
+# como se comenta un paisaje agrario; comentar un paisaje agrario; comentario de un paisaje agrario; como se comenta un plano urbano; comentar un plano urbano; comentario de un plano urbano | paisajes-agrarios ciudad
+**Paisaje agrario**: medio físico (relieve, clima), parcelas (tamaño, forma, cercas), cultivos, riego, y poblamiento junto o disperso.
+**Plano urbano**: situación y emplazamiento, **casco** (irregular), **ensanche** (cuadrícula), **periferia** (barrios, polígonos), calles que los unen, y cuándo y por qué creció cada parte.
 @ empresa
 # tipos de empresa; clasificacion de las empresas; clases de empresas; tipos de empresas | empresa-entorno formas-juridicas
 - **Por tamaño**: micro (menos de 10 personas), pequeña (menos de 50), mediana (menos de 250) y grande.
@@ -1428,6 +1796,31 @@ El documento que explica una idea de empresa y si da dinero:
 5. **Personas** y forma jurídica.
 6. **Plan financiero**: inversión, previsión de ingresos y gastos, umbral de rentabilidad.
 El **modelo Canvas** es lo mismo en una hoja.
+# ventajas de una sociedad limitada; que ventajas tiene una sociedad limitada; ventajas e inconvenientes de la sociedad limitada; ventajas y desventajas de una sociedad limitada; ventajas de la sl | formas-juridicas
+- **A favor**: respondes solo con lo que has puesto; basta un socio; se puede crear con 1 €; es más sencilla que la anónima.
+- **En contra**: las participaciones no se venden libremente, no cotiza en bolsa, y los bancos suelen pedir aval personal. Hasta llegar a 3000 € de capital, hay que guardar parte del beneficio.
+# ventajas de una sociedad anonima; ventajas e inconvenientes de una sociedad anonima; ventajas y desventajas de una sociedad anonima; diferencia entre sociedad anonima y limitada; diferencia entre sa y sl | formas-juridicas
+| | Anónima | Limitada |
+| Capital | 60 000 €, un 25 % pagado al crearla | Desde 1 € |
+| Partes | Acciones, se venden libremente | Participaciones, con límites |
+| Bolsa | Puede cotizar | No |
+| Para | Grandes, con muchos socios | Pequeñas y medianas |
+En las dos, los socios responden solo con lo que han puesto.
+# ventajas de ser autonomo; ventajas e inconvenientes del empresario individual; ventajas y desventajas de ser autonomo; ventajas del empresario individual | formas-juridicas
+- **A favor**: decides tú, pocos trámites, sin capital mínimo.
+- **En contra**: respondes de las deudas **con todo lo tuyo**, te cuesta más conseguir dinero y, si ganas mucho, el IRPF puede ser mayor que el impuesto de sociedades.
+# cuando es rentable una inversion; como se decide una inversion; como se elige una inversion; que inversion es mejor; como se si una inversion es rentable; criterios para elegir una inversion | inversion
+- **VAN** mayor que 0: gana más de lo que pides. Entre varias, la de mayor VAN.
+- **TIR** mayor que el tipo de interés: conviene.
+- **Payback**: la que se recupera antes. No mira lo que pasa después ni, en su versión simple, el valor del dinero en el tiempo.
+Si no coinciden, manda el **VAN**.
+# como se interpreta un balance; como se analiza un balance; analizar un balance; como comentar un balance; analisis de un balance | liquidez contabilidad
+1. **Fondo de maniobra**: activo corriente menos pasivo corriente. Positivo, bien; negativo, peligro a corto plazo.
+2. **Liquidez**: activo corriente entre pasivo corriente. Lo normal, de 1,5 a 2.
+3. **Tesorería**: sin existencias. Alrededor de 1.
+4. **Endeudamiento**: deudas entre el total. Entre 0,4 y 0,6.
+5. **Consejo**: qué harías (alargar deuda, vender lo que sobra, ampliar capital).
+Los valores son orientativos: dependen del sector.
 @ latin
 # tabla de declinaciones; declinaciones latinas; declinaciones en latin; las cinco declinaciones; declinaciones del latin; primera declinacion; segunda declinacion; tercera declinacion; cuarta declinacion; quinta declinacion | declinaciones segunda-cuarta tercera-latina
 | | 1.ª | 2.ª masc. | 2.ª neutro | 3.ª | 4.ª | 5.ª |
@@ -1539,6 +1932,21 @@ Es la base del derecho civil de media Europa: la propiedad, el contrato, la here
 - **Scaena**: el escenario; detrás, el **frons scaenae**, una fachada con columnas y estatuas.
 - **Vomitoria**: los pasillos de entrada y salida.
 El griego se apoya en una colina y su orquesta es un círculo. El romano se levanta sobre bóvedas donde haga falta. En España: Mérida, Sagunto, Cartagena.
+# legado de roma; que nos dejo roma; herencia de roma; que debemos a los romanos; legado romano | roma edificios-romanos
+- **La lengua**: castellano, catalán, gallego, portugués, francés, italiano y rumano salen del latín.
+- **El derecho**: contrato, testamento, tribunal.
+- **Obras**: calzadas, puentes, acueductos.
+- **Ciudades**: con su calle mayor y su plaza, que era el foro.
+- **Calendario**: *julio* por César y *agosto* por Augusto.
+# como se traduce un texto de latin; como traducir latin; pasos para traducir latin; consejos para traducir latin; como traducir un texto latino | traduccion-guiada-latin
+1. Lee el título y el texto entero: ¿quién y dónde?
+2. Marca los **verbos conjugados** y los **nexos**: así separas oraciones.
+3. En cada una, **verbo** primero: persona, número, tiempo.
+4. Busca su **sujeto** en nominativo que concuerde.
+5. Después, acusativo y los demás casos.
+6. Mira los **participios**: ¿concuerdan con algo o van sueltos en ablativo?
+7. Traduce al pie de la letra y, al final, en un español que se entienda.
+Al diccionario, con el enunciado: *duces* está en *dux, ducis*.
 @ griego
 # articulo griego; declinacion del articulo griego; tabla del articulo griego | articulo-griego
 | | Masc. | Fem. | Neutro | Masc. pl. | Fem. pl. | Neutro pl. |
@@ -1669,6 +2077,14 @@ Autores: **Esquilo**, **Sófocles** y **Eurípides**.
 # pericles; quien fue pericles; siglo de pericles | grecia legado-griego
 El político que dirigió Atenas a mediados del siglo V a. C., en su mejor momento: paga por los cargos públicos para que participen los pobres, manda construir el **Partenón** y es amigo de Fidias, Sófocles y Anaxágoras.
 Murió en la peste de Atenas, en 429 a. C., al empezar la guerra del Peloponeso.
+# legado de grecia; que nos dejo grecia; herencia de grecia; que debemos a los griegos; legado griego | legado-griego
+- **Democracia**: la palabra y la idea de votar entre ciudadanos.
+- **Filosofía y ciencia**: preguntar por la causa y demostrar.
+- **Teatro**: tragedia y comedia.
+- **Juegos olímpicos**.
+- **Arte**: columnas, frontones, el cuerpo en equilibrio.
+- **Palabras**: casi todo el vocabulario de la medicina y la ciencia.
+- **Mitos** que se siguen contando.
 @ ingles
 # condicionales en ingles; tabla de condicionales; tipos de condicionales; conditionals; condicionales ingles; first second third conditional | conditionals-passive unless-wish
 | Tipo | Forma | Para |
@@ -1839,6 +2255,13 @@ Fijas: *tell a story, tell a lie, tell the time, say hello, say sorry*.
 - **So** + adjetivo: *so tired that I fell asleep*.
 - **Such** + (a) adjetivo + nombre: *such a long day*.
 - **Too much** con lo que no se cuenta; **too many** con lo que sí: *too much noise, too many cars*.
+# como se escribe un for and against essay; for and against essay; opinion essay; como hacer un essay en ingles; como se escribe un essay en ingles; estructura de un essay en ingles; como hacer una redaccion en ingles; redaccion en ingles | writing
+| Párrafo | De opinión | A favor y en contra |
+| 1 | Tema y tu postura | Tema, sin decir qué piensas |
+| 2 | Primera razón y ejemplo | A favor: *On the one hand…* |
+| 3 | Segunda razón y ejemplo | En contra: *On the other hand…* |
+| 4 | Tu postura con otras palabras | Tu opinión: *In my view…* |
+Mira cuántas palabras piden y repasa la -s de la tercera persona, los tiempos y los artículos.
 @ frances
 # diferencia entre indicativo y subjuntivo en frances; por que se usa el subjuntivo en frances | futur-condition but-opposition
 - **Indicativo**: lo que doy por cierto. *Je pense qu’il vient.*
@@ -1873,6 +2296,33 @@ Irregulares: *être* (que je sois), *avoir* (que j'aie), *aller* (que j'aille), 
 | Pistas | *d'habitude, tous les jours, pendant que* | *hier, soudain, une fois* |
 | Ejemplo | *Il pleuvait* | *Le téléphone a sonné* |
 Juntos: *Je dormais quand le téléphone a sonné*. El fondo, en imparfait; lo que lo corta, en passé composé.
+# falsos amigos en frances; faux amis; lista de falsos amigos del frances | mots-pieges
+| Parece… | …pero es |
+| attendre | esperar (atender: *s'occuper de*) |
+| entendre | oír (entender: *comprendre*) |
+| salir | ensuciar (salir: *sortir*) |
+| subir | sufrir, padecer (subir: *monter*) |
+| gâteau | pastel (gato: *chat*) |
+| nombre | número, cantidad (nombre: *nom*) |
+| constipé | estreñido (constipado: *enrhumé*) |
+| équipage | tripulación (equipaje: *bagages*) |
+? Falsos amigos en inglés ; Conectores en francés
+# como hacer una redaccion en frances; estructura de un essai; redaccion en frances; essai en frances; como se escribe un texto en frances | rediger relecture
+1. **Introducción**: el tema y la pregunta. *De nos jours, on parle beaucoup de… Est-ce que…?*
+2. **Primera idea y un ejemplo**. *Tout d'abord… Par exemple…*
+3. **Segunda idea, o la contraria**. *De plus… / Cependant…*
+4. **Tu opinión y el cierre**. *À mon avis… Pour conclure…*
+Al acabar, repasa tres cosas: concordancias, acentos y tiempos.
+? Conectores en francés ; Expresiones para opinar en francés
+# expresiones para opinar en frances; dar la opinion en frances; opinar en frances; vocabulario para la redaccion en frances | rediger
+- **Opinar**: *À mon avis, selon moi, je pense que, je crois que.*
+- **Estar de acuerdo**: *Je suis d'accord avec, il est vrai que.*
+- **No estarlo**: *Je ne suis pas d'accord, au contraire.*
+- **Matizar**: *D'une part… d'autre part, il est possible que* + subjonctif.
+# y y en en frances; pronombre y; pronombre en en frances; cuando se usa y y en; pronoms y et en | pronoms-ecrit
+- ***Y***: un lugar o «a algo». *Tu vas à Paris? J'**y** vais. Je pense à l'examen: j'**y** pense.*
+- ***En***: una cantidad o «de algo». *Tu veux du pain? J'**en** veux. Il parle de son travail: il **en** parle.*
+Van delante del verbo. En imperativo afirmativo, detrás: *Vas-y! Prends-en!*
 @ aleman
 # casos del aleman; articulos en aleman; tabla de articulos en aleman; articulos alemanes; der die das; declinacion en aleman | kasus
 | | Masc. | Fem. | Neutro | Plural |
@@ -1890,6 +2340,36 @@ También llevan dativo el complemento indirecto y verbos como *helfen, danken, g
 - **El verbo sigue en segundo lugar**: und, oder, aber, denn, sondern.
 - **El verbo va detrás del conector**: deshalb, trotzdem, außerdem, dann. *Es regnet, deshalb **bleibe** ich zu Hause*.
 - **El verbo se va al final**: weil, dass, obwohl, wenn, als, damit, ob. *…, weil es **regnet***.
+# falsos amigos en aleman; falsche freunde; lista de falsos amigos del aleman | lange-woerter wortschatz
+| Parece… | …pero es |
+| bekommen | recibir (*to become*: *werden*) |
+| also | así que (*also*: *auch*) |
+| Gift | veneno (regalo: *Geschenk*) |
+| Gymnasium | instituto (gimnasio: *Fitnessstudio*) |
+| Rat | consejo (rata: *Ratte*) |
+| wer | quién (*where*: *wo*) |
+| wo | dónde (*who*: *wer*) |
+| Karte | mapa, billete, tarjeta (carta: *Brief*) |
+# como hacer una redaccion en aleman; redaccion en aleman; estructura de un aufsatz; como se escribe un texto en aleman; expresiones para opinar en aleman | schreiben aufsatz
+1. **Introducción**: *Heutzutage spricht man oft über…*
+2. **A favor**: *Einerseits… Ein Vorteil ist, dass…*
+3. **En contra**: *Andererseits… Ein Nachteil ist, dass…*
+4. **Opinión y cierre**: *Meiner Meinung nach… Zum Schluss möchte ich sagen, dass…*
+Repasa el sitio del verbo: segundo en la principal, al final con *dass* y *weil*.
+? Conectores en alemán ; Falsos amigos en alemán
+# perfekt con sein; verbos con sein en aleman; cuando se usa sein en el perfekt; haben o sein; perfekt con haben o sein | verben
+- **Con *sein***: los que van de un sitio a otro (*gehen, fahren, kommen, fliegen*), los que cambian de estado (*aufwachen, sterben, werden*), y *sein* y *bleiben*.
+- **Con *haben***: todos los demás, también los que llevan acusativo y los reflexivos.
+*Ich **bin** nach Berlin gefahren. Ich **habe** einen Film gesehen.*
+# diferencia entre als y wenn; als o wenn; diferencia entre als y wenn en aleman; wann wenn als | zweck-relativ
+| Palabra | Cuándo |
+| ***als*** | Una sola vez, en el pasado: *Als ich klein war…* |
+| ***wenn*** | Cada vez, o presente y futuro, y también «si»: *Wenn es regnet…* |
+| ***wann*** | Para preguntar «cuándo»: *Wann kommst du?* |
+Las tres mandan el verbo al final cuando abren una subordinada.
+# diferencia entre nicht y kein; nicht o kein; negacion en aleman; como se niega en aleman | zeit-verneinung
+- ***kein***: con un nombre sin artículo o con *ein*. *Ich habe **kein** Auto.*
+- ***nicht***: con todo lo demás: verbos, adjetivos y nombres con *der* o *mein*. *Ich komme **nicht**. Das ist **nicht** mein Auto.*
 @ arte
 # las meninas analisis; analisis de las meninas; comentario de las meninas; comentar las meninas; las meninas; que se ve en las meninas; las meninas de velazquez | velazquez
 **Diego Velázquez, 1656**, óleo sobre lienzo, Museo del Prado. Barroco español.
@@ -2017,6 +2497,22 @@ Era la casa de la estatua: los ritos se hacían fuera.
 - **Ábside**: el fondo, con el altar.
 - **Girola o deambulatorio**: pasillo que rodea el altar.
 - **Pórtico y torres**, a los pies.
+# como reconozco un cuadro impresionista; como reconocer un cuadro impresionista; como se reconoce el impresionismo; como se si un cuadro es impresionista; caracteristicas de un cuadro impresionista | impresionismo
+- **Pincelada suelta**, que se ve. De cerca, manchas; de lejos, la escena.
+- **Luz de un momento** concreto, casi siempre al aire libre.
+- **Sombras de color**, no negras.
+- Temas de cada día: ríos, estaciones, cafés.
+- Encuadres **cortados**, como una foto.
+# como distinguir romanico y gotico; como se si una iglesia es romanica o gotica; como reconocer una iglesia romanica; como reconocer una iglesia gotica; como distingo el romanico del gotico | romanico gotico
+Mira **arriba** y mira las **ventanas**. Arco redondo, muro gordo y poca luz: **románico**. Arco en punta, vidrieras grandes y arbotantes por fuera: **gótico**.
+# como distinguir renacimiento y barroco; diferencia entre renacimiento y barroco; diferencias entre el renacimiento y el barroco; renacimiento y barroco | renacimiento-barroco
+| | Renacimiento | Barroco |
+| Cuándo | XV y XVI | XVII |
+| Composición | Cerrada, triángulo, equilibrio | Abierta, diagonales |
+| Luz | Igual para todos | Foco y sombra |
+| Movimiento | Calma | El instante de más acción |
+| Busca | La belleza ideal | Emocionar y convencer |
+| Quién | Leonardo, Rafael, Miguel Ángel | Caravaggio, Bernini, Velázquez |
 @ musica
 # etapas de la historia de la musica; periodos de la musica; historia de la musica en orden; epocas de la musica; estilos musicales en orden | historia-musica
 | Época | Años, más o menos | Se reconoce por | Nombres |
@@ -2043,6 +2539,45 @@ Por el modo de sonar: cordófonos, aerófonos, membranófonos, idiófonos y elec
 - **Tema con variaciones**: A, A', A''.
 - **Forma sonata**: exposición (dos temas en tonalidades distintas), desarrollo (viajan y se rompen) y reexposición (los dos en la tonalidad principal).
 - **Fuga**: un tema que pasa de voz en voz.
+# caracteristicas de la musica barroca; musica barroca; barroco musical; rasgos del barroco musical | barroco-clasicismo opera-ballet
+De 1600 a 1750, más o menos, hasta la muerte de Bach.
+- **Bajo continuo**: un bajo y un clave u órgano que sostienen.
+- **Contraste**: fuerte y suave, solo y todos.
+- **Formas nuevas**: ópera, oratorio, cantata, concierto, suite, fuga.
+- **Autores**: Monteverdi, Vivaldi, Bach, Händel, Barbara Strozzi.
+# caracteristicas de la musica del clasicismo; clasicismo musical; clasicismo musica; rasgos del clasicismo musical | clasicismo-musical
+Segunda mitad del XVIII.
+- **Melodía clara**, en frases iguales de cuatro u ocho compases.
+- **Acompañamiento ligero**, como el bajo de Alberti. Desaparece el bajo continuo.
+- **Formas**: sonata, sinfonía, cuarteto de cuerda, concierto para solista.
+- **Autores**: Haydn, Mozart y el primer Beethoven, todos con Viena en común.
+# caracteristicas de la musica romantica; romanticismo musical; romanticismo musica; rasgos del romanticismo musical | romanticismo-musical opera-nacionalismos
+El XIX.
+- **Sentimiento** por delante de la norma; tempo libre, contrastes grandes.
+- **Piano** e intérpretes estrella; orquesta cada vez mayor.
+- **Formas**: *lied*, nocturno, poema sinfónico, ópera, ballet.
+- **Autores**: Schubert, Chopin, Clara Schumann, Liszt, Verdi, Wagner, Brahms, Chaikovski.
+# caracteristicas del canto gregoriano; canto gregoriano rasgos; musica medieval; musica de la edad media | edad-media-renacimiento polifonia-partitura
+- **Una sola melodía**, sin instrumentos.
+- **En latín** y con texto religioso.
+- **Ritmo libre**, el de las palabras; nada de compás.
+- **Voces de hombre**, por pasos cercanos y pocos saltos.
+Fuera de la iglesia, **trovadores** y **juglares** cantaban en su lengua. Desde el siglo IX nace la **polifonía**.
+# caracteristicas de la musica del renacimiento; musica renacentista; renacimiento musical | renacimiento-musical
+Siglos XV y XVI.
+- **Polifonía** de voces iguales que se imitan.
+- **Formas religiosas**: misa, motete. **Profanas**: madrigal, villancico, danzas.
+- **Instrumentos**: vihuela, laúd, viola da gamba.
+- **Autores**: Josquin des Prez, Palestrina, Tomás Luis de Victoria, Juan del Encina.
+# vanguardias musicales; musica del siglo xx; corrientes de la musica del siglo xx | siglo-xx-musica ruido-repeticion
+| Corriente | Idea | Quién |
+| Impresionismo | Color y ambiente | Debussy, Ravel |
+| Expresionismo, dodecafonismo | Sin tonalidad | Schönberg, Berg |
+| Primitivismo | Ritmo salvaje | Stravinski |
+| Futurismo | Ruido de máquinas | Russolo |
+| Música concreta | Sonidos grabados | Schaeffer |
+| Aleatoria | Azar | Cage |
+| Minimalismo | Repetir y cambiar poco | Reich, Glass |
 @ coro
 # como respiro para cantar; respiracion para cantar; como se respira al cantar; respiracion costodiafragmatica; respiracion diafragmatica | voz cuidar-la-voz
 - El aire entra abajo: se ensanchan el **abdomen** y las costillas. Los hombros no suben.
@@ -2054,6 +2589,19 @@ Por el modo de sonar: cordófonos, aerófonos, membranófonos, idiófonos y elec
 | Femeninas | Soprano | Mezzosoprano | Contralto |
 | Masculinas | Tenor | Barítono | Bajo |
 Un coro mixto suele ir a cuatro: soprano, contralto, tenor y bajo.
+# caracteristicas de la musica coral por epocas; repertorio coral; musica coral | repertorio generos-corales
+| Época | Cómo se canta | Qué |
+| Edad Media | Unísono, sin vibrar | Gregoriano |
+| Renacimiento | Voces iguales, claras | Motete, madrigal |
+| Barroco | Ritmo vivo, contrastes | Cantata, oratorio |
+| Romanticismo | Frases largas, mucha dinámica | Corales con orquesta |
+| Siglo XX | De todo | Espirituales, efectos con la voz |
+# como se cuida la voz; como cuidar la voz; consejos para cuidar la voz; higiene vocal; que es malo para la voz | cuidar-la-voz
+- **Bebe agua** a menudo.
+- **Calienta** antes: boca cerrada, sirenas, escalas suaves.
+- No **grites** ni carraspees. Susurrar tampoco descansa.
+- Ojo con el **tabaco**, el humo y el aire seco.
+- Si te **duele**, para. Si la ronquera dura más de dos semanas, al médico.
 @ musical
 # escala de do mayor; como se forma una escala mayor; escala mayor; escala menor; formula de la escala mayor; diferencia entre escala mayor y menor | escalas-acordes
 **Mayor**: tono, tono, semitono, tono, tono, tono, semitono. En do: do re mi fa sol la si do.
@@ -2077,6 +2625,36 @@ Tres o más notas a la vez. El más básico, la **tríada**: fundamental, tercer
 | Disminuida | Menor + menor | do mi♭ sol♭ |
 | Aumentada | Mayor + mayor | do mi sol♯ |
 Si la nota más grave no es la fundamental, está **invertido**.
+# clases de acordes; acordes; triadas; acordes de septima; tabla de acordes | escalas-acordes
+| Acorde | Desde la nota de abajo | Ejemplo |
+| Mayor | 4 semitonos y 3 | do-mi-sol |
+| Menor | 3 y 4 | la-do-mi |
+| Disminuido | 3 y 3 | si-re-fa |
+| Aumentado | 4 y 4 | do-mi-sol# |
+| Séptima de dominante | 4, 3 y 3 | sol-si-re-fa |
+# tipos de intervalos; intervalos musicales; tabla de intervalos | parametros
+| Intervalo | Semitonos |
+| Segunda menor / mayor | 1 / 2 |
+| Tercera menor / mayor | 3 / 4 |
+| Cuarta justa | 5 |
+| Tritono | 6 |
+| Quinta justa | 7 |
+| Sexta menor / mayor | 8 / 9 |
+| Séptima menor / mayor | 10 / 11 |
+| Octava | 12 |
+# tipos de cadencias; cadencias musicales; cadencias | cadencias
+| Cadencia | Acordes | Suena a |
+| Perfecta | V – I | Punto final |
+| Plagal | IV – I | «Amén» |
+| Semicadencia | … – V | Una coma |
+| Rota | V – VI | Sorpresa |
+# como se comenta una audicion; comentario de una audicion; como comentar una audicion; pasos para comentar una audicion | comentario-musical epocas-oido
+1. **Qué suena**: voces, instrumentos, cuántos.
+2. **Ritmo**: compás, velocidad, si se marca o no.
+3. **Melodía**: por pasos o a saltos, frases cortas o largas.
+4. **Textura**: una voz, melodía con acompañamiento o varias a la vez.
+5. **Forma**: qué se repite y dónde cambia.
+6. **Época y género**, con dos razones sacadas de lo anterior.
 @ mat
 # como calculo un limite; como se calcula un limite; como calcular un limite; como hacer un limite; como se hace un limite; como resolver un limite; pasos para calcular un limite | limites
 1. **Sustituye** el valor de $x$. Si sale un número, ese es el límite.
@@ -2278,6 +2856,25 @@ $P(A|B)=\dfrac{P(A\cap B)}{P(B)}$: la probabilidad de $A$ cuando ya se sabe que 
 El de debajo es siempre lo que ya se sabe. «De los que aprueban, ¿cuántos estudian?» divide entre los que aprueban.
 Casi nunca es igual $P(A|B)$ que $P(B|A)$. Para pasar de una a otra está Bayes.
 ? Teorema de Bayes
+# que es una derivada y para que sirve; para que sirve una derivada; para que sirven las derivadas; para que sirve derivar | derivadas optimizacion
+Dice **lo deprisa que cambia** algo en un punto: es la pendiente de la tangente. Sirve para saber dónde una función sube o baja, encontrar máximos y mínimos, optimizar y dibujarla.
+# para que sirve una integral; que es una integral y para que sirve; para que sirven las integrales; para que sirve integrar | integrales areas
+Suma infinitos trozos muy pequeños. Sirve para calcular **áreas y volúmenes**, y para volver de la velocidad al camino recorrido. Es la operación contraria a derivar.
+# para que sirve una matriz; para que sirven las matrices; para que sirven los determinantes; para que sirve un determinante | matrices determinantes
+Las **matrices** guardan y mueven muchos números a la vez: sistemas, giros de una imagen, redes. El **determinante** dice si una matriz tiene inversa, si un sistema tiene solución única, y mide áreas y volúmenes.
+# cuando un sistema es compatible indeterminado; cuando un sistema tiene infinitas soluciones; cuando un sistema no tiene solucion; cuando un sistema es incompatible; como se si un sistema es compatible; teorema de rouche | discusion sistemas
+Compara el rango de la matriz de coeficientes, $A$, con el de la ampliada, $A^*$, y con el número de incógnitas, $n$.
+| Rangos | Sistema |
+| $\operatorname{rg}A=\operatorname{rg}A^*=n$ | Compatible determinado: una solución |
+| $\operatorname{rg}A=\operatorname{rg}A^*<n$ | Compatible indeterminado: infinitas |
+| $\operatorname{rg}A<\operatorname{rg}A^*$ | Incompatible: ninguna |
+# que metodo uso para una integral; que metodo usar en una integral; como se que metodo usar en una integral; metodos de integracion; tecnicas de integracion | tecnicas-integracion integrales
+1. ¿Está en la **tabla**, o casi? Ajusta constantes.
+2. ¿Ves una función y **su derivada**? Cambio de variable.
+3. ¿**Producto** de polinomio por $e^x$, seno, coseno o logaritmo? Por partes.
+4. ¿**Cociente de polinomios**? Si arriba el grado es igual o mayor, divide; después, fracciones simples.
+5. ¿**Raíces**? El cambio que las quite.
+Deriva el resultado: tiene que salir lo de dentro.
 @ diseno
 # reticula; que es una reticula; para que sirve una reticula; reticula en diseno | funcionalismo diseno-grafico
 Las líneas invisibles que ordenan una página: márgenes, columnas y el espacio entre ellas.
@@ -2298,6 +2895,37 @@ El diseño del envase y el embalaje. Tiene que:
 - **Atraer** en la estantería y que se reconozca la marca.
 - **Usarse bien**: abrir, cerrar, coger, guardar.
 - **Gastar poco**: menos material y que se pueda reciclar.
+# tipos de letra; clasificacion de las tipografias; tipos de tipografias; familias tipograficas | diseno-grafico
+| Tipo | Se reconoce por | Ejemplo |
+| Romana o serif | Remates | Garamond, Times |
+| Egipcia | Remates gruesos y rectos | Rockwell |
+| Palo seco o sans | Sin remates | Helvetica, Futura |
+| Manuscrita | Parece escrita a mano | Brush Script |
+| Decorativa | Llama la atención | Solo para títulos |
+# leyes de la gestalt; principios de la gestalt; leyes de la percepcion visual | percepcion-composicion
+- **Proximidad**: lo que está cerca va junto.
+- **Semejanza**: lo que se parece, también.
+- **Cierre**: completamos lo que falta.
+- **Continuidad**: seguimos la línea más suave.
+- **Figura y fondo**: algo va delante.
+- **Pregnancia**: vemos la forma más simple.
+- **Destino común**: lo que se mueve igual va junto.
+# fases del proyecto de diseno; etapas del proceso de diseno; design thinking; pasos del design thinking; metodologia del diseno | proceso-diseno bocetos-prototipos probar-justificar
+1. **Empatizar**: mirar y preguntar a quien lo va a usar.
+2. **Definir** el problema en una frase.
+3. **Idear** muchas soluciones, sin juzgar.
+4. **Prototipar** la mejor, barato y rápido.
+5. **Probar** con gente y volver atrás si hace falta.
+# escuelas de diseno; historia del diseno; etapas de la historia del diseno; movimientos del diseno | historia-diseno quien-hizo-que diseno-hoy
+| Movimiento | Cuándo | Idea |
+| Arts and Crafts | 1860-1900 | Volver al oficio |
+| Art Nouveau | 1890-1910 | Curvas y plantas |
+| De Stijl | 1917-1931 | Rectas y primarios |
+| Constructivismo | 1917-1930 | Arte útil para la revolución |
+| Bauhaus | 1919-1933 | Arte e industria juntos |
+| Art déco | 1920-1940 | Geometría y lujo |
+| Estilo suizo | 1950 en adelante | Retícula y orden |
+| Memphis | 1981-1988 | Color y broma |
 @ escenicas
 # comedia del arte; commedia dell arte; que es la comedia del arte; caracteristicas de la comedia del arte; personajes de la comedia del arte | italia-siglo-oro
 Teatro popular italiano, desde el siglo XVI, con compañías profesionales y también actrices.
@@ -2312,11 +2940,55 @@ La **escenografía** es el espacio: suelos, paredes, plataformas. Lo que se pued
 Dos cosas distintas:
 - El **número de espectadores** que caben en la sala.
 - En el escenario, **aforar** es tapar con telas (patas y bambalinas) lo que el público no debe ver.
+# historia del teatro; etapas de la historia del teatro; epocas del teatro | raices-autores italia-siglo-oro corrientes-siglo-xx
+| Época | Qué pasa | Nombres |
+| Grecia, V a. C. | Nace la tragedia | Esquilo, Sófocles, Eurípides |
+| Roma | Comedia de enredo | Plauto, Terencio |
+| Edad Media | Teatro religioso, juglares | *Auto de los Reyes Magos* |
+| XVI y XVII | Corrales, máscaras | Lope, Calderón, Shakespeare |
+| XVIII | Reglas y enseñanza | Moratín |
+| XIX | Romanticismo y realismo | Zorrilla, Ibsen, Chéjov |
+| XX | Ruptura | Brecht, Artaud, Lorca, Beckett |
+# oficios del teatro; profesiones del teatro; equipo de un montaje; quien hace que en un montaje | montaje escenografia-luces
+- **Dirección**: decide el sentido y coordina.
+- **Dramaturgia**: el texto.
+- **Reparto**: actores y actrices.
+- **Escenografía**, **vestuario**, **caracterización**, **iluminación** y **sonido**.
+- **Regiduría**: que cada función salga igual.
+- **Producción**: dinero, permisos, calendario y venta.
+# que hace un director de escena; funciones del director de escena; oficios del teatro; quien trabaja en un teatro; profesiones del teatro; funciones de un regidor | montaje
+| Oficio | Qué hace |
+| Dirección | Decide qué cuenta el montaje y une a todos |
+| Dramaturgia | Escribe o adapta el texto |
+| Escenografía | El espacio y lo que hay en él |
+| Iluminación | Qué se ve, cómo y cuándo |
+| Vestuario y caracterización | Ropa, maquillaje y peluquería |
+| Regiduría | Da las señales durante la función: entradas, luces, telón |
+| Producción | Dinero, permisos, calendario |
 @ dramatica
 # acotacion; que es una acotacion teatral; que es una acotacion; didascalia; acotaciones teatrales | del-texto-a-escena escribir-escena
 Lo que el autor escribe para montar la obra y nadie dice en voz alta: dónde ocurre, qué luz hay, qué gesto hace un personaje. Va en cursiva o entre paréntesis.
 Las de **Valle-Inclán** son literatura por sí mismas. Las de **Lorca** y **Buero** dan pistas de luz, color y sonido con mucho sentido.
 ? ¿Qué es un aparte? ; ¿Qué es la cuarta pared?
+# generos teatrales; tipos de generos teatrales; diferencia entre tragedia, comedia y drama; diferencia entre tragedia y comedia; subgeneros dramaticos | generos-dramaticos comedia-drama tipos-personajes
+| Género | Quién | Final | Tono |
+| Tragedia | Héroes y reyes | Desgraciado | Elevado |
+| Comedia | Gente corriente | Feliz | Risa |
+| Drama | Cualquiera | Abierto o triste | Mezcla |
+**Menores**: auto sacramental, entremés, paso, sainete, farsa. **Con música**: ópera, zarzuela, opereta.
+# diferencia entre stanislavski y brecht; stanislavski y brecht; comparar stanislavski y brecht | teatro-moderno
+| | Stanislavski | Brecht |
+| El actor | Vive el papel | Lo enseña |
+| El público | Se emociona | Piensa |
+| La escena | Parece de verdad | Se ve que es teatro |
+| Busca | Verdad | Cambiar la sociedad |
+# como se comenta un texto teatral; comentario de un texto teatral; como comentar un texto dramatico | comentar-escena
+1. **Sitúa**: obra, autoría, época, qué ha pasado antes.
+2. **Qué pasa** en el fragmento, en dos líneas.
+3. **Conflicto**: quién quiere qué y quién se lo impide.
+4. **Personajes**: cómo hablan y qué callan.
+5. **Espacio y acotaciones**.
+6. **Cómo lo pondrías** en escena, con luz, ropa y movimiento.
 @ geologia
 # tipos de fallas; clases de fallas; falla normal e inversa; diferencia entre falla normal e inversa; que es una falla | pliegues-fallas
 | | Esfuerzo | Qué hace el bloque de encima |
@@ -2340,6 +3012,81 @@ En mar abierto apenas se notan y van a cientos de kilómetros por hora. Al llega
 | **Ígnea** | Al enfriarse el magma: despacio, plutónica; deprisa, volcánica | Granito, basalto |
 | **Sedimentaria** | Se acumulan y se compactan restos de otras rocas, de seres vivos o sales | Arenisca, caliza, yeso |
 | **Metamórfica** | Otra roca cambia por presión y calor, sin llegar a fundirse | Pizarra, mármol, gneis |
+# escala de mohs; escala de dureza; dureza de los minerales; minerales de la escala de mohs | minerales-rocas
+Cada mineral raya a los de número menor:
+1 talco · 2 yeso · 3 calcita · 4 fluorita · 5 apatito · 6 ortosa · 7 cuarzo · 8 topacio · 9 corindón · 10 diamante.
+Para comparar: la uña raya hasta 2,5; una moneda de cobre, 3; el cristal, 5,5.
+# clasificacion de los minerales; tipos de minerales; clases de minerales | minerales-rocas
+| Clase | Ejemplos |
+| Elementos nativos | Oro, azufre, diamante |
+| Sulfuros | Pirita, galena |
+| Óxidos | Hematites, magnetita |
+| Haluros | Halita, fluorita |
+| Carbonatos | Calcita, dolomita |
+| Sulfatos | Yeso, baritina |
+| Fosfatos | Apatito |
+| Silicatos | Cuarzo, feldespatos, micas, olivino |
+Los silicatos forman la mayor parte de la corteza.
+# tipos de pliegues; partes de un pliegue; pliegues; anticlinal y sinclinal; diferencia entre anticlinal y sinclinal | pliegues-fallas
+**Partes**: *charnela*, donde más se dobla; *flancos*, los lados; *plano axial*, el que lo parte en dos.
+**Tipos**:
+- **Anticlinal**: lo más viejo está en el centro; suele ir hacia arriba.
+- **Sinclinal**: lo más joven está en el centro; suele ir hacia abajo.
+- Por su inclinación: **recto**, **inclinado**, **tumbado**.
+# rocas magmaticas; rocas igneas; tipos de rocas magmaticas; tipos de rocas igneas; clasificacion de las rocas igneas | igneas
+| | Con mucha sílice | Intermedia | Con poca sílice |
+| Plutónica (dentro, cristales grandes) | Granito | Diorita | Gabro |
+| Volcánica (fuera, cristales pequeños) | Riolita | Andesita | Basalto |
+Las **filonianas**, en grietas, tienen textura **porfídica**. El color va de claro a oscuro.
+# series de bowen; serie de bowen; serie de reaccion de bowen; diferenciacion magmatica | igneas
+El orden en que cristalizan los minerales al enfriarse un magma.
+1. **Olivino**, el primero, a más temperatura.
+2. **Piroxeno**, **anfíbol** y **biotita**. A la vez, la **plagioclasa** pasa de cálcica a sódica.
+3. **Ortosa**, **moscovita** y, al final, **cuarzo**.
+Si los primeros cristales se separan, lo que queda tiene más sílice: así, de un mismo magma salen rocas distintas.
+# tipos de metamorfismo; clases de metamorfismo; rocas metamorficas; tipos de rocas metamorficas | sedimentarias-metamorficas
+**Tipos**: *de contacto*, por calor; *dinámico*, por presión en una falla; *regional*, por las dos en una cordillera.
+| De esta roca | Sale esta |
+| Arcilla | Pizarra, esquisto, gneis |
+| Caliza | Mármol |
+| Arenisca | Cuarcita |
+| Granito | Gneis |
+Con capas, **foliada** (pizarra); sin ellas, **no foliada** (mármol).
+# tipos de rocas sedimentarias; rocas sedimentarias; formacion de rocas sedimentarias; diagenesis; etapas de la diagenesis | sedimentarias-metamorficas
+**Cómo se forman**: erosión, transporte, sedimentación y **diagénesis** (se *compactan* y se *cementan*).
+- **Detríticas**, por el tamaño del grano: conglomerado, arenisca, arcilla.
+- **Químicas**: caliza, yeso, sal gema.
+- **Orgánicas**: carbón, petróleo, algunas calizas.
+# tipos de bordes de placas; bordes de placas; limites de placas; tipos de limites de placas | bordes
+| Borde | Las placas | Qué hay |
+| Divergente | Se separan | Dorsal, volcanes tranquilos, suelo nuevo |
+| Convergente, océano y continente | Una se hunde | Fosa, volcanes, los Andes |
+| Convergente, dos océanos | Una se hunde | Islas en arco, Japón |
+| Convergente, dos continentes | Chocan | Cordillera, el Himalaya |
+| Transformante | Se rozan | Terremotos, San Andrés |
+# pruebas de la deriva continental; pruebas de la tectonica de placas; pruebas de wegener | pruebas-placas
+- **Geográficas**: África y Sudamérica encajan.
+- **Paleontológicas**: los mismos fósiles a los dos lados del mar, como *Mesosaurus*.
+- **Geológicas**: cordilleras que siguen al otro lado.
+- **Climáticas**: huellas de glaciares en la India o Brasil.
+Después llegó la decisiva: las **bandas magnéticas** del fondo del océano.
+# por que hay terremotos; por que se producen los terremotos; causas de los terremotos; como se produce un terremoto | terremotos-volcanes
+Las placas se mueven unos centímetros al año, pero las rocas de una falla se enganchan. Se va guardando energía hasta que **rompen de golpe**, y sale en forma de ondas. Por eso casi todos están en los bordes de las placas.
+# como se forman las montanas; como se forma una cordillera; por que hay montanas; formacion de las montanas; tipos de orogenos; orogenos | bordes
+- **Dos continentes chocan**: ninguno se hunde, se arrugan y se apilan. Himalaya, Pirineos, Béticas.
+- **Una placa oceánica se mete debajo de un continente**: se funde en parte y da volcanes. Andes.
+- **Dos oceánicas**: una se mete debajo de la otra y nace un arco de islas volcánicas. Japón.
+# como se data una roca; como se sabe la edad de una roca; metodos de datacion; tipos de datacion; datacion de rocas; como se calcula la edad de una roca | datacion
+- **Relativa**, antes o después: el estrato de abajo es más viejo; lo que corta es más joven que lo cortado; los **fósiles guía** dicen la época.
+- **Absoluta**, en años: isótopos radiactivos. Si queda la mitad, ha pasado una **semivida**; si queda un cuarto, dos. Carbono-14 para restos de hasta unos 50 000 años; uranio o potasio, para rocas.
+# por que hay volcanes en canarias; volcanes de canarias; origen de las islas canarias; como se formaron las islas canarias; por que son volcanicas las canarias | terremotos-volcanes
+Están **dentro** de una placa, no en un borde. La explicación más aceptada es un **punto caliente**: una columna de material caliente que sube del manto. Por eso las islas del este son más viejas y las del oeste, más jóvenes. La última gran erupción en tierra fue en La Palma, en 2021.
+# diferencia entre riesgo y peligro; peligrosidad exposicion y vulnerabilidad; formula del riesgo; factores de riesgo geologico; que es el riesgo geologico | riesgos-ambiente
+Riesgo = **peligrosidad** × **exposición** × **vulnerabilidad**.
+- Peligrosidad: lo probable y fuerte que es el fenómeno.
+- Exposición: cuánta gente y bienes hay ahí.
+- Vulnerabilidad: cuánto daño les haría.
+El volcán no se puede apagar; lo que se puede bajar es la exposición y la vulnerabilidad.
 @ dibujoartistico
 # encaje; que es el encaje; como se encaja un dibujo; encajar un dibujo; encajar una figura | dibujar-examen interpretar-modelo
 Situar en el papel el tamaño, la inclinación y las proporciones antes de dibujar ningún detalle.
@@ -2353,6 +3100,36 @@ Situar en el papel el tamaño, la inclinación y las proporciones antes de dibuj
 - El rayado sigue la forma: curvo en una esfera, recto en un cubo.
 - Cambia el grosor de la línea: más gruesa donde hay peso o sombra.
 - Añade la sombra que el objeto arroja sobre la mesa.
+# proporciones del cuerpo; canon del cuerpo humano; canon de ocho cabezas; proporciones de la figura humana; proporciones de la cara; como se dibuja un rostro; como dibujar una cara | figura-espacio retrato-escorzo
+**Cuerpo** de un adulto, en cabezas: de siete y media a ocho. La mitad cae en el pubis. Con los brazos abiertos, mide de ancho lo mismo que de alto.
+**Cara**, de frente:
+- Los ojos, a la mitad de la cabeza.
+- Entre los dos ojos cabe otro.
+- Tres tercios iguales: del pelo a las cejas, a la base de la nariz, a la barbilla.
+- Las orejas, entre las cejas y la base de la nariz.
+Son medidas de partida: el parecido está en lo que cambia.
+# tipos de sombras; tipos de luz en dibujo; partes de la sombra; tipos de iluminacion | luz-color
+- **Luz directa** y **brillo**.
+- **Medio tono**: donde empieza a girar la forma.
+- **Sombra propia**: la parte sin luz.
+- **Luz reflejada**: la que rebota y aclara el borde.
+- **Sombra arrojada**: la que cae en otra superficie; más oscura cerca del objeto.
+**Dirección**: *frontal* aplana, *lateral* da volumen, *contraluz* recorta, *cenital* dramatiza.
+# como se dibuja un retrato; como dibujar un retrato; proporciones de la cara; proporciones del rostro; como dibujar una cara | retrato-escorzo
+1. **Óvalo** e inclinación de la cabeza.
+2. **Ojos a la mitad** de la altura, no en la frente. Entre los dos cabe otro ojo.
+3. De las cejas a la base de la nariz, lo mismo que de ahí a la barbilla.
+4. La **boca**, a un tercio de ese último trozo.
+5. **Orejas** entre las cejas y la base de la nariz.
+6. Sombras grandes primero; pestañas y brillos, al final.
+Son proporciones medias: lo que hace que se parezca es en qué se aparta esa cara.
+# como se dibuja del natural; pasos para dibujar; como empezar un dibujo; como se hace un encaje; orden para dibujar en el examen | dibujar-examen
+1. **Mira** un minuto: qué es lo más grande.
+2. **Encaje** suave, con cajas y ejes, llenando el papel.
+3. **Compara** medidas con el lápiz y el brazo estirado.
+4. **Contorno** con línea que cambia de grosor.
+5. **Dos o tres valores** de sombra, todos con la misma luz.
+6. **Aléjate** y corrige lo que no cuadra.
 @ expresion
 # diferencia entre oleo y acrilico; oleo y acrilico; oleo o acrilico; comparar oleo y acrilico; diferencia entre acuarela y gouache; tipos de pintura; tecnicas de pintura; tecnicas pictoricas | pigmentos-soportes oleo
 | | Aglutinante | Se diluye en | Seca en |
@@ -2366,6 +3143,20 @@ Situar en el papel el tamaño, la inclinación y las proporciones antes de dibuj
 - **Acuarela**: transparente; la luz es el blanco del papel.
 - **Gouache**: mate y opaco.
 - **Temple**: mate y luminoso, en capas finas.
+# tecnicas de grabado; tipos de grabado; diferencia entre grabado en relieve y en hueco; tecnicas de estampacion; sistemas de estampacion | grabado hueco plano-tamiz
+| Sistema | La tinta está | Técnicas |
+| Relieve | En lo que sobresale | Xilografía, linóleo |
+| Hueco | En los surcos | Punta seca, buril, aguafuerte, aguatinta |
+| Plano | En la superficie lisa | Litografía |
+| Tamiz | Pasa por una pantalla | Serigrafía |
+# aglutinantes de cada tecnica; componentes de cada tecnica; tipos de tecnicas pictoricas; tabla de tecnicas pictoricas | tecnicas pintura-tecnicas oleo
+| Técnica | Aglutinante | Se diluye con | Seca |
+| Acuarela | Goma arábiga | Agua | Rápido |
+| Temple | Huevo | Agua | Rápido |
+| Óleo | Aceite de linaza | Trementina | Días |
+| Acrílico | Resina | Agua | Minutos |
+| Encáustica | Cera caliente | Calor | Al enfriarse |
+| Fresco | La cal del muro | Agua | En horas |
 @ cs
 # como se hace un problema de programacion lineal; pasos de programacion lineal; resolver un problema de programacion lineal; programacion lineal paso a paso; region factible | pl
 1. **Llama** $x$ e $y$ a lo que hay que decidir, con sus unidades.
@@ -2383,6 +3174,387 @@ Decidir con una muestra si una afirmación sobre la población se puede mantener
 3. Calcula el dato de la muestra y mira si cae dentro.
 4. Dentro: no hay razón para rechazar $H_0$. Fuera: se rechaza.
 **Error de tipo I**: rechazar $H_0$ y que fuera verdad. **De tipo II**: aceptarla y que fuera falsa.
+@ tecnologia
+# tipos de motores termicos; motor de cuatro tiempos; ciclo otto; ciclo diesel; diferencia entre motor otto y diesel; tiempos de un motor | termicas
+**Cuatro tiempos**: admisión, compresión, explosión (el único que da trabajo) y escape.
+| | Otto | Diésel |
+| Combustible | Gasolina | Gasóleo |
+| Enciende | Una chispa | La compresión |
+| Relación de compresión | 8 a 12 | 14 a 22 |
+| Rendimiento | Menor | Mayor |
+# puertas logicas; tipos de puertas logicas; tabla de verdad de las puertas logicas; tabla de las puertas logicas | control-digital
+| A | B | AND | OR | NAND | NOR | XOR |
+| 0 | 0 | 0 | 0 | 1 | 1 | 0 |
+| 0 | 1 | 0 | 1 | 1 | 0 | 1 |
+| 1 | 0 | 0 | 1 | 1 | 0 | 1 |
+| 1 | 1 | 1 | 1 | 0 | 0 | 0 |
+**NOT**: da lo contrario de lo que entra. Con solo NAND, o solo NOR, se puede montar cualquier circuito.
+? ¿Qué es un multiplexor? ; Leyes de De Morgan
+# leyes de de morgan; algebra de boole; propiedades del algebra de boole; mapas de karnaugh; como se simplifica una funcion logica | control-digital karnaugh
+**De Morgan**: $\overline{A+B}=\overline A\cdot\overline B$ y $\overline{A\cdot B}=\overline A+\overline B$.
+Otras: $A+1=1$ · $A\cdot0=0$ · $A+A=A$ · $A+\overline A=1$ · $A\cdot\overline A=0$ · $A+AB=A$.
+**Karnaugh**: se ponen los unos en una tabla y se agrupan los vecinos de 8, 4, 2 o 1, en los grupos más grandes que se pueda. En cada grupo se queda lo que no cambia.
+# ensayos de materiales; tipos de ensayos; ensayo de traccion; ensayo de dureza; ensayo de resiliencia; ensayo charpy; ensayo brinell | dureza-choque-fatiga materiales
+| Ensayo | Mide | Cómo |
+| Tracción | Resistencia y elasticidad | Estirar una probeta hasta romperla |
+| Brinell, Vickers, Rockwell | Dureza | Clavar una bola o una punta |
+| Charpy | Resiliencia: energía para romper | Un péndulo que golpea |
+| Fatiga | Aguante a cargas que se repiten | Doblar o girar miles de veces |
+| Ultrasonidos, rayos X | Grietas, sin romper la pieza | Ondas que la atraviesan |
+# diagrama de traccion; curva de traccion; zonas del diagrama de traccion; limite elastico; modulo de young | materiales
+Tensión, $\sigma=F/S_0$, frente a alargamiento, $\varepsilon=\Delta L/L_0$.
+1. **Zona elástica**: recta; si sueltas, vuelve. $\sigma=E\,\varepsilon$, con $E$, el **módulo de Young**.
+2. **Límite elástico**: hasta ahí vuelve.
+3. **Zona plástica**: se queda deformado.
+4. **Resistencia a tracción**: el punto más alto.
+5. **Estricción**: se estrecha y se **rompe**.
+# tratamientos termicos; temple; recocido; revenido; normalizado; tratamientos del acero | aceros-fases
+| Tratamiento | Cómo | Para qué |
+| Temple | Calentar y enfriar de golpe | Duro, pero frágil |
+| Revenido | Calentar un poco después del temple | Menos frágil |
+| Recocido | Calentar y enfriar muy despacio | Blando, fácil de trabajar |
+| Normalizado | Enfriar al aire | Grano fino e igual |
+**De superficie**: cementación y nitruración endurecen solo la capa de fuera.
+# lazo abierto y lazo cerrado; diferencia entre lazo abierto y lazo cerrado; tipos de sistemas de control; sistemas de control | automaticos
+| | Lazo abierto | Lazo cerrado |
+| ¿Mira el resultado? | No | Sí, con un sensor |
+| Si algo cambia | No se entera | Corrige |
+| Ejemplo | Una tostadora con reloj | Un termostato |
+La señal que vuelve es la **realimentación**.
+# elementos de un circuito neumatico; componentes de un circuito neumatico; partes de un circuito neumatico | neumatica valvulas
+1. **Compresor** y depósito: dan aire a presión.
+2. **Unidad de mantenimiento**: filtra, regula y engrasa.
+3. **Válvulas**: mandan el aire por un sitio u otro.
+4. **Actuadores**: cilindros y motores.
+**Neumática e hidráulica**: el aire se comprime, es rápido y limpio; el aceite no se comprime y hace mucha más fuerza.
+# tipos de centrales electricas; centrales electricas; tipos de energia electrica | sostenible termicas
+| Central | Mueve la turbina | Renovable |
+| Térmica, nuclear | Vapor | No |
+| Hidráulica | Agua que cae | Sí |
+| Eólica | Viento | Sí |
+| Solar térmica | Vapor calentado por el sol | Sí |
+| Fotovoltaica | Nada: la luz da corriente | Sí |
+# fases de un proyecto tecnico; metodologias agiles; scrum; tipos de prototipos; ciclo de vida de un producto tecnologico | ciclo-vida
+**Fases**: necesidad, ideas, diseño, prototipo, prueba, fabricación, uso y reciclaje.
+**Ágiles**, como **Scrum**: trabajo en ciclos cortos, los *sprints*, con algo que enseñar al final de cada uno, y reunión breve a diario.
+@ dibujo
+# tipos de tangencias; casos de tangencias; circunferencias tangentes; problemas de tangencias; como se resuelve una tangencia | tangencias potencia
+Dos reglas lo resuelven casi todo:
+1. Recta y circunferencia tangentes: el radio al punto de tangencia es **perpendicular** a la recta.
+2. Dos circunferencias tangentes: los dos **centros y el punto** están alineados.
+El centro que buscas está siempre en dos líneas a la vez: paralela a una recta a distancia $r$, mediatriz, bisectriz, o circunferencia de radio $R+r$ o $R-r$.
+Los casos difíciles, con **potencia** o **inversión**.
+# elementos de la elipse; elementos de las conicas; elementos de la parabola; elementos de la hiperbola; propiedades de las conicas; tipos de conicas | conicas
+| Cónica | Cada punto cumple | Tiene |
+| Elipse | Suma de distancias a los focos $=2a$ | 2 focos, 2 ejes, $a^2=b^2+c^2$ |
+| Hipérbola | Diferencia de distancias $=2a$ | 2 focos, 2 asíntotas, $c^2=a^2+b^2$ |
+| Parábola | Igual distancia al foco y a la directriz | 1 foco, 1 directriz |
+**Tangente**: es la bisectriz de los radios que van a los focos.
+# sistemas de representacion; tipos de perspectiva; tipos de sistemas de representacion; diferencia entre isometrica y caballera | conica-perspectiva axonometrico
+| Sistema | Proyección | Para qué |
+| Diédrico | Perpendicular, sobre dos o tres planos | Medir y fabricar |
+| Planos acotados | Perpendicular, con alturas escritas | Terrenos y cubiertas |
+| Isométrico | Perpendicular, ejes a 120° | Ver una pieza entera |
+| Caballera | Oblicua, el frente sin deformar | Bocetos rápidos |
+| Cónico | Desde un punto | Como lo ve el ojo |
+# elementos de la perspectiva conica; partes de la perspectiva conica; elementos del sistema conico | conica-perspectiva
+- **Punto de vista** (V): el ojo.
+- **Plano del cuadro**: el cristal donde se dibuja.
+- **Plano geometral**: el suelo.
+- **Línea de tierra**: donde el cuadro toca el suelo.
+- **Línea de horizonte**: a la altura del ojo.
+- **Punto principal** (P): el ojo proyectado sobre el cuadro.
+- **Puntos de distancia**: a los lados de P, para medir hacia el fondo.
+# como se halla una verdadera magnitud; verdadera magnitud; metodos del diedrico; abatimiento, giro y cambio de plano; distancia entre dos puntos en diedrico | medir-diedrico
+**De un segmento**: triángulo rectángulo con una proyección y la diferencia de cotas (o de alejamientos) como catetos; la hipotenusa mide lo que mide de verdad.
+**De una figura plana**, tres caminos:
+- **Abatimiento**: girar su plano hasta tumbarlo en el suelo.
+- **Giro**: girar la figura alrededor de un eje.
+- **Cambio de plano**: mover el plano de proyección.
+# tipos de lineas; tipos de linea en dibujo tecnico; lineas normalizadas | normalizacion acotar
+| Línea | Uso |
+| Continua gruesa | Aristas y contornos que se ven |
+| Continua fina | Cotas, rayado de cortes |
+| Discontinua | Aristas ocultas |
+| Raya y punto fina | Ejes de simetría |
+| A mano alzada fina | Roturas |
+# tipos de rectas en diedrico; posiciones de la recta; rectas en el sistema diedrico; tipos de planos en diedrico; posiciones del plano | diedrico plano-diedrico
+**Rectas**: *horizontal* (paralela al suelo), *frontal* (paralela a la pared), *de punta* (perpendicular a la pared), *vertical* (perpendicular al suelo), *de perfil* y *oblicua*.
+**Planos**: *horizontal*, *frontal*, *vertical*, *de canto*, *de perfil*, *paralelo a la línea de tierra* y *oblicuo*.
+# circunferencia tangente a dos rectas; como se traza una circunferencia tangente a dos rectas; circunferencias tangentes a dos rectas; tangente a dos rectas dado el radio | tangencias
+1. Dibuja una **paralela a cada recta**, a la distancia del radio.
+2. Donde se cortan las paralelas está el **centro**.
+3. Baja una perpendicular a cada recta: ahí están los **puntos de tangencia**.
+4. Traza la circunferencia.
+Si no te dan el radio, el centro está siempre en la **bisectriz**.
+# circunferencia que pasa por tres puntos; como se traza una circunferencia por tres puntos; circunferencia por tres puntos; como se halla el centro de una circunferencia | tangencias
+Traza la **mediatriz** entre dos de los puntos, y otra entre otros dos. Se cortan en el centro. Es también el circuncentro del triángulo que forman.
+# como se dibuja un pentagono; como se construye un pentagono; pentagono regular; como se dibuja un poligono regular; como se construye un hexagono; poligonos regulares construccion | tangencias
+- **Hexágono**: lleva el radio seis veces sobre la circunferencia.
+- **Cuadrado**: dos diámetros perpendiculares.
+- **Pentágono**, dada la circunferencia: con dos diámetros perpendiculares, halla el punto medio M de un radio. Con centro en M y abertura hasta el extremo A del otro diámetro, corta el primer diámetro en P. **AP** es el lado.
+# como se sacan las vistas de una pieza; vistas de un objeto; vistas de una pieza; alzado planta y perfil; como se dibujan las vistas; como se colocan las vistas | normalizacion
+- **Alzado**: de frente; elige la cara que más cuenta.
+- **Planta**: desde arriba; va **debajo** del alzado.
+- **Perfil izquierdo**: desde la izquierda; va **a la derecha** del alzado.
+Es el sistema europeo, el del primer diedro. Lo que se ve, línea gruesa; lo escondido, a trazos; ejes, fina de raya y punto. Las medidas de una vista tienen que cuadrar con las otras.
+@ movimientos
+# vanguardias historicas; tipos de vanguardias artisticas; ismos; lista de vanguardias; vanguardias en orden | vanguardias-hoy dada-montaje
+| Vanguardia | Desde | Idea | Quién |
+| Fauvismo | 1905 | Color libre | Matisse |
+| Expresionismo | 1905 | Lo que se siente | Kirchner |
+| Cubismo | 1907 | Varios lados a la vez | Picasso, Braque |
+| Futurismo | 1909 | Velocidad | Boccioni |
+| Suprematismo | 1915 | Formas puras | Malévich |
+| Dadaísmo | 1916 | Azar y burla | Duchamp, Höch |
+| De Stijl | 1917 | Rectas y primarios | Mondrian |
+| Surrealismo | 1924 | El sueño | Dalí, Varo |
+# diferencia entre performance, happening e instalacion; diferencia entre performance e instalacion; diferencia entre happening y performance | arte-efimero
+- **Performance**: el artista actúa; el público mira.
+- **Happening**: el público participa; no se sabe cómo acaba.
+- **Instalación**: un espacio preparado por el que se anda; no hace falta que el artista esté.
+@ fundamentos
+# como se comenta una obra; como comento una obra de arte; pasos para comentar una obra de arte; comentario de una obra; esquema de comentario de una obra | comentario-obra
+1. **Ficha**: título, autoría, fecha, técnica, lugar.
+2. **Qué se ve**: describir sin opinar.
+3. **Cómo está hecho**: composición, línea, color, luz, espacio.
+4. **Qué quiere decir**: tema, símbolos, para qué se hizo.
+5. **Dónde encaja**: época, estilo y otra obra parecida.
+# teorias del color; tipos de contraste de color; contrastes de color; mezcla de colores; sintesis aditiva y sustractiva; diferencia entre sintesis aditiva y sustractiva | color
+| | Aditiva | Sustractiva |
+| De qué | Luz | Pintura o tinta |
+| Primarios | Rojo, verde, azul | Cian, magenta, amarillo |
+| Juntos dan | Blanco | Casi negro |
+| Dónde | Pantallas | Imprenta |
+**Contrastes**: claro y oscuro, cálido y frío, complementarios, de saturación y de cantidad.
+@ dibujoaplicado
+# poligonos que rellenan el plano; poligonos que teselan el plano; teselaciones regulares; tipos de teselaciones; teselaciones | modulos red-modular
+**Regulares**, con un solo polígono: triángulos, cuadrados o hexágonos. Los ángulos que se juntan en cada punto tienen que sumar 360°.
+**Semirregulares**, con dos o más polígonos regulares y los mismos en cada punto: hay ocho.
+**Irregulares**: cualquier triángulo y cualquier cuadrilátero también llenan el plano.
+**De deformar**: quitar un trozo de un lado y ponerlo en otro, como el hueso nazarí o Escher.
+# como se dibuja un pentagono en dibujo aplicado; como se construye un pentagono regular; como construir un poligono regular; construccion de poligonos regulares | poligonos-escala
+- **Hexágono**: lleva el radio seis veces sobre la circunferencia.
+- **Pentágono**, dada la circunferencia: con dos diámetros perpendiculares, halla el punto medio M de un radio. Con centro en M y abertura hasta el extremo A del otro diámetro, corta el primero en P. **AP** es el lado.
+- **Cualquiera**: divide 360° entre los lados y lleva ese ángulo desde el centro.
+@ italiano
+# falsos amigos en italiano; falsi amici; lista de falsos amigos del italiano | parole-che-girano lessico
+| Parece… | …pero es |
+| burro | mantequilla (burro: *asino*) |
+| salire | subir (salir: *uscire*) |
+| guardare | mirar (guardar: *conservare*) |
+| largo | ancho (largo: *lungo*) |
+| caldo | caliente (caldo: *brodo*) |
+| gamba | pierna (gamba: *gambero*) |
+| topo | ratón (topo: *talpa*) |
+| camino | chimenea (camino: *strada*) |
+| subire | sufrir, padecer (subir: *salire*) |
+# conectores en italiano; connettivi; lista de conectores en italiano | connettivi
+| Para | Conectores |
+| Añadir | inoltre, anche, per di più |
+| Oponer | ma, però, tuttavia, invece |
+| Conceder | anche se + indicativo; benché, sebbene + congiuntivo |
+| Causa | perché, poiché, dato che, siccome |
+| Consecuencia | quindi, perciò, dunque |
+| Cerrar | infine, insomma, in conclusione |
+# cuando se usa el congiuntivo; quando si usa il congiuntivo; congiuntivo; subjuntivo en italiano; cuando se usa el subjuntivo en italiano | congiuntivo
+- Opinión: *Penso che **sia** vero.* En español iría en indicativo.
+- Deseo, miedo y duda: *Voglio che tu **venga**. Temo che **piova**.*
+- Impersonales: *Bisogna che, è meglio che.*
+- Conectores: *affinché, benché, sebbene, prima che, a meno che.*
+Si el sujeto es el mismo, infinitivo con *di*: *Penso **di** andare.*
+# passato prossimo con essere; essere o avere; auxiliar en italiano; verbos con essere en italiano; auxiliares en italiano | grammatica forme
+- **Con *essere***: movimiento (*andare, venire, partire*), estado y cambio (*essere, stare, nascere, morire, diventare*), los reflexivos y *piacere*. El participio concuerda: *Maria è andat**a***.
+- **Con *avere***: los que llevan complemento directo, y *dormire, camminare, parlare*. No concuerda con el sujeto.
+# diferencia entre imperfetto y passato prossimo; imperfetto o passato prossimo; pasados en italiano | tempo-condizione forme
+| | Imperfetto | Passato prossimo |
+| Para | Cómo era, qué se hacía siempre | Lo que pasó y acabó |
+| Pistas | *di solito, sempre, mentre* | *ieri, all'improvviso, una volta* |
+| Ejemplo | *Pioveva* | *È arrivato Marco* |
+Juntos: *Mentre **dormivo**, **è suonato** il telefono.*
+# como hacer una redaccion en italiano; redaccion en italiano; estructura de un texto en italiano; expresiones para opinar en italiano; riassunto; como se hace un resumen en italiano | scrivere-un-testo riassunto
+1. **Introducción**: *Oggi si parla molto di…*
+2. **Primera idea**: *In primo luogo… Per esempio…*
+3. **Segunda idea o la contraria**: *Inoltre… / D'altra parte…*
+4. **Opinión y cierre**: *Secondo me… In conclusione…*
+En un **resumen**: tercera persona, presente, tus palabras y sin opinión.
+# ci y ne; ne en italiano; ci en italiano; cuando se usa ci y ne; diferencia entre ci y ne | ci-ne-cui
+- ***Ci***: un lugar, o «a, en, con algo». *Vai a Roma? Sì, **ci** vado. Penso all'esame: **ci** penso.*
+- ***Ne***: una parte, o «de algo». *Quanti ne vuoi? **Ne** voglio due. Parla del film: **ne** parla.*
+@ portugues
+# falsos amigos en portugues; falsos amigos do portugues; lista de falsos amigos del portugues | palavras-que-viram lexico
+| Parece… | …pero es |
+| esquisito | raro (exquisito: *delicioso*) |
+| polvo | pulpo (polvo: *pó*) |
+| borracha | goma (borracha: *bêbada*) |
+| apelido | apellido (apodo: *alcunha*) |
+| largo | ancho (largo: *comprido*) |
+| ligar | llamar por teléfono, encender |
+| oficina | taller (oficina: *escritório*) |
+| vaso | maceta (vaso: *copo*) |
+| acordar | despertarse |
+# conectores en portugues; conectores do portugues; lista de conectores en portugues | escrita
+| Para | Conectores |
+| Añadir | além disso, também, ainda |
+| Oponer | mas, porém, contudo, no entanto |
+| Conceder | embora + conjuntivo, apesar de |
+| Causa | porque, visto que, já que |
+| Consecuencia | por isso, portanto, logo |
+| Cerrar | por fim, em conclusão, em suma |
+# cuando se usa el conjuntivo; conjuntivo; subjuntivo en portugues; conjuntivo presente | conjuntivo futuro-conjuntivo
+- Deseo y duda: *Quero que **venhas**. Duvido que **seja** verdade.*
+- *Talvez* delante del verbo: *Talvez **chova**.*
+- Conectores: *embora, para que, antes que, a não ser que.*
+- **Futuro do conjuntivo**, que el español casi ha perdido: *Quando **vieres**… Se **puderes**…*
+# infinitivo pessoal; infinitivo personal en portugues; infinitivo conjugado portugues; cuando se usa el infinitivo personal | infinitivo-pronomes
+Un infinitivo con persona, que el español no tiene: *falar, falar**es**, falar, falar**mos**, falar**em***.
+- Detrás de *para, sem, antes de, até, ao*: *É para nós **fazermos**.*
+- Con expresiones impersonales: *É melhor **irem** agora.*
+Se usa cuando el infinitivo tiene su propio sujeto.
+# donde va el pronombre en portugues; colocacion de los pronombres en portugues; enclise proclise mesoclise; proclise; enclise; lugar do pronome; onde vai o pronome em portugues; pronome em portugues | lugar-do-pronome
+- **Detrás, con guion** (énclise): lo normal en Portugal. *Chamo-**me** Ana.*
+- **Delante** (próclise): con negación, pregunta, relativo, *que*, *já*, *também*, *todos*. *Não **me** chamo Ana.*
+- **En medio** (mesóclise): con futuro y condicional. *Dar-**te**-ei.*
+# como hacer una redaccion en portugues; redaccion en portugues; redacao; expresiones para opinar en portugues; estructura de un texto en portugues | planear-um-texto redacao
+1. **Introducción**: *Hoje em dia fala-se muito de…*
+2. **Primera idea**: *Em primeiro lugar… Por exemplo…*
+3. **Segunda idea o la contraria**: *Além disso… / Por outro lado…*
+4. **Opinión y cierre**: *Na minha opinião… Em conclusão…*
+@ catalan
+# dialectes del catala; dialectos del catalan; varietats del catala; diferencia entre catala oriental i occidental; diferencia entre catalan oriental y occidental | dialectes-societat
+| | Oriental | Occidental |
+| Quins | Rossellonès, central, balear i alguerès | Nord-occidental i valencià |
+| *a* i *e* àtones | Es confonen en la vocal neutra | Es distingeixen |
+| *o* i *u* àtones | Es confonen en *u* (menys a gran part de Mallorca) | Es distingeixen |
+| Jo canto | *canto*, *cant* al balear | *canto*, *cante* al valencià |
+Cap és millor que un altre: són la mateixa llengua.
+# modernisme i noucentisme; diferencia entre modernisme i noucentisme; diferencia entre modernisme y noucentisme; caracteristiques del modernisme; caracteristiques del noucentisme | modernisme-noucentisme
+| | Modernisme | Noucentisme |
+| Quan | 1892-1911, si fa no fa | 1906-1923 |
+| L'artista | Sol, contra la societat | Al servei del país |
+| Imatge | El bosc salvatge | El jardí endreçat |
+| Autors | Maragall, Rusiñol, Víctor Català | Eugeni d'Ors, Josep Carner |
+| Obres | *Solitud*, *L'auca del senyor Esteve* | *Els fruits saborosos* |
+# connectors en catala; connectors del catala; conectores en catalan; llista de connectors | connectors-ironia
+| Per a | Connectors |
+| Afegir | a més, també, així mateix |
+| Oposar | però, en canvi, tanmateix, no obstant això |
+| Causa | perquè, ja que, atès que |
+| Conseqüència | per tant, així doncs, per això |
+| Concedir | encara que, tot i que, malgrat |
+| Tancar | en conclusió, en definitiva |
+# errors de catala; errors frequents en catala; barbarismes; castellanismes; errores frecuentes en catalan; barbarismos | lexic-cat haver-de-relatius
+| No | Sí |
+| tinc que estudiar | he d'estudiar |
+| hi ha que anar-hi | cal anar-hi |
+| donar-se compte | adonar-se |
+| algo | alguna cosa |
+| desde | des de |
+| en quant a | quant a |
+| *lo* bo del cas | el bo del cas |
+@ valenciano
+# modalitzacio; marques de modalitzacio; que es la modalitzacio; modalizacion en valenciano; com es comenta un text en valencia; comentari de text en valencia | comentari-val marques-registre
+Com es nota qui parla dins d'un text.
+- **Primera persona**: *crec, al meu parer*.
+- **Adjectius i adverbis** que valoren: *vergonyós, per desgràcia*.
+- **Verbs** d'obligació o dubte: *cal, hauríem de, potser*.
+- **Signes**: interrogacions, exclamacions, cometes d'ironia.
+El contrari és la **impersonalitat**: *es diu que*, passives, tercera persona.
+# varietats del valencia; parlars valencians; dialectos del valenciano; subdialectes del valencia | parlars-valencians
+| Parlar | On | Tret |
+| Septentrional | Nord i Plana de Castelló | *ell cantave*, amb *e* |
+| Central o apitxat | L'Horta, la Ribera Alta i el Camp de Túria | No hi ha sonores: *casa* amb essa sorda |
+| Meridional | De la Ribera Baixa a la Marina i l'Alcoià | Harmonia vocàlica: *terra* acaba en *e* oberta |
+| Alacantí | Vinalopó i camp d'Alacant | Cau la *-r* i la *-d-* entre vocals |
+# autors valencians; literatura valenciana; literatura en valencia del segle xx; escriptors valencians; autores valencianos | literatura-val fuster-estelles narrativa-teatre
+| Autor | Gènere | Obra |
+| Joan Fuster | Assaig | *Nosaltres, els valencians*; *Diccionari per a ociosos* |
+| Vicent Andrés Estellés | Poesia | *Llibre de meravelles* |
+| Enric Valor | Narrativa | *Rondalles valencianes*; *Sense la terra promesa* |
+| Rodolf Sirera | Teatre | *El verí del teatre* |
+| Carme Riera | Narrativa | *Te deix, amor, la mar com a penyora* |
+# diglossia i bilinguisme; diferencia entre diglossia i bilinguisme; normalitzacio linguistica; diferencia entre normalitzacio i normativitzacio | diglossia-prejuis societat-val
+- **Bilingüisme**: una persona sap dues llengües.
+- **Diglòssia**: en una societat, una llengua s'usa per a tot allò formal i l'altra queda per a casa.
+- **Substitució**: la llengua dominant acaba ocupant-ho tot.
+- **Normativització**: fixar ortografia i gramàtica (Normes de Castelló, 1932).
+- **Normalització**: fer que la llengua s'use en tots els àmbits (Llei d'ús, 1983).
+# errors en valencia; barbarismes en valencia; castellanismes en valencia; errores frecuentes en valenciano | escriure-val text-revisio
+| No | Sí |
+| tinc que anar | he d'anar |
+| hi ha que fer-ho | cal fer-ho, s'ha de fer |
+| donar-se conte | adonar-se |
+| algo | alguna cosa, res |
+| desde | des de |
+| bueno, pues | bé, doncs |
+@ gallego
+# bloques dialectais; dialectos del gallego; variedades do galego; bloques linguisticos do galego | falas-prexuizos
+| Bloque | *cans* | *irmán* | Onde |
+| Occidental | *cans* | *irmán*, *irmao* | Costa atlántica; con gheada e seseo |
+| Central | *cas* | *irmao* | Lugo e centro de Ourense e A Coruña |
+| Oriental | *cais* | *irmao* | Leste e falas de Asturias, León e Zamora |
+A gheada e o seseo son trazos propios do galego, non erros.
+? ¿Qué es la gheada? ; Prejuicios lingüísticos en gallego
+# etapas da literatura galega; historia da literatura galega; literatura gallega; etapas de la literatura gallega; autores galegos | literatura-gal nos-vangarda narrativa-actual
+| Etapa | Cando | Quen |
+| Lírica medieval | XII-XIV | Martín Códax, Mendiño, Afonso X |
+| Séculos Escuros | XVI-XVIII | Case nada escrito; literatura popular |
+| Rexurdimento | XIX | Rosalía, Curros, Pondal |
+| Nós e vangardas | 1916-1936 | Castelao, Risco, Otero; Manuel Antonio |
+| Posguerra | 1950 en diante | Celso Emilio, Cunqueiro, Fole, Blanco Amor |
+| Nova Narrativa e hoxe | 1954 en diante | Méndez Ferrín, Queizán, Casares, Rivas |
+# diglosia e bilinguismo; diferencia entre diglosia y bilinguismo en gallego; prexuizos linguisticos; prejuicios linguisticos en gallego; normalizacion linguistica en galicia | diglosia-normalizacion falas-prexuizos
+- **Bilingüismo**: unha persoa fala dúas linguas.
+- **Diglosia**: nunha sociedade, unha lingua queda para o formal e a outra para a casa.
+- **Conflito**: as dúas compiten polos mesmos usos.
+- **Prexuízos**: «o galego non serve para a ciencia», «é cousa de vellos». Non son certos: ningunha lingua vale menos.
+- **Normalización**: que se use en todo. Lei de 1983 e, cada 17 de maio, as Letras Galegas.
+# conectores en galego; conectores en gallego; lista de conectores en gallego | conectores-ironia
+| Para | Conectores |
+| Engadir | ademais, tamén, así mesmo |
+| Opoñer | pero, porén, non obstante, en troques |
+| Causa | porque, xa que, posto que |
+| Consecuencia | polo tanto, daquela, así que |
+| Conceder | aínda que, malia, a pesar de |
+| Pechar | en conclusión, en definitiva |
+# erros en galego; castelanismos en galego; errores frecuentes en gallego; castelanismos | lexico-gal gramatica-gal
+| Non | Si |
+| tuven que ir | tiven que ir |
+| darse conta | decatarse, darse de conta |
+| sin embargo | porén, non obstante |
+| hasta | ata, até |
+| calle | rúa |
+| carretera | estrada |
+| rodilla | xeonllo |
+| silla | cadeira |
+@ euskera
+# literatura vasca; historia de la literatura vasca; euskal literatura; euskal literaturaren historia; autores vascos; euskal idazleak | literatura-eus narrativa-eus
+| Autor | Obra | Cuándo |
+| Bernat Etxepare | *Linguae Vasconum Primitiae*, el primer libro impreso en euskera | 1545 |
+| Joanes Leizarraga | Traducción del Nuevo Testamento | 1571 |
+| Axular | *Gero* | 1643 |
+| Lizardi y Lauaxeta | Poesía de antes de la guerra | Años treinta |
+| Gabriel Aresti | *Harri eta herri* | 1964 |
+| Ramon Saizarbitoria | *Egunero hasten delako* | 1969 |
+| Bernardo Atxaga | *Obabakoak* | 1988 |
+| Kirmen Uribe | *Bilbao-New York-Bilbao* | 2008 |
+# conectores en euskera; lokailuak; euskal lokailuak; lista de conectores en euskera | lokailuak
+| Para | Conectores |
+| Añadir | gainera, ere, baita ere |
+| Oponer | baina, hala ere, aldiz, ordea |
+| Causa | izan ere, -lako, -enez |
+| Consecuencia | beraz, horregatik, hortaz |
+| Ordenar | lehenik, ondoren, azkenik |
+| Cerrar | azkenean, laburbilduz |
+# como hacer una redaccion en euskera; idazlana; redaccion en euskera; idazlana nola egin; estructura de una redaccion en euskera | idazlana
+1. **Sarrera** (introducción): el tema y qué vas a defender. *Gaur egun…*
+2. **Garapena** (desarrollo): dos o tres ideas con su ejemplo. *Lehenik… Gainera… Adibidez…*
+3. **La contraria**: *Hala ere…*
+4. **Ondorioa** (cierre): *Nire ustez… Beraz…*
+Repasa la concordancia del verbo auxiliar con *nor*, *nori* y *nork*.
+# euskalkiak; dialectos del euskera; euskalkiak zeintzuk dira; cuantos dialectos tiene el euskera | hizkuntza-gizartea batua
+La clasificación de Koldo Zuazo distingue hoy cinco: **mendebalekoa** (Bizkaia y Álava), **erdialdekoa** (Gipuzkoa), **nafarra**, **nafar-lapurtarra** y **zuberotarra**.
+**Euskara batua**: la forma común para escribir y enseñar, que Euskaltzaindia fijó desde 1968 en Arantzazu con el trabajo de Koldo Mitxelena.
 @@ obras
 Luces de bohemia | Ramón María del Valle-Inclán | 1920, y completa en 1924 | teatro | lengua/machado-valle
 Divinas palabras | Ramón María del Valle-Inclán | 1920 | teatro | lengua/machado-valle

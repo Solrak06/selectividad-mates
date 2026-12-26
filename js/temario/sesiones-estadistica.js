@@ -9,10 +9,10 @@ idea: Para saber si la sopa está salada no te la bebes entera: pruebas una cuch
 - Casi nunca puedes preguntar a todo el mundo. ^0
 - La **muestra** es la parte que sí miras. Con ella intentas acertar cómo es el todo. ^1
 ## El dato de verdad y el que mides
-% compara Población: media $\mu$ ; proporción $p$ ; fijas, pero no las sabes | Muestra: media $\overline x$ ; proporción $\hat p$ ; las calculas, y cambian con cada muestra
-- Los datos de la población se llaman **parámetros**. Existen, pero no los conoces. ^0
-- Los de la muestra se llaman **estadísticos**. Los calculas tú. ^1
-- Si tomas otra muestra, el estadístico cambia un poco. ^1
+% dib 100 56 | bola p0 7 9 1.5 azul & bola p1 11 9 1.5 azul & bola p2 15 9 1.5 azul & bola p3 19 9 1.5 azul & bola p4 23 9 1.5 ambar & bola p5 27 9 1.5 azul & bola p6 31 9 1.5 azul & bola p7 35 9 1.5 azul & bola p8 39 9 1.5 azul & bola p9 43 9 1.5 azul & bola p10 7 13.6 1.5 ambar & bola p11 11 13.6 1.5 azul & bola p12 15 13.6 1.5 azul & bola p13 19 13.6 1.5 azul & bola p14 23 13.6 1.5 azul & bola p15 27 13.6 1.5 ambar & bola p16 31 13.6 1.5 azul & bola p17 35 13.6 1.5 azul & bola p18 39 13.6 1.5 azul & bola p19 43 13.6 1.5 ambar & bola p20 7 18.2 1.5 azul & bola p21 11 18.2 1.5 azul & bola p22 15 18.2 1.5 ambar & bola p23 19 18.2 1.5 azul & bola p24 23 18.2 1.5 azul & bola p25 27 18.2 1.5 ambar & bola p26 31 18.2 1.5 azul & bola p27 35 18.2 1.5 azul & bola p28 39 18.2 1.5 azul & bola p29 43 18.2 1.5 ambar & bola p30 7 22.8 1.5 azul & bola p31 11 22.8 1.5 azul & bola p32 15 22.8 1.5 ambar & bola p33 19 22.8 1.5 ambar & bola p34 23 22.8 1.5 azul & bola p35 27 22.8 1.5 azul & bola p36 31 22.8 1.5 azul & bola p37 35 22.8 1.5 ambar & bola p38 39 22.8 1.5 ambar & bola p39 43 22.8 1.5 azul & bola p40 7 27.4 1.5 ambar & bola p41 11 27.4 1.5 ambar & bola p42 15 27.4 1.5 ambar & bola p43 19 27.4 1.5 azul & bola p44 23 27.4 1.5 azul & bola p45 27 27.4 1.5 ambar & bola p46 31 27.4 1.5 ambar & bola p47 35 27.4 1.5 ambar & bola p48 39 27.4 1.5 azul & bola p49 43 27.4 1.5 azul & bola p50 7 32 1.5 ambar & bola p51 11 32 1.5 ambar & bola p52 15 32 1.5 ambar & bola p53 19 32 1.5 ambar & bola p54 23 32 1.5 azul & bola p55 27 32 1.5 azul & bola p56 31 32 1.5 azul & bola p57 35 32 1.5 ambar & bola p58 39 32 1.5 ambar & bola p59 43 32 1.5 ambar & t 25 39 toda la población & t 25 46 $p=0{,}4$, no la sabes :: Parámetro: fijo, pero escondido | flecha 48 13 58 13 gris & bola m0 63 10.6 1.7 ambar & bola m1 67.6 10.6 1.7 azul & bola m2 72.2 10.6 1.7 ambar & bola m3 76.8 10.6 1.7 ambar & bola m4 81.4 10.6 1.7 azul & bola m5 63 15.2 1.7 azul & bola m6 67.6 15.2 1.7 ambar & bola m7 72.2 15.2 1.7 azul & bola m8 76.8 15.2 1.7 azul & bola m9 81.4 15.2 1.7 ambar & t 74 21 $\hat p=0{,}5$ :: Estadístico: lo calculas con tu muestra | flecha 48 31 58 31 gris & bola n0 63 29 1.7 azul & bola n1 67.6 29 1.7 azul & bola n2 72.2 29 1.7 ambar & bola n3 76.8 29 1.7 azul & bola n4 81.4 29 1.7 ambar & bola n5 63 33.6 1.7 azul & bola n6 67.6 33.6 1.7 azul & bola n7 72.2 33.6 1.7 azul & bola n8 76.8 33.6 1.7 ambar & bola n9 81.4 33.6 1.7 azul & t 74 40 $\hat p=0{,}3$ :: Otra muestra, otro resultado
+- Los datos de la población, como su media $\mu$ o su proporción $p$, se llaman **parámetros**. Existen, pero no los conoces. ^0
+- Los de la muestra, $\overline x$ y $\hat p$, se llaman **estadísticos**. Los calculas tú. ^1
+- Si tomas otra muestra, el estadístico cambia un poco. ^2
 ## Cuatro maneras de elegir
 % muestra
 - Sesenta personas de tres cursos, repartidas en seis clases. ^0
@@ -28,8 +28,8 @@ pre: Metes los 600 nombres del instituto en una caja y sacas 40. ¿Qué muestreo
 - Coge esa misma parte de cada grupo. ^2
 - Comprueba que suman lo que querías. ^3
 ## Una muestra grande no arregla una mala
-% compara Sesgada: preguntas por deporte en la puerta de un gimnasio ; mil respuestas, todas parecidas ; te equivocas igual | Bien hecha: sorteas entre todo el barrio ; cien respuestas ; se parece al total
-- Si solo preguntas donde te conviene, la muestra está **sesgada**. ^0
+% dib 100 56 | ico gy 26 11 6.4 naranja dumbbell & bola a0 10.6 24 1.6 naranja & bola a1 15 24 1.6 naranja & bola a2 19.4 24 1.6 naranja & bola a3 23.8 24 1.6 naranja & bola a4 28.2 24 1.6 naranja & bola a5 32.6 24 1.6 naranja & bola a6 37 24 1.6 naranja & bola a7 41.4 24 1.6 naranja & bola a8 10.6 28.6 1.6 naranja & bola a9 15 28.6 1.6 naranja & bola a10 19.4 28.6 1.6 naranja & bola a11 23.8 28.6 1.6 naranja & bola a12 28.2 28.6 1.6 naranja & bola a13 32.6 28.6 1.6 naranja & bola a14 37 28.6 1.6 naranja & bola a15 41.4 28.6 1.6 naranja & bola a16 10.6 33.2 1.6 naranja & bola a17 15 33.2 1.6 naranja & bola a18 19.4 33.2 1.6 naranja & bola a19 23.8 33.2 1.6 naranja & bola a20 28.2 33.2 1.6 naranja & bola a21 32.6 33.2 1.6 naranja & bola a22 37 33.2 1.6 naranja & bola a23 41.4 33.2 1.6 naranja & t 26 41 en la puerta & t 26 47 del gimnasio :: Mil respuestas, todas parecidas | ico ba 74 11 6.4 azul house & bola b0 65.4 24 1.6 naranja & bola b1 69.8 24 1.6 azul & bola b2 74.2 24 1.6 azul & bola b3 78.6 24 1.6 verde & bola b4 83 24 1.6 azul & bola b5 87.4 24 1.6 naranja & bola b6 91.8 24 1.6 lila & bola b7 96.2 24 1.6 azul & t 74 41 sorteo entre & t 74 47 todo el barrio :: Cien respuestas que se parecen al total
+- ¿Cuánto deporte hace el barrio? Si solo preguntas donde te conviene, la muestra está **sesgada**. ^0
 - Preguntar a más gente del mismo sitio no lo arregla. ^0
 - Lo que importa es que todas las personas puedan salir elegidas. ^1
 guia: Una empresa tiene 120 personas en fábrica, 60 en oficina y 20 en reparto. Quieres una muestra estratificada de 40.
@@ -126,9 +126,11 @@ idea: No sabes la media exacta, pero sí una red en la que casi seguro está.
 - Por eso en la tabla se busca **0,975**, no 0,95. ^2
 pre: Bajas a un 90 % de confianza. ¿Cuánto sobra en cada cola? | El 5 % => Sobra un 10 %, repartido en dos. | El 10 % => Es lo que sobra en total. | El 2,5 % => Eso es con el 95 %.
 ## Los tres valores de siempre
-% tabla Confianza ; Buscas en la tabla ; $z_{\alpha/2}$ / 90 % ; 0,95 ; 1,645 / 95 % ; 0,975 ; 1,96 / 99 % ; 0,995 ; 2,575
-- Más confianza, número mayor y red más ancha. ^3
+% campana 0 1 | entre -1,645 1,645 :: 90 %: busca 0,95 en la tabla y sale 1,645 | entre -1,96 1,96 :: 95 %: busca 0,975 y sale 1,96 | entre -2,575 2,575 :: 99 %: busca 0,995 y sale 2,575
+- La campana entera es el 100 %. Tú te quedas con el centro. ^0
+- Con el 90 %, fuera queda un 5 % a cada lado. ^1
 - Para otra confianza, suma la mitad de lo que falta hasta 1 y busca en la tabla. ^2
+- Más confianza, número mayor y red más ancha. ^3
 ## Al revés
 % rango reves 24,02 25,98
 - A veces te dan el intervalo y preguntan de dónde sale. ^0

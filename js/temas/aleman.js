@@ -42,10 +42,12 @@ idea: Las palabras largas se leen desde atrás. Los conectores avisan de la tram
 - Las de delante, **de qué clase**. ^3
 - El género también lo da la última: *das Buch*, *das Schulbuch*.
 ## Las palabras que giran
-% red [signpost] Der Text dreht sich | [undo-2] Gegensatz => aber, trotzdem, jedoch ; [arrow-left] Grund => denn, weil ; [arrow-right] Folge => deshalb, also ; [clock] Zeit => zuerst, dann, danach
-- ***Trotzdem***: a pesar de eso. Contraste. ^1
-- ***Weil***, ***denn***: porque. ^2
-- ***Deshalb***: por eso. ^3
+% hoja {z:Zuerst} regnet es. {p:Trotzdem} ist der Strand voll, {c:weil} Sonntag ist. {d:Deshalb} gibt es keinen Platz. | m z azul primero: tiempo | m p rojo a pesar de eso | m c ambar porque | m d verde por eso
+- Cuatro palabras llevan el texto de la mano. ^0
+- ***Zuerst***, ***dann***, ***danach***: el orden. ^1
+- ***Trotzdem***: a pesar de eso. Contraste, como *aber*. ^2
+- ***Weil***, ***denn***: porque. ^3
+- ***Deshalb***: por eso. ^4
 pre: *Er war krank. Deshalb blieb er zu Hause.* ¿Qué une *deshalb*? | Una causa con su efecto => «Por eso». | Dos cosas que chocan => Eso es *trotzdem*. | Dos cosas a la vez => Eso es *während*.
 ## La prueba, en una línea
 % hoja Der Film war lang. {a:Trotzdem} {b:ist niemand früher gegangen}. / ~ Richtig oder falsch: Der Film war langweilig. | m a ambar a pesar de eso | m b azul nadie se fue antes :: Falsch. «Niemand ist früher gegangen»
@@ -75,10 +77,11 @@ idea: El artículo cambia de cola según el trabajo que hace el nombre.
 - **Dativ**: sale ganando o perdiendo. *De**m***. ^2
 - **Genitiv**: de quién es. *De**s***. ^3
 ## Los demás cambian menos
-% tabla Caso ; Masc. ; Fem. ; Neutr. ; Plural / Nominativ ; der ; die ; das ; die / Akkusativ ; den ; die ; das ; die / Dativ ; dem ; der ; dem ; den / Genitiv ; des ; der ; des ; der | fila 1 | fila 2 solo cambia el masculino | fila 3 m, r, m, n | fila 4
-- En acusativo **solo se mueve el masculino**. ^2
-- El dativo suena a *m, r, m, n*. ^3
-- En dativo plural, el nombre también lleva **-n**, menos los plurales en *-s*: *den Kinder**n***. ^3
+% dib 100 56 | fig f0 25 9 14 azul persona & fig f1 45 9 14 rosa persona & fig f2 65 10.4 11 verde nino & fig f3 81 10.4 11 naranja nino & fig f4 89 10.4 11 naranja nino & t 7 9 Quién & t 7 22 Nom. & caja n0 25 22 13 6.6 azul der & caja n1 45 22 13 6.6 rosa die & caja n2 65 22 13 6.6 verde das & caja n3 85 22 13 6.6 naranja die :: Nominativ: el que hace la acción | t 7 31 Akk. & caja a0 25 31 13 6.6 rojo den & caja a1 45 31 13 6.6 gris die & caja a2 65 31 13 6.6 gris das & caja a3 85 31 13 6.6 gris die :: Akkusativ: solo cambia el masculino | t 7 40 Dat. & caja d0 25 40 13 6.6 lila dem & caja d1 45 40 13 6.6 lila der & caja d2 65 40 13 6.6 lila dem & caja d3 85 40 13 6.6 lila den :: Dativ: m, r, m, n | t 7 49 Gen. & caja g0 25 49 13 6.6 tierra des & caja g1 45 49 13 6.6 tierra der & caja g2 65 49 13 6.6 tierra des & caja g3 85 49 13 6.6 tierra der :: Genitiv: s, r, s, r
+- Masculino, femenino, neutro y plural, cada uno con su color. ^0
+- En acusativo **solo se mueve el masculino**. ^1
+- El dativo suena a *m, r, m, n*. En plural, el nombre también lleva **-n**, menos los plurales en *-s*: *den Kinder**n***. ^2
+- El genitivo, el de quién: *des, der*. ^3
 pre: *Den Mann beißt der Hund.* ¿Quién muerde? | El perro => *Der* marca el sujeto, aunque vaya al final. | El hombre => *Den* marca a quien lo recibe. | Los dos => Solo hay un sujeto: el que lleva *der*.
 ## Doy el balón al niño
 % oracion Ich gebe dem Kind den Ball | v 2 | b 1 azul Nominativ | b 3-4 lila Dativ: a quién | b 5-6 verde Akkusativ: qué
@@ -107,9 +110,9 @@ fin: Ich schenke der Frau den Ring.
 # praepositionen | Präpositionen und Adjektive | Wörter, die sich verändern
 idea: Cada preposición manda un caso. Y si el artículo no enseña el género, lo enseña el adjetivo.
 ## Cada preposición manda un caso
-% compara filas: Preposiciones ; Ejemplo | [target] Akkusativ: durch, für, gegen, ohne, um ; für den Hund | [hand-heart] Dativ: aus, bei, mit, nach, seit, von, zu ; mit dem Bus
-- No hay que pensar: la preposición decide.
-- ***Für***, siempre acusativo. ***Mit***, siempre dativo. ^2
+% dib 100 56 | punt 50 4 50 50 gris & fig a 13 18 18 azul persona & flecha 19 17 31 17 azul & ico h 39 18 6 tierra dog & t 25 34 für den Hund & caja c 25 43 30 7 azul Akkusativ :: durch, für, gegen, ohne, um | fig b 63 18 18 verde persona & ico u 86 18 7 verde bus & flecha 69 17 77 17 verde & t 75 34 mit dem Bus & caja d 75 43 30 7 verde Dativ :: aus, bei, mit, nach, seit, von, zu
+- No hay que pensar: la preposición decide. ***Für***, siempre acusativo. ^0
+- ***Mit***, siempre dativo. ^1
 ## ¿Se mueve o está quieto?
 % dib 100 56 | poli suave 56,14 92,14 92,44 56,44 & linea 56 14 92 14 tinta & linea 92 14 92 44 tinta & linea 56 44 92 44 tinta & t 74 10 die Schule | fig a 14 32 20 azul persona & flecha 22 30 62 30 verde & t 36 51 Ich gehe in die Schule: Akkusativ | ! poli suave 56,14 92,14 92,44 56,44 & linea 56 14 92 14 tinta & linea 92 14 92 44 tinta & linea 56 44 92 44 tinta & t 74 10 die Schule & fig b 74 32 20 azul persona & t 52 51 Ich bin in der Schule: Dativ
 - *In, an, auf, unter…* valen para los dos.
@@ -117,9 +120,13 @@ idea: Cada preposición manda un caso. Y si el artículo no enseña el género, 
 - Ya estás allí: **dativo**. *In **der** Schule*. ^2
 pre: *Er springt ins Wasser.* ¿Por qué *ins* y no *im*? | Porque se mueve hacia el agua => Hay viaje: acusativo. | Porque ya está dentro => Entonces sería *im Wasser*. | Porque el agua es fría => El caso no depende de eso.
 ## El adjetivo también se viste
-% tabla Género ; Nominativ ; Dativ / Masc. ; ein guter Freund ; mit einem guten Freund / Fem. ; eine gute Idee ; mit einer guten Idee / Neutr. ; ein gutes Buch ; mit einem guten Buch | fila 1 | fila 2 | fila 3 | col 3
-- *Ein* no dice si es masculino o neutro. Lo dice el adjetivo: *gut**er***, *gut**es***. ^3
-- Detrás de *ein*, en dativo, siempre **-en**. ^4
+% palabra ein-gut-er-Freund / eine-gut-e-Idee / ein-gut-es-Buch / einem-gut-en-Freund | parte | 1.3 azul de *der* | 2.3 rosa de *die* | 3.3 verde de *das* | 4.3 naranja *Dativ*
+- Un buen amigo, una buena idea, un buen libro. ^0
+- Mira el final del adjetivo. ^1
+- *Ein* no dice si es masculino o neutro. Lo dice el adjetivo: *gut**er***. ^2
+- Femenino: *gut**e***. ^3
+- Neutro: *gut**es***. ^4
+- Detrás de *ein*, en dativo, siempre **-en**: *mit einem gut**en** Freund*. ^5
 ! Poner siempre dativo con *in*: si hay movimiento hacia un sitio, acusativo.
 > Completar terminaciones de artículos y adjetivos.
 clasifica: ¿Qué caso piden? | Akkusativ: für, ohne, durch, gegen ; Dativ: mit, bei, nach, zu ; Depende: in, auf, an, unter
@@ -136,11 +143,13 @@ ver: dib 100 56 | poli tierra 30,34 74,34 74,37 30,37 & linea 34 37 34 50 tierra
 # vergleichen | Genus und Vergleich | Wörter, die sich verändern
 idea: La terminación dice el género. Y para comparar basta con una *-er*.
 ## El final dice el género
-% red [tag] Der, die, das | [square] -ung, -heit, -keit => die: die Zeitung ; [circle] -chen, -lein => das: das Mädchen ; [user] -er, -ling => der: der Lehrer ; [book] -schaft, -ion => die: die Nation
-- *-ung, -heit, -keit*: siempre ***die***. ^1
-- *-chen* y *-lein*, diminutivos: ***das***. ^2
-- Personas en *-er*: ***der***. ^3
-- *-schaft* y *-ion*: otra vez ***die***. ^4
+% palabra Zeit-ung / Mäd-chen / Lehr-er / Freund-schaft | parte | 1.2 rosa *die* | 2.2 verde *das* | 3.2 azul *der* | 4.2 rosa *die*
+- El periódico, la chica, el profesor y la amistad. ^0
+- No mires el principio: mira el final. ^1
+- *-ung, -heit, -keit*: siempre ***die***. ^2
+- *-chen* y *-lein*, diminutivos: ***das***. ^3
+- Personas en *-er*: ***der***. ^4
+- *-schaft* y *-ion*: otra vez ***die***. ^5
 ## Más rápido, más grande, mejor
 % dib 100 56 | linea 6 46 94 46 tinta & fig a 18 38 16 azul persona & T 18 52 groß :: Normal | fig b 48 34 24 verde persona & T 48 52 größer :: Más: se añade -er. Nunca «mehr groß» | fig c 80 29 34 rojo persona & T 80 52 am größten :: El más: am … -sten | ! linea 6 46 94 46 tinta & bola d 18 40 6 azul 6 & bola e 48 37 9 verde 8 & bola f 80 33 13 rojo 10 & T 18 52 gut & T 48 52 besser & T 80 52 am besten :: Este va por libre: bueno, mejor, el mejor
 - Se añade ***-er***, nunca *mehr schnell*. ^1
@@ -185,10 +194,9 @@ idea: Cuándo, desde cuándo y las dos maneras de decir que no.
 - ***In***: dentro de tres años. ^3
 pre: *Ich lerne seit drei Jahren Deutsch.* ¿Sigue estudiando? | Sí, todavía => *Seit* y presente: empezó y no ha parado. | No, lo dejó => Usaría un pasado. | No, empezará => Eso sería *in drei Jahren*.
 ## Nicht o kein
-% compara col filas: Niega ; Ejemplo | [package-x] kein: un nombre con ein o sin artículo ; Ich habe kein Geld | [ban] nicht: todo lo demás ; Ich komme nicht
-- Si niegas un nombre sin *der*, ***kein***. ^0
+% dib 100 56 | punt 50 4 50 50 gris & fig a 13 20 18 azul persona & ico m 33 20 8 ambar coins & +ico n 41 13 4 rojo ban & t 25 37 Ich habe kein Geld. & caja k 25 46 22 7 rojo kein :: Niega un nombre: no tengo dinero | fig b 63 20 18 verde persona & ico p 84 20 8 naranja party-popper & +ico q 92 13 4 rojo ban & t 75 37 Ich komme nicht. & caja l 75 46 22 7 rojo nicht :: Niega todo lo demás: no voy
+- Si niegas un nombre sin *der*, ***kein***. Se declina igual que *ein*. ^0
 - Un verbo, un adjetivo o un nombre con *der*: ***nicht***. ^1
-- *Kein* se declina igual que *ein*.
 ! Usar pasado con *seit*: *ich wohne seit drei Jahren hier*, en presente.
 parejas: Tiempo en alemán | seit einem Jahr = desde hace un año, y sigue ; vor einem Jahr = hace un año ; in einem Jahr = dentro de un año ; während des Jahres = durante el año
 escribe: Escribe cinco frases sobre tu semana con *um*, *am*, *seit*, *vor* y una negación con *kein*. | *Um acht Uhr, am Montag, im Sommer* ; *Seit zwei Jahren lerne ich Deutsch*: en presente ; *Vor einer Woche*: dativo ; *Ich habe kein Auto* con nombre; *nicht* con verbo o adjetivo
@@ -209,9 +217,9 @@ idea: El auxiliar en segundo lugar, el participio al final y todo lo demás en m
 - Todo lo demás va en medio. ^2
 - Hasta el final no sabes si comió la pizza o la tiró.
 ## Haben o sein
-% compara filas: Verbos ; Ejemplo | [package] haben: casi todos ; Ich habe ein Buch gekauft | [plane] sein: ir de un sitio a otro, cambiar de estado ; Ich bin nach Berlin gefahren
-- *Kaufen, sehen, essen*: ***haben***. ^2
-- *Gehen, fahren, kommen*: hay viaje. ***Sein***. ^2
+% dib 100 56 | punt 50 4 50 50 gris & fig a 13 22 18 azul persona & ico p 30 20 7 naranja book-open & t 25 38 ich habe gekauft & t 25 44.5 haben: casi todos :: haben: kaufen, sehen, essen… | fig b 60 22 18 rojo persona & ico c 90 20 7 rojo landmark & flecha 67 21 81 21 rojo & t 75 38 ich bin gefahren & t 75 44.5 sein: hay viaje :: sein: gehen, fahren, kommen… | ! fig d 32 24 20 verde persona & fig e 56 22 24 tierra casa & T 50 42 ich bin geblieben :: Y dos que no se mueven: bleiben y sein
+- *Kaufen, sehen, essen*: ***haben***. ^0
+- *Gehen, fahren, kommen*: hay viaje. ***Sein***. ^1
 - Y dos que no se mueven: *bleiben* y *sein*. ^2
 ## El participio lleva abrigo
 % palabra ge-kauf-t / ge-fahr-en / ver-kauf-t | parte | 1.1 azul ge- & 1.3 azul -t | 2.1 azul ge- & 2.3 naranja -en | 3.1 rojo sin ge-
@@ -220,8 +228,9 @@ idea: El auxiliar en segundo lugar, el participio al final y todo lo demás en m
 - Con *be-, ver-, er-, ent-*, sin **ge-**: *verkauft*. ^4
 pre: ¿Cómo es el participio de *besuchen*, visitar? | *besucht* => Con *be-* no hay *ge-*. | *gebesucht* => Le sobra el *ge-*. | *besuchen* => Es el infinitivo.
 ## Hablar y escribir
-% compara filas: Dónde ; Ejemplo | [message-circle] Perfekt: al hablar ; Ich bin gegangen | [book-open] Präteritum: en libros y noticias ; Ich ging
-- Los dos hablan del pasado. ^1
+% dib 100 56 | punt 50 4 50 50 gris & fig a 14 22 18 azul persona & fig b 36 22 18 verde persona & ico m 25 12 4.6 ambar message-circle & t 25 38 Ich bin gegangen. & t 25 45 Perfekt: al hablar :: Entre amigos: Perfekt | ico l 75 19 10 naranja book-open & t 75 38 Ich ging. & t 75 45 Präteritum: al escribir :: En libros y noticias: Präteritum | ! fig c 28 22 18 azul persona & ico m2 41 11 4.6 ambar message-circle & T 66 18 ich war & T 66 30 ich hatte & t 50 45 sein, haben y los modales :: Prefieren el Präteritum también al hablar
+- Los dos hablan del pasado. Al hablar, el Perfekt. ^0
+- En libros y noticias, el Präteritum. ^1
 - *Sein*, *haben* y los modales prefieren el Präteritum también al hablar: *ich **war***, *ich **hatte***. ^2
 ! Decir *ich habe gegangen*: si hay viaje, *ich bin gegangen*.
 > Transformar frases y completar con la forma del verbo.
@@ -246,8 +255,9 @@ idea: *Werden* tiene tres trabajos. Mira qué hay al final de la frase.
 - Quien lo hace: ***von*** con dativo. *Von dem* es *vom*. ^1
 - En pasado: *wurde korrigiert*.
 ## Tres trabajos para werden
-% tabla Frase ; Es ; En español / Es wird kalt ; convertirse ; se está poniendo frío / Ich werde gehen ; futuro, con infinitivo ; iré / Es wird gebaut ; pasiva, con participio ; se construye | fila 1 | fila 2 | fila 3
-- Mira qué hay **al final**. ^1
+% hoja Es {a:wird} {b:kalt}. / Ich {c:werde} {d:gehen}. / Das Haus {e:wird} {f:gebaut}. | m a azul se está poniendo & m b azul un adjetivo | m c verde futuro: iré & m d verde un infinitivo | m e rojo pasiva: se construye & m f rojo un participio
+- El mismo verbo, tres oficios. Mira qué hay **al final**. ^0
+- Un adjetivo: convertirse. Se está poniendo frío. ^1
 - Un infinitivo: futuro. ^2
 - Un participio: pasiva. ^3
 pre: *Das Brot wird jeden Tag gebacken.* ¿Qué hace *wird*? | Forma la pasiva => Al final hay un participio. | Forma el futuro => Al final habría un infinitivo. | Significa «volverse» => Iría con un adjetivo: *es wird kalt*.
@@ -279,15 +289,19 @@ fin: Das Brot wird vom Koch geschnitten.
 # infinitiv | Modalverben, zu und Verbzweitstellung | Verben
 idea: Seis verbos que mandan otro al final y uno que nunca deja su silla.
 ## Seis modales, seis actitudes
-% red [settings-2] Modalverben | [dumbbell] können => poder, saber hacer ; [shield] dürfen => tener permiso ; [hand] müssen => tener que ; [message-circle] sollen => deber, según otro ; [target] wollen => querer ; [heart] mögen => gustar
-- ***Können***: soy capaz. ***Dürfen***: me dejan. ^2
-- ***Müssen***: no hay otra. ***Sollen***: me lo ha dicho alguien. ^4
-- ***Wollen***: quiero. *Ich **möchte***: querría, más amable. ^6
+% dib 100 56 | ico a 17 10 6 azul dumbbell & t 17 21 können & t 17 26.5 soy capaz :: Ich kann schwimmen: sé nadar | ico b 50 10 6 verde check & t 50 21 dürfen & t 50 26.5 me dejan :: Darf ich gehen?: ¿puedo irme? | ico c 83 10 6 rojo circle-alert & t 83 21 müssen & t 83 26.5 no hay otra :: Ich muss lernen: tengo que estudiar | ico d 17 38 6 naranja message-circle & t 17 49 sollen & t 17 54.5 me lo han dicho :: Ich soll anrufen: me han dicho que llame | ico e 50 38 6 lila target & t 50 49 wollen & t 50 54.5 quiero :: Ich will reisen: quiero viajar | ico f 83 38 6 rosa heart & t 83 49 möchten & t 83 54.5 querría :: Ich möchte Tee: querría un té. Viene de mögen, gustar
+- ***Können***: soy capaz. ^0
+- ***Dürfen***: me dejan. ^1
+- ***Müssen***: no hay otra. ^2
+- ***Sollen***: me lo ha dicho alguien. ^3
+- ***Wollen***: quiero. ^4
+- *Ich **möchte***: querría, más amable. ^5
 ## Zu o sin zu
-% compara filas: Detrás ; Ejemplo | [square] Modales, gehen, lassen, hören: infinitivo solo ; Ich will schlafen | [plus] Casi todos los demás: zu e infinitivo ; Ich versuche zu schlafen
-- Con modal, **sin** *zu*. ^1
+% hoja Ich {a:will} {b:schlafen}. / Ich {c:versuche} {d:zu} {e:schlafen}. / Es {f:ist wichtig}, {g:zu} schlafen. | m a azul modal & m b azul infinitivo solo | m c rojo intentar & m d rojo hace falta zu | m f naranja es importante & m g naranja también zu
+- Quiero dormir, intento dormir, es importante dormir. ^0
+- Con modal, **sin** *zu*. También con *gehen, lassen, hören*. ^1
 - Con *versuchen, hoffen, vergessen, anfangen*, **con** *zu*. ^2
-- También con *es ist wichtig, …zu*.
+- También con *es ist wichtig, …zu*. ^3
 pre: *Ich kann heute nicht ___.* ¿Qué falta? | *kommen* => Con un modal, sin *zu*. | *zu kommen* => El modal no lo admite. | *gekommen* => Es un participio.
 ## El verbo se sienta en la segunda silla
 % cambia a Ich / b fahre / c morgen / d nach Wien => c Morgen / b fahre / a ich / d nach Wien
@@ -317,10 +331,10 @@ idea: Hay verbos que van con su preposición de la mano. Se aprenden juntos.
 - *Ich **träume von** Berlin*: sueño con Berlín. ^2
 - *Ich **freue mich auf** die Ferien*: tengo ganas de vacaciones. ^3
 ## Sich: el que se hace algo a sí mismo
-% tabla Person ; Akkusativ ; Dativ / ich ; mich ; mir / du ; dich ; dir / er, sie ; sich ; sich / wir ; uns ; uns | fila 1 | fila 2 | fila 3 | fila 4
-- *Ich wasche **mich***: me lavo. ^1
-- *Ich wasche **mir** die Hände*: me lavo las manos. ^1
-- En tercera persona, siempre ***sich***. ^3
+% dib 100 56 | punt 50 4 50 50 gris & fig a 22 22 20 azul persona & arco 22 20 12 40 320 azul & ico w 38 12 4.4 cielo droplets & t 25 40 Ich wasche mich. :: Me lavo entero: mich, acusativo | fig b 68 22 20 azul persona & ico h 86 22 7 naranja hand & ico w2 92 12 4.4 cielo droplets & t 75 40 Ich wasche mir & t 75 46.5 die Hände. :: Me lavo las manos: mir, dativo | ! fig c 25 22 20 verde persona & arco 25 20 12 40 320 verde & fig d 60 22 20 rosa persona & fig e 74 22 20 naranja persona & arco 67 20 15 30 330 rosa & t 25 42 er wäscht sich & t 67 42 sie waschen sich :: En tercera persona, siempre sich
+- *Ich wasche **mich***: me lavo. ^0
+- *Ich wasche **mir** die Hände*: me lavo las manos. Lo que me lavo ocupa el acusativo. ^1
+- En tercera persona, siempre ***sich***. ^2
 ! Traducir *esperar a* con *an*: es *warten auf*.
 pre: *Sie wäscht sich die Haare.* ¿Qué se lava? | El pelo => *Sich* dice que es el suyo. | Todo el cuerpo => Sería *sie wäscht sich*. | El pelo de otra persona => Entonces no iría *sich*.
 > Un hueco con la preposición del verbo o con *mich*, *mir*, *sich*.
@@ -338,10 +352,11 @@ escribe: Escribe una frase con *warten auf*, *sich freuen auf*, *denken an* y *s
 # schreiben | Wo steht das Verb? | Sätze verbinden
 idea: Cada conector coloca el verbo en un sitio: igual, pegado detrás o al final.
 ## Tres familias de conectores
-% tabla Conector ; El verbo ; Ejemplo / und, aber, denn, oder ; no se mueve ; …, denn ich bin müde / deshalb, trotzdem, dann ; justo detrás ; Deshalb bleibe ich hier / weil, dass, obwohl, wenn ; al final ; …, weil ich müde bin | fila 1 | fila 2 | fila 3
-- *Denn*: la frase sigue normal. ^1
-- *Deshalb*: ocupa el primer sitio, y el verbo va **pegado detrás**. ^2
-- *Weil*: el verbo, **al final**. ^3
+% hoja Ich bleibe hier, {a:denn} ich {b:bin} müde. / Ich bin müde. {c:Deshalb} {d:bleibe} ich hier. / Ich bleibe hier, {e:weil} ich müde {f:bin}. | m a azul no mueve nada & m b azul en su sitio | m c verde ocupa el primer sitio & m d verde justo detrás | m e rojo manda el verbo & m f rojo al final
+- La misma idea, tres órdenes. ^0
+- *Denn*, *und*, *aber*: la frase sigue normal. ^1
+- *Deshalb*, *trotzdem*: ocupa el primer sitio, y el verbo va **pegado detrás**. ^2
+- *Weil*, *dass*, *obwohl*: el verbo, **al final**. ^3
 ## Mira cómo viaja el verbo
 % cambia a Ich / b bin / c müde => d weil / a ich / c müde / b bin => d deshalb / b bin / a ich / c müde
 - Sola: *ich bin müde*.
@@ -381,9 +396,9 @@ fin: Sie fragt, wann der Film beginnt.
 # zweck-relativ | Zweck, Zeit und Relativsätze | Sätze verbinden
 idea: Para qué, cuándo y de quién hablas: tres frases que van dentro de otra.
 ## Para: um… zu o damit
-% compara filas: Quién hace cada cosa ; Ejemplo | [user] um … zu: la misma persona ; Ich lerne, um zu reisen | [users] damit: personas distintas ; Ich helfe dir, damit du bestehst
-- Aprendo yo, viajo yo: ***um… zu***. ^2
-- Ayudo yo, apruebas tú: ***damit***, y verbo al final. ^2
+% dib 100 56 | punt 50 4 50 50 gris & fig a 13 20 18 azul persona & ico l 24 11 4.4 naranja book-open & flecha 20 21 31 21 gris & ico v 39 20 6 azul plane & t 25 37 Ich lerne, & t 25 43.5 um zu reisen. :: La misma persona hace las dos cosas | fig b 62 20 18 azul persona & flecha 69 21 78 21 gris & fig c 86 20 18 verde persona & ico g 95 11 4.4 verde graduation-cap & t 75 37 Ich helfe dir, & t 75 43.5 damit du bestehst. :: Dos personas: yo ayudo, tú apruebas
+- Aprendo yo, viajo yo: ***um… zu***. ^0
+- Ayudo yo, apruebas tú: ***damit***, y verbo al final. ^1
 ## Als o wenn
 % verbal Vergangenheit ; Jetzt ; Zukunft | h -65 rojo als ich sechs war :: Una sola vez, en el pasado | ! r -85 85 7 azul wenn es regnet :: Cada vez, o en el futuro
 - ***Als***: una vez, y ya pasó. ^1
@@ -417,21 +432,25 @@ idea: Un verbo, tres palabras. Un prefijo, lo contrario. Y frases que no se trad
 - ***-bar***: que se puede hacer. ^4
 - ***-ung***: el resultado. *wohnen, die Wohnung*.
 ## Un- le da la vuelta
-% tabla Wort ; Gegenteil / möglich ; unmöglich / glücklich ; unglücklich / billig ; teuer / früh ; spät / mit ; ohne | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+% palabra un-möglich / un-glücklich | parte | 1.1 rojo no & 1.2 azul posible | 2.1 rojo no & 2.2 azul feliz
+- Imposible e infeliz. ^0
+- Las dos llevan lo mismo delante. ^1
 - ***Un-*** sirve para muchos adjetivos. ^2
-- Los más corrientes tienen pareja propia: *billig* y *teuer*. ^3
+- Los más corrientes tienen pareja propia: *billig* y *teuer*, *früh* y *spät*. ^3
 ## Palabras que engañan
-% tabla Wort ; Parece ; Es / das Gymnasium ; gimnasio ; instituto / die Note ; nota de papel ; calificación / das Rezept ; receta ; receta, también médica / wer ; dónde (inglés) ; quién / also ; también (inglés) ; así que | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
-- ***Wer*** es quién; dónde es *wo*. ^4
-- ***Also*** es «así que»; también es *auch*. ^5
-- Muchas trampas vienen del **inglés**, no del español. ^5
+% dib 100 56 | caja w1 50 9 34 11 azul Gymnasium & ico a1 24 31 7 gris dumbbell & +ico n1 31 25 3.4 rojo ban & t 24 45 no es gimnasio & ico b1 76 31 7 verde school & t 76 45 es instituto :: Ich gehe aufs Gymnasium: voy al instituto | ! caja w2 50 9 34 11 azul die Note & ico a2 24 31 7 gris file-text & +ico n2 31 25 3.4 rojo ban & t 24 45 no es un papel & ico b2 76 31 7 verde badge-check & t 76 45 es la calificación :: Gute Noten: buenas notas | ! caja w3 50 9 34 11 azul das Rezept & ico a3 24 31 7 verde croissant & t 24 45 de cocina & ico b3 76 31 7 verde pill & t 76 45 y del médico :: Vale para las dos recetas | ! caja w4 50 9 34 11 azul wer & ico a4 24 31 7 gris map-pin & +ico n4 31 25 3.4 rojo ban & t 24 45 no es dónde & fig b4 76 31 16 verde persona & t 76 45 es quién :: Suena a where, pero dónde es wo | ! caja w5 50 9 34 11 azul also & ico a5 24 31 7 gris plus & +ico n5 31 25 3.4 rojo ban & t 24 45 no es también & ico b5 76 31 7 verde arrow-right & t 76 45 es así que :: También es auch
+- *Das Gymnasium* es el **instituto**. ^0
+- *Die Note* es la calificación. ^1
+- *Das Rezept*, la receta: también la del médico. ^2
+- ***Wer*** es quién; dónde es *wo*. ^3
+- ***Also*** es «así que»; también es *auch*. Muchas trampas vienen del **inglés**, no del español. ^4
 pre: *Wer ist das?* ¿Qué te preguntan? | Quién es => *Wer* no es *where*. | Dónde está => Eso es *Wo ist das?* | Qué es => Eso es *Was ist das?*
 ## Frases hechas
-% tabla Redewendung ; Palabra por palabra ; Sentido / Daumen drücken ; apretar los pulgares ; desear suerte / Schwein haben ; tener cerdo ; tener suerte / die Nase voll haben ; tener la nariz llena ; estar harto / nur Bahnhof verstehen ; entender solo «estación» ; no enterarse de nada | fila 1 | fila 2 | fila 3 | fila 4
-- ***Ich drücke dir die Daumen***: cruzo los dedos por ti. ^1
-- ***Schwein haben***: tener suerte. ^2
-- ***Ich habe die Nase voll***: estoy harto. ^3
-- ***Ich verstehe nur Bahnhof***: no me entero de nada. ^4
+% dib 100 56 | ico a 25 24 9 azul thumbs-up & t 25 43 Daumen drücken & flecha 44 24 58 24 gris & ico b 80 24 9 verde trophy & t 80 43 desear suerte :: Palabra por palabra: apretar los pulgares | ! ico c 25 24 9 rosa piggy-bank & t 25 43 Schwein haben & flecha 44 24 58 24 gris & ico d 80 24 9 ambar smile & t 80 43 tener suerte :: Palabra por palabra: tener cerdo | ! fig e 25 23 20 naranja cabeza & t 25 43 die Nase voll haben & flecha 44 24 58 24 gris & ico f 80 24 9 rojo flame & t 80 43 estar harto :: Palabra por palabra: tener la nariz llena | ! ico g 25 24 9 tierra train-front & t 25 43 nur Bahnhof verstehen & flecha 46 24 60 24 gris & ico h 80 24 9 gris circle-help & t 80 43 no enterarse :: Palabra por palabra: entender solo «estación»
+- ***Ich drücke dir die Daumen***: cruzo los dedos por ti. ^0
+- ***Schwein haben***: tener suerte. ^1
+- ***Ich habe die Nase voll***: estoy harto. ^2
+- ***Ich verstehe nur Bahnhof***: no me entero de nada. ^3
 ! Traducir *also* por «también»: es «así que». «También» es *auch*.
 > Léxico: sinónimos, contrarios y palabras de la misma familia sacadas del texto.
 parejas: Expresiones alemanas | Daumen drücken = desear suerte ; Schwein haben = tener suerte ; die Nase voll haben = estar harto ; nur Bahnhof verstehen = no entender nada
@@ -461,18 +480,21 @@ idea: Las palabras de los tres temas que más salen en los textos.
 - ***Müll trennen***: separar la basura. ^3
 - ***Die Umwelt schützen***: proteger el medio ambiente. ^5
 ## Medien: las pantallas
-% red [smartphone] Das Handy | [users] soziale Netzwerke => redes sociales ; [download] herunterladen => descargar ; [lock] das Passwort => la contraseña ; [bell-off] süchtig => enganchado ; [shield] die Privatsphäre => la vida privada
+% dib 100 56 | ico h 17 12 6.4 gris smartphone & t 17 24 das Handy :: El móvil | ico a 50 12 6.4 azul users & t 50 24 soziale Netzwerke :: Las redes sociales | ico b 83 12 6.4 verde download & t 83 24 herunterladen :: Descargar | ico c 17 38 6.4 ambar lock & t 17 50 das Passwort :: La contraseña | fig d 46 37 12 rosa persona & ico d1 56 34 4.6 rojo smartphone & t 50 50 süchtig nach :: Enganchado a | ico e 83 38 6.4 lila shield & t 83 50 die Privatsphäre :: La vida privada
 - *Das Handy* no es inglés: es **el móvil**. ^0
 - ***Soziale Netzwerke***: las redes. ^1
 - ***Herunterladen***: descargar, y es separable. ^2
+- ***Das Passwort***: la contraseña. ^3
 - ***Süchtig nach***: enganchado a. ^4
+- ***Die Privatsphäre***: lo que no quieres publicar. ^5
 pre: *Er ist süchtig nach Videospielen.* ¿Qué le pasa? | Está enganchado => *Süchtig nach* es «adicto a». | Los busca => Se parece a *suchen*, pero no es eso. | Los odia => Es lo contrario.
 ## Schule und Beruf
-% cadena [school] das Gymnasium => el instituto > [graduation-cap] das Abitur => el examen final > [book-open] die Uni => la universidad > [briefcase] das Praktikum => las prácticas > [handshake] der Beruf => la profesión
+% dib 100 56 | poli azul 2,42 20,42 20,50 2,50 & ico a 11 35 5.4 azul school & t 11 26 Gymnasium :: das Gymnasium: el instituto | poli verde 21.5,36 39.5,36 39.5,50 21.5,50 & ico b 30.5 29 5.4 verde graduation-cap & t 30.5 20 Abitur :: das Abitur: el examen final | poli ambar 41,30 59,30 59,50 41,50 & ico c 50 23 5.4 ambar book-open & t 50 14 Uni :: die Uni: la universidad | poli naranja 60.5,24 78.5,24 78.5,50 60.5,50 & ico d 69.5 17 5.4 naranja briefcase & t 69.5 8 Praktikum :: das Praktikum: las prácticas | poli rojo 80,18 98,18 98,50 80,50 & ico e 89 11 5.4 rojo handshake & t 89 3 Beruf :: der Beruf: la profesión
 - *Das **Gymnasium*** no es un gimnasio: es el **instituto**. ^0
-- ***Das Abitur***: su Selectividad. ^1
-- ***Bestehen***: aprobar. ***Durchfallen***: suspender. ^1
+- ***Das Abitur***: su Selectividad. ***Bestehen*** es aprobar; ***durchfallen***, suspender. ^1
+- ***Die Uni***: la universidad. ^2
 - ***Das Praktikum***: las prácticas. ^3
+- ***Der Beruf***: la profesión. ^4
 ! Usar *studieren* para preparar un examen: es *lernen*. *Studieren* es ir a la universidad.
 > Sinónimos y contrarios de palabras del texto.
 nombra: Umwelt, en dibujos | 1 | die Umwelt ; der Klimawandel ; der Müll ; trennen ; verschmutzen ; schützen
@@ -490,9 +512,10 @@ escribe: *Sollte man weniger Fleisch essen?* Da tu opinión en 60 palabras. | *M
 # aufsatz | Einen Text planen | Wortschatz und Schreiben
 idea: A quién escribes, cuatro bloques y una opinión clara.
 ## Mira qué te piden
-% compara filas: Empieza ; Trata de ; Termina | [smile] An einen Freund: Lieber Paul, ; du ; Liebe Grüße | [briefcase] Formell: Sehr geehrte Damen und Herren, ; Sie ; Mit freundlichen Grüßen
-- A un amigo: *Lieber* o *Liebe*, y ***du***. ^2
-- A un desconocido: ***Sie***, siempre con mayúscula. ^2
+% hoja {a:Lieber Paul,} / danke für die Einladung. / {b:Kannst du} mir das Programm schicken? / {c:Liebe Grüße} / Ana | c a Sehr geehrte Damen und Herren, | c b Könnten Sie | c c Mit freundlichen Grüßen
+- A un amigo: *Lieber* o *Liebe*, y ***du***. Vamos a ponerle traje. ^0
+- A un desconocido, sin nombre: señoras y señores. ^1
+- Y ***Sie***, siempre con mayúscula. ^2
 - Cada saludo tiene su despedida. ^3
 ## Cuatro bloques
 % capas [message-circle] Einleitung => de qué hablas ; [thumbs-up] Vorteile => a favor, con ejemplo ; [thumbs-down] Nachteile => en contra, con ejemplo ; [flag] Schluss => tu conclusión
@@ -521,11 +544,12 @@ escribe: *Handys in der Schule: ja oder nein?* Escribe un texto de unas 100 pala
 # korrigieren | Schreiben und korrigieren | Wortschatz und Schreiben
 idea: Fórmulas que ya vienen hechas y cuatro lupas para el final.
 ## Fórmulas que ya vienen hechas
-% tabla Para ; Fórmula / empezar ; Heutzutage… / opinar ; Ich bin der Meinung, dass… / sumar ; Außerdem… / oponer ; Andererseits… / acabar ; Zusammenfassend kann man sagen, dass… | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+% hoja {a:Heutzutage} haben alle ein Handy. {b:Ich bin der Meinung, dass} es {c:hilft}. {d:Außerdem} macht es Spaß. {e:Andererseits} lenkt es ab. | m a azul empezar | m b verde opinar & m c verde el verbo, al final | m d naranja sumar | m e rojo oponer
+- Cuatro frases que sirven para cualquier tema. ^0
 - ***Heutzutage***: hoy en día. ^1
 - ***Ich bin der Meinung, dass…***: y el verbo, al final. ^2
 - ***Außerdem***: además. Detrás, el verbo. ^3
-- ***Zusammenfassend***: en resumen. ^5
+- ***Andererseits***: por otro lado. Para acabar, ***zusammenfassend***: en resumen. ^4
 ## Un texto entero, desmontado
 % hoja # Sollte man Handys in der Schule verbieten? / {a:Heutzutage haben fast alle Schüler ein Handy.} {b:Ich bin der Meinung, dass man es nicht verbieten sollte.} / {c:Einerseits} ist es nützlich, {d:weil man schnell Informationen findet.} / {e:Andererseits} lenkt es ab. {f:Deshalb sollte man es im Unterricht ausschalten.} / {g:Zusammenfassend} finde ich klare Regeln besser als ein Verbot. | m a azul el tema | m b verde tu opinión, verbo al final | m c naranja a favor & m d naranja la razón | m e lila en contra & m f lila la solución | m g rojo el cierre
 - Tema, en una frase. ^1
@@ -534,10 +558,11 @@ idea: Fórmulas que ya vienen hechas y cuatro lupas para el final.
 - ***Andererseits***, y una solución con *deshalb*. ^4
 - El cierre propone. ^5
 ## Corrige con cuatro lupas
-% red [check] Vor der Abgabe | [case-upper] Nomen => todos con mayúscula ; [arrow-right] Verb => segundo, o al final ; [minus] Komma => delante de dass, weil, wenn ; [list-checks] Aufgabe => están todos los puntos
+% hoja Ich mag {a:musik}. / Heute {b:ich lerne} viel. / Ich weiß{c: dass} du kommst. / ~ {d:Tres puntos pedidos, tres contestados} | c a Musik | c b lerne ich | c c , dass | m d azul que no falte ninguno
+- Tres fallos en tres líneas. ^0
 - Nombres con mayúscula. ^1
-- El verbo, en su sitio. ^2
-- Las comas. ^3
+- El verbo, en su sitio: el segundo. ^2
+- Las comas, delante de *dass*, *weil* y *wenn*. ^3
 - Y que no falte ningún punto del enunciado. ^4
 pre: *Ich habe einen hund.* ¿Qué corriges? | *Hund*, con mayúscula => Todos los nombres la llevan. | *ein* en vez de *einen* => El acusativo masculino está bien. | El lugar del verbo => Está en segundo lugar, donde debe.
 ## Lo que se mira al corregir

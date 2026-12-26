@@ -55,8 +55,11 @@ idea: Guardar el blanco, poner lo graso encima de lo magro y empezar por lo que 
 - El óleo pide una **imprimación** que aísle la tela. ^2
 pre: Pintas al óleo sobre un cartón sin preparar y a los días aparece un cerco. ¿Qué faltó? | La imprimación => Aísla el soporte del aceite. | El barniz => Va al final, meses después. | El fijador => Es para el carboncillo.
 ## Del efecto al material
-% cadena [cloud-fog] Efecto => una niebla suave > [droplets] Técnica => acuarela en húmedo > [file] Soporte => papel grueso > [list-ordered] Orden => de claro a oscuro
+% dib 100 56 | poli claro 6,40 20,24 34,34 52,18 70,34 84,26 94,40 & t 50 48 una niebla suave :: Efecto: qué quieres que se sienta | ico a 14 10 6 azul droplets & t 42 10 acuarela en húmedo :: Técnica: la que da ese efecto | poli papel 3,41.5 97,41.5 97,44 3,44 & t 82 10 papel grueso :: Soporte: que aguante el agua | poli gris 6,40 26,33 48,38 74,31 94,40 :: Orden: de claro a oscuro, por capas
 - Empieza por lo que quieres que sienta quien mira. ^0
+- El efecto pide una **técnica**. ^1
+- La técnica pide un **soporte**. ^2
+- Y todo pide un **orden**. ^3
 ! Pintar óleo magro sobre graso: se cuartea. La regla es **graso sobre magro**.
 > Obra con una técnica propuesta y breve memoria.
 escribe: Un cielo luminoso con manchas suaves: ¿qué técnica eliges y por qué? | Acuarela: el blanco es el papel, así que lo reservas ; Mojado sobre mojado para que se funda ; Papel grueso, para que no se ondule
@@ -77,7 +80,7 @@ fin: Efecto buscado → técnica → soporte → orden de trabajo.
 # pigmentos-soportes | Pigmentos y soportes, definidos | De qué está hecha una pintura
 idea: El ocre es tierra, la goma arábiga pega y la imprimación tapa los poros.
 ## De qué está hecho un color
-% cadena [mountain] Pigmento => el polvo que da color > [droplet] Aglutinante => lo que lo pega > [paintbrush] Pintura => se extiende y se seca
+% dib 100 56 | fig m 16 22 19 tierra montana & bola p1 12 40 2 naranja & bola p2 18 43 2 naranja & bola p3 24 40 2 naranja & bola p4 15 46 2 naranja & bola p5 22 47 2 naranja & t 18 53 pigmento :: El polvo que da color | T 35 26 + & fig s 50 18 16 verde brote & bola g1 46 42 3 ambar & bola g2 53 44 3 ambar & t 50 53 aglutinante :: Lo que lo pega: aceite, goma o huevo | T 66 26 = & curva naranja 72,14 88,18 74,24 92,29 76,35 94,40 & ico b 88 8 5 gris paintbrush & t 84 53 pintura :: Se extiende y se seca
 - **Pigmento natural**: sale de la tierra, de plantas o de animales. El ocre es tierra. ^0
 - **Orgánico**: de seres vivos, o con carbono. **Inorgánico**: mineral o de metales. ^0
 - **Aceite de linaza**: se saca de la semilla del lino. Es el aglutinante del **óleo**. ^1
@@ -210,9 +213,10 @@ pre: Necesitas cien líneas de 0,3 mm idénticas. ¿Qué coges? | Un estilógraf
 - **Gouache** o témpera: tapa lo de abajo. ^1
 - **Lápices acuarelables**: dibujas en seco y pasas un pincel mojado. ^2
 ## Texturas
-% compara col filas: Qué haces ; Qué queda | [pencil] *Frottage*: frotas un lápiz sobre un papel ; la textura de debajo | [scissors] Esgrafiado: rascas la capa de arriba ; el color de debajo | [layers] *Collage*: pegas papeles ; relieve y contraste | [brush] Espátula: aplicas pintura espesa ; bultos y surcos
+% dib 100 56 | poli papel 5,4 45,4 45,21 5,21 & bola m 18 12.5 7 claro & +linea 12 9 24 7 gris & +linea 11 12 25 10 gris & +linea 11 15 25 13 gris & +linea 13 18 24 16 gris & ico l 36 12 4 ambar pencil & t 25 26 frottage :: Lo de debajo aparece al frotar | poli azul 55,4 95,4 95,21 55,21 & +curva ambar 60,16 66,8 72,16 78,8 84,16 90,8 & t 75 26 esgrafiado :: Rascas, y sale el color de debajo | poli rojo 6,32 22,31 23,44 7,45 & poli ambar 18,34 35,36 33,48 16,46 & poli azul 30,31 44,33 43,45 29,43 & t 25 53 collage :: Pegas papeles: relieve y contraste | poli verde 56,33 74,31 75,36 57,38 & poli naranja 60,37 88,34 89,40 61,43 & poli verde 70,42 94,40 94,45 71,47 & t 75 53 espátula :: Pintura espesa: bultos y surcos
 - ***Frottage***: prueba con una moneda debajo de un papel. Lo usó **Max Ernst**. ^0
 - **Esgrafiado**: también se hace en fachadas, como en Segovia. ^1
+- ***Collage***: papeles, telas, billetes. ^2
 - **Textura táctil**: se nota con el dedo. **Visual**: solo se ve. ^3
 ! Llamar *frottage* al esgrafiado: uno frota sobre un relieve y el otro rasca una capa.
 > Definir cinco palabras en dos líneas cada una y explicar una técnica con su proceso y materiales (Madrid).
@@ -433,9 +437,11 @@ fin: Lee el margen: también cuenta la historia.
 # taller | Seguridad y conservación | El taller y el examen
 idea: Lee la etiqueta, lleva el aguarrás al punto limpio y aleja la acuarela del sol.
 ## Que no te haga daño
-% tabla Material ; Peligro ; Qué haces / Aguarrás ; el vapor ; ventana abierta / Pigmentos de cadmio, plomo o cobalto ; la piel ; guantes / Polvo de pastel ; los pulmones ; mascarilla / Fijador en espray ; el vapor ; fuera o con aire | fila 1 | fila 2 | fila 3 | fila 4
-- Lee la etiqueta: el peligro va dibujado. ^1
-- Hay alternativas: óleos que se limpian con agua, tintas vegetales, papel reciclado. ^4
+% dib 100 56 | ico a 9 7 5 ambar droplet & t 25 7 aguarrás & flecha 38 7 46 7 rojo & t 56 7 vapor & ico a2 72 7 5 verde wind & t 87 7 ventana :: Aguarrás: abre la ventana | ico b 9 21 5 naranja palette & t 25 21 cadmio & flecha 38 21 46 21 rojo & t 56 21 la piel & ico b2 72 21 5 verde hand & t 87 21 guantes :: Pigmentos de cadmio, plomo o cobalto: guantes | ico c 9 35 5 rosa brush & t 25 35 pastel & flecha 38 35 46 35 rojo & t 56 35 pulmón & ico c2 72 35 5 verde shield & t 88 35 mascarilla :: Polvo de pastel: mascarilla | ico d 9 49 5 lila spray-can & t 25 49 fijador & flecha 38 49 46 49 rojo & t 56 49 vapor & ico d2 72 49 5 verde sun & t 87 49 al aire :: Fijador en espray: fuera o con aire
+- Lee la etiqueta: el peligro va dibujado. ^0
+- Hay colores que no deben tocar la piel. ^1
+- Ni entrar en los pulmones. ^2
+- Hay alternativas: óleos que se limpian con agua, tintas vegetales, papel reciclado. ^3
 ## Dónde va lo que sobra
 % dib 100 56 | caja 18 26 16 18 gris & t 18 26 fregadero & ico 18 10 4 rojo ban & t 18 42 contamina el agua | caja 50 26 16 18 gris & t 50 26 papelera & ico 50 10 4 rojo ban & t 50 42 puede arder | caja 82 26 16 18 verde & t 82 26 punto limpio & ico 82 10 4 verde check & t 82 42 aquí sí
 - El **aguarrás** usado: déjalo reposar, reutiliza lo limpio y lleva el resto al **punto limpio**. ^2
@@ -464,8 +470,14 @@ escribe: Explica cinco normas de seguridad y conservación en un taller. | Venti
 # memoria-derechos | Memoria, copias y derechos | El taller y el examen
 idea: Guarda las pruebas, di de dónde copias y firma: los derechos morales no se venden.
 ## De la idea a la pared
-% cadena [lightbulb] Idea > [images] Referencias > [pencil] Bocetos => pequeños > [palette] Pruebas => color y material > [brush] Obra > [file-text] Memoria > [frame] Exposición
-- Las pruebas ahorran disgustos. Guárdalas: van en la memoria. ^3
+% dib 100 56 | fig y 12 32 26 azul persona & ico a 24 14 6 ambar lightbulb & t 24 52 idea :: Todo empieza aquí | poli papel 38,8 66,8 66,40 38,40 & ico r1 80 10 4.6 gris image & ico r2 90 10 4.6 gris image & t 85 19 referencias :: Lo que miras antes | +curva gris 42,34 48,22 54,32 58,26 62,34 & t 52 47 tu lámina :: Pequeño y rápido | bola q1 78 28 2.6 azul & bola q2 85 28 2.6 verde & bola q3 92 28 2.6 naranja & t 85 35 pruebas :: Color y material | +poli cielo 38,8 66,8 66,30 38,30 & +poli verde 38,34 48,22 54,32 58,26 66,34 66,40 38,40 & +bola so 60 14 3 ambar :: La obra | ico m 78 45 5 lila file-text & t 91 45 memoria :: Se cuenta cómo se ha hecho | linea 36 6 68 6 tierra & linea 68 6 68 42 tierra & linea 68 42 36 42 tierra & linea 36 42 36 6 tierra :: Y a la pared
+- Una **idea**. ^0
+- **Referencias**: qué han hecho otros. ^1
+- **Bocetos**, pequeños. ^2
+- Las **pruebas** ahorran disgustos. Guárdalas: van en la memoria. ^3
+- La **obra**. ^4
+- La **memoria**. ^5
+- La **exposición**. ^6
 ## Escribir la memoria
 % hoja ~ Antes / {a:Usé tinta porque me gusta.} / ~ Después / {b:Elegí tinta} {c:porque su mancha imprevisible} {d:habla del accidente.} | m a gris un gusto | m b azul qué | m c ambar por qué esa | m d verde qué dice
 - Técnica y sentido, en la misma frase. ^4
@@ -475,9 +487,10 @@ pre: La acuarela se te corrió y acabó siendo niebla. ¿Lo cuentas en la memori
 % dib 100 56 | caja qa 10 18 15 21 blanco & bola wa 7.6 14.4 3.4 rojo & +poli azul 6.6,25 14.6,25 10.6,16.6 & t 10 35 Ana & t 10 44 original & caja qb 30 18 15 21 blanco & bola wb 27.6 14.4 3.4 rojo & +poli azul 26.6,25 34.6,25 30.6,16.6 & t 30 35 según Ana & t 30 44 copia :: La copia lo dice: se hace para aprender | caja qc 50 18 15 21 blanco & bola wc 47.6 14.4 3.4 rojo & +poli azul 46.6,25 54.6,25 50.6,16.6 & t 50 35 «Ana» & t 50 44 falsificación & ico x1 57 8 3.6 rojo venetian-mask :: La falsificación firma como Ana: engaña | caja qd 70 18 15 21 blanco & bola wd 67.6 14.4 3.4 rojo & +poli azul 66.6,25 74.6,25 70.6,16.6 & t 70 35 «yo» & t 70 44 plagio & ico x2 77 8 3.6 rojo file-x :: El plagio firma como propio lo que hizo Ana | caja qe 89 18 15 21 blanco & bola we 86.6 14.4 3.4 verde & +poli ambar 85.6,25 93.6,25 89.6,16.6 & t 89 35 yo, con Ana & t 88 44 apropiación :: La apropiación la cita y hace otra cosa
 - La diferencia está en **decirlo**. ^3
 ## Lo tuyo es tuyo
-% balanza [signature] Morales: que pongan tu nombre ; que no la destrocen ; decidir si se enseña | [coins] De explotación: reproducir ; vender ; difundir
-- Los **morales** no se venden: siempre serás quien la hizo.
-- Los de **explotación** se pueden ceder o cobrar.
+% dib 100 56 | poli papel 36,14 64,14 64,38 36,38 & +curva rosa 40,32 46,20 52,32 58,20 61,30 & fig a 50 47 13 azul persona :: Una obra tuya | T 17 6 Morales & ico b 17 17 5.6 lila signature & t 17 27 tu nombre & ico c 17 37 5.6 lila lock & t 17 47 no se venden :: Que pongan tu nombre y no la destrocen | T 83 6 Explotación & ico d 74 17 5.6 verde copy & ico e 90 17 5.6 verde megaphone & t 83 27 reproducir, difundir & ico f 83 37 5.6 verde coins & t 83 47 se cobran :: Reproducir, vender, difundir
+- Nada más hacerla ya tienes derechos. ^0
+- Los **morales** no se venden: siempre serás quien la hizo. ^1
+- Los de **explotación** se pueden ceder o cobrar. ^2
 ! Usar una foto ajena sin decirlo en la memoria: la fuente se cita siempre.
 > Memoria del proyecto con materiales, proceso y referencias.
 orden: Un proyecto artístico | idea > referencias > bocetos pequeños > pruebas de color y material > obra > memoria > exposición
@@ -509,9 +522,9 @@ idea: Un motivo, tres técnicas y algo que las una para que se vea una serie y n
 - Algo **cambia**: la distancia, la luz o el tiempo. ^3
 - Y algo **permanece**: el color, el formato o el encuadre. ^4
 ## Repartir las técnicas
-% compara col filas: Material ; Sirve para | [droplets] Húmeda: acuarela, tinta, gouache ; ambiente y color | [pencil] Seca: grafito, carboncillo, pastel ; volumen y detalle | [layers] Mixta: cera y acuarela, *collage* y tinta ; textura y sorpresa
-- **Húmeda** para lo que se **funde**. ^0
-- **Seca** para lo que se **toca**. ^1
+% trazo acuarela Húmeda: ambiente y color | grafito Seca: volumen y detalle | cera Mixta: con acuarela encima, textura y sorpresa
+- **Húmeda** para lo que se **funde**: acuarela, tinta, *gouache*. ^0
+- **Seca** para lo que se **toca**: grafito, carboncillo, pastel. ^1
 - **Mixta**: dos técnicas que se **necesitan**. ^2
 pre: Uno de tus tres dibujos es un río con niebla. ¿Con qué lo haces? | Con acuarela => Lo que se funde pide agua. | Con carboncillo => Da textura seca. | Con plumilla => Da líneas nítidas.
 ## El boceto que decide
@@ -520,8 +533,9 @@ pre: Uno de tus tres dibujos es un río con niebla. ¿Con qué lo haces? | Con a
 - Dentro, solo **masas**: dónde pesa y dónde hay aire. ^2
 - Notas al margen: **técnica** y **color**. ^3
 ## El orden que ahorra tiempo
-% cadena [droplets] Mancha húmeda => 10 min > [layers] Primera capa de la mixta => 10 min > [pencil] Seca => 20 min, mientras seca > [paintbrush] Rematar las dos de agua => 20 min
+% dib 100 56 | t 12 12 húmeda & t 12 26 mixta & t 12 40 seca & linea 24 48 96 48 gris & t 24 53 0 min & t 95 53 60 min & poli azul 24,8 36,8 36,16 24,16 : 10 :: Mancha de agua: 10 minutos | poli lila 36,22 48,22 48,30 36,30 : 10 :: Primera capa de la mixta: 10 minutos | poli gris 48,36 72,36 72,44 48,44 : 20 & punt 36 12 72 12 azul & punt 48 26 72 26 lila & t 54 8 se seca :: La seca, mientras tanto: 20 minutos | poli azul 72,8 84,8 84,16 72,16 : 10 & poli lila 84,22 96,22 96,30 84,30 : 10 :: Rematar las dos de agua: 20 minutos
 - Empieza por **lo que tiene que secar**. ^0
+- Sin parar, la otra que lleva agua. ^1
 - Mientras, haz la **seca**. ^2
 - Remata al final, con las tres **a la vista**. ^3
 ! Hacer tres dibujos buenos que no tienen nada que ver entre sí: falta el hilo de la serie.
@@ -547,26 +561,31 @@ fin: Mañana en acuarela, tarde en carboncillo con sombras largas, noche con cer
 # justificar-explicar | Justificar la serie, explicar una técnica y definir | El taller y el examen
 idea: Cada frase une un material con una intención.
 ## Ocho líneas con cuatro ideas
-% cadena [lightbulb] Idea => qué quiero contar > [layers] Hilo => qué une las tres > [paintbrush] Técnicas => por qué cada una > [target] Efecto => qué debe sentir quien mira
-- La **idea**, en una línea. ^0
-- El **hilo** de la serie, en otra. ^1
-- Cada **técnica** con su porqué: tres o cuatro líneas. ^2
-- El **efecto** buscado, al final. ^3
+% hoja {a:Quiero contar cómo se vacía un pueblo.} {b:La misma puerta sale en las tres láminas.} {c:Acuarela para la niebla, grafito para la grieta y collage para los carteles.} {d:Que quien mire eche de menos a alguien.} | m a azul idea | m b verde hilo | m c ambar técnicas | m d rojo efecto
+- Una justificación de ejemplo. ^0
+- La **idea**, en una línea. ^1
+- El **hilo** de la serie, en otra. ^2
+- Cada **técnica** con su porqué: tres o cuatro líneas. ^3
+- El **efecto** buscado, al final. ^4
 ## Describir no es justificar
 % cambia a He usado / b carboncillo. => a He usado / b carboncillo / c porque mancha como el humo.
 - «He usado carboncillo» lo ve **cualquiera**. ^0
 - «Porque mancha como el humo» es **tu decisión**. ^1
 ## Explicar una técnica en cuatro líneas
-% cadena [box] Qué es => pigmento con goma arábiga, transparente > [layers] Cómo se hace => de claro a oscuro, por capas > [sparkles] Qué consigue => luz del papel, fluidez > [quote] Ejemplo => los paisajes de Turner
-- **Qué es** y con qué se aglutina. ^0
-- **Cómo** se trabaja. ^1
-- **Qué efecto** da y un **ejemplo**. ^3
+% hoja *Acuarela:* {a:pigmento con goma arábiga, transparente.} {b:Se trabaja por capas, de claro a oscuro.} {c:Deja pasar la luz del papel.} {d:Así pintó Turner muchos paisajes.} | m a azul qué es | m b verde cómo se hace | m c ambar qué consigue | m d rojo ejemplo
+- Cuatro líneas, cuatro preguntas. ^0
+- **Qué es** y con qué se aglutina. ^1
+- **Cómo** se trabaja. ^2
+- **Qué efecto** da. ^3
+- Y un **ejemplo**. ^4
 pre: «El aguafuerte es muy bonito y antiguo.» ¿Qué le falta a esa explicación? | Cómo se hace => Barniz, dibujo, ácido y tinta. | Más adjetivos => Ya sobran dos. | La fecha exacta => Ayuda poco si no dices el proceso.
 ## Cinco términos, cinco frases
-% tabla Término ; Clase ; Rasgo / Gubia ; herramienta ; filo curvo, talla madera / Veladura ; procedimiento ; capa transparente sobre seca / Linaza ; aglutinante ; aceite, el del óleo / Tórculo ; prensa ; aprieta papel y plancha / Gramaje ; medida ; peso del papel por metro cuadrado | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
-- Empieza por la **clase**: herramienta, material, procedimiento… ^2
-- Sigue con lo que lo hace **único**. ^4
-- Una frase por término basta. ^5
+% dib 100 56 | poli tierra 4,14 16,14 16,18 4,18 & poli gris 16,14.6 28,14.6 31,16 28,17.4 16,17.4 & t 17 26 gubia :: Herramienta de filo curvo: talla madera | poli ambar 39,6 55,6 55,18 39,18 & poli azul 47,10 63,10 63,22 47,22 & poli verde 47,10 55,10 55,18 47,18 & t 50 28 veladura :: Procedimiento: capa transparente sobre otra seca | fig l 83 14 16 verde brote & bola g 92 18 2.4 ambar & t 83 28 linaza :: Aglutinante: el aceite del óleo | bola r1 24 37 5 gris & bola r2 24 48.4 5 gris & poli papel 8,42 40,42 40,43.4 8,43.4 & t 50 43 tórculo :: Prensa: aprieta papel y plancha | poli papel 66,36 88,36 88,37 66,37 & poli papel 66,41 88,41 88,44 66,44 & t 77 51 gramaje :: Medida: lo que pesa un metro cuadrado de papel
+- Empieza por la **clase**: herramienta… ^0
+- …procedimiento… ^1
+- …o material. ^2
+- Sigue con lo que lo hace **único**. ^3
+- Una frase por término basta. ^4
 ! Escribir en la justificación lo que se ve en el dibujo en lugar de la razón.
 > Hasta ocho líneas de justificación, cuatro para una técnica y cinco definiciones.
 parejas: Cada efecto, con la propiedad que lo explica | Humo = grano del carboncillo ; Niebla = acuarela sobre mojado ; Luz interior = veladuras ; Relieve = empaste

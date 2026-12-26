@@ -72,9 +72,11 @@ idea: Dejar huella, romper de un golpe o cansar a fuerza de repetir: tres ensayo
 - Por eso se revisan las alas de un avión aunque nunca hayan sufrido un golpe.
 pre: Doblas un clip una vez y no pasa nada; a la vigésima se rompe. ¿Qué ha pasado? | Fatiga => La grieta crece con cada ciclo. | Falta de dureza => La dureza habla de rayar. | Un golpe => No ha recibido ninguno.
 ## Los cuatro ensayos, juntos
-% tabla Ensayo ; Qué mide ; Cómo / Tracción ; Resistencia y elasticidad ; Se estira hasta romper / Dureza ; Resistencia a la huella ; Una bola o una punta / Charpy ; Energía de un golpe ; Un péndulo / Fatiga ; Cargas repetidas ; Miles de ciclos | fila 1 El más completo | fila 2 Brinell, Vickers y Rockwell | fila 3 Resiliencia | fila 4 Vigila lo que pasa con el tiempo
+% dib 100 56 | poli gris 6,12 20,12 20,17 16,17 16,33 20,33 20,38 6,38 6,33 10,33 10,17 6,17 & flecha 13 11 13 4 rojo & flecha 13 39 13 46 rojo & t 13 51 tracción :: Tracción: se estira hasta romper | poli gris 29,34 47,34 47,42 29,42 & bola b 38 14 5 azul & mueve b 38 14 38 30 & flecha 38 10 38 22 rojo & t 38 51 dureza :: Dureza: ¿qué huella deja una bola? | linea 58 8 70 26 tinta & bola p 70 27 3.6 naranja & arco 58 8 22 -110 -58 gris & caja q 58 34 4 8 gris & t 62 46.5 Charpy :: Charpy: energía de un golpe, la resiliencia | poli gris 80,26 97,26 97,31 80,31 & flecha 88 24 88 14 rojo & flecha 91 33 91 42 rojo & ico r 88 8 4 rojo repeat & t 88 51 fatiga :: Fatiga: miles de ciclos, aunque la carga sea pequeña
 - Cada ensayo responde a una pregunta distinta. ^0
-- **Duro** no es lo mismo que **tenaz**: el vidrio es duro y se rompe de un golpe. ^2
+- **Duro** es que no se deja marcar. Brinell, Vickers y Rockwell lo miden. ^1
+- **Tenaz** es que aguanta un golpe. El vidrio es duro, pero no tenaz. ^2
+- La fatiga vigila lo que pasa con el tiempo. ^3
 ! Decir que lo duro no se rompe: el vidrio es muy duro y se parte de un golpe.
 > Te dan una pieza y su uso: di qué propiedad necesita y con qué ensayo se mide.
 parejas: Cada ensayo, con lo que mide | tracción = resistencia y elasticidad ; Brinell = dureza ; Charpy = tenacidad ; ciclos repetidos = fatiga
@@ -559,8 +561,9 @@ idea: Síes y noes. Tres preguntas básicas y unas reglas para decir lo mismo co
 - Con puertas NAND se puede construir cualquier otra: es **universal**. ^0
 @ puertas
 ## Las reglas del álgebra de Boole
-% tabla Regla ; Por qué / $A+\overline A=1$ ; O pasa o no pasa / $A\cdot\overline A=0$ ; No puede pasar y no pasar / $A+AB=A$ ; Si A vale 1, B da igual | fila 1 Siempre se cumple una | fila 2 Nunca las dos a la vez | fila 3 Sirve para acortar
-- **+** significa «o»; **·** significa «y»; la **barra** significa «no». ^0
+% dib 100 56 | ico p 8 25 5 gris battery & linea 13 25 26 25 tinta & linea 26 14 26 36 tinta & linea 26 14 35 14 tinta & linea 26 36 35 36 tinta & linea 35 14 40 14 tinta & linea 40 14 47 14 verde & linea 48 14 53 14 tinta & bola a1 40 14 1 tinta & bola a2 48 14 1 tinta & t 44 18.4 $A$ & linea 35 36 40 36 tinta & linea 40 36 47 31 gris & linea 48 36 53 36 tinta & bola b1 40 36 1 tinta & bola b2 48 36 1 tinta & t 44 40.4 $\overline A$ & linea 53 14 62 14 tinta & linea 53 36 62 36 tinta & linea 62 14 62 36 tinta & linea 62 25 78 25 tinta & ico l 84 25 6 ambar lightbulb & t 84 36 siempre :: $A+\overline A=1$: uno de los dos caminos está cerrado | ! ico p2 8 25 5 gris battery & linea 13 25 25 25 tinta & linea 25 25 30 25 tinta & linea 30 25 37 25 verde & linea 38 25 43 25 tinta & bola c1 30 25 1 tinta & bola c2 38 25 1 tinta & t 34 29.4 $A$ & linea 43 25 47 25 tinta & linea 47 25 52 25 tinta & linea 52 25 59 20 gris & linea 60 25 65 25 tinta & bola d1 52 25 1 tinta & bola d2 60 25 1 tinta & t 56 29.4 $\overline A$ & linea 65 25 78 25 tinta & ico l2 84 25 6 gris lightbulb & t 84 36 nunca :: $A\cdot\overline A=0$: si uno cierra, el otro abre | ! ico p3 8 25 5 gris battery & linea 13 25 22 25 tinta & linea 22 14 22 36 tinta & linea 22 14 41 14 tinta & linea 22 36 27 36 tinta & linea 41 14 46 14 tinta & linea 46 14 53 14 verde & linea 54 14 59 14 tinta & bola e1 46 14 1 tinta & bola e2 54 14 1 tinta & t 50 18.4 $A$ & linea 27 36 32 36 tinta & linea 32 36 39 36 verde & linea 40 36 45 36 tinta & bola f1 32 36 1 tinta & bola f2 40 36 1 tinta & t 36 40.4 $A$ & linea 45 36 50 36 tinta & linea 50 36 57 31 gris & linea 58 36 63 36 tinta & bola g1 50 36 1 tinta & bola g2 58 36 1 tinta & t 54 40.4 $B$ & linea 59 14 68 14 tinta & linea 63 36 68 36 tinta & linea 68 14 68 36 tinta & linea 68 25 78 25 tinta & ico l3 84 25 6 ambar lightbulb & t 84 36 si A :: $A+AB=A$: con A cerrado, B da igual
+- **+** significa «o»: dos caminos en paralelo. Con $A$ y su contrario, siempre pasa corriente. ^0
+- **·** significa «y»: uno detrás de otro. La **barra** significa «no». ^1
 - Con estas reglas se acorta una función sin cambiar lo que hace. ^2
 pre: Una alarma suena si hay humo o si alguien pulsa. ¿Cómo se escribe? | $H+P$ => + significa «o». | $H\cdot P$ => Exigiría las dos cosas a la vez. | $\overline{H}$ => Sonaría cuando no hay humo.
 ## De Morgan: partir la barra
@@ -660,9 +663,11 @@ idea: Cumplir sin mirar o mirar y corregir. Un termostato compara; un tostador, 
 - La diferencia es el **error**. Mientras hay error, la caldera trabaja. ^0
 - Si alguien abre la ventana, lo nota y lo corrige. Nadie lo había previsto. ^1
 ## Las piezas del lazo
-% tabla Pieza ; Trabajo ; En la calefacción / Sensor ; Mide ; Sonda de temperatura / Comparador ; Calcula el error ; Dentro del termostato / Controlador ; Decide cuánto corregir ; Regulador / Actuador ; Ejecuta ; Caldera | fila 1 Los ojos | fila 2 Resta lo que hay de lo que quieres | fila 3 La cabeza | fila 4 Las manos
-- Lo que pides se llama **consigna**. ^1
+% dib 100 56 | poli papel 4,46 4,18 24,5 44,18 44,46 & +fig p 33 37 15 azul persona & +ico s 11 26 4.6 cian thermometer & +t 13 34 sensor, 18 °C :: El sensor mide: son los ojos | ico c 62 12 6 ambar equal & +flecha 16 24 54 13 cian & t 82 12 consigna: 21 °C & t 62 22.5 faltan 3 °C :: El comparador resta: lo que quieres menos lo que hay | ico r 86 28 6 lila cpu & flecha 69 15 80 23 ambar & t 86 38 controlador :: El controlador decide cuánto corregir | ico a 62 40 6 rojo flame & flecha 80 31 69 37 lila & t 62 49.5 actuador: la caldera & +flecha 55 40 40 40 rojo :: El actuador ejecuta: son las manos
 - El sensor también se llama **transductor**: convierte temperatura en una señal eléctrica. ^0
+- Lo que pides se llama **consigna**. La diferencia es el error. ^1
+- El controlador es la cabeza. ^2
+- La caldera calienta, el sensor vuelve a medir, y se repite. ^3
 flujo: eliges 21 °C (consigna) > el comparador resta la temperatura real > sale el error > el controlador decide > la caldera actúa > el sensor vuelve a medir
 pre: En una nevera, ¿qué es la rueda con números del 1 al 5? | La consigna => Es lo que pides. | El sensor => Es el que mide el frío que hay. | El actuador => Es el compresor.
 ## Y si la salida corrige
@@ -758,9 +763,9 @@ ver: tabla Fila ; Columna 1 ; Columna 2 / $s^3$ ; 1 ; 3 / $s^2$ ; 2 ; $K$ / $s^1
 # informatica-emergente | Cómo aprende una máquina | Datos, IA y ciberseguridad
 idea: Nadie le escribe la regla: falla, se corrige un poco y vuelve a probar miles de veces.
 ## Reglas escritas o reglas aprendidas
-% compara filas: Quién pone las reglas ; Qué necesita | [code] Programa clásico: Una persona ; Instrucciones exactas | [brain] Aprendizaje automático: Las ajusta el programa ; Muchos ejemplos
-- Un programa clásico sigue instrucciones escritas una a una.
-- En **aprendizaje automático**, ajusta sus propias reglas a partir de ejemplos.
+% dib 100 56 | punt 50 4 50 48 gris & fig p 10 25 20 azul persona & caja c 34 25 24 24 papel & +t 34 19 si llueve, & +t 34 24.5 lleva & +t 34 30 paraguas & flecha 16 22 21 22 azul & t 25 44 programa clásico :: Una persona escribe cada regla | ico a 58 10 4 verde dog & ico b 58 21 4 verde dog & ico c1 58 32 4 rojo cat & ico d 58 43 4 rojo cat & bola n1 72 17 2.6 lila & bola n2 72 27 2.6 lila & bola n3 72 37 2.6 lila & bola n4 84 27 3.4 lila & linea 62.5 10 69 16 gris & linea 62.5 21 69 18.6 gris & linea 62.5 21 69 26 gris & linea 62.5 32 69 28 gris & linea 62.5 32 69 36 gris & linea 62.5 43 69 38 gris & linea 74.8 18.6 80.6 25 gris & linea 75 27 80 27 gris & linea 74.8 35.4 80.6 29 gris & t 89 34.5 ¿perro? & t 82 48 aprendizaje automático :: Aquí se dan ejemplos y el programa ajusta la regla
+- Un programa clásico sigue instrucciones escritas una a una. ^0
+- En **aprendizaje automático**, ajusta sus propias reglas a partir de ejemplos. ^1
 ## Aprender es fallar menos
 % neurona aprende
 - Hay dos grupos y una línea que tiene que separarlos.
@@ -803,12 +808,12 @@ idea: Con respuestas, sin ellas o a base de premios. Y unos datos que nunca son 
 - Si los ejemplos no representan a todo el mundo, sus decisiones tampoco. ^2
 - Ha pasado con reconocimiento facial y con selección de personal. ^2
 ## Datos masivos: las cinco V
-% red [database] Big data | [hard-drive] Volumen ; [gauge] Velocidad ; [shapes] Variedad ; [badge-check] Veracidad ; [gem] Valor
-- **Volumen**: muchísimos.
-- **Velocidad**: llegan sin parar.
-- **Variedad**: textos, fotos, medidas.
-- **Veracidad**: hay que saber si son ciertos.
-- **Valor**: para algo tienen que servir.
+% dib 100 56 | bola a0 5.8 8.7 1.3 azul & bola a1 11.5 9.3 1.3 azul & bola a2 16.6 9.3 1.3 azul & bola a3 19.8 7.9 1.3 azul & bola a4 27.5 8.4 1.3 azul & bola a5 32.6 6.8 1.3 azul & bola a6 5.4 12.8 1.3 azul & bola a7 10.8 13.8 1.3 azul & bola a8 14.5 12.8 1.3 azul & bola a9 20.5 14.8 1.3 azul & bola a10 27.0 12.6 1.3 azul & bola a11 32.3 12.5 1.3 azul & bola a12 5.8 18.1 1.3 azul & bola a13 9.3 20.3 1.3 azul & bola a14 15.1 18.3 1.3 azul & bola a15 22.5 20.3 1.3 azul & bola a16 25.7 20.6 1.3 azul & bola a17 31.6 19.7 1.3 azul & bola a18 4.7 26.1 1.3 azul & bola a19 11.2 26.2 1.3 azul & bola a20 17.0 24.2 1.3 azul & bola a21 20.7 23.8 1.3 azul & bola a22 25.3 23.5 1.3 azul & bola a23 30.9 25.1 1.3 azul & bola a24 4.1 30.9 1.3 azul & bola a25 10.2 29.8 1.3 azul & bola a26 16.8 30.3 1.3 azul & bola a27 20.6 30.3 1.3 azul & bola a28 26.9 29.1 1.3 azul & bola a29 32.8 29.0 1.3 azul & bola a30 6.2 37.0 1.3 azul & bola a31 9.4 36.9 1.3 azul & bola a32 15.5 36.2 1.3 azul & bola a33 19.7 34.6 1.3 azul & bola a34 25.4 37.4 1.3 azul & bola a35 30.7 36.8 1.3 azul & bola a36 6.7 42.9 1.3 azul & bola a37 10.3 41.2 1.3 azul & bola a38 16.0 42.4 1.3 azul & bola a39 20.0 42.3 1.3 azul & bola a40 27.1 42.7 1.3 azul & bola a41 30.2 42.9 1.3 azul & t 19 48 volumen :: Volumen: muchísimos | corre azul 9 22 36,14 58,14 & corre azul 7 28 36,25 58,25 & corre azul 9 34 36,36 58,36 & t 46 43 velocidad :: Velocidad: llegan sin parar | ico i1 66 12 4 verde image & ico i2 75 12 4 naranja file-text & ico i3 66 22 4 rosa mic & ico i4 75 22 4 lila map-pin & t 70.5 30 variedad :: Variedad: textos, fotos, voz, posiciones | ico v 70.5 39 4.6 rojo filter & t 70.5 48 veracidad :: Veracidad: hay que saber si son ciertos | ico g 91 24 7 ambar gem & flecha 77 36 85 29 gris & t 91 36 valor :: Valor: para algo tienen que servir
+- **Volumen**: muchísimos. ^0
+- **Velocidad**: llegan sin parar. ^1
+- **Variedad**: textos, fotos, medidas. ^2
+- **Veracidad**: hay que saber si son ciertos. ^3
+- **Valor**: para algo tienen que servir. ^4
 pre: Tienes millones de opiniones, pero la mitad las escribieron robots. ¿Qué V falla? | La veracidad => No sabes si son ciertas. | El volumen => Hay de sobra. | La variedad => No dice que sean todas iguales.
 ## Repartir los datos para no perderlos
 % dib 100 56 | ico a 20 16 8 azul server & ico b 50 16 8 azul server & ico c 80 16 8 azul server & linea 28 16 42 16 tinta & linea 58 16 72 16 tinta & ico u 50 46 6 papel user :: Los mismos datos, en tres equipos | tinte b rojo & t 50 30 averiado :: Uno se estropea | flecha 44 42 26 25 verde & flecha 56 42 74 25 verde :: Los otros dos siguen respondiendo
@@ -830,11 +835,17 @@ ver: dib 100 56 | ico a 24 22 11 ambar dog & t 24 40 perro & ico b 50 22 11 amba
 # ciberseguridad | Ciberseguridad y objetos conectados | Datos, IA y ciberseguridad
 idea: Que no lo lea quien no debe, que nadie lo cambie y que esté cuando hace falta.
 ## Qué protege la ciberseguridad
-% red [shield] Seguridad | [eye-off] Confidencialidad: que no lo lea quien no debe ; [file-check] Integridad: que no lo cambien ; [clock] Disponibilidad: que esté cuando hace falta
-- Casi cualquier ataque rompe una de estas tres cosas.
+% dib 100 56 | fig a 10 26 20 azul persona & fig b 90 26 20 verde persona & linea 18 26 82 26 gris & ico m 28 26 5 papel mail :: Un mensaje viaja de una persona a otra | mueve m 28 26 50 26 & ico h 50 9 5 gris hat-glasses & flecha 50 14.6 50 19.6 rojo & +ico k 55.6 21 2.8 ambar lock & t 50 38 confidencialidad :: Confidencialidad: que no lo lea quien no debe | mueve m 50 26 72 26 & quita k & ico c 72 14 4.6 verde file-check & t 76 43 integridad :: Integridad: que llegue sin cambios | ico s 28 14 4.6 cian server & t 25 43 disponibilidad & ico r 28 32.6 3.4 cian clock :: Disponibilidad: que esté cuando hace falta
+- Casi cualquier ataque rompe una de estas tres cosas. ^0
+- **Confidencialidad**: que no lo lea quien no debe. Para eso se cifra. ^1
+- **Integridad**: que nadie lo cambie por el camino. ^2
+- **Disponibilidad**: que el servicio esté en pie. ^3
 ## Cuatro ataques
-% tabla Ataque ; Qué hace / Phishing ; Se hace pasar por alguien de confianza / Ransomware ; Cifra tus archivos y pide un rescate / Denegación de servicio ; Satura un servidor con peticiones / Fuerza bruta ; Prueba claves hasta acertar | fila 1 «Tu paquete está retenido, pulsa aquí» | fila 2 La defensa: copias de seguridad | fila 3 Nadie más puede entrar | fila 4 La defensa: claves largas
+% dib 100 56 | ico a 14 22 6.4 ambar mail & curva gris 14,3 14,9 16,12 13,14.6 & t 14 36 phishing & t 14 41 «pulsa aquí» :: Phishing: se hace pasar por alguien de confianza | ico b 38 22 6.4 azul folder-open & +ico b2 43 26.6 3.6 rojo lock & t 38 46 ransomware & t 38 51 «paga» :: Ransomware: cifra tus archivos y pide un rescate | ico s 64 22 6.4 cian server & flecha 52 8 59 16 rojo & flecha 64 5 64 14 rojo & flecha 76 8 69 16 rojo & flecha 51 22 56 22 rojo & flecha 77 22 72 22 rojo & t 63 36 denegación & t 64 41 colapsa :: Denegación de servicio: miles de peticiones a la vez | ico k 90 22 6.4 lila key-round & t 90 5 1234 & t 90 10 1235 & t 88 46 fuerza bruta :: Fuerza bruta: prueba claves hasta acertar
 - El más común es el **phishing**: no ataca a la máquina, te engaña a ti. ^0
+- Contra el **ransomware**, copias de seguridad. ^1
+- La **denegación de servicio** satura un servidor: nadie más puede entrar. ^2
+- Contra la **fuerza bruta**, claves largas. ^3
 ## Cifrar un mensaje
 % dib 100 56 | caja a 29 14 12 12 azul H & caja b 43 14 12 12 azul O & caja c 57 14 12 12 azul L & caja d 71 14 12 12 azul A :: Tal cual, lo lee cualquiera | flecha 29 21 29 33 ambar & flecha 43 21 43 33 ambar & flecha 57 21 57 33 ambar & flecha 71 21 71 33 ambar & ico k 87 27 6 ambar key-round & t 13 27 +3 letras :: La clave: cada letra avanza tres puestos en un alfabeto de 26 | caja e 29 41 12 12 rojo K & caja f 43 41 12 12 rojo R & caja g 57 41 12 12 rojo O & caja h 71 41 12 12 rojo D :: Esto es lo que viaja | fig i 88 42 18 gris persona & t 88 27 ¿KROD? & quita k :: Quien lo intercepta sin la clave no entiende nada | ! caja e 29 14 12 12 rojo K & caja f 43 14 12 12 rojo R & caja g 57 14 12 12 rojo O & caja h 71 14 12 12 rojo D & flecha 29 21 29 33 ambar & flecha 43 21 43 33 ambar & flecha 57 21 57 33 ambar & flecha 71 21 71 33 ambar & t 13 27 −3 letras & ico k 87 27 6 ambar key-round & caja a 29 41 12 12 verde H & caja b 43 41 12 12 verde O & caja c 57 41 12 12 verde L & caja d 71 41 12 12 verde A :: Con la clave se deshace el camino
 - **Cifrar** es transformar un mensaje para que solo lo lea quien tiene la clave. ^2
@@ -905,9 +916,11 @@ idea: Un móvil contamina antes de encenderlo. Para comparar, se mira desde la m
 - Un móvil contamina antes de que lo enciendas por primera vez. ^1
 - El **análisis de ciclo de vida** suma el impacto de todas las fases. ^4
 ## Las preguntas que hay que hacerle a un móvil
-% red [smartphone] Un móvil | [pickaxe] ¿De dónde sale el litio y el cobalto? ; [battery-charging] ¿Cuánta energía gasta? ; [wrench] ¿Se puede reparar? ; [trash-2] ¿Qué pasa al tirarlo?
-- Cada pregunta es una fase de su vida.
-- Una batería pegada convierte una avería barata en un residuo electrónico.
+% dib 100 56 | ico a 12 15 7 tierra pickaxe & t 13 27 litio, cobalto & caja m 12 38 7 12 gris :: ¿De dónde salen sus materiales? | flecha 21 15 29 15 gris & ico b 38 15 7 ambar battery-charging & t 38 27 energía & mueve m 12 38 38 38 & tinte m azul :: ¿Cuánta energía gasta al fabricarse y al usarse? | flecha 47 15 55 15 gris & ico c 64 15 7 verde wrench & t 64 27 reparar & mueve m 38 38 64 38 & w1=curva verde 60,46 50,51 42,46 & w2=flecha 43 47 40 44 verde :: ¿Se puede abrir y cambiarle la batería? | flecha 73 15 81 15 gris & ico d 90 15 7 rojo trash-2 & quita w1 w2 & t 89 27 residuo & mueve m 64 38 90 38 & tinte m gris :: ¿Y al tirarlo? Residuo electrónico
+- Cada pregunta es una fase de su vida. ^0
+- Gasta al fabricarse y cada vez que se carga. ^1
+- Una batería pegada convierte una avería barata en un residuo electrónico. ^2
+- Al final, sus metales se pueden recuperar si se recicla. ^3
 pre: Preguntas si a un móvil se le puede cambiar la batería. ¿De qué fase de su vida hablas? | Del uso => Repararlo alarga su vida. | De la extracción => Es cuando se sacan los metales. | Del transporte => Es cuando viaja a la tienda.
 ## Un ejemplo: eléctrico o gasolina
 % graf 0 200 0 50 | f 8+0.2*x & p 160 40 gasolina :: Gasolina: empieza más abajo y sube deprisa | f 14+0.08*x & p 160 26.8 eléctrico :: Eléctrico: fabricarlo cuesta más y usarlo, menos | p 50 18 desde aquí compensa :: Orientativo: el punto depende del coche y de cómo se produzca la electricidad
@@ -941,9 +954,9 @@ idea: Primero no gastar, después reparar y, solo al final, reciclar.
 - **Economía circular**: reducir, reparar, reutilizar y reciclar. El residuo vuelve a ser material. ^3
 - Reciclar es lo **último**: antes está no gastar y reparar. ^2
 ## De dónde sale la energía
-% compara filas: Se agota ; Ejemplos | [wind] Renovable: No ; Sol, viento, agua, biomasa | [factory] No renovable: Sí ; Gas, carbón, petróleo, uranio
-- **Renovable**: se repone tan rápido como se gasta.
-- La nuclear casi no emite $\mathrm{CO_2}$, pero **no** es renovable: el uranio se acaba.
+% dib 100 56 | punt 50 4 50 48 gris & bola s 25 25 9 ambar & arco 25 25 17 60 380 verde & flecha 40.6 19.6 41.8 24.6 verde & ico w 8 9 4.4 cian wind & ico h 42 9 4.4 azul droplet & ico b 8 41 4.4 lima leaf & t 25 48 renovable :: Sol, viento, agua y biomasa: vuelve sola | poli gris 64,42 64,8 84,8 84,42 & poli tierra 65,41 65,14 83,14 83,41 & +poli gris 65,14 83,14 83,31 65,31 & flecha 90 12 90 30 rojo & t 74 48 no renovable & ico u 92 40 4.4 lima radiation :: Gas, carbón, petróleo y uranio: el depósito baja
+- **Renovable**: se repone tan rápido como se gasta. ^0
+- La nuclear casi no emite $\mathrm{CO_2}$, pero **no** es renovable: el uranio se acaba. ^1
 pre: ¿Cuál de estas fuentes contamina poco el aire, pero se agota? | La nuclear => El uranio no se repone. | La solar => El Sol sale cada día. | El gas => Se agota, y además emite $\mathrm{CO_2}$.
 ## Hecho para durar poco
 % dib 100 56 | caja m 28 26 23 42 negro & caja p 28 26 19 35 cielo & ico b 28 24 6.5 verde battery :: Nuevo, funciona bien | quita b & ico c 28 24 6.5 rojo battery-low & t 28 37 dos años :: A los dos años la batería no aguanta | ico d 28 11 4 ambar lock & t 28 51 va pegada: no se cambia :: Programada: se diseñó para que durase poco | caja n 73 26 23 42 rosa & caja q 73 26 19 35 cielo & ico e 73 22 6.5 rosa megaphone & t 73 34 el nuevo :: Percibida: el tuyo funciona, pero te convencen de que ya es viejo

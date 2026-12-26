@@ -90,7 +90,7 @@ idea: Las musas, un monasterio, una abadesa que compone y un rey que canta milag
 - Mira las miniaturas: enseñan qué instrumentos se tocaban. ^1
 pre: Encuentras una miniatura del siglo XIII con dos músicos y un laúd. ¿Qué te cuenta? | Qué instrumentos había => Las *Cantigas* están llenas. | Cómo era la melodía => El dibujo no suena. | Qué decía la letra => Está en el texto, no en la imagen.
 ## Grecia: música, poesía y danza eran lo mismo
-% obra lira | P 62 52 ambar lira: caja de tortuga y cuerdas
+% obra lira | P 62 52 ambar lira :: Caja de tortuga y cuerdas
 - **Mousiké**: para los griegos, el arte de las **musas**: música, poesía y danza juntas. ^0
 - **Lira**: cuerda pulsada, para acompañar al poeta. Es el instrumento de Apolo. ^1
 - **Aulos**: viento de doble tubo, con lengüeta, para Dioniso. ^1
@@ -296,9 +296,10 @@ idea: Una melodía que se silba, un piano que sabe susurrar y dos temas que se p
 - Vuelven los dos, y ahora **en casa los dos**. ^2
 pre: En una sonata, al final vuelve el segundo tema. ¿Qué notas distinto? | Que ya está en casa => Ahora suena en la tonalidad principal. | Que es más lento => El tempo no tiene que cambiar. | Que lo toca otro => Puede tocarlo el mismo.
 ## Todo junto
-% compara filas: Textura ; Volumen ; Dónde se oye | [layers] Barroco: contrapunto y bajo continuo ; en escalones ; corte e iglesia | [music] Clasicismo: melodía acompañada ; crece y disminuye ; también conciertos de pago
-- La diferencia se oye en diez segundos. ^3
-- En danza, **Noverre** pide que el ballet cuente una historia: el **ballet de acción**.
+% dib 100 56 | T 25 4 Barroco & T 75 4 Clasicismo & punt 50 2 50 54 gris & curva azul 6,13 14,17 22,12 30,18 38,13 44,16 & curva rojo 6,19 14,14 22,20 30,14 38,20 44,15 & curva verde 6,17 14,21 22,16 30,21 38,17 44,20 & curva azul 56,13 64,17 72,11 80,15 88,11 94,14 & poli gris 56,20 94,20 94,23 56,23 :: Textura: voces que se cruzan; melodía acompañada | poli ambar 6,38 6,34 19,34 19,29 32,29 32,34 44,34 44,38 & poli ambar 56,38 56,37.4 80,28 94,37.4 94,38 :: Volumen: en escalones; crece y disminuye | ico a 18 48 5 tierra crown & ico b 32 48 5 tierra church & ico c 75 48 5 naranja ticket :: Dónde: corte e iglesia; también conciertos de pago
+- La diferencia se oye en diez segundos: voces que se cruzan frente a una melodía que manda. ^0
+- El volumen, antes en escalones, ahora crece y disminuye. ^1
+- Y se paga entrada para oírla. En danza, **Noverre** pide que el ballet cuente una historia: el **ballet de acción**. ^2
 ## Clasicismo: orden y una pelea
 % forma Exposición: A tema 1, B^ tema 2 ; Desarrollo: D ; Reexposición: A tema 1, B tema 2
 - **Forma sonata**: presentar, mezclar y volver. ^2
@@ -338,9 +339,9 @@ idea: Cuatro notas, un poema alemán y una sinfonía con argumento.
 - El **rubato** estira y encoge el tiempo, como quien habla emocionado.
 - Aparece el **virtuoso**: Liszt, Paganini.
 ## Lo pequeño: el lied
-% compara filas: Para qué ; Quién lo escribe | [mic] Lied: un poema, una voz y un piano ; Schubert, Clara y Robert Schumann | [piano] Pieza breve: un momento, solo piano ; Chopin, Fanny Mendelssohn
-- En el **lied**, el piano no acompaña: también cuenta. ^1
-- **Clara Schumann** y **Fanny Mendelssohn** componen y tocan, con muchas más trabas que ellos. ^2
+% dib 100 56 | T 25 5 Lied & fig c 13 28 24 rosa persona & ico m 23 13 4.4 rosa music & ico p 36 28 9 tierra piano & ico l 12 47 4.6 ambar feather & t 33 47 un poema cantado :: Schubert, Clara y Robert Schumann | punt 50 4 50 54 gris & T 75 5 Pieza breve & fig d 63 28 24 azul persona & ico q 82 28 9 tierra piano & t 75 47 un momento, solo piano :: Chopin, Fanny Mendelssohn
+- En el **lied**, el piano no acompaña: también cuenta. ^0
+- La **pieza breve** deja solo al piano. **Clara Schumann** y **Fanny Mendelssohn** componen y tocan, con muchas más trabas que ellos. ^1
 pre: En un lied sobre un molino, el piano gira sin parar. ¿Qué está haciendo? | Contar el molino => El piano también es personaje. | Marcar el compás => Hace mucho más que eso. | Tapar la voz => La acompaña y la completa.
 ## Lo grande: música que cuenta
 % dib 100 56 | fig a 10 20 17 azul persona & fig b 28 20 17 rojo mujer & ico c 19 12 4 rojo heart & t 19 34 un amor imposible :: Hay una historia, aunque nadie cante | curva rojo 44,20 49.2,14 55.7,21.8 62.2,12.2 70,20 & t 57 34 la melodía de ella & t 84 18 siempre vuelve :: Ella es una melodía. Cada vez que suena, está ahí | poli #ffd9d0 2,40 20,40 20,50 2,50 & +curva rojo 4.4,46 7,44 10.2,46.6 13.5,43.4 17.4,46 & poli #ffe3a3 21.4,40 39.4,40 39.4,50 21.4,50 & +curva #c22b1b 23.8,46 26.4,43 29.6,46.9 32.9,42.1 36.8,46 & poli #cdeac6 40.8,40 58.8,40 58.8,50 40.8,50 & +curva #c22b1b 43.2,46 45.8,44.6 49,46.4 52.3,44.2 56.2,46 & poli #d2d4de 60.2,40 78.2,40 78.2,50 60.2,50 & +curva #c22b1b 62.6,46 65.2,43.8 68.5,46.7 71.7,43.1 75.6,46 & poli #2b2440 79.6,40 97.6,40 97.6,50 79.6,50 & +curva #ff8a7a 82,46 84.6,43 87.8,46.9 91.1,42.1 95,46 & t 11 54 sueño & t 30 54 baile & t 50 54 campo & t 69 54 cadalso & t 89 54 aquelarre :: Cinco escenas, y la melodía cambia en cada una
@@ -368,10 +369,10 @@ idea: Un tema con nombre propio, dos maneras de hacer ópera y cada país con su
 - Suena, y ya sabes quién llega, aunque no se le vea. ^0
 - El cine lo copió entero: piensa en los malos con música propia.
 ## Ópera: dos maneras
-% compara filas: Quién manda ; Cómo avanza ; Obra | [mic] Verdi, Italia: la voz ; arias que se aplauden ; La traviata, Aida | [flame] Wagner, Alemania: el conjunto, la obra de arte total ; orquesta sin pausa y leitmotiv ; Tristán e Isolda
-- **Verdi**: sales tarareando. ^3
-- **Wagner**: poesía, escena y música en una sola cosa. ^3
-- Después, **Puccini** y la *Carmen* de Bizet.
+% dib 100 56 | T 25 4 Verdi & fig v 25 21 26 rojo persona & ico o1 10 28 3.6 gris guitar & ico o2 40 28 3.6 gris drum & caja a1 10 42 12 6 rojo aria & caja a2 25 42 12 6 rojo aria & caja a3 40 42 12 6 rojo aria & t 25 50 aplausos entre una y otra :: La traviata, Aida: manda la voz | punt 50 2 50 54 gris & T 75 4 Wagner & fig w 75 21 20 azul persona & ico e1 60 15 5 tierra guitar & ico e2 90 15 5 tierra drum & ico e3 61 29 5 naranja flame & ico e4 89 29 5 verde drama & poli azul 55,39 95,39 95,45 55,45 & +bola m1 62 42 2.2 ambar & +bola m2 75 42 2.2 ambar & +bola m3 88 42 2.2 ambar & t 75 50 sin pausa; el motivo vuelve :: Tristán e Isolda: manda el conjunto
+- **Verdi**: sales tarareando. ^0
+- **Wagner**: poesía, escena y música en una sola cosa, sin pausas y con *leitmotiv*. ^1
+- Después, **Puccini** y la *Carmen* de Bizet. ^1
 ## Cada país, su acento
 % voces 138 4 | chelo k Peer Gynt, de Grieg: si2:.5 do#3:.5 re3:.5 mi3:.5 fa#3:.5 re3:.5 fa#3 fa3:.5 do#3:.5 fa3 mi3:.5 do3:.5 mi3 si2:.5 do#3:.5 re3:.5 mi3:.5 fa#3:.5 re3:.5 fa#3:.5 si3:.5 la3:.5 fa#3:.5 re3:.5 fa#3:.5 la3:2 :: En la gruta del rey de la montaña
 - Los **nacionalismos** buscan ritmos, danzas y leyendas propias. ^0
@@ -461,9 +462,8 @@ idea: Una estación de tren grabada, un pianista que no toca y dos pianos que se
 - Del choque salen dibujos que nadie ha escrito. Es el **minimalismo** de Reich y Glass. ^2
 pre: Dos pianos tocan lo mismo y, poco a poco, uno se adelanta. ¿Qué empiezas a oír? | Dibujos nuevos => Salen del choque, y nadie los ha escrito. | Notas falsas => Está buscado: es el desfase de Reich. | Una fuga => Aquí no hay un tema que responda.
 ## Ruido, azar y repetición
-% compara col filas: Qué usa ; Quién | [disc-3] Concreta: sonidos grabados ; Pierre Schaeffer | [dices] Aleatoria: el azar ; John Cage | [repeat] Minimalismo: repetir y cambiar poco ; Steve Reich
-- **Música concreta** (1948): trenes, puertas y voces, cortados y pegados. ^0
-- **Electroacústica**: mezcla sonidos grabados y electrónicos. ^0
+% dib 100 56 | ico a 14 12 6 gris train-front & ico b 38 12 6 tierra door-open & ico c 62 12 6 rosa mic & ico d 88 12 6 rojo scissors & poli gris 6,32 22,32 22,44 6,44 : tren & poli rosa 22,32 38,32 38,44 22,44 : voz & poli gris 38,32 54,32 54,44 38,44 : tren & poli tierra 54,32 74,32 74,44 54,44 : puerta & poli rosa 74,32 94,32 94,44 74,44 : voz :: Pierre Schaeffer, 1948: cortar y pegar sonidos | ! fig p 40 28 26 azul persona & ico q 58 30 9 tierra piano & ico s1 10 14 5 gris wind & t 10 23 el viento & ico s2 89 14 5 gris cloud-rain & t 89 23 la lluvia & ico s3 10 38 5 gris message-circle & t 11 47 murmullos & ico s4 89 38 5 gris footprints & t 89 47 pasos :: John Cage, 4′33″, 1952: nadie toca | ! bola a1 6 30 2 verde & bola a2 10 20 2 verde & bola a3 14 30 2 verde & bola b1 22 30 2 verde & bola b2 26 20 2 verde & bola b3 30 30 2 verde & bola c1 38 30 2 verde & bola c2 42 20 2 verde & bola c3 46 26 2 ambar & bola d1 54 30 2 verde & bola d2 58 20 2 verde & bola d3 62 26 2 ambar & bola e1 70 30 2 verde & bola e2 74 16 2 rojo & bola e3 78 26 2 ambar & bola f1 86 30 2 verde & bola f2 90 16 2 rojo & bola f3 94 26 2 ambar & flecha 6 42 94 42 gris & t 50 48 el tiempo :: Steve Reich: una célula que cambia muy poco a poco
+- **Música concreta** (1948): trenes, puertas y voces, cortados y pegados. Si se mezclan con sonidos electrónicos, **electroacústica**. ^0
 - **John Cage**: en *4′33″* (1952) nadie toca. La obra es lo que se oye en la sala. ^1
 - **Minimalismo**: células cortas que cambian muy despacio. ^2
 ! Decir que *4′33″* es silencio: se oye la sala.
@@ -488,16 +488,23 @@ fin: Una idea convertida en concierto.
 # jazz-flamenco | Jazz, flamenco y músicas del mundo | Del siglo XX a hoy
 idea: Del campo de algodón al móvil, un ritmo a contrapelo y un grupo de gongs que asombró a Debussy.
 ## Del campo de algodón a tu móvil
-% cadena [mic] Espirituales y blues > [music] Jazz > [guitar] Rock and roll > [radio] Pop y soul > [disc-3] Hip hop > [headphones] Electrónica y mezcla de todo
-- Nace de la población negra esclavizada en Estados Unidos. ^0
-- El **jazz** improvisa. El **rock** lo enchufa. El **hip hop** corta y pega. ^4
+% dib 100 56 | ico a 10 43 6 rojo mic & t 11 53 blues :: Espirituales y blues | flecha 16 40 21 37 gris & ico b 27 34 6 ambar music & t 28 44 jazz :: El jazz: improvisar | flecha 33 31 37 29 gris & ico c 43 26 6 naranja guitar & t 44 36 rock and roll :: El rock: enchufar la guitarra | flecha 49 23 53 21 gris & ico d 59 18 6 rosa radio & t 60 28 soul y pop :: El soul y el pop: por la radio | flecha 65 15 70 13 gris & ico e 76 11 6 lila disc-3 & t 77 21 hip hop :: El hip hop: cortar y pegar | flecha 79 24 85 37 gris & ico f 88 44 6 azul headphones & t 87 54 electrónica :: Y mezcla de todo
+- Nace de la población negra esclavizada en Estados Unidos: espirituales y **blues**. ^0
+- El **jazz** improvisa. ^1
+- El **rock** lo enchufa. ^2
+- El **soul** y el **pop** lo llevan a la radio. ^3
+- El **hip hop** corta y pega. ^4
+- La **electrónica** lo mezcla todo. ^5
 ## Ritmo a contrapelo
 % voces 92 2 | piano ambar Mano izquierda: do3:.5 do4+mi4+sol4:.5 sol2:.5 do4+mi4+sol4:.5 do3:.5 do4+mi4+sol4:.5 sol2:.5 do4+mi4+sol4:.5 fa2:.5 do4+fa4+la4:.5 sol2:.5 si3+re4+sol4:.5 do3:.5 do4+mi4+sol4:.5 do3 | piano azul Melodía: mi4:.25 do5:.5 mi4:.25 do5:.5 mi4:.25 do5:1.25 _:.25 do5:.25 re5:.25 re#5:.25 mi5:.25 do5:.25 re5:.25 mi5:.5 si4:.25 re5:.5 do5:1.5 :: The Entertainer, de Scott Joplin, 1902
 - La izquierda va como un reloj. ^0
 - La derecha entra **antes o después** del golpe: es la **síncopa**. ^1
 - Este *ragtime* es el abuelo del jazz.
 ## España
-% cadena [guitar] Falla => El amor brujo > [users] Generación del 27 => Rosa García Ascot, Ernesto Halffter > [audio-lines] Desde los 50 => Luis de Pablo, Cristóbal Halffter > [flame] Flamenco => cante, toque y baile
+% dib 100 56 | ico a 14 14 7 naranja flame & t 14 26 Falla & t 14 32 El amor brujo :: Lo popular, en la orquesta | fig b1 33 14 14 azul persona & fig b2 40 14 14 rosa persona & fig b3 47 14 14 verde persona & t 40 26 la del 27 :: Rosa García Ascot, Ernesto Halffter | ico c 64 14 7 lila audio-lines & t 64 26 desde los 50 :: Luis de Pablo, Cristóbal Halffter | fig d1 10 45 18 rojo mujer & ico g 21 46 5 ambar guitar & fig d2 32 45.5 17 tierra persona & T 69 42 flamenco & t 69 50 Patrimonio de la Humanidad, 2010 :: Cante, toque y baile
+- **Falla** lleva lo popular a la orquesta: *El amor brujo*. ^0
+- La **Generación del 27** también tiene músicos y músicas. ^1
+- Desde los cincuenta, la vanguardia: **Luis de Pablo** y **Cristóbal Halffter**. ^2
 - El **flamenco** es Patrimonio de la Humanidad desde 2010. ^3
 ## Más allá de Europa
 % dib 100 56 | linea 4 41 4 10 tierra & linea 24 41 24 10 tierra & linea 4 10 24 10 tierra & linea 14 10 14 16 gris & bola g 14 25 9 ambar & bola g2 14 25 3 tierra & t 14 47 gamelán & t 14 52 Indonesia :: Un grupo entero de gongs y láminas de metal | poli tierra 30,13 46,13 43,25 40.4,30 43,41 33,41 35.6,30 33,25 & forma papel 30,13 38,10.6 46,13 38,15.4 & t 38 47 yembé & t 38 52 África :: Un tambor con forma de copa: se toca con las manos | bola c1 54 38 2.6 ambar & bola c2 59.5 37 2.4 ambar & bola c3 65 36 2.2 ambar & bola c4 70 35 2 ambar & caja l1 54 24 4 26 tierra & caja l2 59.5 24 4 23 tierra & caja l3 65 24 4 20 tierra & caja l4 70 24 4 17 tierra & t 62 47 balafón & t 62 52 África :: Láminas de madera con calabazas debajo | poli azul 77,22 86,22 87.6,41 75.4,41 & forma papel 77,22 81.5,20.4 86,22 81.5,23.6 & poli gris 89,27 99,27 97,40 91,40 & forma papel 89,27 94,25.2 99,27 94,28.8 & +bola m1 81.5 22 .9 negro & +bola m2 94 27 .9 negro & t 87 47 tabla & t 87 52 India :: Dos tambores, uno para cada mano
@@ -521,14 +528,18 @@ escribe: Explica el origen del jazz y del flamenco y qué tienen en común. | Ja
 # danza-historia | La danza, de las puntas a los pies descalzos | Del siglo XX a hoy
 idea: En el XIX la bailarina no pesa. En el XX se descalza y cae al suelo a propósito.
 ## La bailarina que no pesa
-% cadena [feather] La Sylphide, 1832 => María Taglioni, de puntillas > [ghost] Giselle, 1841 => un amor que vuelve de la tumba > [bird] El lago de los cisnes => Chaikovski y Petipa > [gift] El cascanueces, 1892 => Chaikovski
-- Tutú blanco, luz de luna y espíritus. ^1
+% dib 100 56 | poli #22305e 4,2 96,2 96,42 4,42 & +bola l 84 11 4 ambar & +fig a 50 22 26 cielo mujer & +ico p 68 26 4.6 claro feather & T 50 49 La Sylphide, 1832 :: María Taglioni, sobre las puntas | ! poli #22305e 4,2 96,2 96,42 4,42 & +bola l2 84 11 4 ambar & +fig b 36 20 24 claro mujer & +fig t 62 33 14 gris bloque & +ico f 62 33 4 gris cross & T 50 49 Giselle, 1841 :: Un amor que vuelve de la tumba | ! poli #22305e 4,2 96,2 96,42 4,42 & poli #3a6ea8 4,33 96,33 96,42 4,42 & +bola l3 84 11 4 ambar & +fig c 40 20 24 blanco mujer & +ico g 64 26 5 claro bird & T 50 49 El lago de los cisnes :: Música de Chaikovski | ! poli #22305e 4,2 96,2 96,42 4,42 & +fig ar 72 21 34 verde arbol & +fig d 26 25 26 rosa mujer & +fig s 46 28 22 rojo soldado & +ico r 62 37 4 ambar gift & T 50 49 El cascanueces, 1892 :: Música de Chaikovski
 - Las **puntas** hacen que parezca flotar. ^0
-- Con **Petipa** y **Chaikovski**, el ballet clásico llega a su cima. ^3
+- Tutú blanco, luz de luna y espíritus. ^1
+- Con **Petipa** y **Chaikovski**, el ballet clásico llega a su cima. ^2
+- Y se queda: *El cascanueces* se baila cada Navidad. ^3
 ## Danza de cada época
-% cadena [crown] Renacimiento => pavana y gallarda > [sun] Barroco => ballet de corte, Luis XIV > [drama] Clasicismo => ballet de acción, Noverre > [feather] Romanticismo => Giselle, puntas y tutú > [footprints] Siglo XX => danza moderna: Duncan, Graham
-- La danza va de la mano de la música de su tiempo.
-- En el XIX vuela. En el XX se descalza. ^4
+% dib 100 56 | linea 2 38 98 38 gris & fig a1 7 26 22 tierra persona & fig a2 14 26 22 rosa mujer & t 11 44 pavana :: Renacimiento: pavana y gallarda | fig b 30 25 24 ambar rey & t 30 44 de corte :: Barroco: el ballet de corte de Luis XIV | fig c 47 26 22 verde mujer & ico cc 55 14 4.4 verde drama & t 48 44 de acción :: Clasicismo: el ballet de acción, con Noverre | fig d 69 20 24 cielo mujer & t 69 44 de puntas :: Romanticismo: Giselle, puntas y tutú | fig e 88 27 22 rojo mujer & ico ee 88 10 4.6 rojo footprints & t 88 44 descalza :: Siglo XX: Isadora Duncan, Martha Graham
+- La danza va de la mano de la música de su tiempo. ^0
+- **Luis XIV** la baila en persona. ^1
+- **Noverre** le pide que cuente una historia. ^2
+- En el XIX vuela. ^3
+- En el XX se descalza. ^4
 ## La danza se descalza
 % obra isadora | m 20 4 62 90 ambar túnica, pies desnudos y torso libre
 - **Isadora Duncan** se quita las zapatillas y el corsé. ^1
@@ -560,18 +571,20 @@ escribe: Explica la evolución de la danza desde el ballet romántico hasta la d
 # contestar-musica | La audición y el test | El examen
 idea: En noventa segundos: primero lo que no admite duda, después lo que te hace dudar.
 ## La audición, en noventa segundos
-% cadena [ear] ¿Voces o instrumentos? > [layers] ¿Una línea o varias? > [activity] ¿Cómo es el pulso? > [music] ¿Qué timbre delata? > [calendar] Época y género
-- Primero, lo que **no** admite duda: voces o instrumentos. ^0
-- Después, **textura** y **pulso**. ^2
-- Un **timbre** delator y ya puedes fechar. ^4
+% voces 76 4 | violin azul ¿?: fa#5:2 mi5:2 re5:2 do#5:2 si4:2 la4:2 si4:2 do#5:2 re5:2 & clave ambar ¿?: fa#3+la3+re4:2 mi3+la3+do#4:2 re3+fa#3+si3:2 do#3+fa#3+la3:2 re3+sol3+si3:2 fa#3+la3+re4:2 re3+sol3+si3:2 mi3+la3+do#4:2 fa#3+la3+re4:2 & chelo rojo ¿?: re3:2 la2:2 si2:2 fa#2:2 sol2:2 re3:2 sol2:2 la2:2 re3:2 :: ¿Voces o instrumentos? Instrumentos | = m 0-18 azul arriba, melodía; abajo, bajo :: ¿Una línea o varias? Dos planos | ! = m 0-4 verde 1 2 3 4 & m 4-8 verde 1 2 3 4 & m 8-12 verde 1 2 3 4 & m 12-16 verde 1 2 3 4 :: ¿Cómo es el pulso? Regular, sin parar | ! = m 0-18 ambar un clave :: ¿Qué timbre delata? El clave | ! = m 0-18 lila Barroco :: Época y género: el Canon de Pachelbel
+- Púlsalo y escucha. Primero, lo que **no** admite duda: voces o instrumentos. ^0
+- Después, la **textura**. ^1
+- Y el **pulso**. ^2
+- Un **timbre** delator… ^3
+- …y ya puedes fechar. ^4
 ## Relacionar rasgo y época
-% tabla Si oyes ; Piensa en / latín, una sola línea ; Edad Media / voces que se imitan ; Renacimiento / clave que no calla ; Barroco / frases iguales y claras ; Clasicismo / orquesta enorme, rubato ; Romanticismo / sin tonalidad clara ; siglo XX | fila 1 | fila 2 | fila 3 | fila 4 | fila 5 | fila 6
-- Una **línea** en latín: Edad Media. ^1
-- **Imitación** a voces: Renacimiento. ^2
-- **Clave** continuo: Barroco. ^3
-- **Simetría**: Clasicismo. ^4
-- **Exceso**: Romanticismo. ^5
-- Sin **centro**: siglo XX. ^6
+% dib 100 56 | curva k 5,12 12,9 19,13 26,8 29,11 & t 17 20 una línea en latín & caja a 17 26 22 6 lila Edad Media :: Si oyes una sola línea en latín | curva azul 38,8 44,5 50,9 56,5 & curva rojo 45,13 51,10 57,14 63,10 & t 50 20 voces que se imitan & caja b 50 26 25 6 verde Renacimiento :: Si las voces se imitan | poli ambar 71,12 75,12 75,14.5 71,14.5 & poli ambar 76,9 80,9 80,14.5 76,14.5 & poli ambar 81,12 85,12 85,14.5 81,14.5 & poli ambar 86,9 90,9 90,14.5 86,14.5 & poli ambar 91,12 95,12 95,14.5 91,14.5 & t 83 20 clave sin parar & caja c 83 26 18 6 ambar Barroco :: Si un clave no calla nunca | curva azul 5,42 10,35 16,42 & curva azul 18,42 23,35 29,42 & t 17 48 frases iguales & caja d 17 54 22 6 azul Clasicismo :: Si las frases son iguales y claras | curva rojo 38,41 43,40 48,34 53,43 58,33 63,40 & t 50 48 orquesta enorme & caja e 50 54 25 6 rojo Romanticismo :: Si hay una orquesta enorme y rubato | bola p1 73 40 1.4 gris & bola p2 78 34 1.4 gris & bola p3 82 42 1.4 gris & bola p4 86 35 1.4 gris & bola p5 91 39 1.4 gris & bola p6 94 33 1.4 gris & t 83 48 sin tonalidad & caja f 83 54 18 6 gris siglo XX :: Si ninguna nota manda
+- Una **línea** en latín: Edad Media. ^0
+- **Imitación** a voces: Renacimiento. ^1
+- **Clave** continuo: Barroco. ^2
+- **Simetría**: Clasicismo. ^3
+- **Exceso**: Romanticismo. ^4
+- Sin **centro**: siglo XX. ^5
 ! Decir la época antes de escuchar los rasgos: el rasgo es la prueba.
 pre: Oyes frases que se responden, iguales de largas, y un piano. ¿Qué escribes? | Clasicismo, por la simetría => Época y prueba, juntas. | Clasicismo, sin más => Falta decir qué has oído. | Barroco, por el piano => El piano aún no había sustituido al clave.
 orden: De la escucha a la respuesta | voces o instrumentos > textura > pulso > timbre delator > época > género y autor posible
@@ -593,9 +606,12 @@ fin: Lied romántico: voz y piano al mismo nivel, texto alemán y acompañamient
 # definir-desarrollar | Definir y desarrollar un tema | El examen
 idea: Clase, época, rasgo y ejemplo: dos líneas que sirven para cualquier término.
 ## Definir en dos líneas
-% cadena [box] Clase => género vocal > [calendar] Época => Romanticismo alemán > [split] Rasgo => poema para voz y piano > [quote] Ejemplo => Schubert
-- **Clase**, **época**, **rasgo** y **ejemplo**. ^3
-- Así se define el *lied* en una frase. ^3
+% hoja *Lied:* {a:canción breve} {b:del Romanticismo alemán,} {c:sobre un poema, para voz y piano.} {d:Schubert compuso más de seiscientos.} | m a azul clase | m b lila época | m c verde rasgo | m d ambar ejemplo
+- El *lied*, en dos líneas. Mira sus cuatro piezas. ^0
+- La **clase**: qué cosa es. ^1
+- La **época**. ^2
+- El **rasgo** que lo distingue. ^3
+- Un **ejemplo**. ^4
 ## El tema largo
 % capas Por qué importa => cierre ; Ejemplos: obras y nombres => dos o tres ; Rasgos: melodía, textura, timbre => el cuerpo ; Contexto: cuándo y dónde => dos frases
 - **Contexto** en dos frases. ^0
@@ -604,9 +620,11 @@ idea: Clase, época, rasgo y ejemplo: dos líneas que sirven para cualquier tér
 - Un **cierre** que relacione con lo que vino después. ^3
 pre: Tienes una hora para «La ópera en el siglo XIX». ¿Dónde pones más líneas? | En los rasgos musicales => Es el cuerpo de la respuesta. | En la vida de Verdi => No es una biografía. | En la Revolución francesa => El contexto son dos frases.
 ## Repasar por parejas
-% tabla No confundas ; Uno ; Otro / Clave y piano ; pellizca ; golpea / Motete y madrigal ; religioso ; profano / Ópera y oratorio ; con escena ; sin escena / Atonal y dodecafónico ; sin centro ; con serie | fila 1 | fila 2 | fila 3 | fila 4
-- Los fallos del test salen de **parejas** que se parecen. ^4
-- Estudia la **diferencia**, no las dos definiciones. ^4
+% dib 100 56 | T 25 5 Clave & linea 6 26 44 26 k & ico a 25 17 6 ambar feather & t 25 36 pellizca la cuerda & punt 50 4 50 50 gris & T 75 5 Piano & linea 56 26 94 26 k & ico b 75 17 6 tierra hammer & t 75 36 la golpea :: Clave y piano | ! T 25 5 Motete & ico c 25 22 10 lila church & t 25 40 religioso & punt 50 4 50 50 gris & T 75 5 Madrigal & ico d 75 22 10 rosa heart & t 75 40 profano :: Motete y madrigal | ! T 25 5 Ópera & fig e 18 24 22 rojo rey & fig f 32 24 22 rosa mujer & t 25 41 con escena & punt 50 4 50 50 gris & T 75 5 Oratorio & fig g 68 24 22 gris persona & fig h 82 24 22 gris persona & fig i 75 33 9 ambar libro & t 75 41 sin escena :: Ópera y oratorio | ! T 25 5 Atonal & bola n1 11 16 2.6 gris & bola n2 19 28 2.6 gris & bola n3 27 14 2.6 gris & bola n4 34 25 2.6 gris & bola n5 41 18 2.6 gris & t 25 41 sin centro & punt 50 4 50 50 gris & T 75 5 Dodecafónico & bola s1 58 22 3 azul 1 & bola s2 66 22 3 azul 2 & bola s3 74 22 3 azul 3 & bola s4 82 22 3 azul 4 & bola s5 92 22 3.6 azul 12 & t 75 41 las doce, en serie :: Atonal y dodecafónico
+- Los fallos del test salen de **parejas** que se parecen: una cuerda se pellizca y la otra se golpea. ^0
+- Uno es para la iglesia y el otro habla de amor. ^1
+- Con decorado y vestuario, o sin nada de eso. ^2
+- Sin centro, o con una serie que ordena las doce notas. Estudia la **diferencia**, no las dos definiciones. ^3
 ! Escribir solo el contexto histórico: la pregunta es de música, así que hay que decir cómo suena.
 > En Madrid: audiciones, test y definiciones, y un tema o comentario.
 parejas: ¿En qué se diferencian? | ópera = se representa ; oratorio = no se representa ; motete = religioso ; madrigal = profano ; concierto = lleva solista

@@ -49,14 +49,13 @@ fin: 656 nm: luz roja, la raya más conocida del hidrógeno.
 # configuracion | Números cuánticos y configuración electrónica | Estructura de la materia
 idea: Cada electrón tiene una dirección de cuatro números. No hay dos iguales.
 ## Cuatro números para cada electrón
-% tabla Número ; Valores ; Qué dice / Principal $n$ ; 1, 2, 3… ; Tamaño y energía / Secundario $l$ ; De 0 a $n-1$ ; Forma: s, p, d, f / Magnético $m$ ; De $-l$ a $+l$ ; Orientación / Espín $s$ ; +½ o −½ ; Giro del electrón | fila 1 El piso | fila 2 La puerta | fila 3 La habitación | fila 4 La cama
-- Son como una dirección cada vez más precisa. ^0
-- $n$ es el nivel: cuanto mayor, más lejos y más energía. ^0
+% dib 100 56 | poli suave 8,46 8,34 92,34 92,46 & poli suave 8,32 8,20 92,20 92,32 & poli suave 8,18 8,6 92,6 92,18 & +t 14 40 n = 1 & +t 14 26 n = 2 & +t 14 12 n = 3 & fig e 96 40.5 8 azul nino :: $n$, el piso: cuanto más alto, más lejos del núcleo | +poli verde 24,45 24,35 34,35 34,45 & +poli verde 24,31 24,21 34,21 34,31 & +poli ambar 38,31 38,21 62,21 62,31 & +poli verde 24,17 24,7 34,7 34,17 & +poli ambar 38,17 38,7 62,7 62,17 & +poli rosa 65,17 65,7 91,7 91,17 & t 29 51 s & t 50 51 p & t 78 51 d :: $l$, la puerta: qué forma tiene, s, p o d | +poli papel 39.8,29.6 39.8,22.4 45.8,22.4 45.8,29.6 & +poli papel 47,29.6 47,22.4 53,22.4 53,29.6 & +poli papel 54.2,29.6 54.2,22.4 60.2,22.4 60.2,29.6 & +t 42.8 26 −1 & +t 50 26 0 & +t 57.2 26 +1 :: $m$, la habitación: hacia dónde apunta. En la p hay tres | +poli papel 24.8,44.4 24.8,35.6 33.2,35.6 33.2,44.4 & +flecha 27.2 43.4 27.2 36.8 azul & +flecha 30.8 36.6 30.8 43.2 rojo & t 47 40 +½ y −½ :: $s$, la cama: en cada orbital duermen dos, uno en cada sentido
+- Son como una dirección cada vez más precisa. $n$ es el nivel: cuanto mayor, más lejos y más energía. ^0
 - $l$ da la forma: 0 es s, 1 es p, 2 es d y 3 es f. ^1
 - $m$ dice hacia dónde apunta. Con $l=1$ hay tres orbitales p: −1, 0 y 1. ^2
 - $s$ distingue a los dos electrones que comparten orbital. ^3
 ## Cuántos caben en cada nivel
-% tabla Nivel ; Orbitales ; Electrones / 1 ; 1s ; 2 / 2 ; 2s y 2p ; 8 / 3 ; 3s, 3p y 3d ; 18 | fila 1 Un orbital, dos electrones | fila 2 Uno s y tres p: cuatro orbitales | fila 3 Se suman cinco d: nueve orbitales
+% dib 100 56 | t 9 41 nivel 1 & poli papel 18,37 24,37 24,44 18,44 & +bola a0a 19.9 40.5 1.15 azul & +bola a0b 22.3 40.5 1.15 azul & t 21 49 1s & t 91 41 2 :: Un orbital, dos electrones | t 9 26 nivel 2 & poli papel 18,22 24,22 24,29 18,29 & +bola b0a 19.9 25.5 1.15 azul & +bola b0b 22.3 25.5 1.15 azul & poli papel 27,22 33,22 33,29 27,29 & +bola c0a 28.9 25.5 1.15 rojo & +bola c0b 31.3 25.5 1.15 rojo & poli papel 34,22 40,22 40,29 34,29 & +bola c1a 35.9 25.5 1.15 rojo & +bola c1b 38.3 25.5 1.15 rojo & poli papel 41,22 47,22 47,29 41,29 & +bola c2a 42.9 25.5 1.15 rojo & +bola c2b 45.3 25.5 1.15 rojo & t 21 33 2s & t 37 33 2p & t 91 26 8 :: Uno s y tres p: cuatro orbitales | t 9 11 nivel 3 & poli papel 18,7 24,7 24,14 18,14 & +bola d0a 19.9 10.5 1.15 azul & +bola d0b 22.3 10.5 1.15 azul & poli papel 27,7 33,7 33,14 27,14 & +bola e0a 28.9 10.5 1.15 rojo & +bola e0b 31.3 10.5 1.15 rojo & poli papel 34,7 40,7 40,14 34,14 & +bola e1a 35.9 10.5 1.15 rojo & +bola e1b 38.3 10.5 1.15 rojo & poli papel 41,7 47,7 47,14 41,14 & +bola e2a 42.9 10.5 1.15 rojo & +bola e2b 45.3 10.5 1.15 rojo & poli papel 50,7 56,7 56,14 50,14 & +bola f0a 51.9 10.5 1.15 verde & +bola f0b 54.3 10.5 1.15 verde & poli papel 57,7 63,7 63,14 57,14 & +bola f1a 58.9 10.5 1.15 verde & +bola f1b 61.3 10.5 1.15 verde & poli papel 64,7 70,7 70,14 64,14 & +bola f2a 65.9 10.5 1.15 verde & +bola f2b 68.3 10.5 1.15 verde & poli papel 71,7 77,7 77,14 71,14 & +bola f3a 72.9 10.5 1.15 verde & +bola f3b 75.3 10.5 1.15 verde & poli papel 78,7 84,7 84,14 78,14 & +bola f4a 79.9 10.5 1.15 verde & +bola f4b 82.3 10.5 1.15 verde & t 21 18 3s & t 37 18 3p & t 67 18 3d & t 91 11 18 :: Se suman cinco d: nueve orbitales
 - En cada orbital caben 2 electrones. ^0
 - En el nivel 2 hay 4 orbitales: 8 electrones. ^1
 - En el nivel 3 hay 9 orbitales: 18 electrones. ^2
@@ -193,11 +192,11 @@ idea: Todos buscan la última capa llena. Unos la consiguen dando, otros compart
 - Pueden compartir una, dos o tres parejas: enlace sencillo, doble o triple. ^1
 pre: A cada oxígeno le faltan dos electrones para llenar su capa. ¿Qué enlace forma el $\mathrm{O_2}$? | Doble => Comparten dos parejas. | Sencillo => Aún les faltaría un electrón a cada uno. | Triple => Es el del $\mathrm{N_2}$, donde faltan tres.
 ## Estructura de Lewis, paso a paso
-% dib 100 56 | T 50 24 N & T 22 24 H & T 78 24 H & T 50 50 H :: El N pone 5 electrones y cada H, 1: son 8, cuatro pares | linea 27 24 44 24 azul & linea 56 24 73 24 azul & linea 50 31 50 43 azul :: Un par para cada enlace: se gastan 3 | bola p 47 13 1.5 rosa & bola q 53 13 1.5 rosa & t 72 11 par libre :: Sobra un par: se queda en el nitrógeno
+% lewis NH3 | une | libres | octeto
 - Cuenta los electrones de valencia de todos los átomos. ^0
 - Une cada átomo al central con un par. ^1
 - Reparte los que quedan hasta que cada átomo tenga 8 (el H, 2). Los que no enlazan son **pares libres**. ^2
-- Si faltan electrones, haz dobles o triples enlaces. ^2
+- Cuenta alrededor de cada uno: si a alguno le faltan, haz dobles o triples enlaces. ^3
 ! Olvidar los pares libres al dibujar la estructura de Lewis: cuentan para la forma.
 > Estructura de Lewis, geometría, hibridación y polaridad de dos moléculas. Es la pregunta más repetida.
 orden: Pasos de una estructura de Lewis | contar los electrones de valencia > unir cada átomo al central > repartir los que quedan > formar dobles enlaces si faltan
@@ -440,10 +439,11 @@ idea: Soltar calor ayuda y desordenar también. Cuando no se ponen de acuerdo, d
 = Energía de Gibbs: $\Delta G=\Delta H-T\Delta S$
 pre: El diamante se convierte en grafito de forma espontánea. ¿Por qué no se te estropea el anillo? | Porque es lentísimo => Espontáneo no quiere decir rápido. | Porque necesita aire => El cambio no gasta oxígeno. | Porque la gema es pequeña => El tamaño no lo impide.
 ## Los cuatro casos
-% tabla $\Delta H$ ; $\Delta S$ ; ¿Espontánea? / − ; + ; Siempre / + ; − ; Nunca / − ; − ; A temperatura baja / + ; + ; A temperatura alta | fila 1 Todo a favor | fila 2 Todo en contra | fila 3 El calor ayuda; el desorden estorba, y más al calentar | fila 4 Hay que calentar para que gane el desorden
+% dib 100 56 | linea 50 3 50 49 tinta & linea 6 26 94 26 tinta & t 12 23 $\Delta H<0$ & t 88 23 $\Delta H>0$ & t 58.5 5 $\Delta S>0$ & t 58.5 47.5 $\Delta S<0$ & poli verde 14,8 40,8 40,19 14,19 & +t 27 13.5 siempre :: Suelta calor y gana desorden: todo a favor | poli rojo 62,31 88,31 88,42 62,42 & +t 75 36.5 nunca :: Pide calor y se ordena: todo en contra | poli azul 14,31 40,31 40,42 14,42 & +t 27 36.5 en frío & ico f 8 45 4 azul snowflake :: El calor ayuda; el orden estorba, y más al calentar | poli naranja 66,8 92,8 92,19 66,19 & +t 79 13.5 en caliente & ico g 95 6 4 naranja flame :: Hay que calentar para que gane el desorden
 - Si los dos ayudan, ocurre a cualquier temperatura. ^0
 - Si ninguno ayuda, a ninguna. ^1
-- Si se contradicen, decide la temperatura. El límite está donde $\Delta G=0$, en $T=\dfrac{\Delta H}{\Delta S}$. ^2
+- Si se contradicen, decide la temperatura. Con $\Delta H$ y $\Delta S$ negativos, solo en frío. ^2
+- Con los dos positivos, solo en caliente. El límite está donde $\Delta G=0$, en $T=\dfrac{\Delta H}{\Delta S}$. ^3
 ej: Calcula $\Delta H$ de $\mathrm{H_2}+\mathrm{Cl_2}\rightarrow2\,\mathrm{HCl}$ con las energías de enlace (kJ/mol): H−H 436, Cl−Cl 243, H−Cl 432. || Se rompen $436+243=679$ kJ y se forman $2\cdot432=864$ kJ. $\Delta H=679-864=-185$ kJ: exotérmica.
 ! Mezclar kJ (entalpía) con J/K (entropía).
 > Decir a qué temperaturas es espontánea una reacción a partir de los signos.
@@ -717,10 +717,10 @@ idea: Uno da, otro recibe. El pH cuenta cuántos hay sueltos, y va al revés.
 - Lo que puede hacer las dos cosas, como el agua o el $\mathrm{HCO_3^-}$, se llama **anfótero**. ^2
 - Para **Arrhenius**, más antiguo, un ácido da $\mathrm{H^+}$ en agua y una base da $\mathrm{OH^-}$. No explicaba por qué el $\mathrm{NH_3}$ es una base. ^2
 ## Parejas conjugadas
-% tabla Ácido ; Su base conjugada / $\mathrm{HCl}$, muy fuerte ; $\mathrm{Cl^-}$, debilísima / $\mathrm{CH_3COOH}$, débil ; $\mathrm{CH_3COO^-}$, débil / $\mathrm{NH_4^+}$, débil ; $\mathrm{NH_3}$, débil / $\mathrm{H_2O}$, muy débil ; $\mathrm{OH^-}$, fuerte | fila 1 Suelta el protón y no lo quiere recuperar | fila 2 La diferencia entre los dos es un solo protón | fila 4 Cuanto más débil el ácido, más fuerte su base
-- Al ceder su protón, el ácido se convierte en su **base conjugada**. ^0
-- Entre los dos solo hay un $\mathrm{H^+}$ de diferencia. ^1
-- Cuanto más fuerte es uno, más débil es el otro. ^2
+% dib 100 56 | bola a 22 22 9 verde Cl & +bola h 32 22 4 papel H & n1=t 22 37 $\mathrm{HCl}$, ácido :: Un ácido lleva un protón que puede dar | bola w 76 22 7 rojo O & bola w1 70 28 3 papel H & bola w2 82 28 3 papel H & mueve h 32 22 50 10 72 12.6 & flecha 36 13 62 9 tinta & quita n1 & t 22 37 $\mathrm{Cl^-}$, su base & t 76 37 $\mathrm{H_3O^+}$ :: Lo suelta. Lo que queda es su base conjugada | ! linea 14 36 86 16 tinta & poli gris 46,46 54,46 50,26 & bola p 20 26.5 8 verde fuerte & bola q 80 13 5 azul & t 30 14 $\mathrm{HCl}$ & t 82 24 $\mathrm{Cl^-}$, debilísima :: Si uno es muy fuerte, el otro es muy débil
+- El ácido clorhídrico tiene un protón y no lo quiere. ^0
+- Al ceder su protón, el ácido se convierte en su **base conjugada**. Entre los dos solo hay un $\mathrm{H^+}$ de diferencia. ^1
+- Cuanto más fuerte es uno, más débil es el otro. El agua, ácido muy débil, tiene una base fuerte: $\mathrm{OH^-}$. ^2
 = Constantes conjugadas: $K_a\cdot K_b=10^{-14}$
 ## El pH
 % escala 0 14 pH | 2 zumo de limón ; 3 vinagre ; 7 agua pura ; 8 agua de mar ; 13 lejía
@@ -769,9 +769,10 @@ idea: El débil solo suelta unos pocos. Y hay sales que, al disolverse, cambian 
 - El acetato deja $\mathrm{OH^-}$ sueltos: disolución básica. ^2
 - El amonio, $\mathrm{NH_4^+}$, hace lo contrario y deja una disolución ácida. ^2
 ## Qué pH da cada sal
-% tabla Sal de ; Ejemplo ; Disolución / Ácido fuerte y base fuerte ; $\mathrm{NaCl}$ ; Neutra / Ácido débil y base fuerte ; $\mathrm{CH_3COONa}$ ; Básica / Ácido fuerte y base débil ; $\mathrm{NH_4Cl}$ ; Ácida | fila 1 Ninguno reacciona con el agua | fila 2 Manda la base, que es la fuerte | fila 3 Manda el ácido
-- Pregúntate de qué ácido y de qué base viene la sal. ^0
-- Manda el que sea fuerte. ^1
+% dib 100 56 | poli #e5383b 8,34 20,34 20,42 8,42 & poli #f26b38 20,34 32,34 32,42 20,42 & poli #f7b32b 32,34 44,34 44,42 32,42 & poli #b9d35a 44,34 56,34 56,42 44,42 & poli #3fae6a 56,34 68,34 68,42 56,42 & poli #3c8dd6 68,34 80,34 80,42 68,42 & poli #5b5bd6 80,34 92,34 92,42 80,42 & t 8 46 0 & t 50 46 7 & t 92 46 14 & ico n 50 16 6 verde equal & flecha 50 23 50 32 tinta & t 50 6 $\mathrm{NaCl}$, neutra & t 74 16 fuerte + fuerte :: Ninguno de los dos reacciona con el agua | ico b 68 25 4.6 azul droplet & flecha 65.6 29 63 32.6 azul & t 83 25.5 $\mathrm{CH_3COONa}$ & t 74 51 básica :: Ácido débil y base fuerte: manda la base | ico a 32 25 4.6 rojo flask-conical & flecha 34.4 29 37 32.6 rojo & t 17 25.5 $\mathrm{NH_4Cl}$ & t 26 51 ácida :: Ácido fuerte y base débil: manda el ácido
+- Pregúntate de qué ácido y de qué base viene la sal. Si los dos son fuertes, sale neutra. ^0
+- Si la base es la fuerte, sale básica: el acetato le quita protones al agua. ^1
+- Si el ácido es el fuerte, sale ácida: el amonio cede protones. ^2
 pre: Disuelves una sal de ácido débil y base fuerte. ¿Cómo queda el agua? | Básica => Manda la que es fuerte. | Ácida => Haría falta que el fuerte fuera el ácido. | Neutra => Eso pasa si los dos son fuertes.
 ## Lluvia ácida
 % dib 100 56 | poli #cfe8a9 2,44 98,44 98,53 2,53 & ico f 13 36 7 tierra factory :: Se queman carbón y derivados del petróleo | bola b1 18 26 2 gris & bola b2 23 21 2.6 gris & bola b3 29 16 3 gris & t 15 14 $\mathrm{SO_2}$ y $NO_x$ :: Salen óxidos de azufre y de nitrógeno | bola n1 47 13 6 gris & bola n2 55 10 7.5 gris & bola n3 64 13 6 gris & poli gris 46,13 65,13 65,19 46,19 & t 83 12 $\mathrm{H_2SO_4}$, $\mathrm{HNO_3}$ :: Con el agua de la nube forman ácidos | linea 48 24 45 32 cian & linea 54 24 51 32 cian & linea 60 24 57 32 cian & linea 66 24 63 32 cian & forma azul 34,47 46,44.5 60,47 46,50 & fig a 74 35 18 tierra brote & fig e 90 34 20 gris estatua & t 46 54 lagos & t 74 50 bosques & t 91 50 edificios :: La lluvia cae con un pH más bajo y lo daña todo
@@ -917,12 +918,14 @@ idea: La pila al revés: pagas electricidad y consigues un metal.
 - Los iones positivos van al cátodo y los negativos, al ánodo. ^1
 - Así se recubren objetos de metal o se obtiene el aluminio. ^2
 ## Pila y electrólisis, frente a frente
-% tabla Comparación ; Pila ; Electrólisis / Energía ; Química a eléctrica ; Eléctrica a química / ¿Espontánea? ; Sí, $E^0>0$ ; No, hay que forzarla / Ánodo ; Oxidación, polo − ; Oxidación, polo + / Cátodo ; Reducción, polo + ; Reducción, polo − | fila 1 Una hace lo contrario que la otra | fila 3 En el ánodo siempre hay oxidación: solo cambia el signo | fila 4 En el cátodo siempre hay reducción
-- En las dos, **ánodo es oxidación y cátodo es reducción**. ^1
-- Lo que cambia es el signo de los polos. ^2
+% dib 100 56 | punt 50 3 50 52 gris & poli suave 8,26 8,44 42,44 42,26 & +poli gris 13,20 17,20 17,40 13,40 & +poli naranja 33,20 37,20 37,40 33,40 & linea 15 20 15 11 tinta & linea 15 11 20.4 11 tinta & linea 29.6 11 35 11 tinta & linea 35 11 35 20 tinta & t 10 17 − & t 40 17 + & ico b 25 11 4.6 ambar lightbulb & flecha 17 6.4 33 6.4 azul & t 25 3 electrones & t 25 53.4 pila :: Pila: la reacción sale sola y enciende la bombilla | poli suave 58,26 58,44 92,44 92,26 & +poli gris 63,20 67,20 67,40 63,40 & +poli naranja 83,20 87,20 87,40 83,40 & linea 65 20 65 11 tinta & linea 65 11 70.4 11 tinta & linea 79.6 11 85 11 tinta & linea 85 11 85 20 tinta & t 60 17 + & t 90 17 − & ico c 75 11 4.6 rojo battery & flecha 67 6.4 83 6.4 azul & t 75 53.4 electrólisis :: Electrólisis: una batería fuerza la reacción | +t 15 47.5 ánodo & +t 36 47.5 cátodo & +t 65 47.5 ánodo & +t 86 47.5 cátodo :: Ánodo, siempre oxidación. Cátodo, siempre reducción
+- En una pila, la energía química pasa a eléctrica: $E^0>0$. ^0
+- En la electrólisis es al revés: hay que pagar energía para que ocurra. ^1
+- En las dos, **ánodo es oxidación y cátodo es reducción**. Lo que cambia es el signo de los polos. ^2
 pre: En una electrólisis se deposita cobre en una placa. ¿Qué placa es? | El cátodo => Allí siempre hay reducción. | El ánodo => Allí siempre hay oxidación. | Cualquiera de las dos => El cobre necesita ganar electrones.
 ## De la corriente a los gramos
-% cadena [zap] Corriente por tiempo: culombios, $Q=It$ > [divide] Entre 96 500: moles de electrones > [atom] Entre 2: moles de $\mathrm{Cu^{2+}}$ > [weight] Por su masa molar: gramos
+% dib 100 56 | ico c 12 14 7 ambar zap & t 12 25 $Q=It$ & corre azul 8 10 20,14 62,14 62,22 & linea 20 14 62 14 gris & linea 62 14 62 22 gris & poli suave 50,26 50,46 92,46 92,26 & +poli naranja 59,20 65,20 65,42 59,42 & t 41 8 electrones & t 80 51 $\mathrm{Cu^{2+}}$ en agua :: Corriente por tiempo: culombios | caja m 24 36 34 9 azul entre 96 500 & t 24 45 moles de electrones :: Un mol de electrones lleva 96 500 C | +bola u1 82 34 3.6 cian 2+ & +bola u2 86 41 3.6 cian 2+ & +bola e1 74 31 1.4 azul & +bola e2 74 36 1.4 azul & +flecha 77.6 34 68 34 tinta & t 84 20 entre 2 :: Cada ion de cobre necesita dos electrones | +poli #c4622d 57,30 59,30 59,42 65,42 65,30 67,30 67,44 57,44 & ico p 92 9 6 verde scale & t 76 9 por 63,5 & t 40 51 gramos de cobre :: Por la masa molar: el cobre que se deposita
+- Multiplica la corriente por los segundos: tienes los culombios. ^0
 - Cada mol de electrones lleva unos 96 500 culombios: es la constante de **Faraday**. ^1
 - Cada $\mathrm{Cu^{2+}}$ necesita 2 electrones. ^2
 - Multiplica por la masa molar y tienes los gramos. ^3
@@ -1129,9 +1132,11 @@ idea: Lo que decide es si las cadenas están sueltas, atadas o a medio atar.
 - Con cadenas **rectas** queda rígido y denso. ^1
 pre: Quieres hacer una bolsa flexible con polietileno. ¿Qué cadenas eliges? | Ramificadas => No encajan bien entre ellas y queda blando. | Rectas => Se empaquetan y queda rígido. | Unidas en red => Sería un plástico que no se funde.
 ## También los fabrica la naturaleza
-% red [link] Polímeros naturales | [leaf] Celulosa y almidón: glucosas en cadena ; [dna] ADN: nucleótidos ; [dumbbell] Proteínas: aminoácidos ; [trees] Caucho: isopreno
+% dib 100 56 | ico a 8 8 4.6 verde leaf & t 20 8 celulosa & linea 31.0 6.4 37.1 9.6 gris & linea 37.1 9.6 43.2 6.4 gris & linea 43.2 6.4 49.3 9.6 gris & linea 49.3 9.6 55.4 6.4 gris & linea 55.4 6.4 61.5 9.6 gris & linea 61.5 9.6 67.6 6.4 gris & linea 67.6 6.4 73.7 9.6 gris & bola a0 31.0 6.4 2.7 ambar & bola a1 37.1 9.6 2.7 ambar & bola a2 43.2 6.4 2.7 ambar & bola a3 49.3 9.6 2.7 ambar & bola a4 55.4 6.4 2.7 ambar & bola a5 61.5 9.6 2.7 ambar & bola a6 67.6 6.4 2.7 ambar & bola a7 73.7 9.6 2.7 ambar & t 93 8 glucosa :: Celulosa y almidón: glucosas en cadena | ico b 8 20 4.6 azul dna & t 18 20 ADN & linea 31.0 18.4 37.1 21.6 gris & linea 37.1 21.6 43.2 18.4 gris & linea 43.2 18.4 49.3 21.6 gris & linea 49.3 21.6 55.4 18.4 gris & linea 55.4 18.4 61.5 21.6 gris & linea 61.5 21.6 67.6 18.4 gris & linea 67.6 18.4 73.7 21.6 gris & bola b0 31.0 18.4 2.7 azul & bola b1 37.1 21.6 2.7 rojo & bola b2 43.2 18.4 2.7 verde & bola b3 49.3 21.6 2.7 ambar & bola b4 55.4 18.4 2.7 verde & bola b5 61.5 21.6 2.7 rojo & bola b6 67.6 18.4 2.7 azul & bola b7 73.7 21.6 2.7 rojo & t 93 20 nucleótidos :: El ADN: cuatro nucleótidos que se repiten | ico c 8 32 4.6 rojo dumbbell & t 20 32 proteína & linea 31.0 30.4 37.1 33.6 gris & linea 37.1 33.6 43.2 30.4 gris & linea 43.2 30.4 49.3 33.6 gris & linea 49.3 33.6 55.4 30.4 gris & linea 55.4 30.4 61.5 33.6 gris & linea 61.5 33.6 67.6 30.4 gris & linea 67.6 30.4 73.7 33.6 gris & bola c0 31.0 30.4 2.7 rojo & bola c1 37.1 33.6 2.7 lila & bola c2 43.2 30.4 2.7 cian & bola c3 49.3 33.6 2.7 naranja & bola c4 55.4 30.4 2.7 rosa & bola c5 61.5 33.6 2.7 verde & bola c6 67.6 30.4 2.7 ambar & bola c7 73.7 33.6 2.7 azul & t 93 32 aminoácidos :: Una proteína: hasta veinte aminoácidos distintos | ico d 8 44 4.6 tierra trees & t 19 44 caucho & linea 31.0 42.4 37.1 45.6 gris & linea 37.1 45.6 43.2 42.4 gris & linea 43.2 42.4 49.3 45.6 gris & linea 49.3 45.6 55.4 42.4 gris & linea 55.4 42.4 61.5 45.6 gris & linea 61.5 45.6 67.6 42.4 gris & linea 67.6 42.4 73.7 45.6 gris & bola d0 31.0 42.4 2.7 tierra & bola d1 37.1 45.6 2.7 tierra & bola d2 43.2 42.4 2.7 tierra & bola d3 49.3 45.6 2.7 tierra & bola d4 55.4 42.4 2.7 tierra & bola d5 61.5 45.6 2.7 tierra & bola d6 67.6 42.4 2.7 tierra & bola d7 73.7 45.6 2.7 tierra & t 93 44 isopreno :: El caucho sale de un árbol: isopreno
 - La celulosa de la madera y el almidón del pan son cadenas de glucosa. ^0
-- El ADN y las proteínas también son polímeros. ^2
+- El ADN también es un polímero. ^1
+- Y las proteínas. ^2
+- El caucho natural es una cadena de isopreno. ^3
 ej: ¿Por qué el PET es un poliéster? || Se forma al unir un ácido con dos grupos $-\mathrm{COOH}$ y un alcohol con dos grupos $-\mathrm{OH}$. Cada unión es un enlace éster y suelta agua: es una condensación.
 ! Pensar que todos los plásticos se reciclan fundiéndolos: los termoestables no se funden.
 > Relacionar la estructura de un polímero con sus propiedades y su uso.

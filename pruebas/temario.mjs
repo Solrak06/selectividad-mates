@@ -10,8 +10,9 @@ if (PT.length < 2) {
   process.exit(ap < n * .85 || sin.length ? 1 : 0);
 }
 const raiz = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), w = { console }; w.window = w; const ctx = vm.createContext(w), run = f => vm.runInContext(fs.readFileSync(path.join(raiz, f), 'utf8'), ctx, { filename: f });
-['js/materias.js', ...fs.readdirSync(path.join(raiz, 'js/temas')).map(f => 'js/temas/' + f), 'js/temario.js', 'js/temario/titulos.js', ...['algebra', 'geometria', 'analisis1', 'analisis2', 'probabilidad', 'estadistica'].map(f => `js/temario/${f}.js`), 'js/calculo.js', 'js/examenes.js', ...fs.readdirSync(path.join(raiz, 'data/examenes')).map(f => 'data/examenes/' + f), 'data/modelos-madrid.js', 'data/fechas-pau.js', 'data/glosario.js', 'data/repertorio.js', 'data/arte.js', 'js/indice.js', 'js/casos.js', 'js/cuentas.js', 'js/cerebro.js'].forEach(run);
-const P = w.CEREBRO.plano, T = vm.runInContext('TEMAS', ctx); let nn = 0, n = 0, tema = 0, ap = 0, sinCtx = [], no = [], fallos = [];
+['js/materias.js', ...fs.readdirSync(path.join(raiz, 'js/temas')).map(f => 'js/temas/' + f), 'js/temario.js', 'js/temario/titulos.js', ...['algebra', 'geometria', 'analisis1', 'analisis2', 'probabilidad', 'estadistica', 'sesiones-algebra', 'sesiones-geometria', 'sesiones-analisis', 'sesiones-probabilidad', 'sesiones-estadistica'].map(f => `js/temario/${f}.js`), 'js/calculo.js', 'js/examenes.js', ...fs.readdirSync(path.join(raiz, 'data/examenes')).map(f => 'data/examenes/' + f), 'data/modelos-madrid.js', 'data/fechas-pau.js', 'data/glosario.js', 'data/repertorio.js', 'data/palabras.js', 'data/arte.js', 'js/indice.js', 'js/casos.js', 'js/cuentas.js', 'js/cerebro.js'].forEach(run);
+const P = w.CEREBRO.plano, T = { ...vm.runInContext('TEMAS', ctx) }; for (const t of Object.values(w.SESIONES)) { const m = w.TEMARIO.mat.blocks.some(b => b.groups.some(g => g.topics.includes(t.id))) ? 'mat' : 'cs'; (T[m] = T[m] || []).push(t); } // las sesiones de Matemáticas van aparte
+let nn = 0, n = 0, tema = 0, ap = 0, sinCtx = [], no = [], fallos = [];
 for (const m in T) for (const t of T[m]) for (const s of t.secciones) {
   if (!s.titulo || P(s.html).length < 26 || nn++ % PT[1] !== PT[0]) continue; n++;
   const q = `explícame ${P(s.titulo).toLowerCase()}`, r = w.CEREBRO.responde(q, { m, azar: () => 0 }), h = P(r.h || ''), u = (r.fuentes || [])[0]?.u || '';

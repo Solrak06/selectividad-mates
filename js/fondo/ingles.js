@@ -237,7 +237,7 @@ ej: *Perhaps they missed the bus.* → *They might have missed the bus.*
 
 # ing-or-to
 ## -ing o to
-No hay una regla que lo cubra todo, pero ayuda pensar que *to* apunta hacia delante, a lo que aún no existe, y *-ing* trata la acción como una cosa ya conocida.
+No hay una regla que lo cubra todo, pero esto ayuda. *To* apunta hacia delante, a lo que aún no existe. *-ing* trata la acción como una cosa ya conocida.
 Apréndelos con su pareja: *suggest doing, manage to do, look forward to doing, be used to doing*.
 ej: *I look forward to hearing from you.* Ahí *to* es preposición, y por eso lleva *-ing*.
 ## Stop smoking, stop to smoke

@@ -2,14 +2,13 @@ TEMARIO_DE('arte', String.raw`
 # comentar-obra | Comentar una obra en cinco pasos | Aprender a mirar
 idea: Primero lo que ves. El nombre, al final.
 ## Los cinco pasos
-% cadena [eye] Describir => qué se ve > [ruler] Analizar => cómo está hecho > [message-circle] Explicar => qué significa > [clock] Situar => su época > [tag] Identificar => qué es, de quién, cuándo
+% obra espigadoras~ | f 16 27 70 62 tres mujeres recogen espigas | ! l 2 32 98 32 rojo el horizonte pasa por encima de sus espaldas | ! f 12 18 60 20 la gran cosecha es de otros, al fondo | ! f 2 4 96 92 Francia, 1857: el campo pobre como tema | ! f 16 27 70 62 Las espigadoras, de Millet: Realismo
 - El comentario tiene un orden, y siempre es el mismo. ^0
-- Primero cuentas **qué ves**. ^0
-- Luego, **cómo** está hecho. ^1
-- Después, **qué quiere decir** y para quién. ^2
-- Lo colocas en su tiempo. ^3
-- Y por último dices **qué obra es** y de quién. ^4
-- Vamos a hacerlo entero con un cuadro. ^4
+- Primero cuentas **qué ves**. ^1
+- Luego, **cómo** está hecho. ^2
+- Después, **qué quiere decir** y para quién. ^3
+- Lo colocas en su tiempo. ^4
+- Y por último dices **qué obra es** y de quién. Vamos a hacerlo entero con otro cuadro. ^5
 ## Paso 1: mira sin adivinar
 % obra libertad | m 47 4 24 58 ambar una mujer con una bandera | m 0 14 38 55 azul gente armada | m 0 66 98 32 rojo muertos en primer plano | m 86 34 12 24 verde una ciudad con humo
 - Todavía no digas quién lo pintó. Di lo que hay. ^0
@@ -36,11 +35,11 @@ pre: En un cuadro todo es pardo menos un vestido rojo. ¿Para qué sirve ese col
 - La siguen el pueblo y la burguesía. ^3
 - El mensaje: esta revolución es de todos. ^3
 ## Paso 5: ahora sí, ponle nombre
-% cadena [palette] Color, movimiento, emoción > [flag] Revolución de julio de 1830 > [tag] Romanticismo: Delacroix
-- El color manda sobre el dibujo. Hay movimiento y emoción. ^0
-- La escena es la revolución de **1830** en París. ^1
-- Conclusión: *La Libertad guiando al pueblo*, de **Eugène Delacroix**, pintura del **Romanticismo**. ^2
-- Si el nombre se te olvida, todo lo anterior sigue dando puntos. ^2
+% obra libertad~ | f 42 0 32 64 el color y el movimiento mandan | ! f 82 34 17 26 París, julio de 1830 | ! f 2 4 96 92 La Libertad guiando al pueblo, de Delacroix
+- Repasa lo que ya sabes de la lámina. ^0
+- El color manda sobre el dibujo. Hay movimiento y emoción. ^1
+- La escena es la revolución de **1830** en París. ^2
+- Conclusión: *La Libertad guiando al pueblo*, de **Eugène Delacroix**, pintura del **Romanticismo**. Si el nombre se te olvida, todo lo anterior sigue dando puntos. ^3
 ! Contar solo la historia que representa el cuadro.
 > Dos o tres imágenes para comentar y un tema o términos por definir.
 nombra: Lo que hay en el cuadro | 2 | una mujer con una bandera ; gente armada ; muertos en primer plano ; una ciudad con humo
@@ -172,10 +171,12 @@ idea: Una tabla, dos tablas, tres tablas. Cada cosa tiene su nombre.
 - **Pantocrátor**: Cristo en majestad, en el centro del tímpano o del ábside románico. ^0
 - **Tetramorfos**: a su alrededor, los cuatro evangelistas como **ángel**, **águila**, **león** y **toro**. ^4
 ## Cómo se hace una imagen
-% compara col filas: Con qué ; Sobre qué | [brick-wall] Fresco: pigmento y agua ; pared con cal húmeda | [egg] Temple: pigmento y yema ; tabla | [droplet] Óleo: pigmento y aceite ; tabla o lienzo | [grid-3x3] Mosaico: teselas de piedra o vidrio ; suelo o pared
+% galeria giotto Fresco: pigmento sobre cal húmeda ; anunciacion Temple: pigmento y yema, sobre tabla ; arnolfini Óleo: pigmento y aceite ; teodora Mosaico: teselas de piedra o vidrio ; cristo-cana Talla: madera esculpida y pintada
 - **Fresco**: hay que pintar antes de que seque. ^0
+- **Temple**: seca deprisa y deja contornos limpios. ^1
+- **Óleo**: seca despacio; por eso permite brillos y detalles. ^2
 - **Tesela**: cada piececita de un mosaico. ^3
-- **Talla**: esculpir quitando madera o piedra. ^3
+- **Talla**: esculpir quitando madera o piedra. ^4
 ## Trucos de la pintura
 % galeria gioconda Sfumato: bordes de humo ; judit-c Tenebrismo: luz contra negro ; medusa Escorzo: cuerpos hacia ti
 - ***Sfumato***: pasar de la luz a la sombra sin contornos. ^0
@@ -500,12 +501,11 @@ idea: Una esfera de aire con un agujero en el techo. Y un emperador que nunca en
 - Roma inventa el **retrato** realista y el **relieve histórico**, como el de la columna de Trajano. ^4
 pre: En la estatua de Prima Porta, Augusto va descalzo y con un niño dios al lado. ¿Qué quiere decir? | Que desciende de los dioses => Es propaganda: legitima su poder. | Que es pobre => Lleva una coraza llena de relieves. | Que está de vacaciones => Está hablando a sus tropas.
 ## Grecia y Roma, frente a frente
-% compara filas: Construye con ; Edificio estrella ; Se disfruta ; Escultura | [columns-3] Grecia: columna y dintel ; templo ; por fuera ; belleza ideal | [landmark] Roma: arco y hormigón ; termas, anfiteatro ; por dentro ; retrato real
-- Los mismos órdenes, dos maneras de pensar. ^0
-- Grecia no usa el arco en sus templos. ^1
-- Roma hace edificios para mucha gente. ^2
-- Lo importante pasa dentro. ^3
-- Y a Roma le interesa quién eres, con tus arrugas. ^4
+% dib 100 56 | fig t 24 17 24 claro templo & t 24 34 columna y dintel :: Grecia: el templo | poli tierra 58,6 96,6 96,28 58,28 & poli #5a3b24 62,16 70,16 70,28 62,28 & bola a1 66 16 4 #5a3b24 & poli #5a3b24 73,16 81,16 81,28 73,28 & bola a2 77 16 4 #5a3b24 & poli #5a3b24 84,16 92,16 92,28 84,28 & bola a3 88 16 4 #5a3b24 & t 77 34 arco y hormigón :: Roma: termas, anfiteatros | fig p 43 24 11 azul persona & +fig q1 66 23 9 azul persona & +fig q2 77 23 9 rosa persona & +fig q3 88 23 9 ambar persona :: Uno se mira por fuera; el otro se usa por dentro | bola c1 16 46 5 claro & t 31 46 ideal & bola c2 69 46 5 #d9a27a & +curva #5a3b24 66,43.6 69,42.8 72,43.6 & +curva #5a3b24 66,45.2 69,44.4 72,45.2 & +curva #5a3b24 66.4,49 69,48 71.6,49 & t 86 46 con arrugas :: Dos maneras de hacer una cara
+- Los mismos órdenes, dos maneras de pensar. Grecia no usa el arco en sus templos. ^0
+- Roma lo usa por todas partes: hace edificios para mucha gente. ^1
+- Y lo importante pasa dentro. ^2
+- A Grecia le interesa la belleza **ideal**. A Roma, quién eres, con tus arrugas. ^3
 ! Decir que el Partenón es romano o que el Panteón es griego.
 > Partenón, Doríforo, Panteón o Augusto de Prima Porta.
 nombra: Leer el Augusto | 3 | retrato: es él, idealizado ; brazo que da un discurso ; coraza con sus victorias ; Cupido: desciende de Venus
@@ -707,12 +707,12 @@ idea: Un Cristo que no pestañea y, un siglo después, un profeta que sonríe.
 - Es románico que ya anuncia el **gótico**. ^2
 pre: En un pórtico de piedra, dos profetas se sonríen y parecen charlar. ¿Qué está cambiando? | Que las figuras se relacionan => Así anuncia el Gótico el maestro Mateo. | Que la piedra se pinta => Ya se pintaba antes. | Que desaparecen los santos => Siguen ahí, solo que más humanos.
 ## Románico y Gótico, frente a frente
-% compara filas: Arco ; Techo ; Muro ; Figuras | [church] Románico: medio punto ; cañón y arista ; grueso, poca luz ; rígidas, simbólicas | [sparkles] Gótico: apuntado ; crucería ; vidrieras y arbotantes ; naturales, con emoción
-- Siglos XI y XII, y siglos XIII a XV. ^0
-- El arco. ^1
-- El techo. ^2
-- El muro. ^3
-- La escultura del Pórtico de la **Gloria**, del maestro **Mateo**, está justo en medio: los apóstoles ya se miran y sonríen. ^4
+% galeria fromista Románico: medio punto y muro grueso ; capilla Gótico: arco apuntado y vidrieras ; tahull Románico: figura rígida, símbolo ; gloria Entre los dos: ya se miran ; descendimiento Gótico final: emoción
+- Siglos XI y XII: arco de **medio punto**, bóveda de cañón o de arista y poca luz. ^0
+- Siglos XIII a XV: arco **apuntado**, bóveda de **crucería** y muros de cristal, sujetos por arbotantes. ^1
+- La figura románica no se mueve: importa lo que significa. ^2
+- La escultura del Pórtico de la **Gloria**, del maestro **Mateo**, está justo en medio: los apóstoles ya se miran y sonríen. ^3
+- La gótica acaba llorando de verdad. ^4
 ! Decir que el pintor románico «no sabía»: no quería copiar el mundo, sino enseñar una verdad.
 clasifica: ¿Románico o gótico? | Románico: bóveda de cañón, arco de medio punto, pantocrátor rígido ; Gótico: arbotante, vidriera, rosetón, figuras que se miran
 escribe: Compara la escultura románica y la gótica. | Románica: rígida, frontal, simbólica, adaptada al marco ; Gótica: más natural, con gestos y relación entre las figuras ; Las dos enseñan la doctrina a quien no sabe leer ; El *Pórtico de la Gloria*, del Maestro Mateo, marca el paso
@@ -777,11 +777,12 @@ escribe: Compara la pintura de Giotto con la de Van Eyck. | Giotto: siglo XIV, f
 # renacimiento-barroco | Florencia y la perspectiva | Renacimiento
 idea: Alguien traza unas líneas en una pared y la pared se abre.
 ## El ser humano, medida de todo
-% cadena [scroll] Se redescubre la Antigüedad > [ruler] Proporción y matemáticas > [eye] Perspectiva > [person-standing] Anatomía > [pen-line] El artista firma
+% galeria constantino Roma, delante de los ojos ; vitruvio La belleza se mide ; trinidad La perspectiva abre un hueco ; david-ma El cuerpo se estudia ; atenas El artista, entre los sabios
 - Italia, siglo XV. Hay ruinas romanas por todas partes y alguien vuelve a mirarlas. ^0
 - De ahí sale una idea: la belleza se puede **medir**. ^1
+- Con matemáticas, una pared plana parece honda. ^2
 - Las ciudades y familias ricas, como los **Médici**, pagan por ella. ^3
-- El artista deja de ser un artesano anónimo: ahora es un intelectual. ^4
+- El artista deja de ser un artesano anónimo: ahora es un intelectual. **Rafael** se pinta a sí mismo en un rincón de este fresco. ^4
 @ linea {"h":[["1436","Cúpula de Florencia"],["1498","La última cena"],["1504","David"],["1512","Capilla Sixtina"],["1588","Entierro del señor de Orgaz"],["1652","Éxtasis de santa Teresa"],["1656","Las meninas"]]}
 ## Una cúpula que nadie sabía cerrar
 % obra florencia | m 57 17 27 40 rojo la cúpula: 45 metros de ancho | l 70 20 60 52 ambar & l 70 20 71 52 ambar & l 70 20 81 52 ambar nervios de piedra | p 71 14 azul linterna :: Pesa y aprieta los nervios para que no se abran | m 14 27 9 58 verde campanario de Giotto
@@ -948,11 +949,11 @@ idea: Dibujo en Florencia, color en Venecia y una llama en Toledo.
 - **Tiziano**: Venecia. El **color** manda sobre el dibujo y la pincelada se suelta. ^1
 - Retrató a Carlos V a caballo, como a un emperador romano. ^1
 ## Quién es quién
-% tabla Etapa ; Artistas ; Idea / Quattrocento, Florencia ; Brunelleschi, Donatello, Masaccio, Botticelli ; perspectiva / Cinquecento, Roma ; Leonardo, Miguel Ángel, Rafael ; equilibrio / Venecia ; Tiziano ; el color / Manierismo ; El Greco ; romper las normas | fila 1 siglo XV | fila 2 principios del XVI | fila 3 color antes que dibujo | fila 4 finales del XVI
-- Siglo XV, Florencia: se inventan las reglas. ^1
-- Hacia 1500, Roma: se llega a la perfección. ^2
-- En Venecia, **Tiziano** construye con el **color**. ^3
-- Y cuando todo es perfecto, toca romperlo. ^4
+% galeria trinidad Quattrocento, Florencia: la perspectiva ; atenas Cinquecento, Roma: el equilibrio ; muhlberg Venecia, Tiziano: el color ; orgaz Manierismo, El Greco: romper las normas
+- Siglo XV, Florencia. **Brunelleschi**, **Donatello**, **Masaccio** y **Botticelli** inventan las reglas. ^0
+- Hacia 1500, Roma. **Leonardo**, **Miguel Ángel** y **Rafael** llegan a la perfección. ^1
+- En Venecia, **Tiziano** construye con el **color**. ^2
+- Y cuando todo es perfecto, toca romperlo: **El Greco**. ^3
 pre: En un cuadro no hay dibujo marcado: las formas salen de manchas de color. ¿De qué ciudad parece? | De Venecia => Tiziano construye con el color. | De Florencia => Allí manda el dibujo. | De Toledo => Allí trabaja El Greco, con cuerpos alargados.
 ## Manierismo: romper la medida
 % obra orgaz | m 8 3 84 42 lila cuerpos muy largos y espacio irreal | m 3 54 94 43 ambar abajo, retratos tranquilos
@@ -989,9 +990,9 @@ idea: El mismo David. Uno piensa; el otro ya está girando.
 - Uno piensa; el otro hace fuerza. ^2
 - El de Bernini necesita espacio: parece que la piedra va a pasar a tu lado. ^3
 ## Por qué cambia todo
-% cadena [church] La Iglesia quiere emocionar > [crown] Los reyes quieren deslumbrar > [theater] El arte se vuelve teatro
+% galeria teresa La Iglesia quiere emocionar ; luisxiv Los reyes quieren deslumbrar ; mateo El arte se vuelve teatro
 - Media Europa se ha hecho protestante. La **Contrarreforma** quiere recuperar al creyente por el **sentimiento**. ^0
-- Los reyes absolutos usan el arte para impresionar. ^1
+- Los reyes absolutos usan el arte para impresionar. Luis XIV, vestido de sol. ^1
 - Resultado: escenas que parecen estar pasando delante de ti. ^2
 pre: ¿Por qué la Iglesia del siglo XVII pide cuadros tan emocionantes? | Para recuperar fieles => Es el arte de la Contrarreforma. | Para enseñar anatomía => El cuerpo es un medio para emocionar. | Para vender más cuadros => Los encargaba, no los vendía.
 ## Cuatro cambios
@@ -1192,11 +1193,11 @@ idea: Lágrimas de cristal, monjes de blanco y un limón que casi se huele.
 - **Luisa Roldán**, la Roldana, trabaja también el barro, como aquí. ^3
 - Muchas tallas se hicieron para las procesiones, y aún salen a la calle. ^3
 ## El Siglo de Oro en una tabla
-% tabla Pintor ; Qué lo distingue ; Una obra / Zurbarán ; monjes, telas blancas, silencio ; San Hugo en el refectorio / Ribera ; realismo duro ; El martirio de san Felipe / Murillo ; ternura ; Niños comiendo uvas y melón / Velázquez ; el aire ; Las meninas | fila 1 | fila 2 | fila 3 | fila 4
-- **Zurbarán**: sobriedad. ^1
-- **Ribera**: piel arrugada, dolor de verdad. ^2
-- **Murillo**: niños y Vírgenes dulces. ^3
-- **Velázquez**: lo reúne todo. ^4
+% galeria zurbaran Zurbarán: telas blancas y silencio ; ribera Ribera: realismo duro ; murillo-n Murillo: ternura ; meninas Velázquez: el aire
+- **Zurbarán**: monjes, sobriedad. ^0
+- **Ribera**: piel arrugada, dolor de verdad. ^1
+- **Murillo**: niños y Vírgenes dulces. ^2
+- **Velázquez**: lo reúne todo. ^3
 ## Madera que parece viva
 % galeria juni Juan de Juni: dolor retorcido ; cristo-cana Gregorio Fernández: heridas de verdad ; roldan Luisa Roldán: ternura en barro
 - En España se talla en **madera** y se pinta: **policromía**. ^0
@@ -1567,15 +1568,23 @@ escribe: Comenta la Sagrada Familia, de Gaudí. | Barcelona, desde 1882; Gaudí 
 # siglo-xx-arte | Expresionismo y Fauvismo | El siglo XX
 idea: Una cámara copia mejor. ¿Entonces? Un cielo que grita y una cara verde.
 ## Una pregunta y muchas respuestas
-% red [camera] La foto ya copia | [palette] Fauvismo => color libre ; [frown] Expresionismo => angustia ; [box] Cubismo => varios puntos de vista ; [car] Futurismo => velocidad ; [shapes] Abstracción => sin figura ; [toilet] Dadaísmo => provocación ; [moon] Surrealismo => sueños
-- Una cámara copia la realidad en un segundo. ¿Para qué pintar? ^0
-- Cada **vanguardia** da su propia respuesta, y casi todas en veinte años. ^3
-- Vamos a verlas una a una. ^7
+% galeria daguerre La foto ya copia la realidad ; kirchner Expresionismo: angustia ; gris Cubismo: varios puntos de vista ; boccioni Futurismo: velocidad ; kandinsky Abstracción: sin figura
+- Una cámara copia la realidad en minutos. ¿Para qué pintar? ^0
+- Cada **vanguardia** da su propia respuesta. Pintar lo que se siente. ^1
+- Enseñar una cara por varios lados a la vez. ^2
+- Atrapar el movimiento. ^3
+- O dejar solo el color y la forma. Casi todas nacen en veinte años. Vamos a verlas una a una. ^4
 @ linea {"h":[["1905","Fauvismo y Die Brücke"],["1907","Las señoritas de Avignon"],["1913","Composición VII, de Kandinsky"],["1917","Fuente, de Duchamp"],["1924","Manifiesto surrealista"],["1937","Guernica"],["1962","Marilyn, de Warhol"]]}
 ## ¿Qué rompe cada uno?
-% red [palette] Vanguardias | [paintbrush] Fauvismo: el color ; [frown] Expresionismo: la calma ; [box] Cubismo: el punto de vista ; [zap] Futurismo: la quietud ; [shuffle] Dadaísmo: la idea de arte ; [moon] Surrealismo: la lógica ; [shapes] Abstracción: el parecido
+% dib 100 56 | poli claro 8,8 20,8 18.6,19 9.4,19 & arco 20 13 3.4 -90 90 gris & t 14 24.5 una taza :: La misma taza, pintada por cada uno | poli rosa 32,8 44,8 42.6,19 33.4,19 & poli lima 38,8 44,8 42.6,19 38,19 & arco 44 13 3.4 -90 90 naranja & t 38 24.5 fauvismo :: Rompe el color real | poli #4b1d6b 57,6 70,9 65,20 55,18 & linea 57 6 63 14 rojo & linea 63 14 55 18 rojo & linea 63 14 70 9 rojo & linea 69 12 74 9 gris & linea 74 9 72 17 gris & linea 72 17 67 16 gris & t 62 24.5 expresionismo :: Rompe la calma | poli tierra 79,10 86,7 88,19 81,19 & poli gris 86,7 92,11 90,19 88,19 & bola cu 83.6 10.4 2.2 claro & arco 92 14 3 -90 90 gris & poli #a9835b 80,14 87,13 88,19 81,19 & t 86 24.5 cubismo :: Rompe el punto de vista único | poli #cfd6ff 3,33 13,33 11.8,44 4.2,44 & poli #8fa3ff 8,33 18,33 16.8,44 9.2,44 & poli azul 13,33 23,33 21.8,44 14.2,44 & arco 23 38 3 -90 90 azul & t 14 49.5 futurismo :: Rompe la quietud | poli gris 31,41 45,41 45,45 31,45 & poli claro 33.4,31 42.6,31 44,41 32,41 & arco 43.4 36 3 -90 90 gris & t 38 49.5 dadaísmo :: Rompe la idea de arte: una taza del revés, en su pedestal | poli #8fc3ea 56,33 68,33 66.6,44 57.4,44 & arco 68 38 3.4 -90 90 gris & +fig z 62 38 7 naranja pez & +ico nu 63 30 3 claro cloud & t 62 49.5 surrealismo :: Rompe la lógica | poli rojo 79,31 86,31 86,38 79,38 & bola ab 89 41 3.6 azul & linea 78 45 95 32 gris & t 86 49.5 abstracción :: Rompe el parecido
 - Cada **ismo** ataca una regla distinta. ^0
-- Aprende la regla que rompe y ya tienes el rasgo principal. ^7
+- El **fauvismo**, los colores de verdad. ^1
+- El **expresionismo**, la calma. ^2
+- El **cubismo**, mirar desde un solo sitio. ^3
+- El **futurismo**, estarse quieto. ^4
+- El **dadaísmo**, lo que llamamos arte. ^5
+- El **surrealismo**, lo razonable. ^6
+- La **abstracción** se queda sin taza. Aprende la regla que rompe y ya tienes el rasgo principal. ^7
 ## Expresionismo: deformar para sentir
 % obra grito | l 0 44 98 92 rojo el puente se te echa encima | m 0 2 94 28 ambar el cielo ondula como un sonido | f 38 48 26 48 una cara que casi es una calavera | m 0 30 12 24 azul dos paseantes tan tranquilos
 - **Munch** lo pinta en 1893. Es el gran antecedente. ^0
@@ -1840,10 +1849,11 @@ idea: Pintura que gotea, latas de sopa repetidas y un museo con escamas.
 - **Minimalismo**: la misma caja, una y otra vez. ^3
 - Y el **arte conceptual** da el último paso: basta con la idea. ^3
 ## El arte tras la guerra
-% compara col filas: Qué hace ; Movimiento | [droplets] Pollock: gotea y salpica ; expresionismo abstracto | [shopping-cart] Warhol: repite latas y famosos ; *pop art* | [lightbulb] Kosuth: enseña una idea ; arte conceptual
+% dib 100 56 | poli papel 4,6 32,6 32,36 4,36 & +curva tinta 6,30 12,12 18,28 24,10 30,26 22,33 10,20 & +curva rojo 7,12 15,22 26,14 29,31 17,34 & +curva ambar 8,34 14,16 28,20 21,8 9,9 & +bola g1 12 25 .9 azul & +bola g2 25 28 1.1 tinta & +bola g3 19 17 .8 rojo & t 18 43 Pollock :: Expresionismo abstracto: gotea y salpica | poli papel 37,6 64,6 64,36 37,36 & +poli rojo 40,8 48,8 48,14 40,14 & +poli claro 40,14 48,14 48,20 40,20 & +poli azul 53,8 61,8 61,14 53,14 & +poli claro 53,14 61,14 61,20 53,20 & +poli verde 40,23 48,23 48,29 40,29 & +poli claro 40,29 48,29 48,34 40,34 & +poli ambar 53,23 61,23 61,29 53,29 & +poli claro 53,29 61,29 61,34 53,34 & t 50 43 Warhol :: Pop art: repite un producto | poli tierra 70,16 72,16 72,26 79,26 79,28 72,28 72,36 70,36 & poli tierra 77,28 79,28 79,36 77,36 & poli papel 83,6 95,6 95,20 83,20 & +poli gris 86,8.6 87.2,8.6 87.2,12.8 91.4,12.8 91.4,14 87.2,14 87.2,18 86,18 & poli papel 83,23 95,23 95,36 83,36 & +linea 85 26 93 26 gris & +linea 85 29 93 29 gris & +linea 85 32 90 32 gris & t 83 43 Kosuth :: Arte conceptual: la silla, su foto y su definición
 - Muchos artistas habían huido de la guerra a **Nueva York**, que toma el relevo de París. ^0
 - **Pollock** pinta en el suelo, dejando caer la pintura: ***dripping***. ^0
 - **Andy Warhol** repite latas de sopa y retratos con **serigrafía**: el arte como producto. ^1
+- **Joseph Kosuth** pone una silla, su foto y su definición. La obra es la pregunta: ¿cuál es la silla? ^2
 pre: Warhol pinta treinta y dos latas de sopa casi idénticas. ¿Qué dice sobre el arte? | Que también es un producto => Se fabrica en serie, como la sopa. | Que tiene que ser único => Lo repite a propósito. | Que ya no sabe pintar => Venía del dibujo publicitario.
 ## Bilbao, 1997
 % obra gugg | m 4 46 46 28 ambar titanio que cambia con la luz | m 32 28 34 24 azul volúmenes que chocan, dibujados con ordenador | p 45 84 rojo «Maman», de Louise Bourgeois
@@ -1867,7 +1877,7 @@ escribe: Explica dos corrientes artísticas posteriores a 1945. | Expresionismo 
 # mujeres-arte | Pintoras que tuvieron que abrirse paso | Miradas al arte
 idea: Se pinta pintando. No hay mejor respuesta.
 ## Por qué faltan
-% cadena [school] Sin academia ni modelos > [flower-2] Solo flores y retratos > [user] Firma el padre o el marido > [book-x] Los libros no las citan > [search] Hoy se investigan
+% dib 100 56 | fig pu 11 20 24 tierra puerta & +ico ca 17 26 4 rojo lock & t 11 39 academia & t 11 45 cerrada :: No podían estudiar el cuerpo | poli papel 24,10 38,10 38,30 24,30 & +ico fl 31 20 5 rosa flower-2 & t 31 39 flores, & t 31 45 retratos :: Géneros «menores» | poli papel 44,10 58,10 58,30 44,30 & +ico fi 51 20 5 gris signature & t 51 39 firma él :: El padre, el marido o el maestro | ico li 71 20 7.4 azul book-x & t 71 39 no sale :: Los libros no las citan | ico lu 90 20 7.4 verde search & t 90 39 hoy se & t 90 45 investiga :: 1971: la pregunta de Linda Nochlin
 - Para pintar un gran cuadro de historia había que estudiar el cuerpo desnudo. A ellas se les **prohibía**. ^0
 - Les quedaban los géneros «menores». ^1
 - Muchas obras acabaron con el nombre de otro. ^2
@@ -1955,11 +1965,11 @@ ver: obra madura~ | z 52 36 22 22 ^1
 # mirada | Artistas del siglo XX y la mirada | Miradas al arte
 idea: Una araña enorme que cuida y un grupo de gorilas que cuenta cuadros.
 ## El siglo XX
-% tabla Artista ; Qué mira ; Una obra / Frida Kahlo ; su cuerpo y su dolor ; Las dos Fridas / Maruja Mallo ; la fiesta popular ; La verbena / Louise Bourgeois ; la madre y el miedo ; Maman / Zaha Hadid ; edificios que fluyen ; Heydar Aliyev, Bakú | fila 1 | fila 2 | fila 3 | fila 4
-- **Frida Kahlo** convierte su propia vida en tema. ^1
-- **Maruja Mallo**, de la generación del 27, llena el lienzo de ferias y máquinas. ^2
-- **Louise Bourgeois** hace esculturas de su memoria. ^3
-- **Zaha Hadid** fue la primera mujer con el premio **Pritzker** de arquitectura, en 2004. ^4
+% dib 100 56 | fig f1 17 14 20 claro mujer & fig f2 31 14 20 rojo mujer & +bola h1 17 15 1.6 rojo & +bola h2 31 15 1.6 #7a1020 & +curva rojo 17,15 21,20 27,20 31,15 & t 24 28 Frida Kahlo :: Las dos Fridas, 1939 | arco 76 12 9 0 360 ambar & linea 67 12 85 12 ambar & linea 76 3 76 21 ambar & linea 69.6 5.6 82.4 18.4 ambar & linea 82.4 5.6 69.6 18.4 ambar & +bola n1 67 12 1.8 rojo & +bola n2 85 12 1.8 azul & +bola n3 76 3 1.8 verde & +bola n4 76 21 1.8 rosa & +bola n5 69.6 5.6 1.8 naranja & +bola n6 82.4 18.4 1.8 lila & +bola n7 82.4 5.6 1.8 cian & +bola n8 69.6 18.4 1.8 lima & t 76 28 Maruja Mallo :: La verbena, 1927 | bola ar 24 38 3 gris & bola ab 24 42 2.2 gris & curva gris 22,37 16,32 12,48 & curva gris 22,38 13,35 6,48 & curva gris 26,37 32,32 36,48 & curva gris 26,38 35,35 42,48 & curva gris 23,37 20,32 18,48 & curva gris 25,37 28,32 30,48 & t 24 53 Louise Bourgeois :: Maman, 1999: una araña de bronce y acero | forma claro 56,47 60,38 68,33 76,38 82,31 90,35 97,47 & curva azul 58,45 66,38 75,42 83,36 94,45 & curva azul 62,46 70,41 78,44 86,40 92,46 & t 76 53 Zaha Hadid :: Centro Heydar Aliyev, Bakú, 2012
+- **Frida Kahlo** convierte su propia vida, y su dolor, en tema. ^0
+- **Maruja Mallo**, de la generación del 27, llena el lienzo de ferias y máquinas. ^1
+- **Louise Bourgeois** hace esculturas de su memoria: la araña es su madre, que tejía. ^2
+- **Zaha Hadid** hace edificios que fluyen. Fue la primera mujer con el premio **Pritzker** de arquitectura, en 2004. ^3
 ## Una araña que protege
 % obra gugg | z 34 74 26 22 :: «Maman», de Louise Bourgeois, junto al Guggenheim de Bilbao
 - Mira abajo, junto a la ría. ^0
@@ -2084,12 +2094,12 @@ pre: El Crystal Palace se levanta en unos meses. ¿Qué truco usa Paxton? | Piez
 - **Restaurar** es reparar **sin inventar**: lo nuevo se distingue de cerca y se puede quitar. ^1
 - Si no se nota, engañas a quien la mira. ^2
 ## De quién es el patrimonio
-% red [landmark] Patrimonio | [globe] UNESCO => Patrimonio Mundial ; [building] Museo => conserva, investiga y enseña ; [scale] Debate => ¿de quién son los mármoles del Partenón? ; [triangle-alert] Amenazas => guerra, expolio, turismo masivo ; [recycle] Reutilizar => una fábrica, un museo
-- La **UNESCO** declara qué lugares son de toda la humanidad. ^1
-- Un **museo** no es un almacén. ^2
-- Muchas piezas salieron de su país en épocas de dominio. Hoy se discute si deben volver. ^3
-- El peligro no es solo la humedad: también somos nosotros. ^4
-- Usar un edificio es una forma de salvarlo. ^5
+% galeria segovia UNESCO: de toda la humanidad ; prado Museo: conserva, investiga y enseña ; partenon ¿De quién son sus mármoles? ; notredame Amenazas: el fuego de 2019 ; cordoba Usar un edificio lo salva
+- La **UNESCO** declara qué lugares son de toda la humanidad. ^0
+- Un **museo** no es un almacén. ^1
+- Muchas piezas salieron de su país en épocas de dominio. Hoy se discute si deben volver. ^2
+- El peligro es el fuego, la guerra o el expolio. Y también somos nosotros: el turismo masivo. ^3
+- Una mezquita que hoy es catedral, una fábrica que pasa a museo: usar un edificio es una forma de salvarlo. ^4
 ! Restaurar «para que quede como nuevo»: lo añadido debe notarse de cerca y poder quitarse.
 > Puede caer como pregunta temática: arte y tecnología, urbanismo o conservación.
 clasifica: Amenazas al patrimonio | Naturales: humedad, terremoto ; Humanas: guerra, expolio, turismo masivo

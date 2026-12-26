@@ -75,12 +75,15 @@ idea: Cinco preguntas antes de hablar y tres escuelas para contestarlas.
 - **Desde fuera**: me muevo y entonces siento. ^1
 - **Con lo mínimo**: solo cuerpo y voz. ^2
 ## Cinco preguntas antes de hablar
-% red [drama] Mi personaje | [user] ¿Quién soy? ; [map-pin] ¿Dónde estoy? ; [clock] ¿Cuándo? ; [target] ¿Qué quiero? ; [ban] ¿Qué me lo impide?
-- Son las **circunstancias dadas** y el objetivo. ^5
-- Sin ellas recitas. Con ellas, actúas.
+% dib 100 56 | fig h 50 28 30 azul rey & ico a 16 9 5 azul user & t 17 18 ¿quién soy? :: Hamlet, príncipe de Dinamarca | ico b 84 9 5 verde map-pin & t 82 18 ¿dónde estoy? :: En el castillo de Elsinor | ico c 11 33 5 lila clock & t 14 42 ¿cuándo? :: De noche: acaba de ver un fantasma | ico d 88 33 5 ambar target & t 84 42 ¿qué quiero? :: Vengar a mi padre | ico e 50 7 5 rojo ban & t 50 50 ¿qué me lo impide? :: Mis dudas
+- ¿Quién eres? No «Hamlet»: un hijo de luto. ^0
+- ¿Dónde estás? ^1
+- ¿Cuándo pasa? Son las **circunstancias dadas**. ^2
+- ¿Qué quieres? Es tu **objetivo**. ^3
+- ¿Qué te lo impide? Sin estas respuestas recitas. Con ellas, actúas. ^4
 pre: Una actriz dice su texto sin fallar y no la crees. ¿Qué no se ha preguntado? | Qué quiere su personaje => Sin objetivo se recita. | Cuántas frases tiene => Se las sabe todas. | Dónde está el foco => No arregla la verdad de la escena.
 ## El método de Stanislavski, en cuatro llaves
-% cadena [help-circle] Circunstancias dadas => quién, dónde, cuándo > [sparkles] El «si mágico» => ¿y si me pasara a mí? > [target] Objetivo => qué quiero en esta escena > [flag] Superobjetivo => qué quiero en toda la obra
+% dib 100 56 | fig a 14 38 26 azul rey & ico t 34 20 6 gris file-text & t 34 30 el texto :: Circunstancias dadas: quién, dónde, cuándo | ico q 14 12 6 rosa sparkles & t 40 6 ¿y si fuera yo? :: El «si mágico» | flecha 24 40 38 40 ambar & bola o1 42 40 3 ambar 1 & flecha 47 40 56 40 ambar & bola o2 60 40 3 ambar 2 & flecha 65 40 74 40 ambar & bola o3 78 40 3 ambar 3 & t 58 49 un objetivo en cada escena :: Objetivo: qué quiero aquí y ahora | flecha 44 36 74 19 rojo & flecha 62 36 77 21 rojo & flecha 79 36 83 23 rojo & ico f 84 14 7 rojo flag & t 80 4 hacer justicia :: Superobjetivo: qué quiero en toda la obra
 - El actor empieza por los datos del texto. ^0
 - Luego se pregunta qué haría **él** ahí. ^1
 - En cada escena persigue un **objetivo**. ^2
@@ -99,14 +102,17 @@ escribe: Prepara a un personaje que conozcas con el método de Stanislavski. | C
 # montaje | El equipo y el calendario | Montar un espectáculo
 idea: De la idea al estreno, con unas cuentas que cuadran y alguien que da la señal.
 ## El camino entero
-% cadena [lightbulb] Idea y dramaturgia > [coins] Equipo y presupuesto > [pencil-ruler] Diseños > [repeat] Ensayos > [clipboard-check] Ensayo general > [theater] Estreno > [truck] Gira
-- **Preproducción**: hasta que empiezan los ensayos. ^2
-- **Producción**: ensayar, construir, probar. ^4
-- **Exhibición**: funciones, gira y desmontaje. ^6
+% dib 100 56 | poli azul 2,30 35,30 35,37 2,37 : preproducción & ico a 8 18 5.4 azul lightbulb & ico b 19 18 5.4 azul coins & ico c 30 18 5.4 azul pencil-ruler :: Idea, equipo y presupuesto, diseños | poli ambar 36,30 66,30 66,37 36,37 : producción & ico d 43 18 5.4 ambar repeat & ico e 59 18 5.4 ambar clipboard-check :: Ensayos y ensayo general | poli rojo 67,30 98,30 98,37 67,37 : exhibición & ico f 75 18 5.4 rojo theater & ico g 90 18 5.4 rojo truck & linea 66.5 8 66.5 44 k & t 66 50 el estreno :: Funciones, gira y desmontaje
+- **Preproducción**: hasta que empiezan los ensayos. ^0
+- **Producción**: ensayar, construir, probar. ^1
+- **Exhibición**: funciones, gira y desmontaje. ^2
 ## Quién hace qué
-% tabla Oficio ; Se ocupa de / Dirección ; la visión del montaje / Dramaturgia ; el texto y su estructura / Producción ; dinero, permisos y calendario / Regiduría ; que todo ocurra a tiempo / Distribución ; que la obra viaje | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
-- La **dirección** decide el sentido; no hace la luz ni el vestuario. ^1
-- La **producción** hace que sea posible. ^3
+% dib 100 56 | poli tierra 24,6 76,6 76,28 24,28 & poli rojo 24,6 31,6 29,28 24,28 & poli rojo 69,6 76,6 76,28 71,28 & +fig p1 44 20 14 azul persona & +fig p2 56 20 14 rosa persona & ico a 50 44 6 ambar eye & t 50 53.5 dirección :: La visión del montaje | ico b 10 14 6 azul file-text & t 12 24 dramaturgia :: El texto y su estructura | ico c 12 40 6 verde coins & t 13 50 producción :: Dinero, permisos y calendario | ico d 88 14 6 rosa clock & t 88 24 regiduría :: Que todo ocurra a tiempo | ico e 87 40 6 naranja truck & t 87 50 distribución :: Que la obra viaje
+- La **dirección** decide el sentido; no hace la luz ni el vestuario. ^0
+- La **dramaturgia** ordena el texto. ^1
+- La **producción** hace que sea posible. ^2
+- La **regiduría** da las entradas: luz, sonido, actores. ^3
+- La **distribución** vende las funciones y la gira. ^4
 ## La mano que nadie ve
 % dib 100 56 | linea 6 30 94 30 & bola r 8 30 3 rojo & t 14 38 empieza | mueve r 32 30 & ico 32 14 5 ambar lightbulb & t 32 22 «luz 12, dentro» | mueve r 58 30 & ico 58 14 5 lila volume-2 & t 58 22 «sonido 8, dentro» | mueve r 84 30 & ico 84 14 5 azul user & t 84 22 «Ana, a escena» & T 50 48 regiduría
 - Durante la función manda la **regiduría**. ^0
@@ -118,8 +124,12 @@ idea: De la idea al estreno, con unas cuentas que cuadran y alguien que da la se
 - Los **derechos de autor** también se pagan.
 pre: Queréis poner una canción famosa en la función. ¿Qué hay que apuntar en las cuentas? | Los derechos de autor => También se pagan. | El volumen => Lo decide el equipo de sonido. | Nada, si es corta => Un trozo también tiene dueño.
 ## Montar un proyecto
-% cadena [lightbulb] Idea => qué queremos contar > [pen-tool] Dramaturgia => ordenar el material > [users] Reparto => quién hace qué > [repeat] Ensayos => probar y cortar > [theater] Estreno => delante de gente > [message-circle] Evaluación => qué ha funcionado
+% dib 100 56 | poli tierra 14,36 86,36 86,40 14,40 & ico i 50 10 6 ambar lightbulb & t 50 20 ¿quién cuida a quien cuida? :: Idea: qué queremos contar | caja c1 26 28 14 8 azul 1 & caja c2 42 28 14 8 azul 2 & caja c3 58 28 14 8 azul 3 & caja c4 74 28 14 8 azul 4 :: Dramaturgia: ordenar el material | quita c1 c2 c3 c4 & fig p1 30 29 14 rosa persona & fig p2 50 29 14 azul persona & fig p3 70 29 14 verde persona :: Reparto: quién hace qué | quita p3 & mueve p1 38 29 & mueve p2 62 29 & ico s 90 22 5 rojo scissors :: Ensayos: probar y cortar | quita s & fig a1 20 48 11 gris persona & fig a2 32 48 11 gris persona & fig a3 44 48 11 gris persona & fig a4 56 48 11 gris persona & fig a5 68 48 11 gris persona & fig a6 80 48 11 gris persona :: Estreno: delante de gente | ico m1 26 43 3.4 ambar message-circle & ico m2 50 43 3.4 ambar message-circle & ico m3 74 43 3.4 ambar message-circle :: Evaluación: qué ha funcionado
 - Se empieza por la pregunta, no por el decorado. ^0
+- Con lo que sale, se ordenan las escenas. ^1
+- Se reparten los papeles. ^2
+- Ensayar también es **quitar**. ^3
+- Llega el público. ^4
 - Evaluar también es parte del trabajo. ^5
 ## El equipo de un montaje
 % dib 100 56 | poli tierra 16,42 94,42 98,47 12,47 & poli rojo 16,4 22,4 19.6,42 16,42 & poli rojo 94,4 88,4 90.4,42 94,42 & linea 14 4 96 4 tinta & fig c 66 30 23 ambar casa & fig a 81 31 20 verde arbol & t 74 52 escenografía :: Equipo artístico: alguien diseña el espacio | poli #fbe6a0 37,5 43,5 53,42 29,42 & fig p 41 32 19 lila mujer & t 43 52 luz y vestuario :: También la luz, el vestuario y el sonido | fig r 6 36 15 azul persona & ico h 6 22 4 azul headphones & flecha 11 32 30 32 azul & t 9 52 regiduría :: Equipo técnico: quien da la entrada, cada noche, desde un lado
@@ -164,8 +174,10 @@ pre: La técnica de luces se pone enferma el día del estreno. ¿Qué salva la f
 - Cambia el **uso** y el público ve otra cosa.
 - El teatro nació al aire libre y sin enchufes.
 ## Justificar una decisión
-% cadena [eye] Qué pongo => una luz fría y lateral > [zap] Qué provoca => parece un quirófano > [lightbulb] Qué cuenta => en esa casa no hay cariño
-- Recurso, efecto y sentido. Si falta el tercero, es un capricho. ^2
+% focos lateral Qué pongo: una luz de lado | fria Qué provoca: parece un quirófano | cenital Qué cuenta: en esa casa no hay cariño
+- **Recurso**: qué pones. ^0
+- **Efecto**: qué provoca. ^1
+- **Sentido**: qué cuenta. Si falta, es un capricho. ^2
 ! Proponer un recurso porque queda bonito: di qué efecto tiene y qué cuenta.
 > Proyecto de montaje de una escena con justificación de cada decisión.
 nombra: Cuatro sitios para un foco | 3 | desde arriba ; frontal ; lateral ; contra
@@ -199,11 +211,11 @@ idea: Un coro canta a Dioniso, alguien se separa y contesta: ha nacido el teatro
 - **Episodios** y **estásimos** se turnan: acción y reflexión. ^3
 - El **éxodo** cierra. ^4
 ## Para qué sirve una máscara
-% red [drama] La máscara griega | [eye] verla desde la última grada ; [users] un actor, varios papeles ; [user-round-plus] hombres que hacen de mujeres ; [church] recuerdo del rito
-- El teatro era enorme: la cara tenía que leerse de lejos. ^1
-- Con tres actores como mucho, cambiar de máscara era cambiar de personaje. ^2
-- Solo actuaban hombres. ^3
-- Y venía de una fiesta religiosa. ^4
+% dib 100 56 | poli tierra 60,50 60,42 70,42 70,34 80,34 80,26 90,26 90,18 98,18 98,50 & fig v 94 13 9 gris persona & fig a 16 38 22 azul persona & +ico m 16 24 9 ambar drama & punt 90 13 27 22 gris :: Se ve desde la última grada | +ico m2 36 24 7 rojo venetian-mask & +ico m3 52 24 7 lila hat-glasses & fl=flecha 26 13 46 13 gris :: Tres actores, muchos papeles | quita m2 m3 fl & fig b 42 38 22 rosa mujer & flecha 25 38 34 38 gris :: Un hombre hace de reina | ico r 48 11 6 lila wine & t 26 5 fiesta de Dioniso :: Recuerda el rito
+- El teatro era enorme: la cara tenía que leerse de lejos. ^0
+- Con tres actores como mucho, cambiar de máscara era cambiar de personaje. ^1
+- Solo actuaban hombres. ^2
+- Y venía de una fiesta religiosa. ^3
 pre: En un teatro griego estás a sesenta metros del actor. ¿Cómo sabes que sufre? | Por la máscara => Su gesto se lee desde lejos. | Por sus lágrimas => Nadie las vería. | Por una pantalla => Faltan veinticinco siglos.
 ## Un dios con grúa
 % dib 100 56 | poli papel 10,14 90,14 90,48 10,48 & fig 30 39 16 azul persona & fig 44 39 16 rojo mujer & t 37 27 no hay salida | linea 70 4 70 22 tinta & linea 56 4 84 4 tinta & fig 70 30 16 ambar rey & t 70 43 todo resuelto
@@ -279,7 +291,7 @@ idea: Una furgoneta con clásicos, tres sombreros de copa y tres mujeres que cam
 - **Sastre**: choca de frente con el régimen. También *La mordaza*. ^3
 pre: Una obra de 1932 espera veinte años para estrenarse porque nadie entiende su humor. ¿De quién es? | De Mihura => *Tres sombreros de copa*. | De Buero Vallejo => Empieza a estrenar en 1949. | De Lorca => Muere en 1936, con obras estrenadas.
 ## Mujeres que dirigen
-% compara col filas: De dónde es ; Qué hace | [users] Ariane Mnouchkine: Francia ; el Théâtre du Soleil, compañía sin estrellas, desde 1964 | [footprints] Pina Bausch: Alemania ; danza-teatro en Wuppertal, desde 1973 | [flame] Angélica Liddell: España ; escribe, dirige y actúa, desde 1993
+% dib 100 56 | fig m1 50 10 14 azul persona & fig m2 70 18 14 rosa persona & fig m3 70 36 14 verde persona & fig m4 50 43 14 ambar persona & fig m5 30 36 14 naranja persona & fig m6 30 18 14 lila persona & T 50 25 Mnouchkine & t 50 31.5 sin estrellas :: Francia: el Théâtre du Soleil, desde 1964 | ! fig p 16 30 24 lila mujer & T 18 50 Bausch & ico q 32 16 5 gris help-circle & fig d1 56 26 18 azul persona & fig d2 72 32 18 rosa persona & fig d3 88 24 18 verde persona & flecha 38 22 48 24 gris & t 72 48 danza-teatro :: Alemania: Wuppertal, desde 1973 | ! bola c 50 23 20 rojo & +fig l 50 25 26 cielo mujer & T 50 51 Liddell & fig g1 10 34 14 gris persona & fig g2 22 34 14 gris persona & fig g3 78 34 14 gris persona & fig g4 90 34 14 gris persona :: España: escribe, dirige y actúa, desde 1993
 - **Mnouchkine**: creación **colectiva**; todo el mundo cobra lo mismo. ^0
 - **Bausch**: preguntaba a sus bailarines y montaba la obra con las respuestas. ^1
 - **Angélica Liddell**: fundó la compañía Atra Bilis. Usa su cuerpo y su dolor para incomodar al público. ^2
@@ -300,19 +312,18 @@ escribe: Explica qué fue La Barraca y cita a dos directoras. | Grupo universita
 # corrientes-siglo-xx | Del teatro dramático al épico | Las corrientes del siglo XX
 idea: Una pregunta, para qué sirve el teatro, y una respuesta por cada autor.
 ## Una pregunta y muchas respuestas
-% red [users] ¿Qué le pasa al público? | [heart] Stanislavski: que se emocione ; [brain] Brecht: que piense ; [zap] Artaud: que tiemble ; [megaphone] Boal: que actúe ; [help-circle] Beckett: que no entienda para qué
-- Si recuerdas la respuesta de cada uno, puedes contestar casi cualquier pregunta corta. ^0
-- **Stanislavski** quiere que te creas al personaje. ^1
-- **Brecht**, que lo juzgues. ^2
-- **Artaud**, que lo sientas en el cuerpo. ^3
-- **Boal**, que subas y lo cambies. ^4
-- **Beckett** te deja esperando, como a sus personajes. ^5
+% dib 100 56 | fig e 74 24 26 azul persona & poli tierra 58,38 90,38 90,43 58,43 & fig p 24 34 26 gris persona & ico a 24 13 6 rosa heart & T 50 51 Stanislavski :: Que se emocione | ! fig e2 74 24 26 azul persona & poli tierra 58,38 90,38 90,43 58,43 & fig p2 24 34 26 gris persona & ico b 24 13 6 azul brain & T 50 51 Brecht :: Que piense | ! fig e3 74 24 26 azul persona & poli tierra 58,38 90,38 90,43 58,43 & fig p3 24 34 26 gris persona & ico c 24 13 6 rojo zap & vibra p3 1.4 0 & T 50 51 Artaud :: Que tiemble | ! fig e4 80 24 26 azul persona & poli tierra 58,38 90,38 90,43 58,43 & fig p4 64 24 26 gris persona & flecha 22 40 52 30 gris & ico d 64 6 5 naranja megaphone & T 50 51 Boal :: Que suba y actúe | ! fig ar 74 22 32 verde arbol & poli tierra 58,38 90,38 90,43 58,43 & fig p5 24 34 26 gris persona & ico f 24 13 6 gris help-circle & T 50 51 Beckett :: Que no entienda para qué
+- La pregunta es siempre la misma: ¿qué le pasa al público? **Stanislavski** quiere que te creas al personaje. ^0
+- **Brecht**, que lo juzgues. ^1
+- **Artaud**, que lo sientas en el cuerpo. ^2
+- **Boal**, que subas y lo cambies. ^3
+- **Beckett** te deja esperando, como a sus personajes. ^4
 ## Dramático, épico y posdramático
-% tabla Teatro ; Dramático ; Épico ; Posdramático / Qué hay ; una historia ; una historia contada ; imágenes y cuerpos / El público ; se emociona ; juzga ; une las piezas / Un nombre ; Aristóteles ; Brecht ; Heiner Müller | col 2 | col 3 | col 4
-- **Dramático** o aristotélico: conflicto, causa y efecto, y al final la catarsis. ^1
-- **Épico**: alguien te cuenta la historia y la para cuando quiere. ^2
-- **Posdramático**: el texto deja de mandar. Es una pieza más, como la luz, la música o el movimiento. ^3
-- El nombre lo puso el crítico Hans-Thies Lehmann en 1999. **Heiner Müller** es el ejemplo clásico, con *Máquina Hamlet*. ^3
+% dib 100 56 | T 17 4 Dramático & fig a 10 20 20 rojo persona & fig b 24 20 20 azul persona & ico c 17 35 5 naranja swords & ico h 17 49 5 rosa heart :: Una historia: el público se emociona | punt 33.5 2 33.5 54 gris & T 50 4 Épico & fig n 50 20 20 ambar persona & fig d1 41 35 11 rojo persona & fig d2 59 35 11 azul persona & ico br 50 49 5 azul brain :: Alguien la cuenta: el público juzga | punt 66.5 2 66.5 54 gris & T 83 4 Posdramático & ico i1 75 15 5 verde video & fig i2 91 18 14 rojo persona & ico i3 74 32 5 lila music & ico i4 90 34 5 ambar file-text & ico pz 83 49 5 gris puzzle :: Imágenes y cuerpos: el público une las piezas
+- **Dramático** o aristotélico: conflicto, causa y efecto, y al final la catarsis. ^0
+- **Épico**: alguien te cuenta la historia y la para cuando quiere. Es el de **Brecht**. ^1
+- **Posdramático**: el texto deja de mandar. Es una pieza más, como la luz, la música o el movimiento. ^2
+- El nombre lo puso el crítico Hans-Thies Lehmann en 1999. **Heiner Müller** es el ejemplo clásico, con *Máquina Hamlet*. ^2
 pre: Un narrador dice: «Ahora os cuento lo que pasó diez años después». ¿Qué teatro es? | Épico => Alguien cuenta y salta cuando quiere. | Aristotélico => Una escena causa la siguiente. | Posdramático => El texto ya no manda.
 ## Para qué está el narrador
 % teatro Teatro épico | fondo noche & e Narrador 20 ambar & e Madre 58 rojo & e Hijo 78 azul | d Narrador Hoy perderá a su hijo. | d Madre ¡Vendo correas! | d Narrador ¿Por qué sigue vendiendo?
@@ -341,9 +352,10 @@ fin: Época, corriente, un rasgo explicado y dos títulos: así se contesta cual
 # politico-crueldad | Teatro político, existencial y de la crueldad | Las corrientes del siglo XX
 idea: Denunciar, elegir sin instrucciones y que te sacuda.
 ## Teatro político y teatro documento
-% cadena [newspaper] Un hecho real => un juicio, una guerra > [file-text] Los papeles => actas, cartas, noticias > [scissors] El montaje => se elige y se ordena > [theater] La escena => sin inventar lo que se dice
+% dib 100 56 | ico a 12 18 7 rojo newspaper & t 12 30 un hecho :: Un juicio, una guerra | flecha 20 18 27 18 gris & ico b 36 18 7 ambar file-text & t 36 30 los papeles :: Actas, cartas, noticias | flecha 44 18 51 18 gris & ico c 60 18 7 azul scissors & t 60 30 el montaje :: Se elige y se ordena | flecha 68 18 75 18 gris & poli tierra 74,34 98,34 98,38 74,38 & fig e 86 24 20 rojo persona & t 86 44 la escena :: Sin inventar lo que se dice
 - **Teatro político**: usa el escenario para denunciar y mover a la acción. Lo impulsó **Erwin Piscator** en Alemania, con películas y carteles en escena. ^0
 - **Teatro documento**: además, trabaja solo con materiales reales. ^1
+- Los recorta y los ordena, pero no los cambia. ^2
 - *La indagación*, de **Peter Weiss** (1965), usa las actas del juicio a los guardianes de Auschwitz. ^3
 ## Una vida sin instrucciones
 % dib 100 56 | poli papel 4,8 46,8 46,42 4,42 & fig p 38 29 25 tierra puerta & fig a 11 32 18 azul mujer & fig b 20 32 18 verde persona & fig c 29 32 18 lila mujer & ico k 38 13 3.6 ambar lock & t 25 48 *A puerta cerrada* & t 25 53 Sartre, 1944 :: Existencialista: encerrados con lo que han elegido | linea 54 42 98 42 tierra & linea 92 42 92 20 tierra & linea 92 30 86 22 tierra & linea 92 26 97 19 tierra & linea 92 20 89 14 tierra & fig d 63 32 19 gris persona & fig e 75 32 19 naranja persona & ico h 69 12 4.8 ambar clock & t 76 48 *Esperando a Godot* & t 76 53 Beckett, 1953 :: Absurdo: esperan a alguien que no llega. Y vuelta a empezar
@@ -374,10 +386,9 @@ escribe: Compara el teatro político, el existencial y el de la crueldad. | Pol�
 # happening-mimo | Happening, performance y mimo | Las corrientes del siglo XX
 idea: Pasa de verdad, delante de ti, y a veces sin una palabra.
 ## Pasa de verdad
-% compara col filas: Qué es ; Quién decide ; Un nombre | [shuffle] *Happening*: algo que pasa ; el público participa y hay azar ; Allan Kaprow, 1959 | [timer] *Performance*: una acción ; la artista y su cuerpo ; Marina Abramović
+% dib 100 56 | T 25 5 Happening & fig a 10 24 15 rojo persona & fig b 23 32 15 azul persona & fig c 36 22 15 verde persona & fig d 42 38 13 ambar persona & ico k 24 16 5 naranja shuffle & t 25 49 entra el público :: Preparado a medias, único. Allan Kaprow, 1959 | punt 50 2 50 54 gris & T 75 5 Performance & caja m 75 34 10 4 tierra & fig e 64 28 20 rojo mujer & fig f 86 28 20 gris persona & punt 68 21 82 21 gris & t 75 49 la artista y su cuerpo :: Marina Abramović, The Artist Is Present, 2010
 - ***Happening***: un suceso preparado a medias, único, en el que el público entra. ^0
-- ***Performance***: la artista hace una acción real con su cuerpo. ^1
-- En *The Artist Is Present* (2010), Abramović se sentaba y miraba a quien se sentara enfrente. ^1
+- ***Performance***: la artista hace una acción real con su cuerpo. En *The Artist Is Present* (2010), Abramović se sentaba y miraba a quien se sentara enfrente. ^1
 ## Teatro sin apenas palabras
 % dib 100 56 | fig 18 24 24 azul persona & t 18 49 mimo & punt 30 14 30 42 | fig 50 24 24 rosa mujer & fig 60 24 24 lila persona & t 55 49 danza-teatro | fig 84 24 24 naranja persona & flecha 89 24 96 14 naranja & flecha 79 24 72 14 naranja & t 84 49 teatro gestual
 - **Mimo**: el cuerpo inventa lo que no está. Maestros: **Étienne Decroux**, **Marcel Marceau** y su personaje Bip, y **Jacques Lecoq** como pedagogo. ^0
@@ -446,17 +457,24 @@ idea: Eliges qué puerta abres. Y después explicas por qué te ha gustado.
 - En el teatro **inmersivo** no hay butaca: tú eliges qué puerta abres. ^1
 - Dos personas salen del mismo espectáculo habiendo visto cosas distintas. ^2
 ## Con sus propias palabras
-% cadena [mic] Entrevista => alguien cuenta algo real > [file-text] Transcripción => con sus dudas y pausas > [scissors] Montaje => se elige y se ordena > [theater] Escena => un actor lo dice igual
-- Es teatro ***verbatim***: palabra por palabra. ^3
-- Hoy también hay vídeo en directo, creación colectiva y repartos diversos.
+% dib 100 56 | fig a 14 34 24 verde persona & ico m 26 24 4.6 gris mic & T 58 14 «Yo… eh… me fui» :: Entrevista: alguien cuenta algo real | ico b 45 36 7 ambar file-text & flecha 28 36 36 36 gris & t 45 48 con sus dudas :: Transcripción: el «eh» se queda | ico c 64 36 7 azul scissors & t 64 26 se ordena :: Montaje: se elige | fig d 88 34 24 rojo persona & flecha 72 36 79 36 gris & t 87 50 igual :: Escena: un actor lo dice igual
+- Alguien cuenta lo que le ha pasado. ^0
+- Se copia tal cual, con sus pausas. ^1
+- Se elige qué entra y en qué orden. ^2
+- Es teatro ***verbatim***: palabra por palabra. Hoy también hay vídeo en directo, creación colectiva y repartos diversos. ^3
 ## Del gusto a la razón
 % hoja ~ Antes / {a:Me gustó mucho la luz.} / ~ Después / {b:La luz, fría y lateral,} {c:convierte la cocina en un quirófano} {d:y explica por qué esa madre no abraza a nadie.} | m a gris un gusto | m b azul recurso | m c ambar efecto | m d verde sentido
 - «Me gustó» no se puede discutir. Un argumento, sí. ^1
 - **Recurso, efecto, sentido**: vale para cualquier arte. ^4
 pre: «La obra es aburrida.» ¿Cómo lo conviertes en crítica? | Diciendo qué la frena => «Tres escenas repiten lo mismo y el ritmo cae». | Diciéndolo más fuerte => Seguiría siendo un gusto. | Dándole una nota => Un número no explica nada.
 ## Las partes de una crítica
-% cadena [ticket] Ficha => título, autoría, lugar > [book-open] De qué va => sin destriparlo > [target] Qué propone > [lightbulb] Cómo lo hace => actuación, espacio, luz > [scale] Valoración => con razones
-- Primero informa, después opina. ^4
+% hoja {a:*Bernarda*, de Lorca. Sala Norte, viernes.} {b:Una madre encierra a sus hijas tras un luto.} {c:El montaje las lleva a una lavandería.} {d:Luz blanca, ruido de máquinas.} {e:Funciona, porque el encierro se oye.} | m a azul ficha | m b verde de qué va | m c ambar qué propone | m d lila cómo lo hace | m e rojo valoración
+- Una crítica inventada, en cinco frases. ^0
+- La **ficha**: título, autoría, lugar. ^1
+- De qué va, sin destriparlo. ^2
+- Qué propone. ^3
+- Cómo lo hace: actuación, espacio, luz. ^4
+- Primero informa, después opina. Y con razones. ^5
 ! Quedarse en «me gustó»: un argumento dice qué recurso, qué efecto y qué sentido.
 ! Contar el final en una reseña: se dice de qué va, no cómo acaba.
 > Análisis de un espectáculo en foto o vídeo, o reseña.
@@ -504,10 +522,10 @@ pre: Tu escena es una discusión y los dos están sentados sin moverse. ¿Qué a
 - Un cambio de luz para el **giro** de la escena. ^1
 - El sonido también puede **callarse**. ^2
 ## Escribirlo: recurso, efecto, sentido
-% cadena [lamp] Recurso => una lámpara muy baja > [eye] Efecto => solo se ven las manos > [target] Sentido => nadie enseña la cara: todos ocultan algo
+% dib 100 56 | poli #23232b 4,2 96,2 96,46 4,46 & +linea 50 2 50 18 claro & +poli #e8b93a 44,18 56,18 58,23 42,23 & +poli #6b5a2a 42,23 58,23 74,38 26,38 & +poli #7a5230 20,38 80,38 80,42 20,42 & t 50 52 una lámpara muy baja :: Recurso: qué pongo | +bola m1 36 36 2.6 #f0c9a0 & +bola m2 44 36 2.6 #f0c9a0 & +bola m3 57 36 2.6 #c98d5e & +bola m4 65 36 2.6 #c98d5e :: Efecto: solo se ven las manos | +fig f1 14 24 24 #3a3a46 persona & +fig f2 86 24 24 #3a3a46 persona & +ico q 50 10 4 rojo eye-off :: Sentido: todos ocultan algo
 - **Qué** pones. ^0
 - **Qué** ve o siente el público. ^1
-- **Por qué** en esta escena. ^2
+- **Por qué** en esta escena: nadie enseña la cara. ^2
 ! Describir un decorado entero sin decir para qué: cada elemento necesita su sentido.
 > En Madrid: dirigir una escena dada, desarrollando cuatro aspectos de ocho.
 orden: Una propuesta de dirección | leer y buscar el conflicto > idea central > elegir cuatro aspectos > recurso, efecto y sentido de cada uno > revisar que encajan

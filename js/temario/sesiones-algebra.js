@@ -88,10 +88,11 @@ pre: Con esa misma matriz, la del cuarto de vuelta, ¿cuánto vale $A^{50}$? | $
 - Cada vez que multiplicas aparece otro 3. ^2
 - Con exponente $n$ hay $n-1$ productos, así que hay $n-1$ treses. ^3
 ## Demostrar que el patrón es verdad
-% cadena [circle-check] Se cumple con $n=1$ > [arrow-right] Si vale para $n$… > [arrow-up-right] …vale para $n+1$ > [infinity] Vale para todos
-Si te piden **demostrarlo**, se hace por inducción. ^0
-Supones que $A^n$ es la que dices y multiplicas una vez más por $A$. ^1
-Si sale la fórmula con $n+1$, cada número empuja al siguiente. ^3
+% dib 100 56 | linea 6 36 96 36 gris & poli azul 14,36 18,36 18,16 14,16 & poli gris 27,36 31,36 31,16 27,16 & poli gris 40,36 44,36 44,16 40,16 & poli gris 53,36 57,36 57,16 53,16 & poli gris 66,36 70,36 70,16 66,16 & poli gris 79,36 83,36 83,16 79,16 & flecha 5 18 12 18 verde & t 16 42 $n=1$ :: Se cumple con $n=1$: la primera ficha cae | ! linea 6 36 96 36 gris & poli gris 14,36 18,36 18,16 14,16 & poli gris 27,36 31,36 31,16 27,16 & poli gris 40,36 44,36 44,16 40,16 & poli ambar 53.4,34.3 57,36 65.5,17.9 61.8,16.2 & poli gris 66,36 70,36 70,16 66,16 & poli gris 79,36 83,36 83,16 79,16 & t 55 42 $n$ :: Si vale para $n$… | ! linea 6 36 96 36 gris & poli gris 14,36 18,36 18,16 14,16 & poli gris 27,36 31,36 31,16 27,16 & poli gris 40,36 44,36 44,16 40,16 & poli ambar 53.6,33.9 57,36 67.6,19 64.2,16.9 & poli azul 66.4,34.3 70,36 78.5,17.9 74.8,16.2 & poli gris 79,36 83,36 83,16 79,16 & t 55 42 $n$ & t 69 42 $n+1$ :: …vale para $n+1$: una empuja a la otra | ! linea 6 36 96 36 gris & poli azul 14.6,33.9 18,36 28.6,19 25.2,16.9 & poli azul 27.6,33.9 31,36 41.6,19 38.2,16.9 & poli azul 40.6,33.9 44,36 54.6,19 51.2,16.9 & poli azul 53.6,33.9 57,36 67.6,19 64.2,16.9 & poli azul 66.6,33.9 70,36 80.6,19 77.2,16.9 & poli azul 80.7,32.7 83,36 99.4,24.5 97.1,21.3 & t 52 48 caen todas :: Vale para todos
+- Si te piden **demostrarlo**, se hace por inducción. Primero, compruebas que vale con $n=1$. ^0
+- Supones que $A^n$ es la que dices. ^1
+- Multiplicas una vez más por $A$: si sale la fórmula con $n+1$, cada número empuja al siguiente. ^2
+- Y como el primero cayó, caen todos. ^3
 guia: $A=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ es un giro de 90°. Calcula $A^{50}$.
 ver: plano 0 -1 ; 1 0 | -1 0 ; 0 -1 | 0 1 ; -1 0 | 1 0 ; 0 1 ^1
 paso: ¿Cuánto vale $A^2$? | $-I$ => Dos cuartos de vuelta son media vuelta. | $I$ => Eso pasa a la cuarta. | $A$ => Habría que girar una vuelta entera más.
@@ -466,10 +467,11 @@ idea: Dibujas todo lo que está permitido, y el mejor resultado está en una esq
 - Lo último que toca es una **esquina**. Por eso basta con probar los vértices. ^2
 pre: Pruebas el coste en los cuatro vértices: 12, 30, 25 y 8. Quieres gastar lo mínimo. ¿Cuál es la respuesta? | El punto donde vale 8 => El mínimo también está en una esquina. | El punto donde vale 30 => Ese es el máximo. | Un punto del interior => Dentro nunca se mejora una esquina.
 ## La tabla de vértices
-% tabla Vértice ; $z=3x+2y$ / (0, 0) ; 0 / (4, 0) ; 12 / (4, 2) ; **16** / (0, 6) ; 12 | fila 1 | fila 2 | fila 3 El mayor: 16, con $x=4$ e $y=2$ | fila 4
+% dib 100 56 | linea 12 46 62 46 gris & linea 12 46 12 3 gris & poli cielo 12,46 44,46 44,33.4 12,8.2 & bola a 12 46 1.8 azul & bola b 44 46 1.8 azul & bola c 44 33.4 1.8 azul & bola d 12 8.2 1.8 azul & t 66 46 $x$ & t 17 4 $y$ & t 78 8 $z=3x+2y$ :: La región y sus cuatro vértices | t 20 42 (0, 0) & t 52 50.5 (4, 0) & t 78 18 (0, 0): sale 0 & t 78 25 (4, 0): sale 12 :: Sustituye uno a uno | t 54 31 (4, 2) & tinte c rojo & crece c 3 & T 78 33 (4, 2): sale 16 :: $3\cdot4+2\cdot2=16$ | t 22 8.2 (0, 6) & t 78 41 (0, 6): sale 12 :: El mayor: 16, con $x=4$ e $y=2$
+- Los candidatos son las esquinas. ^0
 - Sustituye cada vértice en la función. ^1
-- El mayor es el máximo y el menor, el mínimo. ^3
-- Si dos vértices vecinos empatan, vale todo el lado que los une. ^4
+- El mayor es el máximo. ^2
+- El menor, el mínimo. Si dos vértices vecinos empatan, vale todo el lado que los une. ^3
 ## Las palabras clave
 % compara [arrow-up] Se escribe $\geq$: al menos ; como mínimo ; no menos de | [arrow-down] Se escribe $\leq$: como máximo ; a lo sumo ; no más de
 - «Al menos» pide de esa cantidad para arriba. ^1

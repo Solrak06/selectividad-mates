@@ -17,7 +17,7 @@ def PL(G, z, mn=False):  # programación lineal: cada restricción es g(x, y) >=
             if r and len(r[0]) == 2 and all(e.subs(r[0]) >= 0 for e in E): W.add((r[0][x], r[0][y]))
     v = (min if mn else max)(z(*p) for p in W); return W, v, sorted(p for p in W if z(*p) == v)
 def texto(f): return open(os.path.join(R, f), encoding='utf8').read()
-for f in sorted(glob.glob(os.path.join(R, 'data/pau/*.js'))):
+for f in sorted(glob.glob(os.path.join(R, 'data/pau/*-*.js'))):
     mt, an = os.path.basename(f)[:-3].split('-')
     if solo and (mt != solo[0] or solo[1:] and an != solo[1]): continue
     T = texto(f'data/pau/{mt}-{an}.js'); P = {i: c_ for k_, c_ in re.findall(r'\n# (\S+(?: \S+)*)(\n[\s\S]*?)(?=\n# \S+(?: \S+)*\n|\n`\))', T) for i in k_.split()}; s = texto(f'data/{mt}.js'); O = {p['id']: p for p in json.loads(s[s.index('=[') + 1:].rstrip().rstrip(';'))}

@@ -33,17 +33,45 @@
   // a la tercera, se señala la buena
   const pista = busca => { let n = 0; return { falla() { if (++n > 2) { const x = busca(); if (x) x.classList.add('aqui'); } }, bien() { n = 0; } }; };
 
+  // Pone un hueco en el sitio de cada rótulo de `l` en una escena ya montada y quieta. Devuelve { rótulo: { e: el rótulo, b: su hueco } }; los de `ya` se dejan escritos.
+  // Lo usan `nombra` y «¿Dónde va?» de Míralo (sesion.js).
+  function huecos(D, S, l, ya = new Set()) {
+    const H = {}, W = D.clientWidth, f = S.z.f, R = [...S.z.d.children].filter(x => x.classList.contains('lt') && +getComputedStyle(x).opacity > .1), liso = x => N.norm(x).replace(/\s+/g, ' ').trim(), t = x => liso(x.textContent), d = D.getBoundingClientRect(); // el espacio que no parte y el normal valen lo mismo
+    l.forEach((x, i) => {
+      const e = R.find(r => t(r) === liso(x)) || R.find(r => t(r).startsWith(liso(x))); if (!e) return;
+      const r = e.getBoundingClientRect(), b = document.createElement('button'); b.className = 'hn'; b.dataset.n = i; b.setAttribute('aria-label', `Hueco ${i + 1} de ${l.length}`); b.textContent = '?';
+      Object.assign(b.style, { left: (r.left + r.width / 2 - d.left) / f + 'px', top: (r.top + r.height / 2 - d.top) / f + 'px' }); H[x] = { e, b }; e.style.opacity = 1; e.style.visibility = ya.has(x) ? '' : 'hidden'; if (!ya.has(x)) S.z.d.append(b);
+    });
+    // más estrechos si están muy juntos; y si pisan un rótulo que no se pregunta, se encogen o se apartan
+    const V = R.filter(r => t(r) && !l.some(x => H[x] && H[x].e === r)).map(r => { const z = r.getBoundingClientRect(); return { x: z.left + z.width / 2 - d.left, y: z.top + z.height / 2 - d.top, w: z.width, h: z.height }; });
+    const Q = l.filter(x => H[x] && !ya.has(x)).map(x => H[x].b), P = Q.map(b => [parseFloat(b.style.left) * f, parseFloat(b.style.top) * f]);
+    const Z = Q.map((b, i) => {
+      let w = Math.max(38, Math.min(58, W * .11)), h = Math.max(28, w * .68); P.forEach((p, j) => { if (j === i) return; const dx = Math.abs(p[0] - P[i][0]), dy = Math.abs(p[1] - P[i][1]); if (dx < w + 4 && dy < h + 4) { if (dy / h > dx / w) h = Math.max(22, dy - 4); else w = Math.max(30, dx - 4); } });
+      V.forEach(v => { const [x, y] = P[i], ax = Math.abs(v.x - x) - v.w / 2, ay = Math.abs(v.y - y) - v.h / 2; if (ax > w / 2 - 2 || ay > h / 2 - 2) return; if (ay >= ax) { h = Math.max(20, Math.min(h, ay * 2)); P[i][1] -= Math.sign(v.y - y) * Math.max(0, h / 2 - ay); } else { w = Math.max(28, Math.min(w, ax * 2)); P[i][0] -= Math.sign(v.x - x) * Math.max(0, w / 2 - ax); } });
+      return [w, h];
+    });
+    // al apartarse pueden haberse juntado otra vez: ceden los dos por el lado que menos se pisan
+    Z.forEach((a, i) => Z.forEach((c, j) => { if (j <= i) return; const dx = Math.abs(P[i][0] - P[j][0]), dy = Math.abs(P[i][1] - P[j][1]), ox = (a[0] + c[0]) / 2 + 4 - dx, oy = (a[1] + c[1]) / 2 + 4 - dy; if (ox <= 0 || oy <= 0) return; if (oy <= ox) { a[1] = Math.max(18, a[1] - oy); c[1] = Math.max(18, c[1] - oy); } else { a[0] = Math.max(24, a[0] - ox); c[0] = Math.max(24, c[0] - ox); } }));
+    Q.forEach((b, i) => { const [w, h] = Z[i]; Object.assign(b.style, { left: P[i][0] / f + 'px', top: P[i][1] / f + 'px', width: w / f + 'px', height: h / f + 'px', fontSize: Math.min(20, h * .56, w * .5) / f + 'px' }); });
+    return H;
+  }
+  // un toque cerca de un hueco vale por el hueco
+  const cercano = (D, e) => { const B = $$('.hn', D), d = b => { const r = b.getBoundingClientRect(); return Math.hypot(e.clientX - r.left - r.width / 2, e.clientY - r.top - r.height / 2); }; return e.target.closest('.hn') || B.sort((x, y) => d(x) - d(y)).find(x => d(x) < 46); };
+  // el rótulo vuelve a su sitio desde donde estaba r
+  function rotula(e, r) { e.style.visibility = ''; const c = e.getBoundingClientRect(), g = c.width / (e.offsetWidth || 1); anima(e, [{ transform: `translate(${(r.left + r.width / 2 - c.left - c.width / 2) / g}px,${(r.top + r.height / 2 - c.top - c.height / 2) / g}px) scale(1.3)` }, { transform: 'none' }], { duration: 420 }); }
+
   window.JUEGOS = {
+    huecos, cercano, rotula,
     orden(el, J, ok, mal, id) {
       const n = J.items.length; let j = 0;
-      el.innerHTML = `<header class="ju-c"><div><h2>${L(J.n)}</h2><p class="ay" role="status">¿Qué va primero? Tócalo, o llévalo a su escalón.</p></div></header><div class="escalera" style="--n:${n}"><ol>${J.items.map((_, i) => `<li data-p="${i}" style="--i:${i}"></li>`).join('')}</ol><div class="quien" aria-hidden="true">${pieza(id)}</div></div><ul class="fichas">${mezcla(J.items.map((_, i) => i)).map(i => `<li><button class="fic" data-x="${i}">${L(J.items[i])}</button></li>`).join('')}</ul>`;
+      el.innerHTML = `<header class="ju-c"><div><h2>${L(J.n)}</h2><p class="ay" role="status">¿Qué va primero? Tócalo, o llévalo a su escalón.</p></div></header><div class="escalera" style="--n:${n}"><ol>${J.items.map((_, i) => `<li data-p="${i}" style="--i:${i}"></li>`).join('')}</ol><svg class="asta" viewBox="0 0 60 80" aria-hidden="true"><path d="M8,80V6" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"/><path class="tela" d="M10,8c12,-7 22,6 42,-1v28c-20,7 -30,-6 -42,1Z" fill="var(--k)"/></svg><div class="quien" aria-hidden="true">${pieza(id)}</div></div><ul class="fichas">${mezcla(J.items.map((_, i) => i)).map(i => `<li><button class="fic" data-x="${i}">${L(J.items[i])}</button></li>`).join('')}</ul>`;
       const E = $('.escalera', el), Q = $('.quien', el), P = $$('li', E), F = $('.fichas', el), pi = pista(() => $(`[data-x="${j}"]`, F));
       // en ancho sube por los escalones; en estrecho, baja de renglón en renglón
       const lugar = k => { const w = Q.offsetWidth, h = Q.offsetHeight; if (innerWidth <= 900) { const p = P[Math.min(k, n - 1)]; return [E.clientWidth - w - 10, p.offsetTop + (k < n ? p.offsetHeight - h + 2 : p.offsetHeight + 6)]; } if (!k) return [14, E.clientHeight - h - 7]; const p = P[k - 1]; return [p.offsetLeft + (p.offsetWidth - w) / 2, p.offsetTop - h + 3]; };
       const va = k => { const [x, y] = lugar(k), z = `${x}px ${y}px`, a = Q.style.translate; Q.style.translate = z; if (a && a !== z) { const [ax, ay = 0] = a.split(' ').map(parseFloat); anima(Q, [{ translate: a, easing: 'ease-out' }, { translate: `${(ax + x) / 2}px ${Math.min(ay, y) - 30}px`, easing: 'ease-in' }, { translate: z }], { duration: 440, delay: 120, fill: 'backwards', easing: 'linear' }); } };
       const texto = i => `<span>${J.pre ? `<b>${esc(String(J.pre[i]))}</b> ` : ''}${L(J.items[i])}</span>`;
       // el primer escalón, tan alto como pida el texto más largo: así cada uno queda por encima del anterior
-      const mide = () => { if (innerWidth <= 900) return; const s = Math.min(34, Math.max(14, innerHeight * .1 - 60), 210 / n); E.style.setProperty('--base', Math.max(86, ...P.map((p, i) => { const v = p.innerHTML; if (!v) p.innerHTML = texto(i); const h = p.firstChild.offsetHeight + 58 - i * s; if (!v) p.innerHTML = ''; return Math.ceil(h); })) + 'px'); };
+      const mide = () => { if (innerWidth <= 900) return; const s = Math.min(54, Math.max(14, innerHeight * .13 - 66), 290 / n); E.style.setProperty('--base', Math.max(86, ...P.map((p, i) => { const v = p.innerHTML; if (!v) p.innerHTML = texto(i); const h = p.firstChild.offsetHeight + 58 - i * s; if (!v) p.innerHTML = ''; return Math.ceil(h); })) + 'px'); };
       const ro = new ResizeObserver(() => { if (!E.isConnected) return ro.disconnect(); mide(); const [x, y] = lugar(j); Q.style.translate = `${x}px ${y}px`; }); mide(); ro.observe(E);
       const pon = (b, r = b.getBoundingClientRect()) => {
         const i = +b.dataset.x, p = P[i], foco = document.activeElement === b; p.innerHTML = texto(i); p.classList.add('ya'); montar(p);
@@ -81,31 +109,17 @@
       const pila = $('.pila', el), q = $('.cual', el), D = $('.dibn', el), pj = $('.pj', el), pi = pista(() => H[T[n]] && H[T[n]].b), pon = () => { pila.dataset.q = Math.min(3, T.length - n); q.innerHTML = L(T[n]); anima(q, [{ scale: '.94', opacity: .3 }, { scale: '1', opacity: 1 }], { duration: 260 }); };
       // el dibujo, en su último paso y quieto: cada rótulo pedido se esconde y deja un hueco en su sitio
       const pinta = () => {
-        W = D.clientWidth; const S = ESC.monta(D, J.e, m); S.foto(J.k_ === undefined ? S.K - 1 : J.k_); S.quita(); const f = S.z.f, R = [...S.z.d.children].filter(x => x.classList.contains('lt') && +getComputedStyle(x).opacity > .1), liso = x => N.norm(x).replace(/\s+/g, ' ').trim(), t = x => liso(x.textContent), d = D.getBoundingClientRect(); // el espacio que no parte y el normal valen lo mismo
-        J.l.forEach((x, i) => {
-          const e = R.find(r => t(r) === liso(x)) || R.find(r => t(r).startsWith(liso(x))); if (!e) { console.error('nombra: no está «' + x + '» en', J.e); return; }
-          const r = e.getBoundingClientRect(), b = document.createElement('button'); b.className = 'hn'; b.dataset.n = i; b.setAttribute('aria-label', `Hueco ${i + 1} de ${J.l.length}`); b.textContent = '?';
-          Object.assign(b.style, { left: (r.left + r.width / 2 - d.left) / f + 'px', top: (r.top + r.height / 2 - d.top) / f + 'px' }); H[x] = { e, b }; e.style.opacity = 1; e.style.visibility = ya.has(x) ? '' : 'hidden'; if (!ya.has(x)) S.z.d.append(b);
-        });
-        // más estrechos si están muy juntos; y si pisan un rótulo que no se pregunta, se encogen o se apartan
-        const V = R.filter(r => t(r) && !J.l.some(x => H[x] && H[x].e === r)).map(r => { const z = r.getBoundingClientRect(); return { x: z.left + z.width / 2 - d.left, y: z.top + z.height / 2 - d.top, w: z.width, h: z.height }; });
-        const Q = J.l.filter(x => H[x] && !ya.has(x)).map(x => H[x].b), P = Q.map(b => [parseFloat(b.style.left) * f, parseFloat(b.style.top) * f]);
-        Q.forEach((b, i) => {
-          let w = Math.max(38, Math.min(58, W * .11)), h = Math.max(28, w * .68); P.forEach((p, j) => { if (j === i) return; const dx = Math.abs(p[0] - P[i][0]), dy = Math.abs(p[1] - P[i][1]); if (dx < w + 4 && dy < h + 4) { if (dy / h > dx / w) h = Math.max(22, dy - 4); else w = Math.max(30, dx - 4); } });
-          V.forEach(v => { const [x, y] = P[i], ax = Math.abs(v.x - x) - v.w / 2, ay = Math.abs(v.y - y) - v.h / 2; if (ax > w / 2 - 2 || ay > h / 2 - 2) return; if (ay >= ax) { h = Math.max(20, Math.min(h, ay * 2)); P[i][1] -= Math.sign(v.y - y) * Math.max(0, h / 2 - ay); } else { w = Math.max(28, Math.min(w, ax * 2)); P[i][0] -= Math.sign(v.x - x) * Math.max(0, w / 2 - ax); } });
-          Object.assign(b.style, { left: P[i][0] / f + 'px', top: P[i][1] / f + 'px', width: w / f + 'px', height: h / f + 'px', fontSize: Math.min(20, h * .56) / f + 'px' });
-        });
+        W = D.clientWidth; const S = ESC.monta(D, J.e, m); S.foto(J.k_ === undefined ? S.K - 1 : J.k_); S.quita(); const h = huecos(D, S, J.l, ya); J.l.forEach(x => { if (!h[x]) console.error('nombra: no está «' + x + '» en', J.e); }); Object.assign(H, h);
       };
       const echa = (b, de) => {
         const x = J.l[b.dataset.n], r = de || q.getBoundingClientRect(); if (x !== T[n]) { mal(b, `«${plano(T[n])}» no va ahí.`); pi.falla(); return false; }
-        const { e } = H[x], foco = document.activeElement === b; ya.add(x); b.remove(); e.style.visibility = ''; $$('.aqui', el).forEach(z => z.classList.remove('aqui')); pi.bien(); n++; pj.style.setProperty('--p', n / T.length);
-        const c = e.getBoundingClientRect(), g = c.width / (e.offsetWidth || 1); anima(e, [{ transform: `translate(${(r.left + r.width / 2 - c.left - c.width / 2) / g}px,${(r.top + r.height / 2 - c.top - c.height / 2) / g}px) scale(1.3)` }, { transform: 'none' }], { duration: 420 });
+        const { e } = H[x], foco = document.activeElement === b; ya.add(x); b.remove(); $$('.aqui', el).forEach(z => z.classList.remove('aqui')); pi.bien(); n++; pj.style.setProperty('--p', n / T.length);
+        rotula(e, r);
         if (n === T.length) { recoloca([D], () => pila.remove()); ok('Cada nombre en su sitio.'); } else { $('.ay', el).textContent = T.length - n > 1 ? `Quedan ${T.length - n}.` : 'El último.'; pon(); ok(); if (foco) $('.hn', D).focus({ preventScroll: true }); }
         return true;
       };
       pinta(); T = T.filter(x => H[x]); pon(); const ro = new ResizeObserver(() => { if (!D.isConnected) return ro.disconnect(); if (Math.abs(D.clientWidth - W) > 6) pinta(); }); ro.observe(D); if (document.fonts && document.fonts.status === 'loading') document.fonts.ready.then(() => D.isConnected && pinta());
-      // un toque cerca de un hueco vale por el hueco
-      D.addEventListener('click', e => { const B = $$('.hn', D), d = b => { const r = b.getBoundingClientRect(); return Math.hypot(e.clientX - r.left - r.width / 2, e.clientY - r.top - r.height / 2); }, b = e.target.closest('.hn') || B.sort((x, y) => d(x) - d(y)).find(x => d(x) < 46); if (b) echa(b); });
+      D.addEventListener('click', e => { const b = cercano(D, e); if (b) echa(b); });
       arrastre(el, '.cual', '.hn', (_, b, r) => echa(b, r));
     },
   };

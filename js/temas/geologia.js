@@ -20,14 +20,17 @@ idea: El mismo terreno visto de lado, desde arriba y puesto en orden.
 - Sirve para comparar la historia de dos lugares.
 pre: En una columna, un tramo de arcilla es tres veces más alto que el de arena. ¿Qué significa? | Que la capa es más gruesa => La altura del tramo es el espesor. | Que la capa es más antigua => Eso lo dice la posición, no la altura. | Que la capa es más dura => La dureza se nota en el relieve.
 ## Las herramientas
-% red [search] Un geólogo | [map-pin] GPS: situar un punto ; [satellite] Satélite: ver cambios en grandes zonas ; [activity] Sismógrafo: registrar terremotos ; [microscope] Microscopio petrográfico: ver minerales en una lámina muy fina
-- En el campo: martillo, lupa, brújula y **GPS**.
-- Desde el aire: **imágenes de satélite**.
-- En el laboratorio: el **microscopio petrográfico**, que mira a través de láminas de roca finísimas.
+% dib 100 56 | fig mo 18 22 26 tierra montana & fig pe 39 28 13 azul persona & +ico ma 45 29 3.4 gris hammer & +ico gp 39 17 3.4 rojo map-pin & linea 2 35 50 35 tierra & t 26 42 en el campo :: Martillo, lupa, brújula y GPS | ico sa 56 7 5 azul satellite & punt 54 13 24 33 azul & punt 57 13 47 33 azul & t 77 7 desde el aire :: Imágenes de satélite: cambios en grandes zonas | poli papel 54,20 73,20 73,34 54,34 & +curva rojo 55,27 58,27 60,26 61,29 62,23 63,31 64,22 65,30 66,25 68,28 70,27 72,27 & t 63 42 sismógrafo :: Registra terremotos | ico mi 88 19 6 gris microscope & +poli ambar 82,28 88,28 86,33 82,33 & +poli lila 88,28 94,28 94,31 86,33 & +poli verde 82,33 86,33 89,37 82,37 & +poli rosa 86,33 94,31 94,37 89,37 & t 87 43 minerales :: Microscopio petrográfico: una lámina finísima de roca
+- En el campo: martillo, lupa, brújula y **GPS**, para situar un punto. ^0
+- Desde el aire: **imágenes de satélite**. ^1
+- El **sismógrafo** dibuja el temblor. ^2
+- En el laboratorio: el **microscopio petrográfico**, que mira a través de láminas de roca finísimas. ^3
 ## Lo que no se vuelve a fabricar
-% red [mountain] Patrimonio geológico | [flame] Teide ; [mountain-snow] Ordesa ; [layers] Flysch de la costa vasca ; [shell] Fósiles
-- La **geodiversidad** es la variedad de rocas, minerales, fósiles, suelos y formas de un lugar.
-- El **patrimonio geológico** es la parte que merece protegerse, porque no se regenera a escala humana.
+% dib 100 56 | poli tierra 2,32 11,12 15,12 24,32 & +poli #f4f6fb 9.6,15 11,12 15,12 16.4,15 14,17 12.6,15.6 11,17.4 & t 13 40 Teide :: Un volcán: Tenerife | poli gris 27,10 32,10 34,20 38,26 42,20 44,10 49,10 49,32 27,32 & +poli verde 34,21 38,26 42,21 43,27 33,27 & t 38 40 Ordesa :: Un valle que talló un glaciar: Huesca | poli tierra 53,10 57,10 63,32 59,32 & poli claro 57,10 60,10 66,32 63,32 & poli tierra 60,10 64,10 70,32 66,32 & poli claro 64,10 67,10 73,32 70,32 & +poli azul 52,29 74,29 74,34 52,34 & t 63 40 flysch :: Capas de fondo marino puestas de pie: costa vasca | +curva tierra 89,22 89.1,22.4 88.9,22.9 88.5,23.3 88,23.6 87.3,23.6 86.6,23.3 86.1,22.7 85.8,21.9 85.9,21 86.4,20.1 87.2,19.5 88.2,19.2 89.4,19.4 90.4,20.1 91.1,21.1 91.4,22.4 91.1,23.7 90.2,24.9 89,25.7 87.4,25.9 85.9,25.5 84.5,24.5 83.7,23 83.5,21.2 84,19.4 85.3,18 87,17.1 89,16.9 91,17.6 92.6,19.1 93.5,21.1 93.6,23.3 92.8,25.5 91.1,27.2 88.8,28.1 86.4,28.1 84,27.1 82.2,25.2 81.2,22.7 81.4,20 82.5,17.5 84.7,15.6 87.4,14.6 90.4,14.8 93.1,16.2 95.1,18.6 96,21.6 & t 88 40 fósil :: Un ammonites, de hace millones de años
+- La **geodiversidad** es la variedad de rocas, minerales, fósiles, suelos y formas de un lugar. ^0
+- Un valle en U tarda miles de años en tallarse. ^1
+- El flysch es un libro abierto: cada capa, una página de tiempo. ^2
+- El **patrimonio geológico** es la parte que merece protegerse, porque no se regenera a escala humana. ^3
 ! Leer un mapa geológico como uno de carreteras: los colores son rocas que siguen hacia abajo.
 > Comparar un corte con su mapa, o situar capas en una columna.
 parejas: Herramientas | GPS = situar un punto ; Imágenes de satélite = ver cambios en grandes zonas ; Sismógrafo = registrar terremotos ; Microscopio petrográfico = identificar minerales en lámina delgada
@@ -52,8 +55,8 @@ idea: Una canica diría hacia dónde cae la capa. Las bandas repetidas delatan u
 - El **buzamiento** es cuánto se inclina y hacia qué lado: por donde caería una canica. Es perpendicular a la dirección. ^2
 - Se miden con una **brújula con clinómetro**. ^3
 ## Pistas para leer un mapa
-% tabla Lo que ves ; Lo que significa / Bandas rectas ; Capas verticales / Bandas que siguen las curvas de nivel ; Capas horizontales / Bandas repetidas a los dos lados ; Un pliegue / Bandas cortadas y desplazadas ; Una falla | fila 1 El relieve no las desvía | fila 2 Van a la misma altura | fila 3 La erosión cortó sus dos lados | fila 4 El terreno se ha roto y movido
-- Mira primero la **leyenda**: ordena las rocas por edad. ^0
+% dib 100 56 | poli papel 2,8 24,8 24,32 2,32 & +poli azul 8,8 12,8 12,32 8,32 & +poli rojo 14,8 18,8 18,32 14,32 & +curva gris 2,14 8,18 14,12 24,16 & +curva gris 2,21 9,26 15,19 24,23 & +curva gris 2,28 9,31 16,26 24,30 & t 13 39 verticales :: Bandas rectas: el relieve no las desvía | poli papel 26,8 48,8 48,32 26,32 & +poli azul 26,13 29,15.2 32,16.6 35,13.6 38,11.2 41,11.6 44,13.2 48,15 48,21 44,19.6 41,18.2 38,18.4 35,21.6 33,23.6 30,22.6 26,20 & +curva gris 26,13 32,17 38,11 48,15 & +curva gris 26,20 33,24 39,18 48,21 & +curva gris 26,28 33,31 40,26 48,29 & t 37 39 horizontales :: Siguen las curvas de nivel | poli papel 51,8 73,8 73,32 51,32 & +poli verde 52,8 55,8 55,32 52,32 & +poli ambar 56,8 59,8 59,32 56,32 & +poli rojo 60,8 64,8 64,32 60,32 & +poli ambar 65,8 68,8 68,32 65,32 & +poli verde 69,8 72,8 72,32 69,32 & t 62 39 pliegue :: Se repiten a los dos lados, como en un espejo | poli papel 76,8 98,8 98,32 76,32 & +poli azul 79,8 83,8 83,19 79,19 & +poli rojo 85,8 89,8 89,19 85,19 & +poli azul 85,21 89,21 89,32 85,32 & +poli rojo 91,21 95,21 95,32 91,32 & +linea 76 20 98 20 #1b1b1f & t 87 39 falla :: Cortadas y desplazadas
+- Mira primero la **leyenda**: ordena las rocas por edad. Si la banda va recta y le da igual el relieve, la capa es vertical. ^0
 - Si una banda sigue la misma altura que las curvas de nivel, la capa es horizontal. ^1
 - Si las bandas se repiten como en un espejo, hay un pliegue. ^2
 - Si una línea las corta y las desplaza, es una falla. ^3
@@ -262,11 +265,14 @@ idea: Una roca es un puñado de minerales. Para saber cuál es cada uno, ráyalo
 - La **calcita** hace burbujas con ácido clorhídrico. ^4
 pre: La navaja raya un cristal transparente. ¿Por qué no puede ser cuarzo? | Porque el cuarzo es más duro => Su dureza es 7; la navaja llega a 5,5. | Porque el cuarzo es opaco => Hay cuarzo transparente: el cristal de roca. | Porque el cuarzo hace burbujas => Eso lo hace la calcita con el ácido.
 ## Las familias de minerales
-% tabla Clase ; Ejemplos / Silicatos ; Cuarzo, feldespato, mica, olivino / Carbonatos ; Calcita, dolomita / Sulfuros ; Pirita, galena / Sulfatos ; Yeso / Haluros ; Halita: la sal / Óxidos ; Hematites, magnetita / Elementos nativos ; Oro, azufre, diamante | fila 1 Casi toda la corteza | fila 2 Hacen burbujas con ácido | fila 3 De la galena se saca plomo | fila 4 Con él se hace la escayola | fila 5 La que echas a la comida | fila 6 Menas de hierro | fila 7 Un solo elemento
-- Se ordenan por su química. ^0
-- Los **silicatos** (silicio y oxígeno) forman la mayor parte de la corteza. ^0
-- Los sulfuros y los óxidos son importantes porque de ellos se sacan metales. ^5
-- Los elementos nativos aparecen puros. ^6
+% dib 100 56 | poli #aeb6e8 9,9 14,3 19,9 19,19 9,19 & +linea 14 3 14 19 #6c74b8 & t 14 25 silicatos :: Cuarzo, feldespato, mica, olivino | poli #dcb977 31,8 42,5 46,16 35,19 & t 38 25 carbonatos :: Calcita y dolomita: burbujas con ácido | poli #d9b23c 57,7 67,7 67,18 57,18 & +poli #f0cf62 57,7 60,4 70,4 67,7 & +poli #a8841f 67,7 70,4 70,15 67,18 & t 63 25 sulfuros :: Pirita y galena | poli #cfae96 81,19 85,5 88,11 91,5 95,19 88,14 & t 87 25 sulfatos :: Yeso, para la escayola | poli #9fbccd 9,34 18,34 18,43 9,43 & +poli #c3d7e2 9,34 12,31 21,31 18,34 & +poli #7d9db0 18,34 21,31 21,40 18,43 & t 14 49.5 haluros :: Halita: la sal | poli #5b2b25 38,29 45,37 38,45 31,37 & +linea 31 37 45 37 #b06a5e & t 38 49.5 óxidos :: Hematites y magnetita: de ahí sale el hierro | forma ambar 57,38 60,32 66,31 70,36 68,43 61,44 & t 64 49.5 nativos :: Oro, azufre, diamante: un solo elemento
+- Se ordenan por su química. Los **silicatos** (silicio y oxígeno) forman la mayor parte de la corteza. ^0
+- Los **carbonatos** hacen burbujas con el ácido. ^1
+- De la galena, un **sulfuro**, se saca plomo. ^2
+- Con el yeso, un **sulfato**, se hace la escayola. ^3
+- El **haluro** que comes todos los días es la sal. ^4
+- De los **óxidos** se sacan metales. ^5
+- Los **nativos** aparecen puros. ^6
 ! Confundir mineral con roca: una roca es un conjunto de uno o varios minerales.
 > Identificar un mineral por dureza, brillo, raya y exfoliación.
 clasifica: ¿De qué clase es? | Silicato: cuarzo, feldespato, olivino ; Carbonato: calcita, dolomita ; Óxido: hematites, magnetita ; Elemento nativo: oro, azufre
@@ -798,7 +804,7 @@ idea: Un centímetro de suelo tarda siglos. El mejor residuo es el que no existe
 - Reciclar está bien, pero gasta energía: va detrás de reutilizar.
 pre: Tienes un móvil que va lento. ¿Qué opción genera menos residuos? | Cambiarle la batería => Alargas su vida y no fabricas otro. | Llevarlo a reciclar => Se aprovecha una parte, con gasto de energía. | Venderlo por piezas => Es útil, pero necesitas otro móvil.
 ## Medidas frente a un impacto
-% cadena [clipboard-check] Antes: preventiva > [wrench] Después: correctora > [trees] En otro sitio: compensatoria
+% dib 100 56 | poli verde 2,28 30,28 30,38 2,38 & fig a1 9 20 15 verde arbol & fig a2 24 20 15 verde arbol & ico cl 16 9 5 azul clipboard-check & t 16 46 preventiva :: Antes: estudiar el impacto | poli tierra 36,28 41,28 44,34 57,34 60,28 65,28 65,38 36,38 & fig b1 46 30 8 verde brote & fig b2 55 30 8 verde brote & ico wr 50.5 14 5 naranja wrench & t 50 46 correctora :: Después: replantar lo dañado | poli verde 71,28 98,28 98,38 71,38 & fig c1 78 20 15 verde arbol & fig c2 92 20 15 verde arbol & ico sh 85 9 5 verde shield-check & t 84 46 compensatoria :: En otro sitio: proteger a cambio
 - **Preventiva**: estudiar el impacto antes de abrir la mina. ^0
 - **Correctora**: replantar la ladera dañada. ^1
 - **Compensatoria**: proteger otra zona a cambio. ^2
@@ -879,14 +885,18 @@ idea: Un volcán en una isla vacía no es un riesgo. Hace falta alguien en su ca
 - **Proteger**: reducir el daño cuando llegue. ^2
 pre: Un servicio anuncia que mañana habrá una crecida. ¿Qué está haciendo? | Predecir => Anuncia lo que va a llegar. | Prevenir => Sería no construir en la zona. | Proteger => Sería levantar un muro.
 ## El mapa de los riesgos
-% tabla Riesgo ; Origen ; Cómo se reduce / Terremoto ; Interno ; Edificios sismorresistentes / Volcán ; Interno ; Vigilar gases y temblores / Inundación ; Externo ; Dejar libre la llanura / Deslizamiento ; Externo ; Drenar y plantar / Hundimiento ; Externo ; Estudiar el subsuelo | fila 1 Hoy no se puede predecir | fila 2 Suele avisar | fila 3 El que más daño hace en España | fila 4 El agua lo dispara | fila 5 Donde hay caliza o yeso
-- **Internos**: los mueve el calor de la Tierra. ^0
-- **Externos**: los mueven el agua y la gravedad. ^2
+% dib 100 56 | fig ca 18 9 13 azul casa & linea 4 17 14 17 tierra & linea 14 17 17 20 rojo & linea 17 20 20 15 rojo & linea 20 15 23 18 rojo & linea 23 18 33 18 tierra & t 18 25 terremoto :: Interno: edificios sismorresistentes | poli tierra 38,19 47,7 53,7 62,19 & +poli naranja 47,7 53,7 55,13 51,10 49,15 & bola h1 50 4 1.8 gris & bola h2 54 2.6 1.4 gris & t 50 25 volcán :: Interno: vigilar gases y temblores | fig cb 82 10 13 azul casa & +poli cian 68,13 98,13 98,19 68,19 & t 82 25 inundación :: Externo: dejar libre la llanura | poli tierra 20,45 20,30 44,45 & +poli verde 23,31 29,35 27,37.4 21,33.4 & +bola r1 34 37 1.7 gris & +bola r2 39 41 2 gris & flecha 30 33 38 38 rojo & t 32 51 deslizamiento :: Externo: drenar y plantar | poli claro 56,33 63,33 65,41 71,41 73,33 80,33 80,45 56,45 & fig ar 68 35 11 verde arbol & t 68 51 hundimiento :: Externo: estudiar el subsuelo
+- **Internos**: los mueve el calor de la Tierra. Un terremoto hoy no se puede predecir. ^0
+- Un volcán suele avisar. ^1
+- **Externos**: los mueven el agua y la gravedad. La inundación es la que más daño hace en España. ^2
+- En una ladera, el agua dispara el deslizamiento. ^3
+- Donde hay caliza o yeso, el suelo puede hundirse. ^4
 ## Riesgos que creamos nosotros
-% compara filas: Causa ; Qué ocurre | [thermometer] Clima: $\mathrm{CO_2}$ y metano ; Más sequías y lluvias fuertes | [shield-off] Agujero de ozono: CFC ; Más rayos ultravioleta | [droplets] Acuíferos: Extraer de más y abonar ; Intrusión salina y nitratos
-- El **efecto invernadero** natural es necesario; lo peligroso es su aumento.
-- Sacar demasiada agua de un acuífero de la costa deja entrar el **agua del mar**.
-- La **eutrofización** la causan los nitratos y los fosfatos.
+% dib 100 56 | arco 17 21 12 0 360 rojo & bola ti 17 21 7 azul & flecha 17 21 27 11 ambar & flecha 27 11 24 20 rojo & t 17 41 clima :: $\mathrm{CO_2}$ y metano: el calor no sale | arco 50 21 12 115 415 verde & bola to 50 21 7 azul & flecha 50 2 50 12 lila & t 50 41 ozono :: CFC: por el hueco entran rayos ultravioleta | poli #d9b98a 68,14 86,14 90,20 90,24 68,24 & poli cian 68,24 90,24 90,34 68,34 & poli azul 90,18 98,18 98,34 90,34 & linea 75 9 75 28 gris & flecha 75 13 75 7 gris & +poli azul 90,26 90,34 78,34 & t 82 41 acuífero :: Se saca de más y entra el mar
+- El **efecto invernadero** natural es necesario; lo peligroso es su aumento. ^0
+- Los **CFC** agujerearon el ozono, que filtra los rayos ultravioleta. ^1
+- Sacar demasiada agua de un acuífero de la costa deja entrar el **agua del mar**. ^2
+- Abonar de más también lo estropea: los nitratos y los fosfatos causan la **eutrofización**. ^2
 ! Confundir el agujero de la capa de ozono con el efecto invernadero: son problemas distintos con causas distintas.
 > Caso práctico: separar peligrosidad, exposición y vulnerabilidad y proponer medidas.
 clasifica: ¿Qué factor reduces? | Exposición: no construir en el cauce, evacuar ; Vulnerabilidad: edificios sismorresistentes, simulacros ; Peligrosidad: una presa que lamina la avenida

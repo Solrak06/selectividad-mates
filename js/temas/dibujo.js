@@ -284,9 +284,11 @@ idea: Qué pasa cuando un punto, una recta o el eje se van al infinito.
 - Una recta no acaba nunca, pero su homóloga pasa por un punto concreto: el homólogo del **infinito**. ^2
 - Todos esos puntos forman la **recta límite**, paralela al eje. ^2
 ## Qué le pasa a una circunferencia
-% tabla La recta límite… ; Sale una / no la toca ; elipse / la toca en un punto ; parábola / la corta en dos ; hipérbola | fila 1 Ningún punto se va al infinito | fila 2 Un punto se va al infinito: la curva se abre | fila 3 Dos se van: dos ramas
-- Depende de cuántos de sus puntos se van al infinito. ^0
-- En una afinidad la circunferencia da siempre una **elipse**. ^0
+% dib 100 56 | arco 20 23 11 0 360 azul & linea 38 4 38 42 rojo & t 36 48 recta límite & flecha 43 23 54 23 gris & curva azul 87,23 86.6,25.2 85.3,27.2 83.2,29 80.5,30.4 77.4,31.2 74,31.5 70.6,31.2 67.5,30.4 64.8,29 62.7,27.2 61.4,25.2 61,23 61.4,20.8 62.7,18.8 64.8,17 67.5,15.6 70.6,14.8 74,14.5 77.4,14.8 80.5,15.6 83.2,17 85.3,18.7 86.6,20.8 87,23 & T 74 48 elipse :: No la toca: ningún punto se va al infinito | ! arco 27 23 11 0 360 azul & linea 38 4 38 42 rojo & +bola p1 38 23 1.6 ambar & t 36 48 recta límite & flecha 43 23 54 23 gris & curva azul 87.5,5 78.5,8 71.1,11 65.4,14 61.3,17 58.8,20 58,23 58.8,26 61.3,29 65.4,32 71.1,35 78.5,38 87.5,41 & flecha 86 6.5 92 3 azul & flecha 86 39.5 92 43 azul & T 74 49 parábola :: La toca en uno: ese punto se va al infinito y la curva se abre | ! arco 33 23 11 0 360 azul & linea 38 4 38 42 rojo & +bola p2 38 13.2 1.6 ambar & +bola p3 38 32.8 1.6 ambar & t 36 48 recta límite & flecha 46 23 55 23 gris & curva azul 87.3,6.4 84.7,11.4 83,15.2 81.8,18.2 81.2,20.7 81,23 81.2,25.3 81.8,27.8 83,30.8 84.7,34.6 87.3,39.6 & curva azul 62.7,6.4 65.3,11.4 67,15.2 68.2,18.2 68.8,20.7 69,23 68.8,25.3 68.2,27.8 67,30.8 65.3,34.6 62.7,39.6 & T 75 48 hipérbola :: La corta en dos: dos puntos se van y salen dos ramas
+- Depende de cuántos de sus puntos se van al infinito. Si la recta límite no la toca, sale una **elipse**. ^0
+- Si la toca en un punto, una **parábola**. ^1
+- Si la corta en dos, una **hipérbola**. ^2
+- En una afinidad no hay recta límite: la circunferencia da siempre una **elipse**. ^2
 pre: Una circunferencia no toca la recta límite. ¿En qué se transforma? | En una elipse => Ningún punto se va al infinito. | En una parábola => Necesita tocarla en un punto. | En una hipérbola => Necesita cortarla en dos.
 ## Homotecia: el eje, en el infinito
 % traza p O 14 28 o & p A 32 20 n & p B 44 30 s & p C 30 34 s & poli A B C azul & r A B azul & r B C azul & r C A azul :: Una figura y un centro | R O A trazos & R O B trazos & R O C trazos | en A' O A 2.1 n & en B' O B 2.1 s & en C' O C 2.1 s & poli A' B' C' rojo & r A' B' rojo & r B' C' rojo & r C' A' rojo :: La misma forma, el doble de grande
@@ -392,8 +394,11 @@ idea: Lo que está inclinado se ve más corto. Hay tres maneras de ponerlo de fr
 - Ahora se mide de verdad. ^3
 pre: Abates un triángulo y mides sus lados. ¿Qué puntos no se han movido? | Los de la charnela => Es la bisagra del giro. | Los más altos => Son los que más se mueven. | Los tres vértices => Solo se quedan los que estén en la charnela.
 ## Qué truco conviene
-% tabla Método ; Qué se mueve ; Cuándo conviene / Abatimiento ; El plano, hasta el papel ; Figuras dentro de un plano / Cambio de plano ; La pared ; Poner un plano de canto / Giro ; El objeto ; Medir un segmento | fila 1 Gira sobre su traza | fila 2 Se elige otra pared | fila 3 Gira sobre un eje
-- Los tres hacen lo mismo: poner la figura **paralela** a una pared. ^0
+% dib 100 56 | linea 4 24 32 24 k & poli azul 9,24 27,24 21,8 & punt 21 8 21 40 gris & poli cielo 9,24 27,24 21,40 & arco 21 24 11.6 -80 80 rojo & t 18 48 abatimiento :: Se mueve el plano, hasta el papel | linea 37 20 64 20 k & linea 43 17 57 9 azul & linea 40 33 61 21 rojo & punt 43 17 48.4 28.2 gris & punt 57 9 62 20 gris & t 51 48 cambio de plano & t 51 40 pared nueva :: Se mueve la pared: una paralela al segmento | punt 80 4 80 40 gris & linea 80 8 94 24 azul & linea 80 8 80 29.3 rojo & arco 80 8 21.3 270 311 rojo & bola g 80 8 1.4 k & t 85 48 giro :: Se mueve el objeto, sobre un eje
+- **Abatimiento**: para figuras dentro de un plano. Gira sobre su traza. ^0
+- **Cambio de plano**: para poner un plano de canto. ^1
+- **Giro**: para medir un segmento. ^2
+- Los tres hacen lo mismo: poner la figura **paralela** a una pared. ^2
 ! Medir longitudes sobre una proyección oblicua: solo son reales si la recta es paralela al plano.
 > Sección de un sólido por un plano y su verdadera magnitud.
 nombra: Medir en diédrico | 2 | vertical ; horizontal ; en planta ; desnivel ; distancia real
@@ -999,11 +1004,13 @@ idea: Un objeto pasa por un croquis, un modelo, unos planos y un prototipo antes
 - El **despiece** dibuja y acota cada pieza por separado. ^1
 - Un **plano de taller** lleva todo lo necesario para fabricarla. ^1
 ## El proyecto entero
-% cadena [clipboard-list] Necesidad y datos > [pencil] Croquis > [box] Planos o modelo > [users] Revisión en equipo > [calculator] Memoria y presupuesto > [factory] Fabricación
-- Primero se decide **qué** hace falta y con qué límites. ^0
-- El croquis prueba ideas rápido; el modelo las hace exactas. ^2
-- Después se revisa, se calcula cuánto cuesta y se fabrica. ^5
-- Un buen diseño piensa en el **ciclo de vida**: menos material, piezas que se desmontan y se reparan. ^5
+% dib 100 56 | ico a 14 18 7 azul smartphone & t 14 32 que se vea & t 14 38 de pie :: Necesidad y datos | cq=curva gris 32,28 35,29 44,28 50,29 & cr=curva gris 34,28 36,20 41,9 43,8 & ct=curva gris 44,28 41,22 39,17 & t 42 38 croquis :: Croquis: probar ideas rápido | poli azul 60,27 78,27 78,30 60,30 & poli azul 62,27 69,7 72,7 66,27 & poli azul 74,24 77,24 77,27 74,27 & cota 60 33 78 33 gris & t 69 38 modelo :: Planos o modelo: medidas exactas | fig p1 88 18 14 rojo persona & fig p2 95 18 14 verde persona & t 90 38 revisión :: Revisión en equipo | ico co 91 5 4 ambar coins :: Memoria y presupuesto | ico fa 69 47 4.4 verde factory :: Fabricación
+- Primero se decide **qué** hace falta y con qué límites. Un soporte para el móvil. ^0
+- El croquis prueba ideas rápido. ^1
+- El modelo las hace exactas. ^2
+- Otra gente lo mira antes de gastar nada. ^3
+- Se calcula cuánto cuesta. ^4
+- Y se fabrica. Un buen diseño piensa en el **ciclo de vida**: menos material, piezas que se desmontan y se reparan. ^5
 flujo: boceto en un plano > extrusión o revolución > restar huecos > redondear aristas > sacar vistas y cotas > imprimir en 3D o fabricar
 ! Poner todas las cotas en el plano de conjunto: allí van solo las generales, y las de cada pieza, en su despiece.
 pre: Un equipo empieza por el modelo 3D exacto, sin croquis. ¿Qué pierde? | Probar ideas rápido => Un croquis se tira sin pena. | Exactitud => El modelo la tiene de sobra. | El despiece => Sale del modelo.

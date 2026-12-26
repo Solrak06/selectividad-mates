@@ -76,10 +76,10 @@ escribe: Dibuja un óvalo de eje mayor 90 mm y una espiral de dos centros, y exp
 # trazado-examen | El trazado del examen, paso a paso | Curvas que se tocan
 idea: Primero los ejes, luego lo que te dan y al final los enlaces.
 ## Leer la figura antes de tocar el compás
-% cadena [search] Ejes => ¿es simétrica? > [circle] Lo que ya se sabe => centros y radios dados > [help-circle] Lo que falta => los enlaces > [check] El orden => de lo seguro a lo dudoso
+% traza p _a 50 2 & p _b 50 53 & r _a _b trazos :: Ejes: ¿es simétrica? | p O 50 36 se & c O 11 azul & p Q 50 13 se & c Q 6 azul :: Lo que ya se sabe: centros y radios dados | p T 60.7 33.6 e & p S 55.9 11.7 e & r T S rojo & p _t 39.3 33.6 & p _s 44.1 11.7 & r _t _s rojo :: Lo que falta: los enlaces
 - Primero, los **ejes** de simetría. ^0
 - Luego lo que el enunciado **da**. ^1
-- Los **enlaces** quedan para el final. ^2
+- Los **enlaces** quedan para el final: de lo seguro a lo dudoso. ^2
 ## Un arco entre una recta y una circunferencia
 % traza s=hz 44 azul & p A 66 26 e & c A 12 azul :: Datos: una recta y una circunferencia de radio 12 | t 22 10 radio del enlace: 10 & l=hz 34 trazos :: Paralela a la recta, a 10 | c1=c A 22 trazos :: Circunferencia de radio 12 + 10 | x O l c1 1 no :: Donde se cortan, el centro | pie T O s s & r O T verde & r O A verde & x U cA O-A cerca:O ne :: Los puntos de tangencia | a O T U rojo :: Y el arco
 - El centro tiene que estar a **10** de la recta: paralela. ^1
@@ -123,10 +123,11 @@ idea: El radio cabe seis veces, Tales cambia el tamaño y la construcción no se
 - Cada **paralela** da la medida nueva. ^3
 pre: Quieres pasar un dibujo a escala 3:5 sin calculadora. ¿Qué pones en el lado de la razón? | 3 y 5 => Las paralelas hacen el resto. | Las medidas del dibujo => Van en el otro lado. | El resultado => Es lo que buscas.
 ## Lo que se entrega
-% red [check] Un trazado limpio | [pencil] Construcción => línea fina y visible ; [pen-line] Resultado => línea gruesa ; [circle-dot] Tangencias => marcadas ; [ruler] Escala => indicada
-- La construcción **no se borra**. ^1
-- El resultado, más **grueso**. ^2
-- Puntos de tangencia, con una marca. ^3
+% traza p _a 50 2 & p _b 50 53 & r _a _b trazos fina & p O 50 36 se & c O 11 fina & p Q 50 13 se & c Q 6 fina & p _T 60.7 33.6 & p _S 55.9 11.7 & p _U 39.3 33.6 & p _V 44.1 11.7 & R _T _S fina & R _U _V fina :: Construcción: línea fina y visible | r _T _S azul & r _U _V azul & re _T-_S azul & re _U-_V azul & p _W 50 47 & b1=a O _T _W azul & b3=a O _W _U azul & b2=a Q _V _S azul & re b1 azul & re b2 azul & re b3 azul :: Resultado: línea gruesa | p T1 60.7 33.6 e & p T2 55.9 11.7 e & p T3 39.3 33.6 o & p T4 44.1 11.7 o :: Tangencias: marcadas | t 84 48 E 1:2 :: Escala: indicada
+- La construcción **no se borra**. ^0
+- El resultado, más **grueso**. ^1
+- Puntos de tangencia, con una marca. ^2
+- Y la **escala**, escrita. ^3
 ! Borrar las líneas auxiliares: demuestran cómo lo has hecho.
 > Se valora la limpieza: construcción fina, resultado grueso y puntos marcados.
 orden: Un trazado con enlaces | ejes > circunferencias conocidas > centros de enlace > puntos de tangencia > arcos > repaso con línea gruesa
@@ -397,8 +398,13 @@ fin: Alzado de alturas 2, 2 y 3: en cada columna manda la más alta.
 # proyecto-aplicado | Vistas, cotas y cortes | Del croquis al plano
 idea: Cada hoja contesta una pregunta. Las vistas justas, las medidas reales y un corte si hay algo dentro.
 ## Seis hojas
-% cadena [pencil] Croquis => a mano alzada > [grid-2x2] Vistas => con sus cotas > [scissors] Cortes => y detalles > [box] Perspectiva => para verlo > [hammer] Prototipo => para probarlo > [file-text] Memoria => para defenderlo
-- Cada hoja contesta una pregunta distinta. ^5
+% dib 100 56 | poli papel 4,3 30,3 30,21 4,21 & +curva gris 11,5 14.6,5.4 15,13.6 24,14 24.4,18 11.4,18.4 11,5 & t 17 25.5 croquis :: A mano alzada | poli papel 37,3 63,3 63,21 37,21 & +poli azul 40,5 43.6,5 43.6,13.1 51.7,13.1 51.7,16.7 40,16.7 & +poli azul 55,5 59,5 59,16.7 55,16.7 & +linea 40 19 51.7 19 rojo & t 50 25.5 vistas :: Con sus cotas | poli papel 70,3 96,3 96,21 70,21 & +poli #cfd6ff 76,5 80,5 80,14 89,14 89,18 76,18 & +linea 76.4 8.4 79.4 5.4 rojo & +linea 76.4 12.4 79.6 9.2 rojo & +linea 76.4 16.8 79.6 13.6 rojo & +linea 80 17.6 83.2 14.4 rojo & +linea 84.4 17.6 87.6 14.4 rojo & t 83 25.5 cortes :: Y detalles | poli papel 4,30 30,30 30,48 4,48 & +poli azul 9,35 14,37 14,47 9,45 & +poli #7fa0ff 9,35 15,33 20,35 14,37 & +poli #1f49b8 14,37 20,35 20,42 14,44 & +poli #7fa0ff 14,44 20,42 28,44 22,46.6 & +poli #1f49b8 14,44 22,46.6 14,47 & t 17 52.5 perspectiva :: Para verlo | poli papel 37,30 63,30 63,48 37,48 & +poli tierra 40,32 44,32 44,41 53,41 53,45 40,45 & +ico ma 57 37 3.8 gris hammer & t 50 52.5 prototipo :: Para probarlo | poli papel 70,30 96,30 96,48 70,48 & +linea 74 34 91 34 gris & +linea 74 38 91 38 gris & +linea 74 42 91 42 gris & +linea 74 45.6 84 45.6 gris & t 83 52.5 memoria :: Para defenderlo
+- Cada hoja contesta una pregunta distinta. El **croquis**: ¿qué idea tengo? ^0
+- Las **vistas**: ¿cuánto mide? ^1
+- El **corte**: ¿qué hay dentro? ^2
+- La **perspectiva**: ¿cómo se verá? ^3
+- El **prototipo**: ¿funciona? ^4
+- La **memoria**: ¿por qué así? ^5
 ## Tres miradas a la misma pieza
 % pieza 3 1 1 / 3 1 1 / 1 1 1 | caja | alzado | planta | perfil | vistas
 - **Alzado**: de frente. ^1

@@ -187,7 +187,7 @@ ej: «El valencià no servix per a la ciència» cau en saber que hi ha tesis do
 
 # literatura-val
 ## Una mirada llarga
-La línia té un cim al segle XV i una vall llarga entre el XVI i el XVIII, la Decadència, en què la producció culta baixa molt encara que la gent continua parlant la llengua.
+La línia té un cim al segle XV. Després ve una vall llarga, la Decadència, entre el XVI i el XVIII: la producció culta baixa molt, però la gent continua parlant la llengua.
 La Renaixença valenciana (Teodor Llorente, Constantí Llombart) torna a escriure però amb menys força política que a Catalunya. La represa definitiva arriba amb Fuster i Estellés.
 ej: Entre *Tirant lo Blanc* (1490) i *Nosaltres, els valencians* (1962) hi ha quasi cinc segles.
 ## El segle d'or

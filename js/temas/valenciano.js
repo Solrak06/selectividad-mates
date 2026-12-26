@@ -2,7 +2,7 @@ TEMARIO_DE('valenciano', String.raw`
 # comentari-val | Tema, resum i estructura | Entendre un text
 idea: Què diu, com ho diu i què en penses. El tema és curt i general; el resum, un terç del text com a molt.
 ## Tres passos
-% cadena [book-open] Comprendre => tema, resum i parts > [search] Analitzar => tipus, registre, recursos > [pencil] Escriure => la teua opinió
+% dib 100 56 | ico t 50 20 10 naranja file-text & fig a 14 24 20 azul persona & flecha 21 22 37 20 azul & t 14 41 què diu :: Comprendre: tema, resum i parts | ico l 58 27 5 azul search & t 50 41 com ho diu :: Analitzar: tipus, registre, recursos | fig b 80 24 20 verde persona & ico p 91 13 5 verde pencil & t 84 41 què en penses :: Escriure: la teua opinió
 - **Què diu**: tema, resum i estructura. ^0
 - **Com ho diu**: quin tipus de text és i quines marques deixa qui escriu. ^1
 - **Què en penses**: un text propi, amb tesi i arguments. ^2
@@ -53,10 +53,11 @@ idea: Un *malauradament* et diu què sent qui escriu. I un «quina sort» pot vo
 - I diu: «Quina sort la nostra!» ^1
 - Les paraules van per un costat i la situació per un altre: és **ironia**. ^3
 ## Els connectors, com a senyals
-% red [signpost] El text gira | [undo-2] Contrast => no obstant això, però ; [arrow-left] Causa => ja que, perquè, com que ; [arrow-right] Conseqüència => per consegüent, per tant ; [flag] Conclusió => en definitiva
+% hoja Fa fred. {p:No obstant això}, la platja està plena, {c:ja que} és diumenge. {d:Per consegüent}, no hi ha lloc. | m p rojo xoca | m c ambar la causa | m d verde el resultat
+- Tres senyals que porten el text de la mà. ^0
 - ***No obstant això***: ara ve una idea que **xoca**. ^1
 - ***Com que***, ***ja que***: ara ve la **causa**. ^2
-- ***Per consegüent***: ara ve el **resultat**. ^3
+- ***Per consegüent***: ara ve el **resultat**. ***En definitiva*** tanca. ^3
 pre: Lliges *Ja que no plou…* Què vindrà després? | Una conseqüència => *Ja que* ha donat la causa. | Un contrast => L'anunciaria *no obstant això*. | Un resum => L'anunciaria *en definitiva*.
 ## El registre depén de qui escolta
 % cambia a Xe, / b em deixes / c els apunts? => a Bon dia, / b em podria deixar / c els apunts?
@@ -87,18 +88,19 @@ idea: Una frase que algú puga discutir, dos raons bones i una resposta abans qu
 - «És complicat» no defén res. ^0
 - Una tesi té un **verb conjugat** i algú pot estar-hi en contra. ^1
 ## Quatre classes de raons
-% red [scale] Arguments | [bar-chart-3] Dades => una xifra, un estudi ; [quote] Autoritat => qui en sap ; [eye] Exemple => un cas concret ; [arrow-right] Causa => si passa açò, passarà allò
+% hoja {a:Set de cada deu alumnes miren el mòbil a classe.} {b:Els metges ho desaconsellen.} {c:Al meu institut, un avís para la lliçó.} {d:Si el guardem, tornarem a escoltar.} | m a azul una dada | m b verde una veu experta | m c naranja un exemple | m d rojo causa i conseqüència
+- La mateixa idea, defensada de quatre maneres. La xifra és inventada, per a l'exemple. ^0
 - Una **dada**, si la saps de veres. ^1
 - Una veu **experta**. ^2
 - Un **exemple** proper. ^3
 - Una relació de **causa i conseqüència**. ^4
 pre: Vols defendre el carril bici i no recordes cap xifra. Què fas? | Contar un cas del teu poble => Un exemple proper també és una raó. | Inventar un percentatge => Una dada falsa tomba el text. | Deixar-ho sense raons => Seria només una opinió.
 ## Contestar abans que t'ho diguen
-% cadena [message-circle] És cert que… => reconeixes > [repeat] ara bé => gires > [check] la teua resposta => i guanyes
+% hoja {a:És cert que el mòbil servix per a buscar dades;} {b:ara bé,} {c:a classe ja hi ha ordinadors.} | m a verde reconeixes | m b rojo gires | m c azul i guanyes
 - Pensa què diria algú que no hi està d'acord. ^0
-- Reconeix la part de raó que té. ^0
-- Gira amb ***ara bé*** o ***no obstant això***. ^1
-- I respon. ^2
+- Reconeix la part de raó que té. ^1
+- Gira amb ***ara bé*** o ***no obstant això***. ^2
+- I respon. ^3
 ! Inventar-se un percentatge: si no saps la dada, posa un exemple proper.
 escribe: Escriu un text de 120 paraules: «Ha de ser gratuït el transport públic?» | Tesi clara des del principi ; Dos arguments de classe diferent ; Una objecció i la resposta ; Conclusió i connectors: *en primer lloc, a més a més, no obstant això*
 * Quina frase és una tesi? | Les biblioteques haurien d'obrir de nit. => Es pot discutir. | Les biblioteques del meu barri. => No té verb. | Hi ha tres biblioteques al barri. => És un fet.
@@ -126,17 +128,20 @@ idea: Tesi, dos raons, un exemple i una objecció contestada. Després, l'últim
 - L'objecció, contestada en una línia. ^4
 - I un tancament que no repetix. ^5
 ## Paraules que pesen poc
-% tabla En lloc de ; Prova / coses ; aspectes, problemes / fer ; elaborar, provocar / molt important ; decisiu, fonamental / la gent ; la ciutadania, els joves | fila 1 | fila 2 | fila 3 | fila 4
+% hoja Hi ha {a:coses} que els {b:fan} por. / És {c:molt important}. / {d:La gent} protesta. | c a problemes | c b provoquen | c c decisiu | c d La ciutadania
+- Quatre paraules que no diuen quasi res. ^0
 - *Coses* pot ser ***aspectes*** o ***problemes***. ^1
-- *Fer* es pot concretar quasi sempre. ^2
+- *Fer* es pot concretar quasi sempre: *els **provoquen** por*. ^2
 - *Molt important*: ***decisiu***. ^3
+- *La gent*: ***la ciutadania***, *els jóvens*. ^4
 pre: «La sequera és una cosa molt important.» Quina versió pesa més? | La sequera és un problema decisiu => Concreta *cosa* i *molt important*. | La sequera és una cosa importantíssima => *Cosa* continua buida. | La sequera és molt i molt important => Només repetix.
 ## L'última lectura
-% red [check] Abans d'entregar | [spell-check] Accents => els oberts i els tancats ; [repeat] Model => este o aquest, no els dos ; [link] Pronoms => hi, en, ho ; [languages] Calcs => tindre que, lo que
+% hoja El {a:cafe} està calent. / {b:Aquest} llibre i este altre. / {c:Vaig} sovint. / {d:Tinc que} eixir. | c a café | c b Este | c c Hi vaig | c d He d'
+- Quatre línies, quatre errades. ^0
 - Accents. ^1
-- Un sol model de llengua. ^2
-- Pronoms que falten. ^3
-- I calcs del castellà. ^4
+- Un sol model de llengua: o *este* o *aquest*. ^2
+- Pronoms que falten: *hi*, *en*, *ho*. ^3
+- I calcs del castellà: *tindre que* és ***haver de***. ^4
 ! Barrejar *este* i *aquest*, o *servix* i *serveix*, en el mateix text.
 > Redacció d'un text argumentatiu a partir del tema del text.
 > Es valora el text sencer: ordre, connectors variats i un sol model de llengua.
@@ -144,7 +149,7 @@ orden: Un text argumentatiu en valencià | la tesi > en primer lloc > a més > �
 escribe: Revisa: «En la meua opinió pense que les coses que fan son bones». Millora-la i explica els canvis. | *En la meua opinió* i *pense que* diuen el mateix: en sobra una ; *Coses* i *bones* pesen poc: paraules més precises ; *Són*, amb accent diacrític, del verb ser ; Última lectura: accents, concordances i repeticions
 * *___, els lloguers han pujat molt.* Vols sumar una raó. Què hi poses? | A més => Afig. | En canvi => Oposa. | Per tant => Conclou.
 * Quina paraula concreta millor *una cosa mala*? | un inconvenient => Diu de què es tracta. | una cosa roïna => Continua sent vaga. | algo dolent => *Algo* és un castellanisme.
-* Quina parella barreja models de llengua? | *este* i *aquest* => Tria'n un i mantin-lo. | *este* i *eixe* => Són del mateix model. | *cante* i *servisc* => Són del mateix model.
+* Quina parella barreja models de llengua? | *este* i *aquest* => Tria'n un i mantín-lo. | *este* i *eixe* => Són del mateix model. | *cante* i *servisc* => Són del mateix model.
 * Què revises en l'última lectura? | accents i pronoms => I els calcs del castellà. | el nombre de pàgines => No és el que resta punts. | el color de la tinta => No es corregix.
 ? Quina paraula valenciana substituïx *entonces*? :: *Aleshores* o *llavors*.
 ? Per què no s'han de barrejar *este* i *aquest* en un text? :: Perquè són de dos models diferents, i es valora la coherència.
@@ -157,16 +162,20 @@ idea: Set vocals amb força, cinc sense, i moltes *e* tancades que porten l'acce
 - Amb força, la *e* i la *o* poden ser obertes o tancades: **set** sons. ^0
 - Sense força, en queden **cinc**. No hi ha vocal neutra. ^1
 ## Com sona ací i allà
-% tabla Escrius ; València ; Barcelona / caseta ; *a* clara ; neutra / porteta ; *o* ; *u* / cantar ; se sent la -r ; no se sent | col 2 | col 3
-- El valencià separa la ***a*** de la *e* i la ***o*** de la *u*, encara que no tinguen força. ^1
-- I en la major part del territori se sent la ***-r*** final. ^1
-- En català central no passa cap d'estes tres coses. ^2
+% dib 100 56 | caja p 50 7 30 9 tierra caseta & fig a 24 24 18 naranja persona & fig b 76 24 18 azul persona & t 24 38 València & t 76 38 Barcelona & +caja a1 24 46 24 7 naranja a clara & +caja b1 76 46 24 7 azul neutra :: La mateixa paraula, dos sons | quita p a1 b1 & caja p2 50 7 30 9 tierra porteta & +caja a2 24 46 24 7 naranja o & +caja b2 76 46 24 7 azul u :: El valencià separa la o de la u | quita p2 a2 b2 & caja p3 50 7 30 9 tierra cantar & +caja a3 24 46 24 7 naranja se sent la r & +caja b3 76 46 24 7 azul no se sent :: La -r final, en la major part del territori
+- El valencià separa la ***a*** de la *e*, encara que no tinga força. ^0
+- I la ***o*** de la *u*. ^1
+- I en la major part del territori se sent la ***-r*** final. En català central no passa cap d'estes tres coses. ^2
 pre: Una amiga de València diu *cantar*. Què sentiràs al final? | La *-r* => En la major part del territori sona. | Una *a* neta => Això passa en català central. | Una *-t* => No hi ha cap *t* al final.
 ## L'accent que canvia de costat
-% tabla En general ; En valencià / cafè ; café / francès ; francés / comprèn ; comprén / conèixer ; conéixer | col 2
+% muda cafè > café :: València: e tancada > francès :: Barcelona: e oberta > francés :: València: e tancada > comprèn :: Barcelona: e oberta > comprén :: València: e tancada
+- *Cafè*, en general, amb la *e* **oberta**. ^0
 - Les regles són les mateixes. El que canvia és que ací moltes ***e*** són **tancades**. ^1
-- Continuen obertes *què, perquè, València, sèrie*.
-! Escriure *cafè* i *café* en el mateix text: tria el model valencià i mantin-lo.
+- *Francès*. ^2
+- Ací, ***francés***. ^3
+- *Comprèn*. ^4
+- Ací, ***comprén***, i *conéixer*. Continuen obertes *què, perquè, València, sèrie*. ^5
+! Escriure *cafè* i *café* en el mateix text: tria el model valencià i mantín-lo.
 clasifica: Accent obert o tancat, en valencià? | Obert: què, perquè, València ; Tancat: café, francés, anglés
 escribe: Accentua i explica: *cafe, angles, interes, arros, camio, telefon*. | *Café, anglés, interés*: e tancada, forma pròpia valenciana ; *Arròs*: aguda acabada en vocal més s, o oberta ; *Camió*: aguda acabada en vocal, o tancada ; *Telèfon*: plana que no acaba en vocal, en vocal més *s*, en *-en* ni en *-in*
 * Quina paraula manté l'accent obert en valencià? | perquè => Com *què* i *València*. | café => En valencià, tancat. | francés => En valencià, tancat.
@@ -192,9 +201,11 @@ idea: *Jo cante*, *si jo cantara*, *este* ací i *eixe* allà: totes són normat
 - El que està lluny de tots dos: ***aquell***. ^2
 pre: Assenyales una muntanya molt lluny dels dos. Com la nomenes? | *aquella muntanya* => Lluny de qui parla i de qui escolta. | *eixa muntanya* => Estaria prop de qui escolta. | *esta muntanya* => Estaria prop de qui parla.
 ## Les formes pròpies
-% tabla Valencià ; Altres varietats / meua, teua, seua ; meva, teva, seva / huit ; vuit / eixir ; sortir / xiquet ; nen | col 1
-- Totes són **normatives**: cap és més correcta que una altra. ^1
-- Tria un model i mantin-lo fins al final del text.
+% dib 100 56 | T 26 6 València & T 74 6 Barcelona & punt 50 2 50 53 gris & ico a 50 14 5 rosa heart & caja a1 26 14 26 7 naranja meua & caja a2 74 14 26 7 azul meva :: La meua, la meva | ico b 50 26 5 ambar hash & caja b1 26 26 26 7 naranja huit & caja b2 74 26 26 7 azul vuit :: El número 8 | ico c 50 38 5 verde door-open & caja c1 26 38 26 7 naranja eixir & caja c2 74 38 26 7 azul sortir :: Anar cap a fora | fig d 50 49 9 lila nino & caja d1 26 49 26 7 naranja xiquet & caja d2 74 49 26 7 azul nen :: Una persona menuda
+- Dos maneres de dir el mateix: *meua* i *meva*. ^0
+- *Huit* i *vuit*. ^1
+- *Eixir* i *sortir*. ^2
+- Totes són **normatives**: cap és més correcta que una altra. Tria un model i mantín-lo fins al final del text. ^3
 ! Mesclar *este* i *aquest* en la mateixa redacció.
 > En la redacció es valora mantindre un sol model del principi al final.
 nombra: Este, eixe, aquell | 2 | este ; eixe ; aquell
@@ -212,10 +223,13 @@ hueco: Present de *cantar*, model valencià: jo [cante] => La primera persona fa
 # verbs-val | El verb valencià | Verbs i pronoms
 idea: Les formes del verb són el que més identifica un text valencià, i el que més es corregix.
 ## Servix, patisc, dorm
-% tabla Infinitiu ; Jo ; Ell o ella / cantar ; cante ; canta / servir ; servisc ; servix / dormir ; dorm ; dorm / veure ; veig ; veu | fila 1 | fila 2 | fila 3 | fila 4
-- Primera conjugació: *jo cant**e***. ^1
-- Els incoatius: *jo serv**isc***, *ell serv**ix***. ^2
-- Uns pocs en *-ir* van sense afegit: *dorm, sent, fuig*. ^3
+% palabra cant-e / serv-isc / serv-ix / dorm | parte | 1.2 azul jo | 2.2 rojo jo | 3.2 naranja ell o ella | 4.1 verde sense afegit
+- Quatre formes del present. ^0
+- Mira com acaben. ^1
+- Primera conjugació: *jo cant**e***. ^2
+- Els incoatius: *jo serv**isc***. ^3
+- I *ell serv**ix***. ^4
+- Uns pocs en *-ir* van sense afegit: *dorm, sent, fuig*. ^5
 @ verbsValencia
 ## Vaig dir és passat
 % verbal Passat ; Ara ; Futur | h -60 rojo ahir vaig dir | h -10 azul hui he dit | h 55 verde demà diré
@@ -223,19 +237,23 @@ idea: Les formes del verb són el que més identifica un text valencià, i el qu
 - *He dit*, si el dia encara no s'ha acabat. ^2
 - *Diré* és el futur. ^3
 ## Que vinga, si vinguera
-% compara col filas: Quan ; Exemple | [message-circle] Present: desig, ordre, necessitat ; Vull que vinga | [help-circle] Imperfet: condició imaginada ; Si vinguera, soparíem
-- Acaba en *-e* o *-a*: *que cant**e**, que ving**a***. ^0
-- L'imperfet, en *-ra*: *si cant**ara***. ^1
+% hoja {a:Vull que} {b:vinga}. / {c:Cal que} {d:cante}. / {e:Si} {f:vinguera}, soparíem. | m a azul un desig & m b azul present | m c verde una necessitat & m d verde present | m e rojo imaginat & m f rojo imperfet
+- Tres subjuntius. ^0
+- Desigs i ordres: *que ving**a***. ^1
+- Necessitat: *que cant**e***. Acaba en *-a* o en *-e*. ^2
+- L'imperfet, en *-ra*: *si vingue**ra***, *si cant**ara***. ^3
 pre: «Volia que tu ___.» Quina forma de *cantar* hi va? | *cantares* => El passat demana l'imperfet en *-ra*. | *cantes* => Aniria amb *vull que*. | *cantaràs* => És futur.
 ## Haver-hi, tindre, estar
-% tabla En castellà ; En valencià / hay tres sillas ; hi ha tres cadires / hay que ir ; cal anar / tengo hambre ; tinc fam / está en casa ; està a casa, és a casa | fila 1 | fila 2 | fila 3 | fila 4
+% hoja {a:Hi han} tres cadires. / {b:Hi ha que} anar. / {c:Tinc que} eixir. / La Maria {d:està} a casa. | c a Hi ha | c b Cal | c c He d' | m d azul bé: també és correcte
+- Quatre frases copiades del castellà. ^0
 - *Haver-hi*: ***hi ha***, i no «hi han» en la llengua formal. ^1
 - *Hay que*: ***cal*** o ***s'ha de***. ^2
+- *Tengo que*: ***he de***. ^3
 - Per a dir on és algú, en valencià ***estar*** també és correcte. ^4
 ## Ordres: canta, no cantes
-% compara filas: Afirmatiu ; Negatiu | [user] Tu: canta, vine ; no cantes, no vingues | [users] Vosaltres: canteu, veniu ; no canteu, no vingueu
-- En afirmatiu, la forma d'*ell canta*: ***canta***. ^1
-- En negatiu, **subjuntiu**: ***no cantes***. ^2
+% dib 100 56 | fig a 14 22 20 azul persona & fig b 36 22 20 verde persona & ico m 25 10 5 verde music & t 25 38 Canta! & t 25 44.5 com ell canta :: Afirmatiu: la forma d'ell | punt 50 4 50 50 gris & fig c 64 22 20 azul persona & fig d 86 22 20 rojo persona & ico n 75 10 5 rojo volume-x & t 75 38 No cantes. & t 75 44.5 subjuntiu :: Negatiu: subjuntiu | ! fig e 14 24 20 azul persona & ico o 28 12 5 naranja music & T 66 16 canta-la & T 66 32 no la cantes & t 66 22.5 darrere & t 66 38.5 davant :: Amb un pronom
+- En afirmatiu, la forma d'*ell canta*: ***canta***. ^0
+- En negatiu, **subjuntiu**: ***no cantes***. *Canteu* i *no canteu*. ^1
 - Amb pronom, darrere en afirmatiu: *canta-la, no la cantes*. ^2
 ! Escriure *vaig a estudiar* per a dir que ho faràs després: és *estudiaré*.
 > Conjugar una forma, corregir castellanismes verbals i transformar un temps.
@@ -262,16 +280,18 @@ fin: Demà li diré que cal vindre prompte.
 # pronoms-val | Els pronoms febles | Verbs i pronoms
 idea: Què, quants, a qui, on: quatre preguntes i un mot petit per a cada resposta.
 ## Quatre preguntes al verb
-% cadena [box] Què? => el, la, els, les > [layers] Quina quantitat? => en > [user] A qui? => li, els > [map-pin] On? => hi
-- *Compre… què?* ^0
-- *Compre… quants?* ^1
-- *Escric… a qui?* ^2
-- *Vaig… on?* ^3
+% dib 100 56 | ico a 13 14 7 naranja box & t 13 27 Compre el pa. & caja p 13 36 16 8 naranja el :: Què? El, la, els, les | ico b 38 14 7 ambar layers & t 38 27 Compre pa. & caja q 38 36 16 8 ambar en :: Quina quantitat? En | fig c 62 14 15 rosa persona & t 62 27 Escric a Pau. & caja r 62 36 16 8 rosa li :: A qui? Li, els | ico d 87 14 7 azul map-pin & t 87 27 Vaig a casa. & caja s 87 36 16 8 azul hi :: On? Hi
+- *Compre… què?* ***El** compre*. ^0
+- *Compre… quant?* ***En** compre*. ^1
+- *Escric… a qui?* ***Li** escric*. ^2
+- *Vaig… on?* ***Hi** vaig*. ^3
 ## El pa, pa i això
-% tabla Frase ; Pronom ; Per què / Vull el pa ; El vull ; és un de concret / Vull pa ; En vull ; és una quantitat / No sé què passarà ; No ho sé ; és una idea / És simpàtica ; Ho és ; és un atribut | fila 1 | fila 2 | fila 3 | fila 4
+% hoja Vull {a:el pa}. / Vull {b:pa}. / No sé {c:què passarà}. / És {d:simpàtica}. | m a azul el vull | m b naranja en vull | m c rojo no ho sé | m d rosa ho és
+- Quatre frases, tres pronoms. ^0
 - Amb article: ***el, la, els, les***. ^1
 - Sense article: ***en***. ^2
-- Per a tota una **idea** o un **atribut**: ***ho***. ^4
+- Per a tota una **idea**: ***ho***. ^3
+- I per a un **atribut**, també ***ho***. ^4
 ## Cap a Alcoi i des d'Alcoi
 % dib 100 56 | fig p 22 30 22 azul persona & ico 78 28 10 ambar house & t 78 45 Alcoi & flecha 34 30 64 30 verde & t 49 22 vaig a Alcoi: hi vaig | ! fig p 62 30 22 azul persona & ico 78 28 10 ambar house & t 78 45 Alcoi & mueve p 22 30 & flecha 64 30 36 30 rojo & t 49 22 vinc d'Alcoi: en vinc
 - Cap a un lloc: ***hi***. ^0
@@ -289,7 +309,7 @@ pre: «Vas a Alcoi? No, ara ___ torne.» Quin pronom hi va? | *en* => Es torna d
 ! Dir *els li compre*: en valencià va primer la persona, *li'ls compre*.
 > Transformar, justificar accents o substituir per pronoms.
 clasifica: Quin pronom? | en: vull pa, parle de futbol, tinc dos germans ; ho: no sé què passarà, és simpàtica ; li: escric a l'àvia
-escribe: Substitueix: «Compre el pa», «Compre pa», «Vaig a Alcoi», «Done el llibre a Pere» (els dos pronoms). | *El compre* ; *En compre* ; *Hi vaig*, o *vaig allí* ; *Li'l done*: en valencià, primer a qui i després què
+escribe: Substituïx: «Compre el pa», «Compre pa», «Vaig a Alcoi», «Done el llibre a Pere» (els dos pronoms). | *El compre* ; *En compre* ; *Hi vaig*, o *vaig allí* ; *Li'l done*: en valencià, primer a qui i després què
 * Quina frase és correcta? | he d'estudiar => L'obligació es fa amb *haver de*. | tinc que estudiar => És un castellanisme. | hi ha que estudiar => També ho és.
 * «No sé què passarà.» Com queda amb pronom? | no ho sé => És tota una idea. | no el sé => No és un nom concret. | no en sé => No és cap quantitat.
 ver: cambia a No / b sé / c què passarà => a No / c ho / b sé ^0
@@ -321,9 +341,11 @@ idea: Una fulla de paper, un got que et beus i una paraula que amortix el colp.
 - Un **eufemisme** les suavitza. ^1
 pre: Una empresa no diu «acomiadaments», diu «reajustament de plantilla». Què fa? | Un eufemisme => Suavitza una paraula que fa mal. | Una metàfora => No compara dues coses que s'assemblen. | Un sinònim geogràfic => No és d'un altre lloc.
 ## La mateixa cosa, un altre nom
-% tabla València ; Catalunya / fraula ; maduixa / espill ; mirall / xiquet ; nen / eixir ; sortir | col 1 | col 2
-- Són **sinònims geogràfics**. ^1
-- Els entenen als dos costats, i els dos són **correctes**. ^2
+% dib 100 56 | T 26 6 València & T 74 6 Catalunya & punt 50 2 50 53 gris & ico a 50 14 5 rojo apple & caja a1 26 14 26 7 naranja fraula & caja a2 74 14 26 7 azul maduixa :: Una fruita roja | fig b 46.6 26 9 azul persona & linea 50 21.5 50 30.5 gris & fig bb 53.4 26 9 lila persona & caja b1 26 26 26 7 naranja espill & caja b2 74 26 26 7 azul mirall :: On et veus la cara | ico c 50 38 5 ambar trash-2 & caja c1 26 38 26 7 naranja poal & caja c2 74 38 26 7 azul galleda :: Per a portar aigua | ico d 50 50 5 verde door-open & caja d1 26 50 26 7 naranja eixir & caja d2 74 50 26 7 azul sortir :: Anar cap a fora
+- Són **sinònims geogràfics**: el mateix objecte, un altre nom. ^0
+- *Espill* i *mirall*. ^1
+- *Poal* i *galleda*. ^2
+- Els entenen als dos costats, i els dos són **correctes**. ^3
 ! Confondre metàfora i metonímia: la primera s'assembla; la segona està al costat.
 > Es demana dir quina relació hi ha entre dos paraules o per què una ha canviat de sentit.
 parejas: Relacions | Taronja i fruita = hipònim i hiperònim ; Eixir i entrar = antònims ; Fraula i maduixa = sinònims geogràfics ; Traspassar i morir = eufemisme i paraula directa
@@ -376,12 +398,14 @@ escribe: Explica els parlars valencians i les dates de la norma. | Septentrional
 # diglossia-prejuis | Diglòssia, normalització i prejuís | Lèxic i societat
 idea: Una llengua per a casa i una altra per al banc. Normalitzar és que servisca per a tot.
 ## Una llengua per a casa i una altra per al banc
-% compara filas: On ; Quina llengua | [house] De portes endins: casa, festes, amics ; valencià | [landmark] De portes enfora: banc, metge, contracte ; castellà
-- Les mateixes persones parlen les dos. ^1
-- Però cada una té el seu lloc, i un té més **prestigi**. És **diglòssia**. ^2
+% dib 100 56 | poli tierra 4,42 4,20 25,6 46,20 46,42 & +fig a 16 31 17 azul persona & +fig b 34 31 17 rosa persona & +ico m 25 18 4.4 verde message-circle & t 25 49 casa: valencià :: De portes endins: casa, festes, amics | punt 50 4 50 52 gris & fig t 78 22 34 gris templo & fig c 57 31 17 azul persona & ico n 57 14 4.4 naranja message-circle & t 75 49 banc: castellà :: De portes enfora: banc, metge, contracte
+- A casa, valencià. ^0
+- Al banc, castellà. Les mateixes persones parlen les dos, però una té més **prestigi**: és **diglòssia**. ^1
 ## Que servisca per a tot
-% cadena [school] Escola > [tv] Televisió > [stethoscope] Metge > [briefcase] Faena
-- **Normalitzar** és omplir els buits: també el metge i la faena. ^2
+% dib 100 56 | ico a 14 20 8 verde school & t 14 35 escola & ico b 38 20 8 gris tv & t 38 35 televisió & ico c 62 20 8 gris stethoscope & t 62 35 metge & ico d 86 20 8 gris briefcase & t 86 35 faena :: Només a l'escola: tres buits | tinte b verde :: La sèrie, en valencià | tinte c verde :: El metge, també | tinte d verde :: I la faena: normalitzada
+- Hi ha llocs on la llengua ja entra, i d'altres que no. ^0
+- **Normalitzar** és omplir els buits: la televisió. ^1
+- També el metge. ^2
 - Una llengua es normalitza quan servix per a **tot**. ^3
 pre: Un hospital comença a donar els informes també en valencià. Què està fent? | Normalitzar => Ompli un buit: ara servix també ací. | Normativitzar => Això és fixar les regles. | Substituir => Seria deixar de parlar-lo.
 ## Un prejuí es desmunta amb una pregunta
@@ -439,11 +463,11 @@ escribe: Explica què va ser el Segle d'Or valencià i quines veus hi ha despré
 # fuster-estelles | Fuster i Estellés | Literatura
 idea: Un que pregunta amb ironia i un altre que fa cabre l'amor en una ciutat trista.
 ## Fuster: pensar és dubtar
-% red [lightbulb] L'assaig de Fuster | [help-circle] Dubte => res per segur ; [smile] Ironia => riu i fa pensar ; [scissors] Frase curta => talla i avança
-- **Joan Fuster** no dona lliçons: **pregunta**. ^1
-- Desmunta un tòpic amb una **ironia**. ^2
-- I ho fa en poques paraules. ^3
-- *Nosaltres, els valencians* (1962): qui som i d'on venim. *Diccionari per a ociosos*: idees per orde alfabètic.
+% dib 100 56 | fig a 20 28 28 azul cabeza & ico q 40 12 6 ambar help-circle & t 40 22 dubte :: Res per segur | ico r 58 12 6 rosa laugh & t 58 22 ironia :: Riu, i fa pensar | ico s 76 12 6 verde scissors & t 76 22 frase curta :: Talla i avança | fig l1 50 42 13 rojo libro & fig l2 80 42 13 naranja libro & t 50 52 Nosaltres, els valencians & t 82 52 Diccionari… :: Dos llibres: qui som, i idees per orde alfabètic
+- **Joan Fuster** no dona lliçons: **pregunta**. ^0
+- Desmunta un tòpic amb una **ironia**. ^1
+- I ho fa en poques paraules. ^2
+- *Nosaltres, els valencians* (1962): qui som i d'on venim. *Diccionari per a ociosos*: idees per orde alfabètic. ^3
 ## Estellés: l'amor en una ciutat trista
 % dib 100 56 | poli negro 4,4 96,4 96,50 4,50 & caja 16 34 16 32 gris & caja 36 38 14 24 gris & caja 66 36 14 28 gris & caja 86 32 14 36 gris & t 50 10 València, postguerra | fig 46 38 20 rojo mujer & fig 55 38 20 azul persona | ico 50 21 6 rosa heart & t 50 54 la mateixa ciutat, una altra llum
 - Una ciutat fosca: **fam**, por i silenci. ^0
@@ -474,16 +498,15 @@ fin: Tema, to i context en tres línies.
 # narrativa-teatre | Valor, Sánchez-Cutillas, Rodoreda i Sirera | Literatura
 idea: Un conte vora el foc, una infantesa vora la mar, una casa plena de coloms i una copa amb verí.
 ## Enric Valor: del foc al llibre
-% cadena [flame] Vora el foc => algú conta > [ear] Enric Valor => escolta i apunta > [book-open] Rondalles => i es poden llegir
+% dib 100 56 | fig f 16 34 12 naranja fuego & fig a 6 28 17 tierra persona & fig b 27 30 13 rosa nino & t 16 46 vora el foc :: De boca en boca | flecha 34 28 42 28 gris & fig v 53 27 20 azul persona & ico o 44 14 4.6 azul ear & ico p 62 14 4.6 azul pencil & t 53 46 Enric Valor :: Escolta i apunta | flecha 64 28 73 28 gris & fig l 86 28 20 verde libro & t 85 46 Rondalles :: Rondalles valencianes: ja es poden llegir
 - Els contes anaven de boca en boca. ^0
 - **Valor** els arreplega i els torna a escriure. ^1
-- Són les ***Rondalles valencianes***. ^2
-- També és novel·lista: *Sense la terra promesa*.
+- Són les ***Rondalles valencianes***. També és novel·lista: *Sense la terra promesa*. ^2
 ## Matèria de Bretanya
-% cadena [baby] Una xiqueta => juga a Altea > [hourglass] Els anys => passen > [pencil] L'escriptora => ho recorda a trossos
+% dib 100 56 | poli cielo 0,38 46,38 46,50 0,50 & poli ambar 0,34 30,34 40,38 0,38 & fig a 14 26 15 rosa nino & ico s 36 12 6 ambar sun & t 22 46 Altea :: Una xiqueta juga vora la mar | flecha 47 26 58 26 gris & ico h 52 16 4.6 gris hourglass :: Passen els anys | fig b 70 25 20 rosa persona & ico p 81 14 4.6 azul pencil & bola r1 88 26 3 ambar & bola r2 94 33 3 cielo & bola r3 85 36 3 rosa & t 76 46 records solts :: Ho recorda a trossos
 - **Carmelina Sánchez-Cutillas** torna a la seua infantesa vora la mar. ^0
+- Han passat molts anys: el llibre es publica el 1976. ^1
 - No és una autobiografia ordenada: són **records solts**, amb la mirada de la xiqueta. ^2
-- Es publica el 1976.
 ## La plaça del Diamant
 % dib 100 56 | fig 50 26 44 tierra casa & fig 50 44 16 rojo mujer | ico 22 14 5 gris bird & ico 80 16 5 gris bird & ico 30 30 5 gris bird & ico 72 32 5 gris bird & ico 16 38 5 gris bird & ico 86 42 5 gris bird
 - La **Natàlia** viu una vida que ha triat un altre. ^0

@@ -11,9 +11,10 @@ idea: Que pasou, por que importa e que pensa quen escribe. O tema é unha etique
 - Isto é o que **pasa** no texto. ^0
 - O tema sobe un chanzo: é curto, **xeral** e sen opinión. ^1
 ## Tema e tese
-% compara filas: Responde ; Exemplo | [tag] Tema: de que trata? ; a vida na aldea | [flag] Tese: que defende? ; pechar escolas baleira a aldea
-- Dous textos contrarios poden ter o mesmo **tema**. ^1
-- A **tese** é a postura de quen escribe. ^2
+% dib 100 56 | fig a 50 28 24 tierra casa & ico s 50 11 4.6 azul school & t 50 45 a escola da aldea :: O tema: de que trata | fig b 14 24 20 azul persona & t 16 40 se pecha, a aldea & t 16 46 queda baleira & flecha 22 22 36 25 azul :: Unha tese: que defende | fig c 86 24 20 rojo persona & t 84 40 unha soa escola & t 84 46 funciona mellor & flecha 78 22 64 25 rojo :: Outra tese, co mesmo tema
+- O **tema** é de que trata o texto. ^0
+- A **tese** é a postura de quen escribe. ^1
+- Dous textos contrarios poden ter o mesmo **tema**. ^2
 pre: Dous artigos falan dos eucaliptos: un pide máis e outro pide menos. Que teñen distinto? | A tese => Cada un defende unha postura. | O tema => É o mesmo: os eucaliptos. | A lingua => Iso non o di o enunciado.
 ## O resumo, a escala
 % barras liñas | Texto 20 ; *Resumo 6
@@ -35,11 +36,14 @@ escribe: «Cada verán arde o monte e cada inverno esquecémolo. O lume non se a
 # conectores-ironia | Tipo de texto, conectores e ironía | Entender un texto
 idea: Primeiro, que quere de ti quen escribe. Despois, o sinal que o demostra.
 ## Que tipo de texto é?
-% compara filas: Que busca ; Pista | [book-open] Narrativo: contar feitos ; verbos en pasado | [image] Descritivo: amosar como é ; adxectivos | [info] Expositivo: informar ; datos | [megaphone] Argumentativo: convencer ; tese e razóns
-- Mira primeiro que quere **de ti** quen escribe. ^1
-- Despois busca a **pista** que o demostra. ^2
+% dib 100 56 | ico a 17 12 7 azul footprints & t 17 25 narrativo & t 17 31 conta feitos :: Pista: verbos en pasado | ico b 50 12 7 verde image & t 50 25 descritivo & t 50 31 amosa como é :: Pista: adxectivos | ico c 83 12 7 ambar info & t 83 25 expositivo & t 83 31 informa :: Pista: datos | ico d 50 43.5 7 rojo megaphone & t 74 41 argumentativo & t 74 47 quere convencer :: Pista: tese e razóns
+- Mira primeiro que quere **de ti** quen escribe. Un narrador quere que sigas uns **feitos**. ^0
+- Unha descrición quere que o **vexas**. ^1
+- Un texto expositivo quere que o **entendas**. ^2
+- Un argumentativo quérete **convencer**. Despois busca a **pista** que o demostra. ^3
 ## Os conectores son sinais
-% red [signpost] O texto xira | [undo-2] Contraste => porén, mais, non obstante ; [arrow-left] Causa => posto que, xa que, porque ; [arrow-right] Consecuencia => xa que logo, polo tanto ; [plus] Adición => ademais, tamén
+% hoja Vai frío. {p:Porén}, a praia está chea, {c:posto que} é domingo. {d:Xa que logo}, non hai sitio. | m p rojo choca | m c ambar a causa | m d verde o resultado
+- Tres sinais que levan o texto da man. ^0
 - ***Porén***: vén unha idea que **choca**. ^1
 - ***Posto que***: vén a **causa**. ^2
 - ***Xa que logo***: vén o **resultado**. ^3
@@ -50,10 +54,13 @@ idea: Primeiro, que quere de ti quen escribe. Despois, o sinal que o demostra.
 - As palabras van por un lado e a situación por outro: é **ironía**. ^3
 pre: Rompes un vaso e alguén di: «Que mans tan coidadosas». Como sabes que é ironía? | Pola situación => As palabras din o contrario do que pasou. | Polo verbo => Non hai ningún verbo raro. | Pola lonxitude => Unha frase curta pode ser seria.
 ## O teu texto, en cinco pasos
-% cadena [flag] Tese => que defendes > [circle-check] Razón 1 => a máis clara > [circle-check] Razón 2 => con exemplo > [undo-2] Obxección => que che dirían > [door-closed] Peche => volve á tese
-- Empeza pola **tese**, nunha soa frase. ^0
-- Dúas razóns ben explicadas valen máis ca cinco apuntadas. ^2
-- Responde a unha **obxección** e pecha. ^4
+% hoja {a:O móbil non debe entrar na aula.} {b:Primeiro, distrae a quen o ten.} {c:Ademais, cada aviso corta a explicación.} {d:É certo que serve para buscar datos,} pero hai ordenadores. {e:Por iso, mellor na mochila.} | m a azul a tese | m b verde razón 1 | m c verde razón 2 | m d rojo a obxección | m e azul o peche
+- Cinco frases, cinco tarefas. ^0
+- Empeza pola **tese**, nunha soa frase. ^1
+- Unha razón, a máis clara. ^2
+- Outra, cun exemplo. Dúas ben explicadas valen máis ca cinco apuntadas. ^3
+- Responde a unha **obxección**. ^4
+- E pecha: volve á tese. ^5
 ! Tomar unha ironía ao pé da letra: compara o que se di co que pasa.
 > Pregúntase o tipo de texto coas súas marcas e a función dun conector.
 clasifica: Que tipo de texto? | Argumentativo: editorial, columna de opinión ; Expositivo: enciclopedia, artigo científico ; Narrativo: conto, crónica dunha viaxe
@@ -82,16 +89,18 @@ idea: Unha tese que se poida discutir, dúas razóns que a sosteñan e unha resp
 - «É complicado» non defende nada. ^0
 - Unha tese leva **verbo** e alguén pode non estar de acordo. ^1
 ## Catro clases de razóns
-% red [scale] Argumentos | [bar-chart-3] Datos => unha cifra certa ; [quote] Autoridade => quen sabe do tema ; [eye] Exemplo => un caso concreto ; [arrow-right] Causa => se pasa isto, pasará aquilo
+% hoja {a:Sete de cada dez alumnos miran o móbil na aula.} {b:Os médicos desaconséllano.} {c:No meu instituto, un aviso para a lección.} {d:Se o gardamos, volveremos escoitar.} | m a azul un dato | m b verde unha voz experta | m c naranja un exemplo | m d rojo causa e consecuencia
+- A mesma idea, defendida de catro maneiras. A cifra é inventada, para o exemplo. ^0
 - Un **dato**, se o sabes de certo. ^1
 - Unha voz **experta**. ^2
 - Un **exemplo** próximo. ^3
 - Unha relación de **causa e consecuencia**. ^4
 ## Responder antes de que cho digan
-% cadena [message-circle] É certo que… => recoñeces > [repeat] agora ben => xiras > [check] a túa resposta => e gañas
+% hoja {a:É certo que o móbil serve para buscar datos;} {b:agora ben,} {c:na aula xa hai ordenadores.} | m a verde recoñeces | m b rojo xiras | m c azul e gañas
 - Pensa que diría quen non está de acordo. ^0
-- Xira con ***agora ben***, ***porén*** ou ***con todo***. ^1
-- E responde. ^2
+- Recoñece a parte de razón que ten. ^1
+- Xira con ***agora ben***, ***porén*** ou ***con todo***. ^2
+- E responde. ^3
 pre: «Dirán que é caro.» Que tes que escribir despois? | Unha resposta => Xiras con *agora ben* e contestas. | Outra obxección => Deixarías o texto contra ti. | A despedida => Falta contestar antes de pechar.
 ## Un texto enteiro, desmontado
 % hoja # Internet en todas as aldeas / {a:Ter internet debería ser un dereito, tamén no rural.} / {b:En primeiro lugar,} permite traballar desde a casa. {c:Ademais,} achega servizos: {d:a miña avoa pide cita co médico sen baixar á vila.} / {e:É certo que} levar a fibra é caro; {f:agora ben,} máis caro é que as aldeas baleiren. / {g:En definitiva, conectar o rural é darlle futuro.} | m a azul a tese | m b naranja primeira razón & m c naranja segunda razón | m d verde un exemplo | m e lila a obxección & m f lila a resposta | m g rojo o peche
@@ -101,11 +110,12 @@ pre: «Dirán que é caro.» Que tes que escribir despois? | Unha resposta => Xi
 - A obxección, contestada nunha liña. ^4
 - E un peche que non repite. ^5
 ## A última lectura
-% red [check] Antes de entregar | [spell-check] Tiles => cantei sen, avó con ; [link] Contraccións => coa, polo, dunha ; [arrow-right] Pronomes => detrás, ou diante con non ; [languages] Castelanismos => bueno, entonces, lo que
-- Tiles. ^1
-- Contraccións. ^2
+% hoja A miña {a:avo} chegou. / Falo {b:con a} veciña. / {c:Me gusta} ler. / {d:Entonces}, marchamos. | c a avoa | c b coa | c c Gústame | c d Entón
+- Catro liñas, catro erros. ^0
+- Tiles e formas: *avó* leva til, e en feminino é ***avoa***. ^1
+- Contraccións: *con + a* é ***coa***. ^2
 - Pronomes: ningún abrindo a frase. ^3
-- E castelanismos. ^4
+- E castelanismos: ***entón***, non «entonces». ^4
 ! Empezar unha frase co pronome: *Me gusta* é castelán; en galego, *Gústame*.
 > Redacción dun texto argumentativo sobre o tema do comentario.
 orden: Un texto argumentativo en galego | a tese > en primeiro lugar > ademais > é certo que… agora ben > en definitiva
@@ -130,9 +140,11 @@ fin: É certo que distrae; agora ben, con normas claras, axuda a aprender.
 # lexico-gal | Léxico e castelanismos | Escribir ben
 idea: O castelán entra na lingua sen facer ruído; saber recoñecelo é medio exame.
 ## Palabras que se colan
-% tabla Castelanismo ; En galego / calle ; rúa / rodilla ; xeonllo / lunes ; luns / a lo mejor ; se cadra / sin embargo ; porén | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+% hoja Vivo nesta {a:calle}. / Dóeme {b:a rodilla}. / Veño o {c:lunes}. / {d:A lo mejor} chove. / {e:Sin embargo}, saio. | c a rúa | c b o xeonllo | c c luns | c d Se cadra | c e Porén
+- Cinco frases con algo que non é galego. ^0
 - *Calle* dise ***rúa***. ^1
-- *Rodilla*, ***xeonllo***. ^2
+- *Rodilla*, ***xeonllo***: *dóeme **o** xeonllo*. ^2
+- *Lunes*, ***luns***. ^3
 - *A lo mejor*, ***se cadra***, *quizais* ou *ao mellor*. ^4
 - *Sin embargo*, ***porén***. ^5
 ## Vou cantar, sen a
@@ -140,16 +152,20 @@ idea: O castelán entra na lingua sen facer ruído; saber recoñecelo é medio e
 - Futuro inmediato: ***vou cantar***, sen *a*. ^1
 - Obriga: ***teño que cantar*** ou ***hei de cantar***. ^2
 ## O xénero que cambia
-% compara col filas: Exemplos ; En castelán | [circle] Masculinos: o leite, o sal, o sangue, o mel ; la leche, la sal… | [square] Femininos: a calor, a cor, a dor, a árbore ; el calor, el color…
+% dib 100 56 | T 26 5 o & punt 50 2 50 54 gris & ico a 13 16 6 azul milk & t 13 26 o leite & ico b 37 16 6 azul droplet & t 37 26 o sangue & ico c 13 38 6 azul circle & t 13 48 o sal & ico d 37 38 6 azul droplets & t 37 48 o mel :: En castelán: la leche, la sangre, la sal, la miel | T 74 5 a & ico e 63 16 6 rosa thermometer-sun & t 63 26 a calor & ico f 87 16 6 rosa palette & t 87 26 a cor & ico g 63 38 6 rosa bandage & t 63 48 a dor & fig h 87 38 13 verde arbol & t 87 48 a árbore :: En castelán: el calor, el color, el dolor, el árbol
 - ***O** leite, **o** sal, **o** sangue, **o** mel*. ^0
 - ***A** calor, **a** cor, **a** dor, **a** árbore*. ^1
 pre: Queres pedir o mel e a árbore de Nadal. Que artigos levan en galego? | *o mel*, *a árbore* => Cambian de xénero fronte ao castelán. | *a mel*, *o árbore* => É o calco do castelán. | *o mel*, *o árbore* => *Árbore* é feminina.
 ## Plurais que non son só un s
-% tabla Remata en ; Singular ; Plural / -n ; camión ; camións / -l, aguda ; animal ; animais / -l, grave ; difícil ; difíciles / -s, aguda ; mes ; meses / -z ; luz ; luces | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+% declina camión | camión· azul Singular => *Un camión* | camión·s verde Plural => *Dous camións*. Só suma -s | anima·l azul Singular => *Un animal* | anima·is rosa Plural => *Dous animais*. Aguda: cambia a -is | difícil· azul Singular => *Un exame difícil* | difícil·es naranja Plural => *Dous exames difíciles*. Grave: -es | lu·z azul Singular => *Unha luz* | lu·ces rojo Plural => *Dúas luces*
+- *Camión*, rematada en *-n*. ^0
 - As en *-n* só suman ***-s***: *camións*. ^1
-- As agudas en *-l* cambian a ***-is***: *animais, papeis, azuis*. ^2
-- As graves en *-l*, ***-es***: *difíciles*. ^3
-- As monosílabas en *-l*, tamén *-es*: *sol, soles*. ^3
+- *Animal*, aguda en *-l*. ^2
+- As agudas en *-l* cambian a ***-is***: *animais, papeis, azuis*. ^3
+- *Difícil*, grave en *-l*. ^4
+- As graves, ***-es***: *difíciles*. E as monosílabas tamén: *sol, soles*. ^5
+- *Luz*. ^6
+- As en *-z*, ***-ces***: *luces*. ^7
 ## Hiperenxebrismos: pasarse de galego
 % cambia a objeto / b en castelán => a obxecto / b en galego => a ouxeto / b inventada
 - Fuxindo do castelán, invéntase unha forma falsa. ^2
@@ -184,10 +200,14 @@ idea: Parte a palabra, busca a forza e mira o final. E lembra: *cantei* non leva
 - Na **penúltima**: grave. ^3
 - Na **última**: aguda. ^4
 ## Cando leva til
-% tabla Palabra ; Leva til se remata… ; Exemplos / Aguda ; en vogal, ou vogal + n, s, ns ; avó, irmán, inglés / Grave ; doutro xeito ; móbil, túnel / Esdrúxula ; sempre a leva ; música | fila 1 | fila 2 | fila 3
-- As **agudas** miran esta lista. ^1
-- As **graves** fan o contrario. ^2
-- As **esdrúxulas**, sempre. ^3
+% palabra a-vó / ir-mán / mó-bil / tú-nel / mú-si-ca | parte | 1.2 azul aguda, en vogal | 2.2 azul aguda, en *-n* | 3.1 naranja grave, en *-l* | 4.1 naranja grave, en *-l* | 5.1 verde esdrúxula: sempre
+- Cinco palabras con til. ^0
+- Primeiro, busca a sílaba forte. ^1
+- As **agudas** lévana se rematan en vogal… ^2
+- …ou en vogal con *n*, *s* ou *ns*. ^3
+- As **graves** fan o contrario: *móbil*. ^4
+- E *túnel*. ^5
+- As **esdrúxulas**, sempre. ^6
 ## Cantei non leva til
 % palabra can-tei / a-zuis | parte | 1.2 rojo ditongo | 2.2 rojo ditongo
 - En *cantei* a forza vai ao final, coma en *avó*. ^1
@@ -216,12 +236,17 @@ hueco: Contrae: *vou* (con + a) [coa] miña irmá => *Con* máis *a*.
 # contraccions-pronomes | Contraccións e lugar do pronome | Acentos e pronomes
 idea: Dúas palabras que se funden e un pronome que non abre nunca a frase.
 ## Dúas palabras que se funden
-% tabla Prep. ; o ; a ; un ; unha / en ; no ; na ; nun ; nunha / de ; do ; da ; dun ; dunha / con ; co ; coa ; cun ; cunha / por ; polo ; pola ; por un ; por unha / a ; ao, ó ; á ; a un ; a unha | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+% muda en + o > no :: No carro: dentro do carro > de + unha :: Outra parella > dunha :: Dunha amiga > con + a :: Outra > coa :: Coa irmá > por + os :: Outra > polos :: Polos camiños > a + o :: E a última > ao :: Ou tamén ó
+- *En* e *o* atópanse. ^0
 - *En + o*, ***no***: *no carro* é *dentro do carro*. ^1
-- *De + unha*, ***dunha***. ^2
-- *Con + a*, ***coa***. ^3
-- *Por + os*, ***polos***. ^4
-- *A + o*, ***ao*** ou ***ó***. ^5
+- *De* e *unha*. ^2
+- ***Dunha***. ^3
+- *Con* e *a*. ^4
+- ***Coa***. ^5
+- *Por* e *os*. ^6
+- ***Polos***. ^7
+- *A* e *o*. ^8
+- ***Ao*** ou ***ó***. ^9
 @ contraccionsGal
 ## O pronome vai detrás
 % cambia a Me / b chamo / c Uxía => b Chámo / a me / c Uxía
@@ -234,11 +259,11 @@ idea: Dúas palabras que se funden e un pronome que non abre nunca a frase.
 - Tamén o fan *xa, tamén, sempre, só*, as preguntas e as subordinadas: *quero que **mo** digas*. ^2
 pre: «Díxome a verdade.» Agora nega a frase. | Non me dixo a verdade => A negación tira do pronome cara a diante. | Non díxome a verdade => O pronome quedou detrás. | Non dixo me a verdade => Nunca vai solto.
 ## TE ou CHE
-% compara filas: Responde ; Exemplo | [eye] te: a quen vin? ; Vin**te** onte | [gift] che: a quen lle dei algo? ; Dei**che** un libro
-- ***Te***, complemento **directo**: ti es o que se ve. ^2
-- ***Che***, complemento **indirecto**: ti recibes algo. ^2
+% dib 100 56 | punt 50 4 50 50 gris & fig a 12 22 18 azul persona & fig b 38 22 18 rosa persona & ico e 25 10 4.6 azul eye & flecha 18 21 31 21 azul & t 25 37 Vinte onte. & caja p 25 46 20 7 azul te :: A quen vin? A ti | fig c 62 22 18 azul persona & fig d 88 22 18 rosa persona & ico g 75 17 5 naranja gift & flecha 68 27 82 27 naranja & t 75 37 Deiche un regalo. & caja q 75 46 20 7 naranja che :: A quen lle dei algo? A ti
+- ***Te***, complemento **directo**: ti es o que se ve. ^0
+- ***Che***, complemento **indirecto**: ti recibes algo. ^1
 ## O CHE que che fai cómplice
-% dialogo gallego Uxía: Isto che é vida! / lengua Brais: Pero a min non me deches nada. / gallego Uxía: Non. Só quero que o vivas comigo.
+% dialogo gallego Uxía: Isto éche vida! / lengua Brais: Pero a min non me deches nada. / gallego Uxía: Non. Só quero que o vivas comigo.
 - Ninguén lle dá nada a ninguén. ^1
 - É o **dativo de solidariedade**: mete na escena a quen escoita. ^2
 ! Empezar a frase con *me, te, se*: é o castelanismo que máis resta.
@@ -254,7 +279,7 @@ escribe: Corrixe: «Lo comprei en a tenda», «Non díxome nada», «Cho dou a t
 ? Onde vai o pronome átono nunha oración galega simple e afirmativa? :: Detrás do verbo e unido: *chámome*.
 ? Que palabras fan que o pronome galego salte diante do verbo? :: As negacións, os interrogativos, os nexos das subordinadas e adverbios como *xa, tamén, sempre, só*.
 ? En que se diferencian *te* e *che*? :: *Te* é complemento directo (*vinte*); *che*, indirecto (*deiche un libro*).
-? Que é o dativo de solidariedade? :: Un pronome que mete na escena a quen escoita: *Isto che é vida*.
+? Que é o dativo de solidariedade? :: Un pronome que mete na escena a quen escoita: *Isto éche vida*.
 guia: Corrixe: *Me gusta moito e non sei si virei.*
 ver: hoja {a:Me gusta} moito e non sei {b:si} virei. | m a rojo algo falla | c a Gústame & m b rojo e aquí tamén | c b se ^1
 paso: Como se escribe *me gusta*? | gústame => Nunca se empeza por un pronome átono. | gusta me => Vai unido ao verbo. | me gusta => É a orde do castelán.
@@ -314,8 +339,12 @@ idea: O infinitivo galego pode dicir quen: *irmos*, *chegares*. Pero dentro dunh
 - O infinitivo queda quieto: *queremos ir*. ^1
 pre: «Traio pan para ___ todos.» Que encaixa? | *comermos* => A frase non dicía quen: a marca aclárao. | *queremos comermos* => Nunha perífrase, o infinitivo non se conxuga. | *comendo* => É un xerundio.
 ## Dous verbos, unha idea
-% tabla Perífrase ; Que engade / Hei ir ; intención / Teño que ir ; obriga / Vou ir ; futuro próximo / Acabo de ir ; hai un momento / Dei feito ; conseguilo con esforzo | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+% verbal Pasado ; Agora ; Futuro | f 85 azul Hei ir :: Intención: é unha promesa | ! f 50 rojo Teño que ir :: Obriga | ! f 26 verde Vou ir :: Futuro próximo | ! h -16 naranja Acabo de ir :: Hai un momento | ! b -80 -14 rosa Dei feito o traballo :: Conseguilo con esforzo
+- Cinco maneiras de xuntar dous verbos. ^0
 - *Hei ir* é unha promesa. ^1
+- *Teño que ir*, unha **obriga**. ^2
+- *Vou ir*, moi pronto. ^3
+- *Acabo de ir*, hai un momento. ^4
 - *Dei feito o traballo*: custou, pero está. ^5
 ! Conxugar o infinitivo dentro dunha perífrase: *podemos irmos* é incorrecto.
 > É a pregunta máis propia do galego: completar cun infinitivo conxugado ou dicir se se pode usar.
@@ -343,10 +372,11 @@ idea: Se cabe *isto*, substantiva. Se explica un nome, adxectiva. Se di cando ou
 - O nexo ***que*** abre outra oración. ^2
 - Se a cambias por *isto* e funciona, é **substantiva**. ^4
 ## Substantiva, adxectiva, adverbial
-% tabla Tipo ; Proba ; Exemplo / Substantiva ; cambia por *isto* ; quero que veñas / Adxectiva ; cambia por un adxectivo ; o libro que lin / Adverbial ; di cando, como, por que ; cando chegues | fila 1 | fila 2 | fila 3
-- Cada tipo ten a súa **proba**. ^1
-- *Que lin* di **cal** libro: adxectiva. ^2
-- *Cando chegues* di o **momento**: adverbial. ^3
+% hoja Quero {a:que veñas}. / O libro {b:que lin} é bo. / {c:Cando chegues}, chama. | m a azul isto | m b verde un adxectivo: novo | m c naranja un adverbio: entón
+- Cada tipo ten a súa **proba**: cambiar o anaco. ^0
+- *Quero **isto***: **substantiva**. ^1
+- *Que lin* di **cal** libro, coma un adxectivo: **adxectiva**. ^2
+- *Cando chegues* di o **momento**: **adverbial**. ^3
 ! Clasificar pola palabra *que* sen mirar a función: *quero que veñas* e *o libro que lin* non son iguais.
 pre: «A casa onde nacín xa non existe.» Que fai *onde nacín*? | Di que casa é => Explica un nome: adxectiva. | Di cando pasou => Sería adverbial de tempo. | Di que quero => Sería substantiva.
 > Análise sintáctica e valores do *que* e do *se*.
@@ -402,9 +432,9 @@ idea: Cantas linguas sabes, que lugar ocupa cada unha e quen lla ensina a quen.
 - A **diglosia**, de que **lugar** ocupa cada unha. ^2
 - Cando unha lle gaña terreo á outra, hai **conflito lingüístico**. ^3
 ## Normalizar ou normativizar
-% compara filas: Pregunta ; Exemplo | [tv] Normalizar: úsase en todo? ; series, médico, xogos | [spell-check] Normativizar: hai unha norma? ; dicionario, ortografía
-- **Normalizar** é dar **uso**. ^1
-- **Normativizar** é dar **regras**. ^2
+% dib 100 56 | punt 50 4 50 50 gris & ico a 12 15 6.4 verde tv & ico b 25 15 6.4 verde stethoscope & ico c 38 15 6.4 verde gamepad-2 & t 25 30 series, médico, xogos & caja p 25 42 32 9 verde normalizar :: Dar uso: que valla para todo | ico d 66 15 6.4 azul book & ico e 84 15 6.4 azul spell-check & t 75 30 dicionario, ortografía & caja q 75 42 34 9 azul normativizar :: Dar regras: que haxa unha norma
+- **Normalizar** é dar **uso**: úsase en todo? ^0
+- **Normativizar** é dar **regras**: hai unha norma? ^1
 pre: A Academia publica un dicionario e unha tenda rotula en galego. Quen normaliza? | A tenda => Dálle uso á lingua. | A Academia => Dálle regras: normativiza. | As dúas => Fan cousas distintas, aínda que se axudan.
 ## A cadea que se rompe
 % dib 100 56 | linea 6 46 94 46 tinta & fig a 18 32 28 lila mujer & t 18 51 avoa & caja g 18 10 20 9 verde galego :: Fala galego con todo o mundo | fig n 50 32 28 azul mujer & t 50 51 nai & caja h 41 10 15 9 verde galego & caja i 60 10 19 9 ambar castelán & flecha 28 30 39 30 verde :: Sabe as dúas | fig f 82 36 20 naranja nino & t 82 51 filla & caja j 84 10 19 9 ambar castelán & flecha 61 32 73 34 ambar :: O galego xa non lle chega: rompeuse a cadea
@@ -474,10 +504,10 @@ idea: A intimidade, a denuncia e a épica. E unha sombra que non marcha.
 - **Curros**, a denuncia. ^1
 - **Pondal**, a épica. Del é a letra do himno galego. ^2
 ## Rosalía, do pobo cara a dentro
-% compara filas: Voz ; Tema ; Ton | [users] Cantares gallegos: a do pobo ; festas, traballo, emigración ; vivo | [moon] Follas novas: a dela ; soidade, dúbida, morte ; escuro
-- ***Cantares gallegos*** parte de cantigas populares. ^1
-- ***Follas novas*** mira cara a dentro. ^2
-- As dúas falan de quen **marcha** e de quen **queda**. ^3
+% dib 100 56 | punt 50 4 50 52 gris & poli verde 3,44 47,44 47,38 34,32 20,37 3,34 & fig a 12 27 14 azul persona & fig b 22 29 14 rosa persona & fig c 32 26 14 naranja persona & ico m 38 10 4.6 ambar music & ico s 12 10 5 ambar sun & t 25 50 Cantares gallegos :: A voz do pobo: festas, traballo, emigración | poli lila 53,44 97,44 97,38 53,38 & fig d 75 28 20 gris persona & ico l 88 10 5 lila moon & t 75 50 Follas novas :: A voz dela: soidade, dúbida, morte | fig v 25 10 10 rojo barco & fig w 62 32 11 gris persona :: As dúas: quen marcha e quen queda
+- ***Cantares gallegos*** parte de cantigas populares. ^0
+- ***Follas novas*** mira cara a dentro. ^1
+- As dúas falan de quen **marcha** e de quen **queda**. ^2
 pre: Un poema de Rosalía parte dunha cantiga do pobo. De que libro é? | De *Cantares gallegos* => Está feito sobre cantigas populares. | De *Follas novas* => Mira cara a dentro. | De *En las orillas del Sar* => Está en castelán.
 ## A negra sombra
 % dib 100 56 | fig p 42 36 26 azul mujer | fig 70 28 42 negro persona & t 70 53 sempre volve | ico 16 12 7 ambar sun | ico 16 34 6 cielo moon
@@ -545,16 +575,16 @@ idea: Merlín en Galicia, tres homes de taberna en taberna e unha Penélope que 
 - **Blanco Amor** segue tres homes de taberna en taberna ata a desgraza. ^1
 - **Celso Emilio** denuncia. ^2
 ## Desde os sesenta
-% red [pen-tool] Voces novas | [shuffle] Nova Narrativa => Méndez Ferrín, Queizán ; [anchor] Xohana Torres => Penélope navega ; [heart] Manuel Rivas => Que me queres, amor?
-- A **Nova Narrativa** trae técnicas europeas: monólogo, tempo roto. ^1
-- **Xohana Torres** cambia o mito: Penélope non agarda, **tamén navega**. ^2
-- **Rivas** chega ao cinema: *A lingua das bolboretas*. ^3
+% dib 100 56 | ico a 17 14 7 azul shuffle & t 17 27 Nova Narrativa & t 17 33 tempo roto :: Méndez Ferrín, María Xosé Queizán | fig b 50 15 17 rosa barco & fig b2 50 9 6 naranja persona & t 50 27 Xohana Torres & t 50 33 Penélope navega :: Penélope xa non agarda | ico c 83 14 7 rojo clapperboard & t 83 27 Manuel Rivas & t 83 33 chega ao cinema :: A lingua das bolboretas
+- A **Nova Narrativa** trae técnicas europeas: monólogo, tempo roto. ^0
+- **Xohana Torres** cambia o mito: Penélope non agarda, **tamén navega**. ^1
+- **Rivas** chega ao cinema: *A lingua das bolboretas*, un relato de *Que me queres, amor?* ^2
 pre: Na *Odisea*, Penélope agarda na casa. Que cambia Xohana Torres? | Que tamén navega => Dálle a ela a viaxe. | Que esquece a Ulises => O importante é o que fai ela. | Que morre de pena => É todo o contrario.
 ## O 17 de maio
-% cadena [feather] 1863 => Cantares gallegos > [hourglass] Cen anos > [calendar] 1963 => primeiro Día das Letras
+% dib 100 56 | linea 10 34 90 34 gris & bola p 14 34 2.6 azul & fig l 14 17 17 azul libro & t 16 42 1863 & t 16 48 Cantares gallegos :: Coa data do 17 de maio | arco 50 34 34 12 168 ambar & T 50 24 cen anos :: Pasan cen anos | bola q 86 34 2.6 rojo & ico c 86 17 8 rojo calendar & t 84 42 1963 & t 84 48 Día das Letras :: O primeiro Día das Letras Galegas
 - *Cantares gallegos* leva a data do **17 de maio**. ^0
-- Cen anos despois, a Real Academia Galega crea o **Día das Letras Galegas**. ^2
-- Cada ano dedícase a unha persoa.
+- Pasan cen anos. ^1
+- A Real Academia Galega crea o **Día das Letras Galegas**. Cada ano dedícase a unha persoa. ^2
 ! Dar títulos sen dicir que achegan: unha liña de cada obra vale máis ca cinco nomes.
 > O temario concreto cambia cada curso: consulta as lecturas da túa convocatoria.
 clasifica: De que época? | Posguerra: Cunqueiro, Blanco Amor, Celso Emilio Ferreiro ; Desde os sesenta: Nova Narrativa, Xohana Torres, Manuel Rivas

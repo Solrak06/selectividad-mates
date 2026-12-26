@@ -7,15 +7,20 @@ idea: Lees *polvo* y es un pulpo. Antes de contestar, busca la línea.
 - ***Larga*** es **ancha**. ^2
 - ***Cheia***, llena. La calle estaba a rebosar. ^3
 ## Falsos amigos
-% tabla Palavra ; Parece ; É / esquisito ; exquisito ; raro / polvo ; polvo ; pulpo / borracha ; borracha ; goma de borrar / apelido ; apellido ; apellido, sí / oficina ; oficina ; taller / largo ; largo ; ancho | col 2 | col 3
-- *Um sabor esquisito* no es un piropo: es un sabor **raro**. ^2
-- *Polvo grelhado*: **pulpo** a la plancha. ^2
-- *Oficina*: donde arreglan el coche. «Oficina» es *escritório*. ^2
+% dib 100 56 | caja w1 50 9 34 11 azul esquisito & ico a1 24 31 7 gris heart & +ico n1 31 25 3.4 rojo ban & t 24 45 no es exquisito & ico b1 76 31 7 verde help-circle & t 76 45 es raro :: Um sabor esquisito: un sabor raro | ! caja w2 50 9 34 11 azul polvo & ico a2 24 31 7 gris wind & +ico n2 31 25 3.4 rojo ban & t 24 45 no es polvo & ico b2 76 31 7 verde waves & t 76 45 es pulpo :: Polvo grelhado: pulpo a la plancha | ! caja w3 50 9 34 11 azul borracha & ico a3 24 31 7 gris beer & +ico n3 31 25 3.4 rojo ban & t 24 45 no ha bebido & ico b3 76 31 7 verde pencil & t 76 45 es la goma :: Una borracha: una goma de borrar | ! caja w4 50 9 34 11 azul oficina & ico a4 24 31 7 gris briefcase & +ico n4 31 25 3.4 rojo ban & t 24 45 no es la oficina & ico b4 76 31 7 verde wrench & t 76 45 es el taller :: La oficina es o escritório | ! caja w5 50 9 34 11 azul largo & ico a5 24 31 7 gris ruler & +ico n5 31 25 3.4 rojo ban & t 24 45 no es largo & ico b5 76 31 7 verde move-horizontal & t 76 45 es ancho :: Largo, de punta a punta, es comprido | ! caja w6 50 9 34 11 azul apelido & fig a6 24 31 14 verde persona & t 24 45 no hay trampa & ico b6 76 31 7 verde users & t 76 45 es el apellido :: Este sí es lo que parece
+- *Um sabor esquisito* no es un piropo: es un sabor **raro**. ^0
+- *Polvo grelhado*: **pulpo** a la plancha. ^1
+- *Uma borracha* está en tu estuche. ^2
+- *Oficina*: donde arreglan el coche. ^3
+- *Uma rua larga*: una calle **ancha**. ^4
+- Y alguno sí es lo que parece: *apelido*. ^5
 pre: Un amigo de Lisboa dice que tu comida está *esquisita*. ¿Qué piensa? | Que sabe rara => *Esquisito* es extraño. | Que está buenísima => Es la trampa del español. | Que está fría => Eso es *fria*.
 ## Cómo contestar
-% cadena [help-circle] As perguntas => primero las preguntas > [search] A linha => la línea que responde > [quote] A prova => cópiala si es verdadeiro ou falso > [pencil] Por palavras tuas => frase completa
-- Busca la línea antes de escribir. ^1
-- En las abiertas: *Segundo o texto…* ^3
+% hoja ~ {q:Verdadeiro ou falso: o café é calmo à noite.} / O café abre às oito. De manhã, os estudantes vêm trabalhar. {l:À noite há muito barulho} e ninguém lê. / ~ {r:Falso. «À noite há muito barulho.»} | m q azul primero, la pregunta | m l ambar la línea que responde | m r verde la prueba, copiada
+- Una pregunta y su texto. ^0
+- Lee antes la pregunta. ^1
+- Busca la línea antes de escribir. ^2
+- En *verdadeiro ou falso*, copia la prueba. En las abiertas, con tus palabras: *Segundo o texto…* ^3
 ! Responder con palabras españolas adaptadas.
 > Preguntas abiertas, verdadero o falso y vocabulario.
 parejas: Falsos amigos | esquisito = raro ; polvo = pulpo ; borracha = goma de borrar ; apelido = apellido ; largo = ancho ; oficina = taller
@@ -39,9 +44,10 @@ fin: Mas es «pero»; mais, «más». Una letra cambia el sentido.
 # palavras-que-viram | Conectores e outras palavras | Ler
 idea: Palabras que giran la frase y cambios de letra que se repiten.
 ## Las palabras que giran
-% red [signpost] O texto vira | [undo-2] Contraste => mas, porém, no entanto, contudo ; [arrow-left] Causa => porque, visto que, já que ; [arrow-right] Consequência => portanto, por isso, logo
-- ***No entanto***: sin embargo. ^1
-- ***Já que***: ya que. ^2
+% hoja Está frio. {p:No entanto}, a praia está cheia, {c:já que} é domingo. {d:Portanto}, não há lugar. | m p rojo se da la vuelta | m c ambar el motivo | m d verde el resultado
+- Tres palabras llevan el texto de la mano. ^0
+- ***No entanto***, ***porém***, ***contudo***: sin embargo. ^1
+- ***Já que***, ***visto que***: ya que. ^2
 - ***Portanto***: por tanto. ***Logo***, como conector, no es *luego*: es *así que*. ^3
 ## Del español al portugués, letra a letra
 % muda noche > noite :: -ch- da -it-
@@ -73,20 +79,24 @@ idea: Un pasado que engaña, un verbo para quedarse y ponerse, y contar lo que o
 - *Hoy he estudiado* se dice ***estudei***. ^1
 - *Tenho estudado muito*: llevo una temporada estudiando. ^2
 ## Ser, estar, ficar
-% compara filas: Dice ; Ejemplo | [tag] ser: cómo es ; o João é alto | [clock] estar: cómo está hoy ; o João está cansado | [map-pin] ficar: quedarse, y dónde está un edificio ; a escola fica no centro
-- *Ser* y *estar* funcionan casi como en español. ^1
-- ***Ficar*** es quedarse y también ponerse: *fiquei triste*. ^2
+% dib 100 56 | linea 2 40 98 40 gris & fig a 13 26 28 azul persona & fig b 25 32.5 15 gris persona & t 17 47 o João é alto & t 17 53 cómo es :: ser: cómo es siempre | punt 34 6 34 54 gris & fig c 46 30 20 azul persona & ico z 56 17 5.4 lila moon & t 50 47 está cansado & t 50 53 cómo está hoy :: estar: cómo está ahora | punt 67 6 67 54 gris & fig e 83 29 22 tierra casa & ico p 83 11 5 rojo map-pin & t 83 47 a escola fica aqui & t 83 53 dónde está :: ficar: dónde está un edificio, y también quedarse
+- *Ser* y *estar* funcionan casi como en español. ^0
+- *Está cansado*: hoy, ahora. ^1
+- ***Ficar*** es estar, si hablas de un edificio. También quedarse y ponerse: *fiquei triste*. ^2
 ## Verbos con su preposición
-% tabla Verbo ; Ejemplo ; En español / gostar de ; gosto de ler ; me gusta leer / precisar de ; preciso de ajuda ; necesito ayuda / assistir a ; assisti ao jogo ; vi el partido / pensar em ; penso em ti ; pienso en ti | fila 1 | fila 2 | fila 3 | fila 4
+% hoja Gosto {a:de} ler. / Preciso {b:de} ajuda. / Assisti {c:ao} jogo. / Penso {d:em} ti. | m a azul me gusta leer | m b verde necesito ayuda | m c naranja vi el partido | m d rosa pienso en ti
+- El verbo y su preposición van juntos: apréndelos como una palabra. ^0
 - ***Gostar de***: y el sujeto soy yo. ^1
 - ***Precisar de***: necesitar. ^2
 - ***Assistir a***: ver un espectáculo. ^3
+- ***Pensar em***, como en español. ^4
 pre: *Gosto de ti.* ¿Quién siente algo? | Yo => En portugués el sujeto es quien quiere. | Tú => *De ti* es la persona que me gusta. | Los dos => Solo habla de mí.
 ## Contar lo que otro dijo
-% tabla Directo ; Indirecto / « Estou cansado » ; Disse que estava cansado / « Vou amanhã » ; Disse que ia no dia seguinte / « Comprei pão » ; Disse que tinha comprado pão / « Fecha a porta » ; Pediu que fechasse a porta | fila 1 | fila 2 | fila 3 | fila 4
+% hoja # Ana disse que… / {i:estou} cansada, que {j:comprei} pão e que {k:vou} {e:amanhã}. / Pediu que {f:fecha} a porta. | c i estava | c j tinha comprado | c k ia & c e no dia seguinte | c f fechasse
+- Ana dijo: «Estou cansada. Comprei pão. Vou amanhã. Fecha a porta». Vamos a contarlo. ^0
 - Presente a **imperfeito**. ^1
-- *Amanhã* pasa a ***no dia seguinte***. ^2
-- Pasado a **mais-que-perfeito**: *tinha comprado*. ^3
+- Pasado a **mais-que-perfeito**: *tinha comprado*. ^2
+- *Vou* pasa a *ia*, y *amanhã*, a ***no dia seguinte***. ^3
 - Una orden, con *conjuntivo*. ^4
 ! Escribir *me gusta de ler* o *gosto ler*: es *gosto de ler*.
 ! Decir *hoje tenho comido*: es *hoje comi*.
@@ -157,9 +167,12 @@ fin: Se eu fosse rico, compraria uma casa na praia.
 # conjuntivo | Conjuntivo e condições | Verbos
 idea: Quizá, aunque, ojalá y no hables: lo que no es un hecho.
 ## Talvez, embora, para que
-% tabla Palabra ; Significa ; Ejemplo / talvez ; quizá ; talvez chova / embora ; aunque ; embora chova / para que ; para que ; para que saibas / oxalá ; ojalá ; oxalá venhas | fila 1 | fila 2 | fila 3 | fila 4
-- Las cuatro piden ***conjuntivo***; *talvez*, cuando va delante del verbo. ^4
+% hoja {a:Talvez} {b:chova}. / {c:Embora} {d:chova}, saio. / Digo-te {e:para que} {f:saibas}. / {g:Oxalá} {h:venhas}. | m a azul quizá & m b azul conjuntivo | m c rojo aunque & m d rojo conjuntivo | m e verde para que & m f verde conjuntivo | m g naranja ojalá & m h naranja conjuntivo
+- Cuatro palabras, un solo modo. ^0
+- ***Talvez***, delante del verbo. ^1
 - *Embora* no deja elegir, al contrario que «aunque». ^2
+- ***Para que***, como en español. ^3
+- Y ***oxalá***. Las cuatro piden ***conjuntivo***. ^4
 ## Si pudiera: se + imperfeito
 % cambia a Se eu / b tenho / c tempo, viajo => a Se eu / b tiver / c tempo, viajo => a Se eu / b tivesse / c tempo, viajava
 - Condición posible: *se eu **tiver***, futuro do conjuntivo. ^1
@@ -172,7 +185,7 @@ idea: Quizá, aunque, ojalá y no hables: lo que no es un hecho.
 - *Fizeram, fizesse. Foram, fosse.* ^3
 pre: Sabes *eles disseram*. ¿Cómo dices «si yo dijera»? | *se eu dissesse* => Quitas *-ram* y añades *-sse*. | *se eu dissera* => Es la forma del español. | *se eu dizer* => Es el infinitivo.
 ## Pedir y mandar
-% compara col filas: Forma ; Ejemplo | [smile] tu, afirmativo: igual que «ele fala» ; Fala mais alto | [ban] tu, negativo: conjuntivo ; Não fales tão alto | [briefcase] formal: conjuntivo ; Fale mais alto
+% dib 100 56 | fig a 12 26 20 azul persona & fig b 28 26 20 verde persona & ico m 20 10 5 verde volume-2 & t 17 42 Fala mais alto. & t 17 48.5 a un amigo, sí :: tu, afirmativo: igual que ele fala | punt 34 6 34 50 gris & fig c 44 26 20 azul persona & fig d 58 26 20 verde persona & ico n 51 10 5 rojo volume-x & t 50 42 Não fales alto. & t 50 48.5 a un amigo, no :: tu, negativo: conjuntivo | punt 66 6 66 50 gris & fig e 74 26 20 azul persona & fig f 91 25 22 tinta persona & ico o 82 10 5 ambar briefcase & t 83 42 Fale mais alto. & t 83 48.5 de respeto :: Formal: conjuntivo siempre
 - A un amigo, afirmativo: ***fala***. ^0
 - En negativo, *conjuntivo*: ***não fales***. ^1
 - De respeto, siempre *conjuntivo*: ***fale***. ^2
@@ -225,11 +238,16 @@ ver: declina chegar | - azul Eu | es cian Tu | ¿? verde Nós ^2
 # contracoes | Contrações, demonstrativos e possessivos | Pronomes e artigos
 idea: Todo se suelda, los de cerca son *este* y *esse*, y mi hermano lleva artículo.
 ## Todo se suelda
-% tabla Prep. ; o ; a ; um ; este ; ele / em ; no ; na ; num ; neste ; nele / de ; do ; da ; dum ; deste ; dele / por ; pelo ; pela ; por um ; por este ; por ele / a ; ao ; à ; a um ; a este ; a ele | fila 1 | fila 2 | fila 3 | fila 4
+% muda em + o > no :: No carro: en el coche. No es una negación > na :: Na escola: en la escuela > de + ele :: Otra pareja > dele :: O carro dele: su coche, el de él > por + o :: Y otra > pelo :: Pelo parque: por el parque > a + a :: Dos letras iguales > à :: Vou à praia: voy a la playa
+- *Em* y *o* se encuentran. ^0
 - *Em + o* da ***no***: *no carro* es *en el coche*, no una negación. ^1
-- *De + ele*, ***dele***: suyo, de él. ^2
-- *Por + o*, ***pelo***: *pelo parque*. ^3
-- *A + a*, ***à***, con tilde hacia atrás. ^4
+- *Em + a*, ***na***. ^2
+- Otra pareja: *de* y *ele*. ^3
+- ***Dele***: suyo, de él. ^4
+- *Por* y *o*. ^5
+- ***Pelo***: *pelo parque*. ^6
+- Y dos letras iguales. ^7
+- *A + a*, ***à***, con tilde hacia atrás. ^8
 @ contracoes
 ## Este, esse, aquele
 % dib 240 130 | fig 40 82 64 azul persona Eu | fig 118 82 64 naranja persona Tu | caja 40 22 50 24 azul este & caja 118 22 50 24 naranja esse | fig 208 82 50 verde arbol & caja 204 22 62 24 verde aquele
@@ -276,9 +294,13 @@ idea: En Portugal, detrás y con guion. Salvo que haya un imán delante.
 - Tras una vocal, sin cambios: *vi-o*.
 pre: *Eles compram o pão.* Cambia *o pão* por un pronombre. | *Eles compram-no* => Detrás de *-m*, *no*. | *Eles compram-o* => Vale detrás de una vocal. | *Eles compram-lo* => *Lo* sale tras *-r*, *-s* o *-z*.
 ## Los que atraen al pronombre
-% red [magnet] Lo llevan delante | [ban] não, nunca => não o vi ; [help-circle] quem, onde => quem o viu? ; [link] que, quando => disse que o viu ; [clock] já, também, sempre => já o sei
-- Sin imán, va detrás: *vi-o ontem*.
-- Con cualquiera de estos, **delante**. ^4
+% hoja {a:Vi-o} ontem. / {b:Não} {c:o} vi. / {d:Quem} {e:o} viu? / Disse {f:que} {g:o} viu. / {h:Já} {i:o} sei. | m a gris sin imán, detrás | m b rojo imán & m c azul delante | m d rojo imán & m e azul delante | m f rojo imán & m g azul delante | m h rojo imán & m i azul delante
+- *O* es el pronombre: lo. ¿Dónde se pone? ^0
+- Sin imán, va detrás: *vi-o ontem*. ^1
+- ***Não*** lo atrae. ^2
+- Las preguntas también: ***quem***, ***onde***. ^3
+- ***Que*** y ***quando***. ^4
+- Y ***já***, ***também***, ***sempre***. Con cualquiera de estos, **delante**. ^5
 ! Escribir *o* suelto detrás de un infinitivo.
 > Completar, transformar y sustituir por pronombres.
 clasifica: ¿Dónde va el pronombre? (Portugal) | Detrás: chamo-me Rita, vi-te ontem ; Delante: não te vi, quem me chamou, já o sei
@@ -303,11 +325,14 @@ fin: Vou fazê-los.
 # lexico | Do espanhol ao português | Léxico e escrita
 idea: Reglas para traducir sin diccionario, y tres expresiones que no se traducen.
 ## Traduce con reglas
-% tabla Español ; Português ; Regla / nación ; nação ; -ción, -ção / ciudad ; cidade ; -dad, -dade / viaje ; viagem ; -aje, -agem / llave ; chave ; ll-, ch- / mujer ; mulher ; j, lh | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
-- *-ción* es ***-ção***. ^1
-- *-aje* es ***-agem***, y **femenino**: *a viagem*. ^3
-- *Ll-* al principio es ***ch-***. ^4
-- La *j* de muchas palabras es ***lh***. ^5
+% palabra na-ção / cid-ade / vi-agem / ch-ave / mu-lh-er | parte | 1.2 rojo en español, *-ción* | 2.2 azul en español, *-dad* | 3.2 verde en español, *-aje* | 4.1 naranja en español, *ll-* | 5.2 rosa en español, *j*
+- Nación, ciudad, viaje, llave y mujer. ^0
+- Casi iguales: cambia un trozo. ^1
+- *-ción* es ***-ção***. ^2
+- *-dad* es ***-dade***. ^3
+- *-aje* es ***-agem***, y **femenino**: *a viagem*. ^4
+- *Ll-* al principio es ***ch-***. ^5
+- La *j* de muchas palabras es ***lh***. ^6
 ## Una familia, un prefijo
 % palabra feliz / in-feliz / feliz-mente / felici-dade | parte | 1 ambar la raíz | 2.1 rojo lo contrario | 3.2 azul de qué manera | 4.2 verde el nombre
 - ***In-*** y ***des-*** dan el contrario: *infeliz, desligar*. ^3
@@ -315,11 +340,11 @@ idea: Reglas para traducir sin diccionario, y tres expresiones que no se traduce
 - ***-dade*** hace nombres femeninos. ^5
 pre: ¿Cuál es el nombre que sale de *feliz*? | *felicidade* => *-dade* hace nombres. | *felizmente* => Dice cómo. | *infeliz* => Es el contrario.
 ## Expressões do dia a dia
-% tabla Expressão ; Palabra por palabra ; Sentido / ter saudades ; tener «saudades» ; echar de menos / meter água ; meter agua ; equivocarse / estar-se nas tintas ; estar en las tintas ; pasar de todo / fazer um bicho de sete cabeças ; hacer un bicho de siete cabezas ; exagerar un problema | fila 1 | fila 2 | fila 3 | fila 4
-- ***Ter saudades de***: echar de menos. ^1
-- ***Meter água***: meter la pata. ^2
-- ***Estar-se nas tintas***: no importarte nada. ^3
-- ***Um bicho de sete cabeças***: un problema enorme. ^4
+% dib 100 56 | fig a 18 24 20 azul persona & ico a2 32 15 6 rosa heart & t 25 43 ter saudades & flecha 44 24 58 24 gris & fig b 74 24 20 azul persona & fig b2 88 24 20 gris persona & t 80 43 echar de menos :: Tenho saudades de ti: te echo de menos | ! ico c 25 24 9 azul droplets & t 25 43 meter água & flecha 44 24 58 24 gris & ico d 80 24 9 rojo ban & t 80 43 equivocarse :: Palabra por palabra: meter agua | ! ico e 25 24 9 lila paintbrush & t 25 43 estar-se nas tintas & flecha 44 24 58 24 gris & ico f 80 24 9 gris hand & t 80 43 pasar de todo :: Palabra por palabra: estar en las tintas | ! ico g 25 24 9 verde bug & t 25 43 um bicho de 7 cabeças & flecha 46 24 60 24 gris & ico h 80 24 9 rojo mountain & t 80 43 un problema enorme :: Fazer um bicho de sete cabeças: exagerar un problema
+- ***Ter saudades de***: echar de menos. ^0
+- ***Meter água***: meter la pata. ^1
+- ***Estar-se nas tintas***: no importarte nada. ^2
+- ***Um bicho de sete cabeças***: un problema enorme. ^3
 ! Escribir *o viagem* o *a leite*: es *a viagem* y *o leite*.
 > Léxico del texto: sinónimos, contrarios y palabras de la misma familia.
 parejas: Expresiones portuguesas | ter saudades = echar de menos ; meter água = equivocarse ; ficar de boca aberta = quedarse asombrado ; um bicho de sete cabeças = un problema enorme
@@ -355,10 +380,12 @@ idea: El planeta, el móvil y los exámenes, con el vocabulario de Portugal.
 - ***Viciado em***: enganchado a. ^4
 pre: Una brasileña dice *celular* y *tela*. ¿Qué diría un portugués? | *telemóvel* e *ecrã* => Son las mismas cosas a un lado y otro del mar. | *telefone* e *rede* => *Rede* es la red. | *computador* e *página* => Son otras cosas.
 ## A escola e o trabalho
-% cadena [school] a escola secundária => el instituto > [graduation-cap] o exame nacional => la Selectividad > [book-open] a universidade => la universidad > [briefcase] o estágio => las prácticas > [handshake] o emprego => el trabajo
+% dib 100 56 | poli azul 2,42 20,42 20,50 2,50 & ico a 11 35 5.4 azul school & t 11 26 secundária :: a escola secundária: el instituto | poli verde 21.5,36 39.5,36 39.5,50 21.5,50 & ico b 30.5 29 5.4 verde graduation-cap & t 30.5 20 exame :: o exame nacional: la Selectividad | poli ambar 41,30 59,30 59,50 41,50 & ico c 50 23 5.4 ambar book-open & t 50 14 universidade :: a universidade: la universidad | poli naranja 60.5,24 78.5,24 78.5,50 60.5,50 & ico d 69.5 17 5.4 naranja briefcase & t 69.5 8 estágio :: o estágio: las prácticas | poli rojo 80,18 98,18 98,50 80,50 & ico e 89 11 5.4 rojo handshake & t 89 3 emprego :: o emprego: el trabajo
+- ***A escola secundária***: el instituto. ^0
+- ***O exame nacional***: la Selectividad. ***Passar*** es aprobar; ***chumbar***, suspender. ^1
+- ***A universidade***, casi igual que en español. ^2
 - ***O estágio***: las prácticas. ^3
-- ***Passar*** es aprobar; ***chumbar***, suspender. ^1
-- ***O ordenado*** es el sueldo; *o computador*, el ordenador. ^4
+- ***O emprego***: el trabajo. ***O ordenado*** es el sueldo; *o computador*, el ordenador. ^4
 ! Traducir *lixo* por lujo: es basura. El lujo es *luxo*.
 > Un sinónimo o un contrario de una palabra del texto.
 nombra: As palavras do telemóvel | 2 | as redes ; descarregar ; a senha ; o vício ; a privacidade
@@ -381,22 +408,28 @@ idea: *Mas* no es *mais*, la nariz también habla y tres plurales para *-ão*.
 - ***Mais***: más. ^1
 - *É caro, **mas** quero **mais***.
 ## Tres signos que no tenemos
-% compara filas: Qué hace ; Ejemplos | [wind] ã, õ: sale por la nariz ; irmã, lições | [cable] ç: suena como una s ; começar, praça | [undo] à: junta a y a ; vou à praia
-- **ã**, **õ**: suelta el aire por la nariz. ^1
-- **ç**: solo ante *a, o, u*. ^2
-- **à**: solo si hay preposición y artículo. *Vou **a** pé*, sin tilde. ^2
-- **nh** es la ñ, y **lh**, la ll: *vinho*, *filho*.
+% palabra irm-ã / come-ç-ar / vi-nh-o / fi-lh-o | parte | 1.2 azul por la nariz | 2.2 rojo suena s | 3.2 verde nuestra ñ & 4.2 naranja nuestra ll
+- Hermana, empezar, vino e hijo. ^0
+- Mira qué letras no son nuestras. ^1
+- **ã**, **õ**: suelta el aire por la nariz. ^2
+- **ç**: suena como una *s*, y va solo ante *a, o, u*. ^3
+- **nh** es la ñ, y **lh**, la ll. Queda **à**, que junta preposición y artículo: *vou **à** praia*, pero *vou **a** pé*. ^4
 ## Los plurales de -ão
-% tabla Singular ; Plural ; Como en español / a lição ; as lições ; las lecciones / o irmão ; os irmãos ; los hermanos / o pão ; os pães ; los panes / o animal ; os animais ; los animales | fila 1 | fila 2 | fila 3 | fila 4
-- Piensa en el plural **español**. ^1
-- *Leccio**nes***, *liçõ**es***. *Herma**nos***, *irmã**os***. *Pa**nes***, *pã**es***. ^3
-- Los que acaban en *-al*, en ***-ais***. ^4
+% declina liç | ão azul Singular => *A lição*: la lección | ões verde Plural => *As lições*, como lecci**ones** | irm·ão azul Singular => *O irmão*: el hermano | irm·ãos rosa Plural => *Os irmãos*, como herm**anos** | p·ão azul Singular => *O pão*: el pan | p·ães naranja Plural => *Os pães*, como p**anes** | anim·al azul Singular => *O animal* | anim·ais rojo Plural => *Os animais*
+- *Lição*. Piensa en el plural **español**. ^0
+- *Leccio**nes***, *liçõ**es***. ^1
+- *Irmão*, hermano. ^2
+- *Herma**nos***, *irmã**os***. ^3
+- *Pão*, pan. ^4
+- *Pa**nes***, *pã**es***. ^5
+- Y otra terminación, *-al*. ^6
+- Los que acaban en *-al*, en ***-ais***. ^7
 pre: «Naciones» acaba en *-ones*. ¿Cómo es en portugués? | *nações* => Como *lições*. | *naçãos* => Así acaban los de *-anos*, como *irmãos*. | *naçães* => Así acaban los de *-anes*, como *pães*.
 ## Mais… do que
-% compara col filas: Fórmula ; Ejemplo | [trending-up] Mais: mais … do que ; mais alto do que eu | [trending-down] Menos: menos … do que ; menos caro do que esse | [equal] Igual: tão … como ; tão rápido como tu
-- Diferencia: ***do que***. ^1
-- Igualdad: ***tão… como***. ^2
-- Irregulares: ***melhor, pior, maior, menor***.
+% dib 100 56 | linea 4 40 96 40 gris & fig a 10 28 24 azul persona & fig b 22 31.6 16 gris persona & t 16 47 mais alto do que eu :: Más: mais … do que | punt 34 6 34 50 gris & ico c 43 32 6 naranja tag & ico d 57 30 9 gris tag & t 50 47 menos caro do que :: Menos: menos … do que | punt 66 6 66 50 gris & fig e 77 30 20 verde persona & fig f 90 30 20 rosa persona & ico g1 77 13 3.6 ambar zap & ico g2 90 13 3.6 ambar zap & t 83 47 tão rápido como tu :: Igual: tão … como
+- Diferencia: *mais… **do que***. ^0
+- También con *menos*. ^1
+- Igualdad: ***tão… como***. Irregulares: ***melhor, pior, maior, menor***. ^2
 ! Escribir *mais* cuando quieres decir pero: es *mas*.
 > Corregir una frase, pasarla al plural o comparar dos cosas.
 parejas: Plurales | o pão = os pães ; a lição = as lições ; o irmão = os irmãos ; o animal = os animais
@@ -423,9 +456,12 @@ idea: Unas 200 palabras repartidas antes de escribir la primera.
 - *Além disso*, otra. ^4
 - *Em conclusão*, el final. ^5
 ## Los conectores son bisagras
-% red [link] Os conectores | [plus] Añadir => além disso, também, ainda ; [undo-2] Contrastar => no entanto, contudo ; [arrow-right] Resultado => por isso, portanto ; [flag] Acabar => em suma, em conclusão
-- ***Além disso*** suma. ***No entanto*** gira. ^2
-- *Embora* también contrasta, y pide conjuntivo: *embora seja caro*.
+% hoja O telemóvel é útil. {a:Além disso}, é rápido. {b:No entanto}, distrai. {c:Por isso}, desligo-o na aula. {d:Em suma}: com calma. | m a verde suma | m b rojo gira | m c ambar el resultado | m d azul en resumen
+- Cuatro palabras que mueven el texto. ^0
+- ***Além disso*** suma, igual que *também*. ^1
+- ***No entanto*** gira. *Embora* también contrasta, y pide conjuntivo: *embora seja caro*. ^2
+- ***Por isso*** trae el resultado. ^3
+- ***Em suma***: para acabar. ^4
 ## Reparte antes de escribir
 % barras palavras | Introdução 35 ; Argumento 1 65 ; Argumento 2 65 ; Conclusão 30
 - La introducción, dos frases. ^1
@@ -466,10 +502,11 @@ idea: Una carta formal, un texto entero desmontado y lo que delata al español.
 - ***É verdade que… no entanto***. ^4
 - Cierre con ***se tiveres***: gramática que luce. ^5
 ## Lo que se corrige al final
-% red [check] Antes de entregar | [spell-check] ã, õ, ç => las tildes propias ; [link] Contrações => do, na, pelo ; [arrow-right] Pronomes => detrás, o delante con não ; [languages] Español => ¿se ha colado algo?
+% hoja As {a:licoes} são fáceis. / Moro {b:em o} centro. / Não {c:vi-o} ontem. / É {d:muy} tarde. | c a lições | c b no | c c o vi | c d muito
+- Cuatro fallos en cuatro líneas. ^0
 - *Til* y cedilla. ^1
 - Contracciones: nada de *em o*. ^2
-- Pronombres en su sitio. ^3
+- Pronombres en su sitio: con *não*, delante. ^3
 - Y palabras españolas disfrazadas. ^4
 pre: Repasas y lees *Estou em o jardim*. ¿Qué corriges? | *no jardim* => *Em* y *o* se funden. | *em jardim* => Falta el artículo. | *ao jardim* => Sería ir, no estar.
 ## Lo que delata al español
@@ -479,9 +516,11 @@ pre: Repasas y lees *Estou em o jardim*. ¿Qué corriges? | *no jardim* => *Em* 
 - *Pessoa* es femenino. ^3
 - *A pé*: sin artículo, sin tilde. ^4
 ## Carta y mensaje
-% compara filas: Empieza ; Acaba | [smile] Informal: Olá, Rita! ; Beijinhos, | [briefcase] Formal: Exmo. Senhor Diretor, ; Com os melhores cumprimentos,
+% hoja {a:Olá, Rita!} / Escrevo por causa do concerto. / {b:Podes enviar-me} o programa? / {c:Beijinhos,} / Ana | c a Exmo. Senhor Diretor, | c b Poderia enviar-me | c c Com os melhores cumprimentos,
+- Un mensaje a una amiga. Vamos a ponerle traje. ^0
 - *Exmo.* es *excelentíssimo*: muy formal, y muy corriente. ^1
-- *Beijinhos*, besitos: solo con confianza. ^2
+- La petición, con *poderia*. ^2
+- *Beijinhos*, besitos: solo con confianza. ^3
 ! Usar *muy*: es *muito*.
 > Una redacción de 190 a 200 palabras, a elegir un tema.
 clasifica: Carta formal o informal | Formal: Exmo. Senhor, Com os melhores cumprimentos ; Informal: Olá, Beijinhos, Um abraço

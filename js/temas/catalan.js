@@ -11,9 +11,10 @@ idea: Què passa, per què importa i què en pensa qui escriu. El tema és una e
 - Això és el que **passa** en el text. ^0
 - El tema puja un graó: és més **general** i no porta verb conjugat. ^1
 ## Tema i tesi
-% compara filas: Respon ; Exemple | [tag] Tema: de què tracta? ; la vida de barri | [flag] Tesi: què en defensa? ; comprar de pressa ens aïlla
-- El **tema** és un assumpte. Dos textos contraris poden tenir el mateix. ^1
-- La **tesi** és la postura de qui escriu davant d'aquell tema. ^2
+% dib 100 56 | fig a 50 28 24 tierra casa & t 50 45 la vida de barri :: El tema: de què tracta | fig b 14 24 20 azul persona & t 16 40 comprar de pressa & t 16 46 ens aïlla & flecha 22 22 36 25 azul :: Una tesi: què en defensa | fig c 86 24 20 rojo persona & t 84 40 comprar en línia & t 84 46 ens dona temps & flecha 78 22 64 25 rojo :: Una altra tesi, amb el mateix tema
+- El **tema** és un assumpte: de què tracta el text. ^0
+- La **tesi** és la postura de qui escriu davant d'aquell tema. ^1
+- Dos textos contraris poden tenir el mateix tema. ^2
 pre: Dos articles parlen dels cotxes al centre: un els vol fora i l'altre no. Què comparteixen? | El tema => És el mateix assumpte. | La tesi => Defensen postures contràries. | El resum => Cadascun en tindria un de diferent.
 ## El resum, a escala
 % barras línies | Text 20 ; *Resum 6
@@ -34,11 +35,14 @@ escribe: «Tancar una biblioteca surt barat avui i molt car d'aquí a vint anys:
 # connectors-ironia | Connectors, opinió i ironia | El text
 idea: Cada connector avisa del que ve. I de vegades les paraules diuen el contrari de la situació.
 ## Quina mena de text és?
-% compara filas: Què busca ; Pista | [book-open] Narratiu: explicar fets ; verbs en passat | [image] Descriptiu: mostrar com és ; adjectius | [info] Expositiu: informar ; dades i definicions | [megaphone] Argumentatiu: convèncer ; tesi i raons
-- Mira primer què vol **de tu** qui escriu. ^1
-- Després busca la **pista** que ho demostra. ^2
+% dib 100 56 | ico a 17 12 7 azul footprints & t 17 25 narratiu & t 17 31 explica fets :: Pista: verbs en passat | ico b 50 12 7 verde image & t 50 25 descriptiu & t 50 31 mostra com és :: Pista: adjectius | ico c 83 12 7 ambar info & t 83 25 expositiu & t 83 31 informa :: Pista: dades i definicions | ico d 50 43.5 7 rojo megaphone & t 74 41 argumentatiu & t 74 47 vol convèncer :: Pista: una tesi i raons
+- Mira primer què vol **de tu** qui escriu. Un narrador vol que segueixis uns **fets**. ^0
+- Una descripció vol que ho **vegis**. ^1
+- Un text expositiu vol que ho **entenguis**. ^2
+- Un d'argumentatiu et vol **convèncer**. Després busca la **pista** que ho demostra. ^3
 ## Els connectors són senyals
-% red [signpost] El text gira | [undo-2] Contrast => tanmateix, però, en canvi ; [arrow-left] Causa => atès que, ja que, perquè ; [arrow-right] Conseqüència => per tant, així que ; [plus] Addició => a més a més, també
+% hoja Fa fred. {p:Tanmateix}, la platja és plena, {c:atès que} és diumenge. {d:Per tant}, no hi ha lloc. | m p rojo xoca | m c ambar la causa | m d verde el resultat
+- Tres paraules porten el text de la mà. ^0
 - ***Tanmateix***: ve una idea que **xoca** amb l'anterior. ^1
 - ***Atès que***: ve la **causa**. ^2
 - ***Per tant***: ve el **resultat**. ^3
@@ -53,10 +57,13 @@ pre: «El pont fa dos-cents metres.» Com ho demostres? | Mesurant-lo => Per aix
 - Diu: «Quin dia per anar a la platja!» ^1
 - Les paraules diuen una cosa i la situació en diu una altra: és **ironia**. ^3
 ## La teva opinió, en cinc passos
-% cadena [flag] Tesi => què defenses > [circle-check] Raó 1 => la més clara > [circle-check] Raó 2 => amb exemple > [undo-2] Objecció => què et dirien > [door-closed] Tancament => torna a la tesi
-- Comença amb la **tesi** en una sola frase. ^0
-- Dues raons ben explicades valen més que cinc d'apuntades. ^2
-- Respon a una **objecció** i tanca. ^4
+% hoja {a:El mòbil no ha d'entrar a classe.} {b:Primer, distreu qui el té.} {c:A més, cada avís talla l'explicació.} {d:És cert que serveix per buscar dades,} però hi ha ordinadors. {e:Per això, millor a la motxilla.} | m a azul la tesi | m b verde raó 1 | m c verde raó 2 | m d rojo l'objecció | m e azul el tancament
+- Cinc frases, cinc feines. ^0
+- Comença amb la **tesi** en una sola frase. ^1
+- Una raó, la més clara. ^2
+- Una altra, amb un exemple. Dues de ben explicades valen més que cinc d'apuntades. ^3
+- Respon a una **objecció**. ^4
+- I tanca: torna a la tesi. ^5
 ! Prendre una ironia al peu de la lletra: compara el que es diu amb el que passa.
 parejas: Connectors | tanmateix = contrast ; per tant = conseqüència ; atès que = causa ; a més a més = addició ; és a dir = aclariment
 clasifica: Fet o opinió? | Fet: la llei es va aprovar el 1983, el text té tres paràgrafs, segons l'enquesta ; Opinió: és una llei massa tímida, malauradament, una decisió absurda
@@ -87,11 +94,13 @@ idea: Vuit sons per a cinc lletres. I l'accent mira cap a un costat o cap a l'al
 - L'*o*, també: **tancada** com a *món* i **oberta** com a *això*. ^2
 - I al mig, la **neutra**: l'última *a* de *casa*. Només surt en síl·labes sense força. ^3
 ## Sense força, la vocal canvia
-% tabla Lletra ; Amb força ; Sense força ; Sona / a ; casa ; caseta ; neutra / e ; terra ; terrestre ; neutra / o ; porta ; porteta ; u | fila 1 | fila 2 | fila 3
-- *Casa*, amb *a* clara. A *caseta*, la primera *a* ja és **neutra**. ^1
-- L'*e* fa el mateix. ^2
-- L'*o* sense força sona ***u***, però s'escriu *o*. ^3
-- El català **occidental** no fa aquest canvi: hi sents la *a*, la *e* i la *o*.
+% palabra cas-a / cas-eta / port-a / port-eta | parte | 1.1 rojo a clara | 2.1 azul vocal neutra | 3.1 rojo o oberta | 4.1 azul sona *u*
+- Una casa petita, una porta petita. ^0
+- Al darrere s'hi posa *-eta*, i la força es mou. ^1
+- *Casa*, amb *a* clara. ^2
+- A *caseta*, la primera *a* ja és **neutra**. L'*e* fa el mateix: *terra, terrestre*. ^3
+- *Porta*, amb *o* oberta. ^4
+- L'*o* sense força sona ***u***, però s'escriu *o*. El català **occidental** no fa aquest canvi: hi sents la *a*, la *e* i la *o*. ^5
 ## On cau la força?
 % palabra mú-si-ca / fà-cil / ca-fè | parte | 1.1 rojo esdrúixola | 2.1 ambar plana | 3.2 verde aguda
 - Parteix la paraula en síl·labes. ^1
@@ -100,10 +109,14 @@ idea: Vuit sons per a cinc lletres. I l'accent mira cap a un costat o cap a l'al
 - A l'**última**: aguda. ^4
 pre: Parteix *música* en síl·labes. Quina mena de paraula és? | Esdrúixola => La força cau a l'antepenúltima: MÚ-si-ca. | Plana => La força cauria a *si*. | Aguda => La força cauria a *ca*.
 ## Quan porta accent
-% tabla Paraula ; Porta accent si acaba… ; Exemples / Aguda ; en vocal, vocal + s, -en, -in ; cafè, francès, entén / Plana ; d'una altra manera ; fàcil, telèfon, exàmens / Esdrúixola ; sempre en porta ; música, història | fila 1 | fila 2 | fila 3
-- Les **agudes** miren aquesta llista de finals. ^1
-- Les **planes** fan just el contrari. ^2
-- Les **esdrúixoles**, sempre. ^3
+% palabra ca-fè / fran-cès / fà-cil / te-lè-fon / mú-si-ca | parte | 1.2 azul aguda, en vocal | 2.2 azul aguda, en *-ès* | 3.1 naranja plana, en *-l* | 4.2 naranja plana, en *-on* | 5.1 verde esdrúixola: sempre
+- Cinc paraules amb accent. ^0
+- Primer, busca la síl·laba forta. ^1
+- Les **agudes** en porten si acaben en vocal… ^2
+- …en vocal i *s*, en *-en* o en *-in*. ^3
+- Les **planes** fan just el contrari. ^4
+- *Telèfon* acaba en *-on*, que no és a la llista: accent. ^5
+- Les **esdrúixoles**, sempre. ^6
 ## Obert o tancat
 % dib 100 56 | forma rojo 14,20 28,12 42,20 28,34 & T 28 46 à è ò | forma azul 58,22 72,19 86,22 72,26 & T 72 46 é í ó ú
 - Boca oberta, accent **greu**: *à, è, ò*. ^0
@@ -113,7 +126,7 @@ pre: Parteix *música* en síl·labes. Quina mena de paraula és? | Esdrúixola 
 escribe: Accentua i justifica: *cafe, examens, linia, camio, telefon, ma*. | *Cafè* i *camió*: agudes acabades en vocal; e oberta i o tancada ; *Exàmens* i *telèfon*: planes que no acaben en vocal, vocal més s, -en ni -in ; *Línia*: esdrúixola, perquè *lí-ni-a* té tres síl·labes ; *Mà*: accent diacrític, per no confondre-la amb *ma*
 * Quina està ben escrita? | telèfon => Plana acabada en *-on*: porta accent, i la *e* és oberta. | telefón => La força no és al final. | teléfon => En català la *e* és oberta.
 * A *porteta*, com sona la *o* en català central? | com una *u* => No té força. | com una *o* oberta => Això passa a *porta*. | com la neutra => Aquesta és per a la *a* i la *e*.
-* On cau la força a *telèfon*? | a la penúltima => És plana i acaba en *n*: porta accent. | a l'última => Seria aguda. | a l'antepenúltima => Seria esdrúixola.
+* On cau la força a *telèfon*? | a la penúltima => És plana i acaba en *-on*: porta accent. | a l'última => Seria aguda. | a l'antepenúltima => Seria esdrúixola.
 * Quines paraules porten accent sempre? | les esdrúixoles => Com *música*. | les planes => Només segons el final. | les agudes => Només segons el final.
 * Quin accent pot portar la *a*? | només el greu => Sempre és oberta: *à*. | només l'agut => És propi de la *i* i la *u*. | tots dos => Això passa amb la *e* i la *o*.
 ? Quins dos accents hi ha en català? :: Obert o greu (à, è, ò) i tancat o agut (é, í, ó, ú).
@@ -135,10 +148,13 @@ idea: Un accent separa el sol del sòl, la *la* s'apostrofa gairebé sempre i do
 - Amb accent, el **sòl** que trepitges. ^1
 - Són els **diacrítics**, i en queden quinze: *bé, déu, és, mà, més, món, pèl, què, sé, sí, sòl, són, té, ús, vós*. ^2
 ## L'apòstrof i la «la»
-% tabla Article + nom ; Escriu ; Per què / la + escola ; l'escola ; comença en vocal / la + hora ; l'hora ; la h no sona / la + illa ; l'illa ; i amb força / la + història ; la història ; i sense força / la + unitat ; la unitat ; u sense força | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+% hoja {a:la escola} / {b:la hora} / {c:la illa} / {d:la} {e:història} / {f:la} {g:unitat} | c a l'escola | c b l'hora | c c l'illa | m d rojo sencera & m e rojo i sense força | m f rojo sencera & m g rojo u sense força
+- Cinc noms que comencen en vocal, o quasi. ^0
 - Davant de vocal, *la* s'apostrofa. ^1
 - La **h** no compta. ^2
-- Excepció: davant de ***i*** o ***u*** **sense força** es queda sencera. ^4
+- La *i* d'***illa*** porta la força: també. ^3
+- Excepció: davant de ***i*** **sense força** es queda sencera. ^4
+- I davant de ***u*** sense força, igual. ^5
 @ apostrof
 ## Dos punts que separen
 % palabra ra-ïm / llen-gües | parte | 1.2 rojo una altra síl·laba | 2.2 verde la u sona
@@ -180,10 +196,10 @@ idea: *Vaig cantar* és passat. *He cantat* és avui. I a casa s'hi és.
 - D'ahir cap enrere: ***vaig esmorzar***. ^3
 pre: Són les vuit del vespre i expliques el dinar d'avui. Com ho dius? | He dinat a casa => Encara és el mateix dia. | Vaig dinar a casa => Això val d'ahir cap enrere. | Dino a casa => És present: parla d'un costum.
 ## Ser o estar
-% compara col filas: Quan ; Exemple | [map-pin] ser: qualitat i lloc ; La Maria és a casa | [clock] estar: estat o temps de permanència ; Està cansada, s'hi està dos dies
+% dib 100 56 | fig c 17 24 24 tierra casa & fig a 17 28 14 rosa persona & t 17 43 és a casa :: On és: ser | punt 34 6 34 50 gris & fig b 45 24 20 rosa persona & ico z 56 13 5 lila moon & t 50 43 està cansada :: Com es troba: estar | punt 66 6 66 50 gris & fig d 90 24 18 tierra casa & fig e 73 26 16 rosa persona & ico r 80 11 5 ambar clock & t 83 43 s'hi està una hora :: Quant de temps s'hi queda: estar-s'hi
 - Per dir on és algú: ***és** a casa*. ^0
 - Per dir com es troba: ***està** cansada*. ^1
-- Si dura un temps en un lloc: *m'hi **estic** una hora*. ^1
+- Si dura un temps en un lloc: *m'hi **estic** una hora*. ^2
 ! Llegir *va dir* com a futur: és passat, «va dir» equival a *digué*.
 > Preguntes de reflexió lingüística: corregir frases, canviar el temps verbal o justificar una forma.
 > Es demana corregir frases amb temps verbals i calcs del castellà.
@@ -207,21 +223,24 @@ fin: Ahir vaig anar al metge i em va dir que era a la consulta fins a les vuit.
 # subjuntiu-participi | Subjuntiu, participi i gerundi | El verb
 idea: Desigs amb *g*, participis que concorden i un gerundi que no mira endavant.
 ## Que vingui: el subjuntiu
-% tabla Infinitiu ; Indicatiu ; Subjuntiu / cantar ; canta ; canti / venir ; ve ; vingui / poder ; pot ; pugui / ser ; és ; sigui | fila 1 | fila 2 | fila 3 | fila 4
-- Desigs, dubtes i ordres: ***subjuntiu***. ^1
+% hoja Vull que {a:canta}. / Vull que {b:ve}. / Espero que {c:pot}. / Dubto que {d:és} aquí. | c a canti | c b vingui | c c pugui | c d sigui
+- Desigs i dubtes. Així sona malament. ^0
+- Demanen ***subjuntiu***: *vull que **canti***. ^1
+- *Vull que **vingui***. ^2
 - Molts irregulars porten **g**: *vingui, pugui, tingui*. ^3
-- *Quan* i futur: *quan vindràs* o *quan **vinguis***. ^2
+- *Dubto que **sigui** aquí*. *Quan* i futur: *quan vindràs* o *quan **vinguis***. ^4
 ## Què ha vist: el participi
 % cambia a He vist / b les noies => b Les / a he vistes => a N'he vista / b una
 - Si el complement va darrere, el participi no es mou. ^0
 - Amb *el, la, els, les, en* al davant, **pot concordar**: *les he vistes*. ^1
 pre: «He comprat les pomes.» Ara digues-ho amb *les* al davant. | Les he comprades => Amb el pronom al davant, pot concordar. | Les he comprats => *Pomes* és femení. | Les he comprant => És un gerundi.
 ## El gerundi no explica el que passa després
-% tabla Frase ; És bona? / Va sortir cridant ; sí: alhora / Aprèn llegint ; sí: manera / Va caure, morint l'endemà ; no: és posterior | fila 1 | fila 2 | fila 3
-- Alhora o de quina manera: correcte. ^2
-- Després: **incorrecte**. S'escriu *i va morir l'endemà*. ^3
+% dib 100 56 | fig a 16 22 20 azul persona & ico m 28 12 5 ambar volume-2 & t 17 38 Surt cridant. & ico v1 17 48 3.4 verde check :: Alhora: correcte | punt 34 6 34 52 gris & fig b 44 22 20 verde persona & ico l 57 20 6 naranja book-open & t 50 38 Aprèn llegint. & ico v2 50 48 3.4 verde check :: De quina manera: correcte | punt 66 6 66 52 gris & ico c1 75 20 6 gris calendar & flecha 82 20 86 20 gris & ico c2 93 20 6 rojo calendar & t 83 38 Cau, morint demà. & ico v3 83 48 3.4 rojo ban :: Després: incorrecte. S'escriu: i va morir l'endemà
+- Alhora: *va sortir cridant*. Correcte. ^0
+- De quina manera: *aprèn llegint*. Correcte. ^1
+- Després: **incorrecte**. S'escriu *i va morir l'endemà*. ^2
 ! Escriure *va caure, trencant-se el braç*: és posterior, i ha de ser *i es va trencar el braç*.
-clasifica: Indicatiu o subjuntiu? | Indicatiu: sé que ve, diu que plou ; Subjuntiu: vull que vingui, potser plogui
+clasifica: Indicatiu o subjuntiu? | Indicatiu: sé que ve, diu que plou ; Subjuntiu: vull que vingui, tant de bo plogui
 escribe: Completa i explica: «Vull que (venir)», «La carta que ha (escriure)» i «Va caure (trencar-se) el braç». | *Vull que vinguis* ; *Ha escrit*: participi irregular ; *Va caure i es va trencar el braç* ; El gerundi no pot dir una conseqüència posterior
 * *Si ___ temps, vindria.* Què hi falta? | tingués => Imperfet de subjuntiu. | tindria => El condicional va a l'altra part. | tinc => Demanaria un futur.
 * Quina frase és correcta? | Va entrar corrent. => El gerundi diu com. | Va caure, trencant-se la cama. => És posterior. | Té una caixa contenint cartes. => Ha de ser *que conté*.
@@ -238,15 +257,17 @@ idea: Fes la pregunta al verb: què, quants o a qui. La resposta et diu quin mot
 - *Compro el pa.* ^0
 - Si ja saps de què parlem, un mot petit ocupa el seu lloc i salta **davant** del verb: ***el** compro*. ^1
 ## Quatre preguntes al verb
-% cadena [box] Què? => el, la, els, les > [layers] Quina quantitat? => en > [user] A qui? => li, els > [map-pin] On? => hi
-- *Compro… què?* ^0
-- *Compro… quants?* ^1
-- *Parlo… a qui?* ^2
-- *Vaig… on?* ^3
+% dib 100 56 | ico a 13 14 7 naranja box & t 13 27 Compro el pa. & caja p 13 36 16 8 naranja el :: Què? El, la, els, les | ico b 38 14 7 ambar layers & t 38 27 Compro pa. & caja q 38 36 16 8 ambar en :: Quina quantitat? En | fig c 62 14 15 rosa persona & t 62 27 Parlo a la mare. & caja r 62 36 16 8 rosa li :: A qui? Li, els | ico d 87 14 7 azul map-pin & t 87 27 Vaig a casa. & caja s 87 36 16 8 azul hi :: On? Hi
+- *Compro… què?* ***El** compro*. ^0
+- *Compro… quant?* ***En** compro*. ^1
+- *Parlo… a qui?* ***Li** parlo*. ^2
+- *Vaig… on?* ***Hi** vaig*. ^3
 ## El pa o pa
-% compara filas: Frase ; Pronom | [target] Aquell concret: Compro **el pa** ; **El** compro | [layers] Una quantitat: Compro **pa** ; **En** compro
-- Si el nom porta *el, la, els, les*, el pronom és el mateix. ^2
-- Si no porta article, o porta un número, el pronom és ***en***: *en compro tres*. ^2
+% hoja Compro {a:el pa}. / Compro {b:pa}. / Compro {c:tres pans}. | m a azul aquell, concret | m b naranja una quantitat | m c rojo un número
+- La mateixa compra, tres frases. ^0
+- Si el nom porta *el, la, els, les*, el pronom és el mateix: ***el** compro*. ^1
+- Si no porta article, el pronom és ***en***: ***en** compro*. ^2
+- I si porta un número, també: ***en** compro tres*. ^3
 pre: «Vols pa?» «Vols el pa?» Quina pregunta es contesta amb *en vull*? | La primera => Sense article, *en*. | La segona => Amb article: *el vull*. | Totes dues => L'article fa canviar el pronom.
 ## HO: tota una idea
 % cambia a Sé / b que vindrà => b Ho / a sé => a És / b alta => b Ho / a és
@@ -275,9 +296,11 @@ idea: Cap a un lloc, *hi*. D'un lloc, *en*. I quan se n'ajunten dos, es fonen.
 - Cap a un lloc, o dins d'un lloc: ***hi***. *Hi vaig, hi visc*. ^0
 - Sortint d'un lloc: ***en***. *En vinc*. ^1
 ## La preposició decideix
-% tabla Preposició ; Pronom ; Exemple / de ; en ; Parlo de cinema → En parlo / a, en, amb, per ; hi ; Penso en tu → Hi penso | fila 1 | fila 2
-- Hi ha ***de***? Posa ***en***. ^1
-- N'hi ha una altra? Posa ***hi***. ^2
+% hoja Parlo {a:de} cinema. / Penso {b:en} tu. / Vaig {c:amb} ella. | m a azul en | m b rojo hi | m c rojo hi
+- Mira la paraula petita: la preposició. ^0
+- Hi ha ***de***? Posa ***en***: ***en** parlo*. ^1
+- N'hi ha una altra? Posa ***hi***: ***hi** penso*. ^2
+- Amb *a*, *en*, *amb* i *per*: ***hi** vaig*. ^3
 ## Dos pronoms es fonen
 % cambia a Dono / b el llibre / c a la Maria => b El / c li / a dono => b L'hi / a dono :: el + li = l'hi
 - *El llibre*, ***el***. *A la Maria*, ***li***. ^1
@@ -285,9 +308,13 @@ idea: Cap a un lloc, *hi*. D'un lloc, *en*. I quan se n'ajunten dos, es fonen.
 - En valencià l'ordre és un altre: *li'l done*.
 pre: «Dono el llibre a la Maria.» Canvia-ho tot per pronoms, en català central. | L'hi dono => *El* i *li* es fonen. | Li el dono => No es diuen per separat. | Li'n dono => *En* serviria per a *llibres*, sense article.
 ## Davant o darrere
-% tabla Verb ; On va ; Exemple / conjugat ; davant ; el compro / infinitiu ; darrere ; comprar-lo / gerundi ; darrere ; comprant-lo / imperatiu ; darrere ; compra'l | fila 1 | fila 2 | fila 3 | fila 4
-- Verb **conjugat**: davant i separat. ^1
-- **Infinitiu**, **gerundi** i **imperatiu**: darrere i enganxat. ^4
+% palabra el-compro / comprar-lo / comprant-lo / compra-'l | parte | 1.1 azul davant | 2.2 rojo darrere | 3.2 rojo darrere | 4.2 rojo darrere
+- El mateix pronom en quatre llocs. ^0
+- Busca'l. ^1
+- Verb **conjugat**: davant i separat. ^2
+- **Infinitiu**: darrere i enganxat. ^3
+- **Gerundi**: igual. ^4
+- I **imperatiu**: *compra'l*. ^5
 ! Enganxar el pronom davant d'un verb conjugat: *el compro* s'escriu separat.
 > Substituir complements per pronoms i analitzar oracions.
 clasifica: En o hi? | En: parlo de cinema, tinc tres gats, vinc del metge ; Hi: penso en l'examen, jugo a escacs, viuen a Vic
@@ -322,10 +349,10 @@ idea: Quatre paranys que resten punts en qualsevol redacció.
 - Davant de ***que***, la preposició desapareix: *confio que vindràs*. ^1
 pre: «Estic content de que vinguis.» Què hi sobra? | La preposició *de* => Davant de *que*, cau. | La conjunció *que* => És la que uneix les frases. | El verb *estic* => La frase quedaria coixa.
 ## Qui, què, on
-% tabla Parles de… ; Relatiu ; Exemple / una persona ; qui ; la noia amb qui parlo / una cosa ; què ; el llibre de què parlava / un lloc ; on ; la casa on visc | fila 1 | fila 2 | fila 3
-- Amb preposició, ***qui*** per a persones. ^1
-- ***Què***, amb accent, per a coses. ^2
-- ***On*** per a llocs. ^3
+% dib 100 56 | fig a 17 20 22 rosa persona & ico m 28 9 4.4 ambar message-circle & t 17 37 la noia amb & caja q 17 46 14 7 rosa qui :: La noia amb qui parlo | punt 34 6 34 52 gris & ico b 50 20 9 naranja book-open & t 50 37 el llibre de & caja r 50 46 14 7 naranja què :: El llibre de què parlava | punt 66 6 66 52 gris & fig c 83 20 22 tierra casa & t 83 37 la casa & caja s 83 46 14 7 azul on :: La casa on visc
+- Amb preposició, ***qui*** per a persones. ^0
+- ***Què***, amb accent, per a coses. ^1
+- ***On*** per a llocs. ^2
 ! Escriure *tinc que* en una redacció.
 > Es corregeixen frases: calcs, preposicions davant de *que* i relatius.
 parejas: Corregeix el calc | tinc que marxar = he de marxar ; confio en que = confio que ; per què ho sàpigues = perquè ho sàpigues
@@ -347,14 +374,15 @@ idea: Compta verbs, troba el nexe i sabràs quantes oracions hi ha i qui mana.
 - Dos *que*: són els **nexes**. ^4
 - La principal és la que no porta nexe: *diu*. ^4
 ## Iguals o dependents
-% compara col filas: Relació ; Exemple | [link] Coordinades: cap mana ; Plou i fa fred | [arrow-down] Subordinades: una depèn de l'altra ; Vull que vinguis
+% dib 100 56 | caja a 28 13 30 12 azul Plou & caja b 74 13 30 12 azul fa fred & linea 43 13 59 13 gris & +t 51 13 i :: Coordinades: cap mana | caja c 28 35 30 12 rojo Vull & caja d 74 46 30 12 naranja vinguis & linea 43 35 66 40 gris & +t 54 37.5 que :: Subordinades: una penja de l'altra
 - Coordinades: podries posar-hi un punt. ^0
 - Subordinades: si les separes, una queda **coixa**. ^1
 ## Tres preguntes per a les subordinades
-% tabla Tipus ; Es pot canviar per ; Exemple / substantiva ; això ; Vull que vinguis / adjectiva ; un adjectiu ; El llibre que has comprat / adverbial ; un adverbi ; Quan arribis, truca | fila 1 | fila 2 | fila 3
-- Si hi va bé ***això***, és **substantiva**. ^1
-- Si explica un nom, **adjectiva** o de relatiu. ^2
-- Si diu quan, per què o com, **adverbial**. ^3
+% hoja Vull {a:que vinguis}. / El llibre {b:que has comprat} és bo. / {c:Quan arribis}, truca. | m a azul això | m b verde un adjectiu: nou | m c naranja un adverbi: llavors
+- Tres trossos que depenen d'un altre. Prova de canviar-los. ^0
+- *Vull **això***. Si hi va bé, és **substantiva**. ^1
+- *El llibre **nou***. Si explica un nom, **adjectiva** o de relatiu. ^2
+- ***Llavors**, truca*. Si diu quan, per què o com, **adverbial**. ^3
 pre: «El llibre que em vas deixar és bo.» Per què serveix *que em vas deixar*? | Per dir quin llibre => Explica un nom: és de relatiu. | Per dir quan passa => Seria adverbial. | Per fer de subjecte => El subjecte és tot *el llibre que em vas deixar*.
 ## La funció surt fent preguntes
 % oracion La professora explicà la lliçó als alumnes a classe | v 3 | b 1-2 azul Subjecte | b 4-5 naranja CD | b 6-7 verde CI | b 8-9 lila CC de lloc
@@ -407,8 +435,8 @@ pre: «Va comprar roses, margarides i lliris.» Amb quina paraula les abraces to
 - Amb una amiga: registre **col·loquial**. ^0
 - A la finestreta: registre **estàndard**, formal. ^1
 - També hi ha el **literari** i el **científic**. Cap no és millor: depèn de la situació.
-## Castellanismes que passen desapercebuts
-% tabla Sentit ; Escriu / buzón ; bústia / sello ; segell / sombrero ; barret | col 2
+## Castellanismes que passen inadvertits
+% dib 100 56 | ico a 17 14 8 rojo mail & t 17 29 buzón & ico b 50 14 8 rojo ticket & t 50 29 sello & ico c 83 14 8 rojo hat-glasses & t 83 29 sombrero :: Els sentim cada dia | flecha 17 32.5 17 38 gris & caja d 17 44 24 9 verde bústia & flecha 50 32.5 50 38 gris & caja e 50 44 24 9 verde segell & flecha 83 32.5 83 38 gris & caja f 83 44 24 9 verde barret :: El català ja en tenia una paraula
 - Es colen perquè les **sentim** cada dia. ^0
 - El català ja en tenia una paraula **pròpia**. ^1
 ! Escriure *buzón* o *lavadora*: en català hi ha *bústia* i *rentadora*.
@@ -430,19 +458,19 @@ ver: anida fruita > poma ^0
 idea: Un mapa de parlars, dues llengües que no pesen igual i una cadena que es pot trencar.
 ## Un mapa de parlars
 % atlas prov@37.7,-2.6,43.3,5.4 | z azul Gerona, Barcelona, Tarragona, Baleares = oriental & e 42.75,2.9 rossellonès & e 40.7,4.6 i l'Alguer | z ambar Lérida, Castellón, Valencia, Alicante = occidental :: Aproximat, per províncies: les Terres de l'Ebre també són occidentals
-- **Oriental**: central, balear, rossellonès i alguerès. Fan la **vocal neutra**. ^0
+- **Oriental**: central, balear, rossellonès i alguerès. Tenen la **vocal neutra**, menys l'alguerès, que hi posa una *a*. ^0
 - **Occidental**: nord-occidental i valencià. Distingeixen *a* i *e* sense força. ^1
-## Sa lluna i es mar
-% cambia a El / b mar => a Es / b mar => a La / b lluna => a Sa / b lluna
-- A les Balears, *el mar* pot ser ***es** mar*. ^1
+## Sa lluna i es gat
+% cambia a El / b gat => a Es / b gat => a La / b lluna => a Sa / b lluna
+- A les Balears, *el gat* pot ser ***es** gat*. ^1
 - I *la lluna*, ***sa** lluna*. És l'**article salat**. ^3
 ## Dues llengües, dos repartiments
-% compara filas: Què és ; Exemple | [users] Bilingüisme: saber dues llengües ; les fas servir amb tothom | [scale] Diglòssia: una té més prestigi ; una al jutjat, l'altra a casa
-- El **bilingüisme** parla de què **saps**. ^1
-- La **diglòssia**, de quin **lloc** ocupa cada llengua. ^2
+% dib 100 56 | fig a 25 24 24 azul persona & ico b 13 13 5.4 verde message-circle & ico c 37 13 5.4 naranja message-circle & t 25 43 bilingüisme & t 25 49.5 amb tothom, les dues :: Saber dues llengües | punt 50 4 50 52 gris & ico d 66 16 7 naranja landmark & t 66 30 al jutjat & fig e 87 34 14 tierra casa & t 87 45.5 a casa & linea 58 23.5 74 23.5 gris & linea 79 40 95 40 gris & t 66 43 diglòssia & t 66 49.5 una mana més :: Cada llengua, en un lloc diferent
+- El **bilingüisme** parla de què **saps**. ^0
+- La **diglòssia**, de quin **lloc** ocupa cada llengua: una té més prestigi. ^1
 pre: En una empresa es parla català al pati, però tots els papers són en una altra llengua. Què hi ha? | Diglòssia => Cada llengua té un lloc, i un pesa més. | Bilingüisme => Diu què sap la gent, no on ho fa servir. | Substitució => Encara no s'ha deixat de parlar.
 ## La cadena que es trenca
-% cadena [user] Àvia => parla català > [user] Mare => català i castellà > [baby] Filla => només castellà
+% dib 100 56 | fig a 14 26 20 rosa persona & ico a1 14 10 5 verde message-circle & t 14 42 àvia & t 14 48.5 català :: Amb tothom, en català | linea 22 26 42 26 gris & fig b 50 26 20 verde persona & ico b1 44 10 5 verde message-circle & ico b2 56 10 5 naranja message-circle & t 50 42 mare & t 50 48.5 català i castellà :: En sap dues | punt 58 26 78 26 rojo & +ico x 68 26 4 rojo ban & fig c 86 28 16 naranja nino & ico c1 86 10 5 naranja message-circle & t 86 42 filla & t 86 48.5 només castellà :: Substitució lingüística: la cadena es trenca
 - L'àvia el parla amb tothom. ^0
 - La mare en sap dues, però ja no el fa servir amb la filla. ^1
 - En tres generacions, **substitució lingüística**: una llengua ocupa el lloc de l'altra. ^2
@@ -456,14 +484,14 @@ nombra: Els dialectes, al mapa | 1 | oriental ; occidental ; rossellonès
 clasifica: A quin bloc va? | Oriental: central, balear, rossellonès, alguerès ; Occidental: nord-occidental, valencià
 escribe: Explica els dos grans blocs dialectals del català i què és la substitució lingüística. | Oriental: central, rossellonès, balear i alguerès; neutralitza les vocals àtones ; Occidental: nord-occidental i valencià; no les redueix igual ; Substitució: una llengua deixa pas a una altra i es trenca la transmissió als fills
 * «Tothom sap català i castellà, però al jutjat només se'n sent un.» Quin concepte és? | diglòssia => Els usos estan repartits per prestigi. | derivació => És formar paraules noves. | dialecte => És una varietat del territori.
-* Quin tret és propi del català occidental? | distingir *a* i *e* sense força => No fa vocal neutra. | fer la *o* sense força com una *u* => És del bloc oriental. | dir *sa lluna* i *es mar* => És l'article salat del balear.
+* Quin tret és propi del català occidental? | distingir *a* i *e* sense força => No fa vocal neutra. | fer la *o* sense força com una *u* => És del bloc oriental. | dir *sa lluna* i *es gat* => És l'article salat del balear.
 * On sentiries *sa lluna*? | a les Balears => És l'article salat. | a Lleida => Hi diuen *la lluna*. | a València => Hi diuen *la lluna*.
 * Una persona parla dues llengües perfectament. Com se'n diu? | bilingüisme => Parla de què sap una persona. | diglòssia => Parla del lloc de cada llengua. | substitució => És deixar-ne una.
 ? Què és la normalització lingüística? :: El procés perquè una llengua recuperi tots els usos.
 ? Quan es publiquen les *Normes ortogràfiques* del català? :: El 1913, impulsades per Fabra des de l'Institut d'Estudis Catalans.
 ? Què és la diglòssia? :: Que una llengua es reservi per a l'ús formal i l'altra per a casa.
 ? Quins dos blocs de dialectes té el català? :: L'oriental i l'occidental.
-? Què és l'article salat? :: L'article *es, sa* que conserva el balear: *es mar, sa lluna*.
+? Què és l'article salat? :: L'article *es, sa* que conserva el balear: *es gat, sa lluna*.
 ? Què és la substitució lingüística? :: Que una comunitat abandona la seva llengua per una altra.
 guia: En una llar es parla català amb l'àvia i castellà amb la filla.
 ver: cadena [user] Àvia => català > [user] Mare => totes dues > [baby] Filla => castellà ^1
@@ -487,7 +515,7 @@ idea: Llull pensa en català al segle XIII, Aribau el torna a escriure al XIX i 
 - Guimerà la porta al **teatre**. ^2
 ## Terra baixa, en escena
 % teatro Terra baixa | fondo noche & e Manelic 25 azul | e Marta 50 rojo | e Sebastià 78 gris & d Sebastià Aquí mano jo | d Manelic He mort el llop!
-- **Manelic**, pastor, baixa de la muntanya per casar-s'hi. ^1
+- **Manelic**, pastor, baixa de la muntanya per casar-se. ^1
 - **Marta** depèn de l'amo des de petita. ^2
 - **Sebastià** és el poder: tot és seu, també la gent. ^3
 - El **llop** era ell. La terra alta és la puresa; la baixa, l'abús. ^4
@@ -517,9 +545,10 @@ idea: El bosc salvatge i el jardí endreçat: dues maneres de voler un país mod
 - Tria la **natura** i la **rebel·lia**. Mira la façana de Gaudí: ni una línia recta. ^2
 - Maragall ho fa amb versos; Rusiñol, amb teatre i pintura.
 ## Solitud
-% cadena [mountain] Puja => la Mila, a l'ermita > [user-x] Es veu sola => el marit no hi és > [leaf] El pastor => li ensenya a mirar > [footprints] Baixa => sola, i ho ha triat
+% dib 100 56 | poli verde 8,50 50,10 92,50 & fig e 50 7 9 tierra templo & fig m 22 31 12 rosa persona & flecha 27 27 40 14 rosa & t 13 19 la Mila puja :: Puja a viure a una ermita | quita m & fig m2 62 14 11 rosa persona & t 80 14 sola :: El marit no hi és mai | fig p 40 31 12 azul persona & +t 42 41 el pastor :: Li ensenya a mirar la muntanya | quita m2 & fig m3 76 31 12 rosa persona & flecha 82 37 92 47 rosa & t 88 28 baixa :: Baixa sola, i ho ha triat
 - La **Mila** puja a viure a una ermita. ^0
-- La muntanya és el mirall del que **sent**. ^1
+- Allà es veu **sola**. ^1
+- Un pastor li ensenya a mirar: la muntanya és el mirall del que **sent**. ^2
 - Al final baixa sola: ha decidit **qui vol ser**. ^3
 pre: La Mila arriba a l'ermita amb el marit. Com en marxa? | Sola i decidida => Ha triat qui vol ser. | Amb el marit => El deixa enrere. | Amb un fill => No en té.
 ## Noucentisme: ordre

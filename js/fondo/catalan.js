@@ -204,7 +204,7 @@ ej: *Ull* de la cara i *ull* de l'agulla: polisèmia. *Vell* i *bell*, que sonen
 El registre depèn de quatre factors: el tema, el canal (oral o escrit), la intenció i la relació entre qui parla i qui escolta. Si en canvia un, el registre es mou.
 Per justificar-lo cal citar marques: frases curtes, exclamacions i paraules com *guai* indiquen col·loquial; subordinades llargues i vocabulari precís, formal.
 ej: «Ei, em passes els apunts?» i «Li agrairia que em fes arribar la documentació» demanen el mateix.
-## Castellanismes que passen desapercebuts
+## Castellanismes que passen inadvertits
 N'hi ha de lèxics (*barco* per *vaixell*), de sintàctics (*tenir que*) i de morfològics (*el calor* en lloc de *la calor*). Els lèxics es corregeixen canviant la paraula; els altres, canviant l'estructura.
 Alguns s'han acceptat perquè no tenien alternativa viva. El diccionari normatiu, el de l'Institut d'Estudis Catalans, és qui ho decideix.
 ej: *Entonces*, *bueno* i *vale* es diuen *aleshores*, *bé* i *d'acord*.
@@ -214,7 +214,7 @@ ej: *Entonces*, *bueno* i *vale* es diuen *aleshores*, *bé* i *d'acord*.
 La divisió principal és entre dos grans blocs, i el criteri és el vocalisme àton. A l'oriental, *a* i *e* àtones es confonen en una neutra, i *o* i *u*, en *u*. A l'occidental se senten diferents.
 Hi ha també trets morfològics: *parlo* (central), *parle* (valencià), *parl* (balear), *parli* (rossellonès). Cap varietat és més correcta que una altra.
 ej: *Noi* a Barcelona, *al·lot* a Mallorca, *xiquet* a Tortosa i València, *xic* a Lleida: tots són catalans.
-## Sa lluna i es mar
+## Sa lluna i es gat
 L'article salat ve del llatí *ipse*, i l'article *el, la*, d'*ille*. Tots dos volien dir una cosa semblant, i cada territori va triar. Se sent a les Illes i va existir també a la costa catalana.
 En textos formals les Balears fan servir *el, la*. I alguns noms el reserven sempre per ser únics: *el cel, la mar, el rei*.
 ej: Molts topònims en guarden el rastre: *Sant Joan Despí* ve de «d'es pi».

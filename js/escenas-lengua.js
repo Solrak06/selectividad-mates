@@ -9,7 +9,7 @@
    oracion    El vecino que vive arriba me dijo que se mudaba | v 7 | n 3,8 | b 1-5 azul Sujeto | s 3-5 simpático | l 3 > 2 rojo antecedente
               (cuenta palabras; «ha_dicho» es una sola) v verbo · n nexo · b caja debajo · s sustituye por · l flecha por arriba
    libros     [icono] Título / Autor / 1942 => clave ; [icono] Título / Autor / 1945 => clave
-   teatro     Título | fondo casa|salon|escalera|noche|griego|calle & e Nombre 30 azul (entra) | d Nombre frase (habla) | v Nombre 60 (camina) | s Nombre (sale) | o 50 60 icono rojo texto | luz Nombre
+   teatro     Título | fondo casa|salon|cerrado|escalera|noche|griego|calle & e Nombre 30 azul (entra) | d Nombre frase (habla) | v Nombre 60 (camina) | s Nombre (sale) | o 50 60 icono rojo texto | luz Nombre
    callejon   plano | concavo      (la figura y su reflejo deformado)
    estructura analizante | sintetizante | encuadrada | paralela      («analizante ?» no pone el nombre) */
 (function () {
@@ -43,8 +43,11 @@
       else if ((m = q.match(/^x (\S+)$/))) de(m[1]).forEach(e => [...e.getClientRects()].forEach((r, n) => { const [x, y, w, h] = caja(r); z.en(z.via(`M${x - 3},${y + h / 2 + 3}L${x + w + 3},${y + h / 2 - 3}`, { c: C.ro, g: 5 }, ov), i, dl + n * 200, 'traza', 420, fin); }));
       else if ((m = q.match(/^foco (\S+)$/))) { for (let k = i; k < F; k++) FO[k] = m[1].split(','); }
       else if (!/^c /.test(q)) throw new Error('hoja: no entiendo «' + q + '»'); }); z.ms[i] = 700 + o.q.length * 260; });
+    // si la hoja solo cambia palabras, cada una ocupa lo suyo y la frase se cierra; si además lleva marcas o flechas, se reserva el sitio de la más larga
+    const an = O.every(o => o.q.every(q => /^c /.test(q))) ? M.map(e => { if (!cam[e.dataset.i]) return null; const w = [...e.children].map(x => { rg.selectNodeContents(x); const l = [...rg.getClientRects()]; return l.length > 1 ? 0 : Math.ceil(l[0].width / z.f + parseFloat(getComputedStyle(e).paddingLeft) * 2) + 1; }); return w[0] && w[1] ? w : null; }) : [];
+    M.forEach((e, j) => { if (an[j]) e.classList.add('flu'); if (cam[e.dataset.i] && [...e.parentNode.childNodes].every(x => x === e || !x.textContent.trim())) e.classList.add('sola'); });
     const tin = (e, v) => { e.style.background = v ? v[1] ? v[0] : mix(v[0], 34) : ''; e.style.color = v && v[1] ? letra(v[0]) : ''; };
-    z.al(k => { M.forEach((e, j) => { tin(e, CM[j][k]); const c = cam[e.dataset.i]; e.classList.toggle('ya', !!c && k >= c[0]); e.classList.toggle('si', !!FO[k] && FO[k].includes(e.dataset.i)); }); ps.forEach((e, j) => { const v = CP[j][k]; e.style.background = v ? mix(v[0], v[1] ? 34 : 18) : ''; e.style.boxShadow = v ? `-8px 0 0 ${v[0]}` : ''; }); d.classList.toggle('foc', !!FO[k]); });
+    z.al(k => { M.forEach((e, j) => { tin(e, CM[j][k]); const c = cam[e.dataset.i], ya = !!c && k >= c[0]; e.classList.toggle('ya', ya); if (c && !CM[j][k]) e.style.background = ya ? mix(C.ve, k === c[0] ? 42 : 20) : ''; if (an[j]) e.style.width = an[j][ya ? 1 : 0] + 'px'; e.classList.toggle('si', !!FO[k] && FO[k].includes(e.dataset.i)); }); ps.forEach((e, j) => { const v = CP[j][k]; e.style.background = v ? mix(v[0], v[1] ? 34 : 18) : ''; e.style.boxShadow = v ? `-8px 0 0 ${v[0]}` : ''; }); d.classList.toggle('foc', !!FO[k]); });
     if (hay) notas(z, [n0, ...P.map(p => p[1])]); return K;
   };
   T.hoja = hoja(false); T.poema = hoja(true);
@@ -100,6 +103,7 @@
     r(te - 8, 16, W - 2 * te + 16, sue - 16, mix(C.ln, 55), gF); const FON = {
       casa: g => { [.2, .5, .8].forEach(q => { const x = XX(q * 100); r(x - 34, 70, 68, 92, C.ca, g, { rx: 34 }); [-17, 0, 17].forEach(a => z.linea(x + a, 72, x + a, 160, { c: C.ti, g: 3 }) && g.append(z.svg.lastChild)); }); },
       salon: g => { const x = XX(26), y = 66; r(x - 46, y, 92, 104, '#cfeaf8', g, { rx: 6, stroke: C.ca, 'stroke-width': 9 }); [[x, y, x, y + 104], [x - 46, y + 46, x + 46, y + 46]].forEach(l => z.linea(...l, { c: C.ca, g: 6 }) && g.append(z.svg.lastChild)); r(XX(57) - 38, y + 6, 76, 54, C.am, g, { stroke: C.te, 'stroke-width': 7 }); z.s('path', { d: `M${XX(57) - 34},${y + 56}l22,-26l16,16l12,-11l24,21Z`, fill: C.ve }, g); r(XX(89) - 32, sue - 146, 64, 146, C.te, g, { rx: 5 }); z.s('circle', { cx: XX(89) - 20, cy: sue - 70, r: 5, fill: C.am }, g); },
+      cerrado: g => { for (let x = te + 6, i = 0; x < W - te - 6; x += 26, i++) if (i % 2) r(x, 16, 26, sue - 16, C.ca, g, { 'fill-opacity': .22 }); r(te - 8, sue - 60, W - 2 * te + 16, 6, C.te, g); r(XX(90) - 32, sue - 146, 64, 146, C.te, g, { rx: 5 }); r(XX(90) - 22, sue - 132, 44, 52, mix(C.te, 60), g, { rx: 4 }); r(XX(90) - 22, sue - 68, 44, 52, mix(C.te, 60), g, { rx: 4 }); },
       escalera: g => { const n = 7, a = (x1 - x0) / 2 / n, b = (sue - 60) / n; let d = `M${XX(50)},${sue}`; for (let i = 0; i < n; i++) d += `v${-b}h${a}`; g.append(z.via(d + `V${sue}Z`, { c: C.te, fi: C.te, g: 2 })); [18, 36].forEach(x => { r(XX(x) - 28, sue - 128, 56, 128, C.te, g, { rx: 6 }); z.s('circle', { cx: XX(x) + 16, cy: sue - 60, r: 4, fill: C.am }, g); }); },
       noche: g => { r(te - 8, 16, W - 2 * te + 16, sue - 16, '#232a5c', g); z.s('circle', { cx: XX(82), cy: 78, r: 30, fill: C.am }, g); z.s('circle', { cx: XX(82) - 13, cy: 70, r: 26, fill: '#232a5c' }, g); [[12, 60], [30, 100], [46, 52], [62, 92]].forEach(([x, y]) => z.s('circle', { cx: XX(x), cy: y, r: 3.5, fill: '#fff' }, g)); },
       griego: g => { const n = 6; r(te - 8, 16, W - 2 * te + 16, sue - 16, '#bfe3f6', g); for (let i = 0; i < n; i++) { const x = XX(16 + i * 13.6); r(x - 11, 120, 22, sue - 120, '#fff', g); r(x - 17, 110, 34, 12, '#fff', g); } g.append(z.via(`M${XX(8)},104L${XX(50)},44L${XX(92)},104Z`, { c: '#fff', fi: '#fff', g: 4 })); },
@@ -120,7 +124,7 @@
 
   /* ---------- espejo cóncavo: el esperpento ---------- */
   T.callejon = (z, s) => {
-    const P = pasos(s), Q = P.map(([o]) => o.trim() === 'concavo' ? 1 : 0), Hh = z.H - NOTA, W = z.W, h = Math.min(Hh * .78, W * .62), e = h / 206, xa = W * .25, xb = W * .7, y0 = (Hh - h) / 2 + 14, w2 = Math.min(W * .26, h * .52);
+    const P = pasos(s), Q = P.map(([o]) => o.trim() === 'concavo' ? 1 : 0), Hh = z.H - NOTA, W = z.W, h = Math.min(Hh * .78, Hh - 122, W * .62), e = h / 206, xa = W * .25, xb = W * .7, y0 = (Hh - h) / 2 + 14, w2 = Math.min(W * .26, h * .52);
     const cir = (cx, cy, r) => Array.from({ length: 28 }, (_, i) => [cx + r * Math.cos(i / 28 * TAU), cy + r * Math.sin(i / 28 * TAU)]), fino = p => p.flatMap((a, i) => { const b = p[(i + 1) % p.length]; return [0, .2, .4, .6, .8].map(q => [mez(a[0], b[0], q), mez(a[1], b[1], q)]); });
     const F = [['tinta', [[-22, 126], [-5, 126], [-5, 200], [-30, 200], [-30, 192], [-22, 188]]], ['tinta', [[5, 126], [22, 126], [22, 188], [30, 192], [30, 200], [5, 200]]], ['gris', [[38, 70], [45, 70], [45, 146], [41, 156], [38, 146]]], ['ambar', [[30, 66], [54, 66], [54, 72], [30, 72]]], ['azul', [[-26, 58], [26, 58], [34, 132], [-34, 132]]], ['azul', [[22, 60], [32, 60], [48, 80], [40, 88]]], ['ambar', cir(0, 30, 25)], ['papel', [[-15, 24], [15, 24], [13, 46], [-13, 46]]], ['rojo', [[-5, 6], [-14, -10], [10, -14], [24, -4], [8, 7]]], ['tinta', cir(-6, 33, 3.4)], ['tinta', cir(6, 33, 3.4)], ['rojo', cir(-36, 94, 25)], ['ambar', cir(-36, 94, 10)]].map(([c, p]) => [c === 'papel' ? '#f7d9bd' : c === 'tinta' ? '#1b1b1f' : c === 'gris' ? '#9aa0b4' : TONO(z, c), p.length > 20 ? p : fino(p)]);
     const def = (x, y, q) => { const t = lim(y / 200, -.1, 1.02), a = .52 + 1.08 * Math.sin(Math.PI * lim(t, 0, 1)) ** 2.2; return [mez(x, x * a + 13 * Math.sin(TAU * t * 1.1), q), mez(y, 200 - (200 - y) * .86 + 9 * Math.sin(TAU * t), q)]; };

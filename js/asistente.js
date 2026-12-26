@@ -8,7 +8,7 @@
   const movil = () => innerWidth < 760, resto = $$('.barra,#app,.pie');
 
   sel.innerHTML = `<option value="">Todas</option>${MATERIAS.map(x => `<option value="${x.id}">${esc(x.corto)}</option>`).join('')}`; sel.onchange = () => { m = sel.value; t = ''; ult = null; if (!hist.length) saluda(); };
-  const prepara = () => listo || (listo = cargar('estudio', 'resueltos', 'temas', 'calculo', 'pdfs', 'mates', 'cerebro', 'formulas').catch(e => { listo = null; throw e; }));
+  const prepara = () => listo || (listo = cargar('estudio', 'resueltos', 'temas', 'calculo', 'pdfs', 'mates', 'cerebro', 'formulas', ...new Set(N.conFormulas.map(x => 'form-' + (x === 'cs' ? 'mat' : x))), 'pide').catch(e => { listo = null; throw e; }));
 
   function abre() { caja.hidden = false; fab.hidden = true; if (movil()) resto.forEach(x => { x.inert = true; }); if (!log.children.length) saluda(); if (matchMedia('(pointer:fine)').matches) q.focus(); else $('[data-ac]', caja).focus(); prepara().then(() => { if (!hist.length && !log.dataset.dicho && !$('.hola .sigue', log)) saluda(); return CEREBRO.adelanta(); }).catch(() => { }); }
   function cierra(foco = true) { if (caja.hidden) return; caja.hidden = true; fab.hidden = false; resto.forEach(x => { x.inert = false; }); if (foco) fab.focus(); }
@@ -35,7 +35,7 @@
     txt = String(txt).slice(0, 1500); log.dataset.dicho = 1; if (caja.hidden) abre(); if (!hist.length && !$('.yo', log)) log.innerHTML = ''; caja.classList.add('hablando'); const pz = cabeza(); PIEZAS.gesto(pz, 'piensa', 'piensa'); $$('.sigue', log).forEach(x => x.remove());
     const yo = document.createElement('p'); yo.className = 'yo'; yo.textContent = txt; const el = document.createElement('div'); el.className = 'el'; el.innerHTML = '<p class="pensando">Un momento</p>'; log.append(yo, el); baja(yo);
     const c0 = ult || {}; let r; try {
-      await prepara(); const n = CEREBRO.norm(txt), mq = CEREBRO.materiaEn(n) || (ult || {}).m || m; if (mq && /examen|modelo|enunciado|convocatoria|criterios/.test(n)) await Promise.all([cargar('ex-' + mq), esMates(mq) ? MATES.datos() : 0]); if (/ (que|cual) .*nota|^nota/.test(n)) await cargar('calculo');
+      await prepara(); const n = CEREBRO.norm(txt), mq = CEREBRO.materiaEn(n) || (ult || {}).m || m; if (mq && /examen|modelo|enunciado|convocatoria|criterios/.test(n)) await Promise.all([cargar('ex-' + mq), N.conExamen.includes(mq) ? MATES.datos(mq) : 0]); if (/ (que|cual) .*nota|^nota/.test(n)) await cargar('calculo');
       const c = ult || { m, t }; r = CEREBRO.responde(txt, { m: c.m || m, t: c.t || t, s: c.s, mias: misMaterias(), visto: N.visto, test: N.prog.test, ccaa: aj.comunidad, EX: MATES.EX });
     } catch (e) { console.error(e); el.innerHTML = '<p>No he podido cargar el temario. Recarga la página y prueba otra vez.</p>'; hist.push(['user', txt]); return; }
     // un apartado se contesta también con su explicación a fondo y su ejemplo
@@ -53,7 +53,12 @@
   const pieDe = r => (r.fuentes && r.fuentes.length ? `<p class="fuentes">${r.fuentes.map(f => `<a href="${esc(f.u)}"${/^https:/.test(f.u) ? ' target="_blank" rel="noopener"' : ''}>${esc(f.t)}</a>`).join('')}</p>` : '');
   function pinta(el, r) {
     el.innerHTML = `${r.h.replace(/<(\/?)h4\b/g, '<$1h3')}${r.graf ? '<div class="graf" style="height:220px"><canvas role="img" aria-label="Gráfica de la función"></canvas></div>' : ''}${pieDe(r)}${r.aviso ? `<p class="small muted">${esc(r.aviso)} Te respondo con el temario.</p>` : ''}`;
-    $$('[id]', el).forEach(x => x.removeAttribute('id')); $$('[data-w]', el).forEach(x => x.remove()); formulas(el); if (r.sigue && r.sigue.length) el.insertAdjacentHTML('afterend', sugiere(r.sigue.slice(0, 2))); if (r.graf) grafica($('.graf', el), r.graf).catch(e => { console.error(e); $('.graf', el).remove(); });
+    $$('[id]', el).forEach(x => x.removeAttribute('id')); $$('[data-w]', el).forEach(x => x.remove()); formulas(el); if (r.formu) manda(el, r.formu); if (r.sigue && r.sigue.length) el.insertAdjacentHTML('afterend', sugiere(r.sigue.slice(0, 2))); if (r.graf) grafica($('.graf', el), r.graf).catch(e => { console.error(e); $('.graf', el).remove(); });
+  }
+  // la fórmula de la respuesta se puede tocar: despejar otra letra y cambiar los datos
+  function manda(el, z) {
+    const f = FORMULA.una(...z.k.split(':')); if (!f) return; const pon = (d, o) => { d.className = 'fm-d'; FORMULARIO.detalle(d, f, { v: z.v, datos: z.datos, ...o }); $$('a.enlace', d).forEach(a => a.parentElement.remove()); }, fo = $('.fo', el); if (fo && !z.datos) return pon(fo); if (!f.eq) return;
+    const p = document.createElement('p'); p.innerHTML = '<button class="enlace">Cambiar los datos</button>'; (fo || $('.fuentes', el) || el.lastElementChild).before(p); $('button', p).onclick = () => { const d = document.createElement('div'); p.replaceWith(d); pon(d); const i = $('input:not([readonly])', d); if (i) i.focus({ preventScroll: true }); };
   }
   async function grafica(div, g) {
     await cargar('graficos'); if (!div.isConnected) return; const e = CALC.simp(CALC.lee(g.f)), f = x => { const y = CALC.val(e, { x }); return typeof y === 'number' ? y : NaN; }, Y = []; for (let i = 0; i <= 300; i++) { const y = f(g.a + (g.b - g.a) * i / 300); if (isFinite(y)) Y.push(y); } if (!Y.length) throw new Error('sin valores');

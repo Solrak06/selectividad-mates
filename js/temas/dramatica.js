@@ -93,9 +93,11 @@ idea: Alguien cae por un error suyo y tú sales de la grada distinto de como ent
 - El héroe no es malo: comete un **error**, la *hamartia*. ^4
 pre: El público sabe quién es el asesino y Edipo promete castigarlo. ¿Qué sientes? | Miedo por él => Sabes que se está condenando. | Curiosidad por el final => Ya lo conoces. | Alegría por la justicia => El castigo caerá sobre él.
 ## Las cuatro piezas de la caída
-% cadena [target] Hamartia => el error > [refresh-cw] Peripecia => la suerte cambia > [eye] Anagnórisis => descubre la verdad > [heart] Catarsis => el público se libera
-- Casi todas las nombró **Aristóteles** en la *Poética*. ^3
-- La **catarsis** ocurre en la grada, no en el escenario.
+% dib 100 56 | curva gris 4,36 16,22 32,12 46,12 58,24 70,42 80,46 & fig e 26 8 14 rojo rey & ico a 12 12 5 naranja swords & t 22 26 el error :: Hamartia: Edipo mata a un desconocido | mueve e 50 10 & ico b 62 12 5 ambar refresh-cw & t 80 12 la suerte cambia :: Peripecia: la peste, y la culpa se acerca | mueve e 72 36 & ico c 86 32 5 azul eye & t 74 54 descubre la verdad :: Anagnórisis: el desconocido era su padre | fig g1 12 48 12 gris persona & fig g2 24 48 12 gris persona & fig g3 36 48 12 gris persona & ico d 48 46 5 rosa heart :: Catarsis: el público se libera
+- Edipo, rey de Tebas, cae en cuatro pasos. Primero, un **error**. ^0
+- La suerte **cambia** de lado. ^1
+- **Descubre** quién es. ^2
+- Y el público llora por él. La **catarsis** ocurre en la grada, no en el escenario. Casi todas las nombró **Aristóteles** en la *Poética*. ^3
 ## Dos mil quinientos años en siete personajes
 % tiempo 429 a. C. [landmark] Edipo rey ; 1600 [skull] Hamlet ; 1635 [moon] Segismundo ; 1668 [coins] Harpagón ; 1879 [door-open] Nora ; 1936 [house] Bernarda ; 1953 [tree-deciduous] Godot
 - De los dioses a la nada, pasando por el salón de casa. ^6
@@ -153,11 +155,13 @@ fin: El drama moderno pone el conflicto en el salón de casa.
 # tipos-personajes | Entremeses, tipos y personas | Tragedia, comedia y drama
 idea: Ves entrar al Doctor y ya sabes que hablará demasiado. Con Hamlet no sabes nada.
 ## Bocados de teatro
-% cadena [megaphone] Loa => saludo y presentación > [theater] Primer acto > [laugh] Entremés => breve y cómico > [theater] Segundo acto > [music] Baile => con canciones > [theater] Tercer acto
-- Una tarde de teatro en el siglo XVII, de principio a fin. ^5
+% dib 100 56 | poli tierra 20,32 80,32 80,36 20,36 & fig a 50 21 22 azul persona & ico i 66 14 5 azul megaphone & poli azul 2,44 10,44 10,50 2,50 & t 9 54.5 loa :: Loa: saludo y presentación | quita a i & fig b 40 21 22 rojo rey & fig c 60 21 22 rosa mujer & poli rojo 11,44 34,44 34,50 11,50 : acto 1 :: Primer acto | quita b c & fig d 42 21 22 ambar persona & ico j 60 18 7 ambar laugh & poli ambar 35,44 43,44 43,50 35,50 & t 38 54.5 entremés :: Entremés: breve y cómico | quita d j & fig e 40 21 22 rojo rey & fig f 60 21 22 rosa mujer & poli rojo 44,44 67,44 67,50 44,50 : acto 2 :: Segundo acto | quita e f & fig g 40 21 22 verde mujer & fig h 60 21 22 verde persona & ico k 50 8 5 verde music & poli verde 68,44 76,44 76,50 68,50 & t 72 54.5 baile :: Baile: con canciones | quita g h k & fig m 40 21 22 rojo rey & fig n 60 21 22 rosa mujer & poli rojo 77,44 98,44 98,50 77,50 : acto 3 :: Tercer acto
+- Una tarde de teatro en el siglo XVII empieza con la **loa**. ^0
+- El primer acto. ^1
 - **Entremés**: pieza cómica entre actos. Los de Cervantes son los más famosos. ^2
-- **Sainete**: costumbres populares, en el siglo XVIII.
-- **Auto sacramental**: un acto religioso con ideas convertidas en personajes.
+- El segundo. ^3
+- Un baile. En el XVIII, la pieza breve será el **sainete**, de costumbres populares. ^4
+- Y el final. Aparte va el **auto sacramental**: un acto religioso con ideas convertidas en personajes. ^5
 ## Arlequín: un tipo
 % obra arlequin | m 40 8 26 16 ambar máscara: siempre la misma cara | p 50 58 azul traje de remiendos: es pobre | p 76 24 rojo un palo
 - La ***Commedia dell'arte*** (Italia, desde el siglo XVI): máscaras y **improvisación** sobre un guion. ^1
@@ -201,10 +205,11 @@ idea: Un patio, un público que silba y un autor que rompe las reglas para gusta
 - En los **aposentos**, quien podía pagarlos: con ventana propia. ^3
 pre: En un corral, media sala empieza a silbar en mitad del acto. ¿Quiénes son? | Los mosqueteros => Estaban de pie en el patio. | Los de los aposentos => Miraban desde su ventana. | Los actores => Eran los silbados.
 ## Lope rompe tres reglas
-% compara filas: Acción ; Tiempo ; Lugar ; Tono | [scroll] La regla: una ; un día ; un sitio ; uno solo | [zap] Lope: varias ; los años que hagan falta ; muchos ; triste y cómico
-- La regla clásica: las **tres unidades**. ^3
-- **Lope de Vega**, *Arte nuevo de hacer comedias* (1609): si el público se aburre, sobra la regla. ^4
-- Tres actos, versos variados, honor y amor.
+% dib 100 56 | T 25 3 La regla & T 75 3 Lope & punt 50 2 50 54 gris & flecha 12 13 38 13 gris & flecha 60 13 92 13 rojo & flecha 60 13 84 18 rojo & flecha 60 13 84 8 rojo :: Acción: una, o varias | ico a 25 25 5 gris sun & t 25 34 un día & ico b 66 25 5 ambar sun & ico b2 75 25 5 ambar sun & ico b3 84 25 5 ambar sun & t 75 34 los que hagan falta :: Tiempo: un día, o años | fig c 14 44 11 gris casa & fig d 62 44 11 rojo casa & fig e 74 45.5 8 verde montana & fig f 86 44 11 azul barco :: Lugar: un sitio, o muchos | ico g 32 44 4.6 gris frown & ico h 70 54 3 azul frown & ico i 79 54 3 ambar laugh :: Tono: uno solo, o triste y cómico a la vez
+- La regla clásica pide **una** acción. ^0
+- **Un** día. ^1
+- **Un** lugar. Son las **tres unidades**. ^2
+- Y no mezclar risa y llanto. **Lope de Vega**, *Arte nuevo de hacer comedias* (1609): si el público se aburre, sobra la regla. ^3
 ! Decir que Lope respetaba las tres unidades: las rompe a propósito.
 nombra: Quién se ponía dónde | 2 | tablado ; mosqueteros: de pie y gritando ; cazuela: las mujeres
 parejas: Cada cual en su sitio | patio = mosqueteros de pie ; cazuela = mujeres ; aposentos = gente rica ; tablado = actores
@@ -263,14 +268,16 @@ idea: Un espejo que deforma, un silencio que aprieta y una censura que obliga a 
 - Paredes blancas, luto negro y un vestido verde. ^2
 - Lorca lleva la **tragedia** a una casa de pueblo.
 ## Escribir con censura
-% compara col filas: Qué hace ; Ejemplo | [key] Buero: la esquiva ; Historia de una escalera | [megaphone] Sastre: la desafía ; Escuadra hacia la muerte | [party-popper] Mihura: se ríe por otro lado ; Tres sombreros de copa
+% dib 100 56 | poli gris 46,14 54,14 54,46 46,46 & t 50 8 censura & fig a 10 24 15 azul persona & t 14 37 Buero & curva azul 18,24 34,10 50,1 66,10 82,24 & ico a2 88 26 5 azul theater :: Buero Vallejo: la esquiva. Historia de una escalera | fig b 10 47.5 11 rojo persona & t 25 53 Sastre & flecha 18 47 44 47 rojo & +ico b2 50 42 5 rojo ban :: Alfonso Sastre: choca. Escuadra hacia la muerte | fig c 66 43 14 ambar persona & ico c2 78 41 5 ambar laugh & t 72 52 Mihura :: Miguel Mihura: se ríe por otro lado. Tres sombreros de copa
 - **Buero Vallejo** dice todo lo que puede sin que lo prohíban: *posibilismo*. ^0
 - **Alfonso Sastre** prefiere que lo prohíban. ^1
 - **Mihura** escribe un humor tan raro que tarda veinte años en estrenarse. ^2
 pre: Un autor cambia una escena para que la censura la deje pasar, pero el público la entiende. ¿A quién se parece? | A Buero Vallejo => Es el posibilismo. | A Alfonso Sastre => Prefería que se la prohibieran. | A Lope de Vega => No tuvo que lidiar con esa censura.
 ## Hoy
-% red [theater] Siglo XXI | [message-circle] Juan Mayorga => ideas en conflicto ; [flame] Angélica Liddell => cuerpo y dolor propios ; [megaphone] Lola Blasco => memoria y política
-- No hay una sola manera. ^3
+% dib 100 56 | poli tierra 2,42 98,42 98,46 2,46 & fig a1 12 31 20 azul persona & fig a2 26 31 20 verde persona & ico a 19 13 6 ambar message-circle & t 19 52 Mayorga :: Juan Mayorga: ideas en conflicto | fig b 50 30 23 rojo mujer & ico b2 50 12 6 naranja flame & t 50 52 Liddell :: Angélica Liddell: cuerpo y dolor propios | fig c1 80 31 20 lila mujer & ico c2 80 13 6 lila megaphone & t 80 52 Blasco :: Lola Blasco: memoria y política
+- Hoy no hay una sola manera. **Mayorga** enfrenta ideas. ^0
+- **Liddell** se pone ella misma delante. ^1
+- **Lola Blasco** hace memoria y toma partido. ^2
 ! Decir que el esperpento es solo burla: deforma para que se vea la verdad.
 > Comentario de un fragmento y su contexto histórico.
 parejas: ¿Quién escribe así? | Valle-Inclán = héroes en un espejo cóncavo ; Lorca = la tragedia en una casa de pueblo ; Buero Vallejo = decir todo lo que la censura deja ; Alfonso Sastre = escribir aunque lo prohíban ; Mihura = un humor que nadie espera
@@ -299,10 +306,11 @@ idea: Dos hombres que odiaban el teatro muerto. Uno quería que creyeras; el otr
 - Entre ellos y tú hay un muro imaginario: la **cuarta pared**. ^2
 - Romperla es hablar directamente a la sala. ^3
 ## Stanislavski: por dentro
-% cadena [map-pin] Circunstancias => quién soy, dónde estoy > [target] Objetivo => qué quiero > [footprints] Acción => qué hago para lograrlo > [heart] Emoción => llega sola
-- El actor no finge llorar: busca una **razón** para llorar. ^3
-- La **memoria emotiva**: usar un recuerdo propio.
-- Tú te lo crees y te identificas.
+% dib 100 56 | poli tierra 2,44 98,44 98,48 2,48 & ico l 12 8 5 lila moon & fig a 18 32 24 azul persona & fig d 90 31 26 tierra puerta :: Circunstancias: es de noche y no es tu casa | caja m 60 39 16 9 gris & +ico c 60 31 5 ambar mail & t 60 20 la carta :: Objetivo: quieres esa carta | mueve a 46 32 & t 32 53 cada paso cuenta :: Acción: cruzas sin hacer ruido | ico h 46 14 5 rosa heart :: Emoción: el miedo llega solo
+- ¿Quién eres y dónde estás? ^0
+- ¿Qué quieres? ^1
+- ¿Qué haces para lograrlo? ^2
+- El actor no finge miedo: busca una **razón** para tenerlo. También puede usar un recuerdo propio, la **memoria emotiva**. ^3
 ## Brecht: por fuera
 % dib 100 56 | poli suave 8,8 72,8 72,46 8,46 & fig 30 34 22 azul mujer & t 40 52 una madre pierde a su hijo | poli ambar 40,11 70,11 70,20 40,20 & t 55 15 «Hoy morirá su hijo» | ico 16 13 4 ambar lightbulb & fig 56 36 18 verde persona & t 86 20 focos a la vista & t 86 28 y una canción | T 40 4 no llores: piensa por qué
 - Un cartel te cuenta el final. Ya no miras **qué** pasa, sino **por qué**. ^1
@@ -310,8 +318,11 @@ idea: Dos hombres que odiaban el teatro muerto. Uno quería que creyeras; el otr
 - Es el **distanciamiento**: emoción sí, pero con la cabeza despierta. ^3
 pre: Un actor se para, señala el foco y pregunta al público qué haría. ¿Qué busca? | Que pienses => Es el distanciamiento de Brecht. | Que llores => Eso lo busca quien trabaja desde dentro. | Que te vayas => Te quiere despierto, no fuera.
 ## Frente a frente
-% compara filas: Quiere que ; El actor ; El público ; Trucos | [heart] Stanislavski: creas ; vive el papel ; se identifica ; memoria, objetivos | [brain] Brecht: pienses ; lo enseña ; toma distancia ; carteles, canciones
-- Los dos odian el teatro muerto. Eligen puertas distintas. ^4
+% dib 100 56 | T 25 4 Stanislavski & T 75 4 Brecht & punt 50 2 50 54 gris & fig a 10 24 22 rojo persona & ico a1 24 15 6 rosa heart & t 38 15 que creas & fig b 60 24 22 azul persona & ico b1 70.5 15 5 cian brain & t 88 15 que pienses :: Quieren cosas distintas | t 32 27 vive el papel & t 82 27 lo enseña :: El actor | t 25 39 el público se identifica & t 75 39 el público juzga :: El público | ico c1 17 49 4.4 ambar key & t 33 49 recuerdos & ico d1 62 49 4.4 ambar megaphone & t 78 49 carteles :: Los trucos
+- Uno quiere que **creas**; el otro, que **pienses**. ^0
+- Uno se mete en el papel; el otro te lo señala. ^1
+- Uno te acerca; el otro te aparta. ^2
+- Los dos odian el teatro muerto. Eligen puertas distintas. ^3
 ! Creer que Brecht no quería emocionar: quería emoción **y** pensamiento.
 > Relacionar un montaje actual con una de estas corrientes.
 nombra: La cuarta pared | 1 | la escena ; el público ; cuarta pared
@@ -370,9 +381,11 @@ idea: Personajes que buscan autor, espectadores que suben a escena y juicios pal
 - No es para mirar: es para **ensayar** la vida real.
 pre: En la escena, un jefe humilla a una camarera. ¿Qué te pide Boal? | Que subas y pruebes otra salida => El público ensaya la vida real. | Que aplaudas al final => No es para mirar. | Que escribas una crítica => Quiere que actúes, no que opines.
 ## Cuando el texto ya no manda
-% cadena [file-text] Documento => actas y testimonios reales > [video] Imagen => pantallas en directo > [person-standing] Cuerpo => danza, cansancio, riesgo > [layers] Posdramático => todo pesa igual
+% dib 100 56 | poli tierra 6,42 94,42 94,46 6,46 & ico a 50 24 15 ambar file-text & tt=t 50 52 actas y testimonios :: Documento: el texto manda, pero es real | quita a tt & ico a2 30 26 11 ambar file-text & ico b 66 26 11 azul video :: Imagen: pantallas en directo | quita a2 b & ico a3 20 28 9 ambar file-text & ico b3 50 28 9 azul video & fig c 80 30 22 rojo persona & vibra c 1.6 0 :: Cuerpo: danza, cansancio, riesgo | quita a3 b3 c & ico a4 14 28 7.6 ambar file-text & ico b4 32 28 7.6 azul video & fig c4 50 30 18 rojo persona & ico d4 68 28 7.6 lila music & ico e4 86 28 7.6 verde lamp :: Posdramático: todo pesa igual
 - **Teatro documento**: un juicio de verdad, palabra por palabra. ^0
-- **Posdramático**: puede no haber historia ni personajes. ^3
+- Entra la **imagen**. ^1
+- Entra el **cuerpo**. ^2
+- **Posdramático**: el texto es uno más. Puede no haber historia ni personajes. ^3
 ! Llamar metateatro a cualquier obra con actores: tiene que hablar del propio teatro.
 parejas: Cada teatro, con lo suyo | Metateatro = Pirandello ; Teatro del oprimido = Augusto Boal ; Teatro documento = un juicio de verdad, palabra por palabra ; Posdramático = sin historia ni personajes
 escribe: Explica qué es el metateatro y el teatro del oprimido. | Metateatro: la obra habla de que es teatro ; Pirandello, *Seis personajes en busca de autor* ; Boal: teatro foro, el público sube y cambia la escena ; El espectador deja de ser pasivo
@@ -392,10 +405,13 @@ idea: Una voz de muchos, un criado con hambre y unas ideas con cuerpo.
 - No decide nada: **comenta**, avisa y se conduele. ^3
 - Representa a la ciudad, es decir, a quien mira. ^3
 ## El gracioso: el miedo de verdad
-% compara col filas: Ante el peligro ; Ante el amor ; Cómo habla | [sword] El galán: lo busca ; suspira ; versos altos | [laugh] El gracioso: se esconde ; piensa en la cena ; refranes y bromas
-- El **gracioso** es el criado cómico de la comedia del Siglo de Oro. ^1
-- Hace reír, pero también dice lo que su amo no quiere oír. ^1
-- Clarín en *La vida es sueño* o Catalinón en *El burlador de Sevilla*. ^1
+% teatro Galán y gracioso | fondo noche & e Galán 38 rojo & e Gracioso 72 ambar | o 24 84 sword gris & d Galán ¡Salgan, que aquí los espero! :: Ante el peligro: el galán lo busca | d Gracioso Yo os espero en casa, señor. | v Gracioso 88 :: El gracioso se esconde | d Galán ¡Muero de amor! & d Gracioso Y yo de hambre. :: Ante el amor: uno suspira; el otro piensa en la cena
+- El **gracioso** es el criado cómico de la comedia del Siglo de Oro. ^0
+- Amo y criado, en una calle oscura. ^1
+- El **galán** habla alto y busca pelea. ^2
+- El gracioso tiene miedo, y lo dice. ^3
+- Y se quita de en medio. ^4
+- Hace reír, pero también dice lo que su amo no quiere oír. Son Clarín en *La vida es sueño* o Catalinón en *El burlador de Sevilla*. ^5
 pre: El amo sale a batirse y el criado se esconde bajo la mesa. ¿Qué enseña el gracioso? | El miedo que su amo calla => Dice lo que nadie quiere oír. | La valentía del pueblo => No es valiente: es sincero. | La moraleja religiosa => Eso es del auto sacramental.
 ## El auto sacramental: ideas con cuerpo
 % dib 100 56 | caja 50 45 52 10 tierra & fig 34 31 16 ambar rey & fig 50 31 16 rosa mujer & fig 66 31 16 gris persona & t 34 18 el Rey & t 50 13 la Hermosura & t 66 18 el Pobre | ico 50 5 3.5 ambar sun & t 50 54 en un carro, en plena calle
@@ -459,7 +475,7 @@ fin: Definición, escena y función: el punto entero.
 # absurdo-bunraku | Pánico, absurdo, bunraku y dos obras | Términos que caen
 idea: Tres maneras de deformar, unos muñecos casi de tamaño real y dos obras para tener preparadas.
 ## Pánico, absurdo y esperpento
-% compara col filas: De dónde sale ; Cómo se nota ; Una obra | [scan-line] Esperpento: la España de 1920 ; todo deformado, trágico y ridículo ; *Luces de bohemia* | [clock] Absurdo: la posguerra europea ; nada avanza, nadie se entiende ; *Esperando a Godot* | [flame] Pánico: París, 1962 ; humor, terror y azar ; *El arquitecto y el emperador de Asiria*
+% dib 100 56 | fig a 18 26 26 azul rey & ico es 45 26 13 cielo scan-line & fig b 72 30 11 rojo rey & t 18 45 el héroe & t 72 45 en el espejo :: Esperpento: España, 1920. Luces de bohemia | ! fig ar 70 22 34 tierra arbol & fig c 26 32 20 gris persona & fig d 40 32 20 gris persona & linea 8 42 92 42 gris & ico re 33 12 6 gris clock & t 33 49 esperan :: Absurdo: la posguerra europea. Esperando a Godot | ! fig e 50 28 26 naranja persona & ico f 20 14 7 ambar laugh & t 20 26 humor & ico g 80 14 7 tinta skull & t 80 26 terror & ico h 20 38 7 verde dices & t 20 50 azar & ico i 80 38 7 rojo flame & t 80 50 fiesta :: Pánico: París, 1962. El arquitecto y el emperador de Asiria
 - **Esperpento**: Valle-Inclán mira a los héroes en espejos curvos. ^0
 - **Absurdo**: la forma también se rompe, para enseñar un mundo sin sentido. ^1
 - **Teatro pánico**: lo inventan **Fernando Arrabal**, Alejandro Jodorowsky y Roland Topor. El nombre viene del dios **Pan**: humor, miedo, azar y fiesta. ^2
@@ -503,18 +519,24 @@ idea: Quién habla, qué quiere, cómo lo dice y cómo lo pondrías en pie.
 - Pregunta, se responde y **baja** un escalón cada vez. ^3
 - Acaba con la **idea** de toda la obra. ^4
 ## Seis párrafos con su pregunta
-% cadena [map-pin] Situar => ¿qué obra, qué momento? > [text] Tema => ¿de qué va, en una frase? > [split] Estructura => ¿dónde cambia? > [user] Personajes => ¿qué quieren? > [quote] Lenguaje => ¿cómo hablan? > [lightbulb] Propuesta => ¿cómo lo montarías?
-- **Situar** y **tema**: cuatro líneas. ^1
-- **Estructura**, **personajes** y **lenguaje**: el cuerpo del comentario. ^4
-- **Propuesta**: lo que lo hace teatro. ^5
+% hoja {a:Final de la segunda jornada de *La vida es sueño*.} {b:¿Vivir es soñar?} {c:Pasa de una pregunta a una sentencia.} {d:Segismundo quiere una certeza.} {e:Pregunta, se responde y enumera.} {f:Yo lo haría a oscuras.} | m a azul situar | m b verde tema | m c ambar estructura | m d lila personajes | m e naranja lenguaje | m f rojo propuesta
+- Un comentario en miniatura. Cada frase se convierte en un párrafo. ^0
+- **Situar**: ¿qué obra, qué momento? ^1
+- **Tema**: ¿de qué va, en una frase? ^2
+- **Estructura**: ¿dónde cambia? ^3
+- **Personajes**: ¿qué quieren? ^4
+- **Lenguaje**: ¿cómo hablan? ^5
+- **Propuesta**: lo que lo hace teatro. ^6
 ## Quién quiere qué
-% balanza [user] Lo que quiere: saber la verdad (2) ; ser libre | [lock] Lo que se lo impide: la torre ; no distinguir sueño y realidad
+% dib 100 56 | fig s 22 34 26 azul persona & ico v 82 20 10 ambar sun & t 82 36 la verdad & flecha 32 30 68 22 ambar :: Objetivo: saber qué es real, ser libre | poli gris 46,8 56,8 56,46 46,46 & +ico l 51 26 5 rojo lock & t 51 51 la torre :: Obstáculo de fuera: lo encierran | ico q 22 12 7 lila cloud & t 38 10 ¿sueño? :: Obstáculo de dentro: no distingue sueño y realidad
 - **Objetivo**: saber qué es real. ^0
-- **Obstáculo**: no puede comprobarlo. ^1
-- El conflicto es **interior**. ^1
+- **Obstáculo**: la torre lo encierra… ^1
+- …pero lo peor va por dentro: no puede comprobarlo. El conflicto es **interior**. ^2
 ## El lenguaje, con su efecto
-% tabla Recurso ; Dónde ; Para qué / Pregunta retórica ; ¿Qué es la vida? ; piensa en voz alta / Anáfora ; se repite la pregunta ; insiste, no se conforma / Enumeración ; ilusión, sombra, ficción ; la realidad se deshace / Paradoja ; toda la vida es sueño ; lo real no es real | fila 1 | fila 2 | fila 3 | fila 4
-- **Pregunta retórica** y **anáfora**: insistencia. ^2
+% poema {a:¿Qué es la vida?} Un frenesí. / {b:¿Qué es la vida?} Una ilusión, / {c:una sombra, una ficción,} / y el mayor bien es pequeño; / {d:que toda la vida es sueño,} / y los sueños, sueños son. | m a azul pregunta: piensa en voz alta | m b verde anáfora: insiste | m c ambar enumeración: se deshace | m d rojo paradoja: lo real no es real
+- Calderón, final de la segunda jornada. ^0
+- **Pregunta retórica**: habla solo. ^1
+- **Anáfora**: repite la pregunta, no se conforma. ^2
 - **Enumeración**: cada palabra es menos sólida. ^3
 - El cierre **suena** a sentencia. ^4
 pre: Un personaje repite «no» cinco veces seguidas. ¿Cómo lo comentas? | «Insiste porque duda» => Une el recurso con su efecto. | «Dice cinco veces no» => Solo cuenta lo que pasa. | «Hay una repetición» => Nombra el recurso y se queda ahí.
@@ -524,8 +546,14 @@ pre: Un personaje repite «no» cinco veces seguidas. ¿Cómo lo comentas? | «I
 - Y su **porqué**, sacado del texto. ^1
 - Si cambia el sentido, cambia la **luz**. ^2
 ## El comentario, en seis miradas
-% cadena [book-open] Fábula => qué ocurre > [swords] Conflicto => quién quiere qué > [users] Personajes => relaciones y cambio > [map-pin] Espacio y tiempo => dónde y cuándo > [message-circle] Lenguaje => qué se dice y qué no > [lightbulb] Montaje => cómo lo harías
-- Las cinco primeras analizan. La sexta propone. ^5
+% teatro La casa de Bernarda Alba | fondo casa & e Bernarda 30 tinta & e Adela 70 verde :: Fábula: una madre encierra a sus hijas tras un luto | luz Adela :: Conflicto: Adela quiere salir | d Bernarda ¡Silencio! :: Personajes: una manda, la otra no obedece | o 88 60 sun ambar calor :: Espacio y tiempo: paredes blancas, verano | d Bernarda ¡Silencio he dicho! :: Lenguaje: la primera palabra y la última | luz Bernarda :: Montaje: ¿y si la luz solo la siguiera a ella?
+- Seis miradas a la misma escena. ^0
+- **Fábula**: qué ocurre. ^1
+- **Conflicto**: quién quiere qué. ^2
+- **Personajes**: qué hay entre ellos. ^3
+- **Espacio y tiempo**: dónde y cuándo. ^4
+- **Lenguaje**: qué se dice y qué no. ^5
+- Las cinco primeras analizan. La sexta propone: el **montaje**. ^6
 ! Contar el argumento de la obra entera: se comenta el fragmento.
 > Comentario de un fragmento con preguntas sobre personajes, conflicto y puesta en escena.
 orden: Un comentario teatral | situar > tema > estructura > personajes > lenguaje > propuesta escénica
@@ -550,7 +578,8 @@ fin: La acotación y la frase se contradicen: el cuerpo se niega y la sopa perdo
 # escribir-escena | Escribir tu propia escena | Comentar y crear
 idea: Dos personas, un sitio, algo que quieren y algo que no se dicen.
 ## Los ingredientes mínimos
-% red [clapperboard] Una escena | [users] Dos personajes => con objetivos opuestos ; [map-pin] Un lugar => que apriete ; [clock] Un límite => algo va a pasar ; [box] Un objeto => que cambie de sentido
+% teatro Una escena | fondo salon & e Ana 30 rosa & e Leo 70 azul :: Dos personajes: ella quiere abrirla; él, tirarla | o 84 58 lock rojo :: Un lugar: la puerta está atascada | o 88 26 clock rojo :: Un límite: vienen a por ella a las ocho | o 50 66 box ambar una caja :: Un objeto: la caja de su madre
+- Una escena necesita cuatro cosas. ^0
 - **Dos** personajes que quieren cosas distintas. ^1
 - Un **lugar** del que cueste irse. ^2
 - Un **límite** de tiempo. ^3
@@ -571,9 +600,12 @@ idea: Dos personas, un sitio, algo que quieren y algo que no se dicen.
 - Y a veces basta una **acción**. ^2
 pre: Quieres enseñar que él tiene celos. ¿Qué escribes? | Coge el móvil de ella y lo suelta => Una acción lo cuenta sin decirlo. | «Tengo muchos celos», dice => Lo explica. | (Está celoso) => El público no lee las acotaciones.
 ## El giro y el final
-% cadena [play] Situación => una caja cerrada > [swords] Choque => ¿quién se la queda? > [shuffle] Giro => está vacía > [flag] Final => ninguno quiere irse
-- Algo **cambia**: se sabe, se rompe o se decide. ^2
-- El final deja una **imagen**, no una moraleja. ^3
+% teatro Una caja | fondo salon & e Ana 26 rosa & e Leo 74 azul & o 50 66 box ambar una caja :: Situación: una caja cerrada | d Ana Es mía. & d Leo Era de mamá. :: Choque: ¿quién se la queda? | d Ana Está vacía. :: Giro: algo cambia | v Ana 42 & v Leo 58 :: Final: ninguno quiere irse
+- Con lo mínimo ya se puede escribir. ^0
+- Todo empieza quieto. ^1
+- Los dos quieren lo mismo: **chocan**. ^2
+- Algo **cambia**: se sabe, se rompe o se decide. ^3
+- El final deja una **imagen**, no una moraleja. ^4
 ## Presentarlo como teatro
 % hoja # *Diecinueve minutos* / {a:Personajes:} MARTA, 40 años. IVÁN, 35. / {b:Un salón casi vacío. Una caja en el centro. Luz de tarde.} / MARTA {c:(Mira el reloj.)} Las cajas, al fondo. / IVÁN No la abras. | m a azul quiénes son | m b verde dónde estamos | m c rojo lo que se hace
 - **Título** y personajes con un dato. ^1

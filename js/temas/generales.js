@@ -46,9 +46,11 @@ fin: Un experimento justo cambia una sola cosa.
 # teorias-causas | Teorías, causas y fuentes | Cómo trabaja la ciencia
 idea: Una teoría no es una ocurrencia, ir juntos no es ser la causa y no todas las fuentes valen lo mismo.
 ## Hipótesis, ley y teoría
-% compara filas: Qué es ; Ejemplo | [circle-help] Hipótesis: Respuesta por comprobar ; «Si riego más, crecerá más» | [ruler] Ley: Describe lo que ocurre siempre ; Gravitación universal | [network] Teoría: Explica por qué, muy comprobada ; Evolución
-- En la calle, «teoría» es una ocurrencia. En ciencia es lo contrario: una explicación con muchísimas pruebas.
-- Una teoría no «asciende» a ley: la ley **describe** y la teoría **explica**.
+% dib 100 56 | fig b1 10 27 12 verde brote & fig b2 24 22 22 verde brote & ico g 24 6 3.6 azul droplet & linea 3 33 31 33 tierra & t 17 41 hipótesis :: ¿Más agua, más alta? | fig ar 50 21 25 verde arbol & +bola m1 57 17 1.7 rojo & +bola m2 60 25 1.7 rojo & flecha 60 19 60 23 rojo & linea 37 33 64 33 tierra & t 50 41 ley :: Lo que sueltas, cae. Siempre | linea 83 19 73 9 gris & linea 83 19 93 9 gris & linea 83 19 73 30 gris & linea 83 19 93 30 gris & +bola ev 83 19 5 ambar & +ico p1 73 9 4 gris bone & +ico p2 93 9 4 azul dna & +ico p3 73 30 4 lila shell & +ico p4 93 30 4 verde bird & t 83 41 teoría :: Evolución: explica por qué, con muchas pruebas
+- **Hipótesis**: una respuesta por comprobar. Si riego más, ¿crecerá más? ^0
+- **Ley**: describe lo que ocurre siempre, como la gravitación. ^1
+- **Teoría**: explica por qué, con muchísimas pruebas. En la calle es una ocurrencia; en ciencia, lo contrario. ^2
+- Una teoría no «asciende» a ley: la ley **describe** y la teoría **explica**. ^2
 ## Ir juntos no es ser la causa
 % dib 100 56 | ico h 22 38 9 rosa ice-cream-cone & ico a 78 38 9 azul waves & t 22 52 helados & t 78 52 ahogamientos :: Suben a la vez | co=cota 33 38 67 38 rojo ¿? :: ¿El helado ahoga? | quita co & ico s 50 12 9 ambar sun & flecha 43 17 30 30 tinta & flecha 57 17 70 30 tinta & t 50 25 calor :: Los dos dependen del calor
 - Cuando se venden más helados, hay más ahogamientos. ^0
@@ -62,11 +64,11 @@ idea: Una teoría no es una ocurrencia, ir juntos no es ser la causa y no todas 
 - Un **artículo revisado** por especialistas: mucho. ^3
 pre: Un vídeo dice «lo afirma un estudio» y no lo enlaza. ¿Qué haces? | Buscar el estudio => Sin fuente no se puede comprobar. | Creerlo si tiene visitas => Las visitas no miden la verdad. | Descartar la ciencia => El problema es el vídeo, no los estudios.
 ## Personas detrás de los descubrimientos
-% red [microscope] Ciencia | [radiation] Marie Curie: radio y polonio ; [dna] Rosalind Franklin: imagen del ADN ; [bug] Lynn Margulis: origen de la mitocondria ; [flask-conical] Severo Ochoa: ARN en el laboratorio
-- **Marie Curie** descubrió el radio y el polonio y ganó dos premios Nobel.
-- **Rosalind Franklin** obtuvo la imagen de rayos X que reveló la forma del ADN.
-- **Lynn Margulis** defendió que la mitocondria fue una bacteria.
-- **Severo Ochoa** logró fabricar ARN en el laboratorio.
+% dib 100 56 | poli cielo 8,12 18,12 18,30 8,30 & poli gris 9,8 17,8 17,12 9,12 & +ico r 13 21 4 ambar radiation & t 13 38 Marie Curie & t 13 44 radio, polonio :: Dos premios Nobel | bola px 38 19 10 #23232b & +bola a0 38 19 1.3 blanco & +bola a1 34.6 15.6 1 blanco & +bola a2 41.4 15.6 1 blanco & +bola a3 34.6 22.4 1 blanco & +bola a4 41.4 22.4 1 blanco & +bola a5 31.8 12.8 .8 blanco & +bola a6 44.2 12.8 .8 blanco & +bola a7 31.8 25.2 .8 blanco & +bola a8 44.2 25.2 .8 blanco & t 39 38 Franklin & t 39 44 forma del ADN :: Una foto con rayos X: la equis delata la hélice | bola ce 63 19 10 #bfe8cf & +bola nu 60 16 3 lila & +poli naranja 69.8,24.4 69.2,25.1 68.1,25.4 66.7,25.4 65.2,25.1 63.9,24.4 62.8,23.5 62.2,22.5 62.2,21.6 62.8,20.9 63.9,20.6 65.3,20.6 66.8,20.9 68.1,21.6 69.2,22.5 69.8,23.5 69.8,24.4 & +curva papel 63.4,22.4 64.6,23.8 65.8,22.4 67,24 68.4,22.8 & t 63 38 Margulis & t 63 44 mitocondria :: La mitocondria fue una bacteria | curva rojo 82,8 86,12 90,16 86,20 82,24 86,28 90,31 & linea 84 10 90 9 azul & linea 88 14 93 13 verde & linea 89 18 94 19 ambar & linea 84 22 90 22 azul & linea 84 26 90 25 verde & t 88 38 Ochoa & t 88 44 ARN :: ARN fabricado en el laboratorio
+- **Marie Curie** descubrió el radio y el polonio y ganó dos premios Nobel. ^0
+- **Rosalind Franklin** obtuvo la imagen de rayos X que reveló la forma del ADN. ^1
+- **Lynn Margulis** defendió que la mitocondria fue una bacteria. ^2
+- **Severo Ochoa** logró fabricar ARN en el laboratorio. ^3
 ! Confundir correlación con causalidad.
 > Diseñar un experimento o detectar errores en uno ya descrito.
 clasifica: ¿Qué es? | Hipótesis: «si riego más, crecerá más» ; Teoría: evolución, tectónica de placas ; Ley: gravitación universal
@@ -143,9 +145,11 @@ idea: Una vuelta sobre sí misma, una vuelta al Sol y un eje inclinado. La dista
 pre: En diciembre es verano en Argentina. ¿Por qué? | El sur mira hacia el Sol => El eje inclinado reparte las estaciones al revés. | La Tierra está más cerca => Eso pasa en todo el planeta a la vez. | El sur gira más despacio => Toda la Tierra tarda un día en girar.
 @ satelite
 ## El cielo en movimiento, en una tabla
-% tabla Movimiento ; Dura ; Qué produce / Rotación ; Casi 24 horas ; Día y noche / Traslación ; Un año ; Estaciones / Luna alrededor de la Tierra ; Unos 27 días ; Fases y eclipses / Atracción de la Luna y el Sol ; Unas 12 horas ; Mareas | fila 1 La Tierra gira sobre sí misma | fila 2 Con el eje inclinado | fila 3 Vemos distinta parte iluminada | fila 4 Entre pleamar y pleamar
-- Cada fenómeno tiene su movimiento. ^0
-- Las estaciones necesitan dos cosas: dar la vuelta y estar **inclinada**. ^1
+% dib 100 56 | bola t1 13 19 7 azul & +poli #33427a 13,12 14.8,12.2 16.5,12.9 17.9,14.1 19.1,15.5 19.8,17.2 20,19 19.8,20.8 19.1,22.5 17.9,23.9 16.5,25.1 14.8,25.8 13,26 & +linea 10 8 16 30 gris & t 13 37 un día & t 13 43 día y noche :: Rotación: casi 24 horas | arco 38 19 9.4 0 360 gris & fig so 38 19 9 ambar sol & +bola t2 47.4 19 2 azul & t 38 37 un año & t 38 43 estaciones :: Traslación, con el eje inclinado | arco 63 19 9.4 0 360 gris & bola t3 63 19 4.4 azul & +bola lu 72.4 19 2 claro & t 63 37 27 días & t 63 43 fases :: La Luna da la vuelta a la Tierra | poli cian 94.4,19 94.1,20.4 93.3,21.8 91.9,23 90.2,23.8 88.2,24.4 86,24.6 83.8,24.4 81.8,23.8 80.1,23 78.7,21.8 77.9,20.4 77.6,19 77.9,17.6 78.7,16.2 80.1,15 81.8,14.2 83.8,13.6 86,13.4 88.2,13.6 90.2,14.2 91.9,15 93.3,16.2 94.1,17.6 94.4,19 & +bola t4 86 19 5 azul & +bola l2 98 19 1.8 claro & t 87 37 12 horas & t 87 43 mareas :: El tirón de la Luna y el Sol
+- **Rotación**: la Tierra gira sobre sí misma. ^0
+- **Traslación**: da la vuelta al Sol. Las estaciones necesitan dos cosas: dar la vuelta y estar **inclinada**. ^1
+- La **Luna** nos rodea y vemos distinta parte iluminada. ^2
+- Y su tirón levanta el mar: unas 12 horas entre pleamar y pleamar. ^3
 ! Decir que las estaciones se deben a la distancia al Sol: se deben a la inclinación del eje.
 > Te dan una situación, como un verano en Buenos Aires, y piden la explicación.
 escribe: «En verano hace calor porque la Tierra está más cerca del Sol». Corrige esta idea. | Es falsa: la Tierra está más lejos del Sol en julio, en pleno verano del hemisferio norte ; La causa es la inclinación del eje, unos $23{,}5^\circ$ ; En verano los rayos llegan más directos y el día dura más ; En el hemisferio sur es invierno a la vez
@@ -383,11 +387,11 @@ idea: Un hielo que se derrite y calienta más, un acuerdo que funcionó y un pue
 - El hielo blanco refleja la luz. Al derretirse queda mar oscuro, que la absorbe. ^4
 - Un efecto que se refuerza solo es una **retroalimentación positiva**. ^4
 ## Los grandes problemas y qué los frena
-% tabla Problema ; Causa ; Qué lo frena / Calentamiento global ; $\mathrm{CO_2}$ y metano ; Menos combustibles fósiles / Agujero de ozono ; CFC ; Protocolo de Montreal / Pérdida de biodiversidad ; Destruir hábitats ; Espacios protegidos / Plásticos en el mar ; Usar y tirar ; Reducir y reutilizar | fila 1 El mayor reto | fila 2 Se está recuperando | fila 3 También la causan las especies invasoras | fila 4 Se rompen en trozos diminutos
-- El **calentamiento** viene sobre todo de quemar carbón, petróleo y gas. ^0
-- El **ozono** demuestra que un acuerdo mundial funciona. ^1
+% dib 100 56 | ico a 13 10 6 rojo factory & t 13 21 calor & flecha 13 25 13 29 gris & ico a2 13 36 6 verde wind & t 13 47 sin humo :: Calentamiento: menos combustibles fósiles | ico b 38 10 6 rojo shield-off & t 38 21 ozono & flecha 38 25 38 29 gris & ico b2 38 36 6 verde shield-check & t 38 47 sin CFC :: Agujero de ozono: Protocolo de Montreal | ico c 63 10 6 rojo bird & t 63 21 especies & flecha 63 25 63 29 gris & ico c2 63 36 6 verde trees & t 63 47 refugios :: Biodiversidad: espacios protegidos | ico d 88 10 6 rojo milk & t 88 21 plásticos & flecha 88 25 88 29 gris & ico d2 88 36 6 verde recycle & t 88 47 reutilizar :: Plásticos en el mar: usar menos
+- El **calentamiento** viene sobre todo de quemar carbón, petróleo y gas. Es el mayor reto. ^0
+- El **ozono** demuestra que un acuerdo mundial funciona: se está recuperando. ^1
 - La **biodiversidad** cae al destruir hábitats y con especies invasoras. ^2
-- La **huella ecológica** mide la superficie que hace falta para mantener una forma de vida. ^3
+- El plástico se rompe en trozos diminutos. La **huella ecológica** mide la superficie que hace falta para mantener una forma de vida. ^3
 pre: ¿Qué demuestra que un acuerdo entre países puede arreglar un problema del aire? | La capa de ozono => Se prohibieron los gases que la rompían y se recupera. | El calentamiento => Sigue subiendo. | La pérdida de especies => Sigue avanzando.
 ## Cuándo un fenómeno es un riesgo
 % dib 100 56 | poli lima 2,54 2,26 30,30 42,46 58,46 70,30 98,26 98,54 & t 50 52 rambla :: Una rambla seca: puede traer una riada | caja c1 46 42 7 7 naranja & caja c2 55 42 7 7 naranja :: Con casas dentro hay exposición | poli azul 32,32 68,32 58,46 42,46 & caja d1 46 42 7 7 rojo & caja d2 55 42 7 7 rojo :: Y si son frágiles, el daño es mayor
@@ -456,10 +460,12 @@ idea: Cuatro letras que se copian, se leen de tres en tres y se pueden cortar y 
 - Cada trío añade una pieza, y sale una **proteína**, que hace el trabajo. ^4
 @ codones
 ## Copiar, cortar y pegar genes
-% tabla Técnica ; Para qué sirve / PCR ; Copiar ADN millones de veces / CRISPR ; Cambiar un gen concreto / Transgénicos ; Que una bacteria fabrique insulina / Células madre ; Regenerar tejidos / Terapia génica ; Corregir un gen defectuoso | fila 1 Para pruebas médicas y criminalística | fila 2 Como buscar y reemplazar en un texto | fila 3 Llevan un gen de otra especie | fila 4 Pueden convertirse en otras células | fila 5 Se usa en algunas enfermedades raras
-- La **PCR** hace copias para poder analizar una muestra mínima. ^0
-- **CRISPR** corta el ADN en un punto elegido. ^1
-- La insulina que usa mucha gente con diabetes la hacen microbios modificados. ^2
+% dib 100 56 | poli azul 41,6 59,6 59,11 41,11 & flecha 46 13 38 17 gris & flecha 54 13 62 17 gris & poli azul 27,19 45,19 45,24 27,24 & poli azul 55,19 73,19 73,24 55,24 & flecha 31 26 22 30 gris & flecha 41 26 43 30 gris & flecha 59 26 57 30 gris & flecha 69 26 78 30 gris & poli azul 8,32 26,32 26,37 8,37 & poli azul 32,32 50,32 50,37 32,37 & poli azul 54,32 72,32 72,37 54,37 & poli azul 76,32 94,32 94,37 76,37 & t 50 46 y así, millones de copias :: PCR: copiar | ! poli azul 8,18 44,18 44,24 8,24 & poli rojo 44,18 56,18 56,24 44,24 & poli azul 56,18 92,18 92,24 56,24 & ico ti 50 8 5 gris scissors & flecha 50 26 50 31 gris & poli azul 8,34 44,34 44,40 8,40 & poli verde 44,34 56,34 56,40 44,40 & poli azul 56,34 92,34 92,40 56,40 & t 50 47 otro gen en su sitio :: CRISPR: cortar y cambiar | ! forma #bfe8cf 14,24 20,12 40,9 60,12 66,24 60,36 40,39 20,36 & +arco 34 24 9 0 360 azul & +arco 34 24 9 20 100 rojo & +t 53 24 bacteria & flecha 68 24 77 24 gris & bola i1 83 19 2 naranja & bola i2 89 23 2 naranja & bola i3 84 28 2 naranja & t 85 37 insulina & t 30 47 lleva un gen humano :: Transgénico: una bacteria que fabrica insulina | ! bola cm 20 24 8 rosa & t 20 38 célula madre & flecha 31 20 54 11 gris & flecha 32 24 54 24 gris & flecha 31 28 54 38 gris & ico h1 62 10 5 rojo heart & t 79 10 corazón & ico h2 62 24 5 lila brain & t 79 24 cerebro & ico h3 62 39 5 gris bone & t 79 39 hueso :: Células madre: regenerar | ! poli azul 8,12 44,12 44,18 8,18 & poli gris 44,12 56,12 56,18 44,18 & poli azul 56,12 92,12 92,18 56,18 & t 50 7 gen defectuoso & ico je 50 27 5 verde syringe & poli azul 8,36 44,36 44,42 8,42 & poli verde 44,36 56,36 56,42 44,42 & poli azul 56,36 92,36 92,42 56,42 & t 50 48 corregido :: Terapia génica
+- La **PCR** hace copias para poder analizar una muestra mínima: una prueba médica, un pelo en un crimen. ^0
+- **CRISPR** corta el ADN en un punto elegido, como buscar y reemplazar en un texto. ^1
+- **Transgénico**: lleva un gen de otra especie. La insulina que usa mucha gente con diabetes la hacen microbios modificados. ^2
+- Las **células madre** pueden convertirse en otras células. ^3
+- La **terapia génica** corrige un gen defectuoso. Se usa en algunas enfermedades raras. ^4
 pre: Un laboratorio quiere cambiar una sola letra de un gen. ¿Qué usa? | CRISPR => Corta el ADN en un punto elegido. | La PCR => Copia ADN, no lo cambia. | Un antibiótico => Mata bacterias.
 ## Así se fabrica insulina
 % plasmido corta | pega | entra | fabrica
@@ -501,9 +507,13 @@ idea: La variedad sale por azar, el ambiente elige, y un antibiótico mal tomado
 - Por eso solo se toman con receta y hasta el final. ^2
 pre: Dejas el antibiótico a medias porque ya te encuentras bien. ¿Qué bacterias quedan? | Las más resistentes => Eran las que mejor lo aguantaban, y ahora se multiplican. | Las más débiles => Esas fueron las primeras en morir. | Las que han aprendido => No aprenden: ya eran así por azar.
 ## Cuidarse
-% red [heart] Salud | [cigarette-off] No fumar ; [dumbbell] Moverse ; [salad] Verdura y legumbres ; [wine-off] Sin alcohol ; [sun] Protegerse del sol ; [syringe] Vacunas
-- Estos hábitos bajan el riesgo de **cáncer** y de enfermedad **cardiovascular**.
-- Las **vacunas** enseñan a las defensas sin pasar la enfermedad.
+% dib 100 56 | fig p 50 27 34 azul persona & ico a 24 9 5 rojo cigarette-off & t 10 9 tabaco no :: No fumar | ico b 76 9 5 verde dumbbell & t 90 9 moverse :: Moverse todos los días | ico c 24 26 5 verde salad & t 10 26 verdura :: Verdura y legumbres | ico d 76 26 5 rojo wine-off & t 90 26 alcohol no :: Sin alcohol | ico e 24 43 5 ambar sun & t 10 43 sombra :: Protegerse del sol | ico f 76 43 5 azul syringe & t 90 43 vacunas :: Vacunas al día
+- El **tabaco** es la primera causa de cáncer que se puede evitar. ^0
+- Moverse cuida el corazón. ^1
+- Comer verdura y legumbres, también. ^2
+- El **alcohol** no tiene una cantidad segura. ^3
+- El sol daña el ADN de la piel. Estos hábitos bajan el riesgo de **cáncer** y de enfermedad **cardiovascular**. ^4
+- Las **vacunas** enseñan a las defensas sin pasar la enfermedad. ^5
 ! Decir que las bacterias se vuelven resistentes *para* defenderse. Ya había resistentes, y el antibiótico las selecciona.
 orden: Cómo actúa la selección natural | Hay individuos distintos > El ambiente aprieta > Algunos sobreviven más > Tienen más descendencia > La población cambia
 clasifica: ¿Qué sirve? | Contra bacterias: antibiótico ; Contra virus: antiviral, vacuna antes del contagio ; Contra los dos: lavarse las manos
@@ -756,8 +766,11 @@ idea: Un paquete con un número enorme de partículas. Gramos, moles, moles, gra
 ej: ¿Cuántos gramos de CO₂ salen al quemar 16 g de metano? || CH₄ + 2 O₂ → CO₂ + 2 H₂O. $16/16=1$ mol de CH₄ da 1 mol de CO₂: 44 g.
 pre: Una receta pide 2 panes por 1 loncha. Tienes 10 panes y 3 lonchas. ¿Qué limita los bocadillos? | Las lonchas => Con 3 haces 3 y sobra pan. Así funciona el reactivo limitante. | Los panes => Hay para 5 bocadillos. | El plato => No entra en la receta.
 ## Los nombres que caen siempre
-% tabla Fórmula ; Nombre ; Dónde está / $\mathrm{CO_2}$ ; Dióxido de carbono ; En lo que espiras / $\mathrm{H_2SO_4}$ ; Ácido sulfúrico ; Baterías de coche / $\mathrm{NaOH}$ ; Hidróxido de sodio ; Desatascadores / $\mathrm{NH_3}$ ; Amoniaco ; Limpieza y abonos | fila 1 «Di» son dos oxígenos | fila 2 Un ácido muy fuerte | fila 3 También llamado sosa | fila 4 Olor inconfundible
-- Con estos cuatro resuelves muchos ejercicios. ^0
+% dib 100 56 | bola o1 17 9 3.6 rojo O & bola o2 31 9 3.6 rojo O & +bola c1 24 9 3.8 gris C & t 24 18 $\mathrm{CO_2}$ & t 24 24 dióxido de carbono :: «Di»: dos oxígenos. Lo echas al respirar | bola p1 70 6 2.8 rojo O & bola p2 82 6 2.8 rojo O & bola p3 70 13 2.8 rojo O & bola p4 82 13 2.8 rojo O & bola q1 65.6 14 1.7 claro & bola q2 86.4 14 1.7 claro & +bola s1 76 9.5 4 ambar S & t 76 19 $\mathrm{H_2SO_4}$ & t 76 25 ácido sulfúrico :: En las baterías de coche | bola n1 17 34 4.4 lila Na & bola n2 25 34 3.4 rojo O & bola n3 30 34 2 claro & t 24 43 $\mathrm{NaOH}$ & t 24 49 hidróxido de sodio :: La sosa de los desatascadores | bola k1 70.6 36 2 claro & bola k2 81.4 36 2 claro & bola k3 76 39 2 claro & +bola k0 76 33 4 azul N & t 76 44 $\mathrm{NH_3}$ & t 76 50 amoniaco :: Limpieza y abonos: olor inconfundible
+- **Dióxido de carbono**: un carbono y dos oxígenos. ^0
+- **Ácido sulfúrico**: un ácido muy fuerte. ^1
+- **Hidróxido de sodio**, o sosa. ^2
+- **Amoniaco**: un nitrógeno y tres hidrógenos. Con estos cuatro resuelves muchos ejercicios. ^3
 ! Trabajar con gramos en las proporciones de la reacción: las proporciones son en moles.
 > Ajustar reacciones, calcular masas o interpretar un proceso industrial o ambiental.
 parejas: Nombres | $\mathrm{CO_2}$ = dióxido de carbono ; $\mathrm{H_2SO_4}$ = ácido sulfúrico ; $\mathrm{NaOH}$ = hidróxido de sodio ; $\mathrm{NH_3}$ = amoniaco

@@ -64,7 +64,7 @@ ej: Una galaxia a 100 megapársecs se aleja a $v=70\cdot100=7000$ km/s. Otra a 2
 Cada elemento absorbe unos colores concretos, como un código de barras. Si el código aparece entero, pero desplazado hacia el rojo, la fuente se aleja; si se desplaza hacia el azul, se acerca.
 ej: Andrómeda está corrida al azul: es de las pocas que vienen hacia nosotros.
 ## Las pruebas del Big Bang
-Tres pruebas, tres frases: las galaxias se alejan, hay un fondo de microondas a unos 2,7 K y el universo tiene un 75 % de hidrógeno y un 25 % de helio, justo lo que se calcula para sus primeros minutos.
+Tres pruebas, tres frases. Las galaxias se alejan. Hay un fondo de microondas a unos 2,7 K. Y el universo tiene un 75 % de hidrógeno y un 25 % de helio, justo lo que se calcula para sus primeros minutos.
 ej: Penzias y Wilson encontraron el fondo de microondas en 1965 sin buscarlo: creían que era un ruido de su antena.
 ## Lo que no se ve
 Con la ley de órbitas, $v=\sqrt{GM/r}$: lejos del centro, la velocidad tendría que bajar. Vera Rubin midió en los años setenta que no baja, y eso delata masa que no vemos.
@@ -223,7 +223,7 @@ ej: Ambulancia a 680 Hz y 25 m/s que se acerca: $f'=680\cdot\dfrac{340}{340-25}\
 # optica-fisica
 ## La luz que ves es una rendija
 De menos a más frecuencia: radio, microondas, infrarrojo, visible, ultravioleta, rayos X y gamma. Al subir la frecuencia baja la longitud de onda y sube la energía. El visible va de 400 nm, violeta, a 700 nm, rojo.
-ej: Luz verde de 550 nm: $f=3\cdot10^8/5{,}5\cdot10^{-7}\approx5{,}5\cdot10^{14}$ Hz.
+ej: Luz verde de 550 nm: $f=\dfrac{3\cdot10^8}{5{,}5\cdot10^{-7}}\approx5{,}5\cdot10^{14}$ Hz.
 ## ¿Onda o partícula?
 Cada modelo explica unas cosas. Como onda: interferencia, difracción, polarización. Como partícula: efecto fotoeléctrico. No es que sea las dos a la vez en un mismo experimento: se comporta de una forma u otra según lo que midas.
 ej: Un láser que pasa por dos rendijas da franjas: onda. Luz ultravioleta que arranca electrones de un metal: partícula.

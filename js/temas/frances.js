@@ -8,16 +8,19 @@ idea: Primero las preguntas, después el texto. La respuesta está siempre en un
 - *Bien que* pone un obstáculo que no impide nada. ^2
 - *Faux*, y copias la línea que lo demuestra.
 ## Cuatro pasos
-% cadena [help-circle] Les questions => ¿qué piden? > [book-open] Le texte => quién, qué, cuándo, dónde > [quote] La preuve => copia la frase que lo demuestra > [pencil] Avec vos mots => frase completa
-- Lee título y preguntas **antes** que el texto. ^0
-- En *vrai ou faux*, ***justifiez***: la frase exacta. ^2
-- En las abiertas, con tus palabras. ^3
+% hoja ~ {q:Vrai ou faux : le café est calme le soir. Justifiez.} / Le café ouvre à huit heures. Le matin, les étudiants viennent travailler. {l:Le soir, il y a beaucoup de bruit} et personne ne lit. / ~ {r:Faux. «Il y a beaucoup de bruit.»} | m q azul primero, la pregunta | p 2 ambar luego, el texto entero | ! m l verde la frase que lo demuestra | m r rojo la prueba, copiada
+- Cuatro pasos, siempre en este orden. ^0
+- Lee título y preguntas **antes** que el texto. ^1
+- Luego, el texto: quién, qué, cuándo y dónde. ^2
+- Busca la frase que contesta. ^3
+- En *vrai ou faux*, ***justifiez***: la frase exacta. En las abiertas, con tus palabras. ^4
 pre: Te piden *Expliquez avec vos propres mots*. ¿Qué no debes hacer? | Copiar la frase del texto => Tiene que ser tuya. | Escribir en francés => Siempre se contesta en francés. | Usar sinónimos => Es justo lo que buscan.
 ## Las palabras que giran
-% red [signpost] Le texte tourne | [undo-2] Opposition => mais, cependant, pourtant ; [arrow-left] Cause => car, parce que, à cause de ; [arrow-right] Conséquence => donc, c'est pourquoi, par conséquent
-- ***Pourtant***: el texto se da la vuelta. ^1
-- ***Car***: explica el motivo. ^2
-- ***Donc***: dice el resultado. ^3
+% hoja Il fait froid. {p:Pourtant,} la plage est pleine, {c:car} c'est dimanche. {d:Donc,} il n'y a plus de place. | m p rojo se da la vuelta | m c ambar el motivo | m d verde el resultado
+- Tres palabras pequeñas llevan el texto de la mano. ^0
+- ***Pourtant***, ***mais***, ***cependant***: el texto se da la vuelta. ^1
+- ***Car***, ***parce que***, ***à cause de***: explica el motivo. ^2
+- ***Donc***, ***c'est pourquoi***: dice el resultado. ^3
 ! Copiar una frase entera cuando piden *avec vos propres mots*.
 > Preguntas de comprensión, sinónimos y verdadero o falso con justificación.
 clasifica: ¿Qué indica? | Opposition: mais, cependant, pourtant ; Cause: car, parce que, à cause de ; Conséquence: donc, c'est pourquoi, par conséquent
@@ -41,10 +44,13 @@ fin: El conector te da el sentido; la frase, la prueba.
 # mots-pieges | Faux amis et négation | Lire
 idea: Palabras que suenan a español y dicen otra cosa, y un *no* partido en dos.
 ## Faux amis
-% tabla Mot ; Parece ; Es / attendre ; atender ; esperar / subir ; subir ; sufrir / entendre ; entender ; oír / le nom ; el nombre ; el apellido / la carte ; la carta ; el mapa, el menú / constiper ; constipar ; estreñir | col 2 | col 3
-- Suenan a español, y engañan. ^1
-- *J'attends le bus*: lo **espero**. ^2
-- *J'entends la pluie*: la **oigo**. ^2
+% dib 100 56 | caja w1 50 9 34 11 azul attendre & ico a1 24 31 7 gris headphones & +ico n1 31 25 3.4 rojo ban & t 24 45 no es atender & ico b1 76 31 7 verde hourglass & t 76 45 es esperar :: J'attends le bus: lo espero | ! caja w2 50 9 34 11 azul subir & ico a2 24 31 7 gris arrow-up & +ico n2 31 25 3.4 rojo ban & t 24 45 no es ir arriba & ico b2 76 31 7 verde cloud-lightning & t 76 45 es sufrir :: Subir une défaite: sufrir una derrota | ! caja w3 50 9 34 11 azul entendre & ico a3 24 31 7 gris brain & +ico n3 31 25 3.4 rojo ban & t 24 45 no es entender & ico b3 76 31 7 verde ear & t 76 45 es oír :: J'entends la pluie: la oigo | ! caja w4 50 9 34 11 azul le nom & fig a4 24 31 14 gris persona & +ico n4 31 25 3.4 rojo ban & t 24 45 no es el nombre & ico b4 76 31 7 verde users & t 76 45 es el apellido :: Tu nombre de pila es le prénom | ! caja w5 50 9 34 11 azul la carte & ico a5 24 31 7 gris mail & +ico n5 31 25 3.4 rojo ban & t 24 45 no es la carta & ico b5 76 31 7 verde map & t 76 45 es el mapa :: Y también el menú. La carta es la lettre | ! caja w6 50 9 34 11 azul constipé & ico a6 24 31 7 gris thermometer & +ico n6 31 25 3.4 rojo ban & t 24 45 no es resfriado & ico b6 76 31 7 verde toilet & t 76 45 es estreñido :: Resfriado se dice enrhumé
+- Suenan a español, y engañan. *J'attends le bus*: lo **espero**. ^0
+- *Subir* es sufrir algo; ir arriba es ***monter***. ^1
+- *J'entends la pluie*: la **oigo**. Entender es ***comprendre***. ^2
+- *Le nom*: el **apellido**. ^3
+- *La carte*: el **mapa** o el menú. ^4
+- Y cuidado con este en la farmacia. ^5
 ## El no, en dos trozos
 % cambia a Je / b regrette / c tout => a Je / d ne / b regrette / e rien
 - En francés el *no* abraza al verbo: ***ne… rien***. ^1
@@ -76,9 +82,9 @@ idea: El imparfait pinta la escena y el passé composé cuenta el golpe. Y el pa
 - **Passé composé**: pasó, y se acabó. *Je suis sorti*. ^2
 - El francés hablado cuenta casi todo con estos dos.
 ## Dos auxiliares
-% compara filas: Quién lo lleva ; Ejemplo | [package] avoir: casi todos los verbos ; j'ai mangé | [door-open] être: ir, venir, nacer, morir… y los de *se* ; je suis allé, je me suis levé
-- *Manger, voir, finir*: con ***avoir***. ^2
-- *Aller, venir, naître, partir*: con ***être***. ^2
+% dib 100 56 | punt 50 4 50 50 gris & fig a 13 22 18 azul persona & ico p 27 18 4.6 naranja croissant & flecha 32 18 40 18 gris & ico q 44 18 3.4 gris check & t 25 38 j'ai mangé & t 25 44.5 avoir: casi todos :: avoir: manger, voir, finir… | fig c 90 20 22 tierra casa & fig b 60 24 16 rojo persona & flecha 66 24 79 24 rojo & t 75 38 je suis allé & t 75 44.5 être: ir, venir… :: être: aller, venir, naître, mourir, partir… | arco 60 24 8.6 40 320 rojo & t 75 51 je me suis levé :: Y todos los que llevan se
+- *Manger, voir, finir*: con ***avoir***. ^0
+- *Aller, venir, naître, partir*: con ***être***. Casi todos son de moverse o de cambiar. ^1
 - Los pronominales, siempre con *être*. ^2
 ## Con être, el participio mira al sujeto
 % declina parti | - azul Il est parti: un chico => Paul est parti: se ha ido | e rosa Elle est partie: una chica => Léa est partie | s verde Ils sont partis: varios => Paul et Léa sont partis | es naranja Elles sont parties: varias => Léa et Anne sont parties
@@ -121,17 +127,20 @@ idea: Lo que pasará, lo que pasaría y lo que quiero que pase.
 - Una sola letra los separa.
 - Hay raíces que cambian: *être*, *je **ser**ai*; *aller*, *j'**ir**ai*; *faire*, *je **fer**ai*.
 ## Si… nunca lleva condicional
-% tabla Si… ; …la otra mitad ; ¿Es real? / tu viens ; je serai content ; puede ser / tu venais ; je serais content ; imaginado / tu étais venu ; j'aurais été content ; ya no | fila 1 | fila 2 | fila 3
-- *Si* con presente: futuro. ^1
-- *Si* con imperfecto: condicional. ^2
-- *Si* con pluscuamperfecto: condicional pasado. ^3
+% dib 100 56 | poli verde 2,22 33,22 33,50 2,50 & fig a 11 12.4 18 tinta persona & ico a1 24 13 5 azul sun & +t 17.5 29 si tu viens, & +t 17.5 36 je serai content & +t 17.5 45 puede ser :: Si con presente: futuro | poli ambar 34.5,30 66,30 66,50 34.5,50 & fig b 44 20.8 17 tinta persona & ico b1 57 21 5 lila cloud & +t 50 35 si tu venais, & +t 50 41 je serais content & +t 50 47 imaginado :: Si con imperfecto: condicional | poli rojo 67.5,38 99,38 99,55 67.5,55 & fig c 77 29 16 tinta persona & ico c1 90 29 5 gris door-closed & +t 83 42 si tu étais venu, & +t 83 47 j'aurais été… & +t 83 52 ya no :: Si con pluscuamperfecto: condicional pasado
+- *Si* con presente: futuro. Puede pasar. ^0
+- *Si* con imperfecto: condicional. Lo imaginas. ^1
+- *Si* con pluscuamperfecto: condicional pasado, *j'aurais été content*. Ya no tiene arreglo. ^2
 pre: *Si j'aurais le temps, je viendrais.* ¿Qué corriges? | *Si j'avais le temps* => Detrás de *si* nunca va condicional. | *je viendrai* => El condicional está bien ahí. | *Si je aurais* => Sigue llevando condicional.
 @ siFrances
 ## Subjonctif: lo que quiero, dudo o temo
-% balanza [heart] Subjonctif: il faut que ; je veux que ; bien que ; pour que | [check] Indicatif: je pense que ; parce que ; après que ; pendant que
-- *Il faut que tu **fasses***: es necesario que hagas. ^1
-- *Je pense qu'il **est***: en francés, creer va con **indicativo**. ^2
-- Se forma con la raíz de *ils* y *-e, -es, -e*: *ils parlent*, *que je parle*.
+% hoja {a:Il faut que} tu {b:fais} tes devoirs. / {c:Je veux que} tu {d:viens}. / Je pense qu'il {e:est} malade. | m a rojo una necesidad | c b fasses | m c rojo un deseo | c d viennes | m e azul creer: indicativo
+- Tres frases con *que*. ^0
+- ***Il faut que***: es necesario. ^1
+- Pide subjuntivo: *que tu **fasses***. ^2
+- ***Je veux que***: un deseo. También *bien que* y *pour que*. ^3
+- Otra vez subjuntivo: *que tu **viennes***. Se forma con la raíz de *ils* y *-e, -es, -e*. ^4
+- *Je pense qu'il **est***: en francés, creer va con **indicativo**, igual que *parce que* y *après que*. ^5
 ! Poner condicional detrás de *si*: *si j'aurais* es incorrecto; es *si j'avais*.
 > Transformar una frase: pasar a futuro, completar un *si* o poner un subjuntivo.
 parejas: Si… | Si tu viens, = je serai content ; Si tu venais, = je serais content ; Si tu étais venu, = j'aurais été content
@@ -151,20 +160,23 @@ ver: balanza [heart] Subjonctif: il faut que ; je veux que | [check] Indicatif: 
 # pronoms-ecrit | Les pronoms : qui, que, dont, y, en | Construire la phrase
 idea: Palabras muy cortas que evitan repetir. Cada una esconde una preposición distinta.
 ## Qui o que
-% compara filas: Es el… ; Detrás viene ; Ejemplo | [user] qui: sujeto ; un verbo ; l'homme qui parle | [package] que: complemento directo ; otra persona ; le film que j'ai vu
-- Mira lo que hay **detrás**. ^2
-- Si viene un verbo, ***qui***. ^2
-- Si viene un sujeto nuevo, ***que***. ^2
+% hoja L'homme {a:qui} {b:parle} est mon père. / Le film {c:que} {d:j'}{e:ai vu} est long. | m b azul detrás, un verbo | m a rojo sujeto | m d verde detrás, otro sujeto | m c naranja complemento
+- Dos frases, y dos *que* en español. ^0
+- Mira lo que hay **detrás**. Aquí, un verbo. ^1
+- Entonces, ***qui***: es quien lo hace. ^2
+- Aquí detrás hay un sujeto nuevo, *je*. ^3
+- Entonces, ***que***: es lo que he visto. ^4
 ## Dont lleva un de dentro
 % cambia a C'est le livre. / b Je t'ai parlé / c de ce livre. => a C'est le livre / c dont / b je t'ai parlé
 - *Parler **de***, *avoir besoin **de***, *rêver **de***: llevan *de*.
 - Ese *de* se esconde en ***dont***. ^1
 - ***Où***: lugar y también tiempo. *Le jour **où** je suis né*.
 ## Y y en
-% compara filas: Sustituye a ; Pregunta ; Respuesta | [map-pin] y: à y un lugar o una cosa ; Tu vas à Lyon ? ; Oui, j'y vais | [shopping-basket] en: de y algo, o una cantidad ; Tu veux des pommes ? ; Oui, j'en veux deux
-- ***Y*** se come un *à*. ^3
-- ***En*** se come un *de* o un *des*. ^3
-- El número se queda: *j'en veux **deux***. ^3
+% dib 100 56 | punt 50 4 50 50 gris & t 25 8 Tu vas à Lyon ? & ico c 40 20 6 azul building-2 & fig a 12 22 15 rosa persona & flecha 18 21 32 21 azul :: à Lyon: un lugar | t 25 40 Oui, j'y vais. & caja y 25 48 26 6 azul y = à Lyon :: y se come el lugar entero | t 75 8 Tu veux des pommes ? & ico m1 62 20 5 rojo apple & ico m2 75 20 5 rojo apple & ico m3 88 20 5 rojo apple :: des pommes: de algo hay cantidad | t 75 40 Oui, j'en veux deux. & caja n 75 48 26 6 rojo en = des pommes & +ico k1 66 27 2.6 verde check & +ico k2 79 27 2.6 verde check :: en se come el nombre; el número se queda
+- Una pregunta con *à* y un lugar. ^0
+- ***Y*** se come un *à*, con el lugar o la cosa que lleva detrás. ^1
+- Otra con *de* o *des*. ^2
+- ***En*** se come un *de* o un *des*. El número se queda: *j'en veux **deux***. ^3
 pre: *Tu veux des pommes ?* Quieres dos. ¿Cómo contestas? | *J'en veux deux* => *En* se come *des pommes* y el número se queda. | *J'en veux* => No dices cuántas. | *J'y veux deux* => *Y* sirve para un *à*.
 ## Dos pronombres, en su orden
 % cambia a Je / b donne / c le livre / d à Marie => a Je / c le / d lui / b donne
@@ -205,19 +217,27 @@ idea: Lo que importa va delante. Y si no sabes quién lo hizo, *on*.
 - El participio concuerda: *la place… inauguré**e***. ^1
 - Quien lo hizo, con ***par***.
 ## Être copia el tiempo
-% tabla Active ; Passive / on construit ; est construit / on a construit ; a été construit / on construisait ; était construit / on construira ; sera construit | fila 1 | fila 2 | fila 3 | fila 4
-- *Construit* no se mueve. ^1
-- Cambia ***être***: *est, a été, était, sera*. ^4
+% palabra est-construit / a-été-construit / était-construit / sera-construit | parte | 1.2 azul & 2.3 azul & 3.2 azul & 4.2 azul | 1.1 rojo de *on construit* | 2.1 rojo & 2.2 rojo de *on a construit* | 3.1 rojo de *on construisait* | 4.1 rojo de *on construira*
+- El mismo puente, en cuatro tiempos. ^0
+- Cada pasiva son dos partes. ^1
+- *Construit* no se mueve. ^2
+- Cambia ***être***, que copia el tiempo de la activa: *est*. ^3
+- *On a construit* da *a **été** construit*. ^4
+- *On construisait*, *était construit*. ^5
+- *On construira*, *sera construit*. ^6
 ## On: el atajo francés
-% compara filas: Cómo suena ; Ejemplo | [file-text] Pasiva: escrita, formal ; Mon vélo a été volé | [message-circle] On: natural, de cada día ; On a volé mon vélo
-- *On* es alguien, la gente, y a veces *nosotros*. ^1
-- Es la pasiva de quien habla: *on m'a dit que…* ^2
+% dib 100 56 | punt 50 4 50 50 gris & ico n 25 18 8 gris newspaper & t 25 36 Mon vélo a été volé. & t 25 43 escrito, formal :: Pasiva: la leerías en un periódico | fig a 64 20 18 azul persona & fig b 86 20 18 verde persona & ico m 75 11 4.6 ambar message-circle & t 75 36 On a volé mon vélo. & t 75 43 hablado, natural :: On: así se cuenta a un amigo
+- Las dos dicen lo mismo: me han robado la bici. ^0
+- *On* es alguien, la gente, y a veces *nosotros*. Es la pasiva de quien habla: *on m'a dit que…* ^1
 pre: *On parle français ici.* ¿Quién lo habla? | La gente en general => *On* no señala a nadie. | Una sola persona => *On* no es «uno» concreto. | Vosotros => Eso sería *vous*.
 ## No, nadie, nada, nunca, ya no
-% red [ban] ne… | [circle-off] pas => no ; [user-x] personne => nadie ; [package-x] rien => nada ; [clock] jamais => nunca ; [history] plus => ya no
-- La segunda mitad dice **qué** niegas. ^5
-- *Il ne fume **plus***: antes fumaba, y ya no. ^5
-- Con infinitivo, las dos juntas: *ne pas fumer*.
+% hoja {a:Il ne fume pas.} / {b:Il ne voit personne.} / {c:Il ne mange rien.} / {d:Il ne sort jamais.} / {e:Il ne fume plus.} | m a azul no fuma | m b verde no ve a nadie | m c naranja no come nada | m d rosa no sale nunca | m e rojo ya no fuma: antes sí
+- La primera mitad siempre es *ne*. La segunda dice **qué** niegas. ^0
+- ***Pas***: no, sin más. ^1
+- ***Personne***: nadie. ^2
+- ***Rien***: nada. ^3
+- ***Jamais***: nunca. ^4
+- ***Plus***: antes fumaba, y ya no. Con infinitivo, las dos juntas: *ne pas fumer*. ^5
 ! Dejar el participio sin concordar en la pasiva: *la lettre est écrite*.
 > Transformación de frases: pasiva, indirecto, relativos.
 clasifica: Negaciones | Persona: ne… personne ; Cosa: ne… rien ; Tiempo: ne… jamais, ne… plus
@@ -239,10 +259,12 @@ idea: Él lo dijo, tú lo cuentas después: cada verbo da un paso atrás.
 - Él lo dice en presente. ^1
 - Tú lo cuentas un paso atrás: presente a **imparfait**. ^2
 ## La tabla del paso atrás
-% tabla Direct ; Indirect / présent ; imparfait / passé composé ; plus-que-parfait / futur ; conditionnel / hier ; la veille / demain ; le lendemain / ici ; là | fila 1 | fila 2 | fila 3 | fila 4 | fila 5 | fila 6
+% hoja # Ana a dit qu'… / {i:j'habite} {b:ici}, que {j:j'ai vu} Paul {h:hier} et que {k:je viendrai} {e:demain}. | c i elle habitait | c j elle avait vu | c k elle viendrait | c b là & c h la veille & c e le lendemain
+- Ana dijo: «J'habite ici. J'ai vu Paul hier. Je viendrai demain». Vamos a contarlo. ^0
+- *Je* pasa a *elle*, y el presente, a **imperfecto**. ^1
 - Passé composé a **plus-que-parfait**. ^2
 - Futuro a **condicional**. ^3
-- *Demain* se vuelve *le lendemain*. ^5
+- Y el día y el lugar: *hier* se vuelve *la veille*; *demain*, *le lendemain*; *ici*, *là*. ^4
 pre: Dijo *« Je viendrai demain »*. Lo cuentas un mes después. ¿Cómo queda el verbo? | *viendrait* => El futuro pasa a condicional. | *viendra* => No ha dado el paso atrás. | *venait* => Eso sale de un presente.
 ## Las preguntas pierden la inversión
 % cambia a Est-ce que / b tu viens ? => a Il demande si / b je viens => a Qu'est-ce que / b tu fais ? => a Il demande ce que / b je fais
@@ -270,20 +292,20 @@ fin: Il m'a demandé ce que je ferais le lendemain.
 # relier | Cause et conséquence | Construire la phrase
 idea: Por qué pasa algo y qué viene después. Cada conector pide una cosa detrás.
 ## Decir por qué
-% compara col filas: Cuándo ; Ejemplo | [circle-help] parce que: contesta a «¿por qué?» ; je reste parce qu'il pleut | [eye] puisque: el otro ya lo sabe ; puisque tu insistes, je viens | [arrow-right] comme: abre la frase ; comme il pleut, je reste
+% dib 100 56 | fig a 15 26 20 azul persona & ico q 7 10 4.4 gris help-circle & ico r 24 10 4.4 azul cloud-rain & t 17 42 parce que & t 17 48.5 responde a pourquoi :: Je reste parce qu'il pleut: me quedo porque llueve | punt 34 6 34 50 gris & fig b 43 26 20 verde persona & fig c 57 26 20 verde persona & ico e 50 10 4.4 verde eye & t 50 42 puisque & t 50 48.5 ya lo sabíais :: Puisque tu insistes, je viens: ya que insistes | punt 66 6 66 50 gris & fig d 90 26 20 naranja persona & ico c1 73 24 5 naranja cloud-rain & flecha 79 24 84 24 naranja & t 83 42 comme & t 83 48.5 va delante :: Comme il pleut, je reste: como llueve, me quedo
 - ***Parce que*** da la razón. ^0
 - ***Puisque*** recuerda una razón que ya se conoce. ^1
 - ***Comme*** siempre va delante. ^2
 ## Gracias a o por culpa de
-% balanza [smile] grâce à: une bonne note ; un succès | [frown] à cause de: un accident ; un retard
-- Si el resultado es bueno, ***grâce à***. ^1
-- Si es malo, ***à cause de***. ^2
-- Detrás va un **nombre**, no una frase.
+% dib 100 56 | punt 50 4 50 50 gris & fig a 15 24 20 verde persona & ico g 32 14 6 ambar trophy & flecha 22 22 27 17 verde & t 25 41 grâce à toi & t 25 47.5 gracias a ti :: Grâce à: el resultado es bueno | fig b 65 24 20 rojo persona & ico h 82 14 6 gris alarm-clock & flecha 72 22 77 17 rojo & t 75 41 à cause du bruit & t 75 47.5 por culpa del ruido :: À cause de: el resultado es malo
+- Si el resultado es bueno, ***grâce à***. ^0
+- Si es malo, ***à cause de***. Detrás de los dos va un **nombre**, no una frase. ^1
 pre: Llegaste tarde por un atasco. ¿Qué escribes? | *à cause des embouteillages* => Es algo malo. | *grâce aux embouteillages* => Le estarías dando las gracias al atasco. | *parce que les embouteillages* => Detrás de *parce que* va una frase entera.
 ## El resultado
-% cadena [cloud-rain] Il pleut => la causa > [bus] donc => por eso > [house] je prends le bus => el resultado
+% dib 100 56 | ico a 14 20 8 azul cloud-rain & t 14 35 Il pleut, :: La causa: llueve | flecha 25 20 40 20 gris & caja d 50 20 16 9 ambar donc & flecha 60 20 74 20 gris & t 50 35 por eso :: Donc, alors, c'est pourquoi | ico b 86 20 8 verde bus & t 86 35 je prends le bus. :: El resultado: cojo el autobús
+- Primero, la causa. ^0
 - ***Donc***, ***alors***, ***c'est pourquoi***: por eso. ^1
-- ***Si bien que***: de modo que, con indicativo. ^2
+- Y el resultado. También ***si bien que***: de modo que, con indicativo. ^2
 ! Decir *grâce à* con algo malo: para eso está *à cause de*.
 > Transformación de frases con un conector dado, y riqueza de conectores en la redacción.
 clasifica: ¿Qué va detrás? | Una frase con verbo: parce que, puisque, comme ; Un nombre: grâce à, à cause de, malgré
@@ -304,7 +326,8 @@ idea: Para qué, a pesar de qué y mientras qué: tres maneras de alargar una fr
 - Y el verbo, en **subjuntivo**: *comprennes*. ^5
 - Una sola persona: ***pour*** e infinitivo. *J'étudie pour comprendre*.
 ## Aunque llueva: bien que, malgré, même si
-% tabla Palabra ; Detrás ; Ejemplo / bien que ; subjuntivo ; bien qu'il pleuve / même si ; indicativo ; même s'il pleut / malgré ; nombre ; malgré la pluie | fila 1 | fila 2 | fila 3
+% hoja {a:Bien qu'}il {b:pleuve}, je sors. / {c:Même s'}il {d:pleut}, je sors. / {e:Malgré} {f:la pluie}, je sors. | m a rojo aunque & m b rojo subjuntivo | m c azul incluso si & m d azul indicativo | m e verde a pesar de & m f verde un nombre
+- Tres maneras de salir con lluvia. ^0
 - ***Bien que*** pide subjuntivo. ^1
 - ***Même si***, indicativo. ^2
 - ***Malgré***, un nombre. ^3
@@ -341,19 +364,23 @@ idea: Un trozo de algo, un femenino que no es una *e* y un *mon* delante de *ami
 - En negativa, todo se queda en ***de***. ^1
 - Y detrás de una cantidad, también ***de***. ^2
 ## El femenino no siempre es una e
-% tabla Masculin ; Féminin / heureux ; heureuse / actif ; active / bon ; bonne / cher ; chère / beau ; belle | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+% declina heureu | x azul Masculino => *Un garçon heureux* | se rosa Femenino => *Une fille heureuse*. La -x pasa a -se | acti·f azul Masculino => *Un enfant actif* | acti·ve rosa Femenino => *Une fille active*. La -f pasa a -ve | bon· azul Masculino => *Un bon film* | bon·ne rosa Femenino => *Une bonne idée*. Dobla la consonante | be·au azul Masculino => *Un beau jour* | be·lle rosa Femenino => *Une belle ville*. Cambia casi entero
+- *Heureux*, feliz. ^0
 - *-x* pasa a ***-se***: *heureuse*. ^1
-- *-f* pasa a ***-ve***: *active*. ^2
-- Otros **doblan** la consonante: *bonne*. ^3
-- Y unos pocos cambian enteros: *belle, nouvelle, vieille*. ^5
+- *Actif*, activo. ^2
+- *-f* pasa a ***-ve***: *active*. ^3
+- *Bon*, bueno. ^4
+- Otros **doblan** la consonante: *bonne*. ^5
+- *Beau*, bonito. ^6
+- Y unos pocos cambian enteros: *belle, nouvelle, vieille*. ^7
 ## Delante o detrás del nombre
 % cambia a une / b voiture / c petite / d rouge => a une / c petite / b voiture / d rouge
 - Los **colores**, las formas y las nacionalidades, detrás. ^0
 - Unos pocos muy usados van **delante**: *petit, grand, beau, bon, jeune, vieux*. ^1
 pre: ¿Dónde va *rouge* en «un coche rojo»? | *une voiture rouge* => Los colores van detrás. | *une rouge voiture* => Suena a inglés. | *une voiture rougee* => *Rouge* ya acaba en *-e*.
 ## C'est o il est
-% compara col filas: Detrás va ; Ejemplo | [quote] c'est: un nombre con artículo ; c'est un médecin | [user] il est: un adjetivo o un oficio solo ; il est médecin
-- Con artículo, ***c'est***: *c'est une amie*. ^0
+% dib 100 56 | punt 50 4 50 50 gris & fig a 25 20 20 azul persona & ico m 38 13 5 rojo stethoscope & t 25 37 C'est un médecin. & +caja b 25 45 18 6 azul un :: Con artículo: c'est | fig c 75 20 20 azul persona & ico n 88 13 5 rojo stethoscope & t 75 37 Il est médecin. & +caja d 75 45 26 6 gris sin artículo :: Oficio o adjetivo, sin artículo: il est
+- Con artículo, ***c'est***: *c'est un médecin*, *c'est une amie*. ^0
 - Sin artículo, ***il est***: *il est grand*, *elle est avocate*. ^1
 ## Mon amie, cet homme
 % cambia a ma / b amie => c mon / b amie => a ce / b homme => c cet / b homme
@@ -376,16 +403,17 @@ escribe: Corrigez : « Je mange de le pain et ma amie boit de la eau. C'est cont
 # comparer-situer | Comparer, situer, dater | Construire la phrase
 idea: Más que, en qué país y desde cuándo.
 ## Más, menos, igual
-% compara col filas: Fórmula ; Ejemplo | [trending-up] Más: plus … que ; plus grand que moi | [trending-down] Menos: moins … que ; moins cher que l'autre | [equal] Igual: aussi … que ; aussi drôle que toi
+% dib 100 56 | linea 4 40 96 40 gris & fig a 10 28 24 azul persona & fig b 22 31.6 16 gris persona & t 16 47 plus grand que moi :: Más: plus … que | punt 34 6 34 50 gris & ico c 43 32 6 naranja tag & ico d 57 30 9 gris tag & t 50 47 moins cher que… :: Menos: moins … que | punt 66 6 66 50 gris & fig e 77 30 20 verde persona & fig f 90 30 20 rosa persona & ico g1 77 13 3.6 ambar laugh & ico g2 90 13 3.6 ambar laugh & t 83 47 aussi drôle que toi :: Igual: aussi … que
 - ***Plus** grand **que***: siempre con *que*. ^0
 - ***Moins** cher **que***. ^1
-- ***Aussi** drôle **que***. ^2
-- *Bon* no lleva *plus*: es ***meilleur***. *Bien* es ***mieux***.
+- ***Aussi** drôle **que***. *Bon* no lleva *plus*: es ***meilleur***. *Bien* es ***mieux***. ^2
 ## En France, au Maroc, à Paris
-% red [map-pin] Je vais… | [building-2] ciudad => à Paris ; [flag] país femenino => en France ; [flag] país masculino => au Maroc ; [flag] país plural => aux États-Unis
+% dib 100 56 | fig a 14 26 22 azul persona & t 14 43 Je vais… | ico b 38 12 5.4 ambar building-2 & t 38 21.5 à Paris & flecha 21 20 31 14 gris :: Una ciudad: à | ico c 82 12 5.4 rosa flag & t 82 21.5 en France & flecha 21 24 75 15 gris :: País acabado en -e, casi siempre femenino: en | ico d 38 38 5.4 rojo flag & t 38 47.5 au Maroc & flecha 21 30 31 36 gris :: País masculino: au | ico e 82 38 5.4 verde flag & t 82 47.5 aux États-Unis & flecha 21 27 75 36 gris :: País en plural: aux
+- La preposición depende de adónde vas. ^0
 - Una ciudad: ***à***. ^1
 - País en *-e*, casi siempre femenino: ***en***. ^2
-- Masculino: ***au***. Plural: ***aux***. ^4
+- Masculino: ***au***. ^3
+- Plural: ***aux***. ^4
 pre: Vas a Portugal, que en francés es masculino. ¿Qué dices? | *Je vais au Portugal* => País masculino: *au*. | *Je vais en Portugal* => *En* es para los femeninos. | *Je vais à Portugal* => *À* es para las ciudades.
 ## Depuis, pendant, il y a, dans
 % verbal Passé ; Maintenant ; Futur | d -80 azul depuis trois ans | ! b -85 -40 naranja pendant trois ans | ! h -70 rojo il y a trois ans | f 60 verde dans trois ans
@@ -419,17 +447,19 @@ idea: De una raíz salen cinco palabras. Y hay frases que no se traducen palabra
 - *Mal-*, *in-*, *dé-* le dan la vuelta. ^3
 - *-ment* se añade al **femenino**: *heureusement*. ^4
 ## El contrario, en dos letras
-% tabla Mot ; Contraire / possible ; impossible / utile ; inutile / légal ; illégal / faire ; défaire / content ; mécontent | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
-- *In-* cambia de forma según la letra: *im-*, *il-*, *ir-*. ^3
-- *Dé-* deshace una acción. ^4
-- *Mé-* y *mal-*, con lo que es malo. ^5
+% palabra im-possible / in-utile / il-légal / dé-faire / mé-content | parte | 1.1 rojo & 2.1 rojo & 3.1 rojo lo contrario | 4.1 azul deshacer | 5.1 naranja mal
+- Cinco palabras al revés. ^0
+- Quita el principio y tienes la palabra de siempre. ^1
+- *In-* cambia de forma según la letra: *im-*, *il-*, *ir-*. ^2
+- *Dé-* deshace una acción. ^3
+- *Mé-* y *mal-*, con lo que es malo. ^4
 pre: ¿Cuál es el contrario de *possible*? | *impossible* => Delante de *p*, *in-* se vuelve *im-*. | *inpossible* => Falta el cambio de letra. | *dépossible* => *Dé-* deshace acciones.
 ## Frases que no se traducen
-% tabla Expression ; Mot à mot ; Sens / tomber dans les pommes ; caer en las manzanas ; desmayarse / poser un lapin ; poner un conejo ; dar plantón / avoir le cafard ; tener la cucaracha ; estar triste / coûter les yeux de la tête ; costar los ojos ; ser carísimo | fila 1 | fila 2 | fila 3 | fila 4
-- Palabra por palabra no significan nada. ^1
-- *Il m'a **posé un lapin***: no vino a la cita. ^2
-- *J'ai **le cafard***: estoy triste. ^3
-- *Ça coûte **les yeux de la tête***: un ojo de la cara. ^4
+% dib 100 56 | ico a1 20 24 8 rojo apple & ico a2 34 30 6 rojo apple & fig p 27 18 10 azul persona & t 27 43 tomber dans les pommes & flecha 48 24 62 24 gris & ico b 80 24 9 lila moon & t 80 43 desmayarse :: Palabra por palabra: caer en las manzanas | ! ico c 25 24 9 tierra rabbit & t 25 43 poser un lapin & flecha 44 24 58 24 gris & fig d 74 24 18 azul persona & ico e 87 16 5 rojo clock & t 80 43 dar plantón :: Palabra por palabra: poner un conejo | ! ico f 25 24 9 tierra bug & t 25 43 avoir le cafard & flecha 44 24 58 24 gris & ico g 80 24 9 azul frown & t 80 43 estar triste :: Palabra por palabra: tener la cucaracha | ! ico h1 18 24 7 azul eye & ico h2 34 24 7 azul eye & t 26 43 les yeux de la tête & flecha 46 24 60 24 gris & ico i 80 24 9 ambar coins & t 80 43 carísimo :: Ça coûte les yeux de la tête: un ojo de la cara
+- Palabra por palabra no significan nada. *Tomber dans les pommes*, desmayarse. ^0
+- *Il m'a **posé un lapin***: no vino a la cita. ^1
+- *J'ai **le cafard***: estoy triste. ^2
+- *Ça coûte **les yeux de la tête***: un ojo de la cara. ^3
 ! Traducir *poser un lapin* por poner un conejo: es dar plantón.
 > Preguntas de léxico: sinónimo, contrario, definición o palabra de la misma familia.
 parejas: Expresiones | poser un lapin = no ir a una cita ; avoir le cafard = estar triste ; tomber dans les pommes = desmayarse ; être dans la lune = estar distraído
@@ -452,20 +482,26 @@ fin: Les prix ont baissé.
 # grands-themes | Les grands thèmes | Vocabulaire et rédaction
 idea: El planeta, las pantallas, el instituto y la salud: de eso hablan casi todos los textos.
 ## La planète
-% red [leaf] L'environnement | [thermometer-sun] le réchauffement => el calentamiento ; [trash-2] les déchets => los residuos ; [recycle] trier => separar la basura ; [droplets] gaspiller => malgastar ; [sprout] protéger => cuidar
-- ***Le réchauffement climatique***: el planeta se calienta. ^1
-- ***Trier les déchets***: separar la basura. ^3
-- ***Gaspiller l'eau***: malgastarla. ^4
+% dib 100 56 | ico a 17 12 6.4 rojo thermometer-sun & t 17 24 le réchauffement :: El calentamiento | ico b 50 12 6.4 gris trash-2 & t 50 24 les déchets :: Los residuos | ico c 83 12 6.4 verde recycle & t 83 24 trier :: Separar la basura | ico d 33 38 6.4 azul droplets & t 33 50 gaspiller :: Malgastar | ico e 67 38 6.4 lima sprout & t 67 50 protéger :: Cuidar
+- ***Le réchauffement climatique***: el planeta se calienta. ^0
+- ***Les déchets***: lo que tiramos. ^1
+- ***Trier les déchets***: separar la basura. ^2
+- ***Gaspiller l'eau***: malgastarla. ^3
+- ***Protéger la nature***: cuidarla. ^4
 ## Les écrans
-% red [smartphone] En ligne | [users] un réseau social => una red social ; [download] télécharger => descargar ; [lock] un mot de passe => una contraseña ; [bell-off] être accro => estar enganchado ; [shield] la vie privée => la vida privada
-- ***Un réseau social***, ***télécharger***, ***un mot de passe***. ^3
-- ***Être accro à***: estar enganchado a algo. ^4
-- ***La vie privée***: lo que no quieres publicar. ^5
+% dib 100 56 | ico a 17 12 6.4 azul users & t 17 24 un réseau social :: Una red social | ico b 50 12 6.4 verde download & t 50 24 télécharger :: Descargar | ico c 83 12 6.4 ambar lock & t 83 24 un mot de passe :: Una contraseña | fig d 30 37 12 rosa persona & ico d1 40 34 4.6 rojo smartphone & t 33 50 être accro :: Estar enganchado | ico e 67 38 6.4 lila shield & t 67 50 la vie privée :: La vida privada
+- ***Un réseau social***: una red. ^0
+- ***Télécharger***: descargar algo. ^1
+- ***Un mot de passe***: una contraseña. ^2
+- ***Être accro à***: estar enganchado a algo. ^3
+- ***La vie privée***: lo que no quieres publicar. ^4
 ## Du lycée au travail
-% cadena [school] le lycée => el instituto > [graduation-cap] le bac => el examen final > [book-open] la fac => la universidad > [briefcase] un stage => unas prácticas > [handshake] un emploi => un trabajo
-- ***Passer** un examen* es **hacerlo**, no aprobarlo. ^1
-- Aprobar es ***réussir***; suspender, ***rater***. ^1
-- ***Un stage***: unas prácticas. ***Embaucher***: contratar. ^4
+% dib 100 56 | poli azul 2,42 20,42 20,50 2,50 & ico a 11 35 5.4 azul school & t 11 26 le lycée :: El instituto | poli verde 21.5,36 39.5,36 39.5,50 21.5,50 & ico b 30.5 29 5.4 verde graduation-cap & t 30.5 20 le bac :: El examen final | poli ambar 41,30 59,30 59,50 41,50 & ico c 50 23 5.4 ambar book-open & t 50 14 la fac :: La universidad | poli naranja 60.5,24 78.5,24 78.5,50 60.5,50 & ico d 69.5 17 5.4 naranja briefcase & t 69.5 8 un stage :: Unas prácticas | poli rojo 80,18 98,18 98,50 80,50 & ico e 89 11 5.4 rojo handshake & t 89 3 un emploi :: Un trabajo
+- ***Le lycée***: el instituto. ^0
+- ***Passer** un examen* es **hacerlo**, no aprobarlo. Aprobar es ***réussir***; suspender, ***rater***. ^1
+- ***La fac***: la universidad. ^2
+- ***Un stage***: unas prácticas. ^3
+- ***Un emploi***: un trabajo. ***Embaucher***: contratar. ^4
 pre: Una amiga dice *J'ai passé mon examen hier*. ¿Qué sabes? | Que lo hizo => *Passer* es presentarse, no aprobar. | Que lo aprobó => Eso es *réussir*. | Que lo suspendió => Eso es *rater*.
 ## La salud y el cuerpo
 % dialogo frances Médecin: Où avez-vous mal ? / ingles Patient: J'ai mal à la tête. / frances Médecin: Voici une ordonnance.
@@ -495,10 +531,11 @@ idea: Presenta, da dos razones con su ejemplo y cierra. Entre 120 y 150 palabras
 - Cada argumento, unas **cuarenta** palabras. ^3
 - En total, unas ciento treinta: dentro de lo que piden. ^4
 ## Una idea, una razón, un ejemplo
-% cadena [message-circle] L'idée => El móvil distrae > [circle-help] La raison => porque avisa sin parar > [eye] L'exemple => en clase, cada mensaje corta la explicación
-- Primero, la **idea**. ^0
-- Luego, la **razón**: *car*, *parce que*. ^1
-- Y un **ejemplo**: *par exemple*, *c'est le cas de*. ^2
+% hoja {a:Le portable distrait,} {b:car il sonne sans arrêt.} {c:Par exemple, en classe, chaque message coupe l'explication.} | m a azul la idea | m b ambar la razón | m c verde el ejemplo
+- Un párrafo que convence tiene tres piezas. ^0
+- Primero, la **idea**: el móvil distrae. ^1
+- Luego, la **razón**: *car*, *parce que*. ^2
+- Y un **ejemplo**: *par exemple*, *c'est le cas de*. ^3
 pre: *Le portable est utile, car il permet d'étudier.* ¿Qué escribes ahora? | *Par exemple, …* => Falta un caso concreto. | *En conclusion, …* => Es pronto para cerrar. | *Car il est utile, …* => Repetirías la razón.
 ## Un texto de opinión
 % hoja # Faut-il interdire les voitures en ville ? / {a:Beaucoup de villes sont polluées.} {b:À mon avis, il faut réduire les voitures.} / {c:D'une part,} l'air serait plus propre. {d:Par exemple,} à Paris… / {e:D'autre part,} les rues seraient plus calmes. / {f:En conclusion,} il faut plus de bus et moins de voitures. | p 2 azul tema y opinión & m b ambar tu postura | p 3 verde primera razón & m d ambar con ejemplo | p 4 naranja segunda razón | p 5 lila cierre
@@ -527,8 +564,9 @@ fin: D'une part, ils rapprochent les gens, car ils suppriment la distance : grâ
 # relecture | Lettres, style et relecture | Vocabulaire et rédaction
 idea: El tono que pide cada carta y los errores que se cazan en tres minutos.
 ## Una carta tiene ropa de calle o de traje
-% compara filas: Saludo ; Tratamiento ; Despedida | [smile] À un ami: Salut Léa, ; tu ; Bises, à bientôt | [briefcase] Formelle: Madame, Monsieur, ; vous ; Cordialement
-- A un amigo, *tu* y ***Salut***. ^1
+% hoja {a:Salut Léa,} / {d:Je t'écris} au sujet du concert. / {b:Tu peux m'envoyer} le programme ? / {c:Bises, à bientôt} / Ana | c a Madame, Monsieur, | c b Pourriez-vous m'envoyer & c d Je vous écris | c c Cordialement,
+- A una amiga: *Salut* y *tu*. Vamos a ponerle traje. ^0
+- El saludo, sin nombre. ^1
 - A un desconocido, ***vous*** siempre. ^2
 - Y la despedida, a juego. ^3
 ## Cambia la palabra gastada
@@ -545,7 +583,8 @@ idea: El tono que pide cada carta y los errores que se cazan en tres minutos.
 - Cierra con una propuesta. ^5
 pre: *Certes, c'est cher, ___ c'est nécessaire.* ¿Qué falta? | *mais* => *Certes… mais*: reconoces y contestas. | *car* => Daría una razón, no un contraste. | *donc* => Ser caro no hace que sea necesario.
 ## Tres minutos para repasar
-% red [check] Antes de entregar | [spell-check] Les verbes => ¿con su sujeto? ; [users] Les accords => ¿plurales y femeninos? ; [quote] Les accents => à, où, été ; [hash] Le nombre => entre 120 y 150
+% hoja {a:Mes amis habite} à Lyon. / Elles sont {b:content}. / Je vais {c:a} Paris. / ~ {d:148 mots} | c a Mes amis habitent | c b contentes | c c à | m d azul entre 120 y 150
+- Tres minutos bien gastados. ^0
 - Verbo por verbo: ¿quién lo hace? ^1
 - Plurales y femeninos: no suenan. ^2
 - Tildes: *a* y *à*, *ou* y *où*. ^3

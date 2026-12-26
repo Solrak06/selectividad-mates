@@ -422,7 +422,7 @@ ej: *La lluvia amarilla*: el último habitante de un pueblo del Pirineo habla so
 ## Escribir desde lejos
 Temas del exilio: la guerra, la patria perdida, la vida nueva. Dentro de España casi no se pudieron leer durante años. Países que más recibieron: México, Argentina, Francia y Estados Unidos.
 ej: Ramón J. Sender escribió *Réquiem por un campesino español* (al principio, *Mosén Millán*) en 1953: un cura espera a que venga alguien a la misa por un joven que él no salvó.
-## La poesía: cinco maneras
+## La poesía: seis maneras
 Une cada una con un nombre: arraigada, Luis Rosales y la revista *Garcilaso*; desarraigada, Dámaso Alonso y *Espadaña*; social, Celaya; del 50, Gil de Biedma; novísimos, Gimferrer; experiencia, García Montero.
 ej: Celaya dijo que la poesía es «un arma cargada de futuro». Gil de Biedma, que de joven uno no sabe que la vida va en serio.
 ## Miguel Hernández: entre dos épocas

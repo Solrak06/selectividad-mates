@@ -1,7 +1,7 @@
 // Saca de js/temas/*.js el índice de lecciones (js/indice.js): sirve para pintar portadas y buscar sin cargar los 3 MB del temario, y para
 // saber qué archivos de dibujos, mapas, fórmulas y gráficos usa cada lección y traer solo esos (N.cargar('lec:<materia>:<id>')).
 // Uso: node herramientas/generar-indice.mjs   (después de tocar un id, título, bloque, idea o escena; pruebas/estructura.mjs avisa si está viejo)
-import fs from 'fs'; import vm from 'vm'; import path from 'path'; import { fileURLToPath } from 'url';
+import fs from 'fs'; import vm from 'vm'; import path from 'path'; import { fileURLToPath } from 'url'; import { escribe as glosas } from './glosa.mjs';
 const raiz = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), lee = f => fs.readFileSync(path.join(raiz, f), 'utf8'), carpeta = d => fs.readdirSync(path.join(raiz, d)).map(f => `${d}/${f}`);
 // Lo que lleva cualquier lección con dibujos, y lo que se trae solo si hace falta, en el orden en que tiene que cargarse
 const BASE = ['js/iconos.js', 'data/climas.js', 'js/escenas.js', 'js/escenas-ciencias.js'];
@@ -57,6 +57,13 @@ export function buscable() {
   const de = L => Object.fromEntries(L.map(t => [t.id, t.secciones.filter(s => s.titulo).map(s => [pl(s.titulo), [...new Set([...s.html.matchAll(/<(b|strong)>([\s\S]*?)<\/\1>/g)].map(m => pl(m[2])).filter(x => x.length > 2 && x.length < 40 && !/[$\\]/.test(x)))].join('|')])]));
   const o = {}; for (const m of w.MATERIAS) if (w.TEMAS[m.id]) o[m.id] = de(w.TEMAS[m.id]);
   for (const m of ['mat', 'cs']) o[m] = de(w.TEMARIO[m].blocks.flatMap(b => b.groups.flatMap(g => g.topics)).filter(id => (w.SESIONES || {})[id]).map(id => ({ ...w.SESIONES[id], id })));
-  return `/* Apartados y palabras clave de cada lección, para el buscador. Se genera con herramientas/generar-indice.mjs. */\nwindow.BUSCAR = ${JSON.stringify(o)};\n`;
+  // las fórmulas y las tablas de gramática del formulario: id, nombre, cómo más se pide y su lección
+  const FM = {}; w.FORMULAS = (m, txt) => { FM[m] = txt.split('\n').filter(l => /^\s*# /.test(l)).map(l => { const [id, n, t] = l.trim().slice(2).split(' | '), [a, ...b] = n.split(';').map(x => x.trim()); return [id.trim(), pl(a), b.join('|'), (t || '').trim()]; }); }; for (const f of carpeta('data/formulas').filter(f => f.endsWith('.js'))) run(f);
+  // las preguntas de examen resueltas aquí, menos las de Matemáticas, que son 1.748 y se buscan por su lección: id, título, bloque y examen
+  const EX = {}; for (const f of carpeta('data/pau')) { const t = lee(f), m = (t.match(/PAU\.examen\('(\w+)'/) || [])[1]; if (!m) continue; let q = null; EX[m] = [];
+    for (const l of t.split('\n')) { const a = l.match(/^PAU\.examen\('\w+', '(\w+)', (\d+), '([^']+)'/), b = l.match(/^# ([\w.]+) \| [\d,.]+ \| ([^|]+) \| ([^|]+)/), c = l.match(/^~ ([^|]+)(?:\| (.*))?/);
+      if (a) q = a; else if (b && q) EX[m].push([`${q[1]}.${b[1]}`, pl(b[3]), pl(b[2]), `${q[3]} ${q[2]}`]); // las lecciones donde se estudia también sirven para encontrarla
+      else if (c && EX[m].length) { const u = EX[m].at(-1), de = w.TEMAS[m] || []; u[2] = [u[2], pl(c[1]), ...(c[2] || '').trim().split(/\s+/).map(i => (de.find(t => t.id === i) || {}).titulo).filter(Boolean).map(pl)].join('|'); } } }
+  return `/* Apartados, palabras clave y fórmulas de cada lección, para el buscador. Se genera con herramientas/generar-indice.mjs. */\nwindow.BUSCAR = ${JSON.stringify(o)};\nwindow.BUSCAR_FORM = ${JSON.stringify(FM)};\nwindow.BUSCAR_EX = ${JSON.stringify(EX)};\n`;
 }
-if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) { fs.writeFileSync(path.join(raiz, 'js/indice.js'), indice()); fs.writeFileSync(path.join(raiz, 'js/ideas.js'), ideas()); fs.writeFileSync(path.join(raiz, 'data/buscar.js'), buscable()); console.log('js/indice.js, js/ideas.js y data/buscar.js al día'); }
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) { fs.writeFileSync(path.join(raiz, 'js/indice.js'), indice()); fs.writeFileSync(path.join(raiz, 'js/ideas.js'), ideas()); fs.writeFileSync(path.join(raiz, 'data/buscar.js'), buscable()); const g = glosas(); console.log(`js/indice.js, js/ideas.js, data/buscar.js y las palabras de ${g.length} materias al día`); }

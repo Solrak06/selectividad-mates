@@ -2,7 +2,7 @@ TEMARIO_DE('euskera', String.raw`
 # testua | Testua: entender y resumir | Entender y escribir
 idea: *Gaia*, *laburpena*, *egitura*, *iritzia*: cuatro palabras para empezar cualquier comentario.
 ## Cuatro palabras para empezar
-% cadena [tag] Gaia => el tema > [list] Laburpena => el resumen > [layers] Egitura => la estructura > [message-circle] Iritzia => la opinión
+% dib 100 56 | ico t 50 22 12 naranja file-text & ico g 17 12 6 azul tag & t 17 23 gaia & t 17 29 el tema :: ¿De qué trata? En una frase corta | ico l 83 12 6 verde list & t 83 23 laburpena & t 83 29 el resumen :: Las ideas principales, sin opinar | ico e 17 40 6 ambar layers & t 32 39 egitura & t 32 45 las partes :: ¿En cuántos trozos se divide? | fig p 88 42.4 15 rosa persona & ico i 78 40 5 rosa message-circle & t 80 53 iritzia: la opinión :: Ahora sí: lo que piensas tú
 - ***Gaia***: de qué trata, en una frase corta. ^0
 - ***Laburpena***: las ideas principales, con tus palabras y sin opinar. ^1
 - ***Egitura***: las partes. ^2
@@ -20,9 +20,11 @@ idea: *Gaia*, *laburpena*, *egitura*, *iritzia*: cuatro palabras para empezar cu
 - La *-a* final es el artículo: *el*, *la*.
 pre: *Itzuli* es traducir. ¿Qué será *itzulpena*? | La traducción => *-pen* es el resultado y *-a*, el artículo. | El traductor => Eso sería *itzultzailea*. | Traducir => Es el verbo: *itzuli*.
 ## Testu motak: qué busca cada texto
-% tabla Testu mota ; Qué busca ; Pista / Narrazioa ; contar ; verbos en pasado / Deskribapena ; mostrar cómo es ; adjetivos / Azalpena ; informar ; datos / Argudiatzailea ; convencer ; opinión y razones | fila 1 | fila 2 | fila 3 | fila 4
-- Mira primero qué quiere **de ti** quien escribe. ^1
-- *Argudio* es argumento: si hay razones para convencer, es ***argudiatzailea***. ^4
+% dib 100 56 | ico a 17 12 7 azul footprints & t 17 25 narrazioa & t 17 31 contar hechos :: Pista: verbos en pasado | ico b 50 12 7 verde image & t 50 25 deskribapena & t 50 31 mostrar cómo es :: Pista: adjetivos | ico c 83 12 7 ambar info & t 83 25 azalpena & t 83 31 informar :: Pista: datos | ico d 46 43.5 7 rojo megaphone & t 74 41 argudiatzailea & t 74 47 convencer :: Pista: opinión y razones
+- Mira primero qué quiere **de ti** quien escribe. Que sigas unos hechos: ***narrazioa***. ^0
+- Que veas cómo es algo: ***deskribapena***. ^1
+- Que te enteres: ***azalpena***. ^2
+- *Argudio* es argumento: si hay razones para convencer, es ***argudiatzailea***. ^3
 ! Meter tu *iritzia* en el resumen: la opinión va en su propio apartado.
 orden: Un comentario en euskera | *gaia*: el tema > *laburpena*: el resumen > *egitura*: la estructura > *iritzia*: tu opinión
 escribe: Elige una noticia en euskera y escribe su *gaia* y un *laburpena* de cinco líneas. | *Gaia*: el tema en pocas palabras ; *Testu honen arabera…* para empezar el resumen ; Ideas principales con tus palabras, sin copiar ; Sin opinión, y dices qué tipo de texto es
@@ -41,20 +43,21 @@ ver: palabra labur-pen-a | parte | 1 azul corto ^2
 # lokailuak | Conectores y orden de la frase | Entender y escribir
 idea: *Hala ere*, *beraz*, *gainera*: cada uno avisa de lo que viene. Y el verbo, al final.
 ## Lokailuak: los conectores son señales
-% red [signpost] El texto gira | [undo-2] Contraste => hala ere, baina, aldiz ; [arrow-right] Consecuencia => beraz, horregatik ; [plus] Añadir => gainera, ere bai ; [flag] Cerrar => azkenik, laburbilduz
+% hoja Hotz egiten du. {h:Hala ere}, hondartza beteta dago. {g:Gainera}, igandea da. {b:Beraz}, ez dago lekurik. | m h rojo sin embargo | m g azul además | m b verde por tanto
+- Hace frío, la playa está llena, es domingo y no hay sitio. ^0
 - ***Hala ere***: sin embargo. ^1
-- ***Beraz***: por tanto. ^2
-- ***Gainera***: además. ^3
-- ***Azkenik***: por último. ^4
+- ***Gainera***: además. ^2
+- ***Beraz***: por tanto. Y ***azkenik***: por último. ^3
 ## Baina y hala ere no van en el mismo sitio
 % cambia a Euria ari du, / b baina / c irten gara => a Euria ari du. / b Hala ere, / c irten gara
 - *Baina* une **dos oraciones**: «llueve, pero hemos salido». ^0
 - *Hala ere* suele abrir **otra frase**, detrás de un punto. ^1
 ## Una redacción en tres partes
-% cadena [door-open] Sarrera => Azken urteotan… > [list] Garapena => Alde batetik… Bestetik… > [door-closed] Ondorioa => Laburbilduz…
-- ***Sarrera***: presentas el tema. ^0
-- ***Garapena***: *por un lado… por otro…* ^1
-- ***Ondorioa***: *resumiendo…* ^2
+% hoja {s:Azken urteotan} mugikorra asko erabiltzen da. / {a:Alde batetik}, erabilgarria da. {b:Bestetik}, denbora kentzen du. / {o:Laburbilduz}, neurriz erabili behar da. | m s azul sarrera: en los últimos años | m a verde garapena: por un lado & m b verde por otro | m o rojo ondorioa: resumiendo
+- El móvil se usa mucho; es útil y quita tiempo; hay que usarlo con medida. ^0
+- ***Sarrera***: presentas el tema. ^1
+- ***Garapena***: *por un lado… por otro…* ^2
+- ***Ondorioa***: *resumiendo…* ^3
 pre: Un párrafo empieza con *Laburbilduz*, «resumiendo». ¿En qué parte estás? | *Ondorioa* => El cierre. | *Sarrera* => La entrada, donde presentas el tema. | *Garapena* => El desarrollo, donde das razones.
 ## El orden no es el del castellano
 % cambia a He leído / b el libro => b Liburua / a irakurri dut
@@ -85,17 +88,19 @@ fin: Tema, opinión, argumentos y cierre, cada uno con su conector.
 # idazlana | Idazlana: una redacción completa | Entender y escribir
 idea: Tres párrafos, seis fórmulas aprendidas y el verbo al final.
 ## Seis fórmulas para seis momentos
-% tabla Para ; Fórmula ; Significa / abrir ; Gaur egun ; hoy en día / opinar ; Nire ustez ; en mi opinión / primera razón ; Alde batetik ; por un lado / segunda ; Bestetik ; por otro / oponer ; Hala ere ; sin embargo / cerrar ; Laburbilduz ; resumiendo | fila 1 | fila 2 | fila 3 | fila 4 | fila 5 | fila 6
-- ***Gaur egun*** abre. ^1
-- ***Nire ustez*** da la opinión. ^2
-- ***Alde batetik… bestetik*** reparte las razones. ^4
-- ***Hala ere*** matiza. ^5
-- ***Laburbilduz*** cierra. ^6
+% dib 100 56 | ico a 17 9 6 azul door-open & t 17 20 Gaur egun & t 17 26 hoy en día :: Para abrir | ico b 50 9 6 verde message-circle & t 50 20 Nire ustez & t 50 26 en mi opinión :: Para opinar | ico c 83 9 6 ambar arrow-right & t 83 20 Alde batetik & t 83 26 por un lado :: La primera razón | ico d 17 38 6 ambar plus & t 17 49 Bestetik & t 17 54.5 por otro :: La segunda | ico e 50 38 6 rojo undo-2 & t 50 49 Hala ere & t 50 54.5 sin embargo :: Para oponer | ico f 83 38 6 lila flag & t 83 49 Laburbilduz & t 83 54.5 resumiendo :: Para cerrar
+- ***Gaur egun*** abre. ^0
+- ***Nire ustez*** da la opinión. ^1
+- ***Alde batetik*** trae la primera razón. ^2
+- ***Bestetik***, la segunda. ^3
+- ***Hala ere*** matiza. ^4
+- ***Laburbilduz*** cierra. ^5
 ## Una razón con su ejemplo
-% cadena [message-circle] Ideia => el móvil es útil > [help-circle] Arrazoia => porque encuentras todo rápido > [eye] Adibidea => por ejemplo, un mapa
-- La idea en una frase corta. ^0
-- La razón con ***-lako*** o ***izan ere***. ^1
-- El ejemplo con ***adibidez***. ^2
+% hoja {a:Mugikorra erabilgarria da,} {b:dena azkar aurkitzen delako.} {c:Adibidez, mapa bat ikus dezakezu.} | m a azul la idea: es útil | m b ambar la razón: porque todo se encuentra rápido | m c verde el ejemplo: puedes ver un mapa
+- Un párrafo que convence tiene tres piezas. ^0
+- La idea en una frase corta. ^1
+- La razón con ***-lako*** o ***izan ere***. ^2
+- El ejemplo con ***adibidez***. ^3
 ## Un texto entero, desmontado
 % hoja # Mugikorra, laguna ala etsaia? / {a:Gaur egun, ia gazte guztiek dute mugikorra.} {b:Nire ustez, tresna ona da.} / {c:Alde batetik,} lagunekin hitz egiteko balio du. {d:Bestetik,} informazioa azkar aurkitzen dugu. / {e:Hala ere,} neurriz erabili behar da. / {f:Laburbilduz, mugikorra ona da, ondo erabiltzen badugu.} | m a azul hoy en día, casi todos los jóvenes tienen móvil | m b verde en mi opinión, es una buena herramienta | m c naranja sirve para hablar con amigos & m d naranja encontramos información rápido | m e lila pero hay que usarlo con medida | m f rojo es bueno, si lo usamos bien
 - Tema y opinión en dos frases. ^2
@@ -104,14 +109,16 @@ idea: Tres párrafos, seis fórmulas aprendidas y el verbo al final.
 - Y el cierre con una condición: ***badugu***. ^5
 pre: Has escrito dos razones a favor. ¿Qué te falta antes del cierre? | Un «pero» => *Hala ere…*: reconoces una pega. | Otro tema => El texto se abriría sin necesidad. | Un saludo => No es una carta.
 ## Correo formal y mensaje
-% compara filas: Saludo ; Para pedir ; Despedida | [smile] Lagun bati: Kaixo, Ane ; Lagunduko didazu? ; Muxu bat | [briefcase] Formala: Agur t'erdi ; Mesedez, jakin nahi nuke… ; Adeitasunez
-- A un amigo: ***Kaixo***. ^1
-- Para pedir con respeto: ***jakin nahi nuke***, quisiera saber. ^2
+% hoja {a:Kaixo, Ane:} / Programa {b:bidaliko didazu}? / {c:Muxu bat,} / Jon | c a Agur t'erdi: | c b bidaliko zenidake | c c Adeitasunez,
+- A una amiga: ***Kaixo***. Vamos a ponerle traje. ^0
+- Un saludo formal: ***Agur t'erdi***. ^1
+- Para pedir con respeto: *¿me lo enviaría?* También ***jakin nahi nuke***, quisiera saber. ^2
 - De despedida formal, ***adeitasunez***. ^3
 ## La lista de repaso
-% red [check] Bukatu aurretik | [user] -k => ¿la lleva quien hace algo? ; [hash] dut o ditut => ¿uno o varios? ; [arrow-right] Aditza => ¿verbo al final? ; [ban] -rik => ¿frase negativa?
+% hoja {a:Ane} ogia erosi du. / Bi liburu erosi {b:dut}. / Jon {c:da nire laguna}. / Ez dut {d:dirua}. | c a Anek | c b ditut | c c nire laguna da | c d dirurik
+- Cuatro frases con un fallo cada una. ^0
 - La ***-k*** de quien hace la acción. ^1
-- *Dut* o *ditut*: cuenta los objetos. ^2
+- *Dut* o *ditut*: cuenta los objetos. Aquí son dos. ^2
 - El verbo, al final. ^3
 - La ***-rik*** en las negativas. ^4
 ! Olvidar la *-k*: *Ane ogia jan du* es incorrecto; es *Anek ogia jan du*.
@@ -179,21 +186,25 @@ idea: Si alguien hace algo a algo, lleva *-k*. Y *lagunak* puede ser uno o vario
 - Viene, y ya está: **sin -k**. ^0
 - Compra **algo**: con ***-k***. Es el **ergativo**. ^1
 ## La -k en los nombres propios
-% tabla Nombre ; Acaba en ; Nork / Ane ; vocal ; Anek / Miren ; consonante ; Mirenek / Jon ; consonante ; Jonek | fila 1 | fila 2 | fila 3
-- Tras **vocal**, solo *-k*. ^1
+% palabra Ane-k / Miren-ek / Jon-ek | parte | 1.2 azul tras vocal | 2.2 rojo tras consonante | 3.2 rojo tras consonante
+- Ane, Miren y Jon hacen algo. ^0
+- Al nombre se le pega una cola. ^1
+- Tras **vocal**, solo *-k*. ^2
 - Tras **consonante**, *-ek*. ^3
+- Otra vez consonante: ***Jonek***. ^4
 ## Uno o varios
-% tabla Pregunta ; Uno ; Varios / nor ; laguna ; lagunak / nork ; lagunak ; lagunek / nori ; lagunari ; lagunei / noren ; lagunaren ; lagunen / norekin ; lagunarekin ; lagunekin / non ; etxean ; etxeetan / nora ; etxera ; etxeetara / nondik ; etxetik ; etxeetatik | col 2 | col 3
-- En singular manda la **a**. ^1
-- En plural, la **e**. ^2
-- Ojo a la primera y la segunda fila: ***lagunak*** sale dos veces.
+% dib 100 56 | fig u 38 7 13 azul persona & fig v1 70 7 13 rojo persona & fig v2 78 7 13 rojo persona & fig v3 86 7 13 rojo persona & t 11 19 nor & caja a1 38 19 28 7 azul laguna & caja a2 78 19 28 7 rojo lagunak :: El amigo, los amigos | t 11 28 nork & caja b1 38 28 28 7 azul lagunak & caja b2 78 28 28 7 rojo lagunek :: Quien hace algo | t 11 37 nori & caja c1 38 37 28 7 azul lagunari & caja c2 78 37 28 7 rojo lagunei :: A quién | t 11 46 noren & caja d1 38 46 28 7 azul lagunaren & caja d2 78 46 28 7 rojo lagunen :: De quién. Y con quién: lagunarekin, lagunekin
+- Un amigo o varios. Ojo: ***lagunak*** va a salir dos veces. ^0
+- Quien hace algo: en singular, la **a**; en plural, la **e**. ^1
+- *Lagunari*, al amigo; *lagunei*, a los amigos. ^2
+- *Lagunaren*, *lagunen*. Con lugares: *etxean, etxeetan*; *etxera, etxeetara*; *etxetik, etxeetatik*. ^3
 pre: *Neskek ogia erosi dute.* ¿Quién ha comprado el pan? | Las chicas => En plural manda la *e*: *neskek*. | La chica => En singular sería *neskak*. | El pan => Es lo comprado: *ogia*, sin *-k*.
 @ ergatiboa
 ## Lagunak: ¿uno o varios?
-% tabla Frase ; Mira el verbo ; Quién / Lagunak ogia erosi du ; du ; una persona / Lagunak etorri dira ; dira ; varias / Lagunek ogia erosi dute ; dute ; varias, con -ek | fila 1 | fila 2 | fila 3
-- Con ***du***: es una persona, y la -k marca que hace algo. ^1
-- Con ***dira***: son varias. ^2
-- Si varias hacen algo: ***lagunek***. ^3
+% dib 100 56 | fig a 14 20 18 azul persona & ico p 28 18 5 naranja shopping-basket & T 66 12 Lagunak ogia & T 66 20 erosi du & +caja q 66 30 30 7 azul du: una persona :: El amigo ha comprado pan | ! fig b1 8 20 18 rojo persona & fig b2 19 20 18 rojo persona & fig b3 30 20 18 rojo persona & T 66 16 Lagunak etorri dira & +caja r 66 30 30 7 rojo dira: varias :: Los amigos han venido | ! fig c1 8 20 18 rojo persona & fig c2 19 20 18 rojo persona & ico p2 33 18 5 naranja shopping-basket & T 66 12 Lagunek ogia & T 66 20 erosi dute & +caja s 66 30 36 7 naranja dute: varias, con -ek :: Los amigos han comprado pan
+- Con ***du***: es una persona, y la -k marca que hace algo. ^0
+- Con ***dira***: son varias. ^1
+- Si varias hacen algo: ***lagunek***. ^2
 ! Olvidar la -k del sujeto con *du*.
 clasifica: ¿Con ergativo o sin él? | Nork (con -k): jan du, ikusi du, erosi du ; Nor (sin -k): etorri da, joan da, erori da
 escribe: Explica por qué se dice *Anek liburua irakurri du* y *Ane etorri da*. | *Irakurri* tiene quien hace y lo que se hace: sujeto con *-k* ; *Etorri* no tiene objeto: sin *-k* ; El auxiliar cambia: *du* y *da*
@@ -391,17 +402,16 @@ idea: *-ago* es más, *-en* es el que más, *-egi* es demasiado; y *ahal* es pod
 - ***-en***: el que más. ^3
 - ***-egi***: demasiado. ^4
 ## Baino y bezain
-% compara col filas: Fórmula ; Ejemplo | [trending-up] Más que: X baino … -ago ; Ane Jon baino altuagoa da | [equal] Tan como: X bezain … ; Ane Jon bezain altua da
-- ***Baino*** va **detrás** de con quien comparas: *Jon baino*. ^0
-- Y el adjetivo, con ***-ago***. ^0
-- Igual: ***bezain***, y el adjetivo sin nada. ^1
+% dib 100 56 | linea 4 40 96 40 gris & fig a 14 28 24 rosa persona & fig b 30 31.6 16 gris persona & t 25 46 Ane Jon baino & t 25 52 altuagoa da :: Más alta que Jon: baino, y -ago | punt 50 6 50 54 gris & fig c 68 28 24 rosa persona & fig d 84 28 24 gris persona & t 75 46 Ane Jon bezain & t 75 52 altua da :: Tan alta como Jon: bezain
+- ***Baino*** va **detrás** de con quien comparas: *Jon baino*. Y el adjetivo, con ***-ago***. ^0
+- Igual: ***bezain***, y el adjetivo sin *-ago*: *Ane bezain altua*. ^1
 ## No hay dinero: la -rik
 % cambia a Dirua / b daukat => c Ez / b daukat / a dirurik => c Ba al / b daukazu / a dirurik?
 - En afirmativa: *dirua*. ^0
 - En negativa, ***-rik***: *ez daukat diru**rik***. ^1
 - En preguntas, también. ^2
 ## Poder: ahal, daiteke
-% compara col filas: Cómo ; Ejemplo | [check] ahal: con el auxiliar normal ; Etorri ahal naiz | [ban] ezin: no poder ; Ezin naiz etorri | [book-open] daiteke: forma propia, más escrita ; Egin daiteke
+% dib 100 56 | fig a 11 22 18 azul persona & ico k 24 15 5 verde check & t 17 38 Etorri ahal naiz. & t 17 44.5 puedo venir :: ahal, con el auxiliar de siempre | punt 34 6 34 50 gris & fig b 45 22 18 rojo persona & ico l 58 15 5 rojo ban & t 50 38 Ezin naiz etorri. & t 50 44.5 no puedo venir :: ezin: no poder | punt 66 6 66 50 gris & ico n 83 20 9 gris newspaper & t 83 38 Egin daiteke. & t 83 44.5 se puede hacer :: daiteke: más de texto escrito
 - ***Ahal*** y el auxiliar de siempre. ^0
 - «No poder» tiene palabra propia: ***ezin***. ^1
 - En textos escritos: ***daiteke***, se puede. ^2
@@ -412,10 +422,10 @@ pre: *Hemen ezin da erre.* Si *erre* es fumar, ¿qué dice el cartel? | Que no s
 - ***Nahi dut***: quiero. ^1
 - El auxiliar es de la familia *dut*, y el verbo queda en participio. ^2
 ## Órdenes
-% tabla En castellano ; En euskera / ven ; etorri, zatoz / hazlo ; egin ezazu / no lo hagas ; ez egin / escribid ; idatzi | fila 1 | fila 2 | fila 3 | fila 4
-- Lo más corriente: el **participio** solo. *Etorri*, *idatzi*. ^1
+% dib 100 56 | fig a 12 26 20 azul persona & fig b 40 26 18 verde persona & flecha 33 28 20 28 verde & t 26 8 Etorri! & t 25 46 ¡Ven! :: El participio solo: lo más corriente | punt 50 4 50 52 gris & fig c 62 26 20 azul persona & ico h 75 12 5.4 rojo hand & fig d 88 26 18 naranja persona & t 75 40 Ez egin! & t 75 46 ¡No lo hagas! :: Para prohibir: ez y el participio | ! fig e 20 24 24 tinta persona & ico o 36 14 5.4 ambar briefcase & T 68 16 Egin ezazu & t 68 24 hazlo, más formal & T 68 36 Idatzi & t 68 44 escribid, el más corriente :: Dos maneras de mandar
+- Lo más corriente: el **participio** solo. *Etorri*, *idatzi*. ^0
+- Para prohibir: ***ez*** y el participio. ^1
 - Más formal: ***egin ezazu***. ^2
-- Para prohibir: ***ez*** y el participio. ^3
 ! Decir *ez ahal dut*: «no puedo» es *ezin dut*.
 > Transformar frases y completar terminaciones.
 clasifica: ¿Qué dice la terminación? | Más: handiago, hobe ; El que más: handien, onena ; Demasiado: handiegi, gehiegi
@@ -451,29 +461,34 @@ idea: Con diez terminaciones y cuatro temas se descifra casi cualquier texto de 
 - ***Ez-*** delante niega: *ezezagun*, desconocido. ^1
 - ***Gabe*** detrás es «sin»: *langabe*, sin trabajo. ^3
 ## Ingurumena: el medio ambiente
-% red [leaf] Ingurumena | [thermometer-sun] klima-aldaketa => cambio climático ; [factory] kutsadura => la contaminación ; [trash-2] hondakinak => los residuos ; [recycle] birziklatu => reciclar ; [sprout] zaindu => cuidar
-- ***Klima-aldaketa***: el cambio climático. ^1
-- ***Kutsadura***: la contaminación. ^2
-- ***Hondakinak***, los residuos; ***birziklatu***, reciclar. ^4
-- ***Zaindu***: cuidar. ^5
+% dib 100 56 | ico a 17 12 6.4 rojo thermometer-sun & t 17 24 klima-aldaketa :: El cambio climático | ico b 50 12 6.4 gris factory & t 50 24 kutsadura :: La contaminación | ico c 83 12 6.4 tierra trash-2 & t 83 24 hondakinak :: Los residuos | ico d 33 38 6.4 verde recycle & t 33 50 birziklatu :: Reciclar | ico e 67 38 6.4 lima sprout & t 67 50 zaindu :: Cuidar
+- ***Klima-aldaketa***: el cambio climático. ^0
+- ***Kutsadura***: la contaminación. ^1
+- ***Hondakinak***: los residuos. ^2
+- ***Birziklatu***: reciclar. ^3
+- ***Zaindu***: cuidar. ***Ingurumena*** es el medio ambiente. ^4
 ## Sareak: las pantallas
-% red [smartphone] Mugikorra | [users] sare sozialak => las redes sociales ; [download] deskargatu => descargar ; [lock] pasahitza => la contraseña ; [shield] pribatutasuna => la privacidad ; [bell-off] mendekotasuna => la dependencia
+% dib 100 56 | ico h 17 12 6.4 gris smartphone & t 17 24 mugikorra :: El móvil | ico a 50 12 6.4 azul users & t 50 24 sare sozialak :: Las redes sociales | ico b 83 12 6.4 verde download & t 83 24 deskargatu :: Descargar | ico c 17 38 6.4 ambar lock & t 17 50 pasahitza :: La contraseña | ico e 50 38 6.4 lila shield & t 50 50 pribatutasuna :: La privacidad | fig d 78 37 12 rosa persona & ico d1 89 34 4.6 rojo smartphone & t 83 50 mendekotasuna :: La dependencia
 - *Mugi* es moverse: ***mugikorra***, el móvil. ^0
 - ***Sare*** es red: *sare sozialak*. ^1
+- ***Deskargatu***: descargar. ^2
 - ***Pasahitza***: *hitz* es palabra. ^3
+- ***Pribatutasuna***: la privacidad. ^4
 - ***Mendekotasuna***: la dependencia, la adicción. ^5
 pre: *Hitz* es palabra y *-tegi*, lugar. ¿Qué es *hiztegia*? | El diccionario => *-tegi* es el lugar donde se guarda algo. | La frase => Es *esaldia*. | El alfabeto => Es *alfabetoa*.
 ## Ikasketak eta lana: estudios y trabajo
-% cadena [school] institutua => el instituto > [graduation-cap] azterketa => el examen > [book-open] unibertsitatea => la universidad > [briefcase] praktikak => las prácticas > [handshake] lana => el trabajo
+% dib 100 56 | poli azul 2,42 20,42 20,50 2,50 & ico a 11 35 5.4 azul school & t 11 26 institutua :: El instituto | poli verde 21.5,36 39.5,36 39.5,50 21.5,50 & ico b 30.5 29 5.4 verde graduation-cap & t 30.5 20 azterketa :: El examen | poli ambar 41,30 59,30 59,50 41,50 & ico c 50 23 5.4 ambar book-open & t 50 14 unibertsitatea :: La universidad | poli naranja 60.5,24 78.5,24 78.5,50 60.5,50 & ico d 69.5 17 5.4 naranja briefcase & t 69.5 8 praktikak :: Las prácticas | poli rojo 80,18 98,18 98,50 80,50 & ico e 89 11 5.4 rojo handshake & t 89 3 lana :: El trabajo
+- ***Institutua***, donde estudias. ***Ikasi*** es estudiar y también **aprender**. ^0
 - ***Azterketa***: el examen. ***Gainditu***: aprobar. ^1
-- ***Ikasi*** es estudiar y también **aprender**. ^2
+- ***Unibertsitatea***: la universidad. ^2
+- ***Praktikak***: las prácticas. ^3
 - ***Lana***: el trabajo; ***langile***, quien trabaja. ^4
 ## Frases hechas
-% tabla Esamoldea ; Palabra por palabra ; Sentido / adarra jo ; tocar el cuerno ; tomar el pelo / hanka sartu ; meter la pata ; equivocarse / lur jota egon ; estar dado contra el suelo ; estar hundido / hitza eman ; dar la palabra ; prometer | fila 1 | fila 2 | fila 3 | fila 4
-- ***Adarra jo***: tomar el pelo. ^1
-- ***Hanka sartu***: meter la pata, igual que en castellano. ^2
-- ***Lur jota egon***: estar por los suelos. ^3
-- ***Hitza eman***: prometer. ^4
+% dib 100 56 | fig a 25 24 20 tierra toro & t 25 43 adarra jo & flecha 44 24 58 24 gris & ico b 80 24 9 ambar laugh & t 80 43 tomar el pelo :: Palabra por palabra: tocar el cuerno | ! ico c 25 24 9 azul footprints & t 25 43 hanka sartu & flecha 44 24 58 24 gris & ico d 80 24 9 rojo ban & t 80 43 equivocarse :: Palabra por palabra: meter la pata | ! ico e 25 24 9 tierra arrow-down-to-line & t 25 43 lur jota egon & flecha 44 24 58 24 gris & ico f 80 24 9 azul frown & t 80 43 estar hundido :: Palabra por palabra: estar dado contra el suelo | ! ico g 25 24 9 verde message-circle & t 25 43 hitza eman & flecha 44 24 58 24 gris & ico h 80 24 9 verde handshake & t 80 43 prometer :: Palabra por palabra: dar la palabra
+- ***Adarra jo***: tomar el pelo. ^0
+- ***Hanka sartu***: meter la pata, igual que en castellano. ^1
+- ***Lur jota egon***: estar por los suelos. ^2
+- ***Hitza eman***: prometer. ^3
 ! Traducir *ikasi* solo por «estudiar»: también es aprender. *Euskara ikasi dut*, he aprendido euskera.
 > Preguntas de léxico: sinónimos, contrarios, derivados y explicación de expresiones del texto.
 parejas: Terminaciones vascas | -tegi = lugar ; -zale = aficionado a ; -tasun = cualidad ; -tsu = lleno de
@@ -510,9 +525,11 @@ idea: Una isla entre familias. Ya estaba antes de Roma y tomó palabras, no la g
 - El primer libro impreso es de **Bernat Etxepare**. ^2
 pre: En una lápida romana lees *Nescato*, y *neskato* es «muchacha». ¿Qué prueba? | Que ya se hablaba algo parecido => El aquitano era pariente del euskera. | Que el euskera viene del latín => Estaba antes que los romanos. | Que la lápida es falsa => Hay muchas con nombres así.
 ## Tomó palabras, no la gramática
-% tabla Latín ; Euskera ; Castellano / librum ; liburu ; libro / pacem ; bake ; paz / ecclesiam ; eliza ; iglesia | col 1 | col 2
-- Con los romanos llegaron **palabras** nuevas. ^1
-- El euskera las hizo suyas. Pero *etxe*, *ur* o *mendi* son de casa, y la **gramática** es otra. ^2
+% dib 100 56 | ico a 13 11 6 rojo book & caja a1 38 11 22 8 gris librum & flecha 50 11 60 11 gris & caja a2 74 11 24 8 rojo liburu :: Libro: del latín | ico b 13 26 6 rojo bird & caja b1 38 26 22 8 gris pacem & flecha 50 26 60 26 gris & caja b2 74 26 24 8 rojo bake :: Paz: del latín | ico c 13 41 6 rojo church & caja c1 38 41 22 8 gris ecclesiam & flecha 50 41 60 41 gris & caja c2 74 41 24 8 rojo eliza :: Iglesia: del latín | ! fig e 18 22 24 tierra casa & t 18 42 etxe & ico u 50 20 9 azul droplets & t 50 42 ur & fig m 82 24 21 verde montana & t 82 42 mendi :: Casa, agua, monte: estas son suyas
+- Con los romanos llegaron **palabras** nuevas: *librum* dio ***liburu***. ^0
+- *Pacem* dio ***bake***. ^1
+- *Ecclesiam*, ***eliza***. El euskera las hizo suyas. ^2
+- Pero *etxe*, *ur* o *mendi* son de casa, y la **gramática** es otra. ^3
 ! Decir que el euskera viene del latín: ha tomado palabras, pero su gramática es otra.
 > Pregunta de historia de la lengua o sociolingüística.
 > Se pide explicar el origen o el contacto con el latín, con ejemplos.
@@ -537,10 +554,10 @@ idea: Cinco dialectos, una forma común desde 1968 y una diferencia clave: saber
 - El **navarro**. ^2
 - Y al otro lado del Pirineo, el **navarro-labortano** y el **suletino**. ^4
 ## Batua: una forma para todos
-% red [book-open] Euskara batua | [school] Escuela => libros comunes ; [newspaper] Prensa => un solo texto ; [landmark] Administración => un mismo impreso ; [house] En casa => cada dialecto sigue
-- Con cinco dialectos, ¿cómo escribes **un** libro de texto? ^1
-- El **batua** es el estándar común para escribir. ^3
-- Los dialectos **siguen vivos**. ^4
+% dib 100 56 | fig a 10 14 14 azul persona & fig b 30 14 14 verde persona & fig c 50 14 14 ambar persona & fig d 70 14 14 naranja persona & fig e 90 14 14 rosa persona :: Cinco dialectos | flecha 13 23 41 33 azul & flecha 32 23 44 32 verde & flecha 50 23 50 31 ambar & flecha 68 23 56 32 naranja & flecha 87 23 59 33 rosa & fig l 50 41 20 rojo libro & t 50 53 euskara batua :: Un solo libro de texto para todos | ico s 14 41 6 gris school & ico n 28 41 6 gris newspaper & ico m 72 41 6 gris landmark & ico h 86 41 6 gris tv :: Escuela, prensa, impresos, televisión
+- Con cinco dialectos, ¿cómo escribes **un** libro de texto? ^0
+- El **batua** es el estándar común para escribir. ^1
+- Sirve en la escuela, la prensa y la Administración. Los dialectos **siguen vivos** en casa. ^2
 ## El camino hasta aquí
 % tiempo 1545 [book] Etxepare ; 1919 [landmark] Euskaltzaindia ; 1936 [volume-x] silencio ; 1968 [handshake] Arantzazu ; 1979 [scroll-text] Estatuto ; 1982 [school] ley
 - **Euskaltzaindia** es la academia de la lengua vasca. ^1
@@ -549,9 +566,9 @@ idea: Cinco dialectos, una forma común desde 1968 y una diferencia clave: saber
 - Con el **Estatuto** es oficial; con la **ley** de 1982, entra en la escuela. ^5
 pre: ¿Qué pasó en 1968 en Arantzazu? | Se acordó una forma común => Son las bases del batua, para escribir todos igual. | Se prohibió hablar euskera => Lo había apartado antes la dictadura. | Se aprobó el Estatuto vasco => Es de 1979.
 ## Saber no es usar
-% compara filas: Qué haces ; Lengua | [school] En clase: un examen ; euskera | [volleyball] En el recreo: un partido ; castellano
-- La escuela da **conocimiento**. ^1
-- La calle decide el **uso**. ^2
+% dib 100 56 | fig a 14 22 18 azul persona & fig b 34 22 18 rosa persona & ico m 24 9 5 verde message-circle & ico p 6 9 4 gris school & t 25 38 en clase & caja q 25 46 26 7 verde euskera :: La escuela da conocimiento | punt 50 4 50 52 gris & fig c 64 22 18 azul persona & fig d 84 22 18 rosa persona & ico n 74 9 5 naranja message-circle & ico v 74 28 4.4 gris volleyball & t 75 38 en el recreo & caja r 75 46 26 7 naranja castellano :: La calle decide el uso
+- La escuela da **conocimiento**. ^0
+- Las mismas personas, en el recreo: la calle decide el **uso**. ^1
 ! Creer que el batua sustituye a los dialectos: es la forma común para escribir, y conviven.
 nombra: Los dialectos del euskera | 1 | occidental ; central ; navarro ; navarro-labortano ; suletino
 orden: Camino hacia el batua | Primer libro impreso: Etxepare, 1545 > Se crea Euskaltzaindia: 1919 > Dictadura: fuera de la vida pública > Congreso de Arantzazu: 1968 > Oficial junto al castellano: Estatuto de 1979 > Ley de normalización del uso: 1982
@@ -587,10 +604,10 @@ idea: Sal a la calle, ya lo haré luego, en el corazón y en los ojos, la casa d
 - Y le dice: **sal fuera**, que te vea el mundo. ^3
 - Era cura, y en el mismo libro hay versos religiosos y versos de **amor**.
 ## Axular: ya lo haré luego
-% cadena [calendar] Hoy => gero > [calendar] Mañana => gero > [hourglass] Siempre => y no llega
+% dib 100 56 | fig a 14 26 22 azul persona & ico h1 38 14 7 ambar calendar & t 38 26 hoy & flecha 21 22 30 17 gris :: Hoy no: gero | ico h2 58 14 7 naranja calendar & t 58 26 mañana & arco 48 12 10 20 160 gris :: Mañana tampoco: gero | ico h3 78 14 7 rojo calendar & t 78 26 pasado & arco 68 12 10 20 160 gris & fig l 58 42 20 tierra libro & t 80 43 Gero (1643) :: Siempre después, y no llega
 - ***Gero*** significa **después**. ^0
-- El libro habla de quien lo deja todo **para luego**. ^2
-- Es la prosa más cuidada de los clásicos vascos.
+- Hoy no, mañana tampoco. ^1
+- El libro habla de quien lo deja todo **para luego**. Es la prosa más cuidada de los clásicos vascos. ^2
 pre: «Mañana empiezo a estudiar.» ¿Qué libro vasco habla justo de eso? | *Gero* => Significa «después»: dejarlo todo para luego. | *Biotz-begietan* => Son poemas de Lizardi. | *Nire aitaren etxea* => Habla de defender la casa.
 ## Lizardi: en el corazón y en los ojos
 % dib 100 56 | ico 24 22 11 verde eye & t 24 42 lo que ve | ico 76 22 11 rosa heart & t 76 42 lo que siente | flecha 38 22 62 22 k & t 50 14 y | t 50 52 biotz-begietan
@@ -636,8 +653,8 @@ idea: Un pueblo que no está en ningún mapa y alguien que inventa versos cantad
 - *-ko-ak*: «**los de**» Obaba. ^2
 - **Bernardo Atxaga** une muchas historias en ese lugar. Premio Nacional de Narrativa en 1989.
 ## Bertsolaritza: improvisar cantando
-% cadena [megaphone] Tema => te lo dan ahora > [music] Doinua => eliges melodía > [flag] Final => el último verso > [mic] Bertsoa => cantas hacia él
-- Un ***bertsolari*** improvisa versos **cantados** ante el público. ^0
+% dib 100 56 | linea 2 42 98 42 gris & fig a 50 30 24 rojo persona & ico m 38 18 5 gris mic & fig p1 8 35 13 azul persona & fig p2 18 35 13 verde persona & fig p3 82 35 13 naranja persona & fig p4 92 35 13 rosa persona & ico t 14 12 5 ambar megaphone & t 27 12 el tema :: Te lo dan ahora mismo | ico d 86 12 5 azul music & t 72 12 doinua :: Eliges una melodía conocida | bola v1 34 49 3 gris 1 & bola v2 45 49 3 gris 2 & bola v3 56 49 3 gris 3 & bola v4 67 49 4 verde 4 :: Piensas primero el último verso | tinte v1 rojo & tinte v2 rojo & tinte v3 rojo :: Y cantas hacia él
+- Un ***bertsolari*** improvisa versos **cantados** ante el público. El tema se lo dan en el momento. ^0
 - Con rima y con una melodía fija. ^1
 - El truco: piensa primero el **final**. ^2
 - Y canta hasta llegar a él. ^3

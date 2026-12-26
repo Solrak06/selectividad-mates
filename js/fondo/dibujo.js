@@ -13,7 +13,7 @@ ej: Con $OP=50$ y radio 30, el segmento tangente mide $\sqrt{50^2-30^2}=40$ mm. 
 Conviene escribir las condiciones antes de coger el compás. Cada una da una línea donde puede estar el centro; con dos líneas ya hay un cruce. Si te sobra una condición, sirve para comprobar.
 ej: «Tangente a la recta en T y que pase por P» son dos condiciones: perpendicular por T y mediatriz de TP.
 ## Redondear una esquina
-Puntos a igual distancia de dos rectas son los de su bisectriz, pero para trazar un enlace de radio dado es más rápido dibujar las dos paralelas a esa distancia. Su cruce es el centro, y desde él se bajan las perpendiculares que marcan los puntos de tangencia.
+Los puntos a igual distancia de dos rectas están en su bisectriz. Pero, si te dan el radio, es más rápido dibujar las dos paralelas a esa distancia. Su cruce es el centro, y desde él se bajan las perpendiculares que marcan los puntos de tangencia.
 ej: Enlace de radio 15 en una esquina de 90°: el centro queda a 15 mm de cada lado, y el arco es un cuarto de circunferencia.
 
 # potencia
@@ -57,13 +57,13 @@ ej: Los hornos solares, los faros de los coches y los micrófonos de campo usan 
 
 # tangentes-conicas
 ## La tangente parte un ángulo en dos
-Es la ley de la reflexión: un rayo que sale de un foco de la elipse rebota y pasa por el otro, y para eso la tangente tiene que formar el mismo ángulo con los dos radios. Recordar el rebote evita aprenderse tres reglas.
+Es la ley de la reflexión: un rayo que sale de un foco de la elipse rebota y pasa por el otro. Para eso, la tangente tiene que formar el mismo ángulo con los dos radios. Recordar el rebote evita aprenderse tres reglas.
 ej: Una mesa de billar elíptica: la bola lanzada desde un foco, sin efecto, pasa por el otro después de tocar la banda.
 ## Las cónicas también tienen tangente
 La idea es la misma que en la circunferencia, donde los dos focos se han juntado en el centro: los dos radios vectores coinciden, y la bisectriz exterior pasa a ser la perpendicular al radio.
 ej: En una elipse, en los extremos del eje menor los dos radios vectores son iguales y la tangente es paralela al eje mayor.
 ## La circunferencia focal
-La focal da mucho juego porque convierte problemas de tangentes en problemas de simetría y de circunferencias. Si te piden las tangentes desde un punto exterior, basta con cortar la focal con un arco con centro en ese punto que pase por el otro foco.
+La focal convierte un problema de tangentes en uno de circunferencias. ¿Te piden las tangentes desde un punto exterior? Traza un arco con centro en ese punto y que pase por el otro foco: donde corte a la focal está la clave.
 ej: El pie de la perpendicular desde un foco a cualquier tangente cae siempre en la circunferencia principal.
 
 # homologia
@@ -132,7 +132,7 @@ ej: Nueva línea de tierra paralela a la planta de un segmento: en el nuevo alza
 No es una fórmula nueva: es Pitágoras con el segmento, su planta y la diferencia de alturas. El ángulo entre la hipotenusa y el cateto de la planta es la inclinación del segmento respecto al suelo.
 ej: Planta de 40 mm y diferencia de cotas de 30 mm: el segmento mide 50 mm.
 ## Abatir: tumbar el plano
-El radio con el que gira cada punto no es la distancia que se ve en la planta, sino la real a la charnela, y se halla con un triángulo rectángulo. Olvidarlo es el fallo más común al abatir.
+El radio con el que gira cada punto no es la distancia que se ve en la planta. Es la distancia real a la charnela, y se halla con un triángulo rectángulo. Olvidarlo es el fallo más común al abatir.
 ej: Un punto a 30 mm de la charnela en planta y a 40 mm de altura gira con radio 50 mm.
 ## Qué truco conviene
 Se elige por lo que te piden. Una distancia suelta, triángulo. Una figura plana entera, abatimiento. Un sólido inclinado o un plano que quieres ver de canto, cambio de plano. El giro sirve para lo mismo que el cambio, pero mueve la figura en vez de la pared.
@@ -146,7 +146,7 @@ ej: Cubo: 6 caras y 8 vértices suman 14, y $14-2=12$ aristas.
 Que un sólido sea recto u oblicuo depende de si la línea que une los centros de las bases es perpendicular a ellas. En los oblicuos las caras laterales dejan de ser rectángulos y el desarrollo se complica.
 ej: Un prisma hexagonal recto tiene ocho caras: dos hexágonos y seis rectángulos.
 ## La altura del tetraedro
-El pie de la altura está en el centro del triángulo de la base. En la planta se dibuja el triángulo con sus tres radios, y con uno de ellos como cateto y la arista como hipotenusa sale la altura.
+El pie de la altura está en el centro del triángulo de la base. Dibuja la planta: el triángulo y uno de sus radios. Ese radio es un cateto y la arista, la hipotenusa. El otro cateto es la altura.
 ej: Con arista de 50 mm, la altura es de unos 40,8 mm.
 ## La diagonal del cubo
 Es dos veces Pitágoras: primero en la cara y luego en el rectángulo. Un cubo apoyado en un vértice tiene esa diagonal en vertical, y su planta es un hexágono regular.

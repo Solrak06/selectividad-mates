@@ -12,11 +12,11 @@ idea: Una molécula con dos lados que se agarra a sus vecinas. De ahí sale casi
 - Esa unión se llama **enlace de hidrógeno** (o puente de hidrógeno). Es débil, pero hay muchísimos. ^1
 - Por eso cuesta separarlas: de ahí salen casi todas las propiedades del agua. ^2
 ## Para qué sirve que se agarren
-% tabla Propiedad ; Por qué ; Para qué sirve / Disolvente ; Es polar ; Transporte y reacciones / Calor específico alto ; Enlaces de hidrógeno ; Regula la temperatura / Cohesión ; Enlaces de hidrógeno ; Sube la savia / Hielo menos denso ; Estructura abierta ; Vida bajo el hielo | fila 1 Rodea y separa a los iones | fila 2 Cuesta calentarla y cuesta enfriarla | fila 3 Una molécula tira de la siguiente | fila 4 El hielo flota y abriga lo de abajo
+% dib 100 56 | bola na 26 25 6 lila Na+ & bola o1 26 13 4 rojo O & bola o2 38 25 4 rojo O & bola o3 26 37 4 rojo O & bola o4 14 25 4 rojo O & bola cl 74 25 7 verde Cl- & bola g1 74 12.5 3 claro H & bola g2 86.5 25 3 claro H & bola g3 74 37.5 3 claro H & bola g4 61.5 25 3 claro H & t 26 47 mira con el oxígeno & t 74 47 mira con el hidrógeno :: Disuelve: rodea y separa los iones de la sal | ! poli azul 0,30 52,30 60,46 0,46 & poli #e8c88a 52,30 100,30 100,46 60,46 & ico s 50 10 7 ambar sun & fig p 84 24 12 rosa persona & t 26 23 el mar, templado & t 80 51 la arena, quema :: Cuesta calentarla: hace falta mucho calor | ! poli tierra 0,42 100,42 100,48 0,48 & fig a 50 24 36 verde arbol & corre azul 7 9 50,44 50,38 50,28 50,16 & flecha 62 40 62 14 azul & t 78 27 sube la savia :: Cohesión: cada molécula tira de la siguiente | ! poli azul 4,18 96,18 88,47 12,47 & +poli #e6f6fd 4,12 96,12 96,18 4,18 & fig f1 36 34 9 naranja pez & fig f2 64 38 7 ambar pez< & t 50 8 hielo & +t 50 27 agua líquida :: El hielo flota y abriga lo de abajo
 - Disuelve las sustancias con carga o polares: la sangre y la savia son, sobre todo, agua. ^0
-- Absorbe mucho calor antes de calentarse: tu temperatura no da saltos. ^1
+- Absorbe mucho calor antes de calentarse (**calor específico** alto): tu temperatura no da saltos. ^1
 - En las plantas, la columna de agua sube sin romperse. ^2
-- El hielo flota: un lago se congela por arriba y debajo sigue habiendo vida. ^3
+- El hielo es menos denso y flota: un lago se congela por arriba y debajo sigue habiendo vida. ^3
 pre: Sudas mucho en agosto y tu temperatura apenas sube. ¿Qué propiedad del agua te ayuda? | Que absorbe mucho calor => Calentarla cuesta, y evaporarla todavía más. | Que disuelve las sales => Eso sirve para transportar, no para enfriar. | Que flota al helarse => Eso protege a los peces de un lago.
 ## Sales y ósmosis
 % osmosis iso | hipo | hiper
@@ -206,10 +206,10 @@ idea: Tres maneras de estar vivo. Y una vieja historia: la bacteria que se qued�
 - Las pruebas: tienen ADN circular propio, ribosomas 70S, doble membrana y se dividen solas. ^2
 pre: Encuentras en una célula un orgánulo con ADN circular y doble membrana. ¿De dónde vino, según Margulis? | De una bacteria => Fue engullida y se quedó a vivir. | Del núcleo => El ADN del núcleo es lineal. | De un virus => Un virus no tiene ribosomas propios.
 ## Con qué se ve cada cosa
-% tabla Qué ; Tamaño ; Con qué se ve / Óvulo humano ; 100 µm ; A simple vista, apenas / Célula vegetal ; 50 µm ; Microscopio óptico / Bacteria ; 2 µm ; Microscopio óptico / Ribosoma ; 0,025 µm ; Microscopio electrónico | fila 1 Una décima de milímetro | fila 2 Se ven la pared y el núcleo | fila 3 Pequeña, pero se ve | fila 4 Cien veces menor que una bacteria
-- El ojo distingue cosas de unas 100 µm: un óvulo está en el límite. ^0
-- El microscopio **óptico** llega hasta unas 0,2 µm: se ven células y núcleos. ^1
-- Para ribosomas y membranas hace falta el **electrónico**. ^3
+% dib 100 56 | linea 6 30 96 30 tinta & linea 14 28.5 14 31.5 tinta & linea 33 28.5 33 31.5 tinta & linea 52 28.5 52 31.5 tinta & linea 71 28.5 71 31.5 tinta & linea 90 28.5 90 31.5 tinta & t 14 34.5 100 µm & t 33 34.5 10 µm & t 52 34.5 1 µm & t 71 34.5 0,1 µm & t 90 34.5 0,01 µm & bola a 11 17 7.5 ambar & +bola a2 11 17 2.4 naranja & t 11 6 óvulo & ico e 7 42 4 gris eye & poli gris 3,47 14,47 14,49.5 3,49.5 :: A simple vista: hasta unas 100 µm | caja c 25 19 9 7 verde & +bola c2 25 19 1.8 lila & t 34 12 célula vegetal & caja b 46.3 24 4.6 2.4 naranja & t 47 20 bacteria & ico m 40 42 4 azul microscope & poli azul 3,47 65,47 65,49.5 3,49.5 & t 40 52.8 óptico :: Microscopio óptico: hasta unas 0,2 µm | bola r 82.4 25 1.4 rojo & t 82 19.5 ribosoma & ico x 82 42 4 rojo zap & poli rojo 65,47 97,47 97,49.5 65,49.5 & t 82 52.8 electrónico :: Más pequeño: solo el electrónico
+- El ojo distingue cosas de unas 100 µm: un óvulo humano está en el límite. ^0
+- El microscopio **óptico** llega hasta unas 0,2 µm: se ven células, núcleos y bacterias. ^1
+- Para ribosomas y membranas hace falta el **electrónico**: usa electrones en vez de luz. ^2
 ej: ¿Por qué un glóbulo rojo estalla en agua destilada y una célula vegetal no? || En las dos entra agua por ósmosis, porque el medio es hipotónico. El glóbulo solo tiene membrana, que se rompe. La célula vegetal tiene pared de celulosa, que resiste la presión: queda turgente.
 ! Decir que las células vegetales no tienen mitocondrias. Tienen mitocondrias y cloroplastos.
 > Dibujo de una célula o de un orgánulo con números: nombra y da la función.
@@ -546,9 +546,11 @@ ver: traduce TACGGACTTATC | codones :: El ARN mensajero, listo para leer | lee 1
 # codigo-genetico | El código genético y los interruptores | Genética
 idea: Un diccionario de 64 palabras para 20 significados. Y genes que solo se encienden cuando hacen falta.
 ## El código genético
-% tabla Característica ; Qué significa / Universal ; Casi igual en todos los seres vivos / Degenerado ; Varios codones, el mismo aminoácido / Sin solapamiento ; Cada base se lee una sola vez / Sin ambigüedad ; Un codón, un solo aminoácido | fila 1 Por eso una bacteria puede leer un gen humano | fila 2 Hay 64 codones para 20 aminoácidos | fila 3 De tres en tres, sin repetir | fila 4 Cada trío tiene un solo significado
-- Es el diccionario entre codones y aminoácidos. ^0
-- Que sea **degenerado** protege: muchos cambios de una base no cambian la proteína. ^1
+% dib 100 56 | linea 4 40 96 40 gris & caja a 20 40 24 9 azul AUG & caja b 50 40 24 9 verde GUU & caja c 80 40 24 9 naranja UUU & bola p 20 20 7 azul Met & bola q 50 20 7 verde Val & bola r 80 20 7 naranja Fen & flecha 20 34 20 28 tinta & flecha 50 34 50 28 tinta & flecha 80 34 80 28 tinta :: Tres letras del ARN piden un aminoácido | ico x 9 8 4.6 lima bug & fig y 91 9 10 rosa persona & t 50 8 el mismo diccionario :: Universal: lo leen igual una bacteria y tú | ! caja d 16 38 18 8 verde GUU & caja e 38.6 38 18 8 verde GUC & caja f 61.3 38 18 8 verde GUA & caja g 84 38 18 8 verde GUG & bola v 50 15 8 verde Val & flecha 18 33 41 19 verde & flecha 39.6 33 46 24 verde & flecha 60.3 33 54 24 verde & flecha 82 33 59 19 verde :: Degenerado: varios codones, el mismo aminoácido | ! caja h 20 28 27 11 azul AUG & caja i 50 28 27 11 verde GUU & caja j 80 28 27 11 naranja UUU & cota 6.5 37 33.5 37 tinta & cota 36.5 37 63.5 37 tinta & cota 66.5 37 93.5 37 tinta & t 20 42 1 & t 50 42 2 & t 80 42 3 :: Sin solapamiento: de tres en tres, sin repetir letra
+- Es el diccionario entre codones y aminoácidos. Cada codón pide uno solo: no hay **ambigüedad**. ^0
+- Es **universal**: casi igual en todos los seres vivos. Por eso una bacteria puede leer un gen humano. ^1
+- Es **degenerado**: hay 64 codones para 20 aminoácidos. Eso protege, porque muchos cambios de una base no cambian la proteína. ^2
+- No hay **solapamiento**: cada base se lee una sola vez. ^3
 ## Si cambia una letra
 % traduce TACGGACTTATC | fin :: La proteína original: Met-Pro-Glu | cambia 9 G :: GAA pasa a GAG: sigue siendo Glu | cambia 8 U :: GAA pasa a GUA: ahora es Val | quita 4 :: Al perder una base, cambia todo lo que sigue
 - Cambiar una base puede no notarse: mutación **silenciosa**. ^1
@@ -598,10 +600,13 @@ idea: Una letra, un trozo o un cromosoma entero. Unos no se notan; otros lo camb
 - En las plantas es habitual tener juegos completos de más. ^2
 pre: Una persona tiene tres cromosomas 21. ¿Cuándo suele ocurrir el fallo? | En la meiosis => Un gameto se lleva dos copias en vez de una. | Al traducir el ARN => Eso cambiaría una proteína suelta. | Al curar una herida => No afectaría a todas sus células.
 ## Qué las provoca
-% red [dna] Mutaciones | [dices] Errores al copiar, sin causa externa ; [sun] Rayos UV y rayos X ; [cigarette] Tabaco y sustancias químicas ; [bug] Algunos virus
-- Muchas son **espontáneas**: errores de copia. ^1
-- Otras las causa un **mutágeno**: radiación, sustancias o virus. ^3
-- La mayoría se repara o no se nota. ^4
+% dib 100 56 | linea 6 24 94 24 gris & linea 6 36 94 36 gris & caja b0 10.0 30.0 3.4 10.6 verde & caja b1 18.0 30.0 3.4 10.6 rosa & caja b2 26.0 30.0 3.4 10.6 azul & caja b3 34.0 30.0 3.4 10.6 azul & caja b4 42.0 30.0 3.4 10.6 ambar & caja b5 50.0 30.0 3.4 10.6 verde & caja b6 58.0 30.0 3.4 10.6 verde & caja b7 66.0 30.0 3.4 10.6 rosa & caja b8 74.0 30.0 3.4 10.6 azul & caja b9 82.0 30.0 3.4 10.6 azul & caja b10 90.0 30.0 3.4 10.6 ambar :: Un trozo de ADN, sin errores | tinte b2 rojo & ico d 23.5 47 4.4 gris dices & t 41 47 error al copiar :: Espontáneas: un fallo de copia, sin causa externa | ico s 50 8 6 ambar sun & flecha 50 15.5 50 22 ambar & tinte b5 rojo & t 70 8 rayos UV y X :: Un mutágeno físico: la radiación | ico c 14 8 5 tierra cigarette & flecha 14 14.5 14 22 tierra & tinte b0 rojo & tinte b1 rojo & t 31 8 tabaco :: Un mutágeno químico | ico v 84 47 4.6 lila bug & tinte b9 lila & tinte b8 lila & t 70 47 un virus :: Algunos virus meten su material | tinte b2 verde & tinte b5 verde & tinte b0 verde & tinte b1 verde & ico w 92 9 4.6 verde wrench :: La mayoría se repara o no se nota
+- El ADN se copia miles de veces, y a veces cambia. ^0
+- Muchas mutaciones son **espontáneas**: errores de copia. ^1
+- Otras las causa un **mutágeno**: rayos UV, rayos X. ^2
+- También sustancias químicas, como las del tabaco. ^3
+- Y algunos virus. ^4
+- La mayoría se repara o no se nota. ^5
 ## Cuáles se heredan
 % dib 100 56 | fig a 11 27 26 azul persona & bola m 13.6 29 1.7 rojo & flecha 20 30 28 30 tinta & fig b 35 33 14 azul nino & t 11 45 en la piel & t 35 45 no la tiene :: Una mutación en la piel se queda en esa persona | fig c 62 27 26 azul persona & bola n 62 37 1.7 rojo & flecha 71 30 79 30 tinta & fig d 87 33 14 rojo nino & t 62 45 en un gameto & t 87 45 en todo él :: Si está en el óvulo o el espermatozoide, la llevan todas las células del hijo
 - Una mutación en la piel no la heredan tus hijos. ^0
@@ -724,9 +729,10 @@ idea: A veces se reparten dos cosas a la vez, y a veces ninguno de los dos alelo
 - En los dos casos, la proporción es 1 : 2 : 1. ^1
 pre: Cruzas dos flores rosas, hijas de roja y blanca. ¿Qué proporción de rosas esperas? | La mitad => La proporción es 1 : 2 : 1. | Todas => También salen rojas y blancas. | Una cuarta parte => Esa es la de las rojas, y la de las blancas.
 ## Los grupos sanguíneos
-% tabla Grupo ; Genotipos posibles / A ; $I^AI^A$ o $I^Ai$ / B ; $I^BI^B$ o $I^Bi$ / AB ; $I^AI^B$ / 0 ; $ii$ | fila 1 Puede llevar un 0 escondido | fila 2 También | fila 3 Se ven los dos: codominancia | fila 4 Solo con dos recesivos
+% dib 100 56 | bola a 14 24 8.5 rojo & +bola an 14 24 3.6 #d93f22 & +bola a0 14.0 14.6 1.9 azul & +bola a1 22.1 19.3 1.9 azul & +bola a2 22.1 28.7 1.9 azul & +bola a3 14.0 33.4 1.9 azul & +bola a4 5.9 28.7 1.9 azul & +bola a5 5.9 19.3 1.9 azul & t 14 41 grupo A & t 14 46 $I^AI^A$ o $I^Ai$ :: Glóbulos rojos con la marca A | bola b 38 24 8.5 rojo & +bola bn 38 24 3.6 #d93f22 & +bola b0 38.0 14.6 1.9 ambar & +bola b1 46.1 19.3 1.9 ambar & +bola b2 46.1 28.7 1.9 ambar & +bola b3 38.0 33.4 1.9 ambar & +bola b4 29.9 28.7 1.9 ambar & +bola b5 29.9 19.3 1.9 ambar & t 38 41 grupo B & t 38 51 $I^BI^B$ o $I^Bi$ :: Con la marca B | bola c 62 24 8.5 rojo & +bola cn 62 24 3.6 #d93f22 & +bola c0 62.0 14.6 1.9 azul & +bola c1 70.1 19.3 1.9 ambar & +bola c2 70.1 28.7 1.9 azul & +bola c3 62.0 33.4 1.9 ambar & +bola c4 53.9 28.7 1.9 azul & +bola c5 53.9 19.3 1.9 ambar & t 62 41 grupo AB & t 62 46 $I^AI^B$ :: Con las dos: A y B son codominantes | bola d 86 24 8.5 rojo & +bola dn 86 24 3.6 #d93f22 & t 86 41 grupo 0 & t 86 51 $ii$ :: Sin ninguna: solo con dos recesivos
 - Hay tres alelos: $I^A$, $I^B$ e $i$. Cada persona lleva dos. ^0
-- A y B son codominantes entre sí, y los dos dominan sobre $i$. ^2
+- $I^A$ e $I^B$ dominan sobre $i$: por eso el A y el B pueden llevar un $i$ escondido. ^1
+- A y B son **codominantes** entre sí: se ven los dos. ^2
 - Dos personas del grupo A pueden tener un hijo del 0, si las dos son $I^Ai$. ^3
 ! Aplicar 9 : 3 : 3 : 1 a genes del mismo cromosoma: viajan juntos.
 > Problema de grupos sanguíneos: qué hijos puede tener una pareja.
@@ -778,10 +784,11 @@ fin: Uno de cada cuatro, y siempre varón.
 # microbiologia | Microbios y virus | Microbios y defensas
 idea: Una cápsula con instrucciones que no hace nada hasta que encuentra una célula.
 ## Quién es quién
-% tabla Microbio ; Qué es ; Ejemplo / Virus ; No es una célula ; Gripe, VIH / Bacteria ; Célula procariota ; Salmonela / Hongo ; Célula eucariota ; Levadura, moho / Protozoo ; Célula eucariota ; Plasmodio, malaria | fila 1 Solo material genético y proteína | fila 2 Sin núcleo | fila 3 Con núcleo y pared de quitina | fila 4 Una célula que se mueve y come
-- **Microorganismo** es todo lo que no ves sin microscopio. ^0
-- Saber cuál es importa: cada uno se combate de una forma. ^1
-- Los virus quedan fuera de los reinos: no son células. ^0
+% dib 100 56 | linea 18.0 23.0 21.4 23.0 rojo & bola v0 21.8 23.0 1.2 rojo & linea 16.5 26.5 18.9 28.9 rojo & bola v1 19.2 29.2 1.2 rojo & linea 13.0 28.0 13.0 31.4 rojo & bola v2 13.0 31.8 1.2 rojo & linea 9.5 26.5 7.1 28.9 rojo & bola v3 6.8 29.2 1.2 rojo & linea 8.0 23.0 4.6 23.0 rojo & bola v4 4.2 23.0 1.2 rojo & linea 9.5 19.5 7.1 17.1 rojo & bola v5 6.8 16.8 1.2 rojo & linea 13.0 18.0 13.0 14.6 rojo & bola v6 13.0 14.2 1.2 rojo & linea 16.5 19.5 18.9 17.1 rojo & bola v7 19.2 16.8 1.2 rojo & bola v 13 23 5.4 rojo & +curva blanco 10.4,22 12,24.6 13.4,21.4 15.4,24 & t 13 38 virus & t 13 43 gripe, VIH :: Material genético y proteína: no es una célula | forma verde 28,24 30,18.5 38,17.5 46,18.5 48,24 46,29.5 38,30.5 30,29.5 & +curva blanco 33,24 35.4,21.4 37.4,26.4 39.6,21.6 42,25.4 43.4,23 & linea 48.5 24 53 22 verde & t 38 38 bacteria & t 38 43 salmonela :: Una célula sin núcleo | bola l 63 25 7 ambar & +bola ln 62 26 2.5 naranja & bola l2 69.4 17.6 3.6 ambar & t 63.5 38 hongo & t 63.5 43 levadura, moho :: Con núcleo y pared de quitina | forma lila 79,26 81,18 87,20 91,14.6 96,20 94.6,27 90,32 84,31.6 & +bola pn 88 24.6 2.6 #5b3fb0 & t 88 38 protozoo & t 87 48 malaria :: Una célula que se mueve y come
+- **Microorganismo** es todo lo que no ves sin microscopio. Los **virus** quedan fuera de los reinos: no son células. ^0
+- Una **bacteria** es una célula procariota: su ADN va suelto. Se combate con antibióticos. ^1
+- Un **hongo** es eucariota, como tú: tiene núcleo. ^2
+- Un **protozoo**, también. Saber cuál es importa: cada uno se combate de una forma. ^3
 ## Un virus por piezas
 % dib 100 56 | poli rojo 50,6 62,13 62,26 50,33 38,26 38,13 & t 78 14 cápsida de proteína :: Una caja de proteínas | curva claro 44,14 54,17 46,21 55,25 & t 22 20 ADN o ARN :: Dentro, las instrucciones | caja t 50 39 6 12 lila & linea 48 45 38 40 lila & linea 38 40 34 51 lila & linea 52 45 62 40 lila & linea 62 40 66 51 lila & t 80 46 patas para engancharse :: Y algo con lo que agarrarse a una célula
 - Los **virus** son ADN o ARN dentro de una **cápsida** de proteínas. ^1
@@ -836,10 +843,11 @@ idea: Se copian cada veinte minutos y se pasan genes. También hacen yogur y lim
 - Así se extiende la resistencia a los antibióticos. ^2
 pre: Una bacteria resistente le pasa un plásmido a su vecina. ¿Qué le ocurre a la vecina? | Que se vuelve resistente => Así se extiende la resistencia: por conjugación. | Que muere al recibirlo => El plásmido no la daña. | Que se convierte en virus => El plásmido es ADN de bacteria.
 ## Trabajan para nosotros
-% red [bug] Microorganismos | [wheat] *Saccharomyces*: pan, vino, cerveza ; [milk] *Lactobacillus*: yogur y queso ; [pill] *Penicillium*: antibióticos ; [droplets] Bacterias de depuradora: limpian el agua
-- Las levaduras fermentan azúcar: dan alcohol y $\mathrm{CO_2}$. ^1
-- Un hongo dio el primer antibiótico, la penicilina, descubierta por Fleming en 1928. ^3
-- Usar microbios para eliminar contaminantes es la **biorremediación**. ^4
+% dib 100 56 | poli suave 5,24 5,41 21,41 21,24 & linea 5 24 5 41 gris & linea 5 41 21 41 gris & linea 21 41 21 24 gris & bola a0 9 31 1.7 ambar & bola a1 16.6 29 1.7 ambar & bola a2 12.4 35 1.7 ambar & bola a3 17.4 36 1.7 ambar & bola a4 8.4 38 1.7 ambar & vibra a0 .5 .5 & vibra a2 .5 .4 & vibra a3 .4 .5 & flecha 13 22 13 17 ambar & ico p1 9 10 4.6 ambar croissant & ico p2 19 10 4.6 ambar wine & t 13 46 levadura :: Fermenta azúcar: pan, vino y cerveza | poli suave 30,24 30,41 46,41 46,24 & linea 30 24 30 41 gris & linea 30 41 46 41 gris & linea 46 41 46 24 gris & bola b0 34 31 1.7 azul & bola b1 41.6 29 1.7 azul & bola b2 37.4 35 1.7 azul & bola b3 42.4 36 1.7 azul & bola b4 33.4 38 1.7 azul & vibra b0 .5 .5 & vibra b2 .5 .4 & vibra b3 .4 .5 & flecha 38 22 38 17 azul & ico p3 38 10 5 azul milk & t 38 51 *Lactobacillus* :: Con la leche hace yogur y queso | poli suave 55,24 55,41 71,41 71,24 & linea 55 24 55 41 gris & linea 55 41 71 41 gris & linea 71 41 71 24 gris & bola c0 59 31 1.7 verde & bola c1 66.6 29 1.7 verde & bola c2 62.4 35 1.7 verde & bola c3 67.4 36 1.7 verde & bola c4 58.4 38 1.7 verde & vibra c0 .5 .5 & vibra c2 .5 .4 & vibra c3 .4 .5 & flecha 63 22 63 17 verde & ico p4 63 10 5 verde pill & t 63 46 *Penicillium* :: Un hongo que fabrica penicilina | poli suave 80,24 80,41 96,41 96,24 & linea 80 24 80 41 gris & linea 80 41 96 41 gris & linea 96 41 96 24 gris & bola d0 84 31 1.7 tierra & bola d1 91.6 29 1.7 tierra & bola d2 87.4 35 1.7 tierra & bola d3 92.4 36 1.7 tierra & bola d4 83.4 38 1.7 tierra & vibra d0 .5 .5 & vibra d2 .5 .4 & vibra d3 .4 .5 & flecha 88 22 88 17 cian & ico p5 88 10 5 cian droplets & t 87 51 depuradora :: Bacterias que limpian el agua sucia
+- Las levaduras (*Saccharomyces*) fermentan azúcar: dan alcohol y $\mathrm{CO_2}$. ^0
+- *Lactobacillus* convierte la leche en yogur y queso. ^1
+- Un hongo dio el primer antibiótico, la penicilina, descubierta por Fleming en 1928. ^2
+- Usar microbios para eliminar contaminantes es la **biorremediación**. ^3
 ! Pensar que la conjugación es reproducción: pasa genes, pero no nacen bacterias nuevas.
 > Explicar cómo se extiende la resistencia a los antibióticos.
 clasifica: ¿Para qué se usa? | Alimentos: yogur, pan, vino ; Medicina: penicilina, insulina ; Medio ambiente: depuradoras, vertidos de petróleo
@@ -875,10 +883,11 @@ idea: Tijeras, pegamento y una bacteria que copia. Desde hace poco, también un 
 - Jennifer Doudna y Emmanuelle Charpentier recibieron el Nobel de Química en 2020 por este método. ^3
 pre: Quieres que Cas9 corte otro gen distinto. ¿Qué cambias? | El ARN guía => Él es quien busca la secuencia. | La proteína Cas9 => Corta donde le dicen: sirve la misma. | La célula entera => El método vale para muchas células.
 ## Tres palabras que se confunden
-% tabla Técnica ; Qué hace / Transgénico ; Lleva un gen de otra especie / Clonación ; Copia idéntica de un gen o de un ser vivo / Terapia génica ; Corrige un gen en una persona | fila 1 Un maíz con un gen de bacteria | fila 2 La oveja Dolly, en 1996 | fila 3 Se usa en algunas enfermedades raras
-- Un **transgénico** lleva un gen de otra especie. ^0
-- **Clonar** es hacer copias, no mejorar. ^1
-- La **terapia génica** cura; no pretende crear personas a la carta. ^2
+% dib 100 56 | forma verde 8,24 10,17.5 20,16.5 30,17.5 32,24 30,30.5 20,31.5 10,30.5 & +curva blanco 13,24 16,21 18,27 21,21 24,26 & +caja g 26.4 24 4 4 rojo & t 20 38 bacteria & t 27.5 11 gen & fig m 78 25 26 verde brote & t 78 44 maíz :: Una bacteria tiene un gen que resiste una plaga | +caja g2 26.4 24 4 4 rojo & mueve g2 26.4 24 52 14 78 25 & t 50 7 transgénico :: Transgénico: ese gen pasa a otra especie | ! linea 17 33 17 40 gris & linea 26 33 26 40 gris & bola a1 17 28 5 papel & bola a2 22 26 6 papel & bola a3 27 28 5 papel & bola a4 22 30.5 5.4 papel & +bola a5 32.5 24 3.4 gris & linea 67 33 67 40 gris & linea 76 33 76 40 gris & bola b1 67 28 5 papel & bola b2 72 26 6 papel & bola b3 77 28 5 papel & bola b4 72 30.5 5.4 papel & +bola b5 82.5 24 3.4 gris & flecha 40 27 56 27 tinta & t 48 9 clonación & t 22 46 original & t 72 46 copia :: Clonar: una copia idéntica | ! fig p 24 25 26 azul persona & +caja h 24 28 4.6 4.6 rojo & t 24 44 gen que falla & fig q 76 25 26 azul persona & +caja i 76 28 4.6 4.6 verde & t 76 44 gen correcto & flecha 38 25 60 25 verde & t 50 9 terapia génica :: Terapia génica: se corrige un gen en una persona
+- Un gen es un trozo de ADN con una instrucción. ^0
+- Un **transgénico** lleva un gen de otra especie. ^1
+- **Clonar** es hacer copias, no mejorar. La oveja Dolly nació en 1996. ^2
+- La **terapia génica** cura; no pretende crear personas a la carta. ^3
 ej: ¿Por qué una bacteria puede fabricar insulina humana? || Porque el código genético es universal: los mismos codones significan los mismos aminoácidos en la bacteria y en la persona. Se usa el gen sin intrones, porque las bacterias no saben eliminarlos.
 ! Llamar transgénico a cualquier organismo modificado: tiene que llevar un gen de otra especie.
 > Pasos para que una bacteria produzca insulina humana.
@@ -910,9 +919,11 @@ idea: Primero la piel, después los que atacan a todos y, al final, los especial
 - Si algo entra, actúa la **innata**: igual contra todos. ^1
 - Si no basta, llega la **adaptativa**: aprende a reconocer a ese enemigo y lo recuerda. ^2
 ## La defensa innata
-% red [shield] Defensa innata | [flame] Inflamación: más sangre, calor y rojez ; [circle-dot] Fagocitos: se comen al invasor ; [thermometer] Fiebre: frena a los microbios ; [radio] Interferón: avisa a las células vecinas
+% dib 100 56 | poli #f2b8a0 0,14 40,14 44,28 56,28 60,14 100,14 100,34 0,34 & poli #d9604a 0,40 100,40 100,48 0,48 & +bola m1 47 20 1.8 verde & +bola m2 52 24 1.8 verde & +bola m3 50 14 1.8 verde & flecha 50 3 50 10 verde & t 70 6 entran microbios & t 13 24 piel :: Un corte en la piel: la primera barrera se ha roto | corre #ffb3a3 12 14 0,44 100,44 & poli #ff7d5c 30,14 40,14 44,28 56,28 60,14 70,14 66,34 34,34 & +flecha 36 39 42 32 rojo & +flecha 64 39 58 32 rojo & t 16 52 más sangre :: Inflamación: calor, rojez e hinchazón | bola f 50 40 4 papel & mueve f 50 40 50 21 & crece f 6.4 & quita m2 & mueve m1 47 20 48.4 22 & mueve m3 50 14 51.6 24.6 & t 84 52 fagocito :: El fagocito sale de la sangre y se los come | ico t 90 8 5 rojo thermometer & t 90 24 fiebre :: Fiebre: el calor frena a los microbios | bola c1 13 30 3 lila & flecha 17 30 23 30 lila & bola c2 27 30 3 gris & t 24 7 interferón :: Interferón: una célula con virus avisa a la de al lado
+- La piel es una barrera. Si se rompe, entran microbios. ^0
 - Una herida roja, hinchada y caliente es tu defensa trabajando. ^1
 - Los **fagocitos**, como los macrófagos y neutrófilos, engullen microbios. ^2
+- La **fiebre** les pone las cosas difíciles. ^3
 - El **interferón** avisa a las células vecinas de que hay un virus. ^4
 ## Dar la alarma
 % defensa come | avisa
@@ -984,14 +995,15 @@ idea: La segunda vez ganas antes de enterarte. Una vacuna consigue eso sin la pr
 - La **vacuna** entrena: provoca el primer contacto sin la enfermedad. ^1
 - El **suero** presta anticuerpos: rápido, pero dura semanas. ^3
 ## Activa o pasiva
-% tabla Inmunidad ; Natural ; Artificial / Activa ; Pasar la enfermedad ; Vacuna / Pasiva ; Anticuerpos de la madre ; Suero | fila 1 Tu cuerpo fabrica los anticuerpos: hay memoria | fila 2 Te los dan hechos: no hay memoria
-- **Activa**: los fabricas tú. Tarda, pero dura. ^0
-- **Pasiva**: te los dan. Es inmediata, pero breve. Los recibe un bebé por la placenta y la leche. ^1
+% dib 100 56 | punt 50 4 50 48 gris & fig a 25 27 26 azul persona & ico v 8 14 5 naranja syringe & flecha 13.5 17 19 21 naranja & t 25 45 vacuna :: La vacuna enseña un trozo del microbio | linea 38 19.9 38 16 verde & linea 38 16 35.14 12.62 verde & linea 38 16 40.86 12.62 verde & linea 41 30.9 41 27 verde & linea 41 27 38.14 23.62 verde & linea 41 27 43.86 23.62 verde & linea 37 40.9 37 37 verde & linea 37 37 34.14 33.62 verde & linea 37 37 39.86 33.62 verde & t 24 6 los fabrica & ico b 9 34 4.6 verde brain & t 24.5 50 memoria: años :: Activa: tu cuerpo aprende, tarda y dura | fig n 78 31 20 rosa nino & fig m 63 26 26 lila mujer & t 74 45 madre y bebé & linea 90 17.9 90 14 verde & linea 90 14 87.14 10.62 verde & linea 90 14 92.86 10.62 verde & linea 94 27.9 94 24 verde & linea 94 24 91.14 20.62 verde & linea 94 24 96.86 20.62 verde & flecha 71 18 86 15 verde & t 78 6 se los dan & t 74.5 50 duran poco :: Pasiva: llegan hechos, al momento, y se gastan
+- Hay dos maneras de tener anticuerpos. ^0
+- **Activa**: los fabricas tú, por pasar la enfermedad o por una vacuna. Tarda, pero dura. ^1
+- **Pasiva**: te los dan. Es inmediata, pero breve. Un bebé los recibe por la placenta y la leche; un suero hace lo mismo. ^2
 pre: Te muerde un perro y te ponen anticuerpos ya hechos contra la rabia. ¿Qué inmunidad es? | Pasiva => Actúa al momento, pero dura poco. | Activa => Tendrías que fabricarlos tú. | Innata => Es la que traes de nacimiento.
 ## Cuando la defensa falla
-% tabla Fallo ; Qué pasa ; Ejemplo / Alergia ; Reacciona a algo inofensivo ; Polen, IgE, histamina / Autoinmune ; Ataca lo propio ; Diabetes tipo 1 / Inmunodeficiencia ; Faltan defensas ; Sida / Rechazo ; Ataca un órgano ajeno ; Trasplantes | fila 1 Por exceso | fila 2 Por error | fila 3 Por defecto | fila 4 Por hacer bien su trabajo
+% dib 100 56 | fig a 13 28 19 azul persona & ico f 7 10 4.4 rosa flower-2 & bola p1 13 13 1 ambar & bola p2 16 16 1 ambar & bola p3 18 12 1 ambar & vibra p1 1 1 & vibra p2 1 .8 & vibra p3 .8 1 & t 13 42 alergia :: Por exceso: ataca algo inofensivo, como el polen | fig b 38 28 19 naranja persona & linea 29 19.6 29 16 rojo & linea 29 16 26.36 12.88 rojo & linea 29 16 31.64 12.88 rojo & flecha 30.5 21 34.5 25 rojo & linea 47 19.6 47 16 rojo & linea 47 16 44.36 12.88 rojo & linea 47 16 49.64 12.88 rojo & flecha 45.5 21 41.5 25 rojo & t 38 47 autoinmune :: Por error: ataca a su propio cuerpo | fig c 63 28 19 gris persona & ico e 63 12 4.6 gris shield-off & bola v1 53.6 24 1.7 verde & bola v2 72.4 27 1.7 verde & bola v3 54 32 1.7 verde & t 63 42 inmunodeficiencia :: Por defecto: faltan defensas, como en el sida | fig d 88 28 19 lila persona & +ico h 88 29 3.4 rojo heart & linea 79.6 19.6 79.6 16 verde & linea 79.6 16 76.96 12.88 verde & linea 79.6 16 82.24 12.88 verde & flecha 81 21 85 26 verde & t 88 47 rechazo :: Hace bien su trabajo: el órgano es ajeno
 - **Alergia**: respuesta exagerada. La **histamina** causa el picor y los estornudos. ^0
-- **Autoinmunidad**: atacan lo propio, como en la esclerosis múltiple. ^1
+- **Autoinmunidad**: atacan lo propio, como en la diabetes tipo 1 o la esclerosis múltiple. ^1
 - **Sida**: el VIH destruye linfocitos T colaboradores (CD4) y cualquier infección se vuelve peligrosa. ^2
 - En los **trasplantes** se frena la defensa con fármacos. ^3
 ! Decir que un suero deja memoria: los anticuerpos son prestados y duran semanas.

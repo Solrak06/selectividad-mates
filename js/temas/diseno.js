@@ -77,11 +77,15 @@ idea: Tú callas y miras. Y al final, escribes qué problema resuelve cada decis
 - Donde alguien duda, el diseño falla, no la persona. ^3
 pre: Alguien prueba tu cafetera y pregunta dónde se abre. ¿Qué haces? | Apuntarlo sin contestar => Esa duda es el fallo que buscabas. | Decírselo enseguida => En su casa no estarás para ayudar. | Buscar a alguien más listo => El diseño falla, no la persona.
 ## Tres campos
-% red [pencil-ruler] Diseño | [type] Gráfico => letras, marcas, señales ; [armchair] Producto => objetos y envases ; [house] Espacios => casas, tiendas, salas
-- El método es el mismo. Cambia el material. ^3
+% dib 100 56 | T 17 20 Aa & poli rojo 8,30 26,30 26,42 8,42 : salida & t 17 51 gráfico :: Letras, marcas, señales | poli tierra 40,10 44,10 44,28 60,28 60,32 44,32 44,42 40,42 & poli tierra 56,32 60,32 60,42 56,42 & t 50 51 producto :: Objetos y envases | fig c 84 27 32 azul casa & t 84 51 espacios :: Casas, tiendas, salas
+- Lo **gráfico** se lee. ^0
+- El **producto** se usa. ^1
+- El **espacio** se habita. El método es el mismo. Cambia el material. ^2
 ## La memoria: contar por qué
-% cadena [triangle-alert] Problema => confunden 6 y 8 > [pencil-ruler] Decisión => un color por zona > [check] Prueba => ya no dudan
-- En el examen no basta con el dibujo: explica qué **problema** resuelve cada decisión. ^2
+% dib 100 56 | caja a 34 22 20 24 gris Sala 6 & caja b 66 22 20 24 gris Sala 8 & fig p 50 45 16 azul persona & ico f 62 44 4.6 rojo help-circle :: Problema: la gente confunde la 6 y la 8 | tinte a azul & tinte b naranja :: Decisión: un color para cada zona | mueve p 34 45 & quita f & ico g 46 44 4.6 verde check :: Prueba: ya nadie duda
+- Empieza por el **problema** que has visto. ^0
+- Cuenta la **decisión**. ^1
+- Y la **prueba** de que funciona. En el examen no basta con el dibujo: explica qué problema resuelve cada decisión. ^2
 ! Presentar la solución sin explicar qué problema resuelve.
 > Proyecto con bocetos y memoria justificada.
 > Se pide una memoria: por qué ese material, esa medida y ese color.
@@ -170,8 +174,10 @@ idea: La máquina hace miles de sillas, y hacen falta ideas nuevas para que valg
 - Aquí la máquina ya ayuda: el cartel se imprime por miles.
 pre: William Morris huía de la máquina. ¿Y el Art Nouveau? | La usaba => Imprimía carteles por miles. | La prohibía => Vivía de la imprenta. | La copiaba => Copiaba plantas, no máquinas.
 ## Una curva por toda Europa
-% compara col filas: Dónde ; Qué | [house] Victor Horta: Bruselas ; Casa Tassel, 1893 | [gem] René Lalique: París ; joyas con insectos | [lamp] Louis C. Tiffany: Nueva York ; lámparas de vidrio | [church] Antoni Gaudí: Barcelona ; Casa Batlló
+% dib 100 56 | curva verde 2,30 8,20 14,18 20,26 24,34 & ico a 13 9 6 verde house & t 13 46 Bruselas :: Victor Horta: Casa Tassel, 1893 | curva verde 24,34 29,40 35,34 38,22 45,20 49,30 & ico b 39 9 6 lila gem & t 38 46 París :: René Lalique: joyas con insectos | curva verde 49,30 54,40 60,34 63,22 70,20 74,30 & ico c 64 9 6 ambar lamp & t 63 46 Nueva York :: Louis C. Tiffany: lámparas de vidrio | curva verde 74,30 79,40 85,34 88,22 94,20 98,28 & ico d 89 9 6 azul church & t 88 46 Barcelona :: Antoni Gaudí: Casa Batlló
 - El **Art Nouveau** cambia de nombre según el país: Modernismo en España, *Jugendstil* en Alemania, Secesión en Viena. ^0
+- En París, hasta las libélulas son joyas. ^1
+- En Nueva York, la flor es de vidrio. ^2
 - Siempre lo mismo: flores, líneas curvas y todo diseñado a la vez, del edificio al pomo. ^3
 ! Decir que el Art Nouveau rechaza la máquina: imprimía carteles por miles. Quien la rechazaba era Arts and Crafts.
 > Análisis de un objeto y su contexto.
@@ -206,17 +212,18 @@ idea: Artistas y fábricas en la misma mesa. Media esfera, un tubo, un círculo:
 - La frase es del arquitecto **Louis Sullivan** (1896), no de la Bauhaus.
 pre: Una tetera tiene un pico precioso que gotea. ¿Qué diría Sullivan? | Que no sirve bien => La forma tiene que seguir a la función. | Que le falta adorno => Pedía justo lo contrario. | Que es muy barata => La frase no habla del precio.
 ## Ellas también diseñaban
-% tabla Quién ; Qué diseñó / Marianne Brandt ; tetera y lámparas de la Bauhaus / Anni Albers ; tejidos / Eileen Gray ; mesa ajustable de acero / Ray Eames ; muebles, con Charles Eames / Charlotte Perriand ; mobiliario moderno | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
-- En la Bauhaus, a casi todas las mandaban al taller de **tejidos**. ^2
-- **Brandt** acabó dirigiendo el de metal. ^1
-- Muchas piezas se atribuyeron durante años a sus compañeros o maridos. ^5
+% dib 100 56 | arco 17 20 8 0 180 gris & poli gris 9,20 25,20 23,24 11,24 & bola t1 17 11 1.4 tinta & linea 25 19 30 14 gris & t 17 31 Marianne Brandt :: Tetera y lámparas de la Bauhaus | poli rojo 42,8 47,8 47,24 42,24 & poli ambar 47,8 53,8 53,16 47,16 & poli azul 47,16 53,16 53,24 47,24 & poli gris 53,8 58,8 58,24 53,24 & t 50 31 Anni Albers :: Tejidos | arco 83 9 9 0 360 gris & linea 91 9 91 24 gris & linea 91 24 76 24 gris & t 83 31 Eileen Gray :: Mesa ajustable de acero y cristal | poli tierra 25,36 31,36 34,46 28,46 & linea 33 46 38 50 gris & linea 29 46 25 50 gris & poli tierra 30,43 42,45 42,47 30,46 & t 33 54 Ray Eames :: Muebles, con Charles Eames | poli rojo 58,38 66,45 74,40 84,42 84,44 74,42.6 66,48 57,40 & linea 62 48 80 48 gris & t 70 54 Charlotte Perriand :: Mobiliario moderno de acero
+- En la Bauhaus, a casi todas las mandaban al taller de **tejidos**. **Brandt** acabó dirigiendo el de metal. ^0
+- **Albers** convirtió el telar en arte. ^1
+- **Gray** hizo una mesa que sube y baja. ^2
+- **Ray Eames** firmó a medias con su marido… ^3
+- …y **Perriand**, con sus compañeros de estudio. Muchas piezas se les atribuyeron durante años solo a ellos. ^4
 ## Los nombres de la Bauhaus
-% compara col filas: Obra ; Dato | [building] Gropius: la sede de Dessau ; fundador, 1919 | [armchair] Breuer: la silla Wassily ; acero, 1925 | [grid-3x3] Albers: tejidos ; taller textil | [landmark] Mies: pabellón de Barcelona ; último director
+% dib 100 56 | poli papel 6,8 42,8 42,21 6,21 & poli gris 9,10 15,10 15,19 9,19 & poli gris 16,10 22,10 22,19 16,19 & poli gris 23,10 29,10 29,19 23,19 & poli gris 30,10 39,10 39,19 30,19 & t 24 27 Gropius: la sede :: Walter Gropius: fundador, 1919 | linea 62 6 62 22 gris & linea 62 22 86 22 gris & linea 86 22 86 10 gris & linea 86 10 70 10 gris & poli rojo 64,6 68,6 72,15 68,15 & poli rojo 68,15 84,13 84,15.6 68,17.6 & t 75 27 Breuer: la Wassily :: Marcel Breuer: tubo de acero, 1925 | poli azul 10,33 18,33 18,47 10,47 & poli ambar 18,33 26,33 26,40 18,40 & poli rojo 18,40 26,40 26,47 18,47 & poli verde 26,33 38,33 38,47 26,47 & t 24 53 Albers: tejidos :: Anni Albers: taller textil | poli gris 56,34 96,34 96,36 56,36 & linea 62 36 62 46 gris & linea 74 36 74 46 gris & linea 90 36 90 46 gris & poli tierra 77,36 86,36 86,46 77,46 & poli gris 54,46 98,46 98,48 54,48 & t 76 53 Mies: el pabellón :: Mies van der Rohe: Barcelona, 1929
 - **Walter Gropius** fundó la escuela en 1919. ^0
 - **Marcel Breuer** hizo la **Wassily** con tubo de acero, como el manillar de una bicicleta. ^1
 - **Anni Albers** llevó el arte abstracto al telar. **Marianne Brandt** diseñó lámparas y teteras. ^2
-- **Lilly Reich** trabajó con **Mies van der Rohe** y dio clase en la escuela. ^3
-- Mies la cerró en 1933, bajo la presión nazi. ^3
+- **Lilly Reich** trabajó con **Mies van der Rohe** y dio clase en la escuela. Mies fue su último director: la cerró en 1933, bajo la presión nazi. ^3
 ! Atribuir «la forma sigue a la función» a la Bauhaus.
 nombra: Una taza, pieza a pieza | 3 | asa: no te quemas ; borde fino: bebes ; base ancha: no cae
 parejas: ¿Qué hizo? | Marianne Brandt = tetera y lámparas de la Bauhaus ; Anni Albers = tejidos ; Eileen Gray = mesa ajustable de acero y vidrio ; Ray Eames = muebles, con Charles Eames ; Charlotte Perriand = mobiliario moderno
@@ -321,10 +328,11 @@ idea: Colores chillones contra el buen gusto. Y después, la pregunta que queda:
 - **Frank Gehry**: edificios que parecen desarmarse, como el **Guggenheim de Bilbao** (1997). ^1
 pre: Una lámpara con forma de pato y colores chillones. ¿Qué frase contesta? | «Menos es más» => El posmodernismo se ríe de ella. | «La naturaleza enseña» => Eso es la biónica. | «Reduce y reutiliza» => Eso es el ecodiseño.
 ## Aquí y ahora
-% compara col filas: Quién es ; Por qué se la conoce | [armchair] Patricia Urquiola: Oviedo, 1961 ; muebles y tejidos con formas suaves | [recycle] Álvaro Catalán de Ocón: Madrid, 1975 ; PET Lamp, con botellas usadas | [flame] André Ricard: Barcelona, 1929 ; la antorcha de Barcelona 92 | [smile] Javier Mariscal: Valencia, 1950 ; Cobi, la mascota del 92
+% dib 100 56 | ico u 21 16 9 rosa armchair & t 21 31 Urquiola :: Patricia Urquiola, Oviedo, 1961: formas suaves | poli ambar 58,22 64,12 76,12 82,22 & linea 70 2 70 8 gris & poli verde 68,7 72,7 73,12 67,12 & t 70 31 Catalán de Ocón :: Álvaro Catalán de Ocón, Madrid, 1975: PET Lamp | poli gris 17,49 25,49 23,40 19,40 & ico f 21 37 3.6 naranja flame & t 38 45 Ricard :: André Ricard, Barcelona, 1929: la antorcha del 92 | ico g 62 43 6 azul dog & t 82 45 Mariscal :: Javier Mariscal, Valencia, 1950: Cobi, la mascota del 92
 - **Patricia Urquiola** trabaja en Milán: mezcla artesanía e industria. ^0
 - **Álvaro Catalán de Ocón** une botellas de plástico y cestería de varios países. ^1
-- **Philippe Starck**, francés, llevó el objeto de autor al supermercado: su exprimidor *Juicy Salif* es de 1990. ^3
+- **André Ricard** diseñó la antorcha olímpica. ^2
+- **Javier Mariscal** dibujó un perro para unos Juegos. ^3
 ! Confundir obsolescencia programada con percibida: en la percibida el objeto funciona, pero parece viejo.
 clasifica: ¿Qué defiende? | Volver a lo hecho a mano: Arts and Crafts ; Unir arte e industria: Bauhaus, Werkbund ; Romper el buen gusto: Memphis
 orden: De más antiguo a más reciente | Arts and Crafts > Bauhaus > Escuela de Ulm > Memphis
@@ -589,8 +597,10 @@ pre: Dibujas una caja en plano. ¿Qué no puede faltar? | Las solapas => Sin ell
 % dib 100 56 | caja a 30 28 50 42 tierra & caja b 30 28 40 33 claro & caja c 30 28 30 24 rosa & ico 30 28 7 ambar cookie & p1=t 78 14 cartón & p2=t 78 24 plástico & p3=t 78 34 bandeja & s0=t 78 46 ¿una galleta? | quita a & quita c & quita s0 & quita p1 & quita p3 & quita p2 & t 78 28 basta una
 - Menos capas y **un solo material**: así se puede reciclar. ^1
 ## Lo que protege la ley
-% compara filas: Qué protege ; Ejemplo | [cog] Patente: cómo funciona ; un cierre nuevo | [palette] Diseño industrial: qué aspecto tiene ; la forma de la botella
-- Una idea técnica y una forma bonita se registran por separado. ^2
+% dib 100 56 | poli cian 40,20 46,14 54,14 60,20 60,48 40,48 & poli gris 45,6 55,6 55,13 45,13 :: Una botella | +poli rojo 45,6 55,6 55,13 45,13 & flecha 76 14 58 10 rojo & T 84 14 Patente & t 83 21 cómo funciona :: Patente: un cierre nuevo | +poli azul 40,20 46,14 54,14 60,20 60,48 40,48 & flecha 26 34 38 34 azul & T 15 30 Diseño & t 15 37 qué aspecto tiene :: Diseño industrial: la forma de la botella
+- Una botella tiene dos cosas que proteger. ^0
+- La **patente** protege una idea técnica. ^1
+- El **diseño industrial**, una forma. Se registran por separado. ^2
 ! Añadir capas al envase para que parezca mejor: cada material pegado lo hace más difícil de reciclar.
 > Proyecto de objeto, envase o espacio con vistas y justificación.
 orden: Diseñar un envase | conocer el objeto > medirlo y protegerlo > desplegar la caja en plano > colocar los gráficos > prototipo en cartulina > prueba de uso y reciclaje
@@ -640,10 +650,14 @@ fin: Uso, recorrido, luz y, al final, estilo.
 # factores-encargo | Cuatro factores para cualquier objeto | El examen: analizar y proyectar
 idea: Elige cuatro de la lista y di qué cambia en el objeto por cada uno. Nombrarlos no basta.
 ## Una lista que sirve para todo
-% red [package] El encargo | [user] quién lo usa ; [hand] cómo se usa ; [shield-check] que no haga daño ; [blocks] de qué se hace ; [recycle] qué pasa después ; [coins] cuánto cuesta ; [eye] qué transmite
-- Da igual que pidan unas tijeras, un paraguas o una botella. Recorre la lista y elige **cuatro**. ^0
-- **Usuario**, **función**, **seguridad**, **material**, **sostenibilidad**, **coste** y **estética**. ^7
-- No basta con nombrarlos: hay que **aplicarlos** al objeto. ^7
+% dib 100 56 | ico o 50 28 11 gris scissors & ico a 14 8 5 azul user & t 32 8 6 años :: Usuario: quién lo usa | ico b 86 8 5 azul hand & t 68 8 dos manos :: Función: que sirva para diestros y zurdos | ico c 10 24 5 rojo shield-check & t 27 24 punta roma :: Seguridad: que no haga daño | ico d 90 24 5 ambar blocks & t 74 24 acero :: Material: de qué se hace | ico e 14 41 5 verde recycle & t 32 41 se separa :: Sostenibilidad: qué pasa después | ico f 86 41 5 naranja coins & t 69 41 barata :: Coste: cuánto vale hacerla | ico g 50 48 5 rosa eye & t 66 50 alegre :: Estética: qué transmite
+- Unas tijeras para el colegio. ¿**Quién** las usa? ^0
+- ¿Cómo se usan? Es la **función**. ^1
+- La **seguridad** manda con niños pequeños. ^2
+- El **material**. ^3
+- Qué pasa al tirarlas: **sostenibilidad**. ^4
+- El **coste**. ^5
+- Y la **estética**. No basta con nombrarlos: elige **cuatro** y aplícalos al objeto que te pidan. ^6
 ## Unas tijeras
 % dib 100 56 | linea 50 26 84 8 gris & linea 50 26 84 44 gris & bola 50 26 1.8 tinta & bola 32 15 8 rojo & bola 32 37 8 rojo & linea 50 26 38 19 rojo & linea 50 26 38 33 rojo | flecha 12 15 22 15 azul & t 10 21 dedos & t 32 51 zurdos y diestros | flecha 90 26 80 26 verde & t 90 32 corte
 - **Ergonomía**: el hueco para los dedos tiene que servir a manos distintas, también zurdas. ^1
@@ -680,10 +694,12 @@ fin: Cuatro factores, cada uno con una decisión concreta sobre el paraguas.
 # envase-marca-cartel | Si es un envase, una marca o un cartel | El examen: analizar y proyectar
 idea: El gel se abre con las manos mojadas, la marca cabe en un icono y el cartel se lee andando.
 ## Si es un envase
-% cadena [shield] Protege => golpes, luz, aire > [info] Informa => qué es, peso, cómo se recicla > [store] Se ve => destaca en el estante > [hand] Se abre => y se vuelve a cerrar > [recycle] Se acaba => ¿a qué contenedor?
+% dib 100 56 | poli azul 40,14 60,14 60,48 40,48 & poli gris 46,6 54,6 54,13 46,13 & ico a 14 12 5.4 gris shield & t 15 22 protege :: Golpes, luz, aire | +poli papel 42,24 58,24 58,38 42,38 : gel & ico b 86 12 5.4 azul info & t 86 22 informa :: Qué es, peso, cómo se recicla | +poli naranja 40,14 60,14 60,20 40,20 & ico c 14 40 5.4 naranja store & t 15 50 se ve :: Destaca en el estante | +poli rojo 46,6 54,6 54,13 46,13 & ico d 86 40 5.4 rojo hand & t 86 50 se abre :: Con las manos mojadas, y se cierra | ico e 70 28 5.4 verde recycle :: ¿A qué contenedor?
+- Un bote de gel. Primero, **protege** lo que lleva dentro. ^0
 - La etiqueta lleva datos obligatorios: hay que dejarles sitio. ^1
-- Un bote de gel se usa con las manos **mojadas** y los ojos cerrados. Eso manda sobre la forma. ^3
-- Un solo material se recicla mejor que tres pegados. ^4
+- Entre otros veinte, tiene que **verse**. ^2
+- Se usa con las manos **mojadas** y los ojos cerrados. Eso manda sobre la forma. ^3
+- Un solo material se **recicla** mejor que tres pegados. ^4
 ## Si es una marca
 % dib 100 56 | ico a 17 23 12 rojo zap & t 17 43 grande :: Se recuerda: un signo simple | ico b 42 23 2.8 rojo zap & t 42 43 1 cm :: Pequeña se sigue viendo: sin líneas finas | ico c 62 23 8 negro zap & t 62 43 una tinta :: En un sello o una factura no hay color | ico d 87 23 9 ambar bike & +ico e 94 14 3.4 rojo zap & t 87 43 en su sitio :: Y encaja con quien compra motos: energía
 - Una marca se ve en un cartel de tres metros y en el icono de un móvil. ^1
@@ -715,11 +731,12 @@ idea: Mira para quién es, qué problema resuelve y dónde falla; luego cambia s
 - **Análisis** y **proyecto** suman siete puntos. ^0
 - Van **unidos**: el segundo responde al primero. ^0
 ## Cinco miradas sobre un objeto
-% red [search] Un objeto | [user] Usuario => ¿para quién? ; [settings] Función => ¿qué resuelve? ; [shapes] Forma => ¿qué se ve primero? ; [box] Material => ¿de qué está hecho? ; [recycle] Impacto => ¿y al tirarlo?
-- **Usuario** y **función**. ^2
-- **Forma**: estructura, color, letra. ^3
-- **Material** y **proceso**. ^4
-- **Impacto**: vida y final. ^5
+% dib 100 56 | ico o 50 26 12 ambar lamp-desk & ico a 14 10 5 azul user & t 14 20 ¿para quién? :: Usuario: quien estudia de noche | ico b 86 10 5 verde settings & t 86 20 ¿qué resuelve? :: Función: luz donde hace falta | ico c 14 34 5 rosa shapes & t 14 44 ¿qué se ve? :: Forma: un brazo que se dobla | ico d 86 34 5 naranja box & t 86 44 ¿de qué es? :: Material: acero y plástico | ico e 50 46 5 verde recycle & t 67 48 ¿y al tirarlo? :: Impacto: ¿se cambia la bombilla?
+- Un flexo. **Usuario**: ¿para quién? ^0
+- **Función**. ^1
+- **Forma**: estructura, color, letra. ^2
+- **Material** y **proceso**. ^3
+- **Impacto**: vida y final. ^4
 ## Un cartel, por capas
 % obra goulue | m 15 2 70 22 rojo nombre repetido: ritmo | m 30 36 40 48 azul la figura, en el centro | m 58 45 40 52 ambar una sombra enorme: profundidad
 - El **nombre** se repite: ritmo y memoria. ^1
@@ -727,7 +744,8 @@ idea: Mira para quién es, qué problema resuelve y dónde falla; luego cambia s
 - La silueta en primer plano **empuja** hacia dentro. ^3
 pre: Un cartel repite el nombre del grupo diez veces. ¿Cómo lo escribes en el análisis? | «La repetición crea ritmo» => Dice qué hay y qué consigue. | «Sale mucho el nombre» => Solo dice lo que se ve. | «Me gusta cómo queda» => Es un gusto, no un análisis.
 ## De «no me gusta» a un fallo
-% tabla Dices ; Mejor / es feo ; el título y el fondo tienen poco contraste / es incómodo ; el asa deja fuera los dedos grandes / es caro ; usa tres materiales donde bastaría uno | fila 1 | fila 2 | fila 3
+% hoja {a:Es feo.} / {b:Es incómodo.} / {c:Es caro.} | c a El título apenas contrasta con el fondo. | c b El asa deja fuera los dedos grandes. | c c Lleva tres materiales y bastaría uno.
+- Tres quejas que no dicen nada. ^0
 - Un fallo se puede **comprobar**. ^1
 - Dice **a quién** afecta. ^2
 - Y permite una **solución**. ^3
@@ -764,10 +782,11 @@ idea: Tres ideas rápidas, una elegida con motivos y un dibujo que otra persona 
 - **Requisitos**: lo que no se puede incumplir. ^4
 - Lo demás lo **decides tú**. ^4
 ## Tres ideas, no una
-% compara filas: Se dobla ; Aguanta lluvia ; Se abre con guantes | [backpack] Mochila: poco ; sí ; mal | [box] Caja rígida: no ; sí ; bien | [scroll] Rollo con cierre: sí ; sí ; bien
-- Tres bocetos de **cinco minutos**. ^1
-- Los **requisitos** hacen de jurado. ^2
-- Gana la que cumple, no la más bonita. ^2
+% dib 100 56 | ico a 42 9 6 azul backpack & t 42 19 mochila & ico b 64 9 6 tierra box & t 64 19 caja & ico c 87 9 6 naranja scroll & t 87 19 rollo :: Tres bocetos rápidos | t 16 28 se dobla & ico a1 42 28 3.4 ambar minus & ico b1 64 28 3.4 rojo ban & ico c1 87 28 3.4 verde check :: Primer requisito | t 16 38 aguanta lluvia & ico a2 42 38 3.4 verde check & ico b2 64 38 3.4 verde check & ico c2 87 38 3.4 verde check :: Segundo | t 16 48 con guantes & ico a3 42 48 3.4 rojo ban & ico b3 64 48 3.4 verde check & ico c3 87 48 3.4 verde check & linea 76 2 98 2 verde & linea 98 2 98 53 verde & linea 98 53 76 53 verde & linea 76 53 76 2 verde :: Gana el rollo con cierre
+- Tres bocetos de **cinco minutos**. ^0
+- Los **requisitos** hacen de jurado. ^1
+- Aquí empatan. ^2
+- Gana la que cumple, no la más bonita. ^3
 ## El dibujo que explica
 % dib 100 56 | poli ambar 34,16 60,16 60,42 34,42 & poli naranja 60,16 70,11 70,37 60,42 & poli papel 34,16 44,11 70,11 60,16 | linea 24 16 24 42 tinta & t 16 30 45 cm | linea 34 48 60 48 tinta & t 47 52 35 cm | flecha 88 14 72 14 rojo & t 86 9 cierre enrollado | flecha 84 34 66 30 azul & t 86 40 lona
 - Un volumen en **perspectiva**. ^0
@@ -776,12 +795,15 @@ idea: Tres ideas rápidas, una elegida con motivos y un dibujo que otra persona 
 - Y un **detalle** ampliado de lo que es nuevo. ^4
 pre: Tu lámpara se pliega de una manera nueva. ¿Qué amplías en la lámina? | La bisagra => Es lo que hay que entender. | El logotipo => No explica cómo funciona. | La bombilla => Es una pieza normal.
 ## Escribir las decisiones
-% tabla Decisión ; Porque / lona reciclada ; no cala y pesa poco / cierre enrollado ; se abre con guantes / banda reflectante ; se ve de noche / una sola tela ; se recicla entera | fila 1 | fila 2 | fila 3 | fila 4
-- Una **decisión** por línea, con su **porqué**. ^2
-- Conecta con el **análisis** anterior. ^4
-- Usa los **factores**: usuario, seguridad, material, impacto. ^4
+% dib 100 56 | poli naranja 36,18 64,18 64,48 36,48 & flecha 27 34 34 34 k & t 14 31 lona reciclada & t 14 37 no cala :: Lona reciclada: no cala y pesa poco | poli tierra 35,10 65,10 65,17 35,17 & flecha 74 13 67 13 k & t 86 10 cierre enrollado & t 86 16 con guantes :: Cierre enrollado: se abre con guantes | +poli papel 36,26 64,26 64,30 36,30 & flecha 74 28 66 28 k & t 87 25 reflectante & t 87 31 de noche :: Banda reflectante: se ve de noche | ico r 50 39 5 verde recycle & flecha 74 43 57 40 k & t 87 41 una sola tela & t 87 47 se recicla :: Una sola tela: se recicla entera
+- Una **decisión** por línea, con su **porqué**. ^0
+- El cierre sale del **análisis**: el repartidor lleva guantes. ^1
+- La banda, de la **seguridad**. ^2
+- Y la tela, del **impacto**. Usa los factores. ^3
 ## Repartir el tiempo
-% cadena [search] Leer y analizar => 20 min > [pencil] Tres ideas => 15 min > [ruler] Lámina => 35 min > [file-text] Memoria => 12 min > [check] Repasar => 8 min
+% dib 100 56 | linea 4 40 96 40 gris & t 5 46 0 & t 94 46 90 min & poli azul 5,26 25,26 25,38 5,38 : 20 & ico a 15 14 6 azul search :: Leer y analizar: 20 minutos | poli verde 25,26 40,26 40,38 25,38 : 15 & ico b 32.5 14 6 verde pencil :: Tres ideas: 15 minutos | poli rojo 40,26 75,26 75,38 40,38 : 35 & ico c 57.5 14 6 rojo ruler :: La lámina: 35 minutos | poli ambar 75,26 87,26 87,38 75,38 : 12 & ico d 79 14 5 ambar file-text :: La memoria: 12 minutos | poli gris 87,26 95,26 95,38 87,38 : 8 & ico e 91 14 5 gris check :: Repasar: 8 minutos
+- Primero, entender el encargo. ^0
+- Tres ideas rápidas. ^1
 - La **lámina** se lleva la mayor parte. ^2
 - La **memoria** no se deja para el último minuto. ^3
 - Repasa los **requisitos** uno a uno. ^4

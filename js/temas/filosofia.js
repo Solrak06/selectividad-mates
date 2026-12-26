@@ -9,7 +9,7 @@ idea: Alguien dejó de contar cuentos sobre el trueno y pidió una razón.
 - La gran novedad es esa: una razón se puede **criticar y mejorar**. ^3
 - A esa naturaleza con orden la llamaron **physis**; al orden, **cosmos**. ^3
 ## ¿De qué está hecho todo?
-% red [circle-help] arjé | [droplet] Tales: el agua ; [infinity] Anaximandro: lo indefinido ; [hash] Pitágoras: los números ; [flame] Heráclito: el fuego ; [atom] Demócrito: átomos y vacío
+% dib 100 56 | t 50 5 el arjé: ¿de qué está hecho todo? & fig a 11 32 19 gris sabio & fig b 30.5 32 19 gris sabio & fig c 50 32 19 gris sabio & fig d 69.5 32 19 gris sabio & fig e 89 32 19 gris sabio :: Todos miran lo mismo y buscan un solo principio | tinte a azul & ico a1 11 15 5 azul droplet & t 11 46 Tales :: El agua: está en todo lo vivo | tinte b lila & ico b1 30.5 15 5 lila infinity & t 30.5 51 Anaximandro :: Lo indefinido, que no es ninguna cosa concreta | tinte c ambar & ico c1 50 15 5 ambar hash & t 50 46 Pitágoras :: Los números: están en la música y en los astros | tinte d naranja & ico d1 69.5 15 5 naranja flame & t 69.5 51 Heráclito :: El fuego, que nunca está quieto | tinte e verde & ico e1 89 15 5 verde atom & t 89 46 Demócrito :: Átomos: trozos que ya no se pueden cortar
 - El **arjé** es el principio del que todo sale y del que todo está hecho. ^0
 - **Tales** mira la vida y ve agua por todas partes. ^1
 - **Anaximandro** piensa que, si fuera agua, no habría fuego: tiene que ser algo **indefinido** (*ápeiron*). ^2
@@ -46,12 +46,12 @@ ver: dib 100 56 | bola a 24 20 5 rojo & bola b 36 20 5 rojo & bola c 24 32 5 azu
 # socrates | Sofistas y Sócrates | Filosofía antigua
 idea: Una plaza, un hombre que no cobra y una pregunta que nadie sabe contestar.
 ## La plaza de Atenas
-% compara filas: Busca ; La verdad ; Las leyes ; Cobra | [megaphone] Sofistas: convencer ; depende de cada cual ; son un acuerdo ; sí | [message-circle-question-mark] Sócrates: saber ; hay una y se busca ; pueden ser justas o injustas ; no
-- En una democracia, quien habla bien gana. Los **sofistas** enseñan a hacerlo. ^1
-- **Protágoras**: «El hombre es la medida de todas las cosas». Es el **relativismo**. ^2
-- Si las leyes las hacen las personas, se pueden cambiar: **convencionalismo**. ^3
-- Sócrates discute con ellos en la misma plaza, gratis. ^4
-- Con ese círculo se reunía **Aspasia de Mileto**, maestra de retórica. ^4
+% dib 100 56 | linea 2 42 98 42 tinta & fig s 13 30 23 naranja sabio & t 13 47 sofista & ico m 25 19 4.6 naranja megaphone & ico c 25 31 4 ambar coins & fig p1 43 35 14 gris persona & fig p2 51 35 14 gris persona & fig p3 59 35 14 gris persona & t 51 47 ciudadanos :: Enseñan a convencer, y cobran | ico r 43 21 4.4 naranja ruler & t 40 13 la medida :: Protágoras: cada cual tiene su verdad | ico l 59 21 4.4 naranja scroll-text & t 62.5 13 un acuerdo :: Las leyes las hacemos: se pueden cambiar | fig z 87 30 23 azul sabio & t 87 47 Sócrates & ico q 76 19 4.6 azul message-circle-question-mark :: Pregunta gratis: hay una verdad y se busca entre todos
+- En una democracia, quien habla bien gana. Los **sofistas** enseñan a hacerlo. ^0
+- **Protágoras**: «El hombre es la medida de todas las cosas». Es el **relativismo**. ^1
+- Si las leyes las hacen las personas, se pueden cambiar: **convencionalismo**. ^2
+- Sócrates discute con ellos en la misma plaza, gratis. ^3
+- Con ese círculo se reunía **Aspasia de Mileto**, maestra de retórica. ^3
 ## El método: preguntar
 % dialogo historia Laques: Ser valiente es no huir. / filosofia Sócrates: ¿Y quien se retira para atacar mejor? / historia Laques: También es valiente. / filosofia Sócrates: Entonces, ¿qué tienen en común los dos?
 - Resumen de un diálogo de Platón, el *Laques*. Alguien cree saber qué es la valentía. ^0
@@ -59,14 +59,14 @@ idea: Una plaza, un hombre que no cobra y una pregunta que nadie sabe contestar.
 - Ya no está tan claro. Reconocer que no sabes es el principio. ^2
 - **Mayéutica**: te ayuda a dar a luz tú la respuesta. Busca lo que tienen en común **todos** los casos: la definición. ^3
 ## Quien sabe, hace el bien
-% cadena [lightbulb] Conoces el bien > [heart] Lo quieres > [check] Lo haces
+% dib 100 56 | linea 3 42 97 42 tinta & fig p 18 31 21 azul persona & ico a 18 12 6 ambar lightbulb & t 18 48 lo conoces :: Sabes de verdad qué es bueno | flecha 28 12 40 12 gris & mueve p 18 31 50 31 & ico b 50 12 6 rojo heart & t 50 48 lo quieres :: Si lo sabes, lo quieres | flecha 60 12 72 12 gris & mueve p 50 31 82 31 & ico c 82 12 6 verde check & t 82 48 lo haces :: Y si lo quieres, lo haces
 - Para Sócrates, nadie elige algo malo sabiendo que lo es. ^0
 - Si de verdad lo conoces, lo quieres. ^1
 - Y lo haces. El mal es **ignorancia**: eso es el **intelectualismo moral**. ^2
 - Por eso la solución no es castigar, sino enseñar. ^2
 pre: Un alumno copia en un examen. ¿Qué haría Sócrates con él? | Hacerle entender qué está mal => Si lo comprende de verdad, dejará de hacerlo. | Ponerle un castigo ejemplar => Para él, el mal es ignorancia, y el castigo no enseña. | Dejarlo, porque todo es relativo => Eso se acerca más a los sofistas.
 ## Una muerte que marcó a Platón
-% cadena [scale] Lo acusan => de impiedad y de corromper a los jóvenes > [door-open] Puede huir > [landmark] Se queda => por respeto a las leyes > [cup-soda] Bebe la cicuta => 399 a. C.
+% dib 100 56 | fig s 16 29 24 azul sabio & t 16 46 Sócrates & fig j1 54 24 14 gris persona & fig j2 63 24 14 gris persona & fig j3 72 24 14 gris persona & fig j4 81 24 14 gris persona & fig j5 90 24 14 gris persona & +poli tierra 48,31 96,31 96,41 48,41 & t 72 46 tribunal :: Lo acusan de impiedad y de corromper a los jóvenes | ! fig s 16 29 24 azul sabio & t 16 46 Sócrates & fig d 84 28 26 tierra puerta & fig a1 62 33 16 verde persona & flecha 30 22 54 22 verde & t 62 46 sus amigos & t 84 46 la salida :: Tienen preparada la fuga | ico l 42 31 6 papel scroll-text & t 42 41 las leyes :: Se queda: ha vivido siempre bajo esas leyes | ! fig s 30 28 26 azul sabio & t 30 46 Sócrates & ico c 48 24 6.4 lila wine & t 48 35 cicuta & fig p 76 32 18 verde persona & t 76 46 Platón :: 399 a. C.: bebe el veneno. Platón no lo olvidará
 - Un tribunal popular lo juzga. ^0
 - Sus amigos le preparan la fuga. ^1
 - Él se niega: ha vivido bajo esas leyes. ^2
@@ -166,12 +166,12 @@ idea: Un carro con dos caballos y una ciudad con tres grupos. El mismo dibujo.
 - El negro es la **concupiscible**: los deseos del cuerpo. ^3
 - El alma es inmortal. Está en el cuerpo de paso, y su tarea es dominar los caballos. ^3
 ## La ciudad se parece al alma
-% tabla Alma ; Virtud ; Ciudad / Razón ; sabiduría ; gobernantes / Ánimo ; fortaleza ; guardianes / Deseo ; templanza ; productores | fila 1 Quienes conocen el Bien: el filósofo rey | fila 2 Quienes la defienden | fila 3 Quienes la alimentan | col 2 Justicia: que cada parte haga lo suyo
-- Quien piensa, manda. Su virtud es la **sabiduría** o prudencia. ^1
-- Quien tiene coraje, protege. ^2
-- Quien trabaja y comercia, sostiene, y necesita **templanza**. ^3
-- Cuando cada parte cumple su función hay **justicia**, en la persona y en la ciudad. ^4
-- Los gobernantes no tienen propiedades ni familia, para no buscar su interés. Las mujeres pueden ser guardianas: cuenta el alma. ^4
+% dib 100 56 | bola c 20 10 6.6 ambar & +bola o1 17.7 9.4 1.7 blanco & +bola o2 22.3 9.4 1.7 blanco & +bola q1 17.7 9.7 0.8 #1b1b1f & +bola q2 22.3 9.7 0.8 #1b1b1f & t 38 10 razón & fig g 66 10 14 ambar sabio & t 84 10 gobiernan & t 20 50 el alma & t 72 50 la ciudad :: Quien piensa, manda. Su virtud: la sabiduría | poli rojo 12,30 13.5,18.5 26.5,18.5 28,30 & t 38 25 ánimo & fig h1 60 25 13 rojo soldado & fig h2 71 25 13 rojo soldado & t 87 25 defienden :: Quien tiene coraje, protege. Su virtud: la fortaleza | poli verde 11.7,31.5 28.3,31.5 31,44 9,44 & t 41 38 deseo & fig i1 57 39 12 verde persona & fig i2 65 39 12 verde persona & fig i3 73 39 12 verde persona & t 87 39 producen :: Quien trabaja, sostiene. Su virtud: la templanza | ico j 48 50 4.6 lila scale :: Justicia: cada parte hace lo suyo
+- Quien piensa, manda. Su virtud es la **sabiduría** o prudencia. ^0
+- Quien tiene coraje, protege. ^1
+- Quien trabaja y comercia, sostiene, y necesita **templanza**. ^2
+- Cuando cada parte cumple su función hay **justicia**, en la persona y en la ciudad. ^3
+- Los gobernantes no tienen propiedades ni familia, para no buscar su interés. Las mujeres pueden ser guardianas: cuenta el alma. ^3
 ## Cómo se estropea una ciudad
 % dib 100 56 | poli gris 4,50 4,14 22.6,14 22.6,50 & ico p0 13.3 8 5 ambar crown & t 13.3 54 el mejor :: Aristocracia: gobierna quien sabe | poli gris 23,50 23,20 41.6,20 41.6,50 & ico p1 32.3 14 5 azul medal & t 32.3 54 el honor :: Timocracia: mandan los que buscan honores | poli gris 42,50 42,26 60.6,26 60.6,50 & ico p2 51.3 20 5 verde coins & t 51.3 54 el dinero :: Oligarquía: mandan los ricos | poli gris 61,50 61,32 79.6,32 79.6,50 & ico p3 70.3 26 5 lila users & t 70.3 54 cualquiera :: Democracia, para Platón: decide cualquiera y cada cual va a lo suyo | poli gris 80,50 80,38 98.6,38 98.6,50 & ico p4 89.3 32 5 rojo gavel & t 89.3 54 uno solo :: Tiranía: el desorden acaba en manos de uno
 - Empieza bien, con quien sabe al frente. ^0
@@ -181,7 +181,8 @@ idea: Un carro con dos caballos y una ciudad con tres grupos. El mismo dibujo.
 - El desorden acaba en manos de un tirano. ^4
 pre: En una ciudad solo mandan los que tienen más dinero. ¿En qué escalón de la caída está? | En la oligarquía => Los ricos han sustituido a quienes buscaban honores. | En la aristocracia => Es el punto de partida: gobiernan los que saben. | En la tiranía => Es el último escalón: manda uno solo.
 ## Tres caminos hacia el Bien
-% red [sun] El Bien | [message-circle] dialéctica: discutir ideas ; [heart] amor: de un cuerpo bello a la Belleza ; [history] reminiscencia: recordar
+% dib 100 56 | fig s 50 10 17 ambar sol & t 66 10 el Bien :: Arriba está el Bien. Se puede llegar por tres sitios | fig a 16 35 18 azul persona & ico a1 26 27 4.2 azul message-circle & flecha 22 25 40 15 azul & t 16 48 dialéctica :: Discutiendo, de idea en idea | fig b 50 35 18 rojo persona & ico b1 60 30 4.2 rojo heart & flecha 50 25 50 20.5 rojo & t 50 48 amor :: De un cuerpo bello a la Belleza | fig c 84 35 18 verde persona & ico c1 74 27 4.2 verde history & flecha 78 25 60 15 verde & t 84 48 reminiscencia :: Recordando lo que el alma ya vio
+- Arriba está la Idea de **Bien**. Platón cuenta tres maneras de llegar hasta ella. ^0
 - La **dialéctica** sube de idea en idea. ^1
 - El **amor** empieza en un cuerpo bello y acaba en la Belleza misma. ^2
 - Y la **reminiscencia** despierta lo que el alma ya vio. ^3
@@ -261,18 +262,18 @@ fin: De qué, qué, quién y para qué: con esas cuatro preguntas se explica cua
 # etica-aristoteles | El alma, la felicidad y la ciudad | Filosofía antigua
 idea: ¿Para qué? ¿Y eso para qué? La cadena se para en la felicidad.
 ## Tres clases de alma
-% anida [sprout] vegetativa: crecer > [cat] sensitiva: sentir y moverse > [brain] racional: pensar
+% dib 100 56 | fig a 17 30 22 verde brote & t 17 46 planta & ico a1 17 11 4.2 verde trending-up :: Vegetativa: crecer y alimentarse | fig b 50 31 21 ambar leon & t 50 46 animal & ico b1 45 11 4.2 verde trending-up & ico b2 55 11 4.2 ambar eye :: Sensitiva: además, sentir y moverse | fig c 83 29 25 azul persona & t 83 46 persona & ico c1 73 11 4.2 verde trending-up & ico c2 83 11 4.2 ambar eye & ico c3 93 11 4.2 azul brain :: Racional: además, pensar
 - El alma es la forma de un cuerpo vivo. Las plantas tienen la **vegetativa**. ^0
 - Los animales, además, sienten y se mueven. ^1
 - El ser humano, además, **piensa**. ^2
 - Si el alma es la forma del cuerpo, no viaja de un cuerpo a otro, como creía Platón. ^2
 ## ¿Para qué haces todo lo que haces?
-% cadena [book-open] Estudias > [graduation-cap] para aprobar > [briefcase] para trabajar en lo tuyo > [house] para vivir bien > [sun] y vivir bien, ¿para qué?
+% dib 100 56 | poli lima 4,45 4,38 26,38 26,45 & fig p 15 31 14 azul persona & t 15 50 estudiar :: Estudias para aprobar | poli verde 27,45 27,31 49,31 49,45 & mueve p 15 31 38 24 & t 38 50 aprobar :: Apruebas para trabajar en lo tuyo | poli cian 50,45 50,24 72,24 72,45 & mueve p 38 24 61 17 & t 61 50 trabajar :: Trabajas para vivir bien | poli ambar 73,45 73,17 95,17 95,45 & mueve p 61 17 84 10 & fig s 95 7 9 ambar sol & t 84 50 felicidad :: Y vivir bien no es para nada más
 - Cada cosa la haces por otra. ^0
 - Y esa, por otra más. ^1
-- Tiene que haber un final… ^3
-- La última no es para nada más: es la **felicidad** (*eudaimonía*). ^4
-- ¿Y en qué consiste? En hacer bien lo que nos es propio: vivir **según la razón**. ^4
+- Tiene que haber un final… ^2
+- La última no es para nada más: es la **felicidad** (*eudaimonía*). ^3
+- ¿Y en qué consiste? En hacer bien lo que nos es propio: vivir **según la razón**. ^3
 ## El término medio
 % escala -10 10 | -8 Cobardía ; 8 Temeridad ; 0 Valor
 - Huir de todo es un defecto. ^0
@@ -283,7 +284,7 @@ idea: ¿Para qué? ¿Y eso para qué? La cadena se para en la felicidad.
 @ justo
 pre: Alguien se tira a un río muy peligroso solo para demostrar que puede. ¿Es valiente para Aristóteles? | No: es un exceso => La valentía está entre la cobardía y la temeridad. | Sí: no ha sentido miedo => No sentir ningún miedo ya es pasarse. | Sí: ha hecho algo difícil => Lo difícil no siempre es prudente.
 ## Vivir en ciudad
-% compara filas: Buena, para todos ; Desviada, para sí | [crown] Manda uno: monarquía ; tiranía | [users] Unos pocos: aristocracia ; oligarquía | [landmark] Muchos: república ; democracia
+% dib 100 56 | fig a 15 26 20 verde rey & fig b1 42 27 15 verde persona & fig b2 50 27 15 verde persona & fig b3 58 27 15 verde persona & fig c1 75 28 12 verde persona & fig c2 80.5 28 12 verde persona & fig c3 86 28 12 verde persona & fig c4 91.5 28 12 verde persona & fig c5 97 28 12 verde persona & t 15 40 uno & t 50 40 pocos & t 86 40 muchos :: Vivimos en una polis. ¿Quién manda? | t 15 9 monarquía & t 50 9 aristocracia & t 85 9 república :: Si buscan el bien de todos, el gobierno es recto | tinte a rojo & tinte b1 rojo & tinte b2 rojo & tinte b3 rojo & tinte c1 rojo & tinte c2 rojo & tinte c3 rojo & tinte c4 rojo & tinte c5 rojo & t 15 48 tiranía & t 50 48 oligarquía & t 85 48 demagogia :: Si miran solo por sí mismos, se desvía
 - Somos **animales políticos**: solo en la *polis* se puede vivir bien. ^0
 - Un gobierno es recto si busca el bien **común**. ^1
 - Y se desvía cuando mira solo por quien manda. A la desviada de muchos la llama democracia o **demagogia**. ^2
@@ -318,7 +319,7 @@ idea: Pan, agua, amistad y cuatro miedos menos.
 - El mejor es tranquilo: no tener dolor ni inquietud. Se llama **ataraxia**. Bastan pan, agua y amistad. ^3
 pre: Una fiesta larguísima la víspera de un examen. ¿En qué se fijaría Epicuro? | En el dolor de mañana => Un placer que trae más dolor no compensa. | En lo que dirán los demás => La fama no está entre los placeres que busca. | En lo que manda la ciudad => Prefería vivir apartado de la política.
 ## Cuatro miedos menos
-% tabla Miedo ; Remedio / A los dioses ; no se ocupan de ti / A la muerte ; cuando ella está, tú ya no / Al dolor ; si es fuerte, dura poco / A no ser feliz ; lo necesario es fácil de conseguir | fila 1 Viven en paz y lejos | fila 2 No la vas a notar | fila 3 Y si dura, se soporta | fila 4 Lo difícil es lo que no hace falta
+% dib 100 56 | fig p 50 28 24 azul persona & ico a 20 12 5.4 rojo cloud-lightning & t 20 21 los dioses & ico b 80 12 5.4 rojo skull & t 80 21 la muerte & ico c 20 36 5.4 rojo zap & t 20 45 el dolor & ico d 80 36 5.4 rojo frown & t 80 45 no ser feliz :: Cuatro miedos que no dejan vivir | tinte a verde & linea 27 14 40 20 verde :: Viven en paz y lejos: ni premian ni castigan | tinte b verde & linea 73 14 60 20 verde :: Cuando ella está, tú ya no. No la vas a notar | tinte c verde & linea 27 35 40 32 verde :: Si es fuerte, dura poco. Si dura, se soporta | tinte d verde & linea 73 35 60 32 verde :: Lo necesario es fácil de conseguir
 - Epicuro lo llama medicina: la filosofía cura el alma. ^0
 - Ni premios ni castigos de los dioses. ^1
 - No llegaréis a encontraros. ^2
@@ -347,11 +348,11 @@ idea: El viento no lo eliges. Las velas, sí.
 - El mundo sigue un orden racional, el **logos** o destino. Aceptarlo y vivir según la razón es la **virtud**. ^2
 - Quien lo consigue no se deja arrastrar por las pasiones: **apatheia**. ^2
 ## Dos recetas, lado a lado
-% compara filas: El mundo ; La felicidad ; Qué hacer ; La política | [wine] Epicúreos: átomos y azar ; placer tranquilo ; calcular y tener amigos ; vive oculto | [mountain] Estoicos: un orden racional ; virtud ; aceptar lo que no controlas ; ciudadanos del mundo
-- Unos ven azar. Los otros, un plan. ^1
-- *Ataraxia* frente a *apatheia*. ^2
-- Uno elige sus placeres. El otro, su actitud. ^3
-- Los epicúreos se retiran al Jardín. Los estoicos creen que toda la humanidad es una sola ciudad: **cosmopolitismo**. ^4
+% dib 100 56 | punt 50 4 50 48 gris & fig a 13 23 22 verde sabio & t 13 39 epicúreo & fig b 87 23 22 azul sabio & t 87 39 estoico & ico a1 27 8 4.4 verde dices & t 38.5 8 azar & ico b1 73 8 4.4 azul compass & t 61.5 8 un plan :: El mundo es azar, dicen unos. Es un plan, dicen los otros | ico a2 27 19 4.4 verde smile & t 38.5 19 placer & ico b2 73 19 4.4 azul shield & t 61.5 19 calma :: Placer tranquilo, frente a que nada te altere | ico a3 27 30 4.4 verde calculator & t 39 30 calcular & ico b3 73 30 4.4 azul hand & t 61 30 aceptar :: Calcular qué te conviene, frente a aceptar lo que no controlas | ico a4 27 41 4.4 verde trees & t 38.5 41 amigos & ico b4 73 41 4.4 azul globe & t 60 41 el mundo :: Vivir oculto con amigos, frente a ser ciudadano del mundo
+- Unos ven azar. Los otros, un plan. ^0
+- *Ataraxia* frente a *apatheia*. ^1
+- Uno elige sus placeres. El otro, su actitud. ^2
+- Los epicúreos se retiran al Jardín. Los estoicos creen que toda la humanidad es una sola ciudad: **cosmopolitismo**. ^3
 ## Del esclavo al emperador
 % dib 100 56 | fig a 18 26 26 verde persona & t 18 45 Epicteto & t 18 50 esclavo | fig b 50 26 26 lila persona & t 50 45 Séneca & t 50 50 consejero de Nerón | fig c 82 26 26 naranja rey & t 82 45 Marco Aurelio & t 82 50 emperador
 - **Epicteto** fue esclavo. Enseñaba que nadie puede encadenar tu juicio. ^0
@@ -447,7 +448,7 @@ idea: Aristóteles da un rodeo por Córdoba y Toledo antes de llegar a París.
 - Las **cinco vías** tienen este mismo dibujo; solo cambia el punto de partida. ^3
 pre: ¿De dónde parte la primera vía para llegar a Dios? | De algo que se ve en el mundo => Hay movimiento, y alguien tuvo que empezarlo. | De la definición de Dios => Ese es el argumento de Anselmo, que Tomás rechaza. | De lo que dice la Biblia => Las vías usan la razón, no la fe.
 ## Saber qué es no es saber si existe
-% tabla Cosa ; ¿Qué es? ; ¿Existe? / Unicornio ; caballo con un cuerno ; no / Caballo ; animal que relincha ; sí, y podría no existir / Dios ; el propio ser ; por fuerza | fila 1 Lo describes sin que haya ninguno | fila 2 Alguien o algo le dio la existencia | fila 3 En él coinciden las dos cosas
+% dib 100 56 | fig p 9 34 20 azul persona & ico q 9 15 5 azul circle-help & t 9 49 ¿existe? :: Puedes explicar qué es algo sin saber si lo hay | bola n 34 23 14 papel & +fig u 35 25 15 lila caballo & +poli lila 27.6,17.5 24.6,9.5 29.4,16.6 & t 34 43 unicornio & t 34 49 no existe :: Sabes describirlo. Y no hay ninguno | linea 52 35 72 35 tinta & fig c 62.5 26 18 tierra caballo & t 62 43 caballo & t 62 49 podría no existir :: Existe porque algo le dio la existencia | fig d 88 23 22 ambar sol & t 88 43 Dios & t 88 49 existe por sí :: En él, ser y existir son lo mismo
 - **Esencia** es lo que algo es. **Existencia**, que sea. ^0
 - En un unicornio están separadas. ^1
 - En las criaturas también: podrían no haber existido. ^2
@@ -526,11 +527,12 @@ idea: Se mueve el suelo. Ni la Iglesia ni los antiguos son ya un lugar seguro.
 - **Maquiavelo**: separa la **política** de la **moral**. Al príncipe se le juzga por conservar el Estado. ^3
 pre: Un príncipe rompe un pacto para salvar su Estado. ¿Qué diría Maquiavelo? | Que ha hecho bien su trabajo => Se le juzga por conservar el Estado. | Que ha cometido un pecado => Separa la política de la moral. | Que debía preguntar al pueblo => No es lo que le preocupa.
 ## Los ídolos de Bacon
-% tabla Ídolo ; El error / De la tribu ; vemos lo que esperamos ver / De la caverna ; cada cual, sus manías / Del foro ; las palabras nos confunden / Del teatro ; repetimos a las autoridades | fila 1 Por ser humanos | fila 2 Por nuestra educación y carácter | fila 3 Por el lenguaje del mercado | fila 4 Por los sistemas famosos
-- **Francis Bacon** pide limpiar la mente antes de investigar. ^0
-- Un **ídolo** es un prejuicio. ^1
-- Hay cuatro clases. ^4
-- Después, hay que reunir muchos casos y subir a la ley: es la **inducción**. ^4
+% dib 100 56 | fig p 8 27 22 azul persona & ico m 92 24 6.4 verde globe & punt 15 24 84 24 gris & t 92 36 el mundo & t 9 44 tú :: Entre tú y el mundo hay gafas que no notas | +fig a 24 24 7 rojo gafas & t 24 14 tribu :: De la tribu: vemos lo que esperamos ver, por ser humanos | +fig b 41 24 7 lila gafas & t 41 36 caverna :: De la caverna: las manías de cada cual | +fig c 58 24 7 ambar gafas & t 58 14 foro :: Del foro: las palabras nos confunden | +fig d 75 24 7 naranja gafas & t 74 36 teatro :: Del teatro: repetimos lo que dijo alguien famoso
+- **Francis Bacon** pide limpiar la mente antes de investigar. Un **ídolo** es un prejuicio, y hay cuatro clases. ^0
+- De la **tribu**: los que tiene todo el mundo. ^1
+- De la **caverna**: los de cada uno, por su educación y su carácter. ^2
+- Del **foro**: los del lenguaje de la calle. ^3
+- Del **teatro**: los de los sistemas famosos. Después de quitarlos, hay que reunir muchos casos y subir a la ley: es la **inducción**. ^4
 ! Atribuir a Maquiavelo la frase «el fin justifica los medios»: no la escribió así.
 > Sirve de contexto para Descartes y Hume; a veces se pide relacionar ciencia y filosofía modernas.
 parejas: Cada obra, con quien la escribió | *El príncipe* = Maquiavelo ; *Utopía* = Moro ; *Elogio de la locura* = Erasmo ; *Discurso sobre la dignidad del hombre* = Pico
@@ -557,11 +559,11 @@ idea: Un telescopio, cuatro puntos junto a Júpiter y el mundo deja de estar en 
 - Si algo gira alrededor de Júpiter, la Tierra **no es el centro de todo**. ^2
 - También ve montañas en la Luna: el cielo no es perfecto. ^2
 ## Antes y después
-% compara filas: Cielo y Tierra ; Órbitas ; Se explica con ; El mundo es | [history] Antes: dos mundos distintos ; círculos perfectos ; cualidades y fines ; un ser vivo | [telescope] Después: las mismas leyes ; elipses ; cantidades y causas ; una máquina
-- **Newton** une el cielo y la Tierra: la misma fuerza mueve la Luna y una manzana. ^1
-- Los círculos perfectos se abandonan. ^2
-- Ya no se pregunta «para qué cae», sino «cuánto y cómo». ^3
-- Nace el **mecanicismo**: el mundo es un reloj, y Dios, quien lo construyó. ^4
+% dib 100 56 | punt 50 3 50 50 gris & t 25 5 antes & t 75 5 después & ico l1 14 16 5 lila moon & ico m1 14 38 5 rojo apple & linea 5 27 45 27 tinta & t 32 16 perfecto & t 32 38 cambia & ico l2 64 16 5 verde moon & ico m2 64 38 5 verde apple & linea 64 22 64 32 verde & t 82 27 la misma ley :: Dos mundos con reglas distintas. Con Newton, uno solo | ! punt 50 3 50 50 gris & t 25 5 antes & t 75 5 después & arco 25 27 14 0 360 lila & bola s1 25 27 3.4 azul & bola p1 39 27 1.8 lila & curva verde 91,27 89.8,31.2 86.3,34.7 81.1,37.1 75,38 68.9,37.1 63.7,34.7 60.2,31.2 59,27 60.2,22.8 63.7,19.3 68.9,16.9 75,16 81.1,16.9 86.3,19.3 89.8,22.8 91,27 & bola s2 63.5 27 3.4 ambar & bola p2 91 27 1.8 verde :: Círculos perfectos alrededor de la Tierra. Después, elipses | ! punt 50 3 50 50 gris & t 25 5 antes & t 75 5 después & ico a 25 22 8 lila circle-help & t 25 38 ¿para qué cae? & ico b 75 22 8 verde calculator & t 75 38 ¿cuánto y cómo? :: Se buscaban fines. Ahora, cantidades y causas | ! punt 50 3 50 50 gris & t 25 5 antes & t 75 5 después & fig v 25 22 20 lila arbol & t 25 40 un ser vivo & ico r 75 22 9 verde clock & t 75 40 una máquina :: El mundo deja de estar vivo: es un reloj
+- **Newton** une el cielo y la Tierra: la misma fuerza mueve la Luna y una manzana. ^0
+- Los círculos perfectos se abandonan. ^1
+- Ya no se pregunta «para qué cae», sino «cuánto y cómo». ^2
+- Nace el **mecanicismo**: el mundo es un reloj, y Dios, quien lo construyó. ^3
 pre: ¿Qué pregunta haría Newton ante una manzana que cae? | Con qué fuerza cae => La ciencia nueva mide: cuánto y cómo. | Para qué cae => Es la pregunta antigua, la de los fines. | Quién la empuja => La atrae la misma fuerza que a la Luna.
 ## La rampa de Galileo
 % dib 100 56 | poli tierra 6,10 94,50 6,50 & bola b 10 8.5 3 rojo | mueve b 18 12.2 & t 20 5 1 s: recorre 1 | mueve b 42 23.1 & t 48 16 2 s: recorre 4 | mueve b 82 41.2 & t 84 33 3 s: recorre 9 | t 74 6 distancia = tiempo × tiempo
@@ -595,7 +597,7 @@ fin: Hipótesis, experimento y conclusión: así se cambió la ciencia.
 # descartes | La duda y la primera verdad | Conocer: de Descartes a Kant
 idea: Empuja todo lo que se pueda caer. Lo que quede en pie es un cimiento.
 ## Cuatro reglas para no equivocarse
-% cadena [eye] Evidencia => solo lo claro y distinto > [scissors] Análisis => parte el problema > [puzzle] Síntesis => de lo simple a lo complejo > [list-checks] Enumeración => revisa que no falte nada
+% dib 100 56 | caja g 50 25 34 30 lila un problema & ico e 80 25 6 azul eye & n0=t 80 36 evidencia :: Solo se acepta lo que se ve claro y distinto | ! caja a 22 14 15 13 rojo & caja b 46 14 15 13 ambar & caja c 22 36 15 13 verde & caja d 46 36 15 13 azul & ico e 80 25 6 azul scissors & n1=t 80 36 análisis :: El problema grande se parte en trozos | mueve a 22 14 26 18 & mueve b 46 14 42 18 & mueve c 22 36 26 32 & mueve d 46 36 42 32 & quita e & quita n1 & ico f 80 25 6 verde puzzle & n2=t 80 36 síntesis :: Se resuelven y se vuelven a unir, de lo simple a lo complejo | +ico a1 26 18 3.6 papel check & +ico b1 42 18 3.6 papel check & +ico c1 26 32 3.6 papel check & +ico d1 42 32 3.6 papel check & quita f & quita n2 & ico h 80 25 6 ambar list-checks & t 80 36 enumeración :: Se repasa todo para no olvidar nada
 - Descartes era matemático y quiere que toda la filosofía sea tan segura como una demostración. ^0
 - Un problema grande se parte en trozos pequeños. ^1
 - Se resuelven y se vuelven a unir. ^2
@@ -657,10 +659,10 @@ idea: Dos cosas que no se parecen en nada tienen que mover juntas un brazo.
 - Otros **racionalistas** lo resuelven de otra forma. ^3
 pre: Decides levantar el brazo y el brazo se levanta. ¿Por qué es un problema para Descartes? | Porque mente y cuerpo no comparten nada => Son dos sustancias distintas, y no explica bien cómo se tocan. | Porque el cuerpo no obedece leyes => El cuerpo es una máquina, y las cumple. | Porque la mente no es libre => Para él, el alma sí es libre.
 ## Racionalistas
-% compara filas: El saber viene de ; Modelo ; Quiénes | [brain] Racionalismo: la razón ; las matemáticas ; Descartes, Spinoza, Leibniz | [hand] Empirismo: la experiencia ; la física y la observación ; Locke, Berkeley, Hume
-- Para unos, la razón trae ideas consigo. Para otros, la mente nace **en blanco**. ^1
-- Los dos quieren un saber seguro. Buscan en sitios distintos. ^2
-- Kant intentará unirlos. ^3
+% dib 100 56 | punt 50 4 50 48 gris & fig a 24 27 32 lila cabeza & +ico a1 21 19 3.6 lila triangle & +ico a2 29 24 3.6 lila infinity & t 24 49 racionalismo & fig b 75 27 32 verde cabeza< & t 74 49 empirismo :: Una mente nace con ideas. La otra, en blanco | ico m 5 15 4 papel sigma & ico o 95.5 13 4 papel eye & ico n 95.5 38 4 papel hand :: Unos confían en la razón, como en matemáticas. Otros, en los sentidos | t 24 4 Descartes, Spinoza, Leibniz & t 76 4 Locke, Berkeley, Hume :: Los dos quieren un saber seguro
+- Para unos, la razón trae ideas consigo. Para otros, la mente nace **en blanco**. ^0
+- Los dos quieren un saber seguro. Buscan en sitios distintos. ^1
+- Kant intentará unirlos. ^2
 ! Entender innata como «que el bebé ya la piensa»: es la que la razón encuentra en sí misma.
 > Explicar el dualismo de Descartes y sus problemas, o comparar racionalismo y empirismo.
 nombra: Dos sustancias | 2 | mente ; cuerpo ; piensa, no ocupa sitio ; ocupa sitio, no piensa
@@ -691,11 +693,11 @@ idea: Todo lo que tienes en la cabeza empezó quemando, sonando u oliendo.
 - La regla: ante una palabra importante, pregunta de qué impresión viene. Si de ninguna, está vacía. ^1
 pre: Imaginas un caballo con alas. ¿De dónde sale esa idea, según Hume? | De juntar dos impresiones => Has visto caballos y has visto alas. | De una idea innata => Hume no acepta ideas innatas. | De una impresión de ese animal => Nadie lo ha visto nunca.
 ## Dos clases de saber
-% tabla Tipo ; Relaciones de ideas ; Cuestiones de hecho / Ejemplo ; $3\cdot5=15$ ; mañana saldrá el Sol / Negarlo es ; una contradicción ; posible / Se sabe por ; la razón ; la experiencia / Es ; seguro ; probable | fila 1 | fila 2 Puedes imaginar que no salga | fila 3 | fila 4 Toda la ciencia de la naturaleza está aquí
+% dib 100 56 | poli tierra 6,46 6,8 94,8 94,46 & +poli #f0dfc0 9,43 9,24 48.5,24 48.5,43 & +poli #f0dfc0 51.5,43 51.5,24 91,24 91,43 & +bola t1 28.7 40 1.4 tierra & +bola t2 71.2 40 1.4 tierra & +t 28 16 ideas & +t 72 16 hechos :: Todo lo que sabes cabe en dos cajones | +fig s 71 32 12 ambar sol & n1=t 72 51 mañana saldrá :: Puedes imaginar que no salga: es raro, no absurdo | +t 28.7 32 3 · 5 = 15 & t 28 51 seguro :: Negarlo es una contradicción. No habla del mundo | quita n1 & t 72 51 probable :: Habla del mundo, y por eso nunca es del todo seguro
 - Hay dos cajones. Nada más. ^0
-- Que mañana no salga el Sol es raro, pero no absurdo. ^2
-- Las matemáticas son seguras porque no hablan del mundo. ^3
-- La física habla del mundo, y por eso es solo **probable**. ^4
+- Que mañana no salga el Sol es raro, pero no absurdo. ^1
+- Las matemáticas son seguras porque no hablan del mundo. ^2
+- La física habla del mundo, y por eso es solo **probable**. ^3
 ! Llamar idea a la sensación: en Hume lo fuerte y vivo es la impresión; la idea es su copia.
 > Compara racionalismo y empirismo sobre el origen y los límites del conocimiento.
 clasifica: ¿En qué cajón va? | Relaciones de ideas: dos y dos son cuatro, un triángulo tiene tres lados ; Cuestiones de hecho: el hierro se oxida, hoy hace calor
@@ -779,7 +781,7 @@ idea: Llevas unas gafas de nacimiento. No puedes quitártelas para ver cómo es 
 - Los objetos se ajustan a nuestra manera de conocer. Por eso las leyes valen para todos: las ponemos nosotros. ^1
 - Así une a racionalistas y empiristas: hace falta experiencia **y** formas a priori. ^1
 ## Tres clases de juicio
-% tabla Juicio ; ¿Dice algo nuevo? ; ¿Es seguro? / Analítico ; no ; sí / Sintético a posteriori ; sí ; no / Sintético a priori ; sí ; sí | fila 1 El triángulo tiene tres ángulos | fila 2 Esta mesa es blanca | fila 3 Todo lo que empieza tiene una causa
+% dib 100 56 | caja h1 17 5 28 7 suave analítico & caja h2 66.5 5 61 7 suave sintéticos & t 50 13 a posteriori & t 83 13 a priori :: ¿Dice algo nuevo? ¿Es seguro? La ciencia necesita dos síes | poli azul 17,16 27,32 7,32 & ico n1 10 41 3.8 gris ban & ico s1 24 41 3.8 verde lock & t 10 49 nuevo & t 24 49 seguro :: «El triángulo tiene tres ángulos»: ya estaba dentro | poli tierra 37,21 63,21 63,24 37,24 & poli tierra 40,24 43,24 43,33 40,33 & poli tierra 57,24 60,24 60,33 57,33 & ico n2 43 41 3.8 verde sparkles & ico s2 57 41 3.8 gris ban & t 43 49 nuevo & t 57 49 seguro :: «Esta mesa es blanca»: hay que ir a mirarla | bola b1 73 28 4 rojo & bola b2 92 28 4 ambar & flecha 78 28 87 28 tinta & ico n3 76 41 3.8 verde sparkles & ico s3 90 41 3.8 verde lock & t 76 49 nuevo & t 90 49 seguro :: «Todo lo que empieza tiene una causa»: las dos cosas
 - La ciencia necesita frases que digan algo nuevo **y** sean seguras. ^0
 - Esta es segura, pero ya estaba dentro de «triángulo». ^1
 - Esta dice algo nuevo, pero hay que mirar la mesa. ^2
@@ -821,11 +823,11 @@ idea: Hazlo solo si aceptarías que lo hiciera todo el mundo.
 - «Obra solo según una máxima que puedas querer que sea **ley universal**.» Es el **imperativo categórico**. ^2
 @ maxima
 ## Nunca solo un medio
-% compara filas: Orden ; Condición ; Vale | [target] Imperativo hipotético: «Si quieres aprobar, estudia» ; tiene un «si» ; para quien quiera eso | [scale] Imperativo categórico: «No uses a nadie» ; ninguna ; siempre y para todos
-- Un mandato con condición es **hipotético**. ^2
-- La moral no pone condiciones. ^3
-- Segunda fórmula: trata a la humanidad siempre como **fin**, nunca solo como **medio**. ^3
-- La ley sale de tu propia razón: eso es **autonomía**. Su ética es **formal**: dice cómo actuar, no qué hacer. ^3
+% dib 100 56 | fig p 14 26 24 azul persona & t 14 43 hipotético & ico g 88 24 6.4 ambar graduation-cap & flecha 26 24 78 24 gris & t 52 17 si quieres aprobar & t 52 31 estudia :: Tiene un «si». Vale para quien quiera eso | ! fig p 14 26 24 azul persona & t 14 43 categórico & ico g 50 20 9 lila scale & t 50 35 no uses a nadie & t 80 20 siempre & t 80 27 todos :: Sin «si». Vale siempre y para todos | ! fig a 18 27 24 azul persona & fig b 50 27 24 rosa persona & ico w 34 15 4.6 rojo wrench & +ico x 38 10.5 2.4 rojo ban & t 34 45 no es una herramienta & fig c 82 27 24 rosa persona & ico h 95 15 4.4 verde target & t 82 45 es un fin :: Una persona nunca es solo un medio
+- Un mandato con condición es **hipotético**. ^0
+- La moral no pone condiciones: su mandato es **categórico**. ^1
+- Segunda fórmula: trata a la humanidad siempre como **fin**, nunca solo como **medio**. ^2
+- La ley sale de tu propia razón: eso es **autonomía**. Su ética es **formal**: dice cómo actuar, no qué hacer. ^2
 pre: Alguien se hace amigo de otra persona para que le pase los apuntes. ¿Qué falla para Kant? | Que la usa solo como medio => Las personas son siempre fines. | Que consigue malos resultados => Kant no mira los resultados. | Que no lo hace con cariño => La moral no depende del sentimiento.
 ## El tranvía
 % dib 100 56 | linea 2 36 98 36 tinta & linea 34 36 58 14 tinta & linea 58 14 98 14 tinta & fig t 14 28 14 rojo tranvia & fig a 68 29 12 azul persona & fig b 74 29 12 azul persona & fig c 80 29 12 azul persona & fig d 86 29 12 azul persona & fig e 92 29 12 azul persona & fig f 78 7 12 naranja persona & t 50 47 un tranvía sin frenos | mueve t 34 28 58 6 & t 50 53 cambias la vía: muere una, se salvan cinco | t 22 8 utilidad: cinco pesan más
@@ -835,7 +837,7 @@ pre: Alguien se hace amigo de otra persona para que le pase los apuntes. ¿Qué 
 - El caso es de Philippa Foot (1967) y sigue abierto. Sirve para ver la diferencia, no para cerrarla. ^2
 - **Harriet Taylor** y Mill usaron la utilidad para pedir la igualdad de las mujeres. ^2
 ## Lo que me cabe esperar
-% red [scale] la moral | [unlock] libertad ; [infinity] inmortalidad ; [sun] Dios
+% dib 100 56 | fig p 12 31 21 azul persona & ico s 12 12 5 azul scale & t 12 47 la moral & fig d1 38 28 26 gris puerta & fig d2 62 28 26 gris puerta & fig d3 86 28 26 gris puerta :: La ciencia no puede abrir estas tres puertas | tinte d1 verde & ico i1 38 8 5 verde unlock & t 38 47 libertad :: Si debo hacerlo, es que puedo | tinte d2 lila & ico i2 62 8 5 lila infinity & t 62 47 inmortalidad :: El bien perfecto pide una vida sin fin | tinte d3 ambar & ico i3 86 8 5 ambar sun & t 86 47 Dios :: Y alguien que una virtud y felicidad
 - Tres preguntas: qué puedo conocer, qué debo hacer y qué me cabe esperar. ^0
 - Si debo, es que puedo: soy **libre**. ^1
 - Alcanzar el bien perfecto pide una vida sin fin. ^2
@@ -908,11 +910,11 @@ ver: dib 100 56 | fig r 22 28 24 ambar rey & fig p 72 30 20 azul persona & ico l
 # poderes | Voluntad general y división de poderes | Vivir juntos: política e Ilustración
 idea: No es lo mismo lo que quiere cada uno que lo que conviene a todos.
 ## Los tres, lado a lado
-% compara filas: Sin Estado ; Qué cedes ; Qué ganas ; Resultado | [skull] Hobbes: guerra ; todo ; seguridad ; poder absoluto | [scale] Locke: derechos sin juez ; castigar ; protección ; gobierno limitado | [trees] Rousseau: bondad, luego desigualdad ; cada cual a todos ; libertad ; democracia
-- Cuanto peor ves la naturaleza humana, más poder das al Estado. ^1
-- Ceder todo, un poco o a la comunidad. ^2
-- Seguridad, derechos, libertad. ^3
-- De ahí salen el absolutismo, el liberalismo y la democracia. ^4
+% dib 100 56 | t 17 51 Hobbes & t 50 51 Locke & t 83 51 Rousseau & fig a1 11 39 14 rojo persona & fig a2 23 39 14 rojo persona & ico a3 17 36 3.4 rojo swords & fig b1 44 39 14 azul persona & fig b2 56 39 14 azul persona & ico b3 50 36 3.4 azul circle-help & fig c1 77 39 14 verde persona & fig c2 89 39 14 verde persona & fig c3 83 38 10 verde arbol :: Sin Estado: guerra; derechos sin juez; bondad | flecha 17 30 17 24 rojo & t 27 27 todo & flecha 50 30 50 24 azul & t 61 27 castigar & flecha 83 30 83 24 verde & t 93 27 a todos :: Qué se cede y a quién | ico g1 17 19 4.2 rojo shield & ico g2 50 19 4.2 azul scroll-text & ico g3 83 19 4.2 verde unlock :: Qué se gana: seguridad, derechos, libertad | fig r 17 7 13 rojo rey & ico l 50 8 4.6 azul landmark & ico u 83 8 4.2 verde users & t 33 8 absoluto & t 66 8 limitado & t 94.5 14 pueblo :: De ahí salen absolutismo, liberalismo y democracia
+- Cuanto peor ves la naturaleza humana, más poder das al Estado. ^0
+- Ceder todo, un poco o a la comunidad. ^1
+- Seguridad, derechos, libertad. ^2
+- De ahí salen el absolutismo, el liberalismo y la democracia. ^3
 ## Voluntad general no es mayoría
 % dib 100 56 | fig a 18 40 20 azul persona & ico x 18 20 6 papel car & fig b 40 40 20 naranja persona & ico y 40 20 6 papel store & fig c 62 40 20 verde persona & ico z 62 20 6 papel dumbbell & t 40 54 lo que quiere cada cual | ico p 86 22 9 verde trees & t 86 36 un parque & t 84 41 conviene a todos
 - Hay un solar vacío. Una persona quiere aparcar; otra, vender; otra, un gimnasio. ^0
@@ -1004,11 +1006,11 @@ idea: «Todos los hombres nacen libres.» Alguien levantó la mano y preguntó p
 - Murió en la guillotina dos años después. ^3
 pre: «Si puede subir al cadalso, puede subir a la tribuna». ¿Qué clase de argumento usa Gouges? | Uno de coherencia => La ley no puede tratarla como ciudadana solo para castigarla. | Uno de autoridad => No cita a nadie que la respalde. | Uno de tradición => Pide justo lo contrario de lo que se hacía.
 ## Mary Wollstonecraft contesta a Rousseau
-% compara filas: La mujer es ; Hay que educarla para ; Por qué | [user] Rousseau: distinta por naturaleza ; agradar ; «así es ella» | [feather] Wollstonecraft: racional, como el hombre ; pensar ; la educación la ha hecho así
-- En el *Emilio*, Rousseau educa a Sofía para gustar a Emilio. ^1
-- **Wollstonecraft** responde en *Vindicación de los derechos de la mujer* (1792). ^2
-- Si parecen menos racionales es porque **se las educa** para eso. ^3
-- Cambia la educación y cambiará lo demás. ^3
+% dib 100 56 | fig r 13 27 24 gris persona & t 13 44 Rousseau & fig s 38 31 17 rosa mujer & ico g 38 13 5 gris smile & t 38 44 agradar :: Educa a Sofía para gustar a Emilio | fig w 87 27 24 lila mujer & t 85 44 Wollstonecraft & fig t 62 31 17 rosa mujer & ico b 62 13 5 lila brain & t 62 44 pensar :: La misma persona, con otra educación | flecha 44 13 56 13 lila & t 50 5 la educación lo cambia :: Si parecen menos racionales, es porque las educan así
+- En el *Emilio*, Rousseau educa a Sofía para gustar a Emilio. ^0
+- **Wollstonecraft** responde en *Vindicación de los derechos de la mujer* (1792). ^1
+- Si parecen menos racionales es porque **se las educa** para eso. ^2
+- Cambia la educación y cambiará lo demás. ^2
 ! Presentar a los ilustrados como feministas: Rousseau y Kant excluían a las mujeres de la ciudadanía.
 > Reconstruir el argumento de Gouges o de Wollstonecraft y relacionarlo con hoy.
 clasifica: ¿Quién quedó dentro y quién fuera en 1791? | Dentro: hombres con propiedades ; Fuera: mujeres, hombres pobres, personas esclavizadas
@@ -1037,9 +1039,9 @@ idea: Un edificio de dos plantas y ocho horas de trabajo, de las que solo te pag
 - Encima, la **superestructura**: el derecho, la política, la religión, las ideas. ^2
 - Cambia la base y acabará cambiando lo de arriba. Es el **materialismo histórico**. ^2
 ## La historia tiene dos bandos
-% compara filas: Trabaja ; Posee | [link] Esclavismo: esclavos ; amos | [castle] Feudalismo: siervos ; señores | [factory] Capitalismo: proletariado ; burguesía
-- En cada época, unos trabajan. ^1
-- Y otros son dueños de aquello con lo que se trabaja. ^2
+% dib 100 56 | fig a1 10 38 13 naranja persona & fig a2 17 38 13 naranja persona & fig a3 24 38 13 naranja persona & t 17 49 esclavos & fig b1 43 38 13 naranja persona & fig b2 50 38 13 naranja persona & fig b3 57 38 13 naranja persona & t 50 49 siervos & fig c1 76 38 13 naranja persona & fig c2 83 38 13 naranja persona & fig c3 90 38 13 naranja persona & t 83 49 proletariado :: En cada época, unos trabajan | poli gris 6,28 28,28 28,30 6,30 & fig d 17 19 17 lila persona & t 17 6 amos & poli gris 39,28 61,28 61,30 39,30 & fig e 50 19 17 lila rey & t 50 6 señores & poli gris 72,28 94,28 94,30 72,30 & fig f 83 19 17 lila persona & ico f1 94 14 3.6 ambar factory & t 83 6 burguesía :: Y otros son dueños de la tierra, los talleres o las fábricas | ico z1 33.5 29 4 rojo zap & ico z2 66.5 29 4 rojo zap & flecha 28.5 18 38.5 18 rojo & flecha 61.5 18 71.5 18 rojo :: El choque entre los dos hace pasar de una época a otra
+- En cada época, unos trabajan. ^0
+- Y otros son dueños de aquello con lo que se trabaja. ^1
 - La **lucha de clases** entre los dos es el motor de la historia. ^2
 ## Ocho horas
 % dib 100 56 | caja a 10 24 9 14 gris 1 & caja b 21 24 9 14 gris 2 & caja c 32 24 9 14 gris 3 & caja d 43 24 9 14 gris 4 & caja e 54 24 9 14 gris 5 & caja f 65 24 9 14 gris 6 & caja g 76 24 9 14 gris 7 & caja h 87 24 9 14 gris 8 & t 50 8 una jornada: produces 160 € | tinte a verde & tinte b verde & tinte c verde & t 21 40 tu salario: 60 € | tinte d rojo & tinte e rojo & tinte f rojo & tinte g rojo & tinte h rojo & t 65 40 plusvalía: 100 €
@@ -1049,7 +1051,7 @@ idea: Un edificio de dos plantas y ocho horas de trabajo, de las que solo te pag
 - De ahí sale el beneficio. Marx lo llama **explotación**, aunque el contrato sea legal. ^2
 pre: Una máquina nueva hace que el salario se cubra en dos horas en vez de tres. La jornada no cambia. ¿Qué crece? | La plusvalía => Quedan más horas sin pagar. | El salario => Sigue siendo el mismo. | El tiempo libre => La jornada dura lo mismo.
 ## Lo que el obrero pierde
-% red [user] el obrero | [package] lo que fabrica ; [cog] su actividad ; [users] los demás ; [brain] su propia esencia
+% dib 100 56 | fig p 50 27 26 naranja persona & t 50 45 el obrero :: Trabaja, y algo suyo se le escapa cuatro veces | ico a 40 20 5.4 ambar package & mueve a 40 20 14 12 & t 14 22 lo que fabrica :: El producto es de otro | ico b 60 20 5.4 gris cog & mueve b 60 20 86 12 & t 86 22 su actividad :: Repite un gesto que otro ha decidido | ico c 40 32 5.4 azul users & mueve c 40 32 14 34 & t 14 44 los demás :: Quien trabaja a su lado es un rival | ico d 60 32 5.4 lila brain & mueve d 60 32 86 34 & t 86 44 su esencia & tinte p gris :: Crear se convierte en sobrevivir
 - **Alienarse** es volverse extraño a uno mismo. ^0
 - Lo que fabricas no es tuyo. ^1
 - Repites un gesto que otro ha decidido. ^2
@@ -1131,11 +1133,11 @@ idea: Quitaron el clavo y el cuadro sigue un segundo en el aire.
 - Quien solo mira arriba desprecia lo único que tiene. ^2
 - El **cristianismo**, dice, es «platonismo para el pueblo». ^2
 ## Señores y esclavos
-% compara filas: Bueno es ; Nace de ; Dice | [mountain] Moral de señores: lo noble y fuerte ; la propia fuerza ; sí a la vida | [link] Moral de esclavos: lo humilde y débil ; el resentimiento ; no
-- Unos llaman bueno a lo que les hace crecer. ^1
-- Otros odian a quien puede más y le dan la vuelta: «ser fuerte es malo». Es el **resentimiento**. ^2
-- Buscar de dónde salen los valores es hacer su **genealogía**. ^3
-- No habla de clases sociales ni de razas: son dos formas de vivir. ^3
+% dib 100 56 | poli tierra 30,45 58,12 76,12 98,45 & fig z 67 5.5 13 naranja persona & +t 67 30 señores & ico y 80 6 4.4 verde thumbs-up :: Llaman bueno a lo que les hace crecer. Dicen sí | fig b 12 37 16 gris persona & t 12 50 esclavos & flecha 18 30 40 15 rojo & ico m 26 14 4.4 rojo thumbs-down :: Quien no puede subir dice que subir es malo: resentimiento | ico g 50 50 4 lila search & t 70 50 genealogía :: Buscar de dónde sale cada valor
+- Unos llaman bueno a lo que les hace crecer. ^0
+- Otros odian a quien puede más y le dan la vuelta: «ser fuerte es malo». Es el **resentimiento**. ^1
+- Buscar de dónde salen los valores es hacer su **genealogía**. ^2
+- No habla de clases sociales ni de razas: son dos formas de vivir. ^2
 pre: Para juzgar una moral, ¿qué se pregunta primero Nietzsche? | Quién la inventó y por qué => Es su método: la genealogía. | Si la cumple mucha gente => El número no le impresiona. | Si la manda la razón => Eso le importaría a Kant.
 ## Dios ha muerto
 % torre Dios ; La verdad ; La moral ; El sentido | c 1 ambar | x 1 & x 2 & x 3 & x 4 :: Sin base, todo cae: nihilismo | + rojo Valores que creas tú
@@ -1230,7 +1232,7 @@ idea: Una montaña vista desde dos valles. Las dos vistas son verdad.
 - La verdad completa se consigue **sumando** puntos de vista. ^3
 pre: Dos testigos cuentan el mismo choque desde aceras distintas. ¿Qué diría Ortega? | Que cada uno ve una parte real => La verdad se completa sumando puntos de vista. | Que uno de los dos miente => Ver distinto no es mentir. | Que la verdad no existe => Eso es relativismo, y Ortega lo rechaza.
 ## Tres respuestas sobre la verdad
-% tabla Doctrina ; Dice ; Le falta / Racionalismo ; hay una, la misma para todos ; la vida de quien mira / Relativismo ; cada cual tiene la suya ; la verdad / Perspectivismo ; cada vida ve una parte ; sumar | fila 1 Una montaña que nadie mira | fila 2 Hay tantas montañas como personas | fila 3 Una montaña, muchas miradas
+% dib 100 56 | fig m 50 22 26 gris montana & t 50 42 la verdad :: ¿Hay una, muchas o ninguna? | ico o 50 6 4.6 azul eye & t 70 6 desde ningún sitio :: Racionalismo: una montaña que nadie mira | ! fig a 14 32 17 rojo persona & fig ma 14 13 12 rojo montana & fig b 50 32 17 verde persona & fig mb 50 13 12 verde montana & fig c 86 32 17 lila persona & fig mc 86 13 12 lila montana & t 50 47 cada cual, la suya :: Relativismo: tantas montañas como personas | ! fig m 50 20 26 gris montana & fig a 10 34 17 rojo persona & fig b 50 42 13 verde persona & fig c 90 34 17 lila persona & punt 15 28 34 18 rojo & punt 50 35 50 31 verde & punt 85 28 66 18 lila & t 78 48 una, vista desde tres sitios :: Perspectivismo: cada vida ve una parte real
 - Es el tema de nuestro tiempo, dice Ortega. ^0
 - Uno olvida la vida. ^1
 - El otro olvida la verdad. ^2
@@ -1268,7 +1270,7 @@ idea: Una idea se tiene. En una creencia se está. Y hay verdades que solo entra
 - Enfrente está quien se pone metas. Libro de 1930. ^2
 - Cada **generación** comparte, además, una sensibilidad. ^2
 ## María Zambrano: la razón poética
-% compara filas: Hace ; Llega a ; Deja fuera | [search] Filosofía: pregunta y persigue ; conceptos ; el dolor, el sueño, lo sagrado | [feather] Poesía: escucha y recibe ; imágenes ; la explicación
+% dib 100 56 | linea 2 44 98 44 tinta & fig a1 9.5 33 22 verde arbol & fig a2 21.5 35 18 verde arbol & fig a3 78.5 35 18 verde arbol & fig a4 90.5 33 22 verde arbol & fig z 50 33 21 lila mujer & t 50 50 Zambrano :: Discípula de Ortega: a su razón le falta algo | fig f 34 35 17 azul persona & ico f1 34 20 4.4 azul search & t 32 50 filosofía :: La filosofía persigue y llega al concepto | fig p 66 35 17 rosa persona & ico p1 66 20 4.4 rosa feather & t 67 50 poesía :: La poesía recibe y llega a lo que no cabe en un concepto | fig s 50 9 15 ambar sol & punt 43 13 38 17 ambar & punt 57 13 62 17 ambar & punt 50 17.5 50 21 ambar :: Razón poética: las dos juntas, como un claro del bosque
 - **Zambrano** fue discípula de Ortega y vio que a su razón le faltaba algo. ^0
 - La filosofía persigue. La poesía recibe. ^1
 - Una llega al concepto; la otra, a lo que no cabe en él. ^2
@@ -1362,7 +1364,7 @@ pre: Un funcionario cumple una orden terrible y dice: «Yo solo firmaba papeles�
 - Hablas en una asamblea: apareces como **alguien único**. ^2
 - La **acción** es la política, y ahí nace la **libertad**. *La condición humana* (1958). ^2
 ## Natalidad: siempre se puede empezar
-% compara filas: Qué mira ; Qué dice de ti | [hourglass] Mortalidad: vas a morir ; el tiempo se acaba | [sprout] Natalidad: has nacido ; puedes empezar algo nuevo
+% dib 100 56 | ico h 20 20 9 gris hourglass & t 20 36 mortalidad & t 20 43 se acaba el tiempo :: Muchos filósofos te miran desde el final | punt 40 6 40 46 gris & fig n 62 26 21 ambar nino & fig b 82 26 22 verde brote & t 62 43 naces & t 82 43 algo nuevo & fig s 72 7 10 ambar sol :: Arendt te mira desde el principio: con cada persona empieza algo
 - Muchos filósofos han pensado a la persona desde la muerte. Arendt la piensa desde el **nacimiento**. ^0
 - **Natalidad**: con cada persona llega al mundo alguien capaz de **empezar** algo que nadie esperaba. ^1
 - Por eso la **acción** es libre, y por eso ningún régimen puede controlarlo todo. ^1
@@ -1405,9 +1407,9 @@ idea: Unas tijeras se diseñan. A ti nadie te dibujó antes.
 - Su apoyo al nazismo sigue pesando en la lectura de su obra. ^3
 pre: No elegiste tu época, ni tu país, ni tu cuerpo. ¿Cómo lo llama Heidegger? | Estar arrojado => Apareces en un mundo que ya estaba en marcha. | Ser para la muerte => Eso es saber que vas a morir. | Tener mala fe => Es un concepto de Sartre.
 ## Lo que «se» hace
-% compara filas: Dice ; Decide ; La muerte | [users] Vida inauténtica: «se lleva», «se dice» ; la mayoría ; «se muere la gente» | [user-check] Vida auténtica: «esto lo elijo yo» ; cada cual ; es mía y da valor al tiempo
-- Haces lo que «se» hace. Es cómodo: nadie es responsable. ^1
-- **Auténtica** es la vida de quien decide sabiendo que su tiempo es limitado. ^3
+% dib 100 56 | linea 2 42 98 42 tinta & fig a 12 32 18 gris persona & fig b 24 32 18 gris persona & fig c 36 32 18 gris persona & fig d 48 32 18 gris persona & fig e 60 32 18 gris persona & flecha 14 16 58 16 gris & t 36 9 «se lleva», «se dice» & t 36 48 inauténtica :: Todos van donde van todos. Nadie es responsable | mueve c 36 32 86 32 & tinte c naranja & ico g 86 14 5 naranja user-check & t 86 48 auténtica :: Una persona decide, sabiendo que su tiempo es limitado
+- Haces lo que «se» hace. Es cómodo: nadie es responsable. ^0
+- **Auténtica** es la vida de quien decide sabiendo que su tiempo es limitado. ^1
 ! Confundir a Heidegger con Sartre: Heidegger pregunta por el ser; Sartre, por la libertad.
 > Beauvoir es habitual en varios modelos; Sartre y Heidegger, según comunidad.
 nombra: Qué va antes | 1 | idea ; objeto ; primero la idea ; existes ; eliges ; después te haces
@@ -1437,7 +1439,7 @@ idea: Varias puertas, ningún guion. Y a algunas personas les cerraron la mitad.
 - Decir que eres así, como una piedra es una piedra. ^1
 - Es la **mala fe**: engañarte para no cargar con tu elección. ^2
 ## No se nace mujer
-% cadena [baby] Naces > [gift] Te dan muñecas o balones > [message-circle] «Eso no es de niñas» > [user] Aprendes un papel > [quote] «Se llega a serlo»
+% dib 100 56 | linea 3 42 97 42 tinta & fig n 12 33 17 ambar nino & t 12 48 nace :: Nace una criatura | ico g 32 34 6 rosa gift & t 32 48 regalos & flecha 19 34 25 34 gris :: Le dan muñecas, o le dan balones | ico m 52 34 6 rojo message-circle & t 52 48 frases & flecha 39 34 45 34 gris :: «Eso no es de niñas» | fig w 80 28 27 rosa mujer & t 80 48 un papel & flecha 59 34 70 34 gris :: Aprende cómo «tiene que ser» | ico q 50 13 6 lila quote & t 26 13 se llega a serlo :: No es la biología: es lo que se aprende
 - Nace una criatura. ^0
 - Empiezan los regalos. ^1
 - Y las frases. ^2

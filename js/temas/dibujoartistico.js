@@ -368,8 +368,10 @@ pre: Un dibujo aún parece un árbol, pero ya son casi solo líneas. ¿En qué p
 - El **dibujo expandido** sale del papel: a la pared, al cuerpo o a la pantalla.
 - Es un esquema nuestro.
 ## De copiar a inventar
-% cadena [eye] Copiar => lo que hay > [heart] Interpretar => lo que siento > [sparkles] Inventar => lo que no existía
-- Es el viaje del dibujo en doscientos años, y el de tu examen en dos horas. ^2
+% galeria liebre Copiar: lo que hay ; schiele Interpretar: lo que siento ; klee Inventar: lo que no existía
+- **Durero** copia la liebre pelo a pelo. ^0
+- **Schiele** se retrata, pero tensa la línea: cuenta cómo se siente. ^1
+- **Klee** inventa una máquina que canta. Es el viaje del dibujo en doscientos años, y el de tu examen en dos horas. ^2
 ! Decir que abstraer es dibujar al azar: es elegir qué se queda.
 > Interpretar un modelo en un estilo dado y justificar los recursos.
 clasifica: ¿Figurativo o abstracto? | Figurativo: Goya, Degas, Kollwitz ; Abstracto: Kandinsky, Mondrian, Gego
@@ -394,7 +396,7 @@ fin: Abstraer es elegir qué se queda.
 # boceto-final | Del boceto al dibujo final | El examen
 idea: El boceto decide y el dibujo final demuestra: tres puntos para una idea y siete para sostenerla.
 ## Qué pide el examen de Madrid
-% compara col filas: Vale ; Qué se mira | [lightbulb] Boceto: 3 puntos ; una interpretación propia del modelo | [pencil] Dibujo final: 7 puntos ; encaje, proporción y luz
+% dib 100 56 | poli papel 6,4 36,4 36,32 6,32 & +curva naranja 14,28 13,20 18,15 17,8 23,8 23,14 28,20 25,28 14,28 & +curva azul 9,24 15,18 21,23 28,17 33,22 & t 21 38 boceto & poli naranja 6,43 33,43 33,49 6,49 : 3 puntos :: Interpreta el modelo | poli papel 52,4 82,4 82,32 52,32 & +poli #8fb8a8 65,7 69,7 69,12 72,15 72,29 62,29 62,15 65,12 & +poli #5f8f7d 69,7 69,12 72,15 72,29 68,29 68,7 & +poli #c9c9d2 72,29 72,26 80,28 80,29 & t 67 38 dibujo final & poli azul 33,43 96,43 96,49 33,49 : 7 puntos :: Encaje, proporción y luz
 - El **boceto** interpreta: un estilo, un juego con el espacio o con las texturas. ^0
 - El **dibujo final** pesa más del doble. ^1
 ## Leer el modelo antes de tocar el lápiz
@@ -409,16 +411,19 @@ idea: El boceto decide y el dibujo final demuestra: tres puntos para una idea y 
 - **Tres**: descompuesto en **planos**. ^2
 pre: Tus tres miniaturas son la misma vista con distinto sombreado. ¿Qué has perdido? | Comparar ideas => Tienen que ser tres encuadres o tres maneras. | Tiempo de encajar => Las miniaturas son rápidas. | Precisión => Un boceto no la necesita.
 ## El reloj, en seis tramos
-% cadena [eye] Mirar => 5 min > [lightbulb] Miniaturas => 10 min > [pencil] Boceto => 20 min > [ruler] Encaje => 15 min > [contrast] Sombras => 30 min > [check] Acentos => 10 min
-- Mirar y tres **miniaturas**. ^1
+% dib 100 56 | linea 4 40 96 40 gris & t 5 46 0 & t 94 46 90 min & poli azul 5,26 10,26 10,38 5,38 & ico a 7.5 15 4.6 azul eye :: Mirar: 5 minutos | poli ambar 10,26 20,26 20,38 10,38 : 10 & ico b 17.5 15 4.6 ambar lightbulb :: Miniaturas: 10 minutos | poli naranja 20,26 40,26 40,38 20,38 : 20 & ico c 30 15 5.4 naranja pencil :: Boceto: 20 minutos | poli lila 40,26 55,26 55,38 40,38 : 15 & ico d 47.5 15 5.4 lila ruler :: Encaje: 15 minutos | poli gris 55,26 85,26 85,38 55,38 : 30 & ico e 70 15 6.4 gris contrast :: Sombras: 30 minutos | poli verde 85,26 95,26 95,38 85,38 : 10 & ico g 90 15 4.6 verde check :: Acentos: 10 minutos
+- **Mirar**, sin tocar el lápiz. ^0
+- Tres **miniaturas**. ^1
 - El **boceto**, sin acabarlo de más. ^2
 - **Encaje** del dibujo final. ^3
 - Las **sombras** se llevan el tramo más largo. ^4
 - **Acentos** y limpieza. ^5
 ## Analítico o interpretado
-% compara filas: Encaje ; Proporción ; Luz ; Invención | [ruler] Analítico: imprescindible ; imprescindible ; realista ; poca | [sparkles] Interpretado: ayuda ; se puede alterar ; expresiva ; imprescindible
-- **Analítico**: se parece al modelo y se mide. ^2
-- **Interpretado**: se nota una **decisión**. ^4
+% dib 100 56 | poli papel 8,4 42,4 42,42 8,42 & poli papel 58,4 92,4 92,42 58,42 & +punt 25 6 25 40 gris & +punt 18 10 32 10 gris & +punt 18 38 32 38 gris & +curva gris 66,38 68,24 74,18 73,9 78,9 79,18 85,26 82,38 & t 25 48 analítico & t 75 48 interpretado :: Encaje: imprescindible; ayuda | +poli #8fb8a8 23,10 27,10 27,16 30,20 30,38 20,38 20,20 23,16 & +poli #e0a05a 72,8 77,8 79,18 87,26 82,39 67,39 64,28 71,18 :: Proporción: exacta; se puede alterar | +poli #5f8f7d 25,10 27,10 27,16 30,20 30,38 26,38 & +curva #1b1b1f 68,28 72,34 & +curva #1b1b1f 70,24 76,34 & +curva #1b1b1f 74,22 80,34 & +curva #1b1b1f 78,22 83,31 :: Luz: realista; expresiva | +fig pz 76 31 8 rojo pez :: Invención: poca; imprescindible
+- **Analítico**: se encaja con ejes. El **interpretado** también lo agradece. ^0
+- Uno se parece al modelo y se mide. ^1
+- La luz se copia, o se exagera. ^2
+- **Interpretado**: se nota una **decisión**. ^3
 ! Gastar media prueba en el boceto: vale tres puntos y el dibujo final, siete.
 > En Madrid: boceto de 3 puntos y dibujo final de 7, cada uno con dos opciones.
 orden: El dibujo final, de principio a fin | encaje suave > proporciones > sombras grandes > medios tonos > acentos

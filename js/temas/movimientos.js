@@ -2,9 +2,14 @@ TEMARIO_DE('movimientos', String.raw`
 # del-romanticismo | Romanticismo y Realismo | Del Romanticismo al Modernismo
 idea: Primero el sentimiento ante lo inmenso; después, la gente que trabaja, tal como es.
 ## Cien años en siete saltos
-% tiempo 1814 [swords] Los fusilamientos, de Goya ; 1830 [flag] La Libertad guiando al pueblo ; 1849 [hammer] Los picapedreros ; 1874 [sun] primera exposición impresionista ; 1889 [tower-control] Torre Eiffel ; 1895 [clapperboard] cine de los Lumière ; 1906 [flower] Casa Batlló, acabada
-- Sentimiento, denuncia, luz y adorno: cada paso contesta al de antes. ^6
-- Mientras tanto llegan el tren, la fotografía y el cine.
+% galeria tresmayo 1814: denuncia ; libertad 1830: emoción ; picapedreros 1849: la vida real ; impresion 1874: se expone la luz ; eiffel 1889: hierro sin disfraz ; melies 1902: el cine inventa mundos ; casa-batllo 1906: todo es adorno
+- **Goya** pinta un fusilamiento desde el lado de quien muere. ^0
+- El **Romanticismo** pone la emoción por delante. ^1
+- El **Realismo** contesta: basta de héroes, así se trabaja. ^2
+- Los **impresionistas** exponen juntos por primera vez en 1874. ^3
+- La **torre Eiffel** enseña el hierro sin taparlo. ^4
+- El cine nace con los **Lumière** en 1895; Méliès lo llena de fantasía. ^5
+- El **Modernismo** adorna hasta los picaportes. Cada paso contesta al de antes. ^6
 ## Romanticismo: yo contra el mundo
 % obra caminante | m 38 33 23 36 ambar solo y de espaldas | m 0 28 98 40 azul naturaleza sin límites
 - Una persona sola ante algo inmenso. ^1
@@ -46,9 +51,12 @@ idea: Atrapar un minuto. Monet lo hace con manchas y Debussy, con acordes que fl
 - A él no le gustaba la etiqueta de impresionista.
 pre: Una pieza de piano flota y no sabes cuándo va a acabar. ¿Qué comparte con Monet? | Que no marca contornos => Debussy difumina el sonido. | Que cuenta una historia => Ninguno de los dos lo busca. | Que suena muy fuerte => Suele ser suave.
 ## El puente entre dos artes
-% cadena [image] Obra => qué ves > [search] Rasgos => qué recursos usa > [lightbulb] Idea => qué piensa esa época > [link] Otro arte => dónde se repite la idea
-- El examen te pide relacionar. El puente es siempre la **idea**, no el tema. ^3
-- Un caminante solo y una canción de viaje comparten soledad, aunque uno sea óleo y otra, piano.
+% obra caminante | m 38 33 23 36 ambar un hombre solo :: Obra: qué ves | m 0 28 98 40 azul una naturaleza enorme :: Rasgos: qué recursos usa | f 30 26 40 48 :: Idea: la soledad ante algo inmenso | p 50 92 rojo la misma idea, cantada :: Otro arte: «Viaje de invierno», de Schubert
+- El examen te pide relacionar dos artes. ^0
+- Empieza por lo que **ves**. ^1
+- Di qué **recursos** usa. ^2
+- Saca la **idea**: es siempre el puente, no el tema. ^3
+- Busca esa idea en otro arte. Un caminante solo y una canción de viaje comparten soledad, aunque uno sea óleo y otra, piano y voz. ^4
 ! Analizar una pintura sin relacionarla con la música, la literatura o la técnica de su época.
 > Relacionar dos obras de distintas disciplinas del mismo movimiento.
 escribe: Compara el Impresionismo en pintura y en música. | Pintura: instante de luz, pincelada suelta, aire libre; Monet ; Música: Debussy, acordes que valen por su color y ritmo poco marcado ; Los dos prefieren sugerir a definir ; Ejemplos: *Impresión, sol naciente* y *Preludio a la siesta de un fauno*
@@ -101,10 +109,14 @@ ver: obra klimt~ ^0
 # vanguardias-hoy | Romper la forma: cubismo, futurismo y Bauhaus | Vanguardias y arte del siglo XX
 idea: Cada vanguardia escribe en un manifiesto qué quiere romper.
 ## Una ruptura detrás de otra
-% tiempo 1907 [box] Cubismo ; 1909 [zap] Futurismo ; 1916 [shuffle] Dadá ; 1919 [ruler] Bauhaus ; 1924 [moon] Surrealismo ; 1956 [shopping-cart] Pop art ; 1965 [tv] Videoarte
-- Entre 1905 y 1930 cambia todo. Son las **vanguardias**. ^4
-- Cada una escribe su **manifiesto**: dice en voz alta qué quiere romper.
-- Los años son los de arranque; conviven durante décadas.
+% dib 100 56 | poli tierra 6,6 13,4 14,18 7,20 & +poli naranja 10,4 17,8 14,19 10,14 & +poli papel 8,8 12,9 11,11 8,11 & +bola o1 10.4 9.8 .8 tinta & +poli azul 11,14 15,13 13,16 & t 12 24.5 1907 & t 12 28.5 cubismo :: Cubismo: varios lados a la vez | arco 33 13 6 0 359 rojo & arco 36 13 6 0 359 naranja & arco 39 13 6 0 359 ambar & flecha 46 13 52 13 rojo & t 38 24.5 1909 & t 38 28.5 futurismo :: Futurismo: la máquina y la velocidad | arco 65 9 5.4 0 359 tinta & linea 65 3.6 65 14.4 gris & linea 59.6 9 70.4 9 gris & linea 65 14 65 17 tinta & poli blanco 60,17 70,17 70,19 60,19 & linea 62 19 61 22 tinta & linea 68 19 69 22 tinta & t 65 25.5 1916 & t 65 29.5 dadá :: Dadá: un objeto cualquiera, contra la razón | poli ambar 82,20 90,20 86,11 & +bola b1 92 9 4 azul & poli rojo 79,4 86,4 86,11 79,11 & t 88 25.5 1919 & t 88 29.5 Bauhaus :: Bauhaus: formas simples para la vida diaria | poli azul 12,44 30,44 30,49 12,49 & fig pu 21 40 9 rosa puerta & bola lu 28 36 1.8 ambar & t 21 53 1924, surrealismo :: Surrealismo: lo que solo pasa en sueños | poli rosa 42,34 49,34 49,41 42,41 & poli ambar 50,34 57,34 57,41 50,41 & poli azul 42,42 49,42 49,49 42,49 & poli verde 50,42 57,42 57,49 50,49 & +ico s1 45.5 37.5 2.8 papel cup-soda & +ico s2 53.5 37.5 2.8 papel cup-soda & +ico s3 45.5 45.5 2.8 papel cup-soda & +ico s4 53.5 45.5 2.8 papel cup-soda & t 50 53 1956, pop art :: Pop: lo del supermercado, repetido | caja tv 80 41 18 13 gris & +caja pa 80 41 14 9 cian & +curva blanco 74,41 76,38 78,44 80,38 82,44 84,38 86,41 & t 80 53 1965, videoarte :: Videoarte: la pantalla es el lienzo
+- Entre 1905 y 1930 cambia todo. Son las **vanguardias**. El **cubismo** enseña varios lados a la vez. ^0
+- El **futurismo** adora las máquinas. ^1
+- **Dadá** se ríe de la razón. ^2
+- La **Bauhaus** diseña para la vida diaria. ^3
+- El **surrealismo** pinta sueños. ^4
+- El **pop** usa latas y anuncios. ^5
+- El **videoarte** cambia el lienzo por la pantalla. Los años son los de arranque; conviven durante décadas. ^6
 ## Cubismo: todas las caras a la vez
 % dib 100 56 | poli azul 10,16 26,16 24,38 12,38 & t 18 46 de frente | bola 50 27 9 ambar & t 50 46 desde arriba | poli verde 74,18 88,18 86,38 76,38 & arco 88 27 5 -90 90 verde & t 82 46 de lado | ! poli azul 34,12 54,16 50,44 38,40 & poli verde 52,18 70,14 66,42 50,40 & bola 52 14 9 ambar & T 50 53 las tres en el mismo cuadro
 - Una taza vista de frente. ^0
@@ -122,9 +134,11 @@ pre: Un manifiesto dice que un coche de carreras es más bello que una estatua g
 - Una escuela que junta arte, taller e industria. ^2
 - Nada sobra. De ahí viene el diseño que te rodea.
 ## Escribir antes que pintar
-% cadena [file-text] Manifiesto => «esto somos y esto odiamos» > [newspaper] Se publica => un periódico, una revista > [users] Se suman => nace un grupo > [image] Las obras => intentan cumplirlo
+% dib 100 56 | fig p 14 26 20 azul persona & ico f 27 22 5.4 papel file-text & t 19 41 «esto somos» :: Primero, un texto: esto somos y contra esto vamos | flecha 34 24 42 24 gris & ico n 50 22 6.4 gris newspaper & t 50 33 un periódico :: Se publica. El futurista, en «Le Figaro», 1909 | mueve p 14 26 14 26 & fig a 66 13 11 rojo persona & fig b 73 13 11 verde persona & fig c 80 13 11 ambar persona & flecha 57 20 63 16 gris & t 73 23 nace un grupo :: Se suman otros: nace un grupo | caja q1 68 36 10 9 rojo & caja q2 81 36 10 9 verde & +poli ambar 65,39 71,39 68,33 & +bola q3 81 36 2.6 ambar & flecha 73 26 73 30 gris & t 75 46 las obras :: Y las obras intentan cumplirlo
 - Un **manifiesto** es un texto que explica qué quiere un grupo y contra qué va. ^0
 - **Futurismo**: Marinetti, *Le Figaro*, 1909. **Surrealismo**: Breton, 1924. ^1
+- Quien está de acuerdo, firma. ^2
+- Muchas veces, las obras llegan después que las palabras. ^3
 ! Llamar vanguardia a todo el arte del siglo XX: son los grupos que rompen entre 1905 y 1930, más o menos.
 clasifica: ¿Qué hace cada vanguardia? | Rompe la forma: cubismo ; Rompe la lógica: dadá, surrealismo ; Celebra la máquina: futurismo ; Busca la función: Bauhaus
 orden: Un siglo de rupturas | Cubismo: 1907 > Dadá: 1916 > Bauhaus: 1919 > Surrealismo: 1924 > Pop art: años 50 y 60 > Arte digital
@@ -143,16 +157,17 @@ ver: obra boccioni~ ^0
 # dada-montaje | Dadá, surrealismo y montaje | Vanguardias y arte del siglo XX
 idea: Reírse de la razón, contar un sueño y pegar dos planos para que nazca una idea.
 ## Dadá y surrealismo: contra la razón
-% compara filas: Contra qué ; Con qué arma ; Quién | [shuffle] Dadá, 1916: una guerra absurda ; azar, burla, objetos encontrados ; Duchamp, Hannah Höch | [moon] Surrealismo, 1924: la lógica ; sueños e inconsciente ; Dalí, Magritte, Remedios Varo
-- Si la razón ha llevado a la guerra, fuera la razón. ^1
-- **Dadá** se ríe. ^2
-- El **surrealismo** sueña. ^3
-- Un objeto corriente presentado como arte se llama ***ready-made***: *Fuente*, de Duchamp, 1917.
+% dib 100 56 | punt 50 4 50 50 gris & ico g 16 11 6 gris skull & t 33 11 1914-1918 & fig p 14 32 14 gris persona & t 27 48 una guerra absurda :: Si la razón ha llevado a esto, fuera la razón | arco 34 26 7 0 359 tinta & linea 34 19 34 33 gris & linea 27 26 41 26 gris & linea 34 33 34 37 tinta & poli papel 28,37 40,37 40,39.4 28,39.4 & linea 30 39.4 28.6 44 tinta & linea 38 39.4 39.4 44 tinta & ico d 45 13 4 rojo dices & t 30 52.5 dadá, 1916 :: Dadá se ríe: azar y objetos encontrados | poli azul 56,40 96,40 96,46 56,46 & fig pu 76 30 20 rosa puerta & forma papel 60,14 64,10 69,11 72,14 68,17 62,17 & bola lu 90 12 4 ambar & fig pe 64 37 6 naranja pez & t 76 52.5 surrealismo, 1924 :: El surrealismo sueña: una puerta en medio del mar
+- Después de la Primera Guerra Mundial, muchos artistas dejan de confiar en la razón. ^0
+- **Dadá** se ríe. Duchamp, Hannah Höch. Un objeto corriente presentado como arte se llama ***ready-made***: *Fuente*, de Duchamp, 1917. ^1
+- El **surrealismo** sueña. Dalí, Magritte, Remedios Varo. ^2
 ## Expresar con una pantalla
-% cadena [clapperboard] Expresionismo alemán => sombras y decorados torcidos > [scissors] Montaje soviético => dos planos chocan > [star] Hollywood clásico => que no se note la técnica > [home] Neorrealismo => calle y gente real > [video] Nouvelle vague => cámara al hombro
-- Cada cine inventa su manera de contar.
+% dib 100 56 | caja m 50 24 66 42 #2a2a33 & +poli #e9e4d4 22,42 28,14 38,12 36,42 & +poli #bdb7a4 40,42 44,8 54,14 50,42 & +poli #e9e4d4 56,42 60,18 74,12 76,42 & +poli #2a2a33 28,24 33,22 32,30 28,31 & +poli #2a2a33 63,24 69,21 69,30 64,31 & +fig p 53 36 13 #55525f persona & t 50 50 Alemania :: Expresionismo: sombras y decorados torcidos | ! caja m1 27 24 38 30 #2a2a33 & caja m2 73 24 38 30 #2a2a33 & +fig a 27 25 20 #e9e4d4 persona & +fig b 73 26 18 #e9e4d4 leon & +t 50 24 + & t 50 47 Unión Soviética & t 50 5 dos planos chocan y sale una idea :: Montaje soviético: persona más león, fuerza | ! caja m3 50 24 66 42 #2a2a33 & +fig c 43 27 24 #e9e4d4 persona & +fig d 58 27 24 #e9e4d4 mujer & +ico e 76 10 4.6 ambar star & t 50 50 Hollywood :: Cine clásico: que no se note la técnica | ! caja m4 50 24 66 42 #2a2a33 & +linea 18 40 82 40 #e9e4d4 & +fig f 34 32 15 #e9e4d4 persona & +fig g 44 34 10 #e9e4d4 nino & +ico h 62 33 6 papel bike & +fig i 75 31 16 #bdb7a4 casa & t 50 50 Italia :: Neorrealismo: la calle y gente real | ! caja m5 50 24 66 42 #2a2a33 & +fig j 36 28 24 #e9e4d4 persona & +ico k 44 19 5 ambar video & +fig l 68 30 19 #bdb7a4 mujer & +flecha 50 20 60 25 ambar & t 50 50 Francia :: Nouvelle vague: la cámara, al hombro
+- El **expresionismo** alemán tuerce los decorados para enseñar el miedo. ^0
 - El **montaje** soviético crea ideas juntando planos. ^1
-- La ***nouvelle vague*** sale a la calle con Truffaut, Godard y Agnès Varda. ^4
+- El Hollywood **clásico** quiere que te olvides de la cámara. ^2
+- El **neorrealismo** italiano sale a la calle, sin decorados. ^3
+- La ***nouvelle vague*** coge la cámara al hombro con Truffaut, Godard y Agnès Varda. ^4
 ## Montar es pensar
 % dib 100 56 | poli claro 5,8 45,8 45,42 5,42 & fig a 25 27 26 azul persona & t 25 47 una cara seria | poli ambar 55,8 95,8 95,42 55,42 & ico b 75 25 9 papel soup & s0=t 75 47 un plato de sopa :: «Tiene hambre» | quita b s0 & poli tierra 70,12 80,12 84,19 79,38 71,38 66,19 & linea 75 17 75 29 papel & linea 71 21 79 21 papel & t 75 47 niña en un ataúd :: «Siente pena»
 - Una cara que no expresa nada. ^0
@@ -190,10 +205,13 @@ idea: Una lata, una viñeta y una idea entran en el museo.
 - Aquí las latas son un esquema: su obra tiene derechos.
 @ serie
 ## Desde 1960: la idea es la obra
-% red [lightbulb] Arte actual | [minus] Minimalismo => lo mínimo ; [message-square] Conceptual => cuenta la idea ; [user] Performance => el cuerpo ; [tv] Videoarte => la pantalla ; [building] Arte urbano => la calle ; [gamepad-2] Videojuegos => decides tú
-- El objeto importa cada vez menos. ^2
-- El cuerpo, la calle y la pantalla son materiales. ^5
-- Hoy pesan también las miradas de **género** y **poscolonial**: quién ha contado la historia y a quién dejó fuera. ^6
+% dib 100 56 | caja a1 12 8 9 5 gris & caja a2 12 14.6 9 5 gris & caja a3 12 21.2 9 5 gris & t 13 28 minimalismo :: Minimalismo: lo mínimo, repetido | fig si 46 15 12 tierra casa & +t 57 9 «casa» & ico b 57 17 4 papel message-square & t 50 28 conceptual :: Conceptual: cuenta la idea, no el objeto | fig p 86 14 14 rojo persona & bola v1 77 18 1.6 azul & bola v2 95 18 1.6 azul & t 86 28 performance :: Performance: el cuerpo es el material | ico t 13 40 7 cian tv & t 13 51 videoarte :: Videoarte: la pantalla | poli tierra 38,33 62,33 62,47 38,47 & +forma rosa 42,42 45,36 50,38 54,35 58,41 52,45 & +ico sp 60 45 3.4 ambar spray-can & t 50 51 arte urbano :: Arte urbano: la calle | ico g 86 40 7 lila gamepad-2 & t 86 51 videojuegos :: Videojuegos: decides tú
+- El objeto importa cada vez menos. ^0
+- En el arte **conceptual**, la idea pesa más que la cosa. ^1
+- En la **performance**, el material es el cuerpo. ^2
+- En el **videoarte**, la pantalla. ^3
+- En el **arte urbano**, la calle. ^4
+- En un **videojuego**, tú decides. Hoy pesan también las miradas de **género** y **poscolonial**: quién ha contado la historia y a quién dejó fuera. ^5
 pre: Una obra es una frase en la pared: «Imagina que esta sala está llena de agua». ¿Dónde está la obra? | En lo que imaginas => En el arte conceptual, la idea es la obra. | En la letra => Solo la transmite. | En el agua => No hay agua.
 ## Pop: lo popular entra en el museo
 % dib 100 56 | caja 26 27 20 22 papel & fig a 26 27 16 rosa mujer & t 26 42 una viñeta | caja 73 26 48 46 ambar & t 73 53 la viñeta, a tamaño mural & fig b 73 27 38 rosa mujer | bola 52 6 .9 rojo & bola 56 6 .9 rojo & bola 90 6 .9 rojo & bola 94 6 .9 rojo & bola 52 10 .9 rojo & bola 56 10 .9 rojo & bola 90 10 .9 rojo & bola 94 10 .9 rojo & bola 52 14 .9 rojo & bola 56 14 .9 rojo & bola 90 14 .9 rojo & bola 94 14 .9 rojo & bola 52 18 .9 rojo & bola 56 18 .9 rojo & bola 90 18 .9 rojo & bola 94 18 .9 rojo & bola 52 22 .9 rojo & bola 56 22 .9 rojo & bola 90 22 .9 rojo & bola 94 22 .9 rojo & bola 52 26 .9 rojo & bola 56 26 .9 rojo & bola 90 26 .9 rojo & bola 94 26 .9 rojo & bola 52 30 .9 rojo & bola 56 30 .9 rojo & bola 90 30 .9 rojo & bola 94 30 .9 rojo & bola 52 34 .9 rojo & bola 56 34 .9 rojo & bola 90 34 .9 rojo & bola 94 34 .9 rojo & bola 52 38 .9 rojo & bola 56 38 .9 rojo & bola 90 38 .9 rojo & bola 94 38 .9 rojo & bola 52 42 .9 rojo & bola 56 42 .9 rojo & bola 90 42 .9 rojo & bola 94 42 .9 rojo & bola 52 46 .9 rojo & bola 56 46 .9 rojo & bola 90 46 .9 rojo & bola 94 46 .9 rojo :: Los puntos de la imprenta, a la vista
@@ -230,10 +248,11 @@ idea: Todo el arte aprende de otro. La cuestión es cómo, y si se reconoce.
 - Picasso y otros miraron el arte africano y cambiaron su pintura. Lo llamaban *primitivo*: esa palabra **juzga**.
 pre: Un museo europeo tiene bronces de Benín y Nigeria los reclama. ¿Qué pesa a su favor? | Cómo salieron => Se los llevaron en un ataque militar, en 1897. | Lo antiguos que son => La edad no dice de quién son. | Que Picasso los miró => Eso habla de su influencia.
 ## ¿Influencia o apropiación?
-% balanza [handshake] Influencia: cita la fuente ; la conoce ; reparte el mérito | [hand] Apropiación: la usa sin decirlo ; la vacía de sentido ; se queda el beneficio
-- Influirse es normal: todo el arte lo hace. ^3
-- Se habla de **apropiación** cuando falta respeto, contexto o reconocimiento, sobre todo si hay desigualdad de poder. ^6
-- La frontera se discute caso a caso.
+% dib 100 56 | fig a 50 13 15 tierra persona & caja t 50 28 14 8 ambar & +curva rojo 44,28 46,25.6 48,30 50,25.6 52,30 54,25.6 56,28 & t 50 36 un dibujo con historia :: Una comunidad crea un dibujo que significa algo | fig b 14 16 15 azul persona & caja t1 14 32 14 8 azul & +curva rojo 8,32 10,29.6 12,34 14,29.6 16,34 18,29.6 20,32 & flecha 41 20 22 20 verde & flecha 22 14 41 11 verde & t 31 6 cita la fuente & t 14 42 influencia :: Influencia: lo conoce, lo cita y reparte el mérito | fig c 86 16 15 gris persona & caja t2 86 32 14 8 gris & +curva rojo 80,32 82,29.6 84,34 86,29.6 88,34 90,29.6 92,32 & flecha 59 20 78 20 rojo & ico e 72 10 4 ambar coins & t 86 42 apropiación & t 86 47 sin decirlo :: Apropiación: lo usa, lo vacía y cobra
+- Influirse es normal: todo el arte lo hace. ^0
+- La **influencia** conoce lo que toma y lo dice. ^1
+- Se habla de **apropiación** cuando falta respeto, contexto o reconocimiento, sobre todo si hay desigualdad de poder. ^2
+- La frontera se discute caso a caso. ^2
 ! Hablar de arte africano como si fuera uno solo: son muchas culturas.
 > Comparar una obra con su referencia y explicar qué cambia.
 parejas: Influencias | Estampas japonesas = Monet y Van Gogh ; Máscaras africanas = Picasso ; Islas del Pacífico = Gauguin ; Escultura antigua = De Chirico
@@ -256,7 +275,9 @@ fin: Citar bien es decir algo nuevo con algo conocido.
 # citar-clasicos | Citar a los clásicos | El arte que mira a otro arte
 idea: Un frontón en un banco, Ulises en Dublín y *Las meninas* repetidas más de cuarenta veces.
 ## Lo clásico no se va
-% cadena [landmark] Un templo griego > [library] Un museo del XVIII > [building-2] Un banco > [book-open] Ulises en Dublín, 1922 > [star] Un superhéroe
+% dib 100 56 | fig a 50 25 34 papel templo & t 50 47 un templo griego :: Columnas, frontón, simetría | ! fig b 50 27 34 #e8dcc3 templo & +ico c 50 13.6 3.6 azul images & linea 28 46 72 46 gris & t 50 51 un museo del siglo XVIII :: El Prado se hizo con columnas clásicas | ! fig d 50 27 34 #c9ced8 templo & +ico e 50 13.6 3.6 ambar coins & t 50 51 un banco :: El frontón da seriedad: por eso lo ponen los bancos | ! poli azul 4,34 46,34 46,42 4,42 & fig f 25 27 20 tierra barco & flecha 48 28 58 28 gris & fig g 76 30 26 azul persona & ico l 90 22 5 rojo book & t 25 48 Ulises, en el mar & t 76 48 un señor de Dublín :: Joyce, 1922: el viaje entero, en un solo día | ! fig h 28 26 32 papel estatua & flecha 44 26 56 26 gris & poli rojo 66,18 82,18 88,42 60,42 & +fig i 74 25 32 azul persona & +ico s 74 28 3.6 ambar star & t 28 48 un dios & t 74 48 un superhéroe :: El mismo cuerpo perfecto, con capa
+- Un templo griego es orden y simetría. ^0
+- Un museo del XVIII repite sus columnas para parecer serio. ^1
 - El frontón da seriedad: por eso lo ponen los bancos. ^2
 - **Joyce** convierte el viaje de Ulises en un día en Dublín. ^3
 - Un héroe de cómic tiene cuerpo de dios griego. ^4
@@ -281,18 +302,22 @@ escribe: Explica qué es citar una obra clásica con las versiones de *Las menin
 # naturaleza-arte | De mirar el paisaje a trabajar con él | Naturaleza y ciudad
 idea: Primero se pinta la ola; después, el paisaje entero es el lienzo.
 ## De mirar a intervenir
-% cadena [sun] Plein air => pintar fuera > [camera] Fotografía => Ansel Adams y los parques > [shirt] Arte povera => materiales humildes > [mountain] Land art => el paisaje es el lienzo > [leaf] Arte ecológico => repara o denuncia
-- Cada paso se acerca más: mirar, fotografiar, tocar, transformar, cuidar. ^4
+% dib 100 56 | poli #cfeaf8 0,2 100,2 100,34 0,34 & poli #9fb36a 0,34 100,34 100,50 0,50 & fig m 70 25 20 gris montana & fig p 14 34 16 azul persona & linea 22 24 22 43 tierra & poli papel 20,22 30,22 30,31 20,31 & +poli verde 21,30 29,30 26,25 & t 24 54 pintar fuera :: Al aire libre: se mira y se pinta | ico c 40 28 5 gris camera & t 45 6 fotografía :: Fotografía: Ansel Adams retrata los parques | caja r1 38 42 6 4 rojo & caja r2 44 43 6 4 azul & caja r3 41 39 6 4 ambar & t 53 54 materiales humildes :: Arte povera: trapos, tierra, ramas | curva tierra 78,40 84,37.6 90,40 88,44.6 81,45.4 77,43 82,41.4 85.6,42.4 & t 84 54 land art :: Land art: el paisaje es el lienzo | fig a1 58 38 9 verde arbol & fig a2 65 39 8 verde arbol & ico h 93 28 4.6 lima sprout & t 88 6 arte ecológico :: Arte ecológico: repara o denuncia
+- Pintar al aire libre (***plein air***) es mirar. ^0
+- **Ansel Adams** fotografía los parques, y su mirada ayuda a protegerlos. ^1
+- El **arte povera** toca: usa lo que encuentra. ^2
+- El **land art** transforma el paisaje. ^3
+- El **arte ecológico** cuida. Cada paso se acerca más. ^4
 ## Mirar: la naturaleza da miedo
 % obra hokusai | m 14 8 42 54 azul la ola, como una garra | m 58 62 12 12 rojo el monte Fuji, diminuto | m 38 74 40 18 ambar barcas llenas de gente
 - La ola ocupa todo. ^1
 - El monte sagrado de Japón cabe dentro. ^2
 - Y hay gente remando. Somos pequeños. ^3
 ## Usar lo que nadie quiere: arte povera
-% compara filas: Materiales ; Contra qué | [gem] Arte de mercado: oro, óleo, mármol ; nada: está en venta | [shirt] Arte povera: trapos, tierra, ramas, carbón ; el lujo y el consumo
-- Italia, 1967. El nombre lo puso el crítico **Germano Celant**.
-- **Mario Merz** hace iglús con ramas; **Pistoletto** pone una Venus ante un montón de ropa. ^2
-- *Povera* es «pobre»: los materiales, no las ideas.
+% dib 100 56 | punt 50 4 50 50 gris & fig e 25 24 26 papel estatua & ico g 42 12 4.6 ambar gem & poli ambar 16,37 34,37 34,41 16,41 & t 25 47 oro, mármol, óleo :: El arte del mercado: materiales caros | fig v 66 26 22 papel estatua & caja r1 76 38 8 4.4 rojo & caja r2 82 38 8 4.4 azul & caja r3 88 38 8 4.4 verde & caja r4 79 33.6 8 4.4 ambar & caja r5 85 33.6 8 4.4 rosa & caja r6 82 29.2 8 4.4 naranja & t 75 47 trapos y una Venus :: Pistoletto: una Venus frente a un montón de ropa | ! arco 50 40 22 0 180 tierra & linea 50 18 50 40 tierra & linea 50 18 39 40 tierra & linea 50 18 61 40 tierra & linea 30.6 29.6 69.4 29.6 tierra & linea 28 40 72 40 tierra & t 50 47 un iglú de ramas :: Mario Merz: una casa con lo que hay a mano
+- Italia, 1967. El nombre lo puso el crítico **Germano Celant**. Está contra el lujo y el consumo. ^0
+- **Pistoletto** pone una Venus ante un montón de ropa. ^1
+- **Mario Merz** hace iglús con ramas. *Povera* es «pobre»: los materiales, no las ideas. ^2
 pre: Un iglú hecho con ramas y trapos ocupa una sala. ¿Qué es lo pobre? | Los materiales => *Povera* habla de ellos, no de las ideas. | La idea => Es lo que tiene peso. | El artista => El nombre no va de su dinero.
 ## El paisaje es el lienzo: land art
 % dib 100 56 | poli cielo 2,1 98,1 98,55 2,55 & t 84 6 un lago | sp=curva tierra 46,30 46,28 48,26 52,25 55,27 58,30 57,34 53,37 48,38 42,36 39,31 39,25 45,20 53,19 61,22 65,28 64,36 57,42 47,44 37,40 31,33 32,23 40,15 & t 16 51 rocas y tierra :: Una espiral de cientos de metros | fig a 40 14 7 tinta persona & t 24 10 así de grande | ! poli azul 2,1 98,1 98,55 2,55 & caja 50 28 40 9 papel el agua la tapa :: Y años después, vuelve a salir
@@ -396,9 +421,12 @@ fin: En la calle, el proceso cuenta tanto como el resultado.
 # edificios-ciudad | Edificios que cambian un lugar | Naturaleza y ciudad
 idea: ¿Que funcione, que encaje o que asombre? Y qué pasa con el barrio después.
 ## Cinco maneras de hacer un edificio
-% tabla Idea ; Quién ; Ejemplo / Función y máquina ; Le Corbusier ; Villa Saboya / Unirse al paisaje ; Wright ; Casa de la Cascada / Edificio como escultura ; Gehry ; Guggenheim Bilbao / Formas fluidas ; Zaha Hadid ; Centro Heydar Aliyev, Bakú / Reutilizar ; Lacaton y Vassal ; Palais de Tokyo, París | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
-- Cada fila contesta a la misma pregunta: ¿qué es lo primero? ^0
-- ¿Que funcione, que encaje, que asombre, que fluya, que no se tire nada? ^5
+% dib 100 56 | poli #9fb36a 0,44 100,44 100,48 0,48 & linea 32 44 32 28 tinta & linea 44 44 44 28 tinta & linea 56 44 56 28 tinta & linea 68 44 68 28 tinta & poli papel 26,14 74,14 74,28 26,28 & +poli cian 30,18 70,18 70,22 30,22 & t 50 52 Villa Saboya, Le Corbusier :: ¿Que funcione? Una máquina para vivir | ! poli gris 20,46 26,34 44,30 60,34 80,38 84,46 & +poli #e8c88a 34,20 74,20 74,25 34,25 & +poli #e8c88a 24,28 60,28 60,33 24,33 & +poli tierra 52,8 60,8 60,34 52,34 & +forma cian 40,34 46,34 47,46 39,46 & fig a1 14 34 20 verde arbol & fig a2 90 32 22 verde arbol & t 50 52 Casa de la Cascada, Wright :: ¿Que encaje? La casa sobre el agua | ! poli azul 0,44 100,44 100,48 0,48 & forma #b9bfca 14,44 18,26 30,30 34,14 46,20 50,8 60,18 68,14 74,28 86,26 88,44 & +curva papel 30,30 38,34 46,20 & +curva papel 60,18 62,32 74,28 & t 50 52 Guggenheim Bilbao, Gehry :: ¿Que asombre? Un edificio como escultura | ! forma papel 8,44 16,40 24,22 40,10 54,14 58,28 68,30 78,20 88,30 94,44 & +curva gris 22,42 32,24 46,22 52,36 & +curva gris 60,42 70,34 80,32 86,42 & poli #9fb36a 0,45 100,45 100,48 0,48 & t 50 52 Centro Heydar Aliyev, Zaha Hadid :: ¿Que fluya? Ni una esquina | ! poli #d8cfc0 20,44 20,12 80,12 80,44 & +caja v1 32 22 8 10 gris & +caja v2 50 22 8 10 gris & +caja v3 68 22 8 10 gris & +caja v4 32 37 8 10 gris & +caja v5 50 37 8 10 gris & +caja v6 68 37 8 10 gris & +ico r 86 14 6 verde recycle & t 50 52 Palais de Tokyo, Lacaton y Vassal :: ¿Que no se tire nada? Se aprovecha lo que hay
+- Cada edificio contesta a la misma pregunta: ¿qué es lo primero? Para **Le Corbusier**, que funcione. ^0
+- Para **Wright**, que encaje en el paisaje. ^1
+- Para **Gehry**, que asombre. ^2
+- Para **Zaha Hadid**, que fluya. Está en Bakú. ^3
+- Para **Lacaton y Vassal**, que no se tire nada. Está en París. ^4
 ## Unirse al paisaje
 % obra cascada | m 0 40 84 15 ambar terraza en voladizo | m 0 62 62 18 ambar otra, sobre el agua | f 0 0 98 34 el bosque entra en la casa
 - **Wright** no pone la casa mirando la cascada: la pone **encima**. ^2
@@ -447,15 +475,19 @@ idea: La obra ya no es una cosa: es lo que alguien hace delante de ti.
 - Es *The Artist Is Present*, de **Marina Abramović**, MoMA, 2010.
 - El material es el **cuerpo** y el **tiempo**.
 ## Happening o performance
-% compara filas: El público ; El guion | [users] Happening: participa ; abierto, con azar | [user] Performance: casi siempre mira ; pensado por quien la hace
-- **Happening**: **Allan Kaprow**, 1959. Nadie sabe bien qué va a pasar. ^2
-- **Performance**: hay una idea y unas reglas. ^2
-- En España, **Esther Ferrer**. En *Cut Piece*, de **Yoko Ono**, el público le corta la ropa a trozos.
+% dib 100 56 | punt 50 4 50 48 gris & fig a 12 20 14 rojo persona & fig b 25 30 14 azul persona & fig c 38 19 14 verde persona & fig d 14 37 12 ambar persona & fig e 37 38 12 lila persona & vibra a 1 .6 & vibra b .8 1 & vibra c 1 .8 & vibra d .7 .7 & vibra e 1 .5 & t 25 48 happening & ico f 25 9 4.6 ambar dices :: Happening: el público participa y manda el azar | fig p 76 16 18 rojo persona & linea 60 29 92 29 gris & fig q 60 40 9 gris persona & fig r 68 41 9 gris persona & fig s 76 41.5 9 gris persona & fig t1 84 41 9 gris persona & fig u 92 40 9 gris persona & t 76 50 performance & ico g 92 10 4.6 azul file-text :: Performance: una persona, una idea y unas reglas
+- **Happening**: **Allan Kaprow**, 1959. Nadie sabe bien qué va a pasar. ^0
+- **Performance**: hay una idea y unas reglas. El público casi siempre mira. ^1
+- En España, **Esther Ferrer**. En *Cut Piece*, de **Yoko Ono**, el público le corta la ropa a trozos. ^1
 pre: Una artista se sienta quieta y deja que el público le corte la ropa. ¿Qué tipo de obra es? | *Performance* => Hay una idea y unas reglas claras. | *Happening* => Nadie sabría qué va a pasar. | Teatro clásico => No hay personaje.
 ## Cómo se comenta una acción
-% red [camera] Solo tienes una foto | [user] Cuerpo => qué hace ; [clock] Tiempo => cuánto dura ; [map-pin] Espacio => dónde ; [users] Público => qué papel tiene ; [lightbulb] Idea => qué plantea
+% dib 100 56 | caja f 50 26 44 34 papel & +poli suave 30,36 70,36 70,41 30,41 & +fig p 50 27 18 rojo persona & +bola a 36 36 1.8 gris & +bola b 41 38 1.8 gris & +bola c 60 38 1.8 gris & +bola d 65 36 1.8 gris & ico k 28 9 4.6 gris camera :: En el examen solo tienes una foto | +flecha 26 22 44 24 rojo & t 12 21 cuerpo: qué hace :: Cuerpo | ico t 80 12 4.6 azul clock & t 89 20 cuánto dura :: Tiempo: puede durar horas | +flecha 26 38 34 38.6 verde & t 12 37 espacio: dónde :: Espacio: ¿una sala, la calle? | +flecha 76 38 66 37 lila & t 87 36 público & t 87 40.5 qué papel tiene :: Público: ¿mira o participa? | ico i 50 4.6 4 ambar lightbulb & t 50 50 la foto es un documento, no la obra :: Y la idea: qué plantea
 - La foto es un **documento**, no la obra. Dilo. ^0
-- Y habla de sus materiales: cuerpo, tiempo, espacio, público e idea. ^5
+- Habla de sus materiales. Primero, el **cuerpo**. ^1
+- El **tiempo**. ^2
+- El **espacio**. ^3
+- El **público**. ^4
+- Y la **idea** que hay detrás. ^5
 ! Decir «eso lo hace cualquiera» como único argumento.
 > Comentario de una obra actual o texto de opinión argumentado.
 clasifica: ¿Qué es? | Performance: una artista se sienta y mira en silencio a cada visitante ; Instalación: una sala llena de niebla de colores ; Videoarte: una torre de televisores
@@ -511,17 +543,17 @@ ver: dib 100 56 | poli negro 3,2 97,2 97,52 3,52 & bola 30 24 14 rosa & bola 52 
 # series-inmersivo | Series, animación y arte inmersivo | Lenguajes de hoy
 idea: Cincuenta horas para que alguien cambie, y salas que reaccionan cuando pasas.
 ## Una serie no es una película larga
-% compara col filas: La trama ; Los personajes ; Cómo se ve | [clapperboard] Película: se cierra ; cambian una vez ; de una sentada | [tv] Serie del siglo XXI: sigue de un capítulo a otro ; cambian durante años ; cuando quieras
-- **Narrativa serial**: tramas largas, finales en alto (***cliffhanger***) y varios protagonistas. ^1
-- Las plataformas han traído más presupuesto y series en muchas lenguas. Española: *La casa de papel*. ^1
+% dib 100 56 | linea 6 20 94 20 gris & curva rojo 6,18 22,14 40,13 58,8 68,4 78,12 94,18 & t 74 24.5 fin & t 20 6 película, 2 horas & ico p 90 6 4 rojo clapperboard :: Una película: sube, estalla y se cierra | linea 6 44 94 44 gris & curva azul 6,42 14,38 22,34 & curva azul 25,42 33,36 41,31 & curva azul 44,40 52,35 60,29 & curva azul 63,38 71,33 79,27 & punt 23.5 29 23.5 45 gris & punt 42.5 29 42.5 45 gris & punt 61.5 27 61.5 45 gris & t 14 48 cap. 1 & t 33 48 cap. 2 & t 52 48 cap. 3 & t 71 48 cap. 4 & t 88 32 sigue… & ico t 90 40 4 azul tv :: Una serie: cada capítulo acaba en lo más alto | +bola c1 22 34 1.8 ambar & +bola c2 41 31 1.8 ambar & +bola c3 60 29 1.8 ambar & +bola c4 79 27 1.8 ambar & t 45 53 cliffhanger :: El punto ámbar te hace ver el siguiente
+- Una película se cierra y se ve de una sentada. ^0
+- **Narrativa serial**: tramas largas, personajes que cambian durante años y varios protagonistas. ^1
+- Los finales en alto se llaman ***cliffhanger***. Las plataformas han traído más presupuesto y series en muchas lenguas. Española: *La casa de papel*. ^2
 ## Entrar en el cuadro
 % dib 100 56 | poli azul 0,0 26,12 26,42 0,56 & caja 50 27 48 30 lila & poli azul 100,0 74,12 74,42 100,56 & poli cian 0,56 26,42 74,42 100,56 & bola 14 24 3 ambar & bola 50 24 5 ambar & bola 86 24 3 ambar | fig 50 41 18 papel persona & t 50 8 la obra te rodea
 - **Arte inmersivo**: proyecciones, sonido y sensores que te rodean y a veces reaccionan. El colectivo japonés **teamLab**. ^1
 - A favor: atrae a quien no va a museos. En contra: puede quedarse en espectáculo. ^1
 ## Una misma mano, muchos medios
-% compara col filas: Qué hace ; Dónde | [palette] Alberto Mielgo: dirección de arte ; animación y videojuegos | [armchair] Patricia Urquiola: muebles y espacios ; industria y artesanía | [lamp] Philippe Starck: objetos y hoteles ; diseño para todos
-- **Alberto Mielgo**: madrileño, Óscar en 2022 por el corto *El limpiaparabrisas*. ^0
-- La **dirección de arte** decide el color, la luz y el estilo de todo lo que se ve. ^0
+% dib 100 56 | fig a 17 34 20 azul persona & ico a1 8 12 5 azul palette & ico a2 19 9 5 azul video & ico a3 29 14 5 azul gamepad-2 & t 17 49 Alberto Mielgo :: Dirección de arte: el color, la luz y el estilo | fig b 50 34 20 rosa mujer & ico b1 41 12 5 rosa armchair & ico b2 52 9 5 rosa lamp-desk & ico b3 62 14 5 rosa shirt & t 50 53 Patricia Urquiola :: Muebles: técnica artesana, hecha en fábrica | fig c 83 34 20 verde persona & ico c1 74 12 5 verde lamp & ico c2 85 9 5 verde hotel & ico c3 95 14 4.6 verde coffee & t 83 49 Philippe Starck :: Objetos corrientes, con ironía
+- **Alberto Mielgo**: madrileño, Óscar en 2022 por el corto *El limpiaparabrisas*. La **dirección de arte** decide el color, la luz y el estilo de todo lo que se ve. ^0
 - **Patricia Urquiola**: mezcla tejidos y técnicas artesanas con producción industrial. ^1
 - **Philippe Starck**: objetos corrientes con ironía, como un exprimidor con patas de araña. ^2
 pre: En una serie animada, cada ciudad tiene su color y su luz. ¿Quién lo decide? | La dirección de arte => Cuida el estilo de todo lo que se ve. | La dirección de sonido => Trabaja con lo que se oye. | El reparto => Pone las voces.
@@ -553,15 +585,16 @@ idea: Un jurado decía qué valía. Hasta que los rechazados tuvieron su propio 
 - La de París de **1889** celebraba cien años de la Revolución. ^0
 - La **torre Eiffel** era la entrada, y debía desmontarse a los veinte años. La salvó la **radio**: servía de antena. ^1
 ## Lugares que se volvieron arte
-% compara col filas: Dónde ; Quién ; Para qué | [trees] Barbizon: un pueblo junto a un bosque ; Rousseau, Millet, Corot ; pintar del natural | [droplet] Giverny: una casa con estanque ; Monet, desde 1883 ; los nenúfares | [building] Crystal Palace: Londres, 1851 ; Joseph Paxton ; la primera Exposición Universal
-- **Barbizon**: hacia 1830, varios pintores salen del taller al bosque de Fontainebleau. Preparan el camino al **impresionismo**. ^0
-- **Giverny**: Monet diseñó su jardín para poder pintarlo. ^1
-- **Crystal Palace**: hierro y vidrio en piezas iguales, montadas en pocos meses. Arquitectura hecha en fábrica. ^2
+% galeria espigadoras Barbizon: pintar en el campo ; impresion Monet acabará en Giverny, con su jardín ; cristal Crystal Palace: 1851, Londres
+- **Barbizon**: hacia 1830, varios pintores salen del taller al bosque de Fontainebleau. Millet vivió allí. Preparan el camino al **impresionismo**. ^0
+- **Giverny**: Monet, desde 1883, diseñó su jardín para poder pintarlo. Ahí están los nenúfares. ^1
+- **Crystal Palace**, de Joseph Paxton: hierro y vidrio en piezas iguales, montadas en pocos meses para la primera Exposición Universal. Arquitectura hecha en fábrica. ^2
 pre: Monet planta nenúfares y construye un puente. ¿Para qué? | Para pintarlos => Diseñó Giverny como un cuadro. | Para venderlos => Vivía de sus pinturas. | Para descansar => Trabajó allí hasta el final.
 ## De modelo a pintora
-% compara col filas: Antes ; Después | [user] Suzanne Valadon: posaba para Renoir y Toulouse-Lautrec ; pintó desnudos y retratos con línea firme
-- **Suzanne Valadon** (1865-1938) aprendió mirando a quienes la pintaban. **Degas** compró sus dibujos. ^0
-- Pintó cuerpos reales, sin idealizar, y también desnudos masculinos: algo muy raro en una mujer de su época. ^0
+% dib 100 56 | fig v 24 28 26 rosa mujer & linea 60 14 60 46 tierra & poli papel 52,12 70,12 70,32 52,32 & +fig r 61 22 14 rosa mujer & fig p 84 30 24 gris persona & flecha 76 26 72 24 gris & t 24 48 Suzanne posa & t 82 48 él pinta :: Antes: posaba para Renoir y Toulouse-Lautrec | ico o 24 8 4.6 ambar eye & flecha 30 10 50 14 ambar :: Mientras posa, mira cómo lo hacen | ! fig v2 24 30 26 rosa mujer & linea 48 14 48 46 tierra & poli papel 40,12 58,12 58,32 40,32 & +fig s 49 22 14 tierra persona & flecha 31 25 38 23 rosa & fig t1 82 30 24 tierra persona & t 24 48 Suzanne pinta & t 82 48 él posa :: Después: retrata cuerpos reales, sin idealizar
+- **Suzanne Valadon** (1865-1938) fue modelo antes que artista. ^0
+- Aprendió mirando a quienes la pintaban. **Degas** compró sus dibujos. ^1
+- Pintó cuerpos reales, sin idealizar, y también desnudos masculinos: algo muy raro en una mujer de su época. ^2
 ! Contar qué es la institución y olvidar su función. Casi siempre preguntan para qué sirve o qué cambió.
 > Pregunta breve: qué fue el Salón de los Rechazados, para qué sirve un museo o un festival, qué es el arte inmersivo.
 escribe: Explica qué fue el Salón de los Rechazados y qué lugares cambiaron el arte moderno. | París, 1863: exponen los cuadros que el jurado oficial no quiso ; Manet, *Almuerzo sobre la hierba*, escandaliza ; La institución decidía qué era arte y pierde poder ; Exposición de 1889 y torre Eiffel
@@ -585,10 +618,12 @@ fin: Causa, efecto inmediato y efecto a largo plazo: justo lo que pide la pregun
 # museos-ferias | Museos, bienales, subastas y festivales | Quién decide qué es arte
 idea: Guardar, enseñar, vender y premiar: cada institución da valor de una manera.
 ## ¿Qué hace un museo de arte contemporáneo?
-% red [landmark] El museo | [box] conservar ; [shopping-bag] adquirir ; [search] investigar ; [images] exponer ; [graduation-cap] educar
-- No solo guarda: **decide** qué se recuerda. ^0
-- **MoMA** (Nueva York, 1929): de los primeros dedicados al arte moderno. Metió cine, foto y diseño en el museo. ^4
-- **Reina Sofía** (Madrid): *Guernica*. **Tate Modern** (Londres, 2000): una central eléctrica reformada. ^4
+% dib 100 56 | fig m 50 24 32 papel templo & t 50 45 el museo & ico a 12 10 5.4 azul box & t 12 19.5 conservar :: Conservar: que no se estropee | ico b 88 10 5.4 verde shopping-bag & t 88 19.5 adquirir :: Adquirir: elegir qué entra | ico c 12 33 5.4 lila search & t 12 42.5 investigar :: Investigar: saber qué es y de quién | ico d 88 33 5.4 rojo images & t 88 42.5 exponer :: Exponer: contarlo con un orden | ico e 32 50 4 ambar graduation-cap & t 45 50.5 educar & fig n1 60 50 7 azul nino & fig n2 66 50 7 rosa nino & fig n3 72 50 7 verde nino :: Educar: que lo entienda quien viene
+- No solo guarda. **Conserva** las obras para que duren. ^0
+- Al comprar, **decide** qué se recuerda. ^1
+- **Investiga** y publica. ^2
+- **Expone**. El **MoMA** (Nueva York, 1929) metió cine, foto y diseño en el museo. ^3
+- **Educa**. **Reina Sofía** (Madrid): *Guernica*. **Tate Modern** (Londres, 2000): una central eléctrica reformada. ^4
 ## La Bienal de Venecia
 % ciclo [calendar] Cada dos años > [flag] Cada país, su pabellón > [images] Una gran exposición común > [trophy] León de Oro
 - Nació en **1895**. Es la más antigua. ^0
@@ -601,9 +636,11 @@ idea: Guardar, enseñar, vender y premiar: cada institución da valor de una man
 - El precio lo fijan dos personas que la quieren. Eso puede inflar el valor de un artista. ^2
 pre: Dos coleccionistas pujan y un cuadro acaba costando diez veces más. ¿Qué ha subido? | El precio => Lo han fijado dos personas que lo querían. | La calidad => El cuadro es el mismo. | La comisión del pintor => La cobra la casa de subastas.
 ## Un festival de cine
-% cadena [clapperboard] Estreno => ante prensa y público > [trophy] Premio => la Concha de Oro > [handshake] Mercado => alguien compra los derechos > [ticket] Salas y plataformas => llega a ti
+% dib 100 56 | caja p 26 14 40 20 #2a2a33 & +fig a 20 15 13 #e9e4d4 persona & +fig b 31 15 13 #e9e4d4 mujer & bola v1 10 32 2.4 azul & bola v2 18 33 2.4 rojo & bola v3 26 33.4 2.4 verde & bola v4 34 33 2.4 ambar & bola v5 42 32 2.4 lila & t 26 41 estreno :: Estreno: ante la prensa y el público | ico t 62 12 6 ambar trophy & t 62 23 Concha de Oro :: Premio: en San Sebastián, la Concha de Oro | ico h 87 12 6 verde handshake & t 87 23 mercado :: Mercado: alguien compra los derechos | ico s 74 37 6 azul ticket & flecha 87 27 80 33 gris & t 74 47 salas y plataformas :: Y la película llega hasta ti
 - **San Sebastián** nació en **1953**. Cannes, Venecia y Berlín son los otros grandes. ^0
-- Beneficia a la industria con **visibilidad**, **ventas** y contactos. Y a la ciudad, con turismo. ^2
+- Un premio da **visibilidad**. ^1
+- Detrás de la alfombra roja hay **ventas** y contactos. ^2
+- Beneficia a la industria, y a la ciudad, con turismo. ^3
 ! Decir que un museo solo guarda obras: también elige qué se recuerda.
 orden: De más antiguo a más reciente | Salón de los Rechazados > torre Eiffel > Bienal de Venecia > MoMA > Tate Modern
 parejas: ¿Dónde está? | MoMA = Nueva York ; Tate Modern = Londres ; Reina Sofía = Madrid ; Concha de Oro = San Sebastián ; León de Oro = Venecia
@@ -621,11 +658,13 @@ escribe: Explica qué función tienen un museo, una bienal y una subasta. | Muse
 # comentar-imagen | Comentar una imagen en doce líneas | El examen
 idea: Identificar, describir, situar y decir por qué importó: tres líneas para cada cosa.
 ## El plan de las doce líneas
-% cadena [scan-eye] Identificar => qué es y de quién > [pencil] Describir => qué se ve y cómo > [calendar] Situar => qué movimiento y qué defiende > [star] Importancia => qué cambió después
-- **Identificar**: título, autor, época. ^0
-- **Describir**: lo que se ve, con palabras de imagen. ^1
-- **Situar**: rasgos del movimiento, **señalados en la obra**. ^2
-- **Importancia**: qué abrió. ^3
+% obra turner | p 6 95 papel ¿de quién es? :: Identificar: Turner, 1844, «Lluvia, vapor y velocidad» | ! m 52 44 34 40 rojo un tren | m 4 6 60 34 azul lluvia y vapor :: Describir: qué se ve y cómo | ! f 0 0 98 60 la naturaleza nos supera :: Situar: rasgos del Romanticismo, en la obra | ! m 0 0 98 98 ambar casi una mancha :: Importancia: abre el camino al impresionismo
+- Doce líneas, cuatro partes. ^0
+- **Identificar**: título, autor, época. ^1
+- **Describir**: lo que se ve, con palabras de imagen. Primero, el tren. ^2
+- Después, la lluvia y la luz. ^3
+- **Situar**: rasgos del movimiento, **señalados en la obra**. ^4
+- **Importancia**: qué abrió. ^5
 ## Identificar y describir
 % obra turner | m 52 44 34 40 rojo lo único definido: la máquina | m 4 6 60 34 azul cielo, lluvia y vapor, sin contorno | l 88 98 46 46 ambar una diagonal que se acerca
 - La **locomotora** es lo más oscuro. ^1
@@ -637,9 +676,10 @@ idea: Identificar, describir, situar y decir por qué importó: tres líneas par
 - Nada de contar el movimiento **entero**. ^2
 pre: «El Barroco es del siglo XVII y hay mucho contraste.» ¿Qué le falta a la frase? | La prueba en esta obra => «Aquí la luz cae solo en la mano». | Otra fecha => No la acerca a la imagen. | Más movimientos => Se alejaría todavía más.
 ## Por qué importó
-% cadena [paintbrush] Turner => disuelve la forma > [sun] Impresionismo => pinta la luz del instante > [shapes] Abstracción => el color ya no necesita objeto
-- Qué **abrió**: el camino a la mancha. ^1
-- A quién **influyó** o quién lo **retomó**. ^2
+% galeria turner 1844: disuelve la forma ; impresion 1872: pinta el instante ; kandinsky 1913: el color ya no necesita objeto
+- **Turner** casi borra el tren: solo quedan luz y agua. ^0
+- Qué **abrió**: el camino a la mancha. Los impresionistas pintan la luz de un momento. ^1
+- A quién **influyó** o quién lo **retomó**: setenta años después, la mancha ya no representa nada. ^2
 ## El texto montado
 % hoja # Doce líneas / {a:Lluvia, vapor y velocidad (1844), óleo de Turner.} / {b:Un tren avanza en diagonal entre lluvia y vapor; solo la chimenea se distingue.} / {c:Es Romanticismo: la naturaleza supera a la persona y manda la emoción.} / {d:Al disolver la forma, prepara el Impresionismo.} | m a azul identificar | m b rojo describir | m c verde situar | m d ambar importancia
 - Cada **color**, un bloque. ^4
@@ -672,11 +712,11 @@ idea: Dos cosas se relacionan con un puente: qué comparten, cómo lo hace cada 
 - Cómo la **resuelve** cada obra. ^2
 - Una **diferencia** que diga algo: la tabla rota. ^3
 ## Cuatro clases de relación
-% red [link] Se relacionan por | [arrow-right] Influencia => Hiroshige y Van Gogh ; [swords] Oposición => Bauhaus y Memphis ; [copy] Cita => Velázquez y Picasso ; [lightbulb] Misma idea => Monet y Debussy
-- **Influencia**: uno aprende del otro. ^1
-- **Oposición**: uno contesta al otro. ^2
-- **Cita**: uno rehace al otro. ^3
-- **Misma idea**, en artes distintas. ^4
+% galeria puente Influencia: Van Gogh aprende de Hiroshige ; bauhaus Oposición: Memphis le contesta ; meninas Cita: Picasso las rehace en 1957 ; impresion Misma idea: Debussy, con sonidos
+- **Influencia**: uno aprende del otro. ^0
+- **Oposición**: uno contesta al otro. El grupo Memphis llena de color lo que la Bauhaus había dejado limpio. ^1
+- **Cita**: uno rehace al otro. ^2
+- **Misma idea**, en artes distintas. ^3
 ## Influencia que se ve
 % obra hiroshige + puente
 - A la izquierda, **Hiroshige**, 1857. ^0
@@ -684,10 +724,11 @@ idea: Dos cosas se relacionan con un puente: qué comparten, cómo lo hace cada 
 - Se queda con el encuadre y **cambia** la materia: óleo, color, marco. ^0
 pre: Van Gogh copia un puente de Hiroshige y lo llena de pasta de óleo. ¿Qué toma y qué cambia? | Toma el encuadre => Y cambia la materia y el color. | Toma la técnica => Hiroshige estampaba con madera. | Toma el tamaño => No es lo que los une.
 ## Un concepto y su obra
-% tabla Concepto ; Obra que lo explica / lo sublime ; *El caminante sobre el mar de nubes* / obra de arte total ; Casa Batlló, de Gaudí / *ready-made* ; *Fuente*, de Duchamp / arte efímero ; Reichstag envuelto / intertextualidad ; *Las meninas* de Picasso | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
-- Define el **concepto** en una línea. ^1
-- Enseña **dónde** aparece en la obra. ^3
-- Y qué **aporta** esa obra al concepto. ^5
+% galeria caminante Lo sublime ; casa-batllo Obra de arte total ; meninas Intertextualidad: Picasso las rehace
+- Define el **concepto** en una línea. **Lo sublime**: la naturaleza nos supera. ^0
+- Enseña **dónde** aparece en la obra. **Obra de arte total**: Gaudí diseña el edificio, las puertas y las sillas. ^1
+- Y qué **aporta** esa obra al concepto. **Intertextualidad**: una obra habla con otra. ^2
+- Otros dos seguros: ***ready-made***, con la *Fuente* de Duchamp, y **arte efímero**, con el Reichstag envuelto de Christo y Jeanne-Claude. ^2
 ! Escribir dos descripciones seguidas sin unirlas: falta el puente.
 > En Madrid: tres relaciones entre autores, obras y conceptos, un punto cada una.
 parejas: Cada concepto, con su obra | Lo sublime = *El caminante sobre el mar de nubes* ; *Land art* = *Spiral Jetty* ; *Ready-made* = *Fuente* ; Japonismo = copia de Van Gogh

@@ -8,7 +8,7 @@ idea: Compra algo, lo mejora y lo vende por más. Alguien se arriesga para que e
 - Lo vende por más, porque ahora sirve para más. ^2
 - Esa diferencia es el **valor añadido**. Con ella paga sueldos, intereses e impuestos; lo que sobra es beneficio. ^3
 ## Por qué gana quien emprende
-% red [user] Quien emprende | [dices] Knight => asume riesgo ; [lightbulb] Schumpeter => innova ; [eye] Kirzner => ve la oportunidad ; [users] Galbraith => decide un equipo
+% dib 100 56 | fig p 50 27 24 azul persona & t 50 43 emprende & ico m 62 14 5 ambar coins :: Cobra un beneficio. ¿A cambio de qué? | ico a 14 11 6 rojo dices & t 14 21 Knight :: Asume el riesgo: puede perderlo todo | ico b 88 11 6 ambar lightbulb & t 87 21 Schumpeter :: Innova: trae algo que no existía | ico c 14 37 6 verde eye & t 14 47 Kirzner :: Está alerta: ve lo que otros no ven | fig q1 80 38 13 gris persona & fig q2 87 38 13 gris persona & fig q3 94 38 13 gris persona & t 86 49 Galbraith & tinte p gris :: En lo grande ya no decide una persona, sino un equipo
 - ¿Por qué cobra un beneficio? Hay cuatro respuestas famosas. ^0
 - **Knight**: porque pone dinero sin saber si lo recuperará. ^1
 - **Schumpeter**: porque trae algo nuevo y rompe el mercado. ^2
@@ -21,11 +21,11 @@ idea: Compra algo, lo mejora y lo vende por más. Alguien se arriesga para que e
 - La grande compra más barato; la pequeña cambia más deprisa. ^3
 pre: Un cliente pide un cambio y la empresa lo hace esa misma tarde. ¿Qué tamaño tendrá? | Pequeño => Cambia más deprisa: decide poca gente. | Grande => Su ventaja es comprar más barato. | Da igual el tamaño => Más niveles suelen ser más tiempo.
 ## Dónde instalarse
-% compara filas: Qué necesita cerca ; Qué suelo busca ; Qué le cuesta más | [factory] Fábrica de cemento: la cantera ; barato y amplio ; el transporte | [smartphone] Empresa de apps: gente formada ; una oficina bien conectada ; los sueldos
+% dib 100 56 | linea 2 44 98 44 tinta & fig m 14 34 20 tierra montana & t 14 49 cantera & poli gris 74,44 74,30 80,26 80,30 86,26 86,30 92,26 92,44 & t 83 49 ciudad & fig c1 66 37 13 naranja casa :: El mismo mapa. ¿Dónde pondrías cada empresa? | ico f 34 36 7 rojo factory & t 36 25 cemento & flecha 25 40 27 39 rojo :: La fábrica pesada, junto a su materia prima | ico g 84 14 6 azul smartphone & fig p1 96 36 13 azul persona & t 63 14 empresa de apps & flecha 84 21 84 25 azul :: La tecnológica, donde hay gente formada | ico h 56 34 5 verde store & t 53 25 tienda & fig p2 48 38 11 verde persona :: Y la tienda, donde pasa su clientela
 - No hay un sitio bueno para todas. ^0
-- Una fábrica pesada busca su **materia prima**. ^1
-- Una tecnológica busca **personas**. ^1
-- Una tienda, a su clientela: el precio del local manda. ^2
+- Una fábrica pesada busca su **materia prima**: mover piedra es caro. ^1
+- Una tecnológica busca **personas** y una oficina bien conectada. ^2
+- Una tienda, a su clientela: el precio del local manda. ^3
 ! Confundir valor añadido con beneficio: del valor añadido salen también sueldos e impuestos.
 > Definir empresa o valor añadido, o reconocer una teoría del empresario en un texto.
 parejas: Teorías del empresario | Knight = cobra por asumir riesgo ; Schumpeter = innova y rompe el mercado ; Kirzner = está alerta a oportunidades ; Galbraith = decide un equipo de directivos: la tecnoestructura
@@ -47,11 +47,11 @@ idea: Entre la deuda y tu casa puede haber un escudo, o no haberlo.
 - Con una sociedad hay un escudo en medio. ^2
 - La deuda se para en lo que pusieron los socios: responsabilidad **limitada**. ^3
 ## Elegir la forma jurídica
-% tabla Forma ; Capital mínimo ; Socios ; Quién paga las deudas / Autónomo ; no hay ; 1 ; su patrimonio / Sociedad limitada ; 1 € ; 1 o más ; la sociedad / Sociedad anónima ; 60 000 € ; 1 o más ; la sociedad / Cooperativa ; según estatutos ; 3 o más, casi siempre ; la cooperativa | fila 1 | fila 2 | fila 3 | fila 4
-- **Autónomo**: empezar pequeño, sin papeleo. ^1
-- **S. L.**: la más usada. Basta 1 €, pero hasta llegar a 3000 € hay que guardar parte del beneficio y los socios cubren la diferencia si se cierra con deudas. ^2
-- **S. A.**: el capital se divide en **acciones**. Hay que poner al menos el 25 % al empezar. ^3
-- **Cooperativa**: un socio, un voto. ^4
+% dib 100 56 | fig a 11 30 19 azul persona & t 11 44 autónomo & ico a1 11 14 5 azul house & t 11 5.5 sin mínimo :: Si hay deudas, responde con lo suyo | poli gris 26,40 46,40 46,22 26,22 & +fig b 36 32 14 verde persona & t 36 44 S. L. & t 36 17 desde 1 € & ico b1 45 11 3.6 verde shield :: La sociedad es otra «persona»: responde ella | poli gris 51,40 71,40 71,18 51,18 & +fig c1 56 32 13 ambar persona & +fig c2 61 32 13 ambar persona & +fig c3 66 32 13 ambar persona & t 61 44 S. A. & t 61 13 60 000 € & ico c4 61 5 3.6 ambar tags :: El capital, en acciones | fig d1 80 32 14 rosa persona & fig d2 86.5 32 14 rosa persona & fig d3 93 32 14 rosa persona & t 86.5 44 cooperativa & ico d4 80 20 3 rosa vote & ico d5 86.5 20 3 rosa vote & ico d6 93 20 3 rosa vote :: Un socio, un voto
+- **Autónomo**: empezar pequeño, sin papeleo ni capital mínimo. Paga las deudas con su patrimonio. ^0
+- **S. L.**: la más usada. Basta 1 €, pero hasta llegar a 3000 € hay que guardar parte del beneficio y los socios cubren la diferencia si se cierra con deudas. ^1
+- **S. A.**: el capital se divide en **acciones**. Hay que poner al menos el 25 % al empezar. ^2
+- **Cooperativa**: un socio, un voto. Casi siempre, tres socios o más. ^3
 ! Creer que una S. L. protege siempre: el banco puede pedir un aval personal.
 pre: Dos amigas montan una tienda con 1000 € y quieren proteger sus casas de las deudas. ¿Qué eligen? | Una S. L. => Responden con lo que han puesto en la sociedad. | Ser autónomas => Responderían con sus bienes personales. | Una S. A. => Exige un capital mucho mayor.
 > Caso breve de una empresa real para identificar su forma jurídica, su entorno o su estrategia de crecimiento.
@@ -79,7 +79,8 @@ idea: Lo de fuera no lo eliges. Lo que haces con ello, sí.
 - Lo de cerca te afecta a **ti**: el bar de enfrente, quien te vende el café. ^1
 - Dentro mandas tú. ^2
 ## Innovar no es solo inventar
-% red [lightbulb] Innovar | [smartphone] Producto => un móvil plegable ; [bot] Proceso => robots en el almacén ; [key-round] Modelo de negocio => alquilar en vez de vender
+% dib 100 56 | caja c 50 26 24 14 azul una empresa :: ¿Qué se puede cambiar? | ico a 14 14 7 verde smartphone & t 14 25.5 producto & flecha 37 22 23 16 verde :: Lo que vende: un móvil plegable | ico b 86 14 7 ambar bot & t 86 25.5 proceso & flecha 63 22 77 16 ambar :: Cómo lo hace: robots en el almacén | ico d 50 45 6 rosa key-round & t 72 45 modelo de negocio & flecha 50 34 50 38 rosa :: De qué cobra: alquilar en vez de vender
+- Una empresa de siempre. ^0
 - Puedes cambiar **qué** vendes. ^1
 - **Cómo** lo haces. ^2
 - O **de qué cobras**. ^3
@@ -87,11 +88,10 @@ idea: Lo de fuera no lo eliges. Lo que haces con ello, sí.
 - **I+D+i**: investigación, desarrollo e innovación. ^3
 pre: Una marca de maquinillas saca cada año una hoja un poco mejor. ¿Qué innovación es? | Incremental => Mejora poco a poco lo que ya había. | Disruptiva => Cambiaría las reglas del sector. | De modelo de negocio => Sigue cobrando por lo mismo.
 ## Responsabilidad de verdad
-% compara filas: Qué dice ; Qué hace ; Cómo se comprueba | [leaf] Empresa responsable: usamos menos plástico ; cambia los envases ; publica los datos cada año | [megaphone] Lavado de imagen: somos verdes ; dibuja una hoja en el logo ; no hay datos
+% dib 100 56 | punt 50 3 50 50 gris & fig a 14 31 20 verde persona & fig b 64 31 20 gris persona & ico a1 14 14 5 verde leaf & ico b1 64 14 5 gris leaf & t 25 48 responsable & t 75 48 lavado de imagen :: Las dos dicen que son verdes | ico a2 36 14 6 verde package & ico b2 86 14 6 gris paintbrush & t 36 23 menos plástico & t 85 23 un logo verde :: Una cambia el envase. La otra, el dibujo | ico a3 36 34 6 verde chart-column & ico b3 86 34 6 rojo eye-off & t 36 43 datos & t 86 43 sin datos :: Una publica cifras cada año. La otra, nada
 - La **responsabilidad social** es lo que una empresa hace de más por su gente, su entorno y su comunidad, sin que lo mande la ley. ^0
-- La diferencia no está en lo que dice. ^1
-- Está en lo que hace. ^2
-- Si solo lo anuncia, es ***greenwashing***. ^3
+- La diferencia no está en lo que dice: está en lo que hace. ^1
+- Si solo lo anuncia, es ***greenwashing***. ^2
 ! Llamar responsabilidad social a cumplir la ley: es lo que se hace de más.
 > Caso de una empresa: distinguir entorno general y específico, o valorar su responsabilidad social.
 clasifica: ¿Qué entorno es? | General: una subida del IVA, una ley nueva ; Específico: el bar de enfrente, quien te vende el café
@@ -187,12 +187,13 @@ fin: Integración vertical hacia atrás: controla la materia prima.
 # estrategia | Mirar alrededor: PESTEL y las cinco fuerzas | Estrategia
 idea: Primero lo que no decides y después quien te aprieta.
 ## Mirar lejos: PESTEL
-% red [bike] Reparto de comida | [landmark] Político => ayudas, aranceles ; [trending-up] Económico => paro, precios ; [users] Social => más gente vive sola ; [smartphone] Tecnológico => pago con el móvil ; [leaf] Ecológico => envases ; [scale] Legal => contrato de quien reparte
+% dib 100 56 | ico m 50 27 8 naranja bike & t 50 38 reparto :: Una empresa de reparto. ¿Qué le puede pasar que no decide ella? | ico a 15 9 5.4 azul landmark & t 15 18.5 político & linea 21 12 42 22 azul :: Quién gobierna y qué ayudas da | ico b 50 7 5.4 verde trending-up & t 69 7 económico & linea 50 13 50 18 verde :: Si la gente tiene dinero | ico c 88 13 5.4 rosa users & t 88 22.5 social & linea 81 15 58 23 rosa :: Más gente vive sola | ico d 15 38 5.4 lila smartphone & t 15 47.5 tecnológico & linea 21 36 41 30 lila :: Se paga con el móvil | ico e 50 47 4.6 lima leaf & t 66 48 ecológico :: Envases que no contaminan | ico f 88 36 5.4 rojo scale & t 88 45.5 legal & linea 81 35 58 30 rojo :: Una ley puede cambiar el contrato de quien reparte
 - Una empresa de reparto. ¿Qué le puede pasar que ella no decide? ^0
 - **P**olítico: quién gobierna y qué apoya. ^1
 - **E**conómico: si la gente tiene dinero. ^2
 - **S**ocial: cómo vive. ^3
-- **T**ecnológico y **e**cológico. ^5
+- **T**ecnológico: con qué se paga y se pide. ^4
+- **E**cológico: qué residuos deja. ^5
 - **L**egal: una ley puede cambiarle el negocio de un día para otro. ^6
 ## Mirar cerca: las cinco fuerzas
 % fuerzas Tu cafetería | rivales el bar de enfrente | nuevos abrir otra es fácil | sustitutivos café de máquina, té | clientes si subes, se van | proveedores si solo hay uno, manda
@@ -238,11 +239,11 @@ idea: Dentro o fuera, ayuda o perjudica. Y luego, un verbo para cada casilla.
 - Las amenazas se **afrontan**. ^4
 pre: Un hotel tiene la mejor playa de la zona. ¿Qué se hace con eso según CAME? | Mantenerlo => Es una fortaleza. | Corregirlo => Eso va con las debilidades. | Afrontarlo => Eso va con las amenazas.
 ## Tres maneras de ganar
-% compara filas: Qué ofrece ; Cómo lo consigue ; Su riesgo | [tags] Líder en costes: lo más barato ; quita extras y produce mucho ; que otra baje más | [gem] Diferenciación: algo único ; diseño, marca, servicio ; que la copien | [target] Enfoque: lo justo para unos pocos ; conoce muy bien un nicho ; que el nicho sea pequeño
+% dib 100 56 | linea 2 42 98 42 tinta & fig p1 38 35 13 gris persona & fig p2 44 35 13 gris persona & fig p3 50 35 13 gris persona & fig p4 56 35 13 gris persona & fig p5 62 35 13 gris persona & t 50 47 la clientela :: ¿Por qué te van a elegir a ti? | ico a 13 30 8 verde plane & ico a1 13 14 5 verde tags & t 14 47 costes & mueve p1 38 35 26 35 :: La más barata: sin comida, sin maleta | ico b 87 30 8 lila gem & ico b1 87 14 5 lila sparkles & t 86 47 diferenciación & mueve p5 62 35 74 35 :: La distinta: diseño, marca, servicio | tinte p3 naranja & ico c 50 18 6 naranja target & t 50 8 enfoque :: La de unos pocos: conoce muy bien un nicho
 - Según Porter solo hay tres. ^0
-- Ser la **más barata**, ser **distinta** o elegir un **nicho**. ^1
-- Una aerolínea de bajo coste quita la comida y la maleta. ^2
-- Quedarse a medias suele ser lo peor: ni barata ni especial. ^3
+- Ser la **más barata**: una aerolínea de bajo coste quita la comida y la maleta. Riesgo: que otra baje más. ^1
+- Ser **distinta**. Riesgo: que la copien. ^2
+- O elegir un **nicho**. Riesgo: que sea pequeño. Quedarse a medias suele ser lo peor: ni barata ni especial. ^3
 ! Poner en «oportunidades» algo interno de la empresa.
 ! Poner en el DAFO una opinión sin datos.
 > Caso práctico: hacer un DAFO y proponer una estrategia razonada.
@@ -279,7 +280,7 @@ idea: Una idea es una hipótesis hasta que alguien paga por ella.
 - Traer más gente sería llenar un cubo agujereado. ^2
 pre: Una app tiene muchas descargas, pero casi nadie vuelve al día siguiente. ¿Qué arreglas primero? | El uso diario => Traer más gente sería llenar un cubo roto. | La publicidad => Entrarían más, y también se irían. | El logotipo => No explica por qué no vuelven.
 ## Proteger lo que creas
-% red [shield] ¿Qué has creado? | [cog] Un invento => patente: 20 años ; [tag] Un nombre o un logo => marca: 10 años, renovable ; [music] Una canción o un programa => derechos de autor ; [armchair] Una forma => diseño industrial: hasta 25 años
+% dib 100 56 | ico c 50 26 10 azul shield & t 50 41 ¿qué has creado? :: Cada creación tiene su protección | ico a 14 11 6 ambar cog & t 14 21 un invento & t 14 26 patente: 20 años & linea 22 15 39 22 ambar :: Tiene que ser nuevo, y se publica | ico b 86 11 6 rojo tag & t 86 21 un nombre & t 86 26 marca: 10 años & linea 78 15 61 22 rojo :: Se puede renovar siempre | ico d 14 37 6 rosa music & t 14 47 una canción & t 14 52 derechos de autor & linea 22 35 39 29 rosa :: Nacen al crear la obra: toda la vida y 70 años más | ico e 86 37 6 verde armchair & t 86 47 una forma & t 86 52 diseño: 25 años & linea 78 35 61 29 verde :: Protege el aspecto, no cómo funciona
 - Cada cosa se protege de una manera. ^0
 - La **patente** exige que sea nuevo, y a cambio se publica. ^1
 - La **marca** se puede renovar siempre. ^2
@@ -318,7 +319,7 @@ idea: Toda una empresa en una hoja, con lo que gana la persona en el centro.
 - ¿**Quién le ayuda** desde fuera? ^7
 - ¿En qué **gasta**? ^8
 ## Cómo leer el lienzo
-% compara filas: La pregunta ; Las casillas ; El dinero | [users] Lado derecho: ¿a quién y cómo llego? ; clientes, canales, relación ; lo que entra: ingresos | [hammer] Lado izquierdo: ¿cómo lo hago? ; recursos, actividades, socios ; lo que sale: costes
+% dib 100 56 | poli papel 4,5 96,5 96,37 4,37 & +poli rosa 40,5 60,5 60,37 40,37 & +ico v 50 17 6 papel gift & +t 50 29 valor & poli papel 4,37 50,37 50,50 4,50 & poli papel 50,37 96,37 96,50 50,50 :: En el centro, lo que ofreces | +fig d 88 21 17 azul persona & +ico d1 67 13 4 azul truck & +ico d2 67 27 4 azul heart & +flecha 73 20 81 20 azul :: Derecha: a quién ayudas y cómo llegas | +ico i1 13 13 4 naranja users & +ico i2 13 28 4 naranja hammer & +ico i3 29 20.5 5 naranja cog & +flecha 18 14 23 17 naranja & +flecha 18 27 23 24 naranja :: Izquierda: tu taller. Quién, con qué, haciendo qué | +ico c 13 43.5 4 rojo trending-down & +t 30 43.5 costes & +ico c2 59 43.5 4 verde trending-up & +t 77 43.5 ingresos :: Debajo, las cuentas: tiene que ganar el verde
 - El centro es la **propuesta de valor**. ^0
 - A la derecha, el mundo de tu clientela. ^1
 - A la izquierda, tu taller. ^2
@@ -352,11 +353,14 @@ fin: El lienzo cabe en una hoja: si una casilla no encaja con las demás, se ve 
 # pensar-diseno | Entender a la persona y crear ideas | Modelos de negocio
 idea: Escuchar, abrir el abanico y después cerrarlo. En ese orden.
 ## Ponerse en la piel de alguien
-% red [user] Lucía, 19 años | [brain] Piensa => ¿llegaré a fin de mes? ; [eye] Ve => pisos sin cocina ; [ear] Oye => «come mejor» ; [message-circle] Dice y hace => pide *pizza* ; [frown] Le duele => gastar de más ; [star] Desea => comer como en casa
-- Es el **mapa de empatía**: una persona concreta, no «los jóvenes». ^0
-- Qué tiene en la cabeza y qué la rodea. ^2
-- Qué le dicen y qué acaba haciendo. No siempre coincide. ^4
-- Lo que le duele y lo que desea: ahí está tu negocio. ^6
+% dib 100 56 | fig l 50 28 23 rosa mujer & t 50 44 Lucía, 19 años :: Una persona concreta, no «los jóvenes» | ico a 50 9 5 lila brain & t 72 5 ¿llegaré a fin de mes? :: Lo que piensa | ico b 78 20 5 azul eye & t 78 29 pisos sin cocina :: Lo que ve | ico c 15 22 5 verde ear & t 16 31 «come mejor» :: Lo que oye | ico d 18 40.5 4.8 naranja pizza & t 20 49.5 pide pizza :: Lo que hace | ico e 90 40 4.6 rojo frown & t 85 49 gastar de más :: Lo que le duele | ico f 27 10.4 4.8 ambar star & t 21 2.6 comer como en casa :: Lo que desea: ahí está tu negocio
+- Es el **mapa de empatía**: una persona con nombre y edad. ^0
+- Qué tiene en la cabeza. ^1
+- Qué la rodea. ^2
+- Qué le dicen… ^3
+- …y qué acaba haciendo. No siempre coincide. ^4
+- Lo que le duele… ^5
+- …y lo que desea: ahí está tu negocio. ^6
 ## Abrir y cerrar
 % dib 100 56 | bola p 9 26 3.6 rojo & t 10 38 problema | linea 13 25 46 6 tinta & linea 13 27 46 46 tinta & bola a 26 26 2 azul & bola b 34 20 2 verde & bola c 34 32 2 lila & bola d 43 13 2 rosa & bola e 43 22 2 naranja & bola f 43 30 2 cian & bola g 43 39 2 lima & bola h 26 21 2 ambar & t 26 52 divergir: muchas ideas | linea 50 6 85 25 tinta & linea 50 46 85 27 tinta & bola i 55 18 2 azul & bola j 55 34 2 naranja & bola k 63 26 2 verde & bola l 74 26 2 verde & t 73 52 convergir: elegir | bola m 90 26 4.6 verde & t 90 38 solución
 - Para crear hacen falta dos momentos, y no se mezclan. ^0
@@ -365,10 +369,11 @@ idea: Escuchar, abrir el abanico y después cerrarlo. En ese orden.
 - Quien critica mientras se inventa, mata la idea buena. ^3
 pre: En plena lluvia de ideas alguien dice «eso es carísimo». ¿Qué ha hecho mal? | Juzgar demasiado pronto => En ese momento toca divergir. | Hablar sin pedir turno => El problema es la crítica, no el turno. | Pensar en el dinero => Hay que hacerlo, pero después, al converger.
 ## Pensar como quien diseña
-% cadena [heart] Empatizar => observar, preguntar > [crosshair] Definir => el problema en una frase > [lightbulb] Idear => muchas opciones > [box] Prototipar => rápido y barato > [flask-conical] Probar => con gente real
+% dib 100 56 | linea 3 42 97 42 tinta & fig a 9 33 17 azul persona & fig b 18 33 17 rosa persona & ico i1 13.5 15 5 rosa heart & t 14 47 empatizar :: Observar y preguntar | caja p 33 35.5 11 11 rojo ? & ico i2 33 15 5 rojo crosshair & t 33 47 definir :: El problema, en una frase | ico j1 48 37 3.6 ambar lightbulb & ico j2 55 32 3.6 ambar lightbulb & ico j3 48 27 3.6 ambar lightbulb & ico i3 51 15 5 ambar sparkles & t 52 47 idear :: Muchas opciones, sin juzgar todavía | caja q 70 37 10 9 tierra & +linea 65 33 75 41 tinta & ico i4 70 15 5 tierra box & t 70 47 prototipar :: Rápido, barato y feo | fig c 89 33 17 verde persona & ico i5 89 15 5 verde flask-conical & t 90 47 probar & curva gris 84,8 60,2 38,3 34,8 & flecha 36 5 33.6 9 gris :: Con gente real. Casi siempre hay que volver atrás
 - El ***design thinking*** empieza por la persona, no por el producto. ^0
 - Definir bien el problema es media solución. ^1
-- Inventa, construye algo feo… ^3
+- Ahora sí: inventa sin freno. ^2
+- Construye algo feo… ^3
 - …y enséñalo. Casi siempre hay que volver atrás. ^4
 ! Juzgar las ideas mientras se inventan: se pierden las buenas.
 > Rellenar un mapa de empatía para el caso de una persona concreta.
@@ -401,12 +406,12 @@ idea: Pregunta siempre lo mismo: quién paga, cuándo y por qué.
 - Quien alquila recibe 90. La diferencia es la **comisión**. ^4
 pre: En una plataforma de alquiler, los anfitriones se van. ¿Qué pasará con los huéspedes? | Que también se irán => Cada lado atrae al otro. | Que vendrán más => Tendrían menos donde elegir. | Que no cambiará nada => La plataforma vive de juntarlos.
 ## Contarlo en un minuto
-% cadena [circle-alert] Problema => «En tu piso se come fatal» > [lightbulb] Solución => «Comida casera por 4 €» > [users] Para quién => «3000 estudiantes en el barrio» > [hand-coins] Qué pides => «10 000 € para una cocina»
+% dib 100 56 | caja k 50 28 30 46 gris & +poli papel 37,8 63,8 63,49 37,49 & +fig a 44.5 38 21 azul persona & +fig b 56 38 21 naranja persona & ico t 14 10 5 gris timer & t 14 19 un minuto :: Subes en ascensor con quien puede ayudarte | ico p 82 9 5 rojo circle-alert & t 82 18 «se come fatal» :: Primero, el problema | ico s 82 29 5 ambar lightbulb & t 82 38 «casera, por 4 €» :: Después, tu solución en una frase | ico q 14 29 5 verde users & t 15 38 3000 estudiantes :: A cuánta gente ayuda | ico m2 14 45 3.8 azul hand-coins & t 15 52 «10 000 €» :: Y termina pidiendo algo concreto
 - El ***elevator pitch*** es lo que dirías en un ascensor. ^0
-- Primero el problema: si no duele, no escuchan. ^0
-- Una solución en una frase. ^1
-- A cuánta gente ayuda. ^2
-- Y termina pidiendo algo concreto. ^3
+- Primero el problema: si no duele, no escuchan. ^1
+- Una solución en una frase. ^2
+- A cuánta gente ayuda. ^3
+- Y termina pidiendo algo concreto, como dinero para una cocina. ^4
 ! Decir que una app gratis no gana dinero: puede cobrar a quien se anuncia o a una parte de la gente.
 > Identificar el modelo de negocio de una empresa conocida y sus ingresos.
 parejas: ¿Cómo gana dinero? | Freemium = lo básico gratis, lo extra se paga ; Plataforma = una comisión por juntar a dos partes ; Cebo y anzuelo = aparato barato, recambio caro ; Franquicia = cobra a otros por usar su marca
@@ -477,18 +482,19 @@ idea: Con pocas unidades, que lo haga otro. Con muchas, hazlo tú.
 - Si necesitas muchas, fabrica. ^5
 = Fabricar o comprar: $CF+CV_u\cdot Q=P\cdot Q$
 ## ¿Lo fabrico o lo encargo?
-% tabla Opción ; 1000 cajas ; 2000 cajas ; 3000 cajas / Encargarlas a 8 € ; 8000 € ; 16 000 € ; 24 000 € / Fabricarlas ; 11 000 € ; 16 000 € ; 21 000 € | col 1 | col 2 | col 3
+% dib 100 56 | linea 16 46 94 46 tinta & linea 16 46 16 4 tinta & t 62 51.5 cajas & t 9 4 coste & linea 16 46 83 10.3 azul & t 79 6 encargar: 8 € cada una :: Si las encargas, pagas por cada caja y nada más | linea 16 36.4 88 14.4 verde & t 90 19.5 fabricar & t 7.5 36.4 6000 € :: Si las fabricas, ya de entrada pagas 6000 € | punt 37 46 37 34.8 gris & bola a 37 34.8 1.6 azul & bola b 37 30 1.6 verde & t 37 50.5 1000 & t 45 37.5 8000 € & t 34 25 11 000 € :: Pocas cajas: mejor encargar | punt 58 46 58 23.6 gris & bola c 58 23.6 2.2 rojo & t 68 30 16 000 € :: En 2000 cajas da lo mismo: 8q = 6000 + 5q | punt 79 46 79 12.4 gris & t 79 50.5 3000 & bola d 79 12.4 1.6 azul & bola e 79 17.2 1.6 verde :: Muchas cajas: mejor fabricar
 - **Externalizar**: encargar a otra empresa algo que podrías hacer tú. ^0
-- Con **pocas** cajas sale mejor encargarlas: te ahorras el coste fijo. ^1
-- Fabricar cuesta 6000 € fijos y 5 € por caja. En 2000 da igual. Se calcula igualando: 8q = 6000 + 5q. ^2
-- Con **muchas**, conviene fabricar. Mira también la calidad y el plazo. ^3
+- Fabricar cuesta 6000 € fijos y 5 € por caja. ^1
+- Con **pocas** cajas sale mejor encargarlas: te ahorras el coste fijo. ^2
+- En 2000 da igual. Se calcula igualando: 8q = 6000 + 5q. ^3
+- Con **muchas**, conviene fabricar: 21 000 € frente a 24 000 €. Mira también la calidad y el plazo. ^4
 pre: Fabricar tiene un coste fijo de 6000 €; comprar, ninguno. Vas a necesitar muy pocas piezas. ¿Qué haces? | Comprarlas => El coste fijo se repartiría entre muy pocas. | Fabricarlas => Solo compensa cuando son muchas. | Es lo mismo => Solo coincide en un punto concreto.
 ## Maneras de producir
-% tabla Manera ; Ejemplo ; Ventaja / Por encargo ; un traje a medida ; justo lo que pides / Por lotes ; pan de cada tipo por tandas ; variedad / En cadena ; coches ; barato por unidad / *Just in time* ; piezas que llegan al montar ; casi sin almacén | fila 1 | fila 2 | fila 3 | fila 4
-- De una en una. ^1
-- Por tandas. ^2
-- Sin parar. ^3
-- O solo cuando hace falta: ahorra almacén, pero un retraso lo para todo. ^4
+% dib 100 56 | ico a 50 25 11 azul shirt & fig p 24 28 23 azul persona & ico r 76 25 7 azul ruler & t 50 45 por encargo :: Una pieza, para una persona: un traje a medida | ! poli tierra 10,38 90,38 90,41 10,41 & bola a1 18 33 4 tierra & bola a2 27 33 4 tierra & bola a3 36 33 4 tierra & bola b1 50 33 4 ambar & bola b2 59 33 4 ambar & caja c1 73 33.5 8 8 naranja & caja c2 83 33.5 8 8 naranja & t 50 47 por lotes :: Una tanda de cada pan | ! poli gris 4,36 96,36 96,40 4,40 & bola w1 12 43 2.6 gris & bola w2 31 43 2.6 gris & bola w3 50 43 2.6 gris & bola w4 69 43 2.6 gris & bola w5 88 43 2.6 gris & ico c1 16 28 6.5 rojo car & ico c2 39 28 6.5 rojo car & ico c3 62 28 6.5 rojo car & ico c4 85 28 6.5 rojo car & flecha 34 13 66 13 gris & t 50 50 en cadena :: Coches iguales, sin parar | ! caja f 70 28 26 22 verde la fábrica & ico t 18 28 7 azul truck & flecha 28 28 53 28 azul & ico r 70 9 5 ambar clock & t 50 46 just in time :: La pieza llega justo cuando se monta: casi sin almacén
+- De una en una: justo lo que pides. ^0
+- Por tandas: variedad. ^1
+- Sin parar: barato por unidad. ^2
+- O solo cuando hace falta: ahorra almacén, pero un retraso lo para todo. ^3
 ! Decidir solo por el precio: cuentan también la calidad, el plazo y depender de otro.
 > Umbral con gráfica, y decidir si conviene fabricar o comprar.
 parejas: Maneras de producir | Por encargo = un traje a medida ; En cadena = coches ; Just in time = casi sin almacén, llega cuando hace falta ; Por lotes = pan de cada tipo por tandas
@@ -512,9 +518,10 @@ idea: Hacer más no es lo mismo que hacerlo mejor.
 = Variación de la productividad: $\dfrac{P_1-P_0}{P_0}\cdot100$
 ej: Tres personas trabajan 40 horas cada una y hacen 480 camisetas. ¿Cuál es la productividad por hora? || $\dfrac{480}{3\cdot40}=4$ camisetas por hora trabajada.
 ## Contar todos los recursos
-% cadena [users] Trabajo => 400 € > [shirt] Materiales => 500 € > [zap] Energía => 100 € > [package] Producción => 1500 € > [calculator] 1500 / 1000 = 1,5
+% dib 100 56 | linea 4 45 96 45 tinta & poli azul 10,45 28,45 28,33 10,33 & t 42 39 trabajo: 400 € :: Se cuenta todo en euros, para poder sumar | poli naranja 10,33 28,33 28,18 10,18 & t 44 25.5 materiales: 500 € :: Lo que has gastado en material | poli ambar 10,18 28,18 28,15 10,15 & t 42 16.5 energía: 100 € & cota 6 45 6 15 gris & t 19 9.5 1000 € :: Y en energía: 1000 € en total | poli verde 66,45 84,45 84,0.5 66,0.5 & t 75 50 1500 € & t 19 50 gastado :: Con eso has producido por valor de 1500 € | +t 75 22 1500 / 1000 & +t 75 28 = 1,5 :: Cada euro gastado da 1,5
 - La productividad **global** mira todos los factores, no solo las personas. ^0
-- Se pasan a euros para poder sumarlos: 1000 €. ^2
+- Al trabajo se le suman los materiales… ^1
+- …y la energía: 1000 €. ^2
 - Lo producido vale 1500 €. ^3
 - Cada euro gastado da 1,5. ^4
 = Productividad: $\dfrac{\text{producción}}{\text{factor usado}}$
@@ -554,7 +561,7 @@ ej: Una papelería vende 3600 cajas al año; cada pedido cuesta 8 € y guardar 
 - Vendes 150. ¿Qué coste les pones? ^2
 - Hay dos maneras admitidas de calcularlo: **FIFO** y **PMP**. ^2
 ## FIFO: sale lo que entró antes
-% tabla Qué ; Unidades ; Precio ; Total / Del primer lote ; 100 ; 2 € ; 200 € / Del segundo lote ; 50 ; 3 € ; 150 € / Coste de lo vendido ; 150 ; mezcla ; 350 € / Queda en el almacén ; 50 ; 3 € ; 150 € | fila 1 | fila 2 | fila 3 | fila 4
+% dib 100 56 | poli gris 3,42 60,42 60,45 3,45 & poli tierra 68,42 98,42 98,45 68,45 & punt 64 4 64 50 gris & caja a1 41 36.5 9 9 azul & caja a2 51 36.5 9 9 azul & caja b1 11 36.5 9 9 naranja & caja b2 21 36.5 9 9 naranja & t 46 50 100 a 2 € & t 16 50 100 a 3 € & t 46 27 entró antes & t 83 50 vendido :: Dos lotes en el almacén. Hay que servir 150 unidades | mueve a2 51 36.5 88 36.5 & mueve a1 41 36.5 78 36.5 & t 83 6 100 × 2 € = 200 € :: Sale primero todo lo que entró antes | mueve b2 21 36.5 83 27 & t 83 11 50 × 3 € = 150 € :: Las 50 que faltan, del segundo lote | linea 69 14 97 14 tinta & t 83 18 350 € :: Eso ha costado lo vendido | t 20 24 50 × 3 € = 150 € & flecha 13 27 12 31 naranja :: Y en el almacén quedan 50 unidades del lote caro
 - ***First in, first out***: lo primero que entra es lo primero que sale. ^0
 - Agotas el lote barato. ^1
 - Las 50 que faltan salen del segundo. ^2
@@ -586,12 +593,13 @@ fin: Con precios al alza, FIFO da más beneficio, y también más impuestos.
 # marketing-rrhh | Escuchar, segmentar y elegir sitio | Marketing
 idea: Antes de anunciar nada, pregunta. Después elige a quién y qué hueco ocupas.
 ## Primero, escuchar
-% cadena [search] Investigar => ¿qué quieren? > [users] Segmentar => ¿quiénes son? > [target] Elegir => ¿para quién? > [map-pin] Posicionar => ¿qué pensarán de ti? > [shopping-bag] Las cuatro P > [chart-bar] Medir
-- El **marketing** no empieza con un anuncio. ^0
-- Empieza preguntando y mirando datos. ^0
+% dib 100 56 | fig a 14 14 12 gris persona & fig b 24 20 12 gris persona & fig c 12 30 12 gris persona & fig d 24 36 12 gris persona & fig e 35 12 12 gris persona & fig f 37 30 12 gris persona & fig g 48 20 12 gris persona & fig h 48 38 12 gris persona & ico l 84 14 6 azul search & t 84 24 investigar :: Antes de anunciar nada: ¿qué quiere esta gente? | tinte a rosa & tinte d rosa & tinte g rosa & tinte b verde & tinte f verde & tinte c ambar & tinte e ambar & tinte h ambar :: Segmentar: se agrupa a quien se parece | ico t1 66 20 5 rosa target & linea 55 20 60 20 rosa & t 66 28.5 elegir :: ¿Para quién? No para todo el mundo | ico p 66 40 5 verde map-pin & t 66 48.5 posicionar :: ¿Qué quieres que piense de ti? | ico q 90 40 6 naranja shopping-bag & t 88 49.5 las cuatro P :: Solo ahora: producto, precio, sitio y promoción | flecha 90 32 87 27 gris :: Se mide, y vuelta a empezar
+- El **marketing** no empieza con un anuncio. Empieza preguntando y mirando datos. ^0
+- **Segmentar**: agrupar a quien se parece por edad, gustos o necesidades. ^1
 - Después eliges a quién te diriges. ^2
-- Decides qué quieres que piense de ti. ^3
-- Y solo entonces diseñas, pones precio y anuncias. ^4
+- **Posicionar**: decides qué quieres que piense de ti. ^3
+- Y solo entonces diseñas, pones precio, eliges dónde se vende y anuncias. ^4
+- Al final se mide, y se vuelve a preguntar. ^5
 ## Segmentar: juntar parecidos
 % dib 100 56 | bola a 14 12 3.6 azul & bola b 34 34 3.6 azul & bola c 58 14 3.6 azul & bola d 82 36 3.6 azul & bola e 26 16 3.6 naranja & bola f 48 30 3.6 naranja & bola g 72 18 3.6 naranja & bola h 20 38 3.6 verde & bola i 44 12 3.6 verde & bola j 68 38 3.6 verde & bola k 88 14 3.6 verde | mueve a 13 18 & mueve b 23 18 & mueve c 13 28 & mueve d 23 28 & mueve e 45 18 & mueve f 55 18 & mueve g 50 28 & mueve h 77 18 & mueve i 87 18 & mueve j 77 28 & mueve k 87 28 & t 18 42 corren cada día & t 50 42 van al gimnasio & t 82 42 visten cómodo | arco 18 23 13 0 360 rojo
 - Aquí está toda la gente que compra zapatillas. ^0
@@ -630,7 +638,8 @@ escribe: Explica cómo investigarías y segmentarías el mercado de un gimnasio.
 # cuatro-p | Las cuatro P | Marketing
 idea: Producto, precio, distribución y promoción. Las cuatro tienen que contar lo mismo.
 ## Las cuatro P
-% red [shopping-bag] Zapatillas recicladas | [package] Producto => cómodas y sin plástico nuevo ; [tag] Precio => 79 € ; [store] Distribución => web y tiendas de barrio ; [megaphone] Promoción => corredores que las prueban
+% dib 100 56 | ico z 50 26 10 verde footprints & t 50 41 zapatilla reciclada :: Un producto cualquiera. ¿Qué hay que decidir? | ico a 14 11 6 azul package & t 14 21 producto & linea 22 15 39 22 azul :: Cómoda y sin plástico nuevo | ico b 86 11 6 ambar tag & t 86 21 precio: 79 € & linea 78 15 61 22 ambar :: Lo único que trae ingresos | ico c 14 37 6 rosa store & t 14 47 distribución & linea 22 35 39 29 rosa :: En la web y en tiendas de barrio | ico d 86 37 6 rojo megaphone & t 86 47 promoción & linea 78 35 61 29 rojo :: La prueban corredores y lo cuentan
+- Una zapatilla hecha con material reciclado. Hay cuatro decisiones que tomar. ^0
 - **Producto**: qué necesidad cubre. ^1
 - **Precio**: lo único que trae ingresos; lo demás cuesta. ^2
 - **Distribución** (*place*): dónde se encuentra. ^3
@@ -643,11 +652,11 @@ idea: Producto, precio, distribución y promoción. Las cuatro tienen que contar
 - Mira a la **competencia**. ^1
 - Por encima de lo que la gente valora, no vendes. ^2
 ## De la fábrica a tus manos
-% cadena [factory] Fábrica > [warehouse] Mayorista => compra mucho > [store] Tienda => vende de uno en uno > [user] Tú
-- Este es un **canal largo**: dos intermediarios. ^2
-- Canal **corto**: solo una tienda en medio. ^2
-- Canal **directo**: de la fábrica a tu casa, por su web. ^3
-- Cada paso acerca el producto y añade coste. ^3
+% dib 100 56 | ico f 10 27 7 gris factory & t 10 38 fábrica & fig t 90 28 18 azul persona & t 90 41 tú :: ¿Por cuántas manos pasa lo que compras? | ico m 38 27 7 naranja warehouse & t 38 38 mayorista & flecha 19 27 29 27 naranja :: El mayorista compra mucho a la vez | ico s 65 27 7 rosa store & t 65 38 tienda & flecha 47 27 56 27 naranja & flecha 74 27 82 27 naranja & t 50 49 canal largo :: Canal largo: dos intermediarios | curva verde 14,18 30,9 50,7 72,10 84,17 & flecha 83 16 86 19 verde & t 50 13 canal directo :: Canal directo: por su web, sin nadie en medio
+- Sale de la fábrica y llega a tu casa. ^0
+- El **mayorista** compra mucho y lo reparte entre tiendas. ^1
+- Con dos intermediarios es un **canal largo**. Con una sola tienda en medio, **corto**. ^2
+- Canal **directo**: de la fábrica a tu casa, por su web. Cada paso acerca el producto y añade coste. ^3
 pre: Una quesería pasa de vender a mayoristas a vender en su web. ¿Qué gana? | Margen y trato directo => Se quita a los intermediarios. | Más puntos de venta => Los pierde: ahora solo tiene la web. | Menos trabajo => Ahora prepara y envía ella.
 ## Directo, corto y largo
 % dib 100 56 | ico fa 22 9 4.6 gris factory & fig pa 93 9 12 azul persona & linea 27 9 88 9 gris & bola ca 28 9 1.8 rojo & mueve ca 87 9 & t 8 9 directo :: Sin nadie en medio: todo el margen es tuyo, y el reparto también | ico fb 22 27 4.6 gris factory & fig pb 93 27 12 azul persona & ico sb0 58 27 4.6 ambar store & linea 27 27 88 27 gris & bola cb 28 27 1.8 rojo & mueve cb 87 27 & t 8 27 corto :: La tienda lo enseña y cobra su parte | ico fc 22 45 4.6 gris factory & fig pc 93 45 12 azul persona & ico sc0 45 45 4.6 naranja warehouse & ico sc1 68 45 4.6 ambar store & linea 27 45 88 45 gris & bola cc 28 45 1.8 rojo & mueve cc 87 45 & t 8 45 largo :: Con un mayorista llega a todas partes, a un precio más alto
@@ -711,11 +720,13 @@ idea: Pensar adónde vas, repartir, animar y comprobar. Y vuelta a empezar.
 - **Gestionar** o dirigir: que las personas lo lleven a cabo. ^2
 - **Controlar**: comparar lo previsto con lo real y corregir. Y vuelta a empezar. ^3
 ## Planificar, paso a paso
-% cadena [search] Dónde estamos > [flag] Objetivos > [split] Alternativas > [scale] Compararlas > [check] Elegir una > [clipboard-check] Seguirla
-- Una panadería quiere abrir un segundo local. ^0
+% dib 100 56 | fig c 12 27 18 naranja casa & +ico p 12 31 3 ambar croissant & t 12 41 la panadería :: Dónde estamos: un local que va bien | ico o 89 27 7 rojo flag & t 86 39 +20 % en un año :: Objetivo: concreto y con fecha | punt 24 24 40 12 gris & punt 24 27 40 27 gris & punt 24 30 40 42 gris & ico a 47 11 5 gris building & ico b 47 27 5 gris bike & ico d 47 43 5 gris network & t 60 5 otro local & t 47 35 reparto & t 60 48.5 franquicia :: Tres caminos posibles | ico a1 57 14 3 rojo coins & ico b1 57 27 3 verde coins & ico d1 57 40 3 ambar coins :: Se comparan: coste y riesgo | tinte b verde & flecha 62 27 80 27 verde :: Se elige uno | ico s 71 18 5 azul clipboard-check & t 74 10 seguimiento :: Y cada mes se mira si se va llegando
+- Una panadería quiere vender más. ^0
 - **Objetivo**: concreto y con fecha. «Vender un 20 % más en un año.» ^1
-- **Alternativas**: local en el centro, reparto o franquicia. ^2
-- Se **evalúan** en coste y riesgo, se **elige** y se hace un **seguimiento**. ^5
+- **Alternativas**: otro local, reparto o franquicia. ^2
+- Se **evalúan** en coste y riesgo. ^3
+- Se **elige** una. ^4
+- Y se hace un **seguimiento**. ^5
 pre: «Queremos vender más». ¿Qué le falta a ese objetivo? | Una cifra y una fecha => «Un 20 % más en un año». | Un responsable simpático => Hace falta que sea claro, no simpático. | Un local nuevo => Eso es una alternativa, no un objetivo.
 ## Mandar o preguntar
 % dib 100 56 | fig j 17 13 20 rojo persona & fig a 8 37 15 gris persona & fig b 26 37 15 gris persona & flecha 13 24 9 29 rojo & flecha 21 24 25 29 rojo & t 17 51 autoritario :: La información solo baja: órdenes | fig k 50 13 20 verde persona & fig c 41 37 15 verde persona & fig d 59 37 15 verde persona & cota 46 24 42 29 verde & cota 54 24 58 29 verde & t 50 51 participativo :: Sube y baja: se escucha al equipo | fig l 83 13 20 gris persona & fig e 74 37 15 azul persona & fig f 92 37 15 azul persona & punt 79 24 75 29 gris & punt 87 24 91 29 gris & t 83 51 liberal :: Cada cual decide: casi sin control
@@ -756,7 +767,7 @@ idea: Una cosa es quién manda en el dibujo y otra por dónde corren las noticia
 - **Ascendente**: de abajo arriba. Quejas, ideas y resultados. ^3
 - **Horizontal**: entre personas del mismo nivel. ^4
 ## Lo que no sale en el organigrama
-% compara col filas: Cómo nace ; Quién la dirige | [network] Formal: la diseña la empresa ; quien tiene el cargo | [coffee] Informal: surge sola, tomando café ; quien tiene influencia
+% dib 100 56 | linea 50 16 50 22 gris & linea 18 22 82 22 gris & linea 18 22 18 28 gris & linea 50 22 50 28 gris & linea 82 22 82 28 gris & fig d 50 9 14 azul persona & fig a 18 35 14 gris persona & fig b 50 35 14 gris persona & fig c 82 35 14 gris persona & t 66 9 dirección & t 18 46 taller & t 50 46 ventas & t 82 46 cuentas :: Lo formal: quién depende de quién | curva naranja 22,33 34,27 46,33 & curva naranja 54,33 66,27 78,33 & tinte a naranja & tinte b naranja & tinte c naranja & +ico k 34 27 4 naranja coffee & +ico k2 66 27 4 naranja coffee & t 50 51.5 toman café juntos :: Lo informal: nadie lo dibuja, y manda más de lo que parece
 - **Organigrama**: el dibujo de la organización **formal**. Enseña departamentos, niveles y quién depende de quién. ^0
 - Si no se actualiza, nadie sabe a quién acudir. ^0
 - **Organización informal**: amistades y grupos que nadie ha planeado. Puede animar mucho o extender un rumor. ^1
@@ -824,11 +835,11 @@ idea: Primero atraer, después elegir. Y al firmar, lo normal es que sea para qu
 - Y no acaba al firmar. ^3
 - Formar y evaluar también es gestionar personas. ^5
 ## Los contratos
-% compara filas: Cuánto dura ; Cuándo se usa | [infinity] Indefinido: sin fecha final ; es lo normal | [calendar] Temporal: con final ; más trabajo de golpe o una sustitución | [graduation-cap] Formativo: según los estudios ; aprender trabajando
-- Desde la reforma de 2021, lo normal es el **indefinido**. ^1
-- Un **temporal** exige una causa. ^2
-- **Convenio colectivo**: el acuerdo entre representantes de la empresa y de quienes trabajan. ^2
-- **Plan de igualdad**: obligatorio desde 50 personas. ^2
+% dib 100 56 | linea 6 16 88 16 verde & flecha 80 16 94 16 verde & fig a 12 9 11 verde persona & t 50 10 indefinido & ico i 70 9 4 verde infinity :: Empieza y no tiene final escrito: es lo normal | linea 6 32 56 32 ambar & linea 56 28 56 36 ambar & fig b 12 25 11 ambar persona & t 36 26 temporal & ico t 63 31 4 ambar calendar :: Tiene fecha de fin, y hace falta una causa | linea 6 48 50 48 azul & linea 50 44 50 52 azul & fig c 12 41 11 azul persona & t 34 42 formativo & ico f 57 47 4 azul graduation-cap :: Se trabaja y se aprende a la vez
+- Desde la reforma de 2021, lo normal es el **indefinido**. ^0
+- Un **temporal** exige una causa: más trabajo de golpe o una sustitución. ^1
+- **Formativo**: para aprender trabajando, según los estudios. ^2
+- **Convenio colectivo**: el acuerdo entre representantes de la empresa y de quienes trabajan. **Plan de igualdad**: obligatorio desde 50 personas. ^2
 ! Decir que el contrato normal es el temporal: desde 2021 lo es el indefinido.
 pre: Una tienda quiere a alguien fijo para siempre, pero le ofrece un contrato temporal «para probar». ¿Es legal? | No: falta una causa temporal => Para probar está el periodo de prueba del indefinido. | Sí: dura menos de un año => La duración no basta. | Sí: lo aceptan los dos => El acuerdo no salva un contrato sin causa.
 > Ordenar un proceso de selección o decir qué contrato corresponde a un caso.
@@ -845,10 +856,12 @@ escribe: Explica el proceso de selección y los tipos de contrato principales. |
 # contabilidad | El balance: qué tienes y de quién es | Las cuentas
 idea: Dos columnas que miden siempre lo mismo. Todo lo que hay lo ha pagado alguien.
 ## Lo que tienes, te deben y debes
-% compara filas: Qué es ; En una papelería ; Dónde va | [store] Bienes: lo que tienes ; el local, los cuadernos ; activo | [hand-coins] Derechos: lo que te deben ; el colegio que pagará en marzo ; activo | [receipt] Obligaciones: lo que debes ; el préstamo del banco ; pasivo
+% dib 100 56 | fig c 50 27 24 azul casa & t 50 43 una papelería :: ¿Cuánto vale de verdad esta tienda? | ico a 14 12 5.4 verde store & ico a2 26 12 5.4 verde notebook-pen & t 20 21.5 lo que tiene & flecha 30 17 38 21 verde :: Bienes: el local, los cuadernos | ico b 20 36 5.4 verde school & t 20 45.5 lo que le deben & flecha 28 34 38 31 verde :: Derechos: el colegio pagará en marzo | ico d 82 24 5.4 rojo landmark & t 82 33.5 lo que debe & flecha 62 25 74 24 rojo :: Obligaciones: el préstamo del banco | t 20 52 activo & t 82 42 pasivo :: Lo verde es el activo. Lo rojo, el pasivo
 - El **patrimonio** de una empresa son tres cosas. ^0
-- Lo que tiene, lo que le deben y lo que debe. ^2
-- Las dos primeras son el **activo**. La tercera, el **pasivo**. ^3
+- Lo que tiene: **bienes**. ^1
+- Lo que le deben: **derechos**. ^2
+- Lo que debe: **obligaciones**. ^3
+- Las dos primeras son el **activo**. La tercera, el **pasivo**. ^4
 ## La foto: el balance
 % balance nc Local 60 ; nc Furgoneta 20 ; c Mercancía 12 ; c Clientes 8 ; c Banco 10 / pn Capital 50 ; pn Reservas 10 ; pnc Préstamo 30 ; pc Proveedores 20 | activo | origen
 - Una papelería, en miles de euros. A la izquierda, **en qué** está el dinero. ^0
@@ -865,11 +878,13 @@ idea: Dos columnas que miden siempre lo mismo. Todo lo que hay lo ha pagado algu
 - Y la que vence pronto. ^4
 pre: Una panadería tiene un horno y tres sacos de harina. ¿Qué es la harina en el balance? | Activo corriente => Se gastará en días. | Activo no corriente => Ahí va el horno, que dura años. | Patrimonio neto => Eso es lo que pusieron los socios.
 ## Las cuentas de cada año
-% red [folder-open] Cuentas anuales | [scale] Balance => la foto ; [clapperboard] Pérdidas y ganancias => la película ; [users] Cambios en el patrimonio => qué pasa con lo de los socios ; [banknote] Flujos de efectivo => qué dinero entra y sale ; [file-text] Memoria => lo explica todo
+% dib 100 56 | poli tierra 28,49 72,49 72,28 28,28 & poli tierra 28,28 28,24 42,24 45,28 & +t 50 39 cuentas anuales :: Una carpeta con cinco documentos | poli papel 6,6 20,6 20,22 6,22 & +ico a 13 12 4 azul image & t 14 27 balance :: La foto: qué hay en un día concreto | poli papel 27,1 41,1 41,17 27,17 & +ico b 34 7 4 rojo clapperboard & t 34 20 resultados :: La película: qué se ganó y se gastó en el año | poli papel 59,1 73,1 73,17 59,17 & +ico c 66 7 4 lila users & t 66 20 patrimonio :: Qué ha pasado con lo de los socios | poli papel 80,6 94,6 94,22 80,22 & +ico d 87 12 4 verde banknote & t 87 27 efectivo :: Qué dinero ha entrado y salido de verdad | poli papel 80,32 94,32 94,48 80,48 & +ico e 87 38 4 ambar file-text & t 87 52 memoria :: Lo explica todo con palabras
 - Toda sociedad las presenta cada año. ^0
-- Las dos primeras ya las conoces. ^2
-- Las pymes hacen una versión reducida. ^5
-- Deben dar la **imagen fiel**: contar la verdad de la empresa. ^5
+- El **balance** es la foto. ^1
+- **Pérdidas y ganancias**, la película. ^2
+- Los **cambios en el patrimonio neto**: lo de los socios. ^3
+- Los **flujos de efectivo**: el dinero que entra y sale. Las pymes hacen una versión reducida. ^4
+- La **memoria** lo cuenta todo. Juntas deben dar la **imagen fiel**: la verdad de la empresa. ^5
 ! Poner el capital de los socios en el pasivo: va en el patrimonio neto.
 > Ordenar un balance con una lista de partidas y hallar la que falta.
 clasifica: ¿Dónde va? | Activo no corriente: furgoneta, ordenadores, patente ; Activo corriente: mercaderías, clientes, dinero en el banco ; Patrimonio neto: capital social, reservas ; Pasivo: proveedores, préstamo del banco
@@ -965,10 +980,10 @@ fin: De cada 100 € vendidos quedan 15.
 # rentabilidad | Rentabilidad: ¿merece la pena? | Las cuentas
 idea: Ganar 25 000 € no dice nada hasta que sabes cuánto hizo falta.
 ## ¿Merece la pena?
-% compara filas: Compara ; Con ; Pregunta | [store] Rentabilidad económica: el BAII ; todo el activo ; ¿rinde el negocio? | [user] Rentabilidad financiera: el beneficio neto ; lo que pusieron los socios ; ¿les compensa a ellos?
-- Ganar 25 000 € no dice nada si no sabes cuánto hizo falta. ^1
-- La **económica** mira el negocio, sin contar quién lo pagó. ^2
-- La **financiera**, el bolsillo de los socios. ^3
+% dib 100 56 | ico g 50 26 9 ambar coins & t 50 40 25 000 € ganados :: ¿Es mucho o poco? Depende de cuánto hizo falta | fig c 16 27 24 azul casa & t 16 43 todo el activo & flecha 28 26 39 26 azul & t 17 8 económica :: ¿Rinde el negocio? BAII entre activo | fig s1 78 27 20 naranja persona & fig s2 90 27 20 naranja persona & t 84 43 lo de los socios & flecha 72 26 61 26 naranja & t 84 8 financiera :: ¿Les compensa a ellos? Beneficio neto entre patrimonio neto
+- Ganar 25 000 € no dice nada si no sabes cuánto hizo falta. ^0
+- La **económica** mira el negocio, sin contar quién lo pagó. ^1
+- La **financiera**, el bolsillo de los socios. ^2
 = Rentabilidad económica: $RE=\dfrac{BAII}{\text{Activo}}\cdot100$
 = Rentabilidad financiera: $RF=\dfrac{\text{Beneficio neto}}{\text{Patrimonio neto}}\cdot100$
 ## Del ingreso al resultado del ejercicio
@@ -978,10 +993,10 @@ idea: Ganar 25 000 € no dice nada hasta que sabes cuánto hizo falta.
 - **Resultado del ejercicio** o beneficio neto: después del **impuesto de sociedades** (aquí, el 25 %). ^7
 pre: Dos negocios ganan lo mismo antes de intereses, pero uno debe mucho al banco. ¿En qué se diferencian? | En el BAI => Sale después de pagar los intereses. | En el BAII => Es el mismo: no mira cómo se financian. | En las ventas => El dato no dice nada de ellas.
 ## ¿Y si suben los intereses?
-% compara col filas: Fórmula ; ¿Cuentan los intereses? ; Si suben | [building-2] Rentabilidad económica: BAII entre activo ; no ; igual | [user] Rentabilidad financiera: beneficio neto entre patrimonio neto ; sí ; baja
-- La **económica** usa el BAII, que es de **antes** de los intereses: no cambia. ^0
-- La **financiera** usa el beneficio neto, que es de **después**: baja. ^1
-- Es una pregunta de examen muy repetida, y se contesta mirando la fórmula. ^1
+% dib 100 56 | poli verde 8,45 26,45 26,9 8,9 & t 17 50 BAII & t 60 5 antes de los intereses & poli verde 72,45 90,45 90,17 72,17 & poli rojo 72,17 90,17 90,9 72,9 & t 81 50 neto & n1=+t 81 13 intereses & flecha 32 27 64 27 gris & t 48 22 se pagan al banco :: Del BAII salen los intereses, y queda el neto | quita n1 & poli rojo 72,29 90,29 90,9 72,9 & +t 81 19 intereses & +ico a1 17 27 6 papel equal :: Suben: el BAII no se mueve, así que la económica tampoco | +ico b 81 38 5 papel trending-down :: El neto encoge, y con él la financiera
+- La **económica** usa el BAII, que es de **antes** de los intereses. La **financiera** usa el beneficio neto, que es de **después**. ^0
+- Si suben, la económica no cambia. ^1
+- La financiera baja. Es una pregunta de examen muy repetida, y se contesta mirando la fórmula. ^2
 ! Restar los intereses antes del BAII. Las iniciales lo dicen: beneficio **antes** de **intereses** e **impuestos**.
 ! Usar el beneficio neto en la rentabilidad económica: lleva el BAII.
 > Calcular las dos rentabilidades y explicar por qué son distintas.
@@ -1010,12 +1025,13 @@ idea: ¿Es tuyo o hay que devolverlo? ¿Viene de dentro o de fuera?
 - La mercancía se vende pronto: la paga una deuda corta. ^3
 pre: Compras un camión con un préstamo que vence en tres meses. ¿Qué problema tendrás? | Pagar antes de que rinda => Lo que dura se paga con dinero que dura. | Que el camión no sea tuyo => Lo es: debes el préstamo. | Que el interés sea negativo => No es lo que falla.
 ## Otras formas de conseguirlo
-% tabla Fuente ; Qué es / *Leasing* ; alquilas y al final puedes comprar / *Renting* ; alquilas con el mantenimiento incluido / *Factoring* ; vendes tus facturas por cobrar / *Crowdfunding* ; mucha gente pone un poco / *Business angel* ; alguien invierte y aconseja | fila 1 | fila 2 | fila 3 | fila 4 | fila 5
+% dib 100 56 | fig e 50 28 22 azul persona & t 50 43 la empresa :: Necesita una furgoneta y dinero | ico a 14 11 6 verde truck & t 15 21 leasing & ico a1 24 7 3 verde key-round & linea 23 15 41 22 verde :: La alquila, y al final la puede comprar | ico b 86 11 6 cian truck & t 85 21 renting & ico b1 76 7 3 cian wrench & linea 77 15 59 22 cian :: La alquila con el mantenimiento dentro | ico c 14 37 6 ambar receipt & t 14 47 factoring & linea 22 35 41 30 ambar :: Vende hoy las facturas que cobraría en 90 días | fig d1 78 36 10 rosa persona & fig d2 84 36 10 rosa persona & fig d3 90 36 10 rosa persona & fig d4 96 36 10 rosa persona & t 84 44.5 crowdfunding & linea 73 34 59 30 rosa :: Mucha gente pone un poco | fig f 50 11 11 lila persona & t 50 2.4 business angel :: Una persona pone dinero y experiencia
+- Una empresa necesita una furgoneta y dinero. ^0
 - Usar sin comprar: ***leasing***… ^1
 - …y ***renting***. ^2
 - Cobrar hoy lo que te deben: ***factoring***. ^3
-- Pedírselo a mucha gente. ^4
-- O a una sola persona con dinero y experiencia. ^5
+- Pedírselo a mucha gente: ***crowdfunding***. ^4
+- O a una sola persona con dinero y experiencia: ***business angel***. ^5
 ! Pagar algo que dura años con una deuda de meses: vence antes de haberlo amortizado.
 > Clasificar fuentes de financiación y elegir la adecuada para un caso.
 nombra: De dónde sale el dinero | 1 | empresa ; beneficios guardados ; socios ; banco
@@ -1047,12 +1063,11 @@ idea: Cien euros de hoy valen más que cien de mañana. Trae todo a hoy y compar
 = Valor actual neto: $VAN=-D_0+\dfrac{F_1}{1+k}+\dfrac{F_2}{(1+k)^2}+\dots$
 @ inversion
 ## La TIR: hasta dónde aguanta
-% tabla Tipo de interés ; VAN / 0 % ; 2000 € / 10 % ; 413 € / 13,1 % ; casi 0 € / 20 % ; −833 € | fila 1 | fila 2 | fila 3 | fila 4
-- El mismo proyecto, con el dinero cada vez más caro. ^0
-- Si pedir prestado fuera gratis, ganarías 2000. ^1
-- Al 10 %, 413. ^2
-- Al 13,1 %, nada: esa es la **TIR**, la tasa que deja el VAN en cero. ^3
-- Más caro, pierdes. Conviene si la TIR **supera** lo que te cuesta el dinero. ^4
+% dib 100 56 | linea 14 30 94 30 tinta & linea 14 48 14 4 tinta & t 8 4 VAN & t 77 26 interés & bola a 14 8 2 verde & t 25 8 2000 € & t 9 30 0 :: Dinero gratis: ganas 2000 € | curva verde 14,8 26,14.5 38,21 50,25.5 & bola b 50 25.5 2 verde & t 58 21.5 413 € & punt 50 30 50 25.5 gris & t 50 34 10 % :: Al 10 %, el mismo proyecto da 413 € | curva verde 50,25.5 58,28.4 63,30 & bola c 63 30 2.6 rojo & t 65 40 TIR: 13,1 % & flecha 64 37.5 63.3 33.5 rojo :: Aquí ni ganas ni pierdes: esa es la TIR | curva rojo 63,30 76,34.5 92,39 & bola d 92 39 2 rojo & t 88 44 −833 € & t 94 26 20 % :: Al 20 %, pierdes. Conviene si la TIR supera lo que cuesta el dinero
+- El mismo proyecto, con el dinero cada vez más caro. Si pedir prestado fuera gratis, ganarías 2000. ^0
+- Al 10 %, 413. ^1
+- Al 13,1 %, nada: esa es la **TIR**, la tasa que deja el VAN en cero. ^2
+- Más caro, pierdes. Conviene si la TIR **supera** lo que te cuesta el dinero. ^3
 pre: La TIR de un proyecto es del 8 % y el banco te cobra el 10 %. ¿Qué pasa si inviertes? | Que pierdes dinero => Te cuesta más de lo que rinde. | Que ganas un 8 % => Falta restar lo que cobra el banco. | Que te quedas igual => Eso sería si los dos fueran el 8 %.
 ## Cuándo recuperas lo puesto
 % cascada € | -Inversión 10000 | Año 1 6000 | Año 2 6000
@@ -1061,10 +1076,10 @@ pre: La TIR de un proyecto es del 8 % y el banco te cobra el 10 %. ¿Qué pasa s
 - El segundo año entran 6000: a los ocho meses ya has recuperado. ^2
 - Es el ***pay-back***: 1 año y 8 meses. Fácil, pero no mira lo que pasa después. ^2
 ## Tres varas de medir
-% tabla Método ; A favor ; En contra / *Pay-back* ; rápido y fácil ; olvida lo que viene después / VAN ; cuenta el paso del tiempo ; hay que elegir un tipo / TIR ; da un porcentaje ; más difícil de calcular | fila 1 | fila 2 | fila 3
-- Si hay prisa por recuperar el dinero, *pay-back*. ^1
-- Para decidir de verdad, **VAN**. ^2
-- Para comparar con lo que cobra el banco, **TIR**. ^3
+% dib 100 56 | ico a 17 16 9 naranja timer & t 17 31 pay-back & t 17 37 ¿cuándo lo recupero? :: Rápido y fácil, pero olvida lo que viene después | ico b 50 16 9 verde coins & t 50 31 VAN & t 50 43 ¿cuánto gano hoy? :: Cuenta el paso del tiempo. Hay que elegir un tipo | ico c 83 16 9 lila gauge & t 83 31 TIR & t 82 37 ¿qué interés aguanta? :: Da un porcentaje, fácil de comparar con el banco
+- Si hay prisa por recuperar el dinero, ***pay-back***. ^0
+- Para decidir de verdad, **VAN**. ^1
+- Para comparar con lo que cobra el banco, **TIR**. ^2
 ej: Se invierten 1000 € y se cobran 600 € el primer año y 700 € el segundo, con $k=10\,\%$. ¿Conviene? || $VAN=-1000+\dfrac{600}{1{,}1}+\dfrac{700}{1{,}21}=-1000+545{,}45+578{,}51=123{,}97$ €. Sí, es positivo.
 ! Sumar los cobros de varios años sin actualizarlos: no valen lo mismo.
 > Calcular VAN, TIR o *pay-back* de dos proyectos y decir cuál eliges y por qué.

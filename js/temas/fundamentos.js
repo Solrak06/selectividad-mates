@@ -91,8 +91,13 @@ idea: Primero describe, luego busca el símbolo y al final pregunta por su époc
 - **Iconología**: qué cuenta de su tiempo. Los tres niveles son de **Panofsky**. ^2
 pre: Un cuadro tiene una calavera sobre un libro. ¿Qué frase es iconográfica? | «Es un símbolo de la muerte» => Dice qué significa el objeto. | «Hay una calavera y un libro» => Eso es describir. | «La época temía la condena» => Eso es iconología.
 ## El orden del comentario
-% cadena [eye] Ficha => título, autor, fecha > [shapes] Forma => línea, color, espacio > [target] Función => para qué se hizo > [globe] Contexto => época y encargo > [scale] Valoración => con argumentos
-- De lo que ves a lo que piensas, nunca al revés. ^4
+% obra tresmayo | f 20 34 30 46 un hombre con los brazos en cruz | ! m 56 66 10 14 ambar la única luz & l 46 47 34 45 rojo todos los fusiles, a él | ! f 46 40 52 48 para denunciar: el pelotón no tiene cara | ! f 2 26 96 72 Madrid, 1808: la guerra contra Napoleón | ! f 20 34 30 46 el héroe es alguien cualquiera
+- **Ficha**: título, autor, fecha. Lo pone abajo. ^0
+- Qué se ve. ^1
+- **Forma**: línea, color, luz, espacio. ^2
+- **Función**: para qué se hizo. ^3
+- **Contexto**: época y encargo. ^4
+- **Valoración**, con argumentos. De lo que ves a lo que piensas, nunca al revés. ^5
 ! Empezar por la interpretación: primero va lo que se ve.
 > Análisis formal, funcional y de contexto de una obra.
 orden: Comentar una obra | Describe lo que se ve > Analiza la forma > Busca los símbolos > Relaciona con su época > Valora con razones
@@ -152,9 +157,11 @@ idea: Roma añade el arco, la bóveda y las arrugas. Los cristianos se quedan co
 - El Partenón se mira desde fuera; el Panteón se vive por dentro.
 pre: Quieres una sala enorme sin columnas en medio. ¿A quién copias? | A Roma => Con arco, bóveda y hormigón. | A Grecia => Sus templos necesitan muchas columnas. | A Egipto => Sus salas son bosques de columnas.
 ## Entre medias, la Edad Media
-% cadena [landmark] Basílica romana => edificio civil, para juicios y negocios > [church] Iglesia cristiana => copia su planta alargada > [shield] Románico => muro grueso y bóveda > [sun] Gótico => estructura ligera y luz
-- Los cristianos no copian el templo: copian la **basílica**, donde cabe la gente. ^1
-- El arte clásico no desaparece: sigue debajo. ^3
+% dib 100 56 | poli tierra 4,12 40,12 40,34 4,34 & linea 5 18.5 39 18.5 papel & linea 5 27.5 39 27.5 papel & arco 40 23 5 -90 90 tierra & t 22 42 basílica romana & ico a 22 5 4.4 gris scale :: Edificio civil: juicios y negocios | flecha 47 23 54 23 gris & poli azul 58,12 94,12 94,34 58,34 & poli azul 78,6 86,6 86,40 78,40 & t 76 48 iglesia cristiana & ico b 70 23 4.6 papel cross :: La misma planta alargada, con un brazo | ! poli tierra 8,44 8,20 12,20 12,44 & poli tierra 38,44 38,20 42,20 42,44 & arco 25 20 15 0 180 tierra & linea 4 44 46 44 gris & +bola v 40 28 1.4 cielo & T 25 52 Románico :: Muro grueso y bóveda | poli azul 58,44 58,14 60.5,14 60.5,44 & poli azul 89.5,44 89.5,14 92,14 92,44 & curva azul 59,14 66,5 75,1 & curva azul 91,14 84,5 75,1 & linea 54 44 96 44 gris & poli cielo 64,40 64,18 75,8 86,18 86,40 & T 75 52 Gótico :: Estructura ligera y luz
+- La **basílica** romana servía para juicios y negocios: cabía mucha gente. ^0
+- Los cristianos no copian el templo: copian la **basílica**. ^1
+- El **Románico** cierra el muro para aguantar la bóveda. ^2
+- El **Gótico** lo abre a la luz. El arte clásico no desaparece: sigue debajo. ^3
 ! Decir que Roma solo copió a Grecia: el hormigón y la cúpula le dan espacios que Grecia no tuvo.
 escribe: Compara el retrato griego con el romano y di qué añade Roma a la arquitectura. | Grecia idealiza; Roma, en la República, retrata arrugas y edad ; En el Imperio, el retrato es propaganda: *Augusto de Prima Porta* ; Arco, bóveda, cúpula y hormigón
 * Un busto muestra a un hombre mayor, con papada y arrugas. ¿De dónde será? | de Roma => Buscaba el parecido. | de Atenas => Buscaba el ideal. | de Bizancio => Hacía figuras planas.
@@ -312,9 +319,11 @@ fin: De una ventana a un objeto con sus propias reglas.
 # expresion-emocion | Que la obra te toque: Bernini y Goya | Arte y emoción
 idea: Mármol que siente y un fusilado con los brazos en cruz.
 ## Una línea de fuego
-% tiempo 1652 [zap] Santa Teresa, de Bernini ; 1814 [swords] Los fusilamientos, de Goya ; 1905 [palette] Fauvismo y Die Brücke ; 1911 [music] Der Blaue Reiter ; 1916 [shuffle] Dadá ; 1962 [drum] Fluxus
-- Una misma idea durante tres siglos: que la obra te **toque**. ^5
-- Cambia con qué: luz, color, línea o el propio cuerpo.
+% galeria teresa Barroco: el cuerpo en éxtasis ; tresmayo Romanticismo: el miedo ; kirchner Die Brücke: la calle que angustia ; marc Der Blaue Reiter: el color que siente
+- Una misma idea durante tres siglos: que la obra te **toque**. ^0
+- Con la **luz**, Goya. ^1
+- Con la **línea**, Kirchner. ^2
+- Con el **color**, Marc. Después, Dadá (1916) y Fluxus (1962) lo harán con el propio cuerpo. ^3
 ## Barroco: teatro de piedra
 % obra teresa | m 14 4 72 34 ambar una ventana escondida ilumina la escena | f 50 42 32 26 el rostro, fuera de sí | l 30 82 80 44 rojo pliegues que tiemblan
 - **Bernini** no esculpe a una santa: esculpe lo que siente. ^1
@@ -356,9 +365,11 @@ idea: Dos grupos sueltan el color a la vez. Uno lo hace con alegría y el otro, 
 - De aquí sale la abstracción.
 pre: Un cuadro ya casi no tiene cosas, solo manchas que suenan como una orquesta. ¿Adónde va Kandinsky? | A la abstracción => El color basta, como en la música. | Al realismo => Se aleja de copiar. | Al cubismo => No rompe objetos: los borra.
 ## Fauvismo o expresionismo
-% compara filas: Dónde ; Color ; Línea ; Ánimo | [sun] Fauvismo: París ; vivo y plano ; curva, suelta ; alegría | [zap] Expresionismo: Alemania ; ácido, que choca ; angulosa ; angustia
-- Los dos inventan el color. ^2
-- La diferencia está en el **ánimo**. ^4
+% dib 100 56 | T 25 3 París & T 75 3 Alemania & punt 50 1 50 55 gris & poli papel 4,8 46,8 46,46 4,46 & poli papel 54,8 96,8 96,46 54,46 :: El mismo paisaje, en 1905 | +poli naranja 5,9 45,9 45,28 5,28 & +poli rosa 5,28 45,28 45,45 5,45 & +bola s 36 16 4 ambar & +poli #b9d400 55,9 95,9 95,28 55,28 & +poli #4b1d6b 55,28 95,28 95,45 55,45 & +poli rojo 84,12 90,14 88,20 82,18 :: Los dos inventan el color; uno alegra y el otro choca | +curva azul 6,34 14,24 22,33 30,24 38,32 44,26 & +curva verde 12,42 18,36 24,42 30,37 36,42 & +linea 57 34 65 17 #1b1b1f & +linea 65 17 70 32 #1b1b1f & +linea 70 32 78 20 #1b1b1f & +linea 78 20 84 36 #1b1b1f & +linea 84 36 93 26 #1b1b1f :: Línea curva y suelta; línea angulosa | ico a 25 51 4.4 ambar smile & ico b 75 51 4.4 lila frown :: Alegría; angustia
+- **Fauvismo** a la izquierda, **expresionismo** a la derecha. ^0
+- Los dos inventan el color. ^1
+- Uno lo dibuja con curvas; el otro, con picos. ^2
+- La diferencia está en el **ánimo**. ^3
 ! Confundir el expresionismo alemán (1905) con el expresionismo abstracto (Pollock, años 40 y 50).
 > Comentario de una obra expresiva: qué recurso produce qué emoción.
 nombra: La mitad cálida del círculo | 1 | amarillo ; amarillo anaranjado ; naranja ; rojo anaranjado ; rojo ; rojo violáceo
@@ -424,10 +435,11 @@ idea: Dos obreros del tamaño de un rey y una calle pintada un rato cada mañana
 - **Realismo**, hacia 1850: gente que trabaja, sin adornos. ^1
 - Lo escandaloso era el tamaño: tan grande como un rey.
 ## Enseñarla demasiado: hiperrealismo
-% cadena [camera] Foto => el pintor parte de una imagen > [grid-3x3] Cuadrícula => la copia trozo a trozo > [search] Detalle => reflejos, poros, etiquetas > [eye] Extrañeza => más real que lo real
-- Desde finales de los 60, en Estados Unidos: escaparates, coches, cromados. ^2
-- Tanto detalle acaba pareciendo raro. ^3
-- **Antonio López** no copia fotos: pinta Madrid delante de la calle, durante años.
+% dib 100 56 | ico c 14 12 6 gris camera & poli rojo 26,34 32,24 44,16 64,16 74,25 88,28 90,38 26,38 & poli cielo 38,24 45,18.4 53,18.4 53,24 & poli cielo 55,18.4 63,18.4 69,24 55,24 & bola r1 40 38 5 tinta & bola r2 76 38 5 tinta :: El pintor parte de una foto | punt 24 14 92 14 gris & punt 24 22 92 22 gris & punt 24 30 92 30 gris & punt 24 38 92 38 gris & punt 24 46 92 46 gris & punt 24 14 24 46 gris & punt 41 14 41 46 gris & punt 58 14 58 46 gris & punt 75 14 75 46 gris & punt 92 14 92 46 gris :: Cuadrícula: la copia trozo a trozo | +curva blanco 30,31 44,28 58,31 72,28 86,32 & +bola g1 40 38 2 claro & +bola g2 76 38 2 claro & +linea 47 20 44 23 blanco & +linea 60 20 57 23 blanco & +bola f 87 31 1.6 ambar :: Detalle: reflejos, cromados, etiquetas | ico e 14 34 6 lila eye & t 14 45 demasiado & t 14 51 real :: Extrañeza: más real que lo real
+- Desde finales de los 60, en Estados Unidos: escaparates, coches, cromados. ^0
+- Copian la foto a cuadros. ^1
+- No se dejan ni un reflejo. ^2
+- Tanto detalle acaba pareciendo raro. **Antonio López** no copia fotos: pinta Madrid delante de la calle, durante años. ^3
 pre: Ves un escaparate pintado con tanto detalle que marea. ¿Qué lo hace raro? | Que todo está nítido => El ojo real enfoca una cosa cada vez. | Que está mal copiado => Está copiado de más. | Que es muy grande => El tamaño no es lo que inquieta.
 ## La luz que cambia mientras pintas
 % dib 100 56 | poli cielo 4,4 96,4 96,40 4,40 & poli claro 4,24 30,18 30,48 4,48 & poli suave 70,18 96,24 96,48 70,48 & poli tinta 30,40 70,40 90,54 10,54 & ico sol 24 12 5 ambar sun & t 50 34 una calle, a las 6:30 | mueve sol 50 9 & t 50 14 a otra hora ya no es la misma
@@ -454,9 +466,9 @@ idea: Cosas normales en un sitio imposible y una pipa que no se puede fumar.
 - Cosas normales juntas donde no deben: ahí está el truco. ^1
 - El Bosco lo hacía cuatro siglos antes; los surrealistas lo adoraban.
 ## Dos maneras de soñar
-% compara filas: Cómo ; Resultado ; Quién | [pencil] Automatismo: la mano va sola ; signos, manchas ; Miró, Masson | [moon] Imagen de sueño: se pinta con detalle ; escenas imposibles ; Dalí, Magritte
-- **Automatismo**: dibujar sin que la razón mande. ^2
-- O contar el sueño con dibujo de academia. ^3
+% dib 100 56 | poli papel 4,6 46,6 46,42 4,42 & +curva k 8,30 14,14 20,32 26,12 32,30 24,36 14,26 28,20 40,14 36,34 42,24 & +bola a 18 20 1.6 rojo & +bola b 38 28 2.2 azul & +bola c 28 32 1.4 ambar & t 25 50 la mano va sola :: Automatismo: Miró, Masson | poli #8fc3ea 54,6 96,6 96,30 54,30 & poli #d9b26a 54,30 96,30 96,42 54,42 & +fig p 64 27 24 tierra puerta & +fig z 83 15 7 naranja pez & +ico n 78 26 4 claro cloud & t 75 50 el sueño, con detalle :: Imagen de sueño: Dalí, Magritte
+- **Automatismo**: dibujar sin que la razón mande. ^0
+- O contar el sueño con dibujo de academia: escenas imposibles, pintadas con todo cuidado. ^1
 pre: Un pintor cierra los ojos y deja correr el lápiz. Otro pinta un reloj blando con todo detalle. ¿Qué comparten? | Que buscan el sueño => Uno sin control, otro contándolo. | Que copian la realidad => Ninguno lo hace. | Que usan automatismo => Solo lo usa el primero.
 ## Esto no es una pipa
 % dib 100 56 | poli papel 14,4 86,4 86,50 14,50 & poli tierra 26,16 38,16 38,28 62,22 74,20 74,23 62,27 40,36 28,34 & t 50 44 Esto no es una pipa | flecha 82 16 72 20 rojo & T 50 10 es un dibujo de una pipa
@@ -521,8 +533,12 @@ ver: obra mondrian~ ^0
 # diseno-arquitectura | Hierro, vidrio y la línea que crece | Diseño y arquitectura
 idea: Un invernadero gigante, una torre de quita y pon y una casa sin rectas.
 ## Cien años de cambios
-% tiempo 1851 [warehouse] Crystal Palace ; 1889 [tower-control] Torre Eiffel ; 1906 [flower] Casa Batlló, acabada ; 1919 [ruler] Bauhaus ; 1925 [gem] Exposición Art Déco ; 1931 [house] Villa Saboya
-- Primero cambian los materiales. Después, las formas. ^5
+% galeria cristal 1851: hierro y cristal ; eiffel 1889: hierro a la vista ; casa-batllo 1906: la curva ; bauhaus 1926: la función ; chrysler 1930: Art Déco
+- Primero cambian los **materiales**: el Crystal Palace se monta con piezas. ^0
+- La torre Eiffel no esconde su esqueleto. ^1
+- Después, las **formas**: Gaudí las ondula. ^2
+- La Bauhaus quita todo adorno. ^3
+- Y el Art Déco lo devuelve, geométrico y brillante. ^4
 ## Hierro y vidrio
 % obra cristal | m 18 26 80 14 ambar piezas iguales, hechas en fábrica | m 58 18 16 22 azul vidrio en lugar de muro
 - **Paxton**, 1851: un invernadero gigante, montado en meses. ^0
@@ -626,9 +642,12 @@ ver: obra cascada~ ^0
 # arte-comunicacion | El cartel | Arte y comunicación
 idea: Tres segundos para enterarte. Pocos colores, un contorno y una palabra.
 ## Del muro a la pantalla
-% tiempo 1891 [theater] cartel del Moulin Rouge ; 1914 [megaphone] carteles de guerra ; 1962 [shopping-cart] sopas de Warhol ; 1965 [tv] primer videoarte ; 1995 [globe] arte en la red
-- El arte sigue a los medios de su época. ^4
-- Cada medio cambia el público: del palacio a la calle, y de la calle al bolsillo.
+% dib 100 56 | poli ambar 4,8 19,8 19,30 4,30 & +fig a 11.5 20 16 rojo mujer & t 12 37 1891 & t 12 43 cartel :: Moulin Rouge, de Toulouse-Lautrec | poli rojo 24,8 39,8 39,30 24,30 & +ico b 31.5 19 5 papel megaphone & t 31.5 37 1914 & t 31.5 43 guerra :: Carteles para alistarse | poli papel 45,10 57,10 57,30 45,30 & +poli rojo 45,10 57,10 57,20 45,20 & t 51 37 1962 & t 51 43 lata :: Las sopas de Warhol | ico d 71 19 7.6 gris tv & t 71 37 1965 & t 71 43 vídeo :: El primer videoarte | ico e 90 19 7.6 azul globe & t 90 37 1995 & t 90 43 la red :: Arte hecho para internet
+- El arte sigue a los medios de su época. El **cartel** sale a la calle. ^0
+- El mismo cartel sirve para ir a la **guerra**. ^1
+- El **supermercado** entra en el museo. ^2
+- La **televisión** se vuelve pincel. ^3
+- Y la obra cabe en el bolsillo. Cada medio cambia el público. ^4
 ## Un cartel que se lee corriendo
 % obra goulue | m 0 26 98 20 azul público en silueta | m 54 34 38 60 ambar una figura cortada por el borde | f 16 28 54 46 color plano y contorno
 - **Toulouse-Lautrec**, 1891. Tienes tres segundos para enterarte. ^0
@@ -689,10 +708,11 @@ idea: Cien latas en una tarde, tubos de oficina y una tele que hace de pincel.
 - No miras un objeto: estás dentro. ^2
 pre: Entras en una sala llena de azul y no sabes dónde acaba la pared. ¿Qué es la obra? | Estar dentro => Turrell trabaja con la luz, no con objetos. | La pared => Es justo lo que desaparece. | Un cuadro azul => No hay nada colgado.
 ## Videoarte y red
-% cadena [tv] Videoarte => años 60: Nam June Paik > [monitor] Arte digital => hecho con ordenador > [globe] Arte en la red => vive en internet > [smartphone] Interactivo => cambia si tú haces algo
-- La televisión como pincel. ^0
+% dib 100 56 | caja t1 10 14 13 10 gris & caja t2 24 14 13 10 gris & caja t3 10 25 13 10 gris & caja t4 24 25 13 10 gris & +bola p1 10 14 2.6 rojo & +bola p2 24 14 2.6 ambar & +bola p3 10 25 2.6 verde & +bola p4 24 25 2.6 azul & t 17 38 videoarte :: Años 60: Nam June Paik | ico b 43 20 8 azul monitor & t 43 38 digital :: Hecho con ordenador | ico c 65 20 8 verde globe & t 65 38 en la red :: Vive en internet | ico d 88 20 8 naranja smartphone & +ico h 94 28 4 rosa hand & t 88 38 interactivo :: Cambia si tú haces algo
+- La televisión como **pincel**. ^0
+- El ordenador, como **taller**. ^1
 - El **arte en la red** se crea para internet: ahí existe y ahí se comparte. ^2
-- El público deja de mirar y empieza a tocar. ^3
+- El público deja de mirar y empieza a **tocar**. ^3
 ! Separar el mensaje de la técnica: en el pop son lo mismo.
 clasifica: ¿Con qué trabaja? | Luz: James Turrell, Dan Flavin ; Imágenes de consumo: Andy Warhol, Roy Lichtenstein ; Pantallas: Nam June Paik, el arte en la red
 escribe: Explica cómo usan nuevos materiales Warhol, Flavin y Nam June Paik. | Warhol: serigrafía, repetición y marcas ; Flavin: tubos fluorescentes; la luz es la obra ; Paik: televisores y vídeo ; El arte entra en la era de los medios y la tecnología
@@ -720,7 +740,10 @@ idea: Una espiral en un lago y siete mil robles plantados entre todos.
 - El último lo plantó su hijo, cuando Beuys ya había muerto.
 pre: Cien vecinos tejen una manta para cubrir un puente. ¿Qué diría Beuys? | Que es escultura social => La obra es lo que hacen juntos. | Que no es arte => Decía que cualquiera puede crear. | Que la firme uno => Importa el grupo, no la firma.
 ## De quien firma a quien participa
-% cadena [user] Autor => una firma, una obra > [users] Colaborativo => barrio, escuela, huerto > [leaf] Ecológico => cuida un sitio > [message-circle] Activismo => busca un cambio
+% dib 100 56 | fig a 10 26 20 azul persona & poli papel 18,14 30,14 30,28 18,28 & +ico f 24 21 4 azul signature & t 18 42 autor :: Una firma, una obra | fig b1 40 26 16 rojo persona & fig b2 47 26 16 verde persona & fig b3 54 26 16 ambar persona & t 47 42 colaborativo :: Un barrio, una escuela | fig c 70 23 24 verde arbol & t 70 42 ecológico :: Cuida un sitio | fig d 90 26 18 rosa persona & ico m 90 10 5 rojo megaphone & t 90 42 activismo :: Busca un cambio
+- Una persona, una firma. ^0
+- Muchas manos, ninguna firma. ^1
+- La obra puede ser un huerto. ^2
 - Lo que cuenta ya no es el objeto: es lo que **mueve**. ^3
 ! Buscar el objeto en la escultura social de Beuys: la obra es lo que hace la gente.
 clasifica: ¿Quién hace la obra? | Una sola persona: un óleo firmado, un busto de mármol ; Mucha gente: siete mil robles plantados, un mural vecinal
@@ -747,10 +770,11 @@ idea: Una caja oscura, ocho horas de luz y unos cuantos nombres que caen a menud
 - **Georges Méliès**: *Viaje a la Luna* (1902), los primeros efectos especiales. ^2
 pre: Una foto en blanco y negro de Yosemite, nítida del primer árbol a la última montaña. ¿De quién? | De Ansel Adams => Sus paisajes son nítidos hasta el fondo. | De Man Ray => Juega con el cuerpo y el sueño. | De Niépce => Su foto apenas se distingue.
 ## Cine en una frase
-% compara col filas: De dónde ; Una película | [laugh] Chaplin: Reino Unido ; *Tiempos modernos* | [eye] Buñuel: España ; *La edad de oro* | [sword] Kurosawa: Japón ; *Los siete samuráis* | [trophy] Garci: España ; *Volver a empezar*
+% dib 100 56 | poli #23232b 2,4 98,4 98,44 2,44 & +poli claro 5,10 26,10 26,38 5,38 & +ico a 15.5 24 7 gris cog & t 15 50 Chaplin :: Reino Unido. Tiempos modernos: el obrero y la máquina | +poli claro 28.5,10 49.5,10 49.5,38 28.5,38 & +ico b 39 24 7 lila eye & t 39 50 Buñuel :: España. La edad de oro: surrealismo | +poli claro 52,10 73,10 73,38 52,38 & +fig c1 57 26 13 tierra soldado & +fig c2 63 26 13 tierra soldado & +fig c3 69 26 13 tierra soldado & t 62 50 Kurosawa :: Japón. Los siete samuráis | +poli claro 75.5,10 96,10 96,38 75.5,38 & +ico d 85.7 24 7 ambar trophy & t 85 50 Garci :: España. Volver a empezar: el primer Óscar
+- **Charles Chaplin**: la risa contra la máquina. ^0
 - **Luis Buñuel** hizo *Un perro andaluz* con Dalí. *La edad de oro* es de 1930. ^1
-- **José Luis Garci**: primer Óscar para una película española. ^3
-- **Pedro Almodóvar**: *Todo sobre mi madre*. ^3
+- **Akira Kurosawa**: siete guerreros defienden una aldea. ^2
+- **José Luis Garci**: primer Óscar para una película española. Después lo gana **Pedro Almodóvar**, con *Todo sobre mi madre*. ^3
 ! Decir que la cámara oscura es una cámara de fotos: proyecta la imagen, pero no la guarda.
 parejas: ¿Quién lo hizo? | El violín de Ingres = Man Ray ; Viaje a la Luna = Georges Méliès ; Paisajes de Yosemite = Ansel Adams ; Un perro andaluz = Luis Buñuel ; Todo sobre mi madre = Pedro Almodóvar
 escribe: Explica qué es la cámara oscura y caracteriza a dos fotógrafos. | Caja o cuarto con un agujero por el que entra la imagen invertida ; Con un material sensible a la luz se fija: la fotografía ; Cartier-Bresson: el instante decisivo ; Dorothea Lange: la Gran Depresión; o Robert Capa, la guerra
@@ -856,10 +880,10 @@ idea: Una silla de tubos, un desfile que cuenta una historia y un saxofón que n
 - **Escuela de Ulm** (1953): heredera de la Bauhaus, diseño con método. ^3
 - **Hergé**: *Tintín* y la **línea clara**, contornos iguales y colores planos. ^3
 ## Música y danza
-% compara col filas: Qué hace ; Un dato | [music] John Coltrane: saxo, jazz ; *A Love Supreme* | [guitar] Paco de Lucía: guitarra flamenca ; *Entre dos aguas* | [users] Steve Paxton: danza de contacto ; dos cuerpos que comparten peso
-- **John Coltrane**: improvisa largo y muy rápido. *A Love Supreme* es de 1965. ^0
+% dib 100 56 | fig a 12 26 24 azul persona & curva ambar 20,22 26,10 31,30 36,8 41,26 & t 22 46 Coltrane :: Saxo y jazz: A Love Supreme, 1965 | fig b 54 26 24 tierra persona & ico g 62 28 6 naranja guitar & t 56 46 Paco de Lucía :: Guitarra flamenca: Entre dos aguas | fig c 81 28 24 rosa persona & fig d 90 21 22 verde persona & flecha 95 35 84 38 gris & t 84 46 Paxton :: Danza de contacto, 1972: dos cuerpos que comparten peso
+- **John Coltrane**: improvisa largo y muy rápido. ^0
 - **Paco de Lucía**: abre el flamenco al jazz y a otras músicas. ^1
-- ***Contact improvisation***: Steve Paxton, 1972. Sin pasos fijos: el punto de contacto guía el baile. ^2
+- ***Contact improvisation***, de Steve Paxton. Sin pasos fijos: el punto de contacto guía el baile. ^2
 pre: Dos bailarines se apoyan uno en otro y nadie sabe qué viene ahora. ¿Qué bailan? | *Contact improvisation* => El punto de contacto decide. | Ballet clásico => Los pasos están fijados. | Un vals => Tiene paso y compás fijos.
 ## Una silla de tubos y una caja para mirar
 % dib 100 56 | poli tierra 9,31 23,29 23,33 9,35 & poli tierra 19,12 23,12 26,28 21,29 & linea 6 42 26 42 gris & linea 6 42 6 22 gris & linea 6 22 27 22 gris & linea 26 42 27 14 gris & t 16 48 silla Wassily & t 16 53 1925 :: Tubo de acero doblado, como un manillar, y tiras de cuero | caja k 52 31 13 22 tierra & fig p 41 28 28 azul persona & ico e 52 16 3.8 tinta eye & t 47 48 kinetoscopio & t 47 53 1891 :: Mira una persona cada vez | poli papel 68,6 98,6 98,25 68,25 & fig v 83 16 11 rojo tranvia & bola u1 71 37 3 azul & bola u2 79 37 3 verde & bola u3 87 37 3 rosa & bola u4 95 37 3 naranja & t 83 48 cinematógrafo & t 83 53 1895 :: Se proyecta en grande: lo ve una sala entera
@@ -887,12 +911,14 @@ fin: Nombre, corriente y una razón: respuesta completa en una línea.
 # comentar-lamina | El informe de una lámina, con una delante | El examen
 idea: Primero lo que se ve, después cómo está hecho, luego qué significa y al final por qué importa.
 ## Cinco párrafos cortos
-% cadena [tag] Ficha => qué es, técnica, estilo > [scan-eye] Descripción => qué se ve > [shapes] Análisis => composición, luz, color > [lightbulb] Significado => tema y contexto > [star] Valoración => qué aporta
-- **Ficha**: lo que sepas con seguridad. ^0
-- **Descripción** y **análisis**: lo que está en la lámina. ^2
-- **Significado** y **valoración**: lo que sabes tú. ^4
+% obra medusa | f 4 50 92 46 una balsa llena de gente en el mar | ! l 4 90 72 10 ambar una diagonal que sube | ! m 58 8 26 36 azul la esperanza, arriba & m 4 60 40 36 rojo la muerte, abajo | ! f 4 50 92 46 gente corriente a tamaño de reyes
+- **Ficha**: lo que sepas con seguridad. Aquí la tienes abajo. ^0
+- **Descripción**: lo que se ve. ^1
+- **Análisis**: composición, luz, color. ^2
+- **Significado**: el tema y su época. ^3
+- **Valoración**: qué aporta. Los dos últimos salen de lo que sabes tú. ^4
 ## Descripción: de lo grande a lo pequeño
-% obra medusa | m 5 52 60 44 rojo cuerpos sin vida, abajo | m 58 8 26 36 ambar quien agita un trapo, arriba | p 91 39 azul un barco diminuto
+% obra medusa | m 5 52 60 44 rojo cuerpos sin vida, abajo | m 58 8 26 36 ambar quien agita un trapo, arriba | p 81.4 40 azul un barco diminuto
 - **Dónde** estamos: una balsa en mitad del mar. ^0
 - **Abajo**, la muerte; **arriba**, la esperanza. ^2
 - Al fondo, casi invisible, **el barco**. ^3
@@ -903,9 +929,10 @@ idea: Primero lo que se ve, después cómo está hecho, luego qué significa y a
 - Color **terroso** y luz lateral, sin adornos. ^3
 pre: «Las figuras forman un triángulo con la base ancha.» ¿Qué añades para que sea análisis? | «Y eso da estabilidad» => Une la forma con su efecto. | «Y son cinco» => Contar es describir. | «Y me gusta mucho» => Es una opinión.
 ## Significado: lo que pasó y lo que dice
-% cadena [ship] Un naufragio real => la fragata Medusa > [user-x] Un capitán inexperto => abandona la balsa > [newspaper] Un escándalo => la prensa lo cuenta > [paintbrush] Un cuadro enorme => víctimas en lugar de héroes
+% dib 100 56 | poli azul 2,38 98,38 98,46 2,46 & fig b 24 26 26 tierra barco & t 24 52 la fragata Medusa :: 1816: encalla frente a África | mueve b 14 26 & poli tierra 44,36 66,36 66,38.6 44,38.6 & fig n1 48 31 10 rojo persona & fig n2 55 31 10 ambar persona & fig n3 62 31 10 verde persona & t 56 52 la balsa & fig j 88 34 12 tinta persona & flecha 76 26 92 26 gris & t 85 20 el capitán se va :: Los botes sueltan la balsa | ico p 40 11 6 rojo newspaper & t 58 11 un escándalo :: La prensa lo cuenta | ! poli tierra 14,4 86,4 86,46 14,46 & +poli #35506b 17,7 83,7 83,43 17,43 & +poli #7a5230 28,36 72,36 72,39 28,39 & +fig m1 38 28 16 #d8a070 persona & +fig m2 50 25 20 #c98d5e persona & +fig m3 63 22 26 #a96f45 persona & fig v 93 45 10 gris persona & t 50 52 casi cinco metros de alto :: Víctimas en lugar de héroes
 - El tema: un **suceso reciente**, no un mito. ^0
-- La denuncia: fue culpa de un **mal mando**. ^2
+- La denuncia: fue culpa de un **mal mando**, que abandonó la balsa. ^1
+- Toda Francia lo supo. ^2
 - La novedad: gente **anónima** en formato de pintura de historia. ^3
 ## Valoración con argumento
 % cambia a Es una obra / b maestra. => a Es una obra / b que cambia / c quién puede ser protagonista.
@@ -962,10 +989,12 @@ pre: Una figura de bronce parece hecha de barro, con marcas de dedos. ¿De quié
 - **Escamas** de metal: Gehry. ^3
 - **Remate** de rayos y triángulos: Art Déco. ^4
 ## Cuando dudas: eliminar
-% cadena [clock] ¿De qué siglo parece? > [ban] Tacha los imposibles > [scan-eye] Busca una seña > [check] Decide
+% dib 100 56 | ico q 14 20 9 ambar image & t 14 36 ¿de quién es? & caja a 42 10 24 9 gris Giotto & caja b 42 24 24 9 gris Rubens & caja c 42 38 24 9 gris Monet & caja d 78 24 24 9 gris Mondrian :: Cuatro opciones | ico s 14 48 4.6 azul clock & t 37 50 mancha suelta: XIX :: ¿De qué siglo parece? | +ico x1 55 10 4 rojo ban & +ico x2 91 24 4 rojo ban :: Tacha los imposibles | ico e 78 42 5 lila scan-eye & t 78 52 sin contorno & +ico x3 55 24 4 rojo ban :: Busca una seña | tinte c verde & +ico ok 55 38 4 verde check :: Decide
+- No la reconoces. Tranquilidad: hay método. ^0
 - El **siglo** elimina la mitad. ^1
-- Una **seña** segura vale más que tres dudas. ^2
-- No dejes huecos si no **resta**. ^3
+- Tacha. ^2
+- Una **seña** segura vale más que tres dudas. ^3
+- Y contesta: no dejes huecos si no **resta**. ^4
 ! Fiarse del tema: muchos pintan caballos o mujeres; lo que delata es cómo.
 > En Madrid: relacionar cinco autores o movimientos con cinco imágenes, 2 puntos.
 parejas: Cada seña, con su nombre | Oro y dibujo plano = Klimt ; Retícula y primarios = Mondrian ; Voladizos sobre el agua = Wright ; Cuerpo que deja estela = Boccioni

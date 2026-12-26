@@ -163,7 +163,7 @@ ej: La palabra «ROMA» se talla empezando por la derecha y con cada letra en es
 
 # hueco
 ## Hueco: la tinta se esconde
-El papel húmedo entra en los surcos por la presión del tórculo, y por eso la tinta queda en relieve y el borde de la plancha deja una huella en el papel. Esa marca permite reconocer un grabado en hueco.
+El papel húmedo entra en los surcos por la presión del tórculo. Por eso la tinta queda en relieve, y el borde de la plancha deja una huella en el papel. Esa marca permite reconocer un grabado en hueco.
 La profundidad del surco decide el negro: más hondo, más tinta.
 ej: Pasa el dedo con cuidado por una estampa: si notas la línea, es hueco.
 ## Tu mano o el ácido

@@ -9,11 +9,11 @@ idea: Una función es una máquina: entra un número, sale otro. El dominio son 
 - En la gráfica: busca la $x$ abajo, sube hasta la curva y lee la altura. ^1
 - Cada $x$ da **una sola** altura. ^2
 ## El dominio: qué se puede meter
-% tabla Si hay… ; Exige que lo de dentro… / Un denominador ; no sea 0 / Una raíz cuadrada ; sea 0 o más / Un logaritmo ; sea mayor que 0
-- No se puede dividir entre 0. ^1
-- No hay raíz cuadrada de un negativo. ^2
-- Ni logaritmo de 0 o de un negativo. ^3
-- Todo lo demás, adelante: los polinomios lo aceptan todo. ^3
+% dib 100 56 | caja m1 18 26 22 13 azul & +t 18 26 $\dfrac{1}{x}$ & bola a 11 9 4 verde 5 & flecha 12.5 14 14 18.5 verde & flecha 18 33 18 39 verde & t 18 44 $0{,}2$ & bola b 25 9 4 rojo 0 & +ico xb 29 5 2.6 rojo ban & t 18 51 abajo, nunca 0 :: Un denominador: distinto de 0 | caja m2 50 26 22 13 lila & +t 50 26 $\sqrt{x}$ & bola c 43 9 4 verde 9 & flecha 44.5 14 46 18.5 verde & flecha 50 33 50 39 verde & t 50 44 $3$ & bola d 57 9 4 rojo −4 & +ico xd 61 5 2.6 rojo ban & t 50 51 dentro, 0 o más :: Una raíz cuadrada: 0 o más | caja m3 82 26 22 13 ambar & +t 82 26 $\ln x$ & bola e 75 9 4 verde 1 & flecha 76.5 14 78 18.5 verde & flecha 82 33 82 39 verde & t 82 44 $0$ & bola g 89 9 4 rojo 0 & +ico xg 93 5 2.6 rojo ban & t 82 51 dentro, más que 0 :: Un logaritmo: mayor que 0
+- No se puede dividir entre 0. ^0
+- No hay raíz cuadrada de un negativo. ^1
+- Ni logaritmo de 0 o de un negativo. ^2
+- Todo lo demás, adelante: los polinomios lo aceptan todo. ^2
 ## Verlo en la gráfica
 % graf -4 6 -4 5 | f ln(x+1) en -0.98 6 & asi v -1 $x=-1$ :: $\ln(x+1)$ empieza después de $-1$ | ! f 1/(x-2) en -4 1.9 & f 1/(x-2) en 2.1 6 & asi v 2 $x=2$ :: $\frac{1}{x-2}$ se rompe en 2
 - Donde la función no existe, no hay dibujo. ^0
@@ -26,7 +26,8 @@ idea: Una función es una máquina: entra un número, sale otro. El dominio son 
 - Un menos delante la pone boca abajo. ^3
 pre: La parábola $x^2$ tiene el vértice en el origen. ¿Dónde lo tiene $(x-3)^2+1$? | En $(3,1)$ => Tres a la derecha y uno arriba. | En $(-3,1)$ => Restar dentro la lleva a la derecha. | En $(1,3)$ => Lo de dentro mueve la $x$.
 ## Una detrás de otra: composición
-% cadena [log-in] Entra 2 > [plus] $g$: suma 1, sale 3 > [square] $f$: eleva al cuadrado > [log-out] Sale 9
+% dib 100 56 | bola a 8 16 4.6 verde 2 & t 8 25 entra | flecha 14 16 19 16 gris & caja g 30 16 19 12 azul & +t 30 16 $x+1$ & t 30 26 $g$ & flecha 41 16 45 16 gris & bola b 51 16 4.6 verde 3 :: $g$ suma 1: sale 3 | flecha 57 16 61 16 gris & caja f 72 16 19 12 lila & +t 72 16 $x^2$ & t 72 26 $f$ & flecha 83 16 87 16 gris & bola c 93.5 16 4.6 rojo 9 :: $f$ eleva al cuadrado: $f(g(2))=9$ | bola a2 8 40 4.6 verde 2 & flecha 14 40 19 40 gris & caja f2 30 40 19 12 lila & +t 30 40 $x^2$ & flecha 41 40 45 40 gris & bola b2 51 40 4.6 verde 4 & flecha 57 40 61 40 gris & caja g2 72 40 19 12 azul & +t 72 40 $x+1$ & flecha 83 40 87 40 gris & bola c2 93.5 40 4.6 rojo 5 & t 72 50 $g$ & t 30 50 $f$ :: Al revés: $g(f(2))=5$
+- Dos máquinas en fila. ^0
 - $(f\circ g)(2)$ es $f(g(2))$: primero actúa la **de dentro**. ^1
 - Lo que sale de $g$ entra en $f$. ^2
 - Si las cambias de orden, sale otra cosa: $g(f(2))=5$. ^3
@@ -91,9 +92,10 @@ pre: ¿Cuánto vale $\displaystyle\lim_{x\to2}\frac{x^2-4}{x-2}$? | $4$ => Tacha
 - Y la exponencial gana a todas. ^2
 - En un cociente, manda la más rápida: arriba da infinito, abajo da 0. ^2
 ## Cocientes de polinomios
-% tabla Grado mayor… ; El límite en $+\infty$ es… / Arriba ; infinito / Abajo ; 0 / Iguales ; El cociente de los primeros coeficientes
+% graf -1 20 -1 9 | f x^2/(x+6) en 0 20 :: $\frac{x^2}{x+6}$: gana el de arriba, sube sin parar | ! f 20*x/(x^2+4) en 0 20 :: $\frac{20x}{x^2+4}$: gana el de abajo, cae a 0 | ! f 3*x^2/(x^2+8) en 0 20 & asi h 3 $y=3$ :: $\frac{3x^2}{x^2+8}$: empatan, queda $\frac31=3$
 - Compara el grado de arriba con el de abajo. ^0
-- Si es mayor arriba, infinito. Si es mayor abajo, 0. ^2
+- Si es mayor arriba, el límite es infinito. ^1
+- Si es mayor abajo, 0. ^2
 - Si son iguales, divide los coeficientes de los grados más altos. ^3
 = Tipo 1 elevado a infinito: $\lim f^g=e^{\lim g\,(f-1)}$
 guia: Calcula $\displaystyle\lim_{x\to0}\frac{e^x-1-x}{x^2}$.
@@ -385,10 +387,11 @@ idea: La segunda derivada dice si la curva tiene forma de cuenco o de montaña.
 - Pero es un cuenco antes y después: no cambia, no hay inflexión. ^1
 pre: $f''(x)=x^2(x-3)$. ¿Dónde hay inflexión? | Solo en $x=3$ => Ahí cambia el signo; en 0, no. | Solo en $x=0$ => $x^2$ no cambia de signo. | En $x=0$ y $x=3$ => Que se anule no basta.
 ## Leer una gráfica en las otras
-% tabla En $f$ ; En $f'$ ; En $f''$ / Crece ; Positiva ; No dice nada / Máximo ; Cruza el eje bajando ; Negativa / Forma de cuenco ; Crece ; Positiva / Inflexión ; Máximo o mínimo ; Cruza el eje
+% dib 100 56 | linea 12 10 90 10 gris & curva azul 13.9,13.4 16.7,10.4 19.5,8.1 22.2,6.3 25,5.2 27.8,4.5 30.6,4.2 33.3,4.3 36.1,4.8 38.9,5.5 41.7,6.4 44.4,7.5 47.2,8.7 50,10 52.8,11.3 55.6,12.5 58.3,13.6 61.1,14.5 63.9,15.2 66.7,15.7 69.4,15.8 72.2,15.5 75,14.8 77.8,13.7 80.5,11.9 83.3,9.6 86.1,6.6 & t 7 10 $f$ :: $f(x)=x^3-3x$ | linea 12 30 90 30 gris & curva rojo 13.9,22.6 16.7,24.1 19.5,25.5 22.2,26.8 25,27.9 27.8,29 30.6,29.9 33.3,30.7 36.1,31.3 38.9,31.9 41.7,32.3 44.4,32.6 47.2,32.8 50,32.9 52.8,32.8 55.6,32.6 58.3,32.3 61.1,31.9 63.9,31.3 66.7,30.7 69.4,29.9 72.2,29 75,27.9 77.8,26.8 80.5,25.5 83.3,24.1 86.1,22.6 & t 7 30 $f'$ & punt 31 4 31 30 gris & +bola m 31 4.2 1.5 ambar & +bola m1 31 30 1.5 ambar :: Máximo en $f$: $f'$ cruza el eje bajando | linea 12 47 90 47 gris & curva verde 13.9,53.8 16.7,53.3 19.5,52.8 22.2,52.3 25,51.7 27.8,51.2 30.6,50.7 33.3,50.2 36.1,49.6 38.9,49.1 41.7,48.6 44.4,48.1 47.2,47.5 50,47 52.8,46.5 55.6,45.9 58.3,45.4 61.1,44.9 63.9,44.4 66.7,43.8 69.4,43.3 72.2,42.8 75,42.3 77.8,41.7 80.5,41.2 83.3,40.7 86.1,40.2 & t 7 47 $f''$ & punt 50 10 50 47 gris & +bola i 50 10 1.5 lila & +bola i1 50 32.8 1.5 lila & +bola i2 50 47 1.5 lila :: Inflexión en $f$: mínimo de $f'$ y cruce de $f''$ | poli #cdeee0 50.6,40.6 89,40.6 89,46.4 50.6,46.4 & +curva verde 13.9,53.8 16.7,53.3 19.5,52.8 22.2,52.3 25,51.7 27.8,51.2 30.6,50.7 33.3,50.2 36.1,49.6 38.9,49.1 41.7,48.6 44.4,48.1 47.2,47.5 50,47 52.8,46.5 55.6,45.9 58.3,45.4 61.1,44.9 63.9,44.4 66.7,43.8 69.4,43.3 72.2,42.8 75,42.3 77.8,41.7 80.5,41.2 83.3,40.7 86.1,40.2 & +t 74 5 cuenco & +t 60 38 positiva :: Donde $f''$ es positiva, $f$ tiene forma de cuenco
 - Cada propiedad se ve en un sitio distinto. ^0
-- Un máximo de $f$ es un cruce de $f'$. ^2
-- Una inflexión de $f$ es un extremo de $f'$ y un cruce de $f''$. ^4
+- Un máximo de $f$ es un cruce de $f'$. Donde $f$ crece, $f'$ es positiva. ^1
+- Una inflexión de $f$ es un extremo de $f'$ y un cruce de $f''$. ^2
+- Y la forma de cuenco se ve en el signo de $f''$. ^3
 clasifica: ¿Qué forma tiene? | Cuenco ∪: $x^2$, $e^x$ ; Montaña ∩: $-x^2$, $\ln x$
 guia: Halla el punto de inflexión de $f(x)=x^3-6x^2+5$.
 ver: graf -2 7 -32 14 | f x^3-6*x^2+5 | zona -2 2 montaña $f''$ negativa | zona 2 7 cuenco $f''$ positiva | p 2 inflexión ^0
@@ -429,9 +432,11 @@ idea: Conviertes la historia en una función de una sola variable y buscas su pu
 - Contesta con palabras: un cuadrado de 25 m, con 625 m². ^1
 pre: El beneficio es $B(x)=20x-x^2$. ¿Cuántas unidades conviene vender? | 10 => $20-2x=0$, y $B''$ es negativa. | 20 => Ahí el beneficio vuelve a ser 0. | 100 => Ese es el beneficio máximo, no las unidades.
 ## Los clásicos
-% tabla Problema ; Se optimiza… ; Condición / Lata con poco metal ; Superficie ; Volumen fijo / Caja de cartón ; Volumen ; Hoja de tamaño fijo / Punto cercano a una curva ; Distancia ; El punto está en la curva / Dos números ; Producto o suma ; Su suma o producto
-- Siempre hay dos papeles: lo que se hace máximo o mínimo y lo que está fijado. ^0
-- No los mezcles: el dato numérico del enunciado suele ser la condición. ^1
+% dib 100 56 | poli #c9ced9 5,13 21,13 21,31 5,31 & poli #c9ced9 21,31 20.6,31.7 19.5,32.4 17.7,32.9 15.5,33.3 13,33.4 10.5,33.3 8.3,32.9 6.5,32.4 5.4,31.7 5,31 5.4,30.3 6.5,29.6 8.3,29.1 10.5,28.7 13,28.6 15.5,28.7 17.7,29.1 19.5,29.6 20.6,30.3 & +poli #aab1c0 21,13 20.6,13.7 19.5,14.4 17.7,14.9 15.5,15.3 13,15.4 10.5,15.3 8.3,14.9 6.5,14.4 5.4,13.7 5,13 5.4,12.3 6.5,11.6 8.3,11.1 10.5,10.7 13,10.6 15.5,10.7 17.7,11.1 19.5,11.6 20.6,12.3 & t 13 40 lata :: Que gaste poco metal, con un volumen fijo | poli #d9a86c 32,10 45,10 45,14 49,14 49,27 45,27 45,31 32,31 32,27 28,27 28,14 32,14 & punt 32 14 45 14 #1b1b1f & punt 45 14 45 27 #1b1b1f & punt 45 27 32 27 #1b1b1f & punt 32 27 32 14 #1b1b1f & t 38.5 40 caja :: Que quepa mucho, con una hoja fija | curva azul 53,12 56,22 60,28 65,30 70,28 73,24 & bola p 71 12 1.6 rojo & linea 71 12 66.4 29.8 rojo & t 63 40 punto y curva :: Que la distancia sea mínima, sin salir de la curva | poli azul 79,18 88,18 88,26 79,26 : $x$ & poli ambar 88,18 98,18 98,26 88,26 : $y$ & cota 79 31 98 31 gris & t 88 40 $x+y$ fija :: Que el producto sea el mayor
+- Siempre hay dos papeles: lo que se hace máximo o mínimo y lo que está fijado. La **lata**: poca superficie, volumen fijo. ^0
+- La **caja**: el mayor volumen, con una hoja de tamaño fijo. ^1
+- El punto más **cercano**: la menor distancia, y el punto está en la curva. ^2
+- **Dos números**: el mayor producto, con la suma fija. No mezcles los papeles: el dato numérico del enunciado suele ser la condición. ^3
 orden: De la historia al resultado | Dibujo y letras > Función que hay que hacer máxima o mínima > Condición que une las letras > Dejar una sola variable > Derivada igual a 0 > Justificar y responder
 guia: Dos números positivos suman 20. Halla los que tienen el mayor producto.
 ver: graf 0 20 0 120 | f P = 20*x-x^2 | tan 10 llana ^0
@@ -455,12 +460,12 @@ num: Dos números positivos suman 20 y su producto es el mayor posible. ¿Cuánt
 # representacion | Representar funciones
 idea: Seis datos bien colocados y la gráfica se dibuja sola.
 ## El guion
-% cadena [scan-line] Dominio > [crosshair] Cortes con los ejes > [move-up-right] Asíntotas > [trending-up] Monotonía > [spline] Curvatura > [pencil-line] Dibujo
-- Siempre en el mismo orden. Cada dato limita por dónde puede ir la curva. ^0
-- Los cortes: $x=0$ para el eje Y, $f(x)=0$ para el eje X. ^1
-- Las asíntotas te dicen qué pasa en los bordes. ^2
-- Después, cimas, valles e inflexiones. ^4
-- Con todo eso, solo queda unir. ^5
+% graf -5 5 -6 4 | asi v 0 $x=0$ no entra :: Dominio de $1-\frac{1}{x^2}$: todo menos 0 | p -1 0 corte & p 1 0 corte :: Cortes con los ejes | asi h 1 $y=1$ :: Asíntotas: lejos, se acerca a 1 | zona -5 0 baja & zona 0 5 sube :: Monotonía | f 1-1/x^2 en -5 -0.39 & f 1-1/x^2 en 0.39 5 :: Curvatura: montaña a los dos lados. Solo queda unir
+- Siempre en el mismo orden. Primero, el **dominio**: cada dato limita por dónde puede ir la curva. ^0
+- Los **cortes**: $x=0$ para el eje Y, $f(x)=0$ para el eje X. ^1
+- Las **asíntotas** te dicen qué pasa en los bordes. ^2
+- Después, dónde sube y dónde baja. ^3
+- Y la **curvatura**. Con todo eso, solo queda unir. ^4
 ## Asíntotas: rectas a las que te acercas
 % graf -5 7 -5 7 | f 1/(x-1)+2 en -5 0.85 & f 1/(x-1)+2 en 1.12 7 | asi v 1 vertical $x=1$ :: Se escapa al infinito | asi h 2 horizontal $y=2$ :: Muy lejos se pega a esta altura
 - **Vertical**: donde el denominador se anula y la curva se va al infinito. ^1

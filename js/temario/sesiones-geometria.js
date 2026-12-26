@@ -172,8 +172,9 @@ idea: Para conocer un plano basta un punto y saber hacia dónde apunta su flecha
 - Su producto vectorial es perpendicular a los dos: ya tienes la normal. ^4
 pre: Tres puntos están en la misma recta. ¿Qué te sale al buscar la normal? | El vector cero => Con ellos no hay un único plano. | Un vector cualquiera => El producto vectorial de dos paralelos es 0. | El vector de la recta => La normal nunca sale así.
 ## Qué normal usar según lo que te den
-% tabla Te dan… ; La normal es… / Tres puntos ; $\overrightarrow{AB}\times\overrightarrow{AC}$ / Es perpendicular a una recta ; El vector de la recta / Es paralelo a otro plano ; La misma normal / Contiene a $r$ y es paralelo a $s$ ; $\vec v_r\times\vec v_s$
+% esp 4 | plano 1 1 1 3 & vec -3 3 0 3 0 0 $\overrightarrow{AB}$ & vec -3 0 3 3 0 0 $\overrightarrow{AC}$ & vec 1.6 1.6 1.6 1.4 0.2 1.4 $\vec n$ :: Tres puntos: $\vec n=\overrightarrow{AB}\times\overrightarrow{AC}$ | ! recta 0 0 0 0 0 1 $r$ & plano 0 0 1 0 & vec 0 0 2.6 $\vec n$ :: Perpendicular a $r$: $\vec n$ es el vector de $r$ | ! plano 0 0 1 -1.5 & plano 0 0 1 1.5 & vec 0 0 2 0 0 1.5 $\vec n$ & vec 0 0 2 0 0 -1.5 $\vec n$ :: Paralelo a otro plano: la misma normal | ! plano 0 0 1 0 & recta 0 -1.5 0 1 0 0 $r$ & recta 0 0 2.6 0 1 0 $s$ & vec 0 0 2 0 -1.5 0 $\vec n$ :: Contiene a $r$ y es paralelo a $s$: $\vec v_r\times\vec v_s$
 - Todo el ejercicio está en encontrar la normal. ^0
+- Con tres puntos, haz dos vectores y multiplícalos. ^1
 - Si una recta es perpendicular al plano, su vector **ya es** la normal. ^2
 - Si es paralelo a otro plano, se copia. ^3
 - Si tienes dos direcciones del plano, producto vectorial. ^4
@@ -315,9 +316,11 @@ pre: El paralelogramo de $\overrightarrow{AP}$ y $\vec v$ tiene área 12, y $\ve
 - Es la altura de una caja: volumen entre área de la base. ^2
 = Rectas que se cruzan: $d=\dfrac{|[\overrightarrow{PQ},\vec u,\vec v]|}{|\vec u\times\vec v|}$
 ## Los demás casos se reducen a estos
-% tabla Distancia entre… ; Coge un punto y mide… / Dos planos paralelos ; de un plano al otro / Recta paralela a un plano ; de la recta al plano / Dos rectas paralelas ; de una recta a la otra
-- Si son paralelos, da igual el punto que elijas. ^1
-- Coge uno fácil y aplica la fórmula de punto a plano o de punto a recta. ^3
+% esp 4 | plano 0 0 1 2 & plano 0 0 1 -1 & punto 1 1 2 $P$ & une 1 1 2 1 1 -1 $d$ :: Dos planos paralelos: de un punto de uno al otro plano | ! plano 0 0 1 0 & recta 0 1 2.6 1 0 0 $r$ & punto 1 1 2.6 $P$ & une 1 1 2.6 1 1 0 $d$ :: Recta paralela a un plano: de un punto de $r$ al plano | ! recta 0 -1.5 0 1 0 0 $r$ & recta 0 1 2.5 1 0 0 $s$ & punto 0 1 2.5 $P$ & une 0 1 2.5 0 -1.5 0 $d$ :: Dos rectas paralelas: de un punto de $s$ a $r$
+- Si son paralelos, da igual el punto que elijas. ^0
+- Coge uno fácil. ^1
+- Aplica la fórmula de punto a plano… ^2
+- …o la de punto a recta. ^3
 guia: Halla la distancia de $P(1,2,3)$ al plano $x+2y+2z+1=0$.
 paso num: Sustituye $P$ en la ecuación. ¿Cuánto da? | 12 | => $1+4+6+1=12$.
 paso num: ¿Cuánto mide la normal $(1,2,2)$? | 3 | => $\sqrt{1+4+4}=3$.

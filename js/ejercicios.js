@@ -59,11 +59,17 @@
   EJER.apartado = apartado;
   const texto = E => E.k === 'caso' ? [E.e, E.P.q, ...E.s, E.clave].join(' ') : E.k === 'caza' ? E.t.map(x => typeof x === 'string' ? x : x.ok || x.b + ' ' + x.p).join(' ') : E.f.map(f => f.t + ' ' + f.p).join(' ');
 
-  /* ---------- la solución: los pasos en una hoja y, al lado, el dibujo ---------- */
-  function solucion(C, X, E, titulo, pasos, clave) {
-    const { $, montar } = N, { pieza, gesto, QUIETO } = PIEZAS, i = apartado(X, texto(E)), V = i >= 0 ? SESION.escenaDe(X.secciones[i]).e : ''; const d = document.createElement('section'); d.className = 'sol' + (V ? ' con' : ''); d.setAttribute('aria-label', titulo);
-    d.innerHTML = `<div class="sol-t"><h3 tabindex="-1">${titulo}</h3><ol class="${pasos[0] && pasos[0].c ? 'lista' : ''}">${pasos.map((p, k) => `<li style="--i:${k}"${p.c ? ` class="${p.c}"` : ''}><div>${p.x ? `<s>${L(p.x)}</s> ` : ''}${L(p.t || p)}${p.p ? `<p>${L(p.p)}</p>` : ''}</div></li>`).join('')}</ol>${clave ? `<p class="clave" style="--i:${pasos.length}">${pieza(C.id, 'fija')}<span>${L(clave)}</span></p>` : ''}</div>${V ? `<div class="sol-d"><div class="esc-d" aria-hidden="true"></div><p><a href="${N.ruta(C.m_, C.t)}/apuntes/${i + 1}">Repasar «${L(X.secciones[i].titulo || X.titulo)}»</a></p></div>` : ''}`;
-    C.m.appendChild(d); if (/\$/.test(d.textContent)) montar(d); let S = null; if (V) { S = ESC.monta($('.esc-d', d), V, C.m_); S.empieza(99); const antes = C.fin; C.fin = () => { if (antes) antes(); S.quita(); }; }
+  /* ---------- la solución: los pasos en una hoja y, al lado, el dibujo. Si has acertado sale entera; si no, se destapa de paso en paso y el dibujo avanza con ella ---------- */
+  function solucion(C, X, E, titulo, pasos, clave, entera = true) {
+    const { $, montar } = N, { pieza, gesto, QUIETO } = PIEZAS, i = apartado(X, texto(E)), V = i >= 0 ? SESION.escenaDe(X.secciones[i]).e : ''; const d = document.createElement('section'); d.className = 'sol' + (V ? ' con' : ''); if (pasos.length < 3) entera = true; if (!entera) d.classList.add('pasea'); d.setAttribute('aria-label', titulo);
+    d.innerHTML = `<div class="sol-t"><h3 tabindex="-1">${titulo}</h3><ol class="${pasos[0] && pasos[0].c ? 'lista' : ''}">${pasos.map((p, k) => `<li style="--i:${entera ? k : 0}"${p.c ? ` class="${p.c}"` : ''}${entera || !k ? '' : ' hidden'}><div>${p.x ? `<s>${L(p.x)}</s> ` : ''}${L(p.t || p)}${p.p ? `<p>${L(p.p)}</p>` : ''}</div></li>`).join('')}</ol>${entera ? '' : `<div class="guia-s">${pieza(C.id, 'fija')}<button class="btn hueco" data-paso>Siguiente paso</button><button class="enlace" data-todo>Verla entera</button></div>`}${clave ? `<p class="clave" style="--i:${entera ? pasos.length : 0}"${entera ? '' : ' hidden'}>${pieza(C.id, 'fija')}<span>${L(clave)}</span></p>` : ''}</div>${V ? `<div class="sol-d"><div class="esc-d" aria-hidden="true"></div><p><a href="${N.ruta(C.m_, C.t)}/apuntes/${i + 1}">Repasar «${L(X.secciones[i].titulo || X.titulo)}»</a></p></div>` : ''}`;
+    C.m.appendChild(d); if (/\$/.test(d.textContent)) montar(d); let S = null; if (V) { S = ESC.monta($('.esc-d', d), V, C.m_); if (entera) S.empieza(99); else S.empieza(0); const antes = C.fin; C.fin = () => { if (antes) antes(); S.quita(); }; }
+    if (!entera) {
+      const li = N.$$('ol>li', d), n = li.length, g = $('.guia-s', d), z = $('.pz', g), cl = $('.clave', d); let k = 1; $('ol', d).setAttribute('aria-live', 'polite'); gesto(z, 'ensena');
+      const saca = hasta => { for (; k < hasta; k++) { li[k].style.setProperty('--i', hasta - k > 1 || hasta === n && k < n - 1 ? k % 4 : 0); li[k].hidden = false; } if (S) S.ir(Math.max(S.k, Math.round((k - 1) / (n - 1) * (S.K - 1)))); if (k < n) { gesto(z, 'asiente'); PIEZAS.pose(z, 'ensena', 900); return; }
+        g.remove(); if (cl) { cl.hidden = false; gesto($('.pz', cl), 'salta', 'abierta'); } const f = cl || li[n - 1], r = f.getBoundingClientRect(); if (r.bottom > innerHeight - 90) f.scrollIntoView({ block: 'center', behavior: QUIETO() ? 'auto' : 'smooth' }); const s = $('[data-sig]', C.p) || $('.btn', C.p); if (s) s.focus({ preventScroll: true }); };
+      $('[data-paso]', d).onclick = () => { saca(k + 1); if (k < n) { const r = g.getBoundingClientRect(); if (r.bottom > innerHeight - 90) scrollBy({ top: r.bottom - innerHeight + 130, behavior: QUIETO() ? 'auto' : 'smooth' }); } }; $('[data-todo]', d).onclick = () => saca(n);
+    }
     const h = $('h3', d); requestAnimationFrame(() => { const r = d.getBoundingClientRect(); if (r.top > innerHeight * .55) scrollBy({ top: r.top - innerHeight * .42, behavior: QUIETO() ? 'auto' : 'smooth' }); }); setTimeout(() => gesto($('.clave .pz', d), 'saluda', 'contenta'), 900); return h;
   }
 
@@ -75,7 +81,7 @@
   function caso(C, X, E, o) {
     const { $, montar } = N; const q = SESION.pregunta(C, { ...E.P }, {
       semilla: E.e.length + 3, base: 0, final: 0, boton: o.boton, pie: `<span class="muted">${o.pie}</span><button class="enlace" data-rinde>Ver la solución</button>`, enun: enunciado(E),
-      alFin(ok) { const r = $('[data-rinde]', C.p); if (r) { if (E.g) { r.textContent = innerWidth < 760 ? 'Con otros números' : 'Otro con números nuevos'; r.onclick = () => { if (C.fin) { C.fin(); C.fin = null; } pon(C, X, { k: 'gen', g: E.g }, o); }; } else r.remove(); } o.hecho(ok); solucion(C, X, E, 'Solución', E.s, E.clave); },
+      alFin(ok) { const r = $('[data-rinde]', C.p); if (r) { if (E.g) { r.textContent = innerWidth < 760 ? 'Con otros números' : 'Otro con números nuevos'; r.onclick = () => { if (C.fin) { C.fin(); C.fin = null; } pon(C, X, { k: 'gen', g: E.g }, o); }; } else r.remove(); } o.hecho(ok); solucion(C, X, E, 'Solución', E.s, E.clave, !!ok); },
       sigue: o.sigue,
     }); $('[data-rinde]', C.p).onclick = () => q.rinde(); montar(C.p);
   }

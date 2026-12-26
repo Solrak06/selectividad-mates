@@ -9,12 +9,13 @@ idea: Read the questions first. The answer is always in one line: find it, then 
 - *Cheap* suena bien, pero habla del precio. ^3
 - La prueba es una línea del texto, no tu opinión.
 ## Cinco pasos, siempre los mismos
-% cadena [help-circle] Las preguntas => ¿qué me piden? > [book-open] El texto, de una vez => sin parar en lo que no entiendas > [search] La línea => busca un sinónimo, no la misma palabra > [quote] La prueba => copia solo el trozo > [pencil] Tu respuesta => una frase completa
-- Lee primero las **preguntas**: ya sabes qué buscas. ^0
-- Lee el texto entero, sin diccionario en la cabeza. ^1
-- Vuelve a buscar la **línea**. ^2
-- En verdadero o falso, copia la prueba exacta. ^3
-- En las abiertas, contesta con tus palabras. ^4
+% hoja ~ {q:True or false: the café is quiet at night.} / The café opens at eight. In the morning, students come here to study. {l:After dark, the place gets noisy}, and nobody can read. / ~ {r:False. «The place gets noisy»} | m q azul primero, la pregunta | p 2 ambar luego, el texto entero | ! m l verde la línea que buscas | m r rojo la prueba, copiada | ! m l verde *noisy* es lo contrario de *quiet*
+- Cinco pasos, siempre en el mismo orden. ^0
+- Lee primero las **preguntas**: ya sabes qué buscas. ^1
+- Lee el texto entero, sin pararte en lo que no entiendas. ^2
+- Vuelve a buscar la **línea**: casi nunca usa la misma palabra. ^3
+- En verdadero o falso, copia la prueba exacta. ^4
+- En las abiertas, contesta con tus palabras y una frase completa. ^5
 ## Con tus palabras
 % cambia a Few residents / b signed up / c for the scheme => a Not many people / b joined / c the project
 - *In your own words*: misma idea, otras palabras.
@@ -47,21 +48,25 @@ fin: Pregunta, línea, prueba.
 # reading-words | Words that guide you, words that trick you | Reading
 idea: Linkers tell you what comes next. False friends tell you lies.
 ## Las palabras que avisan
-% red [signpost] El texto gira | [undo-2] Contrast => however, although, whereas ; [arrow-left] Cause => because, since, due to ; [arrow-right] Result => so, therefore, as a result ; [plus] Addition => moreover, besides
-- **However**, **although**: el texto da la vuelta. Lo importante viene después. ^1
-- **Because**, **due to**: explica por qué. ^2
-- **Therefore**, **so**: dice qué pasó. ^3
-- **Moreover**: añade más de lo mismo. ^4
+% hoja The town built a new library. {c:However,} nobody used it, {b:because} it was too far away. {r:Therefore,} the council added a bus. {m:Moreover,} the bus was free. | m c rojo contraste: el texto gira | m b ambar causa: por qué | m r verde resultado: qué pasó | m m azul suma: más de lo mismo
+- Cuatro palabras te dicen hacia dónde va el texto. ^0
+- **However**, **although**, **whereas**: el texto da la vuelta. Lo importante viene después. ^1
+- **Because**, **since**, **due to**: explica por qué. ^2
+- **Therefore**, **so**, **as a result**: dice qué pasó. ^3
+- **Moreover**, **besides**: añade más de lo mismo. ^4
 ## Una palabra que no conoces
 % hoja The old bridge was {a:dilapidated}: {b:nobody had repaired it for thirty years}. | m a ambar ¿? adjetivo | m b azul nadie lo arregló en treinta años | c a in very bad condition
 - ¿Qué es? Va tras *was*: un **adjetivo**. ^1
 - El resto de la frase te lo explica. ^2
 - Cámbiala por algo tuyo. Si la frase funciona, ya la tienes. ^3
 ## Falsos amigos
-% tabla Word ; Parece ; Es / actually ; actualmente ; en realidad / eventually ; eventualmente ; al final / sensible ; sensible ; sensato / library ; librería ; biblioteca / realise ; realizar ; darse cuenta / attend ; atender ; asistir | col 2 | col 3
-- Se parecen al español y significan otra cosa. ^1
-- *Actually* no es *ahora*: es *en realidad*. ^2
+% dib 100 56 | caja w1 50 9 34 11 azul library & ico a1 24 31 7 gris shopping-bag & +ico n1 31 25 3.4 rojo ban & t 24 45 no es librería & ico b1 76 31 7 verde library & t 76 45 es biblioteca :: En una library no se compra nada | ! caja w2 50 9 34 11 azul actually & ico a2 24 31 7 gris calendar-days & +ico n2 31 25 3.4 rojo ban & t 24 45 no es actualmente & ico b2 76 31 7 verde check & t 76 45 es en realidad :: Actually, I'm Spanish: en realidad, soy español | ! caja w3 50 9 34 11 azul eventually & ico a3 24 31 7 gris help-circle & +ico n3 31 25 3.4 rojo ban & t 24 45 no es quizá & ico b3 76 31 7 verde flag & t 76 45 es al final :: Eventually, we won: al final, ganamos | ! caja w4 50 9 34 11 azul sensible & ico a4 24 31 7 gris heart & +ico n4 31 25 3.4 rojo ban & t 24 45 no es sensible & ico b4 76 31 7 verde scale & t 76 45 es sensato :: A sensible person piensa antes de actuar | ! caja w5 50 9 34 11 azul realise & ico a5 24 31 7 gris hammer & +ico n5 31 25 3.4 rojo ban & t 24 45 no es realizar & ico b5 76 31 7 verde lightbulb & t 76 45 es darse cuenta :: I realised I was late: me di cuenta | ! caja w6 50 9 34 11 azul attend & ico a6 24 31 7 gris headphones & +ico n6 31 25 3.4 rojo ban & t 24 45 no es atender & ico b6 76 31 7 verde school & t 76 45 es asistir :: Attend a class: ir a una clase
+- Se parecen al español y significan otra cosa. ^0
+- *Actually* no es *ahora*: es *en realidad*. ^1
 - *Eventually* no es *quizá*: es *al final*. ^2
+- *Sensible* no llora: piensa. ^3
+- *Realise* pasa en la cabeza. ^4
+- *Attend* es estar allí. ^5
 pre: *Eventually, she found a job.* ¿Qué pasó? | Lo encontró al final => *Eventually* es «finalmente». | Quizá lo encontró => Es la trampa: no quiere decir «eventualmente». | Lo encontró enseguida => Suena a que tardó.
 ## Few no es a few
 % dib 100 56 | fig a 14 28 18 gris persona & fig b 22 28 18 gris persona & fig c 30 28 18 gris persona & t 22 44 three people came | ico x 52 16 5 rojo frown & t 77 16 Few people came | ico y 52 38 5 verde smile & t 77 38 A few people came
@@ -95,10 +100,11 @@ idea: Un texto corto y todas sus preguntas, resueltas en el orden en que convien
 - Señala la **idea**, el **problema**, el **giro** y la **opinión**. ^4
 - Con cuatro marcas, ya puedes contestar. ^4
 ## True, false, not stated
-% tabla Frase ; Respuesta ; Prueba / The shop sells tools ; False ; «nothing is for sale» / It was popular from the start ; False ; «hardly anyone came» / Its founder is a woman ; Not stated ; no lo dice | fila 1 | fila 2 | fila 3
-- **False**: hay una línea que lo contradice. ^2
+% hoja In 2019, neighbours in Leeds opened a shop where {a:nothing is for sale}. At first, {b:hardly anyone came}. / ~ {x:The shop sells tools.} / ~ {y:It was popular from the start.} / ~ {z:Its founder is a woman.} | m x rojo False & l x > a rojo lo contradice | ! m y rojo False & l y > b rojo lo contradice | ! m z ambar Not stated :: Ninguna línea habla de eso
+- Tres frases, y solo dos se pueden comprobar. ^0
+- **False**: hay una línea que lo contradice. Copia solo la prueba. ^1
+- *Hardly anyone* es «casi nadie»: tampoco. ^2
 - **Not stated**: el texto no lo dice, ni que sí ni que no. ^3
-- Copia solo la prueba. ^2
 ## Contestar con tus palabras
 % cambia a «Most drills are used / b for minutes in their whole life» => a People hardly ever need a drill, / b so buying one makes no sense.
 - Pregunta: *Why does the founder think owning a drill is unnecessary?* ^0
@@ -106,15 +112,18 @@ idea: Un texto corto y todas sus preguntas, resueltas en el orden en que convien
 - Responde a *why* con *because* o *so*. ^1
 pre: La pregunta empieza por *Why*. ¿Cómo empieza una buena respuesta? | *Because…* => Da la razón con tus palabras. | *Yes, …* => *Why* no se contesta con sí o no. | *In 2019…* => Eso contestaría a *When*.
 ## La palabra escondida
-% compara filas: Qué te dan ; Qué buscas ; Está en el texto | [search] Primera: *almost nobody* ; un sujeto ; *hardly anyone* | [search] Segunda: *more than* ; una cantidad ; *over* | [search] Tercera: *to take and give back* ; un verbo ; *borrow*
-- Mira qué **tipo** de palabra es la definición. ^1
+% hoja At first, {a:hardly anyone} came. Last year the shop lent {b:over} two thousand objects. People {c:borrow} drills for a few pounds. / ~ {x:almost nobody} / ~ {y:more than} / ~ {z:to take and give back} | m x azul busca un sujeto & l x > a azul es este | ! m y verde busca una cantidad & l y > b verde es esta | ! m z naranja busca un verbo & l z > c naranja es este
+- Te dan el significado y buscas la palabra. ^0
+- Mira qué **tipo** de palabra es la definición: *nobody* es un sujeto. ^1
 - Busca una del **mismo tipo**. ^2
 - **Sustitúyela** en la frase: ¿funciona? ^3
 ## La redacción
-% cadena [lightbulb] Should we share more and buy less? > [thumbs-up] I agree: saves money > [leaf] and waste > [flag] Conclusion
-- **Uno**: el tema y tu postura, dos líneas. ^0
-- **Dos** y **tres**: una razón con su ejemplo cada uno. ^2
-- **Cuatro**: cierra sin repetir. ^3
+% hoja # Should we share more and buy less? / We own too many things. In my opinion, we should share more. / First of all, sharing saves money: a drill is expensive and we use it twice. / What is more, it creates less waste. / In conclusion, sharing is good for us and for the planet. | p 2 azul el tema y tu postura | p 3 verde una razón, con su ejemplo | p 4 ambar otra razón | p 5 lila cierra sin repetir
+- Cuatro párrafos bastan. ^0
+- **Uno**: el tema y tu postura, dos líneas. ^1
+- **Dos**: una razón con su ejemplo. ^2
+- **Tres**: otra razón, distinta. ^3
+- **Cuatro**: cierra sin repetir. ^4
 ! Dejar la redacción para los últimos diez minutos: vale tres puntos de diez.
 > En Madrid: dos de tres frases, 2 puntos, con la prueba copiada.
 orden: Un examen de inglés en su orden | leer las preguntas > leer el texto entero > verdadero o falso con prueba > preguntas abiertas > vocabulario > transformaciones > redacción
@@ -190,11 +199,14 @@ idea: One action is the background, another breaks in, and something happened be
 - Sirve para decir qué fue primero.
 pre: *When we arrived, they had left.* ¿Quién se fue o llegó primero? | Ellos se fueron antes => *Had left* es lo más antiguo. | Nosotros llegamos antes => Entonces nos habríamos visto. | Todos a la vez => Diría *they left when we arrived*.
 ## La palabra que te da el tiempo
-% tabla Si ves… ; El tiempo es / always, every day ; present simple / now, at the moment ; present continuous / yesterday, ago, in 2019 ; past simple / since, for, already, yet ; present perfect / by the time ; past perfect / by next year ; future perfect | fila 1 | fila 2 | fila 3 | fila 4 | fila 5 | fila 6
-- Antes de rellenar un hueco, busca la **pista**.
+% verbal Past ; Now ; Future | r -90 90 8 gris I walk every day :: always, every day: present simple | ! b -14 14 verde I'm walking now :: now, at the moment: present continuous | ! h -60 rojo I walked an hour ago :: yesterday, ago, in 2019: past simple | ! d -60 azul I've walked since nine :: since, for, already, yet: present perfect | ! h -30 gris I arrived & h -72 lila it had left :: by the time: past perfect | ! v 70 rojo next year & h 48 naranja I'll have finished :: by next year: future perfect
+- Antes de rellenar un hueco, busca la **pista**. ^0
+- *Always*, *every day*: se repite. ^1
+- *Now*: está pasando. ^2
 - *Ago* cierra la puerta: past simple. ^3
 - *Since* la deja abierta: present perfect. ^4
-- *By* pone un límite. ^6
+- *By the time* pone una cosa antes que otra. ^5
+- *By next year* pone un límite. ^6
 ! Poner past perfect en todos los verbos de una historia: solo va en lo que pasó antes.
 clasifica: ¿Qué tiempo pide? | Past simple: yesterday, in 2019, two days ago ; Present perfect: since Monday, already, so far ; Future perfect: by next year ; Present continuous: right now, at the moment
 escribe: Write a short story (about 60 words) beginning: «When I got home, the door was open». | Past simple para lo que pasa: *I walked in* ; Past continuous para el fondo: *The TV was making a strange noise* ; Past perfect para lo de antes: *Someone had left the window open* ; Usas *while*, *when* o *by the time*
@@ -263,9 +275,11 @@ idea: The less real it is, the further back the verb goes.
 - Los dos círculos están en el pasado: nadie los puede cambiar. ^2
 pre: *If you had called, I would have come.* ¿Qué se sabe de la llamada? | Que no se hizo => La frase imagina lo contrario de lo que ocurrió. | Que sí se hizo => Entonces no haría falta el *if*. | Que aún puede hacerse => Eso sería *If you call*.
 ## Un escalón más lejos cada vez
-% tabla Tipo ; If… ; …la otra mitad ; ¿Es real? / 0 ; heat ; melts ; siempre / 1 ; rains ; will stay ; puede ser / 2 ; had ; would travel ; imaginado / 3 ; had studied ; would have passed ; imposible ya | fila 1 | fila 2 | fila 3 | fila 4
-- Cuanto más irreal, más se va el verbo hacia el pasado.
-- *Will* y *would* viven en la otra mitad, nunca con *if*. ^4
+% dib 100 56 | poli azul 2,20 25,20 25,50 2,50 & fig a 9 12 15 tinta persona & ico a1 19 13 4.4 cian snowflake & +t 13.5 26 tipo 0 & +t 13.5 32 siempre :: If you heat ice, it melts | poli verde 27,26 50,26 50,50 27,50 & fig b 34 18.6 14 tinta persona & ico b1 44 19 4.4 azul cloud-rain & +t 38.5 32 tipo 1 & +t 38.5 38 puede ser :: If it rains, I will stay | poli ambar 52,32 75,32 75,50 52,50 & fig c 59 25 13 tinta persona & ico c1 69 25 4.4 lila plane & +t 63.5 38 tipo 2 & +t 63.5 44 imaginado :: If I had money, I would travel | poli rojo 77,38 99,38 99,50 77,50 & fig d 83 31.4 12 tinta persona & ico d1 93 31.4 4.4 gris graduation-cap & +t 88 42 tipo 3 & +t 88 47 ya imposible :: If I had studied, I would have passed
+- Tipo 0: pasa siempre. ^0
+- Tipo 1: puede pasar. *If* con presente, *will* en la otra mitad. ^1
+- Tipo 2: lo imaginas. Cuanto más irreal, más se va el verbo hacia el pasado. ^2
+- Tipo 3: ya no tiene arreglo. *Will* y *would* viven en la otra mitad, nunca con *if*. ^3
 @ condicionalesIngles
 ! Escribir *If I would have…*: en la parte del *if* nunca va *would*.
 > Rewriting: la frase nueva debe conservar el significado.
@@ -313,11 +327,15 @@ idea: What matters goes first. *Be* carries the tense and the participle never m
 - El verbo se parte: ***be*** y participio. ^1
 - *By them* sobra si no dice nada nuevo. ^1
 ## Be hereda el tiempo
-% tabla Activa ; Pasiva / builds ; is built / is building ; is being built / built ; was built / has built ; has been built / will build ; will be built / must build ; must be built | fila 1 | fila 2 | fila 3 | fila 4 | fila 5 | fila 6
-- *Built* no cambia nunca.
-- Quien cambia es ***be***: copia el tiempo de la activa. ^3
-- *Is building* da *is **being** built*. ^2
-- *Has built* da *has **been** built*. ^4
+% palabra is-built / is-being-built / was-built / has-been-built / will-be-built | parte | 1.2 azul & 2.3 azul & 3.2 azul & 4.3 azul & 5.3 azul | 1.1 rojo de *builds* | 2.1 rojo & 2.2 rojo de *is building* | 3.1 rojo de *built* | 4.1 rojo & 4.2 rojo de *has built* | 5.1 rojo & 5.2 rojo de *will build*
+- La misma casa, en cinco tiempos. ^0
+- Cada pasiva son dos partes. ^1
+- *Built* no cambia nunca. ^2
+- Quien cambia es ***be***: copia el tiempo de la activa. *Builds* da *is built*. ^3
+- *Is building* da *is **being** built*. ^4
+- *Built*, en pasado, da *was built*. ^5
+- *Has built* da *has **been** built*. ^6
+- Y con *will*, *can* o *must*: *will **be** built*, *must **be** built*. ^7
 @ pasiva
 ! Olvidar el participio: *The house was build* tiene que ser *was built*.
 pre: *They are painting the wall.* ¿Qué forma de *be* necesita la pasiva? | *is being* => Copia el presente continuo. | *is* => Eso sale de *they paint*. | *has been* => Eso sale de *they have painted*.
@@ -346,10 +364,14 @@ idea: Someone said it, you tell it later: everything takes one step back.
 - Yo lo cuento después, y todo da **un paso atrás**. ^2
 - *Am* pasa a *was*. Y *I*, a *she*. ^2
 ## Un paso atrás, todos
-% tabla Lo que dijo ; Lo que cuentas / present: I live ; past: he lived / past: I saw ; past perfect: he had seen / will ; would / can ; could / tomorrow ; the next day / here ; there | fila 1 | fila 2 | fila 3 | fila 4 | fila 5 | fila 6
-- Presente a pasado. Pasado a past perfect. ^2
-- *Will* a *would*. ^3
-- También se mueven el día y el lugar. ^5
+% hoja # Ana said that… / {i:I} {a:live} {b:here}, that {j:I} {c:saw} Tom and that {k:I} {d:will} call him {e:tomorrow}. | c i she & c j she & c k she | c a lived | c c had seen | c d would | c b there | c e the next day
+- Ana dijo: «I live here. I saw Tom. I will call him tomorrow». Vamos a contarlo. ^0
+- Primero cambia quién habla: *I* pasa a *she*. ^1
+- Presente a pasado. ^2
+- Pasado a past perfect. ^3
+- *Will* a *would*; *can*, a *could*. ^4
+- También se mueve el lugar: *here* pasa a *there*. ^5
+- Y el día: *tomorrow* pasa a *the next day*. ^6
 @ estiloIndirecto
 ej: «I will call you tomorrow», Ann said to me. → Ann told me… || Ann told me (that) **she would call me the next day**.
 pre: *«I'm leaving tomorrow», she said.* Lo cuentas una semana después. ¿Qué pones por *tomorrow*? | *the next day* => El día también da un paso atrás. | *tomorrow* => Sería el día de mañana de verdad. | *yesterday* => Se iba al día siguiente, no al anterior.
@@ -386,21 +408,23 @@ idea: Comparar y medir: más, menos, igual, demasiado o lo justo. Son la mitad d
 - Ana is **not as tall as** Leo. ^2
 - Las tres frases cuentan el mismo dibujo.
 ## Los irregulares
-% tabla Adjetivo ; Más ; El más / good ; better ; the best / bad ; worse ; the worst / far ; farther, further ; the farthest | fila 1 | fila 2 | fila 3
+% dib 100 56 | caja a 10 14 12 6 verde good & caja b 26 11 14 12 verde better & caja c 45 8.6 18 17 verde the best & flecha 60 9 72 9 verde & ico g 82 9 5 verde thumbs-up :: Good, better, the best | caja d 10 27 12 6 naranja bad & caja e 26 29 14 10 naranja worse & caja f 45 31 18 14 naranja the worst & flecha 60 30 72 30 naranja & ico w 82 30 5 naranja thumbs-down :: Bad, worse, the worst | linea 4 48 96 48 gris & fig p 6 43.6 8 azul persona & bola x 26 48 1.6 azul & t 26 53 far & bola y 54 48 1.6 azul & t 54 53 farther & bola z 88 48 1.6 azul & t 86 53 the farthest :: Far, farther o further, the farthest
 - *Good, better, the best*. ^0
 - *Bad, worse, the worst*. ^1
-- *Far* tiene dos formas. ^2
+- *Far* tiene dos formas: *farther* y *further*. ^2
 ## Cuanto más, más
-% cadena [book-open] The more you read, => cuanto más lees > [brain] the more you learn. => más aprendes
-- Dos veces **the**, dos comparativos. ^0
-- Primero el comparativo, luego el sujeto. ^1
-- *The sooner, the better*: cuanto antes, mejor.
+% dib 100 56 | caja l1 22 40 22 5 azul & t 28 50 The more you read, :: Cuanto más lees | caja l2 23 34 22 5 rojo & caja l3 21 28 22 5 ambar & caja l4 22 22 22 5 verde & caja l5 23 16 22 5 lila & flecha 36 40 36 14 azul :: The y un comparativo | ico b 72 38 3.4 rosa brain & crece b 9 & mueve b 72 28 & flecha 86 40 86 14 rosa & t 74 50 the more you learn. :: Más aprendes: otra vez the y comparativo
+- Una cosa sube y tira de la otra. ^0
+- Primero, ***the*** y el comparativo; luego, el sujeto y el verbo. ^1
+- Y otra vez lo mismo en la segunda mitad. *The sooner, the better*: cuanto antes, mejor. ^2
 pre: *The more you practise, ___ you play.* ¿Qué falta? | *the better* => Dos veces *the*, dos comparativos. | *better* => Falta el segundo *the*. | *the best* => Es superlativo, no comparativo.
 ## So o such
-% compara filas: Qué lleva detrás ; Ejemplo | [text] So: un adjetivo solo ; *The film was so long.* | [tag] Such: un nombre, con o sin adjetivo ; *It was such a long film.*
-- *So*: detrás, **adjetivo**. ^1
-- *Such*: detrás, hay un **nombre**. ^2
-- Los dos pueden seguir con *that*: *so long that I fell asleep*. ^2
+% hoja The film was {a:so} {b:long} that I fell asleep. / It was {c:such} {d:a long film} that I fell asleep. | m b azul un adjetivo solo | m a rojo *so* | m d verde hay un nombre: *film* | m c naranja *such*
+- Las dos dicen lo mismo: era tan larga que me dormí. ^0
+- Mira qué hay detrás: un **adjetivo** solo. ^1
+- Entonces, ***so***. ^2
+- Aquí detrás hay un **nombre**. ^3
+- Entonces, ***such***. ^4
 ## Demasiado o lo suficiente
 % dib 100 56 | linea 10 46 10 10 tinta & linea 10 10 38 10 tinta & linea 38 10 38 46 tinta & linea 62 46 62 10 tinta & linea 62 10 90 10 tinta & linea 90 10 90 46 tinta & t 50 5 two doors | caja 24 34 40 22 rojo box & t 24 52 too big | caja 76 36 18 18 verde box & t 76 52 small enough
 - La caja es *too big*: no pasa por la puerta. ^1
@@ -432,9 +456,13 @@ fin: *The match was so good that we stayed until the end.*
 # rephrasing | Rephrasing: say it another way | Sentences that change
 idea: Transformar una frase es cambiarle la ropa: el significado tiene que salir intacto.
 ## Las seis familias
-% red [repeat] Rephrasing | [clock] tiempos ; [git-branch] condicionales ; [refresh-cw] pasiva ; [message-circle] estilo indirecto ; [link] unir frases ; [scale] comparar
-- Casi todo lo que cae es de una de estas **seis**. ^1
-- Mira el **principio que te dan**: te dice cuál es. ^6
+% dib 100 56 | ico a 17 12 6.4 azul clock & t 17 24 It's two years… :: Tiempos | ico b 50 12 6.4 verde git-branch & t 50 24 If I had… :: Condicionales | ico c 83 12 6.4 naranja refresh-cw & t 83 24 It was built… :: Pasiva | ico d 17 38 6.4 rosa message-circle & t 17 50 She said… :: Estilo indirecto | ico e 50 38 6.4 lila link & t 50 50 …who lives… :: Unir frases | ico f 83 38 6.4 ambar scale & t 83 50 …than me. :: Comparar
+- Casi todo lo que cae es de una de estas **seis**. ^0
+- Mira el **principio que te dan**: te dice cuál es. *If* pide un condicional. ^1
+- Un objeto delante pide la **pasiva**. ^2
+- *She said* pide el **estilo indirecto**. ^3
+- Dos frases en una piden un **relativo**. ^4
+- *Than* o *as* piden **comparar**. ^5
 ## Tiempos: empezó y sigue
 % verbal Past ; Now ; Future | h -65 rojo started in 2020 :: *I started playing in 2020* | d -65 azul have played since 2020 :: *I have played since 2020*
 - *I started playing in 2020*. ^0
@@ -452,14 +480,18 @@ idea: Transformar una frase es cambiarle la ropa: el significado tiene que salir
 - También: *It is said that he is a genius*. ^1
 pre: *People believe that she is rich.* → *She…* | *is believed to be rich* => Pasiva y luego *to*. | *believes to be rich* => Ella no cree nada: lo cree la gente. | *is believed that is rich* => Mezcla las dos construcciones.
 ## Cambiar el verbo de decir
-% tabla Lo que dijo ; Cómo se cuenta / Let's go by train. ; suggested going / I'm sorry I'm late. ; apologised for being / Don't touch it. ; told me not to touch | fila 1 | fila 2 | fila 3
-- *Ana **suggested going** by train*. ^0
-- *Leo **apologised for being** late*. ^1
-- *Mia **told me not to touch** it*. ^2
+% hoja {a:Ana: «Let's go by train.»} / {b:Leo: «I'm sorry I'm late.»} / {c:Mia: «Don't touch it.»} | c a Ana suggested going by train. | c b Leo apologised for being late. | c c Mia told me not to touch it.
+- Tres personas hablan. Vamos a contarlo sin comillas. ^0
+- Una propuesta: ***suggested* + -ing**. ^1
+- Una disculpa: ***apologised for* + -ing**. ^2
+- Una orden: ***told me not to***. ^3
 ## Revisar en tres segundos
-% cadena [languages] Traduce la original > [languages] Traduce la tuya > [scale] ¿Dicen lo mismo? > [pen-line] Cuenta las piezas
-- ¿Significan **lo mismo**? ^2
-- ¿Sobra o falta **una pieza**: *not*, *because*, un sujeto? ^3
+% hoja {o:I last saw Leo two years ago.} / {t:I haven't seen Leo} {f:since} two years. | m o azul lo vi por última vez hace dos años | m t verde no lo he visto | m f rojo ¿desde dos años? | c f for
+- Arriba, la original. Debajo, la tuya. ^0
+- **Traduce la original**. ^1
+- Traduce la tuya. ¿Significan **lo mismo**? ^2
+- ¿Sobra, falta o falla **una pieza**? Mira *not*, *because*, el sujeto y la preposición. ^3
+- *Since* pide el momento en que empezó; *for*, cuánto dura. ^4
 ! Dejar *because* dentro de una condicional: *if* ya hace ese trabajo.
 > En Madrid eliges cuatro transformaciones de seis: empieza por las dos que veas al momento.
 clasifica: ¿Qué estructura te están pidiendo? | Condicional: If I had, Unless you ; Pasiva: The bridge was, He is said ; Indirecto: She asked me, He told us
@@ -489,12 +521,11 @@ idea: Two sentences about the same thing become one with a single word.
 - *There* se convierte en ***where*** y las une. ^1
 - *There* ya no hace falta: está dentro. ^1
 ## Quién, qué, de quién, dónde
-% red [link] Relatives | [user] who => the girl who called ; [box] which => the bag which I lost ; [key] whose => the man whose car was stolen ; [map-pin] where => the town where I live
-- ***Who***, personas. ^1
-- ***Which***, cosas. ^2
-- ***Whose***, de quién es algo. ^3
-- ***Where***, lugares. ^4
-- *That* vale para personas y cosas, pero nunca detrás de una coma.
+% dib 100 56 | fig a 20 13 16 rosa mujer & ico a1 32 9 4.4 azul smartphone & t 25 26 the girl who called :: Who: personas | ico b 74 13 7 tierra shopping-bag & t 74 26 the bag which I lost :: Which: cosas | fig c 15 40 15 azul persona & flecha 21 40 27 40 gris & ico c1 34 40 5.4 rojo car & t 25 53 the man whose car… :: Whose: de quién es algo | fig d1 68 41 11 tierra casa & fig d2 79 41 11 tierra casa & t 74 53 the town where I live :: Where: lugares
+- ***Who***, personas: la chica que llamó. ^0
+- ***Which***, cosas: el bolso que perdí. ^1
+- ***Whose***, de quién es algo: el hombre cuyo coche robaron. ^2
+- ***Where***, lugares. *That* vale para personas y cosas, pero nunca detrás de una coma. ^3
 pre: *My car, ___ is ten years old, still works.* ¿Qué falta? | *which* => Es una cosa y va tras una coma. | *that* => Nunca va detrás de una coma. | *who* => Solo vale para personas.
 ## Entre comas, se puede quitar
 % hoja My brother{a:, who lives in Rome,} is a cook. / The brother {b:who lives in Rome} is a cook. | m a ambar información extra | x a | m b azul dice cuál de ellos: no se toca
@@ -559,10 +590,9 @@ ver: escala 0 100 | 8 ¿?: imposible ; 50 might be: quizá ; 92 must be: seguro 
 # ing-or-to | -ing or to | Relatives and modals
 idea: Some verbs look at what already exists, others look ahead.
 ## -ing o to
-% compara filas: Detrás de ; Ejemplo | [repeat] Con -ing: enjoy, avoid, finish, suggest, mind ; I enjoy swimming | [target] Con to: want, decide, hope, manage, refuse ; I want to swim
-- *Enjoy, avoid, finish*: disfrutas o dejas algo que ya existe. **-ing**. ^1
+% dib 100 56 | punt 50 4 50 50 gris & curva azul 6,30 12,27 18,30 24,27 30,30 36,27 42,30 & fig a 24 22 14 rosa persona & t 25 40 I enjoy swimming & t 25 47 ya está pasando :: enjoy, avoid, finish, suggest, mind: -ing | fig b 60 24 18 rosa persona & flecha 67 24 78 24 verde & ico c 88 24 6 azul waves & t 75 40 I want to swim & t 75 47 todavía no :: want, decide, hope, manage, refuse: to
+- *Enjoy, avoid, finish*: disfrutas o dejas algo que ya existe. **-ing**. Detrás de una preposición, también: *good at **swimming***. ^0
 - *Want, decide, hope*: miran hacia delante. ***To***. ^1
-- Detrás de una preposición, siempre **-ing**: *good at **swimming***.
 ## Stop smoking, stop to smoke
 % verbal Past ; Now ; Future | r -88 -30 6 gris smoking & v -16 rojo he stopped smoking :: Lo dejó | ! b -88 -40 azul he was walking & v -30 rojo he stopped & h -12 verde to smoke :: Se paró para fumar
 - *He stopped **smoking***: lo dejó. ^1
@@ -595,12 +625,13 @@ idea: One root, many words. The ending tells you if it is a noun, an adjective o
 - **-less**: sin. *Useless*, inútil. ^4
 - **mis-**: mal hecho. *Misuse*. ^5
 ## El final dice qué palabra es
-% tabla Acaba en ; Es un ; Ejemplos / -tion, -ment, -ness, -ity ; nombre ; education, happiness, ability / -ful, -less, -able, -ous, -ive ; adjetivo ; useful, reliable, famous / -ly ; adverbio ; quickly / -ise, -en ; verbo ; modernise, widen | fila 1 | fila 2 | fila 3 | fila 4
-- Mira qué falta en la frase y elige el final.
-- *Happy* es adjetivo; *happi**ness***, nombre. ^1
-- *Rely* es verbo; *reli**able***, adjetivo. ^2
-- **-ly** casi siempre hace adverbios. ^3
-- Otras cambian por dentro: *strong*, *strength*; *long*, *length*.
+% palabra happi-ness / reli-able / quick-ly / modern-ise | parte | 1.2 azul nombre: felicidad | 2.2 naranja adjetivo: fiable | 3.2 verde adverbio: rápido | 4.2 rojo verbo: modernizar
+- Mira qué falta en la frase y elige el final. ^0
+- Cada palabra es una raíz y un final. ^1
+- **-ness**, **-tion**, **-ment**, **-ity**: nombres. *Happy* es adjetivo; *happi**ness***, nombre. ^2
+- **-able**, **-ful**, **-less**, **-ous**: adjetivos. *Rely* es verbo; *reli**able***, adjetivo. ^3
+- **-ly** casi siempre hace adverbios. ^4
+- **-ise**, **-en**: verbos. Otras cambian por dentro: *strong*, *strength*; *long*, *length*. ^5
 pre: *She spoke ___ (quiet).* ¿Qué forma va? | *quietly* => Dice cómo habló: es un adverbio. | *quietness* => Es un nombre. | *quieter* => Compararía con algo.
 ## Cinco maneras de decir no
 % palabra un-happy / im-possible / il-legal / ir-regular / dis-agree | parte | 1.1 rojo un- | 2.1 rojo im-, ante p | 3.1 rojo il-, ante l | 4.1 rojo ir-, ante r | 5.1 rojo dis-
@@ -634,16 +665,17 @@ idea: A small word after the verb and the meaning changes completely.
 - *Look **up***, consultar. ^2
 - La partícula no adorna: cambia el verbo entero.
 ## Los que más salen
-% red [puzzle] Phrasal verbs | [flag] give up => rendirse, dejar de ; [search] find out => averiguar ; [calendar-clock] put off => aplazar ; [arrow-right] carry on => continuar ; [battery-low] run out of => quedarse sin
-- *I **gave up** chocolate*: dejé el chocolate. ^1
-- *They **put off** the match*: lo aplazaron. ^3
-- *We've **run out of** milk*: no queda leche. ^5
+% dib 100 56 | fig a 14 13 14 azul persona & ico a1 25 11 4.4 gris flag & t 18 25 give up :: Give up: rendirse, dejar de | ico b 50 12 6.4 verde search & t 50 25 find out :: Find out: averiguar | ico c 82 12 6.4 naranja calendar-clock & t 82 25 put off :: Put off: aplazar | fig d 26 38 14 lila persona & flecha 32 38 43 38 lila & t 34 50 carry on :: Carry on: continuar | ico e 70 38 6.4 rojo battery-low & t 70 50 run out of :: Run out of: quedarse sin
+- *I **gave up** chocolate*: dejé el chocolate. ^0
+- *I **found out** the truth*: averigüé la verdad. ^1
+- *They **put off** the match*: lo aplazaron. ^2
+- *She **carried on***: siguió. ^3
+- *We've **run out of** milk*: no queda leche. ^4
 pre: *I've given up sugar.* ¿Qué toma ahora con el café? | El café solo => *Give up* es dejar algo. | Mucho azúcar => Lo ha dejado. | Azúcar prestado => *Give up* no es pedir ni dar.
 ## Make o do
-% compara filas: Idea ; Va con | [hammer] make: creas algo nuevo ; a mistake, a decision, friends, progress | [list-checks] do: haces una tarea ; homework, exercise, research, harm
-- ***Make***: antes no estaba, y ahora sí. ^1
-- ***Do***: una actividad que hay que hacer. ^1
-- Hay más parejas fijas: ***take** a photo*, ***have** a shower*, ***take** part*.
+% dib 100 56 | punt 50 4 50 50 gris & fig a 12 22 18 naranja persona & ico h 23 17 4.4 gris hammer & flecha 28 23 34 23 gris & ico c 41 22 6 ambar croissant & t 25 39 make a cake & t 25 46 antes no estaba :: make: a mistake, a decision, friends, progress | fig b 62 22 18 azul persona & poli papel 74,12 92,12 92,32 74,32 & linea 80 17 89 17 gris & linea 80 22 89 22 gris & linea 80 27 89 27 gris & +bola c1 77 17 1.3 verde & +bola c2 77 22 1.3 verde & +bola c3 77 27 1.3 verde & t 75 39 do homework & t 75 46 había que hacerlo :: do: exercise, research, the shopping, harm
+- ***Make***: creas algo. Antes no estaba, y ahora sí. ^0
+- ***Do***: una actividad que hay que hacer. Hay más parejas fijas: ***take** a photo*, ***have** a shower*, ***take** part*. ^1
 ! Traducir cada parte por separado: *give up* no tiene nada que ver con dar ni con arriba.
 > Pueden pedir el significado de un *phrasal verb* del texto o que lo uses en la redacción.
 parejas: Significado | give up = dejar de hacer algo, rendirse ; look after = cuidar ; find out = averiguar ; put off = aplazar ; carry on = continuar ; run out of = quedarse sin
@@ -661,14 +693,20 @@ escribe: Write a short paragraph (50 words) about yesterday using *get up*, *loo
 # confusing-words | How it sounds, and words people confuse | Vocabulary
 idea: *Worked* and *wanted* don't end the same way. *Lose* and *miss* don't either.
 ## Tres sonidos para -ed
-% compara filas: Suena ; Ejemplos ; Cuándo | [volume-x] /t/: seco ; worked, washed ; tras sonido sordo: k, p, s, sh | [volume-1] /d/: suave ; played, lived ; tras vocal o sonido sonoro | [volume-2] /ɪd/: una sílaba más ; wanted, needed ; tras t o d
-- Se escribe igual y suena distinto.
-- *Worked* suena /wɜːkt/: una sola sílaba. ^2
-- Solo tras **t** o **d** añade una sílaba: *want-ed*. ^2
+% palabra work-ed / play-ed / want-ed | parte | 1.2 rojo /t/, seco | 2.2 azul /d/, suave | 3.2 verde /ɪd/, una sílaba más
+- Se escribe igual y suena distinto. ^0
+- Mira en qué acaba el verbo. ^1
+- Tras un sonido sordo (*k, p, s, sh*), **/t/**. *Worked* suena /wɜːkt/: una sola sílaba. ^2
+- Tras vocal o sonido sonoro, **/d/**: *played*, *lived*. ^3
+- Solo tras **t** o **d** añade una sílaba: *want-ed*. ^4
 ## Riman, aunque no lo parezca
-% red [volume-2] El mismo sonido: /uː/ | [wind] through ; [droplet] blue ; [footprints] shoe ; [apple] fruit ; [moon] moon
-- *Through*, *blue*, *shoe*: tres escrituras y una sola vocal. ^3
-- Si preguntan por el sonido, **dilo en voz baja**. No mires las letras.
+% dib 100 56 | ico s 50 28 8 rosa volume-2 & t 50 41 /uː/ :: Una sola vocal, larga | ico a 14 12 6 azul droplet & t 14 23 blue & flecha 41 23 22 14 rosa :: blue | ico b 86 12 6 tierra footprints & t 86 23 shoe & flecha 59 23 78 14 rosa :: shoe | ico c 14 38 6 rojo apple & t 14 49 fruit & flecha 41 32 22 37 rosa :: fruit | ico d 86 38 6 ambar moon & t 86 49 moon & flecha 59 32 78 37 rosa :: moon | ico e 50 8 5 gris wind & t 62 8 through :: Y through también
+- Escucha solo la vocal: /uː/. ^0
+- *Blue*. ^1
+- *Shoe*. ^2
+- *Fruit*. ^3
+- *Moon*: cuatro escrituras y una sola vocal. ^4
+- Si preguntan por el sonido, **dilo en voz baja**. No mires las letras. ^5
 pre: ¿Cuál rima con *blue*? | *through* => Se escribe distinto y suena igual. | *though* => Rima con *go*. | *tough* => Rima con *stuff*.
 ## Se parecen y no son lo mismo
 % dib 100 56 | poli azul 15,15 17.5,9.5 24,7 30.5,9.5 33,15 & linea 24 14 24 32 tinta & fig a 16 33 27 verde persona & t 22 51 sensible & fig b 74 33 27 rosa mujer & +bola l1 71.7 27.5 1 azul & +bola l2 76.3 28.5 1 azul & ico c 91 16 5 gris clapperboard & t 76 51 sensitive :: Uno lleva paraguas por si acaso. Otra llora con las películas | ! fig c 26 25 36 ambar casa & ico k 26 35 4.4 azul key & flecha 44 34 58 34 gris & fig p 70 31 28 verde persona & t 50 51 I left my keys at home :: Con un lugar detrás, *leave*. *Forget* es olvidar un dato | ! fig t 62 27 26 rojo tranvia & flecha 80 36 95 36 gris & fig p 14 31 28 verde persona & t 50 51 I missed the train :: Un tren se pierde con *miss*. Las llaves, con *lose* | ! ico m 14 20 8 azul briefcase & flecha 24 20 34 20 gris & ico d 44 20 8 ambar coins & t 29 38 earn a salary & ico g 80 20 9 verde trophy & t 80 38 win a match :: Trabajando, *earn*. Compitiendo, *win*
@@ -709,10 +747,13 @@ idea: Fifteen minutes, four paragraphs and two reasons with an example each.
 - *On the one hand… On the other hand…* ^2
 pre: En un *for and against*, el segundo párrafo dice *I think it's terrible*. ¿Qué falla? | Ha opinado demasiado pronto => La opinión va al final. | Ha usado un verbo prohibido => *Think* vale, pero al final. | Ha escrito poco => El problema es el lugar, no la cantidad.
 ## Los conectores son bisagras
-% red [link] Linkers | [play] Empezar => to begin with, first of all ; [plus] Añadir => moreover, what is more ; [undo-2] Contrastar => however, on the other hand ; [arrow-right] Resultado => therefore, as a result ; [flag] Acabar => in conclusion, all in all
-- Uno por idea. Más de uno por frase, estorba.
-- *Moreover* suma. *However* da la vuelta. ^3
-- Casi todos llevan **coma** detrás. ^5
+% hoja {a:To begin with,} phones are useful in class. {b:Moreover,} they make trips safer. {c:However,} they can distract us. {d:Therefore,} we need clear rules. {e:All in all,} we should learn to use them well. | m a azul empieza | m b verde suma | m c rojo da la vuelta | m d ambar resultado | m e lila acaba
+- Cada idea se abre con una bisagra. Más de una por frase, estorba. ^0
+- Para empezar: *to begin with*, *first of all*. ^1
+- *Moreover* y *what is more* suman. ^2
+- *However* y *on the other hand* dan la vuelta. ^3
+- *Therefore* y *as a result* sacan la consecuencia. ^4
+- *All in all* e *in conclusion* cierran. Casi todos llevan **coma** detrás. ^5
 ## Although, despite, however
 % cambia a Although / b it was raining, / c we went out => a Despite / b the rain, / c we went out => c We went out. / a However, / b it was raining.
 - ***Although***: detrás, una frase con verbo. ^0
@@ -748,12 +789,15 @@ idea: A friend gets contractions; a stranger gets full forms. And nobody gets *p
 - Contracciones: *I'm*, *we're*. ^2
 - *Write soon*, *Take care*, *Best*. ^3
 ## Una carta a quien no conoces
-% compara filas: Saludo ; Pides ; Despedida | [smile] Informal: Hi Tom, ; Can you send me…? ; Best, | [briefcase] Formal: Dear Sir or Madam, ; I would like to know whether… ; Yours faithfully,
+% hoja {a:Hi Tom,} / {b:I'm writing} about your English course. / {c:Can you tell me the price?} / {d:Best,} / Ana | c a Dear Sir or Madam, | c b I am writing | c c I would like to know the price. | c d Yours faithfully,
+- Así escribes a un amigo. Vamos a ponerle corbata. ^0
+- El saludo, sin nombre. Si lo sabes: *Dear Ms Hill*. ^1
 - Sin contracciones: *I **am** writing to…* ^2
-- Si sabes el nombre: *Dear Ms Hill*, y acabas con *Yours sincerely*. ^3
+- Pides con rodeos: *I would like to know…* ^3
+- Y la despedida. Con *Dear Ms Hill*, acabas en *Yours sincerely*. ^4
 pre: Una carta formal empieza con *I'm writing to…* ¿Qué corriges? | *I am writing to…* => En lo formal no hay contracciones. | *I write to…* => Se usa el presente continuo. | *Hi, I'm writing…* => Todavía es más informal.
 ## Los errores que se repiten
-% hoja {a:People is} happy here. / {b:Is} important to sleep. / I am {c:agree} with you. / She has {d:blues} eyes. / He {e:live} in Leeds. | c a People are | c b It is | c c I agree | c d blue | c e lives
+% hoja {a:People is} happy here. / {b:Is} important to sleep. / {c:I am agree} with you. / She has {d:blues} eyes. / He {e:live} in Leeds. | c a People are | c b It is | c c I agree | c d blue | c e lives
 - *People* es **plural**. ^1
 - Toda frase necesita **sujeto**: *it is…* ^2
 - *Agree* ya es un verbo. ^3
@@ -781,7 +825,7 @@ idea: Someone can't read the text. You tell them what they need, in words they u
 - Tú lo lees. ^1
 - Y le cuentas **lo que necesita**, no todo. ^2
 ## Cuatro preguntas antes de hablar
-% cadena [user] ¿Para quién? => decide el tono > [target] ¿Qué necesita? => dos o tres ideas > [message-circle] ¿Cómo lo digo? => con palabras sencillas > [lightbulb] ¿Algo raro? => explícalo
+% dib 100 56 | poli papel 4,12 24,12 24,40 4,40 & linea 8 18 20 18 gris & linea 8 23 20 23 gris & linea 8 28 20 28 gris & linea 8 33 16 33 gris & t 14 46 el cartel & fig a 46 27 24 azul persona & t 46 46 tú & fig b 86 28 22 verde persona & t 86 46 tu amiga :: ¿Para quién? Decide el tono | +poli ambar 7,16 21,16 21,20 7,20 & +poli ambar 7,26 21,26 21,30 7,30 & flecha 27 24 37 24 ambar :: ¿Qué necesita? Dos o tres ideas | flecha 55 24 76 24 verde & ico m 66 16 5 verde message-circle :: ¿Cómo lo digo? Con palabras sencillas | ico l 66 34 5 ambar lightbulb & t 66 42.5 una pista más :: ¿Algo raro? Explícalo
 - Para una amiga: *you can't*. Para el periódico escolar: *students are not allowed to*. ^0
 - Quédate con dos o tres ideas. ^1
 - Dilo con **tus palabras**. ^2
@@ -831,9 +875,9 @@ idea: Start with what stands out. And say no without sounding rude.
 - *They fell **to** 30*: donde acaban. ^3
 pre: *Sales fell to 30.* Antes eran 100. ¿Cuánto han bajado? | 70 => *To* dice dónde acaban: en 30. | 30 => Eso sería *fell by 30*. | 130 => Bajar no puede sumar.
 ## Decir que no, con suavidad
-% compara filas: Dices ; Suena | [hand] Directo: You can't park here ; seco | [smile] Suave: I'm afraid you can't park here ; amable
-- *I'm afraid…* no es que tengas miedo: es *lo siento, pero*. ^1
-- También *Unfortunately…* y *You might want to…* ^2
+% dib 100 56 | punt 50 4 50 50 gris & fig a 25 25 20 rojo persona & ico a1 37 14 5 rojo hand & t 25 41 You can't park here. & t 25 48 seco :: Correcto, pero suena a regañina | fig b 75 25 20 verde persona & ico b1 87 14 5 verde smile & t 75 41 I'm afraid you can't. & t 75 48 amable :: I'm afraid: lo siento, pero
+- El mensaje es el mismo: aquí no se aparca. ^0
+- *I'm afraid…* no es que tengas miedo: es *lo siento, pero*. También *Unfortunately…* y *You might want to…* ^1
 ! Confundir *by* y *to*: *rose by 10* es la diferencia; *rose to 10*, donde acaba.
 > Describir un gráfico sencillo o responder con tono formal puede aparecer en la tarea de mediación.
 clasifica: ¿Para qué te sirve? | Contar un gráfico: Almost half of, It rose to, More than ; Decir que no con tacto: I'm afraid, Unfortunately, You might want to

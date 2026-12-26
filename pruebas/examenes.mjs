@@ -37,7 +37,7 @@ const x = {}; x.window = x; vm.createContext(x); for (const f of ['data/explicac
 const falla = (k, q, d = '') => { mal++; console.log('✗', k, q, d); }, FUN = { exp: Math.exp, sin: Math.sin, cos: Math.cos, ln: Math.log, sqrt: Math.sqrt, cbrt: Math.cbrt, abs: Math.abs, pi: Math.PI, e: Math.E };
 const fn = s => { const f = Function(...Object.keys(FUN), 'x', `return ${s.replace(/\^/g, '**').replace(/(^|[(+*/])-(\w+|\([^()]*\))\*\*/g, '$1-1*$2**')}`); return z => f(...Object.values(FUN), z); };
 let nt = 0, nf = 0; for (const k in x.EXPL) {
-  const e = x.EXPL[k]; if (!e) { falla(k, 'explicación vacía'); continue; } const L = [e.tema, e.idea, ...e.errores]; for (const a of e.apartados) { L.push(...a.pasos, a.resultado); if (!a.pasos.length || !a.resultado) falla(k, 'apartado sin pasos o sin resultado', a.label); }
+  const e = x.EXPL[k]; if (!e) { falla(k, 'explicación vacía'); continue; } const L = [e.tema, e.idea, ...e.errores]; for (const a of e.apartados) { L.push(...a.pasos, a.resultado); for (const r of a.rub || []) L.push(r.t); for (const c of a.cor || []) L.push(c.n); if (!a.pasos.length || !a.resultado && !a.rub && !a.cor) falla(k, 'apartado sin pasos o sin resultado', a.label); }
   for (const s of L) {
     nt++; if (/soluci[óo]n oficial/i.test(s)) falla(k, 'llama oficial a una solución nuestra', s.slice(0, 80)); if ((s.match(/\$/g) || []).length % 2) falla(k, 'fórmula sin cerrar', s.slice(0, 80));
     for (const [, m] of s.matchAll(/\$([^$]*)\$/g)) { const q = m.replace(/\\(?:left|right)/g, '').replace(/\{,\}/g, '.').replace(/\\\{[^{}]*\\\}|\[[^\[\]()]*[\])]|\([^()]*\)/g, ''); if (/(?:=|\\ne(?:q)?|\\approx|\\cdot|[<>+])\s*-?\d+,\d/.test(q)) falla(k, 'coma que se puede leer como decimal o como lista', m.slice(0, 80)); }

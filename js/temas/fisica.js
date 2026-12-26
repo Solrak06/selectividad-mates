@@ -68,7 +68,7 @@ ver: dib 100 56 | punt 8 8 97 8 gris & t 80 4 $E_p=0$ | curva azul 13,56 18,38.7
 ? ¿Qué significa que un campo sea conservativo? :: Que el trabajo entre dos puntos no depende del camino. En una trayectoria cerrada es cero.
 ? ¿Por qué la energía potencial gravitatoria es negativa? :: Porque el cero se pone en el infinito, y acercar dos masas que se atraen libera energía.
 guia: ¿A qué distancia de la Tierra se anula el campo entre la Tierra y la Luna? La masa de la Tierra es 81 veces la de la Luna.
-ver: dib 100 42 | bola T 14 18 9 azul Tierra & bola L 91 18 4 gris Luna | bola P 82 18 1.5 rojo P & flecha 82 10 73 10 azul $g_T$ & flecha 82 10 91 10 naranja $g_L$ :: Las dos flechas se compensan | cota 14 31 82 31 tinta $x$ & cota 82 31 91 31 rojo & t 86.5 36 $d-x$ | T 48 39 $x=0{,}9\,d$ :: Está mucho más cerca de la Luna ^0
+ver: dib 100 42 | bola T 14 18 9 azul Tierra & bola L 91 18 4.6 gris Luna | bola P 82 18 1.5 rojo P & flecha 82 10 73 10 azul $g_T$ & flecha 82 10 91 10 naranja $g_L$ :: Las dos flechas se compensan | cota 14 31 82 31 tinta $x$ & cota 82 31 91 31 rojo & t 86.5 36 $d-x$ | T 48 39 $x=0{,}9\,d$ :: Está mucho más cerca de la Luna ^0
 paso: ¿Cómo son los dos campos en ese punto? | Iguales y opuestos => Uno tira hacia la Tierra y el otro hacia la Luna. | Iguales y con el mismo sentido => Entonces se sumarían. | Mayor el de la Tierra => Entonces el total no sería cero.
 paso: ¿Qué ecuación lo expresa? | $\dfrac{81}{x^2}=\dfrac{1}{(d-x)^2}$ => $G$ y $M_L$ se van de los dos lados. | $\dfrac{81}{x}=\dfrac{1}{d-x}$ => Falta el cuadrado: eso igualaría potenciales. | $81x^2=(d-x)^2$ => La distancia va dividiendo.
 paso num: Con raíces queda $9(d-x)=x$. ¿Qué fracción de $d$ es $x$? | 0,9 | => $10x=9d$. Con $d=3{,}84\cdot10^8$ m salen $3{,}46\cdot10^8$ m.
@@ -204,9 +204,10 @@ idea: La luz llega estirada y el cielo guarda un resto de calor. Con eso se cuen
 - Al llegar, sus ondas son **más largas**: se han corrido hacia el rojo. ^1
 - El espacio se ha estirado mientras viajaba, y la luz con él. ^2
 ## Las pruebas del Big Bang
-% tabla Prueba ; Qué se observa / Expansión ; Las galaxias se alejan / Fondo de microondas ; Radiación a 2,7 K en todas direcciones / Elementos ligeros ; 75 % de hidrógeno y 25 % de helio | fila 1 Si todo se aleja, antes estuvo junto | fila 2 Es el resto del calor inicial | fila 3 Justo lo que predice el modelo
-- Si ahora todo se separa, hace mucho estuvo junto y muy caliente. ^1
-- Queda un resplandor de aquel calor por todo el cielo. ^2
+% dib 100 56 | bola a 50 25 2.6 ambar & bola b 44 21 2.2 azul & bola c 57 20 2.2 rosa & bola d 45 30 2.2 verde & bola e 56 30 2.2 lila & bola f 50 17 2 cian & t 50 40 galaxias :: Hace mucho, todo estaba junto y muy caliente | mueve b 44 21 18 11 & mueve c 57 20 82 9 & mueve d 45 30 20 39 & mueve e 56 30 83 38 & mueve f 50 17 50 5 & flecha 40 20 26 14.5 azul & flecha 61 19 74 12.5 rosa & flecha 40.5 32 27 37 verde & flecha 60 31.5 75 36.5 lila :: Prueba 1: las galaxias se alejan unas de otras | curva naranja 4.0,46.5 5.9,45.1 7.8,47.2 9.8,47.5 11.7,45.3 13.6,46.1 15.5,47.9 17.4,46.1 19.3,45.3 21.2,47.5 23.2,47.2 25.1,45.1 27.0,46.5 28.9,47.9 30.8,45.8 32.8,45.5 34.7,47.7 36.6,46.9 38.5,45.1 40.4,46.9 42.3,47.7 44.2,45.5 46.2,45.8 48.1,47.9 50.0,46.5 51.9,45.1 53.8,47.2 55.8,47.5 57.7,45.3 59.6,46.1 61.5,47.9 63.4,46.1 65.3,45.3 67.2,47.5 69.2,47.2 71.1,45.1 73.0,46.5 74.9,47.9 76.8,45.8 78.8,45.5 80.7,47.7 82.6,46.9 84.5,45.1 86.4,46.9 88.3,47.7 90.2,45.5 92.2,45.8 94.1,47.9 96.0,46.5 & t 50 52 2,7 K en todas direcciones :: Prueba 2: queda un resplandor frío por todo el cielo | ! poli azul 6,40 6,10 71,10 71,40 & poli ambar 71,40 71,10 93,10 93,40 & +t 38 25 hidrógeno: 75 % & +t 82 25 helio: 25 % :: Prueba 3: justo la mezcla que predice el modelo
+- Si ahora todo se separa, hace mucho estuvo junto y muy caliente. ^0
+- Las galaxias se alejan, y más deprisa las que están más lejos. ^1
+- Queda un resplandor de aquel calor por todo el cielo: el **fondo de microondas**. ^2
 - Y las cantidades de hidrógeno y helio cuadran. ^3
 - Edad aproximada del universo: **13 800 millones de años**. ^3
 pre: Hay un resplandor muy frío que llega de todo el cielo. ¿Qué es? | El resto del calor inicial => El universo se ha enfriado al crecer. | La luz de la Vía Láctea => Vendría de una sola banda del cielo. | El reflejo del Sol en el polvo => Llegaría de unas zonas, no de todas.
@@ -247,7 +248,8 @@ idea: Las líneas salen del más y entran en el menos. Una carga suelta busca si
 = Campo de una carga: $E=K\dfrac{|q|}{r^2}$
 = Potencial de una carga: $V=K\dfrac{q}{r}$
 ## Dónde va el signo
-% tabla Magnitud ; ¿Pongo el signo? ; Por qué / Fuerza $F$ ; No ; Es un módulo / Campo $E$ ; No ; El signo va en el dibujo / Potencial $V$ ; Sí ; Es un número / Energía $E_p$ ; Sí ; Es un número | fila 2 Vectores: módulo y flecha | fila 3 Números: con su signo
+% dib 100 56 | punt 50 4 50 48 gris & bola q 12 24 6 azul − & bola p 40 24 1.6 tinta & t 40 29.5 P & t 25 48 flechas: $F$ y $E$ :: Una carga negativa y un punto P | flecha 38 24 24 24 rojo & t 30 18 $E=K\frac{|q|}{r^2}$ :: Módulo sin signo; el sentido, en el dibujo | bola r 62 24 6 azul − & bola s 90 24 1.6 tinta & t 90 29.5 P & t 77 13 $V=K\frac{q}{r}$ & t 77 38 sale negativo & t 75 48 números: $V$ y $E_p$ :: Aquí sí: el signo de la carga va en la fórmula
+- Hay magnitudes que son flechas y magnitudes que son números. ^0
 - Fuerza y campo son flechas: calcula el módulo y decide el sentido en el dibujo. ^1
 - Potencial y energía son números: el signo de la carga **sí** se pone. ^2
 = Energía potencial: $E_p=K\dfrac{q_1q_2}{r}$
@@ -661,10 +663,10 @@ pre: Un ruido pasa de 60 a 80 dB. ¿Cuánto ha crecido la intensidad? | 100 vece
 - Diez veces más, 10 dB más. ^2
 ej: A 2 m de un altavoz se miden 80 dB. ¿Cuántos se miden a 20 m? || La distancia se multiplica por 10, así que la intensidad se divide entre 100. $\Delta\beta=10\log\dfrac1{100}=-20$ dB, luego quedan 60 dB.
 ## Fuerte, agudo, distinto
-% tabla Cualidad ; De qué depende ; Ejemplo / Intensidad ; Amplitud ; Fuerte o flojo / Tono ; Frecuencia ; Agudo o grave / Timbre ; Forma de la onda ; Violín o flauta | fila 1 Subir el volumen | fila 2 Cambiar de nota | fila 3 La misma nota, otro instrumento
-- Más amplitud, más fuerte. ^1
-- Más frecuencia, más agudo. ^2
-- La forma de la onda distingue un instrumento de otro. ^3
+% dib 100 56 | curva azul 6.0,13.0 7.1,11.5 8.2,10.4 9.4,10.0 10.5,10.4 11.6,11.5 12.8,13.0 13.9,14.5 15.0,15.6 16.1,16.0 17.2,15.6 18.4,14.5 19.5,13.0 20.6,11.5 21.8,10.4 22.9,10.0 24.0,10.4 25.1,11.5 26.2,13.0 27.4,14.5 28.5,15.6 29.6,16.0 30.8,15.6 31.9,14.5 33.0,13.0 34.1,11.5 35.2,10.4 36.4,10.0 37.5,10.4 38.6,11.5 39.8,13.0 40.9,14.5 42.0,15.6 43.1,16.0 44.2,15.6 45.4,14.5 46.5,13.0 47.6,11.5 48.8,10.4 49.9,10.0 51.0,10.4 52.1,11.5 53.2,13.0 54.4,14.5 55.5,15.6 56.6,16.0 57.8,15.6 58.9,14.5 60.0,13.0 & curva azul 6.0,35.0 7.1,30.5 8.2,27.2 9.4,26.0 10.5,27.2 11.6,30.5 12.8,35.0 13.9,39.5 15.0,42.8 16.1,44.0 17.2,42.8 18.4,39.5 19.5,35.0 20.6,30.5 21.8,27.2 22.9,26.0 24.0,27.2 25.1,30.5 26.2,35.0 27.4,39.5 28.5,42.8 29.6,44.0 30.8,42.8 31.9,39.5 33.0,35.0 34.1,30.5 35.2,27.2 36.4,26.0 37.5,27.2 38.6,30.5 39.8,35.0 40.9,39.5 42.0,42.8 43.1,44.0 44.2,42.8 45.4,39.5 46.5,35.0 47.6,30.5 48.8,27.2 49.9,26.0 51.0,27.2 52.1,30.5 53.2,35.0 54.4,39.5 55.5,42.8 56.6,44.0 57.8,42.8 58.9,39.5 60.0,35.0 & ico a 76 13 5 azul volume-1 & ico b 76 35 5 azul volume-2 & t 90 13 flojo & t 90 35 fuerte :: Intensidad: la altura de la onda | ! curva rojo 6.0,13.0 7.1,11.4 8.2,10.0 9.4,8.8 10.5,7.8 11.6,7.2 12.8,7.0 13.9,7.2 15.0,7.8 16.1,8.8 17.2,10.0 18.4,11.4 19.5,13.0 20.6,14.6 21.8,16.0 22.9,17.2 24.0,18.2 25.1,18.8 26.2,19.0 27.4,18.8 28.5,18.2 29.6,17.2 30.8,16.0 31.9,14.6 33.0,13.0 34.1,11.4 35.2,10.0 36.4,8.8 37.5,7.8 38.6,7.2 39.8,7.0 40.9,7.2 42.0,7.8 43.1,8.8 44.2,10.0 45.4,11.4 46.5,13.0 47.6,14.6 48.8,16.0 49.9,17.2 51.0,18.2 52.1,18.8 53.2,19.0 54.4,18.8 55.5,18.2 56.6,17.2 57.8,16.0 58.9,14.6 60.0,13.0 & curva rojo 6.0,35.0 6.8,31.5 7.5,29.3 8.3,29.3 9.1,31.5 9.9,35.0 10.6,38.5 11.4,40.7 12.2,40.7 12.9,38.5 13.7,35.0 14.5,31.5 15.3,29.3 16.0,29.3 16.8,31.5 17.6,35.0 18.3,38.5 19.1,40.7 19.9,40.7 20.7,38.5 21.4,35.0 22.2,31.5 23.0,29.3 23.7,29.3 24.5,31.5 25.3,35.0 26.1,38.5 26.8,40.7 27.6,40.7 28.4,38.5 29.1,35.0 29.9,31.5 30.7,29.3 31.5,29.3 32.2,31.5 33.0,35.0 33.8,38.5 34.5,40.7 35.3,40.7 36.1,38.5 36.9,35.0 37.6,31.5 38.4,29.3 39.2,29.3 39.9,31.5 40.7,35.0 41.5,38.5 42.3,40.7 43.0,40.7 43.8,38.5 44.6,35.0 45.3,31.5 46.1,29.3 46.9,29.3 47.7,31.5 48.4,35.0 49.2,38.5 50.0,40.7 50.7,40.7 51.5,38.5 52.3,35.0 53.1,31.5 53.8,29.3 54.6,29.3 55.4,31.5 56.1,35.0 56.9,38.5 57.7,40.7 58.5,40.7 59.2,38.5 60.0,35.0 & ico c 76 13 5 rojo drum & ico d 76 35 5 rojo bell & t 90 13 grave & t 90 35 agudo :: Tono: cuántas ondas caben en un segundo | ! curva verde 6.0,13.0 7.1,10.5 8.2,8.4 9.4,7.0 10.5,6.5 11.6,7.0 12.8,8.4 13.9,10.5 15.0,13.0 16.1,15.5 17.2,17.6 18.4,19.0 19.5,19.5 20.6,19.0 21.8,17.6 22.9,15.5 24.0,13.0 25.1,10.5 26.2,8.4 27.4,7.0 28.5,6.5 29.6,7.0 30.8,8.4 31.9,10.5 33.0,13.0 34.1,15.5 35.2,17.6 36.4,19.0 37.5,19.5 38.6,19.0 39.8,17.6 40.9,15.5 42.0,13.0 43.1,10.5 44.2,8.4 45.4,7.0 46.5,6.5 47.6,7.0 48.8,8.4 49.9,10.5 51.0,13.0 52.1,15.5 53.2,17.6 54.4,19.0 55.5,19.5 56.6,19.0 57.8,17.6 58.9,15.5 60.0,13.0 & curva verde 6.0,33.5 6.8,29.9 7.5,27.9 8.3,27.9 9.1,29.6 9.9,31.7 10.6,33.2 11.4,33.6 12.2,32.9 12.9,32.0 13.7,31.7 14.5,32.5 15.3,34.1 16.0,35.9 16.8,37.3 17.6,38.1 18.3,38.6 19.1,39.4 19.9,40.5 20.7,41.8 21.4,42.3 22.2,41.4 23.0,38.8 23.7,34.9 24.5,31.0 25.3,28.3 26.1,27.7 26.8,28.9 27.6,31.0 28.4,32.9 29.1,33.6 29.9,33.2 30.7,32.2 31.5,31.7 32.2,32.1 33.0,33.5 33.8,35.3 34.5,36.9 35.3,37.9 36.1,38.5 36.9,39.1 37.6,40.1 38.4,41.4 39.2,42.3 39.9,41.9 40.7,39.8 41.5,36.3 42.3,32.2 43.0,29.0 43.8,27.6 44.6,28.3 45.3,30.3 46.1,32.3 46.9,33.5 47.7,33.4 48.4,32.5 49.2,31.8 50.0,31.8 50.7,33.0 51.5,34.7 52.3,36.5 53.1,37.6 53.8,38.3 54.6,38.8 55.4,39.7 56.1,41.0 56.9,42.1 57.7,42.2 58.5,40.7 59.2,37.6 60.0,33.5 & ico e 76 13 5 verde wind & ico f 76 35 5 verde guitar & t 90 13 flauta & t 90 35 guitarra :: Timbre: la forma. La misma nota, otro instrumento
+- **Intensidad**: más amplitud, más fuerte. ^0
+- **Tono**: más frecuencia, más agudo. ^1
+- **Timbre**: la forma de la onda distingue un instrumento de otro. ^2
 ! Sumar decibelios: 60 dB más 60 dB son unos 63 dB, no 120.
 ! Usar logaritmo neperiano en lugar de decimal.
 > Aparece mucho: dos focos iguales sonando a la vez, o a qué distancia deja de oírse un sonido.
@@ -738,7 +740,7 @@ idea: Onda y partícula. Al entrar en el agua frena, y al frenar se dobla.
 - Las de la derecha llevan más energía: por eso los rayos X y gamma son peligrosos. ^2
 = Velocidad de la luz: $c=\lambda f=3\cdot10^8\ \text{m/s}$
 ## ¿Onda o partícula?
-% tiempo 1704 Newton: partículas ; 1801 Young ve interferencias ; 1865 Maxwell: onda electromagnética ; 1905 Einstein: también va en fotones
+% dib 100 56 | linea 72 6 72 20 gris & linea 72 30 72 44 gris & ico s 10 25 7 ambar sun & corre ambar 7 14 18,25 94,25 & n1=T 45 8 1704 & n2=t 45 14 Newton :: Newton: la luz son partículas | ! linea 34 6 34 17 gris & linea 34 21 34 29 gris & linea 34 33 34 44 gris & ico s2 9 25 6 ambar sun & arco 34 19 10 -60 60 azul & arco 34 19 20 -50 50 azul & arco 34 31 10 -60 60 azul & arco 34 31 20 -50 50 azul & arco 34 19 30 -35 35 azul & arco 34 31 30 -35 35 azul & linea 80 6 80 44 tinta & caja r1 84 25 4 6 ambar & caja r2 84 14 4 4 ambar & caja r3 84 36 4 4 ambar & T 91 7 1801 & t 20 8 Young & t 90 50 franjas :: Young: pasa por dos rendijas y hace franjas, como las olas | ! curva rojo 6.0,25.0 7.8,21.5 9.7,18.3 11.5,15.9 13.3,14.4 15.2,14.0 17.0,14.8 18.8,16.7 20.7,19.5 22.5,22.9 24.3,26.4 26.2,29.9 28.0,32.8 29.8,34.9 31.7,35.9 33.5,35.8 35.3,34.5 37.2,32.3 39.0,29.2 40.8,25.7 42.7,22.2 44.5,18.9 46.3,16.3 48.2,14.6 50.0,14.0 51.8,14.6 53.7,16.3 55.5,18.9 57.3,22.2 59.2,25.7 61.0,29.2 62.8,32.3 64.7,34.5 66.5,35.8 68.3,35.9 70.2,34.9 72.0,32.8 73.8,29.9 75.7,26.4 77.5,22.9 79.3,19.5 81.2,16.7 83.0,14.8 84.8,14.0 86.7,14.4 88.5,15.9 90.3,18.3 92.2,21.5 94.0,25.0 & curva azul 6.0,25.0 9.0,26.4 11.9,27.7 14.5,28.7 16.8,29.3 18.8,29.4 20.3,29.1 21.5,28.3 22.5,27.2 23.2,25.9 23.9,24.4 24.6,23.1 25.5,21.9 26.6,21.1 28.1,20.6 30.0,20.7 32.2,21.2 34.8,22.1 37.6,23.3 40.6,24.7 43.6,26.1 46.5,27.4 49.2,28.5 51.6,29.2 53.6,29.4 55.2,29.2 56.5,28.5 57.5,27.4 58.3,26.1 58.9,24.7 59.6,23.3 60.5,22.1 61.5,21.2 63.0,20.7 64.8,20.6 66.9,21.1 69.5,21.9 72.2,23.1 75.2,24.4 78.2,25.9 81.1,27.2 83.9,28.3 86.3,29.1 88.4,29.4 90.1,29.3 91.5,28.7 92.5,27.7 93.3,26.4 94.0,25.0 & flecha 86 45 97 45 tinta & T 50 6 1865 & t 24 45 eléctrico & t 58 45 magnético :: Maxwell: es una onda electromagnética | ! poli gris 60,44 60,8 66,8 66,44 & corre ambar 5 16 8,14 59,26 & bola e 78 20 2.4 azul & bola e2 88 30 2.4 azul & flecha 68 24 75 21 azul & flecha 68 28 85 30 azul & T 30 40 1905 & t 88 13 electrones & t 63 49 metal :: Einstein: además llega en paquetes, los fotones
 - Newton pensaba que la luz eran partículas. Huygens, que era una onda. ^0
 - Las interferencias de Young le dieron la razón a la onda. ^1
 - Maxwell descubrió que es una onda **electromagnética**. ^2
@@ -872,9 +874,10 @@ idea: Un ojo que enfoca antes de tiempo se arregla con un vidrio. Un espejo tamb
 - **Hipermetropía**: se juntarían detrás. ^3
 - Se corrige con una convergente. ^4
 ## Otros defectos
-% tabla Defecto ; Qué pasa ; Lente / Miopía ; Enfoca antes ; Divergente / Hipermetropía ; Enfoca detrás ; Convergente / Astigmatismo ; Córnea desigual ; Cilíndrica / Presbicia ; Cristalino rígido ; Convergente, para cerca | fila 3 Líneas borrosas según su dirección | fila 4 La vista cansada
-- **Astigmatismo**: la córnea no es igual en todas direcciones. ^1
-- **Presbicia**: con la edad, el cristalino pierde flexibilidad. ^2
+% dib 100 56 | linea 28.0 24.0 41.0 24.0 tinta & linea 27.5 26.0 38.7 32.5 tinta & linea 26.0 27.5 32.5 38.7 tinta & linea 24.0 28.0 24.0 41.0 tinta & linea 22.0 27.5 15.5 38.7 tinta & linea 20.5 26.0 9.3 32.5 tinta & linea 20.0 24.0 7.0 24.0 tinta & linea 20.5 22.0 9.3 15.5 tinta & linea 22.0 20.5 15.5 9.3 tinta & linea 24.0 20.0 24.0 7.0 tinta & linea 26.0 20.5 32.5 9.3 tinta & linea 27.5 22.0 38.7 15.5 tinta & t 24 47 lo que hay & bola o 74 24 17 papel & +bola c 58 24 5 azul & t 76 47 córnea redonda :: Un ojo sin defecto ve igual de nítidas todas las líneas | ! linea 28.0 24.0 41.0 24.0 tinta & linea 27.5 26.0 38.7 32.5 tinta & linea 26.0 27.5 32.5 38.7 claro & linea 24.0 28.0 24.0 41.0 claro & linea 22.0 27.5 15.5 38.7 claro & linea 20.5 26.0 9.3 32.5 tinta & linea 20.0 24.0 7.0 24.0 tinta & linea 20.5 22.0 9.3 15.5 tinta & linea 22.0 20.5 15.5 9.3 claro & linea 24.0 20.0 24.0 7.0 claro & linea 26.0 20.5 32.5 9.3 claro & linea 27.5 22.0 38.7 15.5 tinta & t 24 47 lo que ve & bola o2 74 24 17 papel & +forma azul 60,17 56,20 54.4,24 56,28 60,31 61.6,24 & t 76 47 córnea ovalada & t 80 3.6 lente cilíndrica :: Astigmatismo: unas direcciones se ven borrosas | ! fig p 20 28 28 gris persona & linea 24 27 60 25 gris & fig l 66 23 11 rojo libro & t 45 19 lejos & ico g 88 15 6 azul glasses & t 86 26 convergentes & t 20 48 vista cansada :: Presbicia: el cristalino se endurece y no enfoca de cerca
+- Hay defectos que no son miopía ni hipermetropía. ^0
+- **Astigmatismo**: la córnea no es igual en todas direcciones. Se corrige con una lente cilíndrica. ^1
+- **Presbicia**: con la edad, el cristalino pierde flexibilidad. Se corrige con lentes convergentes para leer. ^2
 pre: A los 50 años una persona aleja el móvil para leer. ¿Qué le ocurre? | Tiene presbicia => El cristalino ya no se abomba bien para ver de cerca. | Tiene miopía => Vería mal de lejos. | Tiene astigmatismo => Vería borroso a cualquier distancia.
 ## Espejos
 % espejo -20 -50 12
@@ -1054,9 +1057,9 @@ ver: graf -0.05 1.05 -0.5 8 | f 1/sqrt(1-x^2) en 0 0.991 :: La energía crece co
 # fisica-nuclear | El núcleo y sus desintegraciones | Física del siglo XX
 idea: Un núcleo pesa menos que sus piezas. Lo que falta es lo que lo mantiene unido.
 ## La masa que falta
-% balanza [circle] Piezas sueltas: 2 protones y 2 neutrones (3) | [atom] Núcleo de helio: los mismos, unidos (2)
-- Pesa dos protones y dos neutrones sueltos. ^1
-- Ahora pesa el núcleo que forman juntos: pesa **menos**. ^2
+% dib 100 56 | poli gris 47,46 53,46 50,20 & bola a1 14 20 3.4 rojo + & bola a2 22 20 3.4 rojo + & bola a3 30 20 3.4 azul & bola a4 38 20 3.4 azul & n0=linea 8 25 44 25 tinta & t 25 31 4,0319 u & t 25 11 2 protones y 2 neutrones :: Se pesan sueltos | bola b1 70.6 18 3.4 rojo + & bola b2 76.4 18 3.4 azul & bola b3 70.6 23.6 3.4 azul & bola b4 76.4 23.6 3.4 rojo + & quita n0 & linea 8 28 50 20 tinta & linea 50 20 92 12 tinta & mueve a1 14 20 14 22.4 & mueve a2 22 20 22 21 & mueve a3 30 20 30 19.4 & mueve a4 38 20 38 18 & mueve b1 70.6 18 70.6 7 & mueve b2 76.4 18 76.4 6 & mueve b3 70.6 23.6 70.6 12.4 & mueve b4 76.4 23.6 76.4 11.4 & t 74 24 4,0015 u & t 74 29 núcleo de helio :: Se pesan juntos: pesan menos | ico z 88 38 5.4 ambar zap & t 73 38 0,0304 u & t 76 49 unos 28 MeV :: Lo que falta salió como energía al unirse
+- Pesa dos protones y dos neutrones sueltos. ^0
+- Ahora pesa el núcleo que forman juntos: pesa **menos**. ^1
 - Lo que falta es el **defecto de masa**: se fue como energía al unirse. ^2
 - Para separarlos habría que devolver esa energía de enlace. ^2
 = Defecto de masa: $\Delta m=Zm_p+(A-Z)m_n-M$
@@ -1075,9 +1078,11 @@ idea: Un núcleo pesa menos que sus piezas. Lo que falta es lo que lo mantiene u
 - La que menos penetra es la que más ioniza: la alfa. ^2
 pre: Un neutrón de un núcleo se convierte en protón. ¿Qué sale del núcleo? | Un electrón => Y un antineutrino: es la desintegración beta. | Un núcleo de helio => Eso es la alfa. | Solo luz => Eso es la gamma, y no cambia el número de protones.
 ## Escribir la reacción
-% tabla Emisión ; Qué sale ; $Z$ ; $A$ / Alfa ; Núcleo de helio ; Baja 2 ; Baja 4 / Beta − ; Electrón ; Sube 1 ; Igual / Beta + ; Positrón ; Baja 1 ; Igual / Gamma ; Fotón ; Igual ; Igual | fila 1 | fila 2 Un neutrón pasa a protón | fila 3 Un protón pasa a neutrón | fila 4 Solo pierde energía
-- Arriba y abajo tienen que cuadrar: se conservan $A$ y $Z$. ^1
-- En la beta, $A$ no cambia porque solo se transforma un nucleón. ^2
+% dib 100 56 | bola a0 16.0 22.0 2.7 rojo & bola a1 21.0 22.0 2.7 azul & bola a2 18.5 26.3 2.7 rojo & bola a3 13.5 26.3 2.7 azul & bola a4 11.0 22.0 2.7 rojo & bola a5 13.5 17.7 2.7 azul & bola a6 18.5 17.7 2.7 rojo & bola h1 48 17 2.7 rojo & bola h2 52.4 17 2.7 azul & bola h3 48 21.4 2.7 azul & bola h4 52.4 21.4 2.7 rojo & flecha 27 22 42 20 tinta & t 50 30 alfa & t 80 14 $Z$: baja 2 & t 80 22 $A$: baja 4 :: Alfa: sale un núcleo de helio | ! bola b0 16.0 22.0 2.7 rojo & bola b1 21.0 22.0 2.7 azul & bola b2 18.5 26.3 2.7 rojo & bola b3 13.5 26.3 2.7 azul & bola b4 11.0 22.0 2.7 rojo & bola b5 13.5 17.7 2.7 azul & bola b6 18.5 17.7 2.7 rojo & tinte b1 rojo & bola e 50 20 2.9 verde − & flecha 27 22 44 20 tinta & t 50 30 beta − & t 80 14 $Z$: sube 1 & t 80 22 $A$: igual & t 16 38 un neutrón se hace protón :: Beta menos: sale un electrón | ! bola c0 16.0 22.0 2.7 rojo & bola c1 21.0 22.0 2.7 azul & bola c2 18.5 26.3 2.7 rojo & bola c3 13.5 26.3 2.7 azul & bola c4 11.0 22.0 2.7 rojo & bola c5 13.5 17.7 2.7 azul & bola c6 18.5 17.7 2.7 rojo & tinte c0 azul & bola p 50 20 2.9 ambar + & flecha 27 22 44 20 tinta & t 50 30 beta + & t 80 14 $Z$: baja 1 & t 80 22 $A$: igual & t 16 38 un protón se hace neutrón :: Beta más: sale un positrón | ! bola d0 16.0 22.0 2.7 rojo & bola d1 21.0 22.0 2.7 azul & bola d2 18.5 26.3 2.7 rojo & bola d3 13.5 26.3 2.7 azul & bola d4 11.0 22.0 2.7 rojo & bola d5 13.5 17.7 2.7 azul & bola d6 18.5 17.7 2.7 rojo & curva lila 27.0,21.0 27.7,19.2 28.4,18.1 29.1,18.2 29.8,19.5 30.4,21.4 31.1,23.1 31.8,24.0 32.5,23.6 33.2,22.1 33.9,20.2 34.6,18.6 35.2,18.0 35.9,18.6 36.6,20.2 37.3,22.1 38.0,23.6 38.7,24.0 39.4,23.1 40.1,21.4 40.8,19.5 41.4,18.2 42.1,18.1 42.8,19.2 43.5,21.0 44.2,22.8 44.9,23.9 45.6,23.8 46.2,22.5 46.9,20.6 47.6,18.9 48.3,18.0 49.0,18.4 49.7,19.9 50.4,21.8 51.1,23.4 51.8,24.0 52.4,23.4 53.1,21.8 53.8,19.9 54.5,18.4 55.2,18.0 55.9,18.9 56.6,20.6 57.2,22.5 57.9,23.8 58.6,23.9 59.3,22.8 60.0,21.0 & t 46 30 gamma & t 80 14 $Z$: igual & t 80 22 $A$: igual :: Gamma: sale un fotón. Solo pierde energía
+- Arriba y abajo tienen que cuadrar: se conservan $A$ y $Z$. ^0
+- En la beta menos, un neutrón pasa a protón: $Z$ sube y $A$ no cambia. ^1
+- En la beta más, al revés. ^2
+- En la gamma no cambia ningún nucleón. ^3
 ! Restar uno al número atómico en la beta menos: un neutrón pasa a protón, así que sube.
 > Completar una reacción nuclear o calcular la energía de enlace por nucleón.
 nombra: Qué para a cada radiación | 3 | papel ; aluminio ; plomo
@@ -1115,10 +1120,11 @@ idea: Cada cierto tiempo, la mitad. Con esa regla se fecha un hueso o se trata u
 - En una central se controla absorbiendo parte de esos neutrones. ^3
 pre: Una fisión suelta tres neutrones y cada uno parte otro núcleo, que suelta tres más. ¿Cuántos hay ya? | 9 => Tres núcleos por tres neutrones. | 6 => Se multiplica en cada vuelta, no se suma. | 3 => Esos son los de la primera fisión.
 ## Para qué sirve
-% red [atom] Radiactividad | [hospital] Radioterapia y diagnóstico ; [bone] Datar con carbono-14 ; [syringe] Esterilizar material ; [zap] Generar electricidad
-- En medicina destruye tumores y permite ver dentro del cuerpo. ^1
-- El carbono-14 dice cuándo murió un ser vivo: queda la mitad cada 5 730 años. ^2
-- También esteriliza y produce electricidad. ^4
+% dib 100 56 | fig p 24 27 28 azul persona & bola t 24 28 2.6 rojo & +flecha 6 18 20.4 26 lila & +flecha 42 18 27.6 26 lila & +flecha 6 38 20.4 30 lila & +flecha 42 38 27.6 30 lila & t 24 46 radioterapia :: Muchos haces débiles se cruzan en el tumor | ico b 62 14 6 tierra bone & caja c1 80 10 20 4 verde & caja c2 75 16 10 4 verde & caja c3 72.5 22 5 4 verde & t 82 28 5730 años por paso :: Carbono-14: queda la mitad cada 5730 años | ico j 62 40 5 cian syringe & t 70 49 esterilizar :: Mata microbios sin calentar | ico z 88 40 5 ambar zap & t 90 49 electricidad :: Y en una central mueve turbinas
+- En medicina destruye tumores y permite ver dentro del cuerpo. ^0
+- El carbono-14 dice cuándo murió un ser vivo: queda la mitad cada 5 730 años. ^1
+- También esteriliza material médico. ^2
+- Y produce electricidad. ^3
 ej: Una muestra tiene un periodo de semidesintegración de 8 días. ¿Qué fracción queda a los 24 días? || Han pasado 3 periodos: $\left(\tfrac12\right)^3=\tfrac18$, el 12,5 %.
 ! Confundir la vida media $\tau=1/\lambda$ con el periodo de semidesintegración.
 ! Usar unidades de tiempo distintas en $\lambda$ y en $t$.
@@ -1184,11 +1190,11 @@ fin: *udd* es el neutrón: un barión sin carga.
 # interacciones | Fuerzas, antimateria y aceleradores | Física del siglo XX
 idea: Cuatro fuerzas para todo lo que ocurre. Y choques que fabrican materia con energía.
 ## Las cuatro fuerzas
-% tabla Interacción ; Actúa sobre ; Alcance ; La lleva / Fuerte ; Quarks ; $10^{-15}$ m ; Gluones / Electromagnética ; Cargas ; Infinito ; Fotón / Débil ; Quarks y leptones ; $10^{-18}$ m ; $W^+$, $W^-$, $Z^0$ / Gravitatoria ; Masas ; Infinito ; Gravitón, sin detectar | fila 1 Mantiene unido el núcleo | fila 2 La luz, la química, los imanes | fila 3 Causa la desintegración beta | fila 4 La más débil, pero siempre suma
-- La **fuerte** pega los quarks y sujeta el núcleo. ^1
-- La **electromagnética** está detrás de la luz y de la química. ^2
-- La **débil** transforma unas partículas en otras. ^3
-- La **gravitatoria** es la más floja de todas. ^4
+% dib 100 56 | bola n0 13.0 20.0 2.7 rojo & bola n1 18.0 20.0 2.7 azul & bola n2 15.5 24.3 2.7 rojo & bola n3 10.5 24.3 2.7 azul & bola n4 8.0 20.0 2.7 rojo & bola n5 10.5 15.7 2.7 azul & bola n6 15.5 15.7 2.7 rojo & t 13 34 fuerte & t 13 39 $10^{-15}$ m & t 13 46 gluones :: Fuerte: mantiene unido el núcleo | bola k 38 20 3.4 rojo + & bola e 38 9 2.9 azul − & arco 38 20 11 0 359 gris & t 38 34 electromagnética & t 38 41 infinito & t 38 46 fotón :: Electromagnética: la luz, la química, los imanes | bola w1 58 20 3 azul & flecha 62.5 20 67.5 20 tinta & bola w2 71.5 20 3 rojo & bola w3 71.5 11 2.9 verde − & t 64.5 28.5 débil & t 64.5 39 $10^{-18}$ m & t 64.5 46 $W$ y $Z$ :: Débil: transforma un neutrón en un protón | bola s 90 23 5 ambar & bola t 90 10 2.4 azul & flecha 90 13 90 17 tinta & t 89 34 gravitatoria & t 89 41 infinito & t 89 46 ¿gravitón? :: Gravitatoria: la más floja, pero siempre suma
+- La **fuerte** pega los quarks y sujeta el núcleo. ^0
+- La **electromagnética** está detrás de la luz y de la química. ^1
+- La **débil** transforma unas partículas en otras: causa la desintegración beta. ^2
+- La **gravitatoria** es la más floja de todas. El gravitón no se ha detectado. ^3
 ## Materia y antimateria
 % dib 100 56 | bola a 18 26 5 azul e⁻ & bola b 82 26 5 rojo e⁺ :: Misma masa, carga opuesta | mueve a 45 26 & mueve b 55 26 | quita a b & flecha 50 26 14 10 ambar fotón & flecha 50 26 86 42 ambar fotón :: Toda su masa se vuelve luz
 - Cada partícula tiene su **antipartícula**: igual masa y carga contraria. ^0

@@ -55,12 +55,12 @@ idea: Busca dónde está la tesis. Lo demás son columnas que la sujetan.
 - **Paralela**: no hay una idea que mande sobre las otras. ^3
 - En el examen no basta el nombre: di qué hace cada parte y en qué líneas está. ^3
 ## Qué clase de texto es
-% tabla Tipo ; Quiere ; Lo notas en / Argumentativo ; convencer ; tesis, razones, opinión / Expositivo ; explicar ; tecnicismos, presente, tercera persona / Narrativo ; contar ; verbos en pasado, marcas de tiempo / Descriptivo ; mostrar ; adjetivos, presente e imperfecto | fila 1 El más frecuente en la PAU | fila 2 Un libro de texto, una enciclopedia | fila 3 Un cuento, una anécdota | fila 4 Un retrato, un paisaje
-- Mira **qué quiere** el texto y después busca las huellas en la lengua. ^0
-- El argumentativo quiere convencerte. ^1
-- El expositivo quiere que entiendas algo. ^2
-- El narrativo cuenta hechos en el tiempo. ^3
-- El descriptivo enseña cómo es algo. ^4
+% hoja Dormir poco sale caro: habría que retrasar el primer timbre. / El sueño tiene cuatro fases que se repiten durante la noche. / Aquella mañana Marta se durmió y perdió el autobús. / La habitación era pequeña, fría y estaba llena de libros. | p 1 rojo argumentativo: quiere convencer | p 2 azul expositivo: quiere explicar | p 3 ambar narrativo: cuenta | p 4 verde descriptivo: enseña cómo es
+- Cuatro textos sobre dormir. Mira **qué quiere** cada uno y luego busca las huellas en la lengua. ^0
+- El **argumentativo** quiere convencerte: tesis, razones, opinión. ^1
+- El **expositivo** quiere que entiendas algo: presente, tercera persona, tecnicismos. ^2
+- El **narrativo** cuenta hechos: verbos en pasado y marcas de tiempo. ^3
+- El **descriptivo** enseña cómo es algo: adjetivos e imperfecto. ^4
 - Casi todos los textos mezclan tipos: nombra el que **domina**. ^4
 ## Con qué convence
 % hoja {a:Tres de cada diez lo hacen.} / {b:Lo advierte una pediatra.} / {c:Mi vecina dejó el coche y ahorra.} / {d:Si duermes poco, rindes menos.} / {e:Es como regar una planta de plástico.} | m a azul de datos | m b rojo de autoridad | m c verde de ejemplo o experiencia | m d naranja de causa y efecto | m e lila de analogía
@@ -71,7 +71,7 @@ idea: Busca dónde está la tesis. Lo demás son columnas que la sujetan.
 - Comparar con otra cosa es **analogía**. ^5
 pre: «Mi vecino dejó el coche y ahora duerme mejor». ¿Qué argumento es? | De ejemplo => Cuenta un caso concreto. | De autoridad => El vecino no es un experto. | De analogía => No compara dos cosas parecidas.
 ## El orden de trabajo
-% cadena [eye] Lee dos veces > [pencil] Idea de cada párrafo > [target] Tesis => qué quiere que piense > [link] Argumentos => con qué me convence > [list-ordered] Tema, resumen y estructura
+% dib 100 56 | poli papel 30,4 70,4 70,50 30,50 & linea 35 10 64 10 gris & linea 35 14 62 14 gris & linea 35 18 58 18 gris & linea 35 25 64 25 gris & linea 35 29 60 29 gris & linea 35 36 64 36 gris & linea 35 40 63 40 gris & linea 35 44 52 44 gris & ico a 15 14 6 azul eye & t 15 25 leer dos veces :: Antes de escribir nada, dos lecturas | +poli ambar 30,8 32,8 32,20 30,20 & +poli azul 30,23 32,23 32,31 30,31 & +poli verde 30,34 32,34 32,46 30,46 & ico b 15 38 6 ambar pencil & t 15 49 una idea al lado :: Al margen, una idea por párrafo | +linea 35 44 52 44 rojo & flecha 77 44 54 44 rojo & ico c 84 44 5 rojo target & t 84 35 tesis :: Lo que quiere que pienses | +linea 35 10 64 10 azul & +linea 35 25 64 25 azul & flecha 77 11 67 10 azul & flecha 78 16 67 24 azul & ico d 84 12 5 azul link & t 84 21 argumentos :: Con qué te convence | ! poli papel 8,4 42,4 42,48 8,48 & linea 13 10 37 10 azul & linea 13 14 35 14 gris & linea 13 18 31 18 gris & linea 13 25 37 25 azul & linea 13 29 34 29 gris & linea 13 36 37 36 gris & linea 13 40 28 40 rojo & flecha 45 26 55 26 gris & poli papel 58,4 92,4 92,48 58,48 & +ico e1 65 12 4 verde target & +t 79 12 tema & +ico e2 65 26 4 verde minimize-2 & +t 79 26 resumen & +ico e3 65 40 4 verde layers & +t 79 40 estructura :: Ahora sí: tema, resumen y estructura
 - Primero, leer. Nadie comenta bien lo que no ha entendido. ^0
 - Al margen, una idea por párrafo. ^1
 - Con eso sale la tesis. ^2
@@ -96,11 +96,11 @@ ver: estructura encuadrada ? ^0
 # cohesion | Un texto con sentido y bien cosido | Comentar un texto
 idea: Puede estar bien cosido y no decir nada. Hacen falta las dos cosas.
 ## Tres preguntas a cualquier texto
-% compara filas: La pregunta ; Falla cuando | [shirt] Adecuación: ¿Encaja con la situación? ; Tuteas a la rectora en una instancia | [brain] Coherencia: ¿Se entiende como un todo? ; Cada párrafo va por su lado | [link] Cohesión: ¿Están cosidas las frases? ; Repites «cosa» y faltan conectores
-- **Adecuación**: el tono, el canal y el propósito encajan con quien lee. ^1
-- **Coherencia**: hay un tema y la información avanza. ^1
-- **Cohesión**: las frases están unidas con palabras. ^1
-- Cada una falla de una manera distinta. ^2
+% dib 100 56 | ico a 18 11 6 azul shirt & t 18 22 adecuación & ico b 50 11 6 lila brain & t 50 22 coherencia & ico c 82 11 6 verde link & t 82 22 cohesión :: Tres preguntas, y las tres hacen falta | fig p 12 37 16 azul persona & fig r 25 36 18 gris sabio & t 18 49 ¿el tono encaja? :: «Oye, tía» no sirve para escribir a una rectora | flecha 40 30 58 30 lila & flecha 40 36 58 36 lila & flecha 40 42 58 42 lila & t 50 49 ¿van a lo mismo? :: Cada párrafo empuja hacia el mismo tema | caja k1 72 36 10 9 verde & caja k2 92 36 10 9 verde & linea 77 34 87 34 tinta & linea 77 38 87 38 tinta & t 82 49 ¿están cosidas? :: Conectores, pronombres y sinónimos unen las frases
+- Un texto no es una lista de frases. ^0
+- **Adecuación**: el tono, el canal y el propósito encajan con quien lee. Falla si tuteas a la rectora en una instancia. ^1
+- **Coherencia**: hay un tema y la información avanza. Falla si cada párrafo va por su lado. ^2
+- **Cohesión**: las frases están unidas con palabras. Falla si repites «cosa» y no hay conectores. ^3
 ## Cosido, pero sin sentido
 % hoja Mi perro es {a:blanco}. {b:El blanco} es un {c:color}. {d:Los colores} salen en el arcoíris. | m a azul & m b azul & l b > a azul | m c verde & m d verde & l d > c verde | foco x :: ¿De qué trata este texto?
 - «Blanco» lleva a «el blanco». ^1
@@ -197,11 +197,14 @@ idea: Presenta, prueba, prueba otra vez, concede y cierra. Cinco movimientos.
 - Una tesis buena se puede **discutir**: alguien podría estar en contra. ^3
 - El matiz da juego: te deja argumentar en dos direcciones. ^3
 ## Una caja de argumentos
-% tabla Clase ; Cómo suena / Datos ; «Según el INE…» / Autoridad ; «Como recordaba María Moliner…» / Ejemplo ; «En mi instituto pasó…» / Causa y efecto ; «Si reducimos el ruido, entonces…» / Analogía ; «Es como aprender a nadar leyendo» / Valores ; «Es una cuestión de justicia» | fila 1 Solo si es verdad y lo sabes | fila 2 Alguien que entienda del tema | fila 3 Uno, breve y concreto | fila 4 El más fácil de defender | fila 5 Una comparación que aclare | fila 6 Di qué valor y por qué
+% dib 100 56 | poli tierra 34,34 66,34 63,50 37,50 & poli #b9744a 34,34 26,29 42,29 50,34 & poli #b9744a 66,34 74,29 58,29 50,34 & +t 50 43 dos distintos :: Abre la caja y coge dos de clases distintas | ico a 12 38 5.4 azul chart-column & t 12 48.5 datos :: «Según el INE…». Solo si es verdad y lo sabes | ico b 12 14 5.4 lila quote & t 12 24.5 autoridad :: «Como recordaba María Moliner…» | ico c 36 10 5.4 ambar user & t 36 20.5 ejemplo :: «En mi instituto pasó…». Uno, breve | ico d 64 10 5.4 verde git-branch & t 64 20.5 causa y efecto :: «Si reducimos el ruido, entonces…» | ico e 88 14 5.4 naranja equal & t 88 24.5 analogía :: «Es como aprender a nadar leyendo» | ico f 88 38 5.4 rojo scale & t 88 48.5 valores :: «Es una cuestión de justicia»
 - Elige **dos de clases distintas**: así no parecen el mismo. ^0
-- No inventes cifras. Se nota y resta. ^1
-- Si citas a alguien, que tenga que ver con el tema. ^2
-- El de causa y efecto no necesita que recuerdes nada: solo razonar. ^4
+- **Datos**: no inventes cifras. Se nota y resta. ^1
+- **Autoridad**: que tenga que ver con el tema. ^2
+- **Ejemplo**: uno, concreto y breve. ^3
+- **Causa y efecto**: no necesita que recuerdes nada, solo razonar. Es el más fácil de defender. ^4
+- **Analogía**: una comparación que aclare. ^5
+- **Valores**: di cuál y por qué. ^6
 pre: Quieres un argumento y no recuerdas ningún dato ni ninguna cita. ¿Cuál te sirve? | Uno de causa y efecto => Solo hay que razonar. | Uno de autoridad => Necesitas saber quién lo dijo. | Uno con estadísticas => Inventarse las cifras se nota y resta.
 ## Dar la razón para ganar
 % hoja {a:Es cierto que} el móvil es una herramienta útil, {b:pero} {c:precisamente por eso conviene enseñar cuándo usarlo}. | m a azul concedes | m b rojo giras | m c verde vuelves a tu tesis
@@ -235,10 +238,14 @@ fin: Tesis matizada, un argumento causal y una concesión: ya tienes tres párra
 # falacias-repaso | Unir, evitar trampas y repasar | Escribir bien
 idea: Un buen conector guía. Una falacia engaña. Y cinco minutos de repaso salvan puntos.
 ## Las palabras que unen
-% tabla Para ; Usa / Ordenar ; en primer lugar, por otra parte, por último / Oponer ; sin embargo, no obstante, ahora bien / Dar la causa ; puesto que, ya que, debido a que / Sacar la consecuencia ; por tanto, así que, de ahí que / Concluir ; en definitiva, en suma | fila 1 Al empezar cada párrafo | fila 2 Para la objeción | fila 3 Dentro del argumento | fila 4 «De ahí que» va con subjuntivo | fila 5 Solo una vez, al final
-- Cada párrafo empieza diciendo qué va a hacer. ^1
-- Varía: tres «además» seguidos cansan. ^3
-- No los pongas de adorno: si no hay consecuencia, «por tanto» engaña. ^5
+% hoja {a:En primer lugar}, el ruido impide estudiar. / {b:Sin embargo}, casi nadie se queja, {c:puesto que} todos lo han oído siempre. / {d:Por tanto}, hay que medirlo. / {e:En definitiva}, oír menos es aprender más. | m a azul ordenar | m b rojo oponer | m c ambar dar la causa | m d verde consecuencia | m e lila concluir
+- Este párrafo se entiende porque cada frase avisa de lo que viene. ^0
+- **Ordenar**: en primer lugar, por otra parte, por último. ^1
+- **Oponer**: sin embargo, no obstante, ahora bien. ^2
+- **Dar la causa**: puesto que, ya que, debido a que. ^3
+- **Sacar la consecuencia**: por tanto, así que, de ahí que (con subjuntivo). Si no hay consecuencia, «por tanto» engaña. ^4
+- **Concluir**: en definitiva, en suma. Una vez, al final. ^5
+- Varía: tres «además» seguidos cansan. ^5
 ## Trampas que parecen argumentos
 % dib 100 56 | fig a 14 31 30 azul persona & fig b 86 31 30 rosa mujer & caja r 50 14 30 12 papel su razón & linea 66 17 77 23 rosa & flecha 23 24 34 18 verde & t 50 50 lo justo: contestar a la razón :: Una falacia parece un argumento y no prueba nada | ! fig a 14 31 30 azul persona & fig b 86 31 30 rosa mujer & caja r 50 12 30 12 papel su razón & linea 66 15 77 22 rosa & flecha 24 33 75 33 rojo & t 50 40 «suspendió dos veces» :: Contra la persona: el golpe va a quien habla y su razón sigue intacta | ! fig a 14 27 28 ambar persona & t 14 47 «mi primo» & flecha 25 27 41 27 rojo & fig m0 52 17 17 gris persona & fig m1 64 17 17 gris persona & fig m2 76 17 17 gris persona & fig m3 88 17 17 gris persona & fig m4 58 38 17 gris persona & fig m5 70 38 17 gris persona & fig m6 82 38 17 gris persona :: Generalizar: un caso no hace una regla | ! linea 4 42 64 42 tinta & linea 64 42 64 54 tinta & fig q0 10 30 22 azul persona & fig q1 21 30 22 azul persona & fig q2 32 30 22 azul persona & fig q3 43 30 22 azul persona & fig q4 54 30 22 azul persona & flecha 62 24 78 24 rojo & t 82 36 ¿y si caen? :: A la mayoría: que vayan todos no dice que el camino sea bueno | ! fig p 24 26 32 rojo puerta & fig q 76 26 32 rojo puerta & t 24 6 prohibirlo & t 76 6 no aprender & fig r 42.5 21 17 verde puerta & fig s 57.5 21 17 verde puerta & fig a 50 46 16 azul persona :: Falso dilema: te enseñan dos puertas y detrás hay más
 - Una **falacia** convence sin probar. ^0
@@ -248,7 +255,7 @@ idea: Un buen conector guía. Una falacia engaña. Y cinco minutos de repaso sal
 - Casi siempre hay más de dos opciones. ^4
 pre: «No le hagas caso, que ni siquiera terminó el instituto». ¿Qué trampa hay? | Ataca a la persona => Lo que dice puede ser cierto igual. | Generaliza un solo caso => No saca ninguna regla. | Ofrece solo dos opciones => No plantea ninguna elección.
 ## Los últimos cinco minutos
-% cadena [eye] Lee en voz baja > [scissors] Parte frases largas > [repeat] Cambia palabras repetidas > [check] Tildes y comas > [target] ¿Se ve tu tesis?
+% hoja El {a:movil} {b:hace que hagas} menos deporte{d:, y los} médicos dicen que es {c:una cosa mala} para {e:la gente}. | m b rojo & m c rojo & m e rojo :: Léelo como si fuera de otra persona | ! c d . Los & m d verde :: Si te falta el aire, falta un punto | c b implica & c c un riesgo & c e la salud & m b verde & m c verde & m e verde :: Fuera «cosa», «hacer» y repeticiones | c a móvil & m a verde :: Tildes, una por una
 - Lee como si lo hubiera escrito otra persona. ^0
 - Si te falta el aire, falta un punto. ^1
 - Busca «cosa», «hacer» y «tener»: casi siempre hay una palabra mejor. ^2
@@ -392,8 +399,9 @@ idea: Decir «hace frío» puede ser informar o pedir que cierres la ventana.
 - Va por un **canal** y en un **código** que los dos entienden. ^2
 - El **contexto** cambia el sentido: «hace frío» puede ser una petición. ^3
 ## Para qué habla
-% tabla Función ; Mira hacia ; Ejemplo / Representativa ; el mundo ; «Llueve» / Expresiva ; quien habla ; «¡Qué pena!» / Apelativa ; quien escucha ; «Cierra la puerta» / Fática ; el canal ; «¿Me oyes?» / Poética ; la forma ; «Verde que te quiero verde» / Metalingüística ; la lengua ; «Azul» es aguda | fila 1 Informa | fila 2 Muestra lo que siente | fila 3 Quiere que hagas algo | fila 4 Comprueba que hay contacto | fila 5 Cuida cómo suena | fila 6 Habla de las palabras
-- **Representativa**: informar. ^1
+% dib 100 56 | fig e 10 29 20 azul persona & t 10 43 emisor & fig r 90 29 20 naranja persona & t 90 43 receptor & caja m 50 28 26 12 papel el mensaje & flecha 18 28 35 28 gris & flecha 65 28 81 28 gris :: Alguien dice algo a alguien. ¿A dónde mira la frase? | ico w 50 11 4.8 verde globe & t 50 3 representativa & linea 50 16.5 50 21 verde :: Al mundo: «Llueve» | ico x 10 12 4.6 azul heart & t 11 4 expresiva :: A quien habla: «¡Qué pena!» | ico a 90 12 4.6 naranja hand & t 89 4 apelativa :: A quien escucha: «Cierra la puerta» | ico f 26 36 4.4 lila radio & t 26 44 fática :: Al canal: «¿Me oyes?» | ico p 72 36 4.4 rosa feather & t 71 44 poética :: A la forma: «Verde que te quiero verde» | ico l 50 42 4.4 ambar languages & t 50 50 metalingüística :: A la propia lengua: «Azul» es aguda
+- En una conversación hay alguien que habla, alguien que escucha y un mensaje. La **función** depende de hacia dónde mira la frase. ^0
+- **Representativa**: informar de algo del mundo. ^1
 - **Expresiva**: sacar lo que se siente. ^2
 - **Apelativa**: influir en quien escucha. ^3
 - **Fática**: abrir o mantener el canal. ^4
@@ -401,10 +409,10 @@ idea: Decir «hace frío» puede ser informar o pedir que cierres la ventana.
 - **Metalingüística**: usar la lengua para explicar la lengua. ^6
 - Un texto mezcla varias: nombra la que **domina**. ^6
 ## Oral y escrito
-% compara filas: Cuándo ; Cómo suena ; Se apoya en | [message-circle] Oral: en el momento ; frases cortadas y repeticiones ; gestos y tono | [pencil] Escrito: se planifica ; frases completas ; puntuación y párrafos
-- Lo **oral** se hace sobre la marcha. ^1
-- Por eso se repite y se corta. No es peor: es otra cosa. ^2
-- Lo **escrito** no tiene gestos: los sustituyen los signos. ^3
+% dib 100 56 | fig a 14 30 22 azul persona & fig b 34 30 22 rosa persona & ico h 24 12 4.6 azul message-circle & t 24 47 oral & fig c 84 30 22 verde persona & poli papel 58,16 74,16 74,40 58,40 & linea 61 21 71 21 gris & linea 61 25 71 25 gris & linea 61 29 68 29 gris & t 74 47 escrito & punt 47 4 47 48 gris :: La misma lengua, dos maneras de usarla | ico g 14 12 4.4 ambar hand & ico g2 34 12 4.4 ambar smile :: Lo oral va con gestos, tono y repeticiones | ico p 90 12 4.4 verde pencil & ico q 66 9 4.4 verde clock :: Lo escrito se planifica: no hay gestos, hay signos | ico s 47 26 5 lila smartphone :: El mensaje de móvil está en medio: escrito como se habla
+- Lo **oral** se hace sobre la marcha, y quien escucha está delante. ^0
+- Por eso se repite y se corta. No es peor: es otra cosa. ^1
+- Lo **escrito** se planifica. No tiene gestos: los sustituyen los signos y los párrafos. ^2
 - El mensaje de móvil es escritura con hábitos de habla. ^3
 pre: «Bueno, pues… eso, que mañana vamos». ¿En qué se nota que es oral? | En que duda y se repite => Lo oral se hace sobre la marcha. | En que tiene errores graves => Cortarse al hablar no es un error. | En que habla de mañana => El tiempo no distingue lo oral de lo escrito.
 ## Discutir sin pelear
@@ -448,14 +456,15 @@ idea: El mismo hecho puede ser una noticia, una columna o una mentira muy compar
 - La **columna** va firmada y tiene estilo personal. ^3
 - La **crónica** y la **crítica** mezclan: informan con la mirada de quien estuvo. ^3
 ## Otros géneros que caen
-% tabla Género ; Dónde ; Se reconoce por / Ensayo ; humanidades ; reflexión personal, sin probarlo todo / Artículo científico ; universidad ; tecnicismos, citas, impersonalidad / Hilo o publicación ; redes ; brevedad, enlaces, tono oral / Instancia ; administración ; fórmulas fijas y tratamiento de usted | fila 1 Una persona piensa por escrito | fila 2 Debe poder comprobarse | fila 3 Escrito con hábitos de habla | fila 4 Cada parte en su sitio
+% dib 100 56 | poli papel 4,8 23,8 23,38 4,38 & poli papel 28,8 47,8 47,38 28,38 & poli papel 53,8 72,8 72,38 53,38 & poli papel 77,8 96,8 96,38 77,38 :: Cuatro hojas. ¿En qué se nota qué es cada una? | +ico a 13.5 22 6 ambar brain & t 13.5 45 ensayo :: Una persona piensa por escrito, sin probarlo todo | +ico b 37.5 17 5 azul flask-conical & +linea 32 27 43 27 gris & +linea 32 31 43 31 gris & +linea 32 35 38 35 azul & t 37.5 45 científico :: Tecnicismos, citas y nada de «yo creo» | +ico c 62.5 15 5 rosa hash & +linea 57 25 68 25 gris & +ico c2 58.5 32 2.6 rosa heart & +ico c3 66.5 32 2.6 rosa repeat & t 62.5 45 hilo :: Breve, con enlaces y casi hablado | +ico d 86.5 15 5 verde landmark & +linea 81 25 92 25 gris & +linea 81 29 92 29 gris & +linea 84 34 89 34 tinta & t 86.5 45 instancia :: Fórmulas fijas, usted y una firma
+- Antes de leer despacio, mira la forma. ^0
 - El **ensayo** da vueltas a una idea desde una mirada propia. ^1
 - El **artículo científico** muestra sus pruebas y sus fuentes. ^2
 - En **redes**, la frase es corta y se escribe casi como se habla. ^3
-- En los textos **administrativos** todo está fijado. ^4
+- En los textos **administrativos** todo está fijado: quién pide, qué expone, qué solicita. ^4
 pre: Un texto da vueltas a la amistad con una mirada muy personal y sin aportar pruebas. ¿Qué es? | Un ensayo => Una idea vista desde quien escribe. | Un artículo científico => Tendría que enseñar pruebas y fuentes. | Una noticia => Contaría un hecho reciente.
 ## Leer con sospecha
-% cadena [megaphone] Titular llamativo > [user-check] ¿Quién lo firma? > [newspaper] ¿Lo dan otros medios? > [eye] ¿La foto es de ese hecho? => búsqueda inversa > [target] ¿Qué gana quien lo difunde?
+% dib 100 56 | caja m 50 27 34 48 gris & +poli papel 35,7 65,7 65,47 35,47 & +poli rojo 37,10 63,10 63,16 37,16 & +poli #9fb6c9 37,18 63,18 63,33 37,33 & +fig f 50 27 11 gris montana & +linea 38 38 62 38 gris & +linea 38 42 55 42 gris & t 84 13 un titular enorme :: Cuanto más te enfada, más despacio | ico a 15 39 5 azul user-check & t 15 49 ¿quién firma? & flecha 22 39 34 41 azul :: Busca un nombre y un medio | ico b 15 14 5 lila newspaper & t 15 24 ¿lo dan otros? :: Si solo lo cuenta una página, desconfía | ico c 84 28 5 ambar image & t 84 37.5 ¿es de ese hecho? & flecha 77 28 66 27 ambar :: Una foto real puede ser de otro año | ico d 84 45 4 naranja coins & t 84 52 ¿quién gana? :: Pregunta a quién le conviene que lo compartas
 - Cuanto más te enfada un titular, más despacio hay que leerlo. ^0
 - Busca un nombre y un medio responsables. ^1
 - Si solo lo cuenta una página, desconfía. ^2
@@ -539,11 +548,11 @@ idea: De Sevilla a Canarias y de Canarias a América. El acento también se emba
 - Por eso comparten el **seseo** y el *ustedes*. ^3
 - El **voseo** («vos tenés») es general en Argentina y Uruguay, y vive en otras zonas. ^3
 ## Tres maneras de variar
-% compara filas: Depende de ; Ejemplo | [map-pin] Dialecto: el lugar ; andaluz, canario | [users] Sociolecto: el grupo y la edad ; la jerga juvenil | [shirt] Registro: la situación ; formal o coloquial
+% dib 100 56 | fig p 50 28 26 azul persona & t 50 46 la misma persona :: Habla de muchas maneras sin dejar de ser quien es | ico a 16 16 6 verde map-pin & t 16 27 dialecto & linea 24 18 41 23 verde :: El lugar: andaluz, canario | ico b 84 16 6 naranja users & t 84 27 sociolecto & linea 76 18 59 23 naranja :: El grupo y la edad: la jerga juvenil | ico c 16 39 5 lila shirt & ico c2 84 39 5 lila briefcase & t 16 48.5 coloquial & t 84 48.5 formal & flecha 40 36 23 38 lila & flecha 60 36 77 38 lila :: La situación: el registro lo eliges tú
+- Quien habla es siempre la misma persona. ^0
 - **Dialecto**: según dónde has crecido. ^1
-- **Sociolecto**: según el grupo social, la edad o el oficio. ^1
-- **Registro**: lo eliges tú según con quién hablas. ^1
-- La misma persona tiene un dialecto y muchos registros. ^2
+- **Sociolecto**: según el grupo social, la edad o el oficio. ^2
+- **Registro**: lo eliges tú según con quién hablas. Una persona tiene un dialecto y muchos registros. ^3
 pre: Una persona de Cádiz y otra de Burgos pronuncian distinto «casas». ¿A qué se debe? | Al dialecto => Cada una creció en un lugar. | Al registro => No depende de con quién hablen. | Al sociolecto => No hace falta que tengan otra edad u otro oficio.
 ## No hay una capital de la lengua
 % atlas mundo@52,-120,-50,20 | p madrid Madrid & p mexico Ciudad de México & p bogota Bogotá & p lima Lima & p buenosaires Buenos Aires | ley rojo cada una con su norma culta
@@ -600,9 +609,11 @@ pre: En «cafecito», ¿qué es la «c» que va en medio? | Un interfijo => Solo
 - **No contable**: materia o idea que no se separa en unidades. «Mucha arena», «poca paciencia». ^1
 - Prueba: «mucho» en **singular** con el nombre. «Mucho arroz» va bien; «*mucho silla», no. ^1
 ## Un nombre puede cambiar de grupo
-% compara col filas: No contable ; Contable | [coffee] café: me gusta el café ; dos cafés, por favor | [wine] vino: bebe poco vino ; los vinos de Rioja
-- «Dos cafés» son dos **tazas**; «los vinos», dos **clases**. ^1
-- Los **colectivos** son otra cosa: en singular nombran un grupo, como «rebaño» o «gente». ^1
+% dib 100 56 | poli tierra 10,30 40,30 40,34 10,34 & ico a 25 19 9 tierra coffee & t 25 42 me gusta el café & punt 50 6 50 48 gris :: No contable: café, en general | ico b1 66 19 7 tierra coffee & ico b2 84 19 7 tierra coffee & poli tierra 57,28 93,28 93,32 57,32 & t 75 40 dos cafés :: Contable: dos tazas | ! t 25 42 me gusta el vino & ico a 25 20 9 rojo wine & punt 50 6 50 48 gris & fig v1 64 21 22 rojo anfora & fig v2 84 21 22 rosa anfora & t 75 42 los vinos de Rioja :: Contable: dos clases
+- «Me gusta el café»: no se cuenta, es una materia. ^0
+- «Dos cafés, por favor»: ahora son dos **tazas**. ^1
+- «Los vinos de Rioja»: dos o más **clases** de vino. ^2
+- Los **colectivos** son otra cosa: en singular nombran un grupo, como «rebaño» o «gente». ^2
 ! Decir que *-s* crea una palabra nueva: solo cambia el número.
 > Segmentar palabras y decir qué morfemas son flexivos y cuáles derivativos.
 clasifica: ¿Se puede contar? | Contable: libro, mesa, idea ; No contable: agua, harina, paciencia
@@ -674,9 +685,12 @@ idea: Contrarias, una dentro de otra, con varias caras o con la misma cara.
 - *Rosa* es la más concreta: es **hipónimo** de *flor*. ^3
 - Y *flor* es **hiperónimo** de *rosa*. *Rosa* y *clavel* son **cohipónimos**. ^3
 ## Una palabra con varias caras
-% red [leaf] hoja | [trees] de un árbol ; [newspaper] de papel ; [scissors] de afeitar ; [door-open] de una puerta
-- Todos los sentidos comparten algo: una cosa **plana y fina**. ^2
-- Una sola palabra con varios sentidos relacionados: **polisemia**. ^4
+% dib 100 56 | caja c 50 27 18 11 ambar hoja :: Una palabra. ¿Qué te imaginas? | forma verde 9,15 15,8 24,6 32,9 26,16 17,19 & +linea 6 17 25 11 tierra & t 20 25 de un árbol & linea 41 23 30 17 gris :: La que cae en otoño | poli papel 72,4 88,4 88,22 72,22 & +linea 75 9 85 9 gris & +linea 75 13 85 13 gris & +linea 75 17 81 17 gris & t 80 26.5 de papel & linea 59 23 71 16 gris :: En la que escribes | poli gris 10,36 32,36 32,45 10,45 & +poli claro 14,39.5 28,39.5 28,41.5 14,41.5 & t 21 50 de afeitar & linea 41 31 32 37 gris :: La que corta | poli tierra 73,32 87,32 87,48 73,48 & +bola o 84.5 40 0.9 ambar & t 80 52 de una puerta & linea 59 31 72 38 gris :: La que se abre
+- Di «hoja». ¿Cuál has visto? ^0
+- La de un árbol… ^1
+- …la de papel… ^2
+- …la de afeitar… ^3
+- …o la de una puerta. Todas comparten algo: son **planas y finas**. Una sola palabra con varios sentidos relacionados: **polisemia**. ^4
 pre: «El vino está frío» y «ella vino tarde». ¿Qué relación tienen los dos «vino»? | Son dos palabras distintas => Coinciden por azar: homonimia. | Son una palabra con dos sentidos => No comparten ninguna idea. | Son dos palabras sinónimas => No significan lo mismo.
 ## Dos palabras con la misma cara
 % dib 100 56 | caja a 24 12 30 10 azul vinum & caja b 76 12 30 10 naranja venit & t 50 12 latín | flecha 28 18 44 34 azul & flecha 72 18 56 34 naranja | caja c 50 41 30 12 ambar vino | t 20 44 la bebida & t 80 44 «ella vino»
@@ -810,12 +824,13 @@ idea: Unos los exige el verbo y otros se pueden quitar.
 - Se puede quitar y suele cambiarse por un adverbio: «allí». ^3
 pre: «Cenamos en la terraza». ¿Qué pasa si quitas «en la terraza»? | Que sigue bien: es circunstancial => Añade dónde, pero el verbo no lo exige. | Que queda coja: es directo => «Cenamos» se entiende sin él. | Que cambia el sujeto: es sujeto => El sujeto es «nosotros».
 ## Todas las pruebas juntas
-% tabla Función ; La prueba / Sujeto ; cambia de número y el verbo cambia / Directo ; lo, la, los, las / Indirecto ; le, les / Régimen ; preposición + ello / Atributo ; lo, con ser, estar o parecer / Circunstancial ; se quita o se cambia por un adverbio | fila 1 «Me gustan los libros» | fila 2 «Las compró» | fila 3 «Le dio las entradas» | fila 4 «Confío en ello» | fila 5 «Lo es» | fila 6 «Allí»
+% oracion Marta le dio las entradas a Luis en la puerta | b 1 azul Sujeto & s 1 ellas :: Si cambia de número, cambia el verbo: ellas dieron | b 4-5 rojo Directo & s 4-5 las :: Se cambia por lo, la, los, las | b 6-7 verde Indirecto & s 6-7 le :: Se cambia por le, les | b 8-10 ambar Circunstancial & s 8-10 allí :: Se cambia por un adverbio, o se quita
 - Una función no se adivina: se **demuestra**. ^0
-- Sujeto: concordancia. ^1
-- Directo e indirecto: el pronombre. ^3
-- Régimen: la preposición se queda. ^4
-- Atributo: *lo*. Circunstancial: se puede ir. ^6
+- **Sujeto**: concordancia. Si dices «ellas», el verbo cambia. ^1
+- **Directo**: *lo, la, los, las*. ^2
+- **Indirecto**: *le, les*. ^3
+- **Circunstancial**: se puede cambiar por *allí* o quitarse. ^4
+- Faltan dos: **régimen**, la preposición se queda («confío **en** ello»), y **atributo**, que se cambia por *lo* con ser, estar o parecer («**lo** es»). ^4
 @ pruebas
 ! Llamar circunstancial a todo lo que lleva preposición: prueba primero a quitarlo.
 > Diferenciar régimen, atributo, predicativo y circunstancial en un par de oraciones.
@@ -922,11 +937,12 @@ idea: «Suena mal» no puntúa. La regla, sí.
 - El sujeto es «los helados», en plural: el verbo tiene que **concordar**. ^1
 - **Agramatical** no es lo mismo que falso: «los helados me odian» es raro, pero está bien construido. ^1
 ## Cuatro reglas que se rompen mucho
-% compara col filas: Mal ; Bien | [equal] Concordancia: *la gente vinieron ; la gente vino | [link] Régimen: *confío de ti ; confío en ti | [message-circle] Queísmo: *me alegro que vengas ; me alegro de que vengas | [history] Tiempo: *si tendría dinero ; si tuviera dinero
-- **Concordancia**: sujeto y verbo, nombre y adjetivo. ^0
-- **Régimen**: cada verbo pide su preposición. ^1
-- **Queísmo** y **dequeísmo**: quitar o poner un «de». Prueba con «eso»: «me alegro **de** eso», luego «de que». ^2
-- Tras el «si» condicional nunca va el condicional. ^3
+% hoja La gente {a:vinieron} tarde. / Confío {b:de} ti. / Me alegro {c:que} vengas. / Si {d:tendría} dinero, viajaría. | c a vino & m a verde :: Concordancia: la gente es singular | c b en & m b verde :: Régimen: se confía en alguien | c c de que & m c verde :: Queísmo: me alegro de eso, luego de que | c d tuviera & m d verde :: Tras el «si» condicional nunca va el condicional
+- Cuatro frases mal. Búscalas antes de que se corrijan. ^0
+- **Concordancia**: sujeto y verbo, nombre y adjetivo. ^1
+- **Régimen**: cada verbo pide su preposición. ^2
+- **Queísmo** y **dequeísmo**: quitar o poner un «de». Prueba con «eso»: «me alegro **de** eso», luego «de que». ^3
+- Tras el «si» condicional nunca va el condicional. ^4
 ## Explicar un par
 % hoja *Habían muchas personas. / {a:Había} {b:muchas personas}. | m b ambar parece el sujeto, y es el complemento directo | m a azul impersonal: siempre en singular
 - Te dan dos oraciones casi iguales: una está mal. ^0
@@ -967,16 +983,16 @@ fin: La segunda es gramatical; la primera tiene dequeísmo, porque «pensar» no
 # lit-realismo | Del sueño a la calle: el Realismo | Literatura hasta la guerra
 idea: Se acabaron los castillos. Ahora hay mercados, deudas y vecinas que miran.
 ## De soñar a mirar
-% compara filas: Mira hacia ; Cómo escribe ; Ejemplo | [cloud-lightning] Romanticismo: dentro, lejos ; con pasión ; ruinas y tormentas | [eye] Realismo: la calle ; observando ; una tienda de Madrid | [microscope] Naturalismo: lo que nos determina ; como en un experimento ; alcohol, miseria, herencia
-- El **Romanticismo** huía de lo cotidiano. ^1
-- El **Realismo** se queda y mira: toma notas, visita barrios, copia cómo habla la gente. ^2
-- El **Naturalismo**, del francés **Zola**, quiere además **demostrar** algo: que la herencia y el ambiente mandan sobre la persona. ^3
-- En España ese determinismo llegó suavizado. ^3
+% dib 100 56 | poli #2b2f4d 2,3 98,3 98,46 2,46 & +fig t 72 31 26 gris templo & +ico r 30 12 6 ambar cloud-lightning & +ico r2 54 10 4.4 claro moon & +fig p 24 33 21 rojo persona & t 50 51.5 Romanticismo :: Noche, tormenta y ruinas: se mira hacia dentro y hacia lejos | ! linea 2 46 98 46 tinta & fig c1 14 32 27 tierra casa & fig c2 40 32 27 naranja casa & fig v 72 38 15 verde tranvia & fig p1 27.5 38 15 azul persona & fig p2 53 38 15 rosa mujer & fig p3 91 38 15 lila persona & t 50 51.5 Realismo :: La calle: una tienda, un tranvía, gente que habla | ! bola l 36 24 21 papel & linea 51 39 64 50 gris & +fig q 36 25 20 azul persona & +ico i1 23 24 3.6 rojo wine & +ico i2 49 24 3.6 rojo dna & t 74 16 el ambiente & t 74 24 la herencia & t 74 36 Naturalismo :: La misma persona, bajo la lupa: ¿qué la ha hecho así?
+- El **Romanticismo** huía de lo cotidiano: pasión, noche, lugares lejanos. ^0
+- El **Realismo** se queda y mira: toma notas, visita barrios, copia cómo habla la gente. ^1
+- El **Naturalismo**, del francés **Zola**, quiere además **demostrar** algo: que la herencia y el ambiente mandan sobre la persona. ^2
+- En España ese determinismo llegó suavizado. ^2
 ## Por qué en ese momento
-% cadena [crown] La Gloriosa => 1868: cae Isabel II > [building-2] Crece la burguesía > [newspaper] Novelas por entregas > [book-open] Leer sobre su propia vida
+% dib 100 56 | ico c 20 14 6 ambar crown & fig r 20 33 20 lila mujer & t 20 48 Isabel II & flecha 30 33 42 33 rojo :: 1868, la Gloriosa: la reina se va | ! poli tierra 6,46 6,26 20,26 20,46 & poli naranja 22,46 22,18 38,18 38,46 & poli ambar 40,46 40,12 56,12 56,46 & +ico w1 13 33 3 papel store & +ico w2 30 26 3 papel briefcase & +ico w3 48 20 3 papel building-2 & fig b1 66 38 16 azul persona & fig b2 76 38 16 rosa mujer & fig b3 86 38 16 verde persona & linea 3 46 97 46 tinta & t 76 51 burguesía :: Crece la clase media de las ciudades | ! poli papel 34,5 66,5 66,46 34,46 & linea 38 10 62 10 tinta & linea 38 16 62 16 gris & linea 38 20 62 20 gris & linea 38 24 55 24 gris & punt 34 29 66 29 rojo & linea 38 34 62 34 rojo & linea 38 38 62 38 rojo & linea 38 42 52 42 rojo & t 83 36 la novela & t 16 18 el periódico & ico s 83 26 5 rojo scissors :: Debajo de las noticias, un capítulo cada vez | ! fig p 22 30 26 rosa mujer & fig l 50 31 15 ambar libro & fig q 80 31 18 rosa mujer & bola m 80 30 14 nada & t 22 48 quien lee & t 80 48 quien sale & flecha 30 30 38 30 gris & flecha 60 30 66 30 gris :: Quiere leer sobre su propia vida
 - La revolución de 1868 abre un tiempo de más libertad. ^0
 - La clase media de las ciudades compra libros y periódicos. ^1
-- Muchas novelas salen por capítulos. ^2
+- Muchas novelas salen por capítulos: el **folletín**. ^2
 - Y esa burguesía quiere verse en ellas. ^3
 ## El estante del Realismo
 % libros [house] Pepita Jiménez / Juan Valera / 1874 => un seminarista se enamora ; [eye] La Regenta / Leopoldo Alas, Clarín / 1884 => una ciudad asfixia a una mujer ; [trees] Los pazos de Ulloa / Emilia Pardo Bazán / 1886 => naturalismo en la Galicia rural ; [users] Fortunata y Jacinta / Benito Pérez Galdós / 1887 => dos mujeres, un hombre y todo Madrid ; [heart-handshake] Misericordia / Benito Pérez Galdós / 1897 => Benina mendiga para mantener a su señora
@@ -1024,8 +1040,9 @@ idea: Una ciudad que duerme la siesta y no deja vivir a nadie.
 - El narrador **omnisciente** lo sabe todo y opina. ^3
 pre: Quien cuenta «La Regenta» sabe lo que piensa cada vecino y opina sobre todos. ¿Qué narrador es? | Omnisciente => Lo ve todo, también por dentro. | Testigo => Solo contaría lo que ha visto. | Protagonista => Hablaría de su propia vida en primera persona.
 ## Ana Ozores, rodeada
-% red [user] Ana Ozores | [briefcase] Víctor, su marido ; [church] Fermín de Pas, el Magistral ; [heart] Álvaro Mesía, el seductor ; [eye] Vetusta, que vigila
-- Ana está casada con un hombre mayor que no la entiende. ^1
+% dib 100 56 | fig a 50 30 23 rosa mujer & t 50 46 Ana Ozores :: En el centro, Ana: sola y aburrida | fig v 17 34 21 gris persona & t 17 49 Víctor, su marido & ico v1 5 31 4 gris bird :: Víctor, mayor que ella: prefiere cazar y el teatro | fig f 83 34 21 lila persona & t 83 49 Fermín de Pas & ico f1 83 19 4 lila church :: El Magistral quiere mandar en su alma, y la desea | fig m 66 12 17 rojo persona & t 83 8 Álvaro Mesía & ico m1 57 7 3.6 rojo heart :: Mesía colecciona conquistas | fig c1 8 12 12 tierra casa & fig c2 20 12 12 tierra casa & fig c3 32 12 12 tierra casa & t 20 3 Vetusta & +ico e1 8 13 2.4 ambar eye & +ico e2 20 13 2.4 ambar eye & +ico e3 32 13 2.4 ambar eye :: Y toda la ciudad mira y espera que caiga
+- Ana Ozores vive en Vetusta y espera algo que no llega. ^0
+- Está casada con un hombre mayor que no la entiende. ^1
 - Su confesor quiere mandar en su alma. ^2
 - Un don Juan de provincias quiere conquistarla. ^3
 - Y toda la ciudad mira y espera que caiga. ^4
@@ -1065,7 +1082,8 @@ idea: Un cisne en un estanque y un pueblo seco de Castilla. La misma época.
 - Y llenar los sentidos de color. ^3
 - **Rubén Darío** abre el camino. Lo siguen Manuel Machado y los primeros Antonio Machado y Juan Ramón Jiménez. ^3
 ## Generación del 98: ¿qué le pasa a España?
-% red [flag] España y el sentido de la vida | [brain] Unamuno ; [hat-glasses] Baroja ; [quote] Azorín ; [eye] Valle-Inclán ; [road] Antonio Machado
+% dib 100 56 | ico b 34 6 4 gris ship & t 58 6 1898: se pierde Cuba & fig a 10 34 18 gris persona & fig c 30 34 18 gris persona & fig d 50 34 18 gris persona & fig e 70 34 18 gris persona & fig f 90 34 18 gris persona :: Cinco escritores ante la misma pregunta | tinte a lila & ico a1 10 20 4.4 lila hourglass & t 10 47 Unamuno :: El miedo a morir y las ganas de creer: Niebla | tinte c rojo & ico c1 30 20 4.4 rojo route & t 30 51.5 Baroja :: Gente perdida: El árbol de la ciencia | tinte d ambar & ico d1 50 20 4.4 ambar clock & t 50 47 Azorín :: Detener el tiempo en frases cortas | tinte e verde & ico e1 70 20 4.4 verde venetian-mask & t 70 51.5 Valle-Inclán :: Del lujo modernista al esperpento | tinte f azul & ico f1 90 20 4.4 azul trees & t 90 47 Machado :: El paisaje como espejo del alma: Campos de Castilla
+- Cuando se pierden las últimas colonias, varios escritores se preguntan qué le pasa a España. ^0
 - **Unamuno**: el miedo a morir y las ganas de creer. *Niebla*, *San Manuel Bueno, mártir*. ^1
 - **Baroja**: gente perdida en un mundo injusto. *El árbol de la ciencia*. ^2
 - **Azorín**: detener el tiempo en frases cortas. ^3
@@ -1073,10 +1091,10 @@ idea: Un cisne en un estanque y un pueblo seco de Castilla. La misma época.
 - **Machado**: el paisaje como espejo del alma. ^5
 pre: Un cura ha perdido la fe y lo oculta para no quitársela a su pueblo. ¿De quién es esa novela? | De Unamuno => «San Manuel Bueno, mártir». | De Baroja => Sus personajes van perdidos por el mundo. | De Azorín => Le interesa detener el tiempo.
 ## Dos respuestas a la misma época
-% compara filas: Quiere ; Habla de ; Escribe | [gem] Modernismo: belleza ; lo lejano y lo exótico ; con música y lujo | [search] Noventa y ocho: entender ; Castilla, la vida, la muerte ; con palabras sencillas
-- El **Modernismo** se marcha a un mundo mejor. ^1
-- El **98** se queda y pregunta. ^2
-- No son bandos cerrados: Machado y Valle-Inclán pasaron por los dos. ^3
+% dib 100 56 | punt 50 3 50 48 gris & poli #d9c6ff 3,46 3,6 46,6 46,46 & +fig l 14 20 15 blanco templo & +forma cian 10,38 20,34 34,35 42,40 34,45 18,45 & +forma blanco 22,38 26,35 33,36 34,40 28,41.5 23,41 & +curva blanco 33,37 36,33 34,28 38,26 & +poli ambar 38,25.4 41,27 38,27.6 & +ico g 34 14 5 lila gem & t 25 51.5 Modernismo :: Un palacio, un lago, un cisne: belleza lejos de aquí | poli #e6cf9a 54,46 54,34 66,30 82,33 97,29 97,46 & poli #cfe6f2 54,33 54,6 97,6 97,28 82,32 66,29 & +fig a 88 24 14 verde arbol & +curva tierra 72,46 73,40 78,36 77,32 & +fig p 66 35 17 gris persona & +t 81 12 ¿quiénes somos? & t 75 51.5 Noventa y ocho :: Un camino de Castilla: mirar lo de aquí y preguntar | flecha 40 22 60 22 rojo & +ico x 50 22 5 rojo users :: Hay quien pasó por los dos: Machado y Valle-Inclán
+- El **Modernismo** se marcha a un mundo mejor. Escribe con música y lujo. ^0
+- El **98** se queda y pregunta, con palabras sencillas. ^1
+- No son bandos cerrados: Machado y Valle-Inclán pasaron por los dos. ^2
 ! Separar 98 y Modernismo como dos bandos: Machado y Valle-Inclán pasaron por los dos.
 > Tema para desarrollar o relación de un texto con su época y su autor.
 parejas: Obra y autoría | Luces de bohemia = Valle-Inclán ; Niebla = Unamuno ; Campos de Castilla = Antonio Machado ; El árbol de la ciencia = Baroja ; Azul… = Rubén Darío
@@ -1140,17 +1158,18 @@ fin: Símbolo, idea y estilo: con esas tres cosas se comenta cualquier poema de 
 # vanguardias | Novecentismo y vanguardias | Literatura hasta la guerra
 idea: Primero, la cabeza fría. Después, romper el juguete para ver qué hay dentro.
 ## Novecentismo: cabeza fría
-% cadena [brain] Ortega y Gasset => arte para minorías > [feather] Juan Ramón Jiménez => poesía pura > [book-open] Miró y Pérez de Ayala => novela intelectual
-- Hacia **1914**, otra generación: universitarios, europeos, rigurosos. ^0
-- **Ortega** defiende un arte sin sentimentalismo. ^0
-- **Juan Ramón** busca la palabra exacta, sin adornos. ^1
-- Va de la etapa **sensitiva** a la **intelectual** (*Diario de un poeta recién casado*, 1917) y a la **verdadera**. ^1
-- La novela se llena de ideas y de estilo. ^2
+% dib 100 56 | fig a 16 31 22 azul persona & t 16 47 Ortega & ico a1 16 13 5.4 azul brain :: Hacia 1914: europeos, universitarios. Arte para minorías | fig b 50 31 22 rosa persona & t 50 47 Juan Ramón & ico b1 50 13 5.4 rosa flower & ico b2 40 21 2.6 ambar sparkles & ico b3 60 21 2.6 ambar gem :: La poesía empieza vestida de adornos… | quita b2 & quita b3 & crece b1 6.4 :: …y se desnuda hasta la palabra exacta | fig c 80 32 19 verde persona & fig d 91 32 19 verde persona & t 85 47 Miró, P. de Ayala & ico c1 85 13 5.4 verde book-open :: La novela se llena de ideas y de estilo
+- Hacia **1914**, otra generación: universitarios, europeos, rigurosos. **Ortega** defiende un arte sin sentimentalismo. ^0
+- **Juan Ramón** empieza con una poesía **sensitiva**, llena de adornos. ^1
+- Pasa a la **intelectual** (*Diario de un poeta recién casado*, 1917) y a la **verdadera**: la palabra exacta. ^2
+- **Miró** y **Pérez de Ayala** llenan la novela de ideas y de estilo. ^3
 ## Vanguardias: romper el juguete
-% tabla Movimiento ; Su gesto / Futurismo ; adorar la máquina y la velocidad / Cubismo ; versos que forman un dibujo / Ultraísmo ; imagen pura, sin sentimiento / Creacionismo ; crear un mundo, no copiarlo / Surrealismo ; dejar hablar al sueño | fila 1 Un coche antes que una estatua | fila 2 Los caligramas | fila 3 Nace en España | fila 4 Vicente Huidobro y Gerardo Diego | fila 5 El que más huella dejó aquí
-- Llegan de Europa y duran poco, pero cambian las reglas. ^0
-- Lo nuevo vale por ser nuevo. ^2
-- El **surrealismo** abre la puerta al sueño y a lo irracional. ^5
+% dib 100 56 | ico a 30 24 13 rojo car & linea 4 18 14 18 gris & linea 2 24 14 24 gris & linea 4 30 14 30 gris & T 53 24 > & fig e 80 25 27 gris estatua & t 30 44 una máquina & t 80 44 una estatua :: Futurismo: un coche es más bello que una estatua | ! t 30 8 so & t 36 12 bre & t 42 16 el & t 48 20 te & t 54 24 ja & t 60 28 do & t 66 32 llue & t 72 36 ve & linea 78 40 92 40 azul & ico c 16 12 6 azul cloud-rain :: Cubismo: el verso se coloca y dibuja lo que dice | ! ico m 24 22 9 ambar moon & t 24 38 la luna & T 50 22 = & ico b 76 22 9 azul coins & t 76 38 una moneda :: Ultraísmo: una imagen nueva y nada de sentimiento | ! fig a 50 28 32 azul arbol & +fig p1 42 17 6 ambar pez & +fig p2 57 15 6 rosa pez & +fig p3 50 22 6 blanco pez & t 80 28 no existe: lo creo :: Creacionismo: no copiar el mundo, hacer otro | ! linea 4 44 96 44 tinta & fig d 24 34 20 lila persona & ico z 34 18 4.4 lila moon & fig o 62 16 14 cian pez & fig q 82 24 18 rojo puerta & ico y 48 30 6 ambar eye & t 24 49 quien sueña :: Surrealismo: el sueño escribe
+- Llegan de Europa y duran poco, pero cambian las reglas. El **futurismo** adora la máquina y la velocidad. ^0
+- El **cubismo** hace dibujos con versos: los **caligramas**. ^1
+- El **ultraísmo** nace en España: imágenes puras, sin anécdota ni sentimiento. ^2
+- El **creacionismo**, de **Vicente Huidobro** y **Gerardo Diego**, crea un mundo en vez de copiarlo. ^3
+- El **surrealismo** abre la puerta al sueño y a lo irracional. Es el que más huella dejó aquí. ^4
 pre: Un poema de 1920 canta a un automóvil y a la velocidad. ¿Qué vanguardia es? | El futurismo => Admira las máquinas. | El surrealismo => Busca el sueño y lo irracional. | El dadaísmo => Se burla de todo, también de la lógica.
 ## La greguería
 % hoja «{a:El polvo} está lleno de {b:viejos y olvidados estornudos}.» / ~ Ramón Gómez de la Serna | m a azul una cosa cualquiera | m b rojo vista de una forma inesperada | p 1 ambar metáfora + humor
@@ -1178,25 +1197,29 @@ idea: Un romance muy viejo y un viento verde. Lo de siempre, dicho como nunca.
 - Eso es el 27: **tradición y vanguardia** en el mismo poema. ^3
 - El nombre viene del homenaje a **Góngora** en 1927, trescientos años después de su muerte. ^3
 ## Los nombres del 27
-% red [feather] 27 | [heart] Salinas y Guillén ; [moon] Lorca ; [ship] Alberti ; [lock] Cernuda ; [waves] Aleixandre ; [book-open] Dámaso Alonso y Gerardo Diego
+% dib 100 56 | fig a 7 28 20 gris persona & fig b 19.3 28 20 gris persona & fig c 31.6 28 20 gris persona & fig d 43.9 28 20 gris persona & fig e 56.2 28 20 gris persona & fig f 68.5 28 20 gris persona & fig g 80.8 28 20 gris persona & fig h 93 28 20 gris persona & linea 1 38 99 38 tinta & t 50 6 1927: trescientos años sin Góngora :: Su homenaje a Góngora da nombre al grupo | tinte a rosa & tinte b rosa & ico i1 13.2 13 4 rosa heart & t 8 43 Salinas & t 20 48 Guillén :: Poesía pura: La voz a ti debida, Cántico | tinte c ambar & ico i2 31.6 13 4 ambar moon & t 32 43 Lorca :: Romancero gitano, Poeta en Nueva York | tinte d azul & ico i3 43.9 13 4 azul ship & t 44 48 Alberti :: Marinero en tierra | tinte e lila & ico i4 56.2 13 4 lila lock & t 56 43 Cernuda :: La realidad y el deseo | tinte f cian & ico i5 68.5 13 4 cian waves & t 68 48 Aleixandre :: Surrealismo y amor. Nobel en 1977 | tinte g verde & tinte h verde & ico i6 87 13 4 verde book-open & t 79.5 43 D. Alonso & t 92 48 G. Diego :: Uno estudió a Góngora; el otro hizo la antología del grupo
+- En 1927 se cumplen trescientos años de la muerte de Góngora, y el homenaje que le hacen da nombre al grupo. ^0
 - **Salinas** (*La voz a ti debida*) y **Guillén** (*Cántico*): poesía pura. ^1
 - **Lorca**: *Romancero gitano*, *Poeta en Nueva York*. ^2
 - **Alberti**: *Marinero en tierra*. ^3
 - **Cernuda**: *La realidad y el deseo*. ^4
 - **Aleixandre**: surrealismo y amor. Premio Nobel en 1977. ^5
-- **Dámaso Alonso**, además, estudió a Góngora. ^6
+- **Dámaso Alonso** estudió a Góngora; **Gerardo Diego** hizo la antología del grupo. ^6
 ## Del juego al compromiso
-% cadena [sparkles] Hasta 1928 => poesía pura > [heart] Hacia 1929 => surrealismo: vuelve lo humano > [megaphone] Años 30 => compromiso político > [ship] Desde 1939 => exilio
+% dib 100 56 | linea 3 40 97 40 tinta & fig p 13 30 19 azul persona & bola b 23 36.5 3 ambar & ico i1 13 13 5 ambar sparkles & t 13 46 hasta 1928 :: Poesía pura: jugar con la forma | quita b & mueve p 13 30 38 30 & ico i2 38 13 5 rojo heart & t 38 46 hacia 1929 :: Surrealismo: vuelve lo humano | mueve p 38 30 63 30 & ico i3 63 13 5 naranja megaphone & t 63 46 años 30 :: Compromiso: la República y la guerra | mueve p 63 30 88 30 & tinte p gris & ico i4 88 13 5 gris ship & t 88 46 desde 1939 :: Exilio para casi todos. Lorca, asesinado en 1936
 - Empiezan jugando con la forma. ^0
 - Una crisis personal y el surrealismo los devuelven a lo humano: **rehumanización**. ^1
 - La República y la guerra los empujan a tomar partido. ^2
 - Lorca es asesinado en agosto de 1936. Casi todos los demás se exilian. ^3
 pre: Lorca pasa del juego de formas a «Poeta en Nueva York». ¿Qué le ha ocurrido a su poesía? | Se ha rehumanizado => Una crisis y el surrealismo la llenan de dolor humano. | Se ha hecho más fría => Es lo contrario. | Se ha vuelto un juego => Eso era antes.
 ## Los símbolos de Lorca
-% tabla Símbolo ; Suele decir / La luna ; muerte / El caballo ; pasión sin freno / El agua que corre ; vida y deseo / El agua estancada ; muerte / El metal ; navajas, tragedia | fila 1 Aparece antes de una desgracia | fila 2 Lleva al jinete a su final | fila 3 Un río, una fuente | fila 4 Un pozo, un aljibe | fila 5 Cuchillos, monedas, yunques
-- Un símbolo es una cosa que quiere decir otra. ^0
-- En Lorca se repiten de libro en libro. ^2
-- No los traduzcas a ciegas: mira qué hacen **en ese poema**. ^5
+% dib 100 56 | poli #1f2a4a 2,3 98,3 98,34 2,34 & poli #6b7d4a 2,34 98,34 98,50 2,50 & +bola l 80 12 7 #f4efe0 & +t 80 22.5 la luna :: Sale la luna. En Lorca avisa de una muerte | +fig c 24 25 21 #0f1424 caballo & +t 24 10 el caballo :: Pasión sin freno: lleva al jinete a su final | +curva cian 40,50 46,44 43,39 52,34 & +corre cian 5 14 52,34 43,39 46,44 40,50 & +t 57 45 agua que corre :: Vida y deseo | +caja z 80 40 15 7 gris & +forma #2f6fb0 73.5,37 80,35 86.5,37 80,39 & +t 86 47 un pozo :: Agua quieta: muerte | +poli claro 48,24 62,27 62,29 48,26.6 & +poli tierra 42,23 48,24 48,26.6 42,26 & +t 52 18 la navaja :: El metal: tragedia
+- Un símbolo es una cosa que quiere decir otra. La **luna**: muerte. ^0
+- El **caballo**: pasión sin freno. ^1
+- El **agua que corre**: vida y deseo. ^2
+- El **agua estancada**, la de un pozo o un aljibe: muerte. ^3
+- El **metal**, navajas y cuchillos: tragedia. ^4
+- No los traduzcas a ciegas: mira qué hacen **en ese poema**. ^4
 ## Las Sinsombrero
 % libros [quote] Memoria de la melancolía / María Teresa León / 1970 => la guerra y el exilio, contados por ella ; [music] Cántico inútil / Ernestina de Champourcin / 1936 => poesía amorosa y espiritual ; [waves] Vida a vida / Concha Méndez / 1932 => poeta, impresora y nadadora ; [house] Memorias de Leticia Valle / Rosa Chacel / 1945 => novela de una niña que lo observa todo ; [lightbulb] Claros del bosque / María Zambrano / 1977 => pensar con imágenes
 - Eran del 27 y las antologías las dejaron fuera. ^0
@@ -1221,10 +1244,10 @@ ver: poema {a:Verde que te quiero verde.} / Verde viento. Verdes ramas. / ~ Lorc
 # lit-teatro-xx | El teatro de Lorca | Literatura hasta la guerra
 idea: Una casa blanca, un calor de agosto y una puerta que no se abre.
 ## Dos teatros a la vez
-% compara filas: Quiere ; Quién ; Obra | [ticket] El que llena: agradar ; Benavente, Arniches, los Quintero ; *Los intereses creados* | [lightbulb] El que inventa: remover ; Valle-Inclán, Lorca, Unamuno ; *Luces de bohemia*
-- Hasta 1936, el teatro es un negocio y manda la **burguesía** que paga la entrada. ^1
-- **Benavente**, comedia elegante; Marquina, dramas en verso; **Arniches** y los hermanos **Álvarez Quintero**, humor. ^2
-- Quien quiere renovar lo tiene difícil para estrenar. ^3
+% dib 100 56 | poli rojo 3,4 47,4 47,9 3,9 & poli rojo 3,9 8,9 6,28 3,28 & poli rojo 47,9 42,9 44,28 47,28 & linea 3 28 47 28 tinta & fig s 20 22.4 11 ambar persona & fig s2 30 22.4 11 rosa mujer & fig a1 7 39 11 gris persona & fig a2 15 39 11 gris persona & fig a3 23 39 11 gris persona & fig a4 31 39 11 gris persona & fig a5 39 39 11 gris persona & t 25 50 agradar & ico t 46.4 39 3.4 ambar coins :: El que llena: la burguesía paga la entrada | +t 25 13 Benavente :: Comedia elegante; y humor, con Arniches y los Quintero | poli lila 53,4 97,4 97,9 53,9 & poli lila 53,9 58,9 56,28 53,28 & poli lila 97,9 92,9 94,28 97,28 & linea 53 28 97 28 tinta & fig q 70 22.4 11 verde persona & ico q2 81 21.4 4.4 verde lightbulb & fig b1 66 39 11 gris persona & fig b2 82 39 11 gris persona & t 75 50 remover & +t 75 13 Valle, Lorca :: El que inventa: pocos se atreven a estrenarlo
+- Hasta 1936, el teatro es un negocio y manda la **burguesía** que paga la entrada. ^0
+- **Benavente**, comedia elegante; Marquina, dramas en verso; **Arniches** y los hermanos **Álvarez Quintero**, humor. ^1
+- **Valle-Inclán**, **Lorca** o **Unamuno** quieren renovarlo, y lo tienen difícil para estrenar. ^2
 ## Una casa sin salida
 % teatro La casa de Bernarda Alba | fondo casa & e Bernarda 30 tinta & e Adela 70 verde | d Bernarda ¡Silencio! | o 50 60 lock ambar & luz Adela :: Ocho años de luto, puertas cerradas | s Adela | d Bernarda ¡Silencio, silencio he dicho! ¡Silencio!
 - **Bernarda** encierra a sus cinco hijas tras enterrar a su marido. ^1
@@ -1259,11 +1282,11 @@ fin: «Silencio» es la primera y la última palabra de Bernarda: estructura cir
 # lit-posguerra | La novela tras la guerra: del yo al nosotros | Literatura desde 1939
 idea: Primero, una persona sola que no puede más. Diez años después, una ciudad entera.
 ## La novela en cuatro pasos
-% tiempo 1942 [skull] Angustia => existencial ; 1951 [users] Denuncia => social ; 1962 [shuffle] Experimento ; 1975 [book-open] Vuelve la trama
-- **Años 40**: personajes solos y angustiados. ^0
+% dib 100 56 | fig p 50 28 24 gris persona & t 50 46 años 40 & ico i 50 8 5 gris cloud-rain :: Una persona sola y angustiada | ! fig a 20 30 19 azul persona & fig b 35 30 19 azul persona & fig c 50 30 19 azul persona & fig d 65 30 19 azul persona & fig e 80 30 19 azul persona & t 50 46 años 50 & ico i 50 10 5 azul users :: Ya no uno: todos. Novela social | ! fig b 24 34 18 lila persona & fig d 78 12 18 lila persona< & poli papel 38,4 54,8 50,26 34,22 & poli papel 56,24 72,20 76,38 60,42 & linea 40 10 50 12.5 gris & linea 39 15 48 17 gris & linea 61 29 70 27 gris & linea 62 34 71 32 gris & t 50 49 años 60 & ico i 12 12 5 lila shuffle :: Cambia cómo se cuenta: tiempos y voces rotos | ! fig l 34 26 26 verde libro & fig p 66 28 24 verde persona & t 50 46 desde 1975 & ico i 50 8 5 verde route :: Vuelve el gusto por contar una historia
+- **Años 40**: personajes solos y angustiados. Novela **existencial**. ^0
 - **Años 50**: ya no uno, sino todos: la sociedad. ^1
 - **Años 60**: cambia **cómo** se cuenta. ^2
-- **Desde 1975**: vuelve el gusto por contar una historia. ^3
+- **Desde 1975**: vuelve la trama. ^3
 @ linea {"h":[["1942","La familia de Pascual Duarte"],["1945","Nada"],["1949","Historia de una escalera"],["1951","La colmena"],["1962","Tiempo de silencio"],["1975","La verdad sobre el caso Savolta"]]}
 ## Años 40: la herida
 % libros [skull] La familia de Pascual Duarte / Camilo José Cela / 1942 => un condenado cuenta sus crímenes ; [house] Nada / Carmen Laforet / 1945 => una estudiante en una casa asfixiante de Barcelona ; [cloud] La sombra del ciprés es alargada / Miguel Delibes / 1948 => un niño que aprende el miedo a la muerte
@@ -1341,8 +1364,8 @@ idea: Unos escriben desde lejos. Otros, desde dentro, gritan, consuelan o cuenta
 - **Francisco Ayala** escribe en Argentina; **Rosa Chacel**, entre Brasil y Argentina. ^1
 - Parte de los poetas del 27 enseñó en universidades de Estados Unidos. ^2
 - Varios cambiaron de país más de una vez. ^2
-## La poesía: cinco maneras
-% cadena [church] Arraigada => Rosales > [cloud-lightning] Desarraigada => Dámaso Alonso > [megaphone] Social => Otero, Celaya > [user] Del 50 => Gil de Biedma > [sparkles] Novísimos => Gimferrer > [message-circle] De la experiencia => García Montero
+## La poesía: seis maneras
+% dib 100 56 | t 50 3.5 la poesía desde 1939 & linea 2 40 98 40 tinta & fig a 9 31 17 ambar persona & ico a1 9 16 4.4 ambar church & t 9.5 45 Rosales :: Arraigada: encuentra orden y consuelo | fig b 25.5 31 17 rojo persona & ico b1 25.5 16 4.4 rojo cloud-lightning & t 25.5 50 Dámaso Alonso :: Desarraigada: grita que no lo hay | fig c 42 31 17 naranja persona & ico c1 42 16 4.4 naranja megaphone & t 42 45 Otero, Celaya :: Social: la poesía como herramienta | fig d 58.5 31 17 azul persona & ico d1 58.5 16 4.4 azul user & t 58.5 50 Gil de Biedma :: Los del 50: la vida propia, con ironía | fig e 75 31 17 lila persona & ico e1 75 16 4.4 lila clapperboard & t 75 45 Gimferrer :: Novísimos: cine, cultura y juego | fig f 91 31 17 verde persona & ico f1 91 16 4.4 verde coffee & t 88 50 García Montero :: De la experiencia: contar lo cotidiano
 - **Arraigada**: encuentra orden y consuelo en un mundo destruido. ^0
 - **Desarraigada**: grita que no lo hay. *Hijos de la ira*, de Dámaso Alonso (1944). ^1
 - **Social**: la poesía como herramienta. **Blas de Otero**, **Celaya**, **Gloria Fuertes**. ^2
@@ -1380,13 +1403,13 @@ idea: Una escalera por la que suben y bajan tres generaciones sin llegar a ning�
 - **Arrabal** y **Nieva** experimentan. Buero sigue buscando formas nuevas. ^3
 - Con la democracia desaparece la censura. ^4
 ## La escalera que no lleva a ninguna parte
-% teatro Historia de una escalera | fondo escalera & e Fernando 58 azul & e Carmina 76 rosa :: Primer acto: jóvenes, con planes | luz Fernando :: Segundo acto: diez años después, casados con otros | e Hijo 30 cian & e Hija 44 lila :: Tercer acto: sus hijos repiten las mismas promesas
+% teatro Historia de una escalera | fondo escalera & e Fernando 54 azul & e Carmina 78 rosa :: Primer acto: jóvenes, con planes | luz Fernando :: Segundo acto: diez años después, casados con otros | e Hijo 14 cian & e Hija 30 lila :: Tercer acto: sus hijos repiten las mismas promesas
 - Una escalera de vecinos pobres. Dos jóvenes se prometen otra vida. ^1
 - Diez años después, cada cual se ha casado con otra persona. ^2
 - Veinte años más tarde, sus hijos se prometen **lo mismo** en el mismo sitio. ^3
 - La escalera es el símbolo: se sube y se baja sin salir de ella. ^3
 ## Ver con los ojos del personaje
-% dib 100 56 | ico p 20 28 9 azul user & t 20 44 el personaje cree… & caja h 62 26 42 28 verde un hospital con vistas | tinte h gris & quita h & caja c 62 26 42 28 gris una cárcel & t 20 48 y la verdad es… | ico q 90 49 5 ambar user & t 66 49 el público lo descubre a la vez
+% dib 100 56 | ico p 20 28 9 azul user & t 20 44 el personaje cree… & caja h 62 26 42 28 verde un hospital con vistas | tinte h gris & quita h & caja c 62 26 42 28 gris una cárcel & t 20 48 y la verdad es… | ico q 90 49 5 ambar user & t 56 51 el público lo descubre a la vez
 - En *La fundación*, de Buero, el escenario muestra una residencia agradable. ^0
 - Poco a poco los muebles cambian: es una **cárcel**. El protagonista deliraba. ^1
 - El público ha visto lo que veía él. Es un **efecto de inmersión**. ^2
@@ -1431,10 +1454,11 @@ idea: Una mujer sube al cielo doblando sábanas y la familia se queja por las s�
 - El **realismo mágico** hace las dos cosas: lo normal asombra, y lo imposible se cuenta sin sorpresa. ^3
 pre: Un personaje sube al cielo entre sábanas y nadie se asombra. ¿Qué es? | Realismo mágico => Lo imposible se cuenta con naturalidad. | Ciencia ficción => No hay ciencia que lo explique. | Novela histórica => No importa si ocurrió de verdad.
 ## Mágico no es fantástico
-% compara filas: Pasa algo imposible ; Los personajes ; Quien lee | [flower] Realismo mágico: una mujer sube al cielo ; siguen con sus cosas ; sonríe | [ghost] Fantástico: algo ocupa la casa ; tienen miedo ; duda
-- En los dos ocurre algo que no puede ser. ^1
+% dib 100 56 | punt 50 3 50 48 gris & linea 3 42 47 42 tinta & fig m 25 32 18 rosa mujer & fig v1 9 33 16 verde persona & fig v2 41 33 16 verde persona & t 25 47.5 realismo mágico & linea 53 42 97 42 tinta & fig c 80 28 26 gris casa & fig f1 60 33 16 azul persona & t 75 47.5 fantástico :: Dos casas en las que va a pasar algo imposible | mueve m 25 32 25 16 & +ico g 80 30 5 papel ghost :: Una mujer sube al cielo. Algo ocupa la casa | ico h1 9 20 3.6 verde coffee & ico h2 41 20 3.6 verde shirt & ico h3 60 20 3.6 rojo triangle-alert & mueve f1 60 33 56 33 & vibra f1 .4 0 :: Aquí siguen con sus cosas. Allí tienen miedo | t 25 3 nadie se asombra & t 75 3 inquieta :: La diferencia está en la reacción
+- En los dos ocurre algo que no puede ser. ^0
+- Remedios la bella sube al cielo en *Cien años de soledad*; en «Casa tomada», de Cortázar, algo va ocupando la casa. ^1
 - La diferencia está en la **reacción**. ^2
-- Si nadie se asombra, es realismo mágico. Si inquieta, es fantástico. ^3
+- Si nadie se asombra, es **realismo mágico**. Si inquieta, es **fantástico**. ^3
 ! Llamar realismo mágico a todo lo raro: si el hecho inquieta, es fantástico.
 > Entra como tema de literatura contemporánea o a partir de la lectura obligatoria.
 nombra: Cada nombre, en su país | 1 | Juan Rulfo ; García Márquez ; Vargas Llosa ; Neruda y Mistral ; Borges y Cortázar
@@ -1492,13 +1516,13 @@ ver: dib 100 56 | ico a 14 18 7 azul book-open & ico b 32 18 7 verde book-open &
 # novela-hoy | Poesía americana y novela de hoy | Literatura desde 1939
 idea: Cinco voces que cruzaron el mar y una narrativa donde ya cabe todo.
 ## La poesía que cruzó el mar
-% tabla Quién ; Libro ; Clave / Gabriela Mistral ; *Desolación* ; dolor, infancia, maternidad / César Vallejo ; *Trilce* ; rompe la lengua para decir el dolor / Pablo Neruda ; *Canto general* ; América entera en verso / Octavio Paz ; *Piedra de sol* ; el tiempo circular / Alejandra Pizarnik ; *Árbol de Diana* ; silencio y noche | fila 1 Nobel en 1945 | fila 2 Perú, 1922 | fila 3 Nobel en 1971 | fila 4 Nobel en 1990 | fila 5 Argentina, 1962
-- **Mistral**: primera persona latinoamericana con el Nobel de Literatura. ^1
-- **Vallejo**: inventa palabras cuando no le bastan. ^2
-- **Neruda**: del amor al compromiso. ^3
-- **Paz**: poesía y pensamiento. ^4
-- **Pizarnik**: poemas brevísimos. ^5
-- Todos vienen después de **Rubén Darío**, que abrió el camino. ^5
+% atlas mundo@34,-122,-56,-32 | z rojo Chile & p santiagochile Gabriela Mistral & ley rojo Desolación: dolor e infancia | ! z ambar Perú & p lima César Vallejo & ley ambar Trilce: rompe la lengua | ! z rojo Chile & p santiagochile Pablo Neruda & ley rojo Canto general: América entera | ! z azul México & p mexico Octavio Paz & ley azul Piedra de sol: el tiempo circular | ! z lila Argentina & p buenosaires Alejandra Pizarnik & ley lila Árbol de Diana: silencio y noche
+- **Mistral**, de Chile: primera persona latinoamericana con el Nobel de Literatura, en 1945. ^0
+- **Vallejo**, de Perú: inventa palabras cuando no le bastan. ^1
+- **Neruda**, de Chile: del amor al compromiso. Nobel en 1971. ^2
+- **Paz**, de México: poesía y pensamiento. Nobel en 1990. ^3
+- **Pizarnik**, de Argentina: poemas brevísimos. ^4
+- Todos vienen después de **Rubén Darío**, que abrió el camino. ^4
 ## Después del boom
 % libros [house] La casa de los espíritus / Isabel Allende / 1982 => una familia, un país y un golpe ; [search] Los detectives salvajes / Roberto Bolaño / 1998 => poetas perdidos por el mundo ; [baby] Distancia de rescate / Samanta Schweblin / 2014 => miedo, campo y venenos ; [map] Desierto sonoro / Valeria Luiselli / 2019 => niños que cruzan la frontera ; [moon] Nuestra parte de noche / Mariana Enríquez / 2019 => terror y dictadura
 - **Allende**: memoria familiar y política. ^0
@@ -1507,7 +1531,7 @@ idea: Cinco voces que cruzaron el mar y una narrativa donde ya cabe todo.
 - Fronteras y migración. ^3
 - Terror para hablar de la historia. ^4
 ## España desde 1975: todo cabe
-% red [book-open] Sin censura | [history] Memoria => *Soldados de Salamina* ; [search] Policíaca => Vázquez Montalbán ; [heart] Intimista => Martín Gaite, Marías ; [user] Autoficción ; [pencil] Novela gráfica => *Arrugas*
+% dib 100 56 | poli tierra 5,40 95,40 95,43 5,43 & ico t 41 9 4.4 gris unlock & t 57 9 sin censura :: Una estantería vacía: ya no manda una escuela | poli azul 9,14 21,14 21,40 9,40 & +ico a 15 25 4.4 papel history & t 15 48 memoria :: Soldados de Salamina, El corazón helado | poli rojo 26,18 38,18 38,40 26,40 & +ico b 32 28 4.4 papel search & t 32 52 policíaca :: Vázquez Montalbán: el detective enseña la ciudad | poli rosa 43,24 55,24 55,40 43,40 & +ico c 49 32 4.4 papel heart & t 49 48 intimista :: Martín Gaite, Marías, Gopegui | poli verde 60,18 72,18 72,40 60,40 & +ico d 66 28 4.4 papel user & t 66 52 autoficción :: Quien escribe se convierte en personaje | poli ambar 77,14 93,14 93,40 77,40 & +ico e 85 25 4.4 papel pencil & t 84 48 novela gráfica :: Arrugas, de Paco Roca
 - Ya no manda una escuela. ^0
 - **Memoria**: Javier Cercas, **Almudena Grandes** (*El corazón helado*). ^1
 - **Policíaca**: el detective enseña la ciudad. ^2

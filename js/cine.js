@@ -1,4 +1,4 @@
-/* El vídeo del final de las presentaciones (Universalis y Laboratorio IA). No se baja hasta que se pide y nunca arranca solo.
+/* El vídeo del final de la presentación de Universalis. No se baja hasta que se pide y nunca arranca solo.
    CINE.html({ carpeta, titulo, dura, cuenta }) da la sección; CINE.monta(app) la pone en marcha y devuelve cómo pararla. */
 (function () {
   'use strict';
