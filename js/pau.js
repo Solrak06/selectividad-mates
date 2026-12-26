@@ -96,7 +96,7 @@
     s = s.replace(/\^\{?\\infty\}?/g, '⌃∞').replace(/\^(?:\{([^{}]*)\}|(\w))/g, (_, a, b) => { const e = a ?? b; return [...e].every(c => SUP[c]) ? [...e].map(c => SUP[c]).join('') : `^${uno(e)}`; }).replace(/_(?:\{(\d+)\}|(\d))/g, (_, a, b) => [...(a ?? b)].map(d => '₀₁₂₃₄₅₆₇₈₉'[d]).join('')).replace(/\\([a-zA-Z]+) ?/g, (q, n) => GR[n] || q).replace(/\\([{}])/g, (_, c) => c === '{' ? '⦃' : '⦄').replace(/\\ /g, ' ');
     return /[\\{}&_]|\^(?!\()/.test(s) ? null : s.replace(/⌃/g, '^').replace(/⦃/g, '{').replace(/⦄/g, '}').replace(/-/g, '−').replace(/\s+/g, ' ').trim();
   };
-  const CRUDO = {}, renglones = k => (CRUDO[k] || '').split(/\n\s*~ /)[0].split('\n').map(l => l.trim()).filter(l => l && !/^[%[|]/.test(l)), limpia = t => t.replace(/\*+([^*]+)\*+/g, '$1');
+  const CRUDO = {}, renglones = k => (CRUDO[k] || '').split(/\n\s*~ /)[0].split('\n').map(l => l.trim()).filter(l => l && !/^[%[|]/.test(l)), limpia = t => t.replace(/\*+([^*]+)\*+/g, '$1').replace(/([A-Za-z])_(?=[a-z]{1,3}\b)/g, '$1');
   const llano = k => renglones(k).map(l => l.replace(/^\* /, '').split(/(\$\$?[^$]+\$\$?)/).map((x, i) => i % 2 ? formula(x.replace(/\$/g, '')) ?? '' : limpia(x)).join('')).join(' ').replace(/\s+/g, ' ').trim();
   // de qué va, en una línea: el principio hasta la primera fórmula que no cabe y lo que pide el primer apartado
   const COLA = /(\s+(se pide|se (sabe|verifica|cumple)|además|definida por|dad[oa]s? por|dad[oa]s?|definida|para (el|la|los|las) (que|cual|cuales)|tal(es)? que|siguientes?|donde|y|e|o|de|es|por|para|con|que|a|las?|los?|el|si|en|una?|ecuaci[oó]n(es)?|matri(z|ces)|sistema|funci[oó]n|expresi[oó]n))*[\s:,;.]*$/i;
