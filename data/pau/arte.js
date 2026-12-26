@@ -591,7 +591,7 @@ d) (0,5 puntos) Imagen d
 - **Planta de cruz griega.** Edificio visto desde arriba, con **cuatro brazos iguales** que se cruzan en el centro. ^4
 - Todo mira al **centro**, casi siempre bajo una cúpula. Es típica de **Bizancio**, como San Marcos de Venecia, y vuelve en el Renacimiento: Bramante la eligió para San Pedro. En la **cruz latina**, un brazo es más largo.
 + 0.2 | El término: planta de cruz griega | griega
-+ 0.3 | Qué es: cuatro brazos de la misma longitud | iguales/igual/misma/simetrica, brazos/naves/centro/central
++ 0.3 | Qué es: cuatro brazos de la misma longitud | iguales/igual/misma/mismo/simetrica/simetrico, brazos/naves/centro/central
 ! Escribir «planta de cruz» sin más. Falta decir **griega**: es la mitad de la respuesta.
 
 # 2A | 2 | Un tema | La escultura griega

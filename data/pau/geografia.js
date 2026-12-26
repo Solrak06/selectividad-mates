@@ -474,7 +474,7 @@ c) Impacto climático de la actividad humana
 - **Campo.** El oceánico da **prados** todo el año, maíz y forraje: es tierra de vacas de leche y de carne. En la montaña el frío y la pendiente apenas dejan cultivar: **ganadería extensiva**, que sube a los pastos en verano. ^2
 - **Agua y energía.** Los ríos cortos y caudalosos del norte y los embalses de montaña producen **hidroelectricidad**. En las sierras hay parques eólicos. ^2
 - **Turismo y transporte.** Turismo rural y de naturaleza en un caso; **esquí** en el otro. La nieve y la niebla cortan puertos y encarecen carreteras y trenes. ^2
-+ 0.4 | Poblamiento, agricultura y ganadería | disperso/poblamiento/aldeas/valles, prados/ganaderia/vacas/pastos/bovina/bovino
++ 0.4 | Poblamiento, agricultura y ganadería | disperso/poblamiento/aldeas/valles/pueblos/caserios/despoblacion, prados/ganaderia/vacas/pastos/bovina/bovino
 + 0.4 | Energía, turismo y transporte | hidroelectrica/hidroelectricidad/eolica/energia/embalses, turismo/esqui/nieve
 ## c)
 %a cadena [factory] Quemamos carbón, petróleo y gas > [thermometer-sun] Sube la temperatura > [snowflake] Menos nieve y glaciares > [droplets] Ríos más irregulares
@@ -483,7 +483,7 @@ c) Impacto climático de la actividad humana
 - **En el norte húmedo.** Veranos más cálidos, lluvias más **torrenciales** e inundaciones, y olas de calor donde antes no las había. ^3
 - **Otros impactos.** Tala del bosque caducifolio, eucaliptos, incendios al final del invierno, erosión en pistas y laderas, contaminación de rías y presión de las urbanizaciones de segunda residencia.
 - **Qué se puede hacer.** Menos emisiones, bosques autóctonos, turismo de montaña que no dependa solo de la nieve y planes que no dejen construir en zonas inundables.
-+ 0.3 | Causa: emisiones y cambio climático | emisiones/combustibles/gases/invernadero, climatico/calentamiento
++ 0.3 | Causa: emisiones y cambio climático | emisiones/combustibles/gases/invernadero, climatico/calentamiento/calentando/calienta/clima/temperaturas
 + 0.4 | Efectos: menos nieve, glaciares, lluvias intensas | nieve/glaciares/glaciar, inundaciones/torrenciales/intensas/temperaturas/temperatura
 + 0.2 | Otros impactos o medidas | contaminacion/incendios/deforestacion/turismo/erosion/medidas
 ! Decir que en el clima de montaña llueve poco. Al contrario: es de los más húmedos, solo que parte cae como nieve.
@@ -517,8 +517,8 @@ Porcentaje de superficie rural: 1, 98,5; 2, 98,5; 3, 97,9; 4, 97,7; 5, 97,4; 6, 
 - **Lo bueno.** Paisaje, aire limpio, patrimonio y espacios protegidos: la base del turismo rural y de productos con denominación de origen.
 - **Un matiz.** Guadalajara es rural en superficie, pero crece deprisa: su gente se concentra en el corredor del Henares, pegado a Madrid.
 + 0.3 | Dónde están y qué tienen en común | interior/meseta/castilla/aragon
-+ 0.6 | Causas: éxodo rural, relieve, uso agrario, poca industria | exodo/emigracion/emigraron, montana/relieve/clima/agrario/agricola/forestal, densidad/industria/ciudades/urbana/urbano
-+ 0.6 | Consecuencias sociales y económicas | despoblacion/envejecimiento, servicios/infraestructuras/conectividad/transporte, turismo/inversion/empleo/coste/costes/renovables/paisaje
++ 0.6 | Causas: éxodo rural, relieve, uso agrario, poca industria | exodo/emigracion/emigraron, montana/relieve/clima/agrario/agricola/forestal, densidad/industria/ciudades/urbana/urbano/ciudad/empleos/empleo/comunicaciones
++ 0.6 | Consecuencias sociales y económicas | despoblacion/envejecimiento, servicios/infraestructuras/conectividad/transporte/escuelas/colegios/sanidad/salud/comercios, turismo/inversion/inversiones/empleo/trabajadores/cultivos/coste/costes/renovables/paisaje
 ! Decir que en estas provincias la mayoría vive del campo. El mapa habla de **territorio**: casi todos sus habitantes trabajan en los servicios.
 
 # 2B | 2,5 | La población | Mapa: a qué provincias se muda más gente
@@ -550,7 +550,7 @@ Llegadas desde otra provincia por cada mil habitantes: 1, 39,78; 2, 36,04; 3, 28
 - **Cuidado con el dato.** Solo cuenta a quien **llega**. Para saber si una provincia gana gente hay que restar a quien se va: el saldo migratorio.
 + 0.3 | Qué mide y dónde se concentra | madrid, llegan/llegadas/residencia/cambios/tasa/provincias
 + 0.6 | Causas: vivienda, cercanía a Madrid, empleo | vivienda/viviendas/alquiler/alquileres/pisos, empleo/trabajo/industria/turismo/logistica, comunicaciones/transporte/cercania/proximidad/tren
-+ 0.6 | Consecuencias donde llegan y donde se van | rejuvenecimiento/joven/jovenes/crecimiento, servicios/congestion/precios/atascos/presion/colegios, despoblacion/desequilibrios/envejecimiento/rurales
++ 0.6 | Consecuencias donde llegan y donde se van | rejuvenecimiento/rejuvenece/rejuvenecen/joven/jovenes/crecimiento/crecen/crece, servicios/congestion/precios/atascos/presion/colegios, despoblacion/desequilibrios/envejecimiento/envejecen/envejece/rurales/pierden/pierde/se vacian/vaciada
 ! Hablar de personas que vienen de otros países. *Interprovincial* es entre provincias españolas.
 
 # 3A | 2,5 | España, Europa y el mundo | Gráfico y noticia: el turismo y el calor
@@ -646,7 +646,7 @@ j) (0,5 puntos) Población inactiva
 + 0.2 | Tipos o ejemplo | coropletas/isolineas/isoyetas/colores/simbolos/puntos/densidad/clima/poblacion
 ## b)
 - Espacio en el **borde de la ciudad**, donde se mezclan usos urbanos y rurales: polígonos, centros comerciales, autovías, urbanizaciones y huertas que resisten. Tiene poca densidad y cambia muy deprisa. Ejemplo: los alrededores de Valencia, entre naves y campos de naranjos.
-+ 0.3 | Franja entre la ciudad y el campo | alrededor/borde/periferia/afueras/exterior/transicion/franja, campo/rural/rurales
++ 0.3 | Franja entre la ciudad y el campo | alrededor/borde/periferia/afueras/exterior/transicion/franja/rodea/rodean/contacto/entorno/mezcla/limite, campo/rural/rurales
 + 0.2 | Mezcla de usos o ejemplo | usos/naves/urbanizaciones/poligonos/centros/huertas/huerta/mezcla
 ## c)
 - **Organización de las Naciones Unidas.** Nació en **1945**, tras la Segunda Guerra Mundial, para mantener la paz, defender los derechos humanos y hacer que los países cooperen. Reúne a 193 Estados y tiene su sede en Nueva York. España entró en 1955. De ella dependen la UNESCO, la OMS o la FAO.
@@ -663,7 +663,7 @@ j) (0,5 puntos) Población inactiva
 ## f)
 - Compra y venta de bienes y servicios **dentro de un país**, sin cruzar la frontera. Puede ser **mayorista**, entre empresas, o **minorista**, al consumidor. Se concentra donde hay más gente y más renta: Madrid, Cataluña y la costa mediterránea. Lo contrario es el comercio exterior, con sus importaciones y exportaciones.
 + 0.3 | Intercambio dentro del propio país | dentro/interior/nacional/mismo/pais/fronteras
-+ 0.2 | Tipos o diferencia con el exterior | mayorista/minorista/exterior/importaciones/exportaciones
++ 0.2 | Tipos o diferencia con el exterior | mayorista/minorista/por mayor/por menor/exterior/importaciones/exportaciones
 ## g)
 - Especie de planta o animal que vive **solo en un lugar** y en ningún otro del mundo. Suele deberse al **aislamiento**: islas y montañas. España tiene muchas, sobre todo en **Canarias**: el tajinaste rojo del Teide. Si desaparece de allí, se extingue.
 + 0.3 | Especie exclusiva de un territorio | exclusiva/exclusivo/unica/unico/solo/unicamente, especie/planta/animal/especies

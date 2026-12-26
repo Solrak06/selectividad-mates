@@ -24,7 +24,7 @@ h) (1 punto) El espacio sonoro y sus recursos.
 - **Quién quiere qué.** El doctor quiere que Larrea acepte ser el escritor famoso. Larrea quiere que le devuelvan su verdad: ser un trapero en una isla. ^2
 - **Qué se juega.** La identidad. Si Larrea cede, vive cómodo en una mentira. O quizá en la verdad: no lo sabemos. ^3
 - **Cómo lo dirijo.** La escena empieza como comedia, con risas del doctor, y se congela en «me está engañando». Ahí hay una pausa de tres segundos. ^4
-+ 0.5 | Las dos voluntades enfrentadas | quiere/quieren/desea/pretende/enfrenta/enfrentan/contra/oponen
++ 0.5 | Las dos voluntades enfrentadas | quiere/quieren/desea/pretende/intenta/enfrenta/enfrentan/enfrentamiento/choque/choca/chocan/contra/frente a/oponen
 + 0.5 | Cómo se verá en escena | pausa/silencio/tension/ritmo/movimiento/gesto/publico
 ## b)
 %a sala italiana Todos miran por la misma ventana | circular Descartado: enseñaría la puerta por detrás
@@ -43,7 +43,7 @@ h) (1 punto) El espacio sonoro y sus recursos.
 - **Larrea:** mayor, cansado. Cuerpo hundido al principio; se va enderezando. Habla poco y al final silabea. Por dentro, miedo. ^3
 - **Doctor Carrasco:** amable de más, invade el espacio y toca sin permiso. Se ríe de sus propias bromas. Su nombre recuerda al bachiller Sansón Carrasco, que engaña a don Quijote para «curarlo». ^2
 - **Locutora:** solo en pantalla, neutra: es la voz oficial.
-+ 0.5 | Larrea: cuerpo, voz y emoción | larrea, voz/cuerpo/miedo/gesto/mirada/viejo/anciano/confuso/confundido
++ 0.5 | Larrea: cuerpo, voz y emoción | larrea, voz/cuerpo/miedo/gesto/gestos/mirada/mirando/viejo/anciano/confuso/confundido/desorientado/asustado/nervioso/agresivo/agresividad/inmovil/inmovilidad/postura
 + 0.5 | El doctor: actitud y movimiento | doctor/carrasco, rie/risa/amable/invade/extravagante/estrafalario/falso/ambiguo
 ## e)
 - **El original** mezcla registros: noticiario formal, palabrería alegre del doctor y habla dura y poética de Larrea («isla de la desolación»). Ese contraste **es** la escena.
@@ -57,7 +57,7 @@ h) (1 punto) El espacio sonoro y sus recursos.
 - **Doctor:** bata blanca impecable, pajarita y zapatos de dos colores. El detalle estrafalario crea la duda.
 - **Locutora:** traje gris, sin rasgos.
 + 0.5 | Ropa concreta para los personajes | bata/traje/pijama/zapatos/ropa/camisa
-+ 0.5 | Qué cuenta esa ropa | significa/muestra/indica/contraste/simboliza/sugiere/refleja/rico/pobre/duda
++ 0.5 | Qué cuenta esa ropa | significa/muestra/mostrar/indica/contraste/simboliza/sugiere/refleja/transmite/subrayar/deja ver/como si/rico/pobre/duda
 ## g)
 %a focos calida Todo parece perfecto | fria Recuerda la isla | cenital Se queda solo con su verdad
 - **Empieza cálida y general:** todo es agradable, sin una sombra.
@@ -70,7 +70,7 @@ h) (1 punto) El espacio sonoro y sus recursos.
 - **Con el recuerdo:** gaviotas y mar, muy lejos. Solo las oye Larrea, y el público con él.
 - **Silencio** total en «me está engañando». El corte se nota más que cualquier trueno. ^3
 + 0.5 | Sonidos o música concretos | musica/gaviotas/mar/television/voz/ruido/sonido
-+ 0.5 | Para qué sirven, silencio incluido | silencio/ambiente/tension/recuerdo/memoria/inquietud/emocion
++ 0.5 | Para qué sirven, silencio incluido | silencio/ambiente/tension/recuerdo/memoria/inquietud/emocion/marcar/transmitir/corte/desaparece
 ! Hacer cuatro listas sueltas. Si la luz es de comedia y el sonido de terror, no hay propuesta: hay ocurrencias.
 ! Contar el argumento. Ya lo tienen: quieren saber **qué harías tú** y por qué.
 
@@ -110,7 +110,7 @@ f) (1 punto) Explique brevemente el papel del Living Theatre en la historia de l
 - No hay por qué contar una historia con personajes: importa lo que **ocurre** entre actores y público.
 - El término lo difunde Hans-Thies **Lehmann** en 1999. Usa materiales no dramáticos: cartas, entrevistas, grabaciones.
 + 0.6 | El texto dramático pierde el primer lugar | texto, primacia/centro/manda/importa/igual/imagen/cuerpo/video
-+ 0.4 | Otra relación con el público u otros materiales | publico/espectador/espectadores/proceso/grabaciones/peliculas/cartas/entrevistas
++ 0.4 | Otra relación con el público u otros materiales | publico/espectador/espectadores/proceso/grabaciones/peliculas/cartas/entrevistas/video/proyecciones/imagen/imagenes/objetos
 ## e)
 %a dib 100 56 | fig a 22 34 20 azul persona & fig b 40 38 18 rosa persona & fig c 60 38 18 verde persona & fig d 78 34 20 ambar persona & ico h 50 14 6 k hammer :: Un guion mínimo: «romped la silla» | flecha 28 26 42 18 rojo & flecha 72 26 58 18 rojo & t 50 52 no hay público: hay participantes :: Nadie sabe cómo acabará
 - Una **acción en directo**, abierta y con improvisación, en la que el público participa. No se repite igual dos veces.
@@ -225,7 +225,7 @@ h) (1 punto) El espacio sonoro y sus recursos.
 - **Estelle:** vestido de noche y collar. Va vestida para que la miren, y aquí la mirada es el castigo. ^2
 - Cada uno lleva el **color de su canapé**: también la ropa los deja en su rincón.
 + 0.5 | Ropa concreta para los personajes | traje/vestido/corbata/ropa/collar/chaqueta/camisa/falda/pantalon/zapatos
-+ 0.5 | Qué cuenta esa ropa | significa/muestra/indica/contraste/simboliza/sugiere/refleja/quiere/color/parecer
++ 0.5 | Qué cuenta esa ropa | significa/muestra/mostrar/indica/contraste/simboliza/sugiere/refleja/transmite/subrayar/deja ver/como si/quiere/color/parecer
 ## g)
 %a focos frontal Luz igual para todos y siempre encendida | cenital Cada uno, solo en su rincón | contrapicado Inés canta: ahora da miedo
 - **Luz blanca y plana,** sin sombras y sin apagarse nunca. Nadie duerme ni descansa. No hay rojo ni fuego. ^0
@@ -238,7 +238,7 @@ h) (1 punto) El espacio sonoro y sus recursos.
 - **Al decir «y silencio»,** el zumbido se corta. Es la primera vez que hay silencio de verdad, y resulta peor.
 - **La canción de Inés** se canta en directo, sin música y bajito. Es el sonido más violento de la escena: rompe el pacto. ^5
 + 0.5 | Sonidos o música concretos | zumbido/cancion/canta/musica/ruido/sonido/voz/puerta/reloj
-+ 0.5 | Para qué sirven, silencio incluido | silencio/ambiente/tension/inquietud/pacto/rompe/emocion/agobio
++ 0.5 | Para qué sirven, silencio incluido | silencio/ambiente/tension/inquietud/pacto/rompe/emocion/agobio/marcar/transmitir/corte/desaparece
 ! Poner llamas, humo rojo y demonios. La idea de Sartre es justo la contraria: un salón normal y tres personas.
 ! Elegir cuatro apartados que no se hablan. Repite tu idea en cada uno: «por eso la luz…», «por eso el vestido…».
 

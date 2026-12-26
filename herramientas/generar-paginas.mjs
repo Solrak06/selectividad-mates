@@ -73,7 +73,9 @@ const EN_LA_WEB = () => {
   };
 };
 
-const pon = (ruta, h) => { const f = join(R, ruta); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, h); };
+// los recortes de los gráficos llevan un id al azar: aquí se numeran, para que rehacer una página no la cambie si no ha cambiado nada
+const fijos = h => { const N = new Map(); for (const [, id] of h.matchAll(/url\((?:&quot;|")?#([\w-]+)/g)) if (!N.has(id)) N.set(id, `u${N.size + 1}`); return N.size ? h.replace(/( id="|url\((?:&quot;|")?#)([\w-]+)/g, (z, a, id) => N.has(id) ? a + N.get(id) : z) : h; };
+const pon = (ruta, h) => { h = fijos(h); const f = join(R, ruta); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, h); };
 const corta = (s, n = 155) => { s = s.replace(/\s+/g, ' ').trim(); return s.length <= n ? s : s.slice(0, s.lastIndexOf(' ', n - 1)).replace(/[,;:.]$/, '') + '…'; };
 const LENG = { catalan: 'ca', valenciano: 'ca-valencia', gallego: 'gl' };
 await abre(); const MS = await eva('PAGS.lista()'), fallos = []; let n = 0, t0 = Date.now();

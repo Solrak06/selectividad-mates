@@ -95,7 +95,7 @@ f) (0,7 puntos) Tradición en la que se inscribe e interés actual.
 - **Nora.** Tensa y firme. Contesta con frases cortas y negaciones. Es un personaje **redondo**: entra siendo una esposa dócil y sale siendo otra persona. ^4
 - Los dos representan algo más: el matrimonio respetable y lo que esconde.
 + 0.4 | Helmer: posesivo, no escucha | helmer/torvald, posesivo/posesiva/dominante/propiedad/objeto/mia
-+ 0.4 | Nora: evoluciona, se resiste | nora, evoluciona/cambia/evolucion/redondo/firme/resiste/rechaza
++ 0.4 | Nora: evoluciona, se resiste | nora, evoluciona/cambia/evolucion/redondo/firme/resiste/rechaza/conciencia/dice que no/se niega/despierta/transforma
 + 0.2 | Función: protagonista y antagonista, o su valor simbólico | protagonista/antagonista/oponente/simboliza/representa/representan
 ## e)
 - **Espacio:** el salón de casa, cerrado, de noche, después de una fiesta. Un lugar bonito del que cuesta salir.
@@ -103,7 +103,7 @@ f) (0,7 puntos) Tradición en la que se inscribe e interés actual.
 - **Forma:** **diálogo desigual**. Él habla mucho e intenta convencer; ella contesta en una línea.
 - **Acotaciones:** pocas y decisivas. «Apartándose», «siguiéndola»: dirigen el movimiento. «Más bajo» indica la voz. «Llaman a la puerta» introduce un sonido y corta el acoso. ^5
 + 0.3 | Espacio y tiempo | salon/casa/hogar/domestico/cerrado, noche/fiesta/continuo
-+ 0.3 | Diálogo desigual | dialogo, desigual/desequilibrado/largas/cortas/breves/extensas
++ 0.3 | Diálogo desigual | dialogo, desigual/desequilibrado/largas/cortas/breves/extensas/preguntas/ordenes/insiste
 + 0.4 | Acotaciones: movimiento, voz, sonido | acotaciones/acotacion/didascalias, movimiento/voz/sonido/puerta/mesa
 ## f)
 - **Tradición:** abre el **drama moderno**. Después vienen Strindberg, Chéjov, Shaw; en España, Galdós y Benavente.

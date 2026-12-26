@@ -775,7 +775,7 @@ En el siguiente texto se comentan cuestiones sobre la deforestación:
 - **Las dos frenan la deforestación** porque impiden que se destruya un bosque de golpe para cambiar su uso. ^2
 - **Motivos de que baje:** **repoblaciones** y plantaciones que dan madera sin tocar bosques naturales; más áreas protegidas; reciclar papel y aprovechar mejor la madera; ganarse la vida con el bosque en pie: frutos, corcho, turismo. ^3
 + 0.3 | Los planes y la protección evitan que se destruya el bosque | protegen/protege/proteccion/protegidas, evitan/evita/disminuye/disminuyen/reducen/frenan/impiden/limitan
-+ 0.4 | Dos motivos de la reducción | repoblacion/repoblaciones/reforestacion/plantaciones/replantar/plantar, protegidas/leyes/reciclaje/reciclar/eficiencia/sostenible/concienciacion/alternativas/ley
++ 0.4 | Dos motivos de la reducción | repoblacion/repoblaciones/repoblar/reforestacion/reforestar/plantaciones/replantar/plantar/regenera/tala/talas, protegidas/vigilancia/leyes/reciclaje/reciclar/eficiencia/sostenible/concienciacion/alternativas/ley
 ! Leer que «se ralentiza» y contestar que ya no hay deforestación. Se pierde bosque **más despacio**, pero se sigue perdiendo.
 
 # 3B | 1,5 | Recursos y gestión sostenible | Basuras: compost, vertedero e incineradora

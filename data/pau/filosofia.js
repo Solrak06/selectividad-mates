@@ -26,7 +26,7 @@ b) (1,25 puntos) Mediante un pequeño texto justificativo ponga en diálogo con 
 - **Diferencia 3, el fin.** La virtud aristotélica busca la felicidad. Para Kant, si actúas para ser feliz, sigues un interés, y eso no es moral.
 - **Valoración propia.** Aristóteles explica mejor cómo se forma una buena persona; Kant, por qué hay cosas que no se hacen nunca. Una ética completa necesita las dos: hábitos que nos preparen y principios que nos frenen.
 + 0.4 | Otro autor o corriente, bien expuesto | kant/platon/tomas/epicuro/nietzsche/hume/estoicos/socrates/sartre
-+ 0.45 | Una semejanza y una diferencia sobre el mismo problema | diferencia/cambio/frente/contrario, ambos/igual/semejanza/coinciden/coincide/dos
++ 0.45 | Una semejanza y una diferencia sobre el mismo problema | diferencia/cambio/frente/contrario/mientras/opone/sin embargo/rechaza/critica/no esta de acuerdo, ambos/semejanza/coinciden/coincide/comparte/comparten/conserva/igual que/tambien/los dos/las dos/parecen/igual
 + 0.4 | Vocabulario preciso y una conclusión propia | conclusion/opino/pienso/creo/valoracion/necesita/necesitamos/mejor
 ! Decir que para Aristóteles las pasiones son malas. No son ni buenas ni malas: lo que se juzga es cómo respondemos a ellas.
 ! Contar la vida de Kant en el apartado b). Se pide un diálogo sobre la misma cuestión: en qué coinciden y en qué no.
@@ -58,7 +58,7 @@ b) (1,25 puntos) Mediante un pequeño texto justificativo ponga en diálogo con 
 - **Diferencia 3, la política.** En Marx, la política es parte de la superestructura, y en la sociedad sin clases el Estado desaparece. En Arendt es un fin en sí misma: el espacio donde somos libres.
 - **Valoración propia.** Marx recuerda que sin pan y sin techo es difícil participar; Arendt, que con pan y techo todavía falta la libertad de decidir juntos.
 + 0.4 | Otro autor o corriente, bien expuesto | marx/heidegger/rousseau/aristoteles/platon/sartre/kant/beauvoir/hobbes/locke
-+ 0.45 | Semejanza y diferencia sobre la misma cuestión | diferencia/cambio/frente/contrario, ambos/semejanza/coinciden/coincide/dos
++ 0.45 | Semejanza y diferencia sobre la misma cuestión | diferencia/cambio/frente/contrario/mientras/opone/sin embargo/rechaza/critica/no esta de acuerdo, ambos/semejanza/coinciden/coincide/comparte/comparten/conserva/igual que/tambien/los dos/las dos/parecen
 + 0.4 | Vocabulario preciso y conclusión propia | conclusion/opino/pienso/creo/valoracion/recuerda/mejor
 ! Confundir labor y trabajo. La labor se consume (la comida); el trabajo deja algo que dura (la mesa).
 ! Entender «natalidad» como número de nacimientos. Aquí es la capacidad de empezar que trae cada persona.
@@ -263,7 +263,7 @@ b) (1,25 puntos) Mediante un pequeño texto justificativo ponga en diálogo con 
 - **Diferencia 3, el tono.** Para Platón es una jerarquía moral: el cuerpo estorba. Para Descartes es una distinción de sustancias, y las pasiones son útiles si se gobiernan.
 - **Problema común.** Si son tan distintos, ¿cómo se comunican? Aristóteles lo evita: el alma es la **forma** del cuerpo, no un huésped. La neurociencia actual se parece más a él.
 + 0.4 | Otro autor o corriente, bien expuesto | descartes/aristoteles/agustin/nietzsche/epicuro/tomas/hume/spinoza
-+ 0.45 | Semejanza y diferencia sobre el alma y el cuerpo | diferencia/cambio/frente/contrario, ambos/semejanza/coinciden/coincide/dos
++ 0.45 | Semejanza y diferencia sobre el alma y el cuerpo | diferencia/cambio/frente/contrario/mientras/opone/sin embargo/rechaza/critica/no esta de acuerdo, ambos/semejanza/coinciden/coincide/comparte/comparten/conserva/igual que/tambien/los dos/las dos/parecen
 + 0.4 | Vocabulario preciso y conclusión propia | conclusion/opino/pienso/creo/valoracion/actual/hoy/mejor
 ! Decir que Platón desprecia el cuerpo porque «es malo». El cuerpo pertenece a lo que cambia; el problema llega cuando manda.
 
@@ -293,7 +293,7 @@ b) (1,25 puntos) Mediante un pequeño texto justificativo ponga en diálogo con 
 - **En qué coinciden contra la metafísica.** Si la causa solo sirve dentro de la experiencia, no se puede usar para demostrar a Dios.
 - **Valoración propia.** Kant explica por qué confiamos en la ciencia; Hume recuerda que ninguna cantidad de casos garantiza el siguiente. Es la misma prudencia que tiene hoy un ensayo clínico.
 + 0.4 | Otro autor o corriente, bien expuesto | kant/descartes/aristoteles/popper/locke/tomas/platon/nietzsche
-+ 0.45 | Semejanza y diferencia sobre la causa o el conocimiento | diferencia/cambio/frente/contrario, ambos/semejanza/coinciden/coincide/dos
++ 0.45 | Semejanza y diferencia sobre la causa o el conocimiento | diferencia/cambio/frente/contrario/mientras/opone/sin embargo/rechaza/critica/no esta de acuerdo, ambos/semejanza/coinciden/coincide/comparte/comparten/conserva/igual que/tambien/los dos/las dos/parecen
 + 0.4 | Vocabulario preciso y conclusión propia | conclusion/opino/pienso/creo/valoracion/hoy/mejor/recuerda
 ! Decir que Hume niega que existan causas. Dice que no podemos demostrar una conexión necesaria; en la vida diaria seguimos contando con ellas.
 
@@ -404,7 +404,7 @@ Exponga el problema de realidad y/o conocimiento en un autor, autora o corriente
 - **Razón vital.** Pensar no es un lujo: es una herramienta para vivir, para saber a qué atenerse. La razón no se opone a la vida, como en Nietzsche: está a su servicio, y es también **razón histórica**.
 - **Ideas y creencias.** Las ideas las tenemos; en las **creencias** estamos, como en el suelo que pisamos sin pensarlo.
 - **Comparación y valoración.** Toma de Nietzsche la importancia de la vida y de la perspectiva, pero no renuncia a la verdad. Sirve muy bien hoy: ante una discusión en redes, no todas las opiniones valen igual, pero casi todas ven algo que a la tuya se le escapa.
-+ 0.4 | El problema y su contexto | problema/realismo/idealismo/contexto/crisis
++ 0.4 | El problema y su contexto | problema/realismo/idealismo/contexto/crisis/racionalismo/relativismo
 + 0.6 | La tesis sobre la realidad | vida/circunstancia/materia/devenir/lenguaje, realidad/yo/mundo
 + 0.6 | La tesis sobre el conocimiento | perspectiva/perspectivismo/verdad, razon/racionalismo/relativismo/metafora/ideologia
 + 0.4 | Comparación o valoración crítica | nietzsche/descartes/zambrano/hoy/critica/ortega/platon
@@ -461,7 +461,7 @@ b) (1,25 puntos) Mediante un pequeño texto justificativo ponga en diálogo con 
 - **Una objeción de su época.** Arnauld le señaló un **círculo**: Dios garantiza que lo claro es verdadero, pero la existencia de Dios se prueba con ideas claras.
 - **Valoración propia.** Descartes acertó al pedir que cada cual compruebe por sí mismo lo que da por cierto. Pero sentir algo como evidente no basta: también parecía evidente que el Sol giraba alrededor de la Tierra.
 + 0.4 | Otro autor o corriente, bien expuesto | hume/kant/locke/platon/agustin/husserl/nietzsche/aristoteles
-+ 0.45 | Semejanza y diferencia sobre el criterio de verdad o el conocimiento | diferencia/cambio/frente/contrario, ambos/semejanza/coinciden/coincide/dos
++ 0.45 | Semejanza y diferencia sobre el criterio de verdad o el conocimiento | diferencia/cambio/frente/contrario/mientras/opone/sin embargo/rechaza/critica/no esta de acuerdo, ambos/semejanza/coinciden/coincide/comparte/comparten/conserva/igual que/tambien/los dos/las dos/parecen
 + 0.4 | Vocabulario preciso y conclusión propia | conclusion/opino/pienso/creo/valoracion/hoy/basta
 ! Explicar solo el «pienso, luego existo». Aquí ya está dado: el texto va un paso más allá, hacia la regla para encontrar otras verdades.
 
@@ -491,7 +491,7 @@ b) (1,25 puntos) Mediante un pequeño texto justificativo ponga en diálogo con 
 - **Diferencia 2, qué mueve la historia.** En Hegel, el **Espíritu**, que va tomando conciencia de su libertad. En Marx, las condiciones **materiales** y la lucha de clases.
 - **Valoración propia.** Marx enseñó a mirar lo que los libros no contaban: qué comía la gente, cuánto trabajaba, quién cobraba. Se le puede reprochar que las ideas también cambian la historia: sin la de igualdad cuesta explicar el fin de la esclavitud o el voto de las mujeres.
 + 0.4 | Otro autor o corriente, bien expuesto | hegel/locke/hobbes/rousseau/arendt/nietzsche/aristoteles/feuerbach
-+ 0.45 | Semejanza y diferencia sobre la historia o la sociedad | diferencia/cambio/frente/contrario/reves, ambos/semejanza/coinciden/coincide/dos
++ 0.45 | Semejanza y diferencia sobre la historia o la sociedad | diferencia/cambio/frente/contrario/mientras/opone/sin embargo/rechaza/critica/no esta de acuerdo/reves, ambos/semejanza/coinciden/coincide/comparte/comparten/conserva/igual que/tambien/los dos/las dos/parecen
 + 0.4 | Vocabulario preciso y conclusión propia | conclusion/opino/pienso/creo/valoracion/hoy/reprochar/criticar
 ! Entender «sociedad civil» como hoy, las asociaciones ciudadanas. En Marx es la vida económica.
 
@@ -628,7 +628,7 @@ Exponga el problema de la realidad y/o el conocimiento en un autor, autora o cor
 - **La filosofía** pasa de poner límites a curar confusiones: muchos problemas nacen de sacar una palabra de su juego. ^4
 - **Comparación.** El primer Wittgenstein influyó en el **Círculo de Viena**, que solo daba sentido a lo verificable. **Popper** respondió que la ciencia no se distingue por verificar, sino por arriesgarse a ser **refutada**.
 - **Valoración.** Ayuda a entender discusiones de hoy en las que dos personas usan la misma palabra, «libertad», por ejemplo, en juegos distintos. Queda una duda: si todo depende del juego, ¿cómo criticar un juego injusto desde fuera?
-+ 0.4 | El problema y su contexto | problema/lenguaje/contexto/russell/frege/crisis
++ 0.4 | El problema y su contexto | problema/lenguaje/contexto/russell/frege/crisis/realismo/idealismo/racionalismo/viena
 + 0.6 | La tesis sobre la realidad | hechos/mundo/vida/circunstancia/materia/devenir, figura/limite/limites/forma/realidad
 + 0.6 | La tesis sobre el conocimiento o el lenguaje | uso/juegos/juego/sentido/perspectiva/verdad, ciencia/significado/razon/metafora/verificar
 + 0.4 | Comparación o valoración crítica | popper/viena/ortega/russell/nietzsche/hoy/critica

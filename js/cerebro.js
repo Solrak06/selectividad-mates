@@ -440,7 +440,7 @@
   }
   function responde(q, ctx = {}) { const r = contesta(q, ctx), n = norm(String(q)).replace(/[¿?¡!]/g, '').trim(); return raiz.PIDEF && !(r && (r.quiz || r.ejer || r.graf)) ? PIDEF.junta(String(q), n, ctx, r) || r : r; }
   function contesta(q, ctx) {
-    q = signos(sinManera(deMovil(String(q))));
+    q = signos(sinManera(deMovil(String(q)))); if (!/[°º]/.test(q)) q = q.replace(/(\d)['’´`](?=\d)/g, '$1,'); // 3'5 es 3,5
     { const x = deFuera(q, ctx); if (x) { q = x[0]; if (!ctx.m) ctx = { ...ctx, m: x[1] }; } }
     // los espacios repetidos y las cifras sin fin no dicen nada y atascan las expresiones regulares
     q = String(q).replace(/[^\S\n]+/g, ' ').replace(/ ?\n[\n ]*/g, '\n').replace(/\d{60,}/g, m => m.slice(0, 60));

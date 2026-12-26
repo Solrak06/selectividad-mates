@@ -196,7 +196,7 @@ Comente el contenido de una escena famosa de la *Ilíada* y señale las caracter
 > Dos partes, un punto cada una: la escena bien contada y cuatro o cinco rasgos de la épica **con ejemplos de esa escena**.
 - **La escena: Príamo en la tienda de Aquiles** (canto XXIV, el último).
 - **De dónde viene.** Aquiles dejó de luchar por orgullo. Su amigo Patroclo salió con sus armas y **Héctor** lo mató. Aquiles volvió, mató a Héctor y arrastró su cuerpo. ^2
-- **Qué pasa.** De noche, el viejo rey **Príamo** entra solo en el campamento enemigo, se arrodilla y **besa las manos que mataron a su hijo**. Le pide que piense en su propio padre. ^3
+- **Qué pasa.** De noche, el viejo rey **Príamo** entra sin escolta en el campamento enemigo, se arrodilla y **besa las manos que mataron a su hijo**. Le pide que piense en su propio padre. ^3
 - **Cómo acaba.** Aquiles llora con él y le devuelve el cuerpo. La cólera, que abría el poema, se apaga por **compasión**. El poema termina con el funeral de Héctor.
 - **La épica: qué es.** Poemas largos que **narran** hazañas de héroes de un pasado lejano, con dioses que intervienen: Hermes guía a Príamo.
 - **Cómo suena.** En **hexámetros**, para ser recitada de memoria por los **aedos**. De ahí sus **epítetos** («Aquiles, el de los pies ligeros»), sus **fórmulas** y sus **símiles** largos.
@@ -243,7 +243,7 @@ c) (1 punto) Analice sintácticamente: καὶ ἐφύτευσεν κύριος 
 - **ἐγένετο**, aoristo de γίγνομαι, «llegar a ser», «nacer». La raíz es la de *génesis*. ^1
 - Ahora ἄνθρωπος está en **nominativo**: ya no es a quien hacen, sino quien nace. ^2
 - **Queda:** *y nació el hombre.* ^4
-+ 0.5 | Y nació el hombre | nacio/surgio/existio/hizo/llego/aparecio, hombre/humano
++ 0.5 | Y nació el hombre | nacio/surgio/existio/hizo/hecho/creado/llego/aparecio/convirtio, hombre/humano
 ## a) iv) Καὶ ἐφύτευσεν… Ἐδέμ
 %a version Καὶ ἐφύτευσεν κύριος ὁ θεὸς παράδεισον ἐν Ἐδέμ | 2 rojo verbo: plantó | 3-5 azul sujeto: el señor Dios | 6 verde objeto: un jardín | 7-8 cian lugar: en Edén | = +y 3 2 6 7
 - **El verbo:** ἐφύτευσεν, de φυτεύω, «plantar». Φυτόν es «planta». ^1
@@ -318,7 +318,7 @@ c) (1 punto) Analice sintácticamente: βούλεται ἡ φύσις τὰ σ�
 - **τοιαύτας ἐργασίας:** «tales tareas», las de antes. ^4
 - **Queda:** *otros, erguidos e inútiles para tales tareas.* ^6
 + 0.6 | Otros, erguidos e inútiles | otros, erguidos/rectos/derechos, inutiles/inservibles
-+ 0.4 | Para tales tareas | tales/semejantes/esas/esos/estos/estas/dichas
++ 0.4 | Para tales tareas | tales/semejantes/esas/esos/ese tipo/este tipo/esa clase/estos/estas/dichas
 ## a) iv) ἀλλὰ χρήσιμα… βίον
 %a version ἀλλὰ χρήσιμα πρὸς πολιτικὸν βίον | 1 gris enlace: pero | 2 ambar atributo: útiles | 3-5 cian πρός + acusativo: para la vida política | = 1 2 3
 - **ἀλλά**, «pero». **χρήσιμα**, «útiles», la otra cara de ἄχρηστα: comparten la raíz. ^2
@@ -429,7 +429,7 @@ Características generales de la poesía lírica arcaica: comente lo que sepa so
 - **Qué queda.** Casi todo se perdió. Hay un poema entero, el *Himno a Afrodita*, y muchos fragmentos, algunos hallados en papiros de Egipto.
 - **Lo que dejó.** La **estrofa sáfica**. En la Antigüedad la llamaron «la décima musa», y el poeta latino **Catulo** tradujo su fragmento 31.
 + 0.3 | Lesbos, siglos VII-VI a. C., dialecto eolio | lesbos/eolio/mitilene
-+ 0.4 | Tema: el amor, contado por lo que siente | amor/amorosa/celos/deseo/pasion, cuerpo/sintomas/fuego/voz/temblor/siente/sentimientos/intimidad
++ 0.4 | Tema: el amor, contado por lo que siente | amor/amorosa/celos/deseo/pasion, cuerpo/sintomas/fuego/voz/temblor/siente/sentimientos/intimidad/intensidad/intenso/intensa/emocion/emociones
 + 0.3 | Obra conservada e influencia | afrodita/fragmentos/fragmento/epitalamios/catulo/safica/musa/papiros
 ! Contar solo leyendas de su vida, como que se tiró al mar por amor. Es una historia inventada siglos después: si la citas, dilo.
 `);

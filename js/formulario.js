@@ -14,7 +14,7 @@
   /* ---------- un número escrito como se escribe a mano: «3,5», «6,67·10^-11», «5 cm», «1/2» ---------- */
   const SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹', pega = n => { const a = Math.abs(n); if (a && (a >= 1e6 || a < 1e-3)) { const e = Math.floor(Math.log10(a) + 1e-9); return `${String(+(n / 10 ** e).toPrecision(5)).replace('.', ',')}·10${[...String(e)].map(c => c === '-' ? '⁻' : SUP[c]).join('')}`; } return String(+n.toPrecision(8)).replace('.', ','); };
   function numero(s, u) {
-    let t = String(s).trim().replace(/[−–]/g, '-').replace(/[⁰¹²³⁴-⁹⁻]+/g, x => '^' + [...x].map(c => c === '⁻' ? '-' : SUP.indexOf(c)).join('')).replace(/(\d)\s+(?=\d)/g, '$1').replace(/\s*[·×*x]\s*10\s*\^?\s*\(?\s*([-+]?\d+)\s*\)?/i, 'e$1').replace(/^10\s*\^\s*\(?([-+]?\d+)\)?/, '1e$1');
+    let t = String(s).trim().replace(/(\d)\s?['’‘´`]\s?(?=\d)/g, '$1,').replace(/[−–]/g, '-').replace(/[⁰¹²³⁴-⁹⁻]+/g, x => '^' + [...x].map(c => c === '⁻' ? '-' : SUP.indexOf(c)).join('')).replace(/(\d)\s+(?=\d)/g, '$1').replace(/\s*[·×*x]\s*10\s*\^?\s*\(?\s*([-+]?\d+)\s*\)?/i, 'e$1').replace(/^10\s*\^\s*\(?([-+]?\d+)\)?/, '1e$1');
     if (/^\d{1,3}(\.\d{3})+(,\d+)?(?!\d|e)/.test(t)) t = t.replace(/\.(?=\d{3})/g, ''); const m = t.match(/^([-+]?(?:\d+(?:[.,]\d*)?|[.,]\d+)(?:e[-+]?\d+)?)(?:\s*\/\s*(\d+(?:[.,]\d+)?))?\s*(.*)$/i); if (!m) return { mal: 'Escribe un número.' };
     const n = +m[1].replace(',', '.') / (m[2] ? +m[2].replace(',', '.') : 1), w = m[3].trim(); if (!w || w === u) return { n }; const a = F.unidad(w), b = F.unidad(u); if (!a || !b) return { mal: `Escribe solo el número${u ? `, en ${u}` : ''}.` }; if (a[0] !== b[0]) return { mal: `Tiene que ir en ${u}.` }; return { n: F.pasaA(n, w, u) };
   }

@@ -603,7 +603,7 @@ c) (2,5 puntos) Responda a la siguiente cuestión: El régimen de la Restauraci�
 - **El final.** En el **Tratado de París** (diciembre de 1898) España renunció a Cuba y cedió Puerto Rico, Filipinas y Guam a Estados Unidos. En 1899 vendió a Alemania las islas que le quedaban en el Pacífico. ^4
 - **Consecuencias.** Murieron decenas de miles de soldados, la mayoría por enfermedades. No cayó el régimen, pero sí su prestigio: nació el **regeneracionismo** de Joaquín Costa, crecieron los nacionalismos catalán y vasco, y el ejército quedó resentido con los políticos.
 - **Conclusión:** la frase «no hay peligro alguno» resume la ceguera de los dos partidos. Se negaron a dar a tiempo una autonomía que quizá habría evitado la guerra.
-+ 0.4 | Situación de Cuba en la Restauración | restauracion/canovas/turno, azucar/aranceles/esclavitud/colonia
++ 0.4 | Situación de Cuba en la Restauración | restauracion/canovas/turno, azucar/aranceles/arancel/proteccionismo/esclavitud/esclavos/colonia/autonomia/reformas
 + 0.5 | Guerra de los Diez Años y Zanjón | zanjon/diez, 1868/1878/yara
 + 0.6 | Guerra de 1895: Martí, Martínez Campos, Weyler | marti, weyler
 + 0.6 | 1898: Maine, Estados Unidos y Tratado de París | maine, 1898, paris
@@ -630,7 +630,7 @@ Tema: Isabel II: el reinado efectivo. Los grupos políticos y las constituciones
 + 1.4 | Las etapas: Década Moderada, Bienio y Unión Liberal | narvaez/decada, espartero/bienio, donnell/union, 1854/vicalvarada/manzanares
 + 0.9 | Los grupos políticos y sus ideas | moderados, progresistas, democratas/carlistas
 + 0.9 | Las constituciones comparadas | 1845, compartida, 1856/1837/nata
-+ 0.4 | La crisis final y la conclusión | ostende/gloriosa, 1868
++ 0.4 | La crisis final y la conclusión | ostende/gloriosa/destron/exilio/francia/revolucion/sublev, 1868
 ! Dedicar media respuesta a las regencias y a la primera guerra carlista. El enunciado dice «reinado efectivo»: empieza en 1843.
 ! Contar la Constitución de 1856 como si hubiera estado en vigor. Se quedó en proyecto.
 `);

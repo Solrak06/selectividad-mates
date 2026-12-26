@@ -185,7 +185,7 @@
   /* ---------- una pregunta en pantalla: se elige, se escribe un número o se completa una frase ---------- */
   const solu = p => p.o ? p.o[0].t : p.h ? `**${p.h[0]}**` : `$${p.nt.replace(',', '{,}')}$${p.u ? ' ' + p.u : ''}`;
   // vale «x = 3», «15.000», «8 cm» y «1/2»; b, lo que tiene que salir: «1.125» es mil ciento veinticinco o uno coma ciento veinticinco, según toque
-  const numero = (s, b) => { s = s.trim().replace(/^[^=]{1,14}=/, '').replace(/[−–—]/g, '-').replace(/\s/g, ''); const u = x => x === undefined ? 1 : /^-?[1-9]\d{0,2}(\.\d{3})+(,\d+)?$/.test(x) && !(b !== undefined && cerca(+x, b)) ? +x.replace(/\./g, '').replace(',', '.') : +x.replace(',', '.'), m = s.match(/^(-?[\d.,]+)(?:\/(-?[\d.,]+))?(?:%|[€ºª°Ωµa-zA-Záéíóúñ][\w€°Ωµáéíóúñ·/²³⁻¹]*)?$/); return m ? u(m[1]) / u(m[2]) : NaN; };
+  const numero = (s, b) => { s = s.trim().replace(/(\d)\s?['’‘´`]\s?(?=\d)/g, '$1,').replace(/^[^=]{1,14}=/, '').replace(/[−–—]/g, '-').replace(/\s/g, ''); const u = x => x === undefined ? 1 : /^-?[1-9]\d{0,2}(\.\d{3})+(,\d+)?$/.test(x) && !(b !== undefined && cerca(+x, b)) ? +x.replace(/\./g, '').replace(',', '.') : +x.replace(',', '.'), m = s.match(/^(-?[\d.,]+)(?:\/(-?[\d.,]+))?(?:%|[€ºª°Ωµa-zA-Záéíóúñ][\w€°Ωµáéíóúñ·/²³⁻¹]*)?$/); return m ? u(m[1]) / u(m[2]) : NaN; };
   // lo escrito en un hueco: no cuentan las tildes, los signos ni el tipo de apóstrofo
   const escrito = s => N.norm(s).replace(/[’‘`´]/g, "'").replace(/[.,;:¿?¡!«»"…]/g, ' ').replace(/\s+/g, ' ').trim();
   // «la mitosis» vale por «mitosis»; una letra cambiada no vale (nitrato y nitrito), pero se dice

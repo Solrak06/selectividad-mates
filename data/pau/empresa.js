@@ -335,7 +335,7 @@ b.2) Identifique cinco criterios para tipificar esta empresa, clasificando a la 
 - **Ámbito:** **nacional**. Si abre en Brasil, pasará a ser internacional.
 + 0.2 | Propiedad: privada | privada/familiar/familia
 + 0.2 | Forma jurídica: sociedad limitada | limitada/s.l./sl
-+ 0.2 | Tamaño: grande, más de 250 trabajadores | grande
++ 0.2 | Tamaño: grande, más de 250 trabajadores | grande/gran empresa
 + 0.2 | Sector: terciario | terciario/servicios/servicio
 + 0.2 | Ámbito: nacional | nacional
 ! Decir que es mediana porque es una S.L. familiar. El tamaño lo dan los trabajadores: con 280 es grande.

@@ -35,7 +35,7 @@
   }
   // lo que escribe el alumno: 0,5 · 1/2 · 3·10^5 · 2,4e-3 · √2 · (1, 2, 3)
   const una = t => {
-    let s = t.trim().replace(/^[^=]{1,14}=\s*/, '').replace(/[−–—]/g, '-').replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+/g, x => `^(${[...x].map(c => '0123456789-+'['⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺'.indexOf(c)]).join('')})`).replace(/[×x]\s*10/g, '*10').replace(/(\d)(?:\s*[·.*]\s*|\s+)10\s*\^/g, '$1*10^').replace(/(\d)[eE]([+-]?\d+)/g, '$1*10^($2)').replace(/\^([+-]\d+)/g, '^($1)').replace(/(\d)\s+(?=\d{3}\b)/g, '$1').replace(/√\s*(\d+)/g, 'sqrt($1)').replace(/ra[ií]z\s*(?:de)?\s*\(?(\d+)\)?/gi, 'sqrt($1)').replace(/ln\s*(\d+)/g, 'ln($1)').replace(/[%°º]/g, '');
+    let s = t.trim().replace(/(\d)\s?['’‘´`]\s?(?=\d)/g, '$1,').replace(/^[^=]{1,14}=\s*/, '').replace(/[−–—]/g, '-').replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+/g, x => `^(${[...x].map(c => '0123456789-+'['⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺'.indexOf(c)]).join('')})`).replace(/[×x]\s*10/g, '*10').replace(/(\d)(?:\s*[·.*]\s*|\s+)10\s*\^/g, '$1*10^').replace(/(\d)[eE]([+-]?\d+)/g, '$1*10^($2)').replace(/\^([+-]\d+)/g, '^($1)').replace(/(\d)\s+(?=\d{3}\b)/g, '$1').replace(/√\s*(\d+)/g, 'sqrt($1)').replace(/ra[ií]z\s*(?:de)?\s*\(?(\d+)\)?/gi, 'sqrt($1)').replace(/ln\s*(\d+)/g, 'ln($1)').replace(/[%°º]/g, '');
     if (/^-?[1-9]\d{0,2}(\.\d{3})+(,\d+)?(?=\s|$)/.test(s)) s = s.replace(/\./g, ''); s = s.replace(/,/g, '.').replace(/([\d)])\s+(?!sqrt|ln|pi|sin|cos)[a-zA-ZΩµ€].*$/, '$1').replace(/\s+/g, ''); if (!s || /x/i.test(s)) return NaN; try { return raiz.M.compile(s)(0); } catch (e) { return NaN; }
   };
   function lee(t, n = 1) {

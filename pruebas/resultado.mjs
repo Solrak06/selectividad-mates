@@ -4,7 +4,7 @@ import fs from 'fs'; import vm from 'vm'; import path from 'path'; import { file
 const raiz = path.join(path.dirname(fileURLToPath(import.meta.url)), '..'), w = { console, document: { documentElement: {} } }; w.window = w; w.self = w; const ctx = vm.createContext(w);
 ['js/plot.js', 'js/resultado.js'].forEach(f => vm.runInContext(fs.readFileSync(path.join(raiz, f), 'utf8'), ctx, { filename: f }));
 let ok = 0, mal = 0; const R = w.RES, bien = (v, ...L) => L.forEach(t => { if (R.compara([].concat(v), t).ok) ok++; else { mal++; console.log(`✗ «${t}» tendría que valer por ${v}: ${R.compara([].concat(v), t).h}`); } }), pista = (v, t, re) => { const r = R.compara([].concat(v), t); if (!r.ok && re.test(r.h)) ok++; else { mal++; console.log(`✗ «${t}» por ${v}: ${r.ok ? 'lo da por bueno' : r.h}`); } };
-bien(.5, '0,5', '0.5', '1/2', ' 0,50 ', ',5', '50/100', 'x = 0,5', 'x=1/2', '0,5 m', '0,5 m/s');
+bien(.5, "0'5", '0’5', '0´5', '0,5', '0.5', '1/2', ' 0,50 ', ',5', '50/100', 'x = 0,5', 'x=1/2', '0,5 m', '0,5 m/s');
 bien(.125, '0.125', '0,125', '1/8'); bien(1.125, '1.125', '1,125'); bien(15000, '15.000', '15000', '15 000', '15.000 €', '1,5·10^4');
 bien(-2, '-2', '−2', '- 2', '-2,0', '–2', '-4/2');
 bien(1234.5, '1234,5', '1.234,5', '1 234,5', '1234.5');
