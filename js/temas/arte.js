@@ -951,7 +951,7 @@ idea: Dibujo en Florencia, color en Venecia y una llama en Toledo.
 ## Quién es quién
 % galeria trinidad Quattrocento, Florencia: la perspectiva ; atenas Cinquecento, Roma: el equilibrio ; muhlberg Venecia, Tiziano: el color ; orgaz Manierismo, El Greco: romper las normas
 - Siglo XV, Florencia. **Brunelleschi**, **Donatello**, **Masaccio** y **Botticelli** inventan las reglas. ^0
-- Hacia 1500, Roma. **Leonardo**, **Miguel Ángel** y **Rafael** llegan a la perfección. ^1
+- Hacia 1500, de Florencia a Roma. **Leonardo**, **Miguel Ángel** y **Rafael** llegan a la perfección. ^1
 - En Venecia, **Tiziano** construye con el **color**. ^2
 - Y cuando todo es perfecto, toca romperlo: **El Greco**. ^3
 pre: En un cuadro no hay dibujo marcado: las formas salen de manchas de color. ¿De qué ciudad parece? | De Venecia => Tiziano construye con el color. | De Florencia => Allí manda el dibujo. | De Toledo => Allí trabaja El Greco, con cuerpos alargados.

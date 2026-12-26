@@ -31,7 +31,7 @@ clave: El nominativo esconde la raíz. El genitivo la enseña.
 caza: ¿De qué declinación? | La declinación se sabe por ((el genitivo singular)). -ae es de la primera, -i de la [[tercera => segunda => La tercera hace -is.]], -is de la tercera, -us de la ((cuarta)) y -ei de la quinta. *Corpus, corporis* es de la [[segunda => tercera => Acaba en -us, pero su genitivo es -is.]] y es ((neutro)). *Homines* puede ser nominativo o [[dativo => acusativo => En plural acaban igual: el contexto decide.]] plural.
 
 # adjetivos-latinos
-caso: *Homo sapiens* e *hominem sapientem*. ¿Y si quieres decir «a los hombres sabios», como complemento directo?
+caso: *Homo sapiens* y *hominem sapientem*. ¿Y si quieres decir «a los hombres sabios», como complemento directo?
 r: ¿Cuál es? | *Homines sapientes* | *Hominibus sapientibus* => Es dativo o ablativo plural. | *Hominum sapientium* => Es genitivo plural: de los hombres sabios.
 s: Complemento directo en plural: acusativo plural.
 s: *Homo, hominis*, tercera: *homines*.

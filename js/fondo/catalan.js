@@ -194,7 +194,7 @@ Una tercera via és la parasíntesi, amb prefix i sufix alhora: *en-dolç-ir*. I
 ej: *Paraigua* és composta: *para* i *aigua*. *Aiguat*, derivada: *aigua* i *-at*.
 ## La família et diu com s'escriu
 L'ortografia dels sons àtons depèn de la família. Quan la vocal perd la força, la grafia es conserva, de manera que cal buscar el parent que la porti tònica.
-També serveix per a les consonants finals: *fred* s'escriu amb *d* per *fredor*; *llarg*, amb *g* per *llarga*; *tard*, amb *d* per *tardor*.
+També serveix per a les consonants finals: *fred* s'escriu amb *d* per *fredor*; *llarg*, amb *g* per *llarga*; *tard*, amb *d* per *tardar*.
 ej: *Roda, rodeta, rodó*: la *o* hi és sempre, encara que en dues paraules soni *u*.
 ## Una dins de l'altra
 Les relacions de significat formen una xarxa. L'hiperònim engloba, l'hipònim concreta, i dos hipònims del mateix grup són cohipònims: *cotxe* i *moto*.

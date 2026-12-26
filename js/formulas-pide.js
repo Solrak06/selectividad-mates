@@ -106,7 +106,8 @@
   }
 
   const PIDE = /\b(?:formula|ecuacion|expresion matematica|expresion|ley|principio|estructura|se forma|se construye)\b/, CALCULA = /^(?:y )?(?:como|con que(?: formula)?|de que manera) (?:se )?(?:calcul\w+|hall\w+|sac\w+|obtien\w+|obteng\w+|mid\w+|averigu\w+|determin\w+)/;
-  function responde(q, n, ctx = {}, A) {
+  const SAL = /\bph de (una|las?) sal(es)?\b/;   // depende de qué ácido y qué base la forman: no es una fórmula, lo cuenta el repertorio
+  function responde(q, n, ctx = {}, A) { if (SAL.test(n)) return null;
     if (!FO() || !Object.keys(FO().datos).length) return null; const m = pref(n, ctx, A);
     if (/despej/.test(n)) { const r = despeja(q, n, m); if (r) return r; }
     if (/unidad|se mide|se expresa/.test(n)) { const r = unidades(q, n, m); if (r) return r; }
@@ -119,7 +120,7 @@
     return null;
   }
   // «cómo se calcula el umbral de rentabilidad»: a lo que diga el temario se le añade la fórmula
-  function junta(q, n, ctx, r) {
+  function junta(q, n, ctx, r) { if (SAL.test(n)) return r;
     if (!FO() || (r && r.formu)) return r; if (r && !r.nose && /\d/.test(q) && /\$/.test(r.h || '') && !CALCULA.test(n)) { const x = conDatos(q, n, ctx.m || ''); return x ? { ...r, formu: x.formu } : r; } if (!CALCULA.test(n)) return r; const m = r && r.fuentes && r.fuentes[0] && (/^#\/m\/([\w-]+)/.exec(r.fuentes[0].u) || [])[1] || ctx.m, f = encuentra(n.replace(CALCULA, ' '), m && FO().hay(m) ? m : '', .72); if (!f) return r; const x = ficha(f); if (!r || r.nose || r.flojo) return x;
     return { ...r, h: `${x.h}${/\$/.test(r.h) && r.h.length < 900 && !/<li>/.test(r.h) ? '' : r.h}`, formu: x.formu, fuentes: [...(r.fuentes || []).slice(0, 2), x.fuentes[0]] };
   }
@@ -138,5 +139,7 @@
     const x = ficha(g.f); if (g.y) { if (r && !r.nose && !r.flojo && /<h4>[\s\S]*<h4>|<table/.test(r.h || '')) return r; const z = ficha(g.y); return { ...x, h: x.h.replace(/ class="fo"/, '') + z.h.replace(/ class="fo"/, ''), formu: undefined, fuentes: [x.fuentes[0], z.fuentes[0], ...(r && r.fuentes || []).slice(0, 1)] }; } if (!r || r.nose || r.flojo || !(r.fuentes || []).some(f => f.u.startsWith(`#/m/${g.f.m}`))) return x; if (g.p >= .8 && !r.glo && !/^(?:y )?(?:que (?:es|son|significa)|por que)\b/.test(n)) return x;
     return { ...r, h: r.h + x.h, formu: x.formu, fuentes: [...(r.fuentes || []).slice(0, 2), x.fuentes[0]] };
   }
-  raiz.PIDEF = { responde, junta, esquema, une, datos, ecuacion, conocida };
+  // la fórmula que se llama justo así: «derivada del logaritmo», «elasticidad de la demanda»
+  const liso = s => FO().norm(s).replace(/^(?:(?:que|cual) (?:es|son) )?(?:el|la|los|las) /, '').replace(/ (?:del|de la|de los|de las|de un|de una) /g, ' de ').trim(), justa = (q, m) => { if (!FO() || !FO().datos) return null; const k = liso(q); for (const x of [m, ...Object.keys(FO().datos)]) if (x && FO().hay(x)) { const f = FO().todas(x).find(f => f.tex.length && [f.n, ...f.alias].some(y => liso(y) === k)); if (f) return ficha(f); } return null; };
+  raiz.PIDEF = { responde, justa, junta, esquema, une, datos, ecuacion, conocida };
 })(typeof window !== 'undefined' ? window : globalThis);

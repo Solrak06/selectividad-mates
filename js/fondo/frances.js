@@ -176,7 +176,7 @@ ej: *J'ai commencé **il y a** deux ans. J'étudie le français **depuis** deux 
 # lexique
 ## Una familia entera
 El examen suele pedir el nombre de un verbo, el adjetivo de un nombre o el contrario de una palabra del texto. Las terminaciones ayudan a adivinarlos: *-tion*, *-ment* y *-age* forman nombres de acción; *-eur* y *-iste*, personas; *-able*, lo que se puede hacer.
-El género también se ve en el final: los nombres en *-tion*, *-té* y *-ure* son femeninos; los que acaban en *-ment*, *-age* y *-isme*, masculinos.
+El género casi siempre se ve en el final: los nombres en *-tion*, *-té* y *-ure* son femeninos; los que acaban en *-ment*, *-age* y *-isme*, masculinos. Hay excepciones muy usadas: *la page*, *la plage*, *l'image* (femeninas) y *l'été* (masculina).
 ej: *polluer* da *la pollution*, *pollué* y *un pollueur*. *Changer* da *le changement*.
 ## El contrario, en dos letras
 Delante de *p* y *b* se escribe *im-* (*impossible*), delante de *l*, *il-* (*illégal*), y delante de *r*, *ir-* (*irréel*). Es la misma regla que en español.

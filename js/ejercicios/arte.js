@@ -324,7 +324,7 @@ caso: Tres mujeres dobladas recogen del suelo las espigas que han quedado tras l
 r: ¿Por qué molestó en 1857? | Hacía grandes a los pobres | Estaba mal dibujado => Nadie discutía la técnica. | Era una escena religiosa => Es gente del campo, sin nada sagrado.
 s: Es *Las espigadoras*, de Millet.
 s: Ocupan el primer plano, con cuerpos macizos como estatuas.
-s: Ese tamaño se reservaba a reyes, dioses y héroes.
+s: Esa dignidad se reservaba a reyes, dioses y héroes.
 s: Tras la revolución de 1848, a la burguesía le daba miedo.
 clave: En el Realismo lo nuevo no es cómo se pinta, sino a quién.
 caza: El puente | Courbet decía que solo pintaba [[lo que imaginaba => lo que veía => «Enseñadme un ángel y lo pintaré».]]. En la *Olympia* de ((Manet)) una mujer ((mira de frente a quien la mira)). La postura viene de una Venus de [[Velázquez => Tiziano => La *Venus de Urbino*.]]. *Almuerzo sobre la hierba* fue [[premiado => rechazado => Y se expuso en el Salón de los Rechazados, en 1863.]].

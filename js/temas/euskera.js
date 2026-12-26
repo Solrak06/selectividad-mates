@@ -225,11 +225,11 @@ fin: Mirenek liburua irakurri du.
 # aditza | El auxiliar: nor, nork, nori | El verbo
 idea: Un auxiliar lleva dentro a quien lo hace, a quien lo recibe y cuántas cosas son.
 ## Un auxiliar, por dentro
-% palabra d-i-zu-t / d-izki-zu-t | parte | 1.4 rojo yo | 1.3 verde a ti | 2.2 ambar varias cosas
+% palabra d-i-zu-t / d-i-zki-zu-t | parte | 1.4 rojo yo | 1.3 verde a ti | 2.3 ambar varias cosas
 - *Eman **dizut***: te lo he dado. ^0
 - La ***-t*** final soy **yo**. ^2
 - *-**zu**-* eres **tú**, que lo recibes. ^3
-- Y si te doy **varias** cosas, entra *-**izki**-*: *dizkizut*. ^4
+- Y si te doy **varias** cosas, entra *-**zki**-*: *dizkizut*. ^4
 ## Cuatro tipos según quién participa
 % dib 100 56 | fig 13 22 18 azul persona & t 13 40 nor & t 13 48 joan naiz | fig 33 22 18 azul persona & ico 43 24 4 rojo apple & t 38 40 nor-nork & t 38 48 jan dut | ico 57 24 4 rosa music & fig 67 22 18 verde persona & t 62 40 nor-nori & t 62 48 gustatzen zait | fig 81 22 18 azul persona & ico 88 12 4 ambar gift & fig 95 22 18 verde persona & t 88 40 nor-nori-nork & t 88 48 eman diot
 - Alguien va: ***nor***. ^0

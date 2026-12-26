@@ -609,7 +609,7 @@ clasifica: Gerundio o infinitivo | Con -ing: enjoy, avoid, mind, look forward to
 escribe: Write six sentences with *enjoy*, *decide*, *stop*, *remember*, *look forward to* and *would like*. | *Enjoy* + -ing y *decide* + *to* ; *Stop smoking* es dejarlo; *stop to smoke*, pararse para fumar ; *Remember to* mira al futuro y *remember* + -ing, al pasado ; *Look forward to* + -ing y *would like* + *to*
 * *He stopped to smoke.* ¿Qué hizo? | Se paró para fumar => *Stop* y *to*: el motivo. | Dejó el tabaco => Sería *stopped smoking*. | Siguió fumando => Sería *kept smoking*.
 * *She suggested ___ to the beach.* | going => *Suggest* va con *-ing*. | to go => *Suggest* no admite *to*. | go to => Falta la forma en *-ing*.
-* *I look forward to ___ from you.* | hearing => Aquí *to* es preposición. | hear => Es el error más frecuente. | heard => No es un participio.
+* *I look forward to ___ from you.* | hearing => Aquí *to* es preposición. | hear => Es el error más frecuente. | heard => Detrás de una preposición va *-ing*.
 * *Remember ___ the door when you leave.* | to lock => Mira al futuro: no te olvides. | locking => Eso recuerda algo ya hecho. | lock => Falta *to*.
 * *He decided ___ abroad.* | to study => *Decide* mira hacia delante. | studying => Va con *enjoy* o *avoid*. | study => Falta *to*.
 ? ¿Qué lleva *look forward to* detrás? :: Gerundio, porque *to* es preposición: *I look forward to hearing from you*.

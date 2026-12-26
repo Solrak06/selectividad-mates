@@ -174,10 +174,10 @@ El orden es el inverso del castellano: «que Jon, más alta». Con cantidades, l
 ej: *Trena autobusa **baino** azkar**ragoa** da.* El tren es más rápido que el autobús.
 ## No hay dinero: la -rik
 El partitivo se usa cuando no se habla de una cantidad concreta y la frase es negativa, interrogativa o condicional. Tras consonante es *-ik*: *lagun**ik*** (ningún amigo).
-También aparece con *badago*: *Bada**go** ogirik?* (¿hay pan?). Y con el superlativo: *munduko mendirik altuena*, el monte más alto del mundo.
+También aparece con *badago*: *Badago ogi**rik**?* (¿hay pan?). Y con el superlativo: *munduko mendirik altuena*, el monte más alto del mundo.
 ej: *Ez dago arazo**rik**.* No hay problema.
 ## Poder: ahal, daiteke
-*Ezin* se pone delante del auxiliar, y el verbo detrás: *ezin dut ulertu* (no puedo entenderlo). Nunca se dice *ez ahal*.
+*Ezin* se pone delante del auxiliar, y el verbo detrás: *ezin dut ulertu* (no puedo entenderlo). Con ese sentido no se dice *ez ahal*.
 Las formas potenciales más útiles para una redacción son dos: *daiteke* (se puede) y *dezakegu* (podemos). *Esan **daiteke*** (se puede decir), *egin **dezakegu*** (podemos hacer).
 ej: *Zer egin **dezakegu** ingurumena zaintzeko?* ¿Qué podemos hacer para cuidar el medio ambiente?
 ## Behar y nahi: deber y querer
@@ -213,7 +213,7 @@ ej: *Azterketa **gainditu** ondoren, unibertsitatera joango naiz.* Después de a
 ## Frases hechas
 Llevan verbo y se conjugan con su auxiliar: *adarra jo dit* (me ha tomado el pelo), *hanka sartu dut* (he metido la pata). Algunas coinciden con el castellano porque las lenguas vecinas comparten imágenes.
 También hay refranes (*esaera zaharrak*) muy conocidos: *Izena duen guztia omen da*, «todo lo que tiene nombre existe».
-ej: *Ez jo adarrik* : no me tomes el pelo.
+ej: *Ez adarrik jo* : no me tomes el pelo.
 
 # hizkuntza-gizartea
 ## Una isla entre familias
@@ -221,7 +221,7 @@ El euskera es una lengua aislada: no se ha demostrado parentesco con ninguna otr
 Que sea aislada no quiere decir que sea rara ni primitiva. Es la única superviviente de una familia que seguramente tuvo más miembros antes de la llegada de las lenguas indoeuropeas.
 ej: Comparar los números lo deja claro: *hiru, lau, bost* no se parecen a *tres, cuatro, cinco* ni a *three, four, five*.
 ## Ya estaba aquí
-Los restos más antiguos relacionados con el euskera son nombres propios en inscripciones aquitanas de época romana: *Nescato* recuerda a *neskato* (muchacha) y *Cison*, a *gizon* (hombre).
+Los restos más claros de un antepasado del euskera son nombres propios en inscripciones aquitanas de época romana: *Nescato* recuerda a *neskato* (muchacha) y *Cison*, a *gizon* (hombre).
 De la Edad Media quedan las Glosas Emilianenses, con dos anotaciones en euskera junto a otras en romance. El primer libro impreso es *Linguae Vasconum Primitiae* (1545).
 ej: Preguntas de este tema se contestan bien con tres fechas: época romana, siglo XI y 1545.
 ## Tomó palabras, no la gramática
@@ -240,7 +240,7 @@ No sustituye a los dialectos: cada uno tiene su lugar. En la conversación famil
 ej: Es lo mismo que ocurre con el alemán o el italiano: un estándar para todos y hablas locales vivas.
 ## El camino hasta aquí
 El proceso tiene dos partes. La normativización: Euskaltzaindia nace del congreso de Oñati (1918) y en 1968, en Arantzazu, se fijan las bases de la unificación. La normalización: el Estatuto de 1979 y la ley de 1982, ya en democracia.
-Las ikastolas, nacidas en los años sesenta como iniciativa de las familias, mantuvieron la enseñanza en euskera cuando no era oficial.
+Las ikastolas, que se extendieron en los años sesenta por iniciativa de las familias, mantuvieron la enseñanza en euskera cuando no era oficial.
 ej: En Navarra, la oficialidad depende de la zona: la ley de 1986 distingue vascófona, mixta y no vascófona.
 ## Saber no es usar
 Las encuestas sociolingüísticas separan conocimiento, uso y actitud. El conocimiento ha crecido mucho entre los jóvenes gracias a la escuela, pero el uso en la calle sube más despacio.

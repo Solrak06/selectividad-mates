@@ -316,7 +316,7 @@ $ (\sqrt u)'=\frac{u'}{2\sqrt u}
 $ (e^u)'=u'\,e^u,\qquad (a^u)'=u'\,a^u\ln a
 ~ s:' & \be\^|\de\^|\d\^x & t:derivadas,derivabilidad,monotonia,optimizacion,representacion,curvatura,economia,limites,definida
 ~~ deriv|extremo|maxim|minim|crecimiento|creciente|tangente|curvatura|concav|convex|inflexion|monoton & (?:\b|\d|x)e ?[−-]? ?\d?x\b|exponencial
-# der-ln | Derivada del logaritmo; derivada del logaritmo neperiano | derivadas
+# der-ln | Derivada del logaritmo; derivada del logaritmo neperiano; derivada de logaritmo | derivadas
 $ (\ln u)'=\frac{u'}{u},\qquad (\log_a u)'=\frac{u'}{u\,\ln a}
 ~ s:' & e:\\ln|\\log|\bln\b & t:derivadas,derivabilidad,monotonia,optimizacion,representacion,curvatura,economia,limites,definida
 ~~ deriv|extremo|maxim|minim|crecimiento|creciente|tangente|curvatura|concav|convex|inflexion|monoton & \bln|\blog|logaritm

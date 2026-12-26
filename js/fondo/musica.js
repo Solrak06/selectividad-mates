@@ -185,7 +185,7 @@ La línea ayuda a ver que las rupturas son casi simultáneas. Entre 1900 y 1913 
 Después de 1945 hay otra ola: electrónica, azar y minimalismo. Entre medias, el jazz y la radio cambian lo que escucha todo el mundo.
 ej: 1913, *La consagración*; 1948, música concreta; 1952, *4′33″*; 1964, *In C* de Terry Riley.
 ## Debussy: niebla en vez de casa
-El *Preludio a la siesta de un fauno* (1894) empieza con una flauta que duda. No hay desarrollo de temas, sino colores que se suceden, como en un cuadro de Monet. Debussy prefería que lo llamaran simbolista.
+El *Preludio a la siesta de un fauno* (1894) empieza con una flauta que duda. No hay desarrollo de temas, sino colores que se suceden, como en un cuadro de Monet. Debussy rechazaba la etiqueta de impresionista.
 Sus herramientas son la escala de tonos enteros, la pentatónica y los acordes en paralelo.
 ej: Donde Beethoven argumenta, Debussy sugiere.
 ## La consagración, 1913

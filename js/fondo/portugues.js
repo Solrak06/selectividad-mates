@@ -171,7 +171,7 @@ ej: *Esta praia é **maior do que** a outra, mas não é **tão** tranquila **co
 
 # planear-um-texto
 ## Una opinión en cinco piezas
-El examen de Madrid pide entre 190 y 200 palabras: es la redacción más larga de las segundas lenguas y el margen es muy estrecho. Conviene repartir: unas 35 para la introducción, dos bloques de 65 y 35 para cerrar.
+El examen de Madrid pide entre 190 y 200 palabras: es la redacción más larga de las segundas lenguas y el margen es muy estrecho. Conviene repartir: unas 35 para la introducción, dos bloques de 65 y 30 para cerrar.
 Cada bloque necesita idea, razón y ejemplo. Con esa longitud cabe además reconocer un argumento contrario y contestarlo.
 ej: *É verdade que as viagens são caras; **no entanto**, há muitas maneiras de poupar.*
 ## Los conectores son bisagras

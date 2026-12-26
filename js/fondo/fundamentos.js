@@ -75,7 +75,7 @@ ej: Una esfera entera cabría dentro del Panteón y tocaría el suelo.
 ## Entre medias, la Edad Media
 La basílica romana era un edificio civil: juzgado y mercado. Servía porque el culto cristiano se hace dentro y en grupo. Se añade el crucero y nace la planta de cruz.
 Las obras antiguas se reutilizan: columnas romanas sostienen iglesias y la mezquita de Córdoba.
-ej: En Carlomagno hay un primer intento de volver a Roma, siglos antes del Renacimiento.
+ej: Con Carlomagno hay un primer intento de volver a Roma, siglos antes del Renacimiento.
 
 # regresos-clasicos
 ## Primer regreso: Renacimiento

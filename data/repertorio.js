@@ -611,49 +611,49 @@ Al morir su marido, Bernarda encierra a sus cinco hijas en un luto de ocho años
 Lorca la acabó en junio de 1936 y se estrenó en Buenos Aires en 1945.
 # argumento de bodas de sangre; de que va bodas de sangre; resumen de bodas de sangre | lit-teatro-xx
 Una novia deja a su marido el día de la boda para huir con Leonardo, su antiguo amor, ya casado. El novio los persigue por el bosque y los dos hombres se matan. Quedan las mujeres, solas. Mezcla verso y prosa, y salen la Luna y la Muerte. Lorca la estrenó en 1933.
-# argumento de yerma; de que va yerma | lit-teatro-xx
+# argumento de yerma; de que va yerma; resumen de yerma | lit-teatro-xx
 Yerma quiere un hijo y no llega. Su marido, Juan, solo piensa en el trabajo y en lo que dirán. Cuando le dice que ella le basta sin hijos, Yerma lo estrangula, y con él mata su última esperanza. Lorca la estrenó en 1934.
 # argumento de historia de una escalera; de que va historia de una escalera; resumen de historia de una escalera; temas de historia de una escalera | teatro-posguerra
 Vecinos de una escalera pobre a lo largo de treinta años: 1919, 1929 y 1949. Fernando y Urbano sueñan con salir de allí y no salen; se casan con quien no quieren y sus hijos repiten las mismas promesas. La escalera, igual siempre, es el tiempo y la clase social de la que no se escapa. Buero Vallejo la estrenó en 1949.
-# argumento de el tragaluz; de que va el tragaluz | teatro-posguerra
+# argumento de el tragaluz; de que va el tragaluz; resumen de el tragaluz | teatro-posguerra
 Dos investigadores del futuro reconstruyen la historia de una familia de posguerra que vive en un semisótano. Vicente subió al tren y dejó a los suyos atrás; Mario, su hermano, le pide cuentas. El padre, que ha perdido la razón, acaba matando a Vicente. Pregunta quién ha pisado a quién para salir adelante. Buero Vallejo la estrenó en 1967.
-# argumento de la fundacion; de que va la fundacion | teatro-posguerra
+# argumento de la fundacion; de que va la fundacion; resumen de la fundacion | teatro-posguerra
 Tomás cree vivir en una residencia elegante para investigadores. Poco a poco los objetos desaparecen y el público ve lo que ve él: es una celda y están condenados a muerte. Buero Vallejo la estrenó en 1974. La verdad duele, pero es el único camino para salir.
-# argumento de tres sombreros de copa; de que va tres sombreros de copa | teatro-posguerra
+# argumento de tres sombreros de copa; de que va tres sombreros de copa; resumen de tres sombreros de copa | teatro-posguerra
 La noche antes de su boda, Dionisio conoce en su hotel a Paula, una bailarina, y descubre que hay otra vida. A la mañana siguiente se casa igual. Risa absurda y final triste: la de Mihura es una comedia contra la vida que otros deciden por ti. Escrita en 1932 y estrenada en 1952.
 # argumento de la regenta; de que va la regenta; resumen de la regenta; temas de la regenta | la-regenta
 En Vetusta, una ciudad de provincias, Ana Ozores se aburre en un matrimonio sin amor con un hombre mayor. La quieren para sí el donjuán Álvaro Mesía y su confesor, Fermín de Pas. Cede ante Mesía; el marido muere en un duelo y toda la ciudad le da la espalda. **Temas**: la hipocresía, el aburrimiento, la Iglesia y el lugar de las mujeres. Clarín la publicó en 1884-1885.
-# argumento de fortunata y jacinta; de que va fortunata y jacinta | lit-realismo
+# argumento de fortunata y jacinta; de que va fortunata y jacinta; resumen de fortunata y jacinta | lit-realismo
 Dos mujeres unidas por un hombre, Juanito Santa Cruz, señorito de Madrid. Jacinta, su mujer, no puede tener hijos; Fortunata, su amante, del pueblo, sí. Al morir, Fortunata le entrega su hijo a Jacinta. Galdós la publicó en 1886-1887, y en ella cabe el Madrid entero de su tiempo.
-# argumento de los pazos de ulloa; de que va los pazos de ulloa | lit-realismo
+# argumento de los pazos de ulloa; de que va los pazos de ulloa; resumen de los pazos de ulloa | lit-realismo
 Julián, un cura joven y tímido, llega a un pazo gallego donde el señor vive a merced de Primitivo, su criado. Intenta poner orden y casa al marqués con su prima Nucha, que acaba maltratada y enferma. Emilia Pardo Bazán la publicó en 1886: naturaleza salvaje y un mundo noble que se pudre.
 # argumento de el arbol de la ciencia; de que va el arbol de la ciencia; resumen del arbol de la ciencia; temas de el arbol de la ciencia | lit-98-27
 Andrés Hurtado estudia Medicina en un Madrid mediocre, ejerce en un pueblo atrasado y vuelve a la capital. Se casa con Lulú y parece tranquilo, pero ella y el niño mueren en el parto y él se envenena. **Temas**: la España atrasada y la idea de que saber más hace sufrir más. Baroja la publicó en 1911.
-# argumento de niebla; de que va niebla | lit-98-27
+# argumento de niebla; de que va niebla; resumen de niebla | lit-98-27
 Augusto Pérez, rico y perdido, se enamora de Eugenia, que lo deja. Decide matarse y va a Salamanca a consultarlo con el autor. Unamuno le dice que no puede, porque es un personaje, y que será él quien lo mate. Augusto le contesta que también morirán el autor y quien lee. Es una *nivola*, de 1914.
 # argumento de san manuel bueno martir; resumen de san manuel bueno martir; san manuel bueno martir; san manuel bueno martir resumen; de que va san manuel bueno martir; resumen de san manuel bueno | lit-98-27
 Ángela cuenta la vida de don Manuel, el párroco de Valverde de Lucerna, a quien todos tienen por santo. Guarda un secreto: no cree en la otra vida, y calla para que el pueblo sea feliz. **Pregunta de fondo**: ¿verdad que duele o mentira que consuela? Unamuno la publicó en 1931.
 # argumento de nada; de que va nada de laforet; resumen de nada de carmen laforet | lit-posguerra
 Andrea llega a Barcelona después de la guerra para estudiar y vive en casa de su abuela, en la calle de Aribau, entre hambre, gritos y secretos. Al final se marcha a Madrid sin haber encontrado lo que esperaba. Carmen Laforet ganó con ella el primer premio Nadal, el de 1944.
-# argumento de la familia de pascual duarte; de que va la familia de pascual duarte | lit-posguerra
+# argumento de la familia de pascual duarte; de que va la familia de pascual duarte; resumen de la familia de pascual duarte | lit-posguerra
 Pascual, campesino extremeño condenado a muerte, cuenta su vida desde la cárcel: pobreza, golpes y una cadena de muertes que acaba con la de su madre. Con ella Cela inició en 1942 el **tremendismo**: lo más duro, contado sin adornos.
-# argumento de la colmena; de que va la colmena; temas de la colmena | lit-posguerra
+# argumento de la colmena; de que va la colmena; temas de la colmena; resumen de la colmena | lit-posguerra
 Unos días de invierno en el Madrid de 1943. Cientos de personajes entran y salen del café de doña Rosa, con hambre, miedo y soledad. No hay protagonista ni final: la ciudad es la colmena. Cela la publicó en Buenos Aires en 1951, porque la censura no la dejaba salir en España.
-# argumento de tiempo de silencio; de que va tiempo de silencio | novela-experimental
+# argumento de tiempo de silencio; de que va tiempo de silencio; resumen de tiempo de silencio | novela-experimental
 Pedro, un médico que investiga con ratones, acude a una chabola a salvar a una chica que muere tras un aborto. Lo acusan, sale libre, pero matan a su novia y él lo pierde todo. Poca acción y mucha forma: monólogos, ironía y palabras cultas para hablar de la miseria. Luis Martín-Santos, 1962.
 # argumento de los santos inocentes; de que va los santos inocentes; resumen de los santos inocentes; temas de los santos inocentes | novela-experimental
 Paco el Bajo y Régula sirven con su familia en un cortijo de Extremadura en los años sesenta. El señorito Iván los trata como a animales. Cuando mata por capricho a la milana de Azarías, el cuñado con discapacidad, este lo ahorca. **Temas**: la injusticia, la humillación y la naturaleza. Delibes la publicó en 1981, casi sin puntos.
-# argumento de cinco horas con mario; de que va cinco horas con mario | novela-experimental
+# argumento de cinco horas con mario; de que va cinco horas con mario; resumen de cinco horas con mario; temas de cinco horas con mario | novela-experimental
 Carmen vela a su marido muerto y le habla durante cinco horas: reproches, dinero, un coche que nunca llegó. Al defenderse, se retrata ella y retrata a media España. Es un monólogo casi entero. Delibes, 1966.
 # argumento de cronica de una muerte anunciada; de que va cronica de una muerte anunciada; resumen de cronica de una muerte anunciada; temas de cronica de una muerte anunciada | boom
 Ángela Vicario es devuelta a su casa la noche de bodas porque no es virgen, y da el nombre de Santiago Nasar. Sus hermanos lo buscan para matarlo y lo dicen por todo el pueblo; nadie lo impide. **Temas**: el honor, el destino y la culpa de todos. García Márquez la publicó en 1981 y cuenta el final en la primera línea.
 # argumento de cien anos de soledad; de que va cien anos de soledad; resumen de cien anos de soledad | boom
 Siete generaciones de los Buendía en Macondo, desde que José Arcadio y Úrsula fundan el pueblo hasta que un viento lo borra. Los nombres y los errores se repiten, y todo estaba escrito en los pergaminos de Melquíades. Es la cima del **realismo mágico**. García Márquez, 1967.
-# argumento de la ciudad y los perros; de que va la ciudad y los perros | boom
+# argumento de la ciudad y los perros; de que va la ciudad y los perros; resumen de la ciudad y los perros | boom
 En un colegio militar de Lima, un grupo de cadetes roba un examen. Uno lo delata y muere de un tiro en unas maniobras; el colegio lo tapa. Violencia, silencio y varias voces que se cruzan. Vargas Llosa, 1963.
-# argumento de rayuela; de que va rayuela | boom
+# argumento de rayuela; de que va rayuela; resumen de rayuela | boom
 Horacio Oliveira busca un sentido a su vida en París, con la Maga, y después en Buenos Aires. Se puede leer seguida o saltando de capítulo en capítulo según un tablero. Cortázar, 1963.
-# argumento de pedro paramo; de que va pedro paramo | boom lit-actual-hispanoamerica
+# argumento de pedro paramo; de que va pedro paramo; resumen de pedro paramo | boom lit-actual-hispanoamerica
 Juan Preciado va a Comala a buscar a su padre, Pedro Páramo, y descubre que todos los que le hablan están muertos. Entre voces y saltos de tiempo se cuenta cómo un cacique se quedó con todo menos con el amor de Susana San Juan. Juan Rulfo, 1955.
 # tilde en solo; solo lleva tilde; cuando lleva tilde solo; solo con tilde o sin tilde; tilde diacritica en solo; este lleva tilde | tildes
 «Solo» se escribe **sin tilde**, tanto si significa «solamente» como si significa «sin compañía». Lo mismo con «este», «ese» y «aquel».
@@ -695,7 +695,7 @@ En España: Larra, Espronceda, el duque de Rivas y Zorrilla. Bécquer y Rosalía
 «Vi **a Ana**»: *la vi*, directo. «Di un libro **a Ana**»: *le di*, indirecto. Ojo con el leísmo: «le vi» vale para un hombre, pero es directo.
 # como se si es atributo o predicativo; diferencia entre atributo y complemento predicativo; diferencia entre atributo y predicativo; como distinguir atributo y predicativo | complementos
 **Atributo**: con *ser, estar* y *parecer*, y se cambia por **lo**: «Está cansada», «lo está». **Predicativo**: con cualquier otro verbo; concuerda con el nombre y no se cambia por *lo*, sino por *así*: «Llegó cansada», «llegó así».
-# como se analiza una oracion; como hacer un analisis sintactico; analisis sintactico paso a paso; pasos del analisis sintactico; como se analiza una oracion compuesta | sintaxis compuesta
+# como se analiza una oracion; analisis sintactico de una oracion; analisis sintactico; analizar una oracion; como hacer un analisis sintactico; analisis sintactico paso a paso; pasos del analisis sintactico; como se analiza una oracion compuesta | sintaxis compuesta
 1. **Verbos conjugados**: tantos como proposiciones.
 2. **Nexos**: qué une cada una.
 3. **Sujeto**: cambia el número del verbo; lo que cambia con él es el sujeto.
@@ -1126,7 +1126,7 @@ Fuerte quiere decir que se disocia entero, no que esté concentrado.
 $\mathrm{pH}=-\log[\mathrm{H_3O^+}]$, $\mathrm{pOH}=-\log[\mathrm{OH^-}]$ y, a 25 °C, $\mathrm{pH}+\mathrm{pOH}=14$.
 Ácido fuerte: la concentración de $\mathrm{H_3O^+}$ es la del ácido. Débil: se saca con $K_a=\dfrac{x^2}{c-x}$.
 ? pH de CH3COOH 0,1 M
-# hidrolisis de sales; ph de una sal; sales acidas y basicas; tipos de hidrolisis | valoraciones acidos-debiles
+# hidrolisis de sales; ph de una sal; como calculo el ph de una sal; como se calcula el ph de una sal; como saber si una sal es acida o basica; sales acidas y basicas; tipos de hidrolisis | valoraciones acidos-debiles
 | La sal viene de | Disolución | Ejemplo |
 | Ácido fuerte y base fuerte | Neutra | NaCl |
 | Ácido débil y base fuerte | Básica | Acetato de sodio |
@@ -1379,6 +1379,14 @@ Solo se heredan las que ocurren en las células de los gametos.
 - **PCR**: hace millones de copias de un trozo, con ciclos de calor.
 - **Electroforesis**: separa trozos por tamaño.
 - **CRISPR**: una guía de RNA lleva la enzima hasta el punto que se quiere editar.
+# enzimas de la replicacion; que enzimas intervienen en la replicacion; enzimas que intervienen en la replicacion del adn; enzimas de la replicacion del adn | genetica-molecular
+| Enzima | Qué hace |
+| Topoisomerasa | Quita la tensión que se crea al abrir la hélice |
+| Helicasa | Separa las dos hebras |
+| Primasa | Pone un cebador de ARN |
+| ADN polimerasa | Añade nucleótidos en sentido 5′→3′ y corrige errores |
+| Ligasa | Une los fragmentos de Okazaki |
+Hacen falta también las proteínas SSB, que no son enzimas: mantienen separadas las dos hebras.
 # factores que afectan a las enzimas; factores que influyen en la actividad enzimatica; tipos de inhibicion enzimatica; tipos de inhibidores | enzimas
 - **Temperatura**: sube la velocidad hasta un óptimo; después la enzima se desnaturaliza.
 - **pH**: cada enzima tiene el suyo.
@@ -1661,6 +1669,13 @@ Las **cordilleras Béticas** paran las borrascas del Atlántico: Almería y Murc
 Trae más gasto en pensiones y cuidados, y menos gente trabajando.
 # por que nacen pocos ninos; por que baja la natalidad; causas de la baja natalidad; por que nace poca gente en espana; causas del descenso de la natalidad | poblacion envejecimiento
 Casa cara y trabajo inseguro, que retrasan el primer hijo; más estudios y trabajo de las mujeres sin un reparto igual de los cuidados; anticonceptivos; y otra idea de la vida, en la que tener hijos es una opción y no una obligación.
+# piramide de poblacion de espana; estructura de la piramide de poblacion espanola; como es la piramide de poblacion espanola; piramide de poblacion espanola; por que la piramide espanola es regresiva | poblacion envejecimiento
+Es **regresiva**, con forma de urna: base estrecha, centro ancho y cima cada vez mayor.
+- **Base**: nacen pocos, alrededor de 1,1 hijos por mujer.
+- **Centro**: el *baby boom*, de finales de los cincuenta a mediados de los setenta, y las personas que llegaron de otros países.
+- **Cima**: más mujeres que hombres, porque viven más años.
+- **Una muesca**: los nacidos durante la Guerra Civil, ya muy arriba.
+Lo que anuncia: más jubilados y menos personas que coticen.
 # como se comenta una piramide de poblacion; comentar una piramide de poblacion; comentario de una piramide de poblacion; como comentar una piramide de poblacion | poblacion
 1. **Qué es**: gráfico por edad y sexo, lugar y año.
 2. **Forma**: triángulo, campana o urna.
@@ -2700,7 +2715,7 @@ Ejemplo: $\left(1+\dfrac{2}{x}\right)^{3x}\to e^{6}$.
 | $0\cdot\infty$ | Pasar uno al denominador: queda $\frac00$ o $\frac\infty\infty$ |
 | $1^\infty$ | $e^{\lim g(f-1)}$ |
 | $0^0$, $\infty^0$ | Tomar logaritmos |
-# tipos de discontinuidad; clases de discontinuidad; discontinuidades; tipos de discontinuidades | continuidad
+# tipos de discontinuidad; cuando es discontinua una funcion; cuando una funcion es discontinua; clases de discontinuidad; discontinuidades; tipos de discontinuidades | continuidad
 - **Evitable**: hay límite, pero no vale lo mismo que la función o la función no está.
 - **De salto finito**: los límites laterales existen y son distintos.
 - **De salto infinito** (asintótica): alguno se va a infinito.

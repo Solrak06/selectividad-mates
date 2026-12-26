@@ -158,13 +158,14 @@ ver: obra boccioni~ ^0
 idea: Reírse de la razón, contar un sueño y pegar dos planos para que nazca una idea.
 ## Dadá y surrealismo: contra la razón
 % dib 100 56 | punt 50 4 50 50 gris & ico g 16 11 6 gris skull & t 33 11 1914-1918 & fig p 14 32 14 gris persona & t 27 48 una guerra absurda :: Si la razón ha llevado a esto, fuera la razón | arco 34 26 7 0 359 tinta & linea 34 19 34 33 gris & linea 27 26 41 26 gris & linea 34 33 34 37 tinta & poli papel 28,37 40,37 40,39.4 28,39.4 & linea 30 39.4 28.6 44 tinta & linea 38 39.4 39.4 44 tinta & ico d 45 13 4 rojo dices & t 30 52.5 dadá, 1916 :: Dadá se ríe: azar y objetos encontrados | poli azul 56,40 96,40 96,46 56,46 & fig pu 76 30 20 rosa puerta & forma papel 60,14 64,10 69,11 72,14 68,17 62,17 & bola lu 90 12 4 ambar & fig pe 64 37 6 naranja pez & t 76 52.5 surrealismo, 1924 :: El surrealismo sueña: una puerta en medio del mar
-- Después de la Primera Guerra Mundial, muchos artistas dejan de confiar en la razón. ^0
+- Con la Primera Guerra Mundial, muchos artistas dejan de confiar en la razón. ^0
 - **Dadá** se ríe. Duchamp, Hannah Höch. Un objeto corriente presentado como arte se llama ***ready-made***: *Fuente*, de Duchamp, 1917. ^1
 - El **surrealismo** sueña. Dalí, Magritte, Remedios Varo. ^2
 ## Expresar con una pantalla
 % dib 100 56 | caja m 50 24 66 42 #2a2a33 & +poli #e9e4d4 22,42 28,14 38,12 36,42 & +poli #bdb7a4 40,42 44,8 54,14 50,42 & +poli #e9e4d4 56,42 60,18 74,12 76,42 & +poli #2a2a33 28,24 33,22 32,30 28,31 & +poli #2a2a33 63,24 69,21 69,30 64,31 & +fig p 53 36 13 #55525f persona & t 50 50 Alemania :: Expresionismo: sombras y decorados torcidos | ! caja m1 27 24 38 30 #2a2a33 & caja m2 73 24 38 30 #2a2a33 & +fig a 27 25 20 #e9e4d4 persona & +fig b 73 26 18 #e9e4d4 leon & +t 50 24 + & t 50 47 Unión Soviética & t 50 5 dos planos chocan y sale una idea :: Montaje soviético: persona más león, fuerza | ! caja m3 50 24 66 42 #2a2a33 & +fig c 43 27 24 #e9e4d4 persona & +fig d 58 27 24 #e9e4d4 mujer & +ico e 76 10 4.6 ambar star & t 50 50 Hollywood :: Cine clásico: que no se note la técnica | ! caja m4 50 24 66 42 #2a2a33 & +linea 18 40 82 40 #e9e4d4 & +fig f 34 32 15 #e9e4d4 persona & +fig g 44 34 10 #e9e4d4 nino & +ico h 62 33 6 papel bike & +fig i 75 31 16 #bdb7a4 casa & t 50 50 Italia :: Neorrealismo: la calle y gente real | ! caja m5 50 24 66 42 #2a2a33 & +fig j 36 28 24 #e9e4d4 persona & +ico k 44 19 5 ambar video & +fig l 68 30 19 #bdb7a4 mujer & +flecha 50 20 60 25 ambar & t 50 50 Francia :: Nouvelle vague: la cámara, al hombro
 - El **expresionismo** alemán tuerce los decorados para enseñar el miedo. ^0
 - El **montaje** soviético crea ideas juntando planos. ^1
+- En 1927 llega el cine **sonoro**: con la voz, el gesto ya no se exagera. ^2
 - El Hollywood **clásico** quiere que te olvides de la cámara. ^2
 - El **neorrealismo** italiano sale a la calle, sin decorados. ^3
 - La ***nouvelle vague*** coge la cámara al hombro con Truffaut, Godard y Agnès Varda. ^4

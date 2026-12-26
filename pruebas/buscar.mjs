@@ -76,7 +76,19 @@ diedrico = dibujo/diedrico
 axonometrica = dibujo/axonometrico
 karnaugh = tecnologia/karnaugh
 motor de carnot = tecnologia/carnot
-teoria del color = fundamentos/color`.split('\n').map(l => l.split(' = ')); let mal = 0, peor = 0;
+teoria del color = fundamentos/color
+la casa de bernarda alba = lengua/lit-teatro-xx
+luces de bohemia = lengua/machado-valle
+el jarama = lengua/lit-posguerra
+cien años de soledad = lengua/boom
+estilo indirecto libre = lengua/la-regenta
+turnismo = historia/restauracion
+buero vallejo = lengua/teatro-posguerra
+la restauración borbónica = historia/restauracion
+canovas = historia/restauracion
+los girasoles = arte/posimpresionismo
+park guell = arte/gaudi
+qué es el esperpento = lengua/machado-valle`.split('\n').map(l => l.split(' = ')); let mal = 0, peor = 0;
 w.BUSCA.encuentra('calienta');
 for (const [q, bien] of CASOS) { const t = performance.now(), H = w.BUSCA.encuentra(q); peor = Math.max(peor, performance.now() - t); const L = H.filter(f => 'ts'.includes(f.k)).slice(0, 3).map(f => `${f.m}/${f.t}`), F = H.filter(f => f.k === 'f').map(f => 'f:' + f.id), ok = (bien[1] === ':' ? F : [...L, ...H.filter(f => f.k === 'f').slice(0, 3).map(f => `${f.m}/${f.le}`)]).includes(bien); if (!ok) mal++; if (!ok || process.argv.includes('-v')) console.log(ok ? '✓' : '✗', q, '→', bien, '· sale', [...L, ...F.slice(0, 3)].join(' ') || 'nada'); }
 console.log(`${CASOS.length} búsquedas, ${mal} mal; la más lenta, ${Math.round(peor)} ms`); process.exit(mal ? 1 : 0);

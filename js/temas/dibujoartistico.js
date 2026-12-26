@@ -206,7 +206,7 @@ escribe: Explica cómo darías profundidad a un paisaje con color. | Lo cercano,
 * ¿Qué busca el arte óptico? | crear movimiento con líneas => El ojo hace el trabajo. | copiar fotografías con detalle => Eso es hiperrealismo. | contar una historia real => No hay relato.
 * Quieres que una montaña parezca lejana. ¿Cómo la pintas? | más clara y azulada => El aire se pone por medio. | más oscura y nítida => Se acercaría. | más grande y roja => Se vendría encima.
 * Luz cálida de atardecer. ¿Cómo es la sombra? | fría => Tira al azul. | más cálida => Va al lado contrario. | negra => Casi nunca lo es.
-* ¿Cuál es el complementario del azul? | naranja => Se refuerzan al ponerlos juntos. | verde => Está a su lado. | violeta => Está al otro lado, pero cerca.
+* ¿Cuál es el complementario del azul? | naranja => Se refuerzan al ponerlos juntos. | verde => Está a su lado. | violeta => También está a su lado.
 ? ¿Qué es el contraste simultáneo? :: Que un color parece distinto según el que tenga al lado.
 ? ¿Qué es la perspectiva atmosférica? :: Dar profundidad pintando lo lejano más claro, azulado y borroso.
 ? ¿Qué diferencia el color local del ambiental? :: El local es el propio del objeto; el ambiental, el que refleja de lo que tiene cerca.
@@ -371,7 +371,7 @@ pre: Un dibujo aún parece un árbol, pero ya son casi solo líneas. ¿En qué p
 % galeria liebre Copiar: lo que hay ; schiele Interpretar: lo que siento ; klee Inventar: lo que no existía
 - **Durero** copia la liebre pelo a pelo. ^0
 - **Schiele** se retrata, pero tensa la línea: cuenta cómo se siente. ^1
-- **Klee** inventa una máquina que canta. Es el viaje del dibujo en doscientos años, y el de tu examen en dos horas. ^2
+- **Klee** inventa una máquina que canta. Es el viaje del dibujo en cuatro siglos, y el de tu examen en noventa minutos. ^2
 ! Decir que abstraer es dibujar al azar: es elegir qué se queda.
 > Interpretar un modelo en un estilo dado y justificar los recursos.
 clasifica: ¿Figurativo o abstracto? | Figurativo: Goya, Degas, Kollwitz ; Abstracto: Kandinsky, Mondrian, Gego

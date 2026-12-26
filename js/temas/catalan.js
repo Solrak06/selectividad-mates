@@ -244,7 +244,7 @@ clasifica: Indicatiu o subjuntiu? | Indicatiu: sé que ve, diu que plou ; Subjun
 escribe: Completa i explica: «Vull que (venir)», «La carta que ha (escriure)» i «Va caure (trencar-se) el braç». | *Vull que vinguis* ; *Ha escrit*: participi irregular ; *Va caure i es va trencar el braç* ; El gerundi no pot dir una conseqüència posterior
 * *Si ___ temps, vindria.* Què hi falta? | tingués => Imperfet de subjuntiu. | tindria => El condicional va a l'altra part. | tinc => Demanaria un futur.
 * Quina frase és correcta? | Va entrar corrent. => El gerundi diu com. | Va caure, trencant-se la cama. => És posterior. | Té una caixa contenint cartes. => Ha de ser *que conté*.
-* *Espero que ___ aviat.* (venir, ell) Què hi va? | vingui => Un desig demana subjuntiu. | ve => És indicatiu. | vindrà => Darrere d'*espero que*, subjuntiu.
+* *Espero que ___ aviat.* (venir, ell) Què hi va? | vingui => El desig, en subjuntiu. També s'admet *vindrà*. | ve => És present d'indicatiu. | vindria => És condicional.
 * «Les cartes? Ja les he ___.» Què hi va? | escrites => Amb *les* al davant pot concordar. | escrivint => És un gerundi. | escriure => És un infinitiu.
 ? Per què és incorrecte *va caure, morint l'endemà*? :: Perquè el gerundi no pot expressar una acció posterior.
 ? Quina és la forma negativa de l'imperatiu *canta*? :: *No cantis*: en negatiu passa a subjuntiu.

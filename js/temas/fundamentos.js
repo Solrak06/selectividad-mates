@@ -655,7 +655,7 @@ idea: Tres segundos para enterarte. Pocos colores, un contorno y una palabra.
 - Lo imprimían en **litografía**: miles de copias pegadas por París.
 ## La lección japonesa
 % obra puente + hiroshige | m 4 10 92 80 ambar Van Gogh, 1887 | 2m 4 10 92 80 azul Hiroshige, 1857
-- Las estampas japonesas llegan a París como papel de envolver. ^1
+- Las estampas japonesas llegan a París, a veces como papel de envolver. ^1
 - Enseñan a aplanar, a cortar y a dejar vacío. ^0
 - Sin ellas no hay cartel moderno.
 pre: Un cartel de Toulouse-Lautrec deja media hoja vacía y corta una figura. ¿De quién lo aprendió? | De las estampas japonesas => Aplanar, cortar y dejar vacío. | De los retablos góticos => Lo llenan todo. | De los frescos romanos => No enseñan ese encuadre.

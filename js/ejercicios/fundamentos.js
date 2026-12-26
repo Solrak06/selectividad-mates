@@ -55,7 +55,7 @@ caza: Lo que añade Roma | Los romanos construyeron con arco, ((bóveda)) y horm
 
 # regresos-clasicos
 caso: En una plaza vacía hay arcos, una estatua, sombras muy largas y un tren al fondo. No hay nadie. Inquieta.
-r: ¿Quién la pinta? | Giorgio de Chirico | De David => Pinta héroes que cumplen con su deber. | De Bramante => Es arquitecto del Renacimiento.
+r: ¿Quién la pinta? | Giorgio de Chirico | Jacques-Louis David => Pinta héroes que cumplen con su deber. | Donato Bramante => Es arquitecto del Renacimiento.
 s: Usa piezas clásicas: arcos y estatuas.
 s: Pero nada encaja: varias perspectivas, silencio, horas imposibles.
 s: Es la pintura metafísica, hacia 1914. Prepara el Surrealismo.

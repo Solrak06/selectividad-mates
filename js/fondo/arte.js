@@ -340,7 +340,7 @@ ej: Prueba con dos cenas: la de Leonardo, frontal y clara; la de Tintoretto, en 
 
 # bernini
 ## Una metamorfosis en piedra
-Es de 1622-1625, está en la Galería Borghese y la hizo con poco más de veinte años. El mito es de Ovidio. Los dedos se hacen hojas y los pies, raíces. Es una escultura para girar alrededor.
+Es de 1622-1625, está en la Galería Borghese y la hizo con poco más de veinte años. El mito es de Ovidio. Los dedos se hacen hojas y los pies, raíces. Si la rodeas, el cuento avanza: primero ves correr a Apolo y al final salen las hojas.
 ej: El mármol de las hojas es tan fino que deja pasar la luz.
 ## El éxtasis de santa Teresa
 Está en la capilla Cornaro, en Santa Maria della Vittoria, en Roma, y es de 1647-1652. A los lados, la familia que pagó asiste desde unos palcos de mármol, como en el teatro.

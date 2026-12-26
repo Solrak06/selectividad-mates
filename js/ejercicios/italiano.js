@@ -112,7 +112,7 @@ caza: Causa e scopo | [[Perché => Siccome => Al principio de la frase, *siccome
 # tempo-condizione
 caso: *___ (Mangiare), siamo usciti.* Primero cenasteis.
 r hueco: Dopo [aver mangiato], siamo usciti.
-s: *Dopo* pide el infinito compuesto.
+s: *Dopo* pide el infinitivo compuesto.
 s: *Mangiare* lleva *avere*: *aver mangiato*.
 s: Con *andare* sería *essere andato*.
 s: *Prima di mangiare*, en cambio, va con infinitivo simple.

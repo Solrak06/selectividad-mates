@@ -62,7 +62,7 @@ ej: *Altior turre* = *altior quam turris*: más alto que una torre.
 # verbos-latin
 ## El final dice quién
 Las desinencias personales son tu primera herramienta, porque separan sujeto singular de plural. Con ese dato descartas la mitad de los nominativos posibles.
-En perfecto cambian un poco: *-i, -isti, -it, -imus, -istis, -erunt*. Es la única serie distinta.
+En perfecto cambian un poco: *-i, -isti, -it, -imus, -istis, -erunt*. En la voz activa, es la única serie distinta.
 ej: *Veni, vidi, vici*: tres perfectos en primera persona. *-i* quiere decir «yo».
 ## Un trozo en medio dice cuándo
 Entre raíz y desinencia va la marca de tiempo. Leer un verbo es cortarlo en tres: *ama-ba-t*. Si no hay nada en medio, es presente.
@@ -230,7 +230,7 @@ ej: *Bonum > bueno*, pero *bonitatem > bondad*: el acento se ha movido.
 ## Entre vocales se ablandan
 Se llama sonorización de las sordas intervocálicas. *P, t, c* se convierten en *b, d, g*, porque es más cómodo mantener la voz entre dos vocales.
 Una palabra culta de la misma familia no lo sufre, y te sirve de comprobación.
-ej: *Vita > vida*, pero *vital*. *Lupum > lobo*, pero *lupa* y *lupanar*.
+ej: *Vita > vida*, pero *vital*. *Lupum > lobo*, pero *lupino*.
 ## Las sonoras desaparecen
 Es el paso siguiente: las que ya eran sonoras se debilitan hasta desaparecer. La *b* suele aguantar más, escrita *b* o *v*.
 Cuando se juntan dos vocales iguales, se funden en una.

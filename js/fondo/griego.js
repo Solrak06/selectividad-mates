@@ -73,7 +73,7 @@ ej: ἐλάμβανον, *cogía*, conserva λαμβαν-. ἔλαβον, *cogí
 Muchos verbos solo existen en voz media y se traducen como activos: son los deponentes que ya conoces del latín. En el diccionario se ven porque acaban en -ομαι.
 ej: μάχομαι, *luchar*. βούλομαι, *querer*. γίγνομαι, *llegar a ser*. Ninguno se traduce por «se».
 ## Ser: el verbo que no sigue a nadie
-Sus formas llevan espíritu y se confunden con otras palabras cortas. εἰ sin acento es la conjunción *si*; εἶ, con acento, es *eres*. Y ὦν, *siendo*, es su participio: sale en casi todos los textos.
+Sus formas llevan espíritu y se confunden con otras palabras cortas. εἰ sin acento es la conjunción *si*; εἶ, con acento, es *eres*. Y ὤν, *siendo*, es su participio: sale en casi todos los textos.
 ej: φίλος ὢν τοῦ βασιλέως, *siendo amigo del rey* o *como era amigo del rey*.
 ## Participios por todas partes
 Como son adjetivos, tienen caso, género y número, y eso dice a quién se refieren. Los masculinos se declinan como la tercera; los femeninos, como la primera; los en -μενος, como λόγος.
@@ -155,7 +155,7 @@ El orden de las piezas importa: lo normal es que la última sea lo principal y l
 ej: *Cardiopatía*: enfermedad (-patía) del corazón (cardio-). *Taquicardia*: ritmo rápido del corazón.
 ## Una raíz, muchas hijas
 Entre las dos piezas suele aparecer una *o* de unión, que no significa nada. Está ahí para que las consonantes no choquen. Si la segunda pieza empieza por vocal, muchas veces desaparece.
-ej: *Foto-grafía* lleva la *o*; *fotalgia*, dolor por la luz, no.
+ej: *Neur-o-logía* lleva la *o*; *neur-algia*, dolor de un nervio, no: *-algia* empieza por vocal.
 ## Cómo llegan las letras
 Saber estas reglas sirve en los dos sentidos: del griego al español para dar derivados y del español al griego para encontrar el étimo. Si en español ves *qu-*, *f-* o *-fía*, sospecha de una χ o una φ.
 ej: χείρ da *quirófano*; φιλοσοφία, *filosofía*; Αἴγυπτος, *Egipto*.
