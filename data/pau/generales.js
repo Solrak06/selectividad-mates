@@ -171,6 +171,7 @@ d) (0,6 puntos) En la imagen no están representados los organismos que reciclan
 : Otro tipo | ~Hongos/Bacterias/Hongo/Bacteria | 0.2
 ! Dibujar las flechas al revés, del que come al comido. La flecha dice adónde va la energía.
 ! Poner a la paloma en un solo nivel. Come de dos: es omnívora.
+! Contestar con lo que sabes del animal en vez de leer la red. En la naturaleza la musaraña come sobre todo insectos; aquí su flecha sale de la planta, y se corrige lo que está dibujado.
 
 # 4A | 2,5 | Materia y reacciones | El átomo de hidrógeno
 En la imagen se representa un átomo de hidrógeno, formado por un protón que forma el núcleo y un electrón orbitando alrededor de ese núcleo. El radio del átomo de hidrógeno es $R=5*10^{-11}$ m. La masa del electrón es $m_e=9.1*10^{-31}$ kg y la masa del protón $m_p=1.7*10^{-27}$ kg, mientras que la carga en valor absoluto del electrón y del protón es la misma y vale $q=1.6*10^{-19}$ C.

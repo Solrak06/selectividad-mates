@@ -329,7 +329,7 @@ ej: Baroja lo cuenta en *La busca*: a un paso del Madrid elegante, la gente vive
 
 # alfonso-xiii
 ## Un sistema que se agota
-Reina desde 1902, con dieciséis años. La muerte de Cánovas (1897) y la de Sagasta (1903) dejan a los partidos sin jefes claros. Maura y Canalejas intentan reformar desde dentro; a Canalejas lo asesinan en 1912.
+Es rey desde que nace, en 1886, y reina de verdad desde 1902, con dieciséis años; hasta entonces es regente su madre. La muerte de Cánovas (1897) y la de Sagasta (1903) dejan a los partidos sin jefes claros. Maura y Canalejas intentan reformar desde dentro; a Canalejas lo asesinan en 1912.
 ej: Entre 1902 y 1923 hubo más de treinta gobiernos. Muchos no llegaron a cumplir un año.
 ## 1909: la Semana Trágica
 Había una forma legal de librarse del servicio militar: pagar una cantidad, la redención en metálico. Por eso la guerra la hacían los pobres. Se quemaron decenas de iglesias y conventos.
@@ -370,7 +370,7 @@ Soberanía popular, una sola cámara, derechos sociales (trabajo, educación) y 
 ej: Artículo 6: España renuncia a la guerra como instrumento de política nacional. Pocas constituciones lo decían.
 ## Comparada con la de 1876
 Tres diferencias seguras: soberanía compartida frente a popular; Estado católico frente a laico; voto según ley posterior frente a voto universal, también femenino, dentro del texto.
-ej: 1876 duró 47 años en vigor porque era flexible. 1931 duró cinco: decía mucho y contentaba a la mitad.
+ej: 1876 duró 47 años en vigor porque era flexible. La de 1931 llevaba menos de cinco cuando empezó la guerra: decía mucho y contentaba a la mitad.
 ## El voto de las mujeres
 La votación fue el 1 de octubre de 1931: 161 votos a favor y 121 en contra. Los partidos se dividieron por dentro. En 1933 ganó la derecha y se culpó a las mujeres; los datos muestran que la izquierda iba separada.
 ej: Campoamor, a las Cortes: no dejéis a la mujer que, si es regresiva, piense que su esperanza estuvo en la dictadura.
@@ -406,10 +406,10 @@ El plan era un golpe rápido. Falla porque parte del ejército y de la Guardia C
 ej: España queda partida en dos en tres días. Donde la guarnición dudó, decidió quién llegó antes a los cuarteles.
 ## Qué tenía cada bando
 La República tenía las reservas de oro del Banco de España, la marina y la industria; le faltaban oficiales y unidad. Franco tenía el ejército de África, el mejor, y lo cruzó con aviones alemanes e italianos.
-ej: El 1 de octubre, en Burgos, nombran a Franco jefe del gobierno del Estado y generalísimo. Mola y Sanjurjo mueren en accidentes de avión.
+ej: El 1 de octubre de 1936, en Burgos, Franco toma posesión como jefe del gobierno del Estado y generalísimo. Mola y Sanjurjo mueren en accidentes de avión.
 ## Quién ayuda a quién
 Alemania prueba armas (Legión Cóndor) e Italia manda decenas de miles de soldados. Portugal también ayuda a Franco. Francia y Gran Bretaña temen una guerra europea y miran a otro lado.
-ej: El oro se envió a Moscú: unas 510 toneladas. Fue la forma de pagar armas que nadie más vendía.
+ej: El oro se envió a Moscú: unas 510 toneladas. Fue la forma de pagar armas que casi nadie más vendía.
 
 # fases-guerra
 ## La guerra en el mapa
@@ -448,7 +448,7 @@ Apoyos sociales: terratenientes, empresarios, clases medias católicas del inter
 ej: 1939, muchos falangistas. 1945, menos falangistas y más católicos: Hitler había perdido. 1957, tecnócratas.
 ## Leyes Fundamentales en vez de constitución
 Fuero del Trabajo (1938), Cortes (1942), Fuero de los Españoles y Referéndum (1945), Sucesión (1947), Principios del Movimiento (1958) y Orgánica (1967). A esto lo llamaban «democracia orgánica».
-ej: Votaban la familia, el municipio y el sindicato, no las personas. En la práctica, elegía el régimen.
+ej: Estaban representados la familia, el municipio y el sindicato, no las personas. En la práctica, elegía el régimen.
 ## Represión
 Ley de Responsabilidades Políticas (1939), ley contra la Masonería y el Comunismo (1940) y tribunales militares. Hubo campos de concentración y trabajos forzados. Los presos superaron los 250.000 en 1940.
 ej: Miguel Hernández, poeta, murió en la cárcel de Alicante en 1942, con 31 años y tuberculosis.
@@ -533,7 +533,7 @@ ej: En la guerra, Montseny intenta mejorar la sanidad y regular el aborto. Fue m
 Margarita Nelken llega un poco después que las otras dos. Kent dirigió las prisiones y mejoró el trato a los presos. Las tres murieron fuera de España: Campoamor, en Lausana.
 ej: Campoamor tituló su libro *El voto femenino y yo: mi pecado mortal*. Su partido no se lo perdonó.
 ## El retroceso de la dictadura
-El Servicio Social era obligatorio para conseguir un título, un pasaporte o un empleo público. Se perdieron divorcio, coeducación y matrimonio civil. El permiso marital desaparece en mayo de 1975.
+El Servicio Social era obligatorio para conseguir un título, un pasaporte o un empleo público. Se perdieron el divorcio, la coeducación y, para los católicos, el matrimonio civil. El permiso marital desaparece en mayo de 1975.
 ej: Al casarse, muchas empresas despedían a la trabajadora con una paga, la dote. Era legal.
 ## La vuelta de los derechos
 1978, despenalización de los anticonceptivos; 1981, divorcio; 1985, primera ley del aborto; 2004, ley contra la violencia de género; 2007, ley de igualdad. Detrás hay asociaciones de mujeres, no solo partidos.

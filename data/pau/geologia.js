@@ -294,7 +294,7 @@ Clasifique las siguientes rocas según su origen (sedimentario, ígneo o metamó
 + 0.2 | Dos rocas de la diagénesis | arenisca/areniscas/conglomerado/conglomerados/lutita/lutitas/caliza/calizas/brecha/brechas
 ## Cinco fósiles
 - **Paleozoico:** **trilobites** (Cámbrico) y **graptolitos** (Cámbrico).
-- **Mesozoico:** **ammonites** (Jurásico) y **rudistas** (Cretácico).
+- **Mesozoico:** **ammonites** (Jurásico) y **rudistas** (final del Jurásico; los más conocidos, del Cretácico).
 - **Cenozoico:** ***Nummulites*** (Paleógeno).
 - También *Calceola* (Devónico), *Calamites* (Carbonífero) o *Dinotherium* (Neógeno).
 + 0.5 | Cinco fósiles con su época, 0,1 cada uno | trilobites/graptolitos/ammonites/ammonite/ammonoideos/rudistas/nummulites/calamites/calceola, paleozoico/cambrico/mesozoico/cenozoico/jurasico/cretacico/paleogeno

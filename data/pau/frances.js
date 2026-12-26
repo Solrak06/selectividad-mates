@@ -163,7 +163,7 @@ c) (1 punto) Complétez les phrases suivantes avec le pronom qui convient (en, l
 - **Salutation.** *Chère Lucie,* ^0
 - *J'ai appris que tu pars bientôt sur le chemin de Saint-Jacques. Voici quelques conseils.*
 - **Avant.** *Avant de partir, entraîne-toi : marche une heure par jour, avec les chaussures que tu porteras là-bas. N'achète surtout pas de chaussures neuves la veille, tu aurais des ampoules dès le premier jour. Prépare un sac léger : il ne doit pas dépasser sept kilos.* ^2
-- **Pendant.** *Pendant le voyage, lève-toi tôt pour éviter la chaleur et bois beaucoup d'eau. Si tu as mal aux pieds, arrête-toi : il vaut mieux perdre une journée que d'abandonner.*
+- **Pendant.** *Pendant le voyage, lève-toi tôt pour éviter la chaleur et bois beaucoup d'eau. Si tu as mal aux pieds, arrête-toi : il vaut mieux perdre une journée que d'abandonner. Réserve aussi ton lit à l'avance, surtout en été, et garde toujours un peu d'argent sur toi.*
 - **Pour finir.** *Enfin, parle avec les autres marcheurs. À ta place, je tiendrais aussi un carnet : dans dix ans, tu seras contente de le relire.* ^3
 - *Bon chemin,* y la firma: *Inès*. ^4
 - **Lo que sube nota:** *entraîne-toi*, con el pronombre detrás; *n'achète pas*, con la negación a los dos lados; tres formas distintas de aconsejar.

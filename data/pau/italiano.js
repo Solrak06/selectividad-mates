@@ -111,7 +111,7 @@ b) (0,5 puntos) Uno degli obiettivi del governo italiano è bilanciare la protez
 > Describe primero y opina después. Cuatro párrafos cortos y un conector en cada uno.
 - **Presentazione.** *In Spagna l'immigrazione fa ormai parte della vita quotidiana. Nella mia classe ci sono compagni nati in Marocco, in Colombia e in Romania, e a nessuno sembra strano.* ^0
 - **Chi arriva.** *Molte persone arrivano in aereo dall'America Latina; altre, invece, rischiano la vita in mare per raggiungere le Canarie o l'Andalusia. Cercano lavoro, sicurezza o un futuro per i figli. Spesso trovano impiego nell'agricoltura, nell'edilizia o nell'assistenza agli anziani, cioè in settori dove manca manodopera.* ^1
-- **I problemi.** *Non mancano però le difficoltà: affitti troppo alti, documenti che tardano mesi e, a volte, il razzismo. Secondo me lo Stato dovrebbe accelerare le pratiche e offrire corsi di lingua gratuiti a chi arriva.* ^2
+- **I problemi.** *Non mancano però le difficoltà: affitti troppo alti, documenti che tardano mesi e, a volte, il razzismo. Inoltre, chi non parla bene lo spagnolo fa fatica a capire il medico o gli insegnanti dei figli. Secondo me lo Stato dovrebbe accelerare le pratiche e offrire corsi di lingua gratuiti a chi arriva.* ^2
 - **Conclusione.** *In conclusione, credo che l'immigrazione sia una sfida, ma anche una ricchezza. Un paese che ha visto partire i propri nonni dovrebbe saperlo meglio di chiunque altro.* ^3
 - **Lo que sube nota:** *credo che **sia***, con congiuntivo; *dovrebbe*, condicional; *invece, però, cioè, in conclusione*.
 + 1 | Ideas ordenadas y unidas con conectores | però/invece/inoltre/tuttavia/quindi/perché/infine/conclusione
@@ -126,9 +126,9 @@ b) (0,5 puntos) Uno degli obiettivi del governo italiano è bilanciare la protez
 %s dib 100 56 | caja a 50 8 74 9 rojo La cosa che mi fa arrabbiare | caja b 50 22 74 9 azul Un esempio: sabato scorso :: Aquí van los pasados | caja c 50 36 74 9 ambar Perché mi dà fastidio | caja d 50 50 74 9 verde Una soluzione
 > Elige algo **pequeño y concreto**. «Las injusticias» da para tópicos; «quien mira el móvil mientras le hablas» da para una historia.
 - **La cosa.** *Se c'è una cosa che mi fa arrabbiare davvero, è la gente che guarda il telefono mentre le parli.* ^0
-- **Un esempio.** *Mi è successo sabato scorso. Stavo raccontando a un'amica un problema importante e lei, senza alzare gli occhi, rispondeva «sì, sì». Quando le ho chiesto che cosa avevo detto, non ha saputo rispondere. Ho avuto l'impressione di essere invisibile.* ^1
+- **Un esempio.** *Mi è successo sabato scorso. Stavo raccontando a un'amica un problema importante e lei, senza alzare gli occhi, rispondeva «sì, sì». Quando le ho chiesto che cosa avevo detto, non ha saputo rispondere. Ho avuto l'impressione di essere invisibile. Alla fine ho cambiato argomento, ma il cattivo umore mi è rimasto per tutta la sera.* ^1
 - **Perché.** *Capisco che un messaggio possa essere urgente. Tuttavia, quasi mai lo è: di solito si tratta di un video o di una foto. Non mi dà fastidio il telefono in sé, ma il messaggio che manda: «tu puoi aspettare».* ^2
-- **Una soluzione.** *Per questo con i miei amici abbiamo deciso una regola: quando mangiamo insieme, i telefoni restano in mezzo al tavolo e chi lo prende per primo paga il caffè. Se tutti facessimo così, ci ascolteremmo di più.* ^3
+- **Una soluzione.** *Per questo con i miei amici abbiamo stabilito una regola: quando mangiamo insieme, i telefoni restano in mezzo al tavolo e chi prende per primo il suo paga il caffè. Se tutti facessimo così, ci ascolteremmo di più.* ^3
 - **Lo que sube nota:** *stavo raccontando* de fondo y *ho chiesto* de hecho; *capisco che **possa***; *se facessimo, ci ascolteremmo*.
 + 1 | Una cosa concreta, un ejemplo y una razón, en orden | esempio/successo/perché/quando/tuttavia/però
 + 1 | Pasados, condicional y concordancias | ho/era/stavo/è/sono/avevo/possa
@@ -249,7 +249,7 @@ b) (0,5 puntos) È imprescindibile consultare più fonti e controllare la loro a
 - **Poi.** *Poi apro almeno tre pagine e le confronto. La settimana scorsa, per esempio, cercavo la data di una battaglia e ho trovato tre risposte diverse: ho capito che non bisogna fidarsi della prima.* ^1
 - **Dopo.** *Dopo controllo chi ha scritto il testo e quando. Se non c'è un autore, cerco altrove.* ^2
 - **Infine.** *Infine chiudo tutto e scrivo con parole mie. A volte uso anche l'intelligenza artificiale, ma solo perché mi spieghi quello che non ho capito.* ^3
-- *È un metodo più lento, però mi fa risparmiare errori.*
+- *È un metodo più lento, però mi evita molti errori.*
 - **Lo que sube nota:** *non bisogna fidarsi*; *perché mi **spieghi***, con congiuntivo; *ho trovato* frente a *cercavo*.
 + 1 | Un proceso en orden, con un ejemplo | prima/poi/dopo/infine/esempio/inoltre
 + 1 | Presente, pasados y concordancias | cerco/apro/leggo/scrivo/confronto/controllo/trovo/ho/uso

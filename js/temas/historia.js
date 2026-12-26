@@ -1095,7 +1095,7 @@ pre: Cataluña tiene estatuto desde 1932. ¿Era España un Estado federal? | No,
 % dialogo historia Clara Campoamor: Las mujeres son ciudadanas y deben votar ya / historia Victoria Kent: Mejor esperar: hoy votarían influidas por la Iglesia / historia Clara Campoamor: El voto se aprueba: 161 a favor y 121 en contra
 - **Clara Campoamor** defiende el voto incluso contra su propio partido. ^0
 - **Victoria Kent** pide aplazarlo: teme un voto conservador. ^1
-- Gana Campoamor. Se estrena en **noviembre de 1933**. ^2
+- Gana Campoamor. Se estrena en unas generales en **noviembre de 1933**. ^2
 ! Reducir la República a sus conflictos: hay que explicar las reformas y a quién afectaban.
 orden: La República, paso a paso | Se proclama la República > Se aprueba el voto femenino > Sanjurjada > Ganan las derechas > Revolución de Asturias > Frente Popular
 clasifica: ¿En qué bienio? | Reformista: ley de reforma agraria, Estatuto de Cataluña, ley de divorcio ; Radical-cedista: se frenan las reformas, revolución de Asturias, amnistía a Sanjurjo
@@ -1120,7 +1120,7 @@ idea: Tierra, escuela, ejército, Iglesia. Cada reforma, un enemigo nuevo.
 ## Las reformas del primer bienio
 % arbol Bienio reformista > [wheat] Tierra: expropiar grandes fincas ; [shield] Ejército: menos oficiales ; [graduation-cap] Escuela: miles de aulas ; [church] Iglesia: Estado laico ; [hammer] Trabajo: jurados mixtos ; [map] Territorio: Estatuto catalán
 - **Agraria**, 1932: expropiar latifundios y asentar jornaleros. ^1
-- **Militar**: retiro con sueldo completo para quien no jure la República. ^2
+- **Militar**: hay que prometer fidelidad a la República, y quien quiera puede retirarse con el sueldo completo. ^2
 - **Educativa**: miles de escuelas y las **Misiones Pedagógicas**, que llevan cine, teatro y libros a los pueblos. ^3
 - **Religiosa**: se disuelve a los jesuitas y se permite el divorcio. ^4
 - **Laboral**, con Largo Caballero, y **territorial**, con el Estatuto de Cataluña. ^6
@@ -1310,7 +1310,7 @@ idea: Sin elecciones, sin partidos y con todos los hilos en una mano.
 ## Todos los poderes, en una persona
 % dib 100 56 | ico f 50 14 10 rojo user Franco :: Jefe del Estado y del ejército | caja l 16 44 24 9 ambar hace leyes & caja g 50 44 24 9 azul gobierna & caja j 84 44 24 9 verde nombra jueces & flecha 42 22 22 38 tinta & flecha 50 25 50 40 tinta & flecha 58 22 78 38 tinta :: Los tres poderes salen de él | t 50 54 sin elecciones libres ni partidos :: Nadie puede echarlo
 - En una democracia los poderes se **vigilan** entre ellos. Aquí salen todos de Franco. ^1
-- No hay elecciones libres, partidos ni prensa libre. ^2
+- No hay elecciones libres, prensa libre ni más partido que el del régimen. ^2
 ## En qué se apoya
 % dib 100 56 | poli tierra 12,20 88,20 88,24 12,24 & fig f 50 10.5 18 verde persona & ico fs 40 8 3.6 verde shield & t 68 10 Franco :: Franco manda solo, pero no se sostiene solo | fig a 20 34 20 gris columna & t 20 48 ejército :: El ejército que ganó la guerra | fig b 40 34 20 gris columna & t 40 48 Iglesia :: La Iglesia le da legitimidad y controla la escuela | fig c 60 34 20 gris columna & t 60 48 Falange :: El partido único, desde 1937 | fig d 80 34 20 gris columna & t 80 48 propietarios :: Los dueños de la tierra y de los bancos
 - El régimen de Franco se apoya en varios grupos, las «**familias**». ^0
@@ -1327,7 +1327,7 @@ pre: ¿Qué obtenía el régimen de la Iglesia? | Una justificación para su pod
 ## Represión
 % cadena [gavel] Ley de Responsabilidades Políticas => 1939 > [door-closed] Cárcel y trabajos forzados > [skull] Fusilamientos => unos 50.000 tras la guerra > [graduation-cap] Depuración de maestros
 - La ley castiga a quien apoyó a la República, incluso por hechos anteriores a la guerra. ^0
-- Los 50.000 son una **estimación** habitual de los historiadores. ^2
+- Los 50.000 fusilados tras la guerra son una **estimación** habitual de los historiadores. ^2
 - Se expulsa a miles de maestros y funcionarios. ^3
 ! Llamar constitución a las Leyes Fundamentales: nadie las votó en libertad.
 > Los apoyos sociales y las bases ideológicas del franquismo.
@@ -1418,10 +1418,10 @@ pre: ¿Qué distingue a Comisiones Obreras de los guerrilleros de los cuarenta? 
 > La oposición al franquismo desde los años sesenta y la crisis final del régimen.
 orden: El final del régimen | crisis del petróleo y atentado de Carrero > Marcha Verde > muerte de Franco > Juan Carlos I, rey
 escribe: Explica cómo evolucionó la oposición al franquismo hasta 1975. | En los cuarenta, el maquis y el exilio ; Desde los sesenta, obreros con Comisiones Obreras, estudiantes y parte de la Iglesia ; ETA asesina a Carrero Blanco en 1973 ; Franco muere en noviembre de 1975, con el régimen dividido y en crisis
-* ¿Para qué educaba la Sección Femenina? | para ser esposa y madre => Era su modelo de mujer. | para entrar en la política => Estaba vedada. | para dirigir empresas => No era su idea.
+* ¿Para qué educaba la Sección Femenina? | para ser esposa y madre => Era su modelo de mujer. | para entrar en la política => Muy pocas llegaron, y siempre dentro del régimen. | para dirigir empresas => No era su idea.
 * ¿Qué sindicato clandestino crece en las fábricas? | Comisiones Obreras => Desde los años sesenta. | la CNT => Fue enorme en los años treinta; entonces ya contaba poco. | el sindicato vertical => Es el del régimen.
 * ¿Quién muere en un atentado en 1973? | Carrero Blanco => Presidía el gobierno. | Calvo Sotelo => Muere en 1936. | Eduardo Dato => Muere en 1921.
-* ¿Qué territorio se abandona con Franco enfermo? | el Sáhara => En noviembre de 1975. | Filipinas => Se pierde en 1898. | Ceuta => Sigue siendo española.
+* ¿Qué territorio se abandona con Franco enfermo? | el Sáhara => Se pacta en noviembre de 1975. | Filipinas => Se pierde en 1898. | Ceuta => Sigue siendo española.
 ? ¿Qué lugar tenían las mujeres en el franquismo? :: El hogar: la Sección Femenina las educaba para ello, y las casadas necesitaban permiso del marido para trabajar o abrir una cuenta (hasta 1975).
 ? ¿Quién era Carrero Blanco? :: El presidente del gobierno y hombre de confianza de Franco, asesinado por ETA en diciembre de 1973.
 ? ¿Quién sucedió a Franco como jefe del Estado? :: Juan Carlos I, elegido por Franco en 1969 y rey desde noviembre de 1975.
@@ -1439,7 +1439,7 @@ idea: Unas Cortes votan su propia desaparición.
 - La oposición pedía **ruptura**: gobierno provisional y elecciones. ^2
 - Salió la **reforma**, empujada por huelgas y manifestaciones y con mucho de lo que pedía la oposición. ^3
 ## De la ley a la ley
-% dib 100 56 | fig t 20 25 26 gris templo & t 20 43 Cortes de Franco :: Nadie las ha elegido en las urnas | ico l 50 13 6 ambar scroll-text & flecha 36 17 42 14 ambar & t 50 23 nov. 1976 :: Ellas mismas aprueban la ley que acaba con ellas | ico v 50 35 6 azul vote & t 50 45 dic. 1976 :: Un referéndum la confirma | fig u 80 25 26 azul templo & flecha 57.5 33 63 30 azul & t 80 43 Cortes elegidas & t 80 49 junio de 1977 :: Y un nuevo Parlamento sale de las urnas
+% dib 100 56 | fig t 20 25 26 gris templo & t 20 43 Cortes de Franco :: No salen de unas elecciones libres | ico l 50 13 6 ambar scroll-text & flecha 36 17 42 14 ambar & t 50 23 nov. 1976 :: Ellas mismas aprueban la ley que acaba con ellas | ico v 50 35 6 azul vote & t 50 45 dic. 1976 :: Un referéndum la confirma | fig u 80 25 26 azul templo & flecha 57.5 33 63 30 azul & t 80 43 Cortes elegidas & t 80 49 junio de 1977 :: Y un nuevo Parlamento sale de las urnas
 - **Suárez** sustituye a Arias Navarro en julio de 1976. Hereda las Cortes de Franco. ^0
 - La ley la votan esas **mismas Cortes**: aceptan desaparecer. ^1
 - El país la aprueba en **referéndum**. ^2
@@ -1490,7 +1490,7 @@ pre: Franco fue jefe del Estado y del Gobierno a la vez. ¿Cómo es desde 1978? 
 nombra: Los tres poderes | 2 | Cortes ; Gobierno ; Jueces
 escribe: Explica los principios de la Constitución de 1978 y el Estado de las autonomías. | España es un Estado social y democrático de Derecho, y la soberanía es del pueblo ; La forma política es la monarquía parlamentaria ; División de poderes, y un Tribunal Constitucional que vigila las leyes ; Autonomía por dos vías, la rápida del artículo 151 y la lenta del 143
 * ¿Qué ventaja daba el artículo 151 a una comunidad? | Más competencias desde el principio => Era la vía rápida. | Menos impuestos para siempre => No trata de eso. | Independencia en diez años => La soberanía es de todo el pueblo español.
-ver: atlas es | z verde Cataluña, País Vasco, Galicia, Andalucía & T 37.5,-4.7 151 | z ambar resto & T 40,-4 143 ^0
+ver: atlas es | z verde Cataluña, País Vasco, Galicia, Andalucía & T 37.5,-4.7 151 | z ambar resto & T 40,-4 143 y otras ^0
 * ¿Quién puede echar a un gobierno con una moción de censura? | el Congreso => Es del poder legislativo. | el rey => Reina, pero no gobierna. | el Tribunal Constitucional => Vigila las leyes.
 * ¿Quién aprueba la Constitución en diciembre de 1978? | los ciudadanos, en referéndum => Antes la votaron las Cortes. | el rey, por decreto => Solo la sanciona. | los siete ponentes, solos => Ellos la redactan.
 * ¿Cuántas comunidades autónomas hay en España? | 17 => Más Ceuta y Melilla. | 50 => Son las provincias. | 7 => Son los ponentes.
@@ -1518,7 +1518,7 @@ idea: Un guardia civil con pistola en la tribuna. Y, al año siguiente, un cambi
 - En 1996 llega el PP con **Aznar**. ^2
 - En 2004 vuelve el PSOE con **Zapatero**. ^3
 - En 2011, el PP con **Rajoy**. ^4
-- Desde 2018 gobierna **Sánchez** (PSOE), con la primera coalición desde la República. ^5
+- Desde 2018 gobierna **Sánchez** (PSOE). En 2020 forma la primera coalición desde la República. ^5
 pre: ¿Por qué se dice que en 1982 la democracia ya está asentada? | Porque quien pierde lo acepta => El gobierno cambia de partido con normalidad. | Porque se vota la Constitución => Es de 1978. | Porque España entra en Europa => Es de 1986.
 ## Lo que vino después
 % tiempo 1982 [shield] OTAN ; 1986 [globe] CEE ; 2002 [coins] Billetes de euro ; 2004 [skull] Atentados del 11-M ; 2011 [check] ETA deja la violencia
@@ -1591,7 +1591,7 @@ pre: ¿Cuál de estas cosas podía hacer una casada en 1950 sin permiso del mari
 > Aparece como pregunta breve o dentro de la Segunda República y el franquismo; muchos modelos incluyen un texto de Campoamor.
 orden: Del permiso a la igualdad | Universidad sin permiso especial (1910) > Voto aprobado (1931) > La dictadura anula el divorcio (1939) > Fin del permiso marital (1975) > Constitución (1978) > Ley de igualdad (2007)
 parejas: Quién hizo qué | Clara Campoamor = defendió el voto en las Cortes ; Federica Montseny = primera ministra de España ; Concepción Arenal = reforma de las cárceles y educación ; Mariana Pineda = ejecutada por una bandera liberal
-escribe: Compara la situación legal de las mujeres en el franquismo y en la democracia. | La dictadura elimina el divorcio, el matrimonio civil y la coeducación ; La mujer casada necesita permiso del marido para trabajar o abrir una cuenta, hasta 1975 ; La Constitución de 1978 prohíbe discriminar por sexo ; Después: divorcio en 1981, violencia de género en 2004 e igualdad en 2007
+escribe: Compara la situación legal de las mujeres en el franquismo y en la democracia. | La dictadura elimina el divorcio, el matrimonio civil entre católicos y la coeducación ; La mujer casada necesita permiso del marido para trabajar o abrir una cuenta, hasta 1975 ; La Constitución de 1978 prohíbe discriminar por sexo ; Después: divorcio en 1981, violencia de género en 2004 e igualdad en 2007
 * ¿Qué era el permiso marital? | La firma del marido para poder trabajar => Y para abrir una cuenta. Se suprime en mayo de 1975. | Los días libres que daban por casarse => Entonces casarse solía suponer dejar el trabajo. | La ley que permitía divorciarse => El divorcio estaba prohibido.
 ver: dib 100 56 | ico m 24 28 10 ambar user ella & ico b 78 28 10 azul landmark banco & flecha 36 28 66 28 tinta & t 50 20 ¿puede abrir una cuenta? ^0
 * ¿Qué defendía Victoria Kent sobre el voto femenino en 1931? | Aplazarlo => Temía que votaran influidas por la Iglesia. | Aprobarlo ya => Eso lo defendía Campoamor. | Prohibirlo siempre => Estaba a favor, pero más tarde.

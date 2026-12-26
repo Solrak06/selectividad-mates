@@ -157,6 +157,18 @@ Duró once meses y tuvo cuatro presidentes: Figueras, Pi y Margall, Salmerón y 
 2. **Segunda, 1846-1849.** Sobre todo en Cataluña.
 3. **Tercera, 1872-1876.** Acaba ya con Alfonso XII, y las provincias vascas pierden los fueros.
 Se discute quién reina, pero también qué España: la de la tradición y los fueros o la liberal.
+# diferencia entre estado y nacion; diferencia entre nacion y estado; que diferencia hay entre estado y nacion; estado y nacion | cadiz-1812 nacionalismos-98
+| | Estado | Nación |
+| Qué es | Una organización política: gobierno, leyes, tribunales y ejército sobre un territorio | Un grupo de personas que se siente comunidad, por su historia, su lengua o su voluntad de vivir juntas |
+| Ejemplo | El Estado español | La nación española de la Constitución de Cádiz |
+Pueden coincidir o no. El liberalismo dice que la nación es la que manda y el Estado, su instrumento; el nacionalismo pide para cada nación un Estado o, al menos, autogobierno.
+# diferencia entre nacion y nacionalismo; diferencia entre nacionalismo y nacion; que es el nacionalismo | nacionalismos-98
+La **nación** es la comunidad; el **nacionalismo**, la idea política que la pone en el centro: quien pertenece a ella debe tener su propio Estado o, al menos, su autogobierno. En España nacen a finales del XIX el catalán, con Prat de la Riba y la Lliga, y el vasco, con Sabino Arana y el PNV.
+# diferencia entre estado y gobierno; diferencia entre gobierno y estado; estado y gobierno | democracia
+| | Estado | Gobierno |
+| Qué es | Todas las instituciones: Parlamento, tribunales, ejército, administraciones y también el Gobierno | El presidente y sus ministros |
+| Cuánto dura | Permanece | Cambia con las elecciones |
+En España el jefe del Estado es el rey, y el del Gobierno, su presidente.
 # diferencia entre carlistas e isabelinos; diferencia entre carlistas y liberales; bandos carlistas | isabel-ii
 | | Carlistas | Isabelinos |
 | Defienden a | Don Carlos, hermano de Fernando VII | Isabel II, su hija |
@@ -673,6 +685,10 @@ Augusto Pérez, rico y perdido, se enamora de Eugenia, que lo deja. Decide matar
 Andrea llega a Barcelona después de la guerra para estudiar y vive en casa de su abuela, en la calle de Aribau, entre hambre, gritos y secretos. Al final se marcha a Madrid sin haber encontrado lo que esperaba. Carmen Laforet ganó con ella el primer premio Nadal, el de 1944.
 # argumento de la familia de pascual duarte; de que va la familia de pascual duarte; resumen de la familia de pascual duarte | lit-posguerra
 Pascual, campesino extremeño condenado a muerte, cuenta su vida desde la cárcel: pobreza, golpes y una cadena de muertes que acaba con la de su madre. Con ella Cela inició en 1942 el **tremendismo**: lo más duro, contado sin adornos.
+# argumento de don quijote; de que va don quijote; don quijote de la mancha; el quijote; don quijote
+Alonso Quijano lee tantos libros de caballerías que sale a los caminos a ser caballero, con Sancho Panza de escudero. Donde él ve gigantes hay molinos. Miguel de Cervantes lo publicó en dos partes, en 1605 y en 1615, y con él empieza la novela moderna. Se estudia en 1.º de Bachillerato: en 2.º sale como modelo de los novelistas posteriores.
+# argumento de la celestina; de que va la celestina; la celestina
+Calisto se enamora de Melibea y paga a Celestina, una vieja alcahueta, para que los junte. La codicia y la prisa acaban con casi todos. Fernando de Rojas, hacia 1499. Está escrita en diálogo y mezcla lo culto con lo popular. Se estudia en 1.º de Bachillerato.
 # argumento de la colmena; de que va la colmena; temas de la colmena; resumen de la colmena | lit-posguerra
 Unos días de invierno en el Madrid de 1943. Cientos de personajes entran y salen del café de doña Rosa, con hambre, miedo y soledad. No hay protagonista ni final: la ciudad es la colmena. Cela la publicó en Buenos Aires en 1951, porque la censura no la dejaba salir en España.
 # argumento de tiempo de silencio; de que va tiempo de silencio; resumen de tiempo de silencio | novela-experimental
@@ -3772,6 +3788,7 @@ Declaración de los derechos de la mujer y de la ciudadana; Declaración de los 
 Vindicación de los derechos de la mujer | Mary Wollstonecraft | 1792 | ensayo | filosofia/primer-feminismo
 Manifiesto comunista; Manifiesto del Partido Comunista | Karl Marx y Friedrich Engels | 1848 | manifiesto | filosofia/marx
 El capital | Karl Marx | 1867, el primer tomo | tratado | filosofia/marx
+El nacimiento de la tragedia; El origen de la tragedia | Friedrich Nietzsche | 1872 | ensayo | filosofia/nietzsche
 Así habló Zaratustra | Friedrich Nietzsche | 1883-1885 | ensayo poético | filosofia/superhombre
 La gaya ciencia | Friedrich Nietzsche | 1882 | ensayo | filosofia/nietzsche
 La genealogía de la moral | Friedrich Nietzsche | 1887 | ensayo | filosofia/nietzsche

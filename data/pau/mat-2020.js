@@ -10,19 +10,19 @@ e) (0,5 puntos) $A$ es la matriz ampliada de un sistema incompatible.
 > Hay muchas respuestas correctas. Lo que puntúa es decir por qué la fila elegida cumple lo pedido.
 ## a)
 - Basta con sumar las dos primeras.
-= Tercera fila $(2,3,4,5)$
+= Por ejemplo, tercera fila $(2,3,4,5)$
 ## b)
 - Con $(1,1,1,2)$: $F_2-F_1=(0,1,2,3)$ y $F_3-F_1=(0,0,0,1)$. Queda escalonada con tres filas no nulas: rango 3.
-= Tercera fila $(1,1,1,2)$
+= Por ejemplo, tercera fila $(1,1,1,2)$
 ## c)
 - Con $(1,1,2,1)$, los coeficientes dan $\D{1 1 1;1 2 3;1 1 2}=1\neq0$: rango 3, igual que la ampliada y que el número de incógnitas.
-= Tercera fila $(1,1,2,1)$
+= Por ejemplo, tercera fila $(1,1,2,1)$
 ## d)
 - Vale la de a): la tercera ecuación es la suma de las otras dos y sobra. Rango 2 en las dos matrices, con 3 incógnitas.
-= Tercera fila $(2,3,4,5)$
+= Por ejemplo, tercera fila $(2,3,4,5)$
 ## e)
 - Vale la de b): la primera ecuación dice $x+y+z=1$ y la tercera, $x+y+z=2$. No pueden cumplirse a la vez.
-= Tercera fila $(1,1,1,2)$
+= Por ejemplo, tercera fila $(1,1,1,2)$
 ! Poner un ejemplo sin justificar, o con algún cero en la tercera fila.
 # 2.21.7
 Dados el punto $P(3,3,0)$ y la recta $r\equiv\dfrac{x-2}{-1}=\dfrac y1=\dfrac{z+1}0$, se pide:

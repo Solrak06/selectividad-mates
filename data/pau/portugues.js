@@ -182,9 +182,9 @@ c) (1 punto) Leia as frases e reescreva-as no passado, mantendo o sentido e faze
 > Escoge **cuatro cualidades** y dale a cada una una razón o un ejemplo. Mejor cuatro explicadas que diez en fila.
 - **Introdução.** *Ninguém sabe ao certo como será o mercado de trabalho daqui a vinte anos, mas há qualidades que vão ser sempre úteis.*
 - **Aprender.** *A primeira é a capacidade de aprender. As ferramentas mudam depressa: o programa que hoje usamos talvez não exista quando acabarmos o curso. Por isso, mais do que saber muito, será preciso querer continuar a estudar.* ^0
-- **Colaborar.** *A segunda é saber trabalhar com os outros. Mesmo à distância, os projetos fazem-se em equipa. É necessário ouvir, explicar as ideias com clareza e aceitar críticas.* ^1
+- **Colaborar.** *A segunda é saber trabalhar com os outros. Mesmo à distância, os projetos fazem-se em equipa. É necessário ouvir, explicar as ideias com clareza e aceitar críticas. Quem só sabe trabalhar sozinho terá mais dificuldades.* ^1
 - **Verificar.** *A terceira é o espírito crítico. A inteligência artificial responde em segundos, mas também se engana. Um bom profissional deve verificar os dados e decidir com responsabilidade.* ^2
-- **Empatia.** *Por fim, acho importante a empatia. Um médico que escuta o doente ou um professor que repara num aluno triste fazem algo que não aparece no currículo, mas que todos recordamos.* ^3
+- **Empatia.** *Por fim, acho importante a empatia. Um médico que escuta o doente ou um professor que repara num aluno triste fazem algo que não aparece no currículo, mas que todos recordamos. Nenhuma máquina, por enquanto, consegue substituir esse gesto.* ^3
 - **Conclusão.** *Em suma, os profissionais do futuro terão de ser curiosos, colaborativos, críticos e humanos. Se a escola nos ajudar a desenvolver estas qualidades, estaremos preparados para profissões que ainda nem têm nome.* ^4
 - **Lo que sube nota:** *quando **acabarmos*** y *se a escola nos **ajudar***, con el **futuro do conjuntivo**, que el español ya no usa.
 + 1 | Cualidades explicadas, cada una con su razón o ejemplo | aprender/colaborar/empatia/criatividade/crítico/equipa/adaptação/responsabilidade
@@ -357,9 +357,9 @@ c) (1 punto) Leia as frases e reescreva-as no passado, mantendo o sentido e faze
 %s dib 100 56 | ico a 14 20 6.5 azul search & t 14 33 a página oficial :: 1. O site da universidade | ico b 50 20 6.5 verde message-circle & t 50 33 os serviços sociais & flecha 23 20 41 20 gris :: 2. Perguntar em pessoa | ico c 86 20 6.5 ambar users & t 86 33 os colegas & flecha 59 20 77 20 gris :: 3. Quem já passou por isso | t 50 48 em condicional: eu começaria, perguntaria :: La pregunta dice *como faria*
 > *Como **faria***: está en condicional. Contesta en condicional, y ordena los pasos.
 - **Introdução.** *Quando entramos na universidade, recebemos tanta informação que é fácil perder o essencial. No meu caso, seguiria três passos.*
-- **Primeiro.** *Em primeiro lugar, começaria pela página da universidade. Procuraria a secção de bolsas e ação social, leria os requisitos com calma e anotaria os prazos no telemóvel, porque muitos apoios se perdem só por se pedirem tarde.* ^0
+- **Primeiro.** *Em primeiro lugar, começaria pela página da universidade. Procuraria a secção de bolsas e ação social, leria os requisitos com calma e anotaria os prazos no telemóvel, porque muitos apoios se perdem só por se pedirem tarde. Também subscreveria o boletim da universidade, para receber os avisos sem ter de os procurar.* ^0
 - **Depois.** *Depois, iria pessoalmente aos serviços sociais. Um texto oficial nem sempre se entende, e falar com alguém ajuda a esclarecer dúvidas. Levaria uma lista de perguntas: que documentos são necessários, quanto tempo demora a resposta e o que posso fazer se o pedido for recusado.* ^1
-- **Por fim.** *Por fim, falaria com colegas mais velhos e com a associação de estudantes. A minha prima, por exemplo, só soube que tinha direito a um tutor porque uma amiga lhe contou.* ^2
+- **Por fim.** *Por fim, falaria com colegas mais velhos e com a associação de estudantes. Quem já passou por isso sabe quais são os passos e os erros mais comuns. A minha prima, por exemplo, só soube que tinha direito a um tutor porque uma amiga lhe contou.* ^2
 - **Conclusão.** *No entanto, acho que a responsabilidade não é só nossa. As universidades deviam enviar essa informação a todos no primeiro dia de aulas. Um direito que ninguém conhece não serve de nada.*
 - **Lo que sube nota:** *se o pedido **for** recusado*, con **futuro do conjuntivo**; *começaria, iria, falaria*; *uma amiga **lhe** contou*.
 + 1 | Pasos concretos y ordenados, con ejemplos | site/página/universidade/serviços/colegas/associação/professor/internet
@@ -377,8 +377,8 @@ c) (1 punto) Leia as frases e reescreva-as no passado, mantendo o sentido e faze
 - **Introdução.** *Há cada vez mais estudantes com necessidades especiais nas universidades, e parece-me uma boa notícia. Na minha opinião, há dois motivos principais.*
 - **Primeiro motivo.** *O primeiro é que hoje se diagnostica mais cedo. Há trinta anos, uma criança com dislexia era considerada preguiçosa e acabava por deixar a escola. Agora, os professores reconhecem os sinais, a família recebe orientação e o aluno aprende a estudar de outra maneira. Quem antes desistia aos catorze anos chega agora ao fim do secundário.* ^0
 - **Segundo motivo.** *O segundo motivo é a mudança da própria escola. Há mais tempo nos exames, materiais adaptados e edifícios sem barreiras. Além disso, a tecnologia ajuda muito: um programa que lê em voz alta pode fazer a diferença entre abandonar um curso e terminá-lo.* ^1
-- **Uma dúvida.** *Também é possível que o número cresça porque as pessoas têm menos vergonha de o dizer.* ^2
-- **Conclusão.** *Em conclusão, o aumento mostra que estamos no bom caminho, embora falte muito por fazer. Entrar na universidade é só o começo: o importante é que todos possam acabar o curso.* ^3
+- **Uma dúvida.** *Também é possível que o número cresça porque as pessoas têm menos vergonha de o dizer. Antes, muitos estudantes escondiam as suas dificuldades com medo de serem tratados de outra forma.* ^2
+- **Conclusão.** *Em conclusão, o aumento mostra que estamos no bom caminho, embora falte muito por fazer. São precisos, por exemplo, mais tutores e mais formação para os professores. Entrar na universidade é só o começo: o importante é que todos possam acabar o curso.* ^3
 - **Lo que sube nota:** *embora **falte***, *é possível que **cresça***, con conjuntivo; *terminá-**lo***, con el pronombre detrás.
 + 1 | Al menos dos motivos, cada uno explicado | motivo/motivos/razão/porque/diagnóstico/escola/tecnologia/apoio/inclusão/mentalidade
 + 1 | Conectores y párrafos ordenados | primeiro/segundo/disso/entanto/conclusão/embora/também/opinião

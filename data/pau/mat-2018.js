@@ -29,7 +29,7 @@ c) (0,75 puntos) Determinar los vértices del paralelogramo cuyos lados tienen l
 = $\vec{w_1}=\frac1{3\sqrt5}(-2,5,-4)$
 ## b)
 - $\vec{w_2}=a\vec u+b\vec v$. $\vec{w_2}*\vec v=-5a+5b=0$ da $a=b$. Con $a=b=1$:
-= $\vec{w_2}=(1,2,2)$
+= $\vec{w_2}=(1,2,2)$, o cualquier múltiplo
 ## c)
 - $(-4,4,7)=a(-1,2,3)+b(2,0,-1)$: $2a=4$, $a=2$; $-2+2b=-4$, $b=-1$. La tercera, $6+1=7$, se cumple.
 - Los otros dos vértices son $2\vec u$ y $-\vec v$.

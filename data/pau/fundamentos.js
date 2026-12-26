@@ -84,7 +84,7 @@ d) ¿A qué estilo pertenece la obra de Alfonso Dubé y Díez?
 - **a) Surrealismo.** Una mujer enorme junto a árboles diminutos, con pájaros que salen de su capa y un huevo entre las manos. Es *La giganta*, de **Leonora Carrington**.
 - **b) Manierismo.** Cellini fue orfebre y escultor en la Italia del siglo XVI: *Perseo con la cabeza de Medusa* y el salero de Francisco I.
 - **c) Romanticismo.** Friedrich pinta personas pequeñas ante una naturaleza inmensa: *El caminante sobre el mar de nubes*.
-- **d) Arquitectura de vidrio y hierro.** Dubé y Díez trabajó en los mercados y pabellones de hierro del Madrid del siglo XIX.
+- **d) Arquitectura de vidrio y hierro.** Dubé y Díez levantó el **Mercado de San Miguel** de Madrid, de 1913 a 1916: pilares de hierro fundido, como los mercados del siglo XIX.
 = Surrealismo · Manierismo · Romanticismo · Arquitectura de vidrio y hierro
 ! Escribir «Renacimiento» en la b). Cellini es del siglo XVI avanzado: el criterio pide **Manierismo**.
 ! Contestar con el nombre de la obra en vez del movimiento.

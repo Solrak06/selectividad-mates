@@ -356,7 +356,7 @@ b) (1 punto) Añadir, de forma razonada, una tercera ecuación para que el siste
 = $x=0$ (la solución es $x=0$, $y=-\sqrt3$, $z=\sqrt5$)
 ## b)
 - La suma de las dos ecuaciones no aporta nada: el rango sigue siendo 2, con tres incógnitas.
-= $5x-y+2z=\sqrt3+2\sqrt5$
+= Por ejemplo, $5x-y+2z=\sqrt3+2\sqrt5$
 ! Sumar en b) solo la parte izquierda: el sistema sería incompatible.
 # 1.10.11
 Dadas las matrices:

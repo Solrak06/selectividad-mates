@@ -5,17 +5,22 @@
 (function () {
   'use strict';
   const { $, $$, esc, norm, formulas } = N, { pieza, gesto, QUIETO } = PIEZAS, coma = n => String(+n.toFixed(2)).replace('.', ','), P_ = n => `${coma(n)} ${n === 1 ? 'punto' : 'puntos'}`;
+  // «responda a una de las dos, a o b»: los apartados de cada opción por su lado; si no hay que elegir, todos juntos
+  const opciones = A => [...new Set(A.map(a => a.op))].map(o => A.filter(a => a.op === o));
   // los apartados de una pregunta con sus puntos: V, los números que se piden; rub, lo que tiene que llevar lo escrito; alt, el grupo del que se elige uno
   function partes(k, pts) {
-    const { P, X, solo, mej } = PAU.puntos(k), A = EXPL[k].apartados.map((a, i) => { const n = a.label.match(/^[a-j](?:\.\w)?\)/), id = n ? n[0] : ''; return { i, id, n: a.label, x: X[id] || '', V: a.rub || a.cor ? null : RES.valores(a.resultado), cor: a.cor, rub: a.rub, pasos: a.pasos, p: P[id] || (a.cor || a.rub || []).reduce((s, r) => s + r.p, 0), alt: solo.has(id) ? id[0] : '' }; });
+    const { P, X, solo, op, mej } = PAU.puntos(k), A = EXPL[k].apartados.map((a, i) => { const n = a.label.match(/^[a-j](?:\.\w)?\)/), id = n ? n[0] : ''; return { i, id, n: a.label, x: X[id] || '', V: a.rub || a.cor ? null : RES.valores(a.resultado), cor: a.cor, rub: a.rub, pasos: a.pasos, p: P[id] || (a.cor || a.rub || []).reduce((s, r) => s + r.p, 0), alt: solo.has(id) ? id[0] : '', op: op ? id[0] || '' : '' }; });
     // «a) i)» y «a) ii)» se reparten los puntos de a): lo que no se llevan las listas, a partes iguales
     const S = {}; A.forEach(a => { if (a.id && !a.alt) (S[a.id] = S[a.id] || []).push(a); }); Object.values(S).forEach(g => { if (g.length < 2) return; const L = g.filter(a => a.rub || a.cor), F = g.filter(a => !a.rub && !a.cor); L.forEach(a => { a.p = (a.rub || a.cor).reduce((s, r) => s + r.p, 0); }); F.forEach(a => { a.p = Math.max(P[a.id] - L.reduce((s, a2) => s + a2.p, 0), 0) / F.length; }); });
-    if (A.some(a => !a.p)) { const G = new Set(A.map(a => a.alt || a.i)); A.forEach(a => { a.p = pts / G.size; }); } A.mej = mej; return A;
+    opciones(A).forEach(L => { if (L.some(a => !a.p)) { const G = new Set(L.map(a => a.alt || a.i)); L.forEach(a => { a.p = pts / G.size; }); } }); A.mej = mej; return A;
   }
   // de lo que se elige uno solo cuenta el mejor; si se eligen cinco de diez, los cinco mejores
   const junta = (A, G) => { const L = Object.values(G).sort((x, y) => y - x); return (A.mej ? L.slice(0, A.mej) : L).reduce((x, y) => x + y, 0); };
-  const suma = (A, R) => { const G = {}; A.forEach(a => { const g = a.alt || a.i, v = (R.g[a.i] || 0) * a.p; G[g] = Math.max(G[g] || 0, v); }); return junta(A, G); };
-  const total = A => { const G = {}; A.forEach(a => { G[a.alt || a.i] = a.p; }); return junta(A, G); };
+  // de las dos opciones cuenta la que mejor haya salido
+  const suma = (A, R) => Math.max(...opciones(A).map(L => { const G = {}; L.forEach(a => { const g = a.alt || a.i, v = (R.g[a.i] || 0) * a.p; G[g] = Math.max(G[g] || 0, v); }); return junta(A, G); }));
+  const total = A => Math.max(...opciones(A).map(L => { const G = {}; L.forEach(a => { G[a.alt || a.i] = a.p; }); return junta(A, G); }));
+  // ¿está puntuado todo lo que hay que hacer? Basta con una de las opciones, con uno de los que se eligen o con los que piden
+  const hecha = (A, R) => { const ya = a => !!R && R.g[a.i] !== undefined; return A.mej ? A.filter(ya).length >= A.mej : opciones(A).some(L => L.every(a => ya(a) || a.alt && L.some(b => b.alt === a.alt && ya(b)))); };
   // una respuesta corta: sin mayúsculas, tildes ni artículo; las que llevan «~» perdonan una letra
   const suelto = x => x.replace(/[’‘´`]/g, "'").replace(/\bcan't\b/g, 'can not').replace(/\bcannot\b/g, 'can not').replace(/\bwon't\b/g, 'will not').replace(/n't\b/g, ' not').replace(/'ve\b/g, ' have').replace(/'re\b/g, ' are').replace(/'ll\b/g, ' will').replace(/\bi'm\b/g, 'i am'); // isn't y is not son lo mismo
   const pelo = x => suelto(norm(x)).replace(/[^\p{L}\p{N}\s'-]/gu, ' ').replace(/\s+/g, ' ').trim().replace(/^(el|la|los|las|provincia de|the) /, '');
@@ -40,10 +45,11 @@
     });
   }
   const nota = (a, t) => a.rub.reduce((s, r, j) => s + (t[j] ? r.p : 0), 0) / a.rub.reduce((s, r) => s + r.p, 0);
-  // varios resultados con el mismo nombre (x = 1 y x = −1) valen en cualquier orden
+  // varios resultados con el mismo nombre (x = 1 y x = −1) valen en cualquier orden, y también los puntos, planos y matrices a los que cada uno pone la letra que quiere: C y D, S₁ y S₂
+  const tipo = v => v.eq || v.m || v.v.length > 1 ? v.n.replace(/\$/g, '').replace(/^[A-Z]?$/, '·').replace(/_\d$/, '_') + (v.m || '') : v.n;
   function aciertos(V, x) {
-    const O = V.map((v, j) => RES.compara(v.v, x[j] || '')); if (O.every(o => o.ok) || new Set(V.map(v => v.n)).size === V.length) return O; const libre = new Set(V.keys());
-    return V.map((v, j) => { const k = [...libre].find(k => V[k].n === v.n && RES.compara(V[k].v, x[j] || '').ok); if (k === undefined) return O[j].ok ? { ok: false, h: 'Ese ya lo has puesto.' } : O[j]; libre.delete(k); return { ok: true, h: '' }; });
+    const O = V.map((v, j) => RES.mira(v, x[j] || '')); if (O.every(o => o.ok) || new Set(V.map(tipo)).size === V.length) return O; const libre = new Set(V.keys());
+    return V.map((v, j) => { const k = [...libre].find(k => tipo(V[k]) === tipo(v) && RES.mira(V[k], x[j] || '').ok); if (k === undefined) return O[j].ok ? { ok: false, h: 'Ese ya lo has puesto.' } : O[j]; libre.delete(k); return RES.mira(V[k], x[j]); });
   }
 
   const CIFRA = { 2: 'dos', 3: 'tres', 4: 'cuatro', 5: 'cinco', 6: 'seis' };
@@ -61,7 +67,12 @@
       <p class="rp-s" role="status"></p><div class="fila"></div></section></div><div class="rp-r" hidden></div>`;
     const H = $('.rp-h', el), pj = $('.pz', H), li = i => $(`[data-i="${i}"]`, H), D = $('.rp-r', el), B = $('.fila', H);
     function campo(a) {
-      if (a.V) return a.V.map((v, j) => `<label><span>${v.n ? `${v.n} =` : a.V.length > 1 ? '' : 'Resultado'}</span><input type="text" inputmode="text" autocomplete="off" spellcheck="false" data-j="${j}" value="${esc((R.a[a.i] || [])[j] || '')}"${v.v.length > 1 ? ` placeholder="${v.v.map(() => '·').join(' ; ')}"` : ''} aria-label="Resultado${a.id ? ` del apartado ${a.id.slice(0, -1)}` : ''}"><em>${esc(v.u)}</em></label>`).join('');
+      if (a.V) return a.V.map((v, j) => {
+        const x = (R.a[a.i] || [])[j] || '', de = a.id ? ` del apartado ${a.id.slice(0, -1)}` : '', cual = !v.n ? a.V.length > 1 ? ` ${j + 1}` : '' : v.n[0] !== '$' ? `, ${v.n}` : `, ${window.SESION && SESION.hablado ? SESION.hablado(v.n) : v.n.replace(/[$\\{}]/g, '')}`, caja = (val, ph, al, d) => `<input type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false"${d} value="${esc(val)}"${ph ? ` placeholder="${ph}"` : ''} aria-label="${esc(al)}">`;
+        const n = v.n ? v.n[0] === '$' && !v.eq ? `${v.n} =` : `${v.n}:` : v.eq ? 'Ecuación' : v.m ? '' : a.V.length > 1 ? '' : 'Resultado';
+        if (v.m) { const X = x.split(';').map(z => z.trim()); return `<div class="rp-mz" data-j="${j}"><span>${n}</span><div class="mz" role="group" aria-label="${esc(`Matriz${de}${cual}, de ${v.m[0]} por ${v.m[1]}`)}" style="--c:${v.m[1]}">${v.v.map((_, i) => caja(X[i] || '', '', `Fila ${Math.floor(i / v.m[1]) + 1}, columna ${i % v.m[1] + 1}`, '')).join('')}</div></div>`; }
+        return `<label${v.eq || v.rec ? ' class="an"' : ''}><span>${n}</span>${caja(x, v.eq ? v.eq[2] || !v.eq[1] ? '2x − y + 3z = 5' : 'y = 2x − 3' : v.rec ? v.rec.p.length > 2 ? '1+2t ; t ; 3' : '1+2t ; t' : v.v.length > 1 ? v.v.map(() => '·').join(' ; ') : '', `Resultado${de}${cual}`, ` data-j="${j}"`)}<em>${esc(v.u)}</em></label>`;
+      }).join('');
       if (a.cor) return `<div class="rp-k${a.cor.some(c => c.o || c.n.length > 14 || c.v[0].length > 24) ? ' larga' : a.cor.some(c => c.n.length > 3) ? ' media' : ''}">${a.cor.map((c, j) => c.o ? `<div class="rp-o" role="group" data-j="${j}"><span>${c.n}</span><p>${c.o.map(o => `<button aria-pressed="${(R.a[a.i] || [])[j] === o}">${o}</button>`).join('')}</p></div>` : `<label data-j="${j}"><span>${c.n}</span><input type="text" autocomplete="off" spellcheck="false" value="${esc((R.a[a.i] || [])[j] || '')}"></label>`).join('')}</div>`;
       if (a.lam) return `<p class="rp-pa">${/^dibujo(aplicado)?$/.test(q.m) ? 'Dibújalo en papel, con regla y compás. Después abre la solución y compara trazo a trazo.' : 'Hazlo en papel. Después abre la solución y marca lo que tiene el tuyo.'}</p>`;
       if (a.rub) return `<label class="rp-t"><span class="oculto">Tu respuesta${a.id ? ` al apartado ${a.id.slice(0, -1)}` : ''}</span><textarea rows="5" style="min-height:${Math.round(Math.min(360, 90 + a.p * 100))}px" spellcheck="true" placeholder="${LAMINA.test(q.m) && a.rub.some(r => !r.w.length) ? 'El dibujo, en papel. Aquí, lo que haya que explicar.' : 'Escríbela aquí o en papel.'}">${esc(R.a[a.i] || '')}</textarea></label>`; return '<p class="muted">En papel. Lo corriges con la solución.</p>';
@@ -80,11 +91,11 @@
       }); cuenta();
     }
     function cuenta() { const s = $('.rp-s', H), n = A.filter(a => R.g[a.i] !== undefined).length, ve = abierta || modo === 'corregido' || n; s.innerHTML = modo !== 'examen' && ve ? `<b>${coma(suma(A, R))}</b> de ${P_(T_)}` : ''; }
-    function lee() { A.forEach(a => { const l = li(a.i); if (a.V) R.a[a.i] = $$('input[type=text]', l).map(i => i.value); else if (a.cor) R.a[a.i] = a.cor.map((c, j) => { const z = $(`[data-j="${j}"]`, l), b = $('[aria-pressed=true]', z); return c.o ? b ? b.innerHTML : '' : $('input', z).value; }); else if (a.rub && !a.lam) R.a[a.i] = $('textarea', l).value; }); }
+    function lee() { A.forEach(a => { const l = li(a.i); if (a.V) R.a[a.i] = a.V.map((v, j) => { const z = $(`[data-j="${j}"]`, l); if (!v.m) return z.value; const C = $$('input', z).map(i => i.value.trim()); return C.some(Boolean) ? C.join(' ; ') : ''; }); else if (a.cor) R.a[a.i] = a.cor.map((c, j) => { const z = $(`[data-j="${j}"]`, l), b = $('[aria-pressed=true]', z); return c.o ? b ? b.innerHTML : '' : $('input', z).value; }); else if (a.rub && !a.lam) R.a[a.i] = $('textarea', l).value; }); }
     function comprueba(callado) {
       lee(); let bien = 0, mal = 0, algo = 0; A.forEach(a => {
         const x = R.a[a.i]; if (a.V) {
-          const O = aciertos(a.V, x), I = $$('input[type=text]', li(a.i)); if (!x.some(z => z.trim())) return; algo++; I.forEach((i, j) => { i.classList.toggle('si', O[j].ok); i.classList.toggle('no', !O[j].ok); });
+          const O = aciertos(a.V, x), I = $$('input[type=text]', li(a.i)); if (!x.some(z => z.trim())) return; algo++; a.V.forEach((v, j) => { const z = $(`[data-j="${j}"]`, li(a.i)); (v.m ? $$('input', z) : [z]).forEach((i, k) => { const ok = O[j].c ? O[j].c[k] : O[j].ok; i.classList.toggle('si', ok === true); i.classList.toggle('no', ok === false); }); });
           if (O.every(z => z.ok)) { bien++; const p = R.g[a.i]; R.g[a.i] = p === .5 ? .5 : 1; I.forEach(i => { i.readOnly = true; }); pon(a.i, 'bien', modo === 'corregido' ? '' : 'Correcto.'); } else { mal++; if (R.g[a.i] === undefined || modo !== 'corregido') R.g[a.i] = R.g[a.i] === .5 ? .5 : 0; const f = O.find(z => !z.ok && z.h) || {}; pon(a.i, 'mal', f.h || 'Falta un resultado.'); }
         } else if (a.cor) { if (!x.some(z => z && z.trim())) return; algo++; const n = a.cor.filter((c, j) => { const ok = acierta(c, x[j]), z = $(`[data-j="${j}"]`, li(a.i)), y = x[j] && x[j].trim(); z.classList.toggle('si', ok); z.classList.toggle('no', !ok && !!y); return ok; }).length; R.g[a.i] = parte(a, x); if (n === a.cor.length) { bien++; pon(a.i, 'bien', modo === 'corregido' ? '' : 'Correcto.'); } else { mal++; pon(a.i, '', a.cor.length > 1 ? `${n} de ${a.cor.length} bien.${(k => k < 0 ? '' : ' En una falla solo una letra: mira cómo se escribe.')(a.cor.findIndex((c, j) => !acierta(c, x[j]) && hasta(c, x[j] || '').startsWith('Casi')))}` : hasta(a.cor[0], x[0] || '') || 'No es eso. Prueba otra vez.'); }
         } else if (a.rub && x && x.trim()) { algo++; if (!R.t[a.i]) { R.t[a.i] = a.rub.map(r => hallado(x, r)); R.g[a.i] = nota(a, R.t[a.i]); } else a.rub.forEach((r, j) => { if (hallado(x, r)) R.t[a.i][j] = true; }), R.g[a.i] = nota(a, R.t[a.i]); if (R.g[a.i] > .7) bien++; }
@@ -116,5 +127,5 @@
     const mide = new ResizeObserver(L => L.forEach(e => e.target.style.setProperty('--alto-h', e.target.offsetHeight + 'px'))); [H, $('.rp-e', el)].forEach(e => mide.observe(e));
     S = { quita() { mide.disconnect(); if (Z) Z.quita(); }, ver, get R() { lee(); return R; }, A, puntos: () => suma(A, R) }; return S;
   }
-  window.PREG = { acierta, monta, partes, suma, total, corrige, vacia, coma, P: P_, hallado };
+  window.PREG = { acierta, monta, partes, suma, total, hecha, opciones, corrige, vacia, coma, P: P_, hallado };
 })();

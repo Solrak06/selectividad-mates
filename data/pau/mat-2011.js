@@ -351,7 +351,7 @@ b) (1,5 puntos) En caso de que los planos sean paralelos hallar la distancia ent
 ## b)
 - Sumadas: $3x=2$. Con $x=\frac23$ y $z=0$, $y=-\frac13$.
 - $(2,1,-2)\times(1,-1,2)=(0,-6,-3)$, o $(0,2,1)$.
-= Punto $\left(\frac23,-\frac13,0\right)$ y vector $(0,2,1)$.
+= Por ejemplo, punto $\left(\frac23,-\frac13,0\right)$ y vector $(0,2,1)$.
 ! Comparar solo dos coordenadas de los normales, $(1,-2)$ y $(-1,2)$, y decir que son paralelos.
 # 2.12.6
 Se pide:

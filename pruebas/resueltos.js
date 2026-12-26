@@ -9,7 +9,7 @@ window.RESUELTO = async (m, id) => {
   // las respuestas buenas tienen que darse por buenas
   const A = PREG.partes(k), H = $('.rp-h'), li = i => $(`li[data-i="${i}"]`, H), van = [];
   A.forEach(a => { const l = li(a.i); if (!l) return no('falta la hoja de un apartado', a.n);
-    if (a.V) { $$('input[type=text]', l).forEach((x, j) => { x.value = a.V[j].v.map(n => String(n).replace('.', ',')).join(' ; '); }); van.push(a); }
+    if (a.V) { a.V.forEach((v, j) => { const z = $(`[data-j="${j}"]`, l), t = RES.buena(v), T = t.split(' ; '); if (v.m) $$('input', z).forEach((x, i) => { x.value = T[i]; }); else z.value = t; }); van.push(a); }
     else if (a.cor) { a.cor.forEach((c, j) => { const z = $(`[data-j="${j}"]`, l); if (c.o) { const b = $$('button', z).find(b => b.innerHTML === c.v[0]); if (b) b.click(); else no('falta el botón bueno', c.v[0]); } else $('input', z).value = c.v[0].replace(/^~/, ''); }); van.push(a); }
     else if (a.rub) { const t = $('textarea', l); if (!t && !$('.rp-pa', l)) no('falta dónde escribir', a.n); } });
   const B = $$('.btn', H).find(b => /Comprobar/.test(b.textContent)); if (van.length) { if (!B) no('sin botón de comprobar'); else { B.click(); await pausa(30); van.forEach(a => { if (!li(a.i).classList.contains('bien')) no('respuesta buena no aceptada', `${a.n} ${$('.dice', li(a.i)).textContent}`); }); } }

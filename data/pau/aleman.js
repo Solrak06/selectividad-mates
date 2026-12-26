@@ -450,7 +450,7 @@ c) (0,2 puntos) sauer, bitter (5. Absatz)
 ~ Einen Text planen | aufsatz themen passiv-konjunktiv infinitiv
 %s dib 100 56 | caja a 50 8 78 9 azul Klein, aber wichtig :: Una observación tuya para empezar | caja b 50 22 78 9 rojo Ohne Insekten: weniger Obst :: *Wenn es … gäbe, hätten wir …* | caja c 50 36 78 9 verde Politik, Bauern und wir :: Un verbo para cada uno: *verbieten, benutzen, pflanzen* | caja d 50 50 78 9 lila Die Zukunft :: Contesta a la última pregunta y cierra
 > Las preguntas son tu guion. La segunda pide **Konjunktiv II**: *wenn es … gäbe, hätten wir …*
-- **Einleitung.** *Viele Leute finden Insekten unangenehm. Mein Bruder läuft weg, wenn er eine Biene sieht. Trotzdem sind diese kleinen Tiere sehr wichtig für uns.* ^0
+- **Einleitung.** *Viele Leute finden Insekten unangenehm. Mein Bruder läuft weg, wenn er eine Biene sieht. Trotzdem sind diese kleinen Tiere sehr wichtig für uns: Sie bestäuben viele Pflanzen und sind Nahrung für andere Tiere.* ^0
 - **Folgen.** *Wenn es keine Insekten gäbe, hätten wir weniger Obst, und viele Vögel würden nichts zu essen finden. Außerdem wären die Preise im Supermarkt viel höher.* ^1
 - **Was können wir tun?** *Meiner Meinung nach sollte die Politik gefährliche Pestizide verbieten. Die Bauern könnten zwischen den Feldern Blumen wachsen lassen. Und wir können auf dem Balkon Pflanzen haben, die den Bienen gefallen. Meine Großmutter hat Lavendel gekauft, und im Sommer kommen jeden Tag viele Bienen.* ^2
 - **Schluss.** *Ich glaube leider, dass der Klimawandel noch mehr Probleme bringen wird, weil die Sommer immer heißer werden. Aber es ist noch nicht zu spät. Wenn jeder etwas Kleines macht, hilft das auch den kleinsten Tieren.* ^3

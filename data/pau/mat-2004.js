@@ -350,7 +350,7 @@ b) (1 punto) En los casos en que los tres planos anteriores se corten a lo largo
 = Si $k\neq\frac13$ y $k\neq-2$, se cortan en un punto. Si $k=\frac13$, $\pi_2$ y $\pi_3$ son paralelos y $\pi_1$ los corta. Si $k=-2$, los tres comparten una recta.
 ## b)
 - $k=-2$: $(2,3,-2)\times(1,-2,-1)=(-7,0,-7)$.
-= $(1,0,1)$
+= $(1,0,1)$, o cualquier múltiplo
 ! Contestar solo con el tipo de sistema.
 # 3.5.6
 Dada la función $f(x)=1-x^2$, se pide:

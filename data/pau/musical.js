@@ -52,11 +52,11 @@ b) (0,5 puntos) Elabore un pequeño comentario de unas cinco líneas incidiendo 
 # 1C | 2 | Parte A: audiciones | Cinco voces que se persiguen | elige 2
 *(Audición 3)* Se escuchará dos veces un fragmento significativo de una obra.
 *Aquí no está la grabación. Esto es lo que suena:*
-| Cinco voces cantan en italiano, sin ningún instrumento. Una empieza un motivo y las demás lo repiten al entrar. Cuando la letra nombra los montes, la melodía sube; cuando nombra los valles, baja.
+| Cinco voces cantan en italiano, sin ningún instrumento. Una empieza un motivo y las demás lo repiten al entrar. Mientras la letra habla de la primavera, las flores y los pájaros, el ritmo es ligero, casi de baile. Cuando llega la pena, la música se frena y chocan las voces.
 a) (1,5 puntos) Identifique los TRES términos, de entre los nueve propuestos, que mejor describen esta audición desde el punto de vista del análisis musical: Polifonía, Orquesta de cuerda, Bajo continuo, Monodia, Música instrumental, Madrigalismo, Melodía acompañada, Música a cappella, Estilo operístico.
 b) (0,5 puntos) Elabore un pequeño comentario de unas cinco líneas incidiendo sobre los aspectos musicales de la audición, justificando los tres términos seleccionados y contextualizando histórica y estilísticamente la obra.
 ~ Textura y época | textura epocas-oido comentario-musical generos-musicales
-%s voces 96 4 | voz azul Voz 1: do5 re5 mi5 fa5 sol5:2 _:2 sol5 fa5 mi5 re5 do5:2 _:2 :: Un ejemplo propio: una voz sube al monte y baja al valle | voz rojo Voz 2: _:2 sol4 la4 si4 do5 re5:2 _:2 re5 do5 si4 la4 sol4:2 & voz verde Voz 3: _:4 do4 re4 mi4 fa4 sol4:2 _:2 fa4 mi4 re4 do4 :: Las demás la imitan
+%s voces 96 4 | voz azul Voz 1: do5 re5 mi5 fa5 sol5:2 _:2 sol5 fa5 mi5 re5 do5:2 _:2 :: Un ejemplo propio, no el madrigal: una voz sube en «monte» y baja en «valle» | voz rojo Voz 2: _:2 sol4 la4 si4 do5 re5:2 _:2 re5 do5 si4 la4 sol4:2 & voz verde Voz 3: _:4 do4 re4 mi4 fa4 sol4:2 _:2 fa4 mi4 re4 do4 :: Las demás la imitan
 > Primero, ¿cuántas melodías a la vez? Después, ¿hay instrumentos? Y por último, ¿la música dibuja la letra?
 ## a)
 : Textura | *Polifonía ; Monodia ; Melodía acompañada | 0.5
@@ -64,11 +64,11 @@ b) (0,5 puntos) Elabore un pequeño comentario de unas cinco líneas incidiendo 
 : Recurso | *Madrigalismo ; Estilo operístico | 0.5
 - **Polifonía:** varias voces independientes a la vez. ^1
 - **A cappella:** solo voces, sin instrumentos.
-- **Madrigalismo:** la música pinta la palabra. Sube en «monte», baja en «valle». ^0
+- **Madrigalismo:** la música pinta la palabra. En el dibujo, sube en «monte» y baja en «valle»; en la audición, baila con la primavera y se frena con la pena. ^0
 = Polifonía · A cappella · Madrigalismo
 ## b)
 - **Obra:** *Zefiro torna*, de Claudio **Monteverdi**, de su Sexto libro de madrigales, a cinco voces.
-- **Modelo:** «Es un madrigal: texto profano en italiano y polifonía imitativa. Las voces entran una tras otra con el mismo motivo. La música sigue la letra con madrigalismos. Está a caballo entre el **Renacimiento** y el Barroco, a comienzos del siglo XVII».
+- **Modelo:** «Es un madrigal: texto profano en italiano, un soneto de **Petrarca**, y polifonía imitativa. Las voces entran una tras otra con el mismo motivo. La música sigue la letra con **madrigalismos**: alegre para la primavera, lenta y disonante para el dolor. Está a caballo entre el **Renacimiento** y el Barroco, a comienzos del siglo XVII».
 + 0.25 | Imitación entre voces y relación con la letra | imitacion/imitativa/imitan/texto/letra/palabra/palabras
 + 0.25 | Contexto: madrigal, del Renacimiento al Barroco | madrigal/renacimiento/barroco/monteverdi/profano
 ! Confundir «a cappella» con «religioso». Solo significa que no hay instrumentos.

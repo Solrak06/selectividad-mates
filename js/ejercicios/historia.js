@@ -273,7 +273,7 @@ clave: Una reforma a medias gana enemigos sin ganar amigos.
 caza: Reformas y enemigos | La reforma militar de Azaña permitía ((retirarse con todo el sueldo)). Las Misiones Pedagógicas llevaban ((cultura a los pueblos)). Los colegios de las órdenes religiosas [[recibieron más dinero => fueron prohibidos por ley => La ley de 1933 les impedía enseñar.]]. El Estatuto que se aprueba en 1932 es el de [[Galicia => Cataluña => El gallego se votó en 1936 y no llegó a aplicarse.]]. En agosto de 1932 fracasa el golpe de ((Sanjurjo)). Largo Caballero, desde el Ministerio de Trabajo, [[bajó los salarios => reforzó los derechos de los trabajadores => Con contratos, jurados mixtos y jornada de ocho horas también en el campo.]].
 
 # bienio-frente-popular
-caso: En octubre de 1934 entran tres ministros de la CEDA en el gobierno. La izquierda convoca una huelga general. En Asturias los mineros toman Oviedo durante dos semanas.
+caso: En octubre de 1934 entran tres ministros de la CEDA en el gobierno. La izquierda convoca una huelga general. En Asturias los mineros toman casi todo Oviedo y resisten dos semanas.
 r: ¿Por qué temía tanto la izquierda a la CEDA? | No había declarado su lealtad a la República | Quería la independencia de Cataluña => Era un partido español y centralista. | Había perdido las elecciones => Había sido la minoría más votada en 1933.
 s: La CEDA era el partido más votado y su líder, Gil Robles, no se decía republicano.
 s: En enero de 1933 Hitler había llegado al poder dentro de la ley, y en meses acabó con la democracia. En Austria se acababa de aplastar a los socialistas.

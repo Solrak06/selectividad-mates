@@ -28,7 +28,7 @@ c) (1 punto) Encontrar un punto $P$ del eje $OX$, de modo que el volumen del tet
 = $x-2y-z+2=0$
 ## b)
 - Por ejemplo, $D=A+\vec{AB}+\vec{AC}$.
-= $D(-3,1,-3)$
+= Por ejemplo, $D(-3,1,-3)$
 ## c)
 - $P(p,0,0)$ y $\vec{AP}=(p-1,-1,-1)$. Producto mixto: $(-8,16,8)*(p-1,-1,-1)=-8p-16$.
 - $\frac{|8p+16|}6=1$, así que $|p+2|=\frac34$.
@@ -580,7 +580,7 @@ a) Las asíntotas, los intervalos de crecimiento y de decrecimiento, así como l
 b) La representación gráfica de la curva $y=f(x)$.
 c) El valor del parámetro $a$ para que se pueda aplicar el teorema de Rolle en el intervalo $[0,1]$ a la función $g(x)=f(x)+ax$.
 d) El valor de las integrales indefinidas $\displaystyle\int f(x)\,dx$ y $\displaystyle\int xe^{-x}\,dx$.
-~ Estudio completo de $xe^{-x^2}$ | representacion monotonia teoremas tecnicas-integracion
+~ Estudio completo de una función con exponencial | representacion monotonia teoremas tecnicas-integracion
 > Las dos integrales se parecen y no se hacen igual: con $x^2$ en el exponente es inmediata; con $x$, por partes.
 ## a)
 - No hay verticales. $\lim_{x->\pm\infty}\frac x{e^{x^2}}=0$.
