@@ -19,7 +19,7 @@
 
   const gk = p => p.s + ':' + p.id, rotulo = e => `${e.c} ${e.y}`, bloque = p => NOMB[p.b] || p.b;
   // Título de un problema: de qué va; y en una línea, lo que pide, sin la coletilla común ni «a) (2 puntos)»
-  const titulo = p => p.tit || (p.tt || (p.tt = PAU.tema(gk(p)))), resumen = p => p.r_ || (p.r_ = PAU.titulo(gk(p)));
+  const titulo = p => p.tit || (p.tt || (p.tt = PAU.tema(gk(p)))), resumen = p => p.r_ || (p.r_ = PAU.titulo(gk(p))), pelado = t => norm(t).replace(/[^a-z0-9]+/g, ' ').trim();
   // Preguntas de examen que tocan un tema, las más nuevas primero
   const relacionados = (s, id) => { const t = tema(s, id); return t ? (DATA[s] || []).filter(p => (!esMates(s) || p.b === t.b) && EXPL[gk(p)].teoria.includes(id)).sort((a, b) => b.y - a.y) : []; };
   const CIFRA = ['', 'una', 'dos', 'tres', 'cuatro', 'cinco', 'seis'];
@@ -84,13 +84,13 @@
     const f = Object.assign({ b: '', y: '', st: '', q: '', page: 0 }, bk ? { b: bk } : store.get('pf:' + s, {})); if (f.st === 'expl') f.st = ''; const años = [...new Set(DATA[s].map(p => p.y))].sort((a, b) => b - a), PER = 24; let L = [];
     const o = (v, t) => `<option value="${esc(v)}">${esc(t)}</option>`;
     app.innerHTML = `<div class="cabm practica"><div><p class="migas"><a href="${ruta(s)}">${esc(materia(s).corto)}</a></p><h1>Preguntas de examen</h1>
-      <div class="filtros"><label>Bloque<select data-f="b">${o('', 'Todos')}${bloques(s).map(b => o(...b)).join('')}</select></label><label>Año<select data-f="y">${o('', 'Todos')}${años.map(y => o(y, y)).join('')}</select></label><label>Estado<select data-f="st">${o('', 'Todos')}${o('new', 'Sin hacer')}${o('bad', 'Mal o a medias')}${o('ok', 'Bien')}</select></label><label class="crece">Buscar<input data-f="q" type="search" placeholder="${esMates(s) ? 'asíntota, plano, Bayes' : 'una palabra del enunciado'}"></label></div></div><div class="mundo">${DECO(s)}${pieza(s)}</div><i class="raya"></i></div>
+      <div class="filtros"><label>Bloque<select data-f="b">${o('', 'Todos')}${bloques(s).map(b => o(...b)).join('')}</select></label><label>Año<select data-f="y">${o('', 'Todos')}${años.map(y => o(y, y)).join('')}</select></label><label>Estado<select data-f="st">${o('', 'Todos')}${o('new', 'Sin hacer')}${o('bad', 'Mal o a medias')}${o('ok', 'Bien')}</select></label><label class="crece">Buscar<input data-f="q" type="search" placeholder="${esMates(s) ? 'asíntota, Bayes' : 'una palabra'}"></label></div></div><div class="mundo">${DECO(s)}${pieza(s)}</div><i class="raya"></i></div>
       <p class="fila"><span class="muted" data-n role="status"></span><button class="btn hueco peq" data-azar>Una al azar</button></p><ul class="ex-l" data-l></ul><p class="fila" data-pg></p>`;
     $$('[data-f]').forEach(i => { i.value = f[i.dataset.f]; i.addEventListener(i.tagName === 'INPUT' ? 'input' : 'change', () => { f[i.dataset.f] = i.value; f.page = 0; pinta(); }); });
     function pinta() {
       store.set('pf:' + s, f); const q = norm(f.q); L = lista(s, f.b).filter(p => { const g = prog.grades[gk(p)]; return (!f.y || +f.y === p.y) && (!f.st || (f.st === 'new' ? g === undefined : f.st === 'ok' ? g === 2 : g === 0 || g === 1)) && (!q || norm(`${p.t} ${p.c} ${p.y}`).includes(q)); });
       const n = Math.ceil(L.length / PER); f.page = Math.min(f.page, Math.max(0, n - 1)); en('[data-n]').textContent = L.length === 1 ? '1 pregunta' : `${L.length} preguntas`;
-      en('[data-l]').innerHTML = L.slice(f.page * PER, (f.page + 1) * PER).map(p => { const g = prog.grades[gk(p)]; return `<li><a href="#/${s}/problema/${p.id}"><b>${esc(titulo(p))}</b>${resumen(p) === titulo(p) ? '' : `<small>${esc(resumen(p))}</small>`}<em>${g === undefined ? '' : `<b class="g${g}">${NOTA[g]}</b> `}${esc(p.c)} ${p.y}</em></a></li>`; }).join('') || '<li class="muted">Ninguna pregunta coincide. Quita algún filtro.</li>';
+      en('[data-l]').innerHTML = L.slice(f.page * PER, (f.page + 1) * PER).map(p => { const g = prog.grades[gk(p)]; return `<li><a href="#/${s}/problema/${p.id}"><b>${esc(titulo(p))}</b>${pelado(resumen(p)) === pelado(titulo(p)) ? '' : `<small>${esc(resumen(p))}</small>`}<em>${g === undefined ? '' : `<b class="g${g}">${NOTA[g]}</b> `}${esc(p.c)} ${p.y}</em></a></li>`; }).join('') || '<li class="muted">Ninguna pregunta coincide. Quita algún filtro.</li>';
       en('[data-pg]').innerHTML = n > 1 ? `<button class="enlace" data-p="-1" ${f.page ? '' : 'disabled'}>Anteriores</button><span class="muted">${f.page + 1} de ${n}</span><button class="enlace" data-p="1" ${f.page < n - 1 ? '' : 'disabled'}>Siguientes</button>` : ''; $$('[data-p]').forEach(b => b.onclick = () => { f.page += +b.dataset.p; pinta(); scrollTo(0, 0); });
     }
     en('[data-azar]').onclick = () => { if (L.length) location.hash = `#/${s}/problema/${L[Math.floor(Math.random() * L.length)].id}`; }; pinta();

@@ -25,7 +25,7 @@
 
   /* ================= el sonido ================= */
   const TIM = { // armónicos, ataque, caída (los que se golpean o se pulsan) y volumen
-    piano: { h: [1, .55, .32, .2, .12, .08, .05, .03], a: .004, q: 1.7, v: .34 }, clave: { h: [.7, .9, 1, .85, .7, .62, .5, .42, .36, .3, .24, .2], a: .002, q: .8, v: .2 }, guitarra: { h: [1, .7, .45, .3, .16, .1, .06], a: .003, q: 1.1, v: .34 },
+    piano: { h: [1, .55, .32, .2, .12, .08, .05, .03], a: .004, q: 1.7, v: .34 }, clave: { h: [.7, .9, 1, .85, .7, .62, .5, .42, .36, .3, .24, .2], a: .002, q: .8, v: .3 }, guitarra: { h: [1, .7, .45, .3, .16, .1, .06], a: .003, q: 1.1, v: .34 },
     violin: { h: [1, .8, .62, .52, .42, .32, .26, .2, .15, .11, .08], a: .075, v: .17, vi: 5.6 }, chelo: { h: [1, .85, .6, .5, .35, .28, .2, .14, .1], a: .085, v: .22, vi: 5 },
     flauta: { h: [1, .28, .09, .03], a: .06, v: .3, vi: 4.8, ai: .035 }, oboe: { h: [.45, .85, 1, .62, .5, .36, .22, .16, .1], a: .035, v: .17, vi: 5 }, clarinete: { h: [1, .04, .72, .05, .46, .06, .26, .05, .14], a: .04, v: .22 },
     trompeta: { h: [.8, .95, 1, .8, .62, .5, .36, .26, .18, .12], a: .045, v: .17 }, organo: { h: [1, .85, .1, .7, .04, .1, .02, .45], a: .025, v: .16 }, sinte: { h: [1, 0, .33, 0, .2, 0, .143, 0, .11, 0, .09], a: .01, v: .2 }, voz: { f: [[720, 9, 1], [1150, 10, .55], [2700, 9, .22]], h: [1, .5, .34, .25, .2, .17, .14, .125, .11, .1], a: .09, v: .55, vi: 5.2 },
@@ -39,7 +39,7 @@
   const onda = (c, k) => c === AC && OND[k] || (() => { const h = TIM[k].h, w = c.createPeriodicWave(new Float32Array(h.length + 1), new Float32Array([0, ...h])); if (c === AC) OND[k] = w; return w; })();
   const golpe = (c, sal, t, d, tb, v, X) => { // sin altura definida
     if (!ruido || ruido.sampleRate !== c.sampleRate) { ruido = c.createBuffer(1, c.sampleRate, c.sampleRate); const D = ruido.getChannelData(0); let s = 7; for (let i = 0; i < D.length; i++) { s = s * 16807 % 2147483647; D[i] = s / 1073741823.5 - 1; } }
-    const g = c.createGain(), b = c.createBufferSource(), f = c.createBiquadFilter(), P = { clic: [2600, 5, .035, .9], palma: [1300, 1.4, .1, .9], caja: [1800, .7, .16, .7], platillo: [7500, .6, .5, .4], timbal: [180, 1.5, .3, .5] }[tb] || [1500, 1, .1, .7];
+    const g = c.createGain(), b = c.createBufferSource(), f = c.createBiquadFilter(), P = { clic: [2600, 5, .045, 2.7], palma: [1300, 1.4, .1, 1.5], caja: [1800, .7, .16, .7], platillo: [7500, .6, .5, .4], timbal: [180, 1.5, .3, .5] }[tb] || [1500, 1, .1, .7];
     b.buffer = ruido; f.type = 'bandpass'; f.frequency.value = P[0]; f.Q.value = P[1]; g.gain.setValueAtTime(P[3] * v, t); g.gain.exponentialRampToValueAtTime(.001, t + P[2]); b.connect(f).connect(g).connect(sal); b.start(t); b.stop(t + P[2] + .02); X.push(b);
   };
   const suelta = (c, sal, t, d, m, tb, v, X) => {
