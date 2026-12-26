@@ -60,7 +60,7 @@ ej: «Solo 200 personas» y «nada menos que 200 personas» dan el mismo dato y 
 Mide antes de escribir: si piden entre 200 y 250 palabras, son unas veinte líneas a mano. Un párrafo por movimiento. El esquema previo cabe en cinco palabras.
 ej: Deberes en verano: tesis, pocos y elegidos. Uno, se olvida. Dos, desigualdad entre casas. Concesión, hace falta descansar. Cierre, cuaderno de lectura libre.
 ## Una tesis toma partido
-Pruébala así: ¿podría alguien decir «no estoy de acuerdo» sin parecer raro? Entonces es tesis. «La contaminación es mala» no lo es: nadie defiende lo contrario.
+Pruébala así: ¿podría alguien decir «no estoy de acuerdo» sin parecer raro? Entonces es tesis. «La contaminación es mala» no sirve: nadie defiende lo contrario.
 ej: Floja: «Las redes tienen cosas buenas y malas». Buena: «Las redes no aíslan a nadie: aísla no tener con quién quedar».
 ## Una caja de argumentos
 Autoridad, datos, ejemplo, causa y efecto, analogía, experiencia, valores compartidos. La mejor pareja suele ser una razón general y un caso concreto que la muestre.
@@ -86,7 +86,7 @@ Tampoco se pone entre el verbo y su directo. Solo aparece si hay un inciso en me
 ej: Mal: «El problema más grave de esta ciudad, es el ruido». Bien: «El problema, según el vecindario, es el ruido».
 ## La coma que cambia quién se rinde
 La diferencia está en si la información es necesaria para saber de quién hablas. Al leer en voz alta se nota: la explicativa lleva pausa y baja el tono.
-ej: «Mi hermano que vive en León» supone que tengo más hermanos. «Mi hermano, que vive en León» supone que tengo uno.
+ej: «Mi hermano que vive en León» supone que tengo más hermanos. «Mi hermano, que vive en León, …» no elige entre varios: solo añade un dato.
 ## Las comas que hacen falta
 También van entre comas o seguidos de coma los conectores (*sin embargo, por tanto, es decir*) y el nombre de la persona a quien hablas, el vocativo. No se pone coma ante *y* en una lista sencilla.
 ej: «Hola, Marta.» La coma del saludo se olvida casi siempre. «No, quiero ir» y «No quiero ir» son contrarios.
@@ -96,7 +96,7 @@ ej: «Vinieron Ana, de Lugo; Pau, de Alcoy; y Leire, de Bilbao.» Con solo comas
 
 # errores-frecuentes
 ## Seis errores que restan
-Más errores frecuentes: gerundio de posterioridad (*cayó, muriendo al día siguiente*), *en base a* por *basándose en*, infinitivo suelto (*decir que…*) y *delante mía*. Aprende la prueba, no la lista.
+Más errores frecuentes: gerundio de posterioridad (*cayó, muriendo al día siguiente*), *en base a*, muy extendido, por *basándose en*, infinitivo suelto (*decir que…*) y *delante mía*. Aprende la prueba, no la lista.
 ej: «Estoy seguro de que viene»: estoy seguro de eso. Lleva «de». «Creo que viene»: creo eso. No lo lleva.
 ## Porque, por qué, porqué
 Truco: si puedes poner «razón», es *por qué* o *porqué*. «Dime por qué razón», separado. «El porqué», con artículo, se puede poner en plural: *los porqués*.
@@ -136,7 +136,7 @@ A ese orden, de más a menos importante, se le llama pirámide invertida: si fal
 ej: «Un incendio obliga a desalojar un hospital de Lugo». Titular. Debajo, en dos líneas, cuándo, cómo empezó y si hay heridos.
 ## El mismo hecho, tres voces
 Información: noticia y reportaje, este más largo y con investigación. Opinión: editorial, artículo, columna, carta al director. Mixtos: crónica, crítica, entrevista de perfil.
-ej: Final de una copa. Noticia, quién ganó. Crónica, cómo se vivió en el campo. Editorial, qué dice el club de la violencia en la grada.
+ej: Final de una copa. Noticia, quién ganó. Crónica, cómo se vivió en el campo. Editorial, qué opina el periódico de la violencia en la grada.
 ## Otros géneros que caen
 Al ámbito se le da nombre: académico, periodístico, literario, digital, administrativo o jurídico, publicitario. Cada uno pide un registro y unos rasgos.
 ej: «El abajo firmante SOLICITA» es una instancia. «Según los resultados de la tabla 2» es un artículo científico. «Abro hilo» es una red social.
@@ -200,7 +200,7 @@ ej: *Mesas*, simple. *Mesilla*, derivada. *Sacapuntas*, compuesta. *Aterrizar*, 
 Explícalo siempre con las formas que no existen: «no existe *aterriz* ni *terrizar*, así que se añadieron a la vez». Muchas empiezan por a- o en- y terminan en -ar, -ecer.
 ej: Parasintéticas: *ensuciar, anochecer, descarrilar*. Derivadas: *inmoralidad* (existen *inmoral* y *moralidad*), *reconstrucción*.
 ## Palabras recortadas
-El acortamiento quita el final, y casi siempre es coloquial. Las siglas pueden leerse letra a letra (DNI) o como palabra (ONU). Algunas acaban siendo nombres corrientes, en minúscula.
+El acortamiento casi siempre quita el final (*profe*, *boli*), y suele ser coloquial. Las siglas pueden leerse letra a letra (DNI) o como palabra (ONU). Algunas acaban siendo nombres corrientes, en minúscula.
 ej: *Láser*, *radar* y *sida* fueron siglas. *Informática* junta *información* y *automática*.
 
 # lexico
@@ -250,7 +250,7 @@ ej: «A Luis le encanta el cine.» Sujeto, *el cine*. Indirecto, *a Luis* y *le*
 
 # complementos
 ## La preposición que pide el verbo
-Se llama también suplemento o complemento preposicional. No confundas con el circunstancial: el de régimen no se puede quitar sin que el verbo cojee, ni cambiar por un adverbio.
+Se llama también suplemento o complemento preposicional. No confundas con el circunstancial: el de régimen lo pide el verbo, con su preposición, y no se puede cambiar por un adverbio.
 ej: «Pienso en ti»: pienso en ello. Régimen. «Pienso en la ducha»: allí. Circunstancial. La misma preposición, dos funciones.
 ## Atributo y predicativo
 Los verbos *ser, estar, parecer* se llaman copulativos. El predicativo concuerda con un nombre y a la vez dice algo del verbo: puede referirse al sujeto o al directo.
@@ -298,7 +298,7 @@ ej: «*Si tendría dinero, viajaría»: tras *si* condicional no va el condicion
 Escribe la frase entera corregida y la prueba que lo demuestra. Con *haber*, cambia el tiempo: nadie dice «*han problemas»; por eso tampoco «*hubieron problemas».
 ej: «*La dije que viniera» / «Le dije que viniera»: es complemento indirecto, y su pronombre es *le* también en femenino. El error es laísmo.
 ## Seis valores de «se»
-Orden de preguntas: ¿se puede cambiar por «le»? Falso *le*, complemento indirecto. ¿«A sí mismo»? Reflexivo. ¿«El uno al otro»? Recíproco. ¿Hay un sujeto que concuerda y no actúa? Pasiva refleja. ¿Verbo en singular sin sujeto? Impersonal. ¿No existe sin «se»? Pronominal.
+Orden de preguntas: ¿se puede cambiar por «le»? Falso *le*, complemento indirecto. ¿«A sí mismo»? Reflexivo. ¿«El uno al otro»? Recíproco. ¿Hay un sujeto que concuerda, no actúa y alguien hace la acción? Pasiva refleja. ¿Verbo en singular sin sujeto? Impersonal. ¿No existe sin «se»? Pronominal.
 ej: «Se vendieron los pisos», pasiva refleja. «Se detuvo a los ladrones», impersonal. «Se comió la tarta», valor expresivo: también se puede decir sin «se».
 
 # lit-realismo
@@ -446,7 +446,7 @@ ej: En *¡Ay, Carmela!*, Carmela vuelve muerta a hablar con Paulino. El humor ha
 # lit-actual-hispanoamerica
 ## Un continente de novelas
 Tres etapas: antes de 1940, novela realista de la tierra y la selva; de 1940 a 1960, renovación (Borges, Asturias, Carpentier, Rulfo); desde los sesenta, el *boom* y lo que viene después.
-ej: *Pedro Páramo*: un hijo llega a Comala buscando a su padre, y descubre poco a poco que todos con quienes habla están muertos.
+ej: *Pedro Páramo*: un hijo llega a Comala buscando a su padre, y descubre poco a poco que casi todos con quienes habla están muertos.
 ## Lo imposible, con naturalidad
 Rasgos: hechos imposibles contados con calma, mitos y creencias populares, tiempo circular, exageración con cifras exactas. *Cien años de soledad* (1967) cuenta siete generaciones de los Buendía.
 ej: Llueve cuatro años, once meses y dos días. El dato es imposible y la precisión lo vuelve creíble.

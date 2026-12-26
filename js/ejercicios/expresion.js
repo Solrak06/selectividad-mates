@@ -62,7 +62,7 @@ caza: Rayas y agua | Rayado son líneas ((en una dirección)). Trama es [[una ma
 
 # pintura-tecnicas
 caso: En una pared se ven las juntas de trozos que se pintaron en días distintos.
-r: ¿Qué técnica es? | Fresco | Temple sobre tabla => Se puede pintar por partes sin dejar juntas. | Encáustica => Usa cera caliente, sin yeso húmedo.
+r: ¿Qué técnica es? | Fresco | Temple sobre tabla => Se puede pintar por partes sin dejar juntas. | Encáustica => Usa cera caliente, sin cal húmeda.
 s: En el fresco se pinta sobre cal húmeda.
 s: Al secar, la cal atrapa el pigmento: queda dentro de la pared.
 s: Solo da tiempo a pintar un trozo al día: una jornada.

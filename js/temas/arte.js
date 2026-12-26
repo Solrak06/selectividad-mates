@@ -24,7 +24,7 @@ idea: Primero lo que ves. El nombre, al final.
 - Un triángulo da orden a una escena llena de caos. ^3
 ## Paso 3: luz y color
 % obra libertad | f 42 0 32 64 la luz elige a la mujer | m 32 4 16 16 rojo rojo & m 49 0 11 13 azul azul | ! m 34 46 18 26 azul azul, blanco y rojo otra vez
-- Todo es marrón y gris, menos ella. ^1
+- Casi todo es marrón y gris, menos ella. ^1
 - Los tres colores de la bandera francesa destacan. ^2
 - Y se repiten abajo, en la ropa de quien la mira. ^3
 pre: En un cuadro todo es pardo menos un vestido rojo. ¿Para qué sirve ese color? | Para llevar allí la mirada => El contraste señala a quien importa. | Para que parezca más grande => El tamaño no cambia por el color. | Para decir de qué época es => El rojo se usa en todas.
@@ -97,7 +97,7 @@ ver: obra mateo~ | m 8 38 54 34 ambar ^0
 ? ¿Qué es una escultura de bulto redondo? :: La que se puede rodear y ver por todos sus lados, a diferencia del relieve.
 guia: Te toca comentar este edificio y no lo reconoces.
 ver: obra fromista~ | m 23 55 9 27 ambar & m 58 62 27 22 azul | f 10 14 80 76 | m 43 14 15 74 rojo ^0
-paso: ¿Por dónde empiezas? | Por describir lo que veo => Volúmenes, muros, arcos y ventanas. | Por decir un nombre => Si fallas, se cae todo lo demás. | Por dar mi opinión => Va al final, y argumentada.
+paso: ¿Por dónde empiezas? | Por describir lo que veo => Volúmenes, muros, arcos y ventanas. | Por decir un nombre => Si fallas, el resto pierde fuerza. | Por dar mi opinión => Va al final, y argumentada.
 paso: Arcos de medio punto, muros gruesos y ventanas pequeñas. ¿A qué estilo te llevan? | Al Románico => Siglos XI y XII. | Al Gótico => Tendría arcos apuntados y vidrieras. | Al Renacimiento => Buscaría columnas y proporción clásica.
 paso: ¿Por qué tiene tan pocas ventanas? | Porque el muro sostiene la bóveda => Has unido forma y función: eso sube la nota. | Porque faltaba dinero para vidrio => No es un argumento de estilo. | Porque dentro no hacía falta luz => La penumbra ayudaba a rezar, pero la causa es el peso.
 fin: Describir → analizar → explicar → situar → valorar.
@@ -190,9 +190,9 @@ pre: De una habitación negra solo salen una cara y una mano iluminadas. ¿Qué 
 - **Retablo**: la gran estructura con pinturas o tallas, detrás del altar. ^2
 - **Grutesco**: adorno con plantas, animales y seres fantásticos, copiado de casas romanas enterradas. ^2
 - **Gárgola**: desagüe con forma de monstruo, típico del Gótico. ^2
-! Llamar fresco a cualquier pintura en la pared: solo lo es si se pinta con el yeso húmedo.
+! Llamar fresco a cualquier pintura en la pared: solo lo es si se pinta con la cal todavía húmeda.
 nombra: El tetramorfos | 1 | Cristo ; Mateo ; Juan ; Marcos ; Lucas
-parejas: Cada palabra, con lo que es | tesela = piececita de un mosaico ; talla = esculpir quitando ; fresco = pintar sobre yeso húmedo ; escorzo = cuerpo acortado por la perspectiva
+parejas: Cada palabra, con lo que es | tesela = piececita de un mosaico ; talla = esculpir quitando ; fresco = pintar sobre cal húmeda ; escorzo = cuerpo acortado por la perspectiva
 escribe: Explica qué son el tetramorfos, el escorzo y la veladura. | Tetramorfos: los símbolos de los cuatro evangelistas alrededor de Cristo ; Ángel, Mateo; león, Marcos; toro, Lucas; águila, Juan ; Escorzo: figura vista de punta, que parece salir o entrar en el cuadro ; Veladura: capa fina y transparente de pintura que matiza la de debajo
 * Un pie enorme en primer plano y la cabeza al fondo, muy pequeña. ¿Qué recurso es? | escorzo => El cuerpo viene hacia ti. | sfumato => Es de los contornos. | collage => No hay nada pegado.
 * Un desagüe de catedral con cara de monstruo. ¿Qué es? | una gárgola => Aleja el agua del muro. | una trompa => Sostiene una cúpula. | una metopa => Es de un templo griego.
@@ -220,7 +220,7 @@ idea: Un dedo con ocre rojo en una cueva sin luz. Nadie sabe para qué.
 - Por eso se relaciona con la **fertilidad**, aunque es una interpretación. ^3
 ## Personas que corren
 % dib 100 56 | forma tierra 0,50 30,47 60,50 100,46 100,56 0,56 & fig a 20 38 17 rojo persona & fig b 36 40 14 rojo persona | linea 24 34 24 46 rojo & linea 40 36 40 46 rojo & fig c 76 39 17 rojo toro< & flecha 44 38 64 39 tinta | mueve c 84 39 & mueve a 28 38 & mueve b 45 40 & t 50 8 figuras humanas, movimiento, escenas
-- En el **arte levantino**, en abrigos de la costa mediterránea, aparece algo nuevo: **personas**. ^0
+- En el **arte levantino**, en abrigos del este de la Península, aparece algo nuevo: **personas**. ^0
 - Cazan con arco, corren, bailan. ^1
 - Son siluetas de un solo color, pero cuentan una **escena**. ^2
 pre: En una pared de roca, unas siluetas rojas persiguen ciervos con arcos. ¿Dónde estás? | En un abrigo levantino => Son personas en acción, de un solo color. | En la cueva de Altamira => Allí mandan los animales grandes, sin escenas. | En el interior de un dolmen => Es una tumba de grandes piedras.
@@ -344,7 +344,7 @@ idea: Todo recto, todo exacto y todo un poquito curvado para que lo parezca.
 - Encima, una viga de piedra lisa: el **arquitrabe**. ^3
 - Luego el **friso**, con la decoración. ^4
 - Y el triángulo de arriba, el **frontón**, lleno de esculturas. ^5
-- Todo son piezas verticales y horizontales. Eso es arquitectura **adintelada**: aún no hay arcos. ^5
+- Todo son piezas verticales y horizontales. Eso es arquitectura **adintelada**: sin arcos. ^5
 ## Los tres órdenes
 % capiteles todos | dorico :: Sin basa, capitel liso | jonico :: Con basa y dos volutas | corintio :: Con basa y hojas de acanto
 - Para saber el orden, mira arriba y abajo de la columna. ^0
@@ -385,7 +385,7 @@ idea: Un pie adelantado, una cadera que baja y, al final, un grito.
 - Mirón elige en el **Discóbolo** el momento justo antes de lanzar. ^1
 - Policleto busca en el **Doríforo** el cuerpo ideal. ^2
 - En el **Laocoonte** todo se retuerce. ^3
-- En dos o tres siglos, la piedra ha cobrado vida. ^3
+- Del kuros al Laocoonte pasan unos cinco siglos: la piedra ha cobrado vida. ^3
 ## El peso en una pierna
 % obra doriforo | l 32 22 73 20 ambar hombros | l 33 39 67 43 rojo cadera | m 31 46 18 52 azul pierna que aguanta :: La otra descansa, doblada hacia atrás | ! r 50 3 94 7
 - El **Doríforo** lleva una lanza que se ha perdido. Fíjate en cómo está de pie. ^0
@@ -498,7 +498,7 @@ idea: Una esfera de aire con un agujero en el techo. Y un emperador que nunca en
 - Habla a sus tropas. ^2
 - En la coraza se cuentan sus éxitos. ^3
 - A sus pies, un niño dios. El mensaje: *mi familia viene de los dioses*. ^4
-- Roma inventa el **retrato** realista y el **relieve histórico**, como el de la columna de Trajano. ^4
+- Roma lleva más lejos que nadie el **retrato** realista y el **relieve histórico**, como el de la columna de Trajano. ^4
 pre: En la estatua de Prima Porta, Augusto va descalzo y con un niño dios al lado. ¿Qué quiere decir? | Que desciende de los dioses => Es propaganda: legitima su poder. | Que es pobre => Lleva una coraza llena de relieves. | Que está de vacaciones => Está hablando a sus tropas.
 ## Grecia y Roma, frente a frente
 % dib 100 56 | fig t 24 17 24 claro templo & t 24 34 columna y dintel :: Grecia: el templo | poli tierra 58,6 96,6 96,28 58,28 & poli #5a3b24 62,16 70,16 70,28 62,28 & bola a1 66 16 4 #5a3b24 & poli #5a3b24 73,16 81,16 81,28 73,28 & bola a2 77 16 4 #5a3b24 & poli #5a3b24 84,16 92,16 92,28 84,28 & bola a3 88 16 4 #5a3b24 & t 77 34 arco y hormigón :: Roma: termas, anfiteatros | fig p 43 24 11 azul persona & +fig q1 66 23 9 azul persona & +fig q2 77 23 9 rosa persona & +fig q3 88 23 9 ambar persona :: Uno se mira por fuera; el otro se usa por dentro | bola c1 16 46 5 claro & t 31 46 ideal & bola c2 69 46 5 #d9a27a & +curva #5a3b24 66,43.6 69,42.8 72,43.6 & +curva #5a3b24 66,45.2 69,44.4 72,45.2 & +curva #5a3b24 66.4,49 69,48 71.6,49 & t 86 46 con arrugas :: Dos maneras de hacer una cara
@@ -588,7 +588,7 @@ pre: Entras en una mezquita y ves un hueco muy adornado en un muro. ¿Para qué 
 - Techos con piezas que cuelgan como estalactitas: **mocárabes**. ^3
 ! Buscar figuras humanas en una mezquita: la decoración es geometría, plantas y escritura.
 nombra: Las partes de una mezquita | 3 | patio de abluciones ; sala de oración ; muro de la quibla ; mihrab
-orden: El recorrido de una mezquita | el alminar > el patio con agua > la sala de columnas > la quibla > el mihrab
+orden: El recorrido de una mezquita | la puerta > el patio con agua > la sala de columnas > la quibla > el mihrab
 escribe: Comenta la mezquita de Córdoba. | Empieza en el siglo VIII con Abderramán I y se amplía hasta Almanzor ; Bosque de columnas con dobles arcos, de herradura abajo y de medio punto arriba ; Muro de la quibla y mihrab con mosaicos ; Dentro se construyó una catedral en el siglo XVI
 * ¿Hacia dónde se reza en una mezquita? | hacia la quibla => El muro donde está el mihrab. | hacia el patio => Es para lavarse. | hacia el alminar => Es la torre de la llamada.
 * ¿Qué arcos se superponen en Córdoba? | herradura y medio punto => Uno abajo y otro arriba. | dos apuntados => Son góticos. | dos parabólicos => Son de Gaudí.
@@ -678,7 +678,7 @@ pre: En una catedral gótica los muros son casi todo vidrio. ¿Quién lleva el p
 nombra: Lo que sostiene una catedral | 1 | bóveda de crucería ; arbotante ; contrafuerte
 parejas: Qué hace cada pieza | arbotante = recoge el empuje por fuera ; contrafuerte = lo lleva hasta el suelo ; nervio = conduce el peso de la bóveda al pilar ; vidriera = ocupa el muro que ya no sostiene
 escribe: Explica cómo consigue la catedral gótica su altura y su luz. | Arco apuntado y bóveda de crucería, que llevan el peso a los pilares ; Los arbotantes sacan el empuje fuera, hasta los contrafuertes ; El muro ya no sostiene: se abre con vidrieras ; Ejemplos: Chartres, Reims, León, Burgos
-* ¿Qué hace la pieza señalada? | Lleva el empuje de la bóveda afuera => Es un arbotante, y termina en un contrafuerte. | Recoge el agua de la lluvia => De eso se encargan las gárgolas. | Sirve solo para adornar => Decora, pero trabaja.
+* ¿Qué hace la pieza señalada? | Lleva el empuje de la bóveda afuera => Es un arbotante, y termina en un contrafuerte. | Escupe el agua de la lluvia => De eso se encargan las gárgolas. | Sirve solo para adornar => Decora, pero trabaja.
 ver: nave gotica | p arbotante ? | peso ^1
 * ¿Qué tipo de bóveda es esta? | De crucería => Arcos apuntados y nervios cruzados. | De cañón => Sería un túnel continuo. | De arista => No llevaría nervios.
 ver: boveda cruceria :: ¿Qué bóveda es? ^0
@@ -725,7 +725,7 @@ escribe: Compara la escultura románica y la gótica. | Románica: rígida, fron
 ? ¿Quién fue el Maestro Mateo? :: Escultor y arquitecto del siglo XII, autor del *Pórtico de la Gloria* de Santiago: románico que anuncia el gótico.
 guia: Fíjate en esta pintura del ábside de una iglesia.
 ver: obra tahull~ | m 12 2 76 74 ambar | f 34 4 30 30 | f 4 4 92 62 ^1
-paso: ¿A quién representa la figura central? | A Cristo como señor del mundo => Es un pantocrátor, dentro de la mandorla. | A un rey de la época => Lleva nimbo y las letras alfa y omega. | Al pintor de la obra => No hay autorretratos en el Románico.
+paso: ¿A quién representa la figura central? | A Cristo como señor del mundo => Es un pantocrátor, dentro de la mandorla. | A un rey de la época => Lleva nimbo y las letras alfa y omega. | Al pintor de la obra => El pintor románico casi nunca se retrata.
 paso: ¿Por qué es tan plano y simétrico? | Porque enseña una idea, no copia => El arte románico es simbólico. | Porque el color se ha borrado => Los colores se conservan muy bien. | Porque representa una noche => El fondo son bandas de color, sin lugar real.
 paso: ¿De qué estilo es? | Románico => Símbolo, jerarquía y enseñanza. | Gótico => Tendría volumen y gestos humanos. | Renacentista => Tendría perspectiva y anatomía.
 fin: Símbolo, jerarquía y enseñanza: pintura románica.
@@ -767,7 +767,7 @@ escribe: Compara la pintura de Giotto con la de Van Eyck. | Giotto: siglo XIV, f
 * ¿Dónde se pinta con óleo en capas finísimas hacia 1434? | en Flandes => Con Van Eyck. | en Castilla => Llegará por influencia. | en Bizancio => Allí domina el mosaico.
 * ¿Qué hay en la tabla derecha de *El jardín de las delicias*? | el infierno => Con instrumentos que torturan. | el paraíso => Es la izquierda. | el placer => Es el centro.
 * ¿Qué obra es de Rogier van der Weyden? | *El Descendimiento* => Está en el Prado. | *La Trinidad* => Es de Masaccio. | *La Gioconda* => Es de Leonardo.
-* ¿Dónde se refleja el pintor en *El matrimonio Arnolfini*? | en el espejo => Se ven dos personas entrando. | en la lámpara => Tiene una vela. | en la ventana => Da la luz.
+* ¿Dónde se cree que aparece el pintor en *El matrimonio Arnolfini*? | en el espejo => Se ven dos personas entrando, y una puede ser él. | en la lámpara => Tiene una vela. | en la ventana => Da la luz.
 ? ¿Qué aporta Giotto a la pintura? :: Volumen, espacio y emoción humana, frente al fondo dorado y las figuras planas.
 ? ¿Qué técnica permite a Van Eyck tanto detalle? :: El óleo, que seca despacio y se aplica en capas finas.
 ? ¿Qué rasgos tiene la pintura de Jan van Eyck? :: Flandes, siglo XV: óleo, detalle minucioso, texturas y símbolos. *El matrimonio Arnolfini*.
@@ -848,7 +848,7 @@ pre: En «La última cena», todos se agitan menos uno. ¿Para qué sirve? | Par
 - Orden, equilibrio y admiración por la Antigüedad: Renacimiento puro. ^4
 ! Decir que la perspectiva «ya la usaban» los egipcios: ellos usaban el tamaño para indicar importancia.
 escribe: Comenta *La escuela de Atenas*, de Rafael. | Fresco en las estancias del Vaticano, hacia 1510, para Julio II ; Perspectiva central: el punto de fuga cae entre Platón y Aristóteles ; Platón señala arriba y Aristóteles, la tierra ; Equilibrio, arquitectura clásica y retratos de artistas de su tiempo
-* ¿Qué técnica borra el contorno de esta boca? | El sfumato => Capas finísimas que pasan de la luz a la sombra. | El fresco => Es pintura sobre yeso húmedo; esto es óleo. | El tenebrismo => Sería un contraste fuerte, no suave.
+* ¿Qué técnica borra el contorno de esta boca? | El sfumato => Capas finísimas que pasan de la luz a la sombra. | El fresco => Es pintura sobre cal húmeda; esto es óleo. | El tenebrismo => Sería un contraste fuerte, no suave.
 ver: obra gioconda~ | z 34 15 28 26 ^1
 * ¿Qué manda en la pintura de Botticelli? | la línea => El dibujo elegante. | la mancha => Es más veneciana. | la sombra => Es de Caravaggio.
 * ¿Quiénes están en el centro de *La escuela de Atenas*? | Platón y Aristóteles => Uno señala arriba y otro abajo. | Sócrates y Hume => Hume es del XVIII. | Miguel Ángel y Bernini => Bernini nace después.
@@ -876,7 +876,7 @@ idea: Dentro del bloque hay un gigante. Solo hay que quitar lo que sobra.
 - Techo de la **Capilla Sixtina**. Cuatro años pintando en un andamio. ^0
 - Todo el cuadro está en ese hueco. ^1
 - Adán espera, tumbado. ^2
-- Dios viene volando. Los cuerpos son de escultor: volumen y músculo, la **terribilità**. ^3
+- Dios viene volando. Los cuerpos son de escultor, y tienen una fuerza que impresiona: la **terribilità**. ^3
 ## Florencia, 1401: un concurso
 % galeria paraiso Ghiberti: un relieve con fondo, como un cuadro ; florencia Y su rival construyó la cúpula
 - **Lorenzo Ghiberti** ganó a **Brunelleschi** el concurso para unas puertas del baptisterio. ^0
@@ -931,7 +931,7 @@ escribe: Comenta el monasterio de El Escorial. | Felipe II, entre 1563 y 1584, d
 * ¿Qué reúne El Escorial? | palacio, monasterio y panteón => Por orden de Felipe II. | mercado, teatro y termas => Sería una ciudad romana. | mezquita, baños y jardín => Recuerda a la Alhambra.
 * ¿De qué parece hecha una fachada plateresca? | de plata trabajada => De ahí el nombre. | de cristal soplado => Es del XIX. | de barro cocido => Es el mudéjar.
 ? ¿Qué es el estilo herreriano? :: El de El Escorial: líneas rectas, granito, pizarra y casi ningún adorno.
-? ¿Qué es una planta central en arquitectura? :: La que se organiza alrededor de un centro y mide lo mismo por todos los lados.
+? ¿Qué es una planta central en arquitectura? :: La que se organiza alrededor de un centro y no a lo largo de un eje, como un círculo o una cruz de brazos iguales.
 ? ¿Qué es el estilo plateresco? :: Arquitectura española de principios del XVI, con fachadas de adorno menudo, como obra de platería. Universidad de Salamanca.
 ? ¿Quién fue Bramante? :: Arquitecto del Cinquecento, autor del templete de *San Pietro in Montorio* y del primer proyecto de San Pedro.
 
@@ -1167,7 +1167,7 @@ pre: En «Las meninas», el espejo refleja a los reyes. ¿Dónde tendrían que e
 - Parece una escena de trabajo. ^1
 - Pero lo importante está al fondo, en la luz. ^2
 - Y pinta algo que nadie había pintado así: el **movimiento**. ^3
-! Atribuir el tenebrismo a Velázquez en toda su obra: solo aparece en su etapa sevillana.
+! Atribuir el tenebrismo a Velázquez en toda su obra: es de su etapa sevillana y de los primeros años en Madrid.
 clasifica: ¿Quién lo pintó? | Velázquez: Las hilanderas, La rendición de Breda ; Caravaggio: La vocación de san Mateo ; Rembrandt: La ronda de noche
 escribe: Comenta *Las meninas*. | Óleo sobre lienzo, 1656, Museo del Prado ; La infanta Margarita, sus damas, el pintor y los reyes en el espejo ; Perspectiva aérea: el aire desdibuja lo lejano; pincelada suelta ; Juega con quién mira a quién y defiende la nobleza de la pintura
 * ¿Qué se refleja en el espejo de *Las meninas*? | los reyes => Felipe IV y Mariana. | el pintor => Está de pie, a la izquierda. | la infanta => Está en el centro.
@@ -1206,7 +1206,7 @@ idea: Lágrimas de cristal, monjes de blanco y un limón que casi se huele.
 - **Alonso Cano** (siglo XVII): Granada. Pintor, escultor y arquitecto; belleza delicada. *Inmaculada* del facistol. ^1
 - **Luisa Roldán**, «la Roldana»: primera escultora de cámara del rey en España. ^2
 - **Francisco Salzillo** (siglo XVIII): Murcia. Pasos de Semana Santa, entre el Barroco y el Rococó. *La oración en el huerto*. ^2
-pre: Una talla de Cristo tiene ojos de cristal y heridas muy realistas. ¿Qué busca? | Que quien reza se conmueva => Es el realismo de Gregorio Fernández. | Que se vea bien la madera => La cubren de pintura. | Que recuerde a Grecia => Allí el rostro no sufre.
+pre: Una talla de Cristo tiene ojos de cristal y heridas muy realistas. ¿Qué busca? | Que quien reza se conmueva => Es el realismo de Gregorio Fernández. | Que se vea bien la madera => La cubren de pintura. | Que recuerde a Grecia => Allí el rostro casi nunca sufre.
 ## España: verdad y dulzura
 % galeria meninas Velázquez: pinta el aire ; murillo Murillo: la Inmaculada que sube ; murillo-n Murillo: niños de la calle
 - **Velázquez**: de sombras duras en Sevilla a manchas sueltas en la corte. **Perspectiva aérea**: lo lejano se ve borroso. ^0
@@ -1730,11 +1730,11 @@ pre: Un reloj blando cuelga de una rama. ¿Por qué inquieta tanto? | Porque es 
 ! Llamar surrealista a todo lo raro: el Surrealismo busca el inconsciente y los sueños.
 > Definir un ismo con fecha, rasgos y autor, o caracterizar a Picasso, Dalí, Miró, Matisse o Kandinsky.
 clasifica: ¿De qué vanguardia hablamos? | Cubismo: varios puntos de vista, Juan Gris ; Surrealismo: sueños, Dalí ; Abstracción: sin figura, Mondrian ; Dadaísmo: provocación, Duchamp
-escribe: Explica qué es un *ready-made* y qué quiere el Surrealismo. | Duchamp elige un objeto corriente y lo presenta como arte: *Fuente*, 1917 ; Dadá se burla de la razón tras la Primera Guerra Mundial ; El Surrealismo, desde 1924, busca el inconsciente y el sueño, con Freud ; Dalí pinta con detalle lo imposible; Miró usa signos
+escribe: Explica qué es un *ready-made* y qué quiere el Surrealismo. | Duchamp elige un objeto corriente y lo presenta como arte: *Fuente*, 1917 ; Dadá nace en plena Primera Guerra Mundial y se burla de la razón que llevó a ella ; El Surrealismo, desde 1924, busca el inconsciente y el sueño, con Freud ; Dalí pinta con detalle lo imposible; Miró usa signos
 * ¿Por qué un urinario puede ser arte? | Porque importa la idea y la elección => Es el *ready-made* de Duchamp. | Porque es un objeto muy bello => Precisamente no iba de belleza. | Porque es una pieza antigua => Era un objeto industrial nuevo.
 hueco: Un objeto corriente que el artista elige y presenta como arte se llama [ready-made/ready made/readymade]. => En inglés, «ya hecho».
 * Un artista firma una pala de nieve y la cuelga en una sala. ¿Qué es? | un *ready-made* => Objeto elegido, no hecho. | un *collage* => No hay nada pegado. | un *dripping* => No hay pintura.
-* ¿En qué autor se apoya el Surrealismo? | en Freud => El inconsciente. | en Marx => No es la base. | en Newton => Es de física.
+* ¿En qué autor se apoya el Surrealismo? | en Freud => El inconsciente. | en Marx => Interesó a varios, pero no es la base. | en Newton => Es de física.
 ? ¿Qué es un *ready-made*? :: Un objeto corriente que el artista elige y presenta como arte, como la *Fuente* de Duchamp, de 1917.
 ? ¿De dónde saca sus imágenes el surrealismo? :: De los sueños y del inconsciente, a partir de las ideas de Freud.
 ? ¿Qué es el Dadaísmo? :: Movimiento nacido en Zúrich en 1916 que se burla del arte y la razón. Tzara y Duchamp.
@@ -1804,7 +1804,7 @@ idea: Una casa sobre pilares y otra encima de una cascada.
 - **Frank Lloyd Wright** no pone la casa frente a la cascada: la pone **encima**. ^0
 - Terrazas que salen al aire, los **voladizos**. ^2
 - Eso es arquitectura **orgánica**: edificio y naturaleza, juntos. ^3
-- **Mies van der Rohe** va a lo contrario: acero, vidrio y nada más. «Menos es más». Su Pabellón de Barcelona es de 1929. ^3
+- **Mies van der Rohe** va a lo contrario: acero, vidrio y ningún adorno. «Menos es más». Su Pabellón de Barcelona es de 1929. ^3
 pre: Una casa es una caja de acero y vidrio, sin un solo adorno. ¿Quién la firma? | Mies van der Rohe => «Menos es más». | Frank Lloyd Wright => Buscaría unirla con la roca y el agua. | Antoni Gaudí => Llenaría la casa de curvas.
 ## Siglo XX: máquina o paisaje
 % galeria bauhaus Gropius: vidrio y función ; cascada Wright: la casa y el río ; gugg Gehry: titanio que se mueve
@@ -1955,7 +1955,7 @@ parejas: Artista y obra | Sofonisba Anguissola = retratos en la corte de Felipe 
 escribe: Caracteriza la obra de Luisa Roldán y de Berthe Morisot. | La Roldana: Barroco andaluz, barro y madera policromada, escultora de cámara ; Escenas delicadas y pequeñas de gran detalle ; Morisot: impresionista desde la primera exposición, de 1874 ; Pinta la vida íntima con pincelada suelta, desde dentro
 * ¿Qué cuenta el hueco entre las manos? | La separación => La juventud pierde lo que quiere. | Un reencuentro => El hombre se aleja, no vuelve. | Un baile => La figura de rodillas suplica.
 ver: obra madura~ | z 52 36 22 22 ^1
-* ¿Con qué materiales trabaja la Roldana? | barro y madera => Escenas pequeñas y tallas. | hierro y vidrio => Son del XIX. | bronce y titanio => No son de su época.
+* ¿Con qué materiales trabaja la Roldana? | barro y madera => Escenas pequeñas y tallas. | hierro y vidrio => No los usa en sus figuras. | bronce y titanio => El titanio llega siglos después.
 * ¿Para qué encargan el retrato de María Antonieta con sus hijos? | para mejorar su imagen => Es propaganda. | para venderlo => No era el fin. | para una iglesia => Es un retrato de corte.
 * ¿Por qué pintan Morisot y Cassatt escenas de casa? | era su espacio permitido => No podían ir solas a los cafés. | era lo que mandaba el rey => Francia ya no lo tenía. | era lo más fácil => No lo es.
 ? ¿Qué escultora trabajó para Carlos II y Felipe V? :: Luisa Roldán, la Roldana.
@@ -1993,8 +1993,8 @@ clasifica: ¿Artista o tema? | Artista: Artemisia Gentileschi, Luisa Roldán, Ma
 orden: De más antigua a más reciente | Sofonisba Anguissola > Artemisia Gentileschi > Luisa Roldán > Berthe Morisot > Maruja Mallo > Zaha Hadid
 escribe: Comenta *Maman*, de Louise Bourgeois. | Araña de bronce, acero y mármol, de 1999, de unos 9 m ; Homenaje a su madre, que reparaba tapices ; Protege y a la vez da miedo ; Se puede pasar por debajo: el espectador entra en la obra
 * ¿Qué denunciaron las Guerrilla Girls? | Que había muchas más mujeres desnudas que artistas => Lo contaron sala por sala. | Que los museos cobraban una entrada muy cara => No era su tema. | Que se exponía poco arte antiguo => Hablaban de las salas de arte moderno.
-* ¿Qué representa la araña *Maman*? | a la madre de la artista => Tejía y protegía. | a una diosa griega => Aracne es otra historia. | a la ciudad de Bilbao => Solo está allí.
-* ¿Quién hizo de su propia vida el tema de su pintura? | Frida Kahlo => Con muchos autorretratos. | Zaha Hadid => Es arquitecta. | Louise Bourgeois => Es sobre todo escultora.
+* ¿Qué representa la araña *Maman*? | a la madre de la artista => Tejía y protegía. | a una diosa griega => Aracne es otra historia. | a la ciudad de Bilbao => Allí hay una, y en otras ciudades también.
+* ¿Qué pintora se retrató a sí misma una y otra vez? | Frida Kahlo => Con muchos autorretratos. | Zaha Hadid => Es arquitecta. | Louise Bourgeois => Es sobre todo escultora.
 * ¿Qué hizo Maruja Mallo? | pintar ferias y máquinas => En la generación del 27. | fundar la Bauhaus => Es Gropius. | dirigir el Prado => No lo hizo.
 ? ¿Quiénes fueron las Sinsombrero? :: Artistas e intelectuales de la generación del 27, como Maruja Mallo, Concha Méndez o Margarita Manso.
 ? ¿Quién fue la primera mujer con el premio Pritzker de arquitectura? :: Zaha Hadid, en 2004.
@@ -2031,7 +2031,7 @@ escribe: Explica cómo cambió la fotografía la manera de ver. | Niépce, hacia
 ver: obra daguerre~ | f 26 78 12 18 ^1
 * ¿Qué demostró Muybridge con sus cámaras? | que el caballo vuela un instante => Con las cuatro patas en el aire. | que el caballo ve en color => No lo estudió. | que el caballo corre de lado => No es eso.
 * ¿Quién retrata a la *Madre migrante*? | Dorothea Lange => En 1936. | Gerda Taro => Fotografía la guerra de España. | Alice Guy => Hace cine.
-* ¿Cuánto tardó la primera fotografía de Niépce? | horas de sol => Por eso es borrosa. | un segundo => Eso llegó mucho después. | un año entero => No tanto.
+* ¿Cuánto tardó la primera fotografía de Niépce? | horas de sol => La placa era muy poco sensible. | un segundo => Eso llegó mucho después. | un año entero => No tanto.
 ? ¿Qué demostró Muybridge con sus fotos de un caballo? :: Que hay un instante en que las cuatro patas están en el aire.
 ? ¿Cómo influyó la fotografía en la pintura? :: La liberó de copiar la realidad y abrió el camino al impresionismo y a las vanguardias.
 ? ¿Qué es un daguerrotipo? :: Una fotografía única sobre una placa de metal, inventada por Daguerre hacia 1838.
@@ -2060,7 +2060,7 @@ pre: La cámara mira a un niño desde muy arriba. ¿Qué te hace pensar de él? 
 orden: Imágenes que cambian el arte | Niépce fija la primera fotografía conservada: hacia 1826 > Daguerrotipo: 1839 > Los Lumière proyectan cine: 1895 > Méliès inventa trucos: *Viaje a la Luna*, 1902 > Eisenstein: el montaje, *El acorazado Potemkin*, 1925 > Buñuel y Dalí: *Un perro andaluz*, 1929
 parejas: Planos de cine | Plano general = sitúa el lugar ; Primer plano = muestra una emoción ; Picado = desde arriba: empequeñece ; Contrapicado = desde abajo: da poder
 escribe: Explica tres recursos del lenguaje del cine con un ejemplo. | Plano y ángulo: el picado empequeñece, el contrapicado engrandece ; Montaje: dos planos juntos crean una idea; Eisenstein, *El acorazado Potemkin* ; Trucos: Méliès, *Viaje a la Luna* ; La luz y los decorados: expresionismo alemán
-* ¿Qué aporta Eisenstein al cine? | El montaje como lenguaje => Juntar dos planos crea una idea nueva. | Las películas en color => Llegaron después y no son suyas. | Las primeras películas con sonido => Se extienden a partir de 1927.
+* ¿Qué aporta Eisenstein al cine? | El montaje como lenguaje => Juntar dos planos crea una idea nueva. | Las películas en color => No es cosa suya. | Las primeras películas con sonido => Se extienden a partir de 1927.
 * ¿Qué efecto tiene un contrapicado? | Da poder al personaje => Se le mira desde abajo. | Hace pequeño al personaje => Es lo que consigue un picado. | Muestra dónde ocurre la escena => De eso se encarga el plano general.
 * ¿Qué plano enseña solo un rostro? | el primer plano => Dice qué siente. | el plano general => Enseña el lugar. | el plano americano => Llega a las rodillas.
 * ¿Quién usa trucos en *Viaje a la Luna*? | Méliès => Había sido mago. | Lumière => Filma la realidad. | Eisenstein => Es de los años veinte.
@@ -2107,7 +2107,7 @@ escribe: Explica qué es el patrimonio y la diferencia entre conservar y restaur
 * ¿Quién diseñó el Ensanche de Barcelona? | Ildefonso Cerdá => Manzanas iguales, con las esquinas cortadas. | Georges Haussmann => Reformó París. | Ebenezer Howard => Propuso la ciudad jardín.
 ver: trama orto ^0
 * ¿Qué propone la ciudad de los quince minutos? | tenerlo todo cerca => Andando o en bici. | separar las zonas => Es Le Corbusier. | vivir en el campo => Es más la ciudad jardín.
-* ¿Cómo se construyó el Crystal Palace? | con piezas prefabricadas => De hierro y vidrio. | con sillares de piedra => Sería un acueducto. | con ladrillo de barro => Sería un zigurat.
+* ¿Cómo se construyó el Crystal Palace? | con piezas prefabricadas => De hierro y vidrio. | con sillares de piedra => Así se hacían los acueductos. | con ladrillo de barro => Así se hacían los zigurats.
 * ¿Qué plano urbano tiene calles en ángulo recto? | la cuadrícula => Es muy ordenado. | el irregular => Es el medieval. | el radial => Sale de un centro.
 ? ¿Qué diferencia a la museología de la museografía? :: La museología piensa para qué sirve un museo; la museografía, cómo se muestra lo que hay.
 ? ¿Qué condiciones cumple una buena restauración? :: No inventa, lo añadido se distingue de cerca y se puede quitar.

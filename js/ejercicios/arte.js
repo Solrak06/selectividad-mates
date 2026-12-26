@@ -16,7 +16,7 @@ caso: Una figura de mármol se puede rodear. Apoya el peso en una pierna, la otr
 r: ¿Qué dos palabras la describen? | Bulto redondo y contrapposto | Relieve y escorzo => El relieve sale de un fondo: no se puede rodear. | Bulto redondo y sfumato => El sfumato es de la pintura: bordes que se difuminan.
 s: Se puede rodear: bulto redondo.
 s: Peso en una pierna y ejes que se compensan: contrapposto.
-s: Escorzo y sfumato son palabras de pintura.
+s: El sfumato es de pintura, y el escorzo se usa sobre todo en ella.
 clave: Antes de elegir la palabra, decide si es edificio, escultura o pintura.
 caza: Palabras exactas | Todo hueco en un muro es ((un vano)). El dibujo de un edificio visto desde arriba es [[el alzado => la planta => El alzado es la fachada vista de frente.]]. El contraste fuerte de luz y sombra es ((claroscuro)). Un cuerpo que se ve de frente, acortado, está en [[perspectiva aérea => escorzo => La perspectiva aérea es el color que se apaga a lo lejos.]]. Un retablo tenía la función de ((enseñar y llevar a la oración)).
 
@@ -37,7 +37,7 @@ s: El conjunto es un Pantocrátor con el Tetramorfos.
 s: El ángel es Mateo; el león, Marcos; el toro, Lucas; el águila, Juan.
 s: La gente no sabía leer: reconocía a cada uno por su símbolo.
 clave: Ángel, Mateo. León, Marcos. Toro, Lucas. Águila, Juan.
-caza: Técnicas y muebles | En el fresco se pinta sobre ((yeso húmedo)). Cada piedrecita de un mosaico es [[una talla => una tesela => La talla es la madera o la piedra trabajada.]]. Una pintura de tres tablas es ((un tríptico)). El adorno que mezcla plantas, animales y seres raros es [[la gárgola => el grutesco => La gárgola es el desagüe con forma de monstruo.]]. El tenebrismo es un claroscuro ((muy extremo)).
+caza: Técnicas y muebles | En el fresco se pinta sobre ((cal húmeda)). Cada piedrecita de un mosaico es [[una talla => una tesela => La talla es la madera o la piedra trabajada.]]. Una pintura de tres tablas es ((un tríptico)). El adorno que mezcla plantas, animales y seres raros es [[la gárgola => el grutesco => La gárgola es el desagüe con forma de monstruo.]]. El tenebrismo es un claroscuro ((muy extremo)).
 
 # primeras-civilizaciones
 caso: Dos pinturas de la Prehistoria. En una hay bisontes grandes, de varios colores, solos, en el fondo de una cueva. En otra, figuras humanas pequeñas, de un solo color, cazan juntas en un abrigo al aire libre.
@@ -115,7 +115,7 @@ s: La cúpula es media esfera, y el cilindro de debajo tiene la altura del radio
 s: Es un símbolo del cielo, y el óculo, del sol.
 s: Se sostiene porque el hormigón es más ligero arriba y los casetones le quitan peso.
 clave: El Panteón se entiende por dentro. Un templo griego, por fuera.
-caza: La cara del poder | El hueco de arriba del Panteón es ((el óculo)). La cúpula es de [[mármol => hormigón => Un invento romano.]]. El retrato romano de la República mostraba [[la cara perfecta => las arrugas => La experiencia era un valor.]]. El *Augusto de Prima Porta* imita la postura del ((*Doríforo*)). La columna de Trajano cuenta [[la vida de un dios => una guerra => Las campañas de la Dacia, en una espiral.]].
+caza: La cara del poder | El hueco de arriba del Panteón es ((el óculo)). La cúpula es de [[mármol => hormigón => Nadie lo había llevado tan lejos.]]. El retrato romano de la República mostraba [[la cara perfecta => las arrugas => La experiencia era un valor.]]. El *Augusto de Prima Porta* imita la postura del ((*Doríforo*)). La columna de Trajano cuenta [[la vida de un dios => una guerra => Las campañas de la Dacia, en una espiral.]].
 
 # medieval
 caso: En una iglesia hay arcos de herradura, muros de sillares, poca luz y capiteles con Daniel entre los leones. Es del siglo VII.
@@ -185,7 +185,7 @@ s: Las líneas paralelas se cierran en un punto de fuga.
 s: Ese punto está a la altura de quien mira: la pared se abre para ti.
 s: Brunelleschi había descubierto la regla pocos años antes.
 clave: La perspectiva pone al espectador en el centro del cuadro.
-caza: Florencia mide el mundo | La cúpula de la catedral de Florencia es de ((Brunelleschi)). La levantó sin [[ladrillos => una cimbra que llegara al suelo => No había madera para un andamio así.]]. Tiene ((dos cúpulas, una dentro de otra)). La familia que pagó buena parte de ese arte fue [[los Borbones => los Médici => Banqueros de Florencia.]]. En el Renacimiento la medida de todo es [[Dios => el ser humano => Es el humanismo.]].
+caza: Florencia mide el mundo | La cúpula de la catedral de Florencia es de ((Brunelleschi)). La levantó sin [[ladrillos => una cimbra que llegara al suelo => No había madera para un andamio así.]]. Tiene ((dos cúpulas, una dentro de otra)). La familia que pagó buena parte de ese arte fue la de [[los Borbones => los Médici => Banqueros de Florencia.]]. En el Renacimiento la medida de todo es [[Dios => el ser humano => Es el humanismo.]].
 
 # gran-pintura
 caso: En un fresco, dos hombres caminan en el centro. Uno señala al cielo y el otro extiende la mano hacia el suelo.
@@ -438,7 +438,7 @@ caza: Un encargo | Guernica fue bombardeada el 26 de abril de ((1937)) por [[la 
 
 # arquitectura-xx
 caso: Una casa blanca sobre pilares finos, con ventanas en banda, jardín en el tejado y tabiques donde se quiera.
-r: ¿De quién es? | De Le Corbusier | De Wright => Su casa de la cascada se funde con la roca. | De Gaudí => No usa líneas rectas.
+r: ¿De quién es? | De Le Corbusier | De Wright => Su casa de la cascada se funde con la roca. | De Gaudí => Prefiere las curvas.
 s: Es la Villa Saboya, cerca de París.
 s: Cumple los cinco puntos: pilotis, planta libre, fachada libre, ventana corrida y cubierta jardín.
 s: Todo es posible porque sostienen los pilares y no los muros.
@@ -454,7 +454,7 @@ s: El cuadro es la huella de un movimiento: pintura de acción.
 s: Pertenece al Expresionismo abstracto, en Nueva York, tras la guerra.
 s: Con él, la capital del arte pasa de París a Nueva York.
 clave: En Pollock el tema del cuadro es haberlo pintado.
-caza: Después de 1945 | Las latas de sopa son de ((Andy Warhol)), del [[Minimalismo => pop art => El Minimalismo reduce todo a formas simples.]]. Warhol repetía la imagen para hablar de ((el consumo)). En el arte conceptual lo que importa es [[el material => la idea => La obra puede ser hasta una instrucción escrita.]]. El Guggenheim de Bilbao, de ((1997)), es de [[Zaha Hadid => Frank Gehry => Está cubierto de titanio.]].
+caza: Después de 1945 | Las latas de sopa son de ((Andy Warhol)), del [[Minimalismo => pop art => El Minimalismo reduce todo a formas simples.]]. Warhol repetía la imagen para hablar ((del consumo)). En el arte conceptual lo que importa es [[el material => la idea => La obra puede ser hasta una instrucción escrita.]]. El Guggenheim de Bilbao, de ((1997)), es de [[Zaha Hadid => Frank Gehry => Está cubierto de titanio.]].
 
 # mujeres-arte
 caso: Un manual antiguo dice: «No hubo grandes mujeres artistas porque tenían menos talento».

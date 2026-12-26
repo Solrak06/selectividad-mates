@@ -61,7 +61,7 @@ s: Además encajan las costas, las rocas y las marcas de glaciares.
 s: Todo junto apunta a un solo continente: Pangea.
 s: En 1912 no le creyeron, porque no supo decir qué fuerza los movía. Hoy se sabe: el calor del interior.
 clave: Una buena idea necesita pruebas y también un motor.
-caza: La Tierra por dentro | Las capas son corteza, ((manto)) y núcleo. La más gruesa es [[la corteza => el manto => La corteza es finísima, como la piel de una manzana.]]. El manto es [[líquido => sólido, aunque fluye muy despacio => Como un plástico caliente.]]. Las placas son trozos de ((litosfera)). Se mueven unos [[kilómetros => centímetros => Más o menos como crecen las uñas.]] al año.
+caza: La Tierra por dentro | Las capas son corteza, ((manto)) y núcleo. La más grande es [[la corteza => el manto => Ocupa más de cuatro quintas partes. La corteza es finísima, como la piel de una manzana.]]. El manto es [[líquido => sólido, aunque fluye muy despacio => Como un plástico caliente.]]. Las placas son trozos de ((litosfera)). Se mueven unos [[kilómetros => centímetros => Más o menos como crecen las uñas.]] al año.
 
 # bordes-placa
 caso: En el mapa ves una fila de volcanes, terremotos profundos y una fosa en el mar, junto a la costa de Chile.
@@ -129,7 +129,7 @@ caso: Hoy la insulina para la diabetes la fabrican bacterias en grandes tanques.
 r: ¿Cómo aprende una bacteria a hacer insulina humana? | Le ponen el gen humano | La alimentan con insulina => Se la comería, no la fabricaría. | La cruzan con células humanas => No pueden reproducirse entre sí.
 s: Se corta el gen de la insulina humana.
 s: Se pega en un anillo de ADN, un plásmido.
-s: El plásmido entra en la bacteria, que lo lee como suyo: el código es el mismo en todos los seres vivos.
+s: El plásmido entra en la bacteria, que lo lee como suyo: el código es el mismo en casi todos los seres vivos.
 s: Las bacterias se multiplican y la insulina se separa y se limpia.
 clave: Funciona porque el idioma del ADN es universal.
 caza: Del texto a la proteína | El ADN tiene forma de ((doble hélice)). La A se une con [[la C => la T => Y la C con la G.]]. La copia que sale del núcleo es ((el ARN mensajero)). La proteína se fabrica en [[el núcleo => el ribosoma => Fuera del núcleo.]]. La PCR sirve para ((hacer muchas copias)) y CRISPR, para [[ver el ADN => cortar el ADN en un sitio elegido => Son como unas tijeras guiadas.]].

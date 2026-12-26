@@ -106,7 +106,7 @@ pre: Una patinadora encoge los brazos y gira más rápido. ¿Qué parte de la hi
 % dib 100 56 | poli azul 2,36 98,36 98,50 2,50 & bola n1 24 10 5 gris & bola n2 32 8 6.4 gris & bola n3 40 10 5 gris & ico z 32 21 4.4 ambar zap & ico s 88 9 6 ambar sun & t 60 10 gases :: Una Tierra joven: gases, rayos y mucho sol | bola a 52 22 1.8 rojo & bola b 58 26 1.8 verde & bola c 64 21 1.8 lila & bola d 70 27 1.8 rojo & bola e 76 22 1.8 verde & t 64 32 aminoácidos :: La energía junta átomos: Miller y Urey lo lograron en un matraz | mueve a 47 42 & mueve b 51 40 & mueve c 54 43 & mueve d 50 45 & mueve e 46 45.6 :: Caen al agua y se van reuniendo | +arco 50 43 7.4 0 360 blanco & t 70 43 una membrana :: Cuando algo las encierra, hay una primera célula. El camino entero aún no se conoce
 - **Oparin** y **Haldane** propusieron que las primeras moléculas de la vida salieron de gases con la energía de rayos y sol. ^1
 - **Miller y Urey** lo imitaron en un matraz en 1953 y obtuvieron **aminoácidos**. ^1
-- La **panspermia** dice que esas moléculas llegaron del espacio. ^2
+- La **panspermia** dice que la vida llegó del espacio. También pudieron llegar solo sus moléculas. ^2
 - Aún no se conoce el camino completo hasta la primera célula. ^3
 ## Dónde buscar vida fuera
 % cielo zona
@@ -313,7 +313,7 @@ idea: La energía pasa de largo y se va gastando; la materia da vueltas.
 % dib 100 56 | linea 2 37 98 37 tierra & linea 4 37 3 27 verde & linea 7 37 7 24 verde & linea 10 37 11 26 verde & linea 13 37 12 23 verde & linea 16 37 17 27 verde & ico s 10 8 5 ambar sun & t 10 43 productor :: La hierba fabrica su materia con luz | flecha 19 30 26 30 tinta & ico c 33 30 6 ambar rabbit & t 33 43 primario :: El conejo se la come: la flecha va hacia quien come | flecha 40 30 48 30 tinta & ico l 56 29 7 naranja cat & t 56 43 secundario :: Y el lince se come al conejo | flecha 64 30 77 30 tinta & ico d 85 30 6 lila bug & t 85 43 descomponedores & linea 85 46 85 51 lila & linea 85 51 10 51 lila & flecha 10 51 10 46 lila :: Bacterias y hongos deshacen los restos y devuelven los nutrientes al suelo
 - Los **productores** fabrican su materia con luz. ^0
 - Los **consumidores primarios** comen plantas. ^1
-- Los **secundarios** comen animales. ^2
+- Los **secundarios** comen animales que comen plantas. ^2
 - Los **descomponedores** deshacen los restos y devuelven los nutrientes al suelo. ^3
 ## La energía se queda por el camino
 % trofica 20000 | 2000 | 200 | 20
@@ -439,7 +439,7 @@ escribe: Compara una célula procariota con una eucariota y di cómo se clasific
 * ¿En qué se basan los tres dominios de la vida? | En comparar el ADN => Bacterias, arqueas y eucariotas. | En el tamaño del cuerpo => No sirve para clasificar. | En el lugar donde viven => El hábitat no indica parentesco.
 ver: arbol Seres vivos > Bacterias ; Arqueas ; Eucariotas ^0
 * ¿Dónde se obtiene la energía de los alimentos en la célula? | en las mitocondrias => Es la respiración celular. | en el núcleo => Guarda el ADN. | en la membrana => Controla lo que pasa.
-* Una célula no tiene núcleo. ¿Qué es? | procariota => Como una bacteria. | eucariota => Tiene núcleo. | vegetal => Es eucariota.
+* Un ser vivo es una sola célula sin núcleo. ¿Cómo es esa célula? | procariota => Como una bacteria. | eucariota => Tiene núcleo. | vegetal => Es eucariota.
 * ¿Qué decide lo que entra en una célula? | la membrana => Deja pasar unas cosas y otras no. | el ribosoma => Fabrica proteínas. | el ADN => Guarda la información.
 ? ¿Qué diferencia una célula procariota de una eucariota? :: La eucariota tiene núcleo; la procariota, no.
 ? ¿Cuáles son los tres dominios de los seres vivos? :: Bacterias, arqueas y eucariotas.
@@ -469,7 +469,7 @@ idea: Cuatro letras que se copian, se leen de tres en tres y se pueden cortar y 
 pre: Un laboratorio quiere cambiar una sola letra de un gen. ¿Qué usa? | CRISPR => Corta el ADN en un punto elegido. | La PCR => Copia ADN, no lo cambia. | Un antibiótico => Mata bacterias.
 ## Así se fabrica insulina
 % plasmido corta | pega | entra | fabrica
-- Se corta el gen humano de la insulina y un anillo de ADN de bacteria. ^0
+- Se copia el gen humano de la insulina y se corta un anillo de ADN de bacteria. ^0
 - Se pegan. ^1
 - El anillo entra en una bacteria. ^2
 - Ella y sus descendientes fabrican la insulina. ^3
@@ -482,7 +482,7 @@ ver: cadena [dna] Gen > [scroll-text] ARN mensajero > [circle-help] ¿? ^2
 * Una hebra de ADN dice ATG. ¿Qué dice la otra? | TAC => A con T, y G con C. | ATG => Sería igual, y no lo es. | UAC => La U es del ARN.
 * ¿Dónde se fabrican las proteínas? | en el ribosoma => Lee la copia de tres en tres. | en la membrana => Es la frontera. | en la mitocondria => Da energía.
 * La policía encuentra una gota de sangre mínima. ¿Qué técnica hace falta primero? | la PCR => Hace millones de copias. | CRISPR => Corta el ADN. | una vacuna => Enseña a las defensas.
-? ¿Qué es un gen? :: Un trozo de ADN con la información para fabricar una proteína.
+? ¿Qué es un gen? :: Un trozo de ADN con la información para fabricar una molécula de la célula, casi siempre una proteína.
 ? ¿Para qué sirve la PCR? :: Para copiar un fragmento de ADN millones de veces y poder analizarlo.
 ? ¿Qué permite hacer CRISPR? :: Cortar y cambiar el ADN en un punto elegido.
 
@@ -516,12 +516,12 @@ pre: Dejas el antibiótico a medias porque ya te encuentras bien. ¿Qué bacteri
 - Las **vacunas** enseñan a las defensas sin pasar la enfermedad. ^5
 ! Decir que las bacterias se vuelven resistentes *para* defenderse. Ya había resistentes, y el antibiótico las selecciona.
 orden: Cómo actúa la selección natural | Hay individuos distintos > El ambiente aprieta > Algunos sobreviven más > Tienen más descendencia > La población cambia
-clasifica: ¿Qué sirve? | Contra bacterias: antibiótico ; Contra virus: antiviral, vacuna antes del contagio ; Contra los dos: lavarse las manos
+clasifica: ¿Qué sirve? | Contra bacterias: antibiótico ; Contra virus: antiviral ; Contra los dos: lavarse las manos, vacuna antes del contagio
 escribe: «Las bacterias se acostumbran al antibiótico». Corrige la frase con la selección natural. | No se acostumbra cada bacteria: algunas ya eran resistentes por una mutación ; El antibiótico mata a las demás ; Las resistentes se reproducen y quedan más
 * Una jirafa tiene el cuello largo. ¿Cómo lo explica la selección natural? | Las de cuello largo dejaron más crías => Comían mejor y sobrevivían más. | Lo estiraron y lo heredaron sus hijos => Lo adquirido en vida no se hereda así. | Lo necesitaban, así que les creció => La evolución no tiene un propósito.
 ver: dib 100 56 | caja t 88 34 5 34 tierra & bola h 88 12 11 verde & caja q10 10 37 11 6 naranja & linea 6 39 6 50 naranja & linea 14 39 14 50 naranja & linea 15 36 17 29 naranja & bola j10 18 29 2.4 naranja & caja q34 34 37 11 6 naranja & linea 30 39 30 50 naranja & linea 38 39 38 50 naranja & linea 39 36 41 23 naranja & bola j34 42 23 2.4 naranja & caja q60 60 37 11 6 naranja & linea 56 39 56 50 naranja & linea 64 39 64 50 naranja & linea 65 36 67 14 naranja & bola j60 68 14 2.4 naranja :: Las hay con el cuello más y menos largo ^0
 * ¿Qué necesita un virus para multiplicarse? | entrar en una célula => Solo no puede. | comer azúcar => No se alimenta. | dividirse en dos => Lo hacen las bacterias.
-* ¿Por qué se termina la caja de antibiótico? | para no dejar las más resistentes => Son las que sobrevivirían. | para no tirar pastillas => No es el motivo. | para que haga efecto antes => El efecto ya ha empezado.
+* ¿Por qué se toma el antibiótico todos los días que dice el médico? | para no dejar las más resistentes => Son las que sobrevivirían. | para no tirar pastillas => No es el motivo. | para que haga efecto antes => El efecto ya ha empezado.
 * ¿Qué hace una vacuna? | entrena a las defensas => Sin pasar la enfermedad. | mata a los virus => No los ataca ella. | cura la infección => Sirve para prevenir.
 ? ¿Quién propuso la selección natural? :: Charles Darwin y Alfred Russel Wallace.
 ? ¿Qué diferencia a un virus de una bacteria? :: La bacteria es una célula completa; el virus necesita una célula para multiplicarse.
@@ -540,7 +540,7 @@ idea: Lo que se mueve sigue, más fuerza es más aceleración y, si empujas, te 
 % dib 100 56 | linea 4 40 96 40 gris & bola b 14 33 6 azul :: En el hielo, casi sin rozamiento | mueve b 50 33 86 33 :: Sigue solo, sin que nadie empuje | caja r 86 46 20 8 tierra & flecha 80 30 68 30 rojo rozamiento :: En el suelo se para porque algo lo frena
 - Un objeto quieto sigue quieto, y uno en movimiento sigue igual, **si nadie lo empuja ni lo frena**. ^1
 - Es la **inercia**: por eso te vas hacia delante cuando el autobús frena. ^1
-- Si algo se para, es porque hay una fuerza: el rozamiento. ^2
+- Si algo se para, es porque hay una fuerza. Casi siempre, el rozamiento. ^2
 ## Segunda ley: más fuerza, más aceleración
 % dib 100 56 | caja a 20 16 12 10 azul 1 kg & flecha 28 16 48 16 rojo 10 N & t 78 16 $a=10\ \text{m/s}^2$ :: Empujas un carro ligero | caja b 20 42 16 14 naranja 2 kg & flecha 30 42 50 42 rojo 10 N & t 78 42 $a=5\ \text{m/s}^2$ :: Con el doble de masa, la mitad de aceleración
 - La **fuerza total** hace que cambie la velocidad. ^0
@@ -614,7 +614,7 @@ idea: Lo que empuja, lo que pasa y lo que estorba. Y una factura que cobra poten
 % circuito simple | abierto
 - La **pila** empuja las cargas y circula corriente. ^0
 - Si el camino se corta, se para: eso hace un **interruptor**. ^1
-- **Voltaje** ($V$): lo que empuja. **Intensidad** ($I$): cuánta carga pasa. **Resistencia** ($R$): cuánto cuesta pasar. ^0
+- **Voltaje** ($V$): lo que empuja. **Intensidad** ($I$): cuánta carga pasa cada segundo. **Resistencia** ($R$): cuánto cuesta pasar. ^0
 ## La ley de Ohm
 % circuito simple 12 4 | simple 12 8 :: Con el doble de resistencia, la mitad de corriente
 - 12 voltios entre 4 ohmios son 3 amperios. ^0
@@ -656,7 +656,7 @@ idea: Por contacto, subiendo o sin nada en medio. Siempre del caliente al frío.
 - **Radiación**: sin nada en medio. El calor del Sol. ^2
 ## Del caliente al frío
 % calor equilibrio
-- El calor pasa siempre del cuerpo caliente al frío hasta que se igualan.
+- El calor pasa solo del cuerpo caliente al frío, hasta que se igualan.
 - **Primer principio**: la energía se conserva.
 - **Segundo principio**: ninguna máquina aprovecha todo el calor; una parte siempre se pierde.
 = Calor para calentar: $Q=mc\,\Delta T$
@@ -744,7 +744,7 @@ ver: estado liquido :: Agua caliente ^0
 * Un clavo se oxida. ¿Qué tipo de cambio es? | químico => Ya no es hierro. | físico => Seguiría siendo la misma sustancia. | de estado => Sigue siendo sólido.
 * ¿Qué número falta en $2\,\mathrm{H_2}+\mathrm{O_2}\rightarrow\;?\,\mathrm{H_2O}$? | 2 => Cuatro hidrógenos y dos oxígenos a cada lado. | 1 => Sobrarían átomos. | 4 => Harían falta más hidrógenos.
 ? ¿Qué dice la ley de Lavoisier? :: Que en una reacción química la masa total se conserva.
-? ¿Qué ocurre con la temperatura durante un cambio de estado? :: No cambia: la energía se usa en separar las partículas.
+? ¿Qué ocurre con la temperatura durante un cambio de estado? :: No cambia: al fundirse o hervir, la energía se usa en separar las partículas.
 ? ¿Qué diferencia un cambio físico de uno químico? :: En el físico la sustancia es la misma; en el químico aparecen sustancias nuevas.
 ? ¿Qué se puede cambiar al ajustar una reacción? :: Los coeficientes, es decir, los números de delante. Nunca los subíndices de las fórmulas.
 
@@ -775,7 +775,7 @@ pre: Una receta pide 2 panes por 1 loncha. Tienes 10 panes y 3 lonchas. ¿Qué l
 > Ajustar reacciones, calcular masas o interpretar un proceso industrial o ambiental.
 parejas: Nombres | $\mathrm{CO_2}$ = dióxido de carbono ; $\mathrm{H_2SO_4}$ = ácido sulfúrico ; $\mathrm{NaOH}$ = hidróxido de sodio ; $\mathrm{NH_3}$ = amoniaco
 escribe: ¿Cuántos moles y moléculas hay en 36 g de agua? ¿Cuántos gramos de $\text{H}_2$ hacen falta para formarla? | Masa molar del agua: 18 g/mol ; $\frac{36}{18}=2$ mol, $1{,}2\cdot10^{24}$ moléculas ; $2\text{H}_2+\text{O}_2\to2\text{H}_2\text{O}$: un mol de hidrógeno por cada mol de agua ; 2 mol de $\text{H}_2$ son 4 g
-num: El agua tiene masa molar 18 g/mol. ¿Cuántos moles hay en 36 g? | 2 | => $n=m/M=36/18$.
+num: El agua tiene masa molar 18 g/mol. ¿Cuántos moles hay en 36 g? | 2 | mol => $n=m/M=36/18$.
 * En $\mathrm{CH_4}+2\,\mathrm{O_2}\rightarrow \mathrm{CO_2}+2\,\mathrm{H_2O}$, ¿cuántos moles de oxígeno gastan 3 moles de metano? | 6 => El doble. | 3 => La proporción no es uno a uno. | 2 => Es lo que gasta uno solo.
 * ¿Qué fórmula tiene el ácido sulfúrico? | $\mathrm{H_2SO_4}$ => Lleva azufre. | $\mathrm{HCl}$ => Es el clorhídrico. | $\mathrm{NaOH}$ => Es una base.
 num: La masa molar del metano es 16 g/mol. ¿Cuántos gramos son 2 moles? | 32 | g => $2\cdot16$.
@@ -787,5 +787,5 @@ ver: cadena [flame] 8 g de $\mathrm{CH_4}$ > [package] Moles de $\mathrm{CH_4}$ 
 paso num: ¿Cuántos moles de metano son? | 0,5 | => $M=12+4=16$, y $8/16=0{,}5$.
 paso num: ¿Cuántos moles de $\mathrm{CO_2}$ salen? | 0,5 | => Uno por cada metano: mira los coeficientes.
 paso num: ¿Cuántos gramos de $\mathrm{CO_2}$ son? | 22 | g => $M=12+32=44$, y $0{,}5\cdot44=22$.
-fin: 8 g de gas natural dan 22 g de $\mathrm{CO_2}$: el oxígeno del aire pone el resto.
+fin: 8 g de metano dan 22 g de $\mathrm{CO_2}$: el oxígeno del aire pone el resto.
 `);

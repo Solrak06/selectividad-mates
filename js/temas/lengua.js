@@ -22,7 +22,7 @@ pre: ¿Cuál de estos sirve como tema de un texto? | Crítica del uso del móvil
 ## Hacer el resumen
 % hoja ~ El texto / {a:Nos quejamos de que los jóvenes no leen.} Pero ¿quién lee en casa? {b:El 35 % de los adultos no abre un libro.} {c:Un niño imita lo que ve.} Empecemos por apagar nuestro móvil. / ~ Tu resumen / {z:Los jóvenes leen poco porque imitan a unos adultos que tampoco leen; el cambio debe empezar en casa.} | foco a,c :: Las ideas que no se pueden quitar | x b :: Datos y ejemplos, fuera | m z verde con tus palabras
 - Quédate con las ideas sin las que el texto se cae. ^1
-- Quita datos, ejemplos y repeticiones. ^2
+- Quita repeticiones, ejemplos y datos que solo adornan. ^2
 - Únelas con **tus palabras**, en presente y sin opinar. Unas cuatro o seis líneas. ^3
 ! Escribir el tema como un titular, como una pregunta o empezando por «El texto trata de…».
 ! Copiar frases enteras del texto o colar tu opinión en el resumen.
@@ -110,7 +110,7 @@ idea: Puede estar bien cosido y no decir nada. Hacen falta las dos cosas.
 % hoja {a:El perro} de Ana corre. {b:El animal} vio {c:una rosa} entre {d:las flores}, la olió con {e:el hocico} y movió {f:la cola}. | m a azul & m b azul animal incluye a perro & l b > a azul | m c rojo & m d rojo flor incluye a rosa | m e verde partes de un perro & m f verde
 - **Hiperónimo**: una palabra general recoge a una concreta. «Animal» vale por «perro». ^1
 - **Hipónimo** es la concreta: rosa, dentro de flor. ^2
-- **Campo semántico**: palabras del mismo asunto mantienen el tema. ^3
+- **Campo semántico**: palabras unidas por su significado, como *hocico* y *cola*, mantienen el tema. ^3
 - También sirven los **sinónimos** (coche, automóvil) y los antónimos. ^3
 pre: «Compró una guitarra. El instrumento era de segunda mano». ¿Qué une las dos frases? | Un hiperónimo => «Instrumento» recoge a «guitarra» con una palabra más general. | Un antónimo => No significan lo contrario. | Un conector => No hay ninguna palabra que las enlace.
 ## Señalar hacia atrás y hacia delante
@@ -290,8 +290,8 @@ idea: Una coma puede salvar a dos soldados o comerse a unos niños.
 ## Las comas que hacen falta
 % hoja Vamos a comer{a:,} niños. / Mi hermana{b:,} que vive en Soria{b:,} vino. / Si puedes{c:,} ven. / Es caro{d:,} pero merece la pena. | m a rojo llamas a alguien: vocativo | m b azul entre dos comas, lo que se puede quitar | m c verde la condición va delante | m d naranja delante de «pero»
 - Sin la primera coma, los niños serían la comida. ^1
-- Lo que se puede quitar va **entre dos comas**, nunca con una sola. ^2
-- Si la subordinada va delante, se separa. ^3
+- Un añadido que se puede quitar va **entre dos comas**, nunca con una sola. ^2
+- Si la condición, el tiempo o la causa van delante, se separan. ^3
 - Delante de *pero* y *sino*, coma. También de *aunque*, si equivale a *pero*. ^4
 pre: ¿Cuál está bien puntuada? | Mi tía, que vive en Soria, llega hoy => Lo que se puede quitar va entre dos comas. | Mi tía, que vive en Soria llega hoy => Falta cerrar con la segunda coma. | Mi tía que vive en Soria, llega hoy => Esa coma separa el sujeto del verbo.
 ## Los otros signos
@@ -326,7 +326,7 @@ idea: Cambia por «eso» y oirás si falta o sobra el «de».
 % hoja No vino {a:porque} llovía. / ¿{b:Por qué} no vino? / No sé el {c:porqué}. / El motivo {d:por que} no vino. | m a azul responde: causa | m b rojo pregunta | m c verde un nombre: el motivo | m d naranja por el cual
 - **Porque** da la razón. Junto y sin tilde. ^1
 - **Por qué** pregunta. Separado y con tilde, también sin signos: «dime por qué». ^2
-- **Porqué** es un nombre: lleva artículo. ^3
+- **Porqué** es un nombre: lleva delante *el*, *un* o *su*. ^3
 - **Por que** vale por «por el cual». Es poco frecuente. ^4
 pre: «Dime ___ te ríes». ¿Qué falta? | por qué => Es una pregunta, aunque no lleve signos. | porque => Daría la razón, no la preguntaría. | porqué => Es un nombre: necesitaría «el».
 ## Parejas que suenan igual
@@ -364,7 +364,7 @@ idea: Di la palabra en voz alta, busca la fuerza y mira cómo acaba.
 - Di la palabra en voz alta y busca la **sílaba tónica**. ^0
 - **Agudas**: tilde si acaban en vocal, *n* o *s*. *Camión, jamás*. ^1
 - **Llanas**: al revés, tilde si **no** acaban en vocal, *n* ni *s*. *Árbol, álbum*. ^2
-- **Esdrújulas**: siempre. *Médico, dígamelo*. ^3
+- **Esdrújulas**: siempre. *Médico, dígame*. Y si va aún más atrás, también: *dígamelo*. ^3
 ## Dos vocales que se separan
 % palabra pa-ís / re-ú-ne / bú-ho | 1.2 rojo cerrada y fuerte | 2.2 rojo cerrada y fuerte | 3.1 rojo cerrada y fuerte :: Siempre con tilde, diga lo que diga la regla general
 - *I* y *u* son vocales **cerradas**. ^0
@@ -410,7 +410,7 @@ idea: Decir «hace frío» puede ser informar o pedir que cierres la ventana.
 - Un texto mezcla varias: nombra la que **domina**. ^6
 ## Oral y escrito
 % dib 100 56 | fig a 14 30 22 azul persona & fig b 34 30 22 rosa persona & ico h 24 12 4.6 azul message-circle & t 24 47 oral & fig c 84 30 22 verde persona & poli papel 58,16 74,16 74,40 58,40 & linea 61 21 71 21 gris & linea 61 25 71 25 gris & linea 61 29 68 29 gris & t 74 47 escrito & punt 47 4 47 48 gris :: La misma lengua, dos maneras de usarla | ico g 14 12 4.4 ambar hand & ico g2 34 12 4.4 ambar smile :: Lo oral va con gestos, tono y repeticiones | ico p 90 12 4.4 verde pencil & ico q 66 9 4.4 verde clock :: Lo escrito se planifica: no hay gestos, hay signos | ico s 47 26 5 lila smartphone :: El mensaje de móvil está en medio: escrito como se habla
-- Lo **oral** se hace sobre la marcha, y quien escucha está delante. ^0
+- Lo **oral** suele hacerse sobre la marcha, y quien escucha casi siempre está delante. ^0
 - Por eso se repite y se corta. No es peor: es otra cosa. ^1
 - Lo **escrito** se planifica. No tiene gestos: los sustituyen los signos y los párrafos. ^2
 - El mensaje de móvil es escritura con hábitos de habla. ^3
@@ -423,7 +423,7 @@ pre: «Bueno, pues… eso, que mañana vamos». ¿En qué se nota que es oral? |
 ! Escribir una sola función del lenguaje como si fuera la única: di cuál domina.
 > Se pregunta el tipo de texto, el ámbito, la función dominante y las marcas de cada una en el fragmento.
 nombra: Los elementos de la comunicación | 1 | emisor ; receptor ; mensaje ; canal: aire, papel, pantalla
-escribe: Una médica le escribe a un paciente un mensaje para cambiarle la cita. Explica los elementos de la comunicación y las funciones del lenguaje que aparecen. | Emisora, la médica; receptor, el paciente; canal, el mensaje escrito ; El código es la lengua española y el contexto, una cita médica ; Función representativa: informa de la nueva hora ; Función apelativa: le pide que confirme
+escribe: Una médica le escribe a un paciente un mensaje al móvil para cambiarle la cita y pedirle que confirme. Explica los elementos de la comunicación y las funciones del lenguaje que aparecen. | Emisora, la médica; receptor, el paciente; canal, el móvil por el que llega ; El código es la lengua española y el contexto, una cita médica ; Función representativa: informa de la nueva hora ; Función apelativa: le pide que confirme
 * Alguien repite «hola, hola» al teléfono para saber si le oyen. ¿Qué función domina? | Fática => Comprueba que el canal funciona. | Apelativa => Tiene forma de pregunta, pero no pide nada más. | Expresiva => No muestra emociones.
 ver: dib 100 56 | ico a 14 26 8 azul user & ico b 86 26 8 verde user & caja m 50 26 30 12 papel hola, hola & flecha 24 26 34 26 tinta & flecha 66 26 76 26 tinta ^0
 * «La palabra *azul* es aguda.» ¿Qué función domina? | Metalingüística => Usa la lengua para hablar de una palabra. | Poética => No busca belleza. | Fática => No comprueba el canal.
@@ -525,7 +525,7 @@ ver: balanza [languages] A: oficina (2) ; juzgado (2) | [languages] B: casa ^3
 * ¿Qué lengua de España no viene del latín? | El euskera => Es anterior a la llegada de Roma. | El gallego => Es una lengua románica. | El aranés => Es una variedad del occitano, románico.
 ver: atlas es | z rojo Cataluña, Baleares, Comunidad Valenciana & z azul Galicia & z verde País Vasco, Navarra ^0
 * ¿Qué se busca con la normalización lingüística? | recuperar todos los usos => Escuela, medios, administración. | borrar los acentos => No va contra ellos. | dejar una sola lengua => Es lo contrario.
-* ¿Dónde es oficial el castellano? | en todo el Estado => Lo dice el artículo 3. | en doce comunidades => Es oficial en todas. | en Castilla => También lo es allí, y fuera.
+* ¿Dónde es oficial el castellano? | en todo el Estado => Lo dice el artículo 3. | solo en doce comunidades => Es oficial en todas. | solo en Castilla => También fuera de allí.
 ? ¿Qué lengua de España no viene del latín? :: El euskera.
 ? ¿Qué diferencia el bilingüismo de la diglosia? :: En el bilingüismo conviven dos lenguas; en la diglosia, una tiene más prestigio y se queda con los usos formales.
 ? ¿Qué es la normalización lingüística? :: El conjunto de medidas para que una lengua en desventaja recupere todos los usos.
@@ -666,7 +666,7 @@ ver: palabra a-terr-izar / des-honesto / lava-vajillas | parte ^1
 guia: Analiza la palabra «desalmados».
 ver: palabra des-alm-ad-o-s | 2 rojo raíz: alma | 1 azul prefijo & 3 naranja sufijo | 1 verde & 2 verde & 3 verde | 4 ambar género & 5 lila número ^0
 paso: ¿Cuál es la raíz? | -alm- => De «alma»: quien no tiene alma. | -desalm- => «Des-» es un prefijo. | -mado- => Corta por donde no hay unidad con significado.
-paso: Si quitas «des-», ¿qué queda? | Algo que no es una palabra => «Almado» no está en el diccionario. | Un adjetivo con su significado => «Almado» no está recogido. | Un verbo en participio => Sería de «almar», que tampoco existe.
+paso: Si quitas «des-», ¿qué queda? | Algo que no se usa como palabra => Nadie dice «almado». | Un adjetivo con su significado => Nadie dice «almado». | Un verbo en participio => Sería de «almar», que tampoco existe.
 paso: ¿Cómo se formó, entonces? | Por parasíntesis => Prefijo y sufijo a la vez sobre una raíz. | Por composición => Haría falta más de una raíz. | Por acortamiento => No se ha recortado nada.
 paso: ¿Qué son la «o» y la «s» finales? | Morfemas flexivos => Marcan género y número. | Morfemas derivativos => No crean palabra nueva. | Interfijos => No van en medio para unir.
 fin: des- (prefijo) + alm- (raíz) + -ad- (sufijo) + -o (género) + -s (número): adjetivo parasintético.
@@ -702,7 +702,7 @@ pre: «El vino está frío» y «ella vino tarde». ¿Qué relación tienen los 
 > Decir qué relación de significado hay entre dos palabras del texto.
 clasifica: Tipos de antónimos | Graduales: frío y caliente, alto y bajo ; Complementarios: vivo y muerto, par e impar ; Recíprocos: comprar y vender, padre e hijo
 escribe: Explica qué relación hay entre *vivo* y *muerto*, entre *flor* y *rosa*, y entre los dos sentidos de *ratón*. | *Vivo* y *muerto* son antónimos complementarios: negar uno afirma el otro ; *Flor* es el hiperónimo y *rosa*, el hipónimo ; *Ratón* es polisemia: el aparato se llama así por su parecido con el animal ; En la homonimia los dos significados no estarían relacionados
-* «Par» e «impar», ¿qué clase de antónimos son? | Complementarios => No hay un número intermedio. | Graduales => Habría puntos medios. | Recíprocos => Uno exigiría al otro, como padre e hijo.
+* «Par» e «impar», ¿qué clase de antónimos son? | Complementarios => Un número entero es una cosa o la otra. | Graduales => Habría puntos medios. | Recíprocos => Uno exigiría al otro, como padre e hijo.
 ver: dib 100 56 | caja v 30 28 28 14 azul par & caja m 70 28 28 14 naranja impar ^0
 * ¿Qué es *mueble* respecto a *silla*? | su hiperónimo => Es la palabra general. | su hipónimo => Sería al revés. | su antónimo => No son contrarios.
 * *Hoja* de árbol y *hoja* de papel comparten la idea de cosa plana. ¿Qué relación es? | polisemia => Una palabra con varios sentidos. | homonimia => Tendrían orígenes distintos. | antonimia => No son contrarios.
@@ -849,7 +849,7 @@ ver: oracion Confío en que vengas | v 1,4 | n 2,3 ^2
 idea: Dos oraciones de la mano, o una metida dentro de la otra.
 ## Dos verbos, dos oraciones
 % oracion Llueve pero salgo | v 1,3 :: Dos verbos: oración compuesta | n 2 | b 1 azul Una & b 3 azul Otra :: Ninguna depende de la otra: coordinadas
-- Hay tantas oraciones como verbos conjugados. Las perífrasis («voy a salir») cuentan como uno. ^1
+- Cuenta los verbos conjugados: casi siempre hay tantas oraciones como verbos. Las perífrasis («voy a salir») cuentan como uno. ^1
 - «Pero» las une. ^2
 - Las dos valen solas: son **coordinadas**. ^3
 - Si en lugar de nexo hay una coma o un punto y coma, son **yuxtapuestas**. ^3
@@ -900,11 +900,11 @@ idea: Si señala a un nombre, es de relativo. Si dice cuándo o por qué, adverb
 - **Concesiva**: un obstáculo que no frena. ^2
 - **Condicional**: depende de que pase algo. ^3
 - **Final**: el objetivo. ^4
-- **Consecutiva**: la consecuencia de algo exagerado. ^5
+- **Consecutiva**: es *tanto* o *tan* algo que tiene una consecuencia. ^5
 ## El «que» que sustituye
 % oracion El libro que leí | v 4 | n 3 | s 3 el_cual | ! l 3 > 2 rojo su antecedente :: Pronombre relativo
 - Busca el verbo y el nexo. ^2
-- Prueba a cambiar «que» por «el cual». Encaja: «el libro, el cual leí». ^3
+- Prueba a cambiar «que» por «el cual». Encaja, aunque suene raro: «el libro, el cual leí». ^3
 - Señala a «libro», su **antecedente**: es un **pronombre relativo**. ^4
 pre: ¿En cuál «que» equivale a «el cual»? | El tren que perdimos => «El cual perdimos»: señala a «tren». | Creo que perdimos => «Creo eso»: es una conjunción. | Más que nunca => Es el segundo término de una comparación.
 ## El «que» que solo une
@@ -1070,7 +1070,7 @@ idea: Un cisne en un estanque y un pueblo seco de Castilla. La misma época.
 ## Cuarenta años de un vistazo
 % tiempo 1888 [gem] *Azul…*, de Darío ; 1898 [ship] Se pierde Cuba ; 1912 [road] *Campos de Castilla* ; 1927 [feather] Homenaje a Góngora ; 1936 [swords] Empieza la guerra
 - El **Modernismo** llega de América con *Azul…* ^0
-- España pierde sus últimas colonias y se pregunta qué le pasa. ^1
+- España pierde Cuba, Puerto Rico y Filipinas, y se pregunta qué le pasa. ^1
 - Machado mira Castilla. ^2
 - Un grupo de poetas jóvenes homenajea a Góngora. ^3
 - La guerra lo rompe todo: muerte, cárcel y exilio. ^4
@@ -1139,10 +1139,10 @@ pre: En «Luces de bohemia» un poeta ciego recorre Madrid una noche. ¿Qué ens
 ! Creer que el esperpento solo busca hacer reír: deforma para criticar.
 > Explicar qué es el esperpento a partir de *Luces de bohemia*.
 clasifica: ¿De quién es? | Machado: *Soledades*, el camino como vida ; Valle-Inclán: *Luces de bohemia*, los espejos cóncavos
-escribe: Explica qué es el esperpento y cómo aparece en *Luces de bohemia*. | Es una forma de deformar la realidad para mostrar lo absurda que es ; Max Estrella lo define en el callejón del Gato, con sus espejos cóncavos ; Los personajes se tratan como animales o muñecos, y se mezclan lo trágico y lo grotesco ; La obra recorre la última noche de Max en un Madrid injusto
+escribe: Explica qué es el esperpento y cómo aparece en *Luces de bohemia*. | Es una forma de deformar la realidad para mostrar lo absurda que es ; Max Estrella lo define con los espejos cóncavos del callejón del Gato ; Los personajes se tratan como animales o muñecos, y se mezclan lo trágico y lo grotesco ; La obra recorre la última noche de Max en un Madrid injusto
 * ¿Para qué deforma la realidad el esperpento? | Para enseñar lo que está mal => La caricatura saca a la luz la verdad. | Para embellecer lo cotidiano => Eso lo buscaba el Modernismo. | Para contar un sueño => Eso lo haría el surrealismo.
 ver: callejon concavo ^0
-* ¿Dónde pasa *Luces de bohemia*? | en Madrid => Durante una noche. | en Sevilla => No sale en la obra. | en Oviedo => Es la ciudad de *La Regenta*.
+* ¿Dónde pasa *Luces de bohemia*? | en Madrid => Sobre todo durante una noche. | en Sevilla => No sale en la obra. | en Oviedo => Es la ciudad de *La Regenta*.
 * ¿Qué obra de Machado mira el paisaje castellano? | *Campos de Castilla* => De 1912. | *Soledades* => Es más íntima. | *Marinero en tierra* => Es de Alberti.
 * ¿Quién acompaña a Max Estrella toda la noche? | don Latino => Y acaba robándole. | Fermín de Pas => Es de *La Regenta*. | Pepe el Romano => Es de *La casa de Bernarda Alba*.
 ? ¿Qué es el esperpento de Valle-Inclán? :: Deformar la realidad de forma grotesca para criticarla, como en los espejos cóncavos.
@@ -1339,7 +1339,7 @@ pre: Un párrafo sin puntos salta de un recuerdo a un reproche y a la compra. ¿
 ## Desde 1975: contar otra vez
 % libros [search] La verdad sobre el caso Savolta / Eduardo Mendoza / 1975 => intriga en la Barcelona de los pistoleros ; [compass] El invierno en Lisboa / Antonio Muñoz Molina / 1987 => jazz, amor y crimen ; [eye] Corazón tan blanco / Javier Marías / 1992 => un secreto de familia ; [heart] Malena es un nombre de tango / Almudena Grandes / 1994 => crecer siendo mujer
 - **Mendoza** vuelve a la trama y al placer de leer. ^0
-- Géneros populares, como el policíaco, entran en la literatura. ^1
+- Géneros populares, como el policíaco, ganan prestigio. ^1
 - Pensamiento y frases largas en **Marías**. ^2
 - Y muchas novelas sobre la memoria y la vida de las mujeres. ^3
 ! Llamar experimental a toda novela difícil: di qué técnica usa, como el monólogo interior.
@@ -1458,7 +1458,7 @@ pre: Un personaje sube al cielo entre sábanas y nadie se asombra. ¿Qué es? | 
 - En los dos ocurre algo que no puede ser. ^0
 - Remedios la bella sube al cielo en *Cien años de soledad*; en «Casa tomada», de Cortázar, algo va ocupando la casa. ^1
 - La diferencia está en la **reacción**. ^2
-- Si nadie se asombra, es **realismo mágico**. Si inquieta, es **fantástico**. ^3
+- Si nadie se asombra, es **realismo mágico**. Si inquieta o hace dudar, es **fantástico**. ^3
 ! Llamar realismo mágico a todo lo raro: si el hecho inquieta, es fantástico.
 > Entra como tema de literatura contemporánea o a partir de la lectura obligatoria.
 nombra: Cada nombre, en su país | 1 | Juan Rulfo ; García Márquez ; Vargas Llosa ; Neruda y Mistral ; Borges y Cortázar

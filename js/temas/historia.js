@@ -1633,7 +1633,7 @@ pre: El estatuto gallego se vota en junio de 1936. ¿Por qué no se aplica? | Po
 - Se parece al **federal** en lo que gestionan las comunidades. En el federal, los territorios son estados. ^2
 ! Decir que España es un Estado federal: es autonómico, con soberanía única del pueblo español.
 > Comparar los nacionalismos catalán, vasco y gallego en origen, partido y estatuto.
-orden: Del Estado uniforme a las autonomías | Fin de los fueros vascos (1876) > Mancomunitat (1914) > Estatuto catalán (1932) > La dictadura los suprime (1939) > Constitución (1978)
+orden: Del Estado uniforme a las autonomías | Fin de los fueros vascos (1876) > Mancomunitat (1914) > Estatuto catalán (1932) > La dictadura los suprime (1938-1939) > Constitución (1978)
 escribe: Explica la cuestión territorial en la España contemporánea. | El Estado liberal del siglo XIX se construye centralista ; Cataluña, País Vasco y Galicia: de movimientos culturales a partidos políticos ; Hay autonomía con la República y centralismo con la dictadura ; El modelo de 1978 está a medio camino entre el centralista y el federal
 * ¿En qué se parecen los tres nacionalismos en su origen? | Empiezan por la cultura => Lengua y literatura primero; partidos, después. | Empiezan por la guerra => Son anteriores a la Guerra Civil. | Empiezan por la industria => Encaja con Cataluña, no con Galicia.
 ver: atlas es | z azul Cataluña & T 41.8,1.5 Renaixença & z verde Galicia & T 42.8,-8 Rexurdimento & z rojo País Vasco ^0
@@ -1641,7 +1641,7 @@ ver: atlas es | z azul Cataluña & T 41.8,1.5 Renaixença & z verde Galicia & T 
 * ¿Qué estatuto no llegó a aplicarse por la guerra? | el gallego => Se votó en junio de 1936. | el catalán => Es de 1932. | el andaluz de 1981 => Es de la democracia.
 * ¿Qué tipo de Estado es España hoy? | autonómico => Con una sola soberanía. | federal => Las comunidades no son estados. | centralista => Hay parlamentos propios.
 ? ¿Qué fue la Mancomunitat de Catalunya? :: La unión de las cuatro diputaciones catalanas (1914-1925): primera institución común de gobierno desde 1714.
-? ¿Por qué España no es un Estado federal? :: Porque la soberanía es única, del pueblo español, aunque las comunidades tengan gobierno y parlamento.
+? ¿Por qué España no es un Estado federal? :: Porque la Constitución no lo define así: reconoce autonomías dentro de una nación única, y cada una recibe sus competencias por su Estatuto, que aprueban las Cortes.
 ? ¿Cuándo se abolieron los fueros vascos? :: En 1876, tras la última guerra carlista.
 guia: Te piden comparar los nacionalismos catalán, vasco y gallego. Monta la comparación.
 ver: tabla Paso ; Cataluña ; País Vasco ; Galicia / Cultura ; Renaixença ; euskera ; Rexurdimento | col 2 Cataluña | col 3 País Vasco | col 4 Galicia ^0
@@ -1675,7 +1675,7 @@ escribe: Explica qué es la memoria democrática y qué leyes la han desarrollad
 ver: tiempo 1977 [door-open] Ley de Amnistía ; 2007 [heart-handshake] Memoria Histórica ; 2022 [help-circle] Memoria Democrática ^2
 * ¿Qué efecto tuvo la Ley de Amnistía sobre los crímenes de la dictadura? | Impidió juzgarlos => También liberó a los presos políticos. | Obligó a juzgarlos => Hizo lo contrario. | Los dejó en manos del rey => No interviene en juicios.
 ver: cadena [scroll-text] Ley de Amnistía, 1977 > [door-open] Salen los presos políticos > [help-circle] ¿Y los crímenes? ^1
-* ¿Qué movilizó a millones de personas en 1997? | el asesinato de un concejal => Miguel Ángel Blanco. | la entrada en el euro => Es de 2002. | la moción de censura => Es de 2018.
+* ¿Qué movilizó a millones de personas en 1997? | el asesinato de un concejal => Miguel Ángel Blanco. | la entrada en el euro => Es de 1999, y las monedas llegan en 2002. | la moción de censura => Es de 2018.
 * ¿Qué ley de 1977 sacó de la cárcel a los presos políticos? | la de Amnistía => Y cerró los juicios del pasado. | la de Memoria Histórica => Es de 2007. | la de Memoria Democrática => Es de 2022.
 ? ¿Qué es un lugar de memoria? :: Un espacio ligado a hechos o víctimas de la guerra o la dictadura que se protege y se explica.
 ? ¿Qué hizo la Ley de Amnistía de 1977? :: Liberó a los presos políticos y también impidió juzgar los crímenes de la dictadura.
@@ -1746,7 +1746,7 @@ escribe: Explica los principales problemas económicos y sociales de la España 
 ver: balanza [coins] Se gana: fondos ; mercado | [hammer] Se paga: reconversión ^1
 * ¿Qué provoca el frenazo de los años setenta? | el precio del petróleo => Crisis de 1973. | la burbuja inmobiliaria => Es de 2008. | la pandemia => Es de 2020.
 * ¿Qué ya no puede hacer España al usar el euro? | devaluar su moneda => La decide Europa. | subir los impuestos => Sigue pudiendo. | vender al exterior => Vende más.
-* ¿Qué hacen los cascos azules? | mantener la paz => Son tropas de la ONU. | vigilar las fronteras => No es su tarea. | cobrar aranceles => Es de las aduanas.
+* ¿Qué hacen los cascos azules? | mantener la paz => Son tropas de la ONU. | ganar territorio para la ONU => La ONU no tiene territorio. | cobrar aranceles => Es de las aduanas.
 ? ¿Qué son los ODS? :: Los 17 Objetivos de Desarrollo Sostenible de la ONU para 2030: pobreza, igualdad, clima, educación…
 ? ¿Qué fue la reconversión industrial de los ochenta en España? :: El cierre o la reducción de sectores poco competitivos, como astilleros, minería y siderurgia, para poder entrar en Europa.
 ? ¿Qué fue la burbuja inmobiliaria en España? :: El exceso de construcción y crédito hasta 2008: al pincharse, disparó el paro.
@@ -1770,7 +1770,7 @@ idea: Cinco pasos, siempre en el mismo orden. Los dos primeros se hacen con el b
 - **Autor y destinatario**: el gobierno de Mendizábal, para toda la nación. ^3
 ## Primaria o secundaria
 % compara filas: Cuándo se escribe ; Quién ; Ejemplos | [scroll-text] Primaria: En la época ; Alguien que la vive ; Decreto, carta, foto, cartel | [book-open] Secundaria: Después ; Un historiador ; Libro de historia, documental
-- La pregunta es una sola: **¿se hizo entonces o después?** ^0
+- La pregunta es una sola: **¿lo cuenta alguien que lo vivió, o alguien que lo estudia?** ^0
 - Una foto de 1936 es primaria. Un libro actual sobre 1936 es secundaria. ^2
 pre: Lees las memorias que un ministro de 1936 escribió en 1965. ¿Qué tienes que tener en cuenta? | Que las escribió años después => Vivió los hechos, pero ya sabe cómo acabaron. | Que no conoció los hechos => Los conoció de primera mano. | Que las escribió un historiador => El autor es un protagonista.
 ## Pasos 2 y 3: ideas y conceptos
@@ -1832,7 +1832,7 @@ ver: dib 100 56 | flecha 6 30 94 30 tinta & bola h 20 30 3 rojo & t 20 22 1812 &
 * ¿Dónde va el dato de que había una guerra en marcha? | en el contexto => Explica por qué nace el texto. | en la clasificación => Es para tipo y autor. | en el resumen => Solo recoge lo que dice.
 * ¿Cómo conviene ordenar las consecuencias? | a corto, medio y largo plazo => Así no se escapa ninguna. | de la más rara a la normal => No ayuda. | por orden alfabético => No explica nada.
 * Un ministro de 1936 publica sus memorias en 1970. ¿Qué hay que decir? | que las dos fechas difieren => Y qué intención puede tener. | que el texto es falso => No se sabe por eso. | que es un texto legal => Son recuerdos.
-? ¿Qué es el contexto en un comentario histórico? :: Lo que pasaba antes, durante y después del texto, unido a lo que el texto dice.
+? ¿Qué es el contexto en un comentario histórico? :: Lo que pasaba antes y mientras se escribe el texto, unido a lo que el texto dice. Lo de después son las consecuencias.
 ? ¿Qué se pone en la conclusión de un comentario histórico? :: Por qué importa ese texto y con qué hecho posterior se relaciona.
 ? ¿Para qué sirve hacer un esquema antes de escribir en el examen de Historia? :: Para ordenar ideas, no repetirse y repartir el tiempo.
 
@@ -1844,7 +1844,7 @@ idea: Tres preguntas, diez líneas y ni una sola de relleno.
 - Y casi siempre añade una cuarta: **relacionarla** con un epígrafe. ^3
 ## ¿Qué tipo de fuente es?
 % compara col filas: Es primaria si ; Ojo con | [camera] Fotografía: es de la época ; quién la encargó | [scan-line] Caricatura: es de la época ; exagera a propósito | [grid-3x3] Tabla o gráfica: datos de entonces ; unidades y años | [map] Mapa: casi nunca ; suele ser de un libro actual
-- **Primaria**: hecha en el momento de los hechos. **Secundaria**: hecha después. ^0
+- **Primaria**: de quien vivió los hechos, aunque la escriba años después. **Secundaria**: de quien los estudia. ^0
 - Un cartel o un cuadro **no es neutral**: dice lo que alguien quería que creyeras. ^1
 - Un mapa histórico de un libro es **secundario**. ^3
 ## Leer una caricatura

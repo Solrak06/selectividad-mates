@@ -60,7 +60,7 @@ caza: Las piezas del relieve | La pieza central es ((la Meseta)). La divide en d
 # formacion-relieve
 caso: Un mapa pinta tres zonas: el oeste, el sureste y las cuencas de los grandes ríos. En una hay granito, en otra caliza y en otra arcilla.
 r: ¿Qué roca va con cada zona? | Granito, caliza y arcilla | Caliza, granito y arcilla => El oeste es lo más antiguo: roca silícea. | Arcilla, caliza y granito => La arcilla está en las cuencas, donde se acumularon sedimentos.
-s: Oeste: Paleozoico, la era más antigua. Granito y pizarra: España silícea.
+s: Oeste: rocas del Paleozoico, muy antiguas. Granito y pizarra: España silícea.
 s: Este y sureste: sedimentos marinos del Mesozoico, plegados en el Cenozoico. España caliza, con forma de Z al revés.
 s: Cuencas: se rellenaron con lo que bajaba de las montañas, en el Cenozoico. España arcillosa.
 clave: Antigua y dura al oeste; del mar, al este; de relleno, en las cuencas.
@@ -79,7 +79,7 @@ caza: Palabras del paisaje | La caliza se deshace porque el agua ((la disuelve))
 # clima
 caso: Climograma: temperatura media de 14 °C; julio, 25 °C; enero, 6 °C. Lluvia total, 420 mm. Julio y agosto, por debajo de 15 mm.
 r: ¿Qué clima es? | Mediterráneo de interior | Oceánico => Llovería más de 800 mm y sin meses secos. | Mediterráneo de costa => El invierno sería más suave, por encima de 9 o 10 °C. | Árido => La lluvia no llegaría a 300 mm.
-s: Lluvia: 420 mm, escasa, con dos meses secos en verano. Es mediterráneo.
+s: Lluvia: 420 mm, escasa, con julio y agosto secos. Es mediterráneo.
 s: Temperatura: amplitud de $25-6=19$ °C. Es alta: está lejos del mar.
 s: Invierno frío, de 6 °C. No es costa.
 s: Es el clima de la Meseta. La causa: la distancia al mar y las montañas que lo cierran.
@@ -202,7 +202,7 @@ caza: Menos hijos, más mayores | Para que una generación se reemplace hacen fa
 
 # migraciones
 caso: Tres maletas: una sale de Vigo hacia Buenos Aires en 1912, otra de Jaén hacia Alemania en 1965 y otra llega de Quito a Madrid en 2003.
-r: ¿Qué tienen en común? | Van adonde hay trabajo | Huyen de una guerra => En esos casos no la había. | Van a países más pobres => Van a lugares que en ese momento crecían más.
+r: ¿Qué tienen en común? | Van adonde hay trabajo | Huyen de una guerra => Lo que atrae en los tres casos es el empleo. | Van a países más pobres => Van a lugares que en ese momento crecían más.
 s: 1912: Galicia tiene poca tierra para muchos. América necesita brazos.
 s: 1965: la mecanización expulsa del campo andaluz. Alemania reconstruye su industria.
 s: 2003: España crece con la construcción y los servicios. Ecuador sale de una crisis bancaria.
@@ -227,7 +227,7 @@ s: Va y vuelve cada día, como un péndulo.
 s: Su municipio es una ciudad dormitorio: de día se queda medio vacío.
 s: Los dos forman parte de un área metropolitana: municipios que dependen de una ciudad central.
 s: Consecuencias: atascos, contaminación y necesidad de buen transporte público.
-clave: Si la gente duerme en un sitio y trabaja en otro, hay área metropolitana.
+clave: Una ciudad central y municipios alrededor donde se duerme o se trabaja: eso es un área metropolitana.
 caza: Unas ciudades mandan sobre otras | Las metrópolis nacionales de España son ((Madrid y Barcelona)). Valencia, Sevilla, Bilbao o Zaragoza son metrópolis ((regionales)). El territorio que usa los servicios de una ciudad es su ((área de influencia)). Cuanto más importante es una ciudad, más [[pequeña => grande => Vienen de más lejos por un hospital o una universidad.]] es. Dos ciudades que se juntan al crecer forman una [[megalópolis => conurbación => Una megalópolis une muchas, a lo largo de cientos de kilómetros.]]. La red española es [[solo de grandes ciudades => de varios niveles => Desde metrópolis hasta villas.]].
 
 # vivir-ciudad
@@ -244,13 +244,13 @@ vf: Ciudades y pueblos
 + Más zonas verdes bajan la temperatura en verano => Los árboles dan sombra y sueltan vapor de agua.
 
 # economia-espacios
-caso: Dos fincas producen tomates. Una tiene 2 hectáreas bajo plástico, con riego y tres cosechas. La otra, 40 hectáreas al aire libre y una cosecha.
+caso: Dos fincas producen tomates. Una tiene 2 hectáreas bajo plástico, con riego y tres cosechas. La otra, 40 hectáreas al aire libre, con poca inversión y una cosecha.
 r: ¿Cómo es cada una? | Intensiva y extensiva | Minifundio y latifundio => Eso habla del tamaño, no de cómo se cultiva. | De secano y de regadío => La primera riega; de la segunda no lo sabemos.
 s: Intensiva: mucho producto en poco terreno, con mucho riego, abono y trabajo.
 s: Extensiva: mucho terreno y poca inversión por hectárea.
 s: Tamaño, forma de cultivar y riego son tres preguntas distintas. Puede haber un latifundio intensivo.
 clave: No mezcles cuánto mide con cómo se trabaja.
-caza: Fincas y riego | En Galicia domina ((el minifundio)). En Andalucía y Extremadura, ((el latifundio)). El cereal de la Meseta suele ser de [[regadío => secano => Vive de la lluvia.]]. Cultivar una sola planta es ((un monocultivo)). En España trabaja en el campo cerca del [[40 % => 4 % => Era cerca de la mitad en 1950.]] de la gente ocupada. La mecanización hizo falta [[más => menos => Y provocó el éxodo rural.]] mano de obra.
+caza: Fincas y riego | En Galicia domina ((el minifundio)). En Andalucía y Extremadura, ((el latifundio)). El cereal de la Meseta suele ser de [[regadío => secano => Vive de la lluvia.]]. Cultivar una sola planta es ((un monocultivo)). En España trabaja en el campo cerca del [[40 % => 4 % => Era cerca de la mitad en 1950.]] de la gente ocupada. La mecanización hizo que hiciera falta [[más => menos => Y provocó el éxodo rural.]] mano de obra.
 
 # paisajes-agrarios
 caso: Una foto aérea del Campo de Dalías, en Almería: una mancha blanca enorme junto al mar.
@@ -263,12 +263,12 @@ clave: Un paisaje agrario se comenta con cuatro palabras: relieve y clima, culti
 caza: Paisajes del campo | En el norte el paisaje es de prados con ((ganado vacuno)). La Mancha y Jaén son tierras de vid y ((olivo)). En la dehesa hay encinas y [[vacas estabuladas => cerdo ibérico => Come bellotas al aire libre.]]. La trilogía mediterránea es trigo, vid y ((olivo)). Un animal estabulado vive [[suelto => en una nave => Suelto es ganadería extensiva.]]. Una cañada es [[un río pequeño => un camino para el ganado => Por ahí iba la trashumancia.]].
 
 # pac-pesca
-caso: La PAC de los años setenta pagaba por cada litro de leche. Hoy paga más a quien cuida setos, suelos y animales.
+caso: La PAC de los años setenta aseguraba un buen precio para toda la leche que se produjera. Hoy paga más a quien cuida setos, suelos y animales.
 r: ¿Por qué cambió? | Sobraba comida | Faltaba comida => Faltaba al principio, en los años cincuenta. En los ochenta sobraba. | España no quería cobrar => España ha sido de los países que más ayudas recibe.
 s: La PAC nació en 1962 para que no faltaran alimentos y el agricultor viviera bien.
 s: Pagar por producir llenó los almacenes: montañas de mantequilla y lagos de vino.
 s: Además, producir más gastaba suelo y agua.
-s: Desde 1992 se paga por superficie, y desde 2003 hay que cumplir normas ambientales para cobrar.
+s: Desde 1992 se paga por superficie, y con la reforma de 2003 hay que cumplir normas ambientales para cobrar.
 clave: Lo que se paga es lo que se consigue: cambiar la ayuda cambia el campo.
 caza: El mar | Una zona con mucha pesca es ((un caladero)). La pesca que vuelve a puerto cada día es la [[de altura => de bajura => La de altura pasa semanas fuera.]]. La Unión Europea limita las capturas con ((cuotas)). Criar peces o mejillones es ((la acuicultura)). La región que más pesca es [[Andalucía => Galicia => Y también es la que más mejillón cría.]]. Las cuotas sirven para [[proteger los precios => que no se agoten los peces => Si se pesca más de lo que nace, el caladero se pierde.]].
 
@@ -280,7 +280,7 @@ s: Además, para entrar en Europa hay que dejar de sostenerla con dinero públic
 s: Se cierran las plantas que no son rentables y se modernizan otras.
 s: Coste: mucho paro en zonas que vivían de una sola fábrica.
 clave: Reconvertir es cambiar una industria vieja por otra que pueda competir.
-caza: Cuatro etapas | La industria empezó con el textil en ((Cataluña)) y la siderurgia en [[Andalucía occidental => el País Vasco => Aunque los primeros altos hornos fueron los de Málaga.]]. En los sesenta el Estado creó ((los polos de desarrollo)). El gran crecimiento fue entre [[1939 y 1959 => 1959 y 1975 => Antes fue la autarquía.]]. La crisis de los setenta la causó la subida del ((petróleo)). Desde 1986 la industria [[se aisló => se abrió a Europa => Llegaron inversión y competencia.]].
+caza: Cuatro etapas | La industria empezó con el textil en ((Cataluña)) y la siderurgia en [[Andalucía occidental => el País Vasco => Aunque los primeros altos hornos del XIX fueron los de Málaga.]]. En los sesenta el Estado creó ((los polos de desarrollo)). El gran crecimiento fue entre [[1939 y 1959 => 1959 y 1975 => Antes fue la autarquía.]]. La crisis de los setenta la causó la subida del ((petróleo)). Desde 1986 la industria [[se aisló => se abrió a Europa => Llegaron inversión y competencia.]].
 
 # areas-industriales
 caso: Una fábrica de coches de una comarca se va a un país donde los salarios son la mitad.
@@ -308,7 +308,7 @@ caso: Un panadero compra harina por 200 €, la convierte en pan y vende el pan 
 r num: ¿Cuál es el valor añadido? | 500 | €
 s: El valor añadido es lo que se suma en cada paso.
 s: $700-200=500$ €: lo que aporta la panadería con su trabajo y su horno.
-s: Si sumas el valor añadido de todas las empresas y los impuestos sobre los productos, tienes el PIB.
+s: Si sumas el valor añadido de todas las empresas y los impuestos sobre los productos, y restas las subvenciones, tienes el PIB.
 s: Así la harina no se cuenta dos veces.
 clave: El PIB suma valores añadidos, no ventas.
 vf: Sectores y riqueza
@@ -319,7 +319,7 @@ vf: Sectores y riqueza
 # turismo-transporte
 caso: Un pueblo de playa tiene 6000 vecinos en enero y 60 000 en agosto.
 r: ¿Qué problema es? | Estacionalidad | Gentrificación => Es la expulsión de vecinos por los precios, aunque también puede darse. | Despoblación => El pueblo no pierde gente: se llena y se vacía.
-s: La población se multiplica por 10 durante dos meses.
+s: La población se multiplica por 10 en agosto.
 s: El agua, la basura y el hospital se calculan para agosto y sobran en enero.
 s: El empleo es temporal: en invierno muchos hoteles cierran.
 s: Soluciones: turismo cultural, de congresos, deportivo o rural, que reparten las visitas por el año.
@@ -327,7 +327,7 @@ clave: El problema no es cuántos vienen, sino que vengan todos a la vez.
 caza: El turismo en España | El turismo de masas empezó en ((los años sesenta)). Trajo ((divisas)) para comprar maquinaria. El tipo dominante es el de [[nieve => sol y playa => En la costa mediterránea y las islas.]]. En 2024 llegaron unos [[9 => 94 => Un récord. España es de los países más visitados del mundo.]] millones de turistas extranjeros. Un impuesto por noche para cuidar el entorno es ((una ecotasa)). El ecoturismo busca [[hoteles más grandes => disfrutar de la naturaleza sin dañarla => Con grupos pequeños.]].
 
 # transporte
-caso: Quieres enviar un contenedor de naranjas de Valencia a Francia por tren. Todas las líneas rápidas pasan por Madrid.
+caso: Quieres enviar un contenedor de naranjas de Valencia a Francia por tren. Casi todas las líneas rápidas salen de Madrid.
 r: ¿Qué obra lo arreglaría? | El corredor mediterráneo | Otra autovía a Madrid => Refuerza el mismo problema: todo pasa por el centro. | Un aeropuerto nuevo => Las naranjas pesan mucho y valen poco: en avión saldrían carísimas.
 s: La red española es radial: nació en el siglo XVIII con seis carreteras desde Madrid.
 s: Es cómoda para ir a la capital y mala para unir la periferia entre sí.

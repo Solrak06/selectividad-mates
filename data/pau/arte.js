@@ -559,7 +559,7 @@ b) (2 puntos) Comentario formal y estilístico
 + 0.6 | Personajes: Platón y Aristóteles y su gesto | platon, aristoteles
 + 0.5 | Arquitectura clásica, luz y color | arquitectura/bovedas/boveda/bramante, luz/color/colores/clasica
 + 0.3 | Sentido: humanismo, Vaticano, Julio II | humanismo/humanista/julio/vaticano/papa/razon
-! Decir que es un óleo sobre lienzo. Es un fresco: está pintado en la propia pared, sobre el yeso húmedo.
+! Decir que es un óleo sobre lienzo. Es un fresco: está pintado en la propia pared, sobre la cal húmeda.
 `);
 PAU.examen('arte', '26e', 2026, 'Extraordinaria', 'https://www.ucm.es/file/historia-del-arte-24', String.raw`
 # 1 | 2 | Términos artísticos | Cuatro términos: esquina, pies, franja y planta

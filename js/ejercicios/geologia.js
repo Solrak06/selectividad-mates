@@ -23,7 +23,7 @@ s: Las ondas P comprimen y estiran: cruzan sólidos y líquidos.
 s: Las S mueven el material de lado. Un líquido no vuelve a su sitio al moverlo así: no las deja pasar.
 s: Las S han desaparecido y las P no. En medio hay algo líquido: el núcleo externo.
 clave: Nadie ha bajado hasta el núcleo. Lo sabemos por lo que le pasa a las ondas.
-caza: Lo que hay debajo | La capa más gruesa de la Tierra es [[la corteza => el manto => La corteza es finísima, como la piel de una manzana.]]. El núcleo externo es ((líquido)) y el interno, [[gaseoso => sólido => La presión es tan grande que el hierro no se funde.]]. Una placa es un trozo de ((litosfera)), que incluye la corteza y [[el núcleo => la parte de arriba del manto => Corteza y manto rígido se mueven juntos.]]. Las placas se mueven sobre todo porque ((la parte que se hunde tira del resto)).
+caza: Lo que hay debajo | La capa más grande de la Tierra es [[la corteza => el manto => Ocupa más de cuatro quintas partes. La corteza es finísima, como la piel de una manzana.]]. El núcleo externo es ((líquido)) y el interno, [[gaseoso => sólido => La presión es tan grande que el hierro no se funde.]]. Una placa es un trozo de ((litosfera)), que incluye la corteza y [[el núcleo => la parte de arriba del manto => Corteza y manto rígido se mueven juntos.]]. Las placas se mueven sobre todo porque ((la parte que se hunde tira del resto)).
 
 # bordes
 caso: Una costa tiene una fosa muy profunda en el mar, una fila de volcanes paralela en tierra y terremotos cada vez más hondos hacia el interior.
@@ -63,8 +63,8 @@ caza: Doblar o romper | Una roca se dobla si está ((caliente y a mucha presión
 caso: Tienes un mineral transparente. No se raya con una navaja, pero él sí raya el vidrio. No burbujea con ácido.
 r: ¿Cuál es? | Cuarzo | Calcita => Se raya con la navaja y burbujea con el ácido. | Yeso => Se raya con la uña. | Halita => Es blanda y sabe a sal.
 s: Una navaja tiene una dureza de unos 5,5 en la escala de Mohs. No lo raya: es más duro.
-s: Raya el vidrio, que está también en torno a 5,5. Tiene que ser 6 o más.
-s: No burbujea: no es un carbonato, se descarta la calcita.
+s: Raya el vidrio, que está también en torno a 5,5. Es más duro: pasa de 5,5.
+s: No burbujea con el ácido: se descarta la calcita.
 s: El cuarzo tiene dureza 7. Encaja con todo.
 clave: Con una uña, una moneda, una navaja y un trozo de vidrio ya puedes ordenar la dureza.
 caza: Qué es un mineral | Un mineral es un sólido ((natural e inorgánico)), con ((una composición y una estructura definidas)). El granito es [[un mineral => una roca => Está hecho de cuarzo, feldespato y mica.]]. El diamante y el grafito tienen [[distinta composición => distinta estructura => Los dos son carbono puro: son polimorfos.]]. El grupo de minerales más abundante de la corteza es el de los [[carbonatos => silicatos => Oxígeno y silicio son los elementos más abundantes.]]. El color de la raya ((es más fiable que el del mineral)).
@@ -140,7 +140,7 @@ vf: Cuevas
 - Las cárcavas se forman en granito => Se forman en arcillas y margas, blandas, con lluvias fuertes y poca vegetación.
 
 # tiempo-geologico
-caso: En un corte hay tres estratos plegados, A, B y C. Un dique corta los tres. Encima, un estrato D horizontal tapa el conjunto y el dique no lo atraviesa.
+caso: En un corte hay tres estratos plegados, A, B y C. Un dique recto, sin plegar, corta los tres. Encima, un estrato D horizontal tapa el conjunto y el dique no lo atraviesa.
 r: ¿En qué orden pasó? | Depósito, plegamiento, dique, erosión y D | Depósito, dique, plegamiento, erosión y D => Si el dique fuera anterior al plegamiento, estaría doblado con las capas. | Depósito, plegamiento, erosión, D y dique => Entonces el dique cortaría también a D.
 s: A, B y C se depositaron horizontales, con el de abajo primero.
 s: Están doblados: el plegamiento vino después.
@@ -242,7 +242,7 @@ caso: En un valle hay peligro de inundación. Un pueblo decide dibujar un mapa d
 r: ¿Qué factor del riesgo reduce? | La exposición | La peligrosidad => El río se desbordará igual de a menudo. | La vulnerabilidad => Esa baja si las casas se hacen más resistentes.
 s: Riesgo = peligrosidad × exposición × vulnerabilidad.
 s: El río sigue siendo el mismo: la peligrosidad no cambia.
-s: Lo que cambia es que ya no hay personas ni casas en el camino del agua: baja la exposición.
+s: Lo que cambia es que no habrá más casas en el camino del agua: baja la exposición.
 s: Como los tres se multiplican, si uno llega a cero el riesgo también.
 clave: Casi nunca se puede quitar el peligro. Sí se puede quitar lo que hay delante.
 caza: Tres maneras de protegerse | Decir dónde, cuándo y con qué fuerza ocurrirá algo es ((predecir)). Hacer edificios que aguanten un terremoto reduce [[la peligrosidad => la vulnerabilidad => El terremoto llega igual; lo que cambia es el daño.]]. Un volcán en una isla desierta es ((un peligro, pero no un riesgo)). Un terremoto es un riesgo [[externo => interno => Su energía sale del interior de la Tierra.]]. Una inundación es un riesgo [[interno => externo => Su motor es el Sol, que mueve el agua y el aire.]].

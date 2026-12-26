@@ -106,7 +106,7 @@ idea: Cajas dentro de cajas. Cada una con su gobierno y sus tareas.
 ## Cómo se llegó aquí
 % atlas es | ley gris 1978 :: La Constitución reconoce el derecho a la autonomía | z rojo País Vasco, Cataluña & ley rojo 1979 :: Los dos primeros Estatutos | z naranja Galicia, Andalucía, Asturias, Cantabria & ley rojo 1979 ; naranja 1981 :: Cada comunidad aprueba su norma principal | z ambar La Rioja, Murcia, Comunidad Valenciana, Aragón, Castilla-La Mancha, Canarias, Navarra & ley rojo 1979 ; naranja 1981 ; ambar 1982 | z verde Extremadura, Baleares, Madrid, Castilla y León & ley rojo 1979 ; naranja 1981 ; ambar 1982 ; verde 1983 :: En 1983 el mapa está completo | z azul Ceuta, Melilla & p ceuta Ceuta & p melilla Melilla & ley rojo 1979 ; naranja 1981 ; ambar 1982 ; verde 1983 ; azul 1995 :: Ceuta y Melilla, en 1995
 - Las provincias vienen de **1833**, cuando Javier de Burgos divide el país casi como hoy. La **Constitución de 1978** reconoce además el derecho a la autonomía. ^0
-- Cada comunidad aprueba su **Estatuto**, su norma principal. Primero, País Vasco y Cataluña. ^1
+- Cada comunidad tiene su **Estatuto**, su norma principal, aprobado por las Cortes. Primero, País Vasco y Cataluña. ^1
 - En 1981, cuatro más. ^2
 - En 1982, otras siete. ^3
 - En 1983, las que faltaban. ^4
@@ -150,7 +150,7 @@ ver: atlas es | z ambar Navarra, Cataluña, Madrid & e pamplona Navarra & e leri
 ? ¿Qué es el Fondo de Compensación Interterritorial? :: Dinero del Estado para inversiones en las comunidades con menos renta.
 ? ¿Qué es un municipio? :: La unidad básica del territorio con gobierno propio: el ayuntamiento.
 ? ¿Qué es una comarca? :: Un conjunto de municipios con rasgos naturales, históricos o económicos comunes, como El Bierzo.
-? ¿Qué son las NUTS? :: Las divisiones que usa la Unión Europea para comparar datos y repartir ayudas. En España, las NUTS 2 son las comunidades autónomas.
+? ¿Qué son las NUTS? :: Las divisiones que usa la Unión Europea para comparar datos y repartir ayudas. En España, las NUTS 2 son las comunidades autónomas, y Ceuta y Melilla.
 ? ¿Qué es un estatuto de autonomía? :: La ley básica de una comunidad autónoma: sus instituciones, competencias y símbolos.
 
 # desequilibrios | Por qué unas zonas se llenan y otras se vacían | España, Europa y el mundo
@@ -503,7 +503,7 @@ escribe: Explica los climas árido, subtropical y de montaña en España y sus c
 * Este lugar recibe 200 mm de lluvia al año. ¿Qué clima tiene? | Árido => Menos de 300 mm y casi todo el año seco. | De montaña => Llovería más de 1000 mm. | Oceánico => Llovería más de 800 mm.
 ver: climo 12,6 13,3 15,1 17 19,7 23,5 26,1 26,7 24,2 20,4 16,4 13,8 / 24 25 16 17 12 5 1 1 14 27 28 30 | lluvia | temp ^1
 * Ningún mes baja de 17 °C y casi no llueve. ¿Qué lugar es? | Tenerife => En la costa, clima subtropical. | Almería => En enero baja a unos 12 °C. | Navacerrada => En invierno ronda los 0 °C.
-* ¿Por qué el sureste es tan seco? | las montañas frenan la lluvia => El aire llega ya sin agua. | el mar está siempre muy frío => El Mediterráneo es templado. | la zona está a mucha altura => Está al nivel del mar.
+* ¿Por qué el sureste es tan seco? | las montañas frenan la lluvia => El aire llega ya sin agua. | el mar está siempre muy frío => El Mediterráneo es templado. | toda la zona está a mucha altura => La costa, la más seca, está al nivel del mar.
 * ¿Qué delata un clima de montaña en el climograma? | la media anual es muy baja => No llega a 10 °C. | la lluvia es casi nula => Pasa de 1000 mm. | la amplitud es mínima => Eso ocurre en Canarias.
 ? ¿Qué vientos dan humedad al norte de las islas Canarias altas? :: Los alisios, que chocan con la montaña y forman un mar de nubes.
 ? ¿Qué rasgos tiene el clima subtropical de Canarias? :: Temperaturas suaves todo el año, muy poca amplitud y lluvias escasas en la costa.
@@ -545,7 +545,7 @@ pre: ¿Qué días del año cae el sol en vertical sobre Madrid? | Ninguno => Mad
 nombra: Las dos caras de un valle | 2 | norte ; sur ; umbría: fresca ; solana
 parejas: ¿Qué es cada palabra? | anticiclón = alta presión ; borrasca = baja presión ; umbría = ladera a la sombra ; solsticio = día más largo o más corto
 escribe: Explica qué es el efecto foehn con un ejemplo. | El aire húmedo choca con una montaña y sube ; Al subir se enfría, se condensa y llueve en barlovento ; Al bajar por sotavento se calienta y llega seco ; Ejemplo: la cordillera Cantábrica, verde al norte y más seca al sur
-* Es agosto y hay un anticiclón sobre la Península. ¿Qué tiempo hace? | seco y soleado => El aire baja y no forma nubes. | lluvioso y fresco => Eso lo trae una borrasca. | con nieve => Ni con borrasca, en agosto.
+* Es agosto y hay un anticiclón sobre la Península. ¿Qué tiempo hace? | seco y soleado => El aire baja y no forma nubes. | lluvioso y fresco => Eso lo trae una borrasca. | con nieve => En agosto solo nieva, y muy rara vez, en la alta montaña.
 * ¿En qué ladera de una sierra madrileña dura más la nieve? | en la umbría => Mira al norte y le da poco el sol. | en la solana => Ahí se derrite antes. | en las dos igual => Reciben sol muy distinto.
 * ¿Por qué suele haber sequía en verano en España? | el anticiclón sube hacia el norte => Desvía las borrascas. | el anticiclón desaparece => Está más presente que nunca. | el mar se queda sin agua => El vapor existe igual.
 * El viento húmedo choca con una montaña. ¿En qué ladera llueve? | en barlovento => Es la que recibe el viento. | en sotavento => Allí baja seco. | en la solana => Habla del sol, no del viento.
@@ -571,7 +571,7 @@ idea: Aire frío arriba, mar caliente abajo. Y un clima que se mueve.
 - Suben las temperaturas y hay más olas de calor y **noches tropicales**: las que no bajan de 20 °C. ^0
 - **Mitigar** es emitir menos: renovables, transporte público. ^1
 - **Adaptarse** es prepararse para lo que ya pasa: las sequías se alargan y las lluvias fuertes hacen más daño. ^2
-pre: El termómetro marca 23 °C a las cinco de la mañana. ¿Cómo se llama esa noche? | Noche tropical => No ha bajado de 20 °C. | Ola de calor => Necesita varios días seguidos muy calurosos. | DANA => Es una bolsa de aire frío en altura.
+pre: La temperatura más baja de la noche ha sido de 23 °C. ¿Cómo se llama esa noche? | Noche tropical => No ha bajado de 20 °C. | Ola de calor => Necesita varios días seguidos muy calurosos. | DANA => Es una bolsa de aire frío en altura.
 ## La lluvia que quema
 % dib 100 56 | linea 2 45 98 45 tinta & ico f 11 37 6.4 tierra factory & bola h1 16 27 1.8 gris & bola h2 19 22 2.4 gris & punt 48 6 48 45 gris & t 13 50 una provincia & t 74 50 otra :: Azufre y nitrógeno salen por la chimenea | bola n1 23 14 5 gris & bola n2 30 11 6.4 gris & bola n3 37 14 5 gris & w=t 34 25 con agua :: En la nube forman ácidos | quita w & mueve n1 66 14 & mueve n2 73 11 & mueve n3 80 14 & flecha 50 14 58 14 azul & linea 66 22 63 29 cian & linea 73 22 70 29 cian & linea 80 22 77 29 cian & t 51 9 viento :: El viento se la lleva lejos de quien contaminó | fig a 63 38 14 tierra brote & fig e 90 35 19 gris estatua & forma azul 70,45 76,43.4 83,45 76,46.6 :: Paga el que no tenía chimeneas: hojas, peces y monumentos
 - La **lluvia ácida** nace en chimeneas y tubos de escape. ^0
@@ -582,12 +582,12 @@ pre: El termómetro marca 23 °C a las cinco de la mañana. ¿Cómo se llama esa
 nombra: Cómo se forma una DANA | 1 | Mediterráneo caliente ; aire cálido y húmedo ; bolsa de aire frío en altura ; lluvia torrencial
 clasifica: ¿Mitigar o adaptarse? | Mitigar: usar energía renovable, ir en tren ; Adaptarse: dar sombra a las calles, avisar de las crecidas
 escribe: Explica qué es una DANA y por qué causa inundaciones en el Mediterráneo. | Es una bolsa de aire frío en altura, separada de la corriente general ; En otoño el mar está caliente y el aire, cargado de humedad ; El aire sube deprisa y descarga lluvias muy intensas ; El daño crece con cauces ocupados y suelo asfaltado; el mar más caliente las hace más intensas
-* ¿Qué es una DANA? | Una bolsa de aire frío en altura => Separada de la corriente general. En otoño puede causar lluvias torrenciales. | Un anticiclón que no se mueve => Da tiempo estable. | Un viento seco del desierto => Eso sería la calima.
+* ¿Qué es una DANA? | Una bolsa de aire frío en altura => Separada de la corriente general. En otoño puede causar lluvias torrenciales. | Un anticiclón que no se mueve => Da tiempo estable. | Polvo del desierto en el aire => Eso es la calima.
 ver: dib 100 56 | poli cian 4,44 96,44 96,52 4,52 & t 50 48 Mediterráneo caliente & bola f 50 11 7 azul & ico n 50 28 8 papel cloud-lightning ^0
 * ¿En qué época son más frecuentes las DANA dañinas en el Mediterráneo? | al final del verano => El mar está caliente. | al final del invierno => El mar está frío. | al final de la primavera => El mar empieza a calentarse.
 * Una ciudad planta árboles para dar sombra. ¿Qué hace ante el cambio climático? | adaptarse => Se prepara para el calor. | mitigarlo => Sería sobre todo emitir menos. | negarlo => Toma una medida.
 * ¿Qué gases causan la lluvia ácida? | óxidos de azufre y nitrógeno => Con el agua dan ácidos. | oxígeno y nitrógeno => Son el aire normal. | ozono y vapor de agua => No dan ácidos.
-? ¿Qué es la gota fría o DANA? :: Una masa de aire frío en altura, aislada de la circulación general, que provoca lluvias torrenciales, sobre todo en otoño en el Mediterráneo.
+? ¿Qué es la gota fría o DANA? :: Una masa de aire frío en altura, aislada de la circulación general, que puede provocar lluvias torrenciales, sobre todo en otoño en el Mediterráneo.
 ? ¿Qué diferencia hay entre mitigar y adaptarse al cambio climático? :: Mitigar es emitir menos gases; adaptarse, prepararse para los efectos que ya se notan.
 ? ¿Qué es una noche tropical? :: Aquella en la que la temperatura no baja de 20 °C.
 ? ¿Qué es la lluvia ácida? :: Lluvia con ácidos formados por los gases de fábricas, centrales y coches. Daña bosques, lagos y edificios.
@@ -641,7 +641,7 @@ guia: Un hidrograma tiene el máximo en febrero y casi nada de agua en agosto. C
 ver: caudal atlantico | atlantico :: Mínimo en verano: estiaje | atlantico :: Máximo en invierno: lluvias | atlantico :: Vertiente atlántica ^0
 paso: ¿Cómo se llama el mínimo de agosto? | Estiaje => Coincide con la sequía del verano. | Crecida => Es lo contrario: un aumento brusco. | Deshielo => Haría subir el caudal en primavera.
 paso: ¿De dónde sale el máximo de febrero? | De las lluvias de invierno => Las borrascas llegan del Atlántico. | De la nieve que se derrite => El máximo sería en mayo o junio. | De las tormentas de verano => El caudal sube en invierno.
-paso: ¿De qué vertiente puede ser? | De la atlántica => Como el Guadiana o el Guadalquivir. | De la cantábrica => El verano no bajaría tanto. | De la mediterránea => El máximo suele llegar en otoño.
+paso: ¿De qué vertiente puede ser? | De la atlántica => Como el Guadiana o el Guadalquivir. | De la cantábrica => El verano no bajaría tanto. | De la mediterránea => Allí el máximo suele llegar en otoño, salvo en ríos andaluces.
 fin: Máximo, mínimo, causa y vertiente: con eso está comentado el hidrograma.
 
 # agua-guardada | Agua guardada, agua movida | El agua y los paisajes
@@ -692,7 +692,7 @@ ver: acuifero pozo | baja ^1
 idea: Mira la hoja. Fina, llueve. Dura y con pinchos, falta agua.
 ## Tres paisajes vegetales
 % atlas fis | a verde oceanico & e 43.2,-5 roble y haya | z ambar España & e 39.7,-3.6 encina, alcornoque, pino | z lila Canarias & e 36.75,-8.6 laurisilva
-- **Oceánico**: roble y haya pierden la hoja en invierno. Debajo, landas y prados. ^0
+- **Oceánico**: roble y haya pierden la hoja en invierno. Donde no hay bosque, landas y prados. ^0
 - **Mediterráneo**: encina, alcornoque y pino guardan la hoja todo el año. ^1
 - **Canarias**: la **laurisilva**, un bosque siempre húmedo, y el pino canario. ^2
 ## Cómo aguanta una encina
@@ -716,13 +716,13 @@ pre: Subes una montaña y pasas de encinas a hayas y luego a pinos negros. ¿Qu�
 % dib 100 56 | forma verde 17,5 24,12 25,21 20,28 17,31 14,28 9,21 10,12 & +linea 17 8 17 36 #0a5c3a & +linea 17 16 22 12 #0a5c3a & +linea 17 16 12 12 #0a5c3a & +linea 17 23 22.6 18 #0a5c3a & +linea 17 23 11.4 18 #0a5c3a & forma naranja 24,37 30,35 34,38 30,41 25,40 & t 17 46 caducifolio & t 17 51 haya, roble :: Ancha y fina. Donde llueve, puede tirarla y hacer otra | poli #2c7a4b 50,11 53,14 57,14 56,18 59,21 56,24 57,28 53,28 50,32 47,28 43,28 44,24 41,21 44,18 43,14 47,14 & +linea 50 14 50 36 #cdeaa6 & t 50 46 perennifolio & t 50 51 encina :: Pequeña, dura y con pinchos: guarda el agua del verano | linea 83 36 70 16 #1d6b45 & linea 83 36 75 11 #1d6b45 & linea 83 36 80 8 #1d6b45 & linea 83 36 86 8 #1d6b45 & linea 83 36 91 11 #1d6b45 & linea 83 36 96 16 #1d6b45 & t 83 46 conífera & t 83 51 pino :: Una aguja: la nieve resbala y apenas pierde agua
 - Donde hay agua, el árbol se permite tirar la hoja y hacer otra. ^0
 - Donde el verano es seco, la guarda: pequeña y dura. ^1
-- La **conífera** la convierte en aguja. ^2
+- La **conífera** la convierte en aguja, como el pino, o en escama, como la sabina. ^2
 - Caso aparte: la **laurisilva** de Canarias, un bosque húmedo que bebe de la niebla. ^2
 ! Decir que el árbol perenne no cambia nunca de hoja: la cambia poco a poco.
 > Foto de un bosque o una cliserie: di las especies, el clima y sus adaptaciones.
 nombra: Subir la montaña | 3 | encinas ; robles y hayas ; pino negro ; prados y nieve
 parejas: Paisaje y árbol | Oceánico = roble y haya ; Mediterráneo = encina y alcornoque ; Alta montaña = pino negro ; Canario húmedo = laurisilva
-clasifica: ¿Qué hoja tienen? | Caducifolios: haya, roble, castaño ; Perennifolios: encina, alcornoque, laurel ; Coníferas: pino, abeto, sabina
+clasifica: ¿Qué hoja tienen? | Caducifolios: haya, roble, castaño ; De hoja ancha y perenne: encina, alcornoque, laurel ; Coníferas: pino, abeto, sabina
 escribe: Explica los grandes paisajes vegetales de España. | Oceánico: bosque caducifolio, haya y roble, landa y prado ; Mediterráneo: bosque perennifolio, encina y alcornoque, y matorral ; Las hojas pequeñas y duras y las raíces largas ayudan a aguantar la sequía ; De montaña: cambia por pisos; en Canarias, la laurisilva
 * ¿Qué árbol es típico del paisaje mediterráneo? | La encina => Hoja perenne, pequeña y dura. | El haya => Es del paisaje oceánico. | El drago => Es de Canarias.
 ver: dib 100 56 | poli tierra 4,40 96,40 96,54 4,54 & ico s 82 12 8 ambar sun & caja t 46 34 4 14 tierra & bola c 46 20 11 verde & t 46 48 verano seco ^0
@@ -739,7 +739,7 @@ idea: Bosque, matorral, hierba, roca. El camino de ida es rápido y el de vuelta
 ## Cuando el bosque se pierde
 % dib 100 56 | linea 2 42 98 42 tierra & fig a 8 28 28 verde arbol & fig b 19 29 26 verde arbol & t 13 47 bosque & t 13 52 encinas :: Talas, fuego o demasiado ganado | bola m1 33 37 5 lima & bola m2 40 35.5 6.4 verde & bola m3 47 37.4 4.6 lima & t 40 47 maquia & t 40 52 arbustos altos :: Vuelven arbustos espesos, no los árboles | bola g1 59 40 2.2 verde & bola g2 65 39.4 2.8 lima & bola g3 71 40.2 2 verde & t 65 47 garriga & t 65 52 matas bajas :: Si se repite, solo matas sueltas | linea 82 42 81 38 lima & linea 83 42 84 37.6 lima & linea 91 42 90 38.4 lima & linea 95 42 96 39 lima & t 89 47 estepa & t 89 52 suelo desnudo :: Y al final nada protege la tierra de la lluvia
 - Si se tala, se quema o se pasta demasiado, el bosque **retrocede**. ^0
-- Primero queda la **maquia**; después, la **garriga**. ^2
+- Quedan arbustos: la **maquia**, alta y espesa, y donde el suelo es más pobre o calizo, la **garriga**, baja y clara. ^2
 - Al final, la **estepa**: el suelo queda sin protección y la lluvia se lo lleva. ^3
 ## Problemas y protección
 % atlas fis | i 38.1,-2 sun naranja desertificación & i 37,-6.45 droplet rojo acuíferos & i 42.3,-7.8 flame rojo incendios & i 38.9,-.3 building-2 lila costa urbanizada | ! p 43.2,-4.85 Picos de Europa & p 42.65,.03 Ordesa & p 37.05,-3.3 Sierra Nevada & p 37,-6.45 Doñana & p 39.14,-3.7 Tablas de Daimiel & p 36.215,-8.69 Teide
@@ -764,7 +764,7 @@ escribe: Explica las causas y las consecuencias de la deforestación y las medid
 ? ¿Qué es el bosque mediterráneo? :: El de hoja perenne y resistente a la sequía, como la encina y el alcornoque; si se degrada, da maquia, garriga y estepa.
 ? ¿Qué es la maquia? :: Un matorral alto y denso que aparece cuando se degrada el bosque mediterráneo.
 ? ¿Qué es la Red Natura 2000? :: Una red europea de espacios protegidos para conservar hábitats y especies.
-? ¿Qué es la desertificación? :: La degradación de tierras secas hasta que dejan de producir, por el clima y la acción humana.
+? ¿Qué es la desertificación? :: La degradación de tierras secas, que producen cada vez menos, por el clima y la acción humana.
 ? ¿Qué es la deforestación? :: La pérdida de bosque por talas, incendios o cultivos.
 ? ¿Qué es un parque nacional? :: Un espacio natural poco alterado y de valor excepcional, protegido por una ley estatal, como Doñana u Ordesa.
 guia: Te piden definir «desertificación».
@@ -811,7 +811,7 @@ guia: Comenta esta pirámide: base estrecha, centro ancho y más mujeres en la c
 ver: piramide urna | forma espana | marca 45 65 ambar los más numerosos | marca 65 100 lila cada vez más ^0
 paso: ¿Qué forma tiene? | Regresiva => Nacen menos que antes. | Progresiva => Tendría la base ancha. | Estacionaria => Base y centro serían parecidos.
 paso: ¿Qué generación forma el grupo más ancho? | La del *baby boom* => Nacidos entre finales de los 50 y mediados de los 70. | La de la Guerra Civil => Esa deja una muesca. | La nacida en este siglo => La base es estrecha.
-paso: ¿Qué problema anuncia? | Más jubilados y menos trabajadores => Suben las pensiones y los cuidados. | Falta de escuelas infantiles => Al revés: sobran plazas. | Exceso de jóvenes en paro => Los jóvenes son cada vez menos.
+paso: ¿Qué problema anuncia? | Más jubilados y menos trabajadores => Suben las pensiones y los cuidados. | Falta de escuelas infantiles => Al revés: cada vez hay menos niños. | Exceso de jóvenes en paro => Los jóvenes son cada vez menos.
 fin: Forma, muescas, causas y futuro: así se comenta una pirámide.
 
 # conceptos-poblacion-ciudad | Contar personas, llegadas y empleo | La población
@@ -828,7 +828,7 @@ idea: Nacen, mueren, llegan y se van. Con cuatro números sabes si un pueblo cre
 - De 100 personas en edad de trabajar (es un ejemplo), 53 trabajan. ^0
 - 7 no tienen trabajo y lo **buscan**: son las paradas. ^1
 - **Población activa** = las que trabajan más las que buscan. Aquí, 60. ^1
-- Quien estudia o está jubilado no cuenta como parado: es población **inactiva**. ^2
+- Quien está jubilado, o estudia y no busca trabajo, no cuenta como parado: es población **inactiva**. ^2
 - **Tasa de paro**: paradas entre **activas**, no entre toda la población. 7 de 60, un 11,7 %. ^2
 ## Quién cuenta a la gente
 % dib 100 56 | fig c1 12 28 14 gris casa & fig c2 31 28 14 gris casa & fig c3 50 28 14 gris casa & fig c4 69 28 14 gris casa & fig c5 88 28 14 gris casa & linea 3 35 97 35 tinta :: Hay que saber cuánta gente vive aquí | tinte c1 azul & tinte c2 azul & tinte c3 azul & tinte c4 azul & tinte c5 azul & ico k 50 10 6 azul camera & n1=t 50 42 censo, del INE :: Censo: una foto de todas las casas en una fecha | quita n1 & quita k & tinte c1 gris & tinte c2 gris & tinte c4 gris & tinte c5 gris & tinte c3 verde & fig p 62 30 10 verde persona & ico k2 50 10 6 verde clipboard-list & n2=t 50 42 padrón, del ayuntamiento :: Padrón: la lista de cada municipio. Si te mudas, cambia | quita n2 & quita p & quita k2 & tinte c3 gris & tinte c1 naranja & tinte c4 naranja & ico k3 12 12 5 naranja message-circle-question-mark & ico k4 69 12 5 naranja message-circle-question-mark & t 50 42 EPA, del INE :: EPA: cada tres meses se pregunta a unas cuantas casas
@@ -840,14 +840,14 @@ idea: Nacen, mueren, llegan y se van. Con cuatro números sabes si un pueblo cre
 pre: Quieres saber cuántas personas están en paro este trimestre. ¿Qué miras? | La EPA => Pregunta a una muestra de hogares cada tres meses. | El censo => Es una foto de todo el país, muy de vez en cuando. | El padrón => Dice dónde vive la gente, no si trabaja.
 ## Contar nacimientos
 % formula \text{natalidad}=\dfrac{\p1{\text{nacimientos}}}{\p2{\text{población}}}\cdot\p3{1000} | los nacidos en un año ; toda la gente del lugar ; por cada mil personas
-- Comparar nacimientos sueltos engaña: un país grande siempre tiene más. ^0
+- Comparar nacimientos sueltos engaña: un país con mucha gente suele tener más. ^0
 - Por eso se dividen entre la población. ^1
 - Se multiplica por 1000 y se lee «por mil» (‰). La **mortalidad** se calcula igual, con las muertes. ^2
 = Tasa de natalidad: $\dfrac{\text{nacimientos}}{\text{población}}\cdot1000$
-= Crecimiento natural: natalidad − mortalidad
-= Tasa de envejecimiento: $\dfrac{\text{mayores de 65}}{\text{población}}\cdot100$
+= Tasa de crecimiento natural: tasa de natalidad − tasa de mortalidad
+= Tasa de envejecimiento: $\dfrac{\text{personas de 65 años o más}}{\text{población}}\cdot100$
 = Densidad: $\dfrac{\text{habitantes}}{\text{km}^2}$
-ej: Un pueblo de 5000 habitantes tiene en un año 40 nacimientos y 65 muertes. Calcula su crecimiento natural. || Natalidad: $\frac{40}{5000}\cdot1000=8$ ‰. Mortalidad: $\frac{65}{5000}\cdot1000=13$ ‰. Crecimiento natural: $8-13=-5$ ‰. Sin gente de fuera, el pueblo pierde 5 personas de cada 1000 al año.
+ej: Un pueblo de 5000 habitantes tiene en un año 40 nacimientos y 65 muertes. Calcula su tasa de crecimiento natural. || Natalidad: $\frac{40}{5000}\cdot1000=8$ ‰. Mortalidad: $\frac{65}{5000}\cdot1000=13$ ‰. Tasa de crecimiento natural: $8-13=-5$ ‰. Sin gente de fuera, el pueblo pierde 5 personas de cada 1000 al año.
 ! Calcular la tasa de paro sobre toda la población. Se divide solo entre la población activa.
 > Calcular tasas con los datos de una tabla y decir qué significan.
 nombra: Lo que hace crecer un país | 1 | nacen: 8 ; mueren: 9 ; llegan: 12 ; se van: 5
@@ -905,7 +905,7 @@ nombra: La transición demográfica | 1 | nacen muchos, mueren muchos ; nacen po
 clasifica: ¿Qué hace con la natalidad? | La baja: vivienda cara, empleo inestable, hijos más tarde ; La ayuda: guarderías cerca, trabajo estable, permisos por nacimiento
 clasifica: ¿Causa o consecuencia del envejecimiento? | Causa: pocos nacimientos, más esperanza de vida, jóvenes que se marchan ; Consecuencia: más gasto en pensiones, menos personas cotizando, más necesidad de cuidados
 escribe: Explica la transición demográfica en España y las consecuencias del envejecimiento. | Régimen antiguo: natalidad y mortalidad altas; casi no crece ; Transición, de 1900 a 1975: baja la mortalidad y la población crece ; Régimen moderno: las dos bajas y menos de 1,3 hijos por mujer ; Consecuencias: más gasto en pensiones, sanidad y cuidados, y menos población activa
-* ¿Qué pasa si la fecundidad es de 2,1 hijos por mujer? | La población se mantiene => Es el nivel de reemplazo. | La población se duplica => Haría falta mucho más. | La población se reduce => Eso ocurre por debajo de 2,1.
+* ¿Qué pasa si la fecundidad es de 2,1 hijos por mujer? | Las generaciones se reemplazan => Es el nivel de reemplazo. | La población se duplica => Haría falta mucho más. | La población se reduce => Eso ocurre por debajo de 2,1.
 ver: barras hijos por mujer | Reemplazo 2,1 ^0
 * En la transición demográfica, ¿qué tasa baja primero? | La mortalidad => Gracias a la higiene, las vacunas y la mejor comida. | La natalidad => Tarda más, porque depende de costumbres. | La inmigración => No forma parte del modelo.
 ver: dib 100 56 | flecha 8 48 96 48 tinta & flecha 8 48 8 6 tinta & curva rojo 9,12 18,11 28,13 & curva azul 9,14 18,17 28,15 & t 20 5 las dos altas & t 70 24 ¿cuál baja antes? ^0
@@ -1348,7 +1348,7 @@ idea: De la lana al jersey, cada mano suma un poco. Esa suma es la riqueza de un
 % dib 100 56 | linea 4 44 98 44 tinta & poli ambar 9,44 9,39 23,39 23,44 & t 16 49 trigo & t 16 35 1 € :: Quien cultiva vende el trigo a 1 euro | poli claro 31,44 31,39 45,39 45,44 & poli naranja 31,39 31,29 45,29 45,39 & t 38 49 harina & t 38 25 3 € & t 38 34 +2 :: Quien muele lo compra a 1 y vende a 3: añade 2 | poli claro 53,44 53,29 67,29 67,44 & poli rojo 53,29 53,9 67,9 67,29 & t 60 49 pan & t 60 5 7 € & t 60 19 +4 :: Quien hornea compra a 3 y vende a 7: añade 4 | poli ambar 80,44 80,39 94,39 94,44 & poli naranja 80,39 80,29 94,29 94,39 & poli rojo 80,29 80,9 94,9 94,29 & t 87 49 1 + 2 + 4 & t 87 5 7 € :: Se suma solo lo que añade cada empresa: el trigo no se cuenta tres veces
 - **Valor añadido**: lo que cada empresa suma al producto que compró. ^1
 - Si sumas el valor añadido de todas, tienes el **VAB** de un país o de un sector. ^3
-- El **PIB** es ese valor más los impuestos sobre los productos. ^3
+- El **PIB** es ese valor más los impuestos sobre los productos y menos las subvenciones. ^3
 - **Renta per cápita**: la riqueza dividida entre los habitantes. No dice cómo está repartida. ^3
 ## Un país de servicios
 % puntos 100 | 76 Servicios ; 20 Industria y construcción ; 4 Campo y mar
@@ -1447,7 +1447,7 @@ idea: Todos los caminos salen de Madrid. Para ir de costa a costa hay que dar un
 % atlas es | p madrid Madrid | l rojo madrid burgos sansebastian & l rojo madrid zaragoza barcelona & l rojo madrid albacete valencia | l rojo madrid cordoba sevilla cadiz & l rojo madrid badajoz & l rojo madrid zamora lugo coruna | f sevilla > murcia azul ¿y entre ellas?
 - Las grandes carreteras y el tren salen de **Madrid**: es una red **radial**. ^2
 - Sirve muy bien para ir a la capital. ^2
-- Para ir de una costa a otra hay que dar un rodeo. ^3
+- Para ir de una costa a otra, muchas veces hay que dar un rodeo. ^3
 ## El tren rápido
 % atlas es | l rojo madrid ciudadreal cordoba sevilla : 1992 | l rojo madrid zaragoza lerida barcelona : 2008 | l azul barcelona tarragona castellon valencia alicante murcia almeria algeciras : corredor mediterráneo
 - El primer **AVE** une Madrid y Sevilla en **1992**. ^0
@@ -1469,7 +1469,7 @@ ver: dib 100 56 | bola m 50 28 7 rojo Madrid & bola a 14 12 4 azul & bola b 86 1
 * ¿Qué ciudades unió el primer AVE, en 1992? | Madrid y Sevilla => Coincidió con la Exposición Universal. | Madrid y Barcelona => Llegó en 2008. | Barcelona y Valencia => Es parte del corredor mediterráneo.
 ver: atlas es | p madrid Madrid & p sevilla Sevilla & p barcelona Barcelona & p valencia Valencia ^0
 * ¿Qué transporte trae a la mayoría de turistas? | el avión => Es el más usado desde fuera. | el barco => Trae cruceros. | el tren => Une poco con el extranjero.
-* ¿Qué quiere resolver el corredor mediterráneo? | la falta de tren por la costa => Unir puertos y ciudades sin pasar por Madrid. | la falta de playas => No es un problema. | la falta de aeropuertos => Hay muchos.
+* ¿Qué quiere resolver el corredor mediterráneo? | el tren lento de la costa => Unir puertos y ciudades sin pasar por Madrid. | la falta de playas => No es un problema. | la falta de aeropuertos => Hay muchos.
 ? ¿Qué es una red de transporte radial? :: La que sale de un centro hacia fuera, como las autovías españolas desde Madrid.
 ? ¿Qué es el corredor mediterráneo? :: Una línea de tren que une las ciudades y puertos de la costa, de la frontera francesa a Algeciras.
 ? ¿Qué puertos españoles mueven más contenedores? :: Valencia, Algeciras y Barcelona.

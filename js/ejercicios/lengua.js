@@ -90,7 +90,7 @@ caza: La tilde que distingue | «[[Tu => Tú => Es el pronombre: tú cantas.]] c
 
 # generos-discursivos
 caso: Un cartel en el metro dice: «Dejen salir antes de entrar». Una pintada al lado: «Aquí el tiempo se mide en trenes perdidos».
-r: ¿Qué función domina en cada uno? | Apelativa y poética | Representativa y apelativa => El cartel no informa: pide algo. La pintada no pide nada. | Fática y expresiva => La fática solo comprueba el canal, como «¿me oyes?».
+r: ¿Qué función domina en cada uno? | Apelativa y poética | Representativa y apelativa => El cartel no informa: pide algo. La pintada no pide nada. | Fática y expresiva => La fática abre el canal o comprueba que funciona, como «¿me oyes?».
 s: El cartel quiere que hagas algo: usa el imperativo. Apelativa.
 s: La pintada juega con las palabras: importa cómo lo dice. Poética.
 s: En casi todos los textos hay varias funciones. Se pregunta por la que domina.
@@ -147,7 +147,7 @@ s: En *enrojecer* quita el prefijo: «rojecer» no existe. Quita el sufijo: «en
 s: El prefijo y el sufijo entraron a la vez: parasíntesis.
 s: En *desordenar* quita *des-*: queda *ordenar*, que existe. Es una derivada normal.
 clave: Si al quitar una sola pieza queda una palabra que existe, no es parasintética.
-caza: Tres maneras de fabricar | *Sacacorchos* se forma por ((composición)). *Panadero* se forma por [[composición => derivación => Una raíz y un sufijo.]]. *Aterrizar* es ((parasintética)). *Quinceañero* une dos raíces y un sufijo a la vez: también es [[derivada => parasintética => No existen «quinceaño» ni «añero».]]. *ONU* es ((una sigla)). *Bici* es [[una sigla => un acortamiento => Es la palabra *bicicleta* recortada.]].
+caza: Tres maneras de fabricar | *Sacacorchos* se forma por ((composición)). *Panadero* se forma por [[composición => derivación => Una raíz y un sufijo.]]. *Aterrizar* es ((parasintética)). *Quinceañero* une dos raíces y un sufijo a la vez: también es [[derivada => parasintética => No existe «quinceaño», ni «añero» con ese sentido.]]. *ONU* es ((una sigla)). *Bici* es [[una sigla => un acortamiento => Es la palabra *bicicleta* recortada.]].
 
 # lexico
 caso: Tres parejas: *vivo/muerto*, *frío/caliente*, *comprar/vender*.
@@ -160,7 +160,7 @@ caza: Relaciones entre palabras | *Hoja* de árbol y *hoja* de papel son un caso
 
 # origen-palabras
 caso: Del latín *cathedra* salen en español *cátedra* y *cadera*.
-r: ¿Cómo se llama esa pareja? | Doblete | Sinónimos => No significan lo mismo. | Préstamo => No vienen de otra lengua viva: las dos salen del latín.
+r: ¿Cómo se llama esa pareja? | Doblete | Sinónimos => No significan lo mismo. | Préstamo => Se diría de una palabra tomada de otra lengua actual, como *fútbol*.
 s: Una palabra latina llega por dos caminos.
 s: *Cadera* ha pasado de boca en boca durante siglos y ha cambiado mucho: es patrimonial.
 s: *Cátedra* se tomó de los libros más tarde y casi no cambió: es un cultismo.
@@ -282,7 +282,7 @@ r: ¿Qué representa el vestido? | La rebeldía y las ganas de vivir | El luto p
 s: Bernarda es la autoridad: silencio, luto, puertas cerradas.
 s: Adela es el deseo. El verde, entre tanto negro, la enfrenta a la madre sin una palabra.
 s: Todo el teatro de Lorca gira sobre ese choque: deseo contra autoridad.
-s: Acaba en tragedia. La primera y la última palabra de Bernarda es la misma: «silencio».
+s: Acaba en tragedia. La primera y la última palabra de Bernarda son la misma: «silencio».
 clave: En Lorca los colores y los objetos hablan: explica qué dicen en esa escena.
 caza: Dos teatros a la vez | El teatro que triunfaba antes de la guerra gustaba a ((la burguesía)). Su autor más famoso fue [[Lorca => Jacinto Benavente => Ganó el Nobel en 1922.]]. Arniches escribió ((sainetes y tragedias grotescas)). *Bodas de sangre* es de ((Lorca)). Con La Barraca, Lorca llevó por los pueblos [[sus propias obras => teatro clásico => Sobre todo del Siglo de Oro.]]. En la casa de Bernarda solo aparecen en escena [[hombres => mujeres => Pepe el Romano se nombra, pero no sale.]].
 

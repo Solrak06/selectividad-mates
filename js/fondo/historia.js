@@ -550,8 +550,8 @@ ej: En Vizcaya llegan miles de obreros de fuera a las minas. Arana lo ve como un
 Estatuto catalán, 1932; vasco, octubre de 1936, ya en guerra, con Aguirre de lehendakari; gallego, votado el 28 de junio de 1936. El de Núria es el proyecto que hizo Cataluña en 1931.
 ej: El andaluz estaba en preparación cuando empezó la guerra. A Blas Infante lo fusilaron en agosto de 1936.
 ## Ni centralista ni federal
-En un Estado federal, los estados se unen y ceden poder; aquí el Estado reconoce autonomías. El Senado, que debería representarlas, hace poco ese papel.
-ej: Un estatuto lo aprueba el parlamento autonómico y también las Cortes. Esa segunda firma marca la diferencia.
+En un Estado federal, la Constitución reparte el poder entre la federación y sus estados; aquí reconoce el derecho a la autonomía, y cada Estatuto concreta las competencias. El Senado, que debería representarlas, hace poco ese papel.
+ej: Para cambiar un Estatuto no basta el parlamento autonómico: lo aprueban también las Cortes, con una ley orgánica.
 
 # memoria
 ## ETA y la respuesta
@@ -572,7 +572,7 @@ ej: En 1986 Felipe González, que había dicho «OTAN, de entrada no», pidió e
 Tratados: Roma (1957), Maastricht (1992), Lisboa (2007). Ampliaciones: 1973, 1981, 1986, 1995, 2004, 2007 y 2013. En 2020 sale el Reino Unido.
 ej: Grecia, Portugal y España entran cuando salen de sus dictaduras. No es casualidad: era la condición.
 ## La puerta estaba cerrada
-España lo pidió en 1962, y solo consiguió un acuerdo comercial en 1970. Tras las elecciones de 1977 vuelve a pedirlo; se negocia ocho años, con Francia preocupada por su agricultura.
+España lo pidió en 1962, y solo consiguió un acuerdo comercial en 1970. Tras las elecciones de 1977 vuelve a pedirlo; se negocia hasta 1985, con Francia preocupada por su agricultura.
 ej: La firma fue el 12 de junio de 1985, en el Palacio Real de Madrid.
 
 # retos-actuales

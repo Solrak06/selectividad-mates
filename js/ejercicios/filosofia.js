@@ -68,7 +68,7 @@ caso: Te invitan a una fiesta la noche antes de una operación. Lo pasarías muy
 r: ¿Qué te aconseja Epicuro? | La cena con el amigo | La fiesta => Es un placer intenso que trae un dolor mayor. | Ninguna, el placer es malo => Para Epicuro el placer es el bien. Lo que hace falta es elegirlo.
 s: El placer es bueno, pero no todos convienen.
 s: Hay que calcular: qué placer da y qué dolor trae después.
-s: Lo que se busca es la *ataraxia*: estar tranquilo, sin dolor en el cuerpo ni miedo en el alma.
+s: Lo que se busca es estar tranquilo: sin dolor en el cuerpo y sin miedo en el alma, que es la *ataraxia*.
 s: La amistad es para él uno de los mayores placeres, y no se paga al día siguiente.
 clave: Epicureísmo no es desenfreno. Es cálculo y sencillez.
 caza: Cuatro miedos menos | A los dioses no hay que temerlos porque [[no existen => no se ocupan de nosotros => Epicuro cree que existen, pero viven felices y lejos.]]. La muerte no nos afecta porque ((cuando ella está, nosotros ya no)). El dolor fuerte ((dura poco)). La felicidad es [[solo para los ricos => fácil de alcanzar => Basta con pan, agua y amigos.]]. El Helenismo empieza con la muerte de [[Sócrates => Alejandro Magno => En 323 a. C.]].
@@ -99,12 +99,12 @@ r: ¿De dónde parte este argumento? | De algo que se ve | De la idea de Dios =>
 s: Es la primera vía. Empieza con un hecho: hay cosas que se mueven.
 s: Usa a Aristóteles: moverse es pasar de potencia a acto, y nada lo hace solo.
 s: Una cadena infinita no explicaría nada: haría falta un primer motor.
-s: A ese primero lo llama Dios. Las cinco vías siguen el mismo esquema: hecho, causa, imposibilidad del infinito y conclusión.
+s: A ese primero lo llama Dios. Las vías siguen el mismo esquema: un hecho, su causa, que la cadena no puede ser infinita y Dios. La quinta va del orden del mundo a quien lo ordena.
 clave: Tomás va de los efectos a la causa: del mundo a Dios.
 caza: Fe y razón | Aristóteles vuelve a Europa gracias a ((filósofos árabes y judíos)). Para Tomás, la fe y la razón [[se contradicen => se ayudan => Las dos vienen de Dios: no pueden decir cosas opuestas.]]. Las verdades que se pueden alcanzar por los dos caminos son ((los preámbulos de la fe)). Ockham, en cambio, [[las une => las separa => Para él, la fe no se puede demostrar.]]. En todo lo creado se distinguen esencia y ((existencia)). En Dios son [[dos cosas distintas => lo mismo => Existir forma parte de lo que es.]].
 
 # ley-navaja
-caso: Una ley de un país permite vender personas. Un juez dice que es ley y hay que cumplirla.
+caso: Una ley de un país permite matar a quien piensa distinto. Un juez dice que es ley y hay que cumplirla.
 r: ¿Qué le respondería Tomás de Aquino? | Que contradice la ley natural | Que toda ley aprobada es justa => Para Tomás una ley injusta no es propiamente ley. | Que la ley natural la hacen los reyes => La ley natural no la hace nadie: se descubre con la razón.
 s: De sus cuatro leyes, tres van una dentro de otra: la eterna, la natural y la humana. La divina es la revelada.
 s: La ley natural es lo que la razón descubre que conviene al ser humano: conservar la vida, vivir en sociedad, buscar la verdad.
@@ -183,7 +183,7 @@ caza: El yo y la moral | Cuando Hume se busca a sí mismo encuentra ((percepcion
 # kant
 caso: Imagina que naces con unas gafas azules que no te puedes quitar. Antes de abrir los ojos ya sabes una cosa segura de todo lo que verás: será azul.
 r: ¿A qué se parecen las gafas en Kant? | Al espacio y al tiempo | A los prejuicios de cada uno => Los prejuicios cambian de una persona a otra. Estas gafas las llevamos todos. | A las cosas tal como son => Eso es justo lo que no podemos ver sin gafas.
-s: Todo lo que percibimos lo percibimos en un espacio y en un tiempo. No los sacamos de la experiencia: los ponemos.
+s: Lo que percibimos fuera está siempre en un espacio, y todo, en un tiempo. No los sacamos de la experiencia: los ponemos.
 s: El entendimiento pone además las categorías, como la causa.
 s: Por eso podemos saber algo antes de la experiencia, a priori, y con seguridad.
 s: El precio: conocemos el fenómeno, lo que aparece. La cosa en sí, el noúmeno, no.
@@ -316,7 +316,7 @@ r: ¿Qué concluye Arendt? | Que no se paró a pensar | Que en el fondo es inoce
 s: Es Adolf Eichmann, juzgado en Jerusalén en 1961.
 s: Arendt esperaba un fanático y ve a un burócrata que habla con frases hechas.
 s: No se paró a pensar qué hacía ni a ponerse en el lugar de otro.
-s: A eso lo llama banalidad del mal: banal es la persona, no el crimen.
+s: A eso lo llama banalidad del mal: banal es quien lo hace sin pensar, no el crimen.
 clave: Pensar no es un lujo: es lo que puede frenar a alguien.
 caza: Labor, trabajo y acción | La labor es ((lo que hacemos para seguir vivos)). El trabajo fabrica [[amigos => cosas que duran => Una mesa, una casa, un libro.]]. La acción ocurre ((entre personas, hablando y actuando)). La más propia de la libertad es [[la labor => la acción => En ella cada uno muestra quién es.]]. El totalitarismo se apoya en ((el terror y la ideología)). La natalidad es la capacidad de [[tener hijos => empezar algo nuevo => Cada persona que nace es un comienzo, y puede volver a empezar.]].
 
@@ -337,7 +337,7 @@ s: Somos libres siempre: incluso no elegir es elegir.
 s: Esa libertad pesa y da angustia, porque no hay a quién echar la culpa.
 s: La mala fe es engañarse: hacer como si fueras una cosa, con un papel fijo.
 s: Nadie es camarero como una mesa es mesa.
-clave: Estamos condenados a ser libres: no elegimos serlo, pero sí todo lo demás.
+clave: Estamos condenados a ser libres: no elegimos serlo, ni dónde nacemos, pero sí qué hacemos con ello.
 caza: No se nace mujer | La frase «No se nace mujer: se llega a serlo» es de ((Simone de Beauvoir)). Quiere decir que lo femenino es sobre todo [[biológico => una construcción social => Distingue lo que hoy llamamos sexo y género.]]. El libro es ((*El segundo sexo*)), de [[1789 => 1949 => 1789 es el año de la Revolución francesa.]]. El hombre se ha tomado como ((lo universal)) y la mujer, como ((lo Otro)). Su obra inspiró la [[primera => segunda => La primera luchó sobre todo por el voto y la educación.]] ola del feminismo.
 
 # wittgenstein

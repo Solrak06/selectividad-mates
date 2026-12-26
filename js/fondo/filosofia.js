@@ -133,7 +133,7 @@ ej: En una misma mesa, alguien reparte para que llegue a todos y alguien se sirv
 
 # tomas-aquino
 ## El viaje de Aristóteles
-Averroes (Córdoba, 1126-1198) fue «el Comentador». Maimónides, también cordobés, escribió la *Guía de perplejos*. En el siglo XIII nacen las universidades, y Aristóteles llega a ellas con problemas: decía que el mundo era eterno.
+Averroes (Córdoba, 1126-1198) fue «el Comentador». Maimónides, también cordobés, escribió la *Guía de perplejos*. En el siglo XIII, Aristóteles llega a las universidades, que son recientes, y trae problemas: decía que el mundo era eterno.
 ej: Un libro escrito en griego, traducido al siríaco, luego al árabe, y en Toledo al latín. Cuatro lenguas para llegar a un estudiante de París.
 ## Fe y razón: tres dibujos
 Un preámbulo de la fe es una verdad religiosa a la que también llega la razón. Los artículos de fe, como la Trinidad, no se pueden demostrar, pero tampoco van contra la razón.
@@ -142,7 +142,7 @@ ej: Dibújalo: Agustín, dos círculos casi iguales; Tomás, dos que se cortan; 
 Las cinco: movimiento, causa eficiente, contingencia, grados de perfección y orden del mundo. Son demostraciones *a posteriori*: van del efecto a la causa. Rechaza el argumento de Anselmo, que partía solo de la idea de Dios.
 ej: Crítica de Hume: que cada cosa tenga una causa no obliga a que el conjunto tenga una. Crítica de Kant: se usa la causa más allá de la experiencia.
 ## Saber qué es no es saber si existe
-Con esta distinción separa a Dios de todo lo demás y explica la creación: las criaturas reciben la existencia; Dios la es. Aristóteles no la necesitaba, porque su mundo siempre había existido.
+Con esta distinción separa a Dios de todo lo demás y explica la creación: las criaturas reciben la existencia; Dios es la existencia misma. Aristóteles no la necesitaba, porque su mundo siempre había existido.
 ej: Puedo explicarte con detalle qué es un dodo. Eso no lo hace existir.
 
 # ley-navaja
@@ -204,7 +204,7 @@ ej: El Sol que ves, pequeño, es adventicio. El Sol que calcula la astronomía, 
 ej: Malebranche: Dios los pone de acuerdo cada vez. Spinoza: son dos caras de una sola sustancia. Leibniz: dos relojes puestos en hora desde el principio.
 ## Racionalistas
 Racionalistas: Descartes, Spinoza, Leibniz. Empiristas: Locke, Berkeley, Hume. Modelo de ciencia: para unos, las matemáticas; para otros, la física experimental. Las palabras *continental* y *británico* son solo una pista de dónde vivían.
-ej: ¿Cómo sabes que dos cosas iguales a una tercera son iguales entre sí? La razón lo ve, dice uno. Has comparado muchas cosas, dice el otro.
+ej: ¿De dónde sale la idea de Dios? Nace conmigo, dice Descartes. La formo sumando cualidades que he visto, dice Locke.
 
 # hume
 ## Quemarse y recordar la quemadura
@@ -245,7 +245,7 @@ ej: Contesta a Hume: la causa no la vemos en las bolas, es verdad. La ponemos no
 Dos parejas cruzadas. Analítico o sintético: ¿el predicado estaba dentro del sujeto? A priori o a posteriori: ¿necesito mirar? El sintético a priori es el que amplía el saber y a la vez es necesario.
 ej: «Todo lo que ocurre tiene una causa»: no está en la palabra *ocurrir*, y no lo sabes por haber mirado todo. Es sintético a priori.
 ## La paloma y el aire
-Es la parte llamada Dialéctica trascendental. Alma, mundo y Dios son ideas de la razón: no dan conocimiento, pero guían, porque nos empujan a buscar siempre más unidad. Cuando se usan como objetos salen contradicciones, las antinomias.
+Es la parte llamada Dialéctica trascendental. Alma, mundo y Dios son ideas de la razón: no dan conocimiento, pero guían, porque nos empujan a buscar siempre más unidad. Cuando se usan como objetos, la razón se equivoca: con el mundo, por ejemplo, cae en contradicciones, las antinomias.
 ej: ¿Tuvo el mundo un comienzo? Se puede argumentar bien que sí y bien que no. Cuando pasa eso, la pregunta está fuera de lugar.
 
 # etica-kant
@@ -324,7 +324,7 @@ Etapas: comunismo primitivo, esclavismo, feudalismo, capitalismo y, según él, 
 ej: Esclavo y amo, siervo y señor, obrero y burgués. Clase no es cuánto ganas, sino si vives de tu trabajo o de lo que es tuyo.
 ## Ocho horas
 Vocabulario: valor de uso, para qué sirve algo; valor de cambio, por cuánto se cambia; fuerza de trabajo, lo que vende quien trabaja. Está en *El capital* (1867). Se aumenta la plusvalía alargando la jornada o produciendo más deprisa.
-ej: Produces 160 €, cobras 60. Plusvalía, 100. Si una máquina dobla lo que haces en una hora y cobras lo mismo, la plusvalía sube.
+ej: Produces 160 €, cobras 60. Plusvalía, 100. Si te alargan la jornada y cobras lo mismo, la plusvalía sube.
 ## Lo que el obrero pierde
 Está en los *Manuscritos* de 1844, el Marx más joven. Cuatro alienaciones: del producto, de la actividad, de uno mismo como ser humano y de los demás. Hay también una económica, una política y una religiosa.
 ej: Cocinar para tus amistades te da ganas de repetir. Montar 300 hamburguesas en un turno, mirando un cronómetro, no.
@@ -340,7 +340,7 @@ ej: Dialéctica: tesis, burguesía; antítesis, proletariado; síntesis, una soc
 La tesis XI es de 1845. No desprecia pensar: pide un pensamiento que nazca de la práctica y vuelva a ella. Por eso Marx escribe y a la vez organiza la Primera Internacional.
 ej: Estudiar por qué sube el alquiler está bien. Montar un sindicato de inquilinos con lo aprendido es praxis.
 ## El final que imaginaba
-Críticas que conviene saber: no previó que el capitalismo se reformaría con sindicatos y estado del bienestar; la revolución llegó antes a países campesinos; y no aclaró cómo evitar que el nuevo Estado abusara.
+Críticas que conviene saber: no previó hasta dónde llegarían las reformas del capitalismo, con sindicatos fuertes y Estado del bienestar; la revolución llegó antes a países campesinos; y no aclaró cómo evitar que el nuevo Estado abusara.
 ej: En la Unión Soviética, el Estado que debía desaparecer se hizo enorme.
 
 # nietzsche
@@ -363,7 +363,7 @@ Camello, la moral del «tú debes». León, el «yo quiero» que destruye. Niño
 ej: Estudias lo que quería tu familia: camello. Lo dejas de golpe y no sabes qué hacer: león. Encuentras algo tuyo y se te olvida mirar la hora: niño.
 ## El superhombre
 En alemán, *Übermensch*. Lo contrario es el último hombre, el que solo quiere comodidad. Su hermana Elisabeth manipuló sus escritos y el nazismo los usó: él despreciaba el nacionalismo y el antisemitismo.
-ej: La voluntad de poder no es mandar sobre otros: también es quien repite un salto mil veces para superarse a sí mismo.
+ej: La voluntad de poder no es solo mandar sobre otros: también es quien repite un salto mil veces para superarse a sí mismo.
 ## ¿Repetirías tu vida?
 Va contra el tiempo cristiano, que camina hacia un juicio final. Si nada lleva a otro sitio, cada instante vale por sí mismo. *Amor fati*: querer lo que ha sido.
 ej: Un domingo cualquiera, sin nada especial. ¿Lo firmarías para siempre? Si la respuesta es no, algo habría que cambiar el lunes.
@@ -379,7 +379,7 @@ ej: Has nacido en un pueblo sin instituto. No lo elegiste. Qué haces con ello, 
 La vida es quehacer: no nos la dan hecha. Vivir es elegir, tener un proyecto y contar con un tiempo limitado. «El hombre no tiene naturaleza, sino que tiene historia.»
 ej: Estás perdido en el monte. No piensas por gusto: piensas para salir. Para Ortega, siempre es así.
 ## La montaña desde dos valles
-No es relativismo: el relativista dice que no hay verdad; Ortega, que la hay y que cada punto de vista capta un trozo. Solo es falsa la perspectiva que se cree la única.
+No es relativismo: el relativista dice que cada cual tiene la suya y ninguna vale para todos; Ortega, que la hay y que cada punto de vista capta un trozo. Solo es falsa la perspectiva que se cree la única.
 ej: Un partido desde la grada, desde el banquillo y desde la portería. Para saber qué pasó, junta las tres.
 ## Tres respuestas sobre la verdad
 Racionalismo: verdad única, eterna, sin vida. Relativismo: cada época, su verdad, y ninguna vale. Raciovitalismo: verdad que se alcanza desde una vida concreta. *El tema de nuestro tiempo* es de 1923.
@@ -429,7 +429,7 @@ ej: En diciembre de 1955 Rosa Parks no se levantó de un asiento. Nadie podía p
 
 # existencialismo
 ## El cortapapeles y tú
-Está en la conferencia *El existencialismo es un humanismo* (1946). Es un existencialismo ateo: sin Dios no hay quien haya diseñado al ser humano. «El hombre no es otra cosa que lo que él se hace.»
+Está en la conferencia *El existencialismo es un humanismo* (1945, publicada en 1946). Es un existencialismo ateo: sin Dios no hay quien haya diseñado al ser humano. «El hombre no es otra cosa que lo que él se hace.»
 ej: Unas tijeras que no cortan son malas tijeras. ¿Qué es una mala persona-para-algo? No hay un para-algo.
 ## Heidegger: arrojados al mundo
 Vocabulario: ser-en-el-mundo, cuidado, facticidad (lo que no elegí), angustia (sin objeto, distinta del miedo) y temporalidad. *Dasein* significa «ser ahí». Heidegger no aceptó que lo llamaran existencialista.

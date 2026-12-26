@@ -32,7 +32,7 @@ pre: Una vela se consume. ¿Qué diría Parménides de ese cambio? | Que solo es
 ! Decir que Heráclito niega el orden: todo cambia, pero siguiendo una ley, el logos.
 > Explicar el problema del cambio en Heráclito y Parménides y cómo lo hereda Platón.
 parejas: Cada idea con su autor | Todo cambia, según una ley = Heráclito ; El ser es uno e inmóvil = Parménides ; Todo sale del agua = Tales ; El número está en todo = Pitágoras ; Todo son átomos = Demócrito
-escribe: Compara lo que dicen Heráclito y Parménides sobre el cambio. | Heráclito: todo cambia y hay una ley que lo ordena, el *logos* ; Parménides: lo que es no puede dejar de ser, así que el cambio es una apariencia ; Uno se apoya en lo que ven los sentidos; el otro, en la razón
+escribe: Compara lo que dicen Heráclito y Parménides sobre el cambio. | Heráclito: todo cambia y hay una ley que lo ordena, el *logos* ; Parménides: lo que es no puede dejar de ser, así que el cambio es una apariencia ; Uno parte de lo que se ve y busca su ley; el otro solo se fía de la razón
 * ¿En qué se diferencia el logos del mito? | Da razones que se pueden discutir => Lo decisivo es que se puede criticar y corregir. | Cuenta historias más antiguas => El mito es anterior. | Deja de hablar de la naturaleza => Los primeros filósofos hablan sobre todo de ella.
 ver: dib 100 56 | ico n 50 14 9 gris cloud-lightning & fig z 22 38 20 ambar rey & fig p 78 38 20 azul persona ^0
 * ¿Qué responde Demócrito al problema del cambio? | Que cambian las mezclas de átomos => Los átomos son eternos; sus combinaciones, no. | Que el cambio es solo una apariencia => Eso lo dice Parménides. | Que cambia hasta la última pieza => Eso se acerca a Heráclito.
@@ -64,7 +64,7 @@ idea: Una plaza, un hombre que no cobra y una pregunta que nadie sabe contestar.
 - Si de verdad lo conoces, lo quieres. ^1
 - Y lo haces. El mal es **ignorancia**: eso es el **intelectualismo moral**. ^2
 - Por eso la solución no es castigar, sino enseñar. ^2
-pre: Un alumno copia en un examen. ¿Qué haría Sócrates con él? | Hacerle entender qué está mal => Si lo comprende de verdad, dejará de hacerlo. | Ponerle un castigo ejemplar => Para él, el mal es ignorancia, y el castigo no enseña. | Dejarlo, porque todo es relativo => Eso se acerca más a los sofistas.
+pre: Un alumno copia en un examen. ¿Qué haría Sócrates con él? | Hacerle entender qué está mal => Si lo comprende de verdad, dejará de hacerlo. | Ponerle un castigo ejemplar => Para él, el mal es ignorancia, y el castigo solo no enseña. | Dejarlo, porque todo es relativo => Eso se acerca más a los sofistas.
 ## Una muerte que marcó a Platón
 % dib 100 56 | fig s 16 29 24 azul sabio & t 16 46 Sócrates & fig j1 54 24 14 gris persona & fig j2 63 24 14 gris persona & fig j3 72 24 14 gris persona & fig j4 81 24 14 gris persona & fig j5 90 24 14 gris persona & +poli tierra 48,31 96,31 96,41 48,41 & t 72 46 tribunal :: Lo acusan de impiedad y de corromper a los jóvenes | ! fig s 16 29 24 azul sabio & t 16 46 Sócrates & fig d 84 28 26 tierra puerta & fig a1 62 33 16 verde persona & flecha 30 22 54 22 verde & t 62 46 sus amigos & t 84 46 la salida :: Tienen preparada la fuga | ico l 42 31 6 papel scroll-text & t 42 41 las leyes :: Se queda: ha vivido siempre bajo esas leyes | ! fig s 30 28 26 azul sabio & t 30 46 Sócrates & ico c 48 24 6.4 lila wine & t 48 35 cicuta & fig p 76 32 18 verde persona & t 76 46 Platón :: 399 a. C.: bebe el veneno. Platón no lo olvidará
 - Un tribunal popular lo juzga. ^0
@@ -248,7 +248,7 @@ ver: dib 100 56 | fig n 34 30 30 cian nino & fig l 68 30 20 papel libro ^0
 * ¿Dónde está la forma para Aristóteles? | en la cosa misma => No en otro mundo. | en un mundo aparte => Es la postura de Platón. | en la mente de Dios => Es la de Agustín.
 * Preguntas para qué sirve un cuchillo. ¿Qué causa buscas? | la final => El fin, cortar. | la eficiente => Quién lo hizo. | la material => De qué está hecho.
 ? ¿Qué son la potencia y el acto en Aristóteles? :: Lo que algo puede llegar a ser y lo que ya es. Una semilla es árbol en potencia.
-? ¿Qué es el hilemorfismo? :: La idea de que toda sustancia es materia y forma. En los seres vivos, el cuerpo es la materia y el alma la forma.
+? ¿Qué es el hilemorfismo? :: La idea de que las cosas del mundo físico son materia y forma. En los seres vivos, el cuerpo es la materia y el alma la forma.
 ? ¿Qué es el motor inmóvil de Aristóteles? :: Acto puro que mueve sin moverse, como lo amado mueve a quien ama: la causa final del movimiento.
 ? ¿Cuáles son las cuatro causas de Aristóteles? :: Material, formal, eficiente y final: de qué, qué, quién y para qué.
 ? ¿Cómo conocemos según Aristóteles? :: Partiendo de los sentidos y abstrayendo la forma común a muchas cosas.
@@ -293,7 +293,7 @@ pre: Alguien se tira a un río muy peligroso solo para demostrar que puede. ¿Es
 > Compara a Platón y Aristóteles sobre las Ideas, el conocimiento o el gobierno.
 parejas: ¿Qué virtud está en medio? | Entre cobardía y temeridad = valor ; Entre tacañería y derroche = generosidad ; Entre insensibilidad y desenfreno = templanza
 clasifica: ¿Platón o Aristóteles? | Platón: Ideas separadas, alma inmortal, filósofo rey ; Aristóteles: la forma está en la cosa, virtud como hábito, conocimiento desde los sentidos
-escribe: Explica qué es la felicidad y la virtud para Aristóteles. | Todo se hace por un fin, y el último es la felicidad ; La felicidad es vivir según la razón, que es lo propio del ser humano ; La virtud es el hábito de elegir el término medio entre dos excesos ; Solo se logra en la ciudad, porque somos animales políticos
+escribe: Explica qué es la felicidad y la virtud para Aristóteles. | Todo se hace por un fin, y el último es la felicidad ; La felicidad es vivir según la razón, que es lo propio del ser humano ; La virtud es el hábito de elegir el término medio entre el exceso y el defecto ; Solo se logra en la ciudad, porque somos animales políticos
 * ¿Cómo se consigue una virtud ética? | Con la práctica => Es un hábito: se entrena. | Con el estudio => Así se consiguen las virtudes intelectuales. | De nacimiento => No nacemos con ella.
 ver: escala -10 10 | -8 Tacañería ; 8 Derroche ; 0 ¿? ^2
 * ¿Qué alma tiene una planta? | la vegetativa => Se alimenta y crece. | la sensitiva => Es de los animales. | la racional => Es del ser humano.
@@ -430,7 +430,7 @@ idea: Aristóteles da un rodeo por Córdoba y Toledo antes de llegar a París.
 % atlas mundo@56,-14,24,52 | p atenas Atenas | f atenas > bagdad azul & p bagdad Bagdad: se traduce al árabe | f bagdad > cordoba azul & p cordoba Córdoba: Averroes y Maimónides | p toledo Toledo: se traduce al latín | f toledo > paris rojo & p paris París: Tomás de Aquino
 - Europa occidental había perdido casi todo Aristóteles. ^0
 - Se tradujo al árabe en Bagdad y **Avicena**, en Persia, lo comentó. ^1
-- En Córdoba lo explican **Averroes** y el judío **Maimónides**. ^2
+- Lo explican dos cordobeses: **Averroes** y el judío **Maimónides**. ^2
 - En Toledo se traduce al latín. ^3
 - Y llega a París, donde **Tomás de Aquino** lo une al cristianismo. ^4
 ## Fe y razón: tres dibujos
@@ -446,7 +446,7 @@ idea: Aristóteles da un rodeo por Córdoba y Toledo antes de llegar a París.
 - Una cadena infinita no explicaría nada. ^2
 - Hace falta un primer motor. ^3
 - Las **cinco vías** tienen este mismo dibujo; solo cambia el punto de partida. ^3
-pre: ¿De dónde parte la primera vía para llegar a Dios? | De algo que se ve en el mundo => Hay movimiento, y alguien tuvo que empezarlo. | De la definición de Dios => Ese es el argumento de Anselmo, que Tomás rechaza. | De lo que dice la Biblia => Las vías usan la razón, no la fe.
+pre: ¿De dónde parte la primera vía para llegar a Dios? | De algo que se ve en el mundo => Hay movimiento, y lo que se mueve lo mueve otra cosa. | De la definición de Dios => Ese es el argumento de Anselmo, que Tomás rechaza. | De lo que dice la Biblia => Las vías usan la razón, no la fe.
 ## Saber qué es no es saber si existe
 % dib 100 56 | fig p 9 34 20 azul persona & ico q 9 15 5 azul circle-help & t 9 49 ¿existe? :: Puedes explicar qué es algo sin saber si lo hay | bola n 34 23 14 papel & +fig u 35 25 15 lila caballo & +poli lila 27.6,17.5 24.6,9.5 29.4,16.6 & t 34 43 unicornio & t 34 49 no existe :: Sabes describirlo. Y no hay ninguno | linea 52 35 72 35 tinta & fig c 62.5 26 18 tierra caballo & t 62 43 caballo & t 62 49 podría no existir :: Existe porque algo le dio la existencia | fig d 88 23 22 ambar sol & t 88 43 Dios & t 88 49 existe por sí :: En él, ser y existir son lo mismo
 - **Esencia** es lo que algo es. **Existencia**, que sea. ^0
@@ -639,7 +639,7 @@ ver: torre Las matemáticas ; Estoy despierto ; Lo que veo y toco | x 3 | x 2 | 
 guia: Rehaz el camino de Descartes, desde la duda hasta el mundo.
 ver: torre Las matemáticas ; Estoy despierto ; Lo que veo y toco | x 3 | x 2 & x 1 & + verde Yo existo | + ambar Dios existe & + azul El mundo existe ^0
 paso: Los sentidos a veces engañan. ¿Qué hace con ellos? | Desconfiar de todos => La duda es metódica: exagera a propósito. | Fiarse si se repiten => Un engaño puede repetirse. | Negar que existan => Dudar no es negar.
-paso: ¿Qué resiste incluso a un genio maligno? | Que mientras dudo, existo => El *cogito*, clara y distinta. | Que dos y tres son cinco => El genio podría engañarme también ahí. | Que tengo un cuerpo => Podría estar soñándolo.
+paso: ¿Qué resiste incluso a un genio maligno? | Que mientras dudo, existo => El *cogito*, una idea clara y distinta. | Que dos y tres son cinco => El genio podría engañarme también ahí. | Que tengo un cuerpo => Podría estar soñándolo.
 paso: ¿Cómo sale de sí mismo? | Con la idea de un ser perfecto => No la puede haber creado él: Dios existe y no engaña. | Con lo que le dicen los sentidos => Siguen bajo sospecha hasta que Dios los garantiza. | Con la opinión de los demás => Aún no sabe si existen.
 fin: Yo, Dios, mundo: las tres sustancias, en ese orden.
 
@@ -773,7 +773,7 @@ idea: Llevas unas gafas de nacimiento. No puedes quitártelas para ver cómo es 
 - Llevas unas gafas puestas de nacimiento: **espacio** y **tiempo**. Todo lo que percibes pasa por ellas. ^1
 - El entendimiento pone el resto: las **categorías**, como la causa. ^2
 - Conoces el **fenómeno**, lo que aparece. La cosa en sí, el **noúmeno**, no la verás nunca. ^2
-- Esas gafas son **a priori**: van antes de la experiencia. ^2
+- Esas gafas son **a priori**: no salen de la experiencia, la hacen posible. ^2
 ## El giro copernicano
 % dib 100 56 | bola o 50 26 9 azul objeto & bola s 76 26 5 ambar yo & gira s 50 26 0,12 & arco 50 26 26 0 360 gris & t 50 55 antes: yo me adapto al objeto | ! quita o s & bola p 50 26 9 ambar yo & bola q 76 26 5 azul cosa & gira q 50 26 0,12 & arco 50 26 26 0 360 gris & t 50 55 Kant: el objeto se adapta a mí
 - Hasta ahora se creía que conocer es copiar lo que hay. ^0
@@ -868,7 +868,7 @@ fin: Universalízala y pregunta si usas a alguien: con esas dos pruebas se anali
 idea: Quita el Estado y mira qué pasa. Cada filósofo ve una cosa distinta.
 ## Un experimento: quita el Estado
 % dib 100 56 | fig p0 12 14 17 azul persona & fig p1 88 14 17 verde persona & fig p2 14 40 17 lila persona & fig p3 86 40 17 naranja persona & s=t 50 26 sin leyes ni policía :: Imagina que mañana no hay Estado | ico w1 30 14 4.6 rojo triangle-alert & ico w2 70 14 4.6 rojo triangle-alert & ico w3 50 40 4.6 rojo triangle-alert & r=t 50 48 miedo, robos :: Algo iría mal. Cada autor dice qué | quita w1 w2 w3 s r & mueve p0 32 36 & mueve p1 44 36 & mueve p2 56 36 & mueve p3 68 36 & ico h 50 17 5.4 verde handshake & q=t 66 17 un pacto :: Se ponen de acuerdo, como iguales | quita h q & ico g 50 8 6.6 ambar landmark & flecha 34 25 44 13 azul & flecha 66 25 56 13 azul :: El poder sube de la gente. Ya no baja de Dios
-- Imagina que mañana no hay leyes. Es el **estado de naturaleza**: una hipótesis, no un hecho histórico. ^0
+- Imagina que mañana no hay Estado, ni jueces, ni policía. Es el **estado de naturaleza**: una hipótesis, no un hecho histórico. ^0
 - ¿Qué iría mal? Cada autor responde una cosa. ^1
 - La salida es un acuerdo: el **contrato social**. ^2
 - Lo revolucionario es de dónde sale el poder: **de la gente**, no de Dios. ^3
@@ -876,13 +876,13 @@ idea: Quita el Estado y mira qué pasa. Cada filósofo ve una cosa distinta.
 % dib 100 56 | fig a 16 38 20 rojo persona & fig b 38 38 20 naranja persona & fig c 62 38 20 azul persona & fig d 84 38 20 verde persona & cota 23 38 31 38 rojo & cota 45 38 55 38 rojo & cota 69 38 77 38 rojo | t 50 54 «el hombre es un lobo para el hombre» | fig r 50 10 19 ambar rey & flecha 18 27 43 14 tinta & flecha 39 27 45 21 tinta & flecha 61 27 55 21 tinta & flecha 82 27 57 14 tinta & t 80 6 el Leviatán
 - Todos queremos lo mismo y nadie manda: **guerra de todos contra todos**. ^0
 - La vida es corta y con miedo. ^1
-- Solución: cada cual entrega **todo** su poder a uno solo, a cambio de seguridad. ^2
+- Solución: cada cual entrega **casi todo** su poder a un soberano, a cambio de seguridad. ^2
 - El soberano es **absoluto**. Vale la pena, dice, porque lo contrario es peor. *Leviatán*, 1651. ^2
 ## Locke: los derechos
 % dib 100 56 | fig a 20 36 20 azul persona & fig c 42 34 22 papel casa & fig b 78 36 20 rojo persona | flecha 70 34 54 34 rojo & t 82 22 ¿quién juzga? | fig j 50 11 18 ambar rey & t 74 8 un juez con límites | t 50 54 si no protege, hay derecho a rebelarse
 - Sin Estado ya tienes **derechos naturales**: vida, libertad y propiedad. ^0
 - El problema es que, si alguien te roba, no hay un juez imparcial. ^1
-- Pactáis un gobierno que os proteja. Solo le das el poder de **castigar**. ^2
+- Pactáis un gobierno que os proteja. Solo le das el poder de **hacer leyes y castigar**. ^2
 - Si rompe el trato, hay **derecho a la rebelión**. De aquí salen el liberalismo y la separación de poderes. ^3
 pre: Un gobierno quita sus casas a los ciudadanos sin motivo. ¿Qué pueden hacer, según Locke? | Rebelarse => El gobierno ha roto el trato: estaba para proteger esos derechos. | Obedecer para evitar el caos => Eso se acerca más a Hobbes. | Esperar a la voluntad general => Es una idea de Rousseau.
 ## Rousseau: la desigualdad
@@ -931,11 +931,11 @@ pre: Nueve vecinos de diez votan aparcar en el parque infantil. ¿Es la voluntad
 > Aplicar las ideas de Hobbes, Locke y Rousseau a un conflicto actual entre seguridad y libertad.
 parejas: Cada filósofo, con lo que busca | Hobbes = seguridad ; Locke = derechos ; Rousseau = libertad en común ; Montesquieu = poderes separados
 escribe: Explica qué es la voluntad general de Rousseau y qué propone Montesquieu. | La voluntad general busca el bien común ; No es lo mismo que la suma de intereses ni que la mayoría ; Al obedecer una ley que te has dado, sigues siendo libre ; Montesquieu separa el poder en legislativo, ejecutivo y judicial para que se frenen
-* ¿Qué es la voluntad general? | Lo que conviene a la comunidad => No es la suma de intereses. | Lo que quiere la mayoría => Rousseau la distingue de la voluntad de todos. | Lo que ordena el soberano => Es el modelo de Hobbes.
+* ¿Qué es la voluntad general? | Lo que conviene a la comunidad => No es la suma de intereses. | Lo que quiere la mayoría => Rousseau la distingue de la voluntad de todos. | Lo que ordena un rey absoluto => Es el modelo de Hobbes.
 ver: dib 100 56 | bola g 50 27 25 suave & fig d 38 28 18 azul persona & fig e 50 28 18 naranja persona & fig f 62 28 18 rosa persona ^0
 * ¿Quién propuso que el poder frene al poder? | Montesquieu => En *El espíritu de las leyes*. | Hobbes => Lo quiere entero. | Platón => Lo da a quien sabe.
 * Un tribunal anula una orden del Gobierno. ¿Qué principio se ve? | la división de poderes => Uno controla a otro. | la voluntad general => Habla del bien común. | el estado de naturaleza => No hay jueces en él.
-* ¿Quién cede menos poder al Estado? | Locke => Solo el de castigar. | Hobbes => Lo cede casi todo. | Rousseau => Lo entrega a la comunidad.
+* ¿Quién cede menos poder al Estado? | Locke => Solo el de hacer leyes y castigar. | Hobbes => Lo cede casi todo. | Rousseau => Lo entrega a la comunidad.
 ? ¿Quién propuso separar el poder en legislativo, ejecutivo y judicial? :: Montesquieu.
 ? ¿Qué es la voluntad general de Rousseau? :: Lo que conviene a toda la comunidad, distinto de la suma de intereses particulares.
 ? ¿Qué diferencia la voluntad general de la voluntad de todos en Rousseau? :: La general busca el bien común; la de todos solo suma intereses particulares.
@@ -1013,13 +1013,13 @@ pre: «Si puede subir al cadalso, puede subir a la tribuna». ¿Qué clase de ar
 - Cambia la educación y cambiará lo demás. ^2
 ! Presentar a los ilustrados como feministas: Rousseau y Kant excluían a las mujeres de la ciudadanía.
 > Reconstruir el argumento de Gouges o de Wollstonecraft y relacionarlo con hoy.
-clasifica: ¿Quién quedó dentro y quién fuera en 1791? | Dentro: hombres con propiedades ; Fuera: mujeres, hombres pobres, personas esclavizadas
+clasifica: ¿Quién quedó dentro y quién fuera en 1791? | Dentro: hombres que pagan cierto impuesto ; Fuera: mujeres, hombres pobres, personas esclavizadas
 escribe: Explica qué reclaman Olympe de Gouges y Mary Wollstonecraft. | Los derechos «universales» de 1789 dejaban fuera a las mujeres ; De Gouges escribe en 1791 la Declaración de los derechos de la mujer y de la ciudadana ; Wollstonecraft pide la misma educación para mujeres y hombres ; Contesta a Rousseau: la diferencia viene de la educación, no de la naturaleza
 * ¿Qué denuncia Olympe de Gouges? | Que la Declaración de 1789 dejaba fuera a las mujeres => Reescribe sus artículos en femenino. | Que los derechos humanos son una idea falsa => Los defiende y pide que se cumplan para todas. | Que la Revolución debía devolver el trono al rey => No es lo que discute su Declaración.
 ver: dib 100 56 | fig a 14 30 24 ambar persona & fig b 38 30 24 gris mujer & fig c 62 30 24 ambar persona & fig d 86 30 24 gris mujer ^0
 * ¿A quién responde Wollstonecraft? | a Rousseau => Educaba a Sofía para gustar. | a Platón => Admitía guardianas. | a Hobbes => No trata ese asunto.
 * Si la ley me puede matar, también me debe dejar hablar. ¿De quién es el argumento? | de Olympe de Gouges => Murió en la guillotina. | de Mary Wollstonecraft => Habla sobre todo de educación. | de Simone de Beauvoir => Es del siglo XX.
-* ¿Qué causa las diferencias entre mujeres y hombres, según Wollstonecraft? | la educación => Se las educa para agradar. | la naturaleza => Es lo que niega. | el clima => No lo menciona como causa.
+* ¿Por qué parecen las mujeres menos racionales, según Wollstonecraft? | la educación => Se las educa para agradar. | la naturaleza => Es lo que niega. | el clima => No lo menciona como causa.
 ? ¿Qué obra escribe Mary Wollstonecraft en 1792? :: *Vindicación de los derechos de la mujer*.
 ? ¿Qué escribió Olympe de Gouges en 1791? :: La *Declaración de los Derechos de la Mujer y de la Ciudadana*.
 ? ¿Por qué parecían menos racionales las mujeres, según Wollstonecraft? :: Porque se las educaba para agradar y no para pensar.
@@ -1137,7 +1137,7 @@ idea: Quitaron el clavo y el cuadro sigue un segundo en el aire.
 - Unos llaman bueno a lo que les hace crecer. ^0
 - Otros odian a quien puede más y le dan la vuelta: «ser fuerte es malo». Es el **resentimiento**. ^1
 - Buscar de dónde salen los valores es hacer su **genealogía**. ^2
-- No habla de clases sociales ni de razas: son dos formas de vivir. ^2
+- Hoy no son dos clases sociales: son dos formas de vivir. ^2
 pre: Para juzgar una moral, ¿qué se pregunta primero Nietzsche? | Quién la inventó y por qué => Es su método: la genealogía. | Si la cumple mucha gente => El número no le impresiona. | Si la manda la razón => Eso le importaría a Kant.
 ## Dios ha muerto
 % torre Dios ; La verdad ; La moral ; El sentido | c 1 ambar | x 1 & x 2 & x 3 & x 4 :: Sin base, todo cae: nihilismo | + rojo Valores que creas tú
@@ -1279,7 +1279,7 @@ idea: Una idea se tiene. En una creencia se está. Y hay verdades que solo entra
 pre: «La verdad aparece a ratos, como un claro entre los árboles». ¿Quién lo ve así? | María Zambrano => Es la imagen de «Claros del bosque». | José Ortega y Gasset => Su imagen es la de los puntos de vista. | Miguel de Unamuno => Lo suyo es el ansia de no morir.
 ## Cuarenta y cinco años fuera
 % atlas mundo@56,-110,6,24 | p madrid Madrid, 1939 | f madrid > mexico rojo & p mexico México | f mexico > habana rojo & p habana Cuba y Puerto Rico | f habana > roma azul & p roma Roma | p 46.4,6.2 Francia y Suiza | f 46.4,6.2 > madrid verde :: Vuelve en 1984
-- Al acabar la guerra cruza la frontera. ^0
+- En enero de 1939, con la guerra perdida, cruza la frontera. ^0
 - Da clase en México. ^1
 - Vive y escribe en La Habana y en San Juan. ^2
 - Vuelve a Europa. ^3
@@ -1348,7 +1348,7 @@ idea: El mal puede llevar corbata y rellenar formularios.
 - Un ser humano tiene capas. ^0
 - Primero le quitan los **derechos**. ^1
 - Luego, la posibilidad de actuar **bien**. ^2
-- Al final, lo que la hace **única**. ^3
+- Al final, lo que hace **única** a cada persona. ^3
 ## La banalidad del mal
 % dib 100 56 | ico a 14 22 7 gris briefcase un despacho | flecha 24 22 32 22 tinta & ico b 40 22 7 gris file-text una firma | flecha 50 22 58 22 tinta & ico c 66 22 7 gris train-front un tren | flecha 76 22 84 22 rojo & ico d 91 22 7 rojo skull & t 50 50 «solo cumplía órdenes»
 - **Eichmann** organizaba transportes. ^0
@@ -1478,7 +1478,7 @@ idea: Una frase dibuja un hecho. Y una teoría vale si se atreve a poder fallar.
 ## Una frase es un dibujo
 % dib 100 56 | caja m 72 40 30 6 tierra & ico g 72 28 9 naranja cat & t 22 32 «El gato está sobre la mesa» | punt 45 30 62 28 rojo & punt 45 34 56 39 rojo | t 50 8 a cada palabra, una cosa; al orden, su orden
 - Aquí hay un hecho y una frase que lo cuenta. ^0
-- Cada palabra señala algo del hecho. ^1
+- Cada nombre señala algo del hecho. ^1
 - La frase es como un **dibujo**: tiene la misma forma que lo que cuenta. ^2
 - Es la **teoría figurativa** del primer Wittgenstein, en el *Tractatus* (1921). ^2
 ## Lo que no se puede dibujar
@@ -1505,7 +1505,7 @@ pre: «Todo está escrito en las estrellas, pase lo que pase». ¿Por qué no es
 - Aparece uno negro. ^1
 - Mil casos no prueban la ley; uno solo la **refuta**. ^2
 - Una teoría es científica si se puede **falsar**, es decir, si dice qué la haría falsa. ^2
-! Decir que el *Tractatus* desprecia la ética: la deja fuera de lo decible porque importa demasiado.
+! Decir que el *Tractatus* desprecia la ética: la deja fuera de lo que se puede decir, pero es lo que más le importa.
 > Aparece en los modelos como autor contemporáneo y en preguntas sobre lenguaje y realidad.
 nombra: A cada lado del límite | 2 | hechos ; se pueden decir ; ética ; religión ; belleza ; se muestran
 parejas: Cada cual, con su idea | Frege = un lenguaje sin ambigüedades ; Círculo de Viena = verificar ; Popper = falsar ; primer Wittgenstein = figura del mundo
@@ -1518,7 +1518,7 @@ ver: dib 100 56 | ico a 28 26 9 verde smile & ico b 72 26 9 rojo frown & t 50 26
 * Has visto mil cuervos negros. ¿Qué bastaría para refutar «todos son negros»? | uno blanco => Un solo caso basta. | mil más negros => No prueban la ley. | una encuesta => La opinión no cuenta.
 ? ¿Qué puede decirse con sentido según el *Tractatus*? :: Solo los hechos, que las frases retratan. La ética, la religión y la belleza se muestran.
 ? ¿Qué es la falsación de Popper? :: Que una teoría es científica si puede decir qué la haría falsa; mil casos a favor no la prueban, uno en contra la tira.
-? ¿Qué pedía el Círculo de Viena para que una frase tuviera sentido? :: Que se pudiera verificar con la experiencia.
+? ¿Qué pedía el Círculo de Viena para que una frase sobre el mundo tuviera sentido? :: Que se pudiera verificar con la experiencia.
 
 # juegos-lenguaje | Juegos de lenguaje | El siglo XX
 idea: «Agua.» En el desierto es un ruego. En clase, una respuesta.
@@ -1553,7 +1553,7 @@ pre: Ajedrez, solitario y pilla-pilla. ¿Por qué los llamamos juegos, según Wi
 > Comparar las dos etapas de Wittgenstein con un mismo ejemplo.
 clasifica: ¿Primer o segundo Wittgenstein? | Primero: figura del mundo, límites del lenguaje, hechos ; Segundo: juegos de lenguaje, el significado es el uso, parecidos de familia
 escribe: Explica qué son los juegos de lenguaje del segundo Wittgenstein. | El significado de una palabra es su uso ; El lenguaje es una caja de herramientas, no un espejo del mundo ; Cada juego tiene sus reglas dentro de una forma de vida ; Entre los juegos hay parecidos de familia, no una esencia común
-* ¿Qué es un juego de lenguaje? | Una actividad con reglas donde las palabras cobran sentido => Dar órdenes, rezar, contar chistes, medir. | Un pasatiempo que se juega con letras y palabras => La palabra «juego» es una comparación. | Un lenguaje perfecto que solo usan los científicos => Eso buscaba el primero.
+* ¿Qué es un juego de lenguaje? | Una actividad con reglas donde las palabras cobran sentido => Dar órdenes, rezar, contar chistes, medir. | Un pasatiempo que se juega con letras y palabras => La palabra «juego» es una comparación. | Un lenguaje perfecto donde cada palabra es un nombre => Se parece a lo que buscaba el primero.
 ver: dib 100 56 | caja k 50 44 80 14 tierra palabras & ico a 20 22 7 rojo hammer & ico b 40 22 7 azul ruler & ico c 60 22 7 verde wrench & ico d 80 22 7 ambar scissors ^0
 * ¿Dónde está el significado de una palabra, para el segundo Wittgenstein? | en su uso => Dentro de un juego. | en un objeto => Es la idea del primero. | en una Idea eterna => Es Platón.
 * ¿Qué tienen en común todos los juegos? | ciertos parecidos => De familia: ningún rasgo está en todos. | la figura de un ganador => El corro de la patata no lo tiene. | la presencia de un rival => El solitario se juega sin él.

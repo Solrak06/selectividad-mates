@@ -8,7 +8,7 @@ El mapa es plano, pero cuenta un volumen. La pista está en cruzar dos informaci
 ej: Corta una cebolla por la mitad: los anillos que ves en la tabla son capas que en realidad siguen hacia abajo.
 ## La columna estratigráfica
 Además del espesor, la columna enseña fósiles y tipo de contacto entre capas. Un contacto ondulado indica erosión: falta algo entre medias.
-ej: Si en dos pueblos separados aparece la misma pareja, caliza con ammonites y encima arenisca, son las mismas capas y se pueden unir. A eso se le llama correlacionar.
+ej: Si en dos pueblos separados aparece la misma pareja, caliza con los mismos ammonites y encima arenisca, lo más probable es que sean las mismas capas. A eso se le llama correlacionar.
 ## Las herramientas
 Cada herramienta contesta una pregunta. Qué roca es: lupa, martillo y ácido. Cómo está colocada: brújula con clinómetro. Qué hay debajo: sondeos y ondas sísmicas. Qué pasa en una zona grande: satélites y SIG.
 ej: Los radares de satélite detectan que un volcán se hincha unos centímetros antes de una erupción.
@@ -108,7 +108,7 @@ ej: Olivino, piroxeno, anfíbol, biotita, y al final feldespato potásico, mosco
 # sedimentarias-metamorficas
 ## Rocas sedimentarias
 Tres familias: detríticas, hechas de trozos y clasificadas por tamaño; químicas, por precipitación, como el yeso y la sal; y orgánicas, como el carbón. Son las únicas que suelen llevar fósiles.
-ej: Granos redondeados, viajaron mucho. Angulosos, se quedaron cerca: es una brecha.
+ej: Cantos redondeados, viajaron mucho: conglomerado. Angulosos, se quedaron cerca: brecha.
 ## Rocas metamórficas
 Todo pasa en estado sólido: si se funde, ya no es metamorfismo. Hay dos tipos: regional, en las cordilleras, con presión y temperatura; y de contacto, junto a un magma, con mucho calor y poca presión.
 ej: Arcilla, pizarra, filita, esquisto, gneis: la misma roca, cada vez más cocida.
@@ -172,7 +172,7 @@ Vale para fallas, diques, erosiones e intrusiones. También cuentan los trozos i
 ej: Una tarta con un corte de cuchillo: primero se hizo la tarta. Si el corte llega también al glaseado, el glaseado ya estaba.
 ## La página que falta: la discordancia
 Hay tres tipos: angular, si las de abajo están inclinadas; erosiva o disconformidad, si las capas son paralelas pero las separa una superficie de erosión; e inconformidad, si las de abajo son rocas ígneas o metamórficas.
-ej: En una sola línea del dibujo pueden faltar cien millones de años. Escribe siempre: plegamiento, emersión, erosión, hundimiento y nuevo depósito.
+ej: En una sola línea del dibujo pueden faltar cien millones de años. En una discordancia angular escribe: plegamiento, emersión, erosión, hundimiento y nuevo depósito.
 ## Cómo se lee un corte entero
 Redáctalo como una lista numerada, de lo más antiguo a lo más reciente, y pon en cada punto el principio que usas. Al final, revisa que cada línea del dibujo salga en tu lista.
 ej: 1, depósito de A, B y C (superposición). 2, plegamiento. 3, dique (corta los pliegues). 4, erosión. 5, depósito de D y E. 6, falla (corta todo).
@@ -215,7 +215,7 @@ ej: Un huracán gira al revés que un reloj en el Caribe y a favor en Australia.
 
 # tiempo-corrientes
 ## Anticiclón: buen tiempo
-En el mapa, una A y valores por encima de 1013 milibares; si las líneas (isobaras) están separadas, poco viento. En invierno, un anticiclón parado trae heladas, niebla y contaminación.
+En el mapa, una A y la presión más alta que alrededor, casi siempre por encima de 1013 milibares; si las líneas (isobaras) están separadas, poco viento. En invierno, un anticiclón parado trae heladas, niebla y contaminación.
 ej: El anticiclón de las Azores, en verano, es la razón de que en casi toda España no llueva.
 ## Borrasca: lluvia
 Una B y valores por debajo de 1013. Isobaras juntas, viento fuerte. Suele llevar frentes: el frío, triángulos azules, chubascos cortos; el cálido, semicírculos rojos, lluvia suave y larga.
@@ -247,7 +247,7 @@ ej: En el mar Menor, en Murcia, en 2019 aparecieron miles de peces muertos en la
 # recursos-suelo
 ## Renovable o no: depende del ritmo
 Es una cuenta de ahorro: puedes gastar los intereses para siempre; si tocas el capital, se acaba. Lo potencialmente renovable depende de cómo se use.
-ej: La pesca con cuotas se mantiene. Sin ellas, el bacalao de Terranova se hundió en 1992 y aún no se ha recuperado del todo.
+ej: La pesca con cuotas bien calculadas se mantiene. Se pescó de más, y el bacalao de Terranova se hundió en 1992 y aún no se ha recuperado del todo.
 ## Recurso y reserva
 La reserva es una foto del momento: depende del precio, de la técnica y de las leyes. El recurso, no.
 ej: Una mina de oro cerrada por poco rentable puede reabrir si el oro sube: había recurso, y ahora vuelve a ser reserva.
@@ -263,18 +263,18 @@ ej: Hidráulica: no emite y se regula, pero inunda un valle. Eólica: no emite, 
 Factores que lo forman: clima, roca, relieve, seres vivos y tiempo. El horizonte A se llama de lavado, porque el agua se lleva sales; el B, de acumulación, porque las recibe.
 ej: Escarba con el pie en un bosque: hojas enteras, luego tierra negra, luego más clara y con piedras.
 ## Un suelo tarda siglos y se pierde en un día
-Medidas: repoblar, cultivar en terrazas, arar siguiendo las curvas de nivel, dejar rastrojo y rotar cultivos. Desertización es natural; desertificación, por causa humana.
+Medidas: repoblar, cultivar en terrazas, arar siguiendo las curvas de nivel, dejar rastrojo y rotar cultivos. Desertización es natural; en la desertificación interviene también la mano humana.
 ej: El sureste de España es de las zonas de Europa con más riesgo: lluvias escasas y violentas, pendiente y poca vegetación.
 ## Qué hacer con la basura
 Para los que quedan: incineradora, que da energía pero emite, y vertedero controlado, con el suelo impermeable para que los líquidos (lixiviados) no lleguen al agua.
-ej: Colores: amarillo, envases; azul, papel; verde, vidrio; marrón, orgánico. Pilas y aparatos, al punto limpio.
+ej: Colores: amarillo, plásticos, latas y briks; azul, papel; verde, vidrio; marrón, orgánico. Pilas y aparatos, al punto limpio.
 ## Medidas frente a un impacto
 Un impacto se estudia antes con una Evaluación de Impacto Ambiental: qué hay, qué cambiará, qué medidas se toman y cómo se vigilará. Prevenir sale más barato que corregir.
 ej: Una autopista: cambiar el trazado, preventiva; pasos para animales, correctora; repoblar otro monte, compensatoria.
 
 # acuiferos
 ## El agua que no se ve: los acuíferos
-Dos palabras: porosidad, cuántos huecos hay; permeabilidad, si están conectados. La arcilla es porosa, pero no deja pasar el agua. La arena y la grava son buenos acuíferos.
+Dos palabras: porosidad, cuántos huecos hay; permeabilidad, si el agua puede pasar de uno a otro. La arcilla es porosa, pero no deja pasar el agua. La arena y la grava son buenos acuíferos.
 ej: Llena un vaso de arena y echa agua: cabe casi un tercio del vaso sin que suba el nivel.
 ## Cuando se saca demasiado
 Al bajar el nivel se secan fuentes y humedales, el terreno puede hundirse y cuesta más sacar el agua. Soluciones: limitar pozos, recargar con agua depurada, regar por goteo.

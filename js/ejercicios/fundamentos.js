@@ -237,7 +237,7 @@ caza: Quién dibujó el edificio | El Guggenheim de Nueva York es de ((Frank Llo
 
 # pintura-tecnicas
 caso: Un artista raya una plancha de cobre, la entinta, la limpia y la pasa con papel por una prensa.
-r: ¿Qué ha hecho? | Un grabado | Un fresco => Es pintura sobre yeso húmedo en una pared. | Un mosaico => Se hace con piedrecitas.
+r: ¿Qué ha hecho? | Un grabado | Un fresco => Es pintura sobre cal húmeda en una pared. | Un mosaico => Se hace con piedrecitas.
 s: La tinta se queda en los surcos.
 s: La prensa la pasa al papel.
 s: Se pueden sacar muchas copias iguales: el arte llega a más gente.

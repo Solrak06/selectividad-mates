@@ -67,10 +67,10 @@ Paralelos, círculos horizontales que dan la latitud. Meridianos, semicírculos 
 ej: Madrid: 40° 25′ N, 3° 42′ O. Se dice primero la latitud. Y como Madrid está al oeste de Greenwich, su sol va algo retrasado respecto a Castellón.
 ## Cuánto encoge el mapa
 Hay escala numérica (1:50 000) y gráfica (la regla dibujada). La trampa es el nombre: 1:5 000 es grande porque la fracción $\frac{1}{5000}$ es mayor que $\frac{1}{5000000}$.
-ej: A 1:25 000, 6 cm son 150 000 cm, es decir, 1,5 km. Regla: quita cinco ceros a los centímetros para pasar a kilómetros.
+ej: A 1:25 000, 6 cm son 150 000 cm, es decir, 1,5 km. Regla: para pasar de centímetros a kilómetros, divide entre 100 000.
 ## Líneas que unen lo igual
 La equidistancia es la diferencia de altura entre dos curvas seguidas. Cada cierto número hay una más gruesa con su cifra, la curva maestra. Si las curvas dibujan una V apuntando hacia arriba del monte, ahí hay un arroyo.
-ej: Equidistancia de 20 m y cinco curvas entre dos puntos: 100 metros de subida.
+ej: Con equidistancia de 20 m, subir cinco curvas son 100 metros de desnivel.
 ## Dos nortes que no coinciden
 En España, hoy, la declinación es pequeña, cerca de cero, y va cambiando. En otros lugares puede pasar de 20°: ahí, seguir la brújula sin corregirla te desvía varios kilómetros. Los mapas traen impreso el dato y su año.
 ej: Los móviles lo corrigen solos: saben dónde estás y aplican la tabla.
@@ -126,13 +126,13 @@ Orden de lectura: total de lluvia, mes más lluvioso, meses secos, temperatura m
 ej: Madrid: unos 25 °C en julio y 6 °C en enero: amplitud de 19 °C. Santander, unos 20 y 10: amplitud de 10 °C.
 ## Dónde está cada clima
 España es un país de contrastes: en Grazalema (Cádiz) llueve más de 1500 mm porque la sierra frena las borrascas, y en el cabo de Gata, unos 200.
-ej: Para colocar un climograma: ¿meses secos?, si no, oceánico. ¿Menos de 300 mm?, árido. ¿Invierno a 18 °C?, Canarias. ¿Menos de 6 °C en invierno?, interior.
+ej: Para colocar un climograma: ¿meses secos?, si no hay, oceánico o de montaña. ¿Menos de 300 mm?, árido. ¿Invierno a 18 °C?, Canarias. ¿Menos de 6 °C en invierno?, interior.
 ## Por qué cambia: la altura y el mar
 Se separan en geográficos (latitud, altitud, relieve, mar, corrientes) y termodinámicos o atmosféricos (centros de acción, frentes, corriente en chorro). Al justificar un climograma, usa al menos uno de cada grupo.
 ej: Si en Granada, a 700 m, hay 26 °C, arriba en el Veleta, a casi 3400, cabe esperar unos 10.
 ## Cómo comentar un climograma
 Estructura: 1, identificar qué tipo de gráfico es. 2, precipitaciones, con total, reparto y meses secos. 3, temperaturas, con media, extremos y amplitud. 4, clima y lugar. 5, factores que lo explican. 6, vegetación y ríos que cabe esperar.
-ej: «Con 430 mm y dos meses secos es mediterráneo; la amplitud de 19 °C dice que es de interior; por ejemplo, Madrid».
+ej: «Con 420 mm y cuatro meses secos es mediterráneo; la amplitud de 19 °C dice que es de interior; por ejemplo, Madrid».
 
 # climas-peninsula
 ## Oceánico: Santander
@@ -175,7 +175,7 @@ ej: Un enero de sol y cinco bajo cero en Valladolid: mucha presión, cielo despe
 
 # clima-riesgo
 ## Qué es una DANA
-DANA significa depresión aislada en niveles altos. No toda DANA causa una catástrofe: hace falta mar cálido, aire húmedo y montañas cerca. El daño depende también de lo que se haya construido en las ramblas.
+DANA significa depresión aislada en niveles altos. No toda DANA causa una catástrofe: el peligro crece con el mar cálido, el aire húmedo y las montañas cerca. El daño depende también de lo que se haya construido en las ramblas.
 ej: El 29 de octubre de 2024 cayeron más de 700 mm en un día en Turís (Valencia), según AEMET: más que en un año entero.
 ## Un clima que cambia
 Mitigar es atacar la causa, emitir menos. Adaptarse es prepararse para lo que ya viene: sombra en las calles, cultivos que beban menos, avisos de crecida. Las dos hacen falta.
@@ -189,7 +189,7 @@ ej: La central de Andorra, en Teruel, dañó bosques del Maestrazgo, a decenas d
 Atlánticos: Miño, Duero, Tajo, Guadiana y Guadalquivir. Mediterráneos: Ebro, Turia, Júcar, Segura. Cantábricos: Bidasoa, Nervión, Nalón. La línea que separa dos vertientes se llama divisoria de aguas.
 ej: En la fuente del Ebro, en Cantabria, estás a unos 40 km del Cantábrico; el agua prefiere hacer más de 900 km hasta Tarragona.
 ## Una cuenca y sus afluentes
-No confundas río, cuenca, red y vertiente. El río es la corriente; la red, el río con sus afluentes; la cuenca, el terreno; la vertiente, todas las cuencas que van a un mismo mar. Cada gran cuenca la gestiona una confederación hidrográfica.
+No confundas río, cuenca, red y vertiente. El río es la corriente; la red, el río con sus afluentes; la cuenca, el terreno; la vertiente, todas las cuencas que van a un mismo mar. Las cuencas que pasan por varias comunidades las gestiona una confederación hidrográfica; las demás, su comunidad.
 ej: Confluencia es donde se juntan dos ríos; desembocadura, donde termina: delta, si hay barro acumulado; estuario, si domina el mar.
 ## El río del norte: siempre lleva agua
 El caudal depende del clima, del relieve, del tipo de suelo y de lo que hacemos con el agua. Los ríos cortos y con mucha pendiente tienen fuerza: por eso allí se instalaron muchas centrales hidroeléctricas.
@@ -217,7 +217,7 @@ ej: Doñana, el delta del Ebro, la Albufera de Valencia, las Tablas de Daimiel y
 
 # vegetacion
 ## Tres paisajes vegetales
-Se llama clímax la vegetación que crecería sola en un sitio. España es de los países europeos con más especies de plantas, porque se juntan tres regiones y dos archipiélagos. Muchas de Canarias son endemismos: solo existen allí.
+Se llama clímax la vegetación madura a la que se llegaría en un sitio si nadie lo tocara. España es de los países europeos con más especies de plantas, porque se juntan tres regiones y dos archipiélagos. Muchas de Canarias son endemismos: solo existen allí.
 ej: El pino canario, en Canarias, y el pinsapo, en Cádiz y Málaga. El eucalipto y muchos pinares del norte, en cambio, son plantados para hacer papel y madera.
 ## Cómo aguanta una encina
 Las plantas que aguantan la sequía se llaman xerófilas, y su hoja dura, esclerófila. Otros trucos: espinas en vez de hojas, aceites que huelen bien (tomillo, romero) y hojas claras que reflejan el sol.
@@ -226,7 +226,7 @@ ej: Toca una hoja de encina: rígida y con pinchos. Una de haya es fina como pap
 Ese dibujo se llama cliserie. La ladera norte y la sur no son iguales: en la solana, cada piso sube más. En Canarias, el piso de la laurisilva está a media altura, donde se para la niebla.
 ej: Pirineos: encina hasta unos 800 m, haya y roble, abeto y pino negro hasta unos 2400, pradera y roca.
 ## Los suelos
-En la España caliza, tierra roja; en la silícea, tierra parda; en Galicia, ránker, ácido y oscuro; en Canarias, suelos volcánicos, muy fértiles. Un suelo ácido obliga a añadir cal para cultivar.
+En la España caliza, tierra roja; en la silícea, tierra parda; en Galicia, ránker, ácido y oscuro; en Canarias, suelos volcánicos, muy fértiles. A un suelo muy ácido se le suele añadir cal para cultivar.
 ej: Las hortensias lo cuentan: en suelo ácido salen azules; en suelo básico, rosas.
 ## Las hojas te dicen dónde estás
 Hay hojas a medio camino: las del rebollo o el quejigo se secan en otoño y siguen en la rama hasta primavera. Se llaman marcescentes y son de zonas de paso entre norte y sur.
@@ -265,7 +265,7 @@ ej: 53 trabajan y 7 buscan: actividad, 60 %; paro, 7/60 = 11,7 %. Si 3 dejan de 
 Censo: lo hacía el INE cada diez años; desde 2021 se elabora con registros. Padrón: lo lleva cada ayuntamiento y sirve para votar o pedir plaza escolar. EPA: trimestral, mide trabajo. Registro civil: nacimientos, matrimonios y muertes.
 ej: ¿Cuántas personas viven en mi calle? Padrón. ¿Cuánta gente trabaja en hostelería? EPA.
 ## Contar nacimientos
-Dos tasas más que caen: fecundidad, hijos por mujer; y mortalidad infantil, muertes de menores de un año por cada mil nacidos. La mortalidad infantil dice mucho del nivel sanitario.
+Dos datos más que caen: el número medio de hijos por mujer y la mortalidad infantil, muertes de menores de un año por cada mil nacidos. La mortalidad infantil dice mucho del nivel sanitario.
 ej: Un país envejecido puede tener más mortalidad que uno pobre y joven, aunque su sanidad sea mejor: tiene más gente mayor. En España la natalidad ronda el 6,5 ‰ y la mortalidad, el 9.
 
 # envejecimiento
@@ -274,7 +274,7 @@ España: régimen antiguo hasta cerca de 1900; transición entre 1900 y 1975; r�
 ej: Con natalidad de 34 ‰ y mortalidad de 29 ‰, la España de 1900 crecía un 5 ‰. Hacia 1960, con 21 y 9, un 12 ‰.
 ## Menos hijos, más mayores
 Consecuencias: más gasto en pensiones, sanidad y cuidados, y menos personas cotizando. También oportunidades: la llamada economía de los cuidados y personas mayores activas.
-ej: Tasa de dependencia: si por cada 100 personas en edad de trabajar hay 33 mayores, tres sostienen a una. En 1975 eran unas seis.
+ej: Dependencia de mayores: si por cada 100 personas en edad de trabajar hay 33 mayores, son tres por cada mayor. En 1975 eran unas seis.
 ## Reto demográfico
 Se habla de «España vaciada» para señalar que fue consecuencia de decisiones, no del azar. Casi la mitad de los municipios no llega a 500 habitantes. Ojo: necesitar servicios no depende solo del número, también de la distancia.
 ej: Un autobús a demanda que solo sale si alguien llama; teletrabajo con buena fibra; una médica que rota entre cinco pueblos.
@@ -292,7 +292,7 @@ ej: En 2025, según el INE, España pasó de 49 millones de habitantes, y casi u
 
 # ciudad
 ## Una ciudad crece a capas
-Tres épocas: preindustrial (hasta mitad del XIX), industrial (hasta 1960) y posindustrial. En el examen, ante un plano, nombra cada zona, su época, su trama, sus edificios y su uso.
+Tres épocas: preindustrial (hasta mitad del XIX), industrial (hasta 1975, más o menos) y posindustrial. En el examen, ante un plano, nombra cada zona, su época, su trama, sus edificios y su uso.
 ej: Barcelona: Barrio Gótico, casco antiguo; Eixample, ensanche; Poblenou, barrio obrero; Bellvitge, polígono de bloques; Sant Cugat, periferia.
 ## Cuatro dibujos de calles
 Irregular, típico de la ciudad musulmana, con callejones sin salida. Ortogonal o en damero, ya lo usaban los romanos: dos calles principales, cardo y decumano. Radiocéntrico, alrededor de una plaza o una catedral.
@@ -337,13 +337,13 @@ ej: Poner ascensor y aislar la fachada en un bloque de los sesenta: la vecina de
 Tres épocas: tradicional hasta 1950, crisis y mecanización entre 1950 y 1986, y política europea desde entonces. Hoy el campo pesa poco en el empleo, pero la industria alimentaria es la primera industria del país.
 ej: Un tractor con GPS reparte abono según la foto del satélite. Hace setenta años, la misma finca necesitaba treinta personas.
 ## Tamaño de la finca
-Tener finca pequeña obliga a buscar otro trabajo: agricultura a tiempo parcial. Para juntar parcelas dispersas se hizo la concentración parcelaria. Una finca enorme da para vivir a una familia, pero antes dejaba a miles de jornaleros sin tierra.
+Con una finca pequeña, mucha gente necesita otro trabajo: agricultura a tiempo parcial. Para juntar parcelas dispersas se hizo la concentración parcelaria. Una finca enorme da para vivir a una familia, pero antes dejaba a miles de jornaleros sin tierra.
 ej: Una familia gallega con once huertos repartidos por el valle. Un cortijo de Córdoba de 600 hectáreas.
 ## Forma de cultivar
 Compara producción por hectárea, no por persona. El extensivo gasta poco y cuida más el suelo; el intensivo da mucho y exige agua, abono y energía.
 ej: Una hectárea de trigo de secano da unas 3 toneladas; una de tomate en invernadero, unas 100.
 ## Con agua o sin ella
-Lo contrario de monocultivo es policultivo: menos beneficio en un buen año, menos riesgo en uno malo. Rotación es alternar cultivos en la misma tierra para no agotarla: un año trigo, otro garbanzos.
+Lo contrario de monocultivo es policultivo: varios cultivos a la vez, y menos riesgo si uno falla. Rotación es alternar cultivos en la misma tierra para no agotarla: un año trigo, otro garbanzos.
 ej: Secano: cereal, olivo, vid, almendro. Regadío: hortalizas, arroz, cítricos, maíz. Hoy también se riegan muchos olivos y viñas para que den más.
 
 # paisajes-agrarios
@@ -430,7 +430,7 @@ ej: Un turista alemán que cena en Palma es, en las cuentas, una exportación de
 # turismo-transporte
 ## Cómo llegó el turismo de masas
 Factores: clima, precio, cercanía a Europa, vacaciones pagadas y vuelos baratos. Crisis: 1973, 2008 y sobre todo 2020, con la pandemia. Después se han batido récords.
-ej: Benidorm era un pueblo de pescadores. A principios de los cincuenta permitió el biquini en la playa y en 1956 aprobó un plan para crecer en altura.
+ej: Benidorm era un pueblo de pescadores. A principios de los cincuenta permitió el biquini en la playa y en 1956 aprobó su plan urbanístico. En 1963 lo cambió para dejar crecer en altura.
 ## Los turismos, en el mapa
 Mercados de origen: Reino Unido, Francia y Alemania. Destinos: Cataluña, Baleares y Canarias, a la cabeza. Otros turismos: de congresos, de salud, idiomático, de cruceros y religioso.
 ej: El Camino de Santiago junta religión, deporte, cultura y naturaleza, y reparte gente por pueblos que no tienen playa.

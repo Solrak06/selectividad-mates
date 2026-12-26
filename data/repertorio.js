@@ -47,7 +47,7 @@ No hay una sola causa: se juntan problemas viejos y una decisión concreta, la d
 - **Económicas**: campos, vías y fábricas destruidos, y años de hambre y cartillas de racionamiento.
 - **Políticas**: una dictadura que dura hasta 1975, sin partidos, sin derechos y sin autonomías.
 - **Sociales y culturales**: vencedores y vencidos, y un país que pierde a buena parte de sus científicos, maestras y artistas.
-# etapas de la guerra civil; fases de la guerra civil; resumen de la guerra civil; batallas de la guerra civil | fases-guerra guerra-civil
+# etapas de la guerra civil; fases de la guerra civil; resumen de la guerra civil; batallas de la guerra civil; fechas de la guerra civil; cronologia de la guerra civil | fases-guerra guerra-civil
 1. **De julio de 1936 a marzo de 1937, Madrid.** El ejército sublevado avanza desde el sur, pero la capital resiste. Batallas del Jarama y de Guadalajara.
 2. **De abril a octubre de 1937, el Norte.** Caen Vizcaya, Santander y Asturias. El 26 de abril, bombardeo de Guernica.
 3. **De diciembre de 1937 a noviembre de 1938, el Mediterráneo.** Teruel, la llegada al mar en Vinaroz, que parte en dos la zona republicana, y el Ebro, la batalla más larga.
@@ -426,13 +426,40 @@ De **Valle-Inclán**, 1920, con la versión completa en 1924. Es su primer **esp
 - **Prosa**: renglones seguidos, sin medida ni rima. Es la forma normal de escribir.
 - **Verso**: líneas que se cortan donde quiere el autor, con un ritmo que suele venir del número de sílabas, los acentos o la rima.
 Verso no es lo mismo que poesía: hay teatro en verso y hay poemas en prosa.
+# como murio lorca; por que murio lorca; muerte de lorca; por que mataron a lorca; quien mato a lorca; asesinato de lorca; cuando murio lorca | lit-teatro-xx generacion-27
+Lo fusilaron los **sublevados** cerca de Granada, en agosto de **1936**, un mes después de empezar la guerra. Tenía 38 años y no hubo juicio.
+Era un autor famoso, cercano a la República y homosexual, y en Granada tenía enemigos. Su cuerpo no se ha encontrado.
+Ese año había terminado *La casa de Bernarda Alba*, que no llegó a ver en escena.
 # personajes de la casa de bernarda alba; personajes de bernarda alba; quienes son las hijas de bernarda alba; hijas de bernarda alba; quien es pepe el romano | lit-teatro-xx
 - **Bernarda**, sesenta años: manda en la casa e impone ocho años de luto.
 - **Sus hijas**: Angustias (39 años, la única con dinero), Magdalena (30), Amelia (27), Martirio (24) y Adela (20, la que se rebela).
 - **María Josefa**, su madre, encerrada: dice en voz alta lo que las demás callan.
 - **La Poncia**, la criada: lo ve venir y avisa.
 - **Pepe el Romano**: no sale nunca a escena y lo mueve todo. Va a casarse con Angustias y se ve con Adela.
-# valores de se; valores del se; tipos de se; como distingo los valores de se; clases de se; usos de se | gramaticalidad
+# topicos literarios; que es un topico literario; topicos de la literatura; carpe diem y tempus fugit; lista de topicos literarios | lit-98-27
+Un **tópico** es un tema con una forma fija que se repite durante siglos. Casi todos vienen del latín.
+| Tópico | Qué dice |
+| *Carpe diem* | Aprovecha el día |
+| *Tempus fugit* | El tiempo huye |
+| *Beatus ille* | Feliz quien vive en el campo, lejos de todo |
+| *Locus amoenus* | Un lugar ideal: sombra, agua, hierba |
+| *Ubi sunt?* | ¿Dónde están los que vivieron antes? |
+| *Memento mori* | Recuerda que vas a morir |
+| *Homo viator* | La vida es un camino, como en Machado |
+En un comentario no basta con nombrarlo: di qué verso lo muestra y si el poeta lo repite o le da la vuelta.
+# verosimilitud; que es la verosimilitud; diferencia entre verosimil y verdadero; verosimil | novela-experimental
+Que una historia **parezca posible** dentro de su propio mundo, aunque sea inventada. No es lo mismo que ser verdad.
+- La novela realista la busca con lugares, fechas y formas de hablar reconocibles: *La Regenta*.
+- En el realismo mágico lo imposible se cuenta como normal, y dentro de la novela se cree.
+# isotopia; que es la isotopia; isotopia en un texto; campo semantico y isotopia | cohesion
+Es la **repetición de un mismo significado** a lo largo de un texto, con palabras distintas: *noche, sombra, luto, apagar* llevan todas a la muerte.
+En un comentario se dice qué palabras se unen, qué idea comparten y para qué le sirve al autor. En clase se llama a menudo **red** o **campo semántico**.
+# analiza me gusta el chocolate; analiza me gusta*; analiza sintacticamente me gusta*; analiza la oracion me gusta*; como se analiza me gusta; sujeto de me gusta; analisis de me gusta; analizar oraciones con gustar; verbo gustar en sintaxis | gramaticalidad complementos
+En «Me gusta el chocolate» el **sujeto** es *el chocolate*: si lo pones en plural, el verbo cambia, «me gustan los chocolates».
+- **Predicado**: *me gusta*. *Me* es el **complemento indirecto**: «a ella *le* gusta».
+- No hay complemento directo.
+Pasa igual con *encantar, doler, interesar, faltar* y *sobrar*.
+# valores de se; valores del se; funcion del se; funciones del se; que funcion tiene el se; tipos de se; como distingo los valores de se; clases de se; usos de se | gramaticalidad
 - **Reflexivo**: a sí mismo. *Ana se peina.*
 - **Recíproco**: el uno al otro. *Ana y Luis se escriben.*
 - **Vale por «le»**: cuando detrás va *lo, la, los, las*. *Se lo di a Ana.*
@@ -608,7 +635,7 @@ Lo abre Rubén Darío con *Azul…* (1888). En España, el primer Machado, Juan 
 - Se preguntan por el sentido de la vida, el tiempo y la muerte.
 - Escriben claro y sobrio.
 - Rompen los géneros: la *nivola* de Unamuno o la novela abierta de Baroja.
-# caracteristicas de la generacion del 27; rasgos de la generacion del 27; autores de la generacion del 27; temas de la generacion del 27; etapas de la generacion del 27 | generacion-27
+# caracteristicas de la generacion del 27; rasgos de la generacion del 27; autores de la generacion del 27; autores del 27; poetas del 27; quienes son los del 27; miembros de la generacion del 27; temas de la generacion del 27; etapas de la generacion del 27 | generacion-27
 **Autores**: Lorca, Alberti, Cernuda, Salinas, Guillén, Aleixandre, Gerardo Diego y Dámaso Alonso. Con ellos, las **Sinsombrero**: Concha Méndez, Ernestina de Champourcín o María Zambrano.
 - Juntan lo popular y lo culto, el romance y la vanguardia.
 - Admiran a Góngora: el homenaje de 1927 les da el nombre.
@@ -703,6 +730,30 @@ Carmen vela a su marido muerto y le habla durante cinco horas: reproches, dinero
 Siete generaciones de los Buendía en Macondo, desde que José Arcadio y Úrsula fundan el pueblo hasta que un viento lo borra. Los nombres y los errores se repiten, y todo estaba escrito en los pergaminos de Melquíades. Es la cima del **realismo mágico**. García Márquez, 1967.
 # argumento de la ciudad y los perros; de que va la ciudad y los perros; resumen de la ciudad y los perros | boom
 En un colegio militar de Lima, un grupo de cadetes roba un examen. Uno lo delata y muere de un tiro en unas maniobras; el colegio lo tapa. Violencia, silencio y varias voces que se cruzan. Vargas Llosa, 1963.
+# argumento de divinas palabras; de que va divinas palabras; de que trata divinas palabras; resumen de divinas palabras | machado-valle
+En una aldea gallega, una familia se pelea por un niño enfermo al que exhiben en las ferias para pedir limosna. **Mari-Gaila** se va con él por los caminos, engaña a su marido, el sacristán, y el niño muere. El pueblo quiere apedrearla y el marido la salva diciendo unas palabras en latín que nadie entiende. Valle-Inclán, 1920.
+# argumento de dona rosita la soltera; de que va dona rosita la soltera; de que trata dona rosita la soltera; resumen de dona rosita la soltera; argumento de dona rosita; de que va dona rosita; de que trata dona rosita; resumen de dona rosita | lit-teatro-xx
+**Rosita** espera durante unos veinticinco años a su primo, que se fue a América y le prometió casarse. Él ya se ha casado allí; ella lo sabe, y sigue esperando. Como la rosa que cultiva su tío, florece y se marchita. Lorca, 1935.
+# argumento de dona perfecta; de que va dona perfecta; de que trata dona perfecta; resumen de dona perfecta | lit-realismo
+**Pepe Rey**, un ingeniero de ideas modernas, llega a Orbajosa para casarse con su prima Rosario. Su tía, **doña Perfecta**, muy religiosa, maniobra contra él y acaba ordenando que lo maten. Rosario pierde la razón. Es una novela de tesis contra la intolerancia. Galdós, 1876.
+# argumento de misericordia; de que va misericordia; de que trata misericordia; resumen de misericordia | lit-realismo
+**Benina**, una criada, pide limosna a escondidas para mantener a su señora arruinada. Cuando la familia hereda, la echa a la calle. Ella se va con el ciego Almudena y perdona. Galdós, 1897.
+# argumento de tristana; de que va tristana; de que trata tristana; resumen de tristana | lit-realismo
+**Tristana**, huérfana, vive con don Lope, un viejo seductor que la ha tomado bajo su protección. Quiere ser libre y tener un oficio, se enamora de un pintor y enferma: le cortan una pierna. Acaba casada con don Lope. Galdós, 1892.
+# argumento de el camino; de que va el camino; de que trata el camino; resumen de el camino | lit-posguerra
+La noche antes de irse a estudiar a la ciudad, **Daniel, el Mochuelo**, de once años, recuerda su pueblo y a sus amigos, Roque y Germán. Se pregunta por qué progresar tiene que ser marcharse. Delibes, 1950.
+# argumento de el jarama; de que va el jarama; de que trata el jarama; resumen de el jarama | lit-posguerra
+Un domingo de verano, unos jóvenes de Madrid pasan el día en el río Jarama. Hablan, beben y se aburren. Al anochecer, Lucita se ahoga. El narrador casi no opina: es la novela **objetivista** por excelencia. Sánchez Ferlosio, 1956.
+# argumento de entre visillos; de que va entre visillos; de que trata entre visillos; resumen de entre visillos | lit-posguerra
+La vida de unas chicas en una ciudad de provincias, vista en parte por **Pablo Klein**, un profesor que llega de fuera. Casi todas esperan novio; Natalia quiere estudiar. Carmen Martín Gaite, 1958.
+# argumento de soldados de salamina; de que va soldados de salamina; de que trata soldados de salamina; resumen de soldados de salamina | novela-hoy
+Un periodista, también llamado Javier Cercas, investiga cómo se salvó **Sánchez Mazas**, uno de los fundadores de Falange, de un fusilamiento en 1939: un soldado republicano lo vio y no lo delató. Lo busca y cree encontrarlo en Miralles, un viejo en una residencia de Dijon. Mezcla lo ocurrido y lo inventado. 2001.
+# argumento de los intereses creados; de que va los intereses creados; de que trata los intereses creados; resumen de los intereses creados | lit-teatro-xx
+Dos pícaros, **Leandro** y su criado **Crispín**, llegan a una ciudad haciéndose pasar por ricos. Crispín enreda a todos en deudas y favores, y a todos acaba conviniendo que Leandro se case con la hija del rico Polichinela. Benavente, 1907.
+# argumento de el coronel no tiene quien le escriba; de que va el coronel no tiene quien le escriba; de que trata el coronel no tiene quien le escriba; resumen de el coronel no tiene quien le escriba | boom
+Un viejo **coronel** espera desde hace años la carta con su pensión. Él y su mujer pasan hambre, y solo les queda el gallo de pelea de su hijo asesinado. Se niega a venderlo. García Márquez, 1961.
+# argumento de el amor en los tiempos del colera; de que va el amor en los tiempos del colera; de que trata el amor en los tiempos del colera; resumen de el amor en los tiempos del colera | boom
+**Florentino Ariza** espera más de cincuenta años a **Fermina Daza**, que se casó con el doctor Urbino. Cuando ella enviuda, vuelve a declararse, y acaban juntos en un barco por el río. García Márquez, 1985.
 # argumento de rayuela; de que va rayuela; resumen de rayuela | boom
 Horacio Oliveira busca un sentido a su vida en París, con la Maga, y después en Buenos Aires. Se puede leer seguida o saltando de capítulo en capítulo según un tablero. Cortázar, 1963.
 # argumento de pedro paramo; de que va pedro paramo; resumen de pedro paramo | boom lit-actual-hispanoamerica
@@ -711,7 +762,7 @@ Juan Preciado va a Comala a buscar a su padre, Pedro Páramo, y descubre que tod
 «Solo» se escribe **sin tilde**, tanto si significa «solamente» como si significa «sin compañía». Lo mismo con «este», «ese» y «aquel».
 La norma deja ponerla únicamente cuando la frase se entendería de dos maneras: «trabaja sólo los domingos». Sin tilde nunca es falta.
 ? ¿Qué es la tilde diacrítica? ; ¿Cuándo llevan tilde los monosílabos?
-# tilde diacritica; que es la tilde diacritica; monosilabos con tilde; cuando llevan tilde los monosilabos | tildes
+# tilde diacritica; que es la tilde diacritica; monosilabos con tilde; cuando llevan tilde los monosilabos; tildes en los monosilabos; que pasa con las tildes en los monosilabos; tilde de los monosilabos; llevan tilde los monosilabos | tildes
 Los monosílabos no llevan tilde, salvo cuando sirve para distinguir dos palabras iguales:
 | Con tilde | Sin tilde |
 | tú vienes | tu casa |
@@ -747,7 +798,7 @@ En España: Larra, Espronceda, el duque de Rivas y Zorrilla. Bécquer y Rosalía
 «Vi **a Ana**»: *la vi*, directo. «Di un libro **a Ana**»: *le di*, indirecto. Ojo con el leísmo: «le vi» vale para un hombre, pero es directo.
 # como se si es atributo o predicativo; diferencia entre atributo y complemento predicativo; diferencia entre atributo y predicativo; como distinguir atributo y predicativo | complementos
 **Atributo**: con *ser, estar* y *parecer*, y se cambia por **lo**: «Está cansada», «lo está». **Predicativo**: con cualquier otro verbo; concuerda con el nombre y no se cambia por *lo*, sino por *así*: «Llegó cansada», «llegó así».
-# como se analiza una oracion; analisis sintactico de una oracion; analisis sintactico; analizar una oracion; como hacer un analisis sintactico; analisis sintactico paso a paso; pasos del analisis sintactico; como se analiza una oracion compuesta | sintaxis compuesta
+# como se analiza una oracion; analiza sintacticamente*; analiza la oracion*; analisis sintactico de una oracion; analisis sintactico; analizar una oracion; como hacer un analisis sintactico; analisis sintactico paso a paso; pasos del analisis sintactico; como se analiza una oracion compuesta | sintaxis compuesta
 1. **Verbos conjugados**: tantos como proposiciones.
 2. **Nexos**: qué une cada una.
 3. **Sujeto**: cambia el número del verbo; lo que cambia con él es el sujeto.
@@ -950,7 +1001,7 @@ En una órbita circular, $E_m=-\dfrac{G\,M\,m}{2\,r}$: la mitad de la potencial.
 $v=\sqrt{\dfrac{G\,M}{r}}$, con $r$ medido desde el **centro** del planeta.
 Sale de igualar la atracción con la fuerza centrípeta: $\dfrac{G\,M\,m}{r^2}=\dfrac{m\,v^2}{r}$. La masa del satélite no influye.
 ? Satélite a 400 km de altura
-# velocidad de escape; velocidad de escape de la tierra | energia-orbital
+# velocidad de escape; velocidad de escape de la tierra; cual es la velocidad de escape de la tierra | energia-orbital
 $v_e=\sqrt{\dfrac{2\,G\,M}{R}}$: la que hace falta para llegar al infinito con velocidad cero.
 Desde la superficie de la Tierra son unos 11,2 km/s. Es $\sqrt2$ veces la orbital a la misma distancia.
 # periodo de un satelite; periodo orbital; tercera ley de kepler formula | orbitas
@@ -1016,6 +1067,20 @@ Dos velocidades: la de la onda es fija; la de cada punto, $\dfrac{dy}{dt}$, lleg
 # intensidad del sonido; nivel de intensidad sonora; formula de los decibelios | sonido
 $I=\dfrac{P}{4\pi r^2}$ y $\beta=10\,\log\dfrac{I}{I_0}$, con $I_0=10^{-12}$ W/m².
 Cada 10 dB es multiplicar la intensidad por diez. Dos fuentes iguales suman 3 dB, no el doble.
+# indice de refraccion del agua; indice de refraccion del vidrio; indices de refraccion; indice de refraccion del aire; indice de refraccion del diamante; angulo limite del agua; angulo limite del vidrio; angulo limite del diamante | optica-fisica reflexion-total
+| Medio | Índice | Ángulo límite al salir al aire |
+| Aire | casi 1 | |
+| Agua | 1,33 | 48,8° |
+| Vidrio corriente | 1,5 | 41,8° |
+| Diamante | 2,42 | 24,4° |
+En el examen usa el índice que dé el enunciado: el del vidrio cambia de uno a otro.
+# mecanica cuantica; que es la mecanica cuantica; fisica cuantica; que es la fisica cuantica; origen de la fisica cuantica; no entiendo la mecanica cuantica; autores de la fisica cuantica | fisica-moderna dualidad
+Es la física de lo muy pequeño: átomos, electrones y luz. La idea de partida es que **la energía va en paquetes**, los cuantos.
+1. **Planck**, 1900: un cuerpo caliente emite energía en paquetes de $E=h\,f$.
+2. **Einstein**, 1905: la luz también va en paquetes, los fotones. Así explica el efecto fotoeléctrico.
+3. **Bohr**, 1913: el electrón del átomo solo puede tener ciertas energías.
+4. **De Broglie**, 1924: también la materia se comporta como onda, $\lambda=\dfrac{h}{m\,v}$.
+5. **Heisenberg**, 1927: no se pueden saber a la vez, con toda precisión, la posición y la velocidad.
 # ley de snell formula; refraccion formula; angulo limite | optica-fisica reflexion-total
 $n_1\operatorname{sen}\theta_1=n_2\operatorname{sen}\theta_2$, con los ángulos medidos desde la **normal** y $n=\dfrac{c}{v}$.
 Ángulo límite: $\operatorname{sen}\theta_L=\dfrac{n_2}{n_1}$, solo si pasa a un medio de índice menor.
@@ -1121,6 +1186,23 @@ $E_p=\dfrac12 k\,x^2$, con $k$ en N/m y $x$ lo que se ha estirado o encogido, en
 5. Número **con unidad**, y con dirección si es un vector.
 6. ¿Tiene sentido? Un satélite no va a 3 m/s.
 @ quimica
+# hibridacion del carbono; hibridacion del carbono en el eteno; hibridacion sp sp2 y sp3; hibridacion sp3 sp2 sp; hibridacion del eteno; hibridacion del metano; hibridacion del etino; tipos de hibridacion | geometria
+| Molécula | Hibridación del carbono | Forma y ángulo | Enlaces |
+| Metano, $\mathrm{CH_4}$ | $sp^3$ | Tetraedro, 109,5° | Cuatro sencillos |
+| Eteno, $\mathrm{C_2H_4}$ | $sp^2$ | Triángulo plano, 120° | Uno doble: un σ y un π |
+| Etino, $\mathrm{C_2H_2}$ | $sp$ | Recta, 180° | Uno triple: un σ y dos π |
+Truco: cuenta a cuántos átomos está unido el carbono. Con cuatro, $sp^3$; con tres, $sp^2$; con dos, $sp$.
+# que es el ion permanganato; ion permanganato; ion dicromato; ion sulfato; ion nitrato; ion fosfato; ion carbonato; iones poliatomicos; iones importantes; tabla de iones; aniones importantes; lista de iones | redox precipitacion
+| Ion | Fórmula | Número de oxidación del centro |
+| Permanganato | $\mathrm{MnO_4^-}$ | Mn, +7 |
+| Dicromato | $\mathrm{Cr_2O_7^{2-}}$ | Cr, +6 |
+| Sulfato | $\mathrm{SO_4^{2-}}$ | S, +6 |
+| Nitrato | $\mathrm{NO_3^-}$ | N, +5 |
+| Fosfato | $\mathrm{PO_4^{3-}}$ | P, +5 |
+| Carbonato | $\mathrm{CO_3^{2-}}$ | C, +4 |
+| Hipoclorito | $\mathrm{ClO^-}$ | Cl, +1 |
+| Amonio | $\mathrm{NH_4^+}$ | N, −3 |
+El permanganato es violeta y muy oxidante: en medio ácido pasa a $\mathrm{Mn^{2+}}$, casi incoloro, y gana 5 electrones.
 # como ajustar una reaccion; como se ajusta una reaccion; ajustar una reaccion quimica; ajuste de reacciones; como igualar una reaccion | redox
 1. Cuenta los átomos de cada elemento a los dos lados.
 2. Pon **coeficientes** delante de las fórmulas. Los subíndices no se tocan: cambiarían la sustancia.
@@ -1479,6 +1561,28 @@ Hacen falta también las proteínas SSB, que no son enzimas: mantienen separadas
 - **Embriones** que se parecen al principio.
 - **Moléculas**: cuanto más parecido el DNA, más cercano el parentesco.
 **Lamarck**: el uso cambia el cuerpo y eso se hereda. **Darwin**: nacen distintos y quien encaja mejor deja más descendencia.
+# fases de la meiosis; etapas de la meiosis; que pasa en la meiosis; meiosis 1 y meiosis 2; meiosis i y meiosis ii; diferencia entre la primera y la segunda division de la meiosis | meiosis
+**Meiosis I**: se separan los cromosomas homólogos.
+1. **Profase I**: los homólogos se emparejan y se intercambian trozos. Es el **sobrecruzamiento**.
+2. **Metafase I**: las parejas se colocan en el centro.
+3. **Anafase I**: cada homólogo se va a un polo.
+4. **Telofase I**: quedan dos células con la mitad de cromosomas, cada uno con sus dos cromátidas.
+**Meiosis II**: como una mitosis, separa las cromátidas. Al final hay **cuatro células haploides y distintas**.
+# grupos sanguineos; tabla de grupos sanguineos; grupo 0 a quien puede donar; donante universal; receptor universal; a quien puede donar cada grupo sanguineo; compatibilidad de grupos sanguineos; grupo 0 de sangre a quien puede donar; herencia de los grupos sanguineos | herencia-especial
+| Grupo | Genotipo | Dona a | Recibe de |
+| A | $I^AI^A$ o $I^Ai$ | A y AB | A y 0 |
+| B | $I^BI^B$ o $I^Bi$ | B y AB | B y 0 |
+| AB | $I^AI^B$ | AB | todos |
+| 0 | $ii$ | todos | solo 0 |
+$I^A$ e $I^B$ son **codominantes**, y los dos dominan sobre $i$. El Rh va aparte: quien es negativo solo recibe de negativos. Por eso el donante universal es el **0 negativo**.
+# genotipo de un daltonico; genotipos del daltonismo; genotipo del daltonismo; herencia del daltonismo; genotipo de una mujer portadora; genotipo de la hemofilia; herencia de la hemofilia; genotipos de la hemofilia | ligada-sexo
+El alelo está en el cromosoma X y es recesivo. Con la hemofilia pasa lo mismo.
+| Persona | Genotipo |
+| Hombre daltónico | $X^dY$ |
+| Hombre que ve bien | $X^DY$ |
+| Mujer daltónica | $X^dX^d$ |
+| Mujer portadora, ve bien | $X^DX^d$ |
+Un hombre recibe la X de su madre: por eso un padre daltónico no se lo pasa a sus hijos varones.
 # cuantos cromosomas tiene el ser humano; cromosomas de un gameto humano; cuantos cromosomas tiene un gameto humano; numero de cromosomas humanos; haploide y diploide; diferencia entre haploide y diploide | meiosis division
 - **Células del cuerpo**: 46 cromosomas, 23 parejas. Son **diploides**, $2n$.
 - **Gametos** (óvulo y espermatozoide): 23, uno de cada pareja. Son **haploides**, $n$.
@@ -1638,11 +1742,24 @@ Lo que lo define es el **verano seco**: el anticiclón de las Azores se coloca e
 - **De interior**: lejos del mar, inviernos fríos, veranos calurosos y mucha amplitud.
 - **Seco**, en el sureste: menos de 300 mm al año.
 La vegetación aguanta la sequía: encina, alcornoque y matorral, con hojas duras y pequeñas.
-# rios de espana; vertientes hidrograficas; vertientes de espana; principales rios de espana; caracteristicas de los rios | agua-vegetacion conceptos-clima-agua
+# rios de espana; vertientes hidrograficas; vertientes de espana; principales rios de espana; caracteristicas de los rios; rios de la vertiente atlantica; rios de la vertiente mediterranea; rios de la vertiente cantabrica; rios atlanticos; rios mediterraneos; rios cantabricos | agua-vegetacion conceptos-clima-agua
 | Vertiente | Ríos | Cómo son |
 | Cantábrica | Nervión, Nalón, Bidasoa | Cortos, rápidos y con agua todo el año |
 | Atlántica | Miño, Duero, Tajo, Guadiana, Guadalquivir | Largos y con poca pendiente. Bajan mucho en verano, menos el Miño |
 | Mediterránea | Ebro, Júcar, Segura, Turia | Cortos e irregulares, con crecidas en otoño. El Ebro es la excepción: largo y caudaloso |
+# cuantas provincias tiene andalucia; provincias de andalucia; que provincias tiene andalucia | territorio
+**Ocho**: Almería, Cádiz, Córdoba, Granada, Huelva, Jaén, Málaga y Sevilla.
+# cuantas provincias tiene castilla y leon; provincias de castilla y leon | territorio
+**Nueve**, la que más tiene: Ávila, Burgos, León, Palencia, Salamanca, Segovia, Soria, Valladolid y Zamora.
+# cuantas provincias tiene castilla-la mancha; provincias de castilla-la mancha; provincias de castilla la mancha; cuantas provincias tiene castilla la mancha | territorio
+**Cinco**: Albacete, Ciudad Real, Cuenca, Guadalajara y Toledo.
+# picos mas altos de espana; montanas mas altas de espana; pico mas alto de espana; cual es la montana mas alta de espana; picos mas altos de la peninsula; pico mas alto de la peninsula | relieve formacion-relieve
+| Pico | Dónde está | Altura |
+| Teide | Tenerife | unos 3715 m |
+| Mulhacén | Sierra Nevada, en las Béticas | unos 3479 m |
+| Aneto | Pirineos | unos 3404 m |
+| Almanzor | Gredos, en el Sistema Central | unos 2592 m |
+El más alto de España es el **Teide**; el de la Península, el **Mulhacén**.
 # unidades del relieve; unidades del relieve de espana; relieve de espana; sistemas montanosos de espana; montanas de espana | relieve formacion-relieve
 - **Meseta**: el bloque antiguo del centro. La parten el Sistema Central y los Montes de Toledo.
 - **Rebordes**: Macizo Galaico-Leonés, Cordillera Cantábrica, Sistema Ibérico y Sierra Morena.
@@ -1673,7 +1790,7 @@ La vegetación aguanta la sequía: encina, alcornoque y matorral, con hojas dura
 | Secundario | Transforma | Industria, construcción, energía |
 | Terciario | Da servicios | Comercio, turismo, transporte, sanidad, educación |
 En España el terciario da trabajo a unas tres de cada cuatro personas ocupadas.
-# comunidades autonomas; comunidades autonomas de espana; cuantas comunidades autonomas hay; provincias de cada comunidad; comunidades y provincias | territorio
+# comunidades autonomas; comunidades autonomas de espana; cuantas comunidades autonomas hay; provincias de cada comunidad; comunidades y provincias; cuantas provincias tiene cada comunidad; cuantas provincias hay en espana; cuantas provincias tiene espana | territorio
 Son **17 comunidades** y **2 ciudades autónomas**, Ceuta y Melilla. Suman 50 provincias.
 - **Una provincia**: Asturias, Cantabria, La Rioja, Navarra, Madrid, Murcia y Baleares.
 - **Dos**: Canarias y Extremadura.
@@ -1682,6 +1799,12 @@ Son **17 comunidades** y **2 ciudades autónomas**, Ceuta y Melilla. Suman 50 pr
 - **Cinco**: Castilla-La Mancha.
 - **Ocho**: Andalucía.
 - **Nueve**: Castilla y León.
+# como se calcula el pib; calculo del pib; formula del pib; pib por habitante como se calcula; pib per capita como se calcula | conceptos-economia
+Hay tres caminos y los tres dan lo mismo:
+- **Producción**: se suma el valor que añade cada empresa.
+- **Gasto**: consumo, inversión y gasto público, más las exportaciones y menos las importaciones.
+- **Renta**: se suma lo que cobran trabajadores, empresas y propietarios.
+El **PIB por habitante** es el PIB dividido entre la población: sirve para comparar países de distinto tamaño.
 # etapas de la poblacion espanola; transicion demografica; fases de la transicion demografica; etapas de la transicion demografica | poblacion envejecimiento
 1. **Régimen antiguo**, hasta 1900: nacen muchos y mueren muchos. La población crece poco.
 2. **Transición**, de 1900 a 1975: la mortalidad baja antes que la natalidad, y la población se dispara.
@@ -1793,6 +1916,12 @@ Con 10 000 € invertidos y 4000 € al año: a los dos años van 8000 y faltan 
 Los días que pasan desde que se compra el material hasta que se cobra la venta.
 Se suman cuatro fases: almacén, fabricación, venta y cobro. Cada una es 365 entre las veces que ese almacén se renueva al año.
 Si restas los días que tardas en pagar, sale el **periodo medio de maduración financiero**: los días que tienes que poner dinero tú.
+# roi; que es el roi; roa y roe; que es el roa; que es el roe; diferencia entre roa y roe; diferencia entre roi y roe | rentabilidad
+Dicen cuánto se gana por cada euro puesto:
+- **ROI**: beneficio de una inversión entre lo que costó. Muchas empresas llaman así a la rentabilidad económica.
+- **ROA**, rentabilidad económica: BAII entre activo total.
+- **ROE**, rentabilidad financiera: beneficio neto entre patrimonio neto. Es la que miran los socios.
+En el examen usa los nombres en español.
 # per; ratio per; bpa; per y bpa; que es el per; ratios de bolsa | rentabilidad
 - **BPA**, beneficio por acción: beneficio neto entre número de acciones.
 - **PER**: precio de la acción entre BPA. Dice cuántos años de beneficio pagas por ella.
@@ -1981,6 +2110,17 @@ Si hay dos verbos, busca el nexo (*ut, cum, qui*) o un participio.
 | -li- ante vocal da j | *filium* > hijo |
 | -nn- y -gn- dan ñ | *annum* > año; *lignum* > leño |
 Las reglas valen para las palabras patrimoniales; los **cultismos** casi no cambian: *nocturno*.
+# argumento de la eneida; de que va la eneida; de que trata la eneida; resumen de la eneida; argumento de eneida; de que va eneida; de que trata eneida; resumen de eneida | literatura-latina
+**Eneas** huye de Troya en llamas con su padre y su hijo, porque los dioses quieren que funde un pueblo en Italia.
+1. Seis cantos de **viaje**: llega a Cartago, la reina **Dido** se enamora de él, y se mata cuando se va. Baja al mundo de los muertos y ve el futuro de Roma.
+2. Seis cantos de **guerra** en el Lacio, hasta que vence a Turno.
+Imita la *Odisea* y la *Ilíada*, y da a Augusto un antepasado ilustre.
+# argumento de las metamorfosis; de que va las metamorfosis; de que trata las metamorfosis; resumen de las metamorfosis; argumento de metamorfosis; de que va metamorfosis; de que trata metamorfosis; resumen de metamorfosis | literatura-latina
+Unos doscientos cincuenta mitos, en quince libros, unidos por una idea: todos acaban en una **transformación**. Dafne se vuelve laurel; Narciso, flor; Aracne, araña. Va desde el origen del mundo hasta Julio César.
+# argumento de miles gloriosus; de que va miles gloriosus; de que trata miles gloriosus; resumen de miles gloriosus; argumento de el soldado fanfarron; de que va el soldado fanfarron; de que trata el soldado fanfarron; resumen de el soldado fanfarron | comedia-latina
+Un soldado fanfarrón, **Pirgopolinices**, se ha llevado a una joven. El esclavo **Palestrión** abre un paso en la pared para que vea a su enamorado, inventa que ella tiene una hermana gemela y engaña al soldado hasta que la deja ir. El soldado acaba apaleado.
+# argumento de aulularia; de que va aulularia; de que trata aulularia; resumen de aulularia; argumento de la olla; de que va la olla; de que trata la olla; resumen de la olla; argumento de la aulularia; de que va la aulularia; de que trata la aulularia; resumen de la aulularia | comedia-latina
+El viejo **Euclión** encuentra una olla de oro y vive aterrado de que se la roben. Su vecino rico quiere casarse con su hija, un esclavo le quita la olla y el joven que la quiere ayuda a devolverla. El final se ha perdido. **Molière** se basó en ella para *El avaro*.
 # autores latinos; autores de la literatura latina; generos de la literatura latina; literatura latina autores | literatura-latina prosa-latina lirica-latina comedia-latina
 | Género | Autores y obra |
 | Épica | Virgilio, *Eneida*; Ovidio, *Metamorfosis* (poema de mitos) |
@@ -2152,6 +2292,25 @@ En griego, la *Ilíada* y la *Odisea*. En latín, la *Eneida*.
 # homero; quien fue homero; obras de homero | literatura-griega odisea-lirica
 El poeta al que los griegos atribuían la *Ilíada* y la *Odisea*, hacia el siglo VIII a. C. No se sabe si existió ni si fue uno solo: a esa duda se la llama la **cuestión homérica**.
 Los dos poemas vienen de una larga tradición de cantores que los sabían de memoria.
+# argumento de edipo rey; de que va edipo rey; de que trata edipo rey; resumen de edipo rey | tragicos
+Una peste castiga a Tebas porque nadie ha pagado por la muerte del rey Layo. **Edipo**, el rey, jura encontrar al asesino y descubre que es él: mató a su padre sin saberlo y se casó con su madre, **Yocasta**. Ella se mata; él se arranca los ojos y se va al destierro. El público lo sabe todo antes que él: es la **ironía trágica**.
+# argumento de antigona; de que va antigona; de que trata antigona; resumen de antigona | tragicos
+Los dos hermanos de **Antígona** se han matado luchando por Tebas. El rey **Creonte** prohíbe enterrar a Polinices, el que atacó la ciudad. Antígona lo entierra porque obedece una ley más antigua, la de los dioses y la familia, y Creonte la condena. Cuando se arrepiente es tarde: han muerto ella, su hijo Hemón, que iba a casarse con ella, y su mujer.
+# argumento de medea; de que va medea; de que trata medea; resumen de medea | tragicos
+**Medea** lo dejó todo por **Jasón**, y él la abandona para casarse con la hija del rey de Corinto. Ella finge aceptarlo, mata a la novia con un vestido envenenado y después a sus propios hijos, para que Jasón se quede sin nada. Escapa en el carro del Sol.
+# argumento de las troyanas; de que va las troyanas; de que trata las troyanas; resumen de las troyanas | tragicos
+Troya ha caído y las mujeres esperan a que las repartan como esclavas. **Hécuba**, la reina, pierde a su hija Casandra, que se lleva Agamenón, y a su nieto, al que tiran desde la muralla. Es la guerra contada por quienes la pierden.
+# argumento de la orestiada; de que va la orestiada; de que trata la orestiada; resumen de la orestiada; argumento de orestiada; de que va orestiada; de que trata orestiada; resumen de orestiada; argumento de agamenon; de que va agamenon; de que trata agamenon; resumen de agamenon | tragicos
+Es una **trilogía**: tres tragedias seguidas.
+1. *Agamenón*: el rey vuelve de Troya y su mujer, **Clitemnestra**, lo mata.
+2. *Las coéforas*: su hijo **Orestes** lo venga y mata a su madre.
+3. *Las euménides*: las Furias persiguen a Orestes, y un tribunal de Atenas lo absuelve. La venganza deja paso a la justicia.
+# argumento de los persas; de que va los persas; de que trata los persas; resumen de los persas | tragicos
+En la corte persa esperan noticias de la guerra. Un mensajero cuenta la derrota de **Salamina**, y el fantasma del rey Darío explica la causa: la desmesura de su hijo **Jerjes**, que vuelve vencido. Esquilo había luchado contra ellos, y aun así cuenta su dolor.
+# argumento de lisistrata; de que va lisistrata; de que trata lisistrata; resumen de lisistrata | comedia-griega
+Atenas y Esparta llevan años en guerra. **Lisístrata** convence a las mujeres de los dos bandos para que no se acuesten con sus maridos hasta que firmen la paz, y las mayores ocupan la Acrópolis, donde está el dinero. Los hombres acaban cediendo.
+# argumento de las nubes; de que va las nubes; de que trata las nubes; resumen de las nubes | comedia-griega
+Un viejo cargado de deudas quiere aprender a ganar juicios sin tener razón y va a la escuela de **Sócrates**. Como no aprende, manda a su hijo, que usa lo aprendido para justificar que puede pegar a su padre. El viejo quema la escuela. Es una burla: el Sócrates real no cobraba ni enseñaba eso.
 # argumento de la odisea; que cuenta la odisea; resumen de la odisea; de que trata la odisea | odisea-lirica
 Los diez años que tarda **Odiseo** (Ulises) en volver a Ítaca después de Troya.
 1. Su hijo **Telémaco** sale a buscar noticias, mientras los pretendientes acosan a **Penélope**.
@@ -2912,6 +3071,10 @@ Valores: 90 %, 1,645; 95 %, 1,96; 99 %, 2,575.
 # condiciones para aproximar una binomial; cuando se aproxima la binomial a la normal; aproximacion de la binomial; correccion por continuidad | aprox-normal
 Se puede si $n\,p\ge5$ y $n\,(1-p)\ge5$. Entonces $B(n,p)\approx N\big(np,\sqrt{np(1-p)}\big)$.
 Corrige medio punto: $P(X=20)$ pasa a ser $P(19,5<Y<20,5)$, y $P(X\le20)$, $P(Y<20,5)$.
+# matriz singular; que es una matriz singular; matriz regular; que es una matriz regular; matriz regular y singular; diferencia entre matriz regular y singular | inversa determinantes
+- **Regular**: cuadrada y con determinante distinto de 0. Tiene inversa.
+- **Singular**: cuadrada y con determinante 0. No tiene inversa.
+Si la matriz lleva un parámetro, iguala el determinante a 0: esos valores son los que la hacen singular.
 # razones trigonometricas; tabla trigonometrica; seno y coseno de 30, 45 y 60; valores del seno y el coseno; angulos notables | derivadas
 | | 0° | 30° | 45° | 60° | 90° |
 | sen | 0 | $\frac12$ | $\frac{\sqrt2}{2}$ | $\frac{\sqrt3}{2}$ | 1 |

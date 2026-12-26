@@ -18,7 +18,7 @@ ej: ¿Cuánto duerme la gente de tu instituto? Sortea a 60 personas de todos los
 La ley dice qué ocurre, muchas veces con una fórmula. La teoría dice por qué ocurre y reúne muchas leyes y pruebas. Las dos pueden corregirse si aparecen datos nuevos.
 ej: La ley de la gravitación calcula la fuerza entre dos masas. La teoría de la relatividad general explica de dónde sale esa fuerza.
 ## Ir juntos no es ser la causa
-Cuando dos cosas cambian juntas caben cuatro explicaciones: que la primera cause la segunda, que sea al revés, que una tercera cause las dos o que sea casualidad. Para decidir hace falta un experimento, no una gráfica.
+Cuando dos cosas cambian juntas caben cuatro explicaciones: que la primera cause la segunda, que sea al revés, que una tercera cause las dos o que sea casualidad. Una gráfica no basta para decidir: lo más seguro es un experimento.
 ej: En los barrios con más bomberos hay más incendios. No los provocan ellos: son los barrios más grandes.
 ## De qué fuente fiarte
 Hazte tres preguntas: quién lo dice, en qué se apoya y qué gana si te lo crees. Un estudio pagado por quien vende el producto puede ser correcto, pero hay que decirlo.
@@ -67,7 +67,7 @@ En España, si la parte iluminada tiene forma de D, la Luna crece; si tiene form
 ej: Luna llena el día 1: cuarto menguante hacia el 8, luna nueva hacia el 15 y llena otra vez hacia el 30.
 ## Los eclipses
 La Luna es unas 400 veces más pequeña que el Sol, pero está unas 400 veces más cerca. Por eso los dos parecen del mismo tamaño y uno puede tapar justo al otro.
-El eclipse de Sol se ve solo desde una franja estrecha. El de Luna lo ve todo el que la tenga encima.
+El eclipse total de Sol se ve solo desde una franja estrecha. El de Luna lo ve todo el que la tenga encima.
 ej: Un eclipse de Luna en cuarto creciente es imposible: el Sol, la Tierra y la Luna no están en línea.
 ## Las mareas
 Cuando Sol, Luna y Tierra se ponen en línea, en luna nueva y luna llena, las dos atracciones se suman y la marea es más grande: marea viva. En los cuartos tiran en ángulo recto y es más pequeña: marea muerta.
@@ -203,7 +203,7 @@ Es selección natural a toda velocidad, porque una bacteria puede dividirse en v
 También influye usar antibióticos de más en la ganadería. La Organización Mundial de la Salud lo considera una de las grandes amenazas para la salud.
 ej: Una sola bacteria aguanta el antibiótico. Si se divide cada 20 minutos, en 7 horas hay dos millones como ella.
 ## Cuidarse
-Distingue enfermedad infecciosa, que se contagia y tiene un microbio detrás, de la que no lo es: diabetes, cáncer, corazón. En las segundas pesan los genes y los hábitos.
+Distingue la enfermedad infecciosa, que tiene un microbio detrás y muchas veces se contagia, de la que no lo es: diabetes, cáncer, corazón. En las segundas pesan los genes y los hábitos.
 La vacuna mete el microbio debilitado, un trozo o sus instrucciones. El cuerpo fabrica defensas y las recuerda.
 ej: Con mucha gente vacunada, el microbio no encuentra a quién saltar: se protege también quien no puede vacunarse.
 
@@ -219,7 +219,7 @@ ej: Una mochila de 10 kg pesa en la Tierra unos 98 N. En la Luna, donde $g\appro
 Para reconocer la pareja, cambia los papeles: «tú empujas la pared» y «la pared te empuja a ti». Siempre las mismas dos cosas, al revés.
 ej: Al andar empujas el suelo hacia atrás y él te empuja hacia delante. El cohete lanza gas hacia abajo y el gas lo lanza hacia arriba.
 ## Fuerzas en un libro quieto
-Dibuja siempre las fuerzas antes de calcular. Peso, hacia abajo. Normal, perpendicular a la superficie. Rozamiento, contra el movimiento. Tensión, a lo largo de la cuerda.
+Dibuja siempre las fuerzas antes de calcular. Peso, hacia abajo. Normal, perpendicular a la superficie. Rozamiento, contra el deslizamiento. Tensión, a lo largo de la cuerda.
 Ojo: el peso y la normal no son acción y reacción, porque actúan los dos sobre el libro.
 ej: Una lámpara de 2 kg que cuelga: el peso tira con 19,6 N y el cable la sujeta con otros 19,6 N hacia arriba. Suma, cero.
 

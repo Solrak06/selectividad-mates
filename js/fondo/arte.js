@@ -2,7 +2,7 @@ FONDO('arte', String.raw`
 # comentar-obra
 ## Los cinco pasos
 El orden existe para que no te dejes nada: descripción, análisis formal, significado, contexto e identificación. Si la reconoces a la primera, dilo ya en la primera línea y sigue igualmente los cinco pasos.
-ej: Frase de arranque que sirve casi siempre: «Se trata de una pintura al óleo sobre lienzo, de tema histórico y de gran formato».
+ej: Frase de arranque, cambiando lo que toque: «Se trata de una pintura al óleo sobre lienzo, de tema histórico y de gran formato».
 ## Paso 1: mira sin adivinar
 Describir es decir lo que vería cualquiera, sin interpretar. Ve de lo grande a lo pequeño: tema, número de figuras, dónde están, qué hacen, qué hay al fondo. Con cuatro o cinco líneas basta.
 ej: Mal: «una mujer valiente». Bien: «una mujer con el pecho descubierto, un gorro rojo y un fusil en la mano izquierda».
@@ -75,7 +75,7 @@ ej: Cuando comentes una obra prehistórica, usa «se interpreta como» o «pudo 
 Es posterior al de las cuevas del norte: Mesolítico y Neolítico. Diferencias seguras: abrigos al aire libre, figuras pequeñas, un solo color y escenas con personas. En el franco-cantábrico hay animales grandes, sueltos y en varios colores.
 ej: Cogul, en Lleida, y Valltorta, en Castellón, tienen escenas de grupo: baile en una, caza en la otra.
 ## Mover piedras enormes
-Son las primeras arquitecturas: hace falta organización para mover piedras de decenas de toneladas. El sepulcro de corredor es un dolmen con pasillo de entrada y un túmulo de tierra encima.
+Son las primeras grandes construcciones de piedra: hace falta organización para mover piedras de decenas de toneladas. El sepulcro de corredor es un dolmen con pasillo de entrada y un túmulo de tierra encima.
 ej: En las islas Baleares hay otras formas propias: talayots, navetas y taulas, de la Edad del Bronce y del Hierro.
 ## Stonehenge
 Se construyó por fases durante más de mil años, desde alrededor del 3000 a. C. Las piedras azules más pequeñas vinieron de Gales, a más de doscientos kilómetros. Que esté orientado no prueba que fuera un observatorio: pudo ser templo y cementerio.
@@ -114,7 +114,7 @@ ej: Le falta el ojo izquierdo. Puede que nunca se le pusiera: era un modelo de t
 El conjunto de arquitrabe, friso y cornisa se llama entablamento. Un templo se clasifica por las columnas: períptero, si las tiene todo alrededor; tetrástilo, hexástilo u octóstilo, según las de la fachada: cuatro, seis u ocho.
 ej: El Partenón es dórico, períptero y octóstilo. Tres palabras que ya son medio comentario.
 ## Los tres órdenes
-Los griegos los relacionaban con caracteres: el dórico, robusto; el jónico, esbelto. El corintio es más tardío y a Roma le gustó mucho. El fuste tiene estrías: con arista viva en el dórico, planas en los otros dos.
+Los griegos los relacionaban con caracteres: el dórico, robusto; el jónico, esbelto. El corintio es más tardío y a Roma le gustó mucho. El fuste tiene estrías: se juntan en arista viva en el dórico, y las separa una banda plana en los otros dos.
 ej: Dórico, Partenón. Jónico, Erecteion y templo de Atenea Niké. Los tres están en la Acrópolis de Atenas.
 ## El Partenón
 Sustituye a un templo que destruyeron los persas en 480 a. C.: es una celebración de la victoria. Dentro había una Atenea de oro y marfil de unos doce metros, perdida. Las metopas cuentan luchas, y el friso, la procesión de las Panateneas.
@@ -131,7 +131,7 @@ ej: La versión femenina del kuros es la koré. Va vestida, porque el desnudo fe
 El original era de bronce; lo que vemos son copias romanas en mármol. Por eso hay un tronco de árbol junto a la pierna: el mármol pesa y necesita apoyo; el bronce, no. Policleto escribió un tratado, el *Canon*.
 ej: Ponte de pie con el peso en una sola pierna: baja un hombro y sube la cadera. Eso es lo que esculpió.
 ## Un cuerpo como un muelle
-Mirón trabaja hacia 450 a. C. Es una figura para ver desde un lado: de frente se entiende peor. Elige el instante de tensión máxima y, a la vez, de quietud.
+Mirón trabaja hacia 450 a. C. Está pensada para verse desde un solo punto: desde otros se entiende peor. Elige el instante de tensión máxima y, a la vez, de quietud.
 ej: Los lanzadores de hoy no lo hacen así. Es una postura pensada para la belleza, no una foto deportiva.
 ## Helenismo: puro teatro
 El grupo se encontró en Roma en 1506, y Miguel Ángel fue a verlo. Influyó en el Renacimiento y en el Barroco. El sacerdote había avisado de que el caballo de Troya era una trampa.
@@ -146,7 +146,7 @@ En el siglo IV a. C. los dioses se humanizan: descansan, juegan, dudan. El *Herm
 ej: Policleto, siete cabezas. Lisipo, ocho. Por eso el segundo parece más alto aunque mida lo mismo.
 ## El arte helenístico: todo se agita
 Tres escuelas: Pérgamo, con luchas y galos vencidos; Rodas, con el *Laocoonte*; Alejandría, con escenas de la calle. El arte sirve ahora a reyes y a compradores ricos.
-ej: El *Gálata moribundo*: un enemigo derrotado, retratado con respeto. Eso, en el siglo V, no habría pasado.
+ej: El *Gálata moribundo*: un enemigo derrotado, retratado con respeto. Esa compasión es muy del Helenismo.
 
 # roma-arco
 ## Roma: el arco
@@ -245,7 +245,7 @@ ej: Dos palabras para cada uno. Románico: macizo, oscuro. Gótico: ligero, lumi
 
 # pintura-gotica
 ## Giotto: llorar de verdad
-Son los frescos de la capilla Scrovegni, en Padua. Fíjate en las figuras de espaldas: nadie las pintaba así, y crean espacio. El fondo de oro se cambia por un cielo azul.
+Son los frescos de la capilla Scrovegni, en Padua. Fíjate en las figuras de espaldas: casi nadie las pintaba así, y crean espacio. El fondo de oro se cambia por un cielo azul.
 ej: Los ángeles se retuercen de dolor. En un ábside románico, los ángeles no sienten nada: están.
 ## El detalle flamenco
 Es *El matrimonio Arnolfini*, de la National Gallery de Londres. Sobre el espejo pone, en latín, «Jan van Eyck estuvo aquí, 1434». Se ha leído como boda, como contrato o como recuerdo; no hay acuerdo.
@@ -316,12 +316,12 @@ Si preguntan por la escuela de Florencia, dibujo, volumen y perspectiva. Añade 
 ej: *La Anunciación* de Fra Angelico está en el Prado: a la izquierda, Adán y Eva salen del Paraíso. Culpa y remedio en el mismo cuadro.
 ## Leonardo o Tiziano: sombra o color
 Leonardo llama perspectiva aérea a que lo lejano se vea azul y borroso. Tiziano trabaja con capas y con los dedos al final de su vida. Fue el pintor favorito de Carlos V y de Felipe II: por eso hay tantos en el Prado.
-ej: Una prueba rápida: si puedes repasar el contorno con un lápiz, no es Leonardo.
+ej: Una pista: si el contorno de la cara se puede repasar con un lápiz, es raro que sea de Leonardo.
 ## Quién es quién
 Tres dibujos frente a tres colores: Florencia y Roma construyen con la línea; Venecia, con la mancha. En Venecia, además de Tiziano, están Giorgione, Veronés y Tintoretto. Manierismo viene de *maniera*, manera personal.
 ej: Leonardo, el misterio. Miguel Ángel, la fuerza. Rafael, el equilibrio. Con tres palabras ya no los confundes.
 ## Manierismo: romper la medida
-En Italia nace tras la muerte de Rafael (1520) y el saqueo de Roma (1527): el mundo ordenado se rompe. En El Greco influyen además los iconos bizantinos de su Creta natal.
+En Italia nace hacia 1520, cuando muere Rafael, y crece tras el saqueo de Roma (1527): el mundo ordenado se rompe. En El Greco influyen además los iconos bizantinos de su Creta natal.
 ej: *La Virgen del cuello largo*, de Parmigianino. El título ya es el rasgo.
 ## El Greco: la llama
 Doménikos Theotokópoulos nació en Creta, aprendió en Venecia y Roma y se instaló en Toledo en 1577. *El entierro del señor de Orgaz* es de 1586-1588 y sigue en la iglesia para la que se pintó, Santo Tomé.
@@ -332,7 +332,7 @@ ej: El niño que mira hacia fuera es su hijo Jorge Manuel. En el pañuelo del bo
 Es la comparación más preguntada. Añade un tercero: el de Donatello, en bronce, tranquilo y ya vencedor. Tres momentos: después, antes y durante.
 ej: El de Bernini se muerde los labios. Cuentan que se puso esa cara delante de un espejo.
 ## Por qué cambia todo
-El Concilio de Trento (1545-1563) pidió imágenes claras y conmovedoras. En los países protestantes no hay encargos de iglesias, y florecen el retrato, el paisaje y el bodegón. Fechas: siglo XVII y parte del XVIII.
+El Concilio de Trento (1545-1563) pidió imágenes claras y conmovedoras. En los países protestantes las iglesias encargan muy poco, y florecen el retrato, el paisaje y el bodegón. Fechas: siglo XVII y parte del XVIII.
 ej: Mismo siglo, dos mercados: en Roma paga el papa; en Ámsterdam, el dueño de una tienda.
 ## Cuatro cambios
 Son las parejas del historiador Heinrich Wölfflin, resumidas: forma cerrada o abierta, claridad o misterio, plano o profundidad. Úsalas como lista de comprobación en cualquier comparación.
@@ -368,7 +368,7 @@ ej: *Churrigueresco* se usó como insulto en la época neoclásica. Hoy es solo 
 *La vocación de san Mateo* es de 1599-1600, en San Luis de los Franceses, en Roma. La mano de Cristo copia la de Adán en la Sixtina. La ventana de la escena no da luz: el foco viene de otra parte.
 ej: Fue un hombre violento, que huyó de Roma tras matar a otro en una pelea. Murió con 38 años.
 ## Rembrandt: retratar una compañía
-Es *La ronda de noche*, de 1642. La recortaron en 1715 para que cupiera en otra sala. Rembrandt es también el gran grabador y el pintor que más se autorretrató: unas ochenta veces.
+Es *La ronda de noche*, de 1642. La recortaron en 1715 para que cupiera en otra sala. Rembrandt es también el gran grabador y uno de los pintores que más se autorretrataron: unas ochenta veces.
 ej: La niña iluminada lleva un pollo colgado de la cintura. Las garras eran el emblema de la compañía.
 ## Vermeer: el silencio
 *La lechera* es de hacia 1658. Vermeer pintó poco, unas treinta y cinco obras conocidas, casi todas en la misma habitación y con la ventana a la izquierda. Las escenas de vida diaria se llaman pintura de género.
@@ -410,7 +410,7 @@ ej: Una *vanitas* lleva calavera, vela apagada, reloj o flor marchita. Traducci�
 
 # rococo-neoclasicismo
 ## Del columpio a la guillotina
-El Rococó pinta para la aristocracia; el Neoclasicismo, contra ella. *El columpio*, de Fragonard, es de 1767; *La muerte de Marat*, de David, de 1793. Veintiséis años y dos mundos.
+El Rococó pinta para divertir a la aristocracia; el Neoclasicismo de David, para la Revolución. *El columpio*, de Fragonard, es de 1767; *La muerte de Marat*, de David, de 1793. Veintiséis años y dos mundos.
 ej: En uno vuela un zapato rosa. En el otro cuelga un brazo muerto.
 ## Vuelve el orden
 En Madrid, Carlos III encarga puertas, fuentes y paseos: Sabatini hace la Puerta de Alcalá; Ventura Rodríguez, fuentes como la de Cibeles. En París, el Panteón de Soufflot.
@@ -424,7 +424,7 @@ ej: Tres arcos, tres grupos. Los hombres, líneas rectas; las mujeres, curvas. L
 Neoclasicismo, Romanticismo, Realismo, Impresionismo, Posimpresionismo. Ya no hay un estilo para cada siglo, sino varios que discuten entre sí. El artista vende a un público y expone en el Salón de París, donde un jurado decide quién entra.
 ej: Para los cinco, una palabra: razón, emoción, trabajo, luz, yo.
 ## Romanticismo: el grito
-*La balsa de la Medusa* es de 1819 y mide unos siete metros de ancho. El barco lo mandaba un oficial sin experiencia, nombrado por amistades. Géricault habló con supervivientes y dibujó cadáveres.
+*La balsa de la Medusa* es de 1819 y mide unos siete metros de ancho. El barco lo mandaba un oficial que llevaba más de veinte años sin navegar, nombrado por amistades. Géricault habló con supervivientes y dibujó cadáveres.
 ej: Dos diagonales: la que sube hacia la esperanza y la del mástil, que empuja hacia la ola.
 ## Pequeño frente al mundo
 *El caminante sobre el mar de nubes* es de hacia 1818. Lo sublime es una belleza que da miedo: tormentas, abismos, ruinas, noches. El paisaje deja de ser fondo y se convierte en estado de ánimo.
@@ -452,7 +452,7 @@ ej: *Perro semihundido*: una cabeza mínima y un vacío enorme. Podría ser de 1
 
 # realismo-manet
 ## Realismo: gente que trabaja
-*Los picapedreros* se destruyó en la Segunda Guerra Mundial: la conocemos por fotos. Courbet dijo que no podía pintar un ángel porque nunca había visto uno. Contexto: revolución de 1848 y movimiento obrero.
+*Los picapedreros* se destruyó en la Segunda Guerra Mundial: lo conocemos por fotos. Courbet dijo que no podía pintar un ángel porque nunca había visto uno. Contexto: revolución de 1848 y movimiento obrero.
 ej: No se les ve la cara. No son dos personas concretas, son un trabajo.
 ## Las que recogen lo que sobra
 *Las espigadoras* es de 1857. Espigar era un derecho de los pobres tras la cosecha. Millet vivía en Barbizon, un pueblo donde un grupo de pintores trabajaba el paisaje al natural.
@@ -508,7 +508,7 @@ ej: Los burgueses están al nivel del suelo y no en un pedestal: podrías cruzar
 Gustave Eiffel la levantó en poco más de dos años; tenía que desmontarse a los veinte, y la salvaron las antenas de radio. La arquitectura del hierro usa piezas fabricadas en serie: puentes, estaciones y mercados.
 ej: Un grupo de escritores firmó una carta contra ella. Se cuenta que Maupassant comía allí a menudo: era el único sitio desde donde no la veía.
 ## El esqueleto del rascacielos
-William Le Baron Jenney hace el Home Insurance Building (1885), considerado el primer rascacielos. La estructura es una retícula: pilares y vigas de acero. El suelo en el centro era carísimo, y por eso se crece hacia arriba.
+William Le Baron Jenney hace el Home Insurance Building (1885), considerado el primer rascacielos. La estructura es una retícula de pilares y vigas de hierro y acero. El suelo en el centro era carísimo, y por eso se crece hacia arriba.
 ej: Es como tu cuerpo: el esqueleto sostiene, la piel solo cubre.
 ## Chicago, de verdad
 Lo diseñaron Burnham, Root y Atwood. La ventana de Chicago tiene un cristal fijo grande en medio y dos estrechos que se abren. Sullivan añade adornos vegetales, pero siempre siguiendo la estructura.
@@ -625,7 +625,7 @@ ej: Antes, en ese sitio, había muelles y almacenes de una zona industrial en cr
 
 # mujeres-arte
 ## Por qué faltan
-En las academias, si entraban, no podían asistir a la clase de desnudo. Tampoco viajar solas ni firmar contratos. Muchas de las que lo lograron eran hijas de pintor: tenían el taller en casa.
+En las academias, si entraban, no podían asistir a la clase de desnudo. En muchos sitios tampoco podían viajar solas ni firmar contratos. Muchas de las que lo lograron eran hijas de pintor: tenían el taller en casa.
 ej: Clara Peeters escondía su autorretrato en el reflejo de una copa. Una firma para quien mire despacio.
 ## Pintarse pintando
 Nació en Cremona hacia 1535. Vasari la elogió y Van Dyck la visitó cuando era muy anciana. El tema de la Virgen con el Niño en el caballete la une con san Lucas, patrón de los pintores.
@@ -653,7 +653,7 @@ ej: *El vals*, *Clotho*, *Sakountala*. Apréndete una y ya no la citarás solo p
 
 # mirada
 ## El siglo XX
-En España: Remedios Varo y Ángeles Santos en la pintura; las Sinsombrero son las artistas y escritoras del 27, llamadas así porque se quitaron el sombrero en la Puerta del Sol. Hoy: Cristina Iglesias, Carmen Calvo o Esther Ferrer.
+En España: Remedios Varo y Ángeles Santos en la pintura; las Sinsombrero son las artistas y escritoras del 27, llamadas así porque algunas se quitaron el sombrero en la Puerta del Sol. Hoy: Cristina Iglesias, Carmen Calvo o Esther Ferrer.
 ej: *La verbena*, de Maruja Mallo (1927), está en el Reina Sofía, a unas salas del *Guernica*.
 ## Una araña que protege
 Es de 1999, de bronce y acero, con huevos de mármol en el vientre. Hay varias copias en distintas ciudades. Louise Bourgeois tuvo su gran exposición en el MoMA a los setenta años.
@@ -681,7 +681,7 @@ ej: Dos niños esconden la cara. Sin eso, la foto sería un retrato; con eso, es
 
 # cine
 ## Cine: trucos y sueños
-La primera sesión de pago fue el 28 de diciembre de 1895, en París. Alice Guy, a quien se olvidó mucho tiempo, dirige historias desde 1896. En España, Segundo de Chomón es maestro del truco.
+La primera sesión de pago de los Lumière fue el 28 de diciembre de 1895, en París. Alice Guy, a quien se olvidó mucho tiempo, dirige historias desde 1896. En España, Segundo de Chomón es maestro del truco.
 ej: Dos caminos que siguen hoy: el documental y los efectos especiales.
 ## ¿Desde dónde miras?
 Otros planos: americano, hasta las rodillas; medio, hasta la cintura; detalle. Y movimientos: panorámica, la cámara gira; *travelling*, se desplaza. Cada decisión dirige la emoción, igual que la composición en un cuadro.

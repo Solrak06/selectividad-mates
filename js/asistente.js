@@ -36,7 +36,7 @@
     const yo = document.createElement('p'); yo.className = 'yo'; yo.textContent = txt; const el = document.createElement('div'); el.className = 'el'; el.innerHTML = '<p class="pensando">Un momento</p>'; log.append(yo, el); baja(yo);
     const c0 = ult || {}; let r; try {
       await prepara(); const n = CEREBRO.norm(txt), mq = CEREBRO.materiaEn(n) || (ult || {}).m || m; if (mq && /examen|modelo|enunciado|convocatoria|criterios/.test(n)) await Promise.all([cargar('ex-' + mq), N.conExamen.includes(mq) ? MATES.datos(mq) : 0]); if (/ (que|cual) .*nota|^nota/.test(n)) await cargar('calculo');
-      const c = ult || { m, t }; r = CEREBRO.responde(txt, { m: c.m || m, t: c.t || t, s: c.s, mias: misMaterias(), visto: N.visto, test: N.prog.test, ccaa: aj.comunidad, EX: MATES.EX });
+      const c = ult || { m, t }; r = CEREBRO.responde(txt, { m: c.m || m, t: c.t || t, s: c.s, o: c.o, mias: misMaterias(), visto: N.visto, test: N.prog.test, ccaa: aj.comunidad, EX: MATES.EX });
     } catch (e) { console.error(e); el.innerHTML = '<p>No he podido cargar el temario. Recarga la página y prueba otra vez.</p>'; hist.push(['user', txt]); return; }
     // un apartado se contesta también con su explicación a fondo y su ejemplo
     // «ponme un ejemplo»: el del apartado del que se habla; a la siguiente, el de otro
@@ -46,7 +46,7 @@
     if (!el.isConnected) { PIEZAS.pose(pz, ''); return; } // la conversación se ha vaciado mientras se buscaba
     PIEZAS.pose(pz, ''); PIEZAS.gesto(pz, r.nose ? 'no' : 'asiente', r.nose ? 'triste' : 'contenta');
     if (r.quiz) { hist.push(['user', txt], ['assistant', 'Preguntas de repaso']); return examina(el, r.quiz); }
-    const d0 = r.doc && r.doc[0] && !r.nose ? r.doc[0].d : null; const lig = r.fuentes && r.fuentes.map(f => /^#\/m\/([\w-]+)\/([\w-]+)$/.exec(f.u)).find(Boolean), dd = r.sec || r.ejer || d0 || (lig && { m: lig[1], t: lig[2] }); if (dd && !r.nose) ult = { m: dd.m, t: dd.t, s: dd.s, e: dd.e };
+    const d0 = r.doc && r.doc[0] && !r.nose ? r.doc[0].d : null; const lig = r.fuentes && r.fuentes.map(f => /^#\/m\/([\w-]+)\/([\w-]+)$/.exec(f.u)).find(Boolean), dd = r.sec || r.ejer || d0 || (lig && { m: lig[1], t: lig[2] }); if (dd && !r.nose) ult = { m: dd.m, t: dd.t, s: dd.s, e: dd.e, o: r.o }; else if (r.o) ult = { ...(ult || { m, t }), o: r.o };
     if (aj.ia.tipo !== 'no' && (r.doc || r.nose)) { try { await conIA(txt, r, el); hist.push(['user', txt], ['assistant', el.textContent.slice(0, 1200)]); return; } catch (e) { if (e.name === 'AbortError') { hist.push(['user', txt]); return; } r = { ...r, aviso: e.message }; } }
     pinta(el, r); hist.push(['user', txt], ['assistant', CEREBRO.plano(r.h).slice(0, 1200)]); baja(yo);
   }
